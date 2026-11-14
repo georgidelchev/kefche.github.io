@@ -65,22 +65,31 @@ export const TIME_GRACE_MS = 5000;
 export const CLOCK_SLACK = 0.95;
 export const MAX_ACTIONS = 200_000;
 
-/** A daily puzzle's day, as a game's config carries it (manifest dailyPuzzle "word"). */
-const dailyWordSchema = z
-  .object({
-    day: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
-    word: z.string().min(1).max(40),
-  })
-  .strict();
-export type DailyWord = z.infer<typeof dailyWordSchema>;
+const daySchema = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
+/** A daily puzzle's day, as a game's config carries it (by the manifest's dailyPuzzle). */
+const dailySchemas = {
+  word: z.object({ day: daySchema, word: z.string().min(1).max(40) }).strict(),
+  crossword: z.object({ day: daySchema, puzzle: z.string().regex(/^d\d{3}$/) }).strict(),
+};
+export type DailyKind = keyof typeof dailySchemas;
 
-/** The day's word a checked config claims, if any (the caller checks it's the real one). */
-export function dailyWordOf(
+export type DailyClaim =
+  | { kind: "word"; pack: string; day: string; word: string }
+  | { kind: "crossword"; pack: string; day: string; puzzle: string };
+
+/** The day's puzzle a checked config claims, if any (the caller checks it's the real one). */
+export function dailyClaimOf(
+  kind: DailyKind,
   config: Record<string, unknown> | null,
-): (DailyWord & { pack: string }) | null {
-  const daily = dailyWordSchema.safeParse(config?.daily);
+): DailyClaim | null {
   const pack = config?.pack;
-  return daily.success && typeof pack === "string" ? { ...daily.data, pack } : null;
+  if (typeof pack !== "string") return null;
+  if (kind === "word") {
+    const daily = dailySchemas.word.safeParse(config?.daily);
+    return daily.success ? { kind, pack, ...daily.data } : null;
+  }
+  const daily = dailySchemas.crossword.safeParse(config?.daily);
+  return daily.success ? { kind, pack, ...daily.data } : null;
 }
 
 /**
@@ -90,11 +99,11 @@ export function dailyWordOf(
 function checkConfig(
   options: readonly GameOption[],
   config: unknown,
-  dailyPuzzle: "word" | null,
+  dailyPuzzle: DailyKind | null,
 ): Record<string, unknown> | null | false {
   if (dailyPuzzle && typeof config === "object" && config !== null && "daily" in config) {
     const { daily, ...rest } = config as Record<string, unknown>;
-    if (!dailyWordSchema.safeParse(daily).success) return false;
+    if (!dailySchemas[dailyPuzzle].safeParse(daily).success) return false;
     const checked = checkConfig(options, rest, null);
     return checked === false ? false : { ...checked, daily };
   }

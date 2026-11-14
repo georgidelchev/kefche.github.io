@@ -1,0 +1,125 @@
+{
+  "name": "Minipalavras cruzadas",
+  "tagline": "Umas palavras cruzadas pequenas de 5 × 5 por dia.",
+  "description": "Jogue Minipalavras cruzadas grátis: uma grelha diária de 5 × 5 com palavras do dia a dia, uma sequência a manter e prática quando quiser.",
+  "about": [
+    "Mini Crossword is a small daily crossword: a 5 × 5 grid with about ten clues, across and down, that you can solve over a cup of coffee. Every answer is an everyday word, and every clue was written for kefche.",
+    "Everyone gets the same puzzle each day in their language, and a new one comes at midnight UTC. Solve it day after day to build your streak; your games, wins and times are kept for you. When you're done, share your time with friends without giving away a single answer.",
+    "Want more? Practice gives you another puzzle whenever you like, and you can race friends in a room on the same grid. Stuck? Check your letters, reveal a square, or reveal the lot. Mini Crossword is played in English and Bulgarian."
+  ],
+  "howToPlay": [
+    "Choose today's puzzle or practice.",
+    "Pick a square: the clue for its word shows above the grid, and the word is highlighted. Pick the same square again to switch between across and down.",
+    "Type the letters. Each one moves you on to the next empty square of the word, and at the end of a word on to the next clue.",
+    "Check marks wrong letters with a slash; Reveal shows the chosen square's letter, with a corner mark. Reveal all gives up and shows the answers.",
+    "The puzzle is solved when every square holds its letter. Today's puzzle counts once a day towards your streak."
+  ],
+  "controls": [
+    "Phones and tablets: tap a square, then the letters on the keyboard below. Tap the square again to switch direction.",
+    "Keyboard: type the letters, Backspace to delete, the arrow keys to move, Enter for the next clue.",
+    "Mouse: click a square or a clue in the lists.",
+    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А), and the on-screen keyboard can switch between the phonetic and БДС layouts."
+  ],
+  "tips": [
+    "Start with the clues you're sure of: every letter you place helps the words that cross it.",
+    "Short words fill fastest. A three-letter answer often unlocks two longer ones.",
+    "Read a clue's tense and number: a clue in the past wants an answer in the past.",
+    "A blank in a clue (___) is a word that fills it.",
+    "Practice puzzles are a good warm-up that won't touch your streak."
+  ],
+  "faq": [
+    {
+      "question": "Is Mini Crossword free?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "When does the puzzle change?",
+      "answer": "At midnight UTC, the same moment for everyone. The menu shows how long until the next one."
+    },
+    {
+      "question": "How is my streak kept?",
+      "answer": "With an account, on your profile, so it follows you to any device. As a guest, on this device. A streak counts the days in a row you solved the puzzle; revealing it all ends the streak."
+    },
+    {
+      "question": "Can I leave and come back?",
+      "answer": "Yes. Today's puzzle is kept on this device as you go, with your time so far, so it carries on where you left it."
+    },
+    {
+      "question": "Does using help count against me?",
+      "answer": "Checks and revealed squares still count as solved, and the end screen says how much help you used. Only Reveal all counts as a loss."
+    }
+  ],
+  "ui": {
+    "chooseGame": "Escolha um jogo",
+    "loadFailed": "A grelha não carregou. Tente de novo.",
+    "loading": "A preparar a grelha…",
+    "loadingToday": "A carregar a grelha de hoje…",
+    "noPuzzleToday": "Hoje não há grelha. Experimente a prática.",
+    "doneToday": "Já jogou a grelha de hoje.",
+    "todaysPuzzle": "Palavras cruzadas de hoje",
+    "todaysDetail": "A mesma para todos, até à meia-noite UTC",
+    "continueDetail": "Continue onde parou",
+    "practice": "Prática",
+    "practiceDetail": "Outra grelha, quando quiser",
+    "nextPuzzle": "Próxima grelha em {h} h {m} min",
+    "time": "Tempo",
+    "grid": "Grelha de palavras cruzadas",
+    "acrossTitle": "Horizontais",
+    "downTitle": "Verticais",
+    "acrossN": "{n} horizontal",
+    "downN": "{n} vertical",
+    "prevClue": "Pista anterior",
+    "nextClue": "Pista seguinte",
+    "cell": "Linha {row}, coluna {col}: {letter}",
+    "cellEmpty": "Linha {row}, coluna {col}, vazia",
+    "cellWrong": "errada",
+    "cellRevealed": "revelada",
+    "check": "Verificar",
+    "checkAllRight": "Nenhuma letra errada até agora",
+    "checkWrong": "Letras erradas: {n}",
+    "revealSquare": "Revelar",
+    "revealAll": "Revelar tudo",
+    "revealAllSure": "Tem a certeza? Revelar tudo",
+    "revealedNote": "As respostas foram reveladas",
+    "solvedIn": "Resolvido em {time}!",
+    "helpUsed": "Ajuda: {checks} verificações, {reveals} quadrados revelados",
+    "share": "Partilhar",
+    "shared": "Copiado: o seu tempo, sem respostas.",
+    "shareDaily": "kefche Minipalavras cruzadas {day}: {result}",
+    "sharePractice": "kefche Minipalavras cruzadas, prática: {result}",
+    "menu": "Menu",
+    "newBest": "Novo melhor tempo!",
+    "statsTitle": "As suas grelhas diárias",
+    "played": "Jogadas",
+    "won": "Resolvidas",
+    "percent": "{n}%",
+    "streak": "Sequência",
+    "bestStreak": "Melhor sequência",
+    "spreadTitle": "Resolvidas por tempo",
+    "spread1": "Menos de 1 min",
+    "spread2": "1–2 min",
+    "spread3": "2–3 min",
+    "spread4": "3–5 min",
+    "spread5": "5–10 min",
+    "spread6": "10 min ou mais",
+    "spreadRow": "{label}: {n}",
+    "packOption": "Grelhas em",
+    "packEn": "inglês",
+    "packBg": "búlgaro"
+  },
+  "achievements": {
+    "played": {
+      "name": "Entusiasta",
+      "description": "Jogue {count, plural, one {# grelha} other {# grelhas}}"
+    },
+    "solver": {
+      "name": "Solucionador",
+      "description": "Resolva {count, plural, one {# grelha} other {# grelhas}}"
+    },
+    "quick": {
+      "name": "Lápis veloz",
+      "description": "Resolva uma grelha em {time} ou menos"
+    }
+  },
+  "leaderboards": {}
+}

@@ -33,7 +33,8 @@
     "db:types": "supabase gen types --local --schema public > apps/web/src/lib/supabase/database.gen.ts",
     "functions:engines": "node scripts/functions-engines.mjs",
     "functions:push": "node scripts/functions-push.mjs",
-    "words:build": "node scripts/words-build.mjs"
+    "words:build": "node scripts/words-build.mjs",
+    "crossword:generate": "node packages/games/crossword/scripts/generate.mjs"
   },
   "devDependencies": {
     "@formatjs/icu-messageformat-parser": "3.5.22",

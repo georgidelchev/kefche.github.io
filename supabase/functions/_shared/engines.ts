@@ -147,7 +147,7 @@ interface Rules {
   /** The word lists its engine reads (ADR-0050): provided by readyLexicons before a replay. */
   lexicons: readonly ("all" | "common" | "blocked")[];
   /** A daily puzzle whose config may carry the day's (the manifest's dailyPuzzle). */
-  dailyPuzzle: "word" | null;
+  dailyPuzzle: "word" | "crossword" | null;
 }
 
 export type ServerGame =
@@ -175,7 +175,7 @@ interface BundledManifest {
   achievements: AchievementDef[];
   leaderboards: LeaderboardDef[];
   lexicons?: ("all" | "common" | "blocked")[];
-  dailyPuzzle?: "word";
+  dailyPuzzle?: "word" | "crossword";
 }
 
 /** Every game by id. */

@@ -1,0 +1,125 @@
+{
+  "name": "迷你填字",
+  "tagline": "每天一个5×5的小填字游戏。",
+  "description": "免费玩迷你填字：每日5×5填字，答案都是常用词，保持连续纪录，还能随时练习。",
+  "about": [
+    "Mini Crossword is a small daily crossword: a 5 × 5 grid with about ten clues, across and down, that you can solve over a cup of coffee. Every answer is an everyday word, and every clue was written for kefche.",
+    "Everyone gets the same puzzle each day in their language, and a new one comes at midnight UTC. Solve it day after day to build your streak; your games, wins and times are kept for you. When you're done, share your time with friends without giving away a single answer.",
+    "Want more? Practice gives you another puzzle whenever you like, and you can race friends in a room on the same grid. Stuck? Check your letters, reveal a square, or reveal the lot. Mini Crossword is played in English and Bulgarian."
+  ],
+  "howToPlay": [
+    "Choose today's puzzle or practice.",
+    "Pick a square: the clue for its word shows above the grid, and the word is highlighted. Pick the same square again to switch between across and down.",
+    "Type the letters. Each one moves you on to the next empty square of the word, and at the end of a word on to the next clue.",
+    "Check marks wrong letters with a slash; Reveal shows the chosen square's letter, with a corner mark. Reveal all gives up and shows the answers.",
+    "The puzzle is solved when every square holds its letter. Today's puzzle counts once a day towards your streak."
+  ],
+  "controls": [
+    "Phones and tablets: tap a square, then the letters on the keyboard below. Tap the square again to switch direction.",
+    "Keyboard: type the letters, Backspace to delete, the arrow keys to move, Enter for the next clue.",
+    "Mouse: click a square or a clue in the lists.",
+    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А), and the on-screen keyboard can switch between the phonetic and БДС layouts."
+  ],
+  "tips": [
+    "Start with the clues you're sure of: every letter you place helps the words that cross it.",
+    "Short words fill fastest. A three-letter answer often unlocks two longer ones.",
+    "Read a clue's tense and number: a clue in the past wants an answer in the past.",
+    "A blank in a clue (___) is a word that fills it.",
+    "Practice puzzles are a good warm-up that won't touch your streak."
+  ],
+  "faq": [
+    {
+      "question": "Is Mini Crossword free?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "When does the puzzle change?",
+      "answer": "At midnight UTC, the same moment for everyone. The menu shows how long until the next one."
+    },
+    {
+      "question": "How is my streak kept?",
+      "answer": "With an account, on your profile, so it follows you to any device. As a guest, on this device. A streak counts the days in a row you solved the puzzle; revealing it all ends the streak."
+    },
+    {
+      "question": "Can I leave and come back?",
+      "answer": "Yes. Today's puzzle is kept on this device as you go, with your time so far, so it carries on where you left it."
+    },
+    {
+      "question": "Does using help count against me?",
+      "answer": "Checks and revealed squares still count as solved, and the end screen says how much help you used. Only Reveal all counts as a loss."
+    }
+  ],
+  "ui": {
+    "chooseGame": "选择游戏",
+    "loadFailed": "谜题加载失败，请重试。",
+    "loading": "正在准备谜题…",
+    "loadingToday": "正在获取今日谜题…",
+    "noPuzzleToday": "今天没有谜题，试试练习吧。",
+    "doneToday": "你已经玩过今天的谜题。",
+    "todaysPuzzle": "今日填字",
+    "todaysDetail": "所有人同一道题，到UTC午夜为止",
+    "continueDetail": "从上次停下的地方继续",
+    "practice": "练习",
+    "practiceDetail": "随时再来一道",
+    "nextPuzzle": "下一道填字还有{h}小时{m}分钟",
+    "time": "时间",
+    "grid": "填字格",
+    "acrossTitle": "横向",
+    "downTitle": "纵向",
+    "acrossN": "横{n}",
+    "downN": "纵{n}",
+    "prevClue": "上一条提示",
+    "nextClue": "下一条提示",
+    "cell": "第{row}行第{col}列：{letter}",
+    "cellEmpty": "第{row}行第{col}列，空",
+    "cellWrong": "错误",
+    "cellRevealed": "已揭示",
+    "check": "检查",
+    "checkAllRight": "目前没有错字母",
+    "checkWrong": "错字母：{n}",
+    "revealSquare": "揭示",
+    "revealAll": "全部揭示",
+    "revealAllSure": "确定？全部揭示",
+    "revealedNote": "答案已揭示",
+    "solvedIn": "用时{time}完成！",
+    "helpUsed": "帮助：检查{checks}次，揭示{reveals}格",
+    "share": "分享",
+    "shared": "已复制：只有你的用时，没有答案。",
+    "shareDaily": "kefche 迷你填字 {day}：{result}",
+    "sharePractice": "kefche 迷你填字（练习）：{result}",
+    "menu": "菜单",
+    "newBest": "新的最佳用时！",
+    "statsTitle": "你的每日填字",
+    "played": "已玩",
+    "won": "已完成",
+    "percent": "{n}%",
+    "streak": "连续",
+    "bestStreak": "最长连续",
+    "spreadTitle": "按用时统计",
+    "spread1": "1分钟以内",
+    "spread2": "1–2分钟",
+    "spread3": "2–3分钟",
+    "spread4": "3–5分钟",
+    "spread5": "5–10分钟",
+    "spread6": "10分钟以上",
+    "spreadRow": "{label}：{n}",
+    "packOption": "谜题语言",
+    "packEn": "英语",
+    "packBg": "保加利亚语"
+  },
+  "achievements": {
+    "played": {
+      "name": "填字爱好者",
+      "description": "玩{count, plural, other {#道}}填字"
+    },
+    "solver": {
+      "name": "解题者",
+      "description": "完成{count, plural, other {#道}}填字"
+    },
+    "quick": {
+      "name": "快笔",
+      "description": "在{time}内完成一道填字"
+    }
+  },
+  "leaderboards": {}
+}

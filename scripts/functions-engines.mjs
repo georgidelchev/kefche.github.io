@@ -565,6 +565,21 @@ if (process.argv.includes("--fixtures")) {
       config: { pack: "bg", daily: { day: "2026-11-14", word: "котка" } },
       next: (state) => ({ guess: ["пчела", "лодка"][state.guesses.length] ?? state.answer }),
     },
+    // The first Bulgarian daily crossword, filled square by square with a
+    // few wrong letters put right, one check and one revealed square.
+    crossword: {
+      config: { pack: "bg", daily: { day: "2026-11-15", puzzle: "d001" } },
+      next: (state, random) => {
+        const solution = Array.from(state.puzzle.rows.join(""));
+        const filled = state.letters.filter((ch) => ch !== "" && ch !== "#").length;
+        if (state.checks === 0 && filled >= 6) return { check: true };
+        const cell = solution.findIndex((ch, i) => ch !== "#" && state.letters[i] !== ch);
+        if (state.reveals === 0 && filled >= 10) return { reveal: cell };
+        const right = solution[cell];
+        const wrong = state.letters[cell] === "" && random() < 0.15;
+        return { cell, letter: wrong ? (right === "а" ? "б" : "а") : right };
+      },
+    },
     // Bulgarian mixed questions answered at random times, mostly right, and
     // one question let run out.
     trivia: {

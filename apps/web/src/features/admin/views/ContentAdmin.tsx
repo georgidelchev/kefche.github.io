@@ -1,7 +1,8 @@
 // The Content section (SPEC §14, Phase 10 step 8), for admins:
 // announcements written per language with a preview, an audience, a time
 // and an optional place in the home page's news; the daily challenge's
-// next two weeks; the Word of the Day; and the achievements, read-only.
+// next two weeks; the Word of the Day; the Mini Crossword's days; and the
+// achievements, read-only.
 // Every change goes through an audited RPC; one status line says how each
 // went.
 import { Megaphone } from "lucide-react";
@@ -18,21 +19,26 @@ import { LOCALES, type Locale } from "@/i18n/locales";
 import { ConfirmDialog } from "./ConfirmDialog";
 import {
   configText,
+  crosswordAnswers,
+  CROSSWORD_LOCALES,
   dayText,
   draftOf,
   emptyDraft,
   fetchAnnouncements,
+  fetchCrosswords,
   fetchSchedule,
   fetchWords,
   removeAnnouncement,
   saveAnnouncement,
   sendsNow,
+  setCrossword,
   setDaily,
   setWord,
   todayUtc,
   type Announcement,
   type AnnouncementDraft,
   type Audience,
+  type Crosswords as CrosswordDays,
   type Schedule,
   type Word,
 } from "./content-data";
@@ -111,6 +117,9 @@ export function ContentAdmin(props: Props) {
       </Part>
       <Part id="content-words" title={s.wordsTitle} body={s.wordsBody}>
         <Words {...props} {...shared} />
+      </Part>
+      <Part id="content-crosswords" title={s.crosswordsTitle} body={s.crosswordsBody}>
+        <Crosswords {...props} {...shared} />
       </Part>
       <Part id="content-achievements" title={s.achievementsTitle} body={s.achievementsBody}>
         <Achievements {...props} />
@@ -702,6 +711,126 @@ function Words({ supabase, bcp47, strings: s, ask, act, version }: Section) {
                 >
                   {s.remove}
                 </Button>
+              </li>
+            ))}
+          </ul>
+        ))}
+    </div>
+  );
+}
+
+function Crosswords({ supabase, bcp47, strings: s, act, version }: Section) {
+  const id = useId();
+  const [data, setData] = useState<CrosswordDays | null | "failed">(null);
+  const [answers, setAnswers] = useState<Record<string, Map<string, string>>>({});
+  const [locale, setLocale] = useState<(typeof CROSSWORD_LOCALES)[number]>("en");
+  const [day, setDay] = useState(() => todayUtc());
+  const [puzzle, setPuzzle] = useState("");
+  const language = languageNames(bcp47);
+  useEffect(() => {
+    void fetchCrosswords(supabase).then((next) => {
+      setData(next ?? "failed");
+    });
+  }, [supabase, version]);
+  useEffect(() => {
+    let live = true;
+    void Promise.all(
+      CROSSWORD_LOCALES.map(async (l) => [l, await crosswordAnswers(l)] as const),
+    ).then((loaded) => {
+      if (live) setAnswers(Object.fromEntries(loaded));
+    });
+    return () => {
+      live = false;
+    };
+  }, []);
+  const spares =
+    data === null || data === "failed" ? [] : data.spares.filter((p) => p.locale === locale);
+  const chosen = spares.some((p) => p.puzzle === puzzle) ? puzzle : (spares[0]?.puzzle ?? "");
+  return (
+    <div className="grid gap-4">
+      <form
+        aria-label={s.crosswordsTitle}
+        className="grid gap-3 rounded-2xl border border-border bg-surface p-4 sm:grid-cols-3"
+        onSubmit={(e) => {
+          e.preventDefault();
+          if (chosen === "") return;
+          void act(() => setCrossword(supabase, locale, day, chosen));
+        }}
+      >
+        <Field id={`${id}-locale`} label={s.language}>
+          <select
+            id={`${id}-locale`}
+            value={locale}
+            onChange={(e) => {
+              setLocale(e.currentTarget.value === "bg" ? "bg" : "en");
+            }}
+            className={selectClass}
+          >
+            {CROSSWORD_LOCALES.map((l) => (
+              <option key={l} value={l}>
+                {language(l)}
+              </option>
+            ))}
+          </select>
+        </Field>
+        <Field id={`${id}-day`} label={s.day} hint={s.dayHint}>
+          <Input
+            id={`${id}-day`}
+            type="date"
+            min={todayUtc()}
+            required
+            value={day}
+            aria-describedby={`${id}-day-hint`}
+            onChange={(e) => {
+              setDay(e.currentTarget.value);
+            }}
+          />
+        </Field>
+        <Field id={`${id}-puzzle`} label={s.puzzle}>
+          <select
+            id={`${id}-puzzle`}
+            value={chosen}
+            disabled={spares.length === 0}
+            onChange={(e) => {
+              setPuzzle(e.currentTarget.value);
+            }}
+            className={selectClass}
+          >
+            {spares.map((p) => (
+              <option key={p.puzzle} value={p.puzzle} lang={locale}>
+                {p.puzzle} {answers[locale]?.get(p.puzzle) ?? ""}
+              </option>
+            ))}
+          </select>
+        </Field>
+        <div className="grid gap-2 sm:col-span-3">
+          {spares.length === 0 && data !== null && <p className="text-muted">{s.noSpares}</p>}
+          <div>
+            <Button type="submit" disabled={chosen === ""}>
+              {s.setCrossword}
+            </Button>
+          </div>
+        </div>
+      </form>
+      {data === null && <Loading text={s.loading} />}
+      {data === "failed" && <p role="alert">{s.failed}</p>}
+      {data !== null &&
+        data !== "failed" &&
+        (data.days.length === 0 ? (
+          <p className="text-muted">{s.noCrosswords}</p>
+        ) : (
+          <ul className="grid gap-2">
+            {data.days.map((d) => (
+              <li
+                key={`${d.locale}:${d.day}`}
+                className="flex flex-wrap items-center gap-x-4 gap-y-2 rounded-2xl border border-border bg-surface p-3"
+              >
+                <span className="text-sm text-muted">{dayText(d.day, bcp47)}</span>
+                <span className="text-sm text-muted">{language(d.locale)}</span>
+                <span className="font-semibold">{d.puzzle}</span>
+                <span lang={d.locale} className="min-w-0 break-words">
+                  {answers[d.locale]?.get(d.puzzle) ?? ""}
+                </span>
               </li>
             ))}
           </ul>

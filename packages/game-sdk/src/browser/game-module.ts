@@ -202,7 +202,7 @@ export interface DailyStreak {
   best: number;
   played: number;
   won: number;
-  /** Wins by tries or steps: [0] in one, [1] in two, and so on. */
+  /** Wins by tries ([0] in one, [1] in two, …) or by time, as the game counts them. */
   spread: readonly number[];
   /** The last day played (UTC, YYYY-MM-DD), or null. */
   lastDay: string | null;

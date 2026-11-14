@@ -1,7 +1,8 @@
 // The Content section's data (Phase 10 step 8): announcements
 // (staff_announcements, staff_save_announcement, staff_remove_announcement),
 // the daily challenge's schedule (staff_daily_schedule, staff_set_daily) and
-// the Word of the Day (staff_words, staff_set_word). Every change is audited.
+// the Word of the Day (staff_words, staff_set_word) and the Mini Crossword's
+// days (staff_crosswords, staff_set_crossword). Every change is audited.
 // zod/mini: this module ships to the browser.
 import * as z from "zod/mini";
 
@@ -177,6 +178,54 @@ export const setWord = async (
       ...(meaning.trim() ? { p_meaning: meaning.trim() } : {}),
     }),
   );
+
+const Crosswords = z.object({
+  days: z.array(z.object({ locale: z.string(), day: z.string(), puzzle: z.string() })),
+  spares: z.array(z.object({ locale: z.string(), puzzle: z.string() })),
+});
+export type Crosswords = z.infer<typeof Crosswords>;
+/** The languages the Mini Crossword has puzzles in. */
+export const CROSSWORD_LOCALES = ["en", "bg"] as const;
+
+export async function fetchCrosswords(supabase: Supabase): Promise<Crosswords | null> {
+  const { data, error } = await supabase.rpc("staff_crosswords");
+  if (error) return null;
+  const parsed = Crosswords.safeParse(data);
+  return parsed.success ? parsed.data : null;
+}
+
+/** Gives a coming day another of the language's daily puzzles. */
+export const setCrossword = async (
+  supabase: Supabase,
+  locale: string,
+  day: string,
+  puzzle: string,
+) =>
+  done(
+    await supabase.rpc("staff_set_crossword", { p_locale: locale, p_day: day, p_puzzle: puzzle }),
+  );
+
+// The puzzle banks, loaded only when the section opens.
+const banks = import.meta.glob<{ daily: { id: string; rows: string[] }[] }>(
+  "../../../../../../packages/games/crossword/content/{en,bg}.json",
+  { import: "default" },
+);
+
+/** Each daily puzzle's across answers in a language ("YET · STOVE · …"), by id. */
+export async function crosswordAnswers(locale: string): Promise<Map<string, string>> {
+  const load = Object.entries(banks).find(([path]) => path.endsWith(`/${locale}.json`))?.[1];
+  if (!load) return new Map();
+  const bank = await load();
+  return new Map(
+    bank.daily.map((p) => [
+      p.id,
+      p.rows
+        .flatMap((row) => row.split("#").filter((w) => w.length > 1))
+        .map((w) => w.toLocaleUpperCase(locale))
+        .join(" · "),
+    ]),
+  );
+}
 
 /** Today in UTC, as YYYY-MM-DD (days run on UTC). */
 export const todayUtc = (now = new Date()) => now.toISOString().slice(0, 10);

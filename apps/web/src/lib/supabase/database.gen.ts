@@ -143,6 +143,20 @@ isOneToOne: false
                   Relationships: [
                     
                   ]
+                },"daily_crosswords": {
+                  Row: {
+                    "day": string,"locale": string,"puzzle": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "day": string,"locale": string,"puzzle": string
+                  }
+                  Update: {
+                    "day"?: string,"locale"?: string,"puzzle"?: string
+                  }
+                  Relationships: [
+                    
+                  ]
                 },"daily_streaks": {
                   Row: {
                     "best": number,"current": number,"game_id": string,"last_day": string | null,"last_won": string | null,"locale": string,"played": number,"spread": (number)[],"user_id": string,"won": number
@@ -625,6 +639,9 @@ isOneToOne: false
         isOneToOne: true
         isSetofReturn: false
       } },
+"crossword_of_the_day":
+{ Args: { "p_locale": string }; Returns: Json
+                           },
 "daily_challenge":
 { Args: Record<PropertyKey, never>; Returns: Json
                            },
@@ -657,6 +674,9 @@ isOneToOne: false
                            },
 "due_rated_games":
 { Args: { "p_limit": number }; Returns: string[]
+                           },
+"finish_daily_crossword":
+{ Args: { "p_locale": string,"p_ms": number,"p_puzzle": string,"p_solved": boolean }; Returns: Json
                            },
 "finish_daily_word":
 { Args: { "p_guesses": (string)[],"p_locale": string }; Returns: Json
@@ -980,6 +1000,9 @@ isOneToOne: false
 "staff_close_room":
 { Args: { "p_room": string }; Returns: undefined
                            },
+"staff_crosswords":
+{ Args: { "p_locale"?: string }; Returns: Json
+                           },
 "staff_daily_schedule":
 { Args: Record<PropertyKey, never>; Returns: Json
                            },
@@ -1056,6 +1079,9 @@ isOneToOne: false
 { Args: { "p_before"?: number,"p_query"?: string,"p_room"?: unknown,"p_scope": string,"p_sender"?: string }; Returns: {
               "body": string,"created_at": string,"gif_id": string,"id": number,"kind": string,"lobby_code": string,"lobby_game": string,"lobby_id": string,"nickname": string,"room": string,"sender_id": string,"status": string
             }[]
+                           },
+"staff_set_crossword":
+{ Args: { "p_day": string,"p_locale": string,"p_puzzle": string }; Returns: undefined
                            },
 "staff_set_daily":
 { Args: { "p_day": string,"p_position"?: number }; Returns: undefined

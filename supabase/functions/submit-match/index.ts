@@ -80,7 +80,7 @@ import {
   submitDaily,
   submitToBoards,
 } from "../_shared/leaderboards.ts";
-import { dailyWordOf, judgeSolo, soloRecordSchema } from "../_shared/solo-play.ts";
+import { dailyClaimOf, judgeSolo, soloRecordSchema, type DailyKind } from "../_shared/solo-play.ts";
 import { judgeTurn, turnRecordSchema } from "../_shared/turn-play.ts";
 
 const playerBody = z.object({ roomId: z.uuid(), seed: z.string().min(1).max(64) });
@@ -203,29 +203,41 @@ async function stored(admin: SupabaseClient, matchId: string): Promise<Settled> 
 }
 
 /**
- * A daily puzzle's day in a config (Word of the Day's word) is the real one:
- * the server's word for that language and day, today or yesterday (UTC), so
- * a game begun before midnight can still finish. No day in it holds too.
+ * A daily puzzle's day in a config (Word of the Day's word, the Mini
+ * Crossword's puzzle) is the real one: the server's for that language and
+ * day, today or yesterday (UTC), so a game begun before midnight can still
+ * finish. No day in it holds too.
  */
 async function dailyPuzzleHolds(
   admin: SupabaseClient,
+  kind: DailyKind | null,
   config: Record<string, unknown> | null,
   now: Date,
 ): Promise<boolean> {
   if (config === null || !("daily" in config)) return true;
-  const claim = dailyWordOf(config);
+  const claim = kind ? dailyClaimOf(kind, config) : null;
   if (!claim) return false;
   const today = now.toISOString().slice(0, 10);
   const yesterday = new Date(now.getTime() - 86_400_000).toISOString().slice(0, 10);
   if (claim.day !== today && claim.day !== yesterday) return false;
+  if (claim.kind === "word") {
+    const row = await admin
+      .from("words_of_the_day")
+      .select("word")
+      .eq("locale", claim.pack)
+      .eq("day", claim.day)
+      .maybeSingle();
+    if (row.error) throw new Error(`word of the day: ${row.error.message}`);
+    return row.data?.word === claim.word;
+  }
   const row = await admin
-    .from("words_of_the_day")
-    .select("word")
+    .from("daily_crosswords")
+    .select("puzzle")
     .eq("locale", claim.pack)
     .eq("day", claim.day)
     .maybeSingle();
-  if (row.error) throw new Error(`word of the day: ${row.error.message}`);
-  return row.data?.word === claim.word;
+  if (row.error) throw new Error(`daily crossword: ${row.error.message}`);
+  return row.data?.puzzle === claim.puzzle;
 }
 
 /** Decides the game and, once it's over, stores the result (retrying if a rating moved meanwhile). */
@@ -375,7 +387,8 @@ async function submitPlay(admin: SupabaseClient, user: User, body: unknown): Pro
     const v =
       daily && judged.status === "counted" && !playedAsDaily(daily.config, judged.config)
         ? { ...judged, status: "review" as const, reason: "bad-config" }
-        : judged.status === "counted" && !(await dailyPuzzleHolds(admin, judged.config, issued.now))
+        : judged.status === "counted" &&
+            !(await dailyPuzzleHolds(admin, game.dailyPuzzle, judged.config, issued.now))
           ? { ...judged, status: "review" as const, reason: "bad-daily" }
           : judged;
     const counted = { score: v.score, timeMs: v.timeMs, assisted: v.assisted };

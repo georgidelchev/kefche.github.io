@@ -1,0 +1,125 @@
+{
+  "name": "मिनी क्रॉसवर्ड",
+  "tagline": "हर दिन एक छोटी 5 × 5 क्रॉसवर्ड पहेली।",
+  "description": "मिनी क्रॉसवर्ड मुफ़्त खेलें: रोज़ की आम शब्दों वाली 5 × 5 पहेली, बनाए रखने के लिए सिलसिला, और जब चाहें अभ्यास।",
+  "about": [
+    "Mini Crossword is a small daily crossword: a 5 × 5 grid with about ten clues, across and down, that you can solve over a cup of coffee. Every answer is an everyday word, and every clue was written for kefche.",
+    "Everyone gets the same puzzle each day in their language, and a new one comes at midnight UTC. Solve it day after day to build your streak; your games, wins and times are kept for you. When you're done, share your time with friends without giving away a single answer.",
+    "Want more? Practice gives you another puzzle whenever you like, and you can race friends in a room on the same grid. Stuck? Check your letters, reveal a square, or reveal the lot. Mini Crossword is played in English and Bulgarian."
+  ],
+  "howToPlay": [
+    "Choose today's puzzle or practice.",
+    "Pick a square: the clue for its word shows above the grid, and the word is highlighted. Pick the same square again to switch between across and down.",
+    "Type the letters. Each one moves you on to the next empty square of the word, and at the end of a word on to the next clue.",
+    "Check marks wrong letters with a slash; Reveal shows the chosen square's letter, with a corner mark. Reveal all gives up and shows the answers.",
+    "The puzzle is solved when every square holds its letter. Today's puzzle counts once a day towards your streak."
+  ],
+  "controls": [
+    "Phones and tablets: tap a square, then the letters on the keyboard below. Tap the square again to switch direction.",
+    "Keyboard: type the letters, Backspace to delete, the arrow keys to move, Enter for the next clue.",
+    "Mouse: click a square or a clue in the lists.",
+    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А), and the on-screen keyboard can switch between the phonetic and БДС layouts."
+  ],
+  "tips": [
+    "Start with the clues you're sure of: every letter you place helps the words that cross it.",
+    "Short words fill fastest. A three-letter answer often unlocks two longer ones.",
+    "Read a clue's tense and number: a clue in the past wants an answer in the past.",
+    "A blank in a clue (___) is a word that fills it.",
+    "Practice puzzles are a good warm-up that won't touch your streak."
+  ],
+  "faq": [
+    {
+      "question": "Is Mini Crossword free?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "When does the puzzle change?",
+      "answer": "At midnight UTC, the same moment for everyone. The menu shows how long until the next one."
+    },
+    {
+      "question": "How is my streak kept?",
+      "answer": "With an account, on your profile, so it follows you to any device. As a guest, on this device. A streak counts the days in a row you solved the puzzle; revealing it all ends the streak."
+    },
+    {
+      "question": "Can I leave and come back?",
+      "answer": "Yes. Today's puzzle is kept on this device as you go, with your time so far, so it carries on where you left it."
+    },
+    {
+      "question": "Does using help count against me?",
+      "answer": "Checks and revealed squares still count as solved, and the end screen says how much help you used. Only Reveal all counts as a loss."
+    }
+  ],
+  "ui": {
+    "chooseGame": "खेल चुनें",
+    "loadFailed": "पहेली लोड नहीं हुई। फिर कोशिश करें।",
+    "loading": "पहेली तैयार हो रही है…",
+    "loadingToday": "आज की पहेली आ रही है…",
+    "noPuzzleToday": "आज कोई पहेली नहीं है। अभ्यास आज़माएँ।",
+    "doneToday": "आप आज की पहेली खेल चुके हैं।",
+    "todaysPuzzle": "आज का क्रॉसवर्ड",
+    "todaysDetail": "सबके लिए एक ही पहेली, आधी रात UTC तक",
+    "continueDetail": "जहाँ छोड़ा था, वहीं से जारी रखें",
+    "practice": "अभ्यास",
+    "practiceDetail": "जब चाहें एक और पहेली",
+    "nextPuzzle": "अगला क्रॉसवर्ड {h} घं {m} मि में",
+    "time": "समय",
+    "grid": "क्रॉसवर्ड ग्रिड",
+    "acrossTitle": "बाएँ से दाएँ",
+    "downTitle": "ऊपर से नीचे",
+    "acrossN": "{n} बाएँ से दाएँ",
+    "downN": "{n} ऊपर से नीचे",
+    "prevClue": "पिछला संकेत",
+    "nextClue": "अगला संकेत",
+    "cell": "पंक्ति {row}, स्तंभ {col}: {letter}",
+    "cellEmpty": "पंक्ति {row}, स्तंभ {col}, खाली",
+    "cellWrong": "गलत",
+    "cellRevealed": "खोला गया",
+    "check": "जाँचें",
+    "checkAllRight": "अब तक कोई गलत अक्षर नहीं",
+    "checkWrong": "गलत अक्षर: {n}",
+    "revealSquare": "खोलें",
+    "revealAll": "सब खोलें",
+    "revealAllSure": "पक्का? सब खोलें",
+    "revealedNote": "उत्तर खोल दिए गए हैं",
+    "solvedIn": "{time} में हल!",
+    "helpUsed": "मदद: {checks} जाँच, {reveals} खाने खोले",
+    "share": "साझा करें",
+    "shared": "कॉपी हुआ: आपका समय, बिना उत्तर।",
+    "shareDaily": "kefche मिनी क्रॉसवर्ड {day}: {result}",
+    "sharePractice": "kefche मिनी क्रॉसवर्ड, अभ्यास: {result}",
+    "menu": "मेनू",
+    "newBest": "नया सबसे अच्छा समय!",
+    "statsTitle": "आपके रोज़ के क्रॉसवर्ड",
+    "played": "खेले",
+    "won": "हल किए",
+    "percent": "{n}%",
+    "streak": "सिलसिला",
+    "bestStreak": "सबसे लंबा सिलसिला",
+    "spreadTitle": "समय के अनुसार हल",
+    "spread1": "1 मि से कम",
+    "spread2": "1–2 मि",
+    "spread3": "2–3 मि",
+    "spread4": "3–5 मि",
+    "spread5": "5–10 मि",
+    "spread6": "10 मि या अधिक",
+    "spreadRow": "{label}: {n}",
+    "packOption": "पहेलियाँ इस भाषा में",
+    "packEn": "अंग्रेज़ी",
+    "packBg": "बुल्गारियाई"
+  },
+  "achievements": {
+    "played": {
+      "name": "पहेली प्रेमी",
+      "description": "{count, plural, one {# क्रॉसवर्ड} other {# क्रॉसवर्ड}} खेलें"
+    },
+    "solver": {
+      "name": "हल करने वाला",
+      "description": "{count, plural, one {# क्रॉसवर्ड} other {# क्रॉसवर्ड}} हल करें"
+    },
+    "quick": {
+      "name": "तेज़ पेंसिल",
+      "description": "एक क्रॉसवर्ड {time} या कम में हल करें"
+    }
+  },
+  "leaderboards": {}
+}

@@ -3385,6 +3385,38 @@ The owner answered "you decide, continue", so the recommended answers stand:
       - the pages in English and Bulgarian, and none in Arabic;
       - a game: the menu's nine topics, the countdown, a right answer by click with its points, a wrong one by key, a pause giving up a question, one running out, and the end with every answer reviewed and a new best;
       - 360, 768 and 1280 px, both themes, a Bulgarian history game, and axe.
+- [x] **Step 24, Mini Crossword:**
+  - **Rules:** fill a 5 × 5 grid from its across and down clues; solved when every white square holds its letter. Help is counted: Check marks the wrong letters (until they change), Reveal shows the chosen square's letter, and Reveal all gives up (asked twice). A solve with checks or reveals still counts as solved; Reveal all is a loss.
+  - **Today's puzzle** is the same for everyone in a language (`daily_crosswords`), changing at 00:00 UTC. **Practice** and races in rooms take a practice puzzle from the seed.
+  - **Content** (Q3, Q5), with the pipeline written up in `packages/games/crossword/CONTENT.md` (SPEC §20.7):
+    - **Clue banks** written for kefche: 1,018 English and 786 Bulgarian answers of 3 to 5 letters, each in its dictionary and on no blocklist. Words found to be Russian rather than Bulgarian (`сад`, `мох`, `сон`) were caught by the dictionary and left out, as were inflected forms and rare words. The Bulgarian clues need the owner's review.
+    - **The generator** (`pnpm crossword:generate`) fills grids in seven patterns from the clue bank only, and only adds: a puzzle already in the bank is never changed. A word appears at most six times in a bank, never in the ten puzzles before it, and no grid twice; each search is seeded with the puzzle's id.
+    - **Banks:** 100 daily and 25 practice puzzles in each language, using 642 English and 574 Bulgarian words. The Bulgarian clue bank is used up at that size: more puzzles need more clues first.
+  - **The migration** (`20261114100100_crossword.sql`):
+    - `private.crossword_puzzles`, the daily ids the server accepts (`d001`–`d100` in each language), and `daily_crosswords`, the schedule: `d001`–`d090` from 2026-11-15 to 2027-02-12 (TODO #7 for the next), readable from its day on;
+    - `crossword_of_the_day`, public; `finish_daily_crossword`, which records today's game once (today's puzzle, a time, solved or not) in Word of the Day's `daily_streaks`, its spread counting wins by time (under 1, 2, 3, 5 and 10 minutes, and longer);
+    - the admin override: `staff_crosswords` (the next 30 days and the spares) and `staff_set_crossword` (a coming day gets any of the language's daily puzzles, audited). The admin panel's Content section has a Mini Crossword part, showing each day's answers.
+  - **In the game:**
+    - A menu with today's puzzle and practice, and the streak.
+    - The grid with numbers, the current clue above it (with previous and next), the language's keyboard below (Bulgarian typed phonetically on a Latin keyboard, or БДС), and both clue lists. A tap chooses a square and a second turns the direction; arrows move; Enter goes to the next clue; a letter moves on to the next empty square of the word, then the next word.
+    - Each square is named for screen readers (row, column, letter, wrong or revealed); the numbers are drawn by CSS, so a square's name is its letter.
+    - Today's game is kept on the device as it goes (its moves and the time so far), so leaving the page carries on, and a finished day isn't played again.
+    - At the end: the time and the help used, a line to share (the time, no answers), the streak, and when the next puzzle comes. A guest's streak is kept on the device, an account's on the server.
+  - **SDK and server:** a manifest's `dailyPuzzle` can now be `"crossword"`, whose config carries `{ day, puzzle }`; `submit-match` checks it's that day's puzzle (`dailyClaimOf`), otherwise sets the result aside as `bad-daily`. The site's `context.daily` reads the crossword too.
+  - **Replay limit:** 20 actions a second, because carrying on with today's game replays its saved moves at once.
+  - **Boards:** none (Q5). **Achievements:** games played, solves, and a solve in 3, 1.5 or 0.75 minutes.
+  - **Found on the way, in the site:** a long one-word game name ("кръстословица", 400 px in the title at 360 px) widened the whole game page on phones. Game and category titles now wrap a word that doesn't fit.
+  - **Server:** its fixture is the first Bulgarian daily puzzle, filled with a few wrong letters put right, a check and a revealed square. Deno 148/148, including a daily crossword's claim and four malformed ones set aside.
+  - Checked:
+    - the rules and banks, 7,037 checks: every answer in its dictionary and not blocked, every square in two words, a clue for every word and none giving its answer away, no grid twice, the configs, and every action;
+    - the generator: run again it changes nothing, and asked for more it adds them after the existing puzzles;
+    - the database: the schedule, guests refused, a wrong puzzle, a bad time, a language with none, a second game the same day ignored, a streak carried, ended by giving up, and the time spread; the admin's spares, refusals (unknown id, practice id, other language, past day), a swap and its audit;
+    - in Chrome, 51/51:
+      - the pages in English and Bulgarian, and none in Arabic;
+      - today's puzzle: typing, the cursor moving on, a check, a reveal, turning direction, arrows, leaving and carrying on, solving, the guest's streak and the menu saying it's done;
+      - Bulgarian practice typed phonetically and on screen, Backspace, and Reveal all;
+      - a Bulgarian account solving today's puzzle, kept on the server and counted by `submit-match`;
+      - 360, 768 and 1280 px, both themes, and axe.
 
 ## Known issues
 
@@ -3415,11 +3447,12 @@ The owner answered "you decide, continue", so the recommended answers stand:
 
 Each code `TODO` must reference an entry here (`TODO #n`). Resolved entries stay listed so the numbers aren't reused.
 
-| #   | Where                                                        | What                                                                                                                                            | Status                            |
-| --- | ------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
-| 1   | `apps/web/src/pages/[locale]/index.astro`, `astro.config.ts` | Only `en` generated, hard-coded English copy, fixed `/` → `/en/` 302.                                                                           | ✅ Resolved (Phase 1 steps 4–5)   |
-| 2   | `apps/web/src/features/auth/SignUpForm.tsx`                  | Link the Community Guidelines page from sign-up (SPEC §8.3).                                                                                    | ✅ Resolved (Phase 8 step 11)     |
-| 3   | `supabase/templates/*.html`                                  | Auth emails are English only; localize and brand them (SPEC §3).                                                                                | Open: Phase 21, with Resend       |
-| 4   | `apps/web/src/pages/[locale]/privacy.astro`                  | Privacy contact is the public GitHub issue tracker; replace it with a dedicated privacy address once the owner has one.                         | Open: owner to create the address |
-| 5   | `packages/games/memory-match/manifest.ts`                    | Make Memory Match a turn game too, for taking turns online, once the server deals hidden cards (SPEC §10.6).                                    | ✅ Resolved (Phase 12 step 18)    |
-| 6   | `supabase/migrations/20261114100000_word_of_the_day.sql`     | Word of the Day has daily words to 2027-11-13: add the next year's (a new migration from the answers, the Bulgarian ones reviewed) before then. | Open: before 2027-11              |
+| #   | Where                                                        | What                                                                                                                                                                             | Status                            |
+| --- | ------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
+| 1   | `apps/web/src/pages/[locale]/index.astro`, `astro.config.ts` | Only `en` generated, hard-coded English copy, fixed `/` → `/en/` 302.                                                                                                            | ✅ Resolved (Phase 1 steps 4–5)   |
+| 2   | `apps/web/src/features/auth/SignUpForm.tsx`                  | Link the Community Guidelines page from sign-up (SPEC §8.3).                                                                                                                     | ✅ Resolved (Phase 8 step 11)     |
+| 3   | `supabase/templates/*.html`                                  | Auth emails are English only; localize and brand them (SPEC §3).                                                                                                                 | Open: Phase 21, with Resend       |
+| 4   | `apps/web/src/pages/[locale]/privacy.astro`                  | Privacy contact is the public GitHub issue tracker; replace it with a dedicated privacy address once the owner has one.                                                          | Open: owner to create the address |
+| 5   | `packages/games/memory-match/manifest.ts`                    | Make Memory Match a turn game too, for taking turns online, once the server deals hidden cards (SPEC §10.6).                                                                     | ✅ Resolved (Phase 12 step 18)    |
+| 6   | `supabase/migrations/20261114100000_word_of_the_day.sql`     | Word of the Day has daily words to 2027-11-13: add the next year's (a new migration from the answers, the Bulgarian ones reviewed) before then.                                  | Open: before 2027-11              |
+| 7   | `supabase/migrations/20261114100100_crossword.sql`           | The Mini Crossword has daily puzzles to 2027-02-12: add clues, generate more daily puzzles (Bulgarian reviewed) and schedule them in a new migration before then (`CONTENT.md`). | Open: before 2027-02              |

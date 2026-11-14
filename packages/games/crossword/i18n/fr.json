@@ -1,0 +1,125 @@
+{
+  "name": "Mini mots croisés",
+  "tagline": "Une petite grille de mots croisés 5 × 5 chaque jour.",
+  "description": "Jouez gratuitement aux Mini mots croisés : une grille 5 × 5 quotidienne aux mots de tous les jours, une série à tenir et de l'entraînement à volonté.",
+  "about": [
+    "Mini Crossword is a small daily crossword: a 5 × 5 grid with about ten clues, across and down, that you can solve over a cup of coffee. Every answer is an everyday word, and every clue was written for kefche.",
+    "Everyone gets the same puzzle each day in their language, and a new one comes at midnight UTC. Solve it day after day to build your streak; your games, wins and times are kept for you. When you're done, share your time with friends without giving away a single answer.",
+    "Want more? Practice gives you another puzzle whenever you like, and you can race friends in a room on the same grid. Stuck? Check your letters, reveal a square, or reveal the lot. Mini Crossword is played in English and Bulgarian."
+  ],
+  "howToPlay": [
+    "Choose today's puzzle or practice.",
+    "Pick a square: the clue for its word shows above the grid, and the word is highlighted. Pick the same square again to switch between across and down.",
+    "Type the letters. Each one moves you on to the next empty square of the word, and at the end of a word on to the next clue.",
+    "Check marks wrong letters with a slash; Reveal shows the chosen square's letter, with a corner mark. Reveal all gives up and shows the answers.",
+    "The puzzle is solved when every square holds its letter. Today's puzzle counts once a day towards your streak."
+  ],
+  "controls": [
+    "Phones and tablets: tap a square, then the letters on the keyboard below. Tap the square again to switch direction.",
+    "Keyboard: type the letters, Backspace to delete, the arrow keys to move, Enter for the next clue.",
+    "Mouse: click a square or a clue in the lists.",
+    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А), and the on-screen keyboard can switch between the phonetic and БДС layouts."
+  ],
+  "tips": [
+    "Start with the clues you're sure of: every letter you place helps the words that cross it.",
+    "Short words fill fastest. A three-letter answer often unlocks two longer ones.",
+    "Read a clue's tense and number: a clue in the past wants an answer in the past.",
+    "A blank in a clue (___) is a word that fills it.",
+    "Practice puzzles are a good warm-up that won't touch your streak."
+  ],
+  "faq": [
+    {
+      "question": "Is Mini Crossword free?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "When does the puzzle change?",
+      "answer": "At midnight UTC, the same moment for everyone. The menu shows how long until the next one."
+    },
+    {
+      "question": "How is my streak kept?",
+      "answer": "With an account, on your profile, so it follows you to any device. As a guest, on this device. A streak counts the days in a row you solved the puzzle; revealing it all ends the streak."
+    },
+    {
+      "question": "Can I leave and come back?",
+      "answer": "Yes. Today's puzzle is kept on this device as you go, with your time so far, so it carries on where you left it."
+    },
+    {
+      "question": "Does using help count against me?",
+      "answer": "Checks and revealed squares still count as solved, and the end screen says how much help you used. Only Reveal all counts as a loss."
+    }
+  ],
+  "ui": {
+    "chooseGame": "Choisissez un jeu",
+    "loadFailed": "La grille ne s'est pas chargée. Réessayez.",
+    "loading": "Préparation de la grille…",
+    "loadingToday": "Chargement de la grille du jour…",
+    "noPuzzleToday": "Pas de grille aujourd'hui. Essayez l'entraînement.",
+    "doneToday": "Vous avez joué la grille du jour.",
+    "todaysPuzzle": "Grille du jour",
+    "todaysDetail": "La même pour tous, jusqu'à minuit UTC",
+    "continueDetail": "Reprenez où vous en étiez",
+    "practice": "Entraînement",
+    "practiceDetail": "Une autre grille, quand vous voulez",
+    "nextPuzzle": "Prochaine grille dans {h} h {m} min",
+    "time": "Temps",
+    "grid": "Grille de mots croisés",
+    "acrossTitle": "Horizontalement",
+    "downTitle": "Verticalement",
+    "acrossN": "{n} horizontal",
+    "downN": "{n} vertical",
+    "prevClue": "Définition précédente",
+    "nextClue": "Définition suivante",
+    "cell": "Ligne {row}, colonne {col} : {letter}",
+    "cellEmpty": "Ligne {row}, colonne {col}, vide",
+    "cellWrong": "fausse",
+    "cellRevealed": "révélée",
+    "check": "Vérifier",
+    "checkAllRight": "Aucune lettre fausse pour l'instant",
+    "checkWrong": "Lettres fausses : {n}",
+    "revealSquare": "Révéler",
+    "revealAll": "Tout révéler",
+    "revealAllSure": "Sûr ? Tout révéler",
+    "revealedNote": "Les réponses sont révélées",
+    "solvedIn": "Résolu en {time} !",
+    "helpUsed": "Aide : {checks} vérifications, {reveals} cases révélées",
+    "share": "Partager",
+    "shared": "Copié : votre temps, sans réponses.",
+    "shareDaily": "kefche Mini mots croisés {day} : {result}",
+    "sharePractice": "kefche Mini mots croisés, entraînement : {result}",
+    "menu": "Menu",
+    "newBest": "Nouveau meilleur temps !",
+    "statsTitle": "Vos grilles du jour",
+    "played": "Jouées",
+    "won": "Résolues",
+    "percent": "{n} %",
+    "streak": "Série",
+    "bestStreak": "Meilleure série",
+    "spreadTitle": "Résolues par temps",
+    "spread1": "Moins d'1 min",
+    "spread2": "1–2 min",
+    "spread3": "2–3 min",
+    "spread4": "3–5 min",
+    "spread5": "5–10 min",
+    "spread6": "10 min ou plus",
+    "spreadRow": "{label} : {n}",
+    "packOption": "Grilles en",
+    "packEn": "anglais",
+    "packBg": "bulgare"
+  },
+  "achievements": {
+    "played": {
+      "name": "Cruciverbiste",
+      "description": "Jouez {count, plural, one {# grille} other {# grilles}}"
+    },
+    "solver": {
+      "name": "Solveur",
+      "description": "Résolvez {count, plural, one {# grille} other {# grilles}}"
+    },
+    "quick": {
+      "name": "Crayon rapide",
+      "description": "Résolvez une grille en {time} ou moins"
+    }
+  },
+  "leaderboards": {}
+}

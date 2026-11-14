@@ -1,7 +1,7 @@
 // The server's verdict on single-player games, on the recorded fixtures.
 // Run: deno test _shared/solo-play.test.ts
 import { readyLexicons } from "./engines.ts";
-import { dailyWordOf, judgeSolo, type IssuedPlay, type SoloRecord } from "./solo-play.ts";
+import { dailyClaimOf, judgeSolo, type IssuedPlay, type SoloRecord } from "./solo-play.ts";
 import { equal, fixture, pack } from "./test-utils.ts";
 
 function setup(id: string, playedForMs = 600_000) {
@@ -122,7 +122,11 @@ Deno.test("a daily puzzle's day rides in its config, well formed or set aside", 
   await readyLexicons(game);
   const v = judgeSolo(game, play, record);
   equal([v.status, v.reason], ["counted", "completed"], "the day's word");
-  equal(dailyWordOf(v.config), { day: "2026-11-14", word: "котка", pack: "bg" }, "its claim");
+  equal(
+    dailyClaimOf("word", v.config),
+    { kind: "word", pack: "bg", day: "2026-11-14", word: "котка" },
+    "its claim",
+  );
   const config = record.config as Record<string, unknown>;
   for (const daily of [{ day: "today", word: "котка" }, { day: "2026-11-14" }, "котка", null]) {
     equal(
@@ -142,4 +146,28 @@ Deno.test("a daily puzzle's day rides in its config, well formed or set aside", 
     "bad-config",
     "sudoku",
   );
+});
+
+Deno.test("a daily crossword carries its puzzle's id", () => {
+  const { game, play, record } = setup("crossword");
+  const v = judgeSolo(game, play, record);
+  equal([v.status, v.reason], ["counted", "completed"], "the day's puzzle");
+  equal(
+    dailyClaimOf("crossword", v.config),
+    { kind: "crossword", pack: "bg", day: "2026-11-15", puzzle: "d001" },
+    "its claim",
+  );
+  const config = record.config as Record<string, unknown>;
+  for (const daily of [
+    { day: "2026-11-15", puzzle: "p001" },
+    { day: "2026-11-15", puzzle: "d1" },
+    { day: "2026-11-15", word: "котка" },
+    { day: "2026-11-15", puzzle: "d001", extra: 1 },
+  ]) {
+    equal(
+      judgeSolo(game, play, { ...record, config: { ...config, daily } }).reason,
+      "bad-config",
+      `junk ${JSON.stringify(daily)}`,
+    );
+  }
 });

@@ -209,9 +209,10 @@ export interface GameManifest {
    * A daily puzzle (Phase 13): played alone, its config may also carry the
    * day's puzzle as `daily`, which the server checks against its own.
    * "word": `{ day, word }`, the day's word in the config's `pack`
-   * (words_of_the_day).
+   * (words_of_the_day). "crossword": `{ day, puzzle }`, the id of the day's
+   * puzzle in the bank of the config's `pack` (daily_crosswords).
    */
-  dailyPuzzle?: "word";
+  dailyPuzzle?: "word" | "crossword";
   achievements: AchievementDef[];
   scoreValidation: ScoreValidationRule;
   tags: string[];

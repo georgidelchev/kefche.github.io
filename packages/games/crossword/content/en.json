@@ -1,0 +1,2256 @@
+{
+  "daily": [
+    {
+      "id": "d001",
+      "rows": ["##yet", "stove", "nodes", "agent", "pal##"],
+      "across": {
+        "1": "Still",
+        "4": "Cooker",
+        "6": "Points in a network",
+        "7": "Spy",
+        "8": "Buddy"
+      },
+      "down": {
+        "1": "Alpine song",
+        "2": "Level",
+        "3": "Exam",
+        "4": "Break with a crack",
+        "5": "Roman robe"
+      }
+    },
+    {
+      "id": "d002",
+      "rows": ["#else", "#veto", "raven", "idea#", "deem#"],
+      "across": {
+        "1": "Otherwise",
+        "5": "Reject",
+        "6": "Black bird",
+        "7": "Thought",
+        "8": "Judge to be"
+      },
+      "down": {
+        "1": "Dodge",
+        "2": "River wall",
+        "3": "Vapor",
+        "4": "A very long time",
+        "6": "Free of"
+      }
+    },
+    {
+      "id": "d003",
+      "rows": ["#slab", "#lone", "ridge", "edge#", "deer#"],
+      "across": {
+        "1": "Thick slice",
+        "5": "Solitary",
+        "6": "Mountain crest",
+        "7": "Border",
+        "8": "Bambi, for one"
+      },
+      "down": {
+        "1": "Playground chute",
+        "2": "Ski cabin",
+        "3": "Rage",
+        "4": "Honey maker",
+        "6": "Stop sign color"
+      }
+    },
+    {
+      "id": "d004",
+      "rows": ["#stay", "#home", "taken", "open#", "tend#"],
+      "across": {
+        "1": "Remain",
+        "5": "House",
+        "6": "Occupied",
+        "7": "Not closed",
+        "8": "Care for"
+      },
+      "down": {
+        "1": "Form",
+        "2": "Symbol",
+        "3": "Change, as a law",
+        "4": "Craving",
+        "6": "Toddler"
+      }
+    },
+    {
+      "id": "d005",
+      "rows": ["##apt", "#tier", "party", "ices#", "nod##"],
+      "across": {
+        "1": "Fitting",
+        "4": "Level",
+        "5": "Celebration",
+        "6": "Cools with cubes",
+        "7": "Sign of yes"
+      },
+      "down": {
+        "1": "Was broadcast",
+        "2": "Cats and dogs",
+        "3": "Attempt",
+        "4": "Mexican snack",
+        "5": "Bowling target"
+      }
+    },
+    {
+      "id": "d006",
+      "rows": ["pay##", "egos#", "wells", "#skip", "##sty"],
+      "across": {
+        "1": "Wages",
+        "4": "Big heads",
+        "6": "Water sources",
+        "8": "Hop along",
+        "9": "Pig pen"
+      },
+      "down": {
+        "1": "Church bench",
+        "2": "A very long time",
+        "3": "Egg centers",
+        "5": "Narrow cut",
+        "7": "Secret agent"
+      }
+    },
+    {
+      "id": "d007",
+      "rows": ["arm##", "diet#", "donor", "#tuna", "##set"],
+      "across": {
+        "1": "Limb with an elbow",
+        "4": "Eating plan",
+        "6": "Blood giver",
+        "8": "Sushi fish",
+        "9": "Ready"
+      },
+      "down": {
+        "1": "Sum up",
+        "2": "Mob scene",
+        "3": "Restaurant lists",
+        "5": "Sound quality",
+        "7": "Big rodent"
+      }
+    },
+    {
+      "id": "d008",
+      "rows": ["##won", "glove", "rakes", "inert", "men##"],
+      "across": {
+        "1": "Was victorious",
+        "4": "Hand cover",
+        "6": "Leaf gatherers",
+        "7": "Motionless",
+        "8": "Gentlemen"
+      },
+      "down": {
+        "1": "Roused",
+        "2": "Done",
+        "3": "Bird's home",
+        "4": "Stern",
+        "5": "Narrow road"
+      }
+    },
+    {
+      "id": "d009",
+      "rows": ["#spat", "#pace", "vista", "onto#", "wear#"],
+      "across": {
+        "1": "Quarrel",
+        "5": "Step speed",
+        "6": "View",
+        "7": "Upon",
+        "8": "Have on"
+      },
+      "down": {
+        "1": "Backbone",
+        "2": "Spaghetti",
+        "3": "Film star",
+        "4": "Hot drink",
+        "6": "Promise"
+      }
+    },
+    {
+      "id": "d010",
+      "rows": ["#down", "#echo", "clear", "oval#", "gene#"],
+      "across": {
+        "1": "Not up",
+        "5": "Repeated sound",
+        "6": "See-through",
+        "7": "Egg shape",
+        "8": "Unit of heredity"
+      },
+      "down": {
+        "1": "Dig deep",
+        "2": "Atlantic or Pacific",
+        "3": "Ocean giant",
+        "4": "Neither's partner",
+        "6": "Gear tooth"
+      }
+    },
+    {
+      "id": "d011",
+      "rows": ["##her", "#dodo", "eerie", "rest#", "ape##"],
+      "across": {
+        "1": "Not him",
+        "4": "Extinct bird",
+        "5": "Spooky",
+        "6": "Relax",
+        "7": "Imitate"
+      },
+      "down": {
+        "1": "Animal in a stable",
+        "2": "Revise",
+        "3": "Fish eggs",
+        "4": "Not shallow",
+        "5": "Age"
+      }
+    },
+    {
+      "id": "d012",
+      "rows": ["##low", "#same", "honed", "amen#", "yes##"],
+      "across": {
+        "1": "Not high",
+        "4": "Identical",
+        "5": "Sharpened",
+        "6": "Prayer ending",
+        "7": "Agreement"
+      },
+      "down": {
+        "1": "Highway divisions",
+        "2": "Sign of things to come",
+        "3": "Marry",
+        "4": "A few",
+        "5": "Barn bale"
+      }
+    },
+    {
+      "id": "d013",
+      "rows": ["tip##", "arid#", "boxes", "#nine", "##eye"],
+      "across": {
+        "1": "Gratuity",
+        "4": "Very dry",
+        "6": "Moving day cartons",
+        "8": "Three times three",
+        "9": "Organ of sight"
+      },
+      "down": {
+        "1": "Bill",
+        "2": "Press clothes",
+        "3": "Fairy",
+        "5": "Say it isn't so",
+        "7": "Look"
+      }
+    },
+    {
+      "id": "d014",
+      "rows": ["lap##", "axle#", "weedy", "#sage", "##dew"],
+      "across": {
+        "1": "Track circuit",
+        "4": "Wheel rod",
+        "6": "Overgrown",
+        "8": "Wise one",
+        "9": "Morning drops on grass"
+      },
+      "down": {
+        "1": "Rule",
+        "2": "Woodcutters' tools",
+        "3": "Beg",
+        "5": "Border",
+        "7": "Evergreen tree"
+      }
+    },
+    {
+      "id": "d015",
+      "rows": ["#stay", "#toga", "totem", "oven#", "west#"],
+      "across": {
+        "1": "Remain",
+        "5": "Roman robe",
+        "6": "Carved pole",
+        "7": "Baking box",
+        "8": "Where the sun sets"
+      },
+      "down": {
+        "1": "Cooker",
+        "2": "Carries",
+        "3": "Spy",
+        "4": "Sweet potato",
+        "6": "Pull"
+      }
+    },
+    {
+      "id": "d016",
+      "rows": ["##par", "#tape", "raged", "alas#", "pen##"],
+      "across": {
+        "1": "Golf standard",
+        "4": "Sticky strip",
+        "5": "Stormed",
+        "6": "\"Sadly …\"",
+        "7": "Ink writer"
+      },
+      "down": {
+        "1": "Heathen",
+        "2": "Gorillas and chimps",
+        "3": "Stop sign color",
+        "4": "Story",
+        "5": "Knock"
+      }
+    },
+    {
+      "id": "d017",
+      "rows": ["#spas", "#pack", "fairy", "acne#", "nets#"],
+      "across": {
+        "1": "Health resorts",
+        "5": "Wolf group",
+        "6": "Tooth ___",
+        "7": "Teen skin trouble",
+        "8": "Catches"
+      },
+      "down": {
+        "1": "Room",
+        "2": "Wall color",
+        "3": "Farm measures",
+        "4": "Blue overhead",
+        "6": "Supporter"
+      }
+    },
+    {
+      "id": "d018",
+      "rows": ["##rut", "#rise", "raven", "ages#", "net##"],
+      "across": {
+        "1": "Groove",
+        "4": "Go up",
+        "5": "Black bird",
+        "6": "A very long time",
+        "7": "Fishing gear"
+      },
+      "down": {
+        "1": "Metal fastener",
+        "2": "Employs",
+        "3": "Number of fingers",
+        "4": "Fury",
+        "5": "Sprinted"
+      }
+    },
+    {
+      "id": "d019",
+      "rows": ["##sob", "#thou", "crazy", "aide#", "woe##"],
+      "across": {
+        "1": "Cry hard",
+        "4": "You, old-style",
+        "5": "Wild",
+        "6": "Assistant",
+        "7": "Sorrow"
+      },
+      "down": {
+        "1": "Shadow",
+        "2": "Seep",
+        "3": "Purchase",
+        "4": "Threesome",
+        "5": "Crow's call"
+      }
+    },
+    {
+      "id": "d020",
+      "rows": ["saw##", "evil#", "tidal", "#dove", "##wag"],
+      "across": {
+        "1": "Carpenter's tool",
+        "4": "Wicked",
+        "6": "Of the tides",
+        "8": "Bird of peace",
+        "9": "Shake a tail"
+      },
+      "down": {
+        "1": "Ready",
+        "2": "Keen",
+        "3": "Bereaved wife",
+        "5": "Volcano flow",
+        "7": "Limb"
+      }
+    },
+    {
+      "id": "d021",
+      "rows": ["nap##", "over#", "today", "#wave", "##let"],
+      "across": {
+        "1": "Short sleep",
+        "4": "Done",
+        "6": "This day",
+        "8": "Ocean swell",
+        "9": "Allow"
+      },
+      "down": {
+        "1": "In no way",
+        "2": "Declare openly",
+        "3": "Bike part",
+        "5": "Rant",
+        "7": "Still"
+      }
+    },
+    {
+      "id": "d022",
+      "rows": ["##wet", "glove", "rakes", "inert", "men##"],
+      "across": {
+        "1": "Damp",
+        "4": "Hand cover",
+        "6": "Leaf gatherers",
+        "7": "Motionless",
+        "8": "Gentlemen"
+      },
+      "down": {
+        "1": "Roused",
+        "2": "At any time",
+        "3": "Exam",
+        "4": "Stern",
+        "5": "Narrow road"
+      }
+    },
+    {
+      "id": "d023",
+      "rows": ["#tan#", "honed", "anger", "seedy", "#sly#"],
+      "across": {
+        "1": "Sun color",
+        "4": "Sharpened",
+        "6": "Rage",
+        "7": "Shabby",
+        "8": "Crafty"
+      },
+      "down": {
+        "1": "Sounds",
+        "2": "Halo wearer",
+        "3": "Poor",
+        "4": "Owns",
+        "5": "Not wet"
+      }
+    },
+    {
+      "id": "d024",
+      "rows": ["##ace", "#pray", "loose", "else#", "doe##"],
+      "across": {
+        "1": "Top card",
+        "4": "Say grace",
+        "5": "Not tight",
+        "6": "Otherwise",
+        "7": "Female deer"
+      },
+      "down": {
+        "1": "Got up",
+        "2": "Suitcase",
+        "3": "Organ of sight",
+        "4": "Sport on horseback",
+        "5": "Was in front"
+      }
+    },
+    {
+      "id": "d025",
+      "rows": ["#slap", "#tall", "early", "give#", "gray#"],
+      "across": {
+        "1": "Smack",
+        "5": "High",
+        "6": "Not late",
+        "7": "Donate",
+        "8": "Ash color"
+      },
+      "down": {
+        "1": "Step",
+        "2": "Young insect",
+        "3": "Narrow back street",
+        "4": "Layer",
+        "6": "Omelet need"
+      }
+    },
+    {
+      "id": "d026",
+      "rows": ["##tad", "#some", "satin", "aged#", "gem##"],
+      "across": {
+        "1": "Bit",
+        "4": "A few",
+        "5": "Shiny fabric",
+        "6": "Grown old",
+        "7": "Jewel"
+      },
+      "down": {
+        "1": "Carved pole",
+        "2": "In the middle of",
+        "3": "Lion's home",
+        "4": "Wise one",
+        "5": "Droop"
+      }
+    },
+    {
+      "id": "d027",
+      "rows": ["sew##", "apes#", "pilot", "#clue", "##spa"],
+      "across": {
+        "1": "Stitch",
+        "4": "Gorillas and chimps",
+        "6": "Plane flyer",
+        "8": "Crossword hint",
+        "9": "Health resort"
+      },
+      "down": {
+        "1": "Tree juice",
+        "2": "Grand long poem",
+        "3": "Water sources",
+        "5": "Broth",
+        "7": "Hot drink"
+      }
+    },
+    {
+      "id": "d028",
+      "rows": ["ash##", "does#", "dream", "#edge", "##sat"],
+      "across": {
+        "1": "What's left after a fire",
+        "4": "Female deer",
+        "6": "Night vision",
+        "8": "Border",
+        "9": "Took a seat"
+      },
+      "down": {
+        "1": "Sum up",
+        "2": "Aching",
+        "3": "Pays attention to",
+        "5": "Long story",
+        "7": "Came across"
+      }
+    },
+    {
+      "id": "d029",
+      "rows": ["art##", "tiers", "ocean", "metro", "##hew"],
+      "across": {
+        "1": "Painting and sculpture",
+        "4": "Levels",
+        "7": "Atlantic or Pacific",
+        "8": "Subway",
+        "9": "Chop with an axe"
+      },
+      "down": {
+        "1": "Tiny bit of matter",
+        "2": "Sushi base",
+        "3": "Biters",
+        "5": "Not common",
+        "6": "Winter flakes"
+      }
+    },
+    {
+      "id": "d030",
+      "rows": ["#alto", "#lawn", "agree", "rage#", "meet#"],
+      "across": {
+        "1": "Voice below soprano",
+        "5": "Grass yard",
+        "6": "Say yes",
+        "7": "Fury",
+        "8": "Get together"
+      },
+      "down": {
+        "1": "Pond scum",
+        "2": "Big",
+        "3": "Bird's chirp",
+        "4": "Single",
+        "6": "Limb with an elbow"
+      }
+    },
+    {
+      "id": "d031",
+      "rows": ["##don", "#wine", "erect", "mate#", "ups##"],
+      "across": {
+        "1": "Put on",
+        "4": "Grape drink",
+        "5": "Build",
+        "6": "Partner",
+        "7": "Highs"
+      },
+      "down": {
+        "1": "Weight-loss plans",
+        "2": "One time",
+        "3": "Fishing gear",
+        "4": "Gift cover",
+        "5": "Big flightless bird"
+      }
+    },
+    {
+      "id": "d032",
+      "rows": ["##mop", "#wave", "tenet", "iron#", "per##"],
+      "across": {
+        "1": "Floor cleaner",
+        "4": "Ocean swell",
+        "5": "Principle",
+        "6": "Press clothes",
+        "7": "For each"
+      },
+      "down": {
+        "1": "Big country house",
+        "2": "Baking box",
+        "3": "Cat or dog",
+        "4": "Existed",
+        "5": "Gratuity"
+      }
+    },
+    {
+      "id": "d033",
+      "rows": ["##all", "#flea", "blind", "oaks#", "awe##"],
+      "across": {
+        "1": "Every one",
+        "4": "Dog pest",
+        "5": "Window shade",
+        "6": "Acorn trees",
+        "7": "Wonder"
+      },
+      "down": {
+        "1": "The same",
+        "2": "Camera part",
+        "3": "Boy",
+        "4": "Defect",
+        "5": "Big snake"
+      }
+    },
+    {
+      "id": "d034",
+      "rows": ["owl##", "poem#", "togas", "#lane", "##let"],
+      "across": {
+        "1": "Night bird",
+        "4": "Verse",
+        "6": "Roman robes",
+        "8": "Narrow road",
+        "9": "Allow"
+      },
+      "down": {
+        "1": "Choose",
+        "2": "Sheep's coat",
+        "3": "Lawful",
+        "5": "Lion's hair",
+        "7": "Ready"
+      }
+    },
+    {
+      "id": "d035",
+      "rows": ["ice##", "tone#", "sodas", "#lock", "##why"],
+      "across": {
+        "1": "Frozen water",
+        "4": "Sound quality",
+        "6": "Fizzy drinks",
+        "8": "Key's partner",
+        "9": "For what reason"
+      },
+      "down": {
+        "1": "Belonging to it",
+        "2": "Chilly",
+        "3": "Give a gift to, like a school",
+        "5": "Every one",
+        "7": "Blue overhead"
+      }
+    },
+    {
+      "id": "d036",
+      "rows": ["#cat#", "color", "outdo", "great", "#try#"],
+      "across": {
+        "1": "Purring pet",
+        "4": "Red or blue",
+        "6": "Beat",
+        "7": "Wonderful",
+        "8": "Attempt"
+      },
+      "down": {
+        "1": "Tennis area",
+        "2": "Change",
+        "3": "This day",
+        "4": "Gear tooth",
+        "5": "Decay"
+      }
+    },
+    {
+      "id": "d037",
+      "rows": ["sac##", "kills", "ideal", "peace", "##red"],
+      "across": {
+        "1": "Pouch",
+        "4": "Puts an end to",
+        "7": "Perfect",
+        "8": "Calm",
+        "9": "Stop sign color"
+      },
+      "down": {
+        "1": "Hop along",
+        "2": "Assistant",
+        "3": "See-through",
+        "5": "Shoe tie",
+        "6": "Snow rider"
+      }
+    },
+    {
+      "id": "d038",
+      "rows": ["#stab", "#toga", "honed", "even#", "nest#"],
+      "across": {
+        "1": "Try",
+        "5": "Roman robe",
+        "6": "Sharpened",
+        "7": "Level",
+        "8": "Bird's home"
+      },
+      "down": {
+        "1": "Cooker",
+        "2": "Sounds",
+        "3": "Spy",
+        "4": "Not good",
+        "6": "Egg layer"
+      }
+    },
+    {
+      "id": "d039",
+      "rows": ["#spas", "#pace", "vista", "onto#", "wear#"],
+      "across": {
+        "1": "Health resorts",
+        "5": "Step speed",
+        "6": "View",
+        "7": "Upon",
+        "8": "Have on"
+      },
+      "down": {
+        "1": "Backbone",
+        "2": "Spaghetti",
+        "3": "Film star",
+        "4": "Ocean",
+        "6": "Promise"
+      }
+    },
+    {
+      "id": "d040",
+      "rows": ["##pro", "#claw", "slave", "pane#", "ape##"],
+      "across": {
+        "1": "Expert",
+        "4": "Cat's nail",
+        "5": "Drudge",
+        "6": "Window glass",
+        "7": "Imitate"
+      },
+      "down": {
+        "1": "Jet",
+        "2": "Rant",
+        "3": "Be in debt",
+        "4": "Applaud",
+        "5": "Health resort"
+      }
+    },
+    {
+      "id": "d041",
+      "rows": ["ego##", "oral#", "nasal", "#memo", "##sew"],
+      "across": {
+        "1": "Self-esteem",
+        "4": "Spoken",
+        "6": "Of the nose",
+        "8": "Office note",
+        "9": "Stitch"
+      },
+      "down": {
+        "1": "A very long time",
+        "2": "Metric weight",
+        "3": "Desert springs",
+        "5": "Weak, as an excuse",
+        "7": "Not high"
+      }
+    },
+    {
+      "id": "d042",
+      "rows": ["cap##", "omen#", "widow", "#data", "##leg"],
+      "across": {
+        "1": "Baseball hat",
+        "4": "Sign of things to come",
+        "6": "Bereaved wife",
+        "8": "Facts and figures",
+        "9": "Limb"
+      },
+      "down": {
+        "1": "Milk giver",
+        "2": "In the middle of",
+        "3": "Bike part",
+        "5": "Short letter",
+        "7": "Shake a tail"
+      }
+    },
+    {
+      "id": "d043",
+      "rows": ["##bow", "stave", "eater", "alone", "ten##"],
+      "across": {
+        "1": "Ribbon knot",
+        "4": "Keep away",
+        "6": "Diner",
+        "7": "By oneself",
+        "8": "Number of fingers"
+      },
+      "down": {
+        "1": "Relay race stick",
+        "2": "Baking box",
+        "3": "Existed",
+        "4": "Chair",
+        "5": "Story"
+      }
+    },
+    {
+      "id": "d044",
+      "rows": ["err##", "loots", "spark", "eerie", "##sow"],
+      "across": {
+        "1": "Make a mistake",
+        "4": "Robs",
+        "7": "Flash",
+        "8": "Spooky",
+        "9": "Plant seeds"
+      },
+      "down": {
+        "1": "Otherwise",
+        "2": "Cord",
+        "3": "Lion sounds",
+        "5": "Threesome",
+        "6": "Distort"
+      }
+    },
+    {
+      "id": "d045",
+      "rows": ["#scab", "#case", "rabid", "arid#", "gene#"],
+      "across": {
+        "1": "Healing crust",
+        "5": "Suitcase",
+        "6": "Fanatical",
+        "7": "Very dry",
+        "8": "Unit of heredity"
+      },
+      "down": {
+        "1": "Frighten",
+        "2": "Log house",
+        "3": "To one side",
+        "4": "Place to sleep",
+        "6": "Cleaning cloth"
+      }
+    },
+    {
+      "id": "d046",
+      "rows": ["##gas", "#tide", "shade", "lens#", "yet##"],
+      "across": {
+        "1": "Fuel",
+        "4": "Ocean ebb and flow",
+        "5": "Shadow",
+        "6": "Camera part",
+        "7": "Still"
+      },
+      "down": {
+        "1": "Huge",
+        "2": "Puts in more",
+        "3": "Look",
+        "4": "You, old-style",
+        "5": "Crafty"
+      }
+    },
+    {
+      "id": "d047",
+      "rows": ["##oil", "#side", "soled", "area#", "wed##"],
+      "across": {
+        "1": "Engine lubricant",
+        "4": "Edge",
+        "5": "Fitted with new soles",
+        "6": "Region",
+        "7": "Marry"
+      },
+      "down": {
+        "1": "Greased",
+        "2": "Thought",
+        "3": "Was in front",
+        "4": "Aching",
+        "5": "Carpenter's tool"
+      }
+    },
+    {
+      "id": "d048",
+      "rows": ["chum#", "rose#", "youth", "#dare", "#slow"],
+      "across": {
+        "1": "Pal",
+        "5": "Red flower",
+        "6": "Young age",
+        "8": "Challenge",
+        "9": "Not fast"
+      },
+      "down": {
+        "1": "Shed tears",
+        "2": "Parka parts",
+        "3": "Normal",
+        "4": "Subway",
+        "7": "Chop with an axe"
+      }
+    },
+    {
+      "id": "d049",
+      "rows": ["the##", "earl#", "array", "#move", "##ran"],
+      "across": {
+        "1": "Definite article",
+        "4": "British noble",
+        "6": "Wide range",
+        "8": "Relocate",
+        "9": "Sprinted"
+      },
+      "down": {
+        "1": "Hot drink",
+        "2": "Hurt",
+        "3": "Mistake",
+        "5": "Volcano flow",
+        "7": "Craving"
+      }
+    },
+    {
+      "id": "d050",
+      "rows": ["##flu", "acres", "mouse", "emits", "net##"],
+      "across": {
+        "1": "Winter illness",
+        "4": "Farm measures",
+        "6": "Computer pointer",
+        "7": "Gives off",
+        "8": "Fishing gear"
+      },
+      "down": {
+        "1": "Apple or pear",
+        "2": "For fear that",
+        "3": "Employs",
+        "4": "Prayer ending",
+        "5": "Arrive"
+      }
+    },
+    {
+      "id": "d051",
+      "rows": ["#leaf", "#urge", "snare", "ease#", "tree#"],
+      "across": {
+        "1": "Tree part",
+        "5": "Desire",
+        "6": "Trap",
+        "7": "Comfort",
+        "8": "Oak or elm"
+      },
+      "down": {
+        "1": "Of the moon",
+        "2": "Rub out",
+        "3": "Say yes",
+        "4": "Charge",
+        "6": "Ready"
+      }
+    },
+    {
+      "id": "d052",
+      "rows": ["#aria", "#bind", "lopes", "ever#", "tent#"],
+      "across": {
+        "1": "Opera solo",
+        "5": "Tie up",
+        "6": "Runs easily",
+        "7": "At any time",
+        "8": "Camping shelter"
+      },
+      "down": {
+        "1": "Overhead",
+        "2": "Mature, like fruit",
+        "3": "Motionless",
+        "4": "TV breaks are full of them",
+        "6": "Allow"
+      }
+    },
+    {
+      "id": "d053",
+      "rows": ["#drab", "#rage", "facet", "omen#", "east#"],
+      "across": {
+        "1": "Dull",
+        "5": "Fury",
+        "6": "Side of a gem",
+        "7": "Sign of things to come",
+        "8": "Where the sun rises"
+      },
+      "down": {
+        "1": "Stage play",
+        "2": "Contests of speed",
+        "3": "Spy",
+        "4": "Wager",
+        "6": "Enemy"
+      }
+    },
+    {
+      "id": "d054",
+      "rows": ["##tug", "#dose", "totem", "over#", "yes##"],
+      "across": {
+        "1": "Pull",
+        "4": "Amount of medicine",
+        "5": "Carved pole",
+        "6": "Done",
+        "7": "Agreement"
+      },
+      "down": {
+        "1": "Carries",
+        "2": "Computer person",
+        "3": "Jewel",
+        "4": "Bird of peace",
+        "5": "Plaything"
+      }
+    },
+    {
+      "id": "d055",
+      "rows": ["ebb##", "read#", "recap", "#note", "##nag"],
+      "across": {
+        "1": "Low tide",
+        "4": "Look at a book",
+        "6": "Summary",
+        "8": "Short letter",
+        "9": "Pester"
+      },
+      "down": {
+        "1": "Make a mistake",
+        "2": "Existed",
+        "3": "Breakfast strips",
+        "5": "Facts and figures",
+        "7": "Coat hook"
+      }
+    },
+    {
+      "id": "d056",
+      "rows": ["she##", "peas#", "altos", "#deli", "##rot"],
+      "across": {
+        "1": "Her",
+        "4": "Pod seeds",
+        "6": "Choir section",
+        "8": "Sandwich shop",
+        "9": "Decay"
+      },
+      "down": {
+        "1": "Health resort",
+        "2": "Grasped",
+        "3": "Diner",
+        "5": "Alone",
+        "7": "Take a seat"
+      }
+    },
+    {
+      "id": "d057",
+      "rows": ["##row", "#gave", "rivet", "even#", "den##"],
+      "across": {
+        "1": "Use oars",
+        "4": "Donated",
+        "5": "Metal fastener",
+        "6": "Level",
+        "7": "Lion's home"
+      },
+      "down": {
+        "1": "Black bird",
+        "2": "Baking box",
+        "3": "Damp",
+        "4": "Donate",
+        "5": "Stop sign color"
+      }
+    },
+    {
+      "id": "d058",
+      "rows": ["#spas", "#toga", "solid", "oral#", "were#"],
+      "across": {
+        "1": "Health resorts",
+        "5": "Roman robe",
+        "6": "Firm",
+        "7": "Spoken",
+        "8": "Existed"
+      },
+      "down": {
+        "1": "Shop",
+        "2": "Of the North Pole",
+        "3": "Quick on one's feet",
+        "4": "Unhappy",
+        "6": "Plant seeds"
+      }
+    },
+    {
+      "id": "d059",
+      "rows": ["##top", "#wine", "erect", "mare#", "ups##"],
+      "across": {
+        "1": "Summit",
+        "4": "Grape drink",
+        "5": "Build",
+        "6": "Female horse",
+        "7": "Highs"
+      },
+      "down": {
+        "1": "Levels",
+        "2": "One time",
+        "3": "Cat or dog",
+        "4": "Gift cover",
+        "5": "Big flightless bird"
+      }
+    },
+    {
+      "id": "d060",
+      "rows": ["##ham", "#lure", "limit", "avid#", "wed##"],
+      "across": {
+        "1": "Pork leg",
+        "4": "Bait",
+        "5": "Speed ___",
+        "6": "Keen",
+        "7": "Marry"
+      },
+      "down": {
+        "1": "Muggy",
+        "2": "Very dry",
+        "3": "Came across",
+        "4": "Be alive",
+        "5": "Rule"
+      }
+    },
+    {
+      "id": "d061",
+      "rows": ["##fad", "#hero", "peace", "rash#", "opt##"],
+      "across": {
+        "1": "Passing craze",
+        "4": "Brave person",
+        "5": "Calm",
+        "6": "Hasty",
+        "7": "Choose"
+      },
+      "down": {
+        "1": "Big meal",
+        "2": "Curved doorway top",
+        "3": "Female deer",
+        "4": "Pile",
+        "5": "Expert"
+      }
+    },
+    {
+      "id": "d062",
+      "rows": ["odd##", "frog#", "final", "#pole", "##rag"],
+      "across": {
+        "1": "Strange",
+        "4": "Pond hopper",
+        "6": "Last",
+        "8": "Flagstaff",
+        "9": "Cleaning cloth"
+      },
+      "down": {
+        "1": "Not on",
+        "2": "Leaky faucet sound",
+        "3": "Blood giver",
+        "5": "Grand party",
+        "7": "Limb"
+      }
+    },
+    {
+      "id": "d063",
+      "rows": ["ram##", "ages#", "penal", "#dune", "##set"],
+      "across": {
+        "1": "Male sheep",
+        "4": "A very long time",
+        "6": "Prison-related",
+        "8": "Sand hill",
+        "9": "Ready"
+      },
+      "down": {
+        "1": "Knock",
+        "2": "Grown old",
+        "3": "Restaurant lists",
+        "5": "Rational",
+        "7": "Allow"
+      }
+    },
+    {
+      "id": "d064",
+      "rows": ["##wow", "grape", "raged", "irons", "men##"],
+      "across": {
+        "1": "\"Amazing!\"",
+        "4": "Wine fruit",
+        "6": "Stormed",
+        "7": "Presses clothes",
+        "8": "Gentlemen"
+      },
+      "down": {
+        "1": "Cart",
+        "2": "Not closed",
+        "3": "Marries",
+        "4": "Stern",
+        "5": "Not common"
+      }
+    },
+    {
+      "id": "d065",
+      "rows": ["#desk", "#rate", "pagan", "amen#", "lard#"],
+      "across": {
+        "1": "Office table",
+        "5": "Speed",
+        "6": "Heathen",
+        "7": "Prayer ending",
+        "8": "Pig fat"
+      },
+      "down": {
+        "1": "Stage play",
+        "2": "Keen",
+        "3": "Get up",
+        "4": "Knowledge",
+        "6": "Buddy"
+      }
+    },
+    {
+      "id": "d066",
+      "rows": ["##ant", "#plea", "oiled", "lead#", "dry##"],
+      "across": {
+        "1": "Picnic pest",
+        "4": "Appeal",
+        "5": "Greased",
+        "6": "Be first",
+        "7": "Not wet"
+      },
+      "down": {
+        "1": "Calm, as fears",
+        "2": "Require",
+        "3": "Bit",
+        "4": "Dock",
+        "5": "Not new"
+      }
+    },
+    {
+      "id": "d067",
+      "rows": ["##rye", "#shoo", "align", "tuna#", "ego##"],
+      "across": {
+        "1": "Bread grain",
+        "4": "\"Go away!\"",
+        "5": "Line up",
+        "6": "Sushi fish",
+        "7": "Self-esteem"
+      },
+      "down": {
+        "1": "Horned beast",
+        "2": "Stretching exercise",
+        "3": "A very long time",
+        "4": "Garden pest",
+        "5": "Had dinner"
+      }
+    },
+    {
+      "id": "d068",
+      "rows": ["##fry", "#aria", "flask", "lame#", "use##"],
+      "across": {
+        "1": "Cook in oil",
+        "4": "Opera solo",
+        "5": "Hip bottle",
+        "6": "Weak, as an excuse",
+        "7": "Employ"
+      },
+      "down": {
+        "1": "Picture border",
+        "2": "Go up",
+        "3": "Tibetan ox",
+        "4": "\"Sadly …\"",
+        "5": "Winter illness"
+      }
+    },
+    {
+      "id": "d069",
+      "rows": ["yap##", "epic#", "wells", "#soup", "##tea"],
+      "across": {
+        "1": "Bark",
+        "4": "Grand long poem",
+        "6": "Water sources",
+        "8": "Broth",
+        "9": "Hot drink"
+      },
+      "down": {
+        "1": "Evergreen tree",
+        "2": "Gorillas and chimps",
+        "3": "Plane flyer",
+        "5": "Crossword hint",
+        "7": "Health resort"
+      }
+    },
+    {
+      "id": "d070",
+      "rows": ["big##", "edit#", "eerie", "#ally", "##see"],
+      "across": {
+        "1": "Large",
+        "4": "Revise",
+        "6": "Spooky",
+        "8": "Friend in a war",
+        "9": "Look"
+      },
+      "down": {
+        "1": "Honey maker",
+        "2": "Thought",
+        "3": "Daughters",
+        "5": "Floor square",
+        "7": "Organ of sight"
+      }
+    },
+    {
+      "id": "d071",
+      "rows": ["##pot", "slave", "lopes", "inert", "per##"],
+      "across": {
+        "1": "Cooking pan",
+        "4": "Drudge",
+        "6": "Runs easily",
+        "7": "Motionless",
+        "8": "For each"
+      },
+      "down": {
+        "1": "Newspaper",
+        "2": "Done",
+        "3": "Exam",
+        "4": "Slide",
+        "5": "Solitary"
+      }
+    },
+    {
+      "id": "d072",
+      "rows": ["#glen", "#lava", "honey", "even#", "nest#"],
+      "across": {
+        "1": "Small valley",
+        "5": "Volcano flow",
+        "6": "Bee product",
+        "7": "Level",
+        "8": "Bird's home"
+      },
+      "down": {
+        "1": "Hand cover",
+        "2": "Highway divisions",
+        "3": "Happening",
+        "4": "\"No\" vote",
+        "6": "Egg layer"
+      }
+    },
+    {
+      "id": "d073",
+      "rows": ["##war", "#true", "trend", "rent#", "yes##"],
+      "across": {
+        "1": "Conflict",
+        "4": "Correct",
+        "5": "Fashion",
+        "6": "Lease",
+        "7": "Agreement"
+      },
+      "down": {
+        "1": "Small birds",
+        "2": "Uncle's wife",
+        "3": "Stop sign color",
+        "4": "Oak or elm",
+        "5": "Attempt"
+      }
+    },
+    {
+      "id": "d074",
+      "rows": ["##dab", "#were", "rabid", "avid#", "met##"],
+      "across": {
+        "1": "Small touch of paint",
+        "4": "Existed",
+        "5": "Fanatical",
+        "6": "Keen",
+        "7": "Came across"
+      },
+      "down": {
+        "1": "Bank card type",
+        "2": "Very dry",
+        "3": "Place to sleep",
+        "4": "Ocean swell",
+        "5": "Male sheep"
+      }
+    },
+    {
+      "id": "d075",
+      "rows": ["##two", "#trap", "feast", "each#", "elk##"],
+      "across": {
+        "1": "Pair",
+        "4": "Snare",
+        "5": "Big meal",
+        "6": "Every one",
+        "7": "Big deer"
+      },
+      "down": {
+        "1": "Railway line",
+        "2": "Clean",
+        "3": "Choose",
+        "4": "Blue-green",
+        "5": "Charge"
+      }
+    },
+    {
+      "id": "d076",
+      "rows": ["lay##", "egos#", "tells", "#skip", "##sty"],
+      "across": {
+        "1": "Put down",
+        "4": "Big heads",
+        "6": "Says",
+        "8": "Hop along",
+        "9": "Pig pen"
+      },
+      "down": {
+        "1": "Allow",
+        "2": "A very long time",
+        "3": "Egg centers",
+        "5": "Narrow cut",
+        "7": "Secret agent"
+      }
+    },
+    {
+      "id": "d077",
+      "rows": ["too##", "arch#", "races", "#lure", "##row"],
+      "across": {
+        "1": "Also",
+        "4": "Curved doorway top",
+        "6": "Contests of speed",
+        "8": "Bait",
+        "9": "Use oars"
+      },
+      "down": {
+        "1": "Road goo",
+        "2": "Spoken",
+        "3": "Happen",
+        "5": "Brave person",
+        "7": "Stitch"
+      }
+    },
+    {
+      "id": "d078",
+      "rows": ["##rum", "raise", "expel", "alert", "den##"],
+      "across": {
+        "1": "Pirate's drink",
+        "4": "Lift",
+        "6": "Throw out",
+        "7": "Wide awake",
+        "8": "Lion's home"
+      },
+      "down": {
+        "1": "Mature, like fruit",
+        "2": "Computer person",
+        "3": "Turn to liquid",
+        "4": "Look at a book",
+        "5": "Wheel rod"
+      }
+    },
+    {
+      "id": "d079",
+      "rows": ["#brag", "#lame", "navel", "omen#", "tend#"],
+      "across": {
+        "1": "Boast",
+        "5": "Weak, as an excuse",
+        "6": "Belly button",
+        "7": "Sign of things to come",
+        "8": "Care for"
+      },
+      "down": {
+        "1": "Fault",
+        "2": "Black bird",
+        "3": "Change, as a law",
+        "4": "Hair goo",
+        "6": "In no way"
+      }
+    },
+    {
+      "id": "d080",
+      "rows": ["new##", "epics", "tidal", "score", "##wed"],
+      "across": {
+        "1": "Fresh",
+        "4": "Grand long poems",
+        "7": "Of the tides",
+        "8": "Game result",
+        "9": "Marry"
+      },
+      "down": {
+        "1": "Catches",
+        "2": "Grand long poem",
+        "3": "Bereaved wife",
+        "5": "Concern",
+        "6": "Snow rider"
+      }
+    },
+    {
+      "id": "d081",
+      "rows": ["##tie", "#dodo", "taken", "area#", "pen##"],
+      "across": {
+        "1": "Necktie",
+        "4": "Extinct bird",
+        "5": "Occupied",
+        "6": "Region",
+        "7": "Ink writer"
+      },
+      "down": {
+        "1": "Symbol",
+        "2": "Thought",
+        "3": "A very long time",
+        "4": "Challenge",
+        "5": "Faucet"
+      }
+    },
+    {
+      "id": "d082",
+      "rows": ["##bus", "#dune", "eerie", "rest#", "art##"],
+      "across": {
+        "1": "School transport",
+        "4": "Sand hill",
+        "5": "Spooky",
+        "6": "Relax",
+        "7": "Painting and sculpture"
+      },
+      "down": {
+        "1": "Pop",
+        "2": "One",
+        "3": "Look",
+        "4": "Bambi, for one",
+        "5": "Age"
+      }
+    },
+    {
+      "id": "d083",
+      "rows": ["rod##", "oven#", "below", "#rate", "##yet"],
+      "across": {
+        "1": "Fishing pole",
+        "4": "Baking box",
+        "6": "Under",
+        "8": "Speed",
+        "9": "Still"
+      },
+      "down": {
+        "1": "Steal from",
+        "2": "Done",
+        "3": "Hold-up",
+        "5": "Short letter",
+        "7": "Damp"
+      }
+    },
+    {
+      "id": "d084",
+      "rows": ["##pea", "sharp", "large", "altos", "ply##"],
+      "across": {
+        "1": "Green pod seed",
+        "4": "Keen-edged",
+        "6": "Big",
+        "7": "Choir section",
+        "8": "Layer"
+      },
+      "down": {
+        "1": "Celebration",
+        "2": "Therefore",
+        "3": "Gorillas and chimps",
+        "4": "Smack",
+        "5": "Corridor"
+      }
+    },
+    {
+      "id": "d085",
+      "rows": ["##eat", "#same", "satin", "aged#", "par##"],
+      "across": {
+        "1": "Have a meal",
+        "4": "Identical",
+        "5": "Shiny fabric",
+        "6": "Grown old",
+        "7": "Golf standard"
+      },
+      "down": {
+        "1": "Diner",
+        "2": "In the middle of",
+        "3": "Number of fingers",
+        "4": "Long story",
+        "5": "Tree juice"
+      }
+    },
+    {
+      "id": "d086",
+      "rows": ["#sin#", "tenet", "owner", "weedy", "#dry#"],
+      "across": {
+        "1": "Wrongdoing",
+        "4": "Principle",
+        "6": "Holder",
+        "7": "Overgrown",
+        "8": "Not wet"
+      },
+      "down": {
+        "1": "Stitched",
+        "2": "Inside",
+        "3": "Poor",
+        "4": "Pull",
+        "5": "Attempt"
+      }
+    },
+    {
+      "id": "d087",
+      "rows": ["#spas", "#toga", "valid", "oval#", "were#"],
+      "across": {
+        "1": "Health resorts",
+        "5": "Roman robe",
+        "6": "Legal",
+        "7": "Egg shape",
+        "8": "Existed"
+      },
+      "down": {
+        "1": "Keep away",
+        "2": "Of the North Pole",
+        "3": "Quick on one's feet",
+        "4": "Unhappy",
+        "6": "Promise"
+      }
+    },
+    {
+      "id": "d088",
+      "rows": ["##web", "#gone", "nerve", "only#", "red##"],
+      "across": {
+        "1": "Spider's trap",
+        "4": "Away",
+        "5": "Courage",
+        "6": "Sole",
+        "7": "Stop sign color"
+      },
+      "down": {
+        "1": "Earth",
+        "2": "Jealousy",
+        "3": "Honey maker",
+        "4": "Unit of heredity",
+        "5": "Neither's partner"
+      }
+    },
+    {
+      "id": "d089",
+      "rows": ["##way", "#lime", "nodes", "open#", "den##"],
+      "across": {
+        "1": "Path",
+        "4": "Green citrus",
+        "5": "Points in a network",
+        "6": "Not closed",
+        "7": "Lion's home"
+      },
+      "down": {
+        "1": "Broaden",
+        "2": "Prayer ending",
+        "3": "Agreement",
+        "4": "Easy run",
+        "5": "Sign of yes"
+      }
+    },
+    {
+      "id": "d090",
+      "rows": ["last#", "acne#", "dread", "#ease", "#skew"],
+      "across": {
+        "1": "Final",
+        "5": "Teen skin trouble",
+        "6": "Great fear",
+        "8": "Comfort",
+        "9": "Distort"
+      },
+      "down": {
+        "1": "Boy",
+        "2": "Farm measures",
+        "3": "Creep",
+        "4": "Kid",
+        "7": "Morning drops on grass"
+      }
+    },
+    {
+      "id": "d091",
+      "rows": ["say##", "egos#", "wells", "#skip", "##sty"],
+      "across": {
+        "1": "Speak",
+        "4": "Big heads",
+        "6": "Water sources",
+        "8": "Hop along",
+        "9": "Pig pen"
+      },
+      "down": {
+        "1": "Stitch",
+        "2": "A very long time",
+        "3": "Egg centers",
+        "5": "Narrow cut",
+        "7": "Secret agent"
+      }
+    },
+    {
+      "id": "d092",
+      "rows": ["#spat", "#hero", "worry", "aria#", "rely#"],
+      "across": {
+        "1": "Quarrel",
+        "5": "Brave person",
+        "6": "Fret",
+        "7": "Opera solo",
+        "8": "Depend"
+      },
+      "down": {
+        "1": "Beach",
+        "2": "Danger",
+        "3": "Wide range",
+        "4": "Plaything",
+        "6": "Conflict"
+      }
+    },
+    {
+      "id": "d093",
+      "rows": ["pew##", "epics", "tidal", "score", "##wed"],
+      "across": {
+        "1": "Church bench",
+        "4": "Grand long poems",
+        "7": "Of the tides",
+        "8": "Game result",
+        "9": "Marry"
+      },
+      "down": {
+        "1": "Cats and dogs",
+        "2": "Grand long poem",
+        "3": "Bereaved wife",
+        "5": "Concern",
+        "6": "Snow rider"
+      }
+    },
+    {
+      "id": "d094",
+      "rows": ["##pop", "#live", "paper", "ever#", "gas##"],
+      "across": {
+        "1": "Soda",
+        "4": "Be alive",
+        "5": "Newspaper",
+        "6": "At any time",
+        "7": "Fuel"
+      },
+      "down": {
+        "1": "Plumbing",
+        "2": "Done",
+        "3": "For each",
+        "4": "Volcano flow",
+        "5": "Coat hook"
+      }
+    },
+    {
+      "id": "d095",
+      "rows": ["##ski", "#stir", "white", "hole#", "owl##"],
+      "across": {
+        "1": "Slope glide",
+        "4": "Mix",
+        "5": "Snow color",
+        "6": "Gap",
+        "7": "Night bird"
+      },
+      "down": {
+        "1": "Motionless",
+        "2": "Toy on a string",
+        "3": "Anger",
+        "4": "Display",
+        "5": "Which person"
+      }
+    },
+    {
+      "id": "d096",
+      "rows": ["##wok", "#come", "token", "oven#", "ten##"],
+      "across": {
+        "1": "Stir-fry pan",
+        "4": "Arrive",
+        "5": "Symbol",
+        "6": "Baking box",
+        "7": "Number of fingers"
+      },
+      "down": {
+        "1": "Roused",
+        "2": "Sign of things to come",
+        "3": "Knowledge",
+        "4": "Small bay",
+        "5": "Toddler"
+      }
+    },
+    {
+      "id": "d097",
+      "rows": ["and##", "need#", "talon", "#rave", "##yew"],
+      "across": {
+        "1": "Plus",
+        "4": "Require",
+        "6": "Claw",
+        "8": "Rant",
+        "9": "Evergreen tree"
+      },
+      "down": {
+        "1": "Picnic pest",
+        "2": "Close",
+        "3": "Hold-up",
+        "5": "Bird of peace",
+        "7": "Fresh"
+      }
+    },
+    {
+      "id": "d098",
+      "rows": ["own##", "deer#", "dream", "#edge", "##yen"],
+      "across": {
+        "1": "Have",
+        "4": "Bambi, for one",
+        "6": "Night vision",
+        "8": "Border",
+        "9": "Craving"
+      },
+      "down": {
+        "1": "Strange",
+        "2": "Existed",
+        "3": "Poor",
+        "5": "Fury",
+        "7": "Gentlemen"
+      }
+    },
+    {
+      "id": "d099",
+      "rows": ["##two", "#dual", "solid", "edit#", "top##"],
+      "across": {
+        "1": "Pair",
+        "4": "Twofold",
+        "5": "Firm",
+        "6": "Revise",
+        "7": "Summit"
+      },
+      "down": {
+        "1": "Spring flower",
+        "2": "Hold on",
+        "3": "Not new",
+        "4": "Extinct bird",
+        "5": "Ready"
+      }
+    },
+    {
+      "id": "d100",
+      "rows": ["##goo", "#flow", "seize", "pane#", "art##"],
+      "across": {
+        "1": "Sticky mess",
+        "4": "Run like a river",
+        "5": "Grab",
+        "6": "Window glass",
+        "7": "Painting and sculpture"
+      },
+      "down": {
+        "1": "Small flash of light",
+        "2": "Seep",
+        "3": "Be in debt",
+        "4": "Fright",
+        "5": "Health resort"
+      }
+    }
+  ],
+  "practice": [
+    {
+      "id": "p001",
+      "rows": ["##cub", "#mane", "debit", "emit#", "won##"],
+      "across": {
+        "1": "Young bear",
+        "4": "Lion's hair",
+        "5": "Bank card type",
+        "6": "Give off",
+        "7": "Was victorious"
+      },
+      "down": {
+        "1": "Log house",
+        "2": "One",
+        "3": "Wager",
+        "4": "Office note",
+        "5": "Morning drops on grass"
+      }
+    },
+    {
+      "id": "p002",
+      "rows": ["##dot", "#give", "pagan", "evil#", "net##"],
+      "across": {
+        "1": "Small spot",
+        "4": "Donate",
+        "5": "Heathen",
+        "6": "Wicked",
+        "7": "Fishing gear"
+      },
+      "down": {
+        "1": "Finger or number",
+        "2": "Egg shape",
+        "3": "Number of fingers",
+        "4": "Donated",
+        "5": "Ink writer"
+      }
+    },
+    {
+      "id": "p003",
+      "rows": ["##lid", "#rice", "raven", "ages#", "per##"],
+      "across": {
+        "1": "Pot cover",
+        "4": "Sushi base",
+        "5": "Black bird",
+        "6": "A very long time",
+        "7": "For each"
+      },
+      "down": {
+        "1": "Body organ",
+        "2": "Cools with cubes",
+        "3": "Lion's home",
+        "4": "Fury",
+        "5": "Knock"
+      }
+    },
+    {
+      "id": "p004",
+      "rows": ["##duo", "#rash", "totem", "apes#", "bed##"],
+      "across": {
+        "1": "Pair",
+        "4": "Hasty",
+        "5": "Carved pole",
+        "6": "Gorillas and chimps",
+        "7": "Place to sleep"
+      },
+      "down": {
+        "1": "Old-fashioned",
+        "2": "Employs",
+        "3": "Unit of resistance",
+        "4": "Cord",
+        "5": "Bill"
+      }
+    },
+    {
+      "id": "p005",
+      "rows": ["##tap", "#tall", "silly", "ploy#", "yen##"],
+      "across": {
+        "1": "Faucet",
+        "4": "High",
+        "5": "Goofy",
+        "6": "Trick",
+        "7": "Craving"
+      },
+      "down": {
+        "1": "Claw",
+        "2": "Friend in a war",
+        "3": "Layer",
+        "4": "Floor square",
+        "5": "Secret agent"
+      }
+    },
+    {
+      "id": "p006",
+      "rows": ["ivy##", "tear#", "straw", "#onto", "##see"],
+      "across": {
+        "1": "Climbing plant",
+        "4": "Rip",
+        "6": "Drinking tube",
+        "8": "Upon",
+        "9": "Look"
+      },
+      "down": {
+        "1": "Belonging to it",
+        "2": "Reject",
+        "3": "Tall tales",
+        "5": "Speed",
+        "7": "Sorrow"
+      }
+    },
+    {
+      "id": "p007",
+      "rows": ["sac##", "axle#", "tiers", "#saga", "##row"],
+      "across": {
+        "1": "Pouch",
+        "4": "Wheel rod",
+        "6": "Levels",
+        "8": "Long story",
+        "9": "Use oars"
+      },
+      "down": {
+        "1": "Took a seat",
+        "2": "Line the earth spins on",
+        "3": "See-through",
+        "5": "Therefore",
+        "7": "Carpenter's tool"
+      }
+    },
+    {
+      "id": "p008",
+      "rows": ["##fan", "space", "paint", "acres", "sky##"],
+      "across": {
+        "1": "Supporter",
+        "4": "Room",
+        "6": "Wall color",
+        "7": "Farm measures",
+        "8": "Blue overhead"
+      },
+      "down": {
+        "1": "Tooth ___",
+        "2": "Teen skin trouble",
+        "3": "Catches",
+        "4": "Health resorts",
+        "5": "Wolf group"
+      }
+    },
+    {
+      "id": "p009",
+      "rows": ["##eat", "#trio", "worry", "egos#", "tar##"],
+      "across": {
+        "1": "Have a meal",
+        "4": "Threesome",
+        "5": "Fret",
+        "6": "Big heads",
+        "7": "Road goo"
+      },
+      "down": {
+        "1": "Mistake",
+        "2": "Puts on ___ (acts superior)",
+        "3": "Plaything",
+        "4": "Roman robe",
+        "5": "Damp"
+      }
+    },
+    {
+      "id": "p010",
+      "rows": ["cry##", "hoods", "usual", "metro", "##hew"],
+      "across": {
+        "1": "Shed tears",
+        "4": "Parka parts",
+        "7": "Normal",
+        "8": "Subway",
+        "9": "Chop with an axe"
+      },
+      "down": {
+        "1": "Pal",
+        "2": "Red flower",
+        "3": "Young age",
+        "5": "Challenge",
+        "6": "Not fast"
+      }
+    },
+    {
+      "id": "p011",
+      "rows": ["#glen", "#lava", "honey", "even#", "rest#"],
+      "across": {
+        "1": "Small valley",
+        "5": "Volcano flow",
+        "6": "Bee product",
+        "7": "Level",
+        "8": "Relax"
+      },
+      "down": {
+        "1": "Hand cover",
+        "2": "Highway divisions",
+        "3": "Happening",
+        "4": "\"No\" vote",
+        "6": "Not him"
+      }
+    },
+    {
+      "id": "p012",
+      "rows": ["##bug", "#dune", "peril", "east#", "art##"],
+      "across": {
+        "1": "Insect",
+        "4": "Sand hill",
+        "5": "Danger",
+        "6": "Where the sun rises",
+        "7": "Painting and sculpture"
+      },
+      "down": {
+        "1": "Pop",
+        "2": "One",
+        "3": "Hair goo",
+        "4": "Beloved",
+        "5": "Green pod seed"
+      }
+    },
+    {
+      "id": "p013",
+      "rows": ["##rip", "#care", "wagon", "open#", "wed##"],
+      "across": {
+        "1": "Tear",
+        "4": "Concern",
+        "5": "Cart",
+        "6": "Not closed",
+        "7": "Marry"
+      },
+      "down": {
+        "1": "Stormed",
+        "2": "Press clothes",
+        "3": "Ink writer",
+        "4": "Superhero's cloak",
+        "5": "\"Amazing!\""
+      }
+    },
+    {
+      "id": "p014",
+      "rows": ["off##", "drip#", "donor", "#gala", "##leg"],
+      "across": {
+        "1": "Not on",
+        "4": "Leaky faucet sound",
+        "6": "Blood giver",
+        "8": "Grand party",
+        "9": "Limb"
+      },
+      "down": {
+        "1": "Strange",
+        "2": "Pond hopper",
+        "3": "Last",
+        "5": "Flagstaff",
+        "7": "Cleaning cloth"
+      }
+    },
+    {
+      "id": "p015",
+      "rows": ["##bow", "drama", "eater", "agony", "den##"],
+      "across": {
+        "1": "Ribbon knot",
+        "4": "Stage play",
+        "6": "Diner",
+        "7": "Great pain",
+        "8": "Lion's home"
+      },
+      "down": {
+        "1": "Relay race stick",
+        "2": "Sign of things to come",
+        "3": "Cautious",
+        "4": "Not alive",
+        "5": "Fury"
+      }
+    },
+    {
+      "id": "p016",
+      "rows": ["##ate", "#slog", "sting", "poke#", "awe##"],
+      "across": {
+        "1": "Had dinner",
+        "4": "Hard trudge",
+        "5": "Bee's weapon",
+        "6": "Prod",
+        "7": "Wonder"
+      },
+      "down": {
+        "1": "The same",
+        "2": "Sound quality",
+        "3": "Omelet need",
+        "4": "Pack away",
+        "5": "Health resort"
+      }
+    },
+    {
+      "id": "p017",
+      "rows": ["##dab", "#tape", "honed", "arcs#", "see##"],
+      "across": {
+        "1": "Small touch of paint",
+        "4": "Sticky strip",
+        "5": "Sharpened",
+        "6": "Curves",
+        "7": "Look"
+      },
+      "down": {
+        "1": "Waltz or tango",
+        "2": "Gorillas and chimps",
+        "3": "Place to sleep",
+        "4": "Ripped",
+        "5": "Owns"
+      }
+    },
+    {
+      "id": "p018",
+      "rows": ["##sag", "#taco", "patio", "amid#", "yen##"],
+      "across": {
+        "1": "Droop",
+        "4": "Mexican snack",
+        "5": "Backyard deck",
+        "6": "In the middle of",
+        "7": "Craving"
+      },
+      "down": {
+        "1": "Shiny fabric",
+        "2": "Lemon juice has it",
+        "3": "Sticky mess",
+        "4": "Domesticated",
+        "5": "Wages"
+      }
+    },
+    {
+      "id": "p019",
+      "rows": ["##boa", "#hens", "loath", "also#", "pet##"],
+      "across": {
+        "1": "Big snake",
+        "4": "Egg layers",
+        "5": "Unwilling",
+        "6": "Too",
+        "7": "Cat or dog"
+      },
+      "down": {
+        "1": "Wild animal",
+        "2": "Upon",
+        "3": "What's left after a fire",
+        "4": "Gap",
+        "5": "Track circuit"
+      }
+    },
+    {
+      "id": "p020",
+      "rows": ["caw##", "axes#", "plead", "#edge", "##yew"],
+      "across": {
+        "1": "Crow's call",
+        "4": "Woodcutters' tools",
+        "6": "Beg",
+        "8": "Border",
+        "9": "Evergreen tree"
+      },
+      "down": {
+        "1": "Baseball hat",
+        "2": "Wheel rod",
+        "3": "Overgrown",
+        "5": "Wise one",
+        "7": "Morning drops on grass"
+      }
+    },
+    {
+      "id": "p021",
+      "rows": ["bad##", "evil#", "togas", "#wine", "##tea"],
+      "across": {
+        "1": "Not good",
+        "4": "Wicked",
+        "6": "Roman robes",
+        "8": "Grape drink",
+        "9": "Hot drink"
+      },
+      "down": {
+        "1": "Wager",
+        "2": "Declare openly",
+        "3": "Finger or number",
+        "5": "Narrow road",
+        "7": "Ocean"
+      }
+    },
+    {
+      "id": "p022",
+      "rows": ["#aria", "#bind", "lopes", "ever#", "dent#"],
+      "across": {
+        "1": "Opera solo",
+        "5": "Tie up",
+        "6": "Runs easily",
+        "7": "At any time",
+        "8": "Car door ding"
+      },
+      "down": {
+        "1": "Overhead",
+        "2": "Mature, like fruit",
+        "3": "Motionless",
+        "4": "TV breaks are full of them",
+        "6": "Was in front"
+      }
+    },
+    {
+      "id": "p023",
+      "rows": ["#alto", "#lawn", "agree", "rave#", "meat#"],
+      "across": {
+        "1": "Voice below soprano",
+        "5": "Grass yard",
+        "6": "Say yes",
+        "7": "Rant",
+        "8": "Steak or chop"
+      },
+      "down": {
+        "1": "Pond scum",
+        "2": "Young insect",
+        "3": "Bird's chirp",
+        "4": "Single",
+        "6": "Limb with an elbow"
+      }
+    },
+    {
+      "id": "p024",
+      "rows": ["##mop", "#lope", "widen", "amen#", "gel##"],
+      "across": {
+        "1": "Floor cleaner",
+        "4": "Easy run",
+        "5": "Broaden",
+        "6": "Prayer ending",
+        "7": "Hair goo"
+      },
+      "down": {
+        "1": "Catwalk walker",
+        "2": "Not closed",
+        "3": "Ink writer",
+        "4": "Green citrus",
+        "5": "Shake a tail"
+      }
+    },
+    {
+      "id": "p025",
+      "rows": ["##why", "#tree", "cheat", "rent#", "yes##"],
+      "across": {
+        "1": "For what reason",
+        "4": "Oak or elm",
+        "5": "Break the rules",
+        "6": "Lease",
+        "7": "Agreement"
+      },
+      "down": {
+        "1": "Small birds",
+        "2": "Warmth",
+        "3": "Still",
+        "4": "You, old-style",
+        "5": "Shed tears"
+      }
+    }
+  ]
+}
