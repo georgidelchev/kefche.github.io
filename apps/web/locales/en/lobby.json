@@ -41,6 +41,7 @@
     "unsetReady": "Not ready yet",
     "start": "Start",
     "startHint": "Waiting for everyone to be ready",
+    "seatsEmptyPlayers": "Fill every seat with a player first, or choose fewer players.",
     "countdown": "Starting in {seconds}…",
     "settings": "Settings",
     "visibility": "Who can find this room",

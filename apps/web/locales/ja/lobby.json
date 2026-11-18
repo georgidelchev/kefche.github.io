@@ -41,6 +41,7 @@
     "unsetReady": "まだ準備中",
     "start": "スタート",
     "startHint": "全員の準備を待っています",
+    "seatsEmptyPlayers": "まず全員の席を埋めるか、人数を減らしてください。",
     "countdown": "{seconds} 秒後に開始…",
     "settings": "設定",
     "visibility": "このルームを見つけられる人",

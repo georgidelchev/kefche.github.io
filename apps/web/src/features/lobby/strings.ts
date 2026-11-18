@@ -73,6 +73,8 @@ export interface RoomStrings {
   unsetReady: string;
   start: string;
   startHint: string;
+  /** The seats-empty hint for a game with no bots. */
+  seatsEmptyPlayers: string;
   countdown: string;
   settings: string;
   visibility: string;
@@ -381,6 +383,7 @@ export function roomStrings(t: AppT): RoomStrings {
     unsetReady: t("lobby:room.unsetReady"),
     start: t("lobby:room.start"),
     startHint: t("lobby:room.startHint"),
+    seatsEmptyPlayers: t("lobby:room.seatsEmptyPlayers"),
     countdown: t("lobby:room.countdown", { seconds: "{seconds}" }),
     settings: t("lobby:room.settings"),
     visibility: t("lobby:room.visibility"),

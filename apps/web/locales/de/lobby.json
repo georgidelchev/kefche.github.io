@@ -41,6 +41,7 @@
     "unsetReady": "Noch nicht bereit",
     "start": "Starten",
     "startHint": "Warten, bis alle bereit sind",
+    "seatsEmptyPlayers": "Besetze zuerst jeden Platz mit einem Spieler oder wähle weniger Spieler.",
     "countdown": "Start in {seconds}…",
     "settings": "Einstellungen",
     "visibility": "Wer diesen Raum finden kann",

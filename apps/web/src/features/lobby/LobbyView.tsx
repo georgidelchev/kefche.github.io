@@ -428,7 +428,9 @@ export function LobbyView({
           </Button>
         </div>
         {isHost && (!everyoneReady || emptySeat) && (
-          <p className="text-sm text-muted">{emptySeat ? s.errors.seats_empty : s.startHint}</p>
+          <p className="text-sm text-muted">
+            {emptySeat ? (bots ? s.errors.seats_empty : s.seatsEmptyPlayers) : s.startHint}
+          </p>
         )}
         {me?.role === "spectator" && <p className="text-sm text-muted">{s.spectating}</p>}
       </div>

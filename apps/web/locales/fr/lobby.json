@@ -41,6 +41,7 @@
     "unsetReady": "Pas encore prêt",
     "start": "Commencer",
     "startHint": "En attente que tout le monde soit prêt",
+    "seatsEmptyPlayers": "Occupez d'abord chaque place avec un joueur, ou choisissez moins de joueurs.",
     "countdown": "Début dans {seconds}…",
     "settings": "Réglages",
     "visibility": "Qui peut trouver ce salon",

@@ -41,6 +41,7 @@
     "unsetReady": "Aún no estoy listo",
     "start": "Empezar",
     "startHint": "Esperando a que todos estén listos",
+    "seatsEmptyPlayers": "Primero ocupa cada asiento con un jugador o elige menos jugadores.",
     "countdown": "Empieza en {seconds}…",
     "settings": "Ajustes",
     "visibility": "Quién puede encontrar esta sala",

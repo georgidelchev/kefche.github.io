@@ -41,6 +41,7 @@
     "unsetReady": "还没准备好",
     "start": "开始",
     "startHint": "等待所有人准备",
+    "seatsEmptyPlayers": "请先让每个座位都坐上玩家，或减少玩家人数。",
     "countdown": "{seconds} 秒后开始…",
     "settings": "设置",
     "visibility": "谁能找到这个房间",
