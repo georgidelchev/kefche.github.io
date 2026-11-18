@@ -1089,3 +1089,39 @@ Lobby chat already existed (ADR-0023).
 - The drawing is never in the database or the table's storage. A table that sleeps (after about ten seconds without a message) forgets it, so a player who comes back then sees a blank sheet until the next stroke.
 - Relays cost messages, not rows: about ten a second from the drawer while drawing, each one message to the table (1/20 of a request) and one to each player.
 - A guess is a recorded move, like any typed word (Word Chain, Categories): the match keeps it, and an offensive guess (the blocklist) is shown only to its guesser.
+
+## ADR-0052: Speed results timed on the device, limited by the rules
+
+**Date:** 2026-11-18 · **Status:** Accepted (Phase 13 Q6)
+
+**Context.** The ten speed games score times and taps measured in the player's browser, which the server can't measure itself. Their boards would be worthless if any number could be posted, and unfair if honest fast play were thrown out.
+
+**Decision.**
+
+- **Timing:** a stimulus is stamped with the time of the animation frame that draws it (`useStimulus`), and a press with its own event's timestamp, on pointerdown (not click), Space or Enter (`SpeedPad`), both on `performance.now()`'s clock, so a busy page doesn't add to a reaction.
+- **The limits are rules of each engine** (`HUMAN` in `@kefche/game-sdk`): a reaction under 100 ms is a false start, taps under 50 ms after the last one that counted don't count, and a run of 20 or more taps whose gaps spread under 3 ms (standard deviation) is a machine's and has no score. The server's replay applies them, as it applies every rule.
+- **Claimed time is checked:** each action carries its measured time (`measuredMs`, bounded by the game's length) and returns it from `actionMs`, so `submit-match` refuses a log claiming more time than passed since the play was issued.
+- **Boards say where they were measured:** a board with `device: true` notes that its results were timed on each player's own device. A game whose best score is its lowest (Reaction Flash) is listed in `private.lower_scores`, with a board sorted `"asc"`, and `pnpm functions:engines` checks the two agree.
+
+**Consequences.**
+
+- Boards compare people on different screens, browsers and phones; the limits stop only what no person could do. Measured in Chrome with the CPU slowed six times, Reaction Flash still read within a frame of the true time (11 ms early to 2 ms late).
+- Fast honest play stands: simulated people tapping every 60 to 90 ms, with timestamps exact or aligned to 60 Hz or 120 Hz frames, were never voided, except 2 runs in 2,000 from an unusually steady 60 ± 4 ms tapper.
+- Someone who scripts plausible human timings in their own browser can't be told apart. The boards are for fun, and say so.
+
+## ADR-0053: Daily puzzles in each language
+
+**Date:** 2026-11-18 · **Status:** Accepted (Phase 13 Q5)
+
+**Context.** Word of the Day and the Mini Crossword are daily: one puzzle a day, the same for everyone. Their words differ by language, and the answer must reach the browser for the game to judge guesses there.
+
+**Decision.**
+
+- **One puzzle a day for each language**, changing at 00:00 UTC, from a schedule in the database (`words_of_the_day`, Phase 7's table; `daily_crosswords`), filled well ahead by migrations that never overwrite a day already set (TODO #6 and #7 for the next year's).
+- **An admin override** for today or a coming day (`staff_set_word`, `staff_set_crossword`), audited; past days don't change.
+- **The game's server side** comes through `context.daily` (today's puzzle, finishing it, the streak), from the manifest's `dailyPuzzle`. A day's game is recorded once (`finish_daily_word`, `finish_daily_crossword`), and kept on the device as it goes, so leaving the page doesn't start it over.
+- **Streaks** per player, game and language in `daily_streaks`; a guest's on the device.
+- **No leaderboards:** the answer is in the browser from the start, so a daily result can't be trusted the way a board needs. `submit-match` still checks that a daily play was that language's puzzle for today or yesterday (UTC), and sets anything else aside as `bad-daily`.
+- **Practice** and races in rooms use the seed and the practice banks, never the daily schedule.
+
+**Consequences.** Daily content is visible to everyone on its day, so it's written ahead and the owner reviews it before then (the Bulgarian words and clues especially). A language gets a daily puzzle only with its own content (Phase 15), and the schedules need refilling before they run out.

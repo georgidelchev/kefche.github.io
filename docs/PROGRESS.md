@@ -3455,9 +3455,42 @@ The owner answered "you decide, continue", so the recommended answers stand:
     - search for Word Builder and Draw & Guess, in Bulgarian for Словоред, and an empty search saying so;
     - all 23 new games' pages in English and Bulgarian, the speed games' pages in Arabic, and the 13 word and knowledge games 404 in Arabic;
     - Word Builder, Draw & Guess, Color Clash and the Mini Crossword's Bulgarian pages at 360 px in both themes: axe, no sideways scroll, no errors.
+- [x] **Step 28, verification and docs:**
+  - **Generated files:** `functions:engines`, `functions:push` and `words:build` change nothing; every game's name, Phase 13's included, is in the push wording.
+  - **The table's new paths, reviewed** (ADR-0051):
+    - **Found and fixed:** a relay's key came from the browser, and the table kept only the highest it had seen. A drawer who sent a later turn's key would have had the next drawers' strokes dropped. `relay` in `tables.ts` now gives the key from the state (the turn, while drawing); any other frame is dropped, and a player who joins gets only that key's frames. Checked online with three accounts (30/30): a relay claiming the next turn and one from a guesser go nowhere, and the next drawer's strokes arrive.
+    - **The rest holds:** only the seat to move relays, a frame is at most 8 KB, a socket at most 20 messages a second, and receivers check strokes with a schema. Guesses are side actions the engine caps at 12 a turn and 24 letters each, within a 400 budget a seat.
+    - **To know:** a wrong guess is free text the other players see, like Associations' answers and Categories' sheets once shown; the blocklist hides an offensive one from everyone but its guesser.
+  - **Bots, timing:**
+    - **The engine check** now covers all four word turn games (Hangman, Word Chain, Categories, Word Builder) at 1 to 10 seats with both packs: every random and bot game ended with a result for every seat, and no view showed another seat's rack, sheet, votes, later letters, the bag or the Rng. Slowest moves in Node: Word Builder 50 ms, Word Chain 6 ms, the others under 1.5 ms.
+    - **Word Builder in Chrome**, its bots run with the real clock and budgets: 1 to 2 ms a move on average at full speed, 6 to 9 ms with the CPU slowed four times, and 9 to 15 ms at six times (worst 163 ms: easy's first move of a game, before the code is warmed up, the only move over its 150 ms budget).
+  - **Words:**
+    - **Load times, cold**, in Chrome: English Word Builder's three lists (418 KB) take 3.2 s on slow 4G (1.44 Mbps, 563 ms) and 11.4 s on 3G (400 kbps, 2 s); Bulgarian's (217 KB) 1.9 s and 6.9 s. The files are immutable, so it's once.
+    - **Found and fixed:** the bot workers of Word Builder, Word Chain and Categories loaded both languages' lists (a Bulgarian player downloaded 635 KB instead of 217). `serveBots` can now take what to load from the request's state, and each worker loads only the game's language; checked, a Bulgarian game fetches only Bulgarian files.
+    - **Found and fixed:** the five word turn games showed an empty stage while their lists loaded, and nothing if they failed. `runTurnGame` now has `waiting`, and the word kit's `WordsWaiting` says "Getting the words ready…" after 250 ms (no flash when cached), or that the dictionary didn't load, with Try again. Checked on 3G, with the lists blocked and retried (Word Chain in Bulgarian, Hangman in English), and cached (11/11).
+    - **The server's replay** with each list: every game has a fixture, the word games' replayed with their lists; Deno 150/150. `engines.gen.js` is 1.2 MB (from 457 KB) and the lists' copy 849 KB.
+  - **Speed:**
+    - **Latency on a throttled CPU:** Reaction Flash's measured reaction against the time from the green reaching the page to the press, five rounds each: 5 to 11 ms early at full speed, 9 early to 2 late at four times slower, 3 early to 1 late at six times. Within a frame throughout. Not measured on a real phone (see Known issues).
+    - **The limits against fast honest play:** Tap Frenzy's engine with simulated people tapping every 60 to 90 ms (spreads of 4 to 10 ms), timestamps exact or aligned to 60 or 120 Hz frames, 2,000 runs each: never void, except 2 runs from a steady 60 ± 4 ms tapper. Frame-aligned timestamps add spread rather than removing it.
+    - **Flashes:** Sequence Memory's fastest step is 350 ms (under three a second), and Dot Count and Reaction Flash flash once a round. The speed games without a reduced-motion rule have no CSS animation to reduce; Black Keys' scroll is the game.
+  - **Accessibility:**
+    - **The sweep:** all 23 new games started (against bots, or a puzzle's first choice; Draw & Guess's room page), each at 1280 px light in English, 360 px dark in Bulgarian, 360 px light in English, and 768 px dark in Arabic (speed games) or light in Bulgarian (word games): axe, no sideways scroll, no errors, 276/276.
+    - **Found and fixed:** on the Bulgarian keyboards at 360 px the Enter key's "Въведи" was cut off. It now shows ↵ where its word doesn't fit (a container query), named by the word either way; every key on every layout checked at 360 and 1280 px (20/20). Word of the Day 50/50, the Mini Crossword 51/51 (one earlier run timed out while typing; three since passed), Hangman, Anagrams and Letter Grid again.
+  - **Docs:** ADDING_A_GAME (Phase 13's worked examples; speed games, word games, dictionaries, daily puzzles, typed side actions and the relay; checklist items for words, speed, flashes, typed input and loading), ARCHITECTURE ("Words and speed"), ADR-0052 (speed results timed on the device, limited by the rules) and ADR-0053 (daily puzzles in each language), and ADR-0051's relay key.
+  - **Release, waiting for the owner's word:**
+    - push the commits;
+    - apply 4 migrations to the hosted database, each with a dry run first: `20261112100000_lower_scores.sql`, `20261112100100_number_hunt.sql`, `20261114100000_word_of_the_day.sql` and `20261114100100_crossword.sql` (with Phase 12's 2, Phase 11's 3 and Phase 10's 10, if they're still waiting);
+    - redeploy `submit-match` (the new engines, the word lists and the daily checks) and `send-push` (the new game names);
+    - CI deploys the arena Worker with Word Builder's and Draw & Guess's tables once pushed; `ARENA_SECRET` must be set (the owner) if it isn't yet;
+    - then play Word Builder and Draw & Guess online with two or three accounts to see results recorded, and Word of the Day and the Mini Crossword signed in to see a streak.
+  - **For the owner to review:** the Bulgarian content: Word of the Day's answers, the crossword clues, Trivia's questions, Speed Typing's texts, Categories' and Hangman's packs, Draw & Guess's words, and the names "Словоред" and "Нарисувай и познай".
+
+- [ ] Owner sign-off (and the release, on the owner's word)
 
 ## Known issues
 
+- **Speed games on a real phone (Phase 13):** timing was measured in desktop Chrome with the CPU slowed up to six times, not on a phone, whose touch screen and display add their own delay. Play Reaction Flash and Tap Frenzy on a real mid-range phone once they're live.
+- **Word Builder's bots on a table and Workers Free's CPU limit (Phase 13):** a bot's move on the table takes 2 ms of CPU on average but up to about 20 ms, over the free plan's 10 ms a request on a few moves, the same open question as the card games' bots (ADR-0047). The first live games will tell; Workers Paid, or a smaller step budget for table bots, are the levers.
 - **A wrong trivia question can't be reported yet (Phase 13):** the plan meant players to report a question with the existing reporting, but that reports players and messages, not content. Until there's a way (a report button on the end screen's review, sent to the admin panel's reports), a wrong question has to reach the owner some other way.
 
 - **A continued Sudoku isn't recorded (Phase 7):** a saved puzzle finished on a later visit has no log from its start, so the server can't replay it, and it counts for nothing beyond the device's own best times. Saving the log with the game would fix it.
