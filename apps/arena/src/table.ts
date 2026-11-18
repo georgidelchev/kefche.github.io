@@ -268,7 +268,8 @@ export class Table extends DurableObject<Env> {
     this.catchUp(match, game, now);
     await this.settle(match, game, now, true);
     // What's been relayed this turn, for a player joining or coming back.
-    for (const frame of this.relayed?.frames ?? []) {
+    const relayed = this.relayed?.key === game.relay?.(match.state) ? this.relayed : null;
+    for (const frame of relayed?.frames ?? []) {
       try {
         ws.send(frame);
       } catch {
@@ -287,10 +288,12 @@ export class Table extends DurableObject<Env> {
     const game = match ? TABLE_GAMES[match.room.gameId] : undefined;
     if (!match || !game?.relay || seat === null || match.endedAt !== null) return;
     if (!this.toMove(match, game).includes(seat)) return;
+    // Only the key the state gives now: a late frame from a past turn, or a
+    // claimed future one, goes nowhere.
+    if (key !== game.relay(match.state)) return;
     const frame = JSON.stringify({ t: "relay", seat, k: key, d: data } satisfies TableServerText);
     if (frame.length > TABLE_MAX_RELAY + 64) return;
-    if (!this.relayed || key > this.relayed.key) this.relayed = { key, frames: [], bytes: 0 };
-    if (key < this.relayed.key) return;
+    if (this.relayed?.key !== key) this.relayed = { key, frames: [], bytes: 0 };
     if (this.relayed.bytes + frame.length <= RELAY_KEEP_BYTES) {
       this.relayed.frames.push(frame);
       this.relayed.bytes += frame.length;

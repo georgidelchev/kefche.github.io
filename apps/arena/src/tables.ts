@@ -83,8 +83,14 @@ export interface TableGame {
   manifest: GameManifest;
   engine: TurnEngine<unknown, unknown, unknown>;
   bots: GameBots<unknown, unknown>;
-  /** The seat to move may relay what it streams to everyone else (Draw & Guess's strokes). */
-  relay?: boolean;
+  /**
+   * The seat to move may relay what it streams to everyone else (Draw &
+   * Guess's strokes). This gives the key a relay must carry now, from the
+   * state (Draw & Guess: the turn, while drawing), or null for none; the
+   * table never takes a browser's word for it, so no player can claim a
+   * later key and shut out the next one's relays.
+   */
+  relay?: (state: unknown) => number | null;
   /**
    * Side actions a seat may take in one match, when a game needs more than
    * the table's 200 (Draw & Guess's guesses; the engine caps them per turn).
@@ -97,12 +103,12 @@ export const tableGame = <State, Action, Config>(
   manifest: GameManifest,
   engine: TurnEngine<State, Action, Config>,
   bots: GameBots<State, Action>,
-  extra: { relay?: boolean; sideActions?: number } = {},
+  extra: { relay?: (state: State) => number | null; sideActions?: number } = {},
 ): TableGame => ({
   manifest,
   engine,
   bots,
-  ...extra,
+  ...(extra as { relay?: (state: unknown) => number | null; sideActions?: number }),
 });
 
 export const TABLE_GAMES: Readonly<Record<string, TableGame>> = {
@@ -131,5 +137,8 @@ export const TABLE_GAMES: Readonly<Record<string, TableGame>> = {
   categories: tableGame(categoriesManifest, categoriesEngine, categoriesBots),
   "word-builder": tableGame(wbManifest, wbEngine, wbBots),
   // The drawing is relayed, never stored; up to 12 guesses a turn for 30 turns.
-  "draw-guess": tableGame(drawManifest, drawEngine, drawBots, { relay: true, sideActions: 400 }),
+  "draw-guess": tableGame(drawManifest, drawEngine, drawBots, {
+    relay: (s) => (s.phase === "draw" ? s.turn : null),
+    sideActions: 400,
+  }),
 };
