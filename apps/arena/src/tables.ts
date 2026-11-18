@@ -72,6 +72,9 @@ import { manifest as warManifest } from "@kefche/game-war/manifest";
 import { bots as spyBots } from "@kefche/game-whos-the-spy/bots";
 import { engine as spyEngine } from "@kefche/game-whos-the-spy/engine";
 import { manifest as spyManifest } from "@kefche/game-whos-the-spy/manifest";
+import { bots as wbBots } from "@kefche/game-word-builder/bots";
+import { engine as wbEngine } from "@kefche/game-word-builder/engine";
+import { manifest as wbManifest } from "@kefche/game-word-builder/manifest";
 
 export interface TableGame {
   manifest: GameManifest;
@@ -114,4 +117,5 @@ export const TABLE_GAMES: Readonly<Record<string, TableGame>> = {
   hangman: tableGame(hangmanManifest, hangmanEngine, hangmanBots),
   war: tableGame(warManifest, warEngine, warBots),
   categories: tableGame(categoriesManifest, categoriesEngine, categoriesBots),
+  "word-builder": tableGame(wbManifest, wbEngine, wbBots),
 };

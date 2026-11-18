@@ -1,0 +1,120 @@
+{
+  "name": "Wortbaumeister",
+  "tagline": "Lege Wörter über Kreuz aus deinen Buchstabensteinen und hol die meisten Punkte.",
+  "description": "Spiel Wortbaumeister kostenlos: Lege Wörter über Kreuz aus Buchstabensteinen auf einem 15 × 15-Brett, mit Freunden, online oder gegen Bots, auf Englisch und Bulgarisch.",
+  "about": [
+    "Wortbaumeister ist ein Kreuzwortspiel für zwei bis vier Spieler. Jeder hat eine Bank mit sieben Buchstabensteinen und legt reihum einige davon auf ein 15 × 15-Brett, sodass Wörter entstehen, die an die vorhandenen anschließen: ein Kreuzworträtsel, das beim Spielen wächst.",
+    "Jeder Stein hat Punkte, seltene Buchstaben mehr, und farbige Felder verdoppeln oder verdreifachen einen Buchstaben oder ein ganzes Wort. Jedes Wort, das ein Zug bildet, muss im Wörterbuch des Spiels stehen, und jedes zählt, also zählt ein Stein, der zwei Wörter zugleich bildet, doppelt. Alle sieben Steine in einem Zug bringen 50 Punkte extra.",
+    "Spiel mit Freunden an einem Gerät, das ihr zwischen den Zügen weitergebt, damit niemand die Steine der anderen sieht, oder online, oder gegen Bots in drei Stufen. Wortbaumeister wird auf Englisch und Bulgarisch gespielt, jeweils mit eigenen Steinen: Wie viele es von jedem Buchstaben gibt und was er wert ist, ergibt sich aus dem Wörterbuch der Sprache. Brett und Bonusfelder sind kefches eigener Entwurf."
+  ],
+  "howToPlay": [
+    "Wähle die Sprache der Wörter. Alle ziehen sieben Steine aus dem Beutel.",
+    "Das erste Wort führt über das Mittelfeld ★ und hat mindestens zwei Buchstaben.",
+    "Lege in deinem Zug Steine von deiner Bank in eine Zeile oder Spalte, ohne Lücken, sodass sie an ein Wort auf dem Brett anschließen. Jedes Wort, das sie bilden, längs und quer, muss im Wörterbuch stehen.",
+    "Ein Wort zählt die Punkte seiner Buchstaben; ein Feld 2B oder 3B verdoppelt oder verdreifacht seinen Stein, ein Feld 2W oder 3W das ganze Wort. Bonusfelder zählen nur in dem Zug, in dem sie belegt werden. Alle sieben Steine auf einmal bringen 50 Punkte mehr.",
+    "Nach einem Zug ziehst du wieder auf sieben auf. Statt zu legen, kannst du Steine tauschen, solange der Beutel sieben oder mehr hat, oder passen.",
+    "Das Spiel endet, wenn jemand bei leerem Beutel seinen letzten Stein legt oder wenn alle zweimal hintereinander gepasst oder getauscht haben. Übrige Steine zählen gegen dich, und wer ausgespielt hat, bekommt sie. Die meisten Punkte gewinnen."
+  ],
+  "controls": [
+    "Tippe einen Stein auf deiner Bank an, dann ein Feld auf dem Brett. Tippe einen gelegten Stein an, um ihn zurückzunehmen.",
+    "Tastatur: Mit den Pfeiltasten über das Brett gehen und einen Buchstaben tippen, um ihn zu legen; das nächste Feld folgt nach rechts oder unten (Leertaste auf dem Feld oder erneutes Antippen wechselt die Richtung). Rücktaste nimmt den letzten Stein zurück, Enter legt.",
+    "Ein Joker kann jeder Buchstabe sein: Du wählst ihn beim Legen. Er bringt keine Punkte.",
+    "Zurück holt alle gelegten Steine zurück, Mischen mischt deine Bank, Tauschen tauscht die gewählten Steine, und Passen beendet deinen Zug."
+  ],
+  "tips": [
+    "Such Wörter, die parallel zu einem anderen liegen und mehrere kurze Wörter zugleich bilden: Jedes zählt.",
+    "Heb seltene, wertvolle Buchstaben für ein Bonusfeld auf, vor allem 2W oder 3W.",
+    "Halte eine gute Mischung aus Vokalen und Konsonanten und tausche, wenn es hoffnungslos ist.",
+    "Ein Joker lohnt sich für einen großen Zug, etwa alle sieben Steine für 50 Punkte extra.",
+    "Kurze Wörter sind deine Freunde: Wörter aus zwei und drei Buchstaben passen in enge Lücken."
+  ],
+  "faq": [
+    {
+      "question": "Ist Wortbaumeister kostenlos?",
+      "answer": "Ja. kefche ist kostenlos, ohne Werbung, und du brauchst kein Konto zum Spielen."
+    },
+    {
+      "question": "Welche Wörter zählen?",
+      "answer": "Wörter aus dem Wörterbuch des Spiels in dieser Sprache, auch Plural und andere Formen. Namen, Abkürzungen und großgeschriebene Wörter zählen nicht."
+    },
+    {
+      "question": "Sehen andere meine Steine?",
+      "answer": "Nein. Online teilt der Server die Steine aus, und nur du siehst deine. An einem Gerät bittet dich das Spiel vor jedem Zug, es weiterzugeben."
+    },
+    {
+      "question": "Kann ich allein spielen?",
+      "answer": "Ja, gegen ein bis drei Bots: leicht, mittel oder schwer."
+    },
+    {
+      "question": "In welchen Sprachen kann ich spielen?",
+      "answer": "Vorerst auf Englisch und Bulgarisch, jeweils mit eigenen Steinen. Weitere Sprachen kommen mit ihren Wörterbüchern."
+    }
+  ],
+  "ui": {
+    "scores": "Spieler und Punkte",
+    "points": "Punkte: {n}",
+    "tilesHeld": "Steine: {n}",
+    "bagLeft": "Steine im Beutel: {n}",
+    "boardLabel": "Das Brett",
+    "tagDl": "2B",
+    "tagTl": "3B",
+    "tagDw": "2W",
+    "tagTw": "3W",
+    "bonusDl": "{square}, leer, doppelter Buchstabe",
+    "bonusTl": "{square}, leer, dreifacher Buchstabe",
+    "bonusDw": "{square}, leer, doppeltes Wort",
+    "bonusTw": "{square}, leer, dreifaches Wort",
+    "squareEmpty": "{square}, leer",
+    "squareLetter": "{square}, {letter}, Punkte: {points}",
+    "squareBlank": "{square}, {letter}, ein Joker",
+    "centreNote": "hier kommt das erste Wort hin",
+    "whyCells": "Auf diese Felder können keine Steine.",
+    "whyLine": "Leg deine Steine in eine Zeile oder eine Spalte.",
+    "whyGap": "Lass keine Lücken zwischen deinen Steinen.",
+    "whyCentre": "Das erste Wort muss das Mittelfeld belegen.",
+    "whyTouch": "Schließ deine Steine an ein Wort auf dem Brett an.",
+    "whyShort": "Bilde ein Wort aus mindestens zwei Buchstaben.",
+    "whyWord": "Nicht im Wörterbuch: {word}",
+    "swapPrompt": "Wähle die Steine zum Tauschen.",
+    "yourFirst": "Du bist dran: Fang mit einem Wort über die Mitte ★ an.",
+    "yourTurn": "Du bist dran: Leg Steine, um ein Wort zu bilden.",
+    "playPreview": "{words}: {points} Punkte",
+    "thinking": "Überlegt: {name}",
+    "waiting": "Warten auf {name}",
+    "rackLabel": "Deine Steine",
+    "rackBlank": "Joker",
+    "rackTile": "{letter}, Punkte: {points}",
+    "blankPrompt": "Welcher Buchstabe ist der Joker?",
+    "cancel": "Abbrechen",
+    "swapThese": "Steine tauschen: {n}",
+    "play": "Legen",
+    "recall": "Zurück",
+    "shuffle": "Mischen",
+    "swap": "Tauschen",
+    "pass": "Passen",
+    "passSure": "Passen? Nochmal tippen",
+    "swapClosed": "Zum Tauschen braucht der Beutel mindestens {n} Steine.",
+    "typingAcross": "Tippen geht nach rechts →",
+    "typingDown": "Tippen geht nach unten ↓",
+    "finalTitle": "Endstand",
+    "finalLine": "{points} Punkte (übrige Steine: {change})",
+    "logTitle": "Züge",
+    "logPass": "{name} hat gepasst",
+    "logSwap": "{name} hat Steine getauscht: {n}",
+    "logPlay": "{name}: {words}, {points} Punkte",
+    "packOption": "Wörter auf",
+    "packEn": "Englisch",
+    "packBg": "Bulgarisch"
+  },
+  "achievements": {
+    "winner": {
+      "name": "Wortschmied",
+      "description": "Gewinne {count, plural, one {# Spiel} other {# Spiele}}"
+    },
+    "veteran": {
+      "name": "Stein für Stein",
+      "description": "Spiele {count, plural, one {# Spiel} other {# Spiele}}"
+    }
+  },
+  "leaderboards": {}
+}

@@ -1,0 +1,120 @@
+{
+  "name": "Bâtisseur de mots",
+  "tagline": "Formez des mots croisés avec vos jetons de lettres et marquez le plus de points.",
+  "description": "Jouez gratuitement à Bâtisseur de mots : formez des mots croisés avec des jetons de lettres sur un plateau de 15 × 15, entre amis, en ligne ou contre des bots.",
+  "about": [
+    "Bâtisseur de mots est un jeu de mots croisés pour deux à quatre joueurs. Chacun a un chevalet de sept jetons de lettres et, à tour de rôle, en pose sur un plateau de 15 × 15 pour former des mots qui rejoignent ceux déjà posés, comme une grille de mots croisés qui grandit au fil de la partie.",
+    "Chaque jeton vaut des points, davantage pour les lettres rares, et les cases colorées doublent ou triplent une lettre ou un mot entier. Chaque mot formé par un coup doit figurer dans le dictionnaire du jeu, et chacun compte : un jeton qui forme deux mots à la fois compte donc deux fois. Posez vos sept jetons en un coup pour 50 points de plus.",
+    "Jouez entre amis sur un appareil, en vous le passant entre les tours pour que personne ne voie les jetons des autres, en ligne, ou contre des bots de trois niveaux. Bâtisseur de mots se joue en anglais et en bulgare, chacun avec ses jetons : le nombre de chaque lettre et sa valeur viennent du dictionnaire de la langue. Le plateau et ses cases bonus sont une création de kefche."
+  ],
+  "howToPlay": [
+    "Choisissez la langue des mots. Chacun tire sept jetons du sac.",
+    "Le premier mot passe par la case centrale ★ et compte au moins deux lettres.",
+    "À votre tour, posez des jetons de votre chevalet sur une ligne ou une colonne, sans trou, de sorte qu'ils rejoignent un mot du plateau. Chaque mot qu'ils forment, en long et en travers, doit être dans le dictionnaire.",
+    "Un mot rapporte les points de ses lettres ; une case 2L ou 3L double ou triple son jeton, une case 2M ou 3M le mot entier. Les bonus ne comptent qu'au tour où la case est couverte. Les sept jetons d'un coup rapportent 50 de plus.",
+    "Après un coup, vous complétez votre chevalet à sept. Au lieu de jouer, vous pouvez échanger des jetons tant que le sac en compte sept ou plus, ou passer.",
+    "La partie se termine quand quelqu'un pose son dernier jeton avec le sac vide, ou quand tous ont passé ou échangé deux fois de suite. Les jetons restants vous sont retirés, et celui qui a fini les gagne. Le plus de points l'emporte."
+  ],
+  "controls": [
+    "Touchez un jeton de votre chevalet, puis une case du plateau. Touchez un jeton posé pour le reprendre.",
+    "Clavier : déplacez-vous sur le plateau avec les flèches et tapez une lettre pour la poser ; la case suivante suit vers la droite ou vers le bas (Espace sur la case, ou la toucher à nouveau, change le sens). Retour arrière reprend le dernier jeton et Entrée joue.",
+    "Un joker peut être n'importe quelle lettre : vous la choisissez en le posant. Il ne rapporte aucun point.",
+    "Reprendre récupère tous vos jetons posés, Mélanger mélange votre chevalet, Échanger change les jetons choisis et Passer termine votre tour."
+  ],
+  "tips": [
+    "Cherchez des mots parallèles à un autre qui forment plusieurs petits mots à la fois : chacun compte.",
+    "Gardez les lettres rares et chères pour une case bonus, surtout 2M ou 3M.",
+    "Gardez un bon mélange de voyelles et de consonnes, et échangez quand c'est sans espoir.",
+    "Un joker vaut la peine d'être gardé pour un grand coup, comme poser les sept jetons pour 50 de plus.",
+    "Les mots courts sont vos amis : ceux de deux et trois lettres se glissent dans les coins serrés."
+  ],
+  "faq": [
+    {
+      "question": "Bâtisseur de mots est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et aucun compte n'est nécessaire pour jouer."
+    },
+    {
+      "question": "Quels mots sont acceptés ?",
+      "answer": "Ceux du dictionnaire du jeu dans cette langue, pluriels et autres formes compris. Les noms propres, les abréviations et les mots avec majuscule ne comptent pas."
+    },
+    {
+      "question": "Les autres voient-ils mes jetons ?",
+      "answer": "Non. En ligne, le serveur distribue les jetons et vous seul voyez les vôtres. Sur un appareil, le jeu vous demande de le passer avant chaque tour."
+    },
+    {
+      "question": "Puis-je jouer seul ?",
+      "answer": "Oui, contre un à trois bots : facile, moyen ou difficile."
+    },
+    {
+      "question": "Dans quelles langues puis-je jouer ?",
+      "answer": "Pour l'instant en anglais et en bulgare, chacune avec ses jetons. D'autres langues viendront avec leurs dictionnaires."
+    }
+  ],
+  "ui": {
+    "scores": "Joueurs et points",
+    "points": "Points : {n}",
+    "tilesHeld": "Jetons : {n}",
+    "bagLeft": "Jetons dans le sac : {n}",
+    "boardLabel": "Le plateau",
+    "tagDl": "2L",
+    "tagTl": "3L",
+    "tagDw": "2M",
+    "tagTw": "3M",
+    "bonusDl": "{square}, vide, lettre double",
+    "bonusTl": "{square}, vide, lettre triple",
+    "bonusDw": "{square}, vide, mot double",
+    "bonusTw": "{square}, vide, mot triple",
+    "squareEmpty": "{square}, vide",
+    "squareLetter": "{square}, {letter}, points : {points}",
+    "squareBlank": "{square}, {letter}, un joker",
+    "centreNote": "le premier mot va ici",
+    "whyCells": "Ces cases ne peuvent pas recevoir de jetons.",
+    "whyLine": "Posez vos jetons sur une ligne ou une colonne.",
+    "whyGap": "Ne laissez pas de trou entre vos jetons.",
+    "whyCentre": "Le premier mot doit couvrir la case centrale.",
+    "whyTouch": "Rattachez vos jetons à un mot du plateau.",
+    "whyShort": "Formez un mot d'au moins deux lettres.",
+    "whyWord": "Pas dans le dictionnaire : {word}",
+    "swapPrompt": "Choisissez les jetons à échanger.",
+    "yourFirst": "À vous : commencez par un mot passant par le centre ★.",
+    "yourTurn": "À vous : posez des jetons pour former un mot.",
+    "playPreview": "{words} : {points} points",
+    "thinking": "Réfléchit : {name}",
+    "waiting": "En attente de {name}",
+    "rackLabel": "Vos jetons",
+    "rackBlank": "Joker",
+    "rackTile": "{letter}, points : {points}",
+    "blankPrompt": "Quelle lettre est le joker ?",
+    "cancel": "Annuler",
+    "swapThese": "Échanger des jetons : {n}",
+    "play": "Jouer",
+    "recall": "Reprendre",
+    "shuffle": "Mélanger",
+    "swap": "Échanger",
+    "pass": "Passer",
+    "passSure": "Passer ? Touchez encore",
+    "swapClosed": "Pour échanger, il faut au moins {n} jetons dans le sac.",
+    "typingAcross": "La saisie va vers la droite →",
+    "typingDown": "La saisie va vers le bas ↓",
+    "finalTitle": "Scores finaux",
+    "finalLine": "{points} points (jetons restants : {change})",
+    "logTitle": "Coups",
+    "logPass": "{name} a passé",
+    "logSwap": "{name} a échangé des jetons : {n}",
+    "logPlay": "{name} : {words}, {points} points",
+    "packOption": "Mots en",
+    "packEn": "anglais",
+    "packBg": "bulgare"
+  },
+  "achievements": {
+    "winner": {
+      "name": "Forgeron des mots",
+      "description": "Gagnez {count, plural, one {# partie} other {# parties}}"
+    },
+    "veteran": {
+      "name": "Jeton après jeton",
+      "description": "Jouez {count, plural, one {# partie} other {# parties}}"
+    }
+  },
+  "leaderboards": {}
+}

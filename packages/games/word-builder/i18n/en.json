@@ -1,0 +1,120 @@
+{
+  "name": "Word Builder",
+  "tagline": "Build crossing words from your letter tiles and score the most.",
+  "description": "Play Word Builder free: make crossing words from letter tiles on a 15 × 15 board, with friends on one device or online, or against bots, in English and Bulgarian.",
+  "about": [
+    "Word Builder is a crossword game for two to four players. Each player has a rack of seven letter tiles, and takes turns placing some of them on a 15 × 15 board to make words that join the ones already there, like a crossword that grows as you play.",
+    "Every tile has points, more for rarer letters, and coloured squares on the board double or triple a letter or a whole word. Every word a play makes must be in the game's dictionary, and each one scores, so a tile that makes two words at once counts twice. Use all seven tiles in one play for 50 more points.",
+    "Play with friends on one device, passing it between turns so nobody sees anyone else's tiles, or online, or against bots at three levels. Word Builder is played in English and Bulgarian, each with its own tiles: how many of each letter and what it's worth come from the language's own dictionary. The board and its bonus squares are kefche's own design."
+  ],
+  "howToPlay": [
+    "Choose the language of the words. Everyone draws seven tiles from the bag.",
+    "The first word goes through the centre square ★, with two letters or more.",
+    "On your turn, put tiles from your rack in one row or column, with no gaps, so they join a word on the board. Every word they make, along and across, must be in the dictionary.",
+    "A word scores its letters' points; a 2L or 3L square doubles or triples its tile, and a 2W or 3W square the whole word. Bonus squares count only on the turn they're covered. All seven tiles at once score 50 more.",
+    "After a play you draw back up to seven. Instead of playing, you can swap tiles while the bag has seven or more, or pass.",
+    "The game ends when someone uses their last tile with the bag empty, or when everyone has passed or swapped twice in a row. Tiles left on your rack count against you, and whoever went out gains them. The most points win."
+  ],
+  "controls": [
+    "Tap a tile on your rack, then a square on the board. Tap a tile you've placed to take it back.",
+    "Keyboard: move around the board with the arrow keys and type a letter to place it; the next square follows across or down (press Space on the square, or tap it again, to turn). Backspace takes the last tile back, and Enter plays.",
+    "A blank tile can be any letter: you choose which when you place it. It scores no points.",
+    "Recall takes all your placed tiles back, Shuffle mixes your rack, Swap changes the tiles you pick, and Pass ends your turn."
+  ],
+  "tips": [
+    "Look for words that run alongside another, making several short words at once: each one scores.",
+    "Save rare, valuable letters for a bonus square, above all a 2W or 3W.",
+    "Keep a good mix of vowels and consonants on your rack, and swap when it's hopeless.",
+    "A blank is worth keeping for a big play, such as using all seven tiles for 50 more.",
+    "Short words are your friends: two- and three-letter words let you squeeze tiles into tight spots."
+  ],
+  "faq": [
+    {
+      "question": "Is Word Builder free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "Which words count?",
+      "answer": "Words in the game's dictionary for that language, including plurals and other forms. Names, abbreviations and words with capitals don't count."
+    },
+    {
+      "question": "Can other players see my tiles?",
+      "answer": "No. Online, the server deals the tiles and only you see yours. On one device, the game asks you to pass it before each turn."
+    },
+    {
+      "question": "Can I play alone?",
+      "answer": "Yes, against one to three bots: easy, medium or hard."
+    },
+    {
+      "question": "Which languages can I play in?",
+      "answer": "English and Bulgarian for now, each with its own tiles. More languages are coming with their dictionaries."
+    }
+  ],
+  "ui": {
+    "scores": "Players and points",
+    "points": "Points: {n}",
+    "tilesHeld": "Tiles: {n}",
+    "bagLeft": "Tiles in the bag: {n}",
+    "boardLabel": "The board",
+    "tagDl": "2L",
+    "tagTl": "3L",
+    "tagDw": "2W",
+    "tagTw": "3W",
+    "bonusDl": "{square}, empty, double letter",
+    "bonusTl": "{square}, empty, triple letter",
+    "bonusDw": "{square}, empty, double word",
+    "bonusTw": "{square}, empty, triple word",
+    "squareEmpty": "{square}, empty",
+    "squareLetter": "{square}, {letter}, points: {points}",
+    "squareBlank": "{square}, {letter}, a blank tile",
+    "centreNote": "the first word goes here",
+    "whyCells": "Those squares can't take tiles.",
+    "whyLine": "Put your tiles in one row or one column.",
+    "whyGap": "Leave no gaps between your tiles.",
+    "whyCentre": "The first word must cover the centre square.",
+    "whyTouch": "Join your tiles on to a word on the board.",
+    "whyShort": "Make a word of two letters or more.",
+    "whyWord": "Not in the dictionary: {word}",
+    "swapPrompt": "Pick the tiles to swap.",
+    "yourFirst": "Your turn: start with a word through the centre ★.",
+    "yourTurn": "Your turn: place tiles to make a word.",
+    "playPreview": "{words}: {points} points",
+    "thinking": "Thinking: {name}",
+    "waiting": "Waiting for {name}",
+    "rackLabel": "Your tiles",
+    "rackBlank": "Blank tile",
+    "rackTile": "{letter}, points: {points}",
+    "blankPrompt": "Which letter is the blank?",
+    "cancel": "Cancel",
+    "swapThese": "Swap tiles: {n}",
+    "play": "Play",
+    "recall": "Recall",
+    "shuffle": "Shuffle",
+    "swap": "Swap",
+    "pass": "Pass",
+    "passSure": "Pass? Tap again",
+    "swapClosed": "Swapping needs {n} or more tiles in the bag.",
+    "typingAcross": "Typing goes across →",
+    "typingDown": "Typing goes down ↓",
+    "finalTitle": "Final scores",
+    "finalLine": "{points} points (tiles left: {change})",
+    "logTitle": "Plays",
+    "logPass": "{name} passed",
+    "logSwap": "{name} swapped tiles: {n}",
+    "logPlay": "{name}: {words}, {points} points",
+    "packOption": "Words in",
+    "packEn": "English",
+    "packBg": "Bulgarian"
+  },
+  "achievements": {
+    "winner": {
+      "name": "Wordsmith",
+      "description": "Win {count, plural, one {# game} other {# games}}"
+    },
+    "veteran": {
+      "name": "Tile by Tile",
+      "description": "Play {count, plural, one {# game} other {# games}}"
+    }
+  },
+  "leaderboards": {}
+}

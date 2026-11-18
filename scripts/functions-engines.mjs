@@ -182,6 +182,25 @@ if (process.argv.includes("--fixtures")) {
     }
   }
 
+  // Word Builder's fixture plays come from its own move generator
+  // (engine/moves.ts), bundled here for the fixture only: the server never needs it.
+  const { findMoves: wordBuilderMoves } = await import(
+    `data:text/javascript;base64,${Buffer.from(
+      (
+        await build({
+          entryPoints: [join(root, "packages/games/word-builder/engine/moves.ts")],
+          bundle: true,
+          format: "esm",
+          platform: "neutral",
+          mainFields: ["module", "main"],
+          target: "es2022",
+          write: false,
+          logLevel: "warning",
+        })
+      ).outputFiles[0]?.text ?? "",
+    ).toString("base64")}`
+  );
+
   /** Small seeded PRNG (mulberry32). */
   const rng = (seed) => {
     let a =
@@ -717,6 +736,7 @@ if (process.argv.includes("--fixtures")) {
     "word-chain": { pack: "en" },
     war: { battles: 100 },
     categories: { pack: "bg", rounds: 3 },
+    "word-builder": { pack: "bg" },
   };
   /** Turn games that need more than two seats. */
   const turnSeats = {
@@ -750,6 +770,18 @@ if (process.argv.includes("--fixtures")) {
         if (words.length > 0) return { word: pick(random, words) };
       }
       return { pass: true };
+    },
+    // One of the three best plays, mostly, so the game ends with a player out;
+    // sometimes a swap or a pass.
+    "word-builder": (state, seat, random) => {
+      const rack = state.racks[seat];
+      if (random() < 0.94) {
+        const moves = wordBuilderMoves(state.config.pack, state.board, state.blanks, rack, {
+          lexicon: lexiconOf(state.config.pack, "all"),
+        }).sort((a, b) => b.score - a.score);
+        if (moves.length > 0) return { place: pick(random, moves.slice(0, 3)).tiles };
+      }
+      return state.bag.length >= 7 ? { exchange: rack.slice(0, 3) } : { pass: true };
     },
     // Sheets of dictionary words starting with the letter, some left empty, so
     // most answers are doubtful and go to a vote; ballots at random.

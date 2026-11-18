@@ -57,9 +57,9 @@ function reachedTiers(definitions, figures) {
 var ARENA_FRAME = { input: 1, snapshot: 2, ping: 3, pong: 4 };
 function frame(kind, header, headerBytes, body) {
   const bytes = new Uint8Array(1 + headerBytes + (body?.length ?? 0));
-  const view24 = new DataView(bytes.buffer);
-  view24.setUint8(0, kind);
-  header(view24);
+  const view25 = new DataView(bytes.buffer);
+  view25.setUint8(0, kind);
+  header(view25);
   if (body) bytes.set(body, 1 + headerBytes);
   return bytes;
 }
@@ -149,13 +149,13 @@ function botsWanted(people, minimum, capacity) {
 
 // packages/game-sdk/src/arena-host.ts
 var ArenaHost = class {
-  constructor(engine72, bots2, options) {
-    this.engine = engine72;
+  constructor(engine73, bots2, options) {
+    this.engine = engine73;
     this.bots = bots2;
     this.options = options;
-    this.world = engine72.createWorld(options.config, options.seed);
+    this.world = engine73.createWorld(options.config, options.seed);
     this.rng = Rng.fromSeed(`${options.seed}:bots`);
-    this.snapshotEvery = Math.max(1, Math.round(engine72.ticksPerSecond / engine72.snapshotsPerSecond));
+    this.snapshotEvery = Math.max(1, Math.round(engine73.ticksPerSecond / engine73.snapshotsPerSecond));
     this.balance();
   }
   engine;
@@ -351,10 +351,10 @@ var ByteWriter = class {
   }
   reserve(n) {
     if (this.length + n <= this.bytes.length) return;
-    const next3 = new Uint8Array(Math.max(this.bytes.length * 2, this.length + n));
-    next3.set(this.bytes);
-    this.bytes = next3;
-    this.view = new DataView(next3.buffer);
+    const next4 = new Uint8Array(Math.max(this.bytes.length * 2, this.length + n));
+    next4.set(this.bytes);
+    this.bytes = next4;
+    this.view = new DataView(next4.buffer);
   }
 };
 var ByteReader = class {
@@ -387,11 +387,11 @@ var ByteReader = class {
     return v;
   }
   varint() {
-    let result44 = 0;
+    let result45 = 0;
     for (let shift = 0; shift < 35; shift += 7) {
       const byte = this.u8();
-      result44 |= (byte & 127) << shift;
-      if (byte < 128) return result44 >>> 0;
+      result45 |= (byte & 127) << shift;
+      if (byte < 128) return result45 >>> 0;
     }
     throw new RangeError("varint longer than 5 bytes");
   }
@@ -614,19 +614,19 @@ var Lexicon = class _Lexicon {
   }
   /** Reads an uncompressed list file; throws if it isn't one for a known language. */
   static decode(bytes) {
-    const view24 = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
+    const view25 = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
     const magic = String.fromCharCode(...bytes.subarray(0, 4));
-    if (bytes.byteLength < HEADER || magic !== MAGIC || view24.getUint8(4) !== 1)
+    if (bytes.byteLength < HEADER || magic !== MAGIC || view25.getUint8(4) !== 1)
       throw new Error("lexicon: not a word list");
     const lang = String.fromCharCode(...bytes.subarray(6, 12).filter((b) => b !== 0));
     if (!(lang === "en" || lang === "bg")) throw new Error(`lexicon: unknown language ${lang}`);
-    if (view24.getUint8(5) !== charsOf(ALPHABETS[lang]).length)
+    if (view25.getUint8(5) !== charsOf(ALPHABETS[lang]).length)
       throw new Error("lexicon: alphabet differs");
     const count3 = (bytes.byteLength - HEADER) / 4;
     if (!Number.isInteger(count3)) throw new Error("lexicon: truncated");
     const edges = new Uint32Array(count3);
-    for (let i = 0; i < count3; i++) edges[i] = view24.getUint32(HEADER + i * 4, true);
-    return new _Lexicon(lang, view24.getUint32(12, true), edges);
+    for (let i = 0; i < count3; i++) edges[i] = view25.getUint32(HEADER + i * 4, true);
+    return new _Lexicon(lang, view25.getUint32(12, true), edges);
   }
   /**
    * The node after one more letter, and whether the letters so far make a
@@ -646,9 +646,9 @@ var Lexicon = class _Lexicon {
   walk(prefix, from = this.root) {
     let at = { node: from, word: false };
     for (const ch of prefix) {
-      const next3 = this.step(at.node, ch);
-      if (!next3) return null;
-      at = next3;
+      const next4 = this.step(at.node, ch);
+      if (!next4) return null;
+      at = next4;
     }
     return at;
   }
@@ -712,7 +712,7 @@ function lexiconOf(lang, name) {
 }
 
 // packages/game-sdk/src/manifest.ts
-var defineManifest = (manifest72) => manifest72;
+var defineManifest = (manifest73) => manifest73;
 
 // packages/game-sdk/src/race-log.ts
 var RACE_LOG_LIMITS = { dict: 2e3, runs: 3e4 };
@@ -864,13 +864,13 @@ function slide(snapshot2, direction) {
     for (let i = 0; i < inLine.length; i++) {
       const tile = inLine[i];
       if (!tile) break;
-      const next3 = inLine[i + 1];
-      const value2 = next3?.value === tile.value ? tile.value * 2 : tile.value;
+      const next4 = inLine[i + 1];
+      const value2 = next4?.value === tile.value ? tile.value * 2 : tile.value;
       const index = reverse ? SIZE - 1 - slot : slot;
       const place2 = vertical ? { row: index, col: line2 } : { row: line2, col: index };
-      if (place2.row !== tile.row || place2.col !== tile.col || next3?.value === tile.value)
+      if (place2.row !== tile.row || place2.col !== tile.col || next4?.value === tile.value)
         moved = true;
-      if (next3?.value === tile.value) {
+      if (next4?.value === tile.value) {
         out.push({ id: nextId++, value: value2, ...place2, merged: true });
         gained += value2;
         i++;
@@ -912,13 +912,13 @@ var engine = {
     if (state.over || state.won && !state.continued) return state;
     const slid = slide(snapshotOf(state), action.direction);
     if (!slid) return state;
-    const next3 = spawn(slid);
+    const next4 = spawn(slid);
     return {
-      ...next3,
+      ...next4,
       moves: state.moves + 1,
-      won: state.won || next3.tiles.some((t2) => t2.value >= GOAL),
+      won: state.won || next4.tiles.some((t2) => t2.value >= GOAL),
       continued: state.continued,
-      over: !canMove(next3),
+      over: !canMove(next4),
       undo: state.undoUsed ? null : snapshotOf(state),
       undoUsed: state.undoUsed
     };
@@ -4128,8 +4128,8 @@ function playable(state, seat) {
   if (teamOf(winning) === teamOf(seat) && winning !== seat) return hand;
   const trumps = hand.filter((c) => isTrump(kind, c));
   if (trumps.length === 0) return hand;
-  const over17 = isTrump(kind, best) ? trumps.filter((c) => strength(kind, c) > strength(kind, best)) : trumps;
-  return over17.length > 0 ? over17 : trumps;
+  const over18 = isTrump(kind, best) ? trumps.filter((c) => strength(kind, c) > strength(kind, best)) : trumps;
+  return over18.length > 0 ? over18 : trumps;
 }
 function trickWinner(plays, kind) {
   const led = plays[0];
@@ -4283,7 +4283,7 @@ function applyAction3(state, seat, action) {
   taken2[team] += won2;
   const tricksWon = [...state.tricksWon];
   tricksWon[team] += 1;
-  const next3 = {
+  const next4 = {
     ...state,
     hands,
     trick: [],
@@ -4295,7 +4295,7 @@ function applyAction3(state, seat, action) {
     turn: winner,
     moves
   };
-  if (!last || !state.contract) return next3;
+  if (!last || !state.contract) return next4;
   const bidders = teamOf(state.contract.seat);
   const raw = [...taken2];
   for (const d of declarations) if (d.counts) raw[teamOf(d.seat)] += d.points;
@@ -4321,7 +4321,7 @@ function applyAction3(state, seat, action) {
     roundGame(final[0], state.contract.kind),
     roundGame(final[1], state.contract.kind)
   ];
-  return { ...newDeal(next3, points2, inside2), moves };
+  return { ...newDeal(next4, points2, inside2), moves };
 }
 function currentSeats3(state) {
   return over3(state) ? [] : [state.turn];
@@ -4398,9 +4398,9 @@ function scrollAt(ms) {
   const t2 = ms / 1e3;
   return START_SPEED * t2 + SPEED_GAIN * t2 * t2 / 2;
 }
-var showing = (row, ms) => {
+var showing = (row2, ms) => {
   const y = scrollAt(ms);
-  return y < row + 1 && row < y + VISIBLE_ROWS;
+  return y < row2 + 1 && row2 < y + VISIBLE_ROWS;
 };
 function read3(s, action) {
   if (s.over !== null || s.played >= MAX_ROWS || typeof action !== "object" || action === null)
@@ -4410,22 +4410,22 @@ function read3(s, action) {
     return ms2 !== null && ms2 >= s.last && s.played > 0 && scrollAt(ms2) >= s.played + 1 ? { miss: ms2 } : null;
   }
   const a = action;
-  const row = measuredMs(a.row, MAX_ROWS - 1);
-  const col = measuredMs(a.col, COLUMNS - 1);
+  const row2 = measuredMs(a.row, MAX_ROWS - 1);
+  const col2 = measuredMs(a.col, COLUMNS - 1);
   const ms = measuredMs(a.ms, MAX_MS);
-  if (row === null || col === null || ms === null || ms < s.last) return null;
-  if (s.played === 0 && (ms !== 0 || row !== 0)) return null;
+  if (row2 === null || col2 === null || ms === null || ms < s.last) return null;
+  if (s.played === 0 && (ms !== 0 || row2 !== 0)) return null;
   if (s.played > 0 && ms - s.last < HUMAN.tapGapMs) return null;
-  if (row < s.played || !showing(row, ms)) return null;
-  return { tap: { row, col, ms } };
+  if (row2 < s.played || !showing(row2, ms)) return null;
+  return { tap: { row: row2, col: col2, ms } };
 }
 function apply3(s, action) {
   const r = read3(s, action);
   if (!r) return s;
   if ("miss" in r) return { ...s, last: r.miss, over: { why: "missed", row: s.played } };
-  const { row, col, ms } = r.tap;
-  if (row === s.played && col === s.cols[row]) return { ...s, played: s.played + 1, last: ms };
-  return { ...s, last: ms, over: { why: "wrong", row, col } };
+  const { row: row2, col: col2, ms } = r.tap;
+  if (row2 === s.played && col2 === s.cols[row2]) return { ...s, played: s.played + 1, last: ms };
+  return { ...s, last: ms, over: { why: "wrong", row: row2, col: col2 } };
 }
 function result6(s) {
   if (s.over === null && s.played < MAX_ROWS) return null;
@@ -4634,7 +4634,7 @@ function farthest(floor, w, goals2, budget, rng) {
   let best = null;
   let level = 0;
   while (queue.length > 0 && depth.size < budget) {
-    const next3 = [];
+    const next4 = [];
     level++;
     for (const key2 of queue) {
       const { boxes, player } = decode(key2);
@@ -4655,18 +4655,18 @@ function farthest(floor, w, goals2, budget, rng) {
           const nk = encode(moved, min);
           if (depth.has(nk)) continue;
           depth.set(nk, level);
-          next3.push(nk);
+          next4.push(nk);
         }
       }
       for (const b of boxes) blocked3[b] = 0;
     }
-    const fresh = next3.filter((key2) => decode(key2).boxes.every((b) => !goalSet.has(b)));
+    const fresh = next4.filter((key2) => decode(key2).boxes.every((b) => !goalSet.has(b)));
     if (fresh.length > 0) {
       const pickKey = rng.pick(fresh);
       const { boxes, player } = decode(pickKey);
       best = { boxes, player, pushes: level };
     }
-    queue = next3;
+    queue = next4;
   }
   return best;
 }
@@ -4716,9 +4716,9 @@ function fromText(text, pushes) {
   const goals2 = [];
   const boxes = [];
   let player = 0;
-  rows.forEach((row, r) => {
+  rows.forEach((row2, r) => {
     for (let c = 0; c < width; c++) {
-      const ch = row[c] ?? "#";
+      const ch = row2[c] ?? "#";
       const x = r * width + c;
       floor.push(ch === "#" ? 0 : 1);
       if (ch === "." || ch === "*" || ch === "+") goals2.push(x);
@@ -4819,9 +4819,9 @@ var engine8 = {
         if (!Number.isInteger(action.to)) return state;
         const path = walkTo(state, action.to);
         if (!path || path.length === 0) return state;
-        let next3 = state;
-        for (const dir2 of path) next3 = step(next3, dir2, false) ?? next3;
-        return next3;
+        let next4 = state;
+        for (const dir2 of path) next4 = step(next4, dir2, false) ?? next4;
+        return next4;
       }
       case "undo": {
         const last = state.trail.at(-1);
@@ -7635,7 +7635,7 @@ function check(s) {
   const doubts = [];
   s.sheets.forEach((sheet, seat) => {
     const answers = [];
-    const row = [];
+    const row2 = [];
     s.categories.forEach((category, slot) => {
       const answer = sheet[slot] ?? "";
       let mark;
@@ -7648,31 +7648,31 @@ function check(s) {
         doubts.push({ seat, slot });
       }
       answers.push(mark === "blocked" ? "" : answer);
-      row.push(mark);
+      row2.push(mark);
     });
     sheets.push(answers);
-    marks.push(row);
+    marks.push(row2);
   });
   return { ...s, sheets, marks, doubts };
 }
 function finishRound(s, tallies) {
-  const marks = s.marks.map((row) => [...row]);
+  const marks = s.marks.map((row2) => [...row2]);
   s.doubts.forEach((d, i) => {
     const t2 = tallies[i] ?? { in: 0, out: 0 };
-    const row = marks[d.seat];
-    if (row) row[d.slot] = t2.out > t2.in ? "out" : "in";
+    const row2 = marks[d.seat];
+    if (row2) row2[d.slot] = t2.out > t2.in ? "out" : "in";
   });
   const counts2 = s.categories.map((_, slot) => {
     const seen = /* @__PURE__ */ new Map();
-    marks.forEach((row, seat) => {
-      if (row[slot] !== "known" && row[slot] !== "in") return;
+    marks.forEach((row2, seat) => {
+      if (row2[slot] !== "known" && row2[slot] !== "in") return;
       const key2 = answerKey(s.sheets[seat]?.[slot] ?? "");
       seen.set(key2, (seen.get(key2) ?? 0) + 1);
     });
     return seen;
   });
   const points2 = marks.map(
-    (row, seat) => row.map((mark, slot) => {
+    (row2, seat) => row2.map((mark, slot) => {
       if (mark !== "known" && mark !== "in") return 0;
       const key2 = answerKey(s.sheets[seat]?.[slot] ?? "");
       return (counts2[slot]?.get(key2) ?? 0) > 1 ? SHARED_POINTS : UNIQUE_POINTS;
@@ -7713,18 +7713,18 @@ function applyAction4(s, seat, action) {
   if ("answers" in action) {
     const pack = s.config.pack;
     const sheet = action.answers.map((a) => cleanAnswer(pack, a));
-    const next4 = { ...moved, sheets: s.sheets.map((v, i) => i === seat ? sheet : v) };
-    if (sent.some((v) => !v)) return next4;
-    const checked = check(next4);
+    const next5 = { ...moved, sheets: s.sheets.map((v, i) => i === seat ? sheet : v) };
+    if (sent.some((v) => !v)) return next5;
+    const checked = check(next5);
     const voters = checked.sent.map((_, i) => votesOn(checked, i));
     if (!voters.some(Boolean)) return finishRound(checked, tally(checked, checked.votes));
     return { ...checked, phase: "vote", sent: voters.map((v) => !v) };
   }
   if (!("votes" in action)) return s;
   const votes = s.votes.map((v, i) => i === seat ? [...action.votes] : v);
-  const next3 = { ...moved, votes };
-  if (sent.some((v) => !v)) return next3;
-  return finishRound(next3, tally(next3, votes));
+  const next4 = { ...moved, votes };
+  if (sent.some((v) => !v)) return next4;
+  return finishRound(next4, tally(next4, votes));
 }
 function currentSeats4(s) {
   if (over4(s)) return [];
@@ -7859,8 +7859,8 @@ function captures(state, from) {
       let land = step2(sq, size, dr, dc);
       while (land !== null && empty(land)) {
         const crowned = king || variant === "russian" && Math.floor(land / size) === farRow(seat, size);
-        const next3 = walk(land, crowned, [...path, land], [...taken2, sq]);
-        lines.push(next3.length > 0 ? next3 : [{ path: [...path, land], captures: [...taken2, sq] }]);
+        const next4 = walk(land, crowned, [...path, land], [...taken2, sq]);
+        lines.push(next4.length > 0 ? next4 : [{ path: [...path, land], captures: [...taken2, sq] }]);
         if (!king) break;
         land = step2(land, size, dr, dc);
       }
@@ -7907,9 +7907,9 @@ function initialBoard(variant) {
   const rows = variant === "international" ? 4 : 3;
   return Array.from({ length: size * size }, (_, square2) => {
     if (!isDark(square2, size)) return EMPTY;
-    const row = Math.floor(square2 / size);
-    if (row < rows) return 2;
-    if (row >= size - rows) return 0;
+    const row2 = Math.floor(square2 / size);
+    if (row2 < rows) return 2;
+    if (row2 >= size - rows) return 0;
     return EMPTY;
   });
 }
@@ -8062,12 +8062,12 @@ function pgn(headers, game) {
   if (game.marker && game.marker.comment) {
     let node2 = game.root;
     while (true) {
-      const next3 = node2.variations[0];
-      if (!next3) {
+      const next4 = node2.variations[0];
+      if (!next4) {
         node2.comment = game.marker.comment;
         break;
       }
-      node2 = next3;
+      node2 = next4;
     }
   }
   return {
@@ -8303,8 +8303,8 @@ function peg$parse(input, options) {
   var peg$f9 = function(line2) {
     return line2;
   };
-  var peg$f10 = function(result44, comment) {
-    return { result: result44, comment };
+  var peg$f10 = function(result45, comment) {
+    return { result: result45, comment };
   };
   var peg$currPos = options.peg$currPos | 0;
   var peg$posDetailsCache = [{ line: 1, column: 1 }];
@@ -9291,12 +9291,12 @@ function xoroshiro128(state) {
   return function() {
     let s0 = BigInt(state & MASK64);
     let s1 = BigInt(state >> 64n & MASK64);
-    const result44 = wrappingMul(rotl(wrappingMul(s0, 5n), 7n), 9n);
+    const result45 = wrappingMul(rotl(wrappingMul(s0, 5n), 7n), 9n);
     s1 ^= s0;
     s0 = (rotl(s0, 24n) ^ s1 ^ s1 << 16n) & MASK64;
     s1 = rotl(s1, 37n);
     state = s1 << 64n | s0;
-    return result44;
+    return result45;
   };
 }
 var rand = xoroshiro128(0xa187eb39cdcaed8f31c4b365b102e01en);
@@ -10999,16 +10999,16 @@ var Chess = class {
     return move3;
   }
   pgn({ newline = "\n", maxWidth = 0 } = {}) {
-    const result44 = [];
+    const result45 = [];
     let headerExists = false;
     for (const i in this._header) {
       const headerTag = this._header[i];
       if (headerTag)
-        result44.push(`[${i} "${this._header[i]}"]` + newline);
+        result45.push(`[${i} "${this._header[i]}"]` + newline);
       headerExists = true;
     }
     if (headerExists && this._history.length) {
-      result44.push(newline);
+      result45.push(newline);
     }
     const appendComment = (moveString2) => {
       const comment = this._comments[this.fen()];
@@ -11050,11 +11050,11 @@ var Chess = class {
     }
     moves.push(this._header.Result || "*");
     if (maxWidth === 0) {
-      return result44.join("") + moves.join(" ");
+      return result45.join("") + moves.join(" ");
     }
     const strip = function() {
-      if (result44.length > 0 && result44[result44.length - 1] === " ") {
-        result44.pop();
+      if (result45.length > 0 && result45[result45.length - 1] === " ") {
+        result45.pop();
         return true;
       }
       return false;
@@ -11068,12 +11068,12 @@ var Chess = class {
           while (strip()) {
             width--;
           }
-          result44.push(newline);
+          result45.push(newline);
           width = 0;
         }
-        result44.push(token);
+        result45.push(token);
         width += token.length;
-        result44.push(" ");
+        result45.push(" ");
         width++;
       }
       if (strip()) {
@@ -11090,19 +11090,19 @@ var Chess = class {
         }
       }
       if (currentWidth + moves[i].length > maxWidth && i !== 0) {
-        if (result44[result44.length - 1] === " ") {
-          result44.pop();
+        if (result45[result45.length - 1] === " ") {
+          result45.pop();
         }
-        result44.push(newline);
+        result45.push(newline);
         currentWidth = 0;
       } else if (i !== 0) {
-        result44.push(" ");
+        result45.push(" ");
         currentWidth++;
       }
-      result44.push(moves[i]);
+      result45.push(moves[i]);
       currentWidth += moves[i].length;
     }
-    return result44.join("");
+    return result45.join("");
   }
   /**
    * @deprecated Use `setHeader` and `getHeaders` instead. This method will return null header tags (which is not what you want)
@@ -11179,9 +11179,9 @@ var Chess = class {
       }
       node2 = node2.variations[0];
     }
-    const result44 = parsedPgn.result;
-    if (result44 && Object.keys(this._header).length && this._header["Result"] !== result44) {
-      this.setHeader("Result", result44);
+    const result45 = parsedPgn.result;
+    if (result45 && Object.keys(this._header).length && this._header["Result"] !== result45) {
+      this.setHeader("Result", result45);
     }
   }
   /*
@@ -11363,20 +11363,20 @@ var Chess = class {
   }
   board() {
     const output = [];
-    let row = [];
+    let row2 = [];
     for (let i = Ox88.a8; i <= Ox88.h1; i++) {
       if (this._board[i] == null) {
-        row.push(null);
+        row2.push(null);
       } else {
-        row.push({
+        row2.push({
           square: algebraic(i),
           type: this._board[i].type,
           color: this._board[i].color
         });
       }
       if (i + 1 & 136) {
-        output.push(row);
-        row = [];
+        output.push(row2);
+        row2 = [];
         i += 8;
       }
     }
@@ -11497,8 +11497,8 @@ var Chess = class {
       }
     }
     this._updateCastlingRights();
-    const result44 = this.getCastlingRights(color);
-    return (rights[KING2] === void 0 || rights[KING2] === result44[KING2]) && (rights[QUEEN2] === void 0 || rights[QUEEN2] === result44[QUEEN2]);
+    const result45 = this.getCastlingRights(color);
+    return (rights[KING2] === void 0 || rights[KING2] === result45[KING2]) && (rights[QUEEN2] === void 0 || rights[QUEEN2] === result45[QUEEN2]);
   }
   getCastlingRights(color) {
     return {
@@ -11782,9 +11782,9 @@ function reach(state, from) {
   const queue = [[from, []]];
   while (queue.length > 0) {
     const [at, path] = queue.shift() ?? [from, []];
-    (NEXT[at] ?? []).forEach((over17, d) => {
-      if (over17 < 0 || over17 === from || board[over17] === EMPTY3) return;
-      const land = NEXT[over17]?.[d] ?? -1;
+    (NEXT[at] ?? []).forEach((over18, d) => {
+      if (over18 < 0 || over18 === from || board[over18] === EMPTY3) return;
+      const land = NEXT[over18]?.[d] ?? -1;
       if (land < 0 || seen.has(land) || board[land] !== EMPTY3 && land !== from) return;
       seen.add(land);
       const route = [...path, land];
@@ -12131,8 +12131,8 @@ function legalActions5(s, seat) {
 var descending = (a, b) => b - a;
 function nextPlayer(s, seat) {
   for (let k = 1; k <= s.players; k++) {
-    const next3 = (seat + k) % s.players;
-    if (!s.out[next3]) return { seat: next3, wrapped: next3 <= seat };
+    const next4 = (seat + k) % s.players;
+    if (!s.out[next4]) return { seat: next4, wrapped: next4 <= seat };
   }
   return { seat, wrapped: true };
 }
@@ -12163,7 +12163,7 @@ function endTurn(s) {
       winner: top2 === 1 ? counts2.indexOf(best) : null
     };
   }
-  const next3 = {
+  const next4 = {
     ...s,
     supply,
     turn: seat,
@@ -12172,7 +12172,7 @@ function endTurn(s) {
     took: false,
     occupy: null
   };
-  return { ...next3, pending: reinforcements(next3, seat) };
+  return { ...next4, pending: reinforcements(next4, seat) };
 }
 function applyAction5(s, seat, action) {
   if (s.outcome !== null || seat !== s.turn) return s;
@@ -12206,7 +12206,7 @@ function applyAction5(s, seat, action) {
     owner[to] = seat;
     const out = s.out.map((o, p) => o || p === defender && !owner.includes(defender));
     const min = Math.min(a - lost[0], (armies[from] ?? 1) - 1);
-    const next3 = {
+    const next4 = {
       ...moved,
       owner,
       armies,
@@ -12217,7 +12217,7 @@ function applyAction5(s, seat, action) {
       phase: "occupy",
       occupy: { from, to, min: Math.max(1, min) }
     };
-    return finish(next3);
+    return finish(next4);
   }
   if ("occupy" in action) {
     const o = s.occupy;
@@ -12339,21 +12339,21 @@ function initialState10(config, seats, seed) {
   };
 }
 function drawCards(state, n) {
-  let { draw, discard, rng } = state;
+  let { draw: draw2, discard, rng } = state;
   const cards = [];
   for (let i = 0; i < n; i++) {
-    if (draw.length === 0 && discard.length > 1) {
+    if (draw2.length === 0 && discard.length > 1) {
       const r = new Rng(rng);
-      draw = r.shuffle(discard.slice(0, -1));
+      draw2 = r.shuffle(discard.slice(0, -1));
       rng = r.state;
       discard = discard.slice(-1);
     }
-    const card2 = draw[0];
+    const card2 = draw2[0];
     if (card2 === void 0) break;
     cards.push(card2);
-    draw = draw.slice(1);
+    draw2 = draw2.slice(1);
   }
-  return { state: { ...state, draw, discard, rng }, cards };
+  return { state: { ...state, draw: draw2, discard, rng }, cards };
 }
 var over5 = (state) => state.winner !== null || state.moves >= MAX_MOVES;
 function legalActions6(state, seat) {
@@ -17282,12 +17282,12 @@ function boxesOf(s, line2) {
   if (line2 < h) {
     const r2 = Math.floor(line2 / s.cols);
     const c2 = line2 % s.cols;
-    return [r2 - 1, r2].filter((row) => row >= 0 && row < s.rows).map((row) => row * s.cols + c2);
+    return [r2 - 1, r2].filter((row2) => row2 >= 0 && row2 < s.rows).map((row2) => row2 * s.cols + c2);
   }
   const v = line2 - h;
   const r = Math.floor(v / (s.cols + 1));
   const c = v % (s.cols + 1);
-  return [c - 1, c].filter((col) => col >= 0 && col < s.cols).map((col) => r * s.cols + col);
+  return [c - 1, c].filter((col2) => col2 >= 0 && col2 < s.cols).map((col2) => r * s.cols + col2);
 }
 var sidesDrawn = (s, box) => sidesOf(s, box).reduce((n, line2) => s.lines[line2] === -1 ? n : n + 1, 0);
 var isOver3 = (s) => s.moves === s.lines.length;
@@ -17317,11 +17317,11 @@ var engine18 = {
     const lines = state.lines.slice();
     lines[line2] = seat;
     const boxes = state.boxes.slice();
-    const next3 = { ...state, lines, boxes, moves: state.moves + 1, last: line2, claimed: [] };
-    const claimed = boxesOf(state, line2).filter((box) => sidesDrawn(next3, box) === 4);
+    const next4 = { ...state, lines, boxes, moves: state.moves + 1, last: line2, claimed: [] };
+    const claimed = boxesOf(state, line2).filter((box) => sidesDrawn(next4, box) === 4);
     for (const box of claimed) boxes[box] = seat;
     return {
-      ...next3,
+      ...next4,
       claimed,
       turn: claimed.length > 0 ? seat : (seat + 1) % state.seats
     };
@@ -17456,8 +17456,8 @@ function legalActions7(state, seat) {
       for (const c of hand) if (beats(state.trump, c, open.attack)) actions2.push({ beat: c });
     }
     const rank2 = rankOf(state.table[0]?.attack ?? 0);
-    const next3 = nextIn(state, state.defender);
-    if (state.transfer && state.table.every((p) => p.defense === null && rankOf(p.attack) === rank2) && next3 !== state.attacker && (state.hands[next3]?.length ?? 0) > state.table.length) {
+    const next4 = nextIn(state, state.defender);
+    if (state.transfer && state.table.every((p) => p.defense === null && rankOf(p.attack) === rank2) && next4 !== state.attacker && (state.hands[next4]?.length ?? 0) > state.table.length) {
       for (const c of hand) if (rankOf(c) === rank2) actions2.push({ transfer: c });
     }
     return actions2;
@@ -17466,8 +17466,8 @@ function legalActions7(state, seat) {
   const defenderCards = state.hands[state.defender]?.length ?? 0;
   const unbeaten = state.table.filter((p) => p.defense === null).length;
   const room = state.limit - state.table.length;
-  const holds = state.phase === "pile" ? true : defenderCards > unbeaten;
-  if (room > 0 && holds) {
+  const holds2 = state.phase === "pile" ? true : defenderCards > unbeaten;
+  if (room > 0 && holds2) {
     const ranks = ranksOnTable(state);
     for (const c of hand) if (ranks.has(rankOf(c))) actions.push({ add: c });
   }
@@ -17497,7 +17497,7 @@ function endBout(state, took) {
     for (let s = 0; s < state.players; s++)
       if ((hands[s]?.length ?? 0) === 0 && !out.includes(s)) out.push(s);
   }
-  const next3 = {
+  const next4 = {
     ...state,
     hands,
     deck: deck2,
@@ -17507,15 +17507,15 @@ function endBout(state, took) {
     firstBout: false,
     lastBout: { defender: state.defender, took }
   };
-  const lead = took ? nextIn(next3, state.defender) : active(next3, state.defender) ? state.defender : nextIn(next3, state.defender);
-  const defender = nextIn(next3, lead);
+  const lead = took ? nextIn(next4, state.defender) : active(next4, state.defender) ? state.defender : nextIn(next4, state.defender);
+  const defender = nextIn(next4, lead);
   return {
-    ...next3,
+    ...next4,
     attacker: lead,
     defender,
     turn: lead,
     phase: "attack",
-    limit: Math.min(6, next3.hands[defender]?.length ?? 0)
+    limit: Math.min(6, next4.hands[defender]?.length ?? 0)
   };
 }
 function nextThrower(state, from) {
@@ -17556,18 +17556,18 @@ function applyAction7(state, seat, action) {
     const table = state.table.map((p, j) => j === i ? { ...p, defense: action.beat } : p);
     const allBeaten = table.every((p) => p.defense !== null);
     if (!allBeaten) return { ...state, hands, table, moves };
-    const next3 = { ...state, hands, table, moves, phase: "throw", passes: 0 };
-    const first2 = attackers(next3)[0];
+    const next4 = { ...state, hands, table, moves, phase: "throw", passes: 0 };
+    const first2 = attackers(next4)[0];
     if (first2 === void 0 || (hands[state.defender]?.length ?? 0) === 0 || table.length >= state.limit) {
-      return { ...endBout(next3, false), moves };
+      return { ...endBout(next4, false), moves };
     }
-    return { ...next3, turn: first2 };
+    return { ...next4, turn: first2 };
   }
   if ("take" in action) {
-    const next3 = { ...state, phase: "pile", passes: 0, moves };
-    const first2 = attackers(next3)[0];
-    if (first2 === void 0) return { ...endBout(next3, true), moves };
-    return { ...next3, turn: first2 };
+    const next4 = { ...state, phase: "pile", passes: 0, moves };
+    const first2 = attackers(next4)[0];
+    if (first2 === void 0) return { ...endBout(next4, true), moves };
+    return { ...next4, turn: first2 };
   }
   if ("add" in action) {
     const hands = remove(action.add);
@@ -17893,13 +17893,13 @@ var DIRECTIONS3 = [
   [1, 1],
   [1, -1]
 ];
-function lineThrough(state, col, row, seat) {
+function lineThrough(state, col2, row2, seat) {
   const { cols, rows, cells } = state;
   for (const [dc, dr] of DIRECTIONS3) {
-    const line2 = [col * rows + row];
+    const line2 = [col2 * rows + row2];
     for (const sign of [1, -1]) {
-      let c = col + dc * sign;
-      let r = row + dr * sign;
+      let c = col2 + dc * sign;
+      let r = row2 + dr * sign;
       while (c >= 0 && c < cols && r >= 0 && r < rows && cells[c * rows + r] === seat) {
         line2.push(c * rows + r);
         c += dc * sign;
@@ -17932,21 +17932,21 @@ var engine23 = {
   },
   applyAction(state, seat, { column }) {
     if (seat !== state.turn || isOver4(state)) return state;
-    const row = state.heights[column];
-    if (row === void 0 || row >= state.rows) return state;
+    const row2 = state.heights[column];
+    if (row2 === void 0 || row2 >= state.rows) return state;
     const cells = state.cells.slice();
-    cells[column * state.rows + row] = seat;
+    cells[column * state.rows + row2] = seat;
     const heights = state.heights.slice();
-    heights[column] = row + 1;
-    const next3 = {
+    heights[column] = row2 + 1;
+    const next4 = {
       ...state,
       cells,
       heights,
       moves: state.moves + 1,
       turn: (state.turn + 1) % state.seats
     };
-    const line2 = lineThrough(next3, column, row, seat);
-    return line2 ? { ...next3, winner: seat, line: line2 } : next3;
+    const line2 = lineThrough(next4, column, row2, seat);
+    return line2 ? { ...next4, winner: seat, line: line2 } : next4;
   },
   currentSeats: (state) => isOver4(state) ? [] : [state.turn],
   // Online, an away player's turn passes to the next seat.
@@ -18055,9 +18055,9 @@ function searchMelds(cards) {
     for (let i = from; i < all.length; i++) {
       const meld = all[i] ?? [];
       if (meld.some((c) => used.has(c))) continue;
-      const next3 = new Set(used);
-      for (const c of meld) next3.add(c);
-      search2(i + 1, next3, [...melds, meld]);
+      const next4 = new Set(used);
+      for (const c of meld) next4.add(c);
+      search2(i + 1, next4, [...melds, meld]);
     }
   };
   search2(0, /* @__PURE__ */ new Set(), []);
@@ -18180,7 +18180,7 @@ function applyAction8(state, seat, action) {
   const card2 = "discard" in action ? action.discard : action.knock;
   hands[me] = hands[me].filter((c) => c !== card2);
   const discard = [...state.discard, card2];
-  const next3 = { ...state, hands, discard, moves };
+  const next4 = { ...state, hands, discard, moves };
   if ("knock" in action) {
     const knocker = bestMelds(hands[me]);
     const them = me === 0 ? 1 : 0;
@@ -18198,10 +18198,10 @@ function applyAction8(state, seat, action) {
     const shown = [];
     shown[me] = knocker;
     shown[them] = { melds: defender.melds, deadwood: left, points: theirs };
-    return { ...nextHand(next3, { knocker: seat, gin, undercut, shown, laid, points: points2 }), moves };
+    return { ...nextHand(next4, { knocker: seat, gin, undercut, shown, laid, points: points2 }), moves };
   }
-  if (state.stock.length <= 2) return { ...nextHand(next3, null), moves };
-  return { ...next3, turn: me === 0 ? 1 : 0, phase: "draw", taken: null };
+  if (state.stock.length <= 2) return { ...nextHand(next4, null), moves };
+  return { ...next4, turn: me === 0 ? 1 : 0, phase: "draw", taken: null };
 }
 function currentSeats8(state) {
   return over7(state) ? [] : [state.turn];
@@ -19281,8 +19281,8 @@ var versus = (s) => s.config.mode === "versus" && s.players > 1;
 var over8 = (s) => s.round >= s.rounds;
 function nextGuesser(s, seat) {
   for (let k = 1; k <= s.players; k++) {
-    const next3 = (seat + k) % s.players;
-    if (next3 !== s.setter) return next3;
+    const next4 = (seat + k) % s.players;
+    if (next4 !== s.setter) return next4;
   }
   return seat;
 }
@@ -19380,17 +19380,17 @@ function applyAction9(s, seat, action) {
     scores[seat] = (scores[seat] ?? 0) + found;
     const solved6 = s.word.every((l) => guessed.includes(l));
     if (solved6) scores[seat] = (scores[seat] ?? 0) + SOLVE_BONUS;
-    const next4 = { ...moved, guessed, scores };
-    return solved6 ? endRound(next4, seat) : next4;
+    const next5 = { ...moved, guessed, scores };
+    return solved6 ? endRound(next5, seat) : next5;
   }
   const misses = s.misses + 1;
   if (s.setter !== null) scores[s.setter] = (scores[s.setter] ?? 0) + 1;
   if (misses >= MAX_MISSES && s.setter !== null) {
     scores[s.setter] = (scores[s.setter] ?? 0) + SOLVE_BONUS;
   }
-  const next3 = { ...moved, guessed, misses, scores };
-  if (misses >= MAX_MISSES) return endRound(next3, null);
-  return { ...next3, turn: nextGuesser(s, seat) };
+  const next4 = { ...moved, guessed, misses, scores };
+  if (misses >= MAX_MISSES) return endRound(next4, null);
+  return { ...next4, turn: nextGuesser(s, seat) };
 }
 function currentSeats9(s) {
   if (over8(s)) return [];
@@ -19719,7 +19719,7 @@ function applyAction10(state, seat, action) {
   const taken2 = state.taken.map(
     (t2, i) => i === winner ? t2 + trick.reduce((n, p) => n + points(p.card), 0) : t2
   );
-  const next3 = {
+  const next4 = {
     ...state,
     hands,
     trick: [],
@@ -19729,11 +19729,11 @@ function applyAction10(state, seat, action) {
     turn: winner,
     moves
   };
-  if (hands.some((h) => h.length > 0)) return next3;
+  if (hands.some((h) => h.length > 0)) return next4;
   const moon = taken2.findIndex((t2) => t2 === 26);
   const scored = moon >= 0 ? taken2.map((_, i) => i === moon ? 0 : 26) : taken2;
   const scores = state.scores.map((s, i) => s + (scored[i] ?? 0));
-  const after = { ...next3, scores, lastHand: scored };
+  const after = { ...next4, scores, lastHand: scored };
   if (scores.some((s) => s >= state.target)) return { ...after, hand: state.hand + 1 };
   return deal3({ ...after, hand: state.hand + 1 }, new Rng(state.rng));
 }
@@ -20012,9 +20012,9 @@ function lift(s, from, count3) {
     const f = s.foundations[from.foundation] ?? [];
     return count3 === 1 && f.length > 0 ? f.slice(-1) : null;
   }
-  const col = s.columns[from.column];
-  if (!col || count3 < 1 || count3 > col.up.length) return null;
-  return col.up.slice(-count3);
+  const col2 = s.columns[from.column];
+  if (!col2 || count3 < 1 || count3 > col2.up.length) return null;
+  return col2.up.slice(-count3);
 }
 function fitsFoundation(s, c, f) {
   if (suitIndex(c) !== f) return false;
@@ -20022,10 +20022,10 @@ function fitsFoundation(s, c, f) {
   return top2 === void 0 ? low2(c) === 1 : low2(c) === low2(top2) + 1;
 }
 function fitsColumn(s, c, i) {
-  const col = s.columns[i];
-  if (!col) return false;
-  const top2 = col.up.at(-1);
-  if (top2 === void 0) return col.down.length === 0 && low2(c) === 13;
+  const col2 = s.columns[i];
+  if (!col2) return false;
+  const top2 = col2.up.at(-1);
+  if (top2 === void 0) return col2.down.length === 0 && low2(c) === 13;
   return low2(c) === low2(top2) - 1 && isRed(c) !== isRed(top2);
 }
 function canMove3(s, from, to, count3) {
@@ -20049,17 +20049,17 @@ function move(s, from, to, count3) {
   else if ("foundation" in from)
     foundations[from.foundation] = (foundations[from.foundation] ?? []).slice(0, -1);
   else {
-    const col = columns[from.column];
-    if (col) {
-      col.up = col.up.slice(0, -count3);
-      if (col.up.length === 0 && col.down.length > 0) col.up = [col.down.pop() ?? 0];
+    const col2 = columns[from.column];
+    if (col2) {
+      col2.up = col2.up.slice(0, -count3);
+      if (col2.up.length === 0 && col2.down.length > 0) col2.up = [col2.down.pop() ?? 0];
     }
   }
   if ("foundation" in to)
     foundations[to.foundation] = [...foundations[to.foundation] ?? [], ...cards];
   else if ("column" in to) {
-    const col = columns[to.column];
-    if (col) col.up = [...col.up, ...cards];
+    const col2 = columns[to.column];
+    if (col2) col2.up = [...col2.up, ...cards];
   }
   return { ...s, columns, foundations, waste };
 }
@@ -20093,9 +20093,9 @@ var engine30 = {
       const prev = state.history.at(-1);
       return prev ? { ...state, ...prev, history: state.history.slice(0, -1), moves: state.moves + 1 } : state;
     }
-    const save = (next3) => ({
+    const save = (next4) => ({
       ...state,
-      ...next3,
+      ...next4,
       moves: state.moves + 1,
       history: [...state.history.slice(-199), layout(state)]
     });
@@ -20219,11 +20219,11 @@ function trace(letters2, size, word) {
   const chars = charsOf(word);
   const step4 = (path) => {
     if (path.length === chars.length) return path;
-    const next3 = chars[path.length];
+    const next4 = chars[path.length];
     const from = path.at(-1);
     const options = from === void 0 ? letters2.map((_, i) => i) : neighbours2(size, from);
     for (const cell of options) {
-      if (letters2[cell] !== next3 || path.includes(cell)) continue;
+      if (letters2[cell] !== next4 || path.includes(cell)) continue;
       const done2 = step4([...path, cell]);
       if (done2) return done2;
     }
@@ -20235,12 +20235,12 @@ function gridWords(lexicon, letters2, size) {
   const out = /* @__PURE__ */ new Set();
   const walk = (cell, node2, used, sofar) => {
     const letter = letters2[cell] ?? "";
-    const next3 = lexicon.step(node2, letter);
-    if (!next3) return;
+    const next4 = lexicon.step(node2, letter);
+    if (!next4) return;
     const word = sofar + letter;
-    if (next3.word && charsOf(word).length >= MIN_LENGTH3) out.add(word);
+    if (next4.word && charsOf(word).length >= MIN_LENGTH3) out.add(word);
     used.add(cell);
-    for (const n of neighbours2(size, cell)) if (!used.has(n)) walk(n, next3.node, used, word);
+    for (const n of neighbours2(size, cell)) if (!used.has(n)) walk(n, next4.node, used, word);
     used.delete(cell);
   };
   for (let cell = 0; cell < letters2.length; cell++) walk(cell, lexicon.root, /* @__PURE__ */ new Set(), "");
@@ -20357,7 +20357,7 @@ function countFace(dice, face2, wild) {
   return dice.reduce((n, cup) => n + cup.filter((d) => counts(d, face2, wild)).length, 0);
 }
 var totalDice = (s) => s.dice.reduce((n, cup) => n + cup.length, 0);
-var higher = (b, over17) => over17 === null ? b.qty >= 1 : b.qty > over17.qty || b.qty === over17.qty && b.face > over17.face;
+var higher = (b, over18) => over18 === null ? b.qty >= 1 : b.qty > over18.qty || b.qty === over18.qty && b.face > over18.face;
 var alive = (s, seat) => (s.dice[seat]?.length ?? 0) > 0;
 function nextAlive(s, from) {
   for (let i = 1; i <= s.players; i++) {
@@ -20562,29 +20562,29 @@ function press(lights, size, cell) {
 function fewestPresses(lights, size) {
   const n = size * size;
   const rows = Array.from({ length: n }, (_, i) => {
-    const row = new Uint8Array(n + 1);
+    const row2 = new Uint8Array(n + 1);
     const r = Math.floor(i / size);
     const c = i % size;
     for (let j = 0; j < n; j++) {
       const rj = Math.floor(j / size);
       const cj = j % size;
-      if (Math.abs(r - rj) + Math.abs(c - cj) <= 1) row[j] = 1;
+      if (Math.abs(r - rj) + Math.abs(c - cj) <= 1) row2[j] = 1;
     }
-    row[n] = lights[i] ?? 0;
-    return row;
+    row2[n] = lights[i] ?? 0;
+    return row2;
   });
   const pivotOf = [];
   let rank2 = 0;
-  for (let col = 0; col < n && rank2 < n; col++) {
-    const p = rows.findIndex((row, i) => i >= rank2 && row[col] === 1);
+  for (let col2 = 0; col2 < n && rank2 < n; col2++) {
+    const p = rows.findIndex((row2, i) => i >= rank2 && row2[col2] === 1);
     if (p < 0) continue;
     [rows[rank2], rows[p]] = [rows[p] ?? new Uint8Array(n + 1), rows[rank2] ?? new Uint8Array(n + 1)];
     const pivot = rows[rank2] ?? new Uint8Array(n + 1);
-    rows.forEach((row, i) => {
-      if (i !== rank2 && row[col] === 1)
-        for (let k = col; k <= n; k++) row[k] = (row[k] ?? 0) ^ (pivot[k] ?? 0);
+    rows.forEach((row2, i) => {
+      if (i !== rank2 && row2[col2] === 1)
+        for (let k = col2; k <= n; k++) row2[k] = (row2[k] ?? 0) ^ (pivot[k] ?? 0);
     });
-    pivotOf[rank2] = col;
+    pivotOf[rank2] = col2;
     rank2++;
   }
   const pivots = new Set(pivotOf);
@@ -20596,11 +20596,11 @@ function fewestPresses(lights, size) {
       x[v] = mask >> k & 1;
     });
     for (let i = rank2 - 1; i >= 0; i--) {
-      const row = rows[i] ?? new Uint8Array(n + 1);
-      const col = pivotOf[i] ?? 0;
-      let v = row[n] ?? 0;
-      for (let k = col + 1; k < n; k++) if (row[k]) v ^= x[k] ?? 0;
-      x[col] = v;
+      const row2 = rows[i] ?? new Uint8Array(n + 1);
+      const col2 = pivotOf[i] ?? 0;
+      let v = row2[n] ?? 0;
+      for (let k = col2 + 1; k < n; k++) if (row2[k]) v ^= x[k] ?? 0;
+      x[col2] = v;
     }
     best = Math.min(
       best,
@@ -20866,7 +20866,7 @@ function applyAction13(s, seat, action) {
     }
   }
   const won2 = (tokens[seat] ?? []).every((p) => p === HOME);
-  const next3 = {
+  const next4 = {
     ...s,
     tokens,
     last: { seat, token: action.token, from, to, hit },
@@ -20874,10 +20874,10 @@ function applyAction13(s, seat, action) {
     winner: won2 ? seat : null,
     moves: s.moves + 1
   };
-  if (won2) return next3;
+  if (won2) return next4;
   const six = s.die === 6;
   const sixes = six ? s.sixes + 1 : 0;
-  return nextTurn2({ ...next3, sixes }, six && sixes < 3);
+  return nextTurn2({ ...next4, sixes }, six && sixes < 3);
 }
 function currentSeats13(s) {
   return s.winner === null ? [s.turn] : [];
@@ -21054,7 +21054,7 @@ function dusk(s) {
     out !== null && role !== void 0 && role !== HIDDEN5 ? { kind: "executed", day: s.day, seat: out, role, votes } : { kind: "spared", day: s.day, votes }
   ];
   const alive4 = s.alive.map((a, x) => a && x !== out);
-  const next3 = finish3({
+  const next4 = finish3({
     ...s,
     alive: alive4,
     events,
@@ -21062,8 +21062,8 @@ function dusk(s) {
     phase: "night",
     day: s.day + 1
   });
-  if (next3.winner === null && next3.day > MAX_DAYS) return { ...next3, winner: "draw" };
-  return next3;
+  if (next4.winner === null && next4.day > MAX_DAYS) return { ...next4, winner: "draw" };
+  return next4;
 }
 function applyAction14(s, seat, action) {
   if (!legalActions14(s, seat).some((a) => sameAction(a, action))) return s;
@@ -21072,18 +21072,18 @@ function applyAction14(s, seat, action) {
     const night = s.night.map(
       (n, x) => x === seat ? "target" in action ? action.target : NOBODY : n
     );
-    const next4 = { ...moved, night };
-    return living(next4).every((x) => next4.night[x] !== null) ? dawn(next4) : next4;
+    const next5 = { ...moved, night };
+    return living(next5).every((x) => next5.night[x] !== null) ? dawn(next5) : next5;
   }
   if (s.phase === "talk") {
     const ready = s.ready.map((r, x) => r || x === seat);
-    const next4 = { ...moved, ready };
-    return living(next4).every((x) => next4.ready[x]) ? { ...next4, phase: "vote" } : next4;
+    const next5 = { ...moved, ready };
+    return living(next5).every((x) => next5.ready[x]) ? { ...next5, phase: "vote" } : next5;
   }
   if (!("vote" in action)) return s;
   const votes = s.votes.map((v, x) => x === seat ? action.vote : v);
-  const next3 = { ...moved, votes };
-  return living(next3).every((x) => next3.votes[x] !== null) ? dusk(next3) : next3;
+  const next4 = { ...moved, votes };
+  return living(next4).every((x) => next4.votes[x] !== null) ? dusk(next4) : next4;
 }
 function currentSeats14(s) {
   if (s.winner !== null) return [];
@@ -21765,8 +21765,8 @@ var engine41 = {
       open = flood2(mines, open, state.flags, t2, cols, rows);
       if (mines[t2]) exploded ??= t2;
     }
-    const next3 = { ...state, mines, open, exploded, moves: state.moves + 1 };
-    return { ...next3, won: exploded === null && safeLeft(next3) === 0 };
+    const next4 = { ...state, mines, open, exploded, moves: state.moves + 1 };
+    return { ...next4, won: exploded === null && safeLeft(next4) === 0 };
   },
   progress(state) {
     const safe = state.cols * state.rows - state.count;
@@ -21920,8 +21920,8 @@ function read8(s, action) {
   const ms = measuredMs(a.ms, DURATION_MS5 - 1);
   if (typeof a.answer !== "string" || ms === null) return null;
   const answer = a.answer;
-  const valid = s.task === "read" ? codeOf(s.pack, answer) !== "" : isCode(answer);
-  if (!valid) return null;
+  const valid2 = s.task === "read" ? codeOf(s.pack, answer) !== "" : isCode(answer);
+  if (!valid2) return null;
   const lastWrong = s.answers.at(-1)?.right === false;
   const least = Math.max(
     HUMAN.reactionMs,
@@ -22275,7 +22275,7 @@ var engine44 = {
     const other5 = 1 - seat;
     const placing = inHand[0] > 0 || inHand[1] > 0;
     const quiet = move3.remove !== null || placing ? 0 : state.quiet + 1;
-    const next3 = {
+    const next4 = {
       ...state,
       board,
       inHand,
@@ -22284,9 +22284,9 @@ var engine44 = {
       last: move3,
       quiet
     };
-    const k = key(next3);
+    const k = key(next4);
     const seen = move3.remove !== null || move3.from === null ? [k] : [...state.seen, k];
-    const done2 = { ...next3, seen };
+    const done2 = { ...next4, seen };
     if (inHand[other5] === 0 && countOf(board, other5) < 3)
       return { ...done2, over: true, winner: seat };
     if (movesFor4(done2, other5).length === 0) return { ...done2, over: true, winner: seat };
@@ -22422,11 +22422,11 @@ function solveLine(clue, known2) {
       let place2 = true;
       for (let x = i; x < i + len; x++) if (known2[x] === 0) place2 = false;
       if (place2 && i + len < n && known2[i + len] === 1) place2 = false;
-      const next3 = i + len === n ? [n, j + 1] : [i + len + 1, j + 1];
-      if (place2 && (i + len === n ? j + 1 === k : fits4(next3[0], next3[1]))) {
+      const next4 = i + len === n ? [n, j + 1] : [i + len + 1, j + 1];
+      if (place2 && (i + len === n ? j + 1 === k : fits4(next4[0], next4[1]))) {
         for (let x = i; x < i + len; x++) can1[x] = 1;
         if (i + len < n) can0[i + len] = 1;
-        stack.push(next3);
+        stack.push(next4);
       }
     }
   }
@@ -22785,20 +22785,20 @@ function decide(s) {
 }
 function applyAction16(s, seat, action) {
   if (!legalActions16(s, seat).some((a) => sameAction(a, action))) return s;
-  const next3 = {
+  const next4 = {
     ...s,
     shot: "shoot" in action ? action.shoot : s.shot,
     dive: "dive" in action ? action.dive : s.dive,
     moves: s.moves + 1
   };
-  if (next3.shot === null || next3.dive === null) return next3;
+  if (next4.shot === null || next4.dive === null) return next4;
   const rng = new Rng(s.rng);
-  const spot = next3.shot;
-  const dive = next3.dive;
+  const spot = next4.shot;
+  const dive = next4.dive;
   const reach2 = columnOf(spot) === dive && !(isHigh(spot) && columnOf(spot) !== 1);
-  const result44 = rng.next() < overChance(spot) ? "over" : reach2 ? "saved" : "goal";
-  const kick = { shooter: shooterOf(s), spot, dive, result: result44 };
-  return decide({ ...next3, shot: null, dive: null, kicks: [...s.kicks, kick], rng: rng.state });
+  const result45 = rng.next() < overChance(spot) ? "over" : reach2 ? "saved" : "goal";
+  const kick = { shooter: shooterOf(s), spot, dive, result: result45 };
+  return decide({ ...next4, shot: null, dive: null, kicks: [...s.kicks, kick], rng: rng.state });
 }
 function currentSeats16(s) {
   if (over12(s)) return [];
@@ -23094,13 +23094,13 @@ var DIRECTIONS4 = [
 ];
 function flipsFor(board, square2, seat) {
   if (board[square2] !== -1) return [];
-  const row = Math.floor(square2 / SIZE5);
-  const col = square2 % SIZE5;
+  const row2 = Math.floor(square2 / SIZE5);
+  const col2 = square2 % SIZE5;
   const flips = [];
   for (const [dr, dc] of DIRECTIONS4) {
     const line2 = [];
-    let r = row + dr;
-    let c = col + dc;
+    let r = row2 + dr;
+    let c = col2 + dc;
     while (r >= 0 && r < SIZE5 && c >= 0 && c < SIZE5) {
       const v = board[r * SIZE5 + c];
       if (v === -1) break;
@@ -23226,10 +23226,10 @@ function advance(s) {
   if (round.some((m) => m.winner === null)) return s;
   const winners = round.map((m) => m.winner ?? m.a);
   if (winners.length === 1) return { ...s, champion: winners[0] ?? null };
-  const next3 = [];
+  const next4 = [];
   for (let i = 0; i + 1 < winners.length; i += 2)
-    next3.push(match(winners[i] ?? 0, winners[i + 1] ?? 0));
-  return advance({ ...s, rounds: [...s.rounds, next3] });
+    next4.push(match(winners[i] ?? 0, winners[i + 1] ?? 0));
+  return advance({ ...s, rounds: [...s.rounds, next4] });
 }
 function matchOf(s, seat) {
   const round = s.rounds.at(-1) ?? [];
@@ -23254,7 +23254,7 @@ function applyAction17(s, seat, action) {
   const m = mine.match;
   const pending = [...m.pending];
   pending[mine.side] = action.throw;
-  let next3 = { ...m, pending };
+  let next4 = { ...m, pending };
   const [x, y] = pending;
   if (x !== null && y !== null) {
     const thrown = [x, y];
@@ -23265,9 +23265,9 @@ function applyAction17(s, seat, action) {
     const need = Math.ceil(s.config.bestOf / 2);
     let winner = wins[0] >= need ? m.a : wins[1] >= need ? m.b : null;
     if (winner === null && throws.length >= MAX_THROWS) winner = wins[1] > wins[0] ? m.b : m.a;
-    next3 = { ...m, wins, throws, pending: [null, null], winner };
+    next4 = { ...m, wins, throws, pending: [null, null], winner };
   }
-  const round = (s.rounds.at(-1) ?? []).map((old, i) => i === mine.index ? next3 : old);
+  const round = (s.rounds.at(-1) ?? []).map((old, i) => i === mine.index ? next4 : old);
   return advance({ ...s, rounds: [...s.rounds.slice(0, -1), round], moves: s.moves + 1 });
 }
 function currentSeats17(s) {
@@ -23476,22 +23476,22 @@ function applyAction18(state, seat, action) {
   }
   hands[me] = hands[me].filter((c) => c !== card2);
   const trick = [...state.trick, { seat, card: card2 }];
-  let next3 = { ...state, hands, points: points2, pending, marriages, moves };
+  let next4 = { ...state, hands, points: points2, pending, marriages, moves };
   if (points2[me] >= 66)
-    return finish4(next3, me, gamePoints(points2[other3(me)], state.tricks[other3(me)]));
-  if (trick.length < 2) return { ...next3, trick, turn: other3(seat) };
+    return finish4(next4, me, gamePoints(points2[other3(me)], state.tricks[other3(me)]));
+  if (trick.length < 2) return { ...next4, trick, turn: other3(seat) };
   const [lead, reply] = trick;
   const winner = beats3(state, reply.card, lead.card) ? reply.seat : lead.seat;
   const w = winner;
   const lastOut = hands[0].length === 0 && hands[1].length === 0;
-  const taken2 = [...next3.points];
-  taken2[w] += value(lead.card) + value(reply.card) + next3.pending[w] + (lastOut && next3.closed === null ? 10 : 0);
-  const stillPending = [...next3.pending];
+  const taken2 = [...next4.points];
+  taken2[w] += value(lead.card) + value(reply.card) + next4.pending[w] + (lastOut && next4.closed === null ? 10 : 0);
+  const stillPending = [...next4.pending];
   stillPending[w] = 0;
   const tricks = [...state.tricks];
   tricks[w] += 1;
-  next3 = {
-    ...next3,
+  next4 = {
+    ...next4,
     points: taken2,
     pending: stillPending,
     tricks,
@@ -23500,22 +23500,22 @@ function applyAction18(state, seat, action) {
     leader: winner,
     turn: winner
   };
-  if (taken2[w] >= 66) return finish4(next3, w, gamePoints(taken2[other3(w)], tricks[other3(w)]));
+  if (taken2[w] >= 66) return finish4(next4, w, gamePoints(taken2[other3(w)], tricks[other3(w)]));
   if (lastOut) {
-    if (next3.closed !== null) return finish4(next3, other3(next3.closed), 2);
+    if (next4.closed !== null) return finish4(next4, other3(next4.closed), 2);
     const top2 = taken2[0] === taken2[1] ? winner : taken2[0] > taken2[1] ? 0 : 1;
-    return finish4(next3, top2, 1);
+    return finish4(next4, top2, 1);
   }
-  if (next3.closed === null && next3.stock.length > 0) {
-    const stock = [...next3.stock];
+  if (next4.closed === null && next4.stock.length > 0) {
+    const stock = [...next4.stock];
     const first2 = stock.shift();
     const second = stock.shift();
     const h = [[...hands[0]], [...hands[1]]];
     if (first2 !== void 0) h[w] = sortHand([...h[w], first2]);
     if (second !== void 0) h[other3(w)] = sortHand([...h[other3(w)], second]);
-    next3 = { ...next3, hands: h, stock };
+    next4 = { ...next4, hands: h, stock };
   }
-  return next3;
+  return next4;
 }
 function currentSeats18(state) {
   return over13(state) ? [] : [state.turn];
@@ -23707,10 +23707,10 @@ function applyAction19(s, seat, action) {
   const shots = s.shots.map(
     (list, k) => k === seat ? [...list, { cell, hit: i !== null, sunk }] : list
   );
-  const next3 = { ...s, shots, last: { seat, index: mine.length }, moves: s.moves + 1 };
+  const next4 = { ...s, shots, last: { seat, index: mine.length }, moves: s.moves + 1 };
   const sunkAll = new Set((shots[seat] ?? []).flatMap((x) => x.sunk === null ? [] : [x.sunk])).size === FLEET.length;
-  if (sunkAll) return { ...next3, winner: seat };
-  return { ...next3, turn: i !== null && s.config.again ? seat : other4(seat) };
+  if (sunkAll) return { ...next4, winner: seat };
+  return { ...next4, turn: i !== null && s.config.again ? seat : other4(seat) };
 }
 function currentSeats19(s) {
   if (s.winner !== null) return [];
@@ -24131,39 +24131,39 @@ var engine56 = {
   },
   applyAction(state, seat, action) {
     if (state.over || seat !== state.turn) return state;
-    const next3 = (seat + 1) % state.seats;
+    const next4 = (seat + 1) % state.seats;
     if (action.type === "pass") {
       if (canPlace(state, seat)) return state;
-      const row2 = state.row.slice(1);
+      const row3 = state.row.slice(1);
       const bag2 = state.bag.slice();
       const refill2 = bag2.shift();
-      if (refill2 !== void 0) row2.push(refill2);
+      if (refill2 !== void 0) row3.push(refill2);
       const passes = state.passes + 1;
-      const over17 = row2.length === 0 || passes >= state.seats && bag2.length === 0 && refill2 === void 0;
-      return { ...state, row: row2, bag: bag2, turn: next3, moves: state.moves + 1, passes, last: null, over: over17 };
+      const over18 = row3.length === 0 || passes >= state.seats && bag2.length === 0 && refill2 === void 0;
+      return { ...state, row: row3, bag: bag2, turn: next4, moves: state.moves + 1, passes, last: null, over: over18 };
     }
     const cells = Array.isArray(action.cells) ? action.cells.toSorted((a, b) => a - b) : [];
     if (!isShape(state, action.slot, cells) || !fits3(state, seat, cells)) return state;
     const board = state.board.slice();
     for (const cell of cells) board[cell] = seat;
-    const row = state.row.slice();
+    const row2 = state.row.slice();
     const bag = state.bag.slice();
     const refill = bag.shift();
-    if (refill === void 0) row.splice(action.slot, 1);
-    else row[action.slot] = refill;
+    if (refill === void 0) row2.splice(action.slot, 1);
+    else row2[action.slot] = refill;
     const started = state.started.slice();
     started[seat] = true;
     return {
       ...state,
       board,
-      row,
+      row: row2,
       bag,
       started,
-      turn: next3,
+      turn: next4,
       moves: state.moves + 1,
       passes: 0,
       last: { seat, cells },
-      over: row.length === 0
+      over: row2.length === 0
     };
   },
   currentSeats: (state) => state.over ? [] : [state.turn],
@@ -24285,14 +24285,14 @@ var engine57 = {
     const [turn, ...queue] = state.queue;
     const direction = turn ?? state.direction;
     const head = state.snake[0] ?? 0;
-    const next3 = neighbor(head, direction, state.config.walls);
-    const eats = next3 === state.food;
+    const next4 = neighbor(head, direction, state.config.walls);
+    const eats = next4 === state.food;
     const body = eats ? state.snake : state.snake.slice(0, -1);
     const ticks = state.ticks + 1;
-    if (next3 === null || body.includes(next3)) {
+    if (next4 === null || body.includes(next4)) {
       return { ...state, direction, queue, ticks, over: true };
     }
-    const snake = [next3, ...body];
+    const snake = [next4, ...body];
     if (!eats) return { ...state, snake, direction, queue, ticks };
     const placed2 = placeFood(snake, state.rng);
     const won2 = placed2.food === -1;
@@ -24493,7 +24493,7 @@ function applyAction20(state, seat, action) {
     return { ...state, hands, trick, spadesBroken, turn: (seat + 1) % SEATS3, moves };
   const winner = trickWinner3(trick);
   const tricks = state.tricks.map((t2, i) => i === winner ? t2 + 1 : t2);
-  const next3 = {
+  const next4 = {
     ...state,
     hands,
     trick: [],
@@ -24503,8 +24503,8 @@ function applyAction20(state, seat, action) {
     turn: winner,
     moves
   };
-  if (hands.some((h) => h.length > 0)) return next3;
-  const { points: points2, bags } = handScore(next3);
+  if (hands.some((h) => h.length > 0)) return next4;
+  const { points: points2, bags } = handScore(next4);
   const scores = [state.scores[0] + points2[0], state.scores[1] + points2[1]];
   const bagged = [state.bags[0] + bags[0], state.bags[1] + bags[1]];
   for (const team of [0, 1]) {
@@ -24514,7 +24514,7 @@ function applyAction20(state, seat, action) {
     }
   }
   return deal7(
-    { ...next3, scores, bags: bagged, lastHand: points2, dealer: (state.dealer + 1) % SEATS3 },
+    { ...next4, scores, bags: bagged, lastHand: points2, dealer: (state.dealer + 1) % SEATS3 },
     new Rng(state.rng)
   );
 }
@@ -25015,17 +25015,17 @@ function deal8(config, seed) {
   let at = 0;
   const columns = Array.from({ length: 10 }, (_, i) => {
     const n = i < 4 ? 6 : 5;
-    const col = deck2.slice(at, at + n);
+    const col2 = deck2.slice(at, at + n);
     at += n;
-    return { down: col.slice(0, -1), up: col.slice(-1) };
+    return { down: col2.slice(0, -1), up: col2.slice(-1) };
   });
   return { columns, stock: deck2.slice(at), done: 0 };
 }
-function movable2(col) {
-  let n = col.up.length > 0 ? 1 : 0;
-  for (let i = col.up.length - 1; i > 0; i--) {
-    const a = col.up[i] ?? 0;
-    const b = col.up[i - 1] ?? 0;
+function movable2(col2) {
+  let n = col2.up.length > 0 ? 1 : 0;
+  for (let i = col2.up.length - 1; i > 0; i--) {
+    const a = col2.up[i] ?? 0;
+    const b = col2.up[i - 1] ?? 0;
     if (suitOf(a) === suitOf(b) && low3(b) === low3(a) + 1) n++;
     else break;
   }
@@ -25042,8 +25042,8 @@ function canMove4(s, from, to, count3) {
 }
 function settle(s) {
   let done2 = s.done;
-  const columns = s.columns.map((col) => {
-    let c = { down: [...col.down], up: [...col.up] };
+  const columns = s.columns.map((col2) => {
+    let c = { down: [...col2.down], up: [...col2.up] };
     if (movable2(c) >= 13 && low3(c.up.at(-1) ?? 0) === 1 && low3(c.up.at(-13) ?? 0) === 13) {
       c = { down: c.down, up: c.up.slice(0, -13) };
       done2++;
@@ -25067,9 +25067,9 @@ var engine60 = {
       const prev = state.history.at(-1);
       return prev ? { ...state, ...prev, history: state.history.slice(0, -1), moves: state.moves + 1 } : state;
     }
-    const save = (next3) => ({
+    const save = (next4) => ({
       ...state,
-      ...next3,
+      ...next4,
       moves: state.moves + 1,
       history: [...state.history.slice(-199), layout2(state)]
     });
@@ -25227,9 +25227,9 @@ function applyAction21(s, seat, action) {
   const pair = { ...mine.pair, choices, won: won2 };
   const pairs = s.pairs.map((p, i) => i === mine.index ? pair : p);
   const scores = won2 ? s.scores.map((v, i) => v + (i === pair.a ? won2[0] : i === pair.b ? won2[1] : 0)) : s.scores;
-  const next3 = { ...s, pairs, scores, moves: s.moves + 1 };
-  if (pairs.some((p) => p.won === null)) return next3;
-  return startRound3({ ...next3, round: s.round + 1, history: [...s.history, pairs] });
+  const next4 = { ...s, pairs, scores, moves: s.moves + 1 };
+  if (pairs.some((p) => p.won === null)) return next4;
+  return startRound3({ ...next4, round: s.round + 1, history: [...s.history, pairs] });
 }
 function currentSeats21(s) {
   if (over15(s)) return [];
@@ -25657,10 +25657,10 @@ function place(state, cell, digit) {
   if (digit) for (const p of PEERS[cell] ?? []) notes[p] = (notes[p] ?? 0) & ~(1 << digit);
   return { values, notes };
 }
-function commit(state, next3, extra = {}) {
+function commit(state, next4, extra = {}) {
   return {
     ...state,
-    ...next3,
+    ...next4,
     ...extra,
     moves: state.moves + 1,
     history: [
@@ -29822,8 +29822,8 @@ var engine65 = {
     const small = smallBoard(cells, board);
     if (lineOf(small, seat)) boards2[board] = seat;
     else if (small.every((v) => v !== EMPTY9)) boards2[board] = 2;
-    const next3 = cell % 9;
-    const after = { ...base, boards: boards2, next: next3 };
+    const next4 = cell % 9;
+    const after = { ...base, boards: boards2, next: next4 };
     const line2 = lineOf(boards2, seat);
     if (line2) return { ...after, turn: seat, winner: seat, over: true, line: line2 };
     if (boards2.every((b) => b !== EMPTY9)) return { ...after, turn: seat, over: true };
@@ -29957,14 +29957,14 @@ function applyAction22(state, seat, action) {
   up[seat] = [...up[seat], card2];
   const flipped = [...state.flipped];
   flipped[seat] = true;
-  const next3 = {
+  const next4 = {
     ...state,
     piles,
     battle: { ...state.battle, up },
     flipped,
     moves: state.moves + 1
   };
-  return flipped[0] && flipped[1] ? resolve(next3) : next3;
+  return flipped[0] && flipped[1] ? resolve(next4) : next4;
 }
 function legalActions22(state, seat) {
   if (seat !== 0 && seat !== 1) return [];
@@ -30204,11 +30204,400 @@ var manifest67 = defineManifest({
   tags: ["party", "talk", "deduction", "multiplayer"]
 });
 
-// packages/games/word-chain/engine/index.ts
+// packages/games/word-builder/engine/index.ts
 var PACKS9 = ["en", "bg"];
 function configFrom28(raw) {
+  const r = raw;
+  return { pack: PACKS9.find((p) => p === r?.pack) ?? "en" };
+}
+var SIZE7 = 15;
+var CELLS5 = SIZE7 * SIZE7;
+var CENTRE = 112;
+var RACK = 7;
+var FULL_RACK_BONUS = 50;
+var BLANK = "?";
+var HIDDEN7 = "";
+var BLANKS = 2;
+var LAYOUT = [
+  "d..T.......T..d",
+  ".....D...D.....",
+  "...d..t.t..d...",
+  "T.d..d.D.d..d.T",
+  "....D.....D....",
+  ".D.d.t...t.d.D.",
+  "..t....d....t..",
+  "...D..dDd..D...",
+  "..t....d....t..",
+  ".D.d.t...t.d.D.",
+  "....D.....D....",
+  "T.d..d.D.d..d.T",
+  "...d..t.t..d...",
+  ".....D...D.....",
+  "d..T.......T..d"
+];
+var BONUS_OF = { d: "dl", t: "tl", D: "dw", T: "tw" };
+var BONUSES = LAYOUT.join("").split("").map((ch) => BONUS_OF[ch] ?? "");
+var TILES = {
+  en: {
+    e: [10, 1],
+    s: [4, 1],
+    a: [7, 1],
+    i: [7, 1],
+    r: [7, 1],
+    o: [6, 2],
+    n: [5, 2],
+    t: [5, 2],
+    l: [5, 2],
+    d: [4, 2],
+    u: [4, 2],
+    c: [4, 2],
+    g: [3, 3],
+    p: [3, 3],
+    m: [3, 3],
+    h: [3, 3],
+    b: [3, 3],
+    y: [3, 4],
+    f: [2, 4],
+    k: [2, 4],
+    w: [2, 5],
+    v: [2, 6],
+    z: [1, 10],
+    x: [1, 10],
+    j: [1, 10],
+    q: [1, 10]
+  },
+  bg: {
+    \u0430: [10, 1],
+    \u0438: [7, 1],
+    \u0435: [7, 1],
+    \u043E: [6, 1],
+    \u0442: [5, 2],
+    \u043B: [5, 2],
+    \u043D: [5, 2],
+    \u0440: [4, 2],
+    \u0432: [4, 2],
+    \u043F: [4, 2],
+    \u0441: [3, 2],
+    \u044F: [3, 3],
+    \u043A: [3, 3],
+    \u0437: [3, 3],
+    \u043C: [3, 3],
+    \u0434: [3, 3],
+    \u0443: [3, 3],
+    \u0445: [2, 3],
+    \u044A: [2, 4],
+    \u0449: [2, 4],
+    \u0431: [2, 4],
+    \u0448: [2, 4],
+    \u0447: [2, 5],
+    \u0433: [2, 5],
+    \u0436: [2, 8],
+    \u0439: [1, 8],
+    \u0446: [1, 10],
+    \u0444: [1, 10],
+    \u044E: [1, 10]
+  }
+};
+var valueOf = (pack, letter) => TILES[pack][letter]?.[1] ?? 0;
+var lettersOf2 = (pack) => charsOf(ALPHABETS[pack]);
+var over17 = (s) => s.final !== null;
+var row = (cell) => Math.floor(cell / SIZE7);
+var col = (cell) => cell % SIZE7;
+var valid = (cell) => Number.isInteger(cell) && cell >= 0 && cell < CELLS5;
+function fullBag(pack) {
+  const bag = [];
+  for (const [letter, [count3]] of Object.entries(TILES[pack])) {
+    for (let i = 0; i < count3; i++) bag.push(letter);
+  }
+  for (let i = 0; i < BLANKS; i++) bag.push(BLANK);
+  return bag;
+}
+function initialState40(raw, seats, seed) {
+  const config = configFrom28(raw);
+  const rng = Rng.fromSeed(`word-builder:${seed}`);
+  const bag = rng.shuffle(fullBag(config.pack));
+  const racks = Array.from({ length: seats }, () => bag.splice(-RACK, RACK));
+  return {
+    players: seats,
+    config,
+    board: Array.from({ length: CELLS5 }, () => ""),
+    blanks: [],
+    racks,
+    bag,
+    rng: rng.state,
+    scores: Array.from({ length: seats }, () => 0),
+    turn: 0,
+    idle: 0,
+    plays: [],
+    final: null,
+    moves: 0
+  };
+}
+function holds(rack, tiles) {
+  const left = [...rack];
+  for (const t2 of tiles) {
+    const at = left.indexOf(t2);
+    if (at < 0) return false;
+    left.splice(at, 1);
+  }
+  return true;
+}
+function without(rack, tiles) {
+  const left = [...rack];
+  for (const t2 of tiles) {
+    const at = left.indexOf(t2);
+    if (at >= 0) left.splice(at, 1);
+  }
+  return left;
+}
+var tileOf = (p) => p.blank ? BLANK : p.letter;
+function judge4(pack, board, blanks, tiles, lexicon = lexiconOf(pack, "all")) {
+  const letters2 = new Set(lettersOf2(pack));
+  const cells = tiles.map((t2) => t2.cell);
+  if (tiles.length === 0 || tiles.length > RACK || new Set(cells).size !== cells.length || tiles.some((t2) => !valid(t2.cell) || board[t2.cell] !== "" || !letters2.has(t2.letter)))
+    return { ok: false, reason: "cells" };
+  const first2 = cells[0] ?? 0;
+  const across = cells.every((c) => row(c) === row(first2));
+  const down = cells.every((c) => col(c) === col(first2));
+  if (!across && !down) return { ok: false, reason: "line" };
+  const placed2 = new Map(tiles.map((t2) => [t2.cell, t2]));
+  const at = (cell) => placed2.get(cell)?.letter ?? board[cell] ?? "";
+  const step4 = (dir3) => dir3 === "across" ? 1 : SIZE7;
+  const inLine = (from, to, dir3) => valid(to) && (dir3 === "down" || row(from) === row(to));
+  const dir2 = tiles.length > 1 ? across ? "across" : "down" : [first2 - 1, first2 + 1].some((c) => inLine(first2, c, "across") && at(c) !== "") ? "across" : "down";
+  const d = step4(dir2);
+  const lo = Math.min(...cells);
+  const hi = Math.max(...cells);
+  for (let c = lo; c <= hi; c += d) if (at(c) === "") return { ok: false, reason: "gap" };
+  const empty = board.every((l) => l === "");
+  if (empty) {
+    if (!placed2.has(CENTRE)) return { ok: false, reason: "centre" };
+  } else {
+    const touches = cells.some(
+      (c) => [c - 1, c + 1, c - SIZE7, c + SIZE7].some(
+        (n) => inLine(c, n, Math.abs(n - c) === 1 ? "across" : "down") && board[n] !== ""
+      )
+    );
+    if (!touches) return { ok: false, reason: "touch" };
+  }
+  const blank2 = new Set(blanks);
+  const wordAt = (cell, dirOf) => {
+    const s = step4(dirOf);
+    let start = cell;
+    while (inLine(start, start - s, dirOf) && at(start - s) !== "") start -= s;
+    const span = [];
+    for (let c = start; valid(c) && at(c) !== "" && (span.length === 0 || inLine(c - s, c, dirOf)); c += s)
+      span.push(c);
+    if (span.length < 2) return null;
+    let sum = 0;
+    let times = 1;
+    for (const c of span) {
+      const tile = placed2.get(c);
+      const worth = tile ? tile.blank ? 0 : valueOf(pack, tile.letter) : blank2.has(c) ? 0 : valueOf(pack, at(c));
+      const bonus = tile ? BONUSES[c] : "";
+      sum += worth * (bonus === "dl" ? 2 : bonus === "tl" ? 3 : 1);
+      if (bonus === "dw") times *= 2;
+      if (bonus === "tw") times *= 3;
+    }
+    return { word: span.map(at).join(""), cells: span, points: sum * times };
+  };
+  const words = [];
+  const main = wordAt(first2, dir2);
+  if (main) words.push(main);
+  const other5 = dir2 === "across" ? "down" : "across";
+  for (const c of cells) {
+    const cross = wordAt(c, other5);
+    if (cross) words.push(cross);
+  }
+  if (words.length === 0) return { ok: false, reason: "short" };
+  const wrong = words.find((w) => !lexicon.has(w.word));
+  if (wrong) return { ok: false, reason: "word", word: wrong.word };
+  const score8 = words.reduce((n, w) => n + w.points, 0) + (tiles.length === RACK ? FULL_RACK_BONUS : 0);
+  return { ok: true, words, score: score8 };
+}
+var rackPoints = (pack, rack) => rack.reduce((n, t2) => n + valueOf(pack, t2), 0);
+var canExchange = (s) => s.bag.length >= RACK;
+function placementOf(raw) {
+  if (!Array.isArray(raw) || raw.length === 0 || raw.length > RACK) return null;
+  const out = [];
+  for (const item of raw) {
+    if (typeof item !== "object" || item === null) return null;
+    const { cell, letter, blank: blank2 } = item;
+    if (typeof cell !== "number" || typeof letter !== "string") return null;
+    if (blank2 !== void 0 && blank2 !== true) return null;
+    out.push(blank2 ? { cell, letter, blank: true } : { cell, letter });
+  }
+  return out;
+}
+function accepts4(s, seat, action) {
+  if (over17(s) || seat !== s.turn || typeof action !== "object" || action === null) return false;
+  const rack = s.racks[seat] ?? [];
+  if ("pass" in action) return action.pass === true;
+  if ("exchange" in action) {
+    const tiles2 = action.exchange;
+    return Array.isArray(tiles2) && tiles2.length > 0 && tiles2.length <= RACK && tiles2.every((t2) => typeof t2 === "string") && canExchange(s) && holds(rack, tiles2);
+  }
+  const tiles = placementOf(action.place);
+  return tiles !== null && holds(rack, tiles.map(tileOf)) && judge4(s.config.pack, s.board, s.blanks, tiles).ok;
+}
+function draw(bag, n) {
+  const take = Math.min(n, bag.length);
+  return { drawn: bag.slice(bag.length - take), bag: bag.slice(0, bag.length - take) };
+}
+function finish5(s, out) {
+  const left = s.racks.map((r) => rackPoints(s.config.pack, r));
+  const final = left.map(
+    (points2, seat) => seat === out ? left.reduce((n, p) => n + p, 0) : -points2
+  );
+  return { ...s, final, scores: s.scores.map((v, seat) => v + (final[seat] ?? 0)) };
+}
+var next3 = (s, seat) => (seat + 1) % s.players;
+function idleTurn(s, seat, play3) {
+  const moved = { ...s, idle: s.idle + 1, plays: [...s.plays, play3], turn: next3(s, seat) };
+  return moved.idle >= 2 * s.players ? finish5(moved, null) : moved;
+}
+function applyAction24(s, seat, action) {
+  if (!accepts4(s, seat, action)) return s;
+  const base = { ...s, moves: s.moves + 1 };
+  const rack = s.racks[seat] ?? [];
+  if ("pass" in action)
+    return idleTurn(base, seat, { seat, kind: "pass", words: [], score: 0, tiles: 0, cells: [] });
+  if ("exchange" in action) {
+    const kept2 = without(rack, action.exchange);
+    const { drawn: drawn2, bag: bag2 } = draw(s.bag, action.exchange.length);
+    const rng = new Rng(s.rng);
+    const shuffled = rng.shuffle([...bag2, ...action.exchange]);
+    const racks = s.racks.map((r, i) => i === seat ? [...kept2, ...drawn2] : r);
+    return idleTurn({ ...base, racks, bag: shuffled, rng: rng.state }, seat, {
+      seat,
+      kind: "exchange",
+      words: [],
+      score: 0,
+      tiles: action.exchange.length,
+      cells: []
+    });
+  }
+  const tiles = placementOf(action.place) ?? [];
+  const verdict = judge4(s.config.pack, s.board, s.blanks, tiles);
+  if (!verdict.ok) return s;
+  const board = [...s.board];
+  for (const t2 of tiles) board[t2.cell] = t2.letter;
+  const kept = without(rack, tiles.map(tileOf));
+  const { drawn, bag } = draw(s.bag, tiles.length);
+  const filled = [...kept, ...drawn];
+  const scores = s.scores.map((v, i) => i === seat ? v + verdict.score : v);
+  const placed2 = {
+    ...base,
+    board,
+    blanks: [...s.blanks, ...tiles.filter((t2) => t2.blank).map((t2) => t2.cell)],
+    racks: s.racks.map((r, i) => i === seat ? filled : r),
+    bag,
+    scores,
+    idle: 0,
+    turn: next3(s, seat),
+    plays: [
+      ...s.plays,
+      {
+        seat,
+        kind: "place",
+        words: verdict.words,
+        score: verdict.score,
+        tiles: tiles.length,
+        cells: tiles.map((t2) => t2.cell)
+      }
+    ]
+  };
+  return filled.length === 0 && bag.length === 0 ? finish5(placed2, seat) : placed2;
+}
+function legalActions24(s, seat) {
+  return over17(s) || seat !== s.turn ? [] : [{ pass: true }];
+}
+function currentSeats24(s) {
+  return over17(s) ? [] : [s.turn];
+}
+function result40(s) {
+  if (!over17(s)) return null;
+  const best = Math.max(...s.scores);
+  const top2 = s.scores.filter((v) => v === best).length;
+  return {
+    completed: true,
+    outcome: s.scores.map((v) => v === best ? top2 === 1 ? 1 : 0.5 : 0)
+  };
+}
+function view24(s, seat) {
+  if (over17(s)) return s;
+  return {
+    ...s,
+    racks: s.racks.map((r, i) => i === seat ? r : r.map(() => HIDDEN7)),
+    bag: s.bag.map(() => HIDDEN7),
+    rng: [0, 0, 0, 0]
+  };
+}
+function viewAction12(action, seat, viewer) {
+  return "exchange" in action && viewer !== seat ? { exchange: action.exchange.map(() => HIDDEN7) } : action;
+}
+var engine68 = {
+  initialState: initialState40,
+  legalActions: legalActions24,
+  accepts: accepts4,
+  applyAction: applyAction24,
+  currentSeats: currentSeats24,
+  result: result40,
+  view: view24,
+  viewAction: viewAction12
+};
+
+// packages/games/word-builder/manifest.ts
+var manifest68 = defineManifest({
+  id: "word-builder",
+  version: 1,
+  category: "word",
+  kind: "turn",
+  players: { min: 2, max: 4, default: 2 },
+  modes: ["solo-bots", "hotseat", "online-private", "online-public", "quick-match"],
+  bots: { supported: true, difficulties: ["easy", "medium", "hard"], canFillSeats: true },
+  // No clock by default on one device; online rooms start with 2 minutes a
+  // move. A clock running out passes.
+  timers: [
+    { kind: "none" },
+    { kind: "per-move", seconds: 120, onExpiry: "random-move" },
+    { kind: "per-move", seconds: 60, onExpiry: "random-move" },
+    { kind: "per-move", seconds: 300, onExpiry: "random-move" }
+  ],
+  onlineTimer: 1,
+  options: [
+    {
+      key: "pack",
+      label: "packOption",
+      values: [
+        { value: "en", label: "packEn", defaultIn: ["en"] },
+        { value: "bg", label: "packBg", defaultIn: ["bg"] }
+      ]
+    }
+  ],
+  contentPacks: ["en", "bg"],
+  lexicons: ["all", "common", "blocked"],
+  rated: false,
+  hiddenInformation: true,
+  orientation: "any",
+  controls: ["tap", "mouse", "keyboard"],
+  renderer: "dom",
+  estimatedMinutes: [15, 40],
+  leaderboards: [],
+  achievements: [
+    { id: "winner", icon: "crown", metric: "wins", tiers: [1, 25, 100] },
+    { id: "veteran", icon: "medal", metric: "played", tiers: [5, 30, 100] }
+  ],
+  // The bag is shuffled from the seed; every play, exchange and pass is a move.
+  scoreValidation: { kind: "replay" },
+  tags: ["words", "classic", "strategy", "multiplayer"]
+});
+
+// packages/games/word-chain/engine/index.ts
+var PACKS10 = ["en", "bg"];
+function configFrom29(raw) {
   const pack = raw?.pack;
-  return { pack: PACKS9.find((p) => p === pack) ?? "en" };
+  return { pack: PACKS10.find((p) => p === pack) ?? "en" };
 }
 var LIVES = 3;
 var MIN_LENGTH4 = 3;
@@ -30223,8 +30612,8 @@ function lastLetter(pack, word) {
   }
   return chars.at(-1) ?? "";
 }
-function initialState40(raw, seats, seed) {
-  const config = configFrom28(raw);
+function initialState41(raw, seats, seed) {
+  const config = configFrom29(raw);
   const rng = Rng.fromSeed(`word-chain:${seed}`);
   return {
     players: seats,
@@ -30239,7 +30628,7 @@ function initialState40(raw, seats, seed) {
 }
 var alive2 = (s) => s.lives.flatMap((l, seat) => l > 0 ? [seat] : []);
 var isOver7 = (s) => alive2(s).length <= 1 || s.words.length >= MAX_WORDS;
-function judge4(s, raw) {
+function judge5(s, raw) {
   const pack = s.config.pack;
   const word = wordOf(pack, raw);
   if (word === null || charsOf(word).length < MIN_LENGTH4) return "short";
@@ -30248,24 +30637,24 @@ function judge4(s, raw) {
   if (!lexiconOf(pack, "all").has(word) || lexiconOf(pack, "blocked").has(word)) return "unknown";
   return "ok";
 }
-function legalActions24(s, seat) {
+function legalActions25(s, seat) {
   return !isOver7(s) && seat === s.turn ? [{ pass: true }] : [];
 }
-function accepts4(s, seat, action) {
+function accepts5(s, seat, action) {
   if (isOver7(s) || seat !== s.turn || typeof action !== "object" || action === null) return false;
   if ("pass" in action) return action.pass === true;
   const word = action.word;
-  return typeof word === "string" && judge4(s, word) === "ok";
+  return typeof word === "string" && judge5(s, word) === "ok";
 }
 function nextSeat2(lives, seat) {
   for (let k = 1; k <= lives.length; k++) {
-    const next3 = (seat + k) % lives.length;
-    if ((lives[next3] ?? 0) > 0) return next3;
+    const next4 = (seat + k) % lives.length;
+    if ((lives[next4] ?? 0) > 0) return next4;
   }
   return seat;
 }
-function applyAction24(s, seat, action) {
-  if (!accepts4(s, seat, action)) return s;
+function applyAction25(s, seat, action) {
+  if (!accepts5(s, seat, action)) return s;
   if ("pass" in action) {
     const lives = s.lives.map((l, i) => i === seat ? l - 1 : l);
     return { ...s, lives, turn: nextSeat2(lives, seat), moves: s.moves + 1 };
@@ -30280,11 +30669,11 @@ function applyAction24(s, seat, action) {
     moves: s.moves + 1
   };
 }
-function currentSeats24(s) {
+function currentSeats25(s) {
   return isOver7(s) ? [] : [s.turn];
 }
 var wordsBy = (s) => s.lives.map((_, seat) => s.by.filter((b) => b === seat).length);
-function result40(s) {
+function result41(s) {
   if (!isOver7(s)) return null;
   const said = wordsBy(s);
   const rank2 = s.lives.map((l, i) => l * 1e3 + (said[i] ?? 0));
@@ -30295,17 +30684,17 @@ function result40(s) {
     outcome: rank2.map((r) => r === best ? top2 === 1 ? 1 : 0.5 : 0)
   };
 }
-var engine68 = {
-  initialState: initialState40,
-  legalActions: legalActions24,
-  accepts: accepts4,
-  applyAction: applyAction24,
-  currentSeats: currentSeats24,
-  result: result40
+var engine69 = {
+  initialState: initialState41,
+  legalActions: legalActions25,
+  accepts: accepts5,
+  applyAction: applyAction25,
+  currentSeats: currentSeats25,
+  result: result41
 };
 
 // packages/games/word-chain/manifest.ts
-var manifest68 = defineManifest({
+var manifest69 = defineManifest({
   id: "word-chain",
   version: 1,
   category: "word",
@@ -31422,7 +31811,7 @@ var en_default7 = {
 };
 
 // packages/games/word-of-the-day/engine/index.ts
-var PACKS10 = ["en", "bg"];
+var PACKS11 = ["en", "bg"];
 var LENGTH = 5;
 var TRIES = 6;
 var ANSWERS = {
@@ -31434,9 +31823,9 @@ function answerWord(pack, raw) {
   const word = wordOf(pack, raw);
   return word !== null && charsOf(word).length === LENGTH ? word : null;
 }
-var configFrom29 = (raw) => {
+var configFrom30 = (raw) => {
   const r = raw;
-  const pack = PACKS10.find((p) => p === r?.pack) ?? "en";
+  const pack = PACKS11.find((p) => p === r?.pack) ?? "en";
   const d = r?.daily;
   const word = answerWord(pack, d?.word);
   const day = typeof d?.day === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d.day) ? d.day : null;
@@ -31459,8 +31848,8 @@ function marksFor(guess, answer) {
   });
   return marks;
 }
-function initialState41(raw, seed) {
-  const config = configFrom29(raw);
+function initialState42(raw, seed) {
+  const config = configFrom30(raw);
   const { pack } = config;
   const answer = config.daily?.word ?? Rng.fromSeed(`word-of-the-day:${pack}:${seed}`).pick(ANSWERS[pack]);
   return {
@@ -31495,19 +31884,19 @@ function apply17(s, action) {
   };
 }
 var scoreOf4 = (s) => s.won ? TRIES + 1 - s.guesses.length : 0;
-function result41(s) {
+function result42(s) {
   return s.over ? { completed: s.won, score: scoreOf4(s) } : null;
 }
-var engine69 = {
-  initialState: initialState41,
+var engine70 = {
+  initialState: initialState42,
   apply: apply17,
   progress: (s) => s.over ? 1 : s.guesses.length / TRIES,
-  result: result41,
+  result: result42,
   score: scoreOf4
 };
 
 // packages/games/word-of-the-day/manifest.ts
-var manifest69 = defineManifest({
+var manifest70 = defineManifest({
   id: "word-of-the-day",
   version: 1,
   category: "word",
@@ -31959,12 +32348,12 @@ var en_default8 = {
 };
 
 // packages/games/word-search/engine/index.ts
-var PACKS11 = ["en", "bg"];
+var PACKS12 = ["en", "bg"];
 var SIZES9 = [10, 8, 12];
-var configFrom30 = (raw) => {
+var configFrom31 = (raw) => {
   const r = raw;
   return {
-    pack: PACKS11.find((p) => p === r?.pack) ?? "en",
+    pack: PACKS12.find((p) => p === r?.pack) ?? "en",
     size: SIZES9.find((s) => s === r?.size) ?? 10
   };
 };
@@ -31988,11 +32377,11 @@ var DIRECTIONS5 = [
   [-1, -1],
   [1, -1]
 ];
-function fit(grid, size, word, row, col, [dr, dc]) {
+function fit(grid, size, word, row2, col2, [dr, dc]) {
   const cells = [];
   for (let i = 0; i < word.length; i++) {
-    const r = row + dr * i;
-    const c = col + dc * i;
+    const r = row2 + dr * i;
+    const c = col2 + dc * i;
     if (r < 0 || r >= size || c < 0 || c >= size) return null;
     const cell = r * size + c;
     const there = grid[cell];
@@ -32001,8 +32390,8 @@ function fit(grid, size, word, row, col, [dr, dc]) {
   }
   return cells;
 }
-function initialState42(raw, seed) {
-  const { pack, size } = configFrom30(raw);
+function initialState43(raw, seed) {
+  const { pack, size } = configFrom31(raw);
   const rng = Rng.fromSeed(`word-search:${pack}:${String(size)}:${seed}`);
   const theme = rng.int(0, THEMES[pack].length - 1);
   const pool = rng.shuffle(
@@ -32061,18 +32450,18 @@ function apply18(s, raw) {
   if (index === null) return { ...s, misses: s.misses + 1 };
   return { ...s, found: s.found.map((f, i) => i === index ? { from, to } : f) };
 }
-function result42(s) {
+function result43(s) {
   return isSolved3(s) ? { completed: true } : null;
 }
-var engine70 = {
-  initialState: initialState42,
+var engine71 = {
+  initialState: initialState43,
   apply: apply18,
   progress: (s) => s.found.filter((f) => f !== null).length / Math.max(1, s.words.length),
-  result: result42
+  result: result43
 };
 
 // packages/games/word-search/manifest.ts
-var manifest70 = defineManifest({
+var manifest71 = defineManifest({
   id: "word-search",
   version: 1,
   category: "word",
@@ -32521,7 +32910,7 @@ function lifeResult(world, worm) {
     completed: true
   };
 }
-function result43(world, id) {
+function result44(world, id) {
   const worm = world.worms.get(id);
   if (!worm) return null;
   return worm.alive ? lifeResult(world, worm) : worm.lastLife;
@@ -32598,11 +32987,11 @@ function snapshot(world, id) {
   const ranked = [...world.worms.values()].filter((w) => w.alive).sort((a, b) => b.mass - a.mass || a.id - b.id);
   const cx = me?.x ?? 0;
   const cy = me?.y ?? 0;
-  const view24 = viewRadius(me?.mass ?? START_MASS);
+  const view25 = viewRadius(me?.mass ?? START_MASS);
   const worms = [];
   for (const worm of world.worms.values()) {
     if (!worm.alive) continue;
-    const reach2 = view24 + wormLength(worm.mass) + wormRadius(worm.mass);
+    const reach2 = view25 + wormLength(worm.mass) + wormRadius(worm.mass);
     if ((worm.x - cx) ** 2 + (worm.y - cy) ** 2 > reach2 * reach2) continue;
     worms.push({
       id: worm.id,
@@ -32615,7 +33004,7 @@ function snapshot(world, id) {
     });
   }
   worms.sort((a, b) => a.id - b.id);
-  const orbs = world.orbGrid.query(cx, cy, view24 + 20).map((orbId) => world.orbs.get(orbId)).filter((orb) => orb !== void 0).map(({ id: orbId, x, y, value: value2, hue }) => ({ id: orbId, x, y, value: value2, hue })).sort((a, b) => a.id - b.id);
+  const orbs = world.orbGrid.query(cx, cy, view25 + 20).map((orbId) => world.orbs.get(orbId)).filter((orb) => orb !== void 0).map(({ id: orbId, x, y, value: value2, hue }) => ({ id: orbId, x, y, value: value2, hue })).sort((a, b) => a.id - b.id);
   const board = ranked.slice(0, 10).map((w) => ({ id: w.id, mass: w.mass }));
   const feed = world.knockouts.filter((k) => k.tick > world.tick - TRAIL_EVERY).map((k) => ({ victim: k.victim, by: k.by ?? 0 }));
   const mentioned2 = /* @__PURE__ */ new Set([
@@ -32769,7 +33158,7 @@ var bots = {
 };
 
 // packages/games/worm-rush/engine/index.ts
-var engine71 = {
+var engine72 = {
   ticksPerSecond: TICKS_PER_SECOND,
   snapshotsPerSecond: SNAPSHOTS_PER_SECOND,
   capacity: CAPACITY,
@@ -32780,13 +33169,13 @@ var engine71 = {
   alive: alive3,
   step: step3,
   snapshot,
-  result: result43,
+  result: result44,
   snapshotCodec,
   inputCodec
 };
 
 // packages/games/worm-rush/manifest.ts
-var manifest71 = defineManifest({
+var manifest72 = defineManifest({
   id: "worm-rush",
   // Stored with every result; the arena server reports it with online lives.
   version: 1,
@@ -32885,10 +33274,11 @@ var GAMES = {
   "ultimate-ttt": { manifest: manifest65, engine: engine65 },
   "war": { manifest: manifest66, engine: engine66 },
   "whos-the-spy": { manifest: manifest67, engine: engine67 },
-  "word-chain": { manifest: manifest68, engine: engine68 },
-  "word-of-the-day": { manifest: manifest69, engine: engine69 },
-  "word-search": { manifest: manifest70, engine: engine70 },
-  "worm-rush": { manifest: manifest71, engine: engine71, bots, host: arenaHost }
+  "word-builder": { manifest: manifest68, engine: engine68 },
+  "word-chain": { manifest: manifest69, engine: engine69 },
+  "word-of-the-day": { manifest: manifest70, engine: engine70 },
+  "word-search": { manifest: manifest71, engine: engine71 },
+  "worm-rush": { manifest: manifest72, engine: engine72, bots, host: arenaHost }
 };
 export {
   ARENA_REPLAY_SECONDS,
