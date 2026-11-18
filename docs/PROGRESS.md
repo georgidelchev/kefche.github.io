@@ -3446,6 +3446,15 @@ The owner answered "you decide, continue", so the recommended answers stand:
   - Checked:
     - the rules, 42 checks: the packs, distances and close guesses, a scripted game (choices and the word hidden, guesses refused from the drawer, for a past turn, of two words, or past 12, the points and the turn's end), blocked guesses, the relay's operations and schema, and random games at 3 to 10 players and 1 to 3 rounds in both languages, all ending with no word or choice in a view that mayn't see it;
     - online, with three accounts in a room on the local arena server, 26/26: the host told to fill seats with players; the choices and the word missing from the guessers' states; strokes relayed and drawn on a guesser's sheet, an undo followed; drawing not counted as moves; a guesser who reloads getting the drawing back; a wrong guess shown to all, a close one only to its guesser and the drawer; a right guess, with the other guesser's states never holding the word; the turn's end and points; five more turns given up; the end listing six words; the match recorded once by the table for all three accounts; axe for a guesser at 360 px in the dark theme and for the drawer.
+- [x] **Step 27, the catalog at 73 games:**
+  - **Counts:** 73 games in English and Bulgarian, and 58 in the other nine languages. The plan's "71" counted only Phase 12's two pack games, but all 15 games with content packs (13 of this batch's games, Who's the Spy and Associations) are hidden where their packs aren't (Q1). The ten speed games count everywhere.
+  - **Fixed:** at 360 px the Bulgarian catalog scrolled sideways by 6 px. "Мини кръстословица" has a word longer than a two-column card, and the card's text column grew to fit it. The column now shrinks (`grid-cols-1`), and names and taglines hyphenate where the browser knows the language, or else break.
+  - Checked in Chrome, 178/178:
+    - the catalog in English (1280 px light, 360 px dark), Bulgarian (768 px dark, 360 px light), Arabic (360 px light, 1280 px dark) and German (768 px light): the count, no repeats, no pack game where its packs aren't, every card's art loaded with a name, no sideways scroll, axe and no errors;
+    - in English, Bulgarian and Arabic, each category chip's count matching its page and the categories adding up. Arabic has no Words chip, and `/ar/games/word/` and `/de/games/word/` are 404;
+    - search for Word Builder and Draw & Guess, in Bulgarian for Словоред, and an empty search saying so;
+    - all 23 new games' pages in English and Bulgarian, the speed games' pages in Arabic, and the 13 word and knowledge games 404 in Arabic;
+    - Word Builder, Draw & Guess, Color Clash and the Mini Crossword's Bulgarian pages at 360 px in both themes: axe, no sideways scroll, no errors.
 
 ## Known issues
 
