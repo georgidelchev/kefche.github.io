@@ -230,11 +230,18 @@ export function LetterKeyboard({
           {r === last && onEnter ? (
             <button
               type="button"
-              className="gk-key gk-key-wide"
+              className="gk-key gk-key-wide gk-key-enter"
               disabled={disabled}
+              aria-label={text.enter}
               onClick={onEnter}
             >
-              {text.enter}
+              {/* The word where it fits (not "Въведи" on a phone's longest row), else ↵. */}
+              <span className="gk-enter-word" aria-hidden="true">
+                {text.enter}
+              </span>
+              <span className="gk-enter-icon" aria-hidden="true">
+                ↵
+              </span>
             </button>
           ) : null}
           {charsOf(row).map((ch) => {
@@ -465,6 +472,9 @@ export const WORD_CSS = `
 .gk-keyrow { display: flex; justify-content: center; gap: 0.2rem; }
 .gk-key { flex: 1 1 0; min-width: 0; max-width: 3rem; min-height: 3rem; padding: 0; border-radius: 0.4rem; border: 1px solid var(--border-strong); background: var(--surface-2); color: var(--text); font-weight: 700; font-size: 1.05rem; cursor: pointer; }
 .gk-key-wide { flex: 1.6 1 0; max-width: 4.6rem; display: inline-grid; place-items: center; font-size: 0.8rem; }
+.gk-key-enter { container-type: inline-size; }
+.gk-enter-icon { display: none; font-size: 1.25rem; }
+@container (max-width: 3.25rem) { .gk-enter-word { display: none; } .gk-enter-icon { display: inline; } }
 .gk-key:disabled { opacity: 0.45; cursor: not-allowed; }
 .gk-key:focus-visible, .gk-input:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 .gk-input { min-height: 2.75rem; width: 100%; max-width: 20rem; padding-inline: 0.85rem; border-radius: 0.75rem; border: 1px solid var(--border-strong); background: var(--surface); color: var(--text); font-size: 1rem; }
