@@ -201,6 +201,8 @@
     "keyboard": "Tastatur",
     "layout": "Tastaturbelegung",
     "phonetic": "Phonetisch",
-    "bds": "BDS"
+    "bds": "BDS",
+    "loading": "Die Wörter werden vorbereitet …",
+    "loadFailed": "Das Wörterbuch wurde nicht geladen. Prüfe die Verbindung und versuch es noch einmal."
   }
 }

@@ -34,19 +34,29 @@ export interface TurnGameOptions<State, Action, Config> extends Omit<
   dispose: () => void;
   /**
    * Something to wait for before the first match: a word game's lists, which
-   * its engine reads (Phase 13). Until it settles there's no session and the
-   * store has no view, so renderers show they're loading; if it fails, no
-   * match starts, and the renderer (which has the same promise) says so.
+   * its engine reads (Phase 13). Until it settles there's no session and
+   * nothing is rendered; `waiting` says why. A function can be asked again
+   * when the player retries after it fails.
    */
-  ready?: Promise<unknown>;
+  ready?: Promise<unknown> | (() => Promise<unknown>);
+  /**
+   * Shows that `ready` is still loading (only once it has taken a moment, so
+   * a cached load doesn't flash), or that it failed, with a retry. Word
+   * games render the kit's `WordsWaiting`.
+   */
+  waiting?: (status: "loading" | "failed", retry: () => void) => void;
 }
+
+/** How long `ready` may take before `waiting` shows it loading. */
+const WAITING_DELAY_MS = 250;
 
 export function runTurnGame<State, Action, Config>(
   context: GameContext,
   options: TurnGameOptions<State, Action, Config>,
 ): GameInstance {
-  const { render, dispose, ready, ...sessionOptions } = options;
+  const { render, dispose, ready, waiting, ...sessionOptions } = options;
   let destroyed = false;
+  let prepared = ready === undefined;
   let view: TurnView<State, Action> | null = null;
   const listeners = new Set<() => void>();
   const store: TurnViewStore<State, Action> = {
@@ -78,14 +88,32 @@ export function runTurnGame<State, Action, Config>(
     });
     render({ seed, session, store });
   };
-  if (ready) {
-    ready.then(
+  const prepare = () => {
+    const pending = typeof ready === "function" ? ready() : ready;
+    if (!pending) {
+      prepared = true;
+      start(context.seed);
+      return;
+    }
+    let settled = false;
+    const slow = setTimeout(() => {
+      if (!settled && !destroyed) waiting?.("loading", prepare);
+    }, WAITING_DELAY_MS);
+    pending.then(
       () => {
+        settled = true;
+        clearTimeout(slow);
+        prepared = true;
         if (!destroyed) start(context.seed);
       },
-      () => undefined,
+      () => {
+        settled = true;
+        clearTimeout(slow);
+        if (!destroyed) waiting?.("failed", prepare);
+      },
     );
-  } else start(context.seed);
+  };
+  prepare();
 
   return {
     pause() {
@@ -98,7 +126,8 @@ export function runTurnGame<State, Action, Config>(
       session?.reveal();
     },
     restart(seed) {
-      start(seed);
+      // Not before what the match needs is there.
+      if (prepared) start(seed);
     },
     destroy() {
       destroyed = true;

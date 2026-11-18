@@ -201,6 +201,8 @@
     "keyboard": "Keyboard",
     "layout": "Keyboard layout",
     "phonetic": "Phonetic",
-    "bds": "BDS"
+    "bds": "BDS",
+    "loading": "Getting the words ready…",
+    "loadFailed": "The dictionary didn't load. Check your connection and try again."
   }
 }

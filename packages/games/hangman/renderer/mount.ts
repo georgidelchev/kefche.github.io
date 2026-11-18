@@ -6,6 +6,7 @@ import { createElement } from "react";
 import { createRoot } from "react-dom/client";
 
 import { runTurnGame, type GameContext, type GameInstance } from "@kefche/game-sdk/browser";
+import { WordsWaiting } from "@kefche/game-sdk/react";
 import { loadLexicons } from "@kefche/lexicons/browser";
 
 import { configFrom, engine } from "../engine";
@@ -19,13 +20,17 @@ export function mount(container: HTMLElement, context: GameContext): GameInstanc
   sounds.preload();
   const config = configFrom(context.match?.config);
   let listsReady = false;
-  const ready = loadLexicons(config.pack, manifest.lexicons).then(() => {
-    listsReady = true;
-  });
+  const ready = () =>
+    loadLexicons(config.pack, manifest.lexicons).then(() => {
+      listsReady = true;
+    });
   return runTurnGame(context, {
     engine,
     config,
     ready,
+    waiting(status, retry) {
+      root.render(createElement(WordsWaiting, { context: context, status, retry }));
+    },
     createBotWorker: () =>
       new Worker(new URL("./bots.worker.ts", import.meta.url), { type: "module" }),
     render({ seed, session, store }) {

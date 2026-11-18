@@ -201,6 +201,8 @@
     "keyboard": "Teclado",
     "layout": "Distribución del teclado",
     "phonetic": "Fonética",
-    "bds": "BDS"
+    "bds": "BDS",
+    "loading": "Preparando las palabras…",
+    "loadFailed": "El diccionario no se cargó. Comprueba la conexión y vuelve a intentarlo."
   }
 }

@@ -1,14 +1,10 @@
 // Word Chain bots, off the main thread (SPEC §9.5). They read the word
-// lists (ADR-0050), which the worker loads first; a request that comes
-// sooner waits for them. Both languages' lists are loaded, since a request
-// is the first the worker hears of the game's.
+// lists (ADR-0050), which the worker loads for the language of the
+// game in hand when its first request comes; the request waits for them.
 import { serveBots } from "@kefche/game-sdk/browser";
 import { loadLexicons } from "@kefche/lexicons/browser";
 
 import { bots } from "../bots";
 import { manifest } from "../manifest";
 
-serveBots(
-  bots,
-  Promise.all([loadLexicons("en", manifest.lexicons), loadLexicons("bg", manifest.lexicons)]),
-);
+serveBots(bots, (state) => loadLexicons(state.config.pack, manifest.lexicons));

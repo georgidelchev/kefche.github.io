@@ -201,6 +201,8 @@
     "keyboard": "键盘",
     "layout": "键盘布局",
     "phonetic": "语音式",
-    "bds": "BDS"
+    "bds": "BDS",
+    "loading": "正在准备单词…",
+    "loadFailed": "词典未能加载。请检查网络后重试。"
   }
 }

@@ -249,6 +249,9 @@ export function wordKitUi(t: AppT): Record<string, string> {
     "kit.word.layout": t("games:words.layout"),
     "kit.word.phonetic": t("games:words.phonetic"),
     "kit.word.bds": t("games:words.bds"),
+    "kit.word.loading": t("games:words.loading"),
+    "kit.word.loadFailed": t("games:words.loadFailed"),
+    "kit.word.retry": t("games:retry"),
   };
 }
 

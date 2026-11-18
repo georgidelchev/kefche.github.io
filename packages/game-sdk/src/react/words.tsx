@@ -28,6 +28,7 @@ import {
   type KeyboardLayout,
   type WordLang,
 } from "../words";
+import { KIT_CSS } from "./puzzle";
 
 import type { GameContext } from "../browser/game-module";
 
@@ -57,6 +58,36 @@ export function wordText(t: GameContext["t"]): WordText {
     layout: t("kit.word.layout"),
     layoutName: (layout) => names[layout],
   };
+}
+
+/**
+ * A word game's lists loading before its first match, or failing to, with a
+ * retry (`runTurnGame`'s `waiting`).
+ */
+export function WordsWaiting({
+  context,
+  status,
+  retry,
+}: {
+  context: GameContext;
+  status: "loading" | "failed";
+  retry: () => void;
+}) {
+  return (
+    <div className="gk gk-menu" style={{ textAlign: "center" }}>
+      <style>{KIT_CSS}</style>
+      {status === "loading" ? (
+        <p aria-busy="true">{context.t("kit.word.loading")}</p>
+      ) : (
+        <>
+          <p role="alert">{context.t("kit.word.loadFailed")}</p>
+          <button type="button" className="gk-btn" onClick={retry}>
+            {context.t("kit.word.retry")}
+          </button>
+        </>
+      )}
+    </div>
+  );
 }
 
 /** A letter as it's shown on a tile or a key: upper case in its language. */

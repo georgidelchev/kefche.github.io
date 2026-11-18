@@ -11,15 +11,17 @@ export function serveBots<State, Action>(
   bots: GameBots<State, Action>,
   /**
    * What the bots need first, such as a word game's lists (Phase 13): a
-   * request waits for it rather than being lost while it loads.
+   * request waits for it rather than being lost while it loads. A function
+   * is asked with each request's state, so a worker loads only what the
+   * game in hand needs (its language's lists, not every language's).
    */
-  ready?: Promise<unknown>,
+  ready?: Promise<unknown> | ((state: State) => Promise<unknown>),
 ): void {
   self.onmessage = async (event: MessageEvent<BotRequest>) => {
     const { id, state, seat, difficulty, seed, budgetMs } = event.data;
     let reply: BotReply;
     try {
-      await ready;
+      await (typeof ready === "function" ? ready(state as State) : ready);
       const bot = bots[difficulty];
       if (!bot) throw new Error(`No bot for difficulty "${difficulty}"`);
       const start = performance.now();
