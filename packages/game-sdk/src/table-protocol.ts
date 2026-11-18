@@ -7,12 +7,20 @@
 // Client → table
 //   {"t":"hello","v":1,"token":"<Supabase access token>","room":"<uuid>","match":"<room seed>"}   first, within 5 s
 //   {"t":"act","n":<moves seen>,"action":<the game's action>}
+//   {"t":"relay","k":<the game's key>,"d":<anything>}   games that relay (Draw & Guess's strokes)
 //   {"t":"ping"}                                   every 20 s; answered without waking the table
 //
 // Table → client
 //   {"t":"welcome","seat":<n>|null,"commit":"<sha-256 of the table's seed>"}
 //   {"t":"state", …TableState}                     after every change, each seat its own view
+//   {"t":"relay","seat":<n>,"k":<key>,"d":<anything>}   another seat's relay, passed on as it came
 //   {"t":"over","seed":"<the table's seed>"}       after the last state: check it against the commit
+//
+// A relay is for what a game streams but never records: Draw & Guess's
+// strokes. Only a seat to move may send one, in a game whose table allows
+// it; the table passes it to everyone else and keeps the frames of the
+// latest key (a turn) in memory only, for anyone who joins or reconnects.
+// Nothing relayed is stored, replayed or reported.
 //   {"t":"error","code":"<stable code>"}           the table then closes the socket
 //   {"t":"pong"}
 
@@ -24,6 +32,8 @@ export const TABLE_PING = '{"t":"ping"}';
 export const TABLE_PONG = '{"t":"pong"}';
 /** The largest frame either side sends or reads. */
 export const TABLE_MAX_FRAME = 64 * 1024;
+/** The largest relay frame a seat may send. */
+export const TABLE_MAX_RELAY = 8 * 1024;
 
 /** Codes in an error frame. `fatal` ones mean: don't reconnect on your own. */
 export const TABLE_ERRORS = {
@@ -56,6 +66,11 @@ export const tableClientText = z.discriminatedUnion("t", [
     t: z.literal("act"),
     n: z.number().check(z.int(), z.minimum(0)),
     action: z.unknown(),
+  }),
+  z.object({
+    t: z.literal("relay"),
+    k: z.number().check(z.int(), z.minimum(0)),
+    d: z.unknown(),
   }),
 ]);
 export type TableClientText = z.infer<typeof tableClientText>;
@@ -90,6 +105,7 @@ export const tableServerText = z.discriminatedUnion("t", [
     commit: z.string(),
   }),
   tableState,
+  z.object({ t: z.literal("relay"), seat: z.number(), k: z.number(), d: z.unknown() }),
   z.object({ t: z.literal("over"), seed: z.string() }),
   z.object({ t: z.literal("error"), code: z.enum(errorCodes) }),
   z.object({ t: z.literal("pong") }),

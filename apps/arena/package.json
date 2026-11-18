@@ -23,6 +23,7 @@
     "@kefche/game-categories": "workspace:*",
     "@kefche/game-conquest": "workspace:*",
     "@kefche/game-crazy-colors": "workspace:*",
+    "@kefche/game-draw-guess": "workspace:*",
     "@kefche/game-durak": "workspace:*",
     "@kefche/game-gin-rummy": "workspace:*",
     "@kefche/game-hangman": "workspace:*",

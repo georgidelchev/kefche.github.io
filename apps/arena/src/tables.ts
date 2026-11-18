@@ -20,6 +20,9 @@ import { manifest as conquestManifest } from "@kefche/game-conquest/manifest";
 import { bots as crazyBots } from "@kefche/game-crazy-colors/bots";
 import { engine as crazyEngine } from "@kefche/game-crazy-colors/engine";
 import { manifest as crazyManifest } from "@kefche/game-crazy-colors/manifest";
+import { bots as drawBots } from "@kefche/game-draw-guess/bots";
+import { engine as drawEngine } from "@kefche/game-draw-guess/engine";
+import { manifest as drawManifest } from "@kefche/game-draw-guess/manifest";
 import { bots as durakBots } from "@kefche/game-durak/bots";
 import { engine as durakEngine } from "@kefche/game-durak/engine";
 import { manifest as durakManifest } from "@kefche/game-durak/manifest";
@@ -80,6 +83,13 @@ export interface TableGame {
   manifest: GameManifest;
   engine: TurnEngine<unknown, unknown, unknown>;
   bots: GameBots<unknown, unknown>;
+  /** The seat to move may relay what it streams to everyone else (Draw & Guess's strokes). */
+  relay?: boolean;
+  /**
+   * Side actions a seat may take in one match, when a game needs more than
+   * the table's 200 (Draw & Guess's guesses; the engine caps them per turn).
+   */
+  sideActions?: number;
 }
 
 // The engine's types are its own; the table only passes its states and actions along.
@@ -87,10 +97,12 @@ export const tableGame = <State, Action, Config>(
   manifest: GameManifest,
   engine: TurnEngine<State, Action, Config>,
   bots: GameBots<State, Action>,
+  extra: { relay?: boolean; sideActions?: number } = {},
 ): TableGame => ({
   manifest,
   engine,
   bots,
+  ...extra,
 });
 
 export const TABLE_GAMES: Readonly<Record<string, TableGame>> = {
@@ -118,4 +130,6 @@ export const TABLE_GAMES: Readonly<Record<string, TableGame>> = {
   war: tableGame(warManifest, warEngine, warBots),
   categories: tableGame(categoriesManifest, categoriesEngine, categoriesBots),
   "word-builder": tableGame(wbManifest, wbEngine, wbBots),
+  // The drawing is relayed, never stored; up to 12 guesses a turn for 30 turns.
+  "draw-guess": tableGame(drawManifest, drawEngine, drawBots, { relay: true, sideActions: 400 }),
 };

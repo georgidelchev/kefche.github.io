@@ -9,6 +9,7 @@ import { BOT_MIN_THINK_MS } from "../bots";
 import { isSideAction, legalMove, type GameResult } from "../engines";
 import {
   TABLE_ERRORS,
+  TABLE_MAX_RELAY,
   TABLE_PING,
   TABLE_PROTOCOL_VERSION,
   parseTableText,
@@ -17,7 +18,7 @@ import {
 } from "../table-protocol";
 import { lowTimeMs } from "../timers";
 
-import type { TurnSession, TurnSessionOptions, TurnView } from "./turn-session";
+import type { Relayed, TurnSession, TurnSessionOptions, TurnView } from "./turn-session";
 
 const PING_MS = 20_000;
 const RECONNECT_MS = [500, 1000, 2000, 4000, 8000];
@@ -51,6 +52,9 @@ export function createTableSession<State, Action, Config>(
   let shownAt = 0;
   const queue: { state: TableState; at: number }[] = [];
   let pumpTimer: ReturnType<typeof setTimeout> | null = null;
+  /** Relays of the latest key, for a renderer that starts listening late. */
+  const relays: Relayed[] = [];
+  const listeners = new Set<(relayed: Relayed) => void>();
   let retryTimer: ReturnType<typeof setTimeout> | null = null;
 
   const closed = () => destroyed;
@@ -143,6 +147,14 @@ export function createTableSession<State, Action, Config>(
         queue.push({ state: message, at: Date.now() });
         if (pumpTimer === null) pump();
         return;
+      case "relay": {
+        const relayed = { seat: message.seat, key: message.k, data: message.d };
+        if (relays.length > 0 && (relays[0]?.key ?? 0) < relayed.key) relays.length = 0;
+        if (relays.length > 0 && (relays[0]?.key ?? 0) > relayed.key) return;
+        relays.push(relayed);
+        for (const fn of listeners) fn(relayed);
+        return;
+      }
       case "over": {
         const promised = commit;
         void sha256(message.seed).then((hash) => {
@@ -231,6 +243,26 @@ export function createTableSession<State, Action, Config>(
     },
     reveal() {
       // No one hands a device over online.
+    },
+    relay: {
+      send(key, data) {
+        const current = shown?.state;
+        if (!current || current.result || seat === null || !current.toMove.includes(seat)) {
+          return false;
+        }
+        if (socket?.readyState !== WebSocket.OPEN) return false;
+        const text = JSON.stringify({ t: "relay", k: key, d: data });
+        if (text.length > TABLE_MAX_RELAY) return false;
+        socket.send(text);
+        return true;
+      },
+      listen(fn) {
+        for (const relayed of relays) fn(relayed);
+        listeners.add(fn);
+        return () => {
+          listeners.delete(fn);
+        };
+      },
     },
     destroy() {
       destroyed = true;

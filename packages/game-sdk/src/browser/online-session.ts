@@ -209,9 +209,13 @@ export function createOnlineTurnSession<State, Action, Config>(
   };
 
   /** The legal action (or side action) equal to one that arrived as plain data. */
-  const legal = (state: State, seat: number, action: unknown): Action | undefined =>
-    legalMove(engine, state, seat, action) ??
-    (engine.sideActions?.(state, seat) ?? []).find((a) => sameAction(a, action));
+  const legal = (state: State, seat: number, action: unknown): Action | undefined => {
+    const listed =
+      legalMove(engine, state, seat, action) ??
+      (engine.sideActions?.(state, seat) ?? []).find((a) => sameAction(a, action));
+    if (listed !== undefined) return listed;
+    return engine.acceptsSide?.(state, seat, action) ? action : undefined;
+  };
 
   /**
    * Whether `seat` had the same moves on the state after move `base` as now:

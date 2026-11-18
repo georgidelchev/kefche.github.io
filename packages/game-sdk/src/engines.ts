@@ -74,6 +74,14 @@ export interface TurnEngine<State, Action, Config = undefined> {
    * random moves never choose them. They go through `applyAction` like moves.
    */
   sideActions?(state: State, seat: number): Action[];
+  /**
+   * Side actions that can't all be listed (a typed guess in Draw & Guess):
+   * whether `action`, as it arrived, is one `seat` may take now. Like
+   * `sideActions`, they leave the clocks alone, bots and random moves never
+   * choose them, and they go through `applyAction`. It must be as strict as
+   * `applyAction`.
+   */
+  acceptsSide?(state: State, seat: number, action: unknown): action is Action;
   /** What running out of time means for `seat`; by default it loses and everyone else wins. */
   timeoutResult?(state: State, seat: number): GameResult;
   /**
@@ -151,7 +159,10 @@ export function isSideAction<State, Action, Config>(
   seat: number,
   action: unknown,
 ): boolean {
-  return (engine.sideActions?.(state, seat) ?? []).some((a) => sameAction(a, action));
+  return (
+    (engine.sideActions?.(state, seat) ?? []).some((a) => sameAction(a, action)) ||
+    engine.acceptsSide?.(state, seat, action) === true
+  );
 }
 
 /** One move in a turn-based match, as stored for replays. */

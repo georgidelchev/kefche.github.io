@@ -1,0 +1,117 @@
+{
+  "name": "Desenha e adivinha",
+  "tagline": "Desenhe uma palavra secreta enquanto os amigos correm para a adivinhar.",
+  "description": "Jogue Desenha e adivinha grátis online: à vez, desenhe uma palavra secreta enquanto 3 a 10 amigos correm para a adivinhar, em inglês e búlgaro.",
+  "about": [
+    "Desenha e adivinha é o jogo de festa de esboços rápidos e palpites loucos. Em cada vez, um jogador desenha uma palavra secreta e todos os outros correm para a adivinhar enquanto o desenho aparece no ecrã.",
+    "Quem desenha escolhe uma de três palavras e desenha-a com o dedo, o rato ou uma caneta: dez cores, três espessuras, desfazer e limpar. Nada de letras nem números no desenho, palavra de honra. Os outros escrevem palpites; um que falha por uma letra recebe uma dica privada de que está perto.",
+    "Adivinhe primeiro para mais pontos: 10, depois 8, 7, 6 e 5 para todos os seguintes. Quem desenha ganha 4 por cada jogador que acerta, por isso um desenho claro compensa. Todos desenham uma vez por ronda, de uma a três rondas, e ganha quem tiver mais pontos. Joga-se online com 3 a 10 amigos, em inglês ou búlgaro. O desenho chega aos jogadores enquanto é feito e não é guardado."
+  ],
+  "howToPlay": [
+    "Crie uma sala com 3 a 10 jogadores e escolha a língua das palavras e quantas rondas.",
+    "Na sua vez, escolha uma de três palavras e desenhe-a antes de o tempo acabar.",
+    "Os outros escrevem palpites. Um palpite perto recebe uma dica que só você vê.",
+    "O primeiro a acertar ganha 10, depois 8, 7, 6 e 5 para todos os seguintes. Quem desenha ganha 4 por cada acerto.",
+    "A vez acaba quando todos acertaram ou o tempo acaba. Depois de todas as rondas, ganha quem tiver mais pontos."
+  ],
+  "controls": [
+    "Desenhe com o dedo, o rato ou uma caneta no papel branco. Desenhar precisa de um ponteiro; adivinhar funciona com qualquer teclado.",
+    "Escolha a cor e a espessura; Desfazer retira o último traço e Limpar apaga o papel.",
+    "Escreva um palpite e prima Enter ou Adivinhar. Em búlgaro, um teclado sem cirílico escreve foneticamente."
+  ],
+  "tips": [
+    "Desenhe primeiro a forma grande e depois os detalhes: os outros começam a adivinhar desde as primeiras linhas.",
+    "Use cor: um círculo amarelo com raios diz sol mais depressa do que um preto.",
+    "Adivinhe muitas vezes: os palpites errados não custam nada e tem doze por vez.",
+    "Olhe para os espaços: dizem quantas letras tem a palavra.",
+    "Uma dica de perto quer dizer que uma letra está diferente: tente outra forma da palavra."
+  ],
+  "faq": [
+    {
+      "question": "Desenha e adivinha é grátis?",
+      "answer": "Sim. O kefche é grátis, sem anúncios, e não precisa de conta para jogar como convidado na sala de um amigo."
+    },
+    {
+      "question": "Quantos jogadores são precisos?",
+      "answer": "De três a dez, online. Não há bots: desenhar e adivinhar um desenho é coisa de pessoas."
+    },
+    {
+      "question": "O meu desenho é guardado?",
+      "answer": "Não. Os seus traços chegam aos outros enquanto desenha e não são guardados em lado nenhum; para o resultado só contam as palavras e os palpites."
+    },
+    {
+      "question": "Posso jogar no telemóvel?",
+      "answer": "Sim. Desenhe com o dedo e escreva com o teclado do telemóvel."
+    },
+    {
+      "question": "Em que línguas posso jogar?",
+      "answer": "Por agora em inglês e búlgaro, cada uma com as suas palavras. Mais línguas a caminho."
+    }
+  ],
+  "ui": {
+    "scores": "Jogadores e pontos",
+    "points": "Pontos: {n}",
+    "drawingTag": "desenha",
+    "guessedTag": "✓ acertou",
+    "turnOf": "Vez {n} de {total}",
+    "wordWas": "A palavra era {word}. Acertaram: {n}",
+    "chooseWord": "Escolha uma palavra para desenhar:",
+    "choosing": "{name} está a escolher uma palavra…",
+    "wordsTitle": "Palavras desenhadas",
+    "historyLine": "{name} desenhou {word} (acertaram: {n})",
+    "yourWord": "Desenhe: {word}",
+    "youGotIt": "Acertou: {word}. Espere pelos outros.",
+    "guessThis": "{name} está a desenhar. Adivinhe a palavra (letras: {n})",
+    "giveUp": "Desistir desta palavra",
+    "giveUpSure": "Desistir? Toque outra vez",
+    "guessLabel": "O seu palpite",
+    "guessSend": "Adivinhar",
+    "closeHint": "{guess} está perto!",
+    "noGuessesLeft": "Sem palpites nesta vez.",
+    "guessesLeft": "Palpites restantes: {n}",
+    "you": "Você",
+    "feedRight": "{name} adivinhou a palavra!",
+    "feedRightWord": "{name} adivinhou: {guess}",
+    "feedClose": "{name}: {guess} (perto)",
+    "feedHidden": "{name}: ***",
+    "feedWrong": "{name}: {guess}",
+    "feedTitle": "Palpites, os mais recentes primeiro",
+    "canvasDrawing": "O seu desenho",
+    "canvasLabel": "O desenho (traços: {n})",
+    "colours": "Cor",
+    "colourBlack": "Preto",
+    "colourGrey": "Cinzento",
+    "colourRed": "Vermelho",
+    "colourOrange": "Laranja",
+    "colourYellow": "Amarelo",
+    "colourGreen": "Verde",
+    "colourBlue": "Azul",
+    "colourPurple": "Roxo",
+    "colourBrown": "Castanho",
+    "colourWhite": "Branco",
+    "sizeSmall": "Fino",
+    "sizeMedium": "Médio",
+    "sizeLarge": "Grosso",
+    "undo": "Desfazer",
+    "clear": "Limpar",
+    "drawNote": "Nada de letras nem números no desenho.",
+    "packOption": "Palavras em",
+    "packEn": "inglês",
+    "packBg": "búlgaro",
+    "roundsOption": "Rondas",
+    "rounds1": "1 ronda",
+    "rounds2": "2 rondas",
+    "rounds3": "3 rondas"
+  },
+  "achievements": {
+    "winner": {
+      "name": "Igual a uma foto",
+      "description": "Ganhe {count, plural, one {# jogo} other {# jogos}}"
+    },
+    "veteran": {
+      "name": "Caderno de esboços",
+      "description": "Jogue {count, plural, one {# jogo} other {# jogos}}"
+    }
+  },
+  "leaderboards": {}
+}

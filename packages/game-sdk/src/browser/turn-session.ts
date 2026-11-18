@@ -103,6 +103,26 @@ export interface TurnSession<Action> {
   /** The person in `handoff` has the device: show them their view. */
   reveal(): void;
   destroy(): void;
+  /** Online on a table that relays (Draw & Guess): what this seat streams, never recorded. */
+  relay?: RelayChannel;
+}
+
+/** A relay from another seat (table-protocol.ts). */
+export interface Relayed {
+  seat: number;
+  /** The game's key for it (Draw & Guess: the turn). */
+  key: number;
+  data: unknown;
+}
+
+export interface RelayChannel {
+  /** Sends to everyone else while this seat is to move; false when it can't now. */
+  send(key: number, data: unknown): boolean;
+  /**
+   * Calls `fn` with the latest key's relays so far, then each new one as it
+   * comes. Returns a function that stops it.
+   */
+  listen(fn: (relayed: Relayed) => void): () => void;
 }
 
 /** Sent to the bot worker. */

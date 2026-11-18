@@ -16,6 +16,7 @@ import {
   BOT_BUDGET_MS,
   BOT_MIN_THINK_MS,
   Rng,
+  TABLE_MAX_RELAY,
   TABLE_PING,
   TABLE_PONG,
   TABLE_PROTOCOL_VERSION,
@@ -74,6 +75,8 @@ const MAX_SIDE_ACTIONS = 200;
  * steps, not time. A table's bots get a tenth of a browser's budget.
  */
 const BOT_CLOCK_STEP_MS = 0.1;
+/** The most of one turn's relays kept for players who join or come back. */
+const RELAY_KEEP_BYTES = 512 * 1024;
 const BOT_BUDGET_SHARE = 0.1;
 
 interface Match {
@@ -118,6 +121,8 @@ export class Table extends DurableObject<Env> {
   /** The match being set up by the first player to arrive, for anyone arriving meanwhile. */
   private creating: Promise<Match> | null = null;
   private readonly frames = new WeakMap<WebSocket, { count: number; since: number }>();
+  /** The relays of the latest key (a turn), in memory only. */
+  private relayed: { key: number; frames: string[]; bytes: number } | null = null;
 
   constructor(ctx: DurableObjectState, env: Env) {
     super(ctx, env);
@@ -154,6 +159,10 @@ export class Table extends DurableObject<Env> {
       await this.hello(ws, text.v, text.token, text.room, text.match);
       return;
     }
+    if (text?.t === "relay" && me.welcomed) {
+      this.relay(ws, me.seat, text.k, text.d);
+      return;
+    }
     if (text?.t !== "act" || !me.welcomed) {
       this.refuse(ws, "hello_expected");
       return;
@@ -165,8 +174,14 @@ export class Table extends DurableObject<Env> {
     const now = Date.now();
     this.catchUp(match, game, now);
     const expired = this.expireDue(match, game, now);
-    // Stale (another move came first) or not legal: this player gets the match as it is.
-    if (text.n !== match.moves.length || !this.legal(match, game, me.seat, text.action)) {
+    // Stale (another move came first) or not legal: this player gets the match
+    // as it is. A side action doesn't wait its turn, so it needn't have seen
+    // the latest move (Draw & Guess's guesses come from many players at once).
+    const side = isSideAction(game.engine, match.state, me.seat, text.action);
+    if (
+      (!side && text.n !== match.moves.length) ||
+      !this.legal(match, game, me.seat, text.action)
+    ) {
       if (!expired) this.sendState(ws, match, game, now);
       await this.settle(match, game, now, expired);
       return;
@@ -252,6 +267,42 @@ export class Table extends DurableObject<Env> {
     this.send(ws, { t: "welcome", seat, commit: match.commit });
     this.catchUp(match, game, now);
     await this.settle(match, game, now, true);
+    // What's been relayed this turn, for a player joining or coming back.
+    for (const frame of this.relayed?.frames ?? []) {
+      try {
+        ws.send(frame);
+      } catch {
+        // Closing.
+      }
+    }
+  }
+
+  /**
+   * Passes a relay (Draw & Guess's strokes) from a seat to move to everyone
+   * else, and keeps the latest key's frames in memory, never in storage: a
+   * table that sleeps forgets them.
+   */
+  private relay(ws: WebSocket, seat: number | null, key: number, data: unknown): void {
+    const match = this.match;
+    const game = match ? TABLE_GAMES[match.room.gameId] : undefined;
+    if (!match || !game?.relay || seat === null || match.endedAt !== null) return;
+    if (!this.toMove(match, game).includes(seat)) return;
+    const frame = JSON.stringify({ t: "relay", seat, k: key, d: data } satisfies TableServerText);
+    if (frame.length > TABLE_MAX_RELAY + 64) return;
+    if (!this.relayed || key > this.relayed.key) this.relayed = { key, frames: [], bytes: 0 };
+    if (key < this.relayed.key) return;
+    if (this.relayed.bytes + frame.length <= RELAY_KEEP_BYTES) {
+      this.relayed.frames.push(frame);
+      this.relayed.bytes += frame.length;
+    }
+    for (const other of this.ctx.getWebSockets()) {
+      if (other === ws || !this.attachment(other).welcomed) continue;
+      try {
+        other.send(frame);
+      } catch {
+        // Closing; webSocketClose follows.
+      }
+    }
   }
 
   private async create(name: string, entry: TableRoom, game: TableGame): Promise<Match> {
@@ -351,7 +402,7 @@ export class Table extends DurableObject<Env> {
       // so each seat has a budget: endless ones would grow the saved match
       // past what storage takes, and the table would stall for everyone.
       const used = match.sideActions?.[seat] ?? 0;
-      if (used >= MAX_SIDE_ACTIONS) return false;
+      if (used >= (game.sideActions ?? MAX_SIDE_ACTIONS)) return false;
       match.sideActions = Array.from({ length: match.room.players }, (_, i) =>
         i === seat ? used + 1 : (match.sideActions?.[i] ?? 0),
       );

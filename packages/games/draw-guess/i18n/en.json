@@ -1,0 +1,117 @@
+{
+  "name": "Draw & Guess",
+  "tagline": "Draw a secret word while your friends race to guess it.",
+  "description": "Play Draw & Guess free online: take turns drawing a secret word while 3 to 10 friends race to guess it, in English and Bulgarian.",
+  "about": [
+    "Draw & Guess is the party game of quick sketches and wild guesses. Each turn one player draws a secret word, and everyone else races to guess it from the drawing as it appears on their screen.",
+    "The drawer chooses one of three words, then draws it with a finger, a mouse or a pen: ten colours, three brush sizes, undo and clear. No letters or numbers allowed in the drawing, by honour. Everyone else types guesses; a guess that's one letter off gets a private hint that it's close.",
+    "Guess first for the most points: 10, then 8, 7, 6, and 5 for everyone after. The drawer scores 4 for each player who guesses, so a clear drawing pays. Everyone draws once a round, for one to three rounds, and the most points win. Draw & Guess is played online with 3 to 10 friends, in English or Bulgarian. The drawing is passed to the players as it's made and never stored."
+  ],
+  "howToPlay": [
+    "Make a room with 3 to 10 players and choose the language of the words and how many rounds.",
+    "On your turn, choose one of three words and draw it before the clock runs out.",
+    "Everyone else types guesses. A close guess gets a hint that only you see.",
+    "The first to guess scores 10, then 8, 7, 6, and 5 for everyone after. The drawer scores 4 for each player who guesses.",
+    "The turn ends when everyone has guessed or the time is up. After every player has drawn in every round, the most points win."
+  ],
+  "controls": [
+    "Draw with a finger, a mouse or a pen on the white paper. Drawing needs a pointer; guessing works with any keyboard.",
+    "Choose a colour and a brush size; Undo takes back the last stroke and Clear wipes the paper.",
+    "Type a guess and press Enter or Guess. In Bulgarian, a keyboard without Cyrillic types phonetically."
+  ],
+  "tips": [
+    "Draw the big shape first, then the details: guessers start guessing from the first lines.",
+    "Use colour: a yellow circle with lines around it says sun faster than a black one.",
+    "Guess often: wrong guesses cost nothing, and you have twelve a turn.",
+    "Watch the blanks: they tell you how many letters the word has.",
+    "A close hint means one letter is off: try the plural or another spelling."
+  ],
+  "faq": [
+    {
+      "question": "Is Draw & Guess free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play as a guest in a friend's room."
+    },
+    {
+      "question": "How many players do I need?",
+      "answer": "Three to ten, online. There are no bots: drawing and guessing a drawing is for people."
+    },
+    {
+      "question": "Is my drawing saved?",
+      "answer": "No. Your strokes go to the other players as you draw and aren't stored anywhere; only the words and guesses count for the result."
+    },
+    {
+      "question": "Can I play on a phone?",
+      "answer": "Yes. Draw with your finger, and type guesses with the phone's keyboard."
+    },
+    {
+      "question": "Which languages can I play in?",
+      "answer": "English and Bulgarian for now, each with its own words. More languages are coming."
+    }
+  ],
+  "ui": {
+    "scores": "Players and points",
+    "points": "Points: {n}",
+    "drawingTag": "drawing",
+    "guessedTag": "✓ guessed",
+    "turnOf": "Turn {n} of {total}",
+    "wordWas": "The word was {word}. Guessed by: {n}",
+    "chooseWord": "Choose a word to draw:",
+    "choosing": "{name} is choosing a word…",
+    "wordsTitle": "Words drawn",
+    "historyLine": "{name} drew {word} (guessed by: {n})",
+    "yourWord": "Draw: {word}",
+    "youGotIt": "You got it: {word}. Wait for the others.",
+    "guessThis": "{name} is drawing. Guess the word (letters: {n})",
+    "giveUp": "Give up this word",
+    "giveUpSure": "Give up? Tap again",
+    "guessLabel": "Your guess",
+    "guessSend": "Guess",
+    "closeHint": "{guess} is close!",
+    "noGuessesLeft": "No guesses left this turn.",
+    "guessesLeft": "Guesses left: {n}",
+    "you": "You",
+    "feedRight": "{name} guessed the word!",
+    "feedRightWord": "{name} guessed it: {guess}",
+    "feedClose": "{name}: {guess} (close)",
+    "feedHidden": "{name}: ***",
+    "feedWrong": "{name}: {guess}",
+    "feedTitle": "Guesses, newest first",
+    "canvasDrawing": "Your drawing",
+    "canvasLabel": "The drawing (strokes: {n})",
+    "colours": "Colour",
+    "colourBlack": "Black",
+    "colourGrey": "Grey",
+    "colourRed": "Red",
+    "colourOrange": "Orange",
+    "colourYellow": "Yellow",
+    "colourGreen": "Green",
+    "colourBlue": "Blue",
+    "colourPurple": "Purple",
+    "colourBrown": "Brown",
+    "colourWhite": "White",
+    "sizeSmall": "Thin",
+    "sizeMedium": "Medium",
+    "sizeLarge": "Thick",
+    "undo": "Undo",
+    "clear": "Clear",
+    "drawNote": "No letters or numbers in the drawing.",
+    "packOption": "Words in",
+    "packEn": "English",
+    "packBg": "Bulgarian",
+    "roundsOption": "Rounds",
+    "rounds1": "1 round",
+    "rounds2": "2 rounds",
+    "rounds3": "3 rounds"
+  },
+  "achievements": {
+    "winner": {
+      "name": "Picture Perfect",
+      "description": "Win {count, plural, one {# game} other {# games}}"
+    },
+    "veteran": {
+      "name": "Sketchbook",
+      "description": "Play {count, plural, one {# game} other {# games}}"
+    }
+  },
+  "leaderboards": {}
+}

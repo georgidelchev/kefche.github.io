@@ -1,0 +1,117 @@
+{
+  "name": "Malen & Raten",
+  "tagline": "Male ein geheimes Wort, während deine Freunde um die Wette raten.",
+  "description": "Spiel Malen & Raten kostenlos online: Malt reihum ein geheimes Wort, während 3 bis 10 Freunde um die Wette raten, auf Englisch und Bulgarisch.",
+  "about": [
+    "Malen & Raten ist das Partyspiel der schnellen Skizzen und wilden Vermutungen. In jedem Zug malt ein Spieler ein geheimes Wort, und alle anderen raten um die Wette, während die Zeichnung auf ihrem Bildschirm entsteht.",
+    "Wer malt, wählt eines von drei Wörtern und malt es mit Finger, Maus oder Stift: zehn Farben, drei Pinselgrößen, Rückgängig und Löschen. Buchstaben und Zahlen sind tabu, Ehrensache. Alle anderen tippen Vermutungen; liegt eine nur einen Buchstaben daneben, gibt es einen privaten Hinweis.",
+    "Wer zuerst rät, bekommt die meisten Punkte: 10, dann 8, 7, 6 und 5 für alle danach. Wer malt, bekommt 4 für jeden, der es errät, also lohnt sich eine klare Zeichnung. Jeder malt einmal pro Runde, für eine bis drei Runden; die meisten Punkte gewinnen. Gespielt wird online mit 3 bis 10 Freunden, auf Englisch oder Bulgarisch. Die Zeichnung geht beim Malen an die Mitspieler und wird nirgends gespeichert."
+  ],
+  "howToPlay": [
+    "Erstelle einen Raum mit 3 bis 10 Spielern und wähle die Sprache der Wörter und die Zahl der Runden.",
+    "Wähle in deinem Zug eines von drei Wörtern und male es, bevor die Zeit abläuft.",
+    "Alle anderen tippen Vermutungen. Eine knappe Vermutung bekommt einen Hinweis, den nur du siehst.",
+    "Wer zuerst rät, bekommt 10, dann 8, 7, 6 und 5 für alle danach. Wer malt, bekommt 4 für jeden, der rät.",
+    "Der Zug endet, wenn alle geraten haben oder die Zeit um ist. Nach allen Runden gewinnen die meisten Punkte."
+  ],
+  "controls": [
+    "Male mit Finger, Maus oder Stift auf dem weißen Papier. Malen braucht einen Zeiger; raten geht mit jeder Tastatur.",
+    "Wähle Farbe und Pinselgröße; Rückgängig nimmt den letzten Strich zurück, Löschen leert das Papier.",
+    "Tippe eine Vermutung und drücke Enter oder Raten. Auf Bulgarisch tippt eine Tastatur ohne Kyrillisch phonetisch."
+  ],
+  "tips": [
+    "Male zuerst die große Form, dann die Details: Die anderen raten ab den ersten Linien.",
+    "Nutze Farbe: Ein gelber Kreis mit Strahlen sagt schneller Sonne als ein schwarzer.",
+    "Rate oft: Falsche Vermutungen kosten nichts, und du hast zwölf pro Zug.",
+    "Achte auf die Lücken: Sie zeigen, wie viele Buchstaben das Wort hat.",
+    "Ein Hinweis auf knapp heißt: Ein Buchstabe stimmt nicht. Versuch eine andere Form."
+  ],
+  "faq": [
+    {
+      "question": "Ist Malen & Raten kostenlos?",
+      "answer": "Ja. kefche ist kostenlos, ohne Werbung, und als Gast im Raum eines Freundes brauchst du kein Konto."
+    },
+    {
+      "question": "Wie viele Spieler brauche ich?",
+      "answer": "Drei bis zehn, online. Es gibt keine Bots: Malen und Raten ist etwas für Menschen."
+    },
+    {
+      "question": "Wird meine Zeichnung gespeichert?",
+      "answer": "Nein. Deine Striche gehen beim Malen an die anderen und werden nirgends gespeichert; für das Ergebnis zählen nur Wörter und Vermutungen."
+    },
+    {
+      "question": "Kann ich auf dem Handy spielen?",
+      "answer": "Ja. Male mit dem Finger und tippe Vermutungen mit der Tastatur des Handys."
+    },
+    {
+      "question": "In welchen Sprachen kann ich spielen?",
+      "answer": "Vorerst auf Englisch und Bulgarisch, jeweils mit eigenen Wörtern. Weitere Sprachen folgen."
+    }
+  ],
+  "ui": {
+    "scores": "Spieler und Punkte",
+    "points": "Punkte: {n}",
+    "drawingTag": "malt",
+    "guessedTag": "✓ geraten",
+    "turnOf": "Zug {n} von {total}",
+    "wordWas": "Das Wort war {word}. Geraten von: {n}",
+    "chooseWord": "Wähle ein Wort zum Malen:",
+    "choosing": "{name} wählt ein Wort…",
+    "wordsTitle": "Gemalte Wörter",
+    "historyLine": "{name} malte {word} (geraten von: {n})",
+    "yourWord": "Male: {word}",
+    "youGotIt": "Geraten: {word}. Warte auf die anderen.",
+    "guessThis": "{name} malt. Rate das Wort (Buchstaben: {n})",
+    "giveUp": "Wort aufgeben",
+    "giveUpSure": "Aufgeben? Nochmal tippen",
+    "guessLabel": "Deine Vermutung",
+    "guessSend": "Raten",
+    "closeHint": "{guess} ist knapp daneben!",
+    "noGuessesLeft": "Keine Vermutungen mehr in diesem Zug.",
+    "guessesLeft": "Übrige Vermutungen: {n}",
+    "you": "Du",
+    "feedRight": "{name} hat das Wort erraten!",
+    "feedRightWord": "{name} hat es erraten: {guess}",
+    "feedClose": "{name}: {guess} (knapp)",
+    "feedHidden": "{name}: ***",
+    "feedWrong": "{name}: {guess}",
+    "feedTitle": "Vermutungen, neueste zuerst",
+    "canvasDrawing": "Deine Zeichnung",
+    "canvasLabel": "Die Zeichnung (Striche: {n})",
+    "colours": "Farbe",
+    "colourBlack": "Schwarz",
+    "colourGrey": "Grau",
+    "colourRed": "Rot",
+    "colourOrange": "Orange",
+    "colourYellow": "Gelb",
+    "colourGreen": "Grün",
+    "colourBlue": "Blau",
+    "colourPurple": "Lila",
+    "colourBrown": "Braun",
+    "colourWhite": "Weiß",
+    "sizeSmall": "Dünn",
+    "sizeMedium": "Mittel",
+    "sizeLarge": "Dick",
+    "undo": "Rückgängig",
+    "clear": "Löschen",
+    "drawNote": "Keine Buchstaben oder Zahlen in der Zeichnung.",
+    "packOption": "Wörter auf",
+    "packEn": "Englisch",
+    "packBg": "Bulgarisch",
+    "roundsOption": "Runden",
+    "rounds1": "1 Runde",
+    "rounds2": "2 Runden",
+    "rounds3": "3 Runden"
+  },
+  "achievements": {
+    "winner": {
+      "name": "Wie gemalt",
+      "description": "Gewinne {count, plural, one {# Spiel} other {# Spiele}}"
+    },
+    "veteran": {
+      "name": "Skizzenbuch",
+      "description": "Spiele {count, plural, one {# Spiel} other {# Spiele}}"
+    }
+  },
+  "leaderboards": {}
+}

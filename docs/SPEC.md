@@ -579,7 +579,7 @@ Players column = min–max (default in parentheses). "Bots" means bots can fill 
 ### 20.6 Party Games
 | # | id | Name | Players | Kind | Notes |
 |---|---|---|---|---|---|
-| 51 | `draw-guess` | Draw & Guess | 3–10 (6) | realtime | Drawing canvas streamed as compressed strokes; word packs per language; hidden word server-side; guess chat with close-guess hints. |
+| 51 | `draw-guess` | Draw & Guess | 3–10 (6) | turn (on a table) | Drawing strokes relayed by the table, never stored (Phase 13 Q7, ADR-0051); word packs per language; hidden word server-side; guess chat with close-guess hints. |
 | 52 | `mafia` | Mafia | 5–12 (8) | simultaneous | Roles server-side (mafia, doctor, detective, villagers), day/night phases, voting, narrator automation. Bots can fill seats with simple behavior. |
 | 53 | `whos-the-spy` | Who's the Spy | 3–10 (6) | simultaneous | Location packs per language; secret roles server-side. |
 | 54 | `trivia` | Trivia | 1–10 (4) | race | Licensed/original question packs per language with categories and difficulty. |

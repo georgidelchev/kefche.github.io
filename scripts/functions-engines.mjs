@@ -737,6 +737,7 @@ if (process.argv.includes("--fixtures")) {
     war: { battles: 100 },
     categories: { pack: "bg", rounds: 3 },
     "word-builder": { pack: "bg" },
+    "draw-guess": { pack: "en", rounds: 1 },
   };
   /** Turn games that need more than two seats. */
   const turnSeats = {
@@ -756,6 +757,7 @@ if (process.argv.includes("--fixtures")) {
     mafia: 8,
     "word-chain": 3,
     categories: 3,
+    "draw-guess": 4,
   };
   /**
    * Turn games whose words are typed, so legalActions offers only a pass:
@@ -770,6 +772,19 @@ if (process.argv.includes("--fixtures")) {
         if (words.length > 0) return { word: pick(random, words) };
       }
       return { pass: true };
+    },
+    // The drawer chooses; then guessers guess (side actions, as the table
+    // takes them), wrong mostly and sometimes right, and now and then the
+    // drawer's clock runs out.
+    "draw-guess": (state, drawer, random) => {
+      if (state.phase === "choose") return { choose: Math.floor(random() * 3) };
+      if (random() < 0.06) return { end: true };
+      const guessers = [...Array(state.players).keys()].filter(
+        (s) => s !== drawer && !state.found.includes(s),
+      );
+      const guess =
+        random() < 0.3 ? state.word : pick(random, ["apple", "house", "rocket", "tigers"]);
+      return { by: pick(random, guessers), action: { guess, turn: state.turn } };
     },
     // One of the three best plays, mostly, so the game ends with a player out;
     // sometimes a swap or a pass.
@@ -873,11 +888,16 @@ if (process.argv.includes("--fixtures")) {
     let state = engine.initialState(config, seats, seed);
     const moves = [];
     while (moves.length < MAX_ACTIONS && engine.result(state) === null) {
-      const seat = engine.currentSeats(state)[0];
+      const toMove = engine.currentSeats(state)[0];
       const policy = turnPolicies[id];
-      const action = policy
-        ? policy(state, seat, random)
-        : pick(random, engine.legalActions(state, seat));
+      const chosen = policy
+        ? policy(state, toMove, random)
+        : pick(random, engine.legalActions(state, toMove));
+      // A policy may play another seat's side action: { by, action }.
+      const { seat, action } =
+        chosen !== null && typeof chosen === "object" && "by" in chosen
+          ? { seat: chosen.by, action: chosen.action }
+          : { seat: toMove, action: chosen };
       moves.push({ seat, action });
       state = engine.applyAction(state, seat, action);
     }

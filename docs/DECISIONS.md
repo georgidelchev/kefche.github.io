@@ -1070,3 +1070,22 @@ Lobby chat already existed (ADR-0023).
 - **The server carries its own copy:** `words:build` also writes the current files, gzipped and in base64, into `supabase/functions/_shared/lexicons.gen.ts` (about 850 KB). `submit-match` imports it only to replay a word game (`readyLexicons`), checks each file's hash, and keeps the lists for the instance's life. Nothing is fetched and nothing needs configuring. A replay uses the lists of the code that's running, so a result submitted across a deploy that changed a list may go to review.
 
 **Consequences.** A word game downloads its language's list once, a few hundred KB, cached for good. Changing a list is a new file, never an edit. A word that should count (or not) is fixed in the sources or the blocklists, then `pnpm words:build`. The server reads its lists on its first replay of a word game (about 80 ms).
+
+## ADR-0051: A table that relays, and side actions that can't be listed
+
+**Date:** 2026-11-18 · **Status:** Accepted (Phase 13 Q7)
+
+**Context.** Draw & Guess (SPEC §20.6 #51) keeps its word secret, so it plays on a table (ADR-0047). Two things a table couldn't do yet: pass on a stream that mustn't be recorded (the drawing, several messages a second), and take a typed move from a player whose turn it isn't (a guess, from many players at once, without restarting anyone's clock).
+
+**Decision.**
+
+- **Typed side actions:** an engine may say `acceptsSide(state, seat, action)`, as `accepts` does for moves that can't be listed (ADR-0048). Such an action counts as a side action everywhere (`isSideAction`: the table, the host's session, one device, and `submit-match`'s replay): it leaves the clocks alone, and bots and random moves never choose it. The game's own engine caps them (Draw & Guess: 12 guesses a turn), and a table game may raise the table's per-seat budget for them (`sideActions`, 400 for Draw & Guess).
+- **Side actions don't wait for the latest move:** the table no longer refuses one that named an older move count, since several players guess at once. A guess names its turn, so one sent as a turn ended is refused by the engine.
+- **A relay:** in a game the table allows to (`relay: true` in `tables.ts`), the seat to move may send `{"t":"relay","k":<key>,"d":…}` (8 KB at most). The table passes it to every other socket and keeps the latest key's frames (a turn's) in memory only, up to 512 KB, for anyone who joins or comes back. Nothing relayed is stored, replayed or reported. The browser's table session offers it to the renderer as `session.relay` (`send`, and `listen`, which first replays what came before).
+- **Draw & Guess's strokes** are integers on a 1000 × 750 sheet, batched every 100 ms (a new stroke, more points, undo, clear), and checked with a schema before they're drawn.
+
+**Consequences.**
+
+- The drawing is never in the database or the table's storage. A table that sleeps (after about ten seconds without a message) forgets it, so a player who comes back then sees a blank sheet until the next stroke.
+- Relays cost messages, not rows: about ten a second from the drawer while drawing, each one message to the table (1/20 of a request) and one to each player.
+- A guess is a recorded move, like any typed word (Word Chain, Categories): the match keeps it, and an offensive guess (the blocklist) is shown only to its guesser.
