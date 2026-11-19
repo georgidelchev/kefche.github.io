@@ -3732,6 +3732,21 @@ The owner answered "continue", so the recommended answers stand:
     - every aim point scores its own target, and ring edges fall at the regulation radii;
     - in the browser (42/42): keyboard, mouse and touch throws, announcements, the bot's visit, undo, Around the Clock, axe, and 360, 768 and 1280 px in both themes and Arabic (the board stays left to right);
     - the server's replay fixture (Deno 151/151).
+- [x] **Step 4, Archery** (`packages/games/archery`): 1–4 archers, a turn game.
+  - **Rules:** ends of three arrows each (3, 6 or 10 ends) at a 122 cm face of ten rings. The highest total wins, and arrows in the inner ten (X) break ties. Alone, the result is the total.
+  - **Wind:** each end has a crosswind from the seed, up to 6 m/s either way, the same for every archer and shown above the target. It carries an arrow 26 mm per m/s, up to two and a half rings.
+  - **The draw:** hold to draw. The aim sways 130 mm before drawing, settles to 40 mm at full draw (0.8 s), tires from 4 s, and the arrow looses by itself at 9 s. A meter shows drawing, full draw (green) and tired (orange). An arrow is the aim at release, plus the wind and about 13 mm of seeded scatter, so the server's replay matches.
+  - **Controls:**
+    - mouse: the aim follows the pointer; press and hold, then release;
+    - touch: press and drag with the aim above the finger, then lift;
+    - keyboard: arrows aim, hold Space or Enter;
+    - the Draw button draws on one press and looses on the next, for anyone who can't hold;
+    - every arrow is announced.
+  - **Bots** allow for 30%, 70% or all of the wind and miss by 230, 140 or 85 mm. Over 300 matches each they average 5.6, 7.5 and 8.7 points an arrow, and each beat the level below in all 200 of 200 six-end matches.
+  - **Checked:**
+    - the ring edges score 10 to 1, with X inside 30.5 mm and nothing past the face;
+    - in the browser (41/41): keyboard, mouse, button and touch shots, the draw meter, the automatic loose at 9 s, the bot's end, axe, and 360, 768 and 1280 px in both themes and Arabic;
+    - the server's replay fixture (Deno 152/152).
 
 ## Known issues
 

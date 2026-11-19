@@ -739,6 +739,7 @@ if (process.argv.includes("--fixtures")) {
     "word-builder": { pack: "bg" },
     "draw-guess": { pack: "en", rounds: 1 },
     darts: { variant: "301" },
+    archery: { ends: 3 },
   };
   /** Turn games that need more than two seats. */
   const turnSeats = {
@@ -760,12 +761,18 @@ if (process.argv.includes("--fixtures")) {
     categories: 3,
     "draw-guess": 4,
     darts: 3,
+    archery: 3,
   };
   /**
    * Turn games whose words are typed, so legalActions offers only a pass:
    * the fixture plays a dictionary word the engine accepts, mostly.
    */
   const turnPolicies = {
+    // An arrow is any point near the target.
+    archery: (_state, _seat, random) => ({
+      x: Math.round((random() - 0.5) * 1400),
+      y: Math.round((random() - 0.5) * 1400),
+    }),
     // A throw is any point on the board: aim near a random target, or anywhere.
     darts: (state, seat, random) => {
       const [aim] = GAMES.darts.engine.legalActions(state, seat).slice(Math.floor(random() * 21));
