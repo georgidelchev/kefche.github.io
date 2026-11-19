@@ -17,6 +17,7 @@ export * from "./physics";
 export * from "./prng";
 export * from "./protocol";
 export * from "./race-log";
+export * from "./race-relay-protocol";
 export * from "./realtime";
 export * from "./rooms";
 export * from "./search";

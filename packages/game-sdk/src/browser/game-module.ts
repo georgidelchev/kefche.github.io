@@ -98,6 +98,30 @@ export interface TableAccess {
 export interface RaceContext {
   /** The game's engine config for this race (e.g. Sudoku's difficulty), from the room. */
   config: unknown;
+  /**
+   * Frames to and from the other racers (Phase 14, ADR-0055), in a game whose
+   * manifest asks for them (`raceRelay`) on a site with an arena server.
+   */
+  relay?: RaceRelay;
+}
+
+/**
+ * A race's relay: small frames passed between the racers through the arena
+ * server, never stored or checked (ghosts, Falling Blocks' garbage lines).
+ */
+export interface RaceRelay {
+  /** This player's seat in the race (null: watching, and can't send). */
+  readonly seat: number | null;
+  /** Each racer's seat and name, for drawing ghosts. */
+  readonly racers: readonly { seat: number; name: string }[];
+  /**
+   * Sends a frame to the other racers: JSON, at most RACE_RELAY_MAX
+   * characters, and no more than a few a second (RACE_RELAY_RATE closes the
+   * connection). Dropped while disconnected.
+   */
+  send(data: unknown): void;
+  /** Frames from the other racers, as they come, with who sent them. Returns the way to stop. */
+  listen(fn: (seat: number, data: unknown) => void): () => void;
 }
 
 /**

@@ -212,6 +212,12 @@ export interface GameManifest {
    * puzzle in the bank of the config's `pack` (daily_crosswords).
    */
   dailyPuzzle?: "word" | "crossword";
+  /**
+   * A race whose racers pass frames to each other while they play (Phase 14,
+   * ADR-0055): ghosts, or Falling Blocks' garbage lines. Races in rooms then
+   * get `context.race.relay`, on a site with an arena server.
+   */
+  raceRelay?: true;
   achievements: AchievementDef[];
   scoreValidation: ScoreValidationRule;
   tags: string[];

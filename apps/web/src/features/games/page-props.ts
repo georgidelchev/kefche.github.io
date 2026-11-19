@@ -196,6 +196,17 @@ export interface RaceSetup {
   options: GameOptionView[];
   /** "time": solving first wins (Sudoku); "score": the highest score wins. */
   ranking: "score" | "time";
+  /**
+   * The arena server racers pass frames through (ghosts, garbage lines;
+   * Phase 14, ADR-0055), for a game that asks for it (manifest `raceRelay`),
+   * on a site with one. Null otherwise: the race plays without them.
+   */
+  relay: { url: string } | null;
+}
+
+function raceRelayUrl(manifest: GameManifest): { url: string } | null {
+  const url = getArenaUrl();
+  return manifest.raceRelay && url !== null && getSupabaseEnv() !== null ? { url } : null;
 }
 
 export function raceSetup(manifest: GameManifest, ui: Record<string, string>): RaceSetup | null {
@@ -203,6 +214,7 @@ export function raceSetup(manifest: GameManifest, ui: Record<string, string>): R
   return {
     options: gameOptions(manifest, ui),
     ranking: manifest.leaderboards[0]?.metric === "time" ? "time" : "score",
+    relay: raceRelayUrl(manifest),
   };
 }
 

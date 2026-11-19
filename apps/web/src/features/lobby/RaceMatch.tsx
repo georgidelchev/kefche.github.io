@@ -27,10 +27,12 @@ import {
   type Transport,
 } from "@kefche/game-sdk";
 import {
+  connectRaceRelay,
   formatDuration,
   isMuted,
   setMuted as saveMuted,
   type GameInstance,
+  type RaceRelayConnection,
 } from "@kefche/game-sdk/browser";
 import { UserAvatar } from "@kefche/ui/components/avatar";
 import { Button } from "@kefche/ui/components/button";
@@ -346,6 +348,7 @@ export function RaceMatch({
   // after a failed load's retry.
   const mountGame = useEffectEvent(() => {
     let instance: GameInstance | null = null;
+    let relay: RaceRelayConnection | null = null;
     let cancelled = false;
     // Progress goes out at most every PROGRESS_MS while the player plays.
     const queueProgress = () => {
@@ -360,6 +363,24 @@ export function RaceMatch({
       ([engine, loaded]) => {
         if (cancelled) return;
         localRef.current = { engine, state: engine.initialState(config, seed), actions: [] };
+        // Ghosts and garbage lines, for a game that has them (ADR-0055).
+        const relayUrl = game.race.relay?.url;
+        relay = relayUrl
+          ? connectRaceRelay({
+              url: relayUrl,
+              room: roomId,
+              match: seed,
+              token: async () => {
+                const { data } = await supabase.auth.getSession();
+                if (!data.session) throw new Error("signed_out");
+                return data.session.access_token;
+              },
+              racers: match.seatMembers.flatMap((member, seat) =>
+                member === null ? [] : [{ seat, name: match.setup.names[seat] ?? "?" }],
+              ),
+              seat: match.setup.localSeat ?? null,
+            })
+          : null;
         sendProgress(true);
         const stage = stageRef.current;
         if (!loaded || !stage) return;
@@ -374,7 +395,7 @@ export function RaceMatch({
             reducedMotion: window.matchMedia("(prefers-reduced-motion: reduce)").matches,
           },
           storage: gameStorage(game.id),
-          race: { config },
+          race: { config, ...(relay ? { relay } : {}) },
           log: {
             // The room set the config and seed; the race is the one game.
             begin: () => undefined,
@@ -401,6 +422,7 @@ export function RaceMatch({
       pendingRef.current = null;
       const closing = instance;
       queueMicrotask(() => closing?.destroy());
+      relay?.close();
     };
   });
   useEffect(() => {

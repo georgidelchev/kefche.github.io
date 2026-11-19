@@ -3697,6 +3697,26 @@ The owner answered "continue", so the recommended answers stand:
     - resting balls under gravity bounced (gravity added more speed per step than the bounce threshold), so they never slept;
     - balls in a pile woke each other forever: resting balls now stay put until a real hit wakes them, and overlaps are corrected over several passes.
   - **Cost:** a whole break (1,609 steps, 13 s of play) takes 4 to 19 ms to simulate.
+  - Also dropped the manifest's unused `physics: "matter"` field.
+- [x] **Step 2, the race relay** (ADR-0055):
+  - **On the arena server:** `RaceRelay`, one per room's race at `/races/<room>/<match seed>`.
+    - It admits the room's members through `table_entry`; spectators listen only.
+    - It passes each racer's frames (1 KB, 20 a second at most) to the others with their seat, and stores nothing.
+  - **For games:**
+    - `raceRelay: true` in the manifest (races in rooms only, checked at build) gives a race in a room `context.race.relay` (`seat`, `racers`, `send`, `listen`) on a site with an arena server;
+    - `createGhosts` draws the other racers 250 ms behind, between their frames, and drops one silent for 3 s.
+  - **Checked** on the local arena server with four accounts in a Snake race room (16/16):
+    - seats, and the spectator's none;
+    - a frame reaches everyone else with its seat, not the sender, and the spectator can't send;
+    - a frame over 1 KB is dropped;
+    - five a second for 3 s all pass, and a flood closes the sender;
+    - refused: another match, someone not in the room, a bad token, a hello naming another relay, an old version, and no hello in 5 s;
+    - a second tab replaces the first;
+    - the SDK's client sends and listens.
+
+    The ghost helper's interpolation, holding, expiry and stopping were checked too (6/6).
+
+  - **Left to step 8:** races with Falling Blocks' garbage count in their room only. That depends on its race option, so it comes with the game.
 
 ## Known issues
 

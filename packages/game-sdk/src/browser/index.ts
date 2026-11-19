@@ -10,6 +10,7 @@ export * from "./lexicon-loader";
 export * from "./loop";
 export * from "./netcode";
 export * from "./online-session";
+export * from "./race-relay";
 export * from "./shapes";
 export * from "./sound";
 export * from "./stage";

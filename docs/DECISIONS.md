@@ -1157,3 +1157,31 @@ Lobby chat already existed (ADR-0023).
 - **Stacks need more work:** a tall pile under gravity needs about 10 solver passes and 4 substeps to settle (4 passes by default, enough for tables and greens).
 - **Less than Matter.js:** no boxes that turn, no joints, no compound bodies. Games that need them build them from balls and walls, or the kit grows when a game needs it.
 - **No extra download** for these games, and nothing more to credit.
+
+## ADR-0055: A race relay for ghosts and garbage lines
+
+**Date:** 2026-11-19 · **Status:** Accepted (Phase 14 Q4)
+
+**Context.** Bird Hop and Downhill Ski show the other racers as ghosts, and Falling Blocks sends cleared lines to the other racers as garbage (SPEC §20.4, §20.10). Races so far exchange only their progress, at most every 0.5 s, over Supabase Realtime (ADR-0024). Ghosts need about five frames a second from each racer. Supabase bills a broadcast once per receiver, so 8 racers would need 280 messages a second against the project's 100.
+
+**Decision.**
+
+- **A relay per room's race on the arena server:** a Durable Object, `RaceRelay`, at `/races/<room>/<match seed>`.
+  - It admits the room's members with their own access token through `table_entry`, as tables do (ADR-0047). A spectator listens and can't send.
+  - It passes each racer's JSON frames (1 KB at most, 20 a second at most) to everyone else, with the sender's seat.
+  - It keeps nothing (no storage, no record, no report) and sleeps between frames.
+- **Games ask for it** with `raceRelay: true` in the manifest (races played in rooms only). A race in a room then gives the game `context.race.relay` (`seat`, `racers`, `send`, `listen`), on a site with an arena server. Without one, the race plays without ghosts.
+- **`createGhosts`** in `@kefche/game-sdk/browser` turns relayed frames into ghosts: each drawn 250 ms behind, between its two frames around that moment, held at its last, and gone after 3 s of silence.
+- **Nothing relayed is checked:** a racer's own result is still the replay of its own moves (ADR-0024). Falling Blocks' garbage changes a racer's game, and nobody can check which lines a racer really received, so a race with garbage counts in its room only, not on boards (with Falling Blocks, Phase 14 step 8).
+
+**Consequences.**
+
+- **Cost:** each racer's frame is one message to the relay (1/20 of a request); sending is free. A 2-minute race of 8 at five frames a second is about 240 requests.
+- **Checked locally** with real accounts in a race room:
+  - seats and the spectator;
+  - frames to everyone else and not back;
+  - the size and rate limits;
+  - refusals: another match, someone not in the room, a bad token, an old version, no hello;
+  - a second tab taking over;
+  - the SDK's client (16/16).
+- **Frames sent while disconnected are lost.** A ghost's next frame replaces them, but garbage sent then never arrives, which is another reason those races count only in their room.

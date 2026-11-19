@@ -95,6 +95,7 @@ export const gameManifestSchema = z
     contentPacks: z.array(z.string()).optional(),
     lexicons: z.array(z.enum(["all", "common", "blocked"])).optional(),
     dailyPuzzle: z.enum(["word", "crossword"]).optional(),
+    raceRelay: z.literal(true).optional(),
     leaderboards: z.array(
       z.object({
         id: z.string().regex(kebab),
@@ -173,6 +174,10 @@ export const gameManifestSchema = z
       path: ["achievements"],
     },
   )
+  .refine((m) => !m.raceRelay || (m.kind === "race" && m.modes.includes("race")), {
+    message: "raceRelay: only for races played in rooms",
+    path: ["raceRelay"],
+  })
   .refine((m) => !m.bots.supported || m.bots.difficulties.length > 0, {
     message: "bots: list at least one difficulty when bots are supported",
     path: ["bots"],
