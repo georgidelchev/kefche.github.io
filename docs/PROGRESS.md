@@ -3758,6 +3758,22 @@ The owner answered "continue", so the recommended answers stand:
     - in the browser (40/40): a flight alone by keyboard and by touch, the crash, axe, and every layout in both themes and Arabic;
     - a race of two accounts: both reached the relay with their seats, each heard the other about five times a second of flight, the crash was relayed, the standings showed both, and the ghost was drawn with its name;
     - the server's replay fixture, whose pilot aims for the gaps and clears 9 (Deno 153/153).
+- [x] **Step 6, Sky Jumper** (`packages/games/sky-jumper`): 1–8, a race up the same tower.
+  - **Rules:** the jumper bounces by itself on every platform it lands on; the player steers left and right, and the tower's sides wrap. Falling below the view ends the climb, and the score is the height reached. Ticks at 30 a second, and every platform comes from the seed (`platformAt`), so every climb on a seed is the same.
+  - **The tower:** plain platforms; moving ones (from row 30), which slide on a triangle wave of the tick count; crumbly ones (from row 60), good for one bounce; and springs, about 1 in 14. Every other row may be empty, more often higher up, but never two in a row, so the next platform is always within a bounce. Platforms narrow from 12 units to 7.
+  - **Not by colour alone:** moving platforms carry arrows, crumbly ones cracks, and springs a coil.
+  - **Controls:**
+    - keyboard: hold Left and Right (or A and D);
+    - touch and mouse: hold a half of the game;
+    - tilt: "Tilt to steer" on touch devices asks iOS's permission, steers in five levels with a little hysteresis, and turns itself off with a note when permission is refused or no reading comes within 1.5 s.
+
+    Steering changes are the only choices (20 a second at most on average, for tilt). A fall is announced with the height.
+
+  - **Boards and replay:** highest climb (best score). Measured with an autopilot over 30 towers: it climbs about 2,700 units in 3.7 minutes, and a careless one about 1,300. A jumper left alone bounces on the ground and never falls, so a climb alone waits for the player, and a race's clock ends it.
+  - **Checked:**
+    - in the browser (39/39): a climb by keyboard that falls and that the server's replay counts, touch steering, tilt with readings and without a sensor, axe, and every layout in both themes and Arabic;
+    - the server's replay fixture (Deno 154/154).
+  - **Not checked:** tilt on a real phone (Chrome's emulated readings only), including which way a phone turned to landscape tilts.
 
 ## Known issues
 

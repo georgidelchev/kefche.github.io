@@ -201,23 +201,27 @@ if (process.argv.includes("--fixtures")) {
     ).toString("base64")}`
   );
 
-  // Bird Hop's gaps, for its fixture's pilot (the server reads them from the engine).
-  const birdHop = await import(
-    `data:text/javascript;base64,${Buffer.from(
-      (
-        await build({
-          entryPoints: [join(root, "packages/games/bird-hop/engine/index.ts")],
-          bundle: true,
-          format: "esm",
-          platform: "neutral",
-          mainFields: ["module", "main"],
-          target: "es2022",
-          write: false,
-          logLevel: "warning",
-        })
-      ).outputFiles[0]?.text ?? "",
-    ).toString("base64")}`
-  );
+  // Bird Hop's gaps and Sky Jumper's platforms, for their fixtures' pilots
+  // (the server reads them from the engines).
+  const bundled = async (path) =>
+    import(
+      `data:text/javascript;base64,${Buffer.from(
+        (
+          await build({
+            entryPoints: [join(root, path)],
+            bundle: true,
+            format: "esm",
+            platform: "neutral",
+            mainFields: ["module", "main"],
+            target: "es2022",
+            write: false,
+            logLevel: "warning",
+          })
+        ).outputFiles[0]?.text ?? "",
+      ).toString("base64")}`
+    );
+  const skyJumper = await bundled("packages/games/sky-jumper/engine/index.ts");
+  const birdHop = await bundled("packages/games/bird-hop/engine/index.ts");
 
   /** Small seeded PRNG (mulberry32). */
   const rng = (seed) => {
@@ -319,6 +323,29 @@ if (process.argv.includes("--fixtures")) {
         while (gapAt(state.seed, i).x + COLUMN_W < x - 4) i++;
         const low = state.y > gapAt(state.seed, i).bottom - 9 - random() * 3;
         return low && state.vy > 0 ? { type: "hop" } : { type: "tick" };
+      },
+    },
+    // Steers for the highest platform it can still reach, a little off its centre.
+    "sky-jumper": {
+      config: undefined,
+      next: (state) => {
+        const { ROW, across, platformAt } = skyJumper;
+        const apex = state.y + (state.vy > 0 ? (state.vy * state.vy) / 0.22 : 0);
+        let target = null;
+        for (
+          let row = Math.floor(apex / ROW);
+          row >= Math.max(0, Math.floor(state.y / ROW) - 3);
+          row--
+        ) {
+          const p = platformAt(state.seed, row, state.ticks);
+          if (!p || state.broken.includes(row) || p.y > apex - 1) continue;
+          if (state.vy < 0 && p.y > state.y) continue;
+          target = p;
+          break;
+        }
+        const dx = target ? across(target.x + ((target.row % 3) - 1) * 1.5, state.x) : 0;
+        const dir = Math.abs(dx) < 0.8 ? 0 : dx > 0 ? (dx > 3 ? 2 : 1) : dx < -3 ? -2 : -1;
+        return dir !== state.steer ? { type: "steer", dir } : { type: "tick" };
       },
     },
     2048: {
