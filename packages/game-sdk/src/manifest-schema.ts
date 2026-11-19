@@ -91,7 +91,6 @@ export const gameManifestSchema = z
     orientation: z.enum(["any", "portrait", "landscape"]),
     controls: z.array(z.enum(["tap", "drag", "swipe", "joystick", "keyboard", "mouse"])).min(1),
     renderer: z.enum(["dom", "canvas", "pixi"]),
-    physics: z.literal("matter").optional(),
     estimatedMinutes: z.tuple([z.int().positive(), z.int().positive()]),
     contentPacks: z.array(z.string()).optional(),
     lexicons: z.array(z.enum(["all", "common", "blocked"])).optional(),

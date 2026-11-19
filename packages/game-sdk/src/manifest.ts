@@ -194,7 +194,6 @@ export interface GameManifest {
   orientation: "any" | "portrait" | "landscape";
   controls: Control[];
   renderer: "dom" | "canvas" | "pixi";
-  physics?: "matter";
   estimatedMinutes: [number, number];
   /** Locales with content packs (word and party games). */
   contentPacks?: string[];
