@@ -149,13 +149,13 @@ function botsWanted(people, minimum, capacity) {
 
 // packages/game-sdk/src/arena-host.ts
 var ArenaHost = class {
-  constructor(engine79, bots2, options) {
-    this.engine = engine79;
+  constructor(engine80, bots2, options) {
+    this.engine = engine80;
     this.bots = bots2;
     this.options = options;
-    this.world = engine79.createWorld(options.config, options.seed);
+    this.world = engine80.createWorld(options.config, options.seed);
     this.rng = Rng.fromSeed(`${options.seed}:bots`);
-    this.snapshotEvery = Math.max(1, Math.round(engine79.ticksPerSecond / engine79.snapshotsPerSecond));
+    this.snapshotEvery = Math.max(1, Math.round(engine80.ticksPerSecond / engine80.snapshotsPerSecond));
     this.balance();
   }
   engine;
@@ -712,7 +712,7 @@ function lexiconOf(lang, name) {
 }
 
 // packages/game-sdk/src/manifest.ts
-var defineManifest = (manifest79) => manifest79;
+var defineManifest = (manifest80) => manifest80;
 
 // packages/game-sdk/src/race-log.ts
 var RACE_LOG_LIMITS = { dict: 2e3, runs: 3e4 };
@@ -4926,10 +4926,10 @@ function makeLevel(seed, spec) {
   for (let room = 0; room < spec.rooms; room++) {
     const rng = Rng.fromSeed(`${seed}:room:${String(room)}`);
     const floor = carve(spec, rng);
-    const cells = floor.reduce((a, v, i) => v ? [...a, i] : a, []);
-    if (cells.length < spec.boxes * 3 + 4) continue;
+    const cells2 = floor.reduce((a, v, i) => v ? [...a, i] : a, []);
+    if (cells2.length < spec.boxes * 3 + 4) continue;
     const w = spec.inner + 2;
-    const free = cells.filter((x) => {
+    const free = cells2.filter((x) => {
       const up = floor[x - w] ?? 0;
       const down = floor[x + w] ?? 0;
       const left = floor[x - 1] ?? 0;
@@ -8187,25 +8187,25 @@ var engine12 = {
   },
   applyAction(state, seat, action) {
     if (state.over || seat !== state.turn || !Array.isArray(action.path)) return state;
-    const move3 = movesFor(state, seat).find((m) => samePath(m.path, action.path));
-    if (!move3) return state;
+    const move4 = movesFor(state, seat).find((m) => samePath(m.path, action.path));
+    if (!move4) return state;
     const { size } = state;
     const board = state.board.slice();
-    const from = move3.path[0] ?? 0;
-    const to = move3.path.at(-1) ?? from;
+    const from = move4.path[0] ?? 0;
+    const to = move4.path.at(-1) ?? from;
     let piece = board[from] ?? EMPTY;
     const wasMan = !isKing(piece);
     board[from] = EMPTY;
-    for (const square2 of move3.captures) board[square2] = EMPTY;
-    const crossed = state.variant === "russian" ? move3.path.slice(1) : [to];
+    for (const square2 of move4.captures) board[square2] = EMPTY;
+    const crossed = state.variant === "russian" ? move4.path.slice(1) : [to];
     if (crossed.some((sq) => Math.floor(sq / size) === farRow(seat, size))) piece |= 1;
     board[to] = piece;
     const other5 = 1 - seat;
-    const irreversible = move3.captures.length > 0 || wasMan;
+    const irreversible = move4.captures.length > 0 || wasMan;
     const quiet = irreversible ? 0 : state.quiet + 1;
     const key2 = positionKey(board, other5);
     const seen = irreversible ? [key2] : [...state.seen, key2];
-    const base = { ...state, board, turn: other5, moves: state.moves + 1, last: move3, quiet, seen };
+    const base = { ...state, board, turn: other5, moves: state.moves + 1, last: move4, quiet, seen };
     if (movesFor({ board, size, variant: state.variant }, other5).length === 0) {
       return { ...base, over: true, winner: seat };
     }
@@ -8284,8 +8284,8 @@ var manifest12 = defineManifest({
 function rootNode(comment) {
   return comment !== null ? { comment, variations: [] } : { variations: [] };
 }
-function node(move3, suffix, nag, comment, variations) {
-  const node2 = { move: move3, variations };
+function node(move4, suffix, nag, comment, variations) {
+  const node2 = { move: move4, variations };
   if (suffix) {
     node2.suffix = suffix;
   }
@@ -10386,10 +10386,10 @@ function validateFen(fen) {
   }
   return { ok: true };
 }
-function getDisambiguator(move3, moves) {
-  const from = move3.from;
-  const to = move3.to;
-  const piece = move3.piece;
+function getDisambiguator(move4, moves) {
+  const from = move4.from;
+  const to = move4.to;
+  const piece = move4.piece;
   let ambiguities = 0;
   let sameRank = 0;
   let sameFile = 0;
@@ -10459,8 +10459,8 @@ function inferPieceType(san) {
   }
   return pieceType;
 }
-function strippedSan(move3) {
-  return move3.replace(/=/, "").replace(/[+#]?[?!]*$/, "");
+function strippedSan(move4) {
+  return move4.replace(/=/, "").replace(/[+#]?[?!]*$/, "");
 }
 var Chess = class {
   _board = new Array(128);
@@ -10942,9 +10942,9 @@ var Chess = class {
   moves({ verbose = false, square: square2 = void 0, piece = void 0 } = {}) {
     const moves = this._moves({ square: square2, piece });
     if (verbose) {
-      return moves.map((move3) => new Move(this, move3));
+      return moves.map((move4) => new Move(this, move4));
     } else {
-      return moves.map((move3) => this._moveToSan(move3, moves));
+      return moves.map((move4) => this._moveToSan(move4, moves));
     }
   }
   _moves({ legal = true, piece = void 0, square: square2 = void 0 } = {}) {
@@ -11050,26 +11050,26 @@ var Chess = class {
     }
     return legalMoves;
   }
-  move(move3, { strict: strict2 = false } = {}) {
+  move(move4, { strict: strict2 = false } = {}) {
     let moveObj = null;
-    if (typeof move3 === "string") {
-      moveObj = this._moveFromSan(move3, strict2);
-    } else if (move3 === null) {
+    if (typeof move4 === "string") {
+      moveObj = this._moveFromSan(move4, strict2);
+    } else if (move4 === null) {
       moveObj = this._moveFromSan(SAN_NULLMOVE, strict2);
-    } else if (typeof move3 === "object") {
+    } else if (typeof move4 === "object") {
       const moves = this._moves();
       for (let i = 0, len = moves.length; i < len; i++) {
-        if (move3.from === algebraic(moves[i].from) && move3.to === algebraic(moves[i].to) && (!("promotion" in moves[i]) || move3.promotion === moves[i].promotion)) {
+        if (move4.from === algebraic(moves[i].from) && move4.to === algebraic(moves[i].to) && (!("promotion" in moves[i]) || move4.promotion === moves[i].promotion)) {
           moveObj = moves[i];
           break;
         }
       }
     }
     if (!moveObj) {
-      if (typeof move3 === "string") {
-        throw new Error(`Invalid move: ${move3}`);
+      if (typeof move4 === "string") {
+        throw new Error(`Invalid move: ${move4}`);
       } else {
-        throw new Error(`Invalid move: ${JSON.stringify(move3)}`);
+        throw new Error(`Invalid move: ${JSON.stringify(move4)}`);
       }
     }
     if (this.isCheck() && moveObj.flags & BITS.NULL_MOVE) {
@@ -11080,9 +11080,9 @@ var Chess = class {
     this._incPositionCount();
     return prettyMove;
   }
-  _push(move3) {
+  _push(move4) {
     this._history.push({
-      move: move3,
+      move: move4,
       kings: { b: this._kings.b, w: this._kings.w },
       turn: this._turn,
       castling: { b: this._castling.b, w: this._castling.w },
@@ -11097,11 +11097,11 @@ var Chess = class {
     delete this._board[from];
     this._hash ^= this._pieceKey(to);
   }
-  _makeMove(move3) {
+  _makeMove(move4) {
     const us = this._turn;
     const them = swapColor(us);
-    this._push(move3);
-    if (move3.flags & BITS.NULL_MOVE) {
+    this._push(move4);
+    if (move4.flags & BITS.NULL_MOVE) {
       if (us === BLACK) {
         this._moveNumber++;
       }
@@ -11112,37 +11112,37 @@ var Chess = class {
     }
     this._hash ^= this._epKey();
     this._hash ^= this._castlingKey();
-    if (move3.captured) {
-      this._hash ^= this._pieceKey(move3.to);
+    if (move4.captured) {
+      this._hash ^= this._pieceKey(move4.to);
     }
-    this._movePiece(move3.from, move3.to);
-    if (move3.flags & BITS.EP_CAPTURE) {
+    this._movePiece(move4.from, move4.to);
+    if (move4.flags & BITS.EP_CAPTURE) {
       if (this._turn === BLACK) {
-        this._clear(move3.to - 16);
+        this._clear(move4.to - 16);
       } else {
-        this._clear(move3.to + 16);
+        this._clear(move4.to + 16);
       }
     }
-    if (move3.promotion) {
-      this._clear(move3.to);
-      this._set(move3.to, { type: move3.promotion, color: us });
+    if (move4.promotion) {
+      this._clear(move4.to);
+      this._set(move4.to, { type: move4.promotion, color: us });
     }
-    if (this._board[move3.to].type === KING2) {
-      this._kings[us] = move3.to;
-      if (move3.flags & BITS.KSIDE_CASTLE) {
-        const castlingTo = move3.to - 1;
-        const castlingFrom = move3.to + 1;
+    if (this._board[move4.to].type === KING2) {
+      this._kings[us] = move4.to;
+      if (move4.flags & BITS.KSIDE_CASTLE) {
+        const castlingTo = move4.to - 1;
+        const castlingFrom = move4.to + 1;
         this._movePiece(castlingFrom, castlingTo);
-      } else if (move3.flags & BITS.QSIDE_CASTLE) {
-        const castlingTo = move3.to + 1;
-        const castlingFrom = move3.to - 2;
+      } else if (move4.flags & BITS.QSIDE_CASTLE) {
+        const castlingTo = move4.to + 1;
+        const castlingFrom = move4.to - 2;
         this._movePiece(castlingFrom, castlingTo);
       }
       this._castling[us] = 0;
     }
     if (this._castling[us]) {
       for (let i = 0, len = ROOKS[us].length; i < len; i++) {
-        if (move3.from === ROOKS[us][i].square && this._castling[us] & ROOKS[us][i].flag) {
+        if (move4.from === ROOKS[us][i].square && this._castling[us] & ROOKS[us][i].flag) {
           this._castling[us] ^= ROOKS[us][i].flag;
           break;
         }
@@ -11150,21 +11150,21 @@ var Chess = class {
     }
     if (this._castling[them]) {
       for (let i = 0, len = ROOKS[them].length; i < len; i++) {
-        if (move3.to === ROOKS[them][i].square && this._castling[them] & ROOKS[them][i].flag) {
+        if (move4.to === ROOKS[them][i].square && this._castling[them] & ROOKS[them][i].flag) {
           this._castling[them] ^= ROOKS[them][i].flag;
           break;
         }
       }
     }
     this._hash ^= this._castlingKey();
-    if (move3.flags & BITS.BIG_PAWN) {
+    if (move4.flags & BITS.BIG_PAWN) {
       let epSquare;
       if (us === BLACK) {
-        epSquare = move3.to - 16;
+        epSquare = move4.to - 16;
       } else {
-        epSquare = move3.to + 16;
+        epSquare = move4.to + 16;
       }
-      if (!(move3.to - 1 & 136) && this._board[move3.to - 1]?.type === PAWN && this._board[move3.to - 1]?.color === them || !(move3.to + 1 & 136) && this._board[move3.to + 1]?.type === PAWN && this._board[move3.to + 1]?.color === them) {
+      if (!(move4.to - 1 & 136) && this._board[move4.to - 1]?.type === PAWN && this._board[move4.to - 1]?.color === them || !(move4.to + 1 & 136) && this._board[move4.to + 1]?.type === PAWN && this._board[move4.to + 1]?.color === them) {
         this._epSquare = epSquare;
         this._hash ^= this._epKey();
       } else {
@@ -11173,9 +11173,9 @@ var Chess = class {
     } else {
       this._epSquare = EMPTY2;
     }
-    if (move3.piece === PAWN) {
+    if (move4.piece === PAWN) {
       this._halfMoves = 0;
-    } else if (move3.flags & (BITS.CAPTURE | BITS.EP_CAPTURE)) {
+    } else if (move4.flags & (BITS.CAPTURE | BITS.EP_CAPTURE)) {
       this._halfMoves = 0;
     } else {
       this._halfMoves++;
@@ -11188,9 +11188,9 @@ var Chess = class {
   }
   undo() {
     const hash = this._hash;
-    const move3 = this._undoMove();
-    if (move3) {
-      const prettyMove = new Move(this, move3);
+    const move4 = this._undoMove();
+    if (move4) {
+      const prettyMove = new Move(this, move4);
       this._decPositionCount(hash);
       return prettyMove;
     }
@@ -11203,7 +11203,7 @@ var Chess = class {
     }
     this._hash ^= this._epKey();
     this._hash ^= this._castlingKey();
-    const move3 = old.move;
+    const move4 = old.move;
     this._kings = old.kings;
     this._turn = old.turn;
     this._castling = old.castling;
@@ -11215,39 +11215,39 @@ var Chess = class {
     this._hash ^= SIDE_KEY;
     const us = this._turn;
     const them = swapColor(us);
-    if (move3.flags & BITS.NULL_MOVE) {
-      return move3;
+    if (move4.flags & BITS.NULL_MOVE) {
+      return move4;
     }
-    this._movePiece(move3.to, move3.from);
-    if (move3.piece) {
-      this._clear(move3.from);
-      this._set(move3.from, { type: move3.piece, color: us });
+    this._movePiece(move4.to, move4.from);
+    if (move4.piece) {
+      this._clear(move4.from);
+      this._set(move4.from, { type: move4.piece, color: us });
     }
-    if (move3.captured) {
-      if (move3.flags & BITS.EP_CAPTURE) {
+    if (move4.captured) {
+      if (move4.flags & BITS.EP_CAPTURE) {
         let index;
         if (us === BLACK) {
-          index = move3.to - 16;
+          index = move4.to - 16;
         } else {
-          index = move3.to + 16;
+          index = move4.to + 16;
         }
         this._set(index, { type: PAWN, color: them });
       } else {
-        this._set(move3.to, { type: move3.captured, color: them });
+        this._set(move4.to, { type: move4.captured, color: them });
       }
     }
-    if (move3.flags & (BITS.KSIDE_CASTLE | BITS.QSIDE_CASTLE)) {
+    if (move4.flags & (BITS.KSIDE_CASTLE | BITS.QSIDE_CASTLE)) {
       let castlingTo, castlingFrom;
-      if (move3.flags & BITS.KSIDE_CASTLE) {
-        castlingTo = move3.to + 1;
-        castlingFrom = move3.to - 1;
+      if (move4.flags & BITS.KSIDE_CASTLE) {
+        castlingTo = move4.to + 1;
+        castlingFrom = move4.to - 1;
       } else {
-        castlingTo = move3.to - 2;
-        castlingFrom = move3.to + 1;
+        castlingTo = move4.to - 2;
+        castlingFrom = move4.to + 1;
       }
       this._movePiece(castlingFrom, castlingTo);
     }
-    return move3;
+    return move4;
   }
   pgn({ newline = "\n", maxWidth = 0 } = {}) {
     const result46 = [];
@@ -11280,21 +11280,21 @@ var Chess = class {
     }
     while (reversedHistory.length > 0) {
       moveString = appendComment(moveString);
-      const move3 = reversedHistory.pop();
-      if (!move3) {
+      const move4 = reversedHistory.pop();
+      if (!move4) {
         break;
       }
-      if (!this._history.length && move3.color === "b") {
+      if (!this._history.length && move4.color === "b") {
         const prefix = `${this._moveNumber}. ...`;
         moveString = moveString ? `${moveString} ${prefix}` : prefix;
-      } else if (move3.color === "w") {
+      } else if (move4.color === "w") {
         if (moveString.length) {
           moves.push(moveString);
         }
         moveString = this._moveNumber + ".";
       }
-      moveString = moveString + " " + this._moveToSan(move3, this._moves({ legal: true }));
-      this._makeMove(move3);
+      moveString = moveString + " " + this._moveToSan(move4, this._moves({ legal: true }));
+      this._makeMove(move4);
     }
     if (moveString.length) {
       moves.push(appendComment(moveString));
@@ -11310,8 +11310,8 @@ var Chess = class {
       }
       return false;
     };
-    const wrapComment = function(width, move3) {
-      for (const token of move3.split(" ")) {
+    const wrapComment = function(width, move4) {
+      for (const token of move4.split(" ")) {
         if (!token) {
           continue;
         }
@@ -11417,11 +11417,11 @@ var Chess = class {
     let node2 = parsedPgn.root;
     while (node2) {
       if (node2.move) {
-        const move3 = this._moveFromSan(node2.move, strict2);
-        if (move3 == null) {
+        const move4 = this._moveFromSan(node2.move, strict2);
+        if (move4 == null) {
           throw new Error(`Invalid move in PGN: ${node2.move}`);
         } else {
-          this._makeMove(move3);
+          this._makeMove(move4);
           this._incPositionCount();
         }
       }
@@ -11446,31 +11446,31 @@ var Chess = class {
    * 4. ... Nge7 is overly disambiguated because the knight on c6 is pinned
    * 4. ... Ne7 is technically the valid SAN
    */
-  _moveToSan(move3, moves) {
+  _moveToSan(move4, moves) {
     let output = "";
-    if (move3.flags & BITS.KSIDE_CASTLE) {
+    if (move4.flags & BITS.KSIDE_CASTLE) {
       output = "O-O";
-    } else if (move3.flags & BITS.QSIDE_CASTLE) {
+    } else if (move4.flags & BITS.QSIDE_CASTLE) {
       output = "O-O-O";
-    } else if (move3.flags & BITS.NULL_MOVE) {
+    } else if (move4.flags & BITS.NULL_MOVE) {
       return SAN_NULLMOVE;
     } else {
-      if (move3.piece !== PAWN) {
-        const disambiguator = getDisambiguator(move3, moves);
-        output += move3.piece.toUpperCase() + disambiguator;
+      if (move4.piece !== PAWN) {
+        const disambiguator = getDisambiguator(move4, moves);
+        output += move4.piece.toUpperCase() + disambiguator;
       }
-      if (move3.flags & (BITS.CAPTURE | BITS.EP_CAPTURE)) {
-        if (move3.piece === PAWN) {
-          output += algebraic(move3.from)[0];
+      if (move4.flags & (BITS.CAPTURE | BITS.EP_CAPTURE)) {
+        if (move4.piece === PAWN) {
+          output += algebraic(move4.from)[0];
         }
         output += "x";
       }
-      output += algebraic(move3.to);
-      if (move3.promotion) {
-        output += "=" + move3.promotion.toUpperCase();
+      output += algebraic(move4.to);
+      if (move4.promotion) {
+        output += "=" + move4.promotion.toUpperCase();
       }
     }
-    this._makeMove(move3);
+    this._makeMove(move4);
     if (this.isCheck()) {
       if (this.isCheckmate()) {
         output += "#";
@@ -11482,8 +11482,8 @@ var Chess = class {
     return output;
   }
   // convert a move from Standard Algebraic Notation (SAN) to 0x88 coordinates
-  _moveFromSan(move3, strict2 = false) {
-    let cleanMove = strippedSan(move3);
+  _moveFromSan(move4, strict2 = false) {
+    let cleanMove = strippedSan(move4);
     if (!strict2) {
       if (cleanMove === "0-0") {
         cleanMove = "O-O";
@@ -11647,16 +11647,16 @@ var Chess = class {
       reversedHistory.push(this._undoMove());
     }
     while (true) {
-      const move3 = reversedHistory.pop();
-      if (!move3) {
+      const move4 = reversedHistory.pop();
+      if (!move4) {
         break;
       }
       if (verbose) {
-        moveHistory.push(new Move(this, move3));
+        moveHistory.push(new Move(this, move4));
       } else {
-        moveHistory.push(this._moveToSan(move3, this._moves()));
+        moveHistory.push(this._moveToSan(move4, this._moves()));
       }
-      this._makeMove(move3);
+      this._makeMove(move4);
     }
     return moveHistory;
   }
@@ -11691,11 +11691,11 @@ var Chess = class {
     }
     copyComment(this.fen());
     while (true) {
-      const move3 = reversedHistory.pop();
-      if (!move3) {
+      const move4 = reversedHistory.pop();
+      if (!move4) {
         break;
       }
-      this._makeMove(move3);
+      this._makeMove(move4);
       copyComment(this.fen());
     }
     this._comments = currentComments;
@@ -11767,7 +11767,7 @@ var START_FEN = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1";
 var seatOf2 = (color) => color === "w" ? 0 : 1;
 var turnOf = (state) => state.fen.split(" ")[1] === "b" ? 1 : 0;
 var other2 = (seat) => 1 - seat;
-var uciOf = (move3) => `${move3.from}${move3.to}${move3.promotion ?? ""}`;
+var uciOf = (move4) => `${move4.from}${move4.to}${move4.promotion ?? ""}`;
 function play2(chess, uci) {
   const from = uci.slice(0, 2);
   const to = uci.slice(2, 4);
@@ -11852,13 +11852,13 @@ var engine13 = {
       case "move": {
         if (seat !== turnOf(state)) return state;
         const chess = boardOf(state);
-        const move3 = play2(chess, action.uci);
-        if (!move3) return state;
+        const move4 = play2(chess, action.uci);
+        if (!move4) return state;
         boards.delete(state);
         return withBoard(
           {
             ...state,
-            moves: [...state.moves, uciOf(move3)],
+            moves: [...state.moves, uciOf(move4)],
             fen: chess.fen(),
             // Moving answers the other side's offer with a no; a takeback request lapses.
             drawOffer: state.drawOffer === seat ? seat : null,
@@ -19002,6 +19002,373 @@ var manifest24 = defineManifest({
   tags: ["cards", "classic", "party", "multiplayer"]
 });
 
+// packages/games/falling-blocks/engine/index.ts
+var COLS = 10;
+var ROWS = 22;
+var HIDDEN5 = 2;
+var TICKS_PER_SECOND3 = 30;
+var TICK_MS3 = 1e3 / TICKS_PER_SECOND3;
+var LOCK_TICKS = 15;
+var LOCK_RESETS = 15;
+var DAS = 5;
+var ARR = 1;
+var GRAVITY3 = [30, 26, 22, 18, 15, 12, 10, 8, 6, 5, 4, 4, 3, 3, 3, 2, 2, 2, 2, 1];
+var MAX_LEVEL = 20;
+var CLEAR_POINTS = [0, 100, 300, 500, 800];
+var ATTACK = [0, 0, 1, 2, 4];
+var MAX_PENDING = 20;
+var MAX_RISE = 8;
+var GARBAGE = 8;
+var SHAPES = {
+  1: {
+    size: 4,
+    cells: [
+      [0, 1],
+      [1, 1],
+      [2, 1],
+      [3, 1]
+    ]
+  },
+  // a bar
+  2: {
+    size: 2,
+    cells: [
+      [0, 0],
+      [1, 0],
+      [0, 1],
+      [1, 1]
+    ]
+  },
+  // a square
+  3: {
+    size: 3,
+    cells: [
+      [1, 0],
+      [0, 1],
+      [1, 1],
+      [2, 1]
+    ]
+  },
+  // a tee
+  4: {
+    size: 3,
+    cells: [
+      [1, 0],
+      [2, 0],
+      [0, 1],
+      [1, 1]
+    ]
+  },
+  // a step up
+  5: {
+    size: 3,
+    cells: [
+      [0, 0],
+      [1, 0],
+      [1, 1],
+      [2, 1]
+    ]
+  },
+  // a step down
+  6: {
+    size: 3,
+    cells: [
+      [0, 0],
+      [0, 1],
+      [1, 1],
+      [2, 1]
+    ]
+  },
+  // a hook left
+  7: {
+    size: 3,
+    cells: [
+      [2, 0],
+      [0, 1],
+      [1, 1],
+      [2, 1]
+    ]
+  }
+  // a hook right
+};
+var KICKS = [
+  [0, 0],
+  [-1, 0],
+  [1, 0],
+  [0, -1],
+  [-2, 0],
+  [2, 0],
+  [-1, -1],
+  [1, -1]
+];
+function cells(piece) {
+  const { size, cells: base } = SHAPES[piece.kind];
+  return base.map(([cx, cy]) => {
+    let x = cx;
+    let y = cy;
+    for (let r = 0; r < piece.rot; r++) [x, y] = [size - 1 - y, x];
+    return [piece.x + x, piece.y + y];
+  });
+}
+var fits2 = (board, piece) => cells(piece).every(
+  ([x, y]) => x >= 0 && x < COLS && y >= 0 && y < ROWS && board[y * COLS + x] === 0
+);
+function bag(seed, n) {
+  const order = [1, 2, 3, 4, 5, 6, 7];
+  let rng = seedRng(`${seed}:bag:${String(n)}`);
+  for (let i = order.length - 1; i > 0; i--) {
+    const [r, next4] = rngNext(rng);
+    rng = next4;
+    const j = Math.floor(r * (i + 1));
+    const here = order[i];
+    const there = order[j];
+    if (here !== void 0 && there !== void 0) {
+      order[i] = there;
+      order[j] = here;
+    }
+  }
+  return order;
+}
+var pieceAt = (seed, index) => bag(seed, Math.floor(index / 7))[index % 7] ?? 1;
+var spawnAt = (kind) => ({
+  kind,
+  rot: 0,
+  x: kind === 2 ? 4 : 3,
+  y: HIDDEN5 - 1
+});
+function landing(board, piece) {
+  let at = piece;
+  for (; ; ) {
+    const below = { ...at, y: at.y + 1 };
+    if (!fits2(board, below)) return at;
+    at = below;
+  }
+}
+var gravityTicks = (level) => GRAVITY3[Math.min(level, GRAVITY3.length) - 1] ?? 1;
+function spawn2(state, kind) {
+  const next4 = kind ?? pieceAt(state.seed, state.drawn);
+  const piece = spawnAt(next4);
+  const drawn = kind === void 0 ? state.drawn + 1 : state.drawn;
+  if (!fits2(state.board, piece)) return { ...state, piece: null, drawn, over: true };
+  return { ...state, piece, drawn, fall: 0, resting: 0, resets: 0 };
+}
+function rise(board, holes) {
+  const rows = holes.length;
+  const topped = board.slice(0, rows * COLS).some((c) => c !== 0);
+  const next4 = board.slice(rows * COLS);
+  for (const hole of holes) {
+    for (let x = 0; x < COLS; x++) next4.push(x === hole ? 0 : GARBAGE);
+  }
+  return { board: next4, topped };
+}
+function lock(state) {
+  const { piece } = state;
+  if (!piece) return state;
+  const board = [...state.board];
+  for (const [x, y] of cells(piece)) board[y * COLS + x] = piece.kind;
+  if (cells(piece).every(([, y]) => y < HIDDEN5)) {
+    return { ...state, board, piece: null, over: true, cleared: 0 };
+  }
+  const kept = [];
+  let cleared2 = 0;
+  for (let y = 0; y < ROWS; y++) {
+    const row2 = board.slice(y * COLS, (y + 1) * COLS);
+    if (row2.every((c) => c !== 0)) cleared2++;
+    else kept.push(...row2);
+  }
+  let next4 = [...new Array(cleared2 * COLS).fill(0), ...kept];
+  const lines = state.lines + cleared2;
+  const level = Math.min(MAX_LEVEL, 1 + Math.floor(lines / 10));
+  let pending = state.pending;
+  let attack = ATTACK[cleared2] ?? 0;
+  if (attack > 0 && pending.length > 0) {
+    const cancel = Math.min(attack, pending.length);
+    pending = pending.slice(cancel);
+    attack -= cancel;
+  }
+  let topped = false;
+  if (cleared2 === 0 && pending.length > 0) {
+    const rising = pending.slice(0, MAX_RISE);
+    pending = pending.slice(rising.length);
+    ({ board: next4, topped } = rise(next4, rising));
+  }
+  const after = {
+    ...state,
+    board: next4,
+    piece: null,
+    held: false,
+    score: state.score + (CLEAR_POINTS[cleared2] ?? 0) * state.level,
+    lines,
+    level,
+    pending,
+    sent: state.sent + attack,
+    cleared: cleared2
+  };
+  return topped ? { ...after, over: true } : spawn2(after);
+}
+function move(state, piece) {
+  if (!state.piece || !fits2(state.board, piece)) return state;
+  const grounded = !fits2(state.board, { ...piece, y: piece.y + 1 });
+  const reset = state.resting > 0 && state.resets < LOCK_RESETS;
+  return {
+    ...state,
+    piece,
+    resting: grounded && !reset ? state.resting : 0,
+    resets: reset ? state.resets + 1 : state.resets
+  };
+}
+var sideways = (state, dir2) => state.piece ? move(state, { ...state.piece, x: state.piece.x + dir2 }) : state;
+var engine25 = {
+  initialState: (config, seed) => spawn2({
+    seed,
+    garbage: config?.garbage === true,
+    ticks: 0,
+    board: new Array(COLS * ROWS).fill(0),
+    piece: null,
+    hold: null,
+    held: false,
+    drawn: 0,
+    shift: 0,
+    shiftTicks: 0,
+    soft: false,
+    fall: 0,
+    resting: 0,
+    resets: 0,
+    score: 0,
+    lines: 0,
+    level: 1,
+    pending: [],
+    sent: 0,
+    cleared: 0,
+    over: false
+  }),
+  actionMs: (_state, action) => action.type === "tick" ? TICK_MS3 : 0,
+  apply(state, action) {
+    if (state.over) return state;
+    const piece = state.piece;
+    switch (action.type) {
+      case "shift": {
+        const dir2 = action.dir;
+        if (dir2 !== -1 && dir2 !== 0 && dir2 !== 1 || dir2 === state.shift) return state;
+        const turned = { ...state, shift: dir2, shiftTicks: 0 };
+        return dir2 === 0 ? turned : sideways(turned, dir2);
+      }
+      case "soft": {
+        const on = action.on;
+        return typeof on !== "boolean" || on === state.soft ? state : { ...state, soft: on, fall: 0 };
+      }
+      case "rotate": {
+        const dir2 = action.dir;
+        if (!piece || dir2 !== 1 && dir2 !== -1 || piece.kind === 2) return state;
+        const rot = (piece.rot + dir2 + 4) % 4;
+        for (const [dx, dy] of KICKS) {
+          const turned = { ...piece, rot, x: piece.x + dx, y: piece.y + dy };
+          if (fits2(state.board, turned)) return move(state, turned);
+        }
+        return state;
+      }
+      case "drop": {
+        if (!piece) return state;
+        const landed = landing(state.board, piece);
+        return lock({ ...state, piece: landed, score: state.score + 2 * (landed.y - piece.y) });
+      }
+      case "hold": {
+        if (!piece || state.held) return state;
+        const swapped = state.hold === null ? spawn2(state) : spawn2(state, state.hold);
+        return { ...swapped, hold: piece.kind, held: true };
+      }
+      case "garbage": {
+        const { lines, hole } = action;
+        if (!state.garbage || typeof lines !== "number" || typeof hole !== "number" || !Number.isInteger(lines) || !Number.isInteger(hole) || lines < 1 || lines > 4 || hole < 0 || hole >= COLS) {
+          return state;
+        }
+        const room = MAX_PENDING - state.pending.length;
+        if (room <= 0) return state;
+        return {
+          ...state,
+          pending: [...state.pending, ...new Array(Math.min(lines, room)).fill(hole)]
+        };
+      }
+      case "tick":
+        break;
+      default:
+        return state;
+    }
+    let next4 = { ...state, ticks: state.ticks + 1, cleared: 0 };
+    if (next4.shift !== 0) {
+      const held = next4.shiftTicks + 1;
+      next4 = { ...next4, shiftTicks: held };
+      if (held >= DAS && (held - DAS) % ARR === 0) next4 = sideways(next4, next4.shift);
+    }
+    const current = next4.piece;
+    if (!current) return next4;
+    const below = { ...current, y: current.y + 1 };
+    if (fits2(next4.board, below)) {
+      const fall = next4.fall + 1;
+      if (next4.soft || fall >= gravityTicks(next4.level)) {
+        return {
+          ...next4,
+          piece: below,
+          fall: 0,
+          resting: 0,
+          score: next4.score + (next4.soft ? 1 : 0)
+        };
+      }
+      return { ...next4, fall };
+    }
+    const resting = next4.resting + 1;
+    return resting >= LOCK_TICKS ? lock(next4) : { ...next4, resting };
+  },
+  // Shown to the other racers: rows cleared, out of a long game.
+  progress: (state) => Math.min(1, state.lines / 150),
+  result: (state) => state.over ? { score: state.score, completed: false } : null,
+  score: (state) => state.score
+};
+
+// packages/games/falling-blocks/manifest.ts
+var manifest25 = defineManifest({
+  id: "falling-blocks",
+  version: 1,
+  category: "arcade",
+  kind: "race",
+  players: { min: 1, max: 8, default: 1 },
+  modes: ["solo", "race", "online-private", "online-public", "quick-match"],
+  bots: { supported: false, difficulties: [], canFillSeats: false },
+  options: [
+    {
+      key: "garbage",
+      label: "garbageOption",
+      values: [
+        { value: false, label: "garbageOff" },
+        { value: true, label: "garbageOn" }
+      ],
+      solo: false
+    }
+  ],
+  // A race's time limit (the first is the default); a game alone has none.
+  timers: [
+    { kind: "countdown", seconds: 180 },
+    { kind: "countdown", seconds: 120 },
+    { kind: "countdown", seconds: 300 }
+  ],
+  raceRelay: true,
+  rated: false,
+  hiddenInformation: false,
+  orientation: "portrait",
+  controls: ["tap", "keyboard", "mouse"],
+  renderer: "canvas",
+  estimatedMinutes: [2, 10],
+  leaderboards: [{ id: "best-score", metric: "score", order: "desc" }],
+  achievements: [
+    { id: "stacker", icon: "trophy", metric: "bestScore", tiers: [1e4, 5e4, 2e5] },
+    { id: "regular-stacker", icon: "repeat", metric: "played", tiers: [10, 50, 200] }
+  ],
+  // Ticks are the clock; moves, turns, drops and holds are the choices
+  // (holding a direction or soft drop is one choice the engine repeats).
+  scoreValidation: { kind: "replay", maxActionsPerSecond: 12 },
+  tags: ["puzzle", "single-player", "classic", "original"]
+});
+
 // packages/games/fifteen/engine/index.ts
 var SIZES2 = [4, 3, 5];
 var configFrom9 = (raw) => {
@@ -19025,7 +19392,7 @@ function slide2(tiles, size, cell) {
   out[cell] = 0;
   return out;
 }
-var engine25 = {
+var engine26 = {
   initialState(config, seed) {
     const { size } = configFrom9(config);
     const n = size * size;
@@ -19057,7 +19424,7 @@ var engine25 = {
 };
 
 // packages/games/fifteen/manifest.ts
-var manifest25 = defineManifest({
+var manifest26 = defineManifest({
   id: "fifteen",
   version: 1,
   category: "logic",
@@ -19193,14 +19560,14 @@ var rulesFor = (raw) => ({
   line: 5,
   exact: configFrom10(raw).exactFive
 });
-var engine26 = lineEngine(rulesFor);
+var engine27 = lineEngine(rulesFor);
 
 // packages/games/five-colors/engine/index.ts
 var rulesFor2 = (_config, seats) => seats === 2 ? { size: 15, line: 5, exact: false } : { size: seats === 3 ? 15 : 17, line: 4, exact: false };
-var engine27 = lineEngine(rulesFor2);
+var engine28 = lineEngine(rulesFor2);
 
 // packages/games/five-colors/manifest.ts
-var manifest26 = defineManifest({
+var manifest27 = defineManifest({
   id: "five-colors",
   version: 1,
   category: "strategy",
@@ -19245,13 +19612,13 @@ var DIRECTIONS3 = [
   [1, -1]
 ];
 function lineThrough(state, col2, row2, seat) {
-  const { cols, rows, cells } = state;
+  const { cols, rows, cells: cells2 } = state;
   for (const [dc, dr] of DIRECTIONS3) {
     const line2 = [col2 * rows + row2];
     for (const sign of [1, -1]) {
       let c = col2 + dc * sign;
       let r = row2 + dr * sign;
-      while (c >= 0 && c < cols && r >= 0 && r < rows && cells[c * rows + r] === seat) {
+      while (c >= 0 && c < cols && r >= 0 && r < rows && cells2[c * rows + r] === seat) {
         line2.push(c * rows + r);
         c += dc * sign;
         r += dr * sign;
@@ -19262,7 +19629,7 @@ function lineThrough(state, col2, row2, seat) {
   return null;
 }
 var isOver4 = (state) => state.winner !== null || state.moves === state.cols * state.rows;
-var engine28 = {
+var engine29 = {
   initialState(_config, seats) {
     const [cols, rows] = sizeFor2(seats);
     return {
@@ -19285,13 +19652,13 @@ var engine28 = {
     if (seat !== state.turn || isOver4(state)) return state;
     const row2 = state.heights[column];
     if (row2 === void 0 || row2 >= state.rows) return state;
-    const cells = state.cells.slice();
-    cells[column * state.rows + row2] = seat;
+    const cells2 = state.cells.slice();
+    cells2[column * state.rows + row2] = seat;
     const heights = state.heights.slice();
     heights[column] = row2 + 1;
     const next4 = {
       ...state,
-      cells,
+      cells: cells2,
       heights,
       moves: state.moves + 1,
       turn: (state.turn + 1) % state.seats
@@ -19318,7 +19685,7 @@ var engine28 = {
 };
 
 // packages/games/four-in-a-row/manifest.ts
-var manifest27 = defineManifest({
+var manifest28 = defineManifest({
   id: "four-in-a-row",
   version: 1,
   category: "board",
@@ -19572,7 +19939,7 @@ function view9(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine29 = {
+var engine30 = {
   initialState: initialState15,
   legalActions: legalActions9,
   applyAction: applyAction9,
@@ -19582,7 +19949,7 @@ var engine29 = {
 };
 
 // packages/games/gin-rummy/manifest.ts
-var manifest28 = defineManifest({
+var manifest29 = defineManifest({
   id: "gin-rummy",
   version: 1,
   category: "cards",
@@ -19634,11 +20001,11 @@ var FastBoard = class _FastBoard {
   mark;
   stamp = 0;
   stack;
-  constructor(size, cells) {
+  constructor(size, cells2) {
     this.size = size;
     const n = size * size;
     this.cells = new Int8Array(n).fill(EMPTY5);
-    if (cells) for (let i = 0; i < n; i++) this.cells[i] = cells[i] ?? EMPTY5;
+    if (cells2) for (let i = 0; i < n; i++) this.cells[i] = cells2[i] ?? EMPTY5;
     this.neighbours = neighbourTable(size);
     this.mark = new Int32Array(n);
     this.stack = new Int16Array(n);
@@ -19768,7 +20135,7 @@ var FastBoard = class _FastBoard {
     const order = new Int16Array(n);
     let passes = 0;
     let turn = colour;
-    for (let move3 = 0; move3 < maxMoves && passes < 2; move3++) {
+    for (let move4 = 0; move4 < maxMoves && passes < 2; move4++) {
       let count3 = 0;
       for (let p = 0; p < n; p++) if (this.cells[p] === EMPTY5) order[count3++] = p;
       let played = false;
@@ -19832,12 +20199,12 @@ function neighbourTable(size) {
   tables.set(size, table);
   return table;
 }
-function groups(cells, size) {
+function groups(cells2, size) {
   const seen = new Uint8Array(size * size);
   const table = neighbourTable(size);
   const out = [];
   for (let p = 0; p < size * size; p++) {
-    const colour = cells[p];
+    const colour = cells2[p];
     if (colour === EMPTY5 || colour === void 0 || seen[p]) continue;
     const group = [];
     const stack = [p];
@@ -19846,7 +20213,7 @@ function groups(cells, size) {
       const q = stack.pop() ?? 0;
       group.push(q);
       for (const r of table[q] ?? []) {
-        if (!seen[r] && cells[r] === colour) {
+        if (!seen[r] && cells2[r] === colour) {
           seen[r] = 1;
           stack.push(r);
         }
@@ -19856,10 +20223,10 @@ function groups(cells, size) {
   }
   return out;
 }
-function territory(cells, size, dead) {
+function territory(cells2, size, dead) {
   const n = size * size;
   const live = new Int8Array(n);
-  for (let p = 0; p < n; p++) live[p] = dead.has(p) ? EMPTY5 : cells[p] ?? EMPTY5;
+  for (let p = 0; p < n; p++) live[p] = dead.has(p) ? EMPTY5 : cells2[p] ?? EMPTY5;
   const owner = new Int8Array(n).fill(-1);
   const seen = new Uint8Array(n);
   const table = neighbourTable(size);
@@ -19969,7 +20336,7 @@ function scoreOf(state, dead) {
   };
 }
 var groupAt = (state, point) => groups(state.board, state.size).find((g) => g.includes(point)) ?? [];
-var engine30 = {
+var engine31 = {
   initialState(config, _seats, seed) {
     const { size } = configFrom11(config);
     return {
@@ -20081,7 +20448,7 @@ var engine30 = {
   // Online, an away player passes (or, while scoring, accepts the count).
   skipTurn(state, seat) {
     if (state.phase === "over" || seat !== state.turn) return state;
-    return engine30.applyAction(state, seat, { type: state.phase === "scoring" ? "accept" : "pass" });
+    return engine31.applyAction(state, seat, { type: state.phase === "scoring" ? "accept" : "pass" });
   },
   result(state) {
     if (state.phase !== "over") return null;
@@ -20094,7 +20461,7 @@ var engine30 = {
 };
 
 // packages/games/go/manifest.ts
-var manifest29 = defineManifest({
+var manifest30 = defineManifest({
   id: "go",
   version: 1,
   category: "board",
@@ -20143,7 +20510,7 @@ var manifest29 = defineManifest({
 });
 
 // packages/games/gomoku/manifest.ts
-var manifest30 = defineManifest({
+var manifest31 = defineManifest({
   id: "gomoku",
   version: 1,
   category: "board",
@@ -20611,7 +20978,7 @@ var MAX_MISSES = 6;
 var MIN_LENGTH2 = 4;
 var MAX_LENGTH2 = 12;
 var SOLVE_BONUS = 3;
-var HIDDEN5 = "";
+var HIDDEN6 = "";
 var HIDDEN_PICK = -1;
 var flatten = (pack) => pack.categories.flatMap((c, category) => c.words.map((word) => ({ category, word })));
 var PACK_WORDS = {
@@ -20763,7 +21130,7 @@ function view10(s, seat) {
   const own2 = s.setter !== null && seat === s.setter;
   return {
     ...s,
-    word: own2 ? s.word : s.word.map((l) => s.guessed.includes(l) ? l : HIDDEN5),
+    word: own2 ? s.word : s.word.map((l) => s.guessed.includes(l) ? l : HIDDEN6),
     picks: s.picks.map(
       (p, i) => versus(s) && i === s.round && seat === s.setter ? p : HIDDEN_PICK
     )
@@ -20772,7 +21139,7 @@ function view10(s, seat) {
 function viewAction4(action, seat, viewer) {
   return "set" in action && viewer !== seat ? null : action;
 }
-var engine31 = {
+var engine32 = {
   initialState: initialState16,
   legalActions: legalActions10,
   accepts: accepts3,
@@ -20784,7 +21151,7 @@ var engine31 = {
 };
 
 // packages/games/hangman/manifest.ts
-var manifest31 = defineManifest({
+var manifest32 = defineManifest({
   id: "hangman",
   version: 1,
   category: "word",
@@ -20861,7 +21228,7 @@ function canMove2(state, from, to) {
   return under === void 0 || under > disc;
 }
 var solved3 = (state) => state.pegs[2].length === state.discs;
-var engine32 = {
+var engine33 = {
   initialState(config) {
     const { discs } = configFrom13(config);
     return { discs, pegs: [Array.from({ length: discs }, (_, i) => discs - i), [], []], moves: 0 };
@@ -20887,7 +21254,7 @@ var engine32 = {
 };
 
 // packages/games/hanoi/manifest.ts
-var manifest32 = defineManifest({
+var manifest33 = defineManifest({
   id: "hanoi",
   version: 1,
   category: "logic",
@@ -21114,7 +21481,7 @@ function view11(state, seat) {
 function viewAction5(action, seat, viewer) {
   return "pass" in action && seat !== viewer ? { pass: [HIDDEN, HIDDEN, HIDDEN] } : action;
 }
-var engine33 = {
+var engine34 = {
   initialState: initialState17,
   legalActions: legalActions11,
   applyAction: applyAction11,
@@ -21125,7 +21492,7 @@ var engine33 = {
 };
 
 // packages/games/hearts/manifest.ts
-var manifest33 = defineManifest({
+var manifest34 = defineManifest({
   id: "hearts",
   version: 1,
   category: "cards",
@@ -21228,7 +21595,7 @@ function winningChain(board, size, seat) {
   return null;
 }
 var mirror = (cell, size) => cell % size * size + Math.floor(cell / size);
-var engine34 = {
+var engine35 = {
   initialState(config) {
     return {
       size: SIZE3,
@@ -21282,7 +21649,7 @@ var engine34 = {
 };
 
 // packages/games/hex/manifest.ts
-var manifest34 = defineManifest({
+var manifest35 = defineManifest({
   id: "hex",
   version: 1,
   category: "board",
@@ -21391,7 +21758,7 @@ function canMove3(s, from, to, count3) {
   }
   return false;
 }
-function move(s, from, to, count3) {
+function move2(s, from, to, count3) {
   const cards = lift(s, from, count3) ?? [];
   const columns = s.columns.map((c) => ({ down: [...c.down], up: [...c.up] }));
   const foundations = s.foundations.map((f) => [...f]);
@@ -21426,14 +21793,14 @@ function finish2(s) {
       if (top2 === void 0) continue;
       const f = suitIndex(top2);
       if (fitsFoundation(cur, top2, f)) {
-        cur = move(cur, { column: i }, { foundation: f }, 1);
+        cur = move2(cur, { column: i }, { foundation: f }, 1);
         changed = true;
       }
     }
   }
   return cur;
 }
-var engine35 = {
+var engine36 = {
   initialState(config, seed) {
     const c = configFrom15(config);
     return { ...deal4(dealSeed(c, seed)), draw: c.draw, moves: 0, history: [] };
@@ -21469,7 +21836,7 @@ var engine35 = {
     }
     const { from, to, count: count3 } = action.move;
     if (!canMove3(state, from, to, count3)) return state;
-    return save(move(state, from, to, count3));
+    return save(move2(state, from, to, count3));
   },
   progress(state) {
     return state.foundations.reduce((n, f) => n + f.length, 0) / 52;
@@ -21484,7 +21851,7 @@ var engine35 = {
 };
 
 // packages/games/klondike/manifest.ts
-var manifest35 = defineManifest({
+var manifest36 = defineManifest({
   id: "klondike",
   version: 1,
   category: "cards",
@@ -21600,11 +21967,11 @@ function gridWords(lexicon, letters2, size) {
 function initialState18(raw, seed) {
   const { pack, size } = configFrom16(raw);
   const rng = Rng.fromSeed(`letter-grid:${pack}:${String(size)}:${seed}`);
-  const bag = charsOf(BAG[pack]);
+  const bag2 = charsOf(BAG[pack]);
   const lexicon = lexiconOf(pack, "all");
   let letters2 = [];
   for (let attempt = 0; attempt < 30; attempt++) {
-    letters2 = Array.from({ length: size * size }, () => rng.pick(bag));
+    letters2 = Array.from({ length: size * size }, () => rng.pick(bag2));
     if (gridWords(lexicon, letters2, size).length >= ENOUGH[size]) break;
   }
   return { pack, size, letters: letters2, found: [], points: 0, last: 0, over: false };
@@ -21638,7 +22005,7 @@ function apply7(s, action) {
 function result18(s) {
   return s.over ? { completed: false, score: s.points } : null;
 }
-var engine36 = {
+var engine37 = {
   initialState: initialState18,
   apply: apply7,
   progress: (s) => s.over ? 1 : s.last / DURATION_MS3,
@@ -21652,7 +22019,7 @@ var engine36 = {
 };
 
 // packages/games/letter-grid/manifest.ts
-var manifest36 = defineManifest({
+var manifest37 = defineManifest({
   id: "letter-grid",
   version: 1,
   category: "word",
@@ -21829,7 +22196,7 @@ function view12(s, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine37 = {
+var engine38 = {
   initialState: initialState19,
   legalActions: legalActions12,
   applyAction: applyAction12,
@@ -21839,7 +22206,7 @@ var engine37 = {
 };
 
 // packages/games/liars-dice/manifest.ts
-var manifest37 = defineManifest({
+var manifest38 = defineManifest({
   id: "liars-dice",
   version: 1,
   category: "party",
@@ -21961,7 +22328,7 @@ function fewestPresses(lights, size) {
   return best;
 }
 var isDark2 = (lights) => lights.every((v) => v === 0);
-var engine38 = {
+var engine39 = {
   initialState(config, seed) {
     const { size } = configFrom17(config);
     const n = size * size;
@@ -21984,7 +22351,7 @@ var engine38 = {
 };
 
 // packages/games/lights-off/manifest.ts
-var manifest38 = defineManifest({
+var manifest39 = defineManifest({
   id: "lights-off",
   version: 1,
   category: "logic",
@@ -22088,7 +22455,7 @@ function view13(s, seat) {
 function viewAction6(action, seat, viewer) {
   return viewer === seat ? action : null;
 }
-var engine39 = {
+var engine40 = {
   initialState: initialState20,
   legalActions: legalActions13,
   applyAction: applyAction13,
@@ -22099,7 +22466,7 @@ var engine39 = {
 };
 
 // packages/games/lowest-unique/manifest.ts
-var manifest39 = defineManifest({
+var manifest40 = defineManifest({
   id: "lowest-unique",
   version: 1,
   category: "party",
@@ -22243,7 +22610,7 @@ function result21(s) {
 function view14(s) {
   return { ...s, rng: [0, 0, 0, 0] };
 }
-var engine40 = {
+var engine41 = {
   initialState: initialState21,
   legalActions: legalActions14,
   applyAction: applyAction14,
@@ -22253,7 +22620,7 @@ var engine40 = {
 };
 
 // packages/games/ludo/manifest.ts
-var manifest40 = defineManifest({
+var manifest41 = defineManifest({
   id: "ludo",
   version: 1,
   category: "board",
@@ -22293,7 +22660,7 @@ var manifest40 = defineManifest({
 });
 
 // packages/games/mafia/engine/index.ts
-var HIDDEN6 = "hidden";
+var HIDDEN7 = "hidden";
 var NOBODY = -1;
 var MAX_DAYS = 15;
 var mafiaFor = (players) => Math.max(1, Math.floor(players / 4));
@@ -22334,7 +22701,7 @@ function legalActions15(s, seat) {
       case "detective":
         return others.map((target2) => ({ target: target2 }));
       case "villager":
-      case HIDDEN6:
+      case HIDDEN7:
       case void 0:
         return [{ sleep: true }];
     }
@@ -22378,7 +22745,7 @@ function dawn(s) {
   const role = killed === null ? void 0 : s.roles[killed];
   const events = [
     ...s.events,
-    killed !== null && role !== void 0 && role !== HIDDEN6 ? { kind: "killed", day: s.day, seat: killed, role } : { kind: "saved", day: s.day }
+    killed !== null && role !== void 0 && role !== HIDDEN7 ? { kind: "killed", day: s.day, seat: killed, role } : { kind: "saved", day: s.day }
   ];
   const alive4 = s.alive.map((a, x) => a && x !== killed);
   return finish3({
@@ -22402,7 +22769,7 @@ function dusk(s) {
   const role = out === null ? void 0 : s.roles[out];
   const events = [
     ...s.events,
-    out !== null && role !== void 0 && role !== HIDDEN6 ? { kind: "executed", day: s.day, seat: out, role, votes } : { kind: "spared", day: s.day, votes }
+    out !== null && role !== void 0 && role !== HIDDEN7 ? { kind: "executed", day: s.day, seat: out, role, votes } : { kind: "spared", day: s.day, votes }
   ];
   const alive4 = s.alive.map((a, x) => a && x !== out);
   const next4 = finish3({
@@ -22456,18 +22823,18 @@ function view15(s, seat) {
   const knows = (x) => x === seat || !s.alive[x] || mafia && s.roles[x] === "mafia";
   return {
     ...s,
-    roles: s.roles.map((r, x) => knows(x) ? r : HIDDEN6),
+    roles: s.roles.map((r, x) => knows(x) ? r : HIDDEN7),
     night: s.night.map(
-      (n, x) => n === null || x === seat || mafia && s.roles[x] === "mafia" ? n : HIDDEN6
+      (n, x) => n === null || x === seat || mafia && s.roles[x] === "mafia" ? n : HIDDEN7
     ),
-    votes: s.votes.map((v, x) => v === null || x === seat ? v : HIDDEN6),
+    votes: s.votes.map((v, x) => v === null || x === seat ? v : HIDDEN7),
     checks: mine === "detective" ? s.checks : []
   };
 }
 function viewAction7(action, seat, viewer) {
   return viewer === seat || "ready" in action ? action : null;
 }
-var engine41 = {
+var engine42 = {
   initialState: initialState22,
   legalActions: legalActions15,
   applyAction: applyAction15,
@@ -22478,7 +22845,7 @@ var engine41 = {
 };
 
 // packages/games/mafia/manifest.ts
-var manifest41 = defineManifest({
+var manifest42 = defineManifest({
   id: "mafia",
   version: 1,
   category: "party",
@@ -22524,7 +22891,7 @@ function movesFor3(state, seat) {
 }
 var sideTotal = (holes, seat) => pitsOf(seat).reduce((n, p) => n + (holes[p] ?? 0), 0);
 var score5 = (state, seat) => state.holes[STORE[seat === 0 ? 0 : 1]] ?? 0;
-var engine42 = {
+var engine43 = {
   initialState(config) {
     const { seeds } = configFrom18(config);
     const holes = Array.from({ length: 14 }, (_, i) => i === 6 || i === 13 ? 0 : seeds);
@@ -22585,7 +22952,7 @@ var engine42 = {
 };
 
 // packages/games/mancala/manifest.ts
-var manifest42 = defineManifest({
+var manifest43 = defineManifest({
   id: "mancala",
   version: 1,
   category: "board",
@@ -22708,7 +23075,7 @@ function apply8(s, action) {
 function result23(s) {
   return s.over ? { completed: false, score: s.right } : null;
 }
-var engine43 = {
+var engine44 = {
   initialState: initialState23,
   apply: apply8,
   progress: (s) => s.over ? 1 : s.last / DURATION_MS4,
@@ -22722,7 +23089,7 @@ var engine43 = {
 };
 
 // packages/games/math-sprint/manifest.ts
-var manifest43 = defineManifest({
+var manifest44 = defineManifest({
   id: "math-sprint",
   version: 1,
   category: "speed",
@@ -22789,7 +23156,7 @@ function flip(table, card2) {
   return { table: { ...table, up: [first2, card2], flips }, outcome: "miss" };
 }
 var cleared = (table) => table.matched.every(Boolean);
-var engine44 = {
+var engine45 = {
   initialState(config, seed) {
     const { cards } = configFrom20(config);
     return { cards, ...deal5(cards, seed) };
@@ -22827,7 +23194,7 @@ function partyWinners(party) {
 }
 
 // packages/games/memory-match/manifest.ts
-var manifest44 = defineManifest({
+var manifest45 = defineManifest({
   id: "memory-match",
   version: 1,
   category: "logic",
@@ -22912,7 +23279,7 @@ function view16(s) {
     )
   };
 }
-var engine45 = {
+var engine46 = {
   initialState: initialState24,
   legalActions: legalActions16,
   applyAction: applyAction16,
@@ -22922,7 +23289,7 @@ var engine45 = {
 };
 
 // packages/games/memory-pairs/manifest.ts
-var manifest45 = defineManifest({
+var manifest46 = defineManifest({
   id: "memory-pairs",
   version: 1,
   category: "logic",
@@ -23064,7 +23431,7 @@ function layMines(seed, level, first2) {
 }
 var safeLeft = (s) => s.open.reduce((n, v, i) => n + (v || s.mines[i] ? 0 : 1), 0);
 var done = (s) => s.exploded !== null || s.won;
-var engine46 = {
+var engine47 = {
   initialState(config, seed) {
     const { level } = configFrom21(config);
     const { cols, rows, mines: count3 } = LEVELS3[level];
@@ -23131,7 +23498,7 @@ var engine46 = {
 };
 
 // packages/games/minesweeper/manifest.ts
-var manifest46 = defineManifest({
+var manifest47 = defineManifest({
   id: "minesweeper",
   version: 1,
   category: "logic",
@@ -23299,7 +23666,7 @@ function apply9(s, action) {
 function result25(s) {
   return s.over ? { completed: false, score: s.right } : null;
 }
-var engine47 = {
+var engine48 = {
   initialState: initialState25,
   apply: apply9,
   progress: (s) => s.over ? 1 : s.last / DURATION_MS5,
@@ -23313,7 +23680,7 @@ var engine47 = {
 };
 
 // packages/games/morse-master/manifest.ts
-var manifest47 = defineManifest({
+var manifest48 = defineManifest({
   id: "morse-master",
   version: 1,
   category: "word",
@@ -23398,7 +23765,7 @@ function startingPiles(config, seed) {
   return Array.from({ length: rng.int(3, 5) }, () => rng.int(1, 7));
 }
 var total = (piles) => piles.reduce((n, p) => n + p, 0);
-var engine48 = {
+var engine49 = {
   initialState(config, seats, seed) {
     const c = configFrom23(config);
     return {
@@ -23445,7 +23812,7 @@ var engine48 = {
 };
 
 // packages/games/nim/manifest.ts
-var manifest48 = defineManifest({
+var manifest49 = defineManifest({
   id: "nim",
   version: 1,
   category: "strategy",
@@ -23589,7 +23956,7 @@ function movesFor4(state, seat) {
   return out;
 }
 var key = (state) => `${String(state.turn)}${state.inHand.join("")}:${state.board.map((v) => String(v + 1)).join("")}`;
-var engine49 = {
+var engine50 = {
   initialState(config) {
     const { flying } = configFrom24(config);
     const board = Array.from({ length: POINTS2 }, () => EMPTY7);
@@ -23613,30 +23980,30 @@ var engine49 = {
   },
   applyAction(state, seat, action) {
     if (state.over || seat !== state.turn) return state;
-    const move3 = movesFor4(state, seat).find(
+    const move4 = movesFor4(state, seat).find(
       (m) => m.from === action.from && m.to === action.to && m.remove === action.remove
     );
-    if (!move3) return state;
+    if (!move4) return state;
     const board = state.board.slice();
-    if (move3.from !== null) board[move3.from] = EMPTY7;
-    board[move3.to] = seat;
-    if (move3.remove !== null) board[move3.remove] = EMPTY7;
+    if (move4.from !== null) board[move4.from] = EMPTY7;
+    board[move4.to] = seat;
+    if (move4.remove !== null) board[move4.remove] = EMPTY7;
     const inHand = [state.inHand[0], state.inHand[1]];
-    if (move3.from === null) inHand[seat === 0 ? 0 : 1] -= 1;
+    if (move4.from === null) inHand[seat === 0 ? 0 : 1] -= 1;
     const other5 = 1 - seat;
     const placing = inHand[0] > 0 || inHand[1] > 0;
-    const quiet = move3.remove !== null || placing ? 0 : state.quiet + 1;
+    const quiet = move4.remove !== null || placing ? 0 : state.quiet + 1;
     const next4 = {
       ...state,
       board,
       inHand,
       turn: other5,
       moves: state.moves + 1,
-      last: move3,
+      last: move4,
       quiet
     };
     const k = key(next4);
-    const seen = move3.remove !== null || move3.from === null ? [k] : [...state.seen, k];
+    const seen = move4.remove !== null || move4.from === null ? [k] : [...state.seen, k];
     const done2 = { ...next4, seen };
     if (inHand[other5] === 0 && countOf(board, other5) < 3)
       return { ...done2, over: true, winner: seat };
@@ -23661,7 +24028,7 @@ var engine49 = {
 };
 
 // packages/games/nine-mens-morris/manifest.ts
-var manifest49 = defineManifest({
+var manifest50 = defineManifest({
   id: "nine-mens-morris",
   version: 1,
   category: "board",
@@ -23722,13 +24089,13 @@ var clueOf = (line2) => {
   if (run > 0) runs.push(run);
   return runs;
 };
-var rowOf = (cells, size, r) => cells.slice(r * size, r * size + size);
-var colOf = (cells, size, c) => Array.from({ length: size }, (_, r) => cells[r * size + c] ?? 0);
+var rowOf = (cells2, size, r) => cells2.slice(r * size, r * size + size);
+var colOf = (cells2, size, c) => Array.from({ length: size }, (_, r) => cells2[r * size + c] ?? 0);
 function solveLine(clue, known2) {
   const n = known2.length;
   const k = clue.length;
   const memo = new Int8Array((n + 2) * (k + 1)).fill(-1);
-  const fits4 = (i, j) => {
+  const fits5 = (i, j) => {
     if (i > n) return false;
     const key2 = i * (k + 1) + j;
     const m = memo[key2];
@@ -23738,19 +24105,19 @@ function solveLine(clue, known2) {
       ok = true;
       for (let x = i; x < n; x++) if (known2[x] === 1) ok = false;
     } else {
-      if (i < n && known2[i] !== 1 && fits4(i + 1, j)) ok = true;
+      if (i < n && known2[i] !== 1 && fits5(i + 1, j)) ok = true;
       const len = clue[j] ?? 0;
       if (!ok && i + len <= n) {
         let place2 = true;
         for (let x = i; x < i + len; x++) if (known2[x] === 0) place2 = false;
         if (place2 && i + len < n && known2[i + len] === 1) place2 = false;
-        if (place2) ok = i + len === n ? j + 1 === k : fits4(i + len + 1, j + 1);
+        if (place2) ok = i + len === n ? j + 1 === k : fits5(i + len + 1, j + 1);
       }
     }
     memo[key2] = ok ? 1 : 0;
     return ok;
   };
-  if (!fits4(0, 0)) return null;
+  if (!fits5(0, 0)) return null;
   const can0 = new Uint8Array(n);
   const can1 = new Uint8Array(n);
   const seen = new Uint8Array((n + 2) * (k + 1));
@@ -23758,13 +24125,13 @@ function solveLine(clue, known2) {
   while (stack.length > 0) {
     const [i, j] = stack.pop() ?? [0, 0];
     const key2 = i * (k + 1) + j;
-    if (seen[key2] || !fits4(i, j)) continue;
+    if (seen[key2] || !fits5(i, j)) continue;
     seen[key2] = 1;
     if (j === k) {
       for (let x = i; x < n; x++) can0[x] = 1;
       continue;
     }
-    if (i < n && known2[i] !== 1 && fits4(i + 1, j)) {
+    if (i < n && known2[i] !== 1 && fits5(i + 1, j)) {
       can0[i] = 1;
       stack.push([i + 1, j]);
     }
@@ -23774,7 +24141,7 @@ function solveLine(clue, known2) {
       for (let x = i; x < i + len; x++) if (known2[x] === 0) place2 = false;
       if (place2 && i + len < n && known2[i + len] === 1) place2 = false;
       const next4 = i + len === n ? [n, j + 1] : [i + len + 1, j + 1];
-      if (place2 && (i + len === n ? j + 1 === k : fits4(next4[0], next4[1]))) {
+      if (place2 && (i + len === n ? j + 1 === k : fits5(next4[0], next4[1]))) {
         for (let x = i; x < i + len; x++) can1[x] = 1;
         if (i + len < n) can0[i + len] = 1;
         stack.push(next4);
@@ -23844,7 +24211,7 @@ function makePuzzle(seed, size) {
   return best ?? { solution: [], rowClues: [], colClues: [] };
 }
 var solved4 = (s) => s.solution.every((v, i) => v === 1 === (s.marks[i] === 1));
-var engine50 = {
+var engine51 = {
   initialState(config, seed) {
     const { size } = configFrom25(config);
     return {
@@ -23880,7 +24247,7 @@ var engine50 = {
 };
 
 // packages/games/nonogram/manifest.ts
-var manifest50 = defineManifest({
+var manifest51 = defineManifest({
   id: "nonogram",
   version: 1,
   category: "logic",
@@ -23958,7 +24325,7 @@ var score6 = (s) => s.last + s.mistakes * PENALTY_MS;
 function result26(s) {
   return isDone(s) ? { completed: true, score: score6(s) } : null;
 }
-var engine51 = {
+var engine52 = {
   initialState: initialState26,
   apply: apply10,
   progress: (s) => (s.next - 1) / COUNT,
@@ -23970,7 +24337,7 @@ var engine51 = {
 };
 
 // packages/games/number-hunt/manifest.ts
-var manifest51 = defineManifest({
+var manifest52 = defineManifest({
   id: "number-hunt",
   version: 1,
   category: "speed",
@@ -24047,7 +24414,7 @@ function apply11(s, action) {
 function result27(s) {
   return s.over ? { completed: false, score: s.cleared } : null;
 }
-var engine52 = {
+var engine53 = {
   initialState: initialState27,
   apply: apply11,
   progress: (s) => s.over ? 1 : Math.min(1, s.last / DURATION_MS6),
@@ -24061,7 +24428,7 @@ var engine52 = {
 };
 
 // packages/games/odd-one-out/manifest.ts
-var manifest52 = defineManifest({
+var manifest53 = defineManifest({
   id: "odd-one-out",
   version: 1,
   category: "speed",
@@ -24090,7 +24457,7 @@ var manifest52 = defineManifest({
 // packages/games/penalty-shootout/engine/index.ts
 var SPOTS = 6;
 var DIVES = 3;
-var KICKS = 5;
+var KICKS2 = 5;
 var MAX_KICKS = 30;
 var SECRET2 = -1;
 var columnOf = (spot) => spot % 3;
@@ -24125,9 +24492,9 @@ function legalActions17(s, seat) {
 function decide(s) {
   const [a, b] = [goals(s, 0), goals(s, 1)];
   const [ka, kb] = [kicksBy(s, 0), kicksBy(s, 1)];
-  if (ka <= KICKS && kb <= KICKS) {
-    if (a > b + (KICKS - kb)) return { ...s, winner: 0 };
-    if (b > a + (KICKS - ka)) return { ...s, winner: 1 };
+  if (ka <= KICKS2 && kb <= KICKS2) {
+    if (a > b + (KICKS2 - kb)) return { ...s, winner: 0 };
+    if (b > a + (KICKS2 - ka)) return { ...s, winner: 1 };
     return s;
   }
   if (ka === kb && a !== b) return { ...s, winner: a > b ? 0 : 1 };
@@ -24171,7 +24538,7 @@ function view17(s, seat) {
 function viewAction8(action, seat, viewer) {
   return viewer === seat ? action : null;
 }
-var engine53 = {
+var engine54 = {
   initialState: initialState28,
   legalActions: legalActions17,
   applyAction: applyAction17,
@@ -24182,7 +24549,7 @@ var engine53 = {
 };
 
 // packages/games/penalty-shootout/manifest.ts
-var manifest53 = defineManifest({
+var manifest54 = defineManifest({
   id: "penalty-shootout",
   version: 1,
   category: "sports",
@@ -24256,41 +24623,41 @@ var connected = (state, colour) => {
   return path.length >= 2 && (path[0] === a && path.at(-1) === b || path[0] === b && path.at(-1) === a);
 };
 var covered = (state) => {
-  const cells = /* @__PURE__ */ new Set();
-  for (const p of state.paths) for (const c of p) cells.add(c);
-  return cells.size;
+  const cells2 = /* @__PURE__ */ new Set();
+  for (const p of state.paths) for (const c of p) cells2.add(c);
+  return cells2.size;
 };
 var solved5 = (state) => state.ends.every((_, k) => connected(state, k)) && covered(state) === state.size * state.size;
-function validPath(state, colour, cells) {
+function validPath(state, colour, cells2) {
   const pair = state.ends[colour];
-  if (!pair || cells.length === 0) return null;
+  if (!pair || cells2.length === 0) return null;
   const n = state.size * state.size;
   const [a, b] = pair;
-  if (cells[0] !== a && cells[0] !== b) return null;
-  const otherEnd = cells[0] === a ? b : a;
+  if (cells2[0] !== a && cells2[0] !== b) return null;
+  const otherEnd = cells2[0] === a ? b : a;
   const others = new Set(state.ends.flatMap((e, k) => k === colour ? [] : e));
   const seen = /* @__PURE__ */ new Set();
   const out = [];
-  for (const [i, cell] of cells.entries()) {
+  for (const [i, cell] of cells2.entries()) {
     if (!Number.isInteger(cell) || cell < 0 || cell >= n || seen.has(cell) || others.has(cell))
       return null;
     if (i > 0 && !adjacent(out.at(-1) ?? -1, cell, state.size)) return null;
-    if (i > 0 && cell === cells[0]) return null;
+    if (i > 0 && cell === cells2[0]) return null;
     seen.add(cell);
     out.push(cell);
-    if (cell === otherEnd) return i === cells.length - 1 ? out : null;
+    if (cell === otherEnd) return i === cells2.length - 1 ? out : null;
   }
   return out;
 }
-var engine54 = {
+var engine55 = {
   initialState(config, seed) {
     const { size } = configFrom26(config);
     const ends = puzzleFor(size, seed);
     return { size, ends, paths: ends.map(() => []), moves: 0 };
   },
-  apply(state, { colour, cells }) {
-    if (solved5(state) || !Number.isInteger(colour) || !Array.isArray(cells)) return state;
-    const path = validPath(state, colour, cells);
+  apply(state, { colour, cells: cells2 }) {
+    if (solved5(state) || !Number.isInteger(colour) || !Array.isArray(cells2)) return state;
+    const path = validPath(state, colour, cells2);
     if (!path) return state;
     const mine = new Set(path);
     const paths = state.paths.map((p, k) => {
@@ -24305,7 +24672,7 @@ var engine54 = {
 };
 
 // packages/games/pipe-link/manifest.ts
-var manifest54 = defineManifest({
+var manifest55 = defineManifest({
   id: "pipe-link",
   version: 1,
   category: "logic",
@@ -24392,7 +24759,7 @@ function result29(s) {
   if (s.times.length < ROUNDS3) return { completed: false };
   return { completed: false, score: average(s) ?? 0 };
 }
-var engine55 = {
+var engine56 = {
   initialState: initialState29,
   apply: apply12,
   progress: (s) => s.times.length / ROUNDS3,
@@ -24405,7 +24772,7 @@ var engine55 = {
 };
 
 // packages/games/reaction-flash/manifest.ts
-var manifest55 = defineManifest({
+var manifest56 = defineManifest({
   id: "reaction-flash",
   version: 1,
   category: "speed",
@@ -24474,7 +24841,7 @@ function movesFor5(board, seat) {
   return moves;
 }
 var countDiscs = (board, seat) => board.reduce((n, v) => v === seat ? n + 1 : n, 0);
-var engine56 = {
+var engine57 = {
   initialState() {
     const board = Array.from({ length: SIZE5 * SIZE5 }, () => -1);
     board[3 * SIZE5 + 3] = 1;
@@ -24517,7 +24884,7 @@ var engine56 = {
 };
 
 // packages/games/reversi/manifest.ts
-var manifest56 = defineManifest({
+var manifest57 = defineManifest({
   id: "reversi",
   version: 1,
   category: "board",
@@ -24653,7 +25020,7 @@ function view18(s, seat) {
 function viewAction9(action, seat, viewer) {
   return viewer === seat ? action : null;
 }
-var engine57 = {
+var engine58 = {
   initialState: initialState30,
   legalActions: legalActions18,
   applyAction: applyAction18,
@@ -24664,7 +25031,7 @@ var engine57 = {
 };
 
 // packages/games/rps-tournament/manifest.ts
-var manifest57 = defineManifest({
+var manifest58 = defineManifest({
   id: "rps-tournament",
   version: 1,
   category: "party",
@@ -24887,7 +25254,7 @@ function view19(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine58 = {
+var engine59 = {
   initialState: initialState31,
   legalActions: legalActions19,
   applyAction: applyAction19,
@@ -24897,7 +25264,7 @@ var engine58 = {
 };
 
 // packages/games/santase/manifest.ts
-var manifest58 = defineManifest({
+var manifest59 = defineManifest({
   id: "santase",
   version: 1,
   category: "cards",
@@ -24949,11 +25316,11 @@ function taken(fleet, skip) {
   });
   return out;
 }
-function fits2(fleet, i, ship) {
-  const cells = cellsOf(ship, i);
-  if (!cells) return false;
+function fits3(fleet, i, ship) {
+  const cells2 = cellsOf(ship, i);
+  if (!cells2) return false;
   const used = taken(fleet, i);
-  return cells.every((c) => !used.has(c));
+  return cells2.every((c) => !used.has(c));
 }
 function placements(fleet, i) {
   const out = [];
@@ -24961,7 +25328,7 @@ function placements(fleet, i) {
     for (let y = 0; y < SIZE6; y++) {
       for (let x = 0; x < SIZE6; x++) {
         const ship = { x, y, horizontal };
-        if (fits2(fleet, i, ship)) out.push({ ship: i, ...ship });
+        if (fits3(fleet, i, ship)) out.push({ ship: i, ...ship });
       }
     }
   }
@@ -25024,7 +25391,7 @@ function applyAction20(s, seat, action) {
     const fleet = fleetOf(s, seat);
     if (!Number.isInteger(i2) || i2 < 0 || i2 >= FLEET.length) return s;
     const ship = { x, y, horizontal };
-    if (!fits2(fleet, i2, ship)) return s;
+    if (!fits3(fleet, i2, ship)) return s;
     const fleets = s.fleets.map(
       (f, k) => k === seat ? f.map((old, j) => j === i2 ? ship : old) : f
     );
@@ -25085,7 +25452,7 @@ function view20(s, seat) {
 function viewAction10(action, seat, viewer) {
   return "place" in action && viewer !== seat ? null : action;
 }
-var engine59 = {
+var engine60 = {
   initialState: initialState32,
   legalActions: legalActions20,
   sideActions,
@@ -25097,7 +25464,7 @@ var engine59 = {
 };
 
 // packages/games/sea-battle/manifest.ts
-var manifest59 = defineManifest({
+var manifest60 = defineManifest({
   id: "sea-battle",
   version: 1,
   category: "board",
@@ -25165,7 +25532,7 @@ var score7 = (s) => s.length - 1;
 function result33(s) {
   return isOver6(s) ? { completed: false, score: score7(s) } : null;
 }
-var engine60 = {
+var engine61 = {
   initialState: initialState33,
   apply: apply13,
   progress: (s) => Math.min(1, score7(s) / 20),
@@ -25176,7 +25543,7 @@ var engine60 = {
 };
 
 // packages/games/sequence-memory/manifest.ts
-var manifest60 = defineManifest({
+var manifest61 = defineManifest({
   id: "sequence-memory",
   version: 1,
   category: "speed",
@@ -25205,7 +25572,7 @@ var manifest60 = defineManifest({
 // packages/games/shape-claim/engine/index.ts
 var EMPTY8 = -1;
 var ROW = 4;
-var SHAPES = [
+var SHAPES2 = [
   [[0, 0]],
   [
     [0, 0],
@@ -25337,27 +25704,27 @@ var SHAPES = [
   ]
 ];
 var sizeFor3 = (seats) => seats <= 2 ? 14 : seats === 3 ? 17 : 20;
-var normalize2 = (cells) => {
-  const minR = Math.min(...cells.map(([r]) => r));
-  const minC = Math.min(...cells.map(([, c]) => c));
-  return cells.map(([r, c]) => [r - minR, c - minC]).sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+var normalize2 = (cells2) => {
+  const minR = Math.min(...cells2.map(([r]) => r));
+  const minC = Math.min(...cells2.map(([, c]) => c));
+  return cells2.map(([r, c]) => [r - minR, c - minC]).sort((a, b) => a[0] - b[0] || a[1] - b[1]);
 };
-var keyOf = (cells) => normalize2(cells).map(([r, c]) => `${String(r)},${String(c)}`).join(" ");
+var keyOf = (cells2) => normalize2(cells2).map(([r, c]) => `${String(r)},${String(c)}`).join(" ");
 function orientations(shape2) {
-  const base = SHAPES[shape2] ?? [];
+  const base = SHAPES2[shape2] ?? [];
   const out = /* @__PURE__ */ new Map();
-  let cells = base.map(([r, c]) => [r, c]);
+  let cells2 = base.map(([r, c]) => [r, c]);
   for (let flip2 = 0; flip2 < 2; flip2++) {
     for (let turn = 0; turn < 4; turn++) {
-      const n = normalize2(cells);
+      const n = normalize2(cells2);
       out.set(keyOf(n), n);
-      cells = cells.map(([r, c]) => [c, -r]);
+      cells2 = cells2.map(([r, c]) => [c, -r]);
     }
-    cells = cells.map(([r, c]) => [r, -c]);
+    cells2 = cells2.map(([r, c]) => [r, -c]);
   }
   return [...out.values()];
 }
-var ORIENTATIONS = SHAPES.map((_, i) => orientations(i));
+var ORIENTATIONS = SHAPES2.map((_, i) => orientations(i));
 var SHAPE_KEYS = ORIENTATIONS.map((list) => new Set(list.map((o) => keyOf(o))));
 function cornerOf(size, seats, seat) {
   const last = size - 1;
@@ -25365,10 +25732,10 @@ function cornerOf(size, seats, seat) {
   return corners[seat] ?? 0;
 }
 var scoreOf2 = (state, seat) => state.board.reduce((n, v) => v === seat ? n + 1 : n, 0);
-function fits3(state, seat, cells) {
+function fits4(state, seat, cells2) {
   const { board, size } = state;
   let corner = false;
-  for (const cell of cells) {
+  for (const cell of cells2) {
     if (cell < 0 || cell >= board.length || board[cell] !== EMPTY8) return false;
     const r = Math.floor(cell / size);
     const c = cell % size;
@@ -25395,7 +25762,7 @@ function fits3(state, seat, cells) {
         corner = true;
     }
   }
-  if (!state.started[seat]) return cells.includes(cornerOf(size, state.seats, seat));
+  if (!state.started[seat]) return cells2.includes(cornerOf(size, state.seats, seat));
   return corner;
 }
 function placed(o, r, c, size) {
@@ -25414,7 +25781,7 @@ function anchors(state, seat) {
   const out = [];
   board.forEach((v, cell) => {
     if (v !== EMPTY8) return;
-    if (fits3(state, seat, [cell])) out.push(cell);
+    if (fits4(state, seat, [cell])) out.push(cell);
   });
   return out;
 }
@@ -25429,11 +25796,11 @@ function placements2(state, seat, slot) {
     const ac = anchor % size;
     for (const o of ORIENTATIONS[shape2] ?? []) {
       for (const [pr, pc] of o) {
-        const cells = placed(o, ar - pr, ac - pc, size);
-        if (!cells) continue;
-        const sorted = cells.toSorted((a, b) => a - b);
+        const cells2 = placed(o, ar - pr, ac - pc, size);
+        if (!cells2) continue;
+        const sorted = cells2.toSorted((a, b) => a - b);
         const key2 = sorted.join(",");
-        if (seen.has(key2) || !fits3(state, seat, sorted)) continue;
+        if (seen.has(key2) || !fits4(state, seat, sorted)) continue;
         seen.add(key2);
         out.push(sorted);
       }
@@ -25444,26 +25811,26 @@ function placements2(state, seat, slot) {
 function canPlace(state, seat) {
   return state.row.some((_, slot) => placements2(state, seat, slot).length > 0);
 }
-function isShape(state, slot, cells) {
+function isShape(state, slot, cells2) {
   const shape2 = state.row[slot];
-  if (shape2 === void 0 || cells.length !== (SHAPES[shape2]?.length ?? -1)) return false;
+  if (shape2 === void 0 || cells2.length !== (SHAPES2[shape2]?.length ?? -1)) return false;
   const { size } = state;
-  const rc = cells.map((cell) => [Math.floor(cell / size), cell % size]);
+  const rc = cells2.map((cell) => [Math.floor(cell / size), cell % size]);
   return SHAPE_KEYS[shape2]?.has(keyOf(rc)) ?? false;
 }
-var engine61 = {
+var engine62 = {
   initialState(_config, seats, seed) {
     const size = sizeFor3(seats);
     const rng = Rng.fromSeed(`${seed}:bag`);
-    const bag = rng.shuffle(
-      Array.from({ length: seats * SHAPES.length }, (_, i) => i % SHAPES.length)
+    const bag2 = rng.shuffle(
+      Array.from({ length: seats * SHAPES2.length }, (_, i) => i % SHAPES2.length)
     );
     return {
       size,
       seats,
       board: Array.from({ length: size * size }, () => EMPTY8),
-      row: bag.slice(0, ROW),
-      bag: bag.slice(ROW),
+      row: bag2.slice(0, ROW),
+      bag: bag2.slice(ROW),
       turn: 0,
       moves: 0,
       passes: 0,
@@ -25476,7 +25843,7 @@ var engine61 = {
     if (state.over || seat !== state.turn) return [];
     const out = [];
     state.row.forEach((_, slot) => {
-      for (const cells of placements2(state, seat, slot)) out.push({ type: "place", slot, cells });
+      for (const cells2 of placements2(state, seat, slot)) out.push({ type: "place", slot, cells: cells2 });
     });
     return out.length > 0 ? out : [{ type: "pass" }];
   },
@@ -25486,20 +25853,20 @@ var engine61 = {
     if (action.type === "pass") {
       if (canPlace(state, seat)) return state;
       const row3 = state.row.slice(1);
-      const bag2 = state.bag.slice();
-      const refill2 = bag2.shift();
+      const bag3 = state.bag.slice();
+      const refill2 = bag3.shift();
       if (refill2 !== void 0) row3.push(refill2);
       const passes = state.passes + 1;
-      const over19 = row3.length === 0 || passes >= state.seats && bag2.length === 0 && refill2 === void 0;
-      return { ...state, row: row3, bag: bag2, turn: next4, moves: state.moves + 1, passes, last: null, over: over19 };
+      const over19 = row3.length === 0 || passes >= state.seats && bag3.length === 0 && refill2 === void 0;
+      return { ...state, row: row3, bag: bag3, turn: next4, moves: state.moves + 1, passes, last: null, over: over19 };
     }
-    const cells = Array.isArray(action.cells) ? action.cells.toSorted((a, b) => a - b) : [];
-    if (!isShape(state, action.slot, cells) || !fits3(state, seat, cells)) return state;
+    const cells2 = Array.isArray(action.cells) ? action.cells.toSorted((a, b) => a - b) : [];
+    if (!isShape(state, action.slot, cells2) || !fits4(state, seat, cells2)) return state;
     const board = state.board.slice();
-    for (const cell of cells) board[cell] = seat;
+    for (const cell of cells2) board[cell] = seat;
     const row2 = state.row.slice();
-    const bag = state.bag.slice();
-    const refill = bag.shift();
+    const bag2 = state.bag.slice();
+    const refill = bag2.shift();
     if (refill === void 0) row2.splice(action.slot, 1);
     else row2[action.slot] = refill;
     const started = state.started.slice();
@@ -25508,12 +25875,12 @@ var engine61 = {
       ...state,
       board,
       row: row2,
-      bag,
+      bag: bag2,
       started,
       turn: next4,
       moves: state.moves + 1,
       passes: 0,
-      last: { seat, cells },
+      last: { seat, cells: cells2 },
       over: row2.length === 0
     };
   },
@@ -25536,7 +25903,7 @@ var engine61 = {
 };
 
 // packages/games/shape-claim/manifest.ts
-var manifest61 = defineManifest({
+var manifest62 = defineManifest({
   id: "shape-claim",
   version: 1,
   category: "strategy",
@@ -25568,9 +25935,9 @@ var manifest61 = defineManifest({
 // packages/games/sky-jumper/engine/index.ts
 var WIDTH2 = 60;
 var JUMPER_R = 2.2;
-var TICKS_PER_SECOND3 = 30;
-var TICK_MS3 = 1e3 / TICKS_PER_SECOND3;
-var GRAVITY3 = 0.11;
+var TICKS_PER_SECOND4 = 30;
+var TICK_MS4 = 1e3 / TICKS_PER_SECOND4;
+var GRAVITY4 = 0.11;
 var BOUNCE = 2.4;
 var SPRING = 4;
 var SIDE_SPEED = 0.42;
@@ -25616,7 +25983,7 @@ function across(a, b) {
   const d = a - b;
   return d > WIDTH2 / 2 ? d - WIDTH2 : d < -WIDTH2 / 2 ? d + WIDTH2 : d;
 }
-var engine62 = {
+var engine63 = {
   initialState: (_config, seed) => ({
     seed,
     ticks: 0,
@@ -25632,7 +25999,7 @@ var engine62 = {
     broken: [],
     over: false
   }),
-  actionMs: (_state, action) => action.type === "tick" ? TICK_MS3 : 0,
+  actionMs: (_state, action) => action.type === "tick" ? TICK_MS4 : 0,
   apply(state, action) {
     if (state.over) return state;
     if (action.type === "steer") {
@@ -25642,7 +26009,7 @@ var engine62 = {
     const ticks = state.ticks + 1;
     const vx = state.vx + (state.steer * SIDE_SPEED - state.vx) * SIDE_GRIP;
     const x = wrap(state.x + vx);
-    let vy = state.vy - GRAVITY3;
+    let vy = state.vy - GRAVITY4;
     let y = state.y + vy;
     let { bounces, broken } = state;
     if (vy < 0) {
@@ -25681,7 +26048,7 @@ var engine62 = {
 };
 
 // packages/games/sky-jumper/manifest.ts
-var manifest62 = defineManifest({
+var manifest63 = defineManifest({
   id: "sky-jumper",
   version: 1,
   category: "arcade",
@@ -25713,9 +26080,9 @@ var manifest62 = defineManifest({
 });
 
 // packages/games/snake/engine/index.ts
-var COLS = 20;
-var ROWS = 20;
-var CELLS3 = COLS * ROWS;
+var COLS2 = 20;
+var ROWS2 = 20;
+var CELLS3 = COLS2 * ROWS2;
 var POINTS3 = { slow: 1, normal: 2, fast: 3 };
 var STEP_MS = { slow: 160, normal: 115, fast: 80 };
 var OPPOSITE = {
@@ -25731,8 +26098,8 @@ var DELTA = {
   right: [0, 1]
 };
 var QUEUE_LIMIT = 2;
-var rowOf2 = (cell) => Math.floor(cell / COLS);
-var colOf2 = (cell) => cell % COLS;
+var rowOf2 = (cell) => Math.floor(cell / COLS2);
+var colOf2 = (cell) => cell % COLS2;
 function placeFood(snake, rng) {
   const taken2 = new Set(snake);
   const free = [];
@@ -25746,14 +26113,14 @@ function neighbor(cell, direction, walls) {
   const [dr, dc] = DELTA[direction];
   let r = rowOf2(cell) + dr;
   let c = colOf2(cell) + dc;
-  if (walls && (r < 0 || r >= ROWS || c < 0 || c >= COLS)) return null;
-  r = (r + ROWS) % ROWS;
-  c = (c + COLS) % COLS;
-  return r * COLS + c;
+  if (walls && (r < 0 || r >= ROWS2 || c < 0 || c >= COLS2)) return null;
+  r = (r + ROWS2) % ROWS2;
+  c = (c + COLS2) % COLS2;
+  return r * COLS2 + c;
 }
-var engine63 = {
+var engine64 = {
   initialState(config, seed) {
-    const middle = Math.floor(ROWS / 2) * COLS + Math.floor(COLS / 2) - 3;
+    const middle = Math.floor(ROWS2 / 2) * COLS2 + Math.floor(COLS2 / 2) - 3;
     const snake = [middle, middle - 1, middle - 2];
     return {
       config,
@@ -25818,7 +26185,7 @@ var engine63 = {
 var stepMs2 = (state) => Math.round(STEP_MS[state.config.speed] * Math.max(0.6, 0.98 ** state.eaten));
 
 // packages/games/snake/manifest.ts
-var manifest63 = defineManifest({
+var manifest64 = defineManifest({
   id: "snake",
   version: 1,
   category: "arcade",
@@ -26032,7 +26399,7 @@ function view21(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine64 = {
+var engine65 = {
   initialState: initialState34,
   legalActions: legalActions21,
   applyAction: applyAction21,
@@ -26042,7 +26409,7 @@ var engine64 = {
 };
 
 // packages/games/spades/manifest.ts
-var manifest64 = defineManifest({
+var manifest65 = defineManifest({
   id: "spades",
   version: 1,
   category: "cards",
@@ -26372,10 +26739,10 @@ function initialState35(raw, seed) {
   const { pack, length } = configFrom27(raw);
   const rng = Rng.fromSeed(`speed-typing:${pack}:${length}:${seed}`);
   const all = PASSAGES[pack].map((_, i) => i);
-  const fits4 = all.filter(
+  const fits5 = all.filter(
     (i) => wordsFor(PASSAGES[pack][i]?.text ?? "", "short").length <= SHORT_MAX
   );
-  const passage = rng.pick(length === "short" ? fits4 : all);
+  const passage = rng.pick(length === "short" ? fits5 : all);
   const words = wordsFor(PASSAGES[pack][passage]?.text ?? "", length);
   return { pack, length, passage, words, done: 0, typos: 0, last: 0, over: false };
 }
@@ -26405,7 +26772,7 @@ var scoreOf3 = (s) => finished2(s) ? wpm(charsDone(s), s.last) : 0;
 function result35(s) {
   return s.over ? { completed: false, score: scoreOf3(s) } : null;
 }
-var engine65 = {
+var engine66 = {
   initialState: initialState35,
   apply: apply14,
   progress: (s) => s.words.length === 0 ? 1 : s.done / s.words.length,
@@ -26418,7 +26785,7 @@ var engine65 = {
 };
 
 // packages/games/speed-typing/manifest.ts
-var manifest65 = defineManifest({
+var manifest66 = defineManifest({
   id: "speed-typing",
   version: 1,
   category: "word",
@@ -26554,7 +26921,7 @@ function settle(s) {
 }
 var layout2 = (s) => ({ columns: s.columns, stock: s.stock, done: s.done });
 var canDeal = (s) => s.stock.length >= 10 && s.columns.every((c) => c.up.length > 0);
-var engine66 = {
+var engine67 = {
   initialState(config, seed) {
     const c = configFrom28(config);
     return { ...deal8(c, seed), suits: c.suits, moves: 0, history: [] };
@@ -26602,7 +26969,7 @@ var engine66 = {
 };
 
 // packages/games/spider/manifest.ts
-var manifest66 = defineManifest({
+var manifest67 = defineManifest({
   id: "spider",
   version: 1,
   category: "cards",
@@ -26759,7 +27126,7 @@ function view22(s, seat) {
 function viewAction11(action, seat, viewer) {
   return viewer === seat ? action : null;
 }
-var engine67 = {
+var engine68 = {
   initialState: initialState36,
   legalActions: legalActions22,
   applyAction: applyAction22,
@@ -26770,7 +27137,7 @@ var engine67 = {
 };
 
 // packages/games/split-or-steal/manifest.ts
-var manifest67 = defineManifest({
+var manifest68 = defineManifest({
   id: "split-or-steal",
   version: 1,
   category: "party",
@@ -26876,9 +27243,9 @@ var LogicSolver = class {
     for (const peer of PEERS[cell] ?? []) this.cand[peer] = (this.cand[peer] ?? 0) & ~(1 << digit);
   }
   /** Removes `mask` from the cells; true when something changed. */
-  eliminate(cells, mask) {
+  eliminate(cells2, mask) {
     let changed = false;
-    for (const c of cells) {
+    for (const c of cells2) {
       const before = this.cand[c] ?? 0;
       if (before & mask) {
         this.cand[c] = before & ~mask;
@@ -27025,12 +27392,12 @@ function nextSingle(grid) {
 
 // packages/games/sudoku/engine/solver.ts
 function search(grid, order, onSolution) {
-  const cells = [...grid];
+  const cells2 = [...grid];
   const rows = new Array(9).fill(0);
   const cols = new Array(9).fill(0);
   const boxes = new Array(9).fill(0);
   for (let c = 0; c < CELLS4; c++) {
-    const v = cells[c] ?? 0;
+    const v = cells2[c] ?? 0;
     if (!v) continue;
     const bit = 1 << v;
     const r = rowOf3(c);
@@ -27046,7 +27413,7 @@ function search(grid, order, onSolution) {
     let bestMask = 0;
     let bestCount = 10;
     for (let c = 0; c < CELLS4; c++) {
-      if (cells[c]) continue;
+      if (cells2[c]) continue;
       const mask = ALL & ~((rows[rowOf3(c)] ?? 0) | (cols[colOf3(c)] ?? 0) | (boxes[boxOf(c)] ?? 0));
       const n = count2(mask);
       if (n === 0) return false;
@@ -27057,19 +27424,19 @@ function search(grid, order, onSolution) {
         if (n === 1) break;
       }
     }
-    if (best === -1) return onSolution(cells);
+    if (best === -1) return onSolution(cells2);
     const r = rowOf3(best);
     const k = colOf3(best);
     const b = boxOf(best);
     for (const d of order) {
       const bit = 1 << d;
       if (!(bestMask & bit)) continue;
-      cells[best] = d;
+      cells2[best] = d;
       rows[r] = (rows[r] ?? 0) | bit;
       cols[k] = (cols[k] ?? 0) | bit;
       boxes[b] = (boxes[b] ?? 0) | bit;
       if (step4()) return true;
-      cells[best] = 0;
+      cells2[best] = 0;
       rows[r] = (rows[r] ?? 0) & ~bit;
       cols[k] = (cols[k] ?? 0) & ~bit;
       boxes[b] = (boxes[b] ?? 0) & ~bit;
@@ -27087,7 +27454,7 @@ function countSolutions(grid, limit = 2) {
 }
 function first(grid, order) {
   const found = [];
-  search(grid, order, (cells) => found.push([...cells]) > 0);
+  search(grid, order, (cells2) => found.push([...cells2]) > 0);
   return found[0];
 }
 function randomFullGrid(rng) {
@@ -27167,7 +27534,7 @@ function commit(state, next4, extra = {}) {
     ]
   };
 }
-var engine68 = {
+var engine69 = {
   initialState(config, seed) {
     return fromPuzzle(generate(seed, config.difficulty));
   },
@@ -27224,7 +27591,7 @@ var engine68 = {
 };
 
 // packages/games/sudoku/manifest.ts
-var manifest68 = defineManifest({
+var manifest69 = defineManifest({
   id: "sudoku",
   version: 1,
   category: "logic",
@@ -27311,7 +27678,7 @@ function result37(s) {
   if (machineLike(s)) return { completed: false };
   return { completed: false, score: s.taps.length };
 }
-var engine69 = {
+var engine70 = {
   initialState: initialState37,
   apply: apply15,
   progress: (s) => s.over ? 1 : Math.min(1, s.last / DURATION_MS7),
@@ -27324,7 +27691,7 @@ var engine69 = {
 };
 
 // packages/games/tap-frenzy/manifest.ts
-var manifest69 = defineManifest({
+var manifest70 = defineManifest({
   id: "tap-frenzy",
   version: 1,
   category: "speed",
@@ -31173,7 +31540,7 @@ function apply16(s, action) {
 function result38(s) {
   return s.over ? { completed: true, score: s.score } : null;
 }
-var engine70 = {
+var engine71 = {
   initialState: initialState38,
   apply: apply16,
   progress: (s) => s.picks.length === 0 ? 1 : s.index / s.picks.length,
@@ -31187,7 +31554,7 @@ var engine70 = {
 };
 
 // packages/games/trivia/manifest.ts
-var manifest70 = defineManifest({
+var manifest71 = defineManifest({
   id: "trivia",
   version: 1,
   category: "party",
@@ -31274,7 +31641,7 @@ function lineOf(marks, seat) {
   for (const line2 of LINES) if (line2.every((i) => marks[i] === seat)) return [...line2];
   return null;
 }
-var smallBoard = (cells, b) => cells.slice(b * 9, b * 9 + 9);
+var smallBoard = (cells2, b) => cells2.slice(b * 9, b * 9 + 9);
 function movesFor6(state) {
   if (state.over) return [];
   if (state.mode === "classic") return state.cells.flatMap((v, i) => v === EMPTY9 ? [i] : []);
@@ -31284,7 +31651,7 @@ function movesFor6(state) {
     (b) => smallBoard(state.cells, b).flatMap((v, c) => v === EMPTY9 ? [b * 9 + c] : [])
   );
 }
-var engine71 = {
+var engine72 = {
   initialState(config) {
     const { mode } = configFrom30(config);
     return {
@@ -31306,18 +31673,18 @@ var engine71 = {
   },
   applyAction(state, seat, { cell }) {
     if (seat !== state.turn || !movesFor6(state).includes(cell)) return state;
-    const cells = state.cells.slice();
-    cells[cell] = seat;
-    const base = { ...state, cells, moves: state.moves + 1, last: cell, turn: 1 - seat };
+    const cells2 = state.cells.slice();
+    cells2[cell] = seat;
+    const base = { ...state, cells: cells2, moves: state.moves + 1, last: cell, turn: 1 - seat };
     if (state.mode === "classic") {
-      const line3 = lineOf(cells, seat);
+      const line3 = lineOf(cells2, seat);
       if (line3) return { ...base, turn: seat, winner: seat, over: true, line: line3 };
-      if (cells.every((v) => v !== EMPTY9)) return { ...base, turn: seat, over: true };
+      if (cells2.every((v) => v !== EMPTY9)) return { ...base, turn: seat, over: true };
       return base;
     }
     const board = Math.floor(cell / 9);
     const boards2 = state.boards.slice();
-    const small = smallBoard(cells, board);
+    const small = smallBoard(cells2, board);
     if (lineOf(small, seat)) boards2[board] = seat;
     else if (small.every((v) => v !== EMPTY9)) boards2[board] = 2;
     const next4 = cell % 9;
@@ -31341,7 +31708,7 @@ var engine71 = {
 };
 
 // packages/games/ultimate-ttt/manifest.ts
-var manifest71 = defineManifest({
+var manifest72 = defineManifest({
   id: "ultimate-ttt",
   version: 1,
   category: "strategy",
@@ -31502,7 +31869,7 @@ function view23(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine72 = {
+var engine73 = {
   initialState: initialState39,
   legalActions: legalActions23,
   applyAction: applyAction23,
@@ -31512,7 +31879,7 @@ var engine72 = {
 };
 
 // packages/games/war/manifest.ts
-var manifest72 = defineManifest({
+var manifest73 = defineManifest({
   id: "war",
   version: 1,
   category: "cards",
@@ -31555,7 +31922,7 @@ var manifest72 = defineManifest({
 
 // packages/games/whos-the-spy/engine/index.ts
 var PACK_SIZE2 = 30;
-var HIDDEN7 = -1;
+var HIDDEN8 = -1;
 function initialState40(config, seats, seed) {
   const rng = Rng.fromSeed(seed);
   return {
@@ -31642,15 +32009,15 @@ function view24(s, seat) {
   const isSpy = seat !== null && seat === s.spy;
   return {
     ...s,
-    location: seat !== null && !isSpy ? s.location : HIDDEN7,
-    spy: isSpy || spyKnown ? s.spy : HIDDEN7,
-    votes: s.phase === "vote" ? s.votes.map((v, i) => v === null || i === seat ? v : HIDDEN7) : s.votes
+    location: seat !== null && !isSpy ? s.location : HIDDEN8,
+    spy: isSpy || spyKnown ? s.spy : HIDDEN8,
+    votes: s.phase === "vote" ? s.votes.map((v, i) => v === null || i === seat ? v : HIDDEN8) : s.votes
   };
 }
 function viewAction12(action, seat, viewer) {
   return "vote" in action && viewer !== seat ? null : action;
 }
-var engine73 = {
+var engine74 = {
   initialState: initialState40,
   legalActions: legalActions24,
   sideActions: sideActions2,
@@ -31662,7 +32029,7 @@ var engine73 = {
 };
 
 // packages/games/whos-the-spy/manifest.ts
-var manifest73 = defineManifest({
+var manifest74 = defineManifest({
   id: "whos-the-spy",
   version: 1,
   category: "party",
@@ -31714,7 +32081,7 @@ var CENTRE = 112;
 var RACK = 7;
 var FULL_RACK_BONUS = 50;
 var BLANK = "?";
-var HIDDEN8 = "";
+var HIDDEN9 = "";
 var BLANKS = 2;
 var LAYOUT = [
   "d..T.......T..d",
@@ -31803,25 +32170,25 @@ var row = (cell) => Math.floor(cell / SIZE7);
 var col = (cell) => cell % SIZE7;
 var valid = (cell) => Number.isInteger(cell) && cell >= 0 && cell < CELLS5;
 function fullBag(pack) {
-  const bag = [];
+  const bag2 = [];
   for (const [letter, [count3]] of Object.entries(TILES[pack])) {
-    for (let i = 0; i < count3; i++) bag.push(letter);
+    for (let i = 0; i < count3; i++) bag2.push(letter);
   }
-  for (let i = 0; i < BLANKS; i++) bag.push(BLANK);
-  return bag;
+  for (let i = 0; i < BLANKS; i++) bag2.push(BLANK);
+  return bag2;
 }
 function initialState41(raw, seats, seed) {
   const config = configFrom31(raw);
   const rng = Rng.fromSeed(`word-builder:${seed}`);
-  const bag = rng.shuffle(fullBag(config.pack));
-  const racks = Array.from({ length: seats }, () => bag.splice(-RACK, RACK));
+  const bag2 = rng.shuffle(fullBag(config.pack));
+  const racks = Array.from({ length: seats }, () => bag2.splice(-RACK, RACK));
   return {
     players: seats,
     config,
     board: Array.from({ length: CELLS5 }, () => ""),
     blanks: [],
     racks,
-    bag,
+    bag: bag2,
     rng: rng.state,
     scores: Array.from({ length: seats }, () => 0),
     turn: 0,
@@ -31851,12 +32218,12 @@ function without(rack, tiles) {
 var tileOf = (p) => p.blank ? BLANK : p.letter;
 function judge4(pack, board, blanks, tiles, lexicon = lexiconOf(pack, "all")) {
   const letters2 = new Set(lettersOf2(pack));
-  const cells = tiles.map((t2) => t2.cell);
-  if (tiles.length === 0 || tiles.length > RACK || new Set(cells).size !== cells.length || tiles.some((t2) => !valid(t2.cell) || board[t2.cell] !== "" || !letters2.has(t2.letter)))
+  const cells2 = tiles.map((t2) => t2.cell);
+  if (tiles.length === 0 || tiles.length > RACK || new Set(cells2).size !== cells2.length || tiles.some((t2) => !valid(t2.cell) || board[t2.cell] !== "" || !letters2.has(t2.letter)))
     return { ok: false, reason: "cells" };
-  const first2 = cells[0] ?? 0;
-  const across2 = cells.every((c) => row(c) === row(first2));
-  const down = cells.every((c) => col(c) === col(first2));
+  const first2 = cells2[0] ?? 0;
+  const across2 = cells2.every((c) => row(c) === row(first2));
+  const down = cells2.every((c) => col(c) === col(first2));
   if (!across2 && !down) return { ok: false, reason: "line" };
   const placed2 = new Map(tiles.map((t2) => [t2.cell, t2]));
   const at = (cell) => placed2.get(cell)?.letter ?? board[cell] ?? "";
@@ -31864,14 +32231,14 @@ function judge4(pack, board, blanks, tiles, lexicon = lexiconOf(pack, "all")) {
   const inLine = (from, to, dir3) => valid(to) && (dir3 === "down" || row(from) === row(to));
   const dir2 = tiles.length > 1 ? across2 ? "across" : "down" : [first2 - 1, first2 + 1].some((c) => inLine(first2, c, "across") && at(c) !== "") ? "across" : "down";
   const d = step4(dir2);
-  const lo = Math.min(...cells);
-  const hi = Math.max(...cells);
+  const lo = Math.min(...cells2);
+  const hi = Math.max(...cells2);
   for (let c = lo; c <= hi; c += d) if (at(c) === "") return { ok: false, reason: "gap" };
   const empty = board.every((l) => l === "");
   if (empty) {
     if (!placed2.has(CENTRE)) return { ok: false, reason: "centre" };
   } else {
-    const touches2 = cells.some(
+    const touches2 = cells2.some(
       (c) => [c - 1, c + 1, c - SIZE7, c + SIZE7].some(
         (n) => inLine(c, n, Math.abs(n - c) === 1 ? "across" : "down") && board[n] !== ""
       )
@@ -31903,7 +32270,7 @@ function judge4(pack, board, blanks, tiles, lexicon = lexiconOf(pack, "all")) {
   const main = wordAt(first2, dir2);
   if (main) words.push(main);
   const other5 = dir2 === "across" ? "down" : "across";
-  for (const c of cells) {
+  for (const c of cells2) {
     const cross = wordAt(c, other5);
     if (cross) words.push(cross);
   }
@@ -31938,9 +32305,9 @@ function accepts4(s, seat, action) {
   const tiles = placementOf(action.place);
   return tiles !== null && holds(rack, tiles.map(tileOf)) && judge4(s.config.pack, s.board, s.blanks, tiles).ok;
 }
-function draw(bag, n) {
-  const take = Math.min(n, bag.length);
-  return { drawn: bag.slice(bag.length - take), bag: bag.slice(0, bag.length - take) };
+function draw(bag2, n) {
+  const take = Math.min(n, bag2.length);
+  return { drawn: bag2.slice(bag2.length - take), bag: bag2.slice(0, bag2.length - take) };
 }
 function finish5(s, out) {
   const left = s.racks.map((r) => rackPoints(s.config.pack, r));
@@ -31962,9 +32329,9 @@ function applyAction25(s, seat, action) {
     return idleTurn(base, seat, { seat, kind: "pass", words: [], score: 0, tiles: 0, cells: [] });
   if ("exchange" in action) {
     const kept2 = without(rack, action.exchange);
-    const { drawn: drawn2, bag: bag2 } = draw(s.bag, action.exchange.length);
+    const { drawn: drawn2, bag: bag3 } = draw(s.bag, action.exchange.length);
     const rng = new Rng(s.rng);
-    const shuffled = rng.shuffle([...bag2, ...action.exchange]);
+    const shuffled = rng.shuffle([...bag3, ...action.exchange]);
     const racks = s.racks.map((r, i) => i === seat ? [...kept2, ...drawn2] : r);
     return idleTurn({ ...base, racks, bag: shuffled, rng: rng.state }, seat, {
       seat,
@@ -31981,7 +32348,7 @@ function applyAction25(s, seat, action) {
   const board = [...s.board];
   for (const t2 of tiles) board[t2.cell] = t2.letter;
   const kept = without(rack, tiles.map(tileOf));
-  const { drawn, bag } = draw(s.bag, tiles.length);
+  const { drawn, bag: bag2 } = draw(s.bag, tiles.length);
   const filled = [...kept, ...drawn];
   const scores = s.scores.map((v, i) => i === seat ? v + verdict.score : v);
   const placed2 = {
@@ -31989,7 +32356,7 @@ function applyAction25(s, seat, action) {
     board,
     blanks: [...s.blanks, ...tiles.filter((t2) => t2.blank).map((t2) => t2.cell)],
     racks: s.racks.map((r, i) => i === seat ? filled : r),
-    bag,
+    bag: bag2,
     scores,
     idle: 0,
     turn: next3(s, seat),
@@ -32005,7 +32372,7 @@ function applyAction25(s, seat, action) {
       }
     ]
   };
-  return filled.length === 0 && bag.length === 0 ? finish5(placed2, seat) : placed2;
+  return filled.length === 0 && bag2.length === 0 ? finish5(placed2, seat) : placed2;
 }
 function legalActions25(s, seat) {
   return over18(s) || seat !== s.turn ? [] : [{ pass: true }];
@@ -32026,15 +32393,15 @@ function view25(s, seat) {
   if (over18(s)) return s;
   return {
     ...s,
-    racks: s.racks.map((r, i) => i === seat ? r : r.map(() => HIDDEN8)),
-    bag: s.bag.map(() => HIDDEN8),
+    racks: s.racks.map((r, i) => i === seat ? r : r.map(() => HIDDEN9)),
+    bag: s.bag.map(() => HIDDEN9),
     rng: [0, 0, 0, 0]
   };
 }
 function viewAction13(action, seat, viewer) {
-  return "exchange" in action && viewer !== seat ? { exchange: action.exchange.map(() => HIDDEN8) } : action;
+  return "exchange" in action && viewer !== seat ? { exchange: action.exchange.map(() => HIDDEN9) } : action;
 }
-var engine74 = {
+var engine75 = {
   initialState: initialState41,
   legalActions: legalActions25,
   accepts: accepts4,
@@ -32046,7 +32413,7 @@ var engine74 = {
 };
 
 // packages/games/word-builder/manifest.ts
-var manifest74 = defineManifest({
+var manifest75 = defineManifest({
   id: "word-builder",
   version: 1,
   category: "word",
@@ -32182,7 +32549,7 @@ function result42(s) {
     outcome: rank2.map((r) => r === best ? top2 === 1 ? 1 : 0.5 : 0)
   };
 }
-var engine75 = {
+var engine76 = {
   initialState: initialState42,
   legalActions: legalActions26,
   accepts: accepts5,
@@ -32192,7 +32559,7 @@ var engine75 = {
 };
 
 // packages/games/word-chain/manifest.ts
-var manifest75 = defineManifest({
+var manifest76 = defineManifest({
   id: "word-chain",
   version: 1,
   category: "word",
@@ -33385,7 +33752,7 @@ var scoreOf4 = (s) => s.won ? TRIES + 1 - s.guesses.length : 0;
 function result43(s) {
   return s.over ? { completed: s.won, score: scoreOf4(s) } : null;
 }
-var engine76 = {
+var engine77 = {
   initialState: initialState43,
   apply: apply17,
   progress: (s) => s.over ? 1 : s.guesses.length / TRIES,
@@ -33394,7 +33761,7 @@ var engine76 = {
 };
 
 // packages/games/word-of-the-day/manifest.ts
-var manifest76 = defineManifest({
+var manifest77 = defineManifest({
   id: "word-of-the-day",
   version: 1,
   category: "word",
@@ -33876,7 +34243,7 @@ var DIRECTIONS5 = [
   [1, -1]
 ];
 function fit(grid, size, word, row2, col2, [dr, dc]) {
-  const cells = [];
+  const cells2 = [];
   for (let i = 0; i < word.length; i++) {
     const r = row2 + dr * i;
     const c = col2 + dc * i;
@@ -33884,9 +34251,9 @@ function fit(grid, size, word, row2, col2, [dr, dc]) {
     const cell = r * size + c;
     const there = grid[cell];
     if (there !== null && there !== word[i]) return null;
-    cells.push(cell);
+    cells2.push(cell);
   }
-  return cells;
+  return cells2;
 }
 function initialState44(raw, seed) {
   const { pack, size } = configFrom34(raw);
@@ -33902,12 +34269,12 @@ function initialState44(raw, seed) {
     const letters3 = charsOf(word);
     for (let attempt = 0; attempt < 300; attempt++) {
       const dir2 = DIRECTIONS5[rng.int(0, DIRECTIONS5.length - 1)] ?? [0, 1];
-      const cells = fit(grid, size, letters3, rng.int(0, size - 1), rng.int(0, size - 1), dir2);
-      if (!cells) continue;
-      cells.forEach((cell, i) => {
+      const cells2 = fit(grid, size, letters3, rng.int(0, size - 1), rng.int(0, size - 1), dir2);
+      if (!cells2) continue;
+      cells2.forEach((cell, i) => {
         grid[cell] = letters3[i] ?? null;
       });
-      words.push({ word, from: cells[0] ?? 0, to: cells.at(-1) ?? 0 });
+      words.push({ word, from: cells2[0] ?? 0, to: cells2.at(-1) ?? 0 });
       break;
     }
   }
@@ -33928,10 +34295,10 @@ function line(size, from, to) {
 }
 var isSolved3 = (s) => s.found.every((f) => f !== null);
 function matched(s, from, to) {
-  const cells = line(s.size, from, to);
-  if (!cells) return null;
-  const spelled = cells.map((c) => s.letters[c] ?? "").join("");
-  const back = [...cells].reverse().map((c) => s.letters[c] ?? "").join("");
+  const cells2 = line(s.size, from, to);
+  if (!cells2) return null;
+  const spelled = cells2.map((c) => s.letters[c] ?? "").join("");
+  const back = [...cells2].reverse().map((c) => s.letters[c] ?? "").join("");
   const index = s.words.findIndex(
     (w, i) => s.found[i] === null && (w.word === spelled || w.word === back)
   );
@@ -33951,7 +34318,7 @@ function apply18(s, raw) {
 function result44(s) {
   return isSolved3(s) ? { completed: true } : null;
 }
-var engine77 = {
+var engine78 = {
   initialState: initialState44,
   apply: apply18,
   progress: (s) => s.found.filter((f) => f !== null).length / Math.max(1, s.words.length),
@@ -33959,7 +34326,7 @@ var engine77 = {
 };
 
 // packages/games/word-search/manifest.ts
-var manifest77 = defineManifest({
+var manifest78 = defineManifest({
   id: "word-search",
   version: 1,
   category: "word",
@@ -34013,18 +34380,18 @@ var manifest77 = defineManifest({
 });
 
 // packages/games/worm-rush/engine/world.ts
-var TICKS_PER_SECOND4 = 30;
+var TICKS_PER_SECOND5 = 30;
 var SNAPSHOTS_PER_SECOND = 15;
-var TRAIL_EVERY = TICKS_PER_SECOND4 / SNAPSHOTS_PER_SECOND;
+var TRAIL_EVERY = TICKS_PER_SECOND5 / SNAPSHOTS_PER_SECOND;
 var ARENA_RADIUS = 3e3;
 var CAPACITY = 30;
 var POSITION_SCALE = 4;
 var START_MASS = 20;
 var BOOST_MIN_MASS = 15;
 var BOOST_MASS_PER_SECOND = 5;
-var BOOST_MASS_PER_TICK = BOOST_MASS_PER_SECOND / TICKS_PER_SECOND4;
-var SPEED_PER_TICK = 150 / TICKS_PER_SECOND4;
-var BOOST_SPEED_PER_TICK = 280 / TICKS_PER_SECOND4;
+var BOOST_MASS_PER_TICK = BOOST_MASS_PER_SECOND / TICKS_PER_SECOND5;
+var SPEED_PER_TICK = 150 / TICKS_PER_SECOND5;
+var BOOST_SPEED_PER_TICK = 280 / TICKS_PER_SECOND5;
 var NATURAL_ORBS = 1e3;
 var MAX_ORBS = 2500;
 var DROP_SHARE = 0.7;
@@ -34034,7 +34401,7 @@ var SUCTION = 6;
 var CELL_SIZE = 120;
 var wormLength = (mass) => 100 + 40 * Math.sqrt(mass);
 var wormRadius = (mass) => 8 + 2 * Math.sqrt(Math.sqrt(mass));
-var turnPerTick = (mass) => 3.8 / (1 + mass / 2e3) / TICKS_PER_SECOND4;
+var turnPerTick = (mass) => 3.8 / (1 + mass / 2e3) / TICKS_PER_SECOND5;
 var viewRadius = (mass) => 900 + 0.25 * wormLength(mass);
 var orbRadius = (value2) => Math.min(14, 3 + 2 * Math.sqrt(value2));
 var MAX_WORM_RADIUS = wormRadius(1e5);
@@ -34269,7 +34636,7 @@ function join(world, joiner) {
     lastLife: null
   };
   world.worms.set(id, worm);
-  spawn2(world, worm);
+  spawn3(world, worm);
   return id;
 }
 function leave(world, id) {
@@ -34278,7 +34645,7 @@ function leave(world, id) {
 function respawn(world, id) {
   const worm = world.worms.get(id);
   if (!worm || worm.alive) return false;
-  spawn2(world, worm);
+  spawn3(world, worm);
   return true;
 }
 var alive3 = (world, id) => world.worms.get(id)?.alive === true;
@@ -34293,7 +34660,7 @@ function step3(world, inputs) {
       worm.target = input.heading;
       worm.boosting = input.boost;
     }
-    move2(world, worm, rng);
+    move3(world, worm, rng);
     if (trailTick) {
       worm.trail.unshift(worm.x, worm.y);
       trimTrail(worm.x, worm.y, worm.trail, wormLength(worm.mass));
@@ -34305,7 +34672,7 @@ function step3(world, inputs) {
   for (let i = 0; i < 3 && world.naturalOrbs < NATURAL_ORBS && world.orbs.size < MAX_ORBS; i++) {
     addNaturalOrb(world, rng);
   }
-  world.knockouts = world.knockouts.filter((k) => k.tick > world.tick - TICKS_PER_SECOND4);
+  world.knockouts = world.knockouts.filter((k) => k.tick > world.tick - TICKS_PER_SECOND5);
   world.rng = rng.state;
   return events;
 }
@@ -34319,7 +34686,7 @@ function moveHead(head, target2, boost) {
   head.y = quantize(head.y + detSin(head.heading) * speed);
   return boosting;
 }
-function move2(world, worm, rng) {
+function move3(world, worm, rng) {
   if (moveHead(worm, worm.target, worm.boosting)) {
     worm.boostDebt += BOOST_MASS_PER_TICK;
     while (worm.boostDebt >= 1 && worm.mass > BOOST_MIN_MASS) {
@@ -34404,7 +34771,7 @@ function knockOut(world, worm, by) {
 function lifeResult(world, worm) {
   return {
     score: worm.best,
-    timeMs: Math.round((world.tick - worm.bornTick) * 1e3 / TICKS_PER_SECOND4),
+    timeMs: Math.round((world.tick - worm.bornTick) * 1e3 / TICKS_PER_SECOND5),
     completed: true
   };
 }
@@ -34413,7 +34780,7 @@ function result45(world, id) {
   if (!worm) return null;
   return worm.alive ? lifeResult(world, worm) : worm.lastLife;
 }
-function spawn2(world, worm) {
+function spawn3(world, worm) {
   const rng = new Rng(world.rng);
   let x = 0;
   let y = 0;
@@ -34564,7 +34931,7 @@ var arenaHost = {
     // Bots wear the free looks; which one follows from their number.
     look: (n * 5 + difficulty.length) % 4
   }),
-  botRespawnTicks: 3 * TICKS_PER_SECOND4
+  botRespawnTicks: 3 * TICKS_PER_SECOND5
 };
 
 // packages/games/worm-rush/engine/bots.ts
@@ -34656,8 +35023,8 @@ var bots = {
 };
 
 // packages/games/worm-rush/engine/index.ts
-var engine78 = {
-  ticksPerSecond: TICKS_PER_SECOND4,
+var engine79 = {
+  ticksPerSecond: TICKS_PER_SECOND5,
   snapshotsPerSecond: SNAPSHOTS_PER_SECOND,
   capacity: CAPACITY,
   createWorld: (_config, seed) => createWorld(seed),
@@ -34673,7 +35040,7 @@ var engine78 = {
 };
 
 // packages/games/worm-rush/manifest.ts
-var manifest78 = defineManifest({
+var manifest79 = defineManifest({
   id: "worm-rush",
   // Stored with every result; the arena server reports it with online lives.
   version: 1,
@@ -34729,60 +35096,61 @@ var GAMES = {
   "downhill-ski": { manifest: manifest22, engine: engine22 },
   "draw-guess": { manifest: manifest23, engine: engine23 },
   "durak": { manifest: manifest24, engine: engine24 },
-  "fifteen": { manifest: manifest25, engine: engine25 },
-  "five-colors": { manifest: manifest26, engine: engine27 },
-  "four-in-a-row": { manifest: manifest27, engine: engine28 },
-  "gin-rummy": { manifest: manifest28, engine: engine29 },
-  "go": { manifest: manifest29, engine: engine30 },
-  "gomoku": { manifest: manifest30, engine: engine26 },
-  "hangman": { manifest: manifest31, engine: engine31 },
-  "hanoi": { manifest: manifest32, engine: engine32 },
-  "hearts": { manifest: manifest33, engine: engine33 },
-  "hex": { manifest: manifest34, engine: engine34 },
-  "klondike": { manifest: manifest35, engine: engine35 },
-  "letter-grid": { manifest: manifest36, engine: engine36 },
-  "liars-dice": { manifest: manifest37, engine: engine37 },
-  "lights-off": { manifest: manifest38, engine: engine38 },
-  "lowest-unique": { manifest: manifest39, engine: engine39 },
-  "ludo": { manifest: manifest40, engine: engine40 },
-  "mafia": { manifest: manifest41, engine: engine41 },
-  "mancala": { manifest: manifest42, engine: engine42 },
-  "math-sprint": { manifest: manifest43, engine: engine43 },
-  "memory-match": { manifest: manifest44, engine: engine44 },
-  "memory-pairs": { manifest: manifest45, engine: engine45 },
-  "minesweeper": { manifest: manifest46, engine: engine46 },
-  "morse-master": { manifest: manifest47, engine: engine47 },
-  "nim": { manifest: manifest48, engine: engine48 },
-  "nine-mens-morris": { manifest: manifest49, engine: engine49 },
-  "nonogram": { manifest: manifest50, engine: engine50 },
-  "number-hunt": { manifest: manifest51, engine: engine51 },
-  "odd-one-out": { manifest: manifest52, engine: engine52 },
-  "penalty-shootout": { manifest: manifest53, engine: engine53 },
-  "pipe-link": { manifest: manifest54, engine: engine54 },
-  "reaction-flash": { manifest: manifest55, engine: engine55 },
-  "reversi": { manifest: manifest56, engine: engine56 },
-  "rps-tournament": { manifest: manifest57, engine: engine57 },
-  "santase": { manifest: manifest58, engine: engine58 },
-  "sea-battle": { manifest: manifest59, engine: engine59 },
-  "sequence-memory": { manifest: manifest60, engine: engine60 },
-  "shape-claim": { manifest: manifest61, engine: engine61 },
-  "sky-jumper": { manifest: manifest62, engine: engine62 },
-  "snake": { manifest: manifest63, engine: engine63 },
-  "spades": { manifest: manifest64, engine: engine64 },
-  "speed-typing": { manifest: manifest65, engine: engine65 },
-  "spider": { manifest: manifest66, engine: engine66 },
-  "split-or-steal": { manifest: manifest67, engine: engine67 },
-  "sudoku": { manifest: manifest68, engine: engine68 },
-  "tap-frenzy": { manifest: manifest69, engine: engine69 },
-  "trivia": { manifest: manifest70, engine: engine70 },
-  "ultimate-ttt": { manifest: manifest71, engine: engine71 },
-  "war": { manifest: manifest72, engine: engine72 },
-  "whos-the-spy": { manifest: manifest73, engine: engine73 },
-  "word-builder": { manifest: manifest74, engine: engine74 },
-  "word-chain": { manifest: manifest75, engine: engine75 },
-  "word-of-the-day": { manifest: manifest76, engine: engine76 },
-  "word-search": { manifest: manifest77, engine: engine77 },
-  "worm-rush": { manifest: manifest78, engine: engine78, bots, host: arenaHost }
+  "falling-blocks": { manifest: manifest25, engine: engine25 },
+  "fifteen": { manifest: manifest26, engine: engine26 },
+  "five-colors": { manifest: manifest27, engine: engine28 },
+  "four-in-a-row": { manifest: manifest28, engine: engine29 },
+  "gin-rummy": { manifest: manifest29, engine: engine30 },
+  "go": { manifest: manifest30, engine: engine31 },
+  "gomoku": { manifest: manifest31, engine: engine27 },
+  "hangman": { manifest: manifest32, engine: engine32 },
+  "hanoi": { manifest: manifest33, engine: engine33 },
+  "hearts": { manifest: manifest34, engine: engine34 },
+  "hex": { manifest: manifest35, engine: engine35 },
+  "klondike": { manifest: manifest36, engine: engine36 },
+  "letter-grid": { manifest: manifest37, engine: engine37 },
+  "liars-dice": { manifest: manifest38, engine: engine38 },
+  "lights-off": { manifest: manifest39, engine: engine39 },
+  "lowest-unique": { manifest: manifest40, engine: engine40 },
+  "ludo": { manifest: manifest41, engine: engine41 },
+  "mafia": { manifest: manifest42, engine: engine42 },
+  "mancala": { manifest: manifest43, engine: engine43 },
+  "math-sprint": { manifest: manifest44, engine: engine44 },
+  "memory-match": { manifest: manifest45, engine: engine45 },
+  "memory-pairs": { manifest: manifest46, engine: engine46 },
+  "minesweeper": { manifest: manifest47, engine: engine47 },
+  "morse-master": { manifest: manifest48, engine: engine48 },
+  "nim": { manifest: manifest49, engine: engine49 },
+  "nine-mens-morris": { manifest: manifest50, engine: engine50 },
+  "nonogram": { manifest: manifest51, engine: engine51 },
+  "number-hunt": { manifest: manifest52, engine: engine52 },
+  "odd-one-out": { manifest: manifest53, engine: engine53 },
+  "penalty-shootout": { manifest: manifest54, engine: engine54 },
+  "pipe-link": { manifest: manifest55, engine: engine55 },
+  "reaction-flash": { manifest: manifest56, engine: engine56 },
+  "reversi": { manifest: manifest57, engine: engine57 },
+  "rps-tournament": { manifest: manifest58, engine: engine58 },
+  "santase": { manifest: manifest59, engine: engine59 },
+  "sea-battle": { manifest: manifest60, engine: engine60 },
+  "sequence-memory": { manifest: manifest61, engine: engine61 },
+  "shape-claim": { manifest: manifest62, engine: engine62 },
+  "sky-jumper": { manifest: manifest63, engine: engine63 },
+  "snake": { manifest: manifest64, engine: engine64 },
+  "spades": { manifest: manifest65, engine: engine65 },
+  "speed-typing": { manifest: manifest66, engine: engine66 },
+  "spider": { manifest: manifest67, engine: engine67 },
+  "split-or-steal": { manifest: manifest68, engine: engine68 },
+  "sudoku": { manifest: manifest69, engine: engine69 },
+  "tap-frenzy": { manifest: manifest70, engine: engine70 },
+  "trivia": { manifest: manifest71, engine: engine71 },
+  "ultimate-ttt": { manifest: manifest72, engine: engine72 },
+  "war": { manifest: manifest73, engine: engine73 },
+  "whos-the-spy": { manifest: manifest74, engine: engine74 },
+  "word-builder": { manifest: manifest75, engine: engine75 },
+  "word-chain": { manifest: manifest76, engine: engine76 },
+  "word-of-the-day": { manifest: manifest77, engine: engine77 },
+  "word-search": { manifest: manifest78, engine: engine78 },
+  "worm-rush": { manifest: manifest79, engine: engine79, bots, host: arenaHost }
 };
 export {
   ARENA_REPLAY_SECONDS,

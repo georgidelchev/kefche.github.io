@@ -115,6 +115,24 @@ Deno.test("a config the game doesn't offer, or junk, is set aside", () => {
     "bad-log",
     "junk log",
   );
+  // Falling Blocks' garbage lines are a rooms-only option: alone, garbage
+  // could be made up to clear rows the easy way.
+  // Its fixture stops before the game ends, so claim the score it reached.
+  const setupBlocks = setup("falling-blocks");
+  const blocks = {
+    ...setupBlocks,
+    record: { ...setupBlocks.record, result: { score: 4762, completed: false } },
+  };
+  equal(
+    judgeSolo(blocks.game, blocks.play, { ...blocks.record, config: { garbage: true } }).reason,
+    "bad-config",
+    "garbage alone",
+  );
+  equal(
+    judgeSolo(blocks.game, blocks.play, blocks.record).reason !== "bad-config",
+    true,
+    "no garbage alone is fine",
+  );
 });
 
 Deno.test("a daily puzzle's day rides in its config, well formed or set aside", async () => {

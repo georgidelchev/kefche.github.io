@@ -1,0 +1,81 @@
+{
+  "name": "Blocs qui Tombent",
+  "tagline": "Tournez et placez les pièces qui tombent. Une rangée pleine disparaît.",
+  "description": "Jouez gratuitement à Blocs qui Tombent : tournez et placez les pièces pour effacer des rangées, avec réserve et pièce fantôme, seul ou en course.",
+  "about": [
+    "Falling Blocks is a puzzle against gravity. Pieces made of four squares drop one at a time into a well ten squares wide. Move them left and right, turn them, and fit them into the stack below: fill a whole row and it clears, and everything above drops down. Let the stack reach the top of the well and the game is over.",
+    "The longer you last, the faster the pieces fall: every ten rows cleared is a new level. Clearing several rows with one piece is worth far more than clearing them one by one, and four at once is the best of all. A faint outline shows where the piece will land, the next five pieces wait on the right, and you can put one piece aside in the hold box to swap in later.",
+    "Play alone to beat your best, or race up to seven friends online on the very same pieces. With garbage lines turned on in the room, clearing two or more rows at once pushes rows of grey squares up under another racer's stack. Clear rows quickly to cancel what's coming your way. The highest score when the time runs out, or the last one standing, wins."
+  ],
+  "howToPlay": [
+    "Move the falling piece left and right and turn it to fit the stack.",
+    "Fill a row from side to side and it clears. Several rows at once score far more.",
+    "Drop a piece straight down at once, or speed it up while you hold Down.",
+    "Put a piece aside with Hold and bring it back later: once per piece.",
+    "The game ends when the stack reaches the top. Every ten rows the pieces fall faster."
+  ],
+  "controls": [
+    "Phones and tablets: the buttons under the well move, turn, drop and hold. Hold Left, Right or Down to keep going.",
+    "Mouse: the same buttons, pressed and held.",
+    "Keyboard: Left and Right (or A and D) move, Up, W or X turns clockwise, Z or Q turns the other way, Down or S drops faster, Space drops at once, C holds."
+  ],
+  "tips": [
+    "Keep the stack flat and leave one column open at the side for the long bar: four rows at once is worth the most.",
+    "Use the outline: it shows exactly where the piece will land before you drop it.",
+    "Hold the long bar for when your column is ready.",
+    "A gap covered by a piece is hard to clear. Plan two pieces ahead with the queue on the right.",
+    "In a race with garbage, clearing rows also cancels garbage on its way to you."
+  ],
+  "faq": [
+    {
+      "question": "Is Falling Blocks free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "What are garbage lines?",
+      "answer": "In a race in a room with garbage turned on, clearing two rows at once sends one grey row to another racer, three send two, and four send four. Grey rows rise under their stack with one gap each."
+    },
+    {
+      "question": "Does everyone in a race get the same pieces?",
+      "answer": "Yes. Every racer in one race gets exactly the same pieces in the same order."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "Alone, yes: use the player's pause button, or switch tabs and the game waits. In a race the clock keeps running for everyone."
+    }
+  ],
+  "ui": {
+    "score": "Score",
+    "lines": "Rangées",
+    "level": "Niveau",
+    "bestLabel": "Record",
+    "holdLabel": "Réserve",
+    "nextLabel": "Suivantes",
+    "boardLabel": "Blocs qui Tombent. Score {score}, rangées {lines}.",
+    "left": "Aller à gauche",
+    "right": "Aller à droite",
+    "down": "Descendre plus vite",
+    "drop": "Lâcher",
+    "turnLeft": "Tourner à gauche",
+    "turnRight": "Tourner à droite",
+    "hold": "Réserver",
+    "cleared": "Rangées effacées : {rows}.",
+    "over": "Partie terminée. Score {score}, rangées {lines}.",
+    "garbageOption": "Rangées pénalité",
+    "garbageOff": "Non",
+    "garbageOn": "Oui"
+  },
+  "achievements": {
+    "stacker": {
+      "name": "Empileur",
+      "description": "Marquez {count, plural, one {# point} other {# points}} en une partie"
+    },
+    "regular-stacker": {
+      "name": "Empileur assidu",
+      "description": "Jouez {count, plural, one {# partie} other {# parties}}"
+    }
+  },
+  "leaderboards": {
+    "best-score": "Meilleur score"
+  }
+}

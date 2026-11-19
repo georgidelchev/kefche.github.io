@@ -201,7 +201,8 @@ if (process.argv.includes("--fixtures")) {
     ).toString("base64")}`
   );
 
-  // Bird Hop's gaps, Downhill Ski's gates and Sky Jumper's platforms, for their fixtures' pilots
+  // Bird Hop's gaps, Downhill Ski's gates, Falling Blocks' pieces and Sky
+  // Jumper's platforms, for their fixtures' pilots
   // (the server reads them from the engines).
   const bundled = async (path) =>
     import(
@@ -220,6 +221,7 @@ if (process.argv.includes("--fixtures")) {
         ).outputFiles[0]?.text ?? "",
       ).toString("base64")}`
     );
+  const fallingBlocks = await bundled("packages/games/falling-blocks/engine/index.ts");
   const downhillSki = await bundled("packages/games/downhill-ski/engine/index.ts");
   const skyJumper = await bundled("packages/games/sky-jumper/engine/index.ts");
   const birdHop = await bundled("packages/games/bird-hop/engine/index.ts");
@@ -324,6 +326,58 @@ if (process.argv.includes("--fixtures")) {
         while (gapAt(state.seed, i).x + COLUMN_W < x - 4) i++;
         const low = state.y > gapAt(state.seed, i).bottom - 9 - random() * 3;
         return low && state.vy > 0 ? { type: "hop" } : { type: "tick" };
+      },
+    },
+    // Puts each piece where it leaves the flattest stack with the fewest gaps,
+    // stepping there one move at a time, and sometimes turns the other way.
+    "falling-blocks": {
+      config: { garbage: false },
+      next: (state, random) => {
+        const { COLS, ROWS, cells, landing } = fallingBlocks;
+        const piece = state.piece;
+        if (!piece) return { type: "tick" };
+        const value = (board) => {
+          let height = 0;
+          let holes = 0;
+          let bump = 0;
+          let last = null;
+          for (let x = 0; x < COLS; x++) {
+            let y = 0;
+            while (y < ROWS && board[y * COLS + x] === 0) y++;
+            height += ROWS - y;
+            for (let below = y + 1; below < ROWS; below++)
+              if (board[below * COLS + x] === 0) holes++;
+            if (last !== null) bump += Math.abs(ROWS - y - last);
+            last = ROWS - y;
+          }
+          return -0.5 * height - 0.7 * holes - 0.2 * bump;
+        };
+        let best = null;
+        for (let rot = 0; rot < 4; rot++) {
+          for (let x = -2; x < COLS; x++) {
+            const at = { ...piece, rot, x };
+            const open = cells(at).every(
+              ([cx, cy]) => cx >= 0 && cx < COLS && cy >= 0 && state.board[cy * COLS + cx] === 0,
+            );
+            if (!open) continue;
+            const board = [...state.board];
+            for (const [cx, cy] of cells(landing(state.board, at))) board[cy * COLS + cx] = 1;
+            const kept = [];
+            let cleared = 0;
+            for (let y = 0; y < ROWS; y++) {
+              const row = board.slice(y * COLS, (y + 1) * COLS);
+              if (row.every((c) => c !== 0)) cleared++;
+              else kept.push(...row);
+            }
+            const score = value([...new Array(cleared * COLS).fill(0), ...kept]) + cleared;
+            if (!best || score > best.score) best = { rot, x, score };
+          }
+        }
+        if (state.shift !== 0) return { type: "shift", dir: 0 };
+        if (!best) return { type: "drop" };
+        if (piece.rot !== best.rot) return { type: "rotate", dir: random() < 0.8 ? 1 : -1 };
+        if (piece.x !== best.x) return { type: "shift", dir: best.x > piece.x ? 1 : -1 };
+        return random() < 0.7 ? { type: "drop" } : { type: "tick" };
       },
     },
     // Points its skis a little wide of the next gate's centre, and misses some.

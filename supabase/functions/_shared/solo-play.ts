@@ -114,6 +114,8 @@ function checkConfig(
   for (const option of options) {
     const value = (config as Record<string, unknown>)[option.key];
     if (!option.values.some((v) => v.value === value)) return false;
+    // A rooms-only option (garbage lines from other racers) plays its first value alone.
+    if (option.solo === false && value !== option.values[0]?.value) return false;
   }
   return config as Record<string, unknown>;
 }

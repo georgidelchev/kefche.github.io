@@ -82,6 +82,8 @@ export interface RealtimeEngine {
 export interface GameOption {
   key: string;
   values: { value: string | number | boolean }[];
+  /** false: rooms only; a game alone plays the first value. */
+  solo?: false;
 }
 
 /** A timer preset (the manifest's TimerPreset). Values in seconds. */

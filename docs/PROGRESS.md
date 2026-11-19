@@ -3716,7 +3716,7 @@ The owner answered "continue", so the recommended answers stand:
 
     The ghost helper's interpolation, holding, expiry and stopping were checked too (6/6).
 
-  - **Left to step 8:** races with Falling Blocks' garbage count in their room only. That depends on its race option, so it comes with the game.
+  - **Left to step 8:** races with Falling Blocks' garbage count in their room only. That depends on its race option, so it came with the game (step 8).
 - [x] **Step 3, Darts** (`packages/games/darts`): 1–4 players, a turn game.
   - **Rules:** 501 or 301 with a double (or the bull) to finish and busts, or Around the Clock (1 to 20, then the bull). Three darts a visit; the first to finish wins, or whoever got furthest after 30 visits each. Alone, the result is the darts needed.
   - **A throw** is the aim where the player let go, in tenths of a millimetre. The aim sways (7 mm, 4 mm and slower with reduced motion), so timing matters. The engine adds about 3 mm of scatter from the seed and scores the landing with `detAtan2`, so the server's replay matches. Any point on the board is a move (`accepts`); a clock running out throws at a single or the bull.
@@ -3785,6 +3785,16 @@ The owner answered "continue", so the recommended answers stand:
     - in the browser (41/41): a run alone by keyboard with missed gates, its finish counted by the server's replay with the time it took, a race of two accounts hearing each other's positions about five times a second, touch, tilt without a sensor, axe, and every layout in both themes and Arabic;
     - Sky Jumper again on the shared steering (15/15).
   - **Found while checking:** a game's UI strings take `{placeholders}` but not ICU plurals, so the finish reads "Gates missed: 2".
+
+- [x] **Step 8, Falling Blocks** (`packages/games/falling-blocks`): 1–8, a falling-block puzzler with its own name, colours and look.
+  - **Rules:** seven pieces of four squares, from the seed in bags of seven (everyone in a race gets the same ones), fall into a well 10 wide; full rows clear (100, 300, 500 or 800 points times the level), and every ten rows is a level with faster falling (20 levels). A soft drop scores 1 a row and a hard drop 2. Turning tries the piece in place, then a step aside or up (kefche's own kicks). A piece locks after half a second on the stack, and moving restarts that up to 15 times. Hold once a piece, the next five shown, and an outline where the piece will land.
+  - **The log stays small:** holding a direction or soft drop is one action the engine repeats (a step at once, then every tick after 5), so a minute of play is about 1,800 ticks and a few dozen choices, and the server allows 12 choices a second.
+  - **Garbage lines** (the room's option, Q4): clearing two, three or four rows sends one, two or four grey rows, each with one hole, to the next racer still playing, through the race relay. Rows cleared first cancel garbage on its way; what's left rises under the stack when the next piece locks without clearing. A red bar by the well shows what's coming.
+  - **Rooms only:** a manifest option can now say `solo: false`. It's offered in rooms only, a game alone always plays its first value, and `submit-match` refuses another value from a game played alone (garbage made up alone would clear rows the easy way). Room races never reach the boards anyway (Phase 7), so a race with garbage counts in its room only, as planned, while its replay is still checked.
+  - **Controls:** keys (arrows or WASD, X and Z to turn, Space drops, C holds), and seven buttons under the well for touch and mouse, where Left, Right and Down repeat while held. Clears and the game's end are announced.
+  - **Checked:**
+    - in the browser (37/37): a game alone by keys (hold, a hard drop's two a row, soft drop) that tops out and that the server's replay counts; a race of two accounts with garbage on, where two rows sent to one racer showed the bar, rose under the stack with their hole, and that racer's replay was counted with them; the buttons; axe; and every layout in both themes and Arabic;
+    - `submit-match` refuses garbage in a game alone (Deno 156/156), and the fixture's placer clears 19 rows.
 
 ## Known issues
 

@@ -153,6 +153,12 @@ export interface GameOptionDef {
    * Rooms and setups don't show it and always play its first value.
    */
   rooms?: false;
+  /**
+   * false: picked only in rooms (Falling Blocks' garbage lines, which other
+   * racers send). A game alone always plays its first value, and the server
+   * refuses another one from a game played alone.
+   */
+  solo?: false;
 }
 
 export interface GameManifest {
