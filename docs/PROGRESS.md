@@ -20,7 +20,7 @@
 | 11    | Game batch 1: board, strategy, puzzles                     | ✅ Done (owner signed off 2026-11-10) |
 | 12    | Game batch 2: cards, dice and secrets                      | ✅ Done (owner signed off 2026-11-12) |
 | 13    | Game batch 3: words and speed                              | ✅ Done (owner signed off 2026-11-19) |
-| 14    | Game batch 4: real-time and physics                        | 📝 Plan written, awaiting answers     |
+| 14    | Game batch 4: real-time and physics                        | 🔨 In progress                        |
 | 15    | Translation pass & content packs                           | ⏳ Not started                        |
 | 16    | PWA, audio & haptics polish                                | ⏳ Not started                        |
 | 17    | Consent, legal, analytics, monitoring                      | ⏳ Not started                        |
@@ -3660,6 +3660,20 @@ SPEC §3 names Matter.js. I recommend a small physics kit of our own in the SDK 
 - **Q3: Real-time matches online.** Should rooms' real-time matches run on the arena server, a Durable Object per match, on Workers Free to start (recommended)? Or should these games be solo, against bots and on one device only for now?
 - **Q4: Ghosts and garbage.** Should ghosts and garbage lines go through the arena server's relay, with races with garbage counting in their room only (recommended)? Or should races show only progress bars, as today?
 - **Q5: Anything to change** in the proposed games, rules and decisions above?
+
+### Owner answers (2026-11-19)
+
+The owner answered "continue", so the recommended answers stand:
+
+- **Q1 — Two parts:** races and turns first (steps 1–13), then the owner's checkpoint, then real time (steps 14–35).
+- **Q2 — Physics:** a deterministic physics kit of our own in the SDK, not Matter.js (a change to SPEC §3, recorded as an ADR in step 1).
+- **Q3 — Real-time matches online:** on the arena server, a Durable Object per room's match, on Workers Free to start.
+- **Q4 — Ghosts and garbage:** relayed by the arena server; races with garbage count in their room only.
+- **Q5 — Decisions:** no changes.
+
+### Status
+
+- [x] Plan written; the recommended answers stand (2026-11-19)
 
 ## Known issues
 
