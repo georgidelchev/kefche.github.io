@@ -1,0 +1,67 @@
+{
+  "name": "कूदती चिड़िया",
+  "tagline": "खाली जगहों से कूदने के लिए टैप करें। आप कितनी दूर उड़ेंगे?",
+  "description": "ब्राउज़र में मुफ़्त कूदती चिड़िया खेलें: नन्ही चिड़िया को जितनी देर हो सके खाली जगहों से कुदाने के लिए टैप करें, अकेले या भूत-चिड़ियों के साथ दौड़ में।",
+  "about": [
+    "Bird Hop is a one-button flight. A small round bird flies steadily forward, gravity pulls it down, and every tap gives it a quick hop upwards. Columns stand in the way, each with a gap, and every gap you fly through scores a point. Touch a column or the ground and the flight is over.",
+    "The gaps start wide and slowly close up as you go, and each one sits at a different height, so the rhythm keeps changing. The trick is small, well-timed hops rather than many: the bird rises quickly and falls faster the longer it drops.",
+    "Fly alone to beat your best, or race up to seven friends online. In a race everyone flies the very same gaps at the same moment, and the other racers appear as see-through ghost birds beside yours, so you can see who's ahead. When everyone has crashed, or the time runs out, the most gaps wins."
+  ],
+  "howToPlay": [
+    "Tap the screen, click, or press Space or the Up arrow to hop.",
+    "Alone, your first hop starts the flight. In a race, everyone sets off together.",
+    "Fly through the gaps in the columns: each one scores a point.",
+    "Hitting a column or the ground ends your flight. The sky stops you but doesn't end it.",
+    "In a race, the most gaps wins. Ghost birds show where the other racers are."
+  ],
+  "controls": [
+    "Phones and tablets: tap anywhere on the game to hop.",
+    "Mouse: click on the game to hop.",
+    "Keyboard: Space, the Up arrow or W hops."
+  ],
+  "tips": [
+    "Hop a little before you need to: the bird rises for a moment after each hop, then falls faster and faster.",
+    "Aim to pass each gap low and rising rather than high and falling.",
+    "Don't tap too fast: two quick hops shoot the bird into the column above.",
+    "The gaps narrow over the first 30 or so; after that they stay the same size.",
+    "In a race, ignore the ghosts when a gap is close. They can't touch you."
+  ],
+  "faq": [
+    {
+      "question": "Is Bird Hop free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "Do the ghost birds get in my way?",
+      "answer": "No. They only show where the other racers are; nothing touches you but the columns and the ground."
+    },
+    {
+      "question": "Is every race the same course?",
+      "answer": "Every racer in one race flies exactly the same gaps. A new race, or a new flight alone, brings new ones."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "Alone, yes: use the player's pause button, or switch tabs and the flight waits. In a race the clock keeps running for everyone."
+    }
+  ],
+  "ui": {
+    "score": "अंक",
+    "bestLabel": "सर्वश्रेष्ठ",
+    "startHint": "शुरू करने के लिए टैप करें, क्लिक करें या स्पेस दबाएँ",
+    "boardLabel": "कूदती चिड़िया। अंक: {score}।",
+    "crashed": "टकरा गई। अंक: {score}।"
+  },
+  "achievements": {
+    "high-flyer": {
+      "name": "ऊँची उड़ान",
+      "description": "एक उड़ान में {count, plural, one {# खाली जगह} other {# खाली जगहों}} से निकलें"
+    },
+    "frequent-flyer": {
+      "name": "नियमित यात्री",
+      "description": "{count, plural, one {# बार} other {# बार}} उड़ें"
+    }
+  },
+  "leaderboards": {
+    "best-score": "सबसे ज़्यादा खाली जगहें"
+  }
+}

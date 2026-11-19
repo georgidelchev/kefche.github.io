@@ -3747,6 +3747,17 @@ The owner answered "continue", so the recommended answers stand:
     - the ring edges score 10 to 1, with X inside 30.5 mm and nothing past the face;
     - in the browser (41/41): keyboard, mouse, button and touch shots, the draw meter, the automatic loose at 9 s, the bot's end, axe, and 360, 768 and 1280 px in both themes and Arabic;
     - the server's replay fixture (Deno 152/152).
+- [x] **Step 5, Bird Hop** (`packages/games/bird-hop`): 1–8, a race with ghost birds.
+  - **Rules:** tap to hop through gaps in columns; each gap is a point, and a column or the ground ends the flight (the sky only stops the bird). The flight runs on ticks at 30 a second, and gaps come from the seed (`gapAt`). They narrow from 36 to 25 units over the first 31 and sit at random heights, so every flight on a seed is the same.
+  - **Alone,** the first hop starts the flight; Pause and a hidden tab hold it. In a race everyone sets off together and the clock keeps running (2 minutes by default).
+  - **Ghosts** (the race relay, ADR-0055): each racer's position goes out five times a second, and `createGhosts` draws the others translucent in their seat's colour, with their names, where they are now relative to this flight. A crash is relayed too.
+  - **Controls:** tap or click on the game, or Space, Up or W. A crash is announced with the score.
+  - **Boards and replay:** most gaps (best score). The server replays ticks and hops and counts only hops against 10 a second.
+  - **Checked:**
+    - an autopilot clears up to 182 gaps on a seed, and a bird that never hops crashes in a second;
+    - in the browser (40/40): a flight alone by keyboard and by touch, the crash, axe, and every layout in both themes and Arabic;
+    - a race of two accounts: both reached the relay with their seats, each heard the other about five times a second of flight, the crash was relayed, the standings showed both, and the ghost was drawn with its name;
+    - the server's replay fixture, whose pilot aims for the gaps and clears 9 (Deno 153/153).
 
 ## Known issues
 

@@ -201,6 +201,24 @@ if (process.argv.includes("--fixtures")) {
     ).toString("base64")}`
   );
 
+  // Bird Hop's gaps, for its fixture's pilot (the server reads them from the engine).
+  const birdHop = await import(
+    `data:text/javascript;base64,${Buffer.from(
+      (
+        await build({
+          entryPoints: [join(root, "packages/games/bird-hop/engine/index.ts")],
+          bundle: true,
+          format: "esm",
+          platform: "neutral",
+          mainFields: ["module", "main"],
+          target: "es2022",
+          write: false,
+          logLevel: "warning",
+        })
+      ).outputFiles[0]?.text ?? "",
+    ).toString("base64")}`
+  );
+
   /** Small seeded PRNG (mulberry32). */
   const rng = (seed) => {
     let a =
@@ -291,6 +309,18 @@ if (process.argv.includes("--fixtures")) {
 
   /** Race games: the config and the next action of a plausible player. */
   const racePolicies = {
+    // Hops when the bird falls below the next gap, a little early or late.
+    "bird-hop": {
+      config: undefined,
+      next: (state, random) => {
+        const { BIRD_X, COLUMN_W, gapAt, scrolled } = birdHop;
+        const x = BIRD_X + scrolled(state.ticks);
+        let i = 0;
+        while (gapAt(state.seed, i).x + COLUMN_W < x - 4) i++;
+        const low = state.y > gapAt(state.seed, i).bottom - 9 - random() * 3;
+        return low && state.vy > 0 ? { type: "hop" } : { type: "tick" };
+      },
+    },
     2048: {
       config: undefined,
       next: (_state, random) => ({ type: "move", direction: pick(random, DIRECTIONS) }),
