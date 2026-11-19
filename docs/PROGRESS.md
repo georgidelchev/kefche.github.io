@@ -3717,6 +3717,21 @@ The owner answered "continue", so the recommended answers stand:
     The ghost helper's interpolation, holding, expiry and stopping were checked too (6/6).
 
   - **Left to step 8:** races with Falling Blocks' garbage count in their room only. That depends on its race option, so it comes with the game.
+- [x] **Step 3, Darts** (`packages/games/darts`): 1–4 players, a turn game.
+  - **Rules:** 501 or 301 with a double (or the bull) to finish and busts, or Around the Clock (1 to 20, then the bull). Three darts a visit; the first to finish wins, or whoever got furthest after 30 visits each. Alone, the result is the darts needed.
+  - **A throw** is the aim where the player let go, in tenths of a millimetre. The aim sways (7 mm, 4 mm and slower with reduced motion), so timing matters. The engine adds about 3 mm of scatter from the seed and scores the landing with `detAtan2`, so the server's replay matches. Any point on the board is a move (`accepts`); a clock running out throws at a single or the bull.
+  - **Controls:**
+    - mouse: the aim follows the pointer, a click throws;
+    - touch: press and drag with the aim above the finger, lift to throw;
+    - keyboard: arrows (Shift for bigger steps) and Space or Enter;
+    - "Aim at" jumps to any number, double, treble or bull, for keyboards and screen readers;
+    - every dart is announced.
+  - **Bots** plan like players (treble 20, a set-up leaving a good double, then the double) and miss by 45, 24 or 12 mm. Measured over 400 games each: easy scores about 34 points a visit, medium 44 and hard 73, finishing 501 in 58, 43 and 24 darts. Each beat the level below in 176 to 200 of 200 matches.
+  - **Modes:** alone, against bots, hotseat, rooms (on the host's session: nothing secret) and quick match; 30 s a dart online.
+  - **Checked:**
+    - every aim point scores its own target, and ring edges fall at the regulation radii;
+    - in the browser (42/42): keyboard, mouse and touch throws, announcements, the bot's visit, undo, Around the Clock, axe, and 360, 768 and 1280 px in both themes and Arabic (the board stays left to right);
+    - the server's replay fixture (Deno 151/151).
 
 ## Known issues
 

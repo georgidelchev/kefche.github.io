@@ -1,0 +1,93 @@
+{
+  "name": "डार्ट्स",
+  "tagline": "निशाना लगाएँ, हाथ स्थिर रखें और डबल पर ख़त्म करें।",
+  "description": "ब्राउज़र में मुफ़्त डार्ट्स खेलें: 1 से 4 खिलाड़ियों के लिए 501, 301 या घड़ी के चारों ओर। निशाना लगाएँ, सही पल चुनें और डबल पर ख़त्म करें। बॉट, दोस्त या ऑनलाइन।",
+  "about": [
+    "Darts is the pub game played the world over: three darts a visit, a round board split into twenty numbers, and a lot of arithmetic at the end. The thin outer ring doubles a number and the inner ring trebles it, so treble 20, worth 60, is the best single dart on the board. The bull at the centre is worth 50, and the green ring around it 25.",
+    "In 501 everyone starts on 501 points and counts down. The last dart must land on a double (or the bull) and take you to exactly zero. Score more than you have left, leave yourself on 1, or reach zero without a double, and that's a bust: the whole visit is cancelled. 301 is the same game, shorter. Around the Clock is gentler: hit 1, then 2, then 3, all the way to 20, and finish on the bull.",
+    "Your aim sways a little, as a real hand does, so the moment you let go matters as much as where you point. You can play alone to practise, against bots on three levels, with friends on one device, or online with up to four players. A match lasts a few minutes."
+  ],
+  "howToPlay": [
+    "Choose 501, 301 or Around the Clock, then pick the players and start.",
+    "On your visit you throw three darts. Aim at the board, wait for the sway to bring the aim where you want it, and throw.",
+    "A dart in the outer ring counts double, in the inner ring treble. The bull is 50 and the ring around it 25.",
+    "501 and 301: take your score down to exactly zero, with the last dart in a double or the bull. Going below zero, to 1, or to zero without a double is a bust, and your score goes back to where the visit started.",
+    "Around the Clock: hit each number from 1 to 20 in order (any ring counts), then the bull.",
+    "The first player to finish wins. If nobody has finished after 30 visits each, whoever got furthest wins."
+  ],
+  "controls": [
+    "Phones and tablets: press on the board and drag to aim (the aim sits just above your finger, so you can see it), then lift your finger to throw.",
+    "Mouse: the aim follows the pointer; click to throw.",
+    "Keyboard: move the aim with the arrow keys (hold Shift for bigger steps) and press Space or Enter to throw. \"Aim at\" jumps to any number, double, treble or the bull.",
+    "Throw also throws, from wherever the aim is. Against bots, Undo takes back your last dart and the bots' replies."
+  ],
+  "tips": [
+    "Watch the sway for a moment before throwing: it moves in a steady rhythm, and you can learn when it passes through your target.",
+    "Treble 20 scores the most, but when you keep missing into the 1 and the 5, treble 19 is a safer place to score.",
+    "Plan your finish: from 40 you need one dart (double 20), and a miss into single 20 leaves double 10. Even numbers below 40 are good to leave.",
+    "With an odd number left, hit a single first to make it even. From 41, single 1 leaves double 20.",
+    "In Around the Clock, aim for the wide single areas between the rings: any part of the number counts."
+  ],
+  "faq": [
+    {
+      "question": "Is this darts game free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "Why did my score go back after a visit?",
+      "answer": "That was a bust: the dart took you below zero, left you on 1, or reached zero without landing on a double. In 501 and 301 the whole visit then counts for nothing."
+    },
+    {
+      "question": "Why didn't my dart land exactly where I aimed?",
+      "answer": "Two reasons: the aim sways, so it may have moved just as you threw, and every dart lands a few millimetres from the aim, as real darts do."
+    },
+    {
+      "question": "How strong are the bots?",
+      "answer": "Easy scores about 35 points a visit, medium about 45 and hard about 75, and they plan their finishes the way players do."
+    },
+    {
+      "question": "Can I play alone?",
+      "answer": "Yes: choose one player to practise 501, 301 or Around the Clock. Your result is how many darts you needed."
+    }
+  ],
+  "ui": {
+    "boardLabel": "डार्टबोर्ड",
+    "keysHint": "तीर कुंजियाँ निशाना लगाती हैं, Shift आगे ले जाता है, स्पेस फेंकता है।",
+    "aiming": "निशाना: {hit}।",
+    "aimAt": "निशाना लगाएँ",
+    "throw": "फेंकें",
+    "undo": "वापस लें",
+    "left": "{count} बाक़ी",
+    "next": "अगला: {target}",
+    "done": "पूरा",
+    "visit": "पारी: {score}",
+    "bust": "बस्ट",
+    "hitSingle": "{n}",
+    "hitDouble": "डबल {n}",
+    "hitTriple": "ट्रिपल {n}",
+    "hitOuter": "बाहरी बुल",
+    "hitBull": "बुल",
+    "hitMiss": "चूक",
+    "shortDouble": "D{n}",
+    "shortTriple": "T{n}",
+    "saidScore": "{name}: {hit}। {left} बाक़ी।",
+    "saidClock": "{name}: {hit}। अगला: {target}।",
+    "saidBust": "{name}: {hit}। बस्ट, फिर से {left}।",
+    "saidCheckout": "ख़त्म, {name}: {hit}!",
+    "variant": "खेल",
+    "v501": "501",
+    "v301": "301",
+    "vClock": "घड़ी के चारों ओर"
+  },
+  "achievements": {
+    "winner": {
+      "name": "विजेता",
+      "description": "{count, plural, one {# मैच} other {# मैच}} जीतें"
+    },
+    "regular": {
+      "name": "नियमित",
+      "description": "{count, plural, one {# मैच} other {# मैच}} खेलें"
+    }
+  },
+  "leaderboards": {}
+}

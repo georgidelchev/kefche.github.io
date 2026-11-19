@@ -738,6 +738,7 @@ if (process.argv.includes("--fixtures")) {
     categories: { pack: "bg", rounds: 3 },
     "word-builder": { pack: "bg" },
     "draw-guess": { pack: "en", rounds: 1 },
+    darts: { variant: "301" },
   };
   /** Turn games that need more than two seats. */
   const turnSeats = {
@@ -758,12 +759,21 @@ if (process.argv.includes("--fixtures")) {
     "word-chain": 3,
     categories: 3,
     "draw-guess": 4,
+    darts: 3,
   };
   /**
    * Turn games whose words are typed, so legalActions offers only a pass:
    * the fixture plays a dictionary word the engine accepts, mostly.
    */
   const turnPolicies = {
+    // A throw is any point on the board: aim near a random target, or anywhere.
+    darts: (state, seat, random) => {
+      const [aim] = GAMES.darts.engine.legalActions(state, seat).slice(Math.floor(random() * 21));
+      const jitter = () => Math.round((random() - 0.5) * 400);
+      return random() < 0.8 && aim
+        ? { x: aim.x + jitter(), y: aim.y + jitter() }
+        : { x: Math.round((random() - 0.5) * 3600), y: Math.round((random() - 0.5) * 3600) };
+    },
     "word-chain": (state, seat, random) => {
       if (random() < 0.85) {
         const words = lexiconOf(state.config.pack, "all")
