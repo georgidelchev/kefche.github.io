@@ -201,7 +201,7 @@ if (process.argv.includes("--fixtures")) {
     ).toString("base64")}`
   );
 
-  // Bird Hop's gaps and Sky Jumper's platforms, for their fixtures' pilots
+  // Bird Hop's gaps, Downhill Ski's gates and Sky Jumper's platforms, for their fixtures' pilots
   // (the server reads them from the engines).
   const bundled = async (path) =>
     import(
@@ -220,6 +220,7 @@ if (process.argv.includes("--fixtures")) {
         ).outputFiles[0]?.text ?? "",
       ).toString("base64")}`
     );
+  const downhillSki = await bundled("packages/games/downhill-ski/engine/index.ts");
   const skyJumper = await bundled("packages/games/sky-jumper/engine/index.ts");
   const birdHop = await bundled("packages/games/bird-hop/engine/index.ts");
 
@@ -323,6 +324,23 @@ if (process.argv.includes("--fixtures")) {
         while (gapAt(state.seed, i).x + COLUMN_W < x - 4) i++;
         const low = state.y > gapAt(state.seed, i).bottom - 9 - random() * 3;
         return low && state.vy > 0 ? { type: "hop" } : { type: "tick" };
+      },
+    },
+    // Points its skis a little wide of the next gate's centre, and misses some.
+    "downhill-ski": {
+      config: undefined,
+      maxActions: 3000,
+      next: (state) => {
+        const { GATES, FINISH, gateAt } = downhillSki;
+        let i = 0;
+        while (i < GATES && gateAt(state.seed, i).y <= state.y) i++;
+        const gate = i < GATES ? gateAt(state.seed, i) : { x: 30, y: FINISH };
+        // Every fifth gate it aims well outside, to cover a missed gate's hold.
+        const aim = gate.x + (i % 5 === 4 ? 9 : (i % 3) - 1);
+        const want = (aim - state.x) / Math.max(18, gate.y - state.y);
+        const d = want - state.heading;
+        const dir = Math.abs(d) < 0.03 ? 0 : d > 0 ? (d > 0.15 ? 2 : 1) : d < -0.15 ? -2 : -1;
+        return dir !== state.steer ? { type: "steer", dir } : { type: "tick" };
       },
     },
     // Steers for the highest platform it can still reach, a little off its centre.
@@ -937,7 +955,9 @@ if (process.argv.includes("--fixtures")) {
       if (!policy) throw new Error(`Add a fixture policy for the race game "${id}".`);
       let state = engine.initialState(policy.config, seed);
       const actions = [];
-      while (actions.length < MAX_ACTIONS && engine.result(state) === null) {
+      // A policy may need more actions to finish (a whole ski run).
+      const most = policy.maxActions ?? MAX_ACTIONS;
+      while (actions.length < most && engine.result(state) === null) {
         const action = policy.next(state, random);
         actions.push(action);
         state = engine.apply(state, action);

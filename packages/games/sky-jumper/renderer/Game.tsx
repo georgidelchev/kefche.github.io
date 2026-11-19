@@ -8,12 +8,16 @@
 import { useEffect, useRef, useState } from "react";
 
 import {
+  askTilt,
+  canTilt,
   createCanvasStage,
   createLoop,
+  createSteering,
   HAPTICS,
   vibrate,
   type GameContext,
   type GameStorage,
+  type Steering,
 } from "@kefche/game-sdk/browser";
 
 import {
@@ -48,42 +52,13 @@ const BEST_KEY = "best";
 
 type TiltNote = "off" | "on" | "denied" | "missing";
 
-/** The tilt's steering level (−2 to 2) from degrees of left–right tilt, holding the last level a little. */
-export function tiltLevel(degrees: number, previous: number): number {
-  const held = Math.abs(previous);
-  const one = held >= 1 ? 2.5 : 4;
-  const two = held >= 2 ? 9 : 11;
-  const size = Math.abs(degrees);
-  const level = size >= two ? 2 : size >= one ? 1 : 0;
-  return degrees < 0 ? -level : level;
-}
-
-/** Left–right tilt in degrees (+ is right), whichever way the screen is turned. */
-function sideways(event: DeviceOrientationEvent): number | null {
-  const { beta, gamma } = event;
-  if (beta === null || gamma === null) return null;
-  // Older Safari has no screen.orientation.
-  const angle = "orientation" in screen ? screen.orientation.angle : 0;
-  if (angle === 90) return beta;
-  if (angle === 270 || angle === -90) return -beta;
-  if (angle === 180) return -gamma;
-  return gamma;
-}
-
 const bestScore = (storage: GameStorage) => Math.max(0, Number(storage.get(BEST_KEY)) || 0);
-
-const canTilt = () =>
-  typeof window !== "undefined" &&
-  "DeviceOrientationEvent" in window &&
-  window.matchMedia("(pointer: coarse)").matches;
 
 export function Game({ context, seed, handle, sounds }: Props) {
   const { t, storage } = context;
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const boardRef = useRef<HTMLDivElement>(null);
-  // The tilt's level, read by the game's steering (null: tilt is off).
-  const tiltRef = useRef<number | null>(null);
-  const steerRef = useRef<(() => void) | null>(null);
+  const steeringRef = useRef<Steering | null>(null);
   const [score, setScore] = useState(0);
   const [over, setOver] = useState(false);
   const [waiting, setWaiting] = useState(context.race === undefined);
@@ -104,9 +79,6 @@ export function Game({ context, seed, handle, sounds }: Props) {
     context.log?.begin(undefined);
     const calm = context.settings.reducedMotion;
     const record = bestScore(storage);
-    // Held inputs: arrow keys, and pointers on a side of the game.
-    const keys = new Set<string>();
-    const pointers = new Map<number, number>();
     let landedAt = -100;
 
     const readColors = () => {
@@ -282,23 +254,11 @@ export function Game({ context, seed, handle, sounds }: Props) {
       context.report({ type: "finish", result: { score: state.score, completed: false } });
     };
 
-    // The steering the inputs ask for: keys first, then a held side, then the tilt.
-    const wanted = () => {
-      const left = keys.has("left");
-      const right = keys.has("right");
-      if (left !== right) return left ? -2 : 2;
-      const last = [...pointers.values()].at(-1);
-      if (last !== undefined) return last;
-      return tiltRef.current ?? 0;
-    };
-    const steer = () => {
-      if (handle.paused || state.over || !started) return;
-      const dir = wanted();
-      if (dir === state.steer) return;
+    const steer = (dir: number) => {
+      if (handle.paused || state.over || !started || dir === state.steer) return;
       context.log?.record({ type: "steer", dir });
       state = engine.apply(state, { type: "steer", dir });
     };
-    steerRef.current = steer;
 
     const loop = createLoop({
       stepMs: TICK_MS,
@@ -344,64 +304,13 @@ export function Game({ context, seed, handle, sounds }: Props) {
       loop.start();
     }
 
-    const KEYS: Record<string, "left" | "right"> = {
-      ArrowLeft: "left",
-      a: "left",
-      A: "left",
-      ArrowRight: "right",
-      d: "right",
-      D: "right",
-    };
-    const onKey = (event: KeyboardEvent) => {
-      if (event.altKey || event.ctrlKey || event.metaKey) return;
-      const side = KEYS[event.key];
-      const starts = side !== undefined || event.key === " " || event.key === "Enter";
-      if (!starts || (event.key === "Enter" && event.target !== document.body)) return;
-      event.preventDefault();
-      if (event.repeat) return;
-      begin();
-      if (side) keys.add(side);
-      steer();
-    };
-    const onKeyUp = (event: KeyboardEvent) => {
-      const side = KEYS[event.key];
-      if (!side) return;
-      keys.delete(side);
-      steer();
-    };
-    const sideOf = (event: PointerEvent) => {
-      const box = board.getBoundingClientRect();
-      return event.clientX < box.left + box.width / 2 ? -2 : 2;
-    };
-    const onDown = (event: PointerEvent) => {
-      if (event.button !== 0) return;
-      event.preventDefault();
-      board.setPointerCapture(event.pointerId);
-      begin();
-      pointers.set(event.pointerId, sideOf(event));
-      steer();
-    };
-    const onMove = (event: PointerEvent) => {
-      if (!pointers.has(event.pointerId)) return;
-      pointers.set(event.pointerId, sideOf(event));
-      steer();
-    };
-    const onUp = (event: PointerEvent) => {
-      if (!pointers.delete(event.pointerId)) return;
-      steer();
-    };
-    const onBlur = () => {
-      keys.clear();
-      pointers.clear();
-      steer();
-    };
-    window.addEventListener("keydown", onKey);
-    window.addEventListener("keyup", onKeyUp);
-    window.addEventListener("blur", onBlur);
-    board.addEventListener("pointerdown", onDown);
-    board.addEventListener("pointermove", onMove);
-    board.addEventListener("pointerup", onUp);
-    board.addEventListener("pointercancel", onUp);
+    // Any input starts a climb alone, and steers from then on.
+    const steering = createSteering({
+      board,
+      onInput: begin,
+      onChange: steer,
+    });
+    steeringRef.current = steering;
     const resumer = setInterval(() => {
       if (started && !state.over && !handle.paused && !loop.running) loop.resume();
     }, 100);
@@ -413,56 +322,22 @@ export function Game({ context, seed, handle, sounds }: Props) {
     const theme = new MutationObserver(recolor);
     theme.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
     scheme.addEventListener("change", recolor);
-    // The tilt's first reading also starts a climb alone.
-    const startOnTilt = setInterval(() => {
-      if (tiltRef.current !== null) {
-        begin();
-        steer();
-      }
-    }, 100);
-
     return () => {
       clearInterval(resumer);
-      clearInterval(startOnTilt);
-      steerRef.current = null;
+      steering.dispose();
+      steeringRef.current = null;
       loop.stop();
       stage.dispose();
-      window.removeEventListener("keydown", onKey);
-      window.removeEventListener("keyup", onKeyUp);
-      window.removeEventListener("blur", onBlur);
-      board.removeEventListener("pointerdown", onDown);
-      board.removeEventListener("pointermove", onMove);
-      board.removeEventListener("pointerup", onUp);
-      board.removeEventListener("pointercancel", onUp);
       theme.disconnect();
       scheme.removeEventListener("change", recolor);
     };
   }, [seed, handle, context, storage, sounds, t]);
 
-  // Tilt: listens while on, and turns itself off when there's no sensor.
+  // Tilt: on after the button (and iOS's permission), off with a note when there's no sensor.
   useEffect(() => {
-    if (tilt !== "on") return;
-    let heard = false;
-    const onTilt = (event: DeviceOrientationEvent) => {
-      const degrees = sideways(event);
-      if (degrees === null) return;
-      heard = true;
-      const level = tiltLevel(degrees, tiltRef.current ?? 0);
-      if (level !== tiltRef.current) {
-        tiltRef.current = level;
-        steerRef.current?.();
-      }
-    };
-    window.addEventListener("deviceorientation", onTilt);
-    const silent = setTimeout(() => {
-      if (!heard) setTilt("missing");
-    }, 1500);
-    return () => {
-      window.removeEventListener("deviceorientation", onTilt);
-      clearTimeout(silent);
-      tiltRef.current = null;
-      steerRef.current?.();
-    };
+    steeringRef.current?.tilt(tilt === "on", () => {
+      setTilt("missing");
+    });
   }, [tilt]);
 
   const toggleTilt = async () => {
@@ -470,16 +345,7 @@ export function Game({ context, seed, handle, sounds }: Props) {
       setTilt("off");
       return;
     }
-    const ask = (DeviceOrientationEvent as unknown as { requestPermission?: () => Promise<string> })
-      .requestPermission;
-    if (typeof ask === "function") {
-      const answer = await ask().catch(() => "denied");
-      if (answer !== "granted") {
-        setTilt("denied");
-        return;
-      }
-    }
-    setTilt("on");
+    setTilt((await askTilt()) === "granted" ? "on" : "denied");
   };
 
   const note = tilt === "denied" ? t("tiltDenied") : tilt === "missing" ? t("tiltMissing") : "";

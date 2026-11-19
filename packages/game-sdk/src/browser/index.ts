@@ -14,6 +14,7 @@ export * from "./race-relay";
 export * from "./shapes";
 export * from "./sound";
 export * from "./stage";
+export * from "./steering";
 export * from "./stopwatch";
 export * from "./table-session";
 export { SOUND_DESIGNS, type SoundDesign } from "./synth";

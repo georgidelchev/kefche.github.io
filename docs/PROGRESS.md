@@ -3775,6 +3775,17 @@ The owner answered "continue", so the recommended answers stand:
     - the server's replay fixture (Deno 154/154).
   - **Not checked:** tilt on a real phone (Chrome's emulated readings only), including which way a phone turned to landscape tilts.
 
+- [x] **Step 7, Downhill Ski** (`packages/games/downhill-ski`): 1–8, a slalom against the clock with ghost skiers.
+  - **Rules:** 30 gates that alternate sides at distances from the seed (`gateAt`), then the finish line; the fastest time wins. Ticks at 30 a second; steering turns the skis (det-math, so every engine agrees). Pointing downhill builds speed, turning across the hill carves it off, and the side fences slow a skier to a third.
+  - **A missed gate holds the skier for 2 seconds** of real time (a countdown shows), about 3 s in all. The plan's "a missed gate costs time" couldn't be a time penalty added to the result: the server refuses a claimed time longer than the play took, so the cost has to be time spent. Skiing straight down missing gates takes about 143 s against 55 s for an autopilot that passes them all.
+  - **Ghosts** (the race relay): each racer's position goes out five times a second and the others draw it translucent, with their names.
+  - **Controls:** the same as Sky Jumper's, now shared as the SDK's `createSteering` (keys, a held side, and tilt with `askTilt` and `canTilt`); Sky Jumper uses it too. A missed gate and the finish (time and gates missed) are announced.
+  - **Boards and replay:** fastest run (best time). The server replays ticks and steering; the fixture's pilot skis the whole course, missing three gates on purpose (68 s; Deno 155/155).
+  - **Checked:**
+    - in the browser (41/41): a run alone by keyboard with missed gates, its finish counted by the server's replay with the time it took, a race of two accounts hearing each other's positions about five times a second, touch, tilt without a sensor, axe, and every layout in both themes and Arabic;
+    - Sky Jumper again on the shared steering (15/15).
+  - **Found while checking:** a game's UI strings take `{placeholders}` but not ICU plurals, so the finish reads "Gates missed: 2".
+
 ## Known issues
 
 - **Speed games on a real phone (Phase 13):** timing was measured in desktop Chrome with the CPU slowed up to six times, not on a phone, whose touch screen and display add their own delay. Play Reaction Flash and Tap Frenzy on a real mid-range phone once they're live.

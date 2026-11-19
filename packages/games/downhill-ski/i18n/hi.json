@@ -1,0 +1,73 @@
+{
+  "name": "ढलान स्की",
+  "tagline": "गेटों से गुज़रें और ढलान पर घड़ी को हराएँ।",
+  "description": "ब्राउज़र में मुफ़्त ढलान स्की खेलें: झुकाकर, छूकर या कुंजियों से 30 स्लैलम गेटों से गुज़रें, अकेले घड़ी के विरुद्ध या भूत स्कीयरों के साथ दौड़ में।",
+  "about": [
+    "Downhill Ski is a slalom against the clock. Your skier heads down a course of 30 gates, each a pair of flags, and you steer left and right to pass between every one of them on the way to the finish line. The faster you reach the bottom, the better.",
+    "Speed comes from the slope. Pointing your skis straight downhill builds it fast; turning across the hill carves it away. The art is a smooth line: turn early, cut close to each gate, and point back downhill as soon as you can. Miss a gate and your skier stops for two seconds before setting off again, and clipping the fences at the sides slows you right down.",
+    "Ski alone to lower your best time, or race up to seven friends online. In a race everyone skis the very same gates at the same moment, and the other racers appear as see-through ghost skiers, so you can see who's ahead. The fastest to the finish wins."
+  ],
+  "howToPlay": [
+    "Steer left and right to pass between the two flags of every gate.",
+    "Alone, your first touch or key press starts the run. In a race, everyone sets off together.",
+    "Skiing straight down builds speed; turning across the hill slows you.",
+    "Miss a gate and your skier stops for two seconds. The fences at the sides slow you down.",
+    "Cross the finish line below the 30th gate. The fastest time wins."
+  ],
+  "controls": [
+    "Phones and tablets: hold the left or right half of the game to turn that way. Or press Tilt to steer and tilt the device.",
+    "Mouse: hold the button down on the left or right half of the game.",
+    "Keyboard: hold the Left and Right arrows, or A and D. Space starts a run."
+  ],
+  "tips": [
+    "Start each turn before you reach the gate, not when you're beside it.",
+    "Short taps keep your line tight; long turns across the hill cost speed.",
+    "Look at the gate after next: the best line through one sets up the next.",
+    "A missed gate costs about three seconds in all, more than a slow, careful turn.",
+    "In a race, ignore the ghosts. They can't touch you."
+  ],
+  "faq": [
+    {
+      "question": "Is Downhill Ski free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "Why doesn't tilting work?",
+      "answer": "Press Tilt to steer first. Some phones ask your permission to use motion; if you say no, or your device has no tilt sensor, steer by holding the sides of the game instead."
+    },
+    {
+      "question": "Is every race the same course?",
+      "answer": "Every racer in one race skis exactly the same gates. A new race, or a new run alone, sets a new course."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "Alone, yes: use the player's pause button, or switch tabs and the run waits. In a race the clock keeps running for everyone."
+    }
+  ],
+  "ui": {
+    "time": "समय",
+    "gates": "गेट",
+    "gatesCount": "{passed}/{total}",
+    "bestLabel": "सर्वश्रेष्ठ",
+    "startHint": "शुरू करने के लिए छुएँ, क्लिक करें या तीर कुंजी दबाएँ",
+    "boardLabel": "ढलान स्की। पार किए गेट: {passed}।",
+    "missedGate": "एक गेट छूट गया।",
+    "finished": "{time} सेकंड में पूरा। छूटे गेट: {missed}।",
+    "tilt": "झुकाकर चलाएँ",
+    "tiltDenied": "मोशन की अनुमति नहीं है, इसलिए मोड़ने के लिए खेल के किनारे दबाए रखें।",
+    "tiltMissing": "झुकाव सेंसर नहीं मिला, इसलिए मोड़ने के लिए खेल के किनारे दबाए रखें।"
+  },
+  "achievements": {
+    "fast-run": {
+      "name": "तेज़ दौड़",
+      "description": "{time} या उससे कम में एक दौड़ पूरी करें"
+    },
+    "regular-skier": {
+      "name": "नियमित स्कीयर",
+      "description": "{count, plural, one {# बार} other {# बार}} स्की करें"
+    }
+  },
+  "leaderboards": {
+    "best-time": "सबसे तेज़ दौड़"
+  }
+}

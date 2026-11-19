@@ -1,0 +1,73 @@
+{
+  "name": "高山滑雪",
+  "tagline": "穿过旗门，下坡与时间赛跑。",
+  "description": "在浏览器里免费玩高山滑雪：用倾斜、触摸或按键穿过 30 道回转旗门，可以独自挑战时间，也可以和幽灵滑雪者比赛。",
+  "about": [
+    "Downhill Ski is a slalom against the clock. Your skier heads down a course of 30 gates, each a pair of flags, and you steer left and right to pass between every one of them on the way to the finish line. The faster you reach the bottom, the better.",
+    "Speed comes from the slope. Pointing your skis straight downhill builds it fast; turning across the hill carves it away. The art is a smooth line: turn early, cut close to each gate, and point back downhill as soon as you can. Miss a gate and your skier stops for two seconds before setting off again, and clipping the fences at the sides slows you right down.",
+    "Ski alone to lower your best time, or race up to seven friends online. In a race everyone skis the very same gates at the same moment, and the other racers appear as see-through ghost skiers, so you can see who's ahead. The fastest to the finish wins."
+  ],
+  "howToPlay": [
+    "Steer left and right to pass between the two flags of every gate.",
+    "Alone, your first touch or key press starts the run. In a race, everyone sets off together.",
+    "Skiing straight down builds speed; turning across the hill slows you.",
+    "Miss a gate and your skier stops for two seconds. The fences at the sides slow you down.",
+    "Cross the finish line below the 30th gate. The fastest time wins."
+  ],
+  "controls": [
+    "Phones and tablets: hold the left or right half of the game to turn that way. Or press Tilt to steer and tilt the device.",
+    "Mouse: hold the button down on the left or right half of the game.",
+    "Keyboard: hold the Left and Right arrows, or A and D. Space starts a run."
+  ],
+  "tips": [
+    "Start each turn before you reach the gate, not when you're beside it.",
+    "Short taps keep your line tight; long turns across the hill cost speed.",
+    "Look at the gate after next: the best line through one sets up the next.",
+    "A missed gate costs about three seconds in all, more than a slow, careful turn.",
+    "In a race, ignore the ghosts. They can't touch you."
+  ],
+  "faq": [
+    {
+      "question": "Is Downhill Ski free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "Why doesn't tilting work?",
+      "answer": "Press Tilt to steer first. Some phones ask your permission to use motion; if you say no, or your device has no tilt sensor, steer by holding the sides of the game instead."
+    },
+    {
+      "question": "Is every race the same course?",
+      "answer": "Every racer in one race skis exactly the same gates. A new race, or a new run alone, sets a new course."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "Alone, yes: use the player's pause button, or switch tabs and the run waits. In a race the clock keeps running for everyone."
+    }
+  ],
+  "ui": {
+    "time": "时间",
+    "gates": "旗门",
+    "gatesCount": "{passed}/{total}",
+    "bestLabel": "最佳",
+    "startHint": "触摸、点击或按方向键开始",
+    "boardLabel": "高山滑雪。已通过 {passed} 道旗门。",
+    "missedGate": "错过了一道旗门。",
+    "finished": "用时 {time} 秒到达终点。错过的旗门：{missed}。",
+    "tilt": "倾斜控制",
+    "tiltDenied": "不允许使用动作传感器，请按住游戏两侧来控制方向。",
+    "tiltMissing": "未找到倾斜传感器，请按住游戏两侧来控制方向。"
+  },
+  "achievements": {
+    "fast-run": {
+      "name": "极速滑行",
+      "description": "在 {time} 以内完成一次滑行"
+    },
+    "regular-skier": {
+      "name": "常客滑雪者",
+      "description": "滑行 {count, plural, other {# 次}}"
+    }
+  },
+  "leaderboards": {
+    "best-time": "最快滑行"
+  }
+}
