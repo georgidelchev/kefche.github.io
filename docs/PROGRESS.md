@@ -3796,6 +3796,15 @@ The owner answered "continue", so the recommended answers stand:
     - in the browser (37/37): a game alone by keys (hold, a hard drop's two a row, soft drop) that tops out and that the server's replay counts; a race of two accounts with garbage on, where two rows sent to one racer showed the bar, rose under the stack with their hole, and that racer's replay was counted with them; the buttons; axe; and every layout in both themes and Arabic;
     - `submit-match` refuses garbage in a game alone (Deno 156/156), and the fixture's placer clears 19 rows.
 
+- [x] **Step 9, Basketball Shots** (`packages/games/basketball-shots`): 1–4, a 60-second round at the hoop, the first game on the physics kit.
+  - **Rules:** a shot is the ball's launch speed in cm/s, and the engine flies it on the kit against two rim circles, the bracket, the backboard and the floor, with a little backspin, air drag and a net that slows the ball. A ball dropping through the rim's height between its inner edges is a basket. Up to three balls in the air, a new one ready 0.4 s after a shot. Each basket moves the shooter to the next of five spots (2.5 to 6.75 m; the last is worth 3), and three in a row start a streak worth a point more a basket until a miss. Balls in the air at the buzzer count if they go in.
+  - **An arcade hoop:** at a real ball's size the ball has about 10 cm to spare on each side of the rim, so a shot aimed at the hoop's centre clipped the front of the rim. The rim is a little wider for the ball (26 cm against 10 cm), as arcade hoops are. Simulated: a shooter whose speed is off by 1%, 2% or 4% scores about 69, 60 or 52 points a round.
+  - **Controls:** a swipe (touch or mouse) anywhere on the court: its direction is the angle and its length the power, and the first 0.3 s of the flight is drawn while aiming; keys set the angle and power and Space shoots. Baskets (with the streak) and the end are announced.
+  - **Checked:**
+    - in the browser (36/36): a round by keys and a mouse swipe, a computed shot from the first spot going in, the server replaying the round's physics from Chrome and counting it, a touch swipe on a landscape phone, axe, and every layout in both themes and Arabic;
+    - the server's replay fixture: a whole round of 39 shots (65 points), the same to the last bit in Deno (157/157).
+  - **Found while checking:** the court was small on a landscape phone (287 px wide); it now takes the height the keyboard hint left (375 px), and the hint hides on touch screens. And "1 baskets": the end now reads "Baskets 1, shots 79".
+
 ## Known issues
 
 - **Speed games on a real phone (Phase 13):** timing was measured in desktop Chrome with the CPU slowed up to six times, not on a phone, whose touch screen and display add their own delay. Play Reaction Flash and Tap Frenzy on a real mid-range phone once they're live.

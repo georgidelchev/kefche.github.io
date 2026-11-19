@@ -1,0 +1,72 @@
+{
+  "name": "投篮挑战",
+  "tagline": "滑动投篮。一分钟能投进几个？",
+  "description": "在浏览器里免费玩投篮挑战：在 60 秒内滑动投篮，从五个位置出手，连中还有加分，可以独自挑战纪录，也可以和朋友比赛。",
+  "about": [
+    "Basketball Shots is a minute at the hoop. Swipe to throw: the direction of your swipe sets the angle and its length the power, and the first moments of the ball's flight are drawn while you aim. The ball flies, spins and bounces for real, off the rim, the backboard and the floor, so a shot that's a little short can still roll in.",
+    "Every basket moves you to the next of five spots, from close under the hoop out to the long one, where a basket is worth three. Make three in a row and you're on a streak: every basket is worth a point more until you miss. A new ball is ready almost at once, so the quicker you find your rhythm, the more you score.",
+    "Shoot alone to beat your best, or race up to three friends online: everyone shoots for the same minute, and the highest score wins."
+  ],
+  "howToPlay": [
+    "Swipe up and towards the hoop: the swipe's direction is the angle, and a longer swipe throws harder.",
+    "The dotted arc shows how the ball will leave your hands.",
+    "A basket is worth 2 points, or 3 from the far spot. Each basket moves you to the next spot.",
+    "Three baskets in a row start a streak: each basket is worth one point more until a miss.",
+    "You have 60 seconds. Balls still in the air when the time runs out count if they go in."
+  ],
+  "controls": [
+    "Phones and tablets: swipe anywhere on the court.",
+    "Mouse: press, drag and let go.",
+    "Keyboard: Left and Right raise and lower the angle, Up and Down set the power (hold Shift for bigger steps), Space or Enter shoots."
+  ],
+  "tips": [
+    "Aim high: a ball that drops steeply into the hoop clears the rim more easily than a flat one.",
+    "Each spot needs a little more power than the one before. Find a swipe that works, then repeat it.",
+    "Don't wait to see whether a shot goes in: the next ball is ready almost at once.",
+    "The backboard is your friend from close in: a ball off the board drops into the net.",
+    "A streak is worth protecting near the end: three points a basket add up fast."
+  ],
+  "faq": [
+    {
+      "question": "Is Basketball Shots free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "Why did my shot bounce out?",
+      "answer": "The ball bounces off the rim and the board as a real one would. A flatter shot is more likely to catch the front of the rim; try a higher arc."
+    },
+    {
+      "question": "When does the clock start?",
+      "answer": "Alone, with your first shot. In a race, everyone starts together."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "Alone, yes: use the player's pause button, or switch tabs and the game waits. In a race the clock keeps running for everyone."
+    }
+  ],
+  "ui": {
+    "score": "得分",
+    "timeLeft": "时间",
+    "bestLabel": "最佳",
+    "streak": "连中：每球 +{points}",
+    "boardLabel": "投篮挑战。得分 {score}。剩余 {left} 秒。",
+    "startHint": "朝篮筐向上滑动即可投篮。第一次投篮时开始计时。",
+    "keysHint": "按键：左右调整角度，上下调整力度，空格投篮。",
+    "basket": "进球！{points} 分。",
+    "basketStreak": "进球！{points} 分，连中 {run} 个。",
+    "over": "时间到。得分 {score}。进球 {makes}，出手 {shots}。"
+  },
+  "achievements": {
+    "sharpshooter": {
+      "name": "神射手",
+      "description": "一轮得到 {count, plural, other {# 分}}"
+    },
+    "regular-shooter": {
+      "name": "常客射手",
+      "description": "玩 {count, plural, other {# 轮}}"
+    }
+  },
+  "leaderboards": {
+    "best-score": "最高分"
+  }
+}

@@ -201,8 +201,8 @@ if (process.argv.includes("--fixtures")) {
     ).toString("base64")}`
   );
 
-  // Bird Hop's gaps, Downhill Ski's gates, Falling Blocks' pieces and Sky
-  // Jumper's platforms, for their fixtures' pilots
+  // Basketball Shots' court, Bird Hop's gaps, Downhill Ski's gates, Falling
+  // Blocks' pieces and Sky Jumper's platforms, for their fixtures' players
   // (the server reads them from the engines).
   const bundled = async (path) =>
     import(
@@ -221,6 +221,7 @@ if (process.argv.includes("--fixtures")) {
         ).outputFiles[0]?.text ?? "",
       ).toString("base64")}`
     );
+  const basketball = await bundled("packages/games/basketball-shots/engine/index.ts");
   const fallingBlocks = await bundled("packages/games/falling-blocks/engine/index.ts");
   const downhillSki = await bundled("packages/games/downhill-ski/engine/index.ts");
   const skyJumper = await bundled("packages/games/sky-jumper/engine/index.ts");
@@ -326,6 +327,29 @@ if (process.argv.includes("--fixtures")) {
         while (gapAt(state.seed, i).x + COLUMN_W < x - 4) i++;
         const low = state.y > gapAt(state.seed, i).bottom - 9 - random() * 3;
         return low && state.vy > 0 ? { type: "hop" } : { type: "tick" };
+      },
+    },
+    // Shoots a whole round at 55 degrees with about 2% error in each part of
+    // the launch, as soon as a ball is ready.
+    "basketball-shots": {
+      config: undefined,
+      maxActions: 2400,
+      next: (state, random) => {
+        const { SPOTS, RIM_Y, RELEASE_Y, ROUND_TICKS } = basketball;
+        const free = state.world.balls.some((ball) => !ball.active);
+        if (state.ticks < state.ready || !free || state.ticks >= ROUND_TICKS)
+          return { type: "tick" };
+        const d = SPOTS[state.spot];
+        const angle = (55 * Math.PI) / 180;
+        const speed = Math.sqrt(
+          (9.8 * d * d) / (2 * Math.cos(angle) ** 2 * (d * Math.tan(angle) - (RIM_Y - RELEASE_Y))),
+        );
+        const off = () => 1 + (random() + random() + random() - 1.5) * 0.04;
+        return {
+          type: "shoot",
+          vx: Math.round(speed * Math.cos(angle) * 100 * off()),
+          vy: Math.round(speed * Math.sin(angle) * 100 * off()),
+        };
       },
     },
     // Puts each piece where it leaves the flattest stack with the fewest gaps,
