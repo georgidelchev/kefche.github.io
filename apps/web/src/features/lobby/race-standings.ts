@@ -66,14 +66,27 @@ export interface Standing {
  * come last.
  */
 export function rank(rows: readonly Standing[], ranking: "score" | "time"): Standing[] {
+  return [...rows].sort(compare(ranking));
+}
+
+/** Below 0 when `a` ranks ahead of `b`, 0 when they're level. */
+function compare(ranking: "score" | "time") {
   const time = (r: Standing) => r.timeMs ?? Number.POSITIVE_INFINITY;
-  return [...rows].sort((a, b) => {
+  return (a: Standing, b: Standing): number => {
     if ((a.valid === false) !== (b.valid === false)) return a.valid === false ? 1 : -1;
     if (ranking === "time") {
       if (a.completed !== b.completed) return a.completed ? -1 : 1;
       if (a.completed) return time(a) - time(b);
       return b.progress - a.progress;
     }
-    return b.score - a.score || b.progress - a.progress || time(a) - time(b);
-  });
+    // Level scores share a place: in a survival game the first to crash
+    // mustn't win a tie for having finished sooner.
+    return b.score - a.score || b.progress - a.progress;
+  };
+}
+
+/** Each row's place: one more than the rows ahead of it, so level rows share a place (1, 1, 3). */
+export function places(rows: readonly Standing[], ranking: "score" | "time"): number[] {
+  const order = compare(ranking);
+  return rows.map((row) => 1 + rows.filter((other) => order(other, row) < 0).length);
 }

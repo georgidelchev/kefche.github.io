@@ -301,6 +301,8 @@ export interface RaceStrings {
   /** "You finished #{place} of {count}" */
   yourPlace: string;
   youWon: string;
+  /** Level in first place with someone else. */
+  tiedFirst: string;
 }
 
 export function raceStrings(t: AppT): RaceStrings {
@@ -320,6 +322,7 @@ export function raceStrings(t: AppT): RaceStrings {
     notChecked: t("lobby:race.notChecked"),
     yourPlace: t("lobby:race.yourPlace", { place: "{place}", count: "{count}" }),
     youWon: t("lobby:race.youWon"),
+    tiedFirst: t("lobby:race.tiedFirst"),
   };
 }
 

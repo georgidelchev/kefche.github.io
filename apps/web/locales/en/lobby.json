@@ -102,7 +102,8 @@
     "checking": "Checking the results…",
     "notChecked": "Couldn't be checked",
     "yourPlace": "You finished #{place} of {count}",
-    "youWon": "You won!"
+    "youWon": "You won!",
+    "tiedFirst": "Tied for first!"
   },
   "rated": {
     "badge": "Rated · {pool}",

@@ -102,7 +102,8 @@
     "checking": "Vérification des résultats…",
     "notChecked": "Vérification impossible",
     "yourPlace": "Vous terminez {place}ᵉ sur {count}",
-    "youWon": "Vous avez gagné !"
+    "youWon": "Vous avez gagné !",
+    "tiedFirst": "Ex æquo à la première place !"
   },
   "rated": {
     "badge": "Classée · {pool}",

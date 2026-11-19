@@ -47,7 +47,7 @@ import { rewardsState, type Rewards, type RewardsState } from "@/features/games/
 import { fill } from "@/features/games/turn/labels";
 import { send, type Supabase } from "@/lib/supabase/client";
 
-import { checkRace, rank, type Standing } from "./race-standings";
+import { checkRace, places, rank, type Standing } from "./race-standings";
 import { roomErrorCode } from "./room-store";
 import { measureServerOffset } from "./server-clock";
 
@@ -459,7 +459,9 @@ export function RaceMatch({
     }),
     game.race.ranking,
   );
-  const place = rows.findIndex((r) => r.member === self) + 1;
+  const shared = places(rows, game.race.ranking);
+  const place = shared[rows.findIndex((r) => r.member === self)] ?? 0;
+  const tied = place === 1 && shared.filter((p) => p === 1).length > 1;
   const left = Math.max(0, (counting ? raceStart : end) - now);
   const detail = (row: Standing) => {
     if (row.valid === false) return rs.notChecked;
@@ -524,7 +526,7 @@ export function RaceMatch({
                   data-self={row.member === self ? "" : undefined}
                 >
                   <span className="w-5 shrink-0 text-center font-semibold tabular-nums">
-                    {i + 1}
+                    {shared[i]}
                   </span>
                   {/* The name is right next to it. */}
                   <span aria-hidden="true">
@@ -614,7 +616,9 @@ export function RaceMatch({
                       ? rs.timeUp
                       : rs.allFinished
                     : place === 1
-                      ? rs.youWon
+                      ? tied
+                        ? rs.tiedFirst
+                        : rs.youWon
                       : fill(rs.yourPlace, {
                           place: place.toLocaleString(locale),
                           count: rows.length.toLocaleString(locale),
