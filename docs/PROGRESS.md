@@ -3674,6 +3674,29 @@ The owner answered "continue", so the recommended answers stand:
 ### Status
 
 - [x] Plan written; the recommended answers stand (2026-11-19)
+- [x] **Step 1, the physics kit** (`physics.ts` in `@kefche/game-sdk`, ADR-0054):
+  - **What it does:**
+    - balls (moving circles) that roll, bounce and spin, against walls (segments with a thickness, and circles);
+    - friction that turns balls; substeps, and a swept move past their cap, so nothing passes through a wall;
+    - sleeping, and `settled` for the end of a shot;
+    - `castCircle` for aiming lines and bots;
+    - a hook for each game's own forces.
+  - **Why not Matter.js:** hashing 200,000 results of each, Chrome 157, Node 24, Firefox 134 and WebKit 18.2 didn't all agree on `Math.sin`, `Math.cos`, `Math.atan2` or `Math.pow` (even Chrome and Node differ on `Math.sin`), while all agreed on `Math.sqrt`. Matter.js turns bodies with the first three.
+  - **The same in every engine:** six scenes (a billiards break with pockets and a cloth force, a shot at a rim and board, a pile of 40 under gravity, air hockey, a golf hole with bumpers, 200 circle casts) give identical bits in Node, Deno, Chromium, Firefox and WebKit.
+  - **Behaviour** (13/13):
+    - an elastic head-on hit swaps speeds exactly;
+    - a bounce at restitution 0.5 reaches 0.459 of the drop (theory 0.475);
+    - a sliding ball rolls at 2.143 (theory 5/7 of 3);
+    - a ball at 200 units a second stops at a thin wall, and one hits a small ball in its path;
+    - a ball resting on a floor sleeps after 15 steps, and wakes when hit;
+    - a pile of 40 settles in 3.5 s with at most 0.9% overlap (10 passes, 4 substeps);
+    - a break settles without gaining energy, every ball on the table;
+    - a glancing ball deflects off a post.
+  - **Found and fixed while checking:**
+    - a very fast ball passed through a thin wall once its substeps hit the cap;
+    - resting balls under gravity bounced (gravity added more speed per step than the bounce threshold), so they never slept;
+    - balls in a pile woke each other forever: resting balls now stay put until a real hit wakes them, and overlaps are corrected over several passes.
+  - **Cost:** a whole break (1,609 steps, 13 s of play) takes 4 to 19 ms to simulate.
 
 ## Known issues
 

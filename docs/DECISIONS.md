@@ -1125,3 +1125,35 @@ Lobby chat already existed (ADR-0023).
 - **Practice** and races in rooms use the seed and the practice banks, never the daily schedule.
 
 **Consequences.** Daily content is visible to everyone on its day, so it's written ahead and the owner reviews it before then (the Bulgarian words and clues especially). A language gets a daily puzzle only with its own content (Phase 15), and the schedules need refilling before they run out.
+
+## ADR-0054: A deterministic physics kit of our own, not Matter.js
+
+**Date:** 2026-11-19 · **Status:** Accepted (Phase 14 Q2; changes SPEC §3's physics row)
+
+**Context.** SPEC §3 names Matter.js for the physics games. Their results count only if `submit-match` can replay them: a Billiards or Mini Golf shot is played in the player's browser and replayed on Deno, and the two must agree to the last bit. Matter.js turns bodies with the browser's own `Math.cos`, `Math.sin` and `Math.atan2` (in its 0.20.0 build, the latest, from June 2024). Hashing 200,000 results of each, Chrome 157, Node 24, Firefox 134 and WebKit 18.2 didn't all agree on any of the three, or on `Math.pow`; even Chrome and Node gave different `Math.sin` results. All four agreed on `Math.sqrt`, which IEEE 754 requires to be correctly rounded.
+
+**Decision.**
+
+- **Our own kit,** `physics.ts` in `@kefche/game-sdk`, built on `det-math` (ADR-0038):
+  - **Balls** (moving circles) that roll, bounce and spin, against **walls** (fixed segments with a thickness, and fixed circles);
+  - sequential impulses with restitution and friction, which turns balls (sliding becomes rolling);
+  - substeps so that no ball moves more than half its radius in one, and a swept move past the cap, so nothing passes through a wall;
+  - resting balls sleep, stay put until something hits them, and `settled` says when a shot is over;
+  - `castCircle` for aiming lines and bots' shot planning;
+  - a hook for each game's own forces (cloth, a curve, the wind).
+- **Only** `+ − × ÷`, `Math.sqrt`, `abs`, `min`, `max` and rounding, in a fixed order. A world is plain data, so it can sit in a turn engine's state.
+- **Games:** Billiards, Mini Golf, Bowling, Basketball Shots, and in Part 2 Air Hockey, Bumper Cars and the ball games. Each sets its own units and constants.
+
+**Consequences.**
+
+- **The same everywhere:** six fixture scenes (a billiards break, a shot at a rim, a pile of 40 under gravity, air hockey, a golf hole with bumpers, 200 circle casts) give identical bits in Node, Deno, Chromium, Firefox and WebKit.
+- **Behaves as expected:**
+  - an elastic head-on hit swaps speeds exactly;
+  - a bounce with restitution 0.5 reaches 0.459 of the drop (theory 0.475);
+  - a sliding ball rolls at 5/7 of its speed, as a sphere should;
+  - a ball at 200 units a second stops at a thin wall;
+  - a break settles without ever gaining energy.
+- **Cheap:** a whole break (1,609 steps, 13 seconds of play) simulates in 4 to 19 ms, so bots can try many shots in a worker.
+- **Stacks need more work:** a tall pile under gravity needs about 10 solver passes and 4 substeps to settle (4 passes by default, enough for tables and greens).
+- **Less than Matter.js:** no boxes that turn, no joints, no compound bodies. Games that need them build them from balls and walls, or the kit grows when a game needs it.
+- **No extra download** for these games, and nothing more to credit.
