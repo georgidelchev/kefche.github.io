@@ -19,8 +19,8 @@
 | 10    | Admin panel                                                | ✅ Done (owner signed off 2026-11-10) |
 | 11    | Game batch 1: board, strategy, puzzles                     | ✅ Done (owner signed off 2026-11-10) |
 | 12    | Game batch 2: cards, dice and secrets                      | ✅ Done (owner signed off 2026-11-12) |
-| 13    | Game batch 3: words and speed                              | 🔨 In progress                        |
-| 14    | Game batch 4: real-time and physics                        | ⏳ Not started                        |
+| 13    | Game batch 3: words and speed                              | ✅ Done (owner signed off 2026-11-19) |
+| 14    | Game batch 4: real-time and physics                        | 📝 Plan written, awaiting answers     |
 | 15    | Translation pass & content packs                           | ⏳ Not started                        |
 | 16    | PWA, audio & haptics polish                                | ⏳ Not started                        |
 | 17    | Consent, legal, analytics, monitoring                      | ⏳ Not started                        |
@@ -3485,7 +3485,181 @@ The owner answered "you decide, continue", so the recommended answers stand:
     - then play Word Builder and Draw & Guess online with two or three accounts to see results recorded, and Word of the Day and the Mini Crossword signed in to see a streak.
   - **For the owner to review:** the Bulgarian content: Word of the Day's answers, the crossword clues, Trivia's questions, Speed Typing's texts, Categories' and Hangman's packs, Draw & Guess's words, and the names "Словоред" and "Нарисувай и познай".
 
-- [ ] Owner sign-off (and the release, on the owner's word)
+- [x] Owner sign-off (2026-11-19, "continue"; the release still waits for the owner's word)
+
+## Phase 14 — Game batch 4: real-time and physics
+
+**Goal (SPEC §3, §9.4, §10.8, §20.4–20.5, §20.9–20.10, §22):** the last 28 games of the catalog: 9 arcade games, 9 online arenas, 9 sports games and Tower Defense Co-op. The catalog goes from 73 games to 101 (the SPEC's 100, plus Memory Pairs from Phase 12), and from 58 to 86 in the languages without word packs.
+
+**DoD (per batch):** every game is complete per the `ADDING_A_GAME.md` checklist and playable in all its declared modes. Plus the standing DoD.
+
+### What's new in this batch
+
+- **Physics:** billiards, golf, bowling, air hockey, bumper cars and the ball games bounce, roll and collide. Shots that count must replay exactly on the server, whichever browser played them (Q2).
+- **Real-time matches in rooms:** until now the only real-time online play is Worm Rush's drop-in arenas. Most of these games are short matches between the seats of a room (a duel, 2v2, up to 8), with a start, an end and placings. They need the arena server to run a room's match the way it runs an arena (Q3).
+- **Ghosts in races:** Bird Hop and Downhill Ski show the other racers as ghosts while they play, and Falling Blocks sends garbage lines to the others. Both need far more messages than the race's progress bars (Q4).
+- **Two players on one device:** Air Hockey's split screen on a tablet (SPEC §20.5), and the other duels the same way.
+- **Action games for everyone:** pause where there's no opponent, speed and assist options, colour never the only cue, no more than three flashes a second, and screen shake off with reduced motion.
+
+### Splitting the batch (proposed, Q1)
+
+28 games is the largest batch, as the Phase 11 plan expected. Proposed: two parts in this phase, with a checkpoint for the owner between them.
+
+- **Part 1, races and turns (10 games):** the physics kit, the ghosts, and the games whose online play needs nothing new on the server: Falling Blocks, Bird Hop, Sky Jumper, Downhill Ski, Basketball Shots, Darts, Archery, Bowling, Mini Golf and Billiards.
+- **Part 2, real time (18 games):** real-time matches in rooms, then the games that need them: Paddle Duel, Air Hockey, Tennis, Beach Volleyball, Mini Soccer, Brick Breaker, Space Defenders, Asteroid Blaster, River Cross, Blast Arena, Floor Is Lava, Bumper Cars, Tank Battle, Dogfight, Kart Race and Tower Defense Co-op; and the two drop-in arenas, Cell Clash and Turf Painter, beside Worm Rush.
+
+### Physics (proposed, Q2)
+
+SPEC §3 names Matter.js. I recommend a small physics kit of our own in the SDK instead:
+
+- **Replay must match exactly:** a Billiards shot is played in the shooter's browser and replayed by `submit-match` on Deno. Matter.js rotates bodies with the browser's own `Math.cos`, `Math.sin` and `Math.atan2` (checked in its 0.20.0 build). Their results aren't specified to the last bit and differ between engines, so a shot played in Safari or Firefox could replay differently on the server and be refused. The arenas already avoid this with `det-math.ts` (ADR-0038).
+- **These games need little:** circles, line segments, boxes and convex shapes, with friction, restitution, spin and a fixed step. That is a few hundred lines on `det-math`, and it costs no extra download.
+- **Matter.js is quiet:** its last release, 0.20.0, is from June 2024.
+- **Checked the same everywhere:** the kit's fixtures run in Chromium, Firefox and WebKit (Playwright) and in Deno, and must give the same result in all four.
+
+### Real-time matches in rooms (proposed, Q3)
+
+- **On the arena server, beside the tables:** a Durable Object per room's match, `/matches/<room>/<match seed>`. Lobbies, seats, chat and settings stay in Supabase, as for tables (ADR-0047).
+  - **Entry:** each member's page opens a WebSocket, and `public.match_entry` checks their token against the room's seats.
+  - **Running:** the match ticks with the SDK's `ArenaHost` only while it runs, plays the room's bots, and sleeps when it ends.
+  - **Results:** it reports the placings to `submit-match` with `ARENA_SECRET`.
+- **The same netcode as Worm Rush (ADR-0038):** binary snapshots, others drawn 100 ms behind, your own paddle, car or player predicted.
+- **Alone or on one device, no server:** the match runs in the page with bots, and its inputs replay in `submit-match`, as Worm Rush's solo arena does.
+- **Cost, estimated:** a player sends at most 10 inputs a second, and Cloudflare bills 20 messages as one request. A 3-minute duel is then about 180 requests and 23 GB-s, and a 4-minute race of 8 about 960 requests and 31 GB-s. Workers Free's 100,000 requests a day would allow about 500 duels or 100 full races, shared with Worm Rush and the tables. To be measured in Part 2.
+
+### Ghosts and garbage (proposed, Q4)
+
+- **Ghosts:** each racer's position goes to the others about five times a second. Supabase can't carry that: 8 racers is 280 messages a second, nearly three times the project's 100 a second (Phase 9 plan). The arena server can, as it relays Draw & Guess's strokes (ADR-0051): a 2-minute race of 8 is about 240 requests.
+- **Garbage lines:** Falling Blocks sends cleared lines through the same relay. Which garbage a player received can't be checked, so a race with garbage counts in its room only, not on boards. The solo game and races without garbage replay as usual.
+
+### Proposed games
+
+- **Part 1, races** (solo, race in rooms and quick match, with best-score boards):
+  - **Falling Blocks:** 1–8. An original falling-block puzzler with its own name, colours and look (SPEC §20.4: nothing trademarked): ghost piece, hold, next queue, and garbage lines in a race with that option (Q4).
+  - **Bird Hop:** 1–8. Tap to flap through gaps, with the other racers as ghost birds.
+  - **Sky Jumper:** 1–8. An endless vertical jumper, by tilting (iOS asks permission) or touch.
+  - **Downhill Ski:** 1–8. Gates on a course from the seed, with ghost racers; a missed gate costs time.
+  - **Basketball Shots:** 1–4. Swipe to shoot, 60-second rounds, on the physics kit.
+- **Part 1, turns** (solo against bots, hotseat, rooms on the host's session and quick match; bots aim with errors by difficulty):
+  - **Darts:** 1–4. 501 and Around the Clock; aim with a wobble, throw by swiping.
+  - **Archery:** 1–4. Wind from the seed, shown before each shot, and a draw on a timer.
+  - **Bowling:** 1–6. Ten frames, pins on the physics kit, spin.
+  - **Mini Golf:** 1–8. 18 original holes; turns, or everyone putting the same hole at once (SPEC's simultaneous option).
+  - **Billiards (8-ball):** 1–2. A shot (angle, power, spin) is a move, and the engine simulates it, so every browser and the server see the same table (Q2).
+- **Part 2, duels and teams** (solo against bots, two on one device, rooms and quick match):
+  - **Paddle Duel:** 1–2. The classic paddle-and-ball duel.
+  - **Air Hockey:** 1–2. Physics, with a split screen on a tablet.
+  - **Tennis:** 1–2. Top-down, swipe shots.
+  - **Beach Volleyball:** 2–4. 1v1 or 2v2, simple physics.
+  - **Mini Soccer:** 2–4. 1v1 or 2v2, top-down.
+- **Part 2, co-op arcade** (solo, co-op in rooms):
+  - **Brick Breaker:** 1–2. Levels and power-ups.
+  - **Space Defenders:** 1–2. A fixed shooter with original enemies.
+  - **Asteroid Blaster:** 1–4. Co-op or versus.
+  - **River Cross:** 1–4. Cross roads and rivers.
+- **Part 2, battles** (solo against bots, rooms and quick match; bots steer with reaction delays and imperfect aim, SPEC §9.5):
+  - **Blast Arena:** 1–4. A grid bomb-placing battle with power-ups.
+  - **Floor Is Lava:** 2–8. Tiles fall away; the last one standing wins.
+  - **Bumper Cars:** 2–8. Push others out of a shrinking arena.
+  - **Tank Battle:** 2–8. Top-down tanks, ricochets, a teams option.
+  - **Dogfight:** 2–8. Top-down planes.
+  - **Kart Race:** 1–8. Top-down tracks and fair power-ups only (no item that only helps whoever is last or first).
+  - **Tower Defense Co-op:** 1–4. A shared map where each player builds towers, with waves that grow with the players.
+- **Part 2, drop-in arenas** (like Worm Rush: the arena directory, bots to 10, late join):
+  - **Cell Clash:** 1–30. Eat smaller cells, split and merge.
+  - **Turf Painter:** 1–20. Claim ground by enclosing it.
+
+### Steps (one Conventional Commit each)
+
+**Part 1:**
+
+1. **The physics kit** (Q2): bodies, shapes, collisions, friction, restitution and spin on `det-math`, at a fixed step; the same fixtures in Chromium, Firefox, WebKit and Deno; an ADR.
+2. **Ghosts and garbage** (Q4): a race's relay on the arena server, ghost drawing in the SDK, and the room-only rule for races with garbage.
+3. **Darts.**
+4. **Archery.**
+5. **Bird Hop.**
+6. **Sky Jumper.**
+7. **Downhill Ski.**
+8. **Falling Blocks.**
+9. **Basketball Shots.**
+10. **Bowling.**
+11. **Mini Golf** (its 18 holes).
+12. **Billiards.**
+13. **Part 1's check:**
+    - the catalog at 83 games;
+    - bots on a throttled CPU;
+    - physics replays from Chromium, Firefox and WebKit accepted by the server;
+    - the accessibility sweep;
+    - the docs.
+
+    Then the owner's checkpoint.
+
+**Part 2:**
+
+14. **Real-time matches:** the engine's end and placings, solo against bots in the page with its replay, and two players on one device (split controls).
+15. **Real-time matches online** (Q3): the match object, `match_entry` (a migration), the lobby starting it, results through `submit-match`, and the cost measured; an ADR.
+16. **Paddle Duel.**
+17. **Air Hockey.**
+18. **Tennis.**
+19. **Beach Volleyball.**
+20. **Mini Soccer.**
+21. **Brick Breaker.**
+22. **Space Defenders.**
+23. **Asteroid Blaster.**
+24. **River Cross.**
+25. **Blast Arena.**
+26. **Floor Is Lava.**
+27. **Bumper Cars.**
+28. **Tank Battle.**
+29. **Dogfight.**
+30. **Kart Race.**
+31. **Tower Defense Co-op.**
+32. **Cell Clash.**
+33. **Turf Painter.**
+34. **The catalog:** checked at 101 games (86 in the languages without word packs).
+35. **Verification and docs:**
+    - **Feel:** input to screen on a throttled CPU, frame times with the most bodies on screen, prediction in the duels at 100 and 200 ms of round trip.
+    - **Cost:** requests and GB-s of a duel, a team match and a full race on the local arena server.
+    - **Bots:** strength at each difficulty in self-play, and their time per tick.
+    - **Accessibility:** 360, 768 and 1280 px, both themes, Arabic and axe; flashes; reduced motion.
+    - **Docs:** ADDING_A_GAME for physics, real-time matches and ghosts; ARCHITECTURE; ADRs.
+
+**Every game step includes:**
+
+- the engine, bots, renderer and controls (touch and keyboard);
+- the manifest's modes and timers, and replay validation;
+- achievements and boards;
+- art and credits;
+- names and UI in all 11 locales;
+- SEO text in English and Bulgarian.
+
+### Decisions (proposed)
+
+- **Every language:** none of these games has words to play with, so all 28 are in every language.
+- **Renderers:**
+  - **Canvas 2D** for most (ADR-0017).
+  - **PixiJS** (ADR-0039) where many bodies are drawn at once: Cell Clash, Turf Painter, and any other game that measures too slow on Canvas.
+  - **SVG** for Darts' board.
+  - **No new libraries,** if Q2 stands.
+- **Online turn games** (Part 1) have no secrets, so they play on the host's session, like Phase 11's games. Archery's coming wind is known to the host's browser, but each gust is shown before its shot anyway.
+- **Ratings:** none in this batch.
+- **Original look and names** for every game (SPEC §19). Mechanics of a genre are fine; another game's names, art, sounds and levels are not.
+
+### Risks
+
+- **Real-time duels over a network:** a ball drawn 100 ms behind meets a paddle that is predicted, so a hit can look like a miss. Paddle Duel, Air Hockey and Tennis are the test; if they feel wrong at 100–200 ms of round trip, the fallback is to show the ball where the server will have it (extrapolated) near your own paddle.
+- **The free plan:** real-time matches spend the same daily requests as Worm Rush and the tables. Past the limit, matches refuse until 00:00 UTC and the game offers bots on the device. Workers Paid ($5/month) stays the owner's call (ADR-0037).
+- **Physics by hand:** a home-made solver can tunnel or jitter. Small fixed steps, continuous checks for fast balls (billiards, pucks), and fixtures from each game guard against it.
+- **Size:** 28 games, several of them large (Billiards, Mini Golf's holes, Kart Race's tracks, Tower Defense). Every step is its own commit, and the checkpoint after Part 1 lets the batch stop between the parts.
+- **Tilt controls:** iOS asks permission for motion, and some phones have no sensor, so Sky Jumper always offers touch as well.
+
+### Open questions for the owner
+
+- **Q1: Two parts.** Should Phase 14 come in two parts, races and turns first, then real time, with your checkpoint between (recommended)? Or one batch straight through?
+- **Q2: Physics.** Should the physics games use a small deterministic physics kit of our own instead of Matter.js (recommended: a shot must replay on the server exactly as any browser played it, and Matter.js uses each browser's own trigonometry)? Or Matter.js, as SPEC §3 says, with physics results checked only for plausibility? This changes the stack in SPEC §3, so it's your call.
+- **Q3: Real-time matches online.** Should rooms' real-time matches run on the arena server, a Durable Object per match, on Workers Free to start (recommended)? Or should these games be solo, against bots and on one device only for now?
+- **Q4: Ghosts and garbage.** Should ghosts and garbage lines go through the arena server's relay, with races with garbage counting in their room only (recommended)? Or should races show only progress bars, as today?
+- **Q5: Anything to change** in the proposed games, rules and decisions above?
 
 ## Known issues
 
