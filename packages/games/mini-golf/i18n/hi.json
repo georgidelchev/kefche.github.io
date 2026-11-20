@@ -1,0 +1,81 @@
+{
+  "name": "मिनी गोल्फ़",
+  "tagline": "मोड़, बंपर, रैंप और पानी वाले अठारह होल।",
+  "description": "ब्राउज़र में मुफ़्त मिनी गोल्फ़ खेलें: रैंप, बंपर, रेत और पानी वाले 18 मौलिक होल, अकेले बॉट्स के विरुद्ध, एक डिवाइस पर या आठ तक ऑनलाइन।",
+  "about": [
+    "Mini Golf is a round of putting on kefche's own course of 18 holes. Pull back and let go to putt: the further you pull, the harder the ball goes, and its line is drawn while you aim. The ball rolls, slows, bounces off the rails and posts, and drops in when it reaches the cup gently enough.",
+    "Every hole has its own trick. Round a corner, through a narrow gate, over a bridge with water on both sides, up a ramp that rolls a weak putt back, across a green that leans, or into a funnel that helps you in. Bumpers kick the ball away harder than it came, sand stops it short, and water sends it back to where you putted from, with a stroke added.",
+    "Play the full 18 or the front nine, alone against bots of three strengths, passing one device round, or online with up to eight. Take turns as on a real course, or all putt the same hole at once for a faster round. Fewest strokes wins."
+  ],
+  "howToPlay": [
+    "Pull back from anywhere on the green and let go: the ball goes the other way, harder the further you pull.",
+    "Or set the direction and power with the sliders and press Putt.",
+    "Hole out in as few strokes as you can. Each hole shows its par, the strokes a good round takes.",
+    "Water sends the ball back to where you putted from, with a stroke added. After six putts the ball is picked up and scores seven.",
+    "After the last hole, the fewest strokes wins."
+  ],
+  "controls": [
+    "Phones and tablets: press on the green, pull back and let go. Pull back to where you started to cancel.",
+    "Mouse: the same, pressing and dragging.",
+    "Keyboard: Tab to the Direction and Power sliders and use the arrow keys, then Tab to Putt and press Enter or Space."
+  ],
+  "tips": [
+    "Aim to stop the ball just past the cup rather than short: a ball that doesn't reach it never goes in.",
+    "Use the rails: a ball bounces off at the angle it came in, so you can bank it round a corner.",
+    "On a slope, aim uphill of the cup and let the slope bring the ball down to it.",
+    "Over water, give the ball enough to clear it: the bridge is narrower than it looks.",
+    "A hard putt rolls over the cup without dropping. Gentle is good near the hole."
+  ],
+  "faq": [
+    {
+      "question": "Is Mini Golf free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "Can the balls hit each other?",
+      "answer": "No. Each player's ball rolls on its own, so nobody can knock yours away, even when everyone putts at once."
+    },
+    {
+      "question": "What does putting together mean?",
+      "answer": "Everyone plays the same hole at the same time, each at their own pace, and the next hole starts when all are in. It makes a round with many players much quicker."
+    },
+    {
+      "question": "Why didn't my ball drop?",
+      "answer": "A ball has to reach the cup gently to drop in. One that's going too fast rolls straight over unless it hits the cup dead centre."
+    }
+  ],
+  "ui": {
+    "holeOf": "होल {hole} / {holes}, पार {par}",
+    "strokes": "स्ट्रोक: {strokes}",
+    "gameOver": "राउंड ख़त्म",
+    "greenLabel": "होल {hole}, पार {par}, ऊपर से।",
+    "direction": "दिशा",
+    "power": "ताक़त",
+    "putt": "पट करें",
+    "undo": "वापस लें",
+    "cardLabel": "स्कोरकार्ड",
+    "player": "खिलाड़ी",
+    "parLabel": "पार",
+    "totalLabel": "कुल",
+    "holed": "{name}: होल में! स्ट्रोक: {strokes}।",
+    "water": "{name}: पानी में। उसी जगह वापस, एक स्ट्रोक जुड़ा।",
+    "stopped": "{name}: होल से {metres} मी.।",
+    "holesOption": "होल",
+    "holes18": "18 होल",
+    "holes9": "9 होल",
+    "playOption": "खेल",
+    "playTurns": "बारी-बारी",
+    "playTogether": "सब एक साथ"
+  },
+  "achievements": {
+    "champion": {
+      "name": "चैंपियन",
+      "description": "मिनी गोल्फ़ के {count, plural, one {# राउंड} other {# राउंड}} जीतें"
+    },
+    "golfer": {
+      "name": "गोल्फ़र",
+      "description": "मिनी गोल्फ़ के {count, plural, one {# राउंड} other {# राउंड}} खेलें"
+    }
+  },
+  "leaderboards": {}
+}

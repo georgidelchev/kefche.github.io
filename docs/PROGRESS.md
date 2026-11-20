@@ -3815,6 +3815,15 @@ The owner answered "continue", so the recommended answers stand:
     - in the browser (34/34): a five-frame game against a bot by keys and a drag, every throw announced, the server replaying every throw's pins from Chrome and counting the game, axe, and every layout in both themes and Arabic;
     - the server's replay fixture: a five-frame game for two, the same pins in Deno (158/158).
 
+- [x] **Step 11, Mini Golf** (`packages/games/mini-golf`): 1–8, kefche's own 18 holes, taking turns or all putting the same hole at once.
+  - **The course** (`engine/holes.ts`): 18 holes as data, from a straight first putt to a snake of three corridors and a finale with a ramp, two bridges over water, posts and sand. Holes have bends, posts, bumpers (which kick the ball back harder), inner walls, slopes (a steady push while the ball rolls over them, shown with arrows), sand (which slows it hard) and water. Par 44 for 18, 21 for the front nine.
+  - **Rules:** a putt is a direction and a speed, rolled on the physics kit against the hole's rails and obstacles. A ball drops when it reaches the cup gently (or dead centre a little faster). Water sends it back to where the putt started with a stroke added, and after six putts the ball is picked up and scores seven. Balls don't meet. Taking turns, the next player still on the hole putts; all at once, everyone still on the hole may putt (several seats to move at once), and the next hole starts when all are in. Fewest strokes wins.
+  - **Bots** try putts in every direction at ten speeds with the engine's own roll, score where each stops by its distance to the cup round walls and water (a map of the hole built once), refine the best few, and add direct putts that reach the cup gently. They choose the one that does best when missed by their own spread, so a soft putt that still drops beats a bank shot that only drops when perfect (without that, the easy bot took five on the straight first hole). Over three rounds: easy 45, medium 34, hard 29 (par 44); a choice takes up to 0.7 s, in the bot worker.
+  - **Controls:** pull back from anywhere on the green and let go (the line is drawn while pulling), or the Direction and Power sliders, which keys work on, and Putt. Every putt is announced: in the hole with the strokes, in the water, or the distance left. Putts are played back as Bowling's throws are, with putts that arrive together waiting their turn.
+  - **Checked:**
+    - in the browser: nine holes all at once against a bot by a pull-back drag and keys, every putt announced, the server rolling every putt again from Chrome and counting the round (10/10); two on one device taking turns; axe; and every layout in both themes and Arabic (24/24);
+    - the server's replay fixture: nine holes for two, all at once, the same rolls in Deno (159/159).
+
 ## Known issues
 
 - **Speed games on a real phone (Phase 13):** timing was measured in desktop Chrome with the CPU slowed up to six times, not on a phone, whose touch screen and display add their own delay. Play Reaction Flash and Tap Frenzy on a real mid-range phone once they're live.

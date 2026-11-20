@@ -894,6 +894,7 @@ if (process.argv.includes("--fixtures")) {
     darts: { variant: "301" },
     archery: { ends: 3 },
     bowling: { frames: 5 },
+    "mini-golf": { holes: 9, play: "together" },
   };
   /** Turn games that need more than two seats. */
   const turnSeats = {
@@ -917,12 +918,21 @@ if (process.argv.includes("--fixtures")) {
     darts: 3,
     archery: 3,
     bowling: 2,
+    "mini-golf": 2,
   };
   /**
    * Turn games whose words are typed, so legalActions offers only a pass:
    * the fixture plays a dictionary word the engine accepts, mostly.
    */
   const turnPolicies = {
+    // A putt roughly towards the cup (the stand-in's line), at any power.
+    "mini-golf": (state, seat, random) => {
+      const [line] = GAMES["mini-golf"].engine.legalActions(state, seat);
+      return {
+        angle: ((line?.angle ?? 0) + Math.round((random() - 0.5) * 300) + 3600) % 3600,
+        power: 80 + Math.round(random() * 370),
+      };
+    },
     // A throw from anywhere across the lane, aimed roughly at the pins, with any hook.
     bowling: (_state, _seat, random) => ({
       x: Math.round((random() - 0.5) * 600),
