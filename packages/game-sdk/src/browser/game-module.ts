@@ -4,6 +4,7 @@
 // Canvas, Pixi). Games never import app code.
 
 import type { PlayerProgress } from "../achievements";
+import type { MatchLog } from "./match-session";
 import type { GameResult, TurnMove } from "../engines";
 import type { TimerPreset } from "../manifest";
 import type { PackedLog } from "../race-log";
@@ -174,6 +175,8 @@ export type GameEvent =
       type: "finish";
       result: GameResult;
       turns?: TurnRecord;
+      /** A real-time match against bots or on one device: what the server replays (match-session.ts). */
+      matchLog?: MatchLog;
       /** One line about the finish for the results screen (a word puzzle's answer). */
       note?: string;
     };

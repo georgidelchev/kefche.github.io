@@ -16,6 +16,7 @@ import {
   provideLexicon,
   RACE_LOG_LIMITS,
   reachedTiers as bundledReachedTiers,
+  replayMatch,
   unpackActions,
   xpForLevel,
 } from "./engines.gen.js";
@@ -28,6 +29,7 @@ export {
   levelForXp,
   levelProgress,
   RACE_LOG_LIMITS,
+  replayMatch,
   unpackActions,
   xpForLevel,
 };
@@ -76,6 +78,12 @@ export interface RealtimeEngine {
   inputCodec: { encode(input: unknown): Uint8Array };
   alive(world: unknown, id: number): boolean;
   result(world: unknown, id: number): GameResult | null;
+}
+
+/** Real-time matches (the SDK's MatchEngine, Phase 14), as far as a replay needs it. */
+export interface MatchEngine {
+  ticksPerSecond: number;
+  maxTicks: number;
 }
 
 /** A setting a game is played with (the manifest's options). */
@@ -163,10 +171,16 @@ export type ServerGame =
       /** Its bots and how its arenas fill (ArenaHost's options without seed and config). */
       bots: unknown;
       host: object;
+    })
+  | (Rules & {
+      kind: "match";
+      engine: MatchEngine;
+      /** Its bots, stepped by the SDK's MatchRunner in the replay. */
+      bots: unknown;
     });
 
 interface BundledManifest {
-  kind: "race" | "turn" | "realtime";
+  kind: "race" | "turn" | "realtime" | "match";
   version: number;
   modes: string[];
   players: { min: number; max: number };
@@ -206,13 +220,15 @@ export const GAMES: ReadonlyMap<string, ServerGame> = new Map(
         ? { ...rules, kind: "race", engine: engine as RaceEngine }
         : m.kind === "turn"
           ? { ...rules, kind: "turn", engine: engine as TurnEngine }
-          : {
-              ...rules,
-              kind: "realtime",
-              engine: engine as RealtimeEngine,
-              bots,
-              host: (host ?? {}) as object,
-            };
+          : m.kind === "match"
+            ? { ...rules, kind: "match", engine: engine as MatchEngine, bots }
+            : {
+                ...rules,
+                kind: "realtime",
+                engine: engine as RealtimeEngine,
+                bots,
+                host: (host ?? {}) as object,
+              };
     return [id, game];
   }),
 );

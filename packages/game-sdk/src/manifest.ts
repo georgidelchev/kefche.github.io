@@ -17,7 +17,7 @@ export const GAME_CATEGORIES = [
 ] as const;
 export type GameCategory = (typeof GAME_CATEGORIES)[number];
 
-export const ENGINE_KINDS = ["turn", "realtime", "simultaneous", "race"] as const;
+export const ENGINE_KINDS = ["turn", "realtime", "simultaneous", "race", "match"] as const;
 export type EngineKind = (typeof ENGINE_KINDS)[number];
 
 export const GAME_MODES = [

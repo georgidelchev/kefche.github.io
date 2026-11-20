@@ -277,7 +277,13 @@ export function GamePlayer({
             setNote(event.note ?? null);
             setResultsHidden(false);
             setPhase("finished");
-            const record = recorder.finish({ id, version }, event.result, event.turns, setup);
+            const record = recorder.finish(
+              { id, version },
+              event.result,
+              event.turns,
+              setup,
+              event.matchLog,
+            );
             if (!isAccount()) {
               setRewards({ kind: "guest" });
             } else if (record) {

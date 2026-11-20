@@ -6,6 +6,7 @@ import {
   GAMES,
   readyLexicons,
   replayArena,
+  replayMatch,
   replayRace,
   replayTurn,
   type SeatedAction,
@@ -17,14 +18,25 @@ interface Fixture {
   version: number;
   config: unknown;
   seed: string;
-  seats?: number;
+  /** Turn games: how many seats; matches: each seat, a bot's difficulty or null for a person. */
+  seats?: number | (string | null)[];
+  /** Matches: the people's inputs at each tick. */
+  ticks?: unknown[];
   /** Race games' actions; real-time games' input at each tick of one solo life. */
   actions?: unknown[];
   moves?: SeatedAction[];
   /** Real-time games: the player's look, and how the life ended. */
   look?: number;
   end?: "out" | "playing";
-  expected: { result: unknown; score?: number | null; progress?: number; state: string };
+  expected: {
+    result?: unknown;
+    score?: number | null;
+    progress?: number;
+    placings?: number[];
+    outcome?: number[];
+    ticks?: number;
+    state: string;
+  };
 }
 const all = fixtures as Fixture[];
 
@@ -56,6 +68,18 @@ for (const f of all) {
       equal(replay.result, f.expected.result, "result");
       equal(replay.alive, f.end === "playing", "how the life ended");
       equal(await hash(replay.state), f.expected.state, "final state");
+    } else if (game.kind === "match") {
+      const seats = (Array.isArray(f.seats) ? f.seats : []).map((bot, i) => ({
+        name: "",
+        bot,
+        team: i,
+      }));
+      const replay = replayMatch(game.engine, game.bots, config, seats, f.seed, f.ticks ?? []);
+      if (!replay) throw new Error("the recorded match doesn't end");
+      equal(replay.runner.tick, f.expected.ticks, "ticks");
+      equal(replay.placings, f.expected.placings, "placings");
+      equal(replay.outcome, f.expected.outcome, "outcome");
+      equal(await hash(replay.runner.world), f.expected.state, "final state");
     } else if (game.kind === "race") {
       const replay = replayRace(game.engine, config, f.seed, f.actions ?? []);
       equal(replay.result, f.expected.result, "result");
@@ -63,7 +87,13 @@ for (const f of all) {
       equal(replay.progress, f.expected.progress, "progress");
       equal(await hash(replay.state), f.expected.state, "final state");
     } else {
-      const replay = replayTurn(game.engine, config, f.seats ?? 2, f.seed, f.moves ?? []);
+      const replay = replayTurn(
+        game.engine,
+        config,
+        typeof f.seats === "number" ? f.seats : 2,
+        f.seed,
+        f.moves ?? [],
+      );
       equal(replay.refused, 0, "refused");
       equal(replay.result, f.expected.result, "result");
       equal(await hash(replay.state), f.expected.state, "final state");

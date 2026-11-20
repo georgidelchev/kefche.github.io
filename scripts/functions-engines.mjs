@@ -42,14 +42,24 @@ const realtime = new Set(
   ),
 );
 
+// Real-time matches (Phase 14) bring their bots too, stepped by the SDK's MatchRunner.
+const matches = new Set(
+  ids.filter((id) =>
+    /kind:s*"match"/.test(readFileSync(join(root, "packages/games", id, "manifest.ts"), "utf8")),
+  ),
+);
+
 const entry = [
   ...ids.flatMap((id, i) => [
     realtime.has(id)
       ? `import { engine as e${String(i)}, bots as b${String(i)}, arenaHost as h${String(i)} } from "./packages/games/${id}/engine/index.ts";`
-      : `import { engine as e${String(i)} } from "./packages/games/${id}/engine/index.ts";`,
+      : matches.has(id)
+        ? `import { engine as e${String(i)}, bots as b${String(i)} } from "./packages/games/${id}/engine/index.ts";`
+        : `import { engine as e${String(i)} } from "./packages/games/${id}/engine/index.ts";`,
     `import { manifest as m${String(i)} } from "./packages/games/${id}/manifest.ts";`,
   ]),
   'export { ArenaHost } from "./packages/game-sdk/src/arena-host.ts";',
+  'export { replayMatch } from "./packages/game-sdk/src/match.ts";',
   'export { ARENA_REPLAY_SECONDS, hexInput, inputHex } from "./packages/game-sdk/src/arena-log.ts";',
   'export { canonicalJson } from "./packages/game-sdk/src/engines.ts";',
   'export { RACE_LOG_LIMITS, unpackActions } from "./packages/game-sdk/src/race-log.ts";',
@@ -60,7 +70,9 @@ const entry = [
   ...ids.map((id, i) =>
     realtime.has(id)
       ? `  ${JSON.stringify(id)}: { manifest: m${String(i)}, engine: e${String(i)}, bots: b${String(i)}, host: h${String(i)} },`
-      : `  ${JSON.stringify(id)}: { manifest: m${String(i)}, engine: e${String(i)} },`,
+      : matches.has(id)
+        ? `  ${JSON.stringify(id)}: { manifest: m${String(i)}, engine: e${String(i)}, bots: b${String(i)} },`
+        : `  ${JSON.stringify(id)}: { manifest: m${String(i)}, engine: e${String(i)} },`,
   ),
   "};",
 ].join("\n");
@@ -103,6 +115,15 @@ writeFileSync(
     "  input(id: number, seq: number, bytes: Uint8Array): boolean;",
     "  step(): { events: unknown[]; frames: Map<number, Uint8Array> };",
     "}",
+    "/** Replays a real-time match from its record (match.ts): null when a tick doesn't read or it doesn't end. */",
+    "export declare function replayMatch(",
+    "  engine: unknown,",
+    "  bots: unknown,",
+    "  config: unknown,",
+    "  seats: readonly { name: string; bot: string | null; team: number }[],",
+    "  seed: string,",
+    "  ticks: readonly unknown[],",
+    "): { runner: { tick: number; world: unknown }; placings: number[]; outcome: number[] } | null;",
     "/** A solo arena life's record (arena-log.ts): the most of it replayed, and its inputs as hex. */",
     "export declare const ARENA_REPLAY_SECONDS: number;",
     "export declare function hexInput(hex: string): Uint8Array | null;",
@@ -315,6 +336,14 @@ if (process.argv.includes("--fixtures")) {
     return paths;
   };
   const DIRECTIONS = ["up", "down", "left", "right"];
+
+  /**
+   * Real-time matches (Phase 14): the config, the seats (a person, then bots
+   * by difficulty), and the person's input at a tick. Recorded as the page
+   * records a match (match.ts recordTick) and replayed by MatchRunner.
+   */
+  const matchPolicies = {};
+  const matchKit = await bundled("packages/game-sdk/src/match.ts");
 
   /** Race games: the config and the next action of a plausible player. */
   const racePolicies = {
@@ -1081,6 +1110,35 @@ if (process.argv.includes("--fixtures")) {
         end: engine.alive(host.world, self) ? "playing" : "out",
         actions,
         expected: { result: engine.result(host.world, self), state: hash(arenaState(host.world)) },
+      };
+    }
+    if (manifest.kind === "match") {
+      const policy = matchPolicies[id];
+      if (!policy) throw new Error(`Add a fixture policy for the match game "${id}".`);
+      const seats = policy.seats.map((bot, i) => ({ name: "", bot, team: i }));
+      const runner = new matchKit.MatchRunner(engine, GAMES[id].bots, policy.config, seats, seed);
+      const people = seats.map(() => undefined);
+      const ticks = [];
+      while (!runner.over) {
+        seats.forEach((seat, i) => {
+          if (seat.bot === null) people[i] = policy.next(runner.world, i, random, runner.tick);
+        });
+        ticks.push(matchKit.recordTick(engine.inputCodec, seats, people));
+        runner.step(people);
+      }
+      return {
+        id,
+        version: manifest.version,
+        config: policy.config ?? null,
+        seed,
+        seats: policy.seats,
+        ticks,
+        expected: {
+          placings: runner.placings(),
+          outcome: matchKit.matchOutcome(runner.placings()),
+          ticks: runner.tick,
+          state: hash(runner.world),
+        },
       };
     }
     if (manifest.kind === "race") {

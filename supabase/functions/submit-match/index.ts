@@ -58,6 +58,7 @@ import * as z from "zod";
 import { rewardsFor, unlockForMatch } from "../_shared/achievements.ts";
 import { arenaBoardEntries, arenaReportSchema } from "../_shared/arena-play.ts";
 import { arenaLifeRecordSchema, judgeArena } from "../_shared/arena-solo.ts";
+import { judgeMatch, matchRecordSchema } from "../_shared/match-play.ts";
 import { judgeTable, tableReportSchema, tableRoomSchema } from "../_shared/table-play.ts";
 import { decide, type Verdict } from "../_shared/chess-rated.ts";
 import { GAMES, readyLexicons } from "../_shared/engines.ts";
@@ -86,7 +87,12 @@ import { judgeTurn, turnRecordSchema } from "../_shared/turn-play.ts";
 const playerBody = z.object({ roomId: z.uuid(), seed: z.string().min(1).max(64) });
 const sweepBody = z.object({ sweep: z.literal(true) });
 const playBody = z.object({
-  play: z.discriminatedUnion("mode", [soloRecordSchema, turnRecordSchema, arenaLifeRecordSchema]),
+  play: z.discriminatedUnion("mode", [
+    soloRecordSchema,
+    turnRecordSchema,
+    arenaLifeRecordSchema,
+    matchRecordSchema,
+  ]),
 });
 const roomBody = z.object({ room: roomResultSchema });
 const raceBody = z.object({ race: raceLogSchema });
@@ -430,6 +436,36 @@ async function submitPlay(admin: SupabaseClient, user: User, body: unknown): Pro
       count: { outcome: null, ...counted },
     };
     answer = { status: v.status, reason: v.reason, ...counted, outcome: null };
+  } else if (record.mode === "match") {
+    // A real-time match against bots or on one device (Phase 14): replayed tick by tick.
+    if (game.kind !== "match" || daily) return fail("bad_request", 400);
+    const v = judgeMatch(game, issued, record);
+    const own = v.player === null ? null : (v.outcome?.[v.player] ?? null);
+    result = {
+      status: v.status,
+      reason: v.reason,
+      mode: record.play,
+      config: v.config,
+      timer: null,
+      durationMs: v.durationMs,
+      log: { ticks: record.ticks },
+      participants: record.seats.map((seat, i) => ({
+        seat: i,
+        self: i === v.player,
+        outcome: v.outcome?.[i] ?? null,
+        bot: seat.kind === "bot" ? seat.difficulty : null,
+      })),
+      // Against bots, the account's result; on one device, played only.
+      count: { outcome: own, score: null, timeMs: null, assisted: false },
+    };
+    answer = {
+      status: v.status,
+      reason: v.reason,
+      score: null,
+      timeMs: null,
+      assisted: false,
+      outcome: own,
+    };
   } else {
     if (game.kind !== "turn" || daily) return fail("bad_request", 400);
     const v = judgeTurn(game, issued, record);

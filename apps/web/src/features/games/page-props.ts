@@ -133,13 +133,13 @@ function resultsStrings(
 
 type AchievementName = [string, ResultsStrings["achievementNames"][string]];
 
-/** What a turn-based game's setup offers, or null for other games. */
+/** What a turn-based game's or a real-time match's setup offers, or null for other games. */
 export function turnConfig(
   manifest: GameManifest,
   ui: Record<string, string>,
   locale?: string,
 ): TurnConfig | null {
-  if (manifest.kind !== "turn") return null;
+  if (manifest.kind !== "turn" && manifest.kind !== "match") return null;
   return {
     options: gameOptions(manifest, ui, locale),
     modes: manifest.modes.filter((m): m is TurnMode => m === "solo-bots" || m === "hotseat"),

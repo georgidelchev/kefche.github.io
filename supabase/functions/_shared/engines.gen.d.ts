@@ -12,6 +12,15 @@ export declare class ArenaHost {
   input(id: number, seq: number, bytes: Uint8Array): boolean;
   step(): { events: unknown[]; frames: Map<number, Uint8Array> };
 }
+/** Replays a real-time match from its record (match.ts): null when a tick doesn't read or it doesn't end. */
+export declare function replayMatch(
+  engine: unknown,
+  bots: unknown,
+  config: unknown,
+  seats: readonly { name: string; bot: string | null; team: number }[],
+  seed: string,
+  ticks: readonly unknown[],
+): { runner: { tick: number; world: unknown }; placings: number[]; outcome: number[] } | null;
 /** A solo arena life's record (arena-log.ts): the most of it replayed, and its inputs as hex. */
 export declare const ARENA_REPLAY_SECONDS: number;
 export declare function hexInput(hex: string): Uint8Array | null;

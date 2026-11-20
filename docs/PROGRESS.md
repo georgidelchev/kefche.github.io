@@ -3853,7 +3853,16 @@ The owner answered "continue", so the recommended answers stand:
     - CI deploys the arena Worker with the race relay once pushed; `ARENA_SECRET` must be set (the owner) if it isn't yet;
     - then race Bird Hop and Downhill Ski with two accounts (ghosts), and Falling Blocks with garbage on.
   - **For the owner to review:** the Bulgarian names and terms: "Подскачащо птиче", "Небесен скачач", "Ски спускане", "Падащи блокчета" and "наказателни редове", "Баскетболни стрелби", "Стрелба с лък" and its "серия", Darts' "Двойно/Тройно", "Булсай" and "Около часовника", Bowling's "страйк", "спеър" and "фрейм", "Мини голф", and Billiards' "плътни/раирани" and "бялата в ръка".
-- [ ] **Owner checkpoint between Part 1 and Part 2** (Q1).
+- [x] **Owner checkpoint between Part 1 and Part 2** (Q1): the owner asked on 2026-11-19 to continue to the end of the phase, so Part 2 follows without a stop; the release items above still wait for the owner's word.
+
+- [x] **Step 14, real-time matches in the page:** a new engine kind, `match`, beside races, turns and arenas: fixed seats from the setup screen (or a room, step 15), a start, an end and placings.
+  - **The engine** (`match.ts` in `@kefche/game-sdk`): `createWorld(config, seats, seed)`, `step(world, inputs)` in place at a fixed tick rate, `over`, `placings` (1 is first; seats level or on a team share a place) and an input codec; `maxTicks` ends a match at the latest. Results come from the placings: 1 alone in first place, 0.5 sharing it, 0 otherwise.
+  - **`MatchRunner`**, the same code in the page, on the arena server (step 15) and in the server's replay: the people's inputs as given, and each bot thinking every few ticks (its reaction time), on ticks spread by seat, from an Rng seeded by the match. So a match against bots replays exactly.
+  - **In the page** (`createMatchSession`): the seats from the setup screen (against bots, or two people on one device), the SDK's fixed-step loop (pausing with the player and while the tab is hidden), each local person's input, and every tick recorded as each person's input in effect (hex, packed like a race's log). The finish reports the placings and the record.
+  - **Two on one device** (`createSplitControls`): each person has half the board for their finger (side by side or end to end) and their own keys (WASD and Space, or the arrows and Enter); one person alone has the whole board and both sets.
+  - **The server** (`_shared/match-play.ts`): a match record (`mode: "match"`, against bots or on one device, its seats and ticks) is replayed by `MatchRunner` from the bundle on the issued seed; the setup must fit the mode, the options the manifest, the record must end where the match does with the same results, and its time be believable. Against bots it counts the person's result; on one device, played only (as turn games do).
+  - **Fixtures:** a match game gives `scripts/functions-engines.mjs` a policy (config, seats and the person's input at a tick); the fixture is replayed in Deno to the same ticks, placings and final world.
+  - **Checked:** the judge on a small tug of war (Deno, 4/4: an honest match against a bot counts with the person's result; a forged result, ticks past the end or a match not over, the wrong seats for the mode, an option not offered, a log that doesn't read, and a match faster than its clock are all set aside). Deno 164/164. The first match game, Paddle Duel (step 16), checks it in the browser.
 
 ## Known issues
 

@@ -2,7 +2,13 @@
 // runs on, a single-player game's log, and the play time without pauses.
 // The clock is injected, so it can be tested.
 import { packActions, type GameResult } from "@kefche/game-sdk";
-import type { ArenaLife, MatchSetup, PlayLog, TurnRecord } from "@kefche/game-sdk/browser";
+import type {
+  ArenaLife,
+  MatchLog,
+  MatchSetup,
+  PlayLog,
+  TurnRecord,
+} from "@kefche/game-sdk/browser";
 
 import type { Play, PlayRecord } from "./plays";
 
@@ -19,6 +25,7 @@ export interface PlayRecorder {
     result: GameResult,
     turns: TurnRecord | undefined,
     match: MatchSetup | null,
+    matchLog?: MatchLog,
   ): PlayRecord | null;
   /** A solo arena life's record (real-time games), or null when it isn't recorded. Once per play. */
   finishLife(game: { id: string; version: number }, life: ArenaLife): PlayRecord | null;
@@ -75,9 +82,21 @@ export function createPlayRecorder(now: () => number = () => performance.now()):
       pausedMs += now() - pausedAt;
       pausedAt = null;
     },
-    finish(game, result, turns, match) {
+    finish(game, result, turns, match, matchLog) {
       const base = take(game, result);
       if (!base) return null;
+      // A real-time match against bots or on one device: its ticks (online ones are the room's).
+      if (match && matchLog) {
+        if (match.mode === "online") return null;
+        return {
+          ...base,
+          mode: "match",
+          play: match.mode,
+          config: matchLog.config ?? null,
+          seats: matchLog.seats,
+          ticks: matchLog.ticks,
+        };
+      }
       if (match) {
         // Online matches have their own way (rooms); a match taken over midway can't be replayed.
         if (match.mode === "online" || !turns?.complete) return null;

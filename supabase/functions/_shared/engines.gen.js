@@ -714,6 +714,80 @@ function lexiconOf(lang, name) {
 // packages/game-sdk/src/manifest.ts
 var defineManifest = (manifest84) => manifest84;
 
+// packages/game-sdk/src/match.ts
+function matchOutcome(placings) {
+  const firsts = placings.filter((p) => p === 1).length;
+  return placings.map((p) => p !== 1 ? 0 : firsts === 1 ? 1 : 0.5);
+}
+var MatchRunner = class {
+  constructor(engine84, bots2, config, seats, seed) {
+    this.engine = engine84;
+    this.bots = bots2;
+    this.seats = seats;
+    this.world = engine84.createWorld(config, seats, seed);
+    this.rng = Rng.fromSeed(`${seed}:match-bots`);
+    this.botInputs = seats.map(() => void 0);
+  }
+  engine;
+  bots;
+  seats;
+  world;
+  rng;
+  botInputs;
+  ticks = 0;
+  get tick() {
+    return this.ticks;
+  }
+  get over() {
+    return this.engine.over(this.world) || this.ticks >= this.engine.maxTicks;
+  }
+  /** One tick, with the people's inputs by seat (bots' seats are ignored there). */
+  step(people) {
+    if (this.over) return;
+    const inputs = this.seats.map((seat, i) => {
+      if (seat.bot === null) return people[i];
+      const bot2 = this.bots[seat.bot];
+      if (bot2 && (this.ticks + i) % bot2.thinkEvery === 0) {
+        this.botInputs[i] = bot2.steer(this.world, i, { rng: this.rng });
+      }
+      return this.botInputs[i];
+    });
+    this.engine.step(this.world, inputs);
+    this.ticks++;
+  }
+  /** Placings once over (a match stopped at maxTicks is placed as it stands). */
+  placings() {
+    return this.engine.placings(this.world);
+  }
+};
+function replayMatch(engine84, bots2, config, seats, seed, ticks) {
+  const runner = new MatchRunner(engine84, bots2, config, seats, seed);
+  const people = seats.flatMap((seat, i) => seat.bot === null ? [i] : []);
+  const current = seats.map(() => void 0);
+  for (const tick of ticks) {
+    if (runner.over) break;
+    if (!Array.isArray(tick) || tick.length !== people.length) throw new Error("bad tick");
+    for (let k = 0; k < people.length; k++) {
+      const hex = tick[k];
+      const seat = people[k];
+      if (seat === void 0) throw new Error("bad tick");
+      if (hex === null) {
+        current[seat] = void 0;
+        continue;
+      }
+      if (typeof hex !== "string") throw new Error("bad tick");
+      const bytes = hexInput(hex);
+      const input = bytes ? engine84.inputCodec.decode(bytes) : null;
+      if (input === null) throw new Error("bad input");
+      current[seat] = input;
+    }
+    runner.step(current);
+  }
+  if (!runner.over) return null;
+  const placings = runner.placings();
+  return { runner, placings, outcome: matchOutcome(placings) };
+}
+
 // packages/game-sdk/src/physics.ts
 var DEFAULT_PHYSICS = {
   gravityX: 0,
@@ -36885,6 +36959,7 @@ export {
   lexiconOf,
   provideLexicon,
   reachedTiers,
+  replayMatch,
   unpackActions,
   xpForLevel
 };
