@@ -565,7 +565,9 @@ export function Game({ context, config, store, session, sounds }: Props) {
           </button>
         )}
       </div>
-      <div className="gmg-card">
+      {/* Narrow screens scroll the card sideways: focusable, so keys can too. */}
+      {/* eslint-disable-next-line jsx-a11y-x/no-noninteractive-tabindex -- a region that scrolls must be reachable by keyboard (axe: scrollable-region-focusable) */}
+      <div className="gmg-card" role="region" aria-label={t("cardLabel")} tabIndex={0}>
         <table>
           <caption className="gk-sr">{t("cardLabel")}</caption>
           <thead>

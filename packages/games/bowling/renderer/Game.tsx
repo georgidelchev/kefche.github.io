@@ -475,7 +475,9 @@ export function Game({ context, config, store, session, sounds }: Props) {
     <div className="gbw">
       <style>{KIT_CSS}</style>
       <style>{CSS}</style>
-      <div className="gbw-sheet">
+      {/* Narrow screens scroll the sheet sideways: focusable, so keys can too. */}
+      {/* eslint-disable-next-line jsx-a11y-x/no-noninteractive-tabindex -- a region that scrolls must be reachable by keyboard (axe: scrollable-region-focusable) */}
+      <div className="gbw-sheet" role="region" aria-label={t("sheetLabel")} tabIndex={0}>
         <table>
           <caption className="gk-sr">{t("sheetLabel")}</caption>
           <thead>

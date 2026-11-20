@@ -37,6 +37,9 @@ export interface SoundService<Name extends string> {
 }
 
 let context: AudioContext | null = null;
+
+/** Whether this browser has Web Audio at all (some embedded or test browsers don't): without it, games play silently. */
+const audible = () => typeof AudioContext !== "undefined" && typeof AudioBuffer !== "undefined";
 const rendered = new Map<SoundDesign, AudioBuffer>();
 
 function buffer(design: SoundDesign): AudioBuffer {
@@ -67,13 +70,14 @@ export function createSoundService<Name extends string>(
 ): SoundService<Name> {
   let disposed = false;
   const unlock = () => {
+    if (!audible()) return;
     context ??= new AudioContext();
     void context.resume();
   };
 
   return {
     play(name) {
-      if (disposed || isMuted() || volume() <= 0) return;
+      if (disposed || isMuted() || volume() <= 0 || !audible()) return;
       unlock();
       if (!context) return;
       const source = new AudioBufferSourceNode(context, { buffer: buffer(designs[name]) });
@@ -82,7 +86,7 @@ export function createSoundService<Name extends string>(
       source.start();
     },
     preload() {
-      if (disposed || isMuted()) return;
+      if (disposed || isMuted() || !audible()) return;
       for (const design of Object.values<SoundDesign>(designs)) buffer(design);
       document.addEventListener("pointerdown", unlock, { once: true, capture: true });
       document.addEventListener("keydown", unlock, { once: true, capture: true });

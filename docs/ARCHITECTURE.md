@@ -301,6 +301,25 @@ flowchart LR
 - **Speed:** a stimulus is timed from the animation frame that draws it and a press by its own event's timestamp, both on `performance.now()`'s clock; on a CPU slowed six times, Reaction Flash still measured within a frame (11 ms early to 2 ms late). What no person could do is a rule of each engine (a reaction under 100 ms is a guess, taps closer than 50 ms don't count, 20 or more gaps between taps with a spread under 3 ms are a machine), so the server's replay applies it too. Speed boards say their times were measured on each player's own device.
 - **Draw & Guess on a table:** guesses are typed side actions (`acceptsSide`) from many seats at once, leaving the drawer's clock alone. The drawer's strokes go through the table's **relay**: passed to the others every 100 ms and kept in memory for the current turn only, never stored or replayed, with the key each relay must carry taken from the state (ADR-0051).
 
+## Physics, ghosts and garbage (Phase 14, Part 1)
+
+Shots that bounce must replay on the server exactly as any browser played them, so the physics is the SDK's own (ADR-0054), not Matter.js: browsers disagree on `Math.sin`, `Math.cos`, `Math.atan2` and `Math.pow` in the last bits, while `+ − × ÷` and `Math.sqrt` agree everywhere.
+
+```mermaid
+flowchart LR
+  P["Person: angle, power, spin"] --> A["Move (whole units)"]
+  A --> E["Engine: physics kit<br/>(balls, walls, det-math)"]
+  E --> S["State"]
+  A --> R["Renderer: the same roll,<br/>frames recorded, played back"]
+  A --> SM["submit-match: the same roll"]
+```
+
+- **The kit:** balls (moving circles) and walls (segments with a thickness, and circles), restitution and friction that spins balls, substeps (and a swept move past their cap) so nothing tunnels, sleeping, `castCircle` for aiming lines and bots, and a hook for each game's forces (Bowling's hook, Mini Golf's slopes and sand, Basketball Shots' net). Part 1's ten games end in the same state in Chrome 157, Firefox 134 and WebKit 18.2 as in Node and Deno.
+- **Moves are numbers, the engine plays them:** a Bowling throw, a putt or a pool shot is a handful of integers; the engine rolls it, and the renderer rolls the same move again with frames recorded to draw it, queuing moves that arrive while one plays (a bot's). Races step their physics on ticks (Basketball Shots' balls) like Snake's clock.
+- **Ghosts and garbage** (ADR-0055): a race in a room can pass small frames between its racers through a `RaceRelay` on the arena server (`/races/<room>/<seed>`): five positions a second for Bird Hop's and Downhill Ski's ghosts, garbage lines between Falling Blocks racers. Nothing is stored. Garbage changes a racer's game, so each racer records the rows they received as their own actions; which rows they got can't be checked, so that option is for rooms only (`solo: false`), and room races never reach the boards.
+- **Steering:** keys, a held side of the game, or tilt (`createSteering`), as one level from −2 to 2; only changes of level are recorded, and held input repeats in the engine, so a minute of play is a few dozen choices among the ticks.
+- **The daily challenge** rotates through 18 games, Part 1's five single-player races among them.
+
 ## Internationalization
 
 - **Registry:** `src/i18n/locales.ts` lists every locale with its native name, BCP 47 tag, `dir`, script and OG locale. Routing, fonts, `<html lang dir>`, hreflang and the language switcher all derive from it.

@@ -129,7 +129,7 @@ function cost(index: number, from: Point, putt: Putt): number {
   return distanceToCup(index, to[0], to[1]);
 }
 
-const POWERS = [60, 90, 130, 170, 220, 280, 350, 430, 520, 600];
+const POWERS = [70, 120, 190, 280, 400, 560];
 
 /** About `sigma` either way (three uniform draws). */
 const miss = (rng: Rng, sigma: number) => (rng.next() + rng.next() + rng.next() - 1.5) * 2 * sigma;
@@ -153,19 +153,19 @@ const nudge = (putt: Putt, da: number, scale: number): Putt => ({
  */
 export function plan(index: number, from: Point, spread: Spread = { angle: 0, power: 0 }): Putt {
   const tried: { putt: Putt; cost: number }[] = [];
-  for (let angle = 0; angle < TURNS; angle += 50) {
+  for (let angle = 0; angle < TURNS; angle += 75) {
     for (const power of POWERS) {
       const putt = { angle, power };
       tried.push({ putt, cost: cost(index, from, putt) });
     }
   }
   tried.sort((x, y) => x.cost - y.cost);
-  // The best of each of the four best lines, refined.
+  // The best of each of the three best lines, refined.
   const shortlist: { putt: Putt; cost: number }[] = [];
-  for (const { putt } of tried.slice(0, 4)) {
+  for (const { putt } of tried.slice(0, 3)) {
     let line = { putt, cost: Number.POSITIVE_INFINITY };
-    for (let da = -40; da <= 40; da += 8) {
-      for (const scale of [0.8, 0.87, 0.94, 1, 1.07, 1.14, 1.21]) {
+    for (let da = -50; da <= 50; da += 10) {
+      for (const scale of [0.82, 0.91, 1, 1.09, 1.18]) {
         const candidate = nudge(putt, da, scale);
         const c = cost(index, from, candidate);
         if (c < line.cost) line = { putt: candidate, cost: c };

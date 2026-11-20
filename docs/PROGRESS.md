@@ -3837,6 +3837,24 @@ The owner answered "continue", so the recommended answers stand:
     - in the browser (36/36): the break placed behind the head string (a spot past it refused), pointing to aim, a game against a bot to its end, the server playing every shot again from Chrome and counting the game, the table standing up on a phone with a tap placing the cue ball, axe, and every layout in both themes and Arabic;
     - the server's replay fixture: 39 shots with fouls, ball in hand, groups and a game lost to the 8 (Deno 160/160).
 
+- [x] **Step 13, Part 1's check:**
+  - **The catalog at 83 games:** 83 in English and Bulgarian and 68 in the other nine languages (Part 1's ten games are everywhere). Checked in Chrome, 178/178: the counts, no repeats, no pack game where its packs aren't, every card's art, the category chips adding up, no sideways scroll and axe, in English, Bulgarian, Arabic and German at 360 to 1280 px in both themes.
+  - **The daily challenge** (`20261120100000_daily_races.sql`): Bird Hop, Sky Jumper, Downhill Ski, Falling Blocks (without garbage) and Basketball Shots join the rotation (18 games); days already made keep theirs. A race played as the day's game starts at once on the day's seed. Applied locally with `migration up`; `db lint` clean.
+  - **Physics in every engine:** the ten games' fixtures replayed in Chrome 157, Firefox 134 and WebKit 18.2 end in exactly the state Node gives (30/30), which the server's Deno tests check too. On the real site, a Basketball Shots round from Firefox and one from WebKit, and a five-frame Bowling game from Firefox, were each counted by `submit-match`'s replay.
+  - **Found and fixed:** Playwright's WebKit on Windows has no Web Audio, and the SDK's sound service threw while preloading, so no game could start there (older ones too). Sound now stays silent where the browser has no Web Audio, and the game plays.
+  - **Bots on a throttled CPU** (Chrome, the hard bots): Darts, Archery and Bowling under 15 ms a choice even at six times slower (Bowling's lines are kept for each set of pins). Billiards 80 to 115 ms at full speed, up to 1 s at six times slower. Mini Golf took up to 5.5 s at six times slower, so its search is smaller now (a sweep every 7.5° at six speeds, the best three lines refined): 95 to 213 ms at full speed, up to 1.8 s at four times and 2.8 s at six times slower on the snake hole. A bot's putt is worked out while the previous putt plays back (3 s or more), so the wait mostly doesn't show. Its strength over three rounds: easy 53, medium 33, hard 26 (par 44).
+  - **The accessibility sweep:** the ten games started (against bots, or alone), each at 1280 px light in English, 360 px dark in Bulgarian, 360 px light in English and 768 px dark in Arabic: axe, no sideways scroll, no errors, 120/120.
+  - **Found and fixed:** at 360 px Bowling's scoresheet and Mini Golf's scorecard scroll sideways, and a keyboard couldn't reach them; each is now a labelled region that takes focus.
+  - **Docs:** ADDING_A_GAME (Part 1's seven worked examples; physics, ghosts and the relay, steering, rooms-only options, playing moves back; checklist items for physics, penalties as time spent, relays, bots always having a move, scrolling tables and tilt), ARCHITECTURE ("Physics, ghosts and garbage"), and ADR-0054 and ADR-0055 from steps 1 and 2.
+  - **Release, waiting for the owner's word:**
+    - push the commits;
+    - apply `20261120100000_daily_races.sql` to the hosted database with a dry run first (with Phase 13's 4, Phase 12's 2, Phase 11's 3 and Phase 10's 10, if they're still waiting);
+    - redeploy `submit-match` (Part 1's engines) and `send-push` (their names);
+    - CI deploys the arena Worker with the race relay once pushed; `ARENA_SECRET` must be set (the owner) if it isn't yet;
+    - then race Bird Hop and Downhill Ski with two accounts (ghosts), and Falling Blocks with garbage on.
+  - **For the owner to review:** the Bulgarian names and terms: "Подскачащо птиче", "Небесен скачач", "Ски спускане", "Падащи блокчета" and "наказателни редове", "Баскетболни стрелби", "Стрелба с лък" and its "серия", Darts' "Двойно/Тройно", "Булсай" and "Около часовника", Bowling's "страйк", "спеър" and "фрейм", "Мини голф", and Billiards' "плътни/раирани" and "бялата в ръка".
+- [ ] **Owner checkpoint between Part 1 and Part 2** (Q1).
+
 ## Known issues
 
 - **Speed games on a real phone (Phase 13):** timing was measured in desktop Chrome with the CPU slowed up to six times, not on a phone, whose touch screen and display add their own delay. Play Reaction Flash and Tap Frenzy on a real mid-range phone once they're live.
