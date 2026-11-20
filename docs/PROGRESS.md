@@ -3824,6 +3824,19 @@ The owner answered "continue", so the recommended answers stand:
     - in the browser: nine holes all at once against a bot by a pull-back drag and keys, every putt announced, the server rolling every putt again from Chrome and counting the round (10/10); two on one device taking turns; axe; and every layout in both themes and Arabic (24/24);
     - the server's replay fixture: nine holes for two, all at once, the same rolls in Deno (159/159).
 
+- [x] **Step 12, Billiards** (`packages/games/billiards`): eight-ball for two, or practice alone.
+  - **Rules:** a shot is the cue's direction, power and spin (follow or draw, from −3 to 3), and with the cue ball in hand, where it goes. The engine plays the whole table on the physics kit at 120 steps a second: cushions with gaps at the six pockets and angled jaws, pockets that take a ball whose centre comes close enough, and follow or draw applied when the cue ball first meets another. The rack comes from the seed (the 8 in the middle, a solid and a stripe in the back corners). The break is from behind the head string; the first ball potted after it gives that group. Fouls (the cue ball down, nothing hit, the wrong ball first) give the cue ball in hand anywhere. The 8 on the break goes back on its spot; potted early or with a foul, it loses. Alone it's practice: clear the table with the 8 last (an early 8 goes back as a foul), and the score is the shots taken.
+  - **Bots** take the ghost-ball line for each of their balls and each pocket, keep the clear ones that aren't too thin a cut, play each at three speeds with the engine's own table, and score the outcome (their balls down, no foul, never the 8 too early); with the cue ball in hand they place it straight behind a ball they can pot, always somewhere allowed. Hard beat medium 5 of 6, medium beat easy 6 of 6; alone, hard clears the table in 23 to 37 shots and easy in 41 to 82. A choice takes up to 110 ms.
+  - **The view:** the table from above, long-ways, or standing up on a phone held upright. Aiming draws the line to the first ball the cue ball meets, a ghost ball there and that ball's path, and the cue drawn back by the power. Balls carry their numbers on white spots, so colour is never the only cue. Shots are played back as Bowling's throws are.
+  - **Controls:** point at the table with a mouse or drag with a finger to aim, tap to place the cue ball in hand, and the Direction, Power and Spin sliders (keys work on them) with Shoot. Each shot is announced: what went down, any foul, whose turn, and the winner.
+  - **Found while checking:**
+    - a bot with the cue ball in hand could find no spot it liked and fall back to one the engine refused, which would stall the game; it now always finds an allowed spot (checked against a wild shooter in 30 games);
+    - shots took long to settle (a 3 m/s ball rolled about 37 m), so the cloth is a little slower and shots play back 1.6 times as fast;
+    - "You pots nothing" and "You wins!": the lines now read "You: nothing down." and "Winner: You!".
+  - **Checked:**
+    - in the browser (36/36): the break placed behind the head string (a spot past it refused), pointing to aim, a game against a bot to its end, the server playing every shot again from Chrome and counting the game, the table standing up on a phone with a tap placing the cue ball, axe, and every layout in both themes and Arabic;
+    - the server's replay fixture: 39 shots with fouls, ball in hand, groups and a game lost to the 8 (Deno 160/160).
+
 ## Known issues
 
 - **Speed games on a real phone (Phase 13):** timing was measured in desktop Chrome with the CPU slowed up to six times, not on a phone, whose touch screen and display add their own delay. Play Reaction Flash and Tap Frenzy on a real mid-range phone once they're live.

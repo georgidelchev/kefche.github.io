@@ -221,6 +221,7 @@ if (process.argv.includes("--fixtures")) {
         ).outputFiles[0]?.text ?? "",
       ).toString("base64")}`
     );
+  const billiards = await bundled("packages/games/billiards/engine/index.ts");
   const basketball = await bundled("packages/games/basketball-shots/engine/index.ts");
   const fallingBlocks = await bundled("packages/games/falling-blocks/engine/index.ts");
   const downhillSki = await bundled("packages/games/downhill-ski/engine/index.ts");
@@ -895,6 +896,7 @@ if (process.argv.includes("--fixtures")) {
     archery: { ends: 3 },
     bowling: { frames: 5 },
     "mini-golf": { holes: 9, play: "together" },
+    billiards: null,
   };
   /** Turn games that need more than two seats. */
   const turnSeats = {
@@ -919,12 +921,46 @@ if (process.argv.includes("--fixtures")) {
     archery: 3,
     bowling: 2,
     "mini-golf": 2,
+    billiards: 2,
   };
   /**
    * Turn games whose words are typed, so legalActions offers only a pass:
    * the fixture plays a dictionary word the engine accepts, mostly.
    */
   const turnPolicies = {
+    // A shot straight at a ball other than the 8, a little off, at a modest power and any spin
+    // (placing the cue ball as the stand-ins do when it's in hand).
+    billiards: (state, seat, random) => {
+      const cue = state.balls.find((b) => b.n === 0);
+      // In hand: the first allowed spot on a coarse grid, starting from a random column.
+      let from = [cue.x, cue.y];
+      let place = {};
+      if (state.inHand) {
+        const reach = state.inHand === "kitchen" ? 0.56 : 2.2;
+        const start = random();
+        search: for (let k = 0; k < 40; k++) {
+          const x = 0.05 + ((start + k / 40) % 1) * (reach - 0.05);
+          for (let y = 0.1; y < 1.05; y += 0.08) {
+            if (
+              billiards.canPlace(state, Math.round(x * 1000) / 1000, Math.round(y * 1000) / 1000)
+            ) {
+              place = { x: Math.round(x * 1000), y: Math.round(y * 1000) };
+              from = [place.x / 1000, place.y / 1000];
+              break search;
+            }
+          }
+        }
+      }
+      const live = state.balls.filter((b) => b.n !== 0 && b.n !== 8 && !b.down);
+      const target = live[Math.floor(random() * live.length)] ?? state.balls.find((b) => b.n === 8);
+      const degrees = (Math.atan2(target.y - from[1], target.x - from[0]) * 180) / Math.PI;
+      return {
+        ...place,
+        angle: (Math.round(degrees * 10) + Math.round((random() - 0.5) * 30) + 3600) % 3600,
+        power: 120 + Math.round(random() * 260),
+        spin: Math.round((random() - 0.5) * 6),
+      };
+    },
     // A putt roughly towards the cup (the stand-in's line), at any power.
     "mini-golf": (state, seat, random) => {
       const [line] = GAMES["mini-golf"].engine.legalActions(state, seat);

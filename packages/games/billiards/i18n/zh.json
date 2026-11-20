@@ -1,0 +1,85 @@
+{
+  "name": "台球",
+  "tagline": "八球：先打进你的一组球，最后打进黑八。",
+  "description": "在浏览器里免费玩台球：真实球体物理的八球，可加高杆和低杆，对战三个难度的机器人，在一台设备上两人对战，或在线对战。",
+  "about": [
+    "Billiards is eight-ball pool on a full table in your browser. Aim the cue ball, choose the power and the spin, and shoot. Every ball on the table rolls, collides and bounces off the cushions as real ones do, so a good shot plans where the cue ball stops as well as which ball drops.",
+    "Break the rack, then claim a group: the first ball you pot after the break makes solids (1 to 7) or stripes (9 to 15) yours. Pot every ball of your group and then the black 8 to win. Keep shooting as long as you pot your own balls. Pot the cue ball, miss everything, or hit the other group first, and your opponent gets the cue ball in hand to place anywhere.",
+    "Play against bots of three strengths, pass one device between two, or play a friend online. Alone, practise clearing the whole table with the 8 last in as few shots as you can."
+  ],
+  "howToPlay": [
+    "Aim by pointing at the table (or dragging on a touch screen). The dotted line shows where the cue ball meets the first ball and where that ball goes.",
+    "Set the power and the spin, then press Shoot. Follow makes the cue ball run on after a hit, draw brings it back.",
+    "After the break, your first potted ball decides your group: solids or stripes.",
+    "Pot all of your group, then the 8. Potting the 8 early, or with a foul, loses.",
+    "A foul gives the other player the cue ball in hand: tap the table to place it."
+  ],
+  "controls": [
+    "Phones and tablets: drag on the table to aim; tap to place the cue ball when it's in hand. Use the sliders for power and spin.",
+    "Mouse: point to aim, click to place the cue ball in hand.",
+    "Keyboard: Tab to the Direction, Power and Spin sliders and use the arrow keys, then Tab to Shoot and press Enter or Space."
+  ],
+  "tips": [
+    "Aim at the ghost ball: the cue ball has to touch the object ball on the side away from the pocket.",
+    "Thin cuts need more power and send the cue ball off fast; play them gently near a pocket.",
+    "Use draw to stop the cue ball from following an object ball into the pocket.",
+    "With the cue ball in hand, place it for an easy straight shot rather than a hard long one.",
+    "Leave the 8 near a pocket for when your group is cleared."
+  ],
+  "faq": [
+    {
+      "question": "Is Billiards free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "What happens if the 8 goes down on the break?",
+      "answer": "It goes back on its spot and play goes on. Potting it any other time before your group is cleared loses the game."
+    },
+    {
+      "question": "What is a foul?",
+      "answer": "Potting the cue ball, hitting no ball at all, or hitting the other player's group (or the 8 too early) first. After a foul, the other player places the cue ball anywhere."
+    },
+    {
+      "question": "Can I practise alone?",
+      "answer": "Yes. Choose one player and clear the table, with the 8 last. Your score is the number of shots you took."
+    }
+  ],
+  "ui": {
+    "solids": "全色球",
+    "stripes": "花色球",
+    "open": "开放球台",
+    "practice": "练习",
+    "toShoot": "轮到 {name}",
+    "inHand": "{name}：自由球。点击球台放置母球。",
+    "tableLabel": "台球桌。剩余球数：{left}。",
+    "direction": "方向",
+    "power": "力度",
+    "spin": "旋转",
+    "spinNone": "无",
+    "spinFollow": "高杆 {n}",
+    "spinDraw": "低杆 {n}",
+    "shoot": "击球",
+    "undo": "撤销",
+    "cantPlace": "母球不能放在那里。",
+    "potted": "{name}：打进 {balls}。",
+    "nothing": "{name}：没有进球。",
+    "foulScratch": "犯规：母球落袋。",
+    "foulMissed": "犯规：没有击中任何球。",
+    "foulWrong": "犯规：先击中了错误的球。",
+    "yourTurn": "轮到 {name}。",
+    "wins": "获胜者：{name}！",
+    "clearedIn": "用 {shots} 杆清台！",
+    "gameOver": "游戏结束"
+  },
+  "achievements": {
+    "champion": {
+      "name": "冠军",
+      "description": "赢得 {count, plural, other {# 局}}台球"
+    },
+    "cueist": {
+      "name": "台球手",
+      "description": "玩 {count, plural, other {# 局}}台球"
+    }
+  },
+  "leaderboards": {}
+}
