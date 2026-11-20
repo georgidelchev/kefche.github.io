@@ -1,5 +1,6 @@
 import type { Arena } from "./arena";
 import type { Directory } from "./directory";
+import type { MatchRoom } from "./match-room";
 import type { RaceRelay } from "./race-relay";
 import type { Table } from "./table";
 
@@ -11,6 +12,8 @@ export interface Env {
   TABLE: DurableObjectNamespace<Table>;
   /** One per room's race: racers' frames passed to the others (Phase 14). */
   RACE_RELAY: DurableObjectNamespace<RaceRelay>;
+  /** One per room's real-time match, run here (Phase 14). */
+  MATCH_ROOM: DurableObjectNamespace<MatchRoom>;
   /** The Supabase project ("https://<ref>.supabase.co"); `--var` in CI, `.dev.vars` locally. */
   SUPABASE_URL: string;
   /** Its publishable key (`sb_publishable_…`), public by design. */

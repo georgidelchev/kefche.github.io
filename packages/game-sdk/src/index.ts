@@ -13,6 +13,7 @@ export * from "./engines";
 export * from "./game-text";
 export * from "./lexicon";
 export * from "./manifest";
+export * from "./match-protocol";
 export * from "./match";
 export * from "./physics";
 export * from "./prng";

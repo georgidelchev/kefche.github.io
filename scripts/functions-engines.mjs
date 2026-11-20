@@ -45,7 +45,7 @@ const realtime = new Set(
 // Real-time matches (Phase 14) bring their bots too, stepped by the SDK's MatchRunner.
 const matches = new Set(
   ids.filter((id) =>
-    /kind:s*"match"/.test(readFileSync(join(root, "packages/games", id, "manifest.ts"), "utf8")),
+    /kind:\s*"match"/.test(readFileSync(join(root, "packages/games", id, "manifest.ts"), "utf8")),
   ),
 );
 
@@ -342,7 +342,14 @@ if (process.argv.includes("--fixtures")) {
    * by difficulty), and the person's input at a tick. Recorded as the page
    * records a match (match.ts recordTick) and replayed by MatchRunner.
    */
-  const matchPolicies = {};
+  const matchPolicies = {
+    // Follows the ball across, a little loosely, against a medium bot, to 5.
+    "paddle-duel": {
+      config: { points: 5 },
+      seats: [null, "medium"],
+      next: (world, _seat, random) => ({ target: world.ball.x + (random() - 0.5) * 16, dir: 0 }),
+    },
+  };
   const matchKit = await bundled("packages/game-sdk/src/match.ts");
 
   /** Race games: the config and the next action of a plausible player. */
@@ -1121,7 +1128,12 @@ if (process.argv.includes("--fixtures")) {
       const ticks = [];
       while (!runner.over) {
         seats.forEach((seat, i) => {
-          if (seat.bot === null) people[i] = policy.next(runner.world, i, random, runner.tick);
+          // As the page applies them: through the codec (match-session.ts).
+          if (seat.bot === null) {
+            people[i] = engine.inputCodec.decode(
+              engine.inputCodec.encode(policy.next(runner.world, i, random, runner.tick)),
+            );
+          }
         });
         ticks.push(matchKit.recordTick(engine.inputCodec, seats, people));
         runner.step(people);
@@ -1207,6 +1219,6 @@ if (process.argv.includes("--fixtures")) {
   });
   writeFileSync(join(out, "engines.fixtures.json"), `${JSON.stringify(fixtures)}\n`);
   console.log(
-    `engines.fixtures.json: ${fixtures.map((f) => `${f.id} ${String((f.actions ?? f.moves).length)}`).join(", ")}`,
+    `engines.fixtures.json: ${fixtures.map((f) => `${f.id} ${String((f.actions ?? f.moves ?? f.ticks).length)}`).join(", ")}`,
   );
 }

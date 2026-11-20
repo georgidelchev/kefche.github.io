@@ -133,3 +133,89 @@ export function judgeMatch(
 
   return { status: "counted", reason: "over", config, outcome: replay.outcome, player, durationMs };
 }
+
+/** A room's match the arena server ran (step 15): it reports every person's input at every tick. */
+export const roomMatchReportSchema = z.object({
+  roomMatch: z.object({
+    roomId: z.uuid(),
+    /** The room's match (its settings.seed), which is also the match's seed. */
+    match: z.string().min(1).max(64),
+    gameId: z.string().max(40),
+    version: z.number().int().positive(),
+    ticks: z.object({
+      dict: z.array(z.unknown()).max(RACE_LOG_LIMITS.dict),
+      runs: z.string().max(RACE_LOG_LIMITS.runs),
+    }),
+  }),
+});
+export type RoomMatchReport = z.infer<typeof roomMatchReportSchema>["roomMatch"];
+
+/** The room as table_match_load gives it. */
+export interface MatchRoom {
+  roomId: string;
+  gameId: string;
+  gameVersion: number;
+  players: number;
+  botSeats: number[];
+  settings: { startedAt: number; options?: Record<string, unknown>; bots?: Record<string, string> };
+  seats: { seat: number; userId: string; guest: boolean }[];
+}
+
+export type RoomMatchVerdict =
+  | { ok: false; reason: string }
+  | {
+      ok: true;
+      outcome: number[];
+      config: Record<string, unknown> | null;
+      seats: { seat: number; userId: string | null; bot: string | null }[];
+      durationMs: number;
+    };
+
+const BOT_LEVELS = ["easy", "medium", "hard"] as const;
+
+/** A room's match, replayed from the arena server's report: the room's seats, bots and options, on its seed. */
+export function judgeRoomMatch(
+  game: Extract<ServerGame, { kind: "match" }>,
+  room: MatchRoom,
+  report: RoomMatchReport,
+): RoomMatchVerdict {
+  if (report.gameId !== room.gameId || report.version !== room.gameVersion) {
+    return { ok: false, reason: "wrong-game" };
+  }
+  // A game without options plays without a config (the room's settings hold {}).
+  const config =
+    game.options.length === 0 ? null : matchConfig(game.options, room.settings.options);
+  if (config === false) return { ok: false, reason: "bad-config" };
+  const seats = Array.from({ length: room.players }, (_, seat) => {
+    const bot = room.botSeats.includes(seat);
+    const level = room.settings.bots?.[String(seat)];
+    return {
+      seat,
+      userId: bot ? null : (room.seats.find((s) => s.seat === seat)?.userId ?? null),
+      bot: bot ? (BOT_LEVELS.find((l) => l === level) ?? "medium") : null,
+    };
+  });
+  const ticks = unpackActions(report.ticks, game.engine.maxTicks);
+  if (!ticks || ticks.length === 0) return { ok: false, reason: "bad-log" };
+  let replay: ReturnType<typeof replayMatch>;
+  try {
+    replay = replayMatch(
+      game.engine,
+      game.bots,
+      config ?? undefined,
+      seats.map((s) => ({ name: "", bot: s.bot, team: s.seat })),
+      report.match,
+      ticks,
+    );
+  } catch {
+    return { ok: false, reason: "bad-log" };
+  }
+  if (!replay || replay.runner.tick !== ticks.length) return { ok: false, reason: "not-finished" };
+  return {
+    ok: true,
+    outcome: replay.outcome,
+    config,
+    seats,
+    durationMs: Math.round((ticks.length * 1000) / game.engine.ticksPerSecond),
+  };
+}

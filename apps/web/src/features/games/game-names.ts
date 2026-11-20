@@ -44,9 +44,10 @@ export function gameNames(locale: Locale): Record<string, string> {
 export const racesInRooms = (manifest: GameManifest): boolean =>
   manifest.kind === "race" && manifest.modes.includes("race");
 
-/** Online rooms need a turn-based or race game that offers them. */
+/** Online rooms need a turn-based game, a race or a real-time match that offers them. */
 export const hasRooms = (manifest: GameManifest): boolean =>
-  (manifest.kind === "turn" || racesInRooms(manifest)) && manifest.modes.includes("online-private");
+  (manifest.kind === "turn" || manifest.kind === "match" || racesInRooms(manifest)) &&
+  manifest.modes.includes("online-private");
 
 /** The games with online rooms, by name in this locale: what a friend can be invited to. */
 export function roomGames(locale: Locale): { id: string; name: string }[] {

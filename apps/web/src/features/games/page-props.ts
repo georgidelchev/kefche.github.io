@@ -174,7 +174,8 @@ export function roomConfig(
   ui: Record<string, string>,
   locale?: string,
 ): TurnConfig | null {
-  if (manifest.kind === "turn") return turnConfig(manifest, ui, locale);
+  if (manifest.kind === "turn" || manifest.kind === "match")
+    return turnConfig(manifest, ui, locale);
   if (!racesInRooms(manifest)) return null;
   const min = Math.max(2, manifest.players.min);
   return {
@@ -348,12 +349,15 @@ export interface ArenaProps {
 }
 
 /**
- * Where a game with hidden information plays online: a table on the arena
- * server (Phase 12, ADR-0047). Null for other games; a null URL when this
- * build has no arena server.
+ * Where a game plays online on the arena server: a game with hidden
+ * information on a table (Phase 12, ADR-0047), and a real-time match in its
+ * match room (Phase 14). Null for other games; a null URL when this build
+ * has no arena server.
  */
 export const tableAccess = (manifest: GameManifest): { url: string | null } | null =>
-  manifest.kind === "turn" && manifest.hiddenInformation ? { url: getArenaUrl() } : null;
+  (manifest.kind === "turn" && manifest.hiddenInformation) || manifest.kind === "match"
+    ? { url: getArenaUrl() }
+    : null;
 
 /** The online arena for a real-time game, in a build with Supabase and an arena server. */
 export function arenaProps(manifest: GameManifest, t: AppT, locale: Locale): ArenaProps | null {

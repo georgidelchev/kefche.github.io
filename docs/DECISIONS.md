@@ -1185,3 +1185,25 @@ Lobby chat already existed (ADR-0023).
   - a second tab taking over;
   - the SDK's client (16/16).
 - **Frames sent while disconnected are lost.** A ghost's next frame replaces them, but garbage sent then never arrives, which is another reason those races count only in their room.
+
+## ADR-0056: Real-time matches, in the page and on the arena server
+
+**Date:** 2026-11-20 · **Status:** Accepted (Phase 14 Q3)
+
+**Context.** Part 2's duels, team games and battles are short real-time matches between a room's seats, with a start, an end and placings (SPEC §20.5). Worm Rush's arenas (ADR-0038) are drop-in and endless, with lives and a population of bots, so they don't fit. A match against bots must still count, which means the server must be able to replay it, and an online match must have one authority so both players see the same ball.
+
+**Decision.**
+
+- **A new engine kind, `match`** (`match.ts` in `@kefche/game-sdk`): a world with fixed seats (people, bots by difficulty, teams), stepped in place at a fixed tick rate, with `over`, `placings` (seats level or on a team share a place) and `maxTicks`. Like arenas, no clocks, no `Math.random` and det-math only, so the same seed, seats and inputs give the same match everywhere. A seat's result is 1 alone in first place, 0.5 sharing it, 0 otherwise.
+- **One runner everywhere:** `MatchRunner` steps the world with the people's inputs and lets each bot think every few ticks (its reaction time, on ticks spread by seat) from an Rng seeded by the match. The page, the arena server and the server's replay all run it, so bots behave the same in all three.
+- **Against bots, or two on one device:** the page runs the match (`createMatchSession`), records each person's input at every tick (as it will be replayed: through the game's codec), and sends the record; `submit-match` replays it on the issued seed (`match-play.ts`) and counts the person's result against bots, or the match as played on one device, as for turn games. Two on one device share the screen with `createSplitControls`.
+- **Online, on the arena server:** a Durable Object per room's match, `MatchRoom`, at `/matches/<room>/<match seed>`. It admits the room's members through `table_entry` (as tables and race relays do, so no new `match_entry` was needed), builds the match from the room's seats, bots and options on the match's seed, waits for the people (or 15 s), counts down, and runs only while the match lasts. Players send their input when it changes, at most ten times a second; everyone gets a JSON snapshot at the game's rate (30 a second for Paddle Duel). At the end it sends the placings and reports every tick's inputs to `submit-match` (with `ARENA_SECRET`), which replays them and records the match once for every account through `table_match_record`; each player then asks for their record as for a table's match.
+- **Drawing:** the game draws from `frame()`, the snapshots either side of now, the same whether the page or the server runs the match. Online, snapshots are drawn 100 ms behind, and the player's own paddle or car is drawn from their own input at once (prediction).
+- **Snapshots are plain JSON**, not binary as an arena's are: a match's world is a few paddles and a ball, and outgoing messages are free.
+
+**Consequences.**
+
+- **Cost, as measured locally:** a player sends one message per input change, at most ten a second, and nothing while still; incoming messages are billed 20 to a request. A 3-minute duel with both players always moving is at most 3,600 messages, about 180 requests, as the plan estimated, plus the Durable Object's time while the match runs (about 23 GB-s). Matches share Workers Free's 100,000 requests a day with the arenas, tables and race relays.
+- **Checked locally:** Paddle Duel against a bot, replayed and counted (7/7); two on one device; and online with two accounts (10/10): seats, 30 snapshots a second, one player's moves reaching the other, at most ten inputs a second from a moving finger, the court turned round for the player at the top, the same end for both, and the match recorded once for both accounts. Deno replays the fixture and a small tug of war through the judge (4/4).
+- **An absent player's side stands still,** and a match nobody is connected to for 30 s is dropped unreported. A Durable Object evicted mid-match loses it (rare while it ticks).
+- **Results go through the room:** like tables' matches, room matches never reach the boards.

@@ -50,6 +50,9 @@
 //   Body: { "table": { roomId, match, gameId, version, seed, moves, timedOut } }: a
 //   table's finished match (Phase 12), replayed from its seed (_shared/table-play.ts).
 //   → { "matchId" }
+//   Body: { "roomMatch": { roomId, match, gameId, version, ticks } }: a room's real-time
+//   match (Phase 14), replayed tick by tick (_shared/match-play.ts).
+//   → { "matchId" }
 // POST, Authorization: Bearer <SUBMIT_MATCH_SECRET>, from pg_cron
 //   Body: { "sweep": true }: decides rated games whose room is gone.
 import { createClient, type SupabaseClient, type User } from "@supabase/supabase-js";
@@ -58,7 +61,13 @@ import * as z from "zod";
 import { rewardsFor, unlockForMatch } from "../_shared/achievements.ts";
 import { arenaBoardEntries, arenaReportSchema } from "../_shared/arena-play.ts";
 import { arenaLifeRecordSchema, judgeArena } from "../_shared/arena-solo.ts";
-import { judgeMatch, matchRecordSchema } from "../_shared/match-play.ts";
+import {
+  judgeMatch,
+  judgeRoomMatch,
+  matchRecordSchema,
+  roomMatchReportSchema,
+  type MatchRoom,
+} from "../_shared/match-play.ts";
 import { judgeTable, tableReportSchema, tableRoomSchema } from "../_shared/table-play.ts";
 import { decide, type Verdict } from "../_shared/chess-rated.ts";
 import { GAMES, readyLexicons } from "../_shared/engines.ts";
@@ -598,6 +607,51 @@ async function submitTable(admin: SupabaseClient, body: unknown): Promise<Respon
   return json({ matchId });
 }
 
+/** A room's real-time match the arena server ran (Phase 14 step 15): replayed and recorded once, for every account seated. */
+async function submitRoomMatch(admin: SupabaseClient, body: unknown): Promise<Response> {
+  const parsed = roomMatchReportSchema.safeParse(body);
+  if (!parsed.success) return fail("bad_request", 400);
+  const report = parsed.data.roomMatch;
+  const loaded = await admin.rpc("table_match_load", {
+    p_room: report.roomId,
+    p_match: report.match,
+  });
+  if (loaded.error) throw new Error(`table_match_load: ${loaded.error.message}`);
+  if (loaded.data === null) return fail("game_not_found", 404);
+  const room: MatchRoom = tableRoomSchema.parse(loaded.data);
+  const game = GAMES.get(room.gameId);
+  if (game?.kind !== "match" || game.version !== room.gameVersion) return fail("bad_request", 400);
+  const verdict = judgeRoomMatch(game, room, report);
+  if (!verdict.ok) {
+    log("error", "room_match_refused", {
+      room: room.roomId,
+      game: room.gameId,
+      reason: verdict.reason,
+    });
+    return fail("bad_request", 400);
+  }
+  const stored = await admin.rpc("table_match_record", {
+    p_room: room.roomId,
+    p_seed: report.match,
+    p_match: {
+      gameId: room.gameId,
+      gameVersion: room.gameVersion,
+      seats: verdict.seats,
+      outcome: verdict.outcome,
+      reason: "completed",
+      timer: { kind: "none" },
+      config: verdict.config,
+      startedAt: room.settings.startedAt,
+      durationMs: verdict.durationMs,
+    },
+  });
+  if (stored.error) throw new Error(`table_match_record: ${stored.error.message}`);
+  const matchId = z.uuid().parse(stored.data);
+  await unlockForMatch(admin, matchId);
+  log("info", "room_match", { room: room.roomId, game: room.gameId, match: matchId });
+  return json({ matchId });
+}
+
 /** A player asking for their record of a table's match, and what it earned them. */
 async function submitTableResult(
   admin: SupabaseClient,
@@ -756,6 +810,8 @@ Deno.serve(async (req) => {
     const arenaSecret = Deno.env.get("ARENA_SECRET");
     if (arenaSecret && sameSecret(token, arenaSecret)) {
       const fromTable = typeof body === "object" && body !== null && "table" in body;
+      const fromMatch = typeof body === "object" && body !== null && "roomMatch" in body;
+      if (fromMatch) return await submitRoomMatch(admin, body);
       return await (fromTable ? submitTable(admin, body) : submitArena(admin, body));
     }
 

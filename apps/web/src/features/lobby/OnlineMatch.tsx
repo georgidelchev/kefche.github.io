@@ -123,6 +123,8 @@ export function OnlineMatch({
   const failed = loadFailed || game.table?.url === null;
   const [attempt, setAttempt] = useState(0);
   const [report, setReport] = useState<TurnReport | null>(null);
+  // A real-time match reports no turns: it says when it has started instead.
+  const [started, setStarted] = useState(false);
   const [result, setResult] = useState<GameResult | null>(null);
   const [muted, setMuted] = useState(isMuted);
   const [busy, setBusy] = useState(false);
@@ -289,6 +291,7 @@ export function OnlineMatch({
           online,
           report: (event) => {
             if (event.type === "turn") setReport(event);
+            else if (event.type === "start") setStarted(true);
             else if (event.type === "finish") finished(event.result);
           },
         });
@@ -377,7 +380,7 @@ export function OnlineMatch({
             </p>
           </Overlay>
         )}
-        {count === 0 && !report && !failed && (
+        {count === 0 && !report && !started && !failed && (
           <p
             role="status"
             className="absolute inset-0 flex items-center justify-center gap-3 text-lg"

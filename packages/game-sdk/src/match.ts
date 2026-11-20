@@ -27,8 +27,10 @@ export interface MatchSeat {
   team: number;
 }
 
-export interface MatchEngine<World, Input, Config = undefined> {
+export interface MatchEngine<World, Input, Config = undefined, Snapshot = unknown> {
   readonly ticksPerSecond: number;
+  /** Ticks between the snapshots an online match sends (a divisor of ticksPerSecond). */
+  readonly ticksPerSnapshot: number;
   /** A match ends by this tick at the latest (the server replays no further). */
   readonly maxTicks: number;
   createWorld(config: Config, seats: readonly MatchSeat[], seed: string): World;
@@ -37,6 +39,11 @@ export interface MatchEngine<World, Input, Config = undefined> {
   over(world: World): boolean;
   /** Each seat's place once over: 1 is first, and seats level (or on a team) share a place. */
   placings(world: World): number[];
+  /**
+   * What the players see of the world now: small and plain (JSON), the same
+   * shape the page draws whether the match runs here or on the server.
+   */
+  snapshot(world: World): Snapshot;
   readonly inputCodec: InputCodec<Input>;
 }
 
