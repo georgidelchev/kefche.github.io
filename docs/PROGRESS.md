@@ -3873,6 +3873,19 @@ The owner answered "continue", so the recommended answers stand:
   - **Checked** with Paddle Duel (step 16) and two accounts on the local arena server (10/10): both seated, 30 snapshots a second, one player's paddle reaching the other, the court turned round for the player at the top, the same end for both, the match replayed and recorded once for both accounts, and the result shown. Deno 164/164.
   - **Cost:** at most ten messages a second from each player while they move, nothing while still: a 3-minute duel is at most about 180 requests (Workers bills 20 incoming messages as one), plus the room's time while the match runs. Measured on a whole match in step 35.
 
+- [x] **Step 16, Paddle Duel** (`packages/games/paddle-duel`): the classic paddle-and-ball duel, the first real-time match: against a bot, two on one device, or online.
+  - **Rules:** a court standing up, seat 0's paddle along the bottom and seat 1's along the top; first to 5 points (or 7 or 11). Where the ball meets the paddle sets its angle, every return is 6% faster (up to a cap), and the side walls bounce it. A point's serve goes to the player who lost it, at an angle from the match's Rng. 30 ticks a second, only + − × ÷; a paddle's crossing is found exactly, so a fast ball can't slip through.
+  - **Input:** a target across (the paddle heads there at its top speed) or keys (−1, 0, 1), two bytes; targets are rounded to half a unit, and the page applies them rounded too, as the replay will read them.
+  - **Found while checking:** the replay's world differed from the page's until inputs went through the codec in the page as well. And the first bots never missed (hard and medium rallied 10 minutes for 0–0): paddles are slower now, the ball gains more, and a bot's misjudgement grows with the ball's speed.
+  - **Bots** read where the ball will cross their line (unfolding the wall bounces), wrong by a spread that grows with the ball's speed, think every 10, 6 or 4 ticks, and sometimes aim off-centre to angle the return. Over 20 matches to 7: hard beat medium 20 of 20 (7–2, 7–0, 7–6…), medium beat easy 19 of 20; medium against medium is close (12 of 20, 7–6 and 7–5).
+  - **The view:** the court on a Canvas between the score and the keys' hint; online, the court turns round for the player at the top so their paddle is always at the bottom, and their own paddle is drawn from their own input at once. Points are announced with the score.
+  - **Controls:** a finger or the mouse (held) anywhere on the court, A and D or the arrows; two on one device each have their half and their keys.
+  - **Checked:**
+    - against a bot, signed in (7/7): the setup offers a bot and one device, points announced, the match replayed by `submit-match` tick by tick and counted, axe; two fingers on a tablet each moving their own paddle;
+    - online with two accounts (10/10, step 15);
+    - every layout in both themes and Arabic (24/24) and the accessibility sweep (12/12, after giving the court a little less height: at 360 × 740 it made the player's stage scroll);
+    - the server's replay fixture: a person following the ball loosely against a medium bot to 5 (4,525 ticks).
+
 ## Known issues
 
 - **Speed games on a real phone (Phase 13):** timing was measured in desktop Chrome with the CPU slowed up to six times, not on a phone, whose touch screen and display add their own delay. Play Reaction Flash and Tap Frenzy on a real mid-range phone once they're live.

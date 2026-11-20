@@ -1,6 +1,8 @@
 // The real-time match games (Phase 14, kind "match") whose rooms' matches the
 // arena server runs, by id: each its engine, bots and manifest. The match
 // room is the same code for all of them.
+import { bots as paddleBots, engine as paddleEngine } from "@kefche/game-paddle-duel/engine";
+import { manifest as paddleManifest } from "@kefche/game-paddle-duel/manifest";
 import type { GameManifest, MatchBots, MatchEngine } from "@kefche/game-sdk";
 
 export interface MatchGame {
@@ -9,4 +11,17 @@ export interface MatchGame {
   bots: MatchBots<unknown, unknown>;
 }
 
-export const MATCH_GAMES: Readonly<Record<string, MatchGame>> = {};
+// The engine's types are its own; the match room only passes worlds and inputs along.
+const matchGame = <World, Input, Config, Snapshot>(
+  manifest: GameManifest,
+  engine: MatchEngine<World, Input, Config, Snapshot>,
+  bots: MatchBots<World, Input>,
+): MatchGame => ({
+  manifest,
+  engine: engine,
+  bots: bots,
+});
+
+export const MATCH_GAMES: Readonly<Record<string, MatchGame>> = {
+  "paddle-duel": matchGame(paddleManifest, paddleEngine, paddleBots),
+};
