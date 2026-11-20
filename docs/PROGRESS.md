@@ -3805,6 +3805,16 @@ The owner answered "continue", so the recommended answers stand:
     - the server's replay fixture: a whole round of 39 shots (65 points), the same to the last bit in Deno (157/157).
   - **Found while checking:** the court was small on a landscape phone (287 px wide); it now takes the height the keyboard hint left (375 px), and the hint hides on touch screens. And "1 baskets": the end now reads "Baskets 1, shots 79".
 
+- [x] **Step 10, Bowling** (`packages/games/bowling`): 1–6 bowlers, a turn game of ten frames (or five).
+  - **Rules:** ten-pin scoring with strikes, spares and the tenth frame's extra throws. A throw is the ball's start across the lane, angle, speed and hook. The engine adds a little scatter from the match's Rng and rolls the ball through the standing pins on the physics kit, seen from above: the ball (7 kg) and pins (1.5 kg) collide, pins bounce off the kickbacks and drop into the pit, and a hook pulls the ball sideways over the dry back of the lane. A pin that moved more than 2 cm is down; standing pins go back on their spots, as a pinsetter does. A ball off the lane before the pins is a gutter ball.
+  - **Believable pin action:** straight into the head pin leaves the 4-6-7-10 (a split that happens on real lanes), a pocket hit usually leaves one pin and sometimes strikes. Tuning found that pins kept spinning after a hit, so they never came to rest; pins now tumble to a stop, and a throw settles in about 4 s of play (1 to 6 ms to simulate).
+  - **Bots** roll candidate lines through the standing pins (the pocket for a full rack, the pins left for a spare), keep the best, and miss by a spread that narrows with difficulty. Over 20 games each: easy averages 95, medium 133, hard 161; the slowest choice takes 22 ms.
+  - **The view:** the lane in perspective on a Canvas, with the aiming arrows; each throw is rolled again in the browser and played back, and throws that arrive while one plays (a bot's) wait their turn, with the scoresheet keeping pace. Throwing waits until the lane has caught up.
+  - **Controls:** four sliders (start, aim, hook, speed) that keys work on, a drag on the lane (press near the foul line to move the ball, drag up to aim), and Throw. Every throw is announced with its result and the bowler's total.
+  - **Checked:**
+    - in the browser (34/34): a five-frame game against a bot by keys and a drag, every throw announced, the server replaying every throw's pins from Chrome and counting the game, axe, and every layout in both themes and Arabic;
+    - the server's replay fixture: a five-frame game for two, the same pins in Deno (158/158).
+
 ## Known issues
 
 - **Speed games on a real phone (Phase 13):** timing was measured in desktop Chrome with the CPU slowed up to six times, not on a phone, whose touch screen and display add their own delay. Play Reaction Flash and Tap Frenzy on a real mid-range phone once they're live.

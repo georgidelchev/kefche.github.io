@@ -1,0 +1,85 @@
+{
+  "name": "البولينغ",
+  "tagline": "صوّب، أضف دورانًا، وأسقطها كلها.",
+  "description": "العب البولينغ مجانًا في متصفحك: عشرة أشواط مع تطاير حقيقي للقناني ودوران وسبير، وحدك ضد الروبوتات أو على جهاز واحد أو عبر الإنترنت حتى ستة.",
+  "about": [
+    "Bowling is ten-pin bowling on a lane in your browser. Choose where the ball starts at the foul line, the line it takes, how much it hooks and how fast it goes, then throw and watch it roll into the pins. The pins really scatter: they knock each other down, bounce off the side boards and drop into the pit, so the same pocket hit can leave a different pin.",
+    "A game is ten frames, two throws each. Knock all ten down with your first throw for a strike, or with both throws for a spare, and the next throws add to that frame's score. In the tenth frame a strike or spare earns the extra throws to finish it. A perfect game, twelve strikes in a row, is 300.",
+    "Bowl alone against bots of three strengths, pass one device round for up to six, or play online with friends. A short game of five frames is there when time is short."
+  ],
+  "howToPlay": [
+    "Set where the ball starts across the lane, its aim, its hook and its speed.",
+    "Press Throw. The ball rolls down the lane, hooking near the end if you gave it hook.",
+    "Two throws a frame: all ten with the first is a strike, with both a spare.",
+    "A strike scores 10 plus your next two throws; a spare 10 plus your next one.",
+    "After ten frames, the highest total wins."
+  ],
+  "controls": [
+    "Phones and tablets: drag on the lane. Press near the foul line to move the ball, then drag up the lane to aim. Use the sliders for hook and speed.",
+    "Mouse: the same, or use the sliders.",
+    "Keyboard: Tab to a slider and use the arrow keys, then Tab to Throw and press Enter or Space."
+  ],
+  "tips": [
+    "The pocket is just beside the head pin, between pins 1 and 3 (or 1 and 2). A ball straight into the head pin often leaves pins standing at the back.",
+    "A little hook makes the ball arrive at an angle, which scatters the pins better.",
+    "Use the arrows painted on the lane to line up: they are easier to aim at than the pins.",
+    "For a spare, aim at the pins left rather than the pocket, and go straight with no hook.",
+    "Faster isn't always better: a slower ball hooks more."
+  ],
+  "faq": [
+    {
+      "question": "Is Bowling free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "Why didn't the same throw give the same result?",
+      "answer": "Every throw leaves the hand a tiny bit differently, as a real one does, and pins scatter differently from a slightly different hit."
+    },
+    {
+      "question": "How does scoring work?",
+      "answer": "Each frame scores the pins you knock down. A strike adds your next two throws to its frame, a spare your next one, so strikes in a row add up fast. The best possible game is 300."
+    },
+    {
+      "question": "Can I play with friends?",
+      "answer": "Yes: pass one device round for up to six bowlers, or make a room and invite friends online."
+    }
+  ],
+  "ui": {
+    "sheetLabel": "ورقة النقاط",
+    "bowler": "اللاعب",
+    "totalLabel": "المجموع",
+    "frameOf": "الشوط {frame} من {frames}: {name}",
+    "gameOver": "انتهت اللعبة",
+    "laneLabel": "المسار. القناني القائمة: {pins}.",
+    "start": "البداية",
+    "aim": "التصويب",
+    "hook": "الدوران",
+    "speed": "السرعة",
+    "leftSide": "يسار",
+    "rightSide": "يمين",
+    "straight": "مستقيم",
+    "hookLeft": "يسار {n}",
+    "hookRight": "يمين {n}",
+    "throw": "ارمِ",
+    "undo": "تراجع",
+    "strike": "سترايك!",
+    "spare": "سبير!",
+    "gutter": "كرة في القناة",
+    "pins": "القناني الساقطة: {pins}",
+    "said": "{name}: {what} المجموع {total}.",
+    "framesOption": "الأشواط",
+    "frames10": "10 أشواط",
+    "frames5": "5 أشواط"
+  },
+  "achievements": {
+    "champion": {
+      "name": "البطل",
+      "description": "اربح {count, plural, one {لعبة واحدة} two {لعبتين} few {# ألعاب} many {# لعبة} other {# لعبة}} بولينغ"
+    },
+    "bowler": {
+      "name": "لاعب بولينغ",
+      "description": "العب {count, plural, one {لعبة واحدة} two {لعبتين} few {# ألعاب} many {# لعبة} other {# لعبة}} بولينغ"
+    }
+  },
+  "leaderboards": {}
+}

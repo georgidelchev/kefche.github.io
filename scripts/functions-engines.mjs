@@ -893,6 +893,7 @@ if (process.argv.includes("--fixtures")) {
     "draw-guess": { pack: "en", rounds: 1 },
     darts: { variant: "301" },
     archery: { ends: 3 },
+    bowling: { frames: 5 },
   };
   /** Turn games that need more than two seats. */
   const turnSeats = {
@@ -915,12 +916,20 @@ if (process.argv.includes("--fixtures")) {
     "draw-guess": 4,
     darts: 3,
     archery: 3,
+    bowling: 2,
   };
   /**
    * Turn games whose words are typed, so legalActions offers only a pass:
    * the fixture plays a dictionary word the engine accepts, mostly.
    */
   const turnPolicies = {
+    // A throw from anywhere across the lane, aimed roughly at the pins, with any hook.
+    bowling: (_state, _seat, random) => ({
+      x: Math.round((random() - 0.5) * 600),
+      angle: Math.round((random() - 0.5) * 60),
+      speed: 600 + Math.round(random() * 350),
+      hook: Math.round((random() - 0.5) * 8),
+    }),
     // An arrow is any point near the target.
     archery: (_state, _seat, random) => ({
       x: Math.round((random() - 0.5) * 1400),
