@@ -101,7 +101,11 @@ export function resultText(
   const outcome = result.outcome ?? [];
   const best = Math.max(...outcome);
   const winners = seats.filter((_, i) => outcome[i] === best);
-  if (winners.length === seats.length) return s.draw;
+  // Everyone alike: won or lost together (a co-op game, or one player
+  // alone), or else a draw.
+  if (winners.length === seats.length) {
+    return best === 1 ? s.youWin : best === 0 ? s.youLose : s.draw;
+  }
   const you = yourSeat(match);
   if (you >= 0) return outcome[you] === best ? s.youWin : s.youLose;
   const names = winners.map((seat) => seatName(seat, s));
