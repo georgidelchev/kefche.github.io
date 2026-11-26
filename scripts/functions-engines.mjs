@@ -482,6 +482,36 @@ if (process.argv.includes("--fixtures")) {
         return { target: 30 + ((Math.floor(tick / 30) * 7919) % 41) - 20, dx: 0 };
       },
     },
+    // Each for themselves against three medium bots: the person drives to a
+    // new spot every second and fires at the nearest tank still in, a little
+    // off, twice a second.
+    "tank-battle": {
+      config: { mode: "free" },
+      seats: [null, "medium", "medium", "medium"],
+      next: (world, seat, random, tick) => {
+        const me = world.tanks[seat];
+        let aim = { x: 0, y: 0 };
+        let best = Infinity;
+        for (const [i, t] of world.tanks.entries()) {
+          if (i === seat || t.out) continue;
+          const d = Math.hypot(t.x - me.x, t.y - me.y);
+          if (d < best) {
+            best = d;
+            aim = {
+              x: (t.x - me.x) / d + (random() - 0.5) * 0.3,
+              y: (t.y - me.y) / d + (random() - 0.5) * 0.3,
+            };
+          }
+        }
+        return {
+          mx: ((Math.floor(tick / 30) * 7) % 11) / 5 - 1,
+          my: ((Math.floor(tick / 30) * 13) % 11) / 5 - 1,
+          ax: Math.max(-1, Math.min(1, aim.x)),
+          ay: Math.max(-1, Math.min(1, aim.y)),
+          fire: Math.floor(tick / 15) & 255,
+        };
+      },
+    },
     // Follows the ball across, a little loosely, against a medium bot, to 5.
     "paddle-duel": {
       config: { points: 5 },

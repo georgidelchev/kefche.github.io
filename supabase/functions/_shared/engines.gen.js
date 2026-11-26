@@ -149,13 +149,13 @@ function botsWanted(people, minimum, capacity) {
 
 // packages/game-sdk/src/arena-host.ts
 var ArenaHost = class {
-  constructor(engine96, bots14, options) {
-    this.engine = engine96;
-    this.bots = bots14;
+  constructor(engine97, bots15, options) {
+    this.engine = engine97;
+    this.bots = bots15;
     this.options = options;
-    this.world = engine96.createWorld(options.config, options.seed);
+    this.world = engine97.createWorld(options.config, options.seed);
     this.rng = Rng.fromSeed(`${options.seed}:bots`);
-    this.snapshotEvery = Math.max(1, Math.round(engine96.ticksPerSecond / engine96.snapshotsPerSecond));
+    this.snapshotEvery = Math.max(1, Math.round(engine97.ticksPerSecond / engine97.snapshotsPerSecond));
     this.balance();
   }
   engine;
@@ -712,13 +712,13 @@ function lexiconOf(lang, name) {
 }
 
 // packages/game-sdk/src/manifest.ts
-var defineManifest = (manifest96) => manifest96;
+var defineManifest = (manifest97) => manifest97;
 
 // packages/game-sdk/src/match.ts
-function matchTeams(engine96, count3, config) {
+function matchTeams(engine97, count3, config) {
   return Array.from(
     { length: count3 },
-    (_, i) => engine96.teamOf ? engine96.teamOf(i, count3, config) : i
+    (_, i) => engine97.teamOf ? engine97.teamOf(i, count3, config) : i
   );
 }
 function matchOutcome(placings, teams) {
@@ -726,12 +726,12 @@ function matchOutcome(placings, teams) {
   return placings.map((p) => p !== 1 ? 0 : firsts === 1 ? 1 : 0.5);
 }
 var MatchRunner = class {
-  constructor(engine96, bots14, config, seats, seed) {
-    this.engine = engine96;
-    this.bots = bots14;
+  constructor(engine97, bots15, config, seats, seed) {
+    this.engine = engine97;
+    this.bots = bots15;
     this.seats = seats;
-    this.world = engine96.createWorld(config, seats, seed);
-    this.teams = matchTeams(engine96, seats.length, config);
+    this.world = engine97.createWorld(config, seats, seed);
+    this.teams = matchTeams(engine97, seats.length, config);
     this.rng = Rng.fromSeed(`${seed}:match-bots`);
     this.botInputs = seats.map(() => void 0);
   }
@@ -769,8 +769,8 @@ var MatchRunner = class {
     return this.engine.placings(this.world);
   }
 };
-function replayMatch(engine96, bots14, config, seats, seed, ticks) {
-  const runner = new MatchRunner(engine96, bots14, config, seats, seed);
+function replayMatch(engine97, bots15, config, seats, seed, ticks) {
+  const runner = new MatchRunner(engine97, bots15, config, seats, seed);
   const people = seats.flatMap((seat, i) => seat.bot === null ? [i] : []);
   const current = seats.map(() => void 0);
   for (const tick of ticks) {
@@ -786,7 +786,7 @@ function replayMatch(engine96, bots14, config, seats, seed, ticks) {
       }
       if (typeof hex !== "string") throw new Error("bad tick");
       const bytes = hexInput(hex);
-      const input = bytes ? engine96.inputCodec.decode(bytes) : null;
+      const input = bytes ? engine97.inputCodec.decode(bytes) : null;
       if (input === null) throw new Error("bad input");
       current[seat] = input;
     }
@@ -7651,9 +7651,9 @@ function farthest(floor, w, goals2, budget, rng) {
   const n = floor.length;
   const k = goals2.length;
   const B = 128;
-  const encode = (boxes, player13) => {
+  const encode = (boxes, player14) => {
     const sorted = [...boxes].sort((a, b) => a - b);
-    let key2 = player13;
+    let key2 = player14;
     for (const b of sorted) key2 = key2 * B + b;
     return key2;
   };
@@ -7688,9 +7688,9 @@ function farthest(floor, w, goals2, budget, rng) {
     const next4 = [];
     level++;
     for (const key2 of queue) {
-      const { boxes, player: player13 } = decode(key2);
+      const { boxes, player: player14 } = decode(key2);
       for (const b of boxes) blocked3[b] = 1;
-      flood(floor, blocked3, player13, w, seen);
+      flood(floor, blocked3, player14, w, seen);
       const reach3 = seen.slice();
       for (const [i, b] of boxes.entries()) {
         for (const d of [-w, w, -1, 1]) {
@@ -7714,8 +7714,8 @@ function farthest(floor, w, goals2, budget, rng) {
     const fresh = next4.filter((key2) => decode(key2).boxes.every((b) => !goalSet.has(b)));
     if (fresh.length > 0) {
       const pickKey = rng.pick(fresh);
-      const { boxes, player: player13 } = decode(pickKey);
-      best = { boxes, player: player13, pushes: level };
+      const { boxes, player: player14 } = decode(pickKey);
+      best = { boxes, player: player14, pushes: level };
     }
     queue = next4;
   }
@@ -7766,7 +7766,7 @@ function fromText(text, pushes) {
   const floor = [];
   const goals2 = [];
   const boxes = [];
-  let player13 = 0;
+  let player14 = 0;
   rows.forEach((row2, r) => {
     for (let c = 0; c < width; c++) {
       const ch = row2[c] ?? "#";
@@ -7774,10 +7774,10 @@ function fromText(text, pushes) {
       floor.push(ch === "#" ? 0 : 1);
       if (ch === "." || ch === "*" || ch === "+") goals2.push(x);
       if (ch === "$" || ch === "*") boxes.push(x);
-      if (ch === "@" || ch === "+") player13 = x;
+      if (ch === "@" || ch === "+") player14 = x;
     }
   });
-  return { width, height: rows.length, floor, goals: goals2, boxes, player: player13, pushes };
+  return { width, height: rows.length, floor, goals: goals2, boxes, player: player14, pushes };
 }
 
 // packages/games/box-pusher/engine/index.ts
@@ -33193,6 +33193,455 @@ var manifest84 = defineManifest({
   tags: ["puzzle", "numbers", "single-player"]
 });
 
+// packages/games/tank-battle/engine/index.ts
+var SIZE9 = 100;
+var TICKS_PER_SECOND17 = 30;
+var DT12 = 1 / TICKS_PER_SECOND17;
+var TANK_R = 2.6;
+var SPEED3 = 18;
+var SHELL_R = 0.6;
+var SHELL_SPEED = 55;
+var BOUNCES = 2;
+var RELOAD3 = 20;
+var IN_FLIGHT = 3;
+var HEALTH = 3;
+var SAFE_TICKS3 = 20;
+var MATCH_TICKS4 = 180 * TICKS_PER_SECOND17;
+var MAX_TICKS12 = MATCH_TICKS4 + 10;
+var configFrom39 = (raw) => ({
+  mode: raw?.mode === "teams" ? "teams" : "free"
+});
+var WALLS = [
+  [0, 0, SIZE9, 2],
+  [0, SIZE9 - 2, SIZE9, 2],
+  [0, 0, 2, SIZE9],
+  [SIZE9 - 2, 0, 2, SIZE9],
+  [22, 22, 14, 4],
+  [64, 22, 14, 4],
+  [22, 74, 14, 4],
+  [64, 74, 14, 4],
+  [22, 26, 4, 10],
+  [74, 26, 4, 10],
+  [22, 64, 4, 10],
+  [74, 64, 4, 10],
+  [44, 46, 12, 8],
+  [48, 10, 4, 12],
+  [48, 78, 4, 12],
+  [10, 48, 12, 4],
+  [78, 48, 12, 4]
+];
+var round212 = (v) => Math.round(v * 100) / 100;
+var clamp7 = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+var sideOf3 = (seat, mode) => mode === "teams" ? seat % 2 : seat;
+function startOf3(seat) {
+  const spots = [
+    [10, 10, 0.7071, 0.7071],
+    [90, 90, -0.7071, -0.7071],
+    [90, 10, -0.7071, 0.7071],
+    [10, 90, 0.7071, -0.7071],
+    [50, 6, 0, 1],
+    [50, 94, 0, -1],
+    [6, 50, 1, 0],
+    [94, 50, -1, 0]
+  ];
+  const [x, y, fx, fy] = spots[seat % 8] ?? [50, 50, 1, 0];
+  return { x, y, fx, fy };
+}
+function pushOut(p, r) {
+  for (const [wx, wy, ww, wh] of WALLS) {
+    const cx = clamp7(p.x, wx, wx + ww);
+    const cy = clamp7(p.y, wy, wy + wh);
+    const dx = p.x - cx;
+    const dy = p.y - cy;
+    const d2 = dx * dx + dy * dy;
+    if (d2 >= r * r) continue;
+    if (d2 > 0) {
+      const d = Math.sqrt(d2);
+      p.x = cx + dx / d * r;
+      p.y = cy + dy / d * r;
+    } else {
+      const left = p.x - wx;
+      const right = wx + ww - p.x;
+      const top2 = p.y - wy;
+      const bottom = wy + wh - p.y;
+      const least = Math.min(left, right, top2, bottom);
+      if (least === left) p.x = wx - r;
+      else if (least === right) p.x = wx + ww + r;
+      else if (least === top2) p.y = wy - r;
+      else p.y = wy + wh + r;
+    }
+  }
+}
+var inWall = (x, y) => WALLS.some(([wx, wy, ww, wh]) => x > wx && x < wx + ww && y > wy && y < wy + wh);
+function moveShell(s, h) {
+  const px = s.x;
+  const py = s.y;
+  s.x += s.vx * h;
+  s.y += s.vy * h;
+  if (!inWall(s.x, s.y)) return false;
+  if (!inWall(px, s.y)) {
+    s.x = px;
+    s.vx = -s.vx;
+  } else if (!inWall(s.x, py)) {
+    s.y = py;
+    s.vy = -s.vy;
+  } else {
+    s.x = px;
+    s.y = py;
+    s.vx = -s.vx;
+    s.vy = -s.vy;
+  }
+  return true;
+}
+var engine85 = {
+  ticksPerSecond: TICKS_PER_SECOND17,
+  ticksPerSnapshot: 1,
+  maxTicks: MAX_TICKS12,
+  teamOf: (seat, _seats, config) => sideOf3(seat, configFrom39(config).mode),
+  createWorld(config, seats, seed) {
+    const rng = Rng.fromSeed(`${seed}:tank-battle`);
+    const grudge = seats.map(() => seats.map(() => rng.next()));
+    return {
+      mode: configFrom39(config).mode,
+      tick: 0,
+      rng: rng.state,
+      grudge,
+      tanks: seats.map((_, seat) => ({
+        ...startOf3(seat),
+        hp: HEALTH,
+        reload: RELOAD3,
+        safe: SAFE_TICKS3 * 3,
+        pressed: 0,
+        out: false,
+        outAt: -1,
+        hits: 0
+      })),
+      shells: [],
+      hit: null
+    };
+  },
+  step(world, inputs) {
+    world.tick++;
+    world.hit = null;
+    world.tanks.forEach((tank, seat) => {
+      if (tank.out) return;
+      const input = inputs[seat];
+      if (tank.reload > 0) tank.reload--;
+      if (tank.safe > 0) tank.safe--;
+      let mx = input?.mx ?? 0;
+      let my = input?.my ?? 0;
+      const ml = Math.sqrt(mx * mx + my * my);
+      if (ml > 1) {
+        mx /= ml;
+        my /= ml;
+      }
+      if (ml > 0.15) {
+        tank.x += mx * SPEED3 * DT12;
+        tank.y += my * SPEED3 * DT12;
+        const l = Math.sqrt(mx * mx + my * my) || 1;
+        tank.fx = mx / l;
+        tank.fy = my / l;
+      }
+      pushOut(tank, TANK_R);
+      if (input && input.fire !== tank.pressed) {
+        tank.pressed = input.fire;
+        const mine = world.shells.filter((s) => s.owner === seat).length;
+        if (tank.reload === 0 && mine < IN_FLIGHT) {
+          let ax = input.ax;
+          let ay = input.ay;
+          const al = Math.sqrt(ax * ax + ay * ay);
+          if (al < 0.1) {
+            ax = tank.fx;
+            ay = tank.fy;
+          } else {
+            ax /= al;
+            ay /= al;
+            tank.fx = ax;
+            tank.fy = ay;
+          }
+          world.shells.push({
+            x: tank.x + ax * (TANK_R + SHELL_R + 0.2),
+            y: tank.y + ay * (TANK_R + SHELL_R + 0.2),
+            vx: ax * SHELL_SPEED,
+            vy: ay * SHELL_SPEED,
+            bounces: 0,
+            owner: seat
+          });
+          tank.reload = RELOAD3;
+          world.hit ??= "fire";
+        }
+      }
+    });
+    for (let a = 0; a < world.tanks.length; a++) {
+      for (let b = a + 1; b < world.tanks.length; b++) {
+        const ta = world.tanks[a];
+        const tb = world.tanks[b];
+        if (!ta || !tb || ta.out || tb.out) continue;
+        const dx = tb.x - ta.x;
+        const dy = tb.y - ta.y;
+        const d2 = dx * dx + dy * dy;
+        const min = TANK_R * 2;
+        if (d2 >= min * min || d2 === 0) continue;
+        const d = Math.sqrt(d2);
+        const push2 = (min - d) / 2;
+        ta.x -= dx / d * push2;
+        ta.y -= dy / d * push2;
+        tb.x += dx / d * push2;
+        tb.y += dy / d * push2;
+        pushOut(ta, TANK_R);
+        pushOut(tb, TANK_R);
+      }
+    }
+    world.shells = world.shells.filter((shell) => {
+      for (let s = 0; s < 3; s++) {
+        if (moveShell(shell, DT12 / 3)) {
+          shell.bounces++;
+          if (shell.bounces > BOUNCES) return false;
+          world.hit ??= "bounce";
+        }
+        for (const [seat, tank] of world.tanks.entries()) {
+          if (tank.out) continue;
+          const dx = shell.x - tank.x;
+          const dy = shell.y - tank.y;
+          const r = TANK_R + SHELL_R;
+          if (dx * dx + dy * dy >= r * r) continue;
+          if (seat === shell.owner && shell.bounces === 0) continue;
+          if (seat !== shell.owner && sideOf3(seat, world.mode) === sideOf3(shell.owner, world.mode))
+            continue;
+          if (tank.safe === 0) {
+            tank.hp--;
+            tank.safe = SAFE_TICKS3;
+            world.hit = "hit";
+            const shooter = world.tanks[shell.owner];
+            if (shooter && shell.owner !== seat) shooter.hits++;
+            if (tank.hp <= 0) {
+              tank.out = true;
+              tank.outAt = world.tick;
+              world.hit = "out";
+            }
+          }
+          return false;
+        }
+      }
+      return true;
+    });
+  },
+  over(world) {
+    const sides = new Set(
+      world.tanks.flatMap((t2, seat) => t2.out ? [] : [sideOf3(seat, world.mode)])
+    );
+    return sides.size <= 1 || world.tick >= MATCH_TICKS4;
+  },
+  // Those still in share first (a team as one); the rest by how long they lasted.
+  placings(world) {
+    const lasted = (seat) => {
+      if (world.mode === "teams") {
+        const side = sideOf3(seat, world.mode);
+        const mates = world.tanks.filter((_, s) => sideOf3(s, world.mode) === side);
+        return mates.some((t3) => !t3.out) ? Infinity : Math.max(...mates.map((t3) => t3.outAt));
+      }
+      const t2 = world.tanks[seat];
+      return t2 && !t2.out ? Infinity : t2?.outAt ?? 0;
+    };
+    return world.tanks.map(
+      (_, seat) => 1 + world.tanks.filter((_2, o) => lasted(o) > lasted(seat)).length
+    );
+  },
+  snapshot(world) {
+    return {
+      k: world.tanks.map((t2) => [
+        round212(t2.x),
+        round212(t2.y),
+        round212(t2.fx),
+        round212(t2.fy),
+        t2.hp,
+        t2.safe,
+        t2.out ? 1 : 0
+      ]),
+      s: world.shells.map((s) => [round212(s.x), round212(s.y)]),
+      t: Math.max(0, Math.ceil((MATCH_TICKS4 - world.tick) / TICKS_PER_SECOND17)),
+      m: world.mode === "teams" ? 1 : 0,
+      h: world.hit === "fire" ? 1 : world.hit === "bounce" ? 2 : world.hit === "hit" ? 3 : world.hit === "out" ? 4 : 0
+    };
+  },
+  // Five bytes: the drive's and the aim's two parts (−100…100, offset by 128) and the shot count.
+  inputCodec: {
+    encode: (input) => {
+      const b = (v) => Math.round(clamp7(v, -1, 1) * 100) + 128;
+      return new Uint8Array([b(input.mx), b(input.my), b(input.ax), b(input.ay), input.fire & 255]);
+    },
+    decode(bytes) {
+      if (bytes.length !== 5) return null;
+      const [mx = 0, my = 0, ax = 0, ay = 0, n = 0] = bytes;
+      if ([mx, my, ax, ay].some((v) => v < 28 || v > 228)) return null;
+      return {
+        mx: (mx - 128) / 100,
+        my: (my - 128) / 100,
+        ax: (ax - 128) / 100,
+        ay: (ay - 128) / 100,
+        fire: n
+      };
+    }
+  }
+};
+function clearLine(ax, ay, bx, by) {
+  const dx = bx - ax;
+  const dy = by - ay;
+  const len = Math.sqrt(dx * dx + dy * dy);
+  for (let t2 = 1; t2 < len; t2 += 1) {
+    if (inWall(ax + dx / len * t2, ay + dy / len * t2)) return false;
+  }
+  return true;
+}
+var CELL2 = 4;
+var GRID = SIZE9 / CELL2;
+var OPEN = Array.from({ length: GRID * GRID }, (_, k) => {
+  const x = k % GRID * CELL2 + CELL2 / 2;
+  const y = Math.floor(k / GRID) * CELL2 + CELL2 / 2;
+  return !WALLS.some(
+    ([wx, wy, ww, wh]) => x > wx - TANK_R - 0.5 && x < wx + ww + TANK_R + 0.5 && y > wy - TANK_R - 0.5 && y < wy + wh + TANK_R + 0.5
+  );
+});
+function wayTowards(ax, ay, bx, by) {
+  const cell = (x, y) => clamp7(Math.floor(y / CELL2), 0, GRID - 1) * GRID + clamp7(Math.floor(x / CELL2), 0, GRID - 1);
+  const start = cell(ax, ay);
+  const goal = cell(bx, by);
+  const from = /* @__PURE__ */ new Map([[start, start]]);
+  const queue = [start];
+  while (queue.length) {
+    const k2 = queue.shift() ?? start;
+    if (k2 === goal) break;
+    const c = k2 % GRID;
+    const r = Math.floor(k2 / GRID);
+    for (const [dc, dr] of [
+      [1, 0],
+      [-1, 0],
+      [0, 1],
+      [0, -1]
+    ]) {
+      const nc = c + dc;
+      const nr = r + dr;
+      const n = nr * GRID + nc;
+      if (nc < 0 || nr < 0 || nc >= GRID || nr >= GRID || from.has(n)) continue;
+      if (!OPEN[n] && n !== goal) continue;
+      from.set(n, k2);
+      queue.push(n);
+    }
+  }
+  if (!from.has(goal)) return { x: bx, y: by };
+  let k = goal;
+  let prev = goal;
+  while (k !== start) {
+    prev = k;
+    k = from.get(k) ?? start;
+  }
+  return { x: prev % GRID * CELL2 + CELL2 / 2, y: Math.floor(prev / GRID) * CELL2 + CELL2 / 2 };
+}
+var player12 = (thinkEvery, error, sight) => ({
+  thinkEvery,
+  steer(world, seat, { rng }) {
+    const me = world.tanks[seat];
+    const idle = { mx: 0, my: 0, ax: 0, ay: 0, fire: me?.pressed ?? 0 };
+    if (!me || me.out) return idle;
+    for (const s of world.shells) {
+      if (s.owner === seat && s.bounces === 0) continue;
+      const rx = me.x - s.x;
+      const ry = me.y - s.y;
+      const vv = s.vx * s.vx + s.vy * s.vy || 1;
+      const t2 = (rx * s.vx + ry * s.vy) / vv;
+      if (t2 < 0 || t2 > sight) continue;
+      const cx = rx - s.vx * t2;
+      const cy = ry - s.vy * t2;
+      if (cx * cx + cy * cy < (TANK_R + 2) * (TANK_R + 2)) {
+        const l = Math.sqrt(cx * cx + cy * cy) || 1;
+        const px = cx / l || -s.vy / Math.sqrt(vv);
+        const py = cy / l || s.vx / Math.sqrt(vv);
+        return { ...idle, mx: px, my: py };
+      }
+    }
+    let target2 = null;
+    let best = Infinity;
+    world.tanks.forEach((t2, i) => {
+      if (i === seat || t2.out || sideOf3(i, world.mode) === sideOf3(seat, world.mode)) return;
+      const d2 = Math.sqrt((t2.x - me.x) * (t2.x - me.x) + (t2.y - me.y) * (t2.y - me.y)) - 12 * (world.grudge[seat]?.[i] ?? 0);
+      if (d2 < best) {
+        best = d2;
+        target2 = t2;
+      }
+    });
+    const rival = target2;
+    if (!rival) return idle;
+    const dx = rival.x - me.x;
+    const dy = rival.y - me.y;
+    const d = Math.sqrt(dx * dx + dy * dy) || 1;
+    const clear = clearLine(me.x, me.y, rival.x, rival.y);
+    const want = d - 30;
+    const side = (rng.next() < 0.5 ? 1 : -1) * 0.4;
+    let mx = dx / d * clamp7(want / 10, -1, 1) + -dy / d * side;
+    let my = dy / d * clamp7(want / 10, -1, 1) + dx / d * side;
+    if (!clear) {
+      const next4 = wayTowards(me.x, me.y, rival.x, rival.y);
+      const nx = next4.x - me.x;
+      const ny = next4.y - me.y;
+      const nl = Math.sqrt(nx * nx + ny * ny) || 1;
+      mx = nx / nl;
+      my = ny / nl;
+    }
+    let fire = me.pressed;
+    let ax = 0;
+    let ay = 0;
+    if (clear && me.reload === 0) {
+      const lead = d / SHELL_SPEED;
+      const off = (rng.next() + rng.next() - 1) * error * (1 + lead);
+      ax = dx / d + -dy / d * off;
+      ay = dy / d + dx / d * off;
+      fire = me.pressed + 1 & 255;
+    }
+    return { mx, my, ax, ay, fire };
+  }
+});
+var bots12 = {
+  easy: player12(9, 0.35, 0.3),
+  medium: player12(6, 0.18, 0.6),
+  hard: player12(3, 0.08, 0.9)
+};
+
+// packages/games/tank-battle/manifest.ts
+var manifest85 = defineManifest({
+  id: "tank-battle",
+  version: 1,
+  category: "arcade",
+  kind: "match",
+  players: { min: 2, max: 8, default: 4 },
+  modes: ["solo-bots", "hotseat", "online-private", "online-public", "quick-match"],
+  bots: { supported: true, difficulties: ["easy", "medium", "hard"], canFillSeats: true },
+  timers: [{ kind: "none" }],
+  options: [
+    {
+      key: "mode",
+      label: "modeOption",
+      values: [
+        { value: "free", label: "modeFree" },
+        { value: "teams", label: "modeTeams" }
+      ]
+    }
+  ],
+  rated: false,
+  hiddenInformation: false,
+  orientation: "any",
+  controls: ["drag", "tap", "keyboard"],
+  renderer: "canvas",
+  estimatedMinutes: [1, 3],
+  leaderboards: [],
+  achievements: [
+    { id: "champion", icon: "crown", metric: "wins", tiers: [1, 25, 100] },
+    { id: "regular", icon: "repeat", metric: "played", tiers: [10, 50, 200] }
+  ],
+  // Every person's input at every tick, replayed with the same bots.
+  scoreValidation: { kind: "replay" },
+  tags: ["arcade", "shooter", "battle", "multiplayer", "teams"]
+});
+
 // packages/games/tap-frenzy/engine/index.ts
 var DURATION_MS7 = 5e3;
 var STEADY_SPREAD_MS = 3;
@@ -33230,7 +33679,7 @@ function result37(s) {
   if (machineLike(s)) return { completed: false };
   return { completed: false, score: s.taps.length };
 }
-var engine85 = {
+var engine86 = {
   initialState: initialState37,
   apply: apply15,
   progress: (s) => s.over ? 1 : Math.min(1, s.last / DURATION_MS7),
@@ -33243,7 +33692,7 @@ var engine85 = {
 };
 
 // packages/games/tap-frenzy/manifest.ts
-var manifest85 = defineManifest({
+var manifest86 = defineManifest({
   id: "tap-frenzy",
   version: 1,
   category: "speed",
@@ -33276,8 +33725,8 @@ var COURT = { left: 9, right: 41, top: 12, bottom: 88 };
 var NET_Y = 50;
 var NET_H = 2.8;
 var BALL_R9 = 0.9;
-var TICKS_PER_SECOND17 = 30;
-var DT12 = 1 / TICKS_PER_SECOND17;
+var TICKS_PER_SECOND18 = 30;
+var DT13 = 1 / TICKS_PER_SECOND18;
 var GRAVITY5 = 40;
 var RUN_SPEED = 15;
 var REACTION = 8;
@@ -33289,14 +33738,14 @@ var POINT_PAUSE2 = 45;
 var SERVE_WAIT = 90;
 var SERVE_Z = 7;
 var SERVE_SPEED2 = 56;
-var MAX_TICKS12 = 15 * 60 * TICKS_PER_SECOND17;
+var MAX_TICKS13 = 15 * 60 * TICKS_PER_SECOND18;
 var SWIPE_MIN = 3;
-var configFrom39 = (raw) => {
+var configFrom40 = (raw) => {
   const g = raw?.games;
   return { games: g === 2 || g === 4 ? g : 3 };
 };
-var round212 = (v) => Math.round(v * 100) / 100;
-var clamp7 = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+var round213 = (v) => Math.round(v * 100) / 100;
+var clamp8 = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 var forward2 = (seat) => seat === 0 ? -1 : 1;
 var half = (seat) => seat === 0 ? { y0: NET_Y + 3, y1: HEIGHT9 - 1 } : { y0: 1, y1: NET_Y - 3 };
 var home = (seat) => ({
@@ -33309,10 +33758,10 @@ function walk2(p, to, seat) {
   const dy = to.y - p.y;
   const d = Math.sqrt(dx * dx + dy * dy);
   if (d === 0) return 0;
-  const step4 = Math.min(d, RUN_SPEED * DT12);
+  const step4 = Math.min(d, RUN_SPEED * DT13);
   const { y0, y1 } = half(seat);
-  p.x = clamp7(p.x + dx / d * step4, 1, WIDTH11 - 1);
-  p.y = clamp7(p.y + dy / d * step4, y0, y1);
+  p.x = clamp8(p.x + dx / d * step4, 1, WIDTH11 - 1);
+  p.y = clamp8(p.y + dy / d * step4, y0, y1);
   return step4;
 }
 function setUpPoint(world) {
@@ -33348,17 +33797,17 @@ function aimOf(from, seat, aim) {
   if (!aim) return { x: WIDTH11 / 2, y: NET_Y + fwd * 25, speed: 46 };
   const len = Math.sqrt(aim.x * aim.x + aim.y * aim.y);
   const ahead = Math.max(aim.y * fwd, 0.25 * len);
-  const across3 = clamp7(aim.x / ahead, -1.6, 1.6);
-  const depth = clamp7(10 + len * 0.8, 10, 37);
+  const across3 = clamp8(aim.x / ahead, -1.6, 1.6);
+  const depth = clamp8(10 + len * 0.8, 10, 37);
   const y = NET_Y + fwd * depth;
   return { x: from.x + across3 * Math.abs(y - from.y), y, speed: Math.min(90, 46 + len * 1.1) };
 }
 function swipeFor(from, seat, to) {
   const fwd = forward2(seat);
-  const depth = clamp7(Math.abs(to.y - NET_Y), 10, 37);
+  const depth = clamp8(Math.abs(to.y - NET_Y), 10, 37);
   const len = Math.max(SWIPE_MIN, (depth - 10) / 0.8);
   const ahead = Math.max(1, Math.abs(to.y - from.y));
-  const across3 = clamp7((to.x - from.x) / ahead, -1.6, 1.6);
+  const across3 = clamp8((to.x - from.x) / ahead, -1.6, 1.6);
   const norm = Math.sqrt(across3 * across3 + 1);
   return { x: across3 / norm * len, y: fwd / norm * len };
 }
@@ -33396,10 +33845,10 @@ function strike(world, seat, input, serve3) {
   world.hit = "racket";
 }
 function fly(ball) {
-  ball.x += ball.vx * DT12;
-  ball.y += ball.vy * DT12;
-  ball.vz -= GRAVITY5 * DT12;
-  ball.z += ball.vz * DT12;
+  ball.x += ball.vx * DT13;
+  ball.y += ball.vy * DT13;
+  ball.vz -= GRAVITY5 * DT13;
+  ball.z += ball.vz * DT13;
   if (ball.z <= 0 && ball.vz < 0) {
     ball.z = 0;
     ball.vz = -ball.vz * BOUNCE_Z;
@@ -33425,22 +33874,22 @@ function meetingPoint(world, seat) {
     if (bounces === 1 && ball.z <= REACH_Z) {
       const dx = ball.x - me.x;
       const dy = ball.y - me.y;
-      const reach3 = RUN_SPEED * t2 * DT12 + REACH3 * 0.7;
+      const reach3 = RUN_SPEED * t2 * DT13 + REACH3 * 0.7;
       last = { x: ball.x, y: ball.y };
       if (dx * dx + dy * dy <= reach3 * reach3) return last;
     }
   }
   return last;
 }
-var engine86 = {
-  ticksPerSecond: TICKS_PER_SECOND17,
+var engine87 = {
+  ticksPerSecond: TICKS_PER_SECOND18,
   ticksPerSnapshot: 1,
-  maxTicks: MAX_TICKS12,
+  maxTicks: MAX_TICKS13,
   createWorld(config, _seats, seed) {
     const rng = Rng.fromSeed(`${seed}:tennis`);
     const server = rng.next() < 0.5 ? 0 : 1;
     const world = {
-      games: configFrom39(config).games,
+      games: configFrom40(config).games,
       tick: 0,
       rng: rng.state,
       ball: { x: 0, y: 0, z: 0, vx: 0, vy: 0, vz: 0 },
@@ -33523,8 +33972,8 @@ var engine86 = {
       const p = world.players[r] ?? home(r);
       const dx = ball.x - p.x;
       const dy = ball.y - p.y;
-      const nx = dx + ball.vx * DT12;
-      const ny = dy + ball.vy * DT12;
+      const nx = dx + ball.vx * DT13;
+      const ny = dy + ball.vy * DT13;
       const d2 = dx * dx + dy * dy;
       if (d2 <= REACH3 * REACH3 && (d2 <= 1.5 || nx * nx + ny * ny >= d2)) {
         strike(world, r, inputs[r], false);
@@ -33544,9 +33993,9 @@ var engine86 = {
   },
   snapshot(world) {
     const { ball, players } = world;
-    const at2 = (p) => [round212(p.x), round212(p.y)];
+    const at2 = (p) => [round213(p.x), round213(p.y)];
     return {
-      b: [round212(ball.x), round212(ball.y), round212(ball.z)],
+      b: [round213(ball.x), round213(ball.y), round213(ball.z)],
       p: [at2(players[0]), at2(players[1])],
       s: [world.score[0], world.score[1]],
       q: [world.points[0], world.points[1]],
@@ -33563,8 +34012,8 @@ var engine86 = {
   inputCodec: {
     encode: (input) => new Uint8Array([
       (input.n & 127) + (input.aim ? 128 : 0),
-      input.aim ? clamp7(Math.round(input.aim.x * 2) + 128, 0, 255) : 128,
-      input.aim ? clamp7(Math.round(input.aim.y) + 128, 0, 255) : 128
+      input.aim ? clamp8(Math.round(input.aim.x * 2) + 128, 0, 255) : 128,
+      input.aim ? clamp8(Math.round(input.aim.y) + 128, 0, 255) : 128
     ]),
     decode(bytes) {
       if (bytes.length !== 3) return null;
@@ -33576,7 +34025,7 @@ var engine86 = {
     }
   }
 };
-var player12 = (thinkEvery, margin, noise, daring) => ({
+var player13 = (thinkEvery, margin, noise, daring) => ({
   thinkEvery,
   steer(world, seat, { rng }) {
     const used = world.used[seat] ?? 0;
@@ -33598,14 +34047,14 @@ var player12 = (thinkEvery, margin, noise, daring) => ({
     return { n, aim: swipeFor(from, seat, to) };
   }
 });
-var bots12 = {
-  easy: player12(8, 6, 7, 0.3),
-  medium: player12(6, 5, 3, 0.45),
-  hard: player12(4, 3.5, 1.5, 0.75)
+var bots13 = {
+  easy: player13(8, 6, 7, 0.3),
+  medium: player13(6, 5, 3, 0.45),
+  hard: player13(4, 3.5, 1.5, 0.75)
 };
 
 // packages/games/tennis/manifest.ts
-var manifest86 = defineManifest({
+var manifest87 = defineManifest({
   id: "tennis",
   version: 1,
   category: "sports",
@@ -37391,7 +37840,7 @@ var CATEGORIES3 = [
   "food"
 ];
 var TOPICS = ["mixed", ...CATEGORIES3];
-var configFrom40 = (raw) => {
+var configFrom41 = (raw) => {
   const r = raw;
   return {
     pack: PACKS9.find((p) => p === r?.pack) ?? "en",
@@ -37412,7 +37861,7 @@ function pointsFor5(level, ms) {
   return base / 2 + Math.round(base / 2 * left);
 }
 function initialState38(raw, seed) {
-  const { pack, topic } = configFrom40(raw);
+  const { pack, topic } = configFrom41(raw);
   const rng = Rng.fromSeed(`trivia:${pack}:${topic}:${seed}`);
   const bank = BANK3[pack];
   const picks = [];
@@ -37464,7 +37913,7 @@ function apply16(s, action) {
 function result38(s) {
   return s.over ? { completed: true, score: s.score } : null;
 }
-var engine87 = {
+var engine88 = {
   initialState: initialState38,
   apply: apply16,
   progress: (s) => s.picks.length === 0 ? 1 : s.index / s.picks.length,
@@ -37478,7 +37927,7 @@ var engine87 = {
 };
 
 // packages/games/trivia/manifest.ts
-var manifest87 = defineManifest({
+var manifest88 = defineManifest({
   id: "trivia",
   version: 1,
   category: "party",
@@ -37558,7 +38007,7 @@ var LINES = [
   [0, 4, 8],
   [2, 4, 6]
 ];
-var configFrom41 = (raw) => ({
+var configFrom42 = (raw) => ({
   mode: raw?.mode === "classic" ? "classic" : "ultimate"
 });
 function lineOf(marks, seat) {
@@ -37575,9 +38024,9 @@ function movesFor6(state) {
     (b) => smallBoard(state.cells, b).flatMap((v, c) => v === EMPTY10 ? [b * 9 + c] : [])
   );
 }
-var engine88 = {
+var engine89 = {
   initialState(config) {
-    const { mode } = configFrom41(config);
+    const { mode } = configFrom42(config);
     return {
       mode,
       cells: Array.from({ length: mode === "classic" ? 9 : 81 }, () => EMPTY10),
@@ -37632,7 +38081,7 @@ var engine88 = {
 };
 
 // packages/games/ultimate-ttt/manifest.ts
-var manifest88 = defineManifest({
+var manifest89 = defineManifest({
   id: "ultimate-ttt",
   version: 1,
   category: "strategy",
@@ -37793,7 +38242,7 @@ function view23(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine89 = {
+var engine90 = {
   initialState: initialState39,
   legalActions: legalActions23,
   applyAction: applyAction23,
@@ -37803,7 +38252,7 @@ var engine89 = {
 };
 
 // packages/games/war/manifest.ts
-var manifest89 = defineManifest({
+var manifest90 = defineManifest({
   id: "war",
   version: 1,
   category: "cards",
@@ -37941,7 +38390,7 @@ function view24(s, seat) {
 function viewAction12(action, seat, viewer) {
   return "vote" in action && viewer !== seat ? null : action;
 }
-var engine90 = {
+var engine91 = {
   initialState: initialState40,
   legalActions: legalActions24,
   sideActions: sideActions2,
@@ -37953,7 +38402,7 @@ var engine90 = {
 };
 
 // packages/games/whos-the-spy/manifest.ts
-var manifest90 = defineManifest({
+var manifest91 = defineManifest({
   id: "whos-the-spy",
   version: 1,
   category: "party",
@@ -37995,12 +38444,12 @@ var manifest90 = defineManifest({
 
 // packages/games/word-builder/engine/index.ts
 var PACKS10 = ["en", "bg"];
-function configFrom42(raw) {
+function configFrom43(raw) {
   const r = raw;
   return { pack: PACKS10.find((p) => p === r?.pack) ?? "en" };
 }
-var SIZE9 = 15;
-var CELLS5 = SIZE9 * SIZE9;
+var SIZE10 = 15;
+var CELLS5 = SIZE10 * SIZE10;
 var CENTRE2 = 112;
 var RACK = 7;
 var FULL_RACK_BONUS = 50;
@@ -38090,8 +38539,8 @@ var TILES = {
 var valueOf = (pack, letter) => TILES[pack][letter]?.[1] ?? 0;
 var lettersOf2 = (pack) => charsOf(ALPHABETS[pack]);
 var over18 = (s) => s.final !== null;
-var row = (cell) => Math.floor(cell / SIZE9);
-var col = (cell) => cell % SIZE9;
+var row = (cell) => Math.floor(cell / SIZE10);
+var col = (cell) => cell % SIZE10;
 var valid = (cell) => Number.isInteger(cell) && cell >= 0 && cell < CELLS5;
 function fullBag(pack) {
   const bag2 = [];
@@ -38102,7 +38551,7 @@ function fullBag(pack) {
   return bag2;
 }
 function initialState41(raw, seats, seed) {
-  const config = configFrom42(raw);
+  const config = configFrom43(raw);
   const rng = Rng.fromSeed(`word-builder:${seed}`);
   const bag2 = rng.shuffle(fullBag(config.pack));
   const racks = Array.from({ length: seats }, () => bag2.splice(-RACK, RACK));
@@ -38151,7 +38600,7 @@ function judge4(pack, board, blanks, tiles, lexicon = lexiconOf(pack, "all")) {
   if (!across3 && !down) return { ok: false, reason: "line" };
   const placed2 = new Map(tiles.map((t2) => [t2.cell, t2]));
   const at2 = (cell) => placed2.get(cell)?.letter ?? board[cell] ?? "";
-  const step4 = (dir3) => dir3 === "across" ? 1 : SIZE9;
+  const step4 = (dir3) => dir3 === "across" ? 1 : SIZE10;
   const inLine = (from, to, dir3) => valid(to) && (dir3 === "down" || row(from) === row(to));
   const dir2 = tiles.length > 1 ? across3 ? "across" : "down" : [first2 - 1, first2 + 1].some((c) => inLine(first2, c, "across") && at2(c) !== "") ? "across" : "down";
   const d = step4(dir2);
@@ -38163,7 +38612,7 @@ function judge4(pack, board, blanks, tiles, lexicon = lexiconOf(pack, "all")) {
     if (!placed2.has(CENTRE2)) return { ok: false, reason: "centre" };
   } else {
     const touches2 = cells2.some(
-      (c) => [c - 1, c + 1, c - SIZE9, c + SIZE9].some(
+      (c) => [c - 1, c + 1, c - SIZE10, c + SIZE10].some(
         (n) => inLine(c, n, Math.abs(n - c) === 1 ? "across" : "down") && board[n] !== ""
       )
     );
@@ -38325,7 +38774,7 @@ function view25(s, seat) {
 function viewAction13(action, seat, viewer) {
   return "exchange" in action && viewer !== seat ? { exchange: action.exchange.map(() => HIDDEN9) } : action;
 }
-var engine91 = {
+var engine92 = {
   initialState: initialState41,
   legalActions: legalActions25,
   accepts: accepts4,
@@ -38337,7 +38786,7 @@ var engine91 = {
 };
 
 // packages/games/word-builder/manifest.ts
-var manifest91 = defineManifest({
+var manifest92 = defineManifest({
   id: "word-builder",
   version: 1,
   category: "word",
@@ -38384,7 +38833,7 @@ var manifest91 = defineManifest({
 
 // packages/games/word-chain/engine/index.ts
 var PACKS11 = ["en", "bg"];
-function configFrom43(raw) {
+function configFrom44(raw) {
   const pack = raw?.pack;
   return { pack: PACKS11.find((p) => p === pack) ?? "en" };
 }
@@ -38402,7 +38851,7 @@ function lastLetter(pack, word) {
   return chars.at(-1) ?? "";
 }
 function initialState42(raw, seats, seed) {
-  const config = configFrom43(raw);
+  const config = configFrom44(raw);
   const rng = Rng.fromSeed(`word-chain:${seed}`);
   return {
     players: seats,
@@ -38473,7 +38922,7 @@ function result42(s) {
     outcome: rank2.map((r) => r === best ? top2 === 1 ? 1 : 0.5 : 0)
   };
 }
-var engine92 = {
+var engine93 = {
   initialState: initialState42,
   legalActions: legalActions26,
   accepts: accepts5,
@@ -38483,7 +38932,7 @@ var engine92 = {
 };
 
 // packages/games/word-chain/manifest.ts
-var manifest92 = defineManifest({
+var manifest93 = defineManifest({
   id: "word-chain",
   version: 1,
   category: "word",
@@ -39612,7 +40061,7 @@ function answerWord(pack, raw) {
   const word = wordOf(pack, raw);
   return word !== null && charsOf(word).length === LENGTH ? word : null;
 }
-var configFrom44 = (raw) => {
+var configFrom45 = (raw) => {
   const r = raw;
   const pack = PACKS12.find((p) => p === r?.pack) ?? "en";
   const d = r?.daily;
@@ -39638,7 +40087,7 @@ function marksFor(guess, answer) {
   return marks;
 }
 function initialState43(raw, seed) {
-  const config = configFrom44(raw);
+  const config = configFrom45(raw);
   const { pack } = config;
   const answer = config.daily?.word ?? Rng.fromSeed(`word-of-the-day:${pack}:${seed}`).pick(ANSWERS[pack]);
   return {
@@ -39676,7 +40125,7 @@ var scoreOf4 = (s) => s.won ? TRIES + 1 - s.guesses.length : 0;
 function result43(s) {
   return s.over ? { completed: s.won, score: scoreOf4(s) } : null;
 }
-var engine93 = {
+var engine94 = {
   initialState: initialState43,
   apply: apply17,
   progress: (s) => s.over ? 1 : s.guesses.length / TRIES,
@@ -39685,7 +40134,7 @@ var engine93 = {
 };
 
 // packages/games/word-of-the-day/manifest.ts
-var manifest93 = defineManifest({
+var manifest94 = defineManifest({
   id: "word-of-the-day",
   version: 1,
   category: "word",
@@ -40139,7 +40588,7 @@ var en_default9 = {
 // packages/games/word-search/engine/index.ts
 var PACKS13 = ["en", "bg"];
 var SIZES9 = [10, 8, 12];
-var configFrom45 = (raw) => {
+var configFrom46 = (raw) => {
   const r = raw;
   return {
     pack: PACKS13.find((p) => p === r?.pack) ?? "en",
@@ -40180,7 +40629,7 @@ function fit(grid, size, word, row2, col2, [dr, dc]) {
   return cells2;
 }
 function initialState44(raw, seed) {
-  const { pack, size } = configFrom45(raw);
+  const { pack, size } = configFrom46(raw);
   const rng = Rng.fromSeed(`word-search:${pack}:${String(size)}:${seed}`);
   const theme = rng.int(0, THEMES[pack].length - 1);
   const pool = rng.shuffle(
@@ -40242,7 +40691,7 @@ function apply18(s, raw) {
 function result44(s) {
   return isSolved3(s) ? { completed: true } : null;
 }
-var engine94 = {
+var engine95 = {
   initialState: initialState44,
   apply: apply18,
   progress: (s) => s.found.filter((f) => f !== null).length / Math.max(1, s.words.length),
@@ -40250,7 +40699,7 @@ var engine94 = {
 };
 
 // packages/games/word-search/manifest.ts
-var manifest94 = defineManifest({
+var manifest95 = defineManifest({
   id: "word-search",
   version: 1,
   category: "word",
@@ -40304,18 +40753,18 @@ var manifest94 = defineManifest({
 });
 
 // packages/games/worm-rush/engine/world.ts
-var TICKS_PER_SECOND18 = 30;
+var TICKS_PER_SECOND19 = 30;
 var SNAPSHOTS_PER_SECOND = 15;
-var TRAIL_EVERY = TICKS_PER_SECOND18 / SNAPSHOTS_PER_SECOND;
+var TRAIL_EVERY = TICKS_PER_SECOND19 / SNAPSHOTS_PER_SECOND;
 var ARENA_RADIUS = 3e3;
 var CAPACITY = 30;
 var POSITION_SCALE = 4;
 var START_MASS = 20;
 var BOOST_MIN_MASS = 15;
 var BOOST_MASS_PER_SECOND = 5;
-var BOOST_MASS_PER_TICK = BOOST_MASS_PER_SECOND / TICKS_PER_SECOND18;
-var SPEED_PER_TICK = 150 / TICKS_PER_SECOND18;
-var BOOST_SPEED_PER_TICK = 280 / TICKS_PER_SECOND18;
+var BOOST_MASS_PER_TICK = BOOST_MASS_PER_SECOND / TICKS_PER_SECOND19;
+var SPEED_PER_TICK = 150 / TICKS_PER_SECOND19;
+var BOOST_SPEED_PER_TICK = 280 / TICKS_PER_SECOND19;
 var NATURAL_ORBS = 1e3;
 var MAX_ORBS = 2500;
 var DROP_SHARE = 0.7;
@@ -40325,7 +40774,7 @@ var SUCTION = 6;
 var CELL_SIZE = 120;
 var wormLength = (mass) => 100 + 40 * Math.sqrt(mass);
 var wormRadius = (mass) => 8 + 2 * Math.sqrt(Math.sqrt(mass));
-var turnPerTick = (mass) => 3.8 / (1 + mass / 2e3) / TICKS_PER_SECOND18;
+var turnPerTick = (mass) => 3.8 / (1 + mass / 2e3) / TICKS_PER_SECOND19;
 var viewRadius = (mass) => 900 + 0.25 * wormLength(mass);
 var orbRadius = (value2) => Math.min(14, 3 + 2 * Math.sqrt(value2));
 var MAX_WORM_RADIUS = wormRadius(1e5);
@@ -40596,7 +41045,7 @@ function step3(world, inputs) {
   for (let i = 0; i < 3 && world.naturalOrbs < NATURAL_ORBS && world.orbs.size < MAX_ORBS; i++) {
     addNaturalOrb(world, rng);
   }
-  world.knockouts = world.knockouts.filter((k) => k.tick > world.tick - TICKS_PER_SECOND18);
+  world.knockouts = world.knockouts.filter((k) => k.tick > world.tick - TICKS_PER_SECOND19);
   world.rng = rng.state;
   return events;
 }
@@ -40695,7 +41144,7 @@ function knockOut(world, worm, by) {
 function lifeResult(world, worm) {
   return {
     score: worm.best,
-    timeMs: Math.round((world.tick - worm.bornTick) * 1e3 / TICKS_PER_SECOND18),
+    timeMs: Math.round((world.tick - worm.bornTick) * 1e3 / TICKS_PER_SECOND19),
     completed: true
   };
 }
@@ -40855,7 +41304,7 @@ var arenaHost = {
     // Bots wear the free looks; which one follows from their number.
     look: (n * 5 + difficulty.length) % 4
   }),
-  botRespawnTicks: 3 * TICKS_PER_SECOND18
+  botRespawnTicks: 3 * TICKS_PER_SECOND19
 };
 
 // packages/games/worm-rush/engine/bots.ts
@@ -40940,15 +41389,15 @@ function bot(style) {
     }
   };
 }
-var bots13 = {
+var bots14 = {
   easy: bot(STYLES.easy),
   medium: bot(STYLES.medium),
   hard: bot(STYLES.hard)
 };
 
 // packages/games/worm-rush/engine/index.ts
-var engine95 = {
-  ticksPerSecond: TICKS_PER_SECOND18,
+var engine96 = {
+  ticksPerSecond: TICKS_PER_SECOND19,
   snapshotsPerSecond: SNAPSHOTS_PER_SECOND,
   capacity: CAPACITY,
   createWorld: (_config, seed) => createWorld2(seed),
@@ -40964,7 +41413,7 @@ var engine95 = {
 };
 
 // packages/games/worm-rush/manifest.ts
-var manifest95 = defineManifest({
+var manifest96 = defineManifest({
   id: "worm-rush",
   // Stored with every result; the arena server reports it with online lives.
   version: 1,
@@ -41080,17 +41529,18 @@ var GAMES = {
   "spider": { manifest: manifest82, engine: engine82 },
   "split-or-steal": { manifest: manifest83, engine: engine83 },
   "sudoku": { manifest: manifest84, engine: engine84 },
-  "tap-frenzy": { manifest: manifest85, engine: engine85 },
-  "tennis": { manifest: manifest86, engine: engine86, bots: bots12 },
-  "trivia": { manifest: manifest87, engine: engine87 },
-  "ultimate-ttt": { manifest: manifest88, engine: engine88 },
-  "war": { manifest: manifest89, engine: engine89 },
-  "whos-the-spy": { manifest: manifest90, engine: engine90 },
-  "word-builder": { manifest: manifest91, engine: engine91 },
-  "word-chain": { manifest: manifest92, engine: engine92 },
-  "word-of-the-day": { manifest: manifest93, engine: engine93 },
-  "word-search": { manifest: manifest94, engine: engine94 },
-  "worm-rush": { manifest: manifest95, engine: engine95, bots: bots13, host: arenaHost }
+  "tank-battle": { manifest: manifest85, engine: engine85, bots: bots12 },
+  "tap-frenzy": { manifest: manifest86, engine: engine86 },
+  "tennis": { manifest: manifest87, engine: engine87, bots: bots13 },
+  "trivia": { manifest: manifest88, engine: engine88 },
+  "ultimate-ttt": { manifest: manifest89, engine: engine89 },
+  "war": { manifest: manifest90, engine: engine90 },
+  "whos-the-spy": { manifest: manifest91, engine: engine91 },
+  "word-builder": { manifest: manifest92, engine: engine92 },
+  "word-chain": { manifest: manifest93, engine: engine93 },
+  "word-of-the-day": { manifest: manifest94, engine: engine94 },
+  "word-search": { manifest: manifest95, engine: engine95 },
+  "worm-rush": { manifest: manifest96, engine: engine96, bots: bots14, host: arenaHost }
 };
 export {
   ARENA_REPLAY_SECONDS,

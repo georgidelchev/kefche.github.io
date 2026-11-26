@@ -1,0 +1,68 @@
+{
+  "name": "Танковый бой",
+  "tagline": "Ездите, цельтесь и отражайте снаряды от стен; побеждает последний танк.",
+  "description": "Играйте бесплатно: танки сверху на арене со стенами, рикошетящие снаряды, от 2 до 8 игроков, каждый сам за себя или в двух командах.",
+  "about": [
+    "Tank Battle is a walled arena with blocks to hide behind and up to eight tanks. Drive where you point and fire: shells bounce off walls twice before they burst, so a shot can come round a corner, and so can one back at you. Three hits and a tank is out.",
+    "After a hit a tank blinks for a moment and can't be hit again until it stops. A tank can have three shells in the air at once, with a short wait between shots. Shells from your own team pass your teammates by; your own shell can catch you once it has bounced.",
+    "Two to eight play, each for themselves or in two teams (seats one, three, five and seven against two, four, six and eight), against bots, two on one device, or online. The last tank or team standing wins; after three minutes, those still in share first place."
+  ],
+  "howToPlay": [
+    "Hold a finger (or the mouse) where you want to drive; the arrows or WASD drive too.",
+    "A quick tap fires towards where you tapped. A second finger, Space or Enter fires the way your tank faces.",
+    "Shells bounce off walls twice: bank them round corners.",
+    "Three hits and a tank is out; after a hit it blinks and can't be hit for a moment.",
+    "Be the last tank (or team) standing."
+  ],
+  "controls": [
+    "Phones and tablets: hold where you want to drive; tap to fire there (or a second finger to fire ahead). Two on one device: each uses the half of the screen on their side.",
+    "Mouse: hold the button where you want to drive, click to fire towards the click.",
+    "Keyboard: the arrows or WASD to drive, Space or Enter to fire ahead. Two on one device: WASD and Space for one tank, the arrows and Enter for the other."
+  ],
+  "tips": [
+    "Keep a block between you and the others while you line up a shot.",
+    "A bank shot off a wall reaches a tank hiding behind a block.",
+    "Keep moving across a shell's path, not along it.",
+    "Watch your own shells: after a bounce they can hit you.",
+    "In teams, stay near your teammates and pick off one tank together."
+  ],
+  "faq": [
+    {
+      "question": "Is Tank Battle free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "Can my own shell hit me?",
+      "answer": "Yes, once it has bounced off a wall. A shell leaving your barrel can't."
+    },
+    {
+      "question": "How do teams work?",
+      "answer": "Choose teams before the start: seats one, three, five and seven play against two, four, six and eight. Your team's shells pass you by, and the last team with a tank left wins."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+    }
+  ],
+  "ui": {
+    "arenaLabel": "Танковый бой. Осталось {time}. Ваша броня: {hp}. Танков в игре: {count}.",
+    "armourShown": "Броня {hp}/{max}",
+    "inShown": "Танки: {count}",
+    "outSaid": "Выбывает: {name}.",
+    "controlsHint": "Удерживайте, куда ехать; коснитесь, чтобы выстрелить туда (пробел — вперёд). Клавиши: стрелки или WASD.",
+    "modeOption": "Игра",
+    "modeFree": "Каждый за себя",
+    "modeTeams": "Две команды"
+  },
+  "achievements": {
+    "champion": {
+      "name": "Последний танк",
+      "description": "Выиграйте {count, plural, one {# бой} few {# боя} many {# боёв} other {# боя}} в «Танковом бою»"
+    },
+    "regular": {
+      "name": "Завсегдатай",
+      "description": "Сыграйте {count, plural, one {# бой} few {# боя} many {# боёв} other {# боя}} в «Танковом бою»"
+    }
+  },
+  "leaderboards": {}
+}

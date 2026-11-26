@@ -24,6 +24,8 @@ import { manifest as riverManifest } from "@kefche/game-river-cross/manifest";
 import type { GameManifest, MatchBots, MatchEngine } from "@kefche/game-sdk";
 import { bots as spaceBots, engine as spaceEngine } from "@kefche/game-space-defenders/engine";
 import { manifest as spaceManifest } from "@kefche/game-space-defenders/manifest";
+import { bots as tankBots, engine as tankEngine } from "@kefche/game-tank-battle/engine";
+import { manifest as tankManifest } from "@kefche/game-tank-battle/manifest";
 import { bots as tennisBots, engine as tennisEngine } from "@kefche/game-tennis/engine";
 import { manifest as tennisManifest } from "@kefche/game-tennis/manifest";
 
@@ -56,5 +58,6 @@ export const MATCH_GAMES: Readonly<Record<string, MatchGame>> = {
   "paddle-duel": matchGame(paddleManifest, paddleEngine, paddleBots),
   "river-cross": matchGame(riverManifest, riverEngine, riverBots),
   "space-defenders": matchGame(spaceManifest, spaceEngine, spaceBots),
+  "tank-battle": matchGame(tankManifest, tankEngine, tankBots),
   tennis: matchGame(tennisManifest, tennisEngine, tennisBots),
 };

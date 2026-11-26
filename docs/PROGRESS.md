@@ -4025,6 +4025,20 @@ The owner answered "continue", so the recommended answers stand:
     - every layout in both themes and Arabic (24/24) and the accessibility sweep (12/12);
     - the server's replay fixture: a person against three medium bots (4,500 ticks). Deno 177/177.
   - **For the owner to review:** the Bulgarian name "Блъскащи колички".
+- [x] **Step 28, Tank Battle** (`packages/games/tank-battle`): 2 to 8 tanks in a walled arena, each for themselves or in two teams, against bots, two on one device, or online; the last tank or team standing wins.
+  - **Rules:** a square arena of 100 with blocks to hide behind, symmetric for every start spot. Tanks drive where their person points (18 a second) and fire shells (55 a second) that bounce off walls twice and burst on the third. Three shells in the air at most, two thirds of a second between shots. Three hits and a tank is out; after a hit it blinks for two thirds of a second and can't be hit (and for two seconds at the start). A tank's own shell passes it until it has bounced; a teammate's always passes. After three minutes those still in share first, the rest placed by how long they lasted (a team by its last tank). 30 ticks a second, deterministic.
+  - **Teams:** the setup's "Play" option, each for themselves or two teams (seats 1, 3, 5 and 7 against 2, 4, 6 and 8), passed to the engine's `teamOf` (ADR-0056 as amended); a ring in the brand or accent colour marks each tank's side.
+  - **Input:** where to drive and where to aim (two parts each, −1 to 1) and a shot count, five bytes. Split controls as in Bumper Cars: hold to drive towards the finger, a quick tap fires towards the tap, a second finger, Space or Enter fires the way the tank faces.
+  - **Bots:** they step aside from a shell heading for them (later and less often the weaker they are), keep about 30 units from the nearest rival, fire on a clear line, a little off by their skill, and find a way round the walls on a coarse grid (breadth first) when there's no line. In 20 matches each, hard beat medium 17 times, medium beat easy 18; in teams, hard and hard beat medium and medium 17 times. Matches against bots last 12 to 22 seconds on average, none reaching the time limit.
+  - **Found while tuning:** in 100 matches of four medium bots, seat 1 won 10 against 34, 23 and 33. From each corner two rivals are exactly as near, and ties went to the lower seat, so two bots ganged up on seat 1 from the start. The world now draws a random grudge for each pair of seats at the start, worth up to 12 units of distance, and the same 100 matches came out 27, 21, 24 and 28.
+  - **Checked:**
+    - against three bots, signed in (8/8): the setup offers bots and one device, a held finger drives the tank, tanks going out announced, the match replayed by `submit-match` and counted, axe; two on a tablet each driving their tank;
+    - teams against bots (4/4): both modes offered, rings in both sides' colours, axe;
+    - online, two accounts on the local arena server (8/8): both seated, 30 snapshots a second, one player's tank moving for the other, the same results for both (a shared first at the time limit), replayed and recorded once for both accounts, the result shown;
+    - every layout in both themes and Arabic (24/24) and the accessibility sweep (276/276 over every real-time game);
+    - the server's replay fixture: a person against three medium bots, each for themselves (622 ticks). Deno 178/178.
+  - **For step 35:** on a landscape phone (844 × 390) the board of every real-time battle is about 140 px, and the line above it wraps; worth a look across all of them together.
+  - **For the owner to review:** the Bulgarian name "Танкова битка".
 
 ## Known issues
 
