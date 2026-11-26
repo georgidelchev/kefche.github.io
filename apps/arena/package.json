@@ -34,6 +34,7 @@
     "@kefche/game-durak": "workspace:*",
     "@kefche/game-floor-is-lava": "workspace:*",
     "@kefche/game-gin-rummy": "workspace:*",
+    "@kefche/game-kart-race": "workspace:*",
     "@kefche/game-hangman": "workspace:*",
     "@kefche/game-hearts": "workspace:*",
     "@kefche/game-liars-dice": "workspace:*",

@@ -1,0 +1,75 @@
+{
+  "name": "カートレース",
+  "tagline": "3周、8台のカート、コースにアイテムボックス。最初にゴールした人の勝ち。",
+  "description": "カートレースを無料でプレイ：上から見たカート、3つのコース、公平なアイテム、1〜8人でボット相手に、1台の端末で、またはオンラインで。",
+  "about": [
+    "Kart Race is a track seen from above with up to eight karts on it. A kart drives itself forward and turns, only so fast, towards where you point; off the road the grass slows it right down. Three laps, and the first across the line wins.",
+    "Boxes on the road give an item: a boost, a patch of oil to drop behind you, or a spark to fire ahead. Oil and sparks spin a kart round for a second. Every kart has the same chances from a box, whatever its place, so no item is there to help whoever is last or first.",
+    "One to eight play, against bots, two on one device, or online, on three tracks: Ring Road, The Hook and Switchbacks. The grid order is drawn by chance. The race ends when everyone is home, or 15 seconds after the winner."
+  ],
+  "howToPlay": [
+    "Hold a finger (or the mouse) where you want to go; let go and the kart drives straight on. The arrows or WASD steer too.",
+    "Drive over a box to get an item; a quick tap uses it, and so do a second finger, Space and Enter.",
+    "A boost speeds you up for a moment, oil drops behind you, and a spark flies straight ahead.",
+    "Keep to the road: the grass is slow.",
+    "A lap counts only all the way round. After three laps the first across the line wins."
+  ],
+  "controls": [
+    "Phones and tablets: hold where you want to go; tap to use your item (or use a second finger). Two on one device: each uses the half of the screen on their side.",
+    "Mouse: hold the button where you want to go, click to use your item.",
+    "Keyboard: the arrows or WASD to steer, Space or Enter to use your item. Two on one device: WASD and Space for one kart, the arrows and Enter for the other."
+  ],
+  "tips": [
+    "Point a little ahead of the bend, not at it: the kart needs room to turn.",
+    "Take bends on the inside and you go round in less road.",
+    "Save a boost for a straight; in a bend it can push you onto the grass.",
+    "Drop oil just before a bend, where the kart behind can't go round it.",
+    "Fire a spark only with a kart straight ahead: it flies in a line."
+  ],
+  "faq": [
+    {
+      "question": "Is Kart Race free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "Do the items help whoever is behind?",
+      "answer": "No. Every kart has the same chances from a box whatever its place, so the race is won on the road."
+    },
+    {
+      "question": "Can I cut across the grass?",
+      "answer": "You can drive on it, but it's slow, and a lap counts only once you've been all the way round the track."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "Against bots or on one device, yes, with the player's pause button. Online the race goes on."
+    }
+  ],
+  "ui": {
+    "trackLabel": "カートレース。{lap}/{laps}周目、{count}台中{place}位。アイテム：{item}。",
+    "lapShown": "{lap}/{laps}周",
+    "placeShown": "{place}/{count}位",
+    "itemNone": "アイテムなし",
+    "itemBoost": "ブースト",
+    "itemOil": "オイル",
+    "itemSpark": "スパーク",
+    "goSaid": "スタート！",
+    "lapSaid": "{lap}/{laps}周目。",
+    "homeSaid": "{name}が{place}位でゴール。",
+    "controlsHint": "行きたい方向を長押し、タップ（またはスペース）でアイテム。キー：矢印またはWASD。",
+    "trackOption": "コース",
+    "trackRing": "リングロード",
+    "trackHook": "フック",
+    "trackSnake": "つづら折り"
+  },
+  "achievements": {
+    "champion": {
+      "name": "チェッカーフラッグ",
+      "description": "カートレースで{count, plural, other {#回}}勝つ"
+    },
+    "regular": {
+      "name": "常連",
+      "description": "カートレースを{count, plural, other {#回}}プレイする"
+    }
+  },
+  "leaderboards": {}
+}

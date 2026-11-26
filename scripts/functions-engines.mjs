@@ -493,6 +493,20 @@ if (process.argv.includes("--fixtures")) {
         fire: Math.floor(tick / 20) & 255,
       }),
     },
+    // Three laps of The Hook against three medium bots: the person follows
+    // the kart in seat 1, a little off, and uses its item every two seconds.
+    "kart-race": {
+      config: { track: "hook" },
+      seats: [null, "medium", "medium", "medium"],
+      next: (world, seat, random, tick) => {
+        const me = world.karts[seat];
+        const lead = world.karts[1];
+        const dx = lead.x - me.x + (random() - 0.5) * 4;
+        const dy = lead.y - me.y + (random() - 0.5) * 4;
+        const d = Math.hypot(dx, dy) || 1;
+        return { hx: dx / d, hy: dy / d, use: Math.floor(tick / 60) & 255 };
+      },
+    },
     // Each for themselves against three medium bots: the person drives to a
     // new spot every second and fires at the nearest tank still in, a little
     // off, twice a second.

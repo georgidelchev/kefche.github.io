@@ -17,6 +17,8 @@ import { bots as dogBots, engine as dogEngine } from "@kefche/game-dogfight/engi
 import { manifest as dogManifest } from "@kefche/game-dogfight/manifest";
 import { bots as lavaBots, engine as lavaEngine } from "@kefche/game-floor-is-lava/engine";
 import { manifest as lavaManifest } from "@kefche/game-floor-is-lava/manifest";
+import { bots as kartBots, engine as kartEngine } from "@kefche/game-kart-race/engine";
+import { manifest as kartManifest } from "@kefche/game-kart-race/manifest";
 import { bots as soccerBots, engine as soccerEngine } from "@kefche/game-mini-soccer/engine";
 import { manifest as soccerManifest } from "@kefche/game-mini-soccer/manifest";
 import { bots as paddleBots, engine as paddleEngine } from "@kefche/game-paddle-duel/engine";
@@ -57,6 +59,7 @@ export const MATCH_GAMES: Readonly<Record<string, MatchGame>> = {
   "bumper-cars": matchGame(bumperManifest, bumperEngine, bumperBots),
   dogfight: matchGame(dogManifest, dogEngine, dogBots),
   "floor-is-lava": matchGame(lavaManifest, lavaEngine, lavaBots),
+  "kart-race": matchGame(kartManifest, kartEngine, kartBots),
   "mini-soccer": matchGame(soccerManifest, soccerEngine, soccerBots),
   "paddle-duel": matchGame(paddleManifest, paddleEngine, paddleBots),
   "river-cross": matchGame(riverManifest, riverEngine, riverBots),

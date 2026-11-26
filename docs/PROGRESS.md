@@ -4052,6 +4052,18 @@ The owner answered "continue", so the recommended answers stand:
     - every layout in both themes and Arabic (24/24) and the accessibility sweep (288/288);
     - the server's replay fixture: a person against three medium bots, each for themselves (3,600 ticks). Deno 179/179.
   - **For the owner to review:** the Bulgarian name "Въздушен бой".
+- [x] **Step 30, Kart Race** (`packages/games/kart-race`): 1 to 8 karts seen from above, three laps of a track picked before the start, against bots, two on one device, or online; first across the line wins.
+  - **Tracks** (`engine/tracks.ts`, kefche's own): Ring Road, The Hook and Switchbacks, each a loop of control points smoothed into a closed Catmull-Rom curve and cut into points 1.5 apart (only + − × ÷ and square roots, so browsers and the server build the same points). Laps of about 250, 270 and 360 units; checked by script for road that comes near itself (at least 20 between middles, so 8 of grass between edges) and for the tightest bend (about 9). The road is 12 wide; the start line is at point 0, mid-straight.
+  - **Rules:** a kart drives itself forward (24 a second on the road, 11 on grass, 34 boosted) and turns at most 5 degrees a tick towards the heading its person gives; karts bump apart. Item boxes (two rows of three, back three seconds after taken) give a boost, oil or a spark, drawn by chance the same way for every kart whatever its place (no item that helps only the last or the first). Oil dropped behind and sparks fired ahead spin a kart for a second. A lap counts only through each quarter of the track in order, so cutting across the grass gains nothing. A three-second countdown, a grid order drawn at the start; the race ends when every kart is home, when every person is (the rest placed by how far round they are), or 15 seconds after the first. 30 ticks a second, deterministic.
+  - **Input:** a heading and an item count, three bytes. Hold a finger (or the mouse) where to go, steering again as the kart moves; let go and it drives straight on. A quick tap, a second finger, Space or Enter uses the item.
+  - **Bots:** they head for a point on the road a little ahead; medium and hard ones move towards the inside of the coming bend (hard all the way). They fire a spark with a kart close ahead of their nose, drop oil with one close behind, and keep a boost for a straight. In 30 races on each track, hard beat medium 77 of 90 and medium beat easy 89 of 90. Two medium bots in 100 races won 53/47 and 57/43 by seat; the front of the grid wins most of those (82 and 74 of 100), which is why the grid order is drawn. Races last 30 to 47 seconds; 8 bots cost about 0.03 ms a tick.
+  - **Checked:**
+    - against three bots, signed in (12/12): the setup offers bots and one device, the countdown, the kart driving itself off the line, a held finger turning it, three laps in the line above the track, laps and finishes announced ("Lea finished in place 1."), the race ending, replayed by `submit-match` and counted, axe; two on a tablet each steering their kart;
+    - the tracks (4/4): all three offered, Switchbacks drawn, axe;
+    - online, two accounts on the local arena server (8/8): both seated, 30 snapshots a second, one player's turn reaching the other, the race run to the end with the same results for both, replayed and recorded once for both accounts, the result shown;
+    - every layout in both themes and Arabic (24/24) and the accessibility sweep (300/300);
+    - the server's replay fixture: a person following a medium bot round The Hook against three of them (1,152 ticks). Deno 180/180.
+  - **For the owner to review:** the Bulgarian name "Картинг" and the tracks' Bulgarian names ("Околовръстен път", "Кукичка", "Серпентина").
 
 ## Known issues
 
