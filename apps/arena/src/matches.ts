@@ -6,6 +6,8 @@ import { manifest as airManifest } from "@kefche/game-air-hockey/manifest";
 import { bots as paddleBots, engine as paddleEngine } from "@kefche/game-paddle-duel/engine";
 import { manifest as paddleManifest } from "@kefche/game-paddle-duel/manifest";
 import type { GameManifest, MatchBots, MatchEngine } from "@kefche/game-sdk";
+import { bots as tennisBots, engine as tennisEngine } from "@kefche/game-tennis/engine";
+import { manifest as tennisManifest } from "@kefche/game-tennis/manifest";
 
 export interface MatchGame {
   manifest: GameManifest;
@@ -27,4 +29,5 @@ const matchGame = <World, Input, Config, Snapshot>(
 export const MATCH_GAMES: Readonly<Record<string, MatchGame>> = {
   "air-hockey": matchGame(airManifest, airEngine, airBots),
   "paddle-duel": matchGame(paddleManifest, paddleEngine, paddleBots),
+  tennis: matchGame(tennisManifest, tennisEngine, tennisBots),
 };

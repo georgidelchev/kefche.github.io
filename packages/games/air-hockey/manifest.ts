@@ -1,6 +1,6 @@
 import { defineManifest } from "@kefche/game-sdk";
 
-// SPEC §20.5 #42: air hockey for two, against a bot, two on one device (a
+// SPEC §20.5 #49: air hockey for two, against a bot, two on one device (a
 // tablet flat between them, a half each), or online. A real-time match on the
 // SDK's physics kit (ADR-0054, ADR-0056), replayed tick by tick against a
 // bot, run by the arena server online (Phase 14 step 17).

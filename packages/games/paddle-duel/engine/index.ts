@@ -1,4 +1,4 @@
-// Paddle Duel rules (SPEC §20.5 #41): two paddles and a ball, first to the
+// Paddle Duel rules (SPEC §20.4 #35): two paddles and a ball, first to the
 // target score wins. A real-time match (Phase 14): the world steps in place
 // at 30 ticks a second, deterministic (only + − × ÷ and min/max), so a match
 // against a bot replays exactly on the server, and online the arena server

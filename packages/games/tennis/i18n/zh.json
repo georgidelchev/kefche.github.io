@@ -1,0 +1,74 @@
+{
+  "name": "网球",
+  "tagline": "滑动出手，让球避开对手：深打底角，或轻放网前。",
+  "description": "在浏览器里免费打网球：朝你想让球去的方向滑动，对战机器人、在一台平板上和朋友对战或在线对战。15、30、40、平分：先赢三局者获胜。",
+  "about": [
+    "Tennis on kefche is seen from above, the court standing up with you at the bottom. Your player runs to the ball by themselves; what you choose is the shot. Swipe towards where you want the ball to go before it reaches you: the direction is where it lands, and the length of the swipe how deep and how hard. A ring on the court shows where you're aiming.",
+    "Points are counted as in tennis: 15, 30, 40 and game, with deuce and advantage when it's level at 40. The first to win three games takes the match, or two or four if you choose. The serve changes ends with every game, and may land anywhere in the other half of the court.",
+    "A hard shot near the lines is how you win points, and how you lose them: the harder you hit, and the more your player has to stretch or hit on the run, the more the ball strays, and a ball that lands outside the lines is out. Play against a bot of three strengths, two on one tablet, or online."
+  ],
+  "howToPlay": [
+    "Your player runs to the ball by themselves. Before it reaches them, swipe towards where you want it to go.",
+    "A longer swipe hits deeper and harder; a short one drops the ball just over the net.",
+    "Without a swipe, your player sends it back down the middle.",
+    "Win a point when the ball bounces twice on your rival's side, or when your rival hits it out or into the net.",
+    "Points go 15, 30, 40 and game; at 40 all it's deuce, and you need two points in a row. The first to three games wins."
+  ],
+  "controls": [
+    "Phones and tablets: swipe on the court. Two on one device: each swipes in the half by them.",
+    "Mouse: hold the button down, drag the way you want the ball to go, and let go.",
+    "Keyboard: the arrows aim (towards your rival for deep, back for short, left and right for the sides), Space or Enter down the middle. Two on one device: WASD and Space for the bottom player, the arrows and Enter for the top."
+  ],
+  "tips": [
+    "Aim away from your rival: a ball to the side they've just left is hard to reach.",
+    "A short ball after a deep one catches a rival standing far back.",
+    "Swipe early: your player hits the shot you chose last, as soon as the ball is in reach.",
+    "When your player has to run for the ball, play safe: a shot on the run strays more.",
+    "Leave yourself room inside the lines: the hardest shots stray furthest."
+  ],
+  "faq": [
+    {
+      "question": "Is Tennis free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "Why doesn't my player move where I swipe?",
+      "answer": "Your player runs to the ball by themselves. A swipe chooses where the ball goes when they hit it, not where they run."
+    },
+    {
+      "question": "Can two people play on one device?",
+      "answer": "Yes. Choose Play on this device and lay a tablet flat between you: each player swipes in the half by them (or uses WASD or the arrows on a keyboard)."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "Against a bot or on one device, yes, with the player's pause button. Online the match goes on."
+    }
+  ],
+  "ui": {
+    "courtLabel": "网球。局数：{a} {sa}，{b} {sb}。{points}",
+    "pointWon": "{name} 得分。{points}",
+    "pointOut": "出界。{name} 得分。{points}",
+    "pointNet": "下网。{name} 得分。{points}",
+    "gameSaid": "{name} 赢下一局。局数：{a} {sa}，{b} {sb}。",
+    "deuce": "平分",
+    "advantage": "{name} 占先",
+    "callOut": "出界",
+    "callNet": "下网",
+    "controlsHint": "在球到来前朝你想让它去的方向滑动：越长越深。按键：方向键，空格打中路。",
+    "gamesOption": "获胜局数",
+    "games2": "2 局",
+    "games3": "3 局",
+    "games4": "4 局"
+  },
+  "achievements": {
+    "champion": {
+      "name": "冠军",
+      "description": "赢得 {count, plural, other {# 场}}网球比赛"
+    },
+    "regular": {
+      "name": "常客",
+      "description": "打 {count, plural, other {# 场}}网球比赛"
+    }
+  },
+  "leaderboards": {}
+}

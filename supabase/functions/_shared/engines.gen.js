@@ -149,13 +149,13 @@ function botsWanted(people, minimum, capacity) {
 
 // packages/game-sdk/src/arena-host.ts
 var ArenaHost = class {
-  constructor(engine86, bots4, options) {
-    this.engine = engine86;
-    this.bots = bots4;
+  constructor(engine87, bots5, options) {
+    this.engine = engine87;
+    this.bots = bots5;
     this.options = options;
-    this.world = engine86.createWorld(options.config, options.seed);
+    this.world = engine87.createWorld(options.config, options.seed);
     this.rng = Rng.fromSeed(`${options.seed}:bots`);
-    this.snapshotEvery = Math.max(1, Math.round(engine86.ticksPerSecond / engine86.snapshotsPerSecond));
+    this.snapshotEvery = Math.max(1, Math.round(engine87.ticksPerSecond / engine87.snapshotsPerSecond));
     this.balance();
   }
   engine;
@@ -712,7 +712,7 @@ function lexiconOf(lang, name) {
 }
 
 // packages/game-sdk/src/manifest.ts
-var defineManifest = (manifest86) => manifest86;
+var defineManifest = (manifest87) => manifest87;
 
 // packages/game-sdk/src/match.ts
 function matchOutcome(placings) {
@@ -720,11 +720,11 @@ function matchOutcome(placings) {
   return placings.map((p) => p !== 1 ? 0 : firsts === 1 ? 1 : 0.5);
 }
 var MatchRunner = class {
-  constructor(engine86, bots4, config, seats, seed) {
-    this.engine = engine86;
-    this.bots = bots4;
+  constructor(engine87, bots5, config, seats, seed) {
+    this.engine = engine87;
+    this.bots = bots5;
     this.seats = seats;
-    this.world = engine86.createWorld(config, seats, seed);
+    this.world = engine87.createWorld(config, seats, seed);
     this.rng = Rng.fromSeed(`${seed}:match-bots`);
     this.botInputs = seats.map(() => void 0);
   }
@@ -760,8 +760,8 @@ var MatchRunner = class {
     return this.engine.placings(this.world);
   }
 };
-function replayMatch(engine86, bots4, config, seats, seed, ticks) {
-  const runner = new MatchRunner(engine86, bots4, config, seats, seed);
+function replayMatch(engine87, bots5, config, seats, seed, ticks) {
+  const runner = new MatchRunner(engine87, bots5, config, seats, seed);
   const people = seats.flatMap((seat, i) => seat.bot === null ? [i] : []);
   const current = seats.map(() => void 0);
   for (const tick of ticks) {
@@ -777,7 +777,7 @@ function replayMatch(engine86, bots4, config, seats, seed, ticks) {
       }
       if (typeof hex !== "string") throw new Error("bad tick");
       const bytes = hexInput(hex);
-      const input = bytes ? engine86.inputCodec.decode(bytes) : null;
+      const input = bytes ? engine87.inputCodec.decode(bytes) : null;
       if (input === null) throw new Error("bad input");
       current[seat] = input;
     }
@@ -1679,14 +1679,14 @@ var engine3 = {
       if (contact.b > 0 || contact.a > 0) world.hit = "mallet";
       else if (contact.tag === TAG_BOARD && contact.impulse > 2) world.hit ??= "board";
     }
-    const half = puck.y > HEIGHT / 2 ? 0 : 1;
-    world.halfTicks = half === world.half ? world.halfTicks + 1 : 0;
-    world.half = half;
+    const half2 = puck.y > HEIGHT / 2 ? 0 : 1;
+    world.halfTicks = half2 === world.half ? world.halfTicks + 1 : 0;
+    world.half = half2;
     if (world.halfTicks > POSSESSION && world.pause === 0) {
       world.pause = GOAL_PAUSE / 2;
       world.halfTicks = 0;
-      placePuck(world, half === 0 ? 1 : 0);
-      world.half = half === 0 ? 1 : 0;
+      placePuck(world, half2 === 0 ? 1 : 0);
+      world.half = half2 === 0 ? 1 : 0;
     }
     const scored = puck.y > HEIGHT + PUCK_R ? 1 : puck.y < -PUCK_R ? 0 : null;
     if (scored !== null) {
@@ -4677,8 +4677,8 @@ function startPoints() {
 var homeOf = (seat) => seat === 0 ? [5, 4, 3, 2, 1, 0] : [18, 19, 20, 21, 22, 23];
 function allHome(s, seat) {
   if (s.bar[seat] > 0) return false;
-  const home = new Set(homeOf(seat));
-  return s.points.every((n, i) => !own(seat, n) || home.has(i));
+  const home2 = new Set(homeOf(seat));
+  return s.points.every((n, i) => !own(seat, n) || home2.has(i));
 }
 function target(s, seat, step4) {
   const me = seat;
@@ -4853,8 +4853,8 @@ function applyAction2(s, seat, action) {
   if (board.off[seat] === 15) {
     const loser = other(seat);
     const lost = board.off[loser] === 0;
-    const home = new Set(homeOf(seat));
-    const stuck = board.bar[loser] > 0 || board.points.some((n, i) => own(loser, n) && home.has(i));
+    const home2 = new Set(homeOf(seat));
+    const stuck = board.bar[loser] > 0 || board.points.some((n, i) => own(loser, n) && home2.has(i));
     const kind = !lost ? "single" : stuck ? "backgammon" : "gammon";
     const mult = kind === "single" ? 1 : kind === "gammon" ? 2 : 3;
     return endGame(t2, seat, mult * s.cube, kind);
@@ -5506,12 +5506,12 @@ var CUSHIONS = (() => {
   const c = { r: 4e-3, restitution: 0.78, friction: 0.12 };
   const L = TABLE_L;
   const W2 = TABLE_W;
-  const half = L / 2;
+  const half2 = L / 2;
   return [
-    segmentWall(CORNER_GAP, 0, half - SIDE_GAP, 0, c),
-    segmentWall(half + SIDE_GAP, 0, L - CORNER_GAP, 0, c),
-    segmentWall(CORNER_GAP, W2, half - SIDE_GAP, W2, c),
-    segmentWall(half + SIDE_GAP, W2, L - CORNER_GAP, W2, c),
+    segmentWall(CORNER_GAP, 0, half2 - SIDE_GAP, 0, c),
+    segmentWall(half2 + SIDE_GAP, 0, L - CORNER_GAP, 0, c),
+    segmentWall(CORNER_GAP, W2, half2 - SIDE_GAP, W2, c),
+    segmentWall(half2 + SIDE_GAP, W2, L - CORNER_GAP, W2, c),
     segmentWall(0, CORNER_GAP, 0, W2 - CORNER_GAP, c),
     segmentWall(L, CORNER_GAP, L, W2 - CORNER_GAP, c),
     // The jaws, angled into each pocket.
@@ -5523,10 +5523,10 @@ var CUSHIONS = (() => {
     segmentWall(0, W2 - CORNER_GAP, -0.035, W2 - CORNER_GAP + 0.03, c),
     segmentWall(L - CORNER_GAP, W2, L - CORNER_GAP + 0.03, W2 + 0.035, c),
     segmentWall(L, W2 - CORNER_GAP, L + 0.035, W2 - CORNER_GAP + 0.03, c),
-    segmentWall(half - SIDE_GAP, 0, half - SIDE_GAP + 0.012, -0.045, c),
-    segmentWall(half + SIDE_GAP, 0, half + SIDE_GAP - 0.012, -0.045, c),
-    segmentWall(half - SIDE_GAP, W2, half - SIDE_GAP + 0.012, W2 + 0.045, c),
-    segmentWall(half + SIDE_GAP, W2, half + SIDE_GAP - 0.012, W2 + 0.045, c),
+    segmentWall(half2 - SIDE_GAP, 0, half2 - SIDE_GAP + 0.012, -0.045, c),
+    segmentWall(half2 + SIDE_GAP, 0, half2 + SIDE_GAP - 0.012, -0.045, c),
+    segmentWall(half2 - SIDE_GAP, W2, half2 - SIDE_GAP + 0.012, W2 + 0.045, c),
+    segmentWall(half2 + SIDE_GAP, W2, half2 + SIDE_GAP - 0.012, W2 + 0.045, c),
     // Behind the pockets: nothing leaves the table.
     segmentWall(-0.12, -0.12, L + 0.12, -0.12, c),
     segmentWall(-0.12, W2 + 0.12, L + 0.12, W2 + 0.12, c),
@@ -6456,9 +6456,9 @@ function farthest(floor, w, goals2, budget, rng) {
   const n = floor.length;
   const k = goals2.length;
   const B = 128;
-  const encode = (boxes, player3) => {
+  const encode = (boxes, player4) => {
     const sorted = [...boxes].sort((a, b) => a - b);
-    let key2 = player3;
+    let key2 = player4;
     for (const b of sorted) key2 = key2 * B + b;
     return key2;
   };
@@ -6493,9 +6493,9 @@ function farthest(floor, w, goals2, budget, rng) {
     const next4 = [];
     level++;
     for (const key2 of queue) {
-      const { boxes, player: player3 } = decode(key2);
+      const { boxes, player: player4 } = decode(key2);
       for (const b of boxes) blocked3[b] = 1;
-      flood(floor, blocked3, player3, w, seen);
+      flood(floor, blocked3, player4, w, seen);
       const reach3 = seen.slice();
       for (const [i, b] of boxes.entries()) {
         for (const d of [-w, w, -1, 1]) {
@@ -6519,8 +6519,8 @@ function farthest(floor, w, goals2, budget, rng) {
     const fresh = next4.filter((key2) => decode(key2).boxes.every((b) => !goalSet.has(b)));
     if (fresh.length > 0) {
       const pickKey = rng.pick(fresh);
-      const { boxes, player: player3 } = decode(pickKey);
-      best = { boxes, player: player3, pushes: level };
+      const { boxes, player: player4 } = decode(pickKey);
+      best = { boxes, player: player4, pushes: level };
     }
     queue = next4;
   }
@@ -6571,7 +6571,7 @@ function fromText(text, pushes) {
   const floor = [];
   const goals2 = [];
   const boxes = [];
-  let player3 = 0;
+  let player4 = 0;
   rows.forEach((row2, r) => {
     for (let c = 0; c < width; c++) {
       const ch = row2[c] ?? "#";
@@ -6579,10 +6579,10 @@ function fromText(text, pushes) {
       floor.push(ch === "#" ? 0 : 1);
       if (ch === "." || ch === "*" || ch === "+") goals2.push(x);
       if (ch === "$" || ch === "*") boxes.push(x);
-      if (ch === "@" || ch === "+") player3 = x;
+      if (ch === "@" || ch === "+") player4 = x;
     }
   });
-  return { width, height: rows.length, floor, goals: goals2, boxes, player: player3, pushes };
+  return { width, height: rows.length, floor, goals: goals2, boxes, player: player4, pushes };
 }
 
 // packages/games/box-pusher/engine/index.ts
@@ -9703,7 +9703,7 @@ function captures(state, from) {
   const piece = board[from] ?? EMPTY;
   const seat = seatOf(piece);
   const empty = (sq) => board[sq] === EMPTY || sq === from;
-  const walk = (at, king, path, taken2) => {
+  const walk2 = (at, king, path, taken2) => {
     const found = [];
     for (const [dr, dc] of DIAGONALS) {
       let sq = step2(at, size, dr, dc);
@@ -9715,7 +9715,7 @@ function captures(state, from) {
       let land = step2(sq, size, dr, dc);
       while (land !== null && empty(land)) {
         const crowned = king || variant === "russian" && Math.floor(land / size) === farRow(seat, size);
-        const next4 = walk(land, crowned, [...path, land], [...taken2, sq]);
+        const next4 = walk2(land, crowned, [...path, land], [...taken2, sq]);
         lines.push(next4.length > 0 ? next4 : [{ path: [...path, land], captures: [...taken2, sq] }]);
         if (!king) break;
         land = step2(land, size, dr, dc);
@@ -9725,7 +9725,7 @@ function captures(state, from) {
     }
     return found;
   };
-  return walk(from, isKing(piece), [from], []);
+  return walk2(from, isKing(piece), [from], []);
 }
 function steps(state, from) {
   const { board, size } = state;
@@ -13624,11 +13624,11 @@ var goalOf = (seats, seat) => opposite(homeOf2(seats, seat));
 function reach2(state, from) {
   const { board } = state;
   const seat = board[from] ?? EMPTY3;
-  const home = homeOf2(state.seats, seat);
+  const home2 = homeOf2(state.seats, seat);
   const goal = goalOf(state.seats, seat);
   const allowed = (hole) => {
     const arm = HOLES[hole]?.arm ?? -1;
-    return arm === -1 || arm === home || arm === goal;
+    return arm === -1 || arm === home2 || arm === goal;
   };
   const found = /* @__PURE__ */ new Map();
   for (const n of NEXT[from] ?? []) {
@@ -23556,17 +23556,17 @@ function trace(letters2, size, word) {
 }
 function gridWords(lexicon, letters2, size) {
   const out = /* @__PURE__ */ new Set();
-  const walk = (cell, node2, used, sofar) => {
+  const walk2 = (cell, node2, used, sofar) => {
     const letter = letters2[cell] ?? "";
     const next4 = lexicon.step(node2, letter);
     if (!next4) return;
     const word = sofar + letter;
     if (next4.word && charsOf(word).length >= MIN_LENGTH3) out.add(word);
     used.add(cell);
-    for (const n of neighbours2(size, cell)) if (!used.has(n)) walk(n, next4.node, used, word);
+    for (const n of neighbours2(size, cell)) if (!used.has(n)) walk2(n, next4.node, used, word);
     used.delete(cell);
   };
-  for (let cell = 0; cell < letters2.length; cell++) walk(cell, lexicon.root, /* @__PURE__ */ new Set(), "");
+  for (let cell = 0; cell < letters2.length; cell++) walk2(cell, lexicon.root, /* @__PURE__ */ new Set(), "");
   return [...out].sort((a, b) => charsOf(b).length - charsOf(a).length || (a < b ? -1 : 1));
 }
 function initialState18(raw, seed) {
@@ -26014,10 +26014,10 @@ function steps2(state, seat) {
     return board.flatMap((v, p) => v === EMPTY7 ? [[null, p]] : []);
   }
   const out = [];
-  const fly = canFly(state, seat);
+  const fly2 = canFly(state, seat);
   board.forEach((v, p) => {
     if (v !== seat) return;
-    const targets = fly ? board.flatMap((w, q) => w === EMPTY7 ? [q] : []) : (ADJACENT[p] ?? []).filter((q) => board[q] === EMPTY7);
+    const targets = fly2 ? board.flatMap((w, q) => w === EMPTY7 ? [q] : []) : (ADJACENT[p] ?? []).filter((q) => board[q] === EMPTY7);
     for (const q of targets) out.push([p, q]);
   });
   return out;
@@ -28242,15 +28242,15 @@ function platformAt(seed, row2, ticks) {
   const [gap, pick, place2, phase, pace] = [next4(), next4(), next4(), next4(), next4()];
   if (row2 > 4 && row2 % 2 === 1 && gap < Math.min(0.5, row2 / 300)) return null;
   const width = Math.max(7, 12 - row2 / 80);
-  const half = width / 2;
+  const half2 = width / 2;
   const kind = row2 > 3 && pick < 0.07 ? "spring" : pick < 0.07 + Math.min(0.3, Math.max(0, (row2 - 30) / 300)) ? "moving" : pick > 1 - Math.min(0.22, Math.max(0, (row2 - 60) / 400)) ? "crumbly" : "plain";
   const y = row2 * ROW2;
   if (kind !== "moving") {
-    const x = half + place2 * (WIDTH4 - width);
+    const x = half2 + place2 * (WIDTH4 - width);
     return { row: row2, kind, y, width, x, from: x, to: x };
   }
   const span = 14 + place2 * 18;
-  const from = half + phase * (WIDTH4 - width - span);
+  const from = half2 + phase * (WIDTH4 - width - span);
   const to = from + span;
   const period = Math.max(50, 110 - row2 / 6) + pace * 30;
   const along = (ticks / period + phase * 2) % 2;
@@ -29995,6 +29995,378 @@ var manifest76 = defineManifest({
   // Every tap carries its time; the engine applies the limits.
   scoreValidation: { kind: "replay", maxActionsPerSecond: 25 },
   tags: ["speed", "reflex", "single-player", "quick"]
+});
+
+// packages/games/tennis/engine/index.ts
+var WIDTH5 = 50;
+var HEIGHT4 = 100;
+var COURT = { left: 9, right: 41, top: 12, bottom: 88 };
+var NET_Y = 50;
+var NET_H = 2.8;
+var BALL_R6 = 0.9;
+var TICKS_PER_SECOND8 = 30;
+var DT3 = 1 / TICKS_PER_SECOND8;
+var GRAVITY5 = 40;
+var RUN_SPEED = 15;
+var REACTION = 8;
+var REACH3 = 3.8;
+var REACH_Z = 8;
+var BOUNCE_Z = 0.72;
+var BOUNCE_XY = 0.82;
+var POINT_PAUSE = 45;
+var SERVE_WAIT = 90;
+var SERVE_Z = 7;
+var SERVE_SPEED2 = 56;
+var MAX_TICKS3 = 15 * 60 * TICKS_PER_SECOND8;
+var SWIPE_MIN = 3;
+var configFrom33 = (raw) => {
+  const g = raw?.games;
+  return { games: g === 2 || g === 4 ? g : 3 };
+};
+var round23 = (v) => Math.round(v * 100) / 100;
+var clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+var forward2 = (seat) => seat === 0 ? -1 : 1;
+var half = (seat) => seat === 0 ? { y0: NET_Y + 3, y1: HEIGHT4 - 1 } : { y0: 1, y1: NET_Y - 3 };
+var home = (seat) => ({
+  x: WIDTH5 / 2,
+  y: seat === 0 ? COURT.bottom + 3 : COURT.top - 3
+});
+var inCourt = (x, y, seat) => x >= COURT.left - BALL_R6 && x <= COURT.right + BALL_R6 && (seat === 0 ? y > NET_Y && y <= COURT.bottom + BALL_R6 : y < NET_Y && y >= COURT.top - BALL_R6);
+function walk(p, to, seat) {
+  const dx = to.x - p.x;
+  const dy = to.y - p.y;
+  const d = Math.sqrt(dx * dx + dy * dy);
+  if (d === 0) return 0;
+  const step4 = Math.min(d, RUN_SPEED * DT3);
+  const { y0, y1 } = half(seat);
+  p.x = clamp(p.x + dx / d * step4, 1, WIDTH5 - 1);
+  p.y = clamp(p.y + dy / d * step4, y0, y1);
+  return step4;
+}
+function setUpPoint(world) {
+  const side = world.played % 2 === 0 ? 1 : -1;
+  const s = world.server;
+  const r = 1 - s;
+  const sx = WIDTH5 / 2 + side * (s === 0 ? 6 : -6);
+  world.players[s] = { x: sx, y: home(s).y };
+  world.players[r] = { x: WIDTH5 - sx, y: home(r).y };
+  world.ball = { x: sx + 1, y: home(s).y, z: SERVE_Z, vx: 0, vy: 0, vz: 0 };
+  world.hitter = -1;
+  world.bounces = 0;
+  world.serving = 0;
+}
+function winPoint(world, seat, call) {
+  world.call = call;
+  world.winner = seat;
+  world.hitter = -1;
+  world.serving = -1;
+  world.pause = POINT_PAUSE;
+  world.played++;
+  world.points[seat === 0 ? 0 : 1]++;
+  const [a, b] = world.points;
+  if ((a >= 4 || b >= 4) && Math.abs(a - b) >= 2) {
+    world.score[seat === 0 ? 0 : 1]++;
+    world.points = [0, 0];
+    world.played = 0;
+    world.server = 1 - world.server;
+  }
+}
+function aimOf(from, seat, aim) {
+  const fwd = forward2(seat);
+  if (!aim) return { x: WIDTH5 / 2, y: NET_Y + fwd * 25, speed: 46 };
+  const len = Math.sqrt(aim.x * aim.x + aim.y * aim.y);
+  const ahead = Math.max(aim.y * fwd, 0.25 * len);
+  const across2 = clamp(aim.x / ahead, -1.6, 1.6);
+  const depth = clamp(10 + len * 0.8, 10, 37);
+  const y = NET_Y + fwd * depth;
+  return { x: from.x + across2 * Math.abs(y - from.y), y, speed: Math.min(90, 46 + len * 1.1) };
+}
+function swipeFor(from, seat, to) {
+  const fwd = forward2(seat);
+  const depth = clamp(Math.abs(to.y - NET_Y), 10, 37);
+  const len = Math.max(SWIPE_MIN, (depth - 10) / 0.8);
+  const ahead = Math.max(1, Math.abs(to.y - from.y));
+  const across2 = clamp((to.x - from.x) / ahead, -1.6, 1.6);
+  const norm = Math.sqrt(across2 * across2 + 1);
+  return { x: across2 / norm * len, y: fwd / norm * len };
+}
+function strike(world, seat, input, serve2) {
+  const rng = new Rng(world.rng);
+  const ball = world.ball;
+  const me = world.players[seat] ?? home(seat);
+  const fresh = input?.aim && input.n !== world.used[seat] ? input.aim : null;
+  if (fresh && input) world.used[seat] = input.n;
+  const target2 = aimOf(ball, seat, fresh);
+  if (serve2) target2.speed = Math.min(target2.speed, SERVE_SPEED2);
+  const dx0 = ball.x - me.x;
+  const dy0 = ball.y - me.y;
+  const stretch = serve2 ? 0.3 : Math.min(1, Math.sqrt(dx0 * dx0 + dy0 * dy0) / REACH3);
+  const set = serve2 ? 1 : Math.min(1, (world.still[seat] ?? 0) / 8);
+  const spread = (0.6 + 2.4 * stretch * stretch + 1.6 * (1 - set)) * (target2.speed / 50);
+  const tx = target2.x + (rng.next() + rng.next() - 1) * spread * 2;
+  const ty = target2.y + (rng.next() + rng.next() - 1) * spread * 1.4;
+  world.rng = rng.state;
+  const dx = tx - ball.x;
+  const dy = ty - ball.y;
+  let time = Math.sqrt(dx * dx + dy * dy) / target2.speed;
+  const f = (NET_Y - ball.y) / dy;
+  if (f > 0 && f < 1) {
+    const need = 2 * (NET_H + 1 - ball.z * (1 - f)) / (GRAVITY5 * f * (1 - f));
+    if (time * time < need) time = Math.sqrt(need);
+  }
+  ball.vx = dx / time;
+  ball.vy = dy / time;
+  ball.vz = (GRAVITY5 * time * time / 2 - ball.z) / time;
+  world.hitter = seat;
+  world.since = serve2 ? REACTION : 0;
+  world.bounces = 0;
+  world.serving = -1;
+  world.hit = "racket";
+}
+function fly(ball) {
+  ball.x += ball.vx * DT3;
+  ball.y += ball.vy * DT3;
+  ball.vz -= GRAVITY5 * DT3;
+  ball.z += ball.vz * DT3;
+  if (ball.z <= 0 && ball.vz < 0) {
+    ball.z = 0;
+    ball.vz = -ball.vz * BOUNCE_Z;
+    ball.vx *= BOUNCE_XY;
+    ball.vy *= BOUNCE_XY;
+    return "bounce";
+  }
+  return null;
+}
+function meetingPoint(world, seat) {
+  if (world.hitter !== 1 - seat) return null;
+  const ball = { ...world.ball };
+  const me = world.players[seat];
+  if (!me) return null;
+  let bounces = world.bounces;
+  let last = null;
+  for (let t2 = 1; t2 <= 120; t2++) {
+    if (fly(ball) === "bounce") {
+      bounces++;
+      if (bounces === 1 && !inCourt(ball.x, ball.y, seat)) return null;
+      if (bounces >= 2) break;
+    }
+    if (bounces === 1 && ball.z <= REACH_Z) {
+      const dx = ball.x - me.x;
+      const dy = ball.y - me.y;
+      const reach3 = RUN_SPEED * t2 * DT3 + REACH3 * 0.7;
+      last = { x: ball.x, y: ball.y };
+      if (dx * dx + dy * dy <= reach3 * reach3) return last;
+    }
+  }
+  return last;
+}
+var engine77 = {
+  ticksPerSecond: TICKS_PER_SECOND8,
+  ticksPerSnapshot: 1,
+  maxTicks: MAX_TICKS3,
+  createWorld(config, _seats, seed) {
+    const rng = Rng.fromSeed(`${seed}:tennis`);
+    const server = rng.next() < 0.5 ? 0 : 1;
+    const world = {
+      games: configFrom33(config).games,
+      tick: 0,
+      rng: rng.state,
+      ball: { x: 0, y: 0, z: 0, vx: 0, vy: 0, vz: 0 },
+      players: [home(0), home(1)],
+      hitter: -1,
+      bounces: 0,
+      server,
+      serving: -1,
+      pause: 0,
+      points: [0, 0],
+      score: [0, 0],
+      used: [0, 0],
+      still: [0, 0],
+      since: 0,
+      played: 0,
+      hit: null,
+      call: null,
+      winner: -1
+    };
+    setUpPoint(world);
+    return world;
+  },
+  step(world, inputs) {
+    world.tick++;
+    world.hit = null;
+    if (world.pause > 0) {
+      world.pause--;
+      fly(world.ball);
+      world.players.forEach((p, seat) => {
+        walk(p, home(seat), seat);
+      });
+      if (world.pause === 0) setUpPoint(world);
+      return;
+    }
+    const ball = world.ball;
+    if (world.serving >= 0) {
+      world.serving++;
+      const s = world.server;
+      const input = inputs[s];
+      const swiped = input?.aim && input.n !== world.used[s];
+      if (swiped && world.serving > 6 || world.serving >= SERVE_WAIT) {
+        strike(world, s, input, true);
+      }
+      return;
+    }
+    world.since++;
+    world.players.forEach((p, seat) => {
+      const meet = world.since > REACTION ? meetingPoint(world, seat) : null;
+      const moved = walk(p, meet ?? (world.hitter === seat ? home(seat) : p), seat);
+      world.still[seat] = moved < 0.1 ? (world.still[seat] ?? 0) + 1 : 0;
+    });
+    const before = { y: ball.y, z: ball.z };
+    const bounced = fly(ball) === "bounce";
+    const h = world.hitter;
+    const r = 1 - h;
+    if ((before.y - NET_Y) * (ball.y - NET_Y) < 0) {
+      const f = (NET_Y - before.y) / (ball.y - before.y);
+      if (before.z + (ball.z - before.z) * f < NET_H) {
+        ball.y = NET_Y - (ball.vy > 0 ? 0.6 : -0.6);
+        ball.vx *= 0.2;
+        ball.vy *= -0.15;
+        world.hit = "net";
+        winPoint(world, r, "net");
+        return;
+      }
+    }
+    if (bounced) {
+      world.bounces++;
+      world.hit = "bounce";
+      if (world.bounces === 1 && !inCourt(ball.x, ball.y, r)) {
+        winPoint(world, r, "out");
+        return;
+      }
+      if (world.bounces >= 2) {
+        winPoint(world, h, "winner");
+        return;
+      }
+    }
+    if (world.bounces === 1 && ball.z <= REACH_Z) {
+      const p = world.players[r] ?? home(r);
+      const dx = ball.x - p.x;
+      const dy = ball.y - p.y;
+      const nx = dx + ball.vx * DT3;
+      const ny = dy + ball.vy * DT3;
+      const d2 = dx * dx + dy * dy;
+      if (d2 <= REACH3 * REACH3 && (d2 <= 1.5 || nx * nx + ny * ny >= d2)) {
+        strike(world, r, inputs[r], false);
+        return;
+      }
+    }
+    if (ball.y < -4 || ball.y > HEIGHT4 + 4 || ball.x < -4 || ball.x > WIDTH5 + 4) {
+      winPoint(world, h, "winner");
+    }
+  },
+  over: (world) => world.score[0] >= world.games || world.score[1] >= world.games,
+  placings(world) {
+    const [a, b] = world.score;
+    if (a !== b) return a > b ? [1, 2] : [2, 1];
+    const [pa, pb] = world.points;
+    return pa === pb ? [1, 1] : pa > pb ? [1, 2] : [2, 1];
+  },
+  snapshot(world) {
+    const { ball, players } = world;
+    const at = (p) => [round23(p.x), round23(p.y)];
+    return {
+      b: [round23(ball.x), round23(ball.y), round23(ball.z)],
+      p: [at(players[0]), at(players[1])],
+      s: [world.score[0], world.score[1]],
+      q: [world.points[0], world.points[1]],
+      v: world.server,
+      w: world.pause,
+      h: world.hit === "racket" ? 1 : world.hit === "bounce" ? 2 : world.hit === "net" ? 3 : 0,
+      c: world.call === "winner" ? 1 : world.call === "out" ? 2 : world.call === "net" ? 3 : 0,
+      o: world.winner,
+      l: world.hitter
+    };
+  },
+  // Three bytes: the swipe's number (0–127) plus 128 with a swipe, then the
+  // swipe across (half units) and along (units), each offset by 128.
+  inputCodec: {
+    encode: (input) => new Uint8Array([
+      (input.n & 127) + (input.aim ? 128 : 0),
+      input.aim ? clamp(Math.round(input.aim.x * 2) + 128, 0, 255) : 128,
+      input.aim ? clamp(Math.round(input.aim.y) + 128, 0, 255) : 128
+    ]),
+    decode(bytes) {
+      if (bytes.length !== 3) return null;
+      const [a = 0, x = 128, y = 128] = bytes;
+      return {
+        n: a & 127,
+        aim: a >= 128 ? { x: (x - 128) / 2, y: y - 128 } : null
+      };
+    }
+  }
+};
+var player3 = (thinkEvery, margin, noise, daring) => ({
+  thinkEvery,
+  steer(world, seat, { rng }) {
+    const used = world.used[seat] ?? 0;
+    const n = used + 1 & 127;
+    const serving = world.serving >= 0 && world.server === seat;
+    const coming = world.hitter === 1 - seat;
+    if (!(serving && world.serving > 20) && !coming) return { n: used, aim: null };
+    const them = world.players[1 - seat] ?? home(1 - seat);
+    const from = serving ? world.ball : meetingPoint(world, seat) ?? world.players[seat] ?? home(seat);
+    const wide = rng.next() < daring;
+    const side = them.x > WIDTH5 / 2 ? -1 : 1;
+    const x = wide ? side > 0 ? COURT.right - margin : COURT.left + margin : WIDTH5 / 2 + (rng.next() - 0.5) * (COURT.right - COURT.left - 2 * margin);
+    const short = rng.next() < daring * 0.3;
+    const depth = short ? 14 : 36 - margin;
+    const to = {
+      x: x + (rng.next() + rng.next() - 1) * noise,
+      y: NET_Y + forward2(seat) * (depth + (rng.next() + rng.next() - 1) * noise)
+    };
+    return { n, aim: swipeFor(from, seat, to) };
+  }
+});
+var bots3 = {
+  easy: player3(8, 6, 7, 0.3),
+  medium: player3(6, 5, 3, 0.45),
+  hard: player3(4, 3.5, 1.5, 0.75)
+};
+
+// packages/games/tennis/manifest.ts
+var manifest77 = defineManifest({
+  id: "tennis",
+  version: 1,
+  category: "sports",
+  kind: "match",
+  players: { min: 2, max: 2, default: 2 },
+  modes: ["solo-bots", "hotseat", "online-private", "online-public", "quick-match"],
+  bots: { supported: true, difficulties: ["easy", "medium", "hard"], canFillSeats: true },
+  timers: [{ kind: "none" }],
+  options: [
+    {
+      key: "games",
+      label: "gamesOption",
+      values: [
+        { value: 2, label: "games2" },
+        { value: 3, label: "games3" },
+        { value: 4, label: "games4" }
+      ]
+    }
+  ],
+  rated: false,
+  hiddenInformation: false,
+  orientation: "portrait",
+  controls: ["swipe", "mouse", "keyboard"],
+  renderer: "canvas",
+  estimatedMinutes: [2, 6],
+  leaderboards: [],
+  achievements: [
+    { id: "champion", icon: "crown", metric: "wins", tiers: [1, 25, 100] },
+    { id: "regular", icon: "repeat", metric: "played", tiers: [10, 50, 200] }
+  ],
+  // The person's swipes at every tick, replayed with the same bots.
+  scoreValidation: { kind: "replay" },
+  tags: ["sports", "reflexes", "two-player", "multiplayer"]
 });
 
 // packages/games/trivia/content/bg.json
@@ -33747,7 +34119,7 @@ var CATEGORIES3 = [
   "food"
 ];
 var TOPICS = ["mixed", ...CATEGORIES3];
-var configFrom33 = (raw) => {
+var configFrom34 = (raw) => {
   const r = raw;
   return {
     pack: PACKS9.find((p) => p === r?.pack) ?? "en",
@@ -33768,7 +34140,7 @@ function pointsFor5(level, ms) {
   return base / 2 + Math.round(base / 2 * left);
 }
 function initialState38(raw, seed) {
-  const { pack, topic } = configFrom33(raw);
+  const { pack, topic } = configFrom34(raw);
   const rng = Rng.fromSeed(`trivia:${pack}:${topic}:${seed}`);
   const bank = BANK3[pack];
   const picks = [];
@@ -33820,7 +34192,7 @@ function apply16(s, action) {
 function result38(s) {
   return s.over ? { completed: true, score: s.score } : null;
 }
-var engine77 = {
+var engine78 = {
   initialState: initialState38,
   apply: apply16,
   progress: (s) => s.picks.length === 0 ? 1 : s.index / s.picks.length,
@@ -33834,7 +34206,7 @@ var engine77 = {
 };
 
 // packages/games/trivia/manifest.ts
-var manifest77 = defineManifest({
+var manifest78 = defineManifest({
   id: "trivia",
   version: 1,
   category: "party",
@@ -33914,7 +34286,7 @@ var LINES = [
   [0, 4, 8],
   [2, 4, 6]
 ];
-var configFrom34 = (raw) => ({
+var configFrom35 = (raw) => ({
   mode: raw?.mode === "classic" ? "classic" : "ultimate"
 });
 function lineOf(marks, seat) {
@@ -33931,9 +34303,9 @@ function movesFor6(state) {
     (b) => smallBoard(state.cells, b).flatMap((v, c) => v === EMPTY9 ? [b * 9 + c] : [])
   );
 }
-var engine78 = {
+var engine79 = {
   initialState(config) {
-    const { mode } = configFrom34(config);
+    const { mode } = configFrom35(config);
     return {
       mode,
       cells: Array.from({ length: mode === "classic" ? 9 : 81 }, () => EMPTY9),
@@ -33988,7 +34360,7 @@ var engine78 = {
 };
 
 // packages/games/ultimate-ttt/manifest.ts
-var manifest78 = defineManifest({
+var manifest79 = defineManifest({
   id: "ultimate-ttt",
   version: 1,
   category: "strategy",
@@ -34149,7 +34521,7 @@ function view23(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine79 = {
+var engine80 = {
   initialState: initialState39,
   legalActions: legalActions23,
   applyAction: applyAction23,
@@ -34159,7 +34531,7 @@ var engine79 = {
 };
 
 // packages/games/war/manifest.ts
-var manifest79 = defineManifest({
+var manifest80 = defineManifest({
   id: "war",
   version: 1,
   category: "cards",
@@ -34297,7 +34669,7 @@ function view24(s, seat) {
 function viewAction12(action, seat, viewer) {
   return "vote" in action && viewer !== seat ? null : action;
 }
-var engine80 = {
+var engine81 = {
   initialState: initialState40,
   legalActions: legalActions24,
   sideActions: sideActions2,
@@ -34309,7 +34681,7 @@ var engine80 = {
 };
 
 // packages/games/whos-the-spy/manifest.ts
-var manifest80 = defineManifest({
+var manifest81 = defineManifest({
   id: "whos-the-spy",
   version: 1,
   category: "party",
@@ -34351,7 +34723,7 @@ var manifest80 = defineManifest({
 
 // packages/games/word-builder/engine/index.ts
 var PACKS10 = ["en", "bg"];
-function configFrom35(raw) {
+function configFrom36(raw) {
   const r = raw;
   return { pack: PACKS10.find((p) => p === r?.pack) ?? "en" };
 }
@@ -34458,7 +34830,7 @@ function fullBag(pack) {
   return bag2;
 }
 function initialState41(raw, seats, seed) {
-  const config = configFrom35(raw);
+  const config = configFrom36(raw);
   const rng = Rng.fromSeed(`word-builder:${seed}`);
   const bag2 = rng.shuffle(fullBag(config.pack));
   const racks = Array.from({ length: seats }, () => bag2.splice(-RACK, RACK));
@@ -34681,7 +35053,7 @@ function view25(s, seat) {
 function viewAction13(action, seat, viewer) {
   return "exchange" in action && viewer !== seat ? { exchange: action.exchange.map(() => HIDDEN9) } : action;
 }
-var engine81 = {
+var engine82 = {
   initialState: initialState41,
   legalActions: legalActions25,
   accepts: accepts4,
@@ -34693,7 +35065,7 @@ var engine81 = {
 };
 
 // packages/games/word-builder/manifest.ts
-var manifest81 = defineManifest({
+var manifest82 = defineManifest({
   id: "word-builder",
   version: 1,
   category: "word",
@@ -34740,7 +35112,7 @@ var manifest81 = defineManifest({
 
 // packages/games/word-chain/engine/index.ts
 var PACKS11 = ["en", "bg"];
-function configFrom36(raw) {
+function configFrom37(raw) {
   const pack = raw?.pack;
   return { pack: PACKS11.find((p) => p === pack) ?? "en" };
 }
@@ -34758,7 +35130,7 @@ function lastLetter(pack, word) {
   return chars.at(-1) ?? "";
 }
 function initialState42(raw, seats, seed) {
-  const config = configFrom36(raw);
+  const config = configFrom37(raw);
   const rng = Rng.fromSeed(`word-chain:${seed}`);
   return {
     players: seats,
@@ -34829,7 +35201,7 @@ function result42(s) {
     outcome: rank2.map((r) => r === best ? top2 === 1 ? 1 : 0.5 : 0)
   };
 }
-var engine82 = {
+var engine83 = {
   initialState: initialState42,
   legalActions: legalActions26,
   accepts: accepts5,
@@ -34839,7 +35211,7 @@ var engine82 = {
 };
 
 // packages/games/word-chain/manifest.ts
-var manifest82 = defineManifest({
+var manifest83 = defineManifest({
   id: "word-chain",
   version: 1,
   category: "word",
@@ -35968,7 +36340,7 @@ function answerWord(pack, raw) {
   const word = wordOf(pack, raw);
   return word !== null && charsOf(word).length === LENGTH ? word : null;
 }
-var configFrom37 = (raw) => {
+var configFrom38 = (raw) => {
   const r = raw;
   const pack = PACKS12.find((p) => p === r?.pack) ?? "en";
   const d = r?.daily;
@@ -35994,7 +36366,7 @@ function marksFor(guess, answer) {
   return marks;
 }
 function initialState43(raw, seed) {
-  const config = configFrom37(raw);
+  const config = configFrom38(raw);
   const { pack } = config;
   const answer = config.daily?.word ?? Rng.fromSeed(`word-of-the-day:${pack}:${seed}`).pick(ANSWERS[pack]);
   return {
@@ -36032,7 +36404,7 @@ var scoreOf4 = (s) => s.won ? TRIES + 1 - s.guesses.length : 0;
 function result43(s) {
   return s.over ? { completed: s.won, score: scoreOf4(s) } : null;
 }
-var engine83 = {
+var engine84 = {
   initialState: initialState43,
   apply: apply17,
   progress: (s) => s.over ? 1 : s.guesses.length / TRIES,
@@ -36041,7 +36413,7 @@ var engine83 = {
 };
 
 // packages/games/word-of-the-day/manifest.ts
-var manifest83 = defineManifest({
+var manifest84 = defineManifest({
   id: "word-of-the-day",
   version: 1,
   category: "word",
@@ -36495,7 +36867,7 @@ var en_default9 = {
 // packages/games/word-search/engine/index.ts
 var PACKS13 = ["en", "bg"];
 var SIZES9 = [10, 8, 12];
-var configFrom38 = (raw) => {
+var configFrom39 = (raw) => {
   const r = raw;
   return {
     pack: PACKS13.find((p) => p === r?.pack) ?? "en",
@@ -36536,7 +36908,7 @@ function fit(grid, size, word, row2, col2, [dr, dc]) {
   return cells2;
 }
 function initialState44(raw, seed) {
-  const { pack, size } = configFrom38(raw);
+  const { pack, size } = configFrom39(raw);
   const rng = Rng.fromSeed(`word-search:${pack}:${String(size)}:${seed}`);
   const theme = rng.int(0, THEMES[pack].length - 1);
   const pool = rng.shuffle(
@@ -36598,7 +36970,7 @@ function apply18(s, raw) {
 function result44(s) {
   return isSolved3(s) ? { completed: true } : null;
 }
-var engine84 = {
+var engine85 = {
   initialState: initialState44,
   apply: apply18,
   progress: (s) => s.found.filter((f) => f !== null).length / Math.max(1, s.words.length),
@@ -36606,7 +36978,7 @@ var engine84 = {
 };
 
 // packages/games/word-search/manifest.ts
-var manifest84 = defineManifest({
+var manifest85 = defineManifest({
   id: "word-search",
   version: 1,
   category: "word",
@@ -36660,18 +37032,18 @@ var manifest84 = defineManifest({
 });
 
 // packages/games/worm-rush/engine/world.ts
-var TICKS_PER_SECOND8 = 30;
+var TICKS_PER_SECOND9 = 30;
 var SNAPSHOTS_PER_SECOND = 15;
-var TRAIL_EVERY = TICKS_PER_SECOND8 / SNAPSHOTS_PER_SECOND;
+var TRAIL_EVERY = TICKS_PER_SECOND9 / SNAPSHOTS_PER_SECOND;
 var ARENA_RADIUS = 3e3;
 var CAPACITY = 30;
 var POSITION_SCALE = 4;
 var START_MASS = 20;
 var BOOST_MIN_MASS = 15;
 var BOOST_MASS_PER_SECOND = 5;
-var BOOST_MASS_PER_TICK = BOOST_MASS_PER_SECOND / TICKS_PER_SECOND8;
-var SPEED_PER_TICK = 150 / TICKS_PER_SECOND8;
-var BOOST_SPEED_PER_TICK = 280 / TICKS_PER_SECOND8;
+var BOOST_MASS_PER_TICK = BOOST_MASS_PER_SECOND / TICKS_PER_SECOND9;
+var SPEED_PER_TICK = 150 / TICKS_PER_SECOND9;
+var BOOST_SPEED_PER_TICK = 280 / TICKS_PER_SECOND9;
 var NATURAL_ORBS = 1e3;
 var MAX_ORBS = 2500;
 var DROP_SHARE = 0.7;
@@ -36681,7 +37053,7 @@ var SUCTION = 6;
 var CELL_SIZE = 120;
 var wormLength = (mass) => 100 + 40 * Math.sqrt(mass);
 var wormRadius = (mass) => 8 + 2 * Math.sqrt(Math.sqrt(mass));
-var turnPerTick = (mass) => 3.8 / (1 + mass / 2e3) / TICKS_PER_SECOND8;
+var turnPerTick = (mass) => 3.8 / (1 + mass / 2e3) / TICKS_PER_SECOND9;
 var viewRadius = (mass) => 900 + 0.25 * wormLength(mass);
 var orbRadius = (value2) => Math.min(14, 3 + 2 * Math.sqrt(value2));
 var MAX_WORM_RADIUS = wormRadius(1e5);
@@ -36952,7 +37324,7 @@ function step3(world, inputs) {
   for (let i = 0; i < 3 && world.naturalOrbs < NATURAL_ORBS && world.orbs.size < MAX_ORBS; i++) {
     addNaturalOrb(world, rng);
   }
-  world.knockouts = world.knockouts.filter((k) => k.tick > world.tick - TICKS_PER_SECOND8);
+  world.knockouts = world.knockouts.filter((k) => k.tick > world.tick - TICKS_PER_SECOND9);
   world.rng = rng.state;
   return events;
 }
@@ -37051,7 +37423,7 @@ function knockOut(world, worm, by) {
 function lifeResult(world, worm) {
   return {
     score: worm.best,
-    timeMs: Math.round((world.tick - worm.bornTick) * 1e3 / TICKS_PER_SECOND8),
+    timeMs: Math.round((world.tick - worm.bornTick) * 1e3 / TICKS_PER_SECOND9),
     completed: true
   };
 }
@@ -37211,7 +37583,7 @@ var arenaHost = {
     // Bots wear the free looks; which one follows from their number.
     look: (n * 5 + difficulty.length) % 4
   }),
-  botRespawnTicks: 3 * TICKS_PER_SECOND8
+  botRespawnTicks: 3 * TICKS_PER_SECOND9
 };
 
 // packages/games/worm-rush/engine/bots.ts
@@ -37296,15 +37668,15 @@ function bot(style) {
     }
   };
 }
-var bots3 = {
+var bots4 = {
   easy: bot(STYLES.easy),
   medium: bot(STYLES.medium),
   hard: bot(STYLES.hard)
 };
 
 // packages/games/worm-rush/engine/index.ts
-var engine85 = {
-  ticksPerSecond: TICKS_PER_SECOND8,
+var engine86 = {
+  ticksPerSecond: TICKS_PER_SECOND9,
   snapshotsPerSecond: SNAPSHOTS_PER_SECOND,
   capacity: CAPACITY,
   createWorld: (_config, seed) => createWorld2(seed),
@@ -37320,7 +37692,7 @@ var engine85 = {
 };
 
 // packages/games/worm-rush/manifest.ts
-var manifest85 = defineManifest({
+var manifest86 = defineManifest({
   id: "worm-rush",
   // Stored with every result; the arena server reports it with online lives.
   version: 1,
@@ -37428,15 +37800,16 @@ var GAMES = {
   "split-or-steal": { manifest: manifest74, engine: engine74 },
   "sudoku": { manifest: manifest75, engine: engine75 },
   "tap-frenzy": { manifest: manifest76, engine: engine76 },
-  "trivia": { manifest: manifest77, engine: engine77 },
-  "ultimate-ttt": { manifest: manifest78, engine: engine78 },
-  "war": { manifest: manifest79, engine: engine79 },
-  "whos-the-spy": { manifest: manifest80, engine: engine80 },
-  "word-builder": { manifest: manifest81, engine: engine81 },
-  "word-chain": { manifest: manifest82, engine: engine82 },
-  "word-of-the-day": { manifest: manifest83, engine: engine83 },
-  "word-search": { manifest: manifest84, engine: engine84 },
-  "worm-rush": { manifest: manifest85, engine: engine85, bots: bots3, host: arenaHost }
+  "tennis": { manifest: manifest77, engine: engine77, bots: bots3 },
+  "trivia": { manifest: manifest78, engine: engine78 },
+  "ultimate-ttt": { manifest: manifest79, engine: engine79 },
+  "war": { manifest: manifest80, engine: engine80 },
+  "whos-the-spy": { manifest: manifest81, engine: engine81 },
+  "word-builder": { manifest: manifest82, engine: engine82 },
+  "word-chain": { manifest: manifest83, engine: engine83 },
+  "word-of-the-day": { manifest: manifest84, engine: engine84 },
+  "word-search": { manifest: manifest85, engine: engine85 },
+  "worm-rush": { manifest: manifest86, engine: engine86, bots: bots4, host: arenaHost }
 };
 export {
   ARENA_REPLAY_SECONDS,

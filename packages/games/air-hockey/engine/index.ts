@@ -1,4 +1,4 @@
-// Air Hockey rules (SPEC §20.5 #42): two mallets and a puck on a rink with a
+// Air Hockey rules (SPEC §20.5 #49): two mallets and a puck on a rink with a
 // goal at each end; first to the target score wins. A real-time match
 // (Phase 14) on the SDK's physics kit (ADR-0054): the puck glides and bounces
 // off the boards, and the mallets are heavy balls each player drives towards

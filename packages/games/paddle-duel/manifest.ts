@@ -1,6 +1,6 @@
 import { defineManifest } from "@kefche/game-sdk";
 
-// SPEC §20.5 #41: the classic paddle-and-ball duel for two, against a bot,
+// SPEC §20.4 #35: the classic paddle-and-ball duel for two, against a bot,
 // two on one device, or online. A real-time match (Phase 14): the page runs
 // it against a bot and records every tick for the server's replay; online
 // the arena server runs it (steps 14 to 16).

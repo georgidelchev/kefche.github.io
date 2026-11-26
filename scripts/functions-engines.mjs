@@ -359,6 +359,15 @@ if (process.argv.includes("--fixtures")) {
         };
       },
     },
+    // A swipe now and then, deep or short, to either side, against a medium bot, to 2 games.
+    tennis: {
+      config: { games: 2 },
+      seats: [null, "medium"],
+      next: (world, _seat, random, tick) => ({
+        n: Math.floor(tick / 20) % 128,
+        aim: { x: (random() - 0.5) * 22, y: -12 - random() * 22 },
+      }),
+    },
     // Follows the ball across, a little loosely, against a medium bot, to 5.
     "paddle-duel": {
       config: { points: 5 },
