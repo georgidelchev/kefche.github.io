@@ -379,6 +379,22 @@ if (process.argv.includes("--fixtures")) {
         aim: { x: (random() - 0.5) * 22, y: -12 - random() * 22 },
       }),
     },
+    // One against one with a medium bot, for 2 minutes: the person runs at
+    // the ball from below and taps a kick at the top goal now and then.
+    "mini-soccer": {
+      config: { minutes: 2 },
+      seats: [null, "medium"],
+      next: (world, _seat, random, tick) => {
+        const ball = world.physics.balls[0];
+        return {
+          target: { x: ball.x + (random() - 0.5) * 4, y: Math.min(97, ball.y + 4) },
+          dx: 0,
+          dy: 0,
+          kick: tick % 12 < 3,
+          aim: { x: 22 + random() * 16, y: 0 },
+        };
+      },
+    },
     // Follows the ball across, a little loosely, against a medium bot, to 5.
     "paddle-duel": {
       config: { points: 5 },

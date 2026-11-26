@@ -35,6 +35,7 @@
     "@kefche/game-ludo": "workspace:*",
     "@kefche/game-mafia": "workspace:*",
     "@kefche/game-memory-pairs": "workspace:*",
+    "@kefche/game-mini-soccer": "workspace:*",
     "@kefche/game-paddle-duel": "workspace:*",
     "@kefche/game-penalty-shootout": "workspace:*",
     "@kefche/game-rps-tournament": "workspace:*",
