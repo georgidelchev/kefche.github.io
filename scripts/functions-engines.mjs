@@ -418,6 +418,21 @@ if (process.argv.includes("--fixtures")) {
         bomb: Math.floor(tick / 90) & 255,
       }),
     },
+    // Against three medium bots: the person runs to a new spot every two
+    // thirds of a second and jumps now and then.
+    "floor-is-lava": {
+      config: undefined,
+      seats: [null, "medium", "medium", "medium"],
+      next: (_world, _seat, _random, tick) => ({
+        target: {
+          x: 27 + ((Math.floor(tick / 20) * 7) % 41) - 20,
+          y: 27 + ((Math.floor(tick / 20) * 13) % 41) - 20,
+        },
+        dx: 0,
+        dy: 0,
+        jump: Math.floor(tick / 50) & 255,
+      }),
+    },
     // One against one with a medium bot, for 2 minutes: the person runs at
     // the ball from below and taps a kick at the top goal now and then.
     "mini-soccer": {

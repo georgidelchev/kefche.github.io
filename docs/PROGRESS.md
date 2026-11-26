@@ -4002,6 +4002,18 @@ The owner answered "continue", so the recommended answers stand:
     - the server's replay fixture: a person against three medium bots (948 ticks). Deno 175/175.
   - **For the owner to review:** the Bulgarian name "Взривна арена".
 
+- [x] **Step 26, Floor Is Lava** (`packages/games/floor-is-lava`): 2 to 8 players on an 11 × 11 floor of tiles over lava, each for themselves, against bots, two on one device, or online; the last one standing wins.
+  - **Rules:** a tile wears while someone stands on it; worn through (two-thirds of a second in all) it cracks, and falls 1⅓ seconds later. From 15 seconds on, tiles crack by themselves too, more and more often. Players run where they point and bump each other; a jump (half a second, a little faster) carries over a gap about a tile wide, then two seconds before the next. Nothing underfoot and not in the air: a fall. After 2½ minutes those still standing share first; the rest are placed by how long they lasted. 30 ticks a second, deterministic.
+  - **Input:** where to run (or keys) and a jump count that each press raises, four bytes. Hold to run; a quick tap, a second finger, Space or Enter jumps.
+  - **Found while tuning:** at first every tile a player crossed cracked, so the floor was gone in 16 seconds: tiles now wear and only crack under someone who stays. The bots fell within seconds: a random term made them dither on a cracking tile, they stood still when no target looked good, and they mostly walked into holes (counted: 70 falls in 90). Their jump only came when the hole was right ahead at the moment they thought, though they'd cover a tile before thinking again; they now jump when a gap starts within that distance, check their way every half unit (corners included) for tiles that will be gone when they pass, keep to the larger stretch of floor, and always have somewhere to go.
+  - **Bots** head for the best solid tile in reach: solid tiles around it, a big stretch of floor, not crowded, along the way they're going, reachable without a gap (or with one when a jump is ready). Rounds last about 35 seconds with two, 24 with four and 16 with eight. Hard and medium bots differ little: for step 35.
+  - **Checked:**
+    - against three bots, signed in (8/8): the setup offers bots and one device, a held finger runs the player, falls announced ("Fell: Teo."), the match replayed by `submit-match` and counted, axe; two on a tablet each running the player on their side;
+    - online, two accounts on the local arena server (8/8): both seated, 30 snapshots a second, one player's moves reaching the other (the test first waited too long: standing still for two seconds is a fall), the same results for both, each their own, replayed and recorded once for both accounts, the result shown;
+    - every layout in both themes and Arabic (24/24) and the accessibility sweep (12/12);
+    - the server's replay fixture: a person against three medium bots (694 ticks). Deno 176/176.
+  - **For the owner to review:** the Bulgarian name "Подът е лава".
+
 ## Known issues
 
 - **Speed games on a real phone (Phase 13):** timing was measured in desktop Chrome with the CPU slowed up to six times, not on a phone, whose touch screen and display add their own delay. Play Reaction Flash and Tap Frenzy on a real mid-range phone once they're live.
