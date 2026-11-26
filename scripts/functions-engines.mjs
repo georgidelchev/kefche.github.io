@@ -369,6 +369,20 @@ if (process.argv.includes("--fixtures")) {
         };
       },
     },
+    // Versus a medium bot, 3 waves: the person wanders the lower field,
+    // a new spot every second and a half (the ship fires by itself).
+    "asteroid-blaster": {
+      config: { mode: "versus", waves: 3 },
+      seats: [null, "medium"],
+      next: (_world, _seat, _random, tick) => ({
+        target: {
+          x: 30 + ((Math.floor(tick / 45) * 7919) % 31) - 15,
+          y: 60 + ((Math.floor(tick / 45) * 104729) % 21) - 10,
+        },
+        dx: 0,
+        dy: 0,
+      }),
+    },
     "air-hockey": {
       config: { points: 5 },
       seats: [null, "medium"],
@@ -1225,10 +1239,7 @@ if (process.argv.includes("--fixtures")) {
         ticks,
         expected: {
           placings: runner.placings(),
-          outcome: matchKit.matchOutcome(
-            runner.placings(),
-            matchKit.matchTeams(engine, seats.length),
-          ),
+          outcome: matchKit.matchOutcome(runner.placings(), runner.teams),
           ticks: runner.tick,
           state: hash(runner.world),
         },

@@ -61,7 +61,7 @@ export interface MatchSessionOptions<World, Input, Config, Snapshot> {
   bots: MatchBots<World, Input>;
   config: Config;
   /** A seat's team (seats on a team share a place); by default each seat is its own. */
-  teamOf?: (seat: number, seats: number) => number;
+  teamOf?: (seat: number, seats: number, config: Config) => number;
   /** After each new frame (sounds, the HUD). */
   onFrame?: () => void;
   /** At the end, with each seat's place and result. */
@@ -108,9 +108,9 @@ export function createMatchSession<World, Input, Config, Snapshot>(
     name: names[i] ?? "",
     bot: seat.kind === "bot" ? seat.difficulty : null,
     team: options.teamOf
-      ? options.teamOf(i, setup.length)
+      ? options.teamOf(i, setup.length, options.config)
       : options.engine.teamOf
-        ? options.engine.teamOf(i, setup.length)
+        ? options.engine.teamOf(i, setup.length, options.config)
         : i,
   }));
   const table = context.online?.table;

@@ -205,6 +205,9 @@ importers:
       '@kefche/game-associations':
         specifier: workspace:*
         version: link:../../packages/games/associations
+      '@kefche/game-asteroid-blaster':
+        specifier: workspace:*
+        version: link:../../packages/games/asteroid-blaster
       '@kefche/game-backgammon':
         specifier: workspace:*
         version: link:../../packages/games/backgammon
@@ -608,6 +611,31 @@ importers:
         version: 6.0.3
 
   packages/games/associations:
+    dependencies:
+      '@kefche/game-sdk':
+        specifier: workspace:*
+        version: link:../../game-sdk
+      react:
+        specifier: 19.3.1
+        version: 19.3.1
+      react-dom:
+        specifier: 19.3.1
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@kefche/config':
+        specifier: workspace:*
+        version: link:../../config
+      '@types/react':
+        specifier: 19.3.0
+        version: 19.3.0
+      '@types/react-dom':
+        specifier: 19.3.0
+        version: 19.3.0(@types/react@19.3.0)
+      typescript:
+        specifier: 6.0.3
+        version: 6.0.3
+
+  packages/games/asteroid-blaster:
     dependencies:
       '@kefche/game-sdk':
         specifier: workspace:*

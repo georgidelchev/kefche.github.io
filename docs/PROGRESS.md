@@ -3965,6 +3965,19 @@ The owner answered "continue", so the recommended answers stand:
     - the server's replay fixture: a person alone sweeping to and fro and stepping aside from bombs, 3 waves (lost after 1,170 ticks). Deno 172/172.
   - **For the owner to review:** the Bulgarian name "Космически защитници".
 
+- [x] **Step 23, Asteroid Blaster** (`packages/games/asteroid-blaster`): ships in a wrapping field of rocks that split when shot, 1 to 4 players together or against each other, with bots, two on one device, or online.
+  - **Sides from the options** (ADR-0056, amended): `teamOf` now gets the match's config, so "together" puts everyone on one side and "against each other" each on their own; `MatchRunner` keeps the sides (`runner.teams`) and every result (the page, the arena, the replay, the fixtures) uses them.
+  - **Rules:** large rocks split into two middling, those into two small, and small ones break up; a wave has one more rock than the last, a little faster. Ships fly where their person points and fire by themselves at the nearest rock in range, aiming where it will be, so steering is the game. A rock hitting a ship costs a life (the ship blinks, safe for 2½ seconds); a cleared wave brings one back. Together: shared lives (two plus one a ship), clear the waves (3, or 5 or 8) to win, everyone. Against each other: three lives each, rocks score for whoever breaks them (small ones most), and the most points when the waves are cleared or every ship is out wins. 30 ticks a second, deterministic.
+  - **Input:** where the ship should go (or keys), three bytes.
+  - **Found while tuning:** the first shots aimed where a rock was, so small fast rocks were missed for ever (matches of 13 minutes); with the aim leading them, shooting was so good that three waves took 40 seconds and nobody was ever hit, so the challenge moved to surviving: a shorter range, a slower reload, more and faster rocks, a gentler climb from wave to wave, and a life back for each wave cleared (without it 8 waves were out of reach).
+  - **Bots** look a second ahead for a rock that would come too close and slip out of its way at right angles; otherwise they keep a firing distance from the nearest rock. Together, three waves: easy 9 in 10, medium and hard 10 in 10 (about a minute); five waves: easy 8, medium 7, hard 10; eight waves: hard 3 in 10. Against each other, hard beat medium 7 times in 10.
+  - **Checked:**
+    - alone, signed in (7/7): the setup offers playing alone and on one device, hits and waves announced, the game replayed by `submit-match` and counted, axe; two on a tablet each flying the ship on their side;
+    - online, two accounts against each other on the local arena server (8/8): both seated, two ships, 30 snapshots a second, one player's ship reaching the other, the same results for both, each their own (0 and 1), replayed and recorded once for both accounts, the result shown;
+    - every layout in both themes and Arabic (24/24) and the accessibility sweep (12/12);
+    - the server's replay fixture: a person against a medium bot, against each other, 3 waves (991 ticks; separate results). Deno 173/173.
+  - **For the owner to review:** the Bulgarian name "Астероиден взрив".
+
 ## Known issues
 
 - **Speed games on a real phone (Phase 13):** timing was measured in desktop Chrome with the CPU slowed up to six times, not on a phone, whose touch screen and display add their own delay. Play Reaction Flash and Tap Frenzy on a real mid-range phone once they're live.

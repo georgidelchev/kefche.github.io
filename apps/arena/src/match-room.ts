@@ -24,7 +24,6 @@ import {
   MatchRunner,
   matchClientText,
   matchOutcome,
-  matchTeams,
   packActions,
   parseTableText,
   recordTick,
@@ -180,16 +179,16 @@ export class MatchRoom extends DurableObject<Env> {
 
   /** The match from the room: its seats (people and bots), options and seed. */
   private build(game: MatchGame, entry: TableEntry, match: string): Running {
+    const config = game.manifest.options?.length ? (entry.settings.options ?? {}) : undefined;
     const seats = Array.from({ length: entry.players }, (_, seat) => {
       const bot = entry.botSeats.includes(seat);
       const level = entry.settings.bots?.[String(seat)];
       return {
         name: "",
         bot: bot ? (BOT_LEVELS.find((l) => l === level) ?? "medium") : null,
-        team: game.engine.teamOf ? game.engine.teamOf(seat, entry.players) : seat,
+        team: game.engine.teamOf ? game.engine.teamOf(seat, entry.players, config) : seat,
       };
     });
-    const config = game.manifest.options?.length ? (entry.settings.options ?? {}) : undefined;
     const runner = new MatchRunner(game.engine, game.bots, config, seats, match);
     return {
       game,
@@ -265,8 +264,7 @@ export class MatchRoom extends DurableObject<Env> {
   private endText(): MatchServerText {
     const run = this.running;
     const placings = run ? run.runner.placings() : [];
-    const teams = run ? matchTeams(run.game.engine, placings.length) : [];
-    return { t: "end", placings, outcome: matchOutcome(placings, teams) };
+    return { t: "end", placings, outcome: matchOutcome(placings, run ? run.runner.teams : []) };
   }
 
   private finish(run: Running): void {

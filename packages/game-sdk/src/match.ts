@@ -45,16 +45,23 @@ export interface MatchEngine<World, Input, Config = undefined, Snapshot = unknow
    */
   snapshot(world: World): Snapshot;
   readonly inputCodec: InputCodec<Input>;
-  /** A team game's sides (seats on a side share their result); without it each seat plays for itself. */
-  teamOf?(seat: number, seats: number): number;
+  /**
+   * A team game's sides (seats on a side share their result), which may
+   * depend on the match's options (a co-op or versus option); without it
+   * each seat plays for itself.
+   */
+  teamOf?(seat: number, seats: number, config: Config): number;
 }
 
-/** Each seat's team for an engine with `count` seats. */
-export function matchTeams(
-  engine: { teamOf?(seat: number, seats: number): number },
+/** Each seat's team for an engine with `count` seats and this config. */
+export function matchTeams<Config>(
+  engine: { teamOf?(seat: number, seats: number, config: Config): number },
   count: number,
+  config: Config,
 ): number[] {
-  return Array.from({ length: count }, (_, i) => (engine.teamOf ? engine.teamOf(i, count) : i));
+  return Array.from({ length: count }, (_, i) =>
+    engine.teamOf ? engine.teamOf(i, count, config) : i,
+  );
 }
 
 /** A match bot: like an arena's, it thinks every few ticks (its reaction time) inside the world. */
@@ -87,6 +94,8 @@ export class MatchRunner<World, Input, Config> {
   private readonly rng: Rng;
   private readonly botInputs: (Input | undefined)[];
   private ticks = 0;
+  /** Each seat's side, from the engine and the config. */
+  readonly teams: readonly number[];
 
   constructor(
     private readonly engine: MatchEngine<World, Input, Config>,
@@ -96,6 +105,7 @@ export class MatchRunner<World, Input, Config> {
     seed: string,
   ) {
     this.world = engine.createWorld(config, seats, seed);
+    this.teams = matchTeams(engine, seats.length, config);
     this.rng = Rng.fromSeed(`${seed}:match-bots`);
     this.botInputs = seats.map(() => undefined);
   }
@@ -183,5 +193,5 @@ export function replayMatch<World, Input, Config>(
   }
   if (!runner.over) return null;
   const placings = runner.placings();
-  return { runner, placings, outcome: matchOutcome(placings, matchTeams(engine, seats.length)) };
+  return { runner, placings, outcome: matchOutcome(placings, runner.teams) };
 }
