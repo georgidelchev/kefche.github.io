@@ -1,0 +1,87 @@
+{
+  "name": "塔防合作",
+  "tagline": "一起在路边建塔，在每一波敌人通过之前挡住它们。",
+  "description": "免费玩塔防合作：1 到 4 名玩家在同一张地图上建塔，抵御随队伍壮大的敌潮，可与机器人、同屏或在线。",
+  "about": [
+    "Tower Defense Co-op is one map held together. Creeps walk a path from one edge to another in waves, and every one that gets through costs the team lives. Clear every wave and you all win; lose all twenty lives and you all lose.",
+    "Each player has their own coins and builds their own towers on the grass beside the path: an arrow tower, quick and aimed at one creep at a time; a cannon, slow but hitting a group; and a frost tower, which slows every creep round it. Towers go up two levels, and you can sell your own. Every creep stopped pays every player, so nobody needs to fight over the kills.",
+    "One to four play, with bots as teammates, two on one device, or online, on two maps (Meadow and Canyon), for 6 waves or 10. Waves grow with the players: more people bring more coins, and the creeps get tougher to match."
+  ],
+  "howToPlay": [
+    "Tap a square of grass to choose it, then build an arrow tower, a cannon or a frost tower there, if you have the coins.",
+    "Choose one of your towers to upgrade it or sell it.",
+    "Creeps walk the path in waves; each one that gets through costs lives, and the team has 20.",
+    "Every creep stopped pays everyone, and each wave cleared pays a bonus.",
+    "Clear every wave to win together."
+  ],
+  "controls": [
+    "Phones and tablets: tap a square, then the buttons below the map. Two on one device: switch who is building with the names above the buttons.",
+    "Mouse: click a square, then the buttons.",
+    "Keyboard: focus the map and choose a square with the arrows; 1, 2 and 3 build, U upgrades, S sells."
+  ],
+  "tips": [
+    "Build where the path bends: a tower there reaches it twice.",
+    "Arrow towers are cheap and quick; start with a few.",
+    "A frost tower before your cannons keeps creeps in their blast.",
+    "Spread out with your teammates so every stretch of the path is covered.",
+    "Upgrading a well-placed tower often beats building a new one."
+  ],
+  "faq": [
+    {
+      "question": "Is Tower Defense Co-op free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "Do we share coins?",
+      "answer": "No, each player has their own, but every creep stopped pays everyone the same, so it doesn't matter whose tower stopped it."
+    },
+    {
+      "question": "Does it get harder with more players?",
+      "answer": "Yes. Each extra player brings more coins, so the waves have more creeps and tougher ones to match."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "With bots or on one device, yes, with the player's pause button. Online the game goes on."
+    }
+  ],
+  "ui": {
+    "mapLabel": "塔防地图。第 {wave}/{waves} 波，剩余 {lives} 条命，{coins} 金币。方向键选择格子；1、2、3 建造，U 升级，S 出售。",
+    "waveShown": "第 {wave}/{waves} 波",
+    "nextShown": "下一波 {seconds} 秒后",
+    "livesShown": "生命 {lives}",
+    "coinsShown": "金币 {coins}",
+    "towerArrow": "箭塔",
+    "towerCannon": "炮塔",
+    "towerFrost": "冰塔",
+    "buildButton": "{tower} · {cost}",
+    "upgradeButton": "升级 · {cost}",
+    "sellButton": "出售 · +{coins}",
+    "topLevel": "已满级",
+    "cellNone": "在地图上选择一个格子。",
+    "cellEmpty": "草地：可以在这里建塔。",
+    "cellPath": "道路：敌人从这里走过。",
+    "cellTower": "塔：{tower}，{level} 级，由 {owner} 建造。",
+    "cellLabel": "格子 {col}, {row}：{what}",
+    "whoBuilds": "谁在建造",
+    "waveSaid": "第 {wave}/{waves} 波。",
+    "leakSaid": "有敌人通过：剩余 {lives} 条命。",
+    "controlsHint": "点格子即可建造。按键：方向键选格子，1 2 3 建造，U 升级，S 出售。",
+    "mapOption": "地图",
+    "mapMeadow": "草地",
+    "mapCanyon": "峡谷",
+    "wavesOption": "波数",
+    "waves6": "6 波",
+    "waves10": "10 波"
+  },
+  "achievements": {
+    "champion": {
+      "name": "守住防线",
+      "description": "赢得 {count, plural, other {# 局塔防}}"
+    },
+    "regular": {
+      "name": "常客",
+      "description": "玩 {count, plural, other {# 局塔防}}"
+    }
+  },
+  "leaderboards": {}
+}

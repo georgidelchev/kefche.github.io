@@ -1,0 +1,87 @@
+{
+  "name": "Defesa de Torres Coop",
+  "tagline": "Construam torres juntos ao lado do caminho e travem cada onda antes que passe.",
+  "description": "Jogue grátis: de 1 a 4 jogadores constroem torres num mapa comum contra ondas que crescem com a equipa, com bots, num dispositivo ou online.",
+  "about": [
+    "Tower Defense Co-op is one map held together. Creeps walk a path from one edge to another in waves, and every one that gets through costs the team lives. Clear every wave and you all win; lose all twenty lives and you all lose.",
+    "Each player has their own coins and builds their own towers on the grass beside the path: an arrow tower, quick and aimed at one creep at a time; a cannon, slow but hitting a group; and a frost tower, which slows every creep round it. Towers go up two levels, and you can sell your own. Every creep stopped pays every player, so nobody needs to fight over the kills.",
+    "One to four play, with bots as teammates, two on one device, or online, on two maps (Meadow and Canyon), for 6 waves or 10. Waves grow with the players: more people bring more coins, and the creeps get tougher to match."
+  ],
+  "howToPlay": [
+    "Tap a square of grass to choose it, then build an arrow tower, a cannon or a frost tower there, if you have the coins.",
+    "Choose one of your towers to upgrade it or sell it.",
+    "Creeps walk the path in waves; each one that gets through costs lives, and the team has 20.",
+    "Every creep stopped pays everyone, and each wave cleared pays a bonus.",
+    "Clear every wave to win together."
+  ],
+  "controls": [
+    "Phones and tablets: tap a square, then the buttons below the map. Two on one device: switch who is building with the names above the buttons.",
+    "Mouse: click a square, then the buttons.",
+    "Keyboard: focus the map and choose a square with the arrows; 1, 2 and 3 build, U upgrades, S sells."
+  ],
+  "tips": [
+    "Build where the path bends: a tower there reaches it twice.",
+    "Arrow towers are cheap and quick; start with a few.",
+    "A frost tower before your cannons keeps creeps in their blast.",
+    "Spread out with your teammates so every stretch of the path is covered.",
+    "Upgrading a well-placed tower often beats building a new one."
+  ],
+  "faq": [
+    {
+      "question": "Is Tower Defense Co-op free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "Do we share coins?",
+      "answer": "No, each player has their own, but every creep stopped pays everyone the same, so it doesn't matter whose tower stopped it."
+    },
+    {
+      "question": "Does it get harder with more players?",
+      "answer": "Yes. Each extra player brings more coins, so the waves have more creeps and tougher ones to match."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "With bots or on one device, yes, with the player's pause button. Online the game goes on."
+    }
+  ],
+  "ui": {
+    "mapLabel": "Mapa de Defesa de Torres. Onda {wave} de {waves}, {lives} vidas, {coins} moedas. As setas escolhem uma casa; 1, 2 e 3 constroem, U melhora, S vende.",
+    "waveShown": "Onda {wave}/{waves}",
+    "nextShown": "Próxima onda em {seconds} s",
+    "livesShown": "Vidas {lives}",
+    "coinsShown": "Moedas {coins}",
+    "towerArrow": "Flechas",
+    "towerCannon": "Canhão",
+    "towerFrost": "Gelo",
+    "buildButton": "{tower} · {cost}",
+    "upgradeButton": "Melhorar · {cost}",
+    "sellButton": "Vender · +{coins}",
+    "topLevel": "Nível máximo",
+    "cellNone": "Escolha uma casa no mapa.",
+    "cellEmpty": "Relva: construa uma torre aqui.",
+    "cellPath": "O caminho: os inimigos passam aqui.",
+    "cellTower": "Torre: {tower}, nível {level}, de {owner}.",
+    "cellLabel": "Casa {col}, {row}: {what}",
+    "whoBuilds": "Quem constrói",
+    "waveSaid": "Onda {wave} de {waves}.",
+    "leakSaid": "Um inimigo passou: restam {lives} vidas.",
+    "controlsHint": "Toque numa casa para construir. Teclas: setas escolhem a casa, 1 2 3 constroem, U melhora, S vende.",
+    "mapOption": "Mapa",
+    "mapMeadow": "Prado",
+    "mapCanyon": "Desfiladeiro",
+    "wavesOption": "Ondas",
+    "waves6": "6 ondas",
+    "waves10": "10 ondas"
+  },
+  "achievements": {
+    "champion": {
+      "name": "Aguentámos",
+      "description": "Vença {count, plural, one {# partida de Defesa de Torres} other {# partidas de Defesa de Torres}}"
+    },
+    "regular": {
+      "name": "Habitual",
+      "description": "Jogue {count, plural, one {# partida de Defesa de Torres} other {# partidas de Defesa de Torres}}"
+    }
+  },
+  "leaderboards": {}
+}

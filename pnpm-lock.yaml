@@ -313,6 +313,9 @@ importers:
       '@kefche/game-tennis':
         specifier: workspace:*
         version: link:../../packages/games/tennis
+      '@kefche/game-tower-defense':
+        specifier: workspace:*
+        version: link:../../packages/games/tower-defense
       '@kefche/game-war':
         specifier: workspace:*
         version: link:../../packages/games/war
@@ -2731,6 +2734,31 @@ importers:
         version: 6.0.3
 
   packages/games/tennis:
+    dependencies:
+      '@kefche/game-sdk':
+        specifier: workspace:*
+        version: link:../../game-sdk
+      react:
+        specifier: 19.3.1
+        version: 19.3.1
+      react-dom:
+        specifier: 19.3.1
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@kefche/config':
+        specifier: workspace:*
+        version: link:../../config
+      '@types/react':
+        specifier: 19.3.0
+        version: 19.3.0
+      '@types/react-dom':
+        specifier: 19.3.0
+        version: 19.3.0(@types/react@19.3.0)
+      typescript:
+        specifier: 6.0.3
+        version: 6.0.3
+
+  packages/games/tower-defense:
     dependencies:
       '@kefche/game-sdk':
         specifier: workspace:*

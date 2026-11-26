@@ -1,0 +1,87 @@
+{
+  "name": "Tower Defense Co-op",
+  "tagline": "Build towers together beside the path and stop every wave before it gets through.",
+  "description": "Play Tower Defense Co-op free in your browser: 1 to 4 players build towers on one map against waves that grow with the team, with bots, on one device or online.",
+  "about": [
+    "Tower Defense Co-op is one map held together. Creeps walk a path from one edge to another in waves, and every one that gets through costs the team lives. Clear every wave and you all win; lose all twenty lives and you all lose.",
+    "Each player has their own coins and builds their own towers on the grass beside the path: an arrow tower, quick and aimed at one creep at a time; a cannon, slow but hitting a group; and a frost tower, which slows every creep round it. Towers go up two levels, and you can sell your own. Every creep stopped pays every player, so nobody needs to fight over the kills.",
+    "One to four play, with bots as teammates, two on one device, or online, on two maps (Meadow and Canyon), for 6 waves or 10. Waves grow with the players: more people bring more coins, and the creeps get tougher to match."
+  ],
+  "howToPlay": [
+    "Tap a square of grass to choose it, then build an arrow tower, a cannon or a frost tower there, if you have the coins.",
+    "Choose one of your towers to upgrade it or sell it.",
+    "Creeps walk the path in waves; each one that gets through costs lives, and the team has 20.",
+    "Every creep stopped pays everyone, and each wave cleared pays a bonus.",
+    "Clear every wave to win together."
+  ],
+  "controls": [
+    "Phones and tablets: tap a square, then the buttons below the map. Two on one device: switch who is building with the names above the buttons.",
+    "Mouse: click a square, then the buttons.",
+    "Keyboard: focus the map and choose a square with the arrows; 1, 2 and 3 build, U upgrades, S sells."
+  ],
+  "tips": [
+    "Build where the path bends: a tower there reaches it twice.",
+    "Arrow towers are cheap and quick; start with a few.",
+    "A frost tower before your cannons keeps creeps in their blast.",
+    "Spread out with your teammates so every stretch of the path is covered.",
+    "Upgrading a well-placed tower often beats building a new one."
+  ],
+  "faq": [
+    {
+      "question": "Is Tower Defense Co-op free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "Do we share coins?",
+      "answer": "No, each player has their own, but every creep stopped pays everyone the same, so it doesn't matter whose tower stopped it."
+    },
+    {
+      "question": "Does it get harder with more players?",
+      "answer": "Yes. Each extra player brings more coins, so the waves have more creeps and tougher ones to match."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "With bots or on one device, yes, with the player's pause button. Online the game goes on."
+    }
+  ],
+  "ui": {
+    "mapLabel": "Tower Defense map. Wave {wave} of {waves}, {lives} lives left, {coins} coins. The arrows choose a square; 1, 2 and 3 build, U upgrades, S sells.",
+    "waveShown": "Wave {wave}/{waves}",
+    "nextShown": "Next wave in {seconds} s",
+    "livesShown": "Lives {lives}",
+    "coinsShown": "Coins {coins}",
+    "towerArrow": "Arrow",
+    "towerCannon": "Cannon",
+    "towerFrost": "Frost",
+    "buildButton": "{tower} · {cost}",
+    "upgradeButton": "Upgrade · {cost}",
+    "sellButton": "Sell · +{coins}",
+    "topLevel": "Top level",
+    "cellNone": "Choose a square on the map.",
+    "cellEmpty": "Grass: build a tower here.",
+    "cellPath": "The path: creeps walk here.",
+    "cellTower": "{tower} tower, level {level}, built by {owner}.",
+    "cellLabel": "Square {col}, {row}: {what}",
+    "whoBuilds": "Who is building",
+    "waveSaid": "Wave {wave} of {waves}.",
+    "leakSaid": "A creep got through: {lives} lives left.",
+    "controlsHint": "Tap a square to build there. Keys: the arrows choose a square, 1 2 3 build, U upgrades, S sells.",
+    "mapOption": "Map",
+    "mapMeadow": "Meadow",
+    "mapCanyon": "Canyon",
+    "wavesOption": "Waves",
+    "waves6": "6 waves",
+    "waves10": "10 waves"
+  },
+  "achievements": {
+    "champion": {
+      "name": "Holding the Line",
+      "description": "Win {count, plural, one {# game of Tower Defense} other {# games of Tower Defense}}"
+    },
+    "regular": {
+      "name": "Regular",
+      "description": "Play {count, plural, one {# game of Tower Defense} other {# games of Tower Defense}}"
+    }
+  },
+  "leaderboards": {}
+}

@@ -1,0 +1,87 @@
+{
+  "name": "टावर डिफ़ेंस को-ऑप",
+  "tagline": "रास्ते के किनारे मिलकर टावर बनाइए और हर लहर को पार होने से पहले रोकिए।",
+  "description": "मुफ़्त खेलें: 1 से 4 खिलाड़ी एक ही नक़्शे पर टावर बनाते हैं, टीम के साथ बढ़ती लहरों के ख़िलाफ़, बॉट्स के साथ, एक डिवाइस पर या ऑनलाइन।",
+  "about": [
+    "Tower Defense Co-op is one map held together. Creeps walk a path from one edge to another in waves, and every one that gets through costs the team lives. Clear every wave and you all win; lose all twenty lives and you all lose.",
+    "Each player has their own coins and builds their own towers on the grass beside the path: an arrow tower, quick and aimed at one creep at a time; a cannon, slow but hitting a group; and a frost tower, which slows every creep round it. Towers go up two levels, and you can sell your own. Every creep stopped pays every player, so nobody needs to fight over the kills.",
+    "One to four play, with bots as teammates, two on one device, or online, on two maps (Meadow and Canyon), for 6 waves or 10. Waves grow with the players: more people bring more coins, and the creeps get tougher to match."
+  ],
+  "howToPlay": [
+    "Tap a square of grass to choose it, then build an arrow tower, a cannon or a frost tower there, if you have the coins.",
+    "Choose one of your towers to upgrade it or sell it.",
+    "Creeps walk the path in waves; each one that gets through costs lives, and the team has 20.",
+    "Every creep stopped pays everyone, and each wave cleared pays a bonus.",
+    "Clear every wave to win together."
+  ],
+  "controls": [
+    "Phones and tablets: tap a square, then the buttons below the map. Two on one device: switch who is building with the names above the buttons.",
+    "Mouse: click a square, then the buttons.",
+    "Keyboard: focus the map and choose a square with the arrows; 1, 2 and 3 build, U upgrades, S sells."
+  ],
+  "tips": [
+    "Build where the path bends: a tower there reaches it twice.",
+    "Arrow towers are cheap and quick; start with a few.",
+    "A frost tower before your cannons keeps creeps in their blast.",
+    "Spread out with your teammates so every stretch of the path is covered.",
+    "Upgrading a well-placed tower often beats building a new one."
+  ],
+  "faq": [
+    {
+      "question": "Is Tower Defense Co-op free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "Do we share coins?",
+      "answer": "No, each player has their own, but every creep stopped pays everyone the same, so it doesn't matter whose tower stopped it."
+    },
+    {
+      "question": "Does it get harder with more players?",
+      "answer": "Yes. Each extra player brings more coins, so the waves have more creeps and tougher ones to match."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "With bots or on one device, yes, with the player's pause button. Online the game goes on."
+    }
+  ],
+  "ui": {
+    "mapLabel": "टावर डिफ़ेंस का नक़्शा। लहर {wave} में से {waves}, {lives} जानें बाकी, {coins} सिक्के। तीर खाना चुनते हैं; 1, 2 और 3 बनाते हैं, U अपग्रेड, S बेचें।",
+    "waveShown": "लहर {wave}/{waves}",
+    "nextShown": "अगली लहर {seconds} से. में",
+    "livesShown": "जानें {lives}",
+    "coinsShown": "सिक्के {coins}",
+    "towerArrow": "तीर",
+    "towerCannon": "तोप",
+    "towerFrost": "बर्फ़",
+    "buildButton": "{tower} · {cost}",
+    "upgradeButton": "अपग्रेड · {cost}",
+    "sellButton": "बेचें · +{coins}",
+    "topLevel": "सबसे ऊँचा स्तर",
+    "cellNone": "नक़्शे पर एक खाना चुनें।",
+    "cellEmpty": "घास: यहाँ टावर बनाएँ।",
+    "cellPath": "रास्ता: दुश्मन यहाँ से चलते हैं।",
+    "cellTower": "टावर: {tower}, स्तर {level}, {owner} का।",
+    "cellLabel": "खाना {col}, {row}: {what}",
+    "whoBuilds": "कौन बना रहा है",
+    "waveSaid": "लहर {wave} में से {waves}।",
+    "leakSaid": "एक दुश्मन निकल गया: {lives} जानें बाकी।",
+    "controlsHint": "बनाने के लिए खाने पर टैप करें। कुंजियाँ: तीर खाना चुनते हैं, 1 2 3 बनाते हैं, U अपग्रेड, S बेचें।",
+    "mapOption": "नक़्शा",
+    "mapMeadow": "घास का मैदान",
+    "mapCanyon": "घाटी",
+    "wavesOption": "लहरें",
+    "waves6": "6 लहरें",
+    "waves10": "10 लहरें"
+  },
+  "achievements": {
+    "champion": {
+      "name": "मोर्चा संभाला",
+      "description": "टावर डिफ़ेंस के {count, plural, one {# खेल} other {# खेल}} जीतें"
+    },
+    "regular": {
+      "name": "नियमित खिलाड़ी",
+      "description": "टावर डिफ़ेंस के {count, plural, one {# खेल} other {# खेल}} खेलें"
+    }
+  },
+  "leaderboards": {}
+}

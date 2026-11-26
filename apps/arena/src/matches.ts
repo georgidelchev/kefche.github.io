@@ -32,6 +32,8 @@ import { bots as tankBots, engine as tankEngine } from "@kefche/game-tank-battle
 import { manifest as tankManifest } from "@kefche/game-tank-battle/manifest";
 import { bots as tennisBots, engine as tennisEngine } from "@kefche/game-tennis/engine";
 import { manifest as tennisManifest } from "@kefche/game-tennis/manifest";
+import { bots as towerBots, engine as towerEngine } from "@kefche/game-tower-defense/engine";
+import { manifest as towerManifest } from "@kefche/game-tower-defense/manifest";
 
 export interface MatchGame {
   manifest: GameManifest;
@@ -66,4 +68,5 @@ export const MATCH_GAMES: Readonly<Record<string, MatchGame>> = {
   "space-defenders": matchGame(spaceManifest, spaceEngine, spaceBots),
   "tank-battle": matchGame(tankManifest, tankEngine, tankBots),
   tennis: matchGame(tennisManifest, tennisEngine, tennisBots),
+  "tower-defense": matchGame(towerManifest, towerEngine, towerBots),
 };

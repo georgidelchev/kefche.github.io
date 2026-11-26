@@ -407,6 +407,22 @@ if (process.argv.includes("--fixtures")) {
         aim: { x: (random() - 0.5) * 22, y: -12 - random() * 22 },
       }),
     },
+    // Six waves on the Meadow with a medium bot: every three seconds the
+    // person builds the next tower in turn on a square inside the first
+    // bend, or upgrades it once they're all built.
+    "tower-defense": {
+      config: { map: "meadow", waves: 6 },
+      seats: [null, "medium"],
+      next: (_world, _seat, _random, tick) => {
+        const k = Math.floor(tick / 90);
+        const cells = [23, 24, 25, 26, 33, 34, 35, 36];
+        return {
+          cell: cells[k % cells.length],
+          act: k < cells.length ? 1 + (k % 3) : 4,
+          n: k & 255,
+        };
+      },
+    },
     // Against three medium bots: the person steers a new way every second and
     // boosts every so often.
     "bumper-cars": {
