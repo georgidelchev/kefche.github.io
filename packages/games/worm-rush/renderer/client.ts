@@ -16,13 +16,7 @@ import {
   type ArenaStatus,
 } from "@kefche/game-sdk/browser";
 
-import {
-  POSITION_SCALE,
-  ARENA_RADIUS,
-  TICKS_PER_SECOND,
-  type Input,
-  type Snapshot,
-} from "../engine";
+import { ARENA_RADIUS, TICKS_PER_SECOND, type Input, type Snapshot } from "../engine";
 import { buildFrame, headOf, headPrediction } from "./frame";
 import { createArenaScene, type ArenaScene } from "./scene";
 
@@ -209,8 +203,8 @@ export async function createWormClient(options: WormClientOptions): Promise<Worm
           : null,
       feed: feed.slice(-FEED_MAX),
       map: {
-        x: me.x / POSITION_SCALE / ARENA_RADIUS,
-        y: me.y / POSITION_SCALE / ARENA_RADIUS,
+        x: me.x / ARENA_RADIUS,
+        y: me.y / ARENA_RADIUS,
       },
       out,
       earned,

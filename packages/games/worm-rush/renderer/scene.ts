@@ -13,7 +13,7 @@ import { Application, Container, Graphics, Sprite, Texture, TilingSprite } from 
 
 import { MAX_DPR } from "@kefche/game-sdk/browser";
 
-import { ARENA_RADIUS, ORB_HUES, POSITION_SCALE, orbRadius } from "../engine";
+import { ARENA_RADIUS, ORB_HUES, orbRadius } from "../engine";
 import { cameraZoom, type Frame } from "./frame";
 import { segmentTint, skinOf } from "./skins";
 
@@ -240,8 +240,8 @@ export async function createArenaScene(
         seen.add(orb.id);
         const born = orbBorn.get(orb.id) ?? now;
         if (!orbBorn.has(orb.id)) orbBorn.set(orb.id, now);
-        const x = orb.x / POSITION_SCALE;
-        const y = orb.y / POSITION_SCALE;
+        const x = orb.x;
+        const y = orb.y;
         if (!onScreen(x, y)) continue;
         const grow = motion ? Math.min(1, (now - born) / 250) : 1;
         const pulse = motion ? 1 + 0.12 * Math.sin(now / 280 + orb.id) : 1;

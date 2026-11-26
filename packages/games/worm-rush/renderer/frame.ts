@@ -1,15 +1,14 @@
 // What to draw this frame, from the snapshots (no PixiJS here, so it's
 // testable). Everyone else is drawn between the two snapshots around 100 ms
 // ago; the player's own worm is drawn where prediction has it now, on the
-// latest snapshot's body. Positions here are world units (the engine keeps
-// quarter units).
+// latest snapshot's body. Positions are world units, as the engine keeps and
+// the wire carries them (to a quarter unit).
 
 import { byteToAngle } from "@kefche/game-sdk";
 import { lerp, lerpAngle, type Bracket, type PredictionModel } from "@kefche/game-sdk/browser";
 
 import {
   moveHead,
-  POSITION_SCALE,
   START_MASS,
   viewRadius,
   wormLength,
@@ -40,7 +39,7 @@ export interface Frame {
   /** The player's mass (for the zoom), or the start mass while out of play. */
   mass: number;
   worms: FrameWorm[];
-  /** In quarter units, as sent. */
+  /** As sent (world units, to a quarter unit). */
   orbs: SnapshotOrb[];
 }
 
@@ -71,7 +70,7 @@ export function headOf(snapshot: Snapshot, self: number): Head | null {
 export const segmentSpacing = (radius: number): number => radius * 0.5;
 
 /**
- * Walks the path `points` (quarter units, head first) and writes a point every
+ * Walks the path `points` (world units, head first) and writes a point every
  * `spacing` world units into `out`, ending exactly `length` from the head (or
  * at the path's end). Even spacing keeps patterns steady whatever the speed.
  */
@@ -82,14 +81,14 @@ export function resampleBody(
   out: number[],
 ): void {
   out.length = 0;
-  let px = (points[0] ?? 0) / POSITION_SCALE;
-  let py = (points[1] ?? 0) / POSITION_SCALE;
+  let px = points[0] ?? 0;
+  let py = points[1] ?? 0;
   out.push(px, py);
   let travelled = 0;
   let next = spacing;
   for (let i = 2; i + 1 < points.length; i += 2) {
-    const x = (points[i] ?? 0) / POSITION_SCALE;
-    const y = (points[i + 1] ?? 0) / POSITION_SCALE;
+    const x = points[i] ?? 0;
+    const y = points[i + 1] ?? 0;
     const piece = Math.hypot(x - px, y - py);
     if (piece === 0) continue;
     const end = Math.min(travelled + piece, length);
@@ -179,13 +178,13 @@ export function buildFrame(
   }
   // The player's own worm on top.
   const mine = latest.self.alive ? latest.worms.find((w) => w.id === self) : undefined;
-  let x = latest.self.x / POSITION_SCALE;
-  let y = latest.self.y / POSITION_SCALE;
+  let x = latest.self.x;
+  let y = latest.self.y;
   if (mine) {
     const head = predicted ?? headFrom(mine);
     worms.push(frameWorm(self, names, head, [mine.x, mine.y, ...mine.trail], mine.boosting, true));
-    x = head.x / POSITION_SCALE;
-    y = head.y / POSITION_SCALE;
+    x = head.x;
+    y = head.y;
   }
   return { x, y, mass: mine ? mine.mass : START_MASS, worms, orbs: to.orbs };
 }
