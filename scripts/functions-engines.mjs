@@ -423,6 +423,16 @@ if (process.argv.includes("--fixtures")) {
         };
       },
     },
+    // Alone, 3 levels: the person hops forward three times, then right, left
+    // and back, over and over (lives run out on the road).
+    "river-cross": {
+      config: { levels: 3 },
+      seats: [null],
+      next: (_world, _seat, _random, tick) => ({
+        n: Math.floor(tick / 8) % 64,
+        dir: [0, 0, 0, 1, 3, 2][Math.floor(tick / 8) % 6] ?? 0,
+      }),
+    },
     // Alone, 3 waves: the ship sweeps to and fro across the bottom, and steps
     // aside from a bomb about to land on it.
     "space-defenders": {

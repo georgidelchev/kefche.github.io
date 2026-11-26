@@ -1,0 +1,70 @@
+{
+  "name": "リバークロス",
+  "tagline": "車の間を跳び、丸太に乗って向こう岸の入り江へ。",
+  "description": "ブラウザで無料のリバークロス。車が行き交う道を跳び越え、流れる丸太で川を渡って向こう岸の入り江へ。ひとりでも、友達やボットと一緒でも。",
+  "about": [
+    "River Cross is a road and a river between you and home. Hop lane by lane across the traffic, rest on the bank in the middle, then cross the river on the drifting logs: stand on a log and it carries you along; fall in the water, get caught by a car, or ride a log off the edge, and it costs a life.",
+    "On the far bank are five bays. Land in an empty one to fill it and start again from the near bank; landing anywhere else on that bank costs a life too. Fill all five to clear the level: the next one moves faster, with shorter logs and more cars. Clear three levels to win, or five or eight if you choose.",
+    "Play alone or with up to three more, sharing the lives (three, plus one for each extra player): with bots, two on one device, or online. Every bay anyone fills counts for all of you."
+  ],
+  "howToPlay": [
+    "Tap to hop forward; swipe to hop left, right or back. Each press of an arrow key is a hop.",
+    "On the road, hop between the cars. In the river, hop from log to log: the water costs a life.",
+    "A log carries you along; don't ride it off the edge.",
+    "Land in an empty bay on the far bank to fill it, then start again from the near bank.",
+    "Fill all five bays to clear the level. Clear the last level to win."
+  ],
+  "controls": [
+    "Phones and tablets: tap to hop forward, swipe to hop any way. Two on one device: each taps and swipes in the half of the screen on their side.",
+    "Mouse: click to hop forward, drag and let go to hop that way.",
+    "Keyboard: the arrows or WASD, a hop for each press. Two on one device: WASD for one hopper, the arrows for the other."
+  ],
+  "tips": [
+    "Wait for a gap, then hop: one lane at a time.",
+    "On the river, watch where the log is taking you, not just where you are.",
+    "If a log is carrying you away from the bay you want, hop down to a log going the other way.",
+    "Rest on the middle bank before the river.",
+    "Together, aim for different bays."
+  ],
+  "faq": [
+    {
+      "question": "Is River Cross free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "Why did I lose a life on the far bank?",
+      "answer": "Only the five bays are safe there, and only while empty. Landing beside them, or in a bay already filled, costs a life."
+    },
+    {
+      "question": "Can friends play?",
+      "answer": "Yes, up to four together, sharing the lives and filling the bays for all. On one device two can play; online, open a room. Bots can join too."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+    }
+  ],
+  "ui": {
+    "riverLabel": "リバークロス。レベル {level}/{levels}、残り {lives}、スコア {score}。",
+    "levelShown": "レベル {level}/{levels}",
+    "livesShown": "残り {lives}",
+    "levelSaid": "レベル {level}/{levels}。",
+    "livesSaid": "ミス。残り {lives}。",
+    "controlsHint": "タップで前へ、スワイプで好きな方向へジャンプ。キー:矢印かWASD、1回押すごとに1回。",
+    "levelsOption": "レベル数",
+    "levels3": "3レベル",
+    "levels5": "5レベル",
+    "levels8": "8レベル"
+  },
+  "achievements": {
+    "crosser": {
+      "name": "無事に到着",
+      "description": "全レベルを{count, plural, other {#回}}クリア"
+    },
+    "regular": {
+      "name": "常連",
+      "description": "リバークロスを{count, plural, other {#回}}遊ぶ"
+    }
+  },
+  "leaderboards": {}
+}

@@ -40,6 +40,7 @@
     "@kefche/game-mini-soccer": "workspace:*",
     "@kefche/game-paddle-duel": "workspace:*",
     "@kefche/game-penalty-shootout": "workspace:*",
+    "@kefche/game-river-cross": "workspace:*",
     "@kefche/game-rps-tournament": "workspace:*",
     "@kefche/game-santase": "workspace:*",
     "@kefche/game-sdk": "workspace:*",

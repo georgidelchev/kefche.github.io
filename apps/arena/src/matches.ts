@@ -13,6 +13,8 @@ import { bots as soccerBots, engine as soccerEngine } from "@kefche/game-mini-so
 import { manifest as soccerManifest } from "@kefche/game-mini-soccer/manifest";
 import { bots as paddleBots, engine as paddleEngine } from "@kefche/game-paddle-duel/engine";
 import { manifest as paddleManifest } from "@kefche/game-paddle-duel/manifest";
+import { bots as riverBots, engine as riverEngine } from "@kefche/game-river-cross/engine";
+import { manifest as riverManifest } from "@kefche/game-river-cross/manifest";
 import type { GameManifest, MatchBots, MatchEngine } from "@kefche/game-sdk";
 import { bots as spaceBots, engine as spaceEngine } from "@kefche/game-space-defenders/engine";
 import { manifest as spaceManifest } from "@kefche/game-space-defenders/manifest";
@@ -43,6 +45,7 @@ export const MATCH_GAMES: Readonly<Record<string, MatchGame>> = {
   "brick-breaker": matchGame(brickManifest, brickEngine, brickBots),
   "mini-soccer": matchGame(soccerManifest, soccerEngine, soccerBots),
   "paddle-duel": matchGame(paddleManifest, paddleEngine, paddleBots),
+  "river-cross": matchGame(riverManifest, riverEngine, riverBots),
   "space-defenders": matchGame(spaceManifest, spaceEngine, spaceBots),
   tennis: matchGame(tennisManifest, tennisEngine, tennisBots),
 };

@@ -149,13 +149,13 @@ function botsWanted(people, minimum, capacity) {
 
 // packages/game-sdk/src/arena-host.ts
 var ArenaHost = class {
-  constructor(engine92, bots10, options) {
-    this.engine = engine92;
-    this.bots = bots10;
+  constructor(engine93, bots11, options) {
+    this.engine = engine93;
+    this.bots = bots11;
     this.options = options;
-    this.world = engine92.createWorld(options.config, options.seed);
+    this.world = engine93.createWorld(options.config, options.seed);
     this.rng = Rng.fromSeed(`${options.seed}:bots`);
-    this.snapshotEvery = Math.max(1, Math.round(engine92.ticksPerSecond / engine92.snapshotsPerSecond));
+    this.snapshotEvery = Math.max(1, Math.round(engine93.ticksPerSecond / engine93.snapshotsPerSecond));
     this.balance();
   }
   engine;
@@ -712,13 +712,13 @@ function lexiconOf(lang, name) {
 }
 
 // packages/game-sdk/src/manifest.ts
-var defineManifest = (manifest92) => manifest92;
+var defineManifest = (manifest93) => manifest93;
 
 // packages/game-sdk/src/match.ts
-function matchTeams(engine92, count3, config) {
+function matchTeams(engine93, count3, config) {
   return Array.from(
     { length: count3 },
-    (_, i) => engine92.teamOf ? engine92.teamOf(i, count3, config) : i
+    (_, i) => engine93.teamOf ? engine93.teamOf(i, count3, config) : i
   );
 }
 function matchOutcome(placings, teams) {
@@ -726,12 +726,12 @@ function matchOutcome(placings, teams) {
   return placings.map((p) => p !== 1 ? 0 : firsts === 1 ? 1 : 0.5);
 }
 var MatchRunner = class {
-  constructor(engine92, bots10, config, seats, seed) {
-    this.engine = engine92;
-    this.bots = bots10;
+  constructor(engine93, bots11, config, seats, seed) {
+    this.engine = engine93;
+    this.bots = bots11;
     this.seats = seats;
-    this.world = engine92.createWorld(config, seats, seed);
-    this.teams = matchTeams(engine92, seats.length, config);
+    this.world = engine93.createWorld(config, seats, seed);
+    this.teams = matchTeams(engine93, seats.length, config);
     this.rng = Rng.fromSeed(`${seed}:match-bots`);
     this.botInputs = seats.map(() => void 0);
   }
@@ -769,8 +769,8 @@ var MatchRunner = class {
     return this.engine.placings(this.world);
   }
 };
-function replayMatch(engine92, bots10, config, seats, seed, ticks) {
-  const runner = new MatchRunner(engine92, bots10, config, seats, seed);
+function replayMatch(engine93, bots11, config, seats, seed, ticks) {
+  const runner = new MatchRunner(engine93, bots11, config, seats, seed);
   const people = seats.flatMap((seat, i) => seat.bot === null ? [i] : []);
   const current = seats.map(() => void 0);
   for (const tick of ticks) {
@@ -786,7 +786,7 @@ function replayMatch(engine92, bots10, config, seats, seed, ticks) {
       }
       if (typeof hex !== "string") throw new Error("bad tick");
       const bytes = hexInput(hex);
-      const input = bytes ? engine92.inputCodec.decode(bytes) : null;
+      const input = bytes ? engine93.inputCodec.decode(bytes) : null;
       if (input === null) throw new Error("bad input");
       current[seat] = input;
     }
@@ -5826,8 +5826,8 @@ var player3 = (thinkEvery, error, choosy, spike) => ({
     const ball = world.ball;
     const nearNet = Math.abs(land.x - NET_X) < 16;
     const rising = ball.vy > 0 && ball.y > GROUND - 34 && ball.y < GROUND - 16;
-    const under = Math.abs(ball.x - toward(side) * 3 - me.x) < 4;
-    const jump = nearNet && rising && under && me.y >= GROUND && rng.next() < spike;
+    const under2 = Math.abs(ball.x - toward(side) * 3 - me.x) < 4;
+    const jump = nearNet && rising && under2 && me.y >= GROUND && rng.next() < spike;
     if (nearNet && rng.next() < spike) {
       return { target: land.x - toward(side) * 3 + off(), dx: 0, jump };
     }
@@ -7223,9 +7223,9 @@ function farthest(floor, w, goals2, budget, rng) {
   const n = floor.length;
   const k = goals2.length;
   const B = 128;
-  const encode = (boxes, player9) => {
+  const encode = (boxes, player10) => {
     const sorted = [...boxes].sort((a, b) => a - b);
-    let key2 = player9;
+    let key2 = player10;
     for (const b of sorted) key2 = key2 * B + b;
     return key2;
   };
@@ -7260,9 +7260,9 @@ function farthest(floor, w, goals2, budget, rng) {
     const next4 = [];
     level++;
     for (const key2 of queue) {
-      const { boxes, player: player9 } = decode(key2);
+      const { boxes, player: player10 } = decode(key2);
       for (const b of boxes) blocked3[b] = 1;
-      flood(floor, blocked3, player9, w, seen);
+      flood(floor, blocked3, player10, w, seen);
       const reach3 = seen.slice();
       for (const [i, b] of boxes.entries()) {
         for (const d of [-w, w, -1, 1]) {
@@ -7286,8 +7286,8 @@ function farthest(floor, w, goals2, budget, rng) {
     const fresh = next4.filter((key2) => decode(key2).boxes.every((b) => !goalSet.has(b)));
     if (fresh.length > 0) {
       const pickKey = rng.pick(fresh);
-      const { boxes, player: player9 } = decode(pickKey);
-      best = { boxes, player: player9, pushes: level };
+      const { boxes, player: player10 } = decode(pickKey);
+      best = { boxes, player: player10, pushes: level };
     }
     queue = next4;
   }
@@ -7338,7 +7338,7 @@ function fromText(text, pushes) {
   const floor = [];
   const goals2 = [];
   const boxes = [];
-  let player9 = 0;
+  let player10 = 0;
   rows.forEach((row2, r) => {
     for (let c = 0; c < width; c++) {
       const ch = row2[c] ?? "#";
@@ -7346,10 +7346,10 @@ function fromText(text, pushes) {
       floor.push(ch === "#" ? 0 : 1);
       if (ch === "." || ch === "*" || ch === "+") goals2.push(x);
       if (ch === "$" || ch === "*") boxes.push(x);
-      if (ch === "@" || ch === "+") player9 = x;
+      if (ch === "@" || ch === "+") player10 = x;
     }
   });
-  return { width, height: rows.length, floor, goals: goals2, boxes, player: player9, pushes };
+  return { width, height: rows.length, floor, goals: goals2, boxes, player: player10, pushes };
 }
 
 // packages/games/box-pusher/engine/index.ts
@@ -24028,8 +24028,8 @@ function canMove2(state, from, to) {
   if (from === to || !a || !b) return false;
   const disc = top(a);
   if (disc === void 0) return false;
-  const under = top(b);
-  return under === void 0 || under > disc;
+  const under2 = top(b);
+  return under2 === void 0 || under2 > disc;
 }
 var solved3 = (state) => state.pegs[2].length === state.discs;
 var engine40 = {
@@ -27177,8 +27177,8 @@ var player5 = (thinkEvery, error, shoot, press2) => ({
     const lined = (me.x - spotX) * (me.x - spotX) + (me.y - spotY) * (me.y - spotY) < 6 + error * 2;
     const close = dist(me) < KICK_REACH - 0.6;
     const range3 = Math.abs(theirY - ball.y);
-    const danger = Math.abs(ball.y - ownY) < 25;
-    const kick = !held && close && (range3 < shoot || danger || rng.next() < 0.2);
+    const danger2 = Math.abs(ball.y - ownY) < 25;
+    const kick = !held && close && (range3 < shoot || danger2 || rng.next() < 0.2);
     return {
       target: lined ? { x: ball.x + ax / al * 4, y: ball.y + ay / al * 4 } : {
         x: clamp4(spotX + off() * 0.3, PLAYER_R2, WIDTH6 - PLAYER_R2),
@@ -28809,6 +28809,327 @@ var manifest67 = defineManifest({
   tags: ["classic", "two-player", "strategy"]
 });
 
+// packages/games/river-cross/engine/index.ts
+var COLS3 = 11;
+var ROWS3 = 13;
+var CELL = 6;
+var WIDTH8 = COLS3 * CELL;
+var HEIGHT7 = ROWS3 * CELL;
+var TICKS_PER_SECOND11 = 30;
+var DT7 = 1 / TICKS_PER_SECOND11;
+var RIVER = [1, 2, 3, 4, 5];
+var ROAD = [7, 8, 9, 10, 11];
+var START4 = 12;
+var BAYS = [1, 3, 5, 7, 9];
+var RIVER_END = 5;
+var HALF = CELL * 0.3;
+var HOP_TICKS = 5;
+var RESPAWN = 30;
+var LEVEL_PAUSE = 45;
+var MAX_TICKS7 = 25 * 60 * TICKS_PER_SECOND11;
+var configFrom35 = (raw) => {
+  const l = raw?.levels;
+  return { levels: l === 5 || l === 8 ? l : 3 };
+};
+var round27 = (v) => Math.round(v * 100) / 100;
+var SPAN = WIDTH8 + 24;
+var wrapX = (x) => ((x + 12) % SPAN + SPAN) % SPAN - 12;
+var startX = (seat, seats) => (Math.round((COLS3 - 1) * (seat + 1) / (seats + 1)) + 0.5) * CELL;
+function makeLanes(level, rng) {
+  const lanes = [];
+  const pace = 1 + (level - 1) * 0.15;
+  RIVER.forEach((row2, i) => {
+    const dir2 = i % 2 === 0 ? 1 : -1;
+    const speed = dir2 * (4 + rng.next() * 4) * pace;
+    const w = (3.5 - i % 2 * 0.5 - Math.min(1, (level - 1) * 0.2) + rng.next()) * CELL;
+    const things = [];
+    const count3 = 3;
+    for (let k = 0; k < count3; k++) things.push({ x: k * SPAN / count3 + rng.next() * CELL, w });
+    lanes.push({ row: row2, speed, things });
+  });
+  ROAD.forEach((row2, i) => {
+    const dir2 = i % 2 === 0 ? -1 : 1;
+    const speed = dir2 * (4 + rng.next() * 5) * pace;
+    const w = (i === 2 ? 2 : 1) * CELL * 0.9;
+    const count3 = Math.min(5, 2 + Math.floor(level / 2) + i % 2);
+    const things = [];
+    for (let k = 0; k < count3; k++)
+      things.push({ x: k * SPAN / count3 + rng.next() * CELL * 2, w });
+    lanes.push({ row: row2, speed, things });
+  });
+  return lanes;
+}
+var laneAt = (world, row2) => world.lanes.find((l) => l.row === row2);
+function under(lane3, x, half2) {
+  return lane3.things.find((t2) => {
+    for (const shift of [0, SPAN, -SPAN]) {
+      const left = t2.x + shift;
+      if (x + half2 > left && x - half2 < left + t2.w) return true;
+    }
+    return false;
+  });
+}
+function respawn(world, seat, delay) {
+  const p = world.players[seat];
+  if (!p) return;
+  p.x = startX(seat, world.players.length);
+  p.row = START4;
+  p.down = delay;
+  p.cool = 0;
+}
+function startLevel2(world, rng) {
+  world.lanes = makeLanes(world.level, rng);
+  world.bays = BAYS.map(() => false);
+  world.players.forEach((_, seat) => {
+    respawn(world, seat, LEVEL_PAUSE);
+  });
+}
+function danger(world, x, row2) {
+  const lane3 = laneAt(world, row2);
+  if (!lane3) return false;
+  const isRiver = row2 <= RIVER_END;
+  if (isRiver) {
+    return !under(lane3, x, -HALF * 0.2);
+  }
+  return under(lane3, x, HALF) !== void 0;
+}
+var engine68 = {
+  ticksPerSecond: TICKS_PER_SECOND11,
+  ticksPerSnapshot: 1,
+  maxTicks: MAX_TICKS7,
+  // Everyone plays together, on one side.
+  teamOf: () => 0,
+  createWorld(config, seats, seed) {
+    const rng = Rng.fromSeed(`${seed}:river-cross`);
+    const n = Math.max(1, seats.length);
+    const world = {
+      levels: configFrom35(config).levels,
+      level: 1,
+      tick: 0,
+      rng: rng.state,
+      lanes: [],
+      players: Array.from({ length: n }, (_, seat) => ({
+        x: startX(seat, n),
+        row: START4,
+        cool: 0,
+        down: 0,
+        done: 0
+      })),
+      bays: [],
+      lives: 2 + n,
+      score: 0,
+      pause: 0,
+      hit: null,
+      done: null
+    };
+    startLevel2(world, rng);
+    world.rng = rng.state;
+    return world;
+  },
+  step(world, inputs) {
+    world.tick++;
+    world.hit = null;
+    if (world.done) return;
+    const rng = new Rng(world.rng);
+    for (const lane3 of world.lanes) {
+      for (const thing of lane3.things) thing.x = wrapX(thing.x + lane3.speed * DT7);
+    }
+    world.players.forEach((p, seat) => {
+      if (p.down > 0) {
+        p.down--;
+        return;
+      }
+      if (p.cool > 0) p.cool--;
+      const input = inputs[seat];
+      if (input && input.n !== p.done && p.cool === 0) {
+        p.done = input.n;
+        p.cool = HOP_TICKS;
+        const dx = input.dir === 1 ? 1 : input.dir === 3 ? -1 : 0;
+        const dy = input.dir === 0 ? -1 : input.dir === 2 ? 1 : 0;
+        const row2 = Math.max(0, Math.min(START4, p.row + dy));
+        const x = p.x + dx * CELL;
+        if (x > HALF && x < WIDTH8 - HALF) p.x = x;
+        if (row2 !== p.row) {
+          p.row = row2;
+          if (row2 > RIVER_END) p.x = (Math.floor(p.x / CELL) + 0.5) * CELL;
+        }
+        world.hit ??= "hop";
+      }
+      const lane3 = laneAt(world, p.row);
+      if (lane3 && p.row <= RIVER_END) p.x += lane3.speed * DT7;
+      if (p.row === 0) {
+        const col2 = Math.floor(p.x / CELL);
+        const bay = BAYS.indexOf(col2);
+        if (bay >= 0 && !world.bays[bay]) {
+          world.bays[bay] = true;
+          world.score += 50;
+          world.hit = "bay";
+          respawn(world, seat, 0);
+          return;
+        }
+        world.lives--;
+        world.hit = "splash";
+        respawn(world, seat, RESPAWN);
+        return;
+      }
+      const off = p.x < 0 || p.x > WIDTH8;
+      if (off || danger(world, p.x, p.row)) {
+        world.lives--;
+        world.hit = p.row <= RIVER_END ? "splash" : "crash";
+        respawn(world, seat, RESPAWN);
+      }
+    });
+    if (world.lives <= 0) {
+      world.done = "lost";
+      world.rng = rng.state;
+      return;
+    }
+    if (world.bays.every(Boolean)) {
+      world.score += 200 * world.level;
+      world.hit = "level";
+      if (world.level >= world.levels) world.done = "won";
+      else {
+        world.level++;
+        startLevel2(world, rng);
+      }
+    }
+    world.rng = rng.state;
+  },
+  over: (world) => world.done !== null,
+  // Together: everyone first when the last level is cleared, everyone second otherwise.
+  placings: (world) => world.players.map(() => world.done === "won" ? 1 : 2),
+  snapshot(world) {
+    const hits2 = ["hop", "splash", "crash", "bay", "level"];
+    return {
+      l: world.level,
+      v: world.lives,
+      s: world.score,
+      n: world.lanes.map((lane3) => [
+        lane3.row,
+        round27(lane3.things[0]?.w ?? 0),
+        lane3.things.map((t2) => round27(t2.x))
+      ]),
+      p: world.players.map((p) => [round27(p.x), p.row, p.down]),
+      b: world.bays.map((b) => b ? "1" : "0").join(""),
+      h: world.hit ? hits2.indexOf(world.hit) + 1 : 0,
+      e: world.done === "won" ? 1 : world.done === "lost" ? 2 : 0
+    };
+  },
+  // One byte: the hop's number (0–63) and direction (×64).
+  inputCodec: {
+    encode: (input) => new Uint8Array([(input.n & 63) + (input.dir & 3) * 64]),
+    decode(bytes) {
+      if (bytes.length !== 1) return null;
+      const [a = 0] = bytes;
+      return { n: a & 63, dir: Math.floor(a / 64) };
+    }
+  }
+};
+var player7 = (thinkEvery, ahead) => ({
+  thinkEvery,
+  steer(world, seat, { rng }) {
+    const p = world.players[seat];
+    if (!p || p.down > 0 || p.cool > 0) return { n: p?.done ?? 0, dir: 0 };
+    const hop = (dir2) => ({ n: p.done + 1 & 63, dir: dir2 });
+    const safeFor = (x, row2, ticks) => {
+      if (row2 === 0) {
+        const bay = BAYS.indexOf(Math.floor(x / CELL));
+        return bay >= 0 && !world.bays[bay] ? ticks : 0;
+      }
+      const lane3 = laneAt(world, row2);
+      if (!lane3) return ticks;
+      const river = row2 <= RIVER_END;
+      for (let t2 = 1; t2 <= ticks; t2++) {
+        const shift = lane3.speed * DT7 * t2;
+        const moved = {
+          ...lane3,
+          things: lane3.things.map((th) => ({ ...th, x: wrapX(th.x + shift) }))
+        };
+        const px = river ? x + shift : x;
+        if (px < HALF || px > WIDTH8 - HALF) return t2 - 1;
+        const hit = river ? !under(moved, px, -HALF * 0.2) : under(moved, px, HALF) !== void 0;
+        if (hit) return t2 - 1;
+      }
+      return ticks;
+    };
+    const safeAt = (x, row2, ticks) => safeFor(x, row2, ticks) >= ticks;
+    const look = Math.round(ahead * TICKS_PER_SECOND11);
+    const stay = look * 2.5;
+    const upX = p.row - 1 > RIVER_END ? (Math.floor(p.x / CELL) + 0.5) * CELL : p.x;
+    if (safeAt(upX, p.row - 1, look)) return hop(0);
+    const empty = BAYS.filter((_, i) => !world.bays[i]).map((c) => (c + 0.5) * CELL);
+    const goal = empty.reduce(
+      (best, x) => Math.abs(x - p.x) < Math.abs(best - p.x) ? x : best,
+      empty[0] ?? WIDTH8 / 2
+    );
+    const side = goal > p.x + CELL / 2 ? 1 : goal < p.x - CELL / 2 ? -1 : rng.next() < 0.5 ? 1 : -1;
+    const here = laneAt(world, p.row);
+    const below = laneAt(world, p.row + 1);
+    if (here && below && p.row >= 1 && p.row + 1 <= RIVER_END && Math.abs(goal - p.x) > CELL * 1.5 && (goal - p.x) * here.speed < 0 && (goal - p.x) * below.speed > 0 && safeAt(p.x, p.row + 1, look)) {
+      return hop(2);
+    }
+    const staying = safeAt(p.x, p.row, stay);
+    if (safeAt(p.x + side * CELL, p.row, stay)) {
+      if (!staying || rng.next() < 0.3) return hop(side > 0 ? 1 : 3);
+    }
+    if (!staying) {
+      const snap = (row2) => row2 > RIVER_END ? (Math.floor(p.x / CELL) + 0.5) * CELL : p.x;
+      const moves = [
+        { dir: -1, time: safeFor(p.x, p.row, stay) },
+        { dir: 1, time: p.x + CELL < WIDTH8 - HALF ? safeFor(p.x + CELL, p.row, stay) : -1 },
+        { dir: 3, time: p.x - CELL > HALF ? safeFor(p.x - CELL, p.row, stay) : -1 },
+        { dir: 0, time: safeFor(snap(p.row - 1), p.row - 1, stay) },
+        { dir: 2, time: p.row < START4 ? safeFor(snap(p.row + 1), p.row + 1, stay) : -1 }
+      ];
+      const best = moves.reduce((a, b) => b.time > a.time ? b : a);
+      if (best.dir >= 0) return hop(best.dir);
+    }
+    return { n: p.done, dir: 0 };
+  }
+});
+var bots7 = {
+  easy: player7(8, 0.4),
+  medium: player7(5, 0.7),
+  hard: player7(3, 0.8)
+};
+
+// packages/games/river-cross/manifest.ts
+var manifest68 = defineManifest({
+  id: "river-cross",
+  version: 1,
+  category: "arcade",
+  kind: "match",
+  players: { min: 1, max: 4, default: 1 },
+  modes: ["solo-bots", "hotseat", "online-private", "online-public", "quick-match"],
+  bots: { supported: true, difficulties: ["easy", "medium", "hard"], canFillSeats: true },
+  timers: [{ kind: "none" }],
+  options: [
+    {
+      key: "levels",
+      label: "levelsOption",
+      values: [
+        { value: 3, label: "levels3" },
+        { value: 5, label: "levels5" },
+        { value: 8, label: "levels8" }
+      ]
+    }
+  ],
+  rated: false,
+  hiddenInformation: false,
+  orientation: "portrait",
+  controls: ["tap", "swipe", "keyboard"],
+  renderer: "canvas",
+  estimatedMinutes: [3, 10],
+  leaderboards: [],
+  achievements: [
+    { id: "crosser", icon: "trophy", metric: "wins", tiers: [1, 10, 50] },
+    { id: "regular", icon: "repeat", metric: "played", tiers: [10, 50, 200] }
+  ],
+  // Every person's hops at every tick, replayed with the same bots.
+  scoreValidation: { kind: "replay" },
+  tags: ["arcade", "reflexes", "co-op", "multiplayer"]
+});
+
 // packages/games/rps-tournament/engine/index.ts
 var THROWS = [0, 1, 2];
 var SECRET3 = -1;
@@ -28913,7 +29234,7 @@ function view18(s, seat) {
 function viewAction9(action, seat, viewer) {
   return viewer === seat ? action : null;
 }
-var engine68 = {
+var engine69 = {
   initialState: initialState30,
   legalActions: legalActions18,
   applyAction: applyAction18,
@@ -28924,7 +29245,7 @@ var engine68 = {
 };
 
 // packages/games/rps-tournament/manifest.ts
-var manifest68 = defineManifest({
+var manifest69 = defineManifest({
   id: "rps-tournament",
   version: 1,
   category: "party",
@@ -29147,7 +29468,7 @@ function view19(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine69 = {
+var engine70 = {
   initialState: initialState31,
   legalActions: legalActions19,
   applyAction: applyAction19,
@@ -29157,7 +29478,7 @@ var engine69 = {
 };
 
 // packages/games/santase/manifest.ts
-var manifest69 = defineManifest({
+var manifest70 = defineManifest({
   id: "santase",
   version: 1,
   category: "cards",
@@ -29345,7 +29666,7 @@ function view20(s, seat) {
 function viewAction10(action, seat, viewer) {
   return "place" in action && viewer !== seat ? null : action;
 }
-var engine70 = {
+var engine71 = {
   initialState: initialState32,
   legalActions: legalActions20,
   sideActions,
@@ -29357,7 +29678,7 @@ var engine70 = {
 };
 
 // packages/games/sea-battle/manifest.ts
-var manifest70 = defineManifest({
+var manifest71 = defineManifest({
   id: "sea-battle",
   version: 1,
   category: "board",
@@ -29425,7 +29746,7 @@ var score7 = (s) => s.length - 1;
 function result33(s) {
   return isOver6(s) ? { completed: false, score: score7(s) } : null;
 }
-var engine71 = {
+var engine72 = {
   initialState: initialState33,
   apply: apply13,
   progress: (s) => Math.min(1, score7(s) / 20),
@@ -29436,7 +29757,7 @@ var engine71 = {
 };
 
 // packages/games/sequence-memory/manifest.ts
-var manifest71 = defineManifest({
+var manifest72 = defineManifest({
   id: "sequence-memory",
   version: 1,
   category: "speed",
@@ -29711,7 +30032,7 @@ function isShape(state, slot, cells2) {
   const rc = cells2.map((cell) => [Math.floor(cell / size), cell % size]);
   return SHAPE_KEYS[shape2]?.has(keyOf(rc)) ?? false;
 }
-var engine72 = {
+var engine73 = {
   initialState(_config, seats, seed) {
     const size = sizeFor3(seats);
     const rng = Rng.fromSeed(`${seed}:bag`);
@@ -29796,7 +30117,7 @@ var engine72 = {
 };
 
 // packages/games/shape-claim/manifest.ts
-var manifest72 = defineManifest({
+var manifest73 = defineManifest({
   id: "shape-claim",
   version: 1,
   category: "strategy",
@@ -29826,10 +30147,10 @@ var manifest72 = defineManifest({
 });
 
 // packages/games/sky-jumper/engine/index.ts
-var WIDTH8 = 60;
+var WIDTH9 = 60;
 var JUMPER_R = 2.2;
-var TICKS_PER_SECOND11 = 30;
-var TICK_MS5 = 1e3 / TICKS_PER_SECOND11;
+var TICKS_PER_SECOND12 = 30;
+var TICK_MS5 = 1e3 / TICKS_PER_SECOND12;
 var GRAVITY4 = 0.11;
 var BOUNCE = 2.4;
 var SPRING = 4;
@@ -29843,8 +30164,8 @@ var STEERS2 = /* @__PURE__ */ new Set([-2, -1, 0, 1, 2]);
 function platformAt(seed, row2, ticks) {
   if (row2 < 0) return null;
   if (row2 === 0) {
-    const mid = WIDTH8 / 2;
-    return { row: row2, kind: "plain", y: 0, width: WIDTH8, x: mid, from: mid, to: mid };
+    const mid = WIDTH9 / 2;
+    return { row: row2, kind: "plain", y: 0, width: WIDTH9, x: mid, from: mid, to: mid };
   }
   let rng = seedRng(`${seed}:row:${String(row2)}`);
   const next4 = () => {
@@ -29859,11 +30180,11 @@ function platformAt(seed, row2, ticks) {
   const kind = row2 > 3 && pick < 0.07 ? "spring" : pick < 0.07 + Math.min(0.3, Math.max(0, (row2 - 30) / 300)) ? "moving" : pick > 1 - Math.min(0.22, Math.max(0, (row2 - 60) / 400)) ? "crumbly" : "plain";
   const y = row2 * ROW2;
   if (kind !== "moving") {
-    const x = half2 + place2 * (WIDTH8 - width);
+    const x = half2 + place2 * (WIDTH9 - width);
     return { row: row2, kind, y, width, x, from: x, to: x };
   }
   const span = 14 + place2 * 18;
-  const from = half2 + phase * (WIDTH8 - width - span);
+  const from = half2 + phase * (WIDTH9 - width - span);
   const to = from + span;
   const period = Math.max(50, 110 - row2 / 6) + pace * 30;
   const along = (ticks / period + phase * 2) % 2;
@@ -29871,16 +30192,16 @@ function platformAt(seed, row2, ticks) {
   return { row: row2, kind, y, width, x: from + (to - from) * k, from, to };
 }
 var cameraBottom = (top2) => Math.max(0, top2 - CAMERA_LIFT);
-var wrap2 = (x) => x < 0 ? x + WIDTH8 : x >= WIDTH8 ? x - WIDTH8 : x;
+var wrap2 = (x) => x < 0 ? x + WIDTH9 : x >= WIDTH9 ? x - WIDTH9 : x;
 function across2(a, b) {
   const d = a - b;
-  return d > WIDTH8 / 2 ? d - WIDTH8 : d < -WIDTH8 / 2 ? d + WIDTH8 : d;
+  return d > WIDTH9 / 2 ? d - WIDTH9 : d < -WIDTH9 / 2 ? d + WIDTH9 : d;
 }
-var engine73 = {
+var engine74 = {
   initialState: (_config, seed) => ({
     seed,
     ticks: 0,
-    x: WIDTH8 / 2,
+    x: WIDTH9 / 2,
     y: 0,
     vx: 0,
     // Every climb starts with a bounce off the ground.
@@ -29941,7 +30262,7 @@ var engine73 = {
 };
 
 // packages/games/sky-jumper/manifest.ts
-var manifest73 = defineManifest({
+var manifest74 = defineManifest({
   id: "sky-jumper",
   version: 1,
   category: "arcade",
@@ -29973,9 +30294,9 @@ var manifest73 = defineManifest({
 });
 
 // packages/games/snake/engine/index.ts
-var COLS3 = 20;
-var ROWS3 = 20;
-var CELLS3 = COLS3 * ROWS3;
+var COLS4 = 20;
+var ROWS4 = 20;
+var CELLS3 = COLS4 * ROWS4;
 var POINTS3 = { slow: 1, normal: 2, fast: 3 };
 var STEP_MS = { slow: 160, normal: 115, fast: 80 };
 var OPPOSITE = {
@@ -29991,8 +30312,8 @@ var DELTA = {
   right: [0, 1]
 };
 var QUEUE_LIMIT = 2;
-var rowOf2 = (cell) => Math.floor(cell / COLS3);
-var colOf2 = (cell) => cell % COLS3;
+var rowOf2 = (cell) => Math.floor(cell / COLS4);
+var colOf2 = (cell) => cell % COLS4;
 function placeFood(snake, rng) {
   const taken2 = new Set(snake);
   const free = [];
@@ -30006,14 +30327,14 @@ function neighbor(cell, direction, walls2) {
   const [dr, dc] = DELTA[direction];
   let r = rowOf2(cell) + dr;
   let c = colOf2(cell) + dc;
-  if (walls2 && (r < 0 || r >= ROWS3 || c < 0 || c >= COLS3)) return null;
-  r = (r + ROWS3) % ROWS3;
-  c = (c + COLS3) % COLS3;
-  return r * COLS3 + c;
+  if (walls2 && (r < 0 || r >= ROWS4 || c < 0 || c >= COLS4)) return null;
+  r = (r + ROWS4) % ROWS4;
+  c = (c + COLS4) % COLS4;
+  return r * COLS4 + c;
 }
-var engine74 = {
+var engine75 = {
   initialState(config, seed) {
-    const middle = Math.floor(ROWS3 / 2) * COLS3 + Math.floor(COLS3 / 2) - 3;
+    const middle = Math.floor(ROWS4 / 2) * COLS4 + Math.floor(COLS4 / 2) - 3;
     const snake = [middle, middle - 1, middle - 2];
     return {
       config,
@@ -30078,7 +30399,7 @@ var engine74 = {
 var stepMs2 = (state) => Math.round(STEP_MS[state.config.speed] * Math.max(0.6, 0.98 ** state.eaten));
 
 // packages/games/snake/manifest.ts
-var manifest74 = defineManifest({
+var manifest75 = defineManifest({
   id: "snake",
   version: 1,
   category: "arcade",
@@ -30130,10 +30451,10 @@ var manifest74 = defineManifest({
 });
 
 // packages/games/space-defenders/engine/index.ts
-var WIDTH9 = 60;
-var HEIGHT7 = 90;
-var COLS4 = 8;
-var ROWS4 = 4;
+var WIDTH10 = 60;
+var HEIGHT8 = 90;
+var COLS5 = 8;
+var ROWS5 = 4;
 var ALIEN_W = 4.2;
 var ALIEN_H = 3;
 var STEP_X = 5.6;
@@ -30143,8 +30464,8 @@ var LAND_Y = 76;
 var SHIP_Y = 84;
 var SHIP_W = 4.6;
 var SHIP_H = 2.4;
-var TICKS_PER_SECOND12 = 30;
-var DT7 = 1 / TICKS_PER_SECOND12;
+var TICKS_PER_SECOND13 = 30;
+var DT8 = 1 / TICKS_PER_SECOND13;
 var SHIP_SPEED2 = 40;
 var SHOT_SPEED2 = 100;
 var BOMB_SPEED = 30;
@@ -30154,20 +30475,20 @@ var BLOCK = 1.6;
 var LIVES2 = 3;
 var SAFE_TICKS2 = 60;
 var WAVE_PAUSE2 = 45;
-var MAX_TICKS7 = 25 * 60 * TICKS_PER_SECOND12;
-var configFrom35 = (raw) => {
+var MAX_TICKS8 = 25 * 60 * TICKS_PER_SECOND13;
+var configFrom36 = (raw) => {
   const w = raw?.waves;
   return { waves: w === 5 || w === 8 ? w : 3 };
 };
-var round27 = (v) => Math.round(v * 100) / 100;
+var round28 = (v) => Math.round(v * 100) / 100;
 var clamp5 = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 var alienX = (fx, col2) => fx + col2 * STEP_X;
 var alienY = (fy, row2) => fy + row2 * STEP_Y;
-var FORMATION_W = (COLS4 - 1) * STEP_X + ALIEN_W;
+var FORMATION_W = (COLS5 - 1) * STEP_X + ALIEN_W;
 function lane2(seat, seats) {
   const half2 = SHIP_W / 2;
-  if (seats < 2) return { x0: half2, x1: WIDTH9 - half2 };
-  return seat === 0 ? { x0: half2, x1: WIDTH9 / 2 - half2 } : { x0: WIDTH9 / 2 + half2, x1: WIDTH9 - half2 };
+  if (seats < 2) return { x0: half2, x1: WIDTH10 - half2 };
+  return seat === 0 ? { x0: half2, x1: WIDTH10 / 2 - half2 } : { x0: WIDTH10 / 2 + half2, x1: WIDTH10 - half2 };
 }
 function bunkers() {
   const blocks = [];
@@ -30183,8 +30504,8 @@ function bunkers() {
   return blocks;
 }
 function startWave2(world) {
-  world.alive = Array.from({ length: COLS4 * ROWS4 }, () => true);
-  world.fx = (WIDTH9 - FORMATION_W) / 2;
+  world.alive = Array.from({ length: COLS5 * ROWS5 }, () => true);
+  world.fx = (WIDTH10 - FORMATION_W) / 2;
   world.fy = 10 + Math.min(10, (world.wave - 1) * 2);
   world.dir = 1;
   world.shots = [];
@@ -30192,18 +30513,18 @@ function startWave2(world) {
 }
 function marchSpeed(world) {
   const left = world.alive.filter(Boolean).length;
-  return 3.5 + world.wave * 0.5 + (COLS4 * ROWS4 - left) * 0.4;
+  return 3.5 + world.wave * 0.5 + (COLS5 * ROWS5 - left) * 0.4;
 }
-var engine75 = {
-  ticksPerSecond: TICKS_PER_SECOND12,
+var engine76 = {
+  ticksPerSecond: TICKS_PER_SECOND13,
   ticksPerSnapshot: 1,
-  maxTicks: MAX_TICKS7,
+  maxTicks: MAX_TICKS8,
   // Everyone plays together, on one side.
   teamOf: () => 0,
   createWorld(config, seats, seed) {
     const n = Math.max(1, seats.length);
     const world = {
-      waves: configFrom35(config).waves,
+      waves: configFrom36(config).waves,
       wave: 1,
       tick: 0,
       rng: Rng.fromSeed(`${seed}:space-defenders`).state,
@@ -30236,8 +30557,8 @@ var engine75 = {
     world.ships.forEach((ship, seat) => {
       const input = inputs[seat];
       const { x0, x1 } = lane2(seat, n);
-      const want = input?.target !== null && input?.target !== void 0 ? clamp5(input.target, x0, x1) - ship.x : (input?.dx ?? 0) * SHIP_SPEED2 * DT7;
-      const step4 = Math.max(-SHIP_SPEED2 * DT7, Math.min(SHIP_SPEED2 * DT7, want));
+      const want = input?.target !== null && input?.target !== void 0 ? clamp5(input.target, x0, x1) - ship.x : (input?.dx ?? 0) * SHIP_SPEED2 * DT8;
+      const step4 = Math.max(-SHIP_SPEED2 * DT8, Math.min(SHIP_SPEED2 * DT8, want));
       ship.x = clamp5(ship.x + step4, x0, x1);
       if (ship.safe > 0) ship.safe--;
       if (ship.reload > 0) ship.reload--;
@@ -30253,25 +30574,25 @@ var engine75 = {
       return;
     }
     const cols = Array.from(
-      { length: COLS4 },
-      (_, c) => Array.from({ length: ROWS4 }, (_2, r) => world.alive[r * COLS4 + c]).some(Boolean)
+      { length: COLS5 },
+      (_, c) => Array.from({ length: ROWS5 }, (_2, r) => world.alive[r * COLS5 + c]).some(Boolean)
     );
     const first2 = cols.indexOf(true);
     const last = cols.lastIndexOf(true);
     if (first2 >= 0) {
-      world.fx += world.dir * marchSpeed(world) * DT7;
+      world.fx += world.dir * marchSpeed(world) * DT8;
       const leftEdge = alienX(world.fx, first2);
       const rightEdge = alienX(world.fx, last) + ALIEN_W;
-      if (rightEdge > WIDTH9 - 1 || leftEdge < 1) {
-        world.fx -= world.dir * marchSpeed(world) * DT7;
+      if (rightEdge > WIDTH10 - 1 || leftEdge < 1) {
+        world.fx -= world.dir * marchSpeed(world) * DT8;
         world.dir = -world.dir;
         world.fy += DROP;
       }
     }
     const chance = 4e-3 + world.wave * 6e-4;
-    for (let c = 0; c < COLS4; c++) {
-      for (let r = ROWS4 - 1; r >= 0; r--) {
-        if (!world.alive[r * COLS4 + c]) continue;
+    for (let c = 0; c < COLS5; c++) {
+      for (let r = ROWS5 - 1; r >= 0; r--) {
+        if (!world.alive[r * COLS5 + c]) continue;
         if (rng.next() < chance) {
           world.bombs.push({
             x: alienX(world.fx, c) + ALIEN_W / 2,
@@ -30282,7 +30603,7 @@ var engine75 = {
       }
     }
     world.shots = world.shots.filter((shot) => {
-      shot.y -= SHOT_SPEED2 * DT7;
+      shot.y -= SHOT_SPEED2 * DT8;
       if (shot.y < 0) return false;
       const block = world.blocks.find(
         (b) => b.hp > 0 && shot.x >= b.x && shot.x <= b.x + BLOCK && shot.y <= b.y + BLOCK && shot.y + 1.5 >= b.y
@@ -30294,11 +30615,11 @@ var engine75 = {
       }
       for (let i = 0; i < world.alive.length; i++) {
         if (!world.alive[i]) continue;
-        const ax = alienX(world.fx, i % COLS4);
-        const ay = alienY(world.fy, Math.floor(i / COLS4));
+        const ax = alienX(world.fx, i % COLS5);
+        const ay = alienY(world.fy, Math.floor(i / COLS5));
         if (shot.x >= ax && shot.x <= ax + ALIEN_W && shot.y <= ay + ALIEN_H && shot.y + 1.5 >= ay) {
           world.alive[i] = false;
-          world.score += (ROWS4 - Math.floor(i / COLS4)) * 10;
+          world.score += (ROWS5 - Math.floor(i / COLS5)) * 10;
           world.hit = "alien";
           return false;
         }
@@ -30306,8 +30627,8 @@ var engine75 = {
       return true;
     });
     world.bombs = world.bombs.filter((bomb) => {
-      bomb.y += BOMB_SPEED * DT7;
-      if (bomb.y > HEIGHT7) return false;
+      bomb.y += BOMB_SPEED * DT8;
+      if (bomb.y > HEIGHT8) return false;
       const block = world.blocks.find(
         (b) => b.hp > 0 && bomb.x >= b.x && bomb.x <= b.x + BLOCK && bomb.y >= b.y && bomb.y <= b.y + BLOCK + 1
       );
@@ -30329,7 +30650,7 @@ var engine75 = {
     });
     let lowest = -1;
     for (let i = 0; i < world.alive.length; i++) {
-      if (world.alive[i]) lowest = Math.max(lowest, Math.floor(i / COLS4));
+      if (world.alive[i]) lowest = Math.max(lowest, Math.floor(i / COLS5));
     }
     const bottom = lowest >= 0 ? alienY(world.fy, lowest) + ALIEN_H : 0;
     if (bottom >= BUNKER_Y) {
@@ -30362,10 +30683,10 @@ var engine75 = {
       v: world.lives,
       s: world.score,
       a: world.alive.map((a) => a ? "1" : "0").join(""),
-      f: [round27(world.fx), round27(world.fy)],
-      p: world.ships.map((s) => [round27(s.x), s.safe]),
-      t: world.shots.map((s) => [round27(s.x), round27(s.y)]),
-      b: world.bombs.map((b) => [round27(b.x), round27(b.y)]),
+      f: [round28(world.fx), round28(world.fy)],
+      p: world.ships.map((s) => [round28(s.x), s.safe]),
+      t: world.shots.map((s) => [round28(s.x), round28(s.y)]),
+      b: world.bombs.map((b) => [round28(b.x), round28(b.y)]),
       k: world.blocks.map((b) => String(b.hp)).join(""),
       h: world.hit ? hits2.indexOf(world.hit) + 1 : 0,
       e: world.done === "won" ? 1 : world.done === "lost" ? 2 : 0
@@ -30375,28 +30696,28 @@ var engine75 = {
   inputCodec: {
     encode: (input) => new Uint8Array([
       input.dx + 1 + (input.target !== null ? 3 : 0),
-      input.target !== null ? Math.round(clamp5(input.target, 0, WIDTH9) * 2) : 0
+      input.target !== null ? Math.round(clamp5(input.target, 0, WIDTH10) * 2) : 0
     ]),
     decode(bytes) {
       if (bytes.length !== 2) return null;
       const [a = 99, x = 255] = bytes;
-      if (a > 5 || x > WIDTH9 * 2) return null;
+      if (a > 5 || x > WIDTH10 * 2) return null;
       return { dx: a % 3 - 1, target: a >= 3 ? x / 2 : null };
     }
   }
 };
-var player7 = (thinkEvery, error, sight) => ({
+var player8 = (thinkEvery, error, sight) => ({
   thinkEvery,
   steer(world, seat, { rng }) {
     const n = world.ships.length;
     const ship = world.ships[seat];
     if (!ship) return { target: null, dx: 0 };
     const { x0, x1 } = lane2(seat, n);
-    const danger = world.bombs.find(
+    const danger2 = world.bombs.find(
       (b) => Math.abs(b.x - ship.x) < SHIP_W && (SHIP_Y - b.y) / BOMB_SPEED < sight && b.y < SHIP_Y
     );
-    if (danger) {
-      const away = danger.x < ship.x ? 1 : -1;
+    if (danger2) {
+      const away = danger2.x < ship.x ? 1 : -1;
       const to = ship.x + away * SHIP_W * 1.6;
       return {
         target: clamp5(to < x0 || to > x1 ? ship.x - away * SHIP_W * 1.6 : to, x0, x1),
@@ -30404,9 +30725,9 @@ var player7 = (thinkEvery, error, sight) => ({
       };
     }
     let best = null;
-    for (let c = 0; c < COLS4; c++) {
-      for (let r = ROWS4 - 1; r >= 0; r--) {
-        if (!world.alive[r * COLS4 + c]) continue;
+    for (let c = 0; c < COLS5; c++) {
+      for (let r = ROWS5 - 1; r >= 0; r--) {
+        if (!world.alive[r * COLS5 + c]) continue;
         const y = alienY(world.fy, r) + ALIEN_H;
         const flight = (SHIP_Y - y) / SHOT_SPEED2;
         const x = alienX(world.fx, c) + ALIEN_W / 2 + world.dir * marchSpeed(world) * flight;
@@ -30421,14 +30742,14 @@ var player7 = (thinkEvery, error, sight) => ({
     return { target: clamp5((best ? best.x : (x0 + x1) / 2) + off, x0, x1), dx: 0 };
   }
 });
-var bots7 = {
-  easy: player7(9, 3, 0.3),
-  medium: player7(6, 2, 0.55),
-  hard: player7(3, 0.6, 1)
+var bots8 = {
+  easy: player8(9, 3, 0.3),
+  medium: player8(6, 2, 0.55),
+  hard: player8(3, 0.6, 1)
 };
 
 // packages/games/space-defenders/manifest.ts
-var manifest75 = defineManifest({
+var manifest76 = defineManifest({
   id: "space-defenders",
   version: 1,
   category: "arcade",
@@ -30627,7 +30948,7 @@ function view21(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine76 = {
+var engine77 = {
   initialState: initialState34,
   legalActions: legalActions21,
   applyAction: applyAction21,
@@ -30637,7 +30958,7 @@ var engine76 = {
 };
 
 // packages/games/spades/manifest.ts
-var manifest76 = defineManifest({
+var manifest77 = defineManifest({
   id: "spades",
   version: 1,
   category: "cards",
@@ -30939,7 +31260,7 @@ var en_default6 = {
 
 // packages/games/speed-typing/engine/index.ts
 var PACKS8 = ["en", "bg"];
-var configFrom36 = (raw) => {
+var configFrom37 = (raw) => {
   const r = raw;
   return {
     pack: PACKS8.find((p) => p === r?.pack) ?? "en",
@@ -30964,7 +31285,7 @@ function wordsFor(text, length) {
   return words;
 }
 function initialState35(raw, seed) {
-  const { pack, length } = configFrom36(raw);
+  const { pack, length } = configFrom37(raw);
   const rng = Rng.fromSeed(`speed-typing:${pack}:${length}:${seed}`);
   const all = PASSAGES[pack].map((_, i) => i);
   const fits5 = all.filter(
@@ -31000,7 +31321,7 @@ var scoreOf3 = (s) => finished2(s) ? wpm(charsDone(s), s.last) : 0;
 function result35(s) {
   return s.over ? { completed: false, score: scoreOf3(s) } : null;
 }
-var engine77 = {
+var engine78 = {
   initialState: initialState35,
   apply: apply14,
   progress: (s) => s.words.length === 0 ? 1 : s.done / s.words.length,
@@ -31013,7 +31334,7 @@ var engine77 = {
 };
 
 // packages/games/speed-typing/manifest.ts
-var manifest77 = defineManifest({
+var manifest78 = defineManifest({
   id: "speed-typing",
   version: 1,
   category: "word",
@@ -31087,7 +31408,7 @@ var manifest77 = defineManifest({
 });
 
 // packages/games/spider/engine/index.ts
-var configFrom37 = (raw) => {
+var configFrom38 = (raw) => {
   const s = raw?.suits;
   return { suits: s === 2 || s === 4 ? s : 1 };
 };
@@ -31149,9 +31470,9 @@ function settle(s) {
 }
 var layout2 = (s) => ({ columns: s.columns, stock: s.stock, done: s.done });
 var canDeal = (s) => s.stock.length >= 10 && s.columns.every((c) => c.up.length > 0);
-var engine78 = {
+var engine79 = {
   initialState(config, seed) {
-    const c = configFrom37(config);
+    const c = configFrom38(config);
     return { ...deal8(c, seed), suits: c.suits, moves: 0, history: [] };
   },
   apply(state, action) {
@@ -31197,7 +31518,7 @@ var engine78 = {
 };
 
 // packages/games/spider/manifest.ts
-var manifest78 = defineManifest({
+var manifest79 = defineManifest({
   id: "spider",
   version: 1,
   category: "cards",
@@ -31354,7 +31675,7 @@ function view22(s, seat) {
 function viewAction11(action, seat, viewer) {
   return viewer === seat ? action : null;
 }
-var engine79 = {
+var engine80 = {
   initialState: initialState36,
   legalActions: legalActions22,
   applyAction: applyAction22,
@@ -31365,7 +31686,7 @@ var engine79 = {
 };
 
 // packages/games/split-or-steal/manifest.ts
-var manifest79 = defineManifest({
+var manifest80 = defineManifest({
   id: "split-or-steal",
   version: 1,
   category: "party",
@@ -31762,7 +32083,7 @@ function commit(state, next4, extra = {}) {
     ]
   };
 }
-var engine80 = {
+var engine81 = {
   initialState(config, seed) {
     return fromPuzzle(generate(seed, config.difficulty));
   },
@@ -31819,7 +32140,7 @@ var engine80 = {
 };
 
 // packages/games/sudoku/manifest.ts
-var manifest80 = defineManifest({
+var manifest81 = defineManifest({
   id: "sudoku",
   version: 1,
   category: "logic",
@@ -31906,7 +32227,7 @@ function result37(s) {
   if (machineLike(s)) return { completed: false };
   return { completed: false, score: s.taps.length };
 }
-var engine81 = {
+var engine82 = {
   initialState: initialState37,
   apply: apply15,
   progress: (s) => s.over ? 1 : Math.min(1, s.last / DURATION_MS7),
@@ -31919,7 +32240,7 @@ var engine81 = {
 };
 
 // packages/games/tap-frenzy/manifest.ts
-var manifest81 = defineManifest({
+var manifest82 = defineManifest({
   id: "tap-frenzy",
   version: 1,
   category: "speed",
@@ -31946,14 +32267,14 @@ var manifest81 = defineManifest({
 });
 
 // packages/games/tennis/engine/index.ts
-var WIDTH10 = 50;
-var HEIGHT8 = 100;
+var WIDTH11 = 50;
+var HEIGHT9 = 100;
 var COURT = { left: 9, right: 41, top: 12, bottom: 88 };
 var NET_Y = 50;
 var NET_H = 2.8;
 var BALL_R9 = 0.9;
-var TICKS_PER_SECOND13 = 30;
-var DT8 = 1 / TICKS_PER_SECOND13;
+var TICKS_PER_SECOND14 = 30;
+var DT9 = 1 / TICKS_PER_SECOND14;
 var GRAVITY5 = 40;
 var RUN_SPEED = 15;
 var REACTION = 8;
@@ -31965,18 +32286,18 @@ var POINT_PAUSE2 = 45;
 var SERVE_WAIT = 90;
 var SERVE_Z = 7;
 var SERVE_SPEED2 = 56;
-var MAX_TICKS8 = 15 * 60 * TICKS_PER_SECOND13;
+var MAX_TICKS9 = 15 * 60 * TICKS_PER_SECOND14;
 var SWIPE_MIN = 3;
-var configFrom38 = (raw) => {
+var configFrom39 = (raw) => {
   const g = raw?.games;
   return { games: g === 2 || g === 4 ? g : 3 };
 };
-var round28 = (v) => Math.round(v * 100) / 100;
+var round29 = (v) => Math.round(v * 100) / 100;
 var clamp6 = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 var forward2 = (seat) => seat === 0 ? -1 : 1;
-var half = (seat) => seat === 0 ? { y0: NET_Y + 3, y1: HEIGHT8 - 1 } : { y0: 1, y1: NET_Y - 3 };
+var half = (seat) => seat === 0 ? { y0: NET_Y + 3, y1: HEIGHT9 - 1 } : { y0: 1, y1: NET_Y - 3 };
 var home = (seat) => ({
-  x: WIDTH10 / 2,
+  x: WIDTH11 / 2,
   y: seat === 0 ? COURT.bottom + 3 : COURT.top - 3
 });
 var inCourt = (x, y, seat) => x >= COURT.left - BALL_R9 && x <= COURT.right + BALL_R9 && (seat === 0 ? y > NET_Y && y <= COURT.bottom + BALL_R9 : y < NET_Y && y >= COURT.top - BALL_R9);
@@ -31985,9 +32306,9 @@ function walk(p, to, seat) {
   const dy = to.y - p.y;
   const d = Math.sqrt(dx * dx + dy * dy);
   if (d === 0) return 0;
-  const step4 = Math.min(d, RUN_SPEED * DT8);
+  const step4 = Math.min(d, RUN_SPEED * DT9);
   const { y0, y1 } = half(seat);
-  p.x = clamp6(p.x + dx / d * step4, 1, WIDTH10 - 1);
+  p.x = clamp6(p.x + dx / d * step4, 1, WIDTH11 - 1);
   p.y = clamp6(p.y + dy / d * step4, y0, y1);
   return step4;
 }
@@ -31995,9 +32316,9 @@ function setUpPoint(world) {
   const side = world.played % 2 === 0 ? 1 : -1;
   const s = world.server;
   const r = 1 - s;
-  const sx = WIDTH10 / 2 + side * (s === 0 ? 6 : -6);
+  const sx = WIDTH11 / 2 + side * (s === 0 ? 6 : -6);
   world.players[s] = { x: sx, y: home(s).y };
-  world.players[r] = { x: WIDTH10 - sx, y: home(r).y };
+  world.players[r] = { x: WIDTH11 - sx, y: home(r).y };
   world.ball = { x: sx + 1, y: home(s).y, z: SERVE_Z, vx: 0, vy: 0, vz: 0 };
   world.hitter = -1;
   world.bounces = 0;
@@ -32021,7 +32342,7 @@ function winPoint2(world, seat, call) {
 }
 function aimOf(from, seat, aim) {
   const fwd = forward2(seat);
-  if (!aim) return { x: WIDTH10 / 2, y: NET_Y + fwd * 25, speed: 46 };
+  if (!aim) return { x: WIDTH11 / 2, y: NET_Y + fwd * 25, speed: 46 };
   const len = Math.sqrt(aim.x * aim.x + aim.y * aim.y);
   const ahead = Math.max(aim.y * fwd, 0.25 * len);
   const across3 = clamp6(aim.x / ahead, -1.6, 1.6);
@@ -32072,10 +32393,10 @@ function strike(world, seat, input, serve3) {
   world.hit = "racket";
 }
 function fly(ball) {
-  ball.x += ball.vx * DT8;
-  ball.y += ball.vy * DT8;
-  ball.vz -= GRAVITY5 * DT8;
-  ball.z += ball.vz * DT8;
+  ball.x += ball.vx * DT9;
+  ball.y += ball.vy * DT9;
+  ball.vz -= GRAVITY5 * DT9;
+  ball.z += ball.vz * DT9;
   if (ball.z <= 0 && ball.vz < 0) {
     ball.z = 0;
     ball.vz = -ball.vz * BOUNCE_Z;
@@ -32101,22 +32422,22 @@ function meetingPoint(world, seat) {
     if (bounces === 1 && ball.z <= REACH_Z) {
       const dx = ball.x - me.x;
       const dy = ball.y - me.y;
-      const reach3 = RUN_SPEED * t2 * DT8 + REACH3 * 0.7;
+      const reach3 = RUN_SPEED * t2 * DT9 + REACH3 * 0.7;
       last = { x: ball.x, y: ball.y };
       if (dx * dx + dy * dy <= reach3 * reach3) return last;
     }
   }
   return last;
 }
-var engine82 = {
-  ticksPerSecond: TICKS_PER_SECOND13,
+var engine83 = {
+  ticksPerSecond: TICKS_PER_SECOND14,
   ticksPerSnapshot: 1,
-  maxTicks: MAX_TICKS8,
+  maxTicks: MAX_TICKS9,
   createWorld(config, _seats, seed) {
     const rng = Rng.fromSeed(`${seed}:tennis`);
     const server = rng.next() < 0.5 ? 0 : 1;
     const world = {
-      games: configFrom38(config).games,
+      games: configFrom39(config).games,
       tick: 0,
       rng: rng.state,
       ball: { x: 0, y: 0, z: 0, vx: 0, vy: 0, vz: 0 },
@@ -32199,15 +32520,15 @@ var engine82 = {
       const p = world.players[r] ?? home(r);
       const dx = ball.x - p.x;
       const dy = ball.y - p.y;
-      const nx = dx + ball.vx * DT8;
-      const ny = dy + ball.vy * DT8;
+      const nx = dx + ball.vx * DT9;
+      const ny = dy + ball.vy * DT9;
       const d2 = dx * dx + dy * dy;
       if (d2 <= REACH3 * REACH3 && (d2 <= 1.5 || nx * nx + ny * ny >= d2)) {
         strike(world, r, inputs[r], false);
         return;
       }
     }
-    if (ball.y < -4 || ball.y > HEIGHT8 + 4 || ball.x < -4 || ball.x > WIDTH10 + 4) {
+    if (ball.y < -4 || ball.y > HEIGHT9 + 4 || ball.x < -4 || ball.x > WIDTH11 + 4) {
       winPoint2(world, h, "winner");
     }
   },
@@ -32220,9 +32541,9 @@ var engine82 = {
   },
   snapshot(world) {
     const { ball, players } = world;
-    const at = (p) => [round28(p.x), round28(p.y)];
+    const at = (p) => [round29(p.x), round29(p.y)];
     return {
-      b: [round28(ball.x), round28(ball.y), round28(ball.z)],
+      b: [round29(ball.x), round29(ball.y), round29(ball.z)],
       p: [at(players[0]), at(players[1])],
       s: [world.score[0], world.score[1]],
       q: [world.points[0], world.points[1]],
@@ -32252,7 +32573,7 @@ var engine82 = {
     }
   }
 };
-var player8 = (thinkEvery, margin, noise, daring) => ({
+var player9 = (thinkEvery, margin, noise, daring) => ({
   thinkEvery,
   steer(world, seat, { rng }) {
     const used = world.used[seat] ?? 0;
@@ -32263,8 +32584,8 @@ var player8 = (thinkEvery, margin, noise, daring) => ({
     const them = world.players[1 - seat] ?? home(1 - seat);
     const from = serving ? world.ball : meetingPoint(world, seat) ?? world.players[seat] ?? home(seat);
     const wide = rng.next() < daring;
-    const side = them.x > WIDTH10 / 2 ? -1 : 1;
-    const x = wide ? side > 0 ? COURT.right - margin : COURT.left + margin : WIDTH10 / 2 + (rng.next() - 0.5) * (COURT.right - COURT.left - 2 * margin);
+    const side = them.x > WIDTH11 / 2 ? -1 : 1;
+    const x = wide ? side > 0 ? COURT.right - margin : COURT.left + margin : WIDTH11 / 2 + (rng.next() - 0.5) * (COURT.right - COURT.left - 2 * margin);
     const short = rng.next() < daring * 0.3;
     const depth = short ? 14 : 36 - margin;
     const to = {
@@ -32274,14 +32595,14 @@ var player8 = (thinkEvery, margin, noise, daring) => ({
     return { n, aim: swipeFor(from, seat, to) };
   }
 });
-var bots8 = {
-  easy: player8(8, 6, 7, 0.3),
-  medium: player8(6, 5, 3, 0.45),
-  hard: player8(4, 3.5, 1.5, 0.75)
+var bots9 = {
+  easy: player9(8, 6, 7, 0.3),
+  medium: player9(6, 5, 3, 0.45),
+  hard: player9(4, 3.5, 1.5, 0.75)
 };
 
 // packages/games/tennis/manifest.ts
-var manifest82 = defineManifest({
+var manifest83 = defineManifest({
   id: "tennis",
   version: 1,
   category: "sports",
@@ -36067,7 +36388,7 @@ var CATEGORIES3 = [
   "food"
 ];
 var TOPICS = ["mixed", ...CATEGORIES3];
-var configFrom39 = (raw) => {
+var configFrom40 = (raw) => {
   const r = raw;
   return {
     pack: PACKS9.find((p) => p === r?.pack) ?? "en",
@@ -36088,7 +36409,7 @@ function pointsFor5(level, ms) {
   return base / 2 + Math.round(base / 2 * left);
 }
 function initialState38(raw, seed) {
-  const { pack, topic } = configFrom39(raw);
+  const { pack, topic } = configFrom40(raw);
   const rng = Rng.fromSeed(`trivia:${pack}:${topic}:${seed}`);
   const bank = BANK3[pack];
   const picks = [];
@@ -36140,7 +36461,7 @@ function apply16(s, action) {
 function result38(s) {
   return s.over ? { completed: true, score: s.score } : null;
 }
-var engine83 = {
+var engine84 = {
   initialState: initialState38,
   apply: apply16,
   progress: (s) => s.picks.length === 0 ? 1 : s.index / s.picks.length,
@@ -36154,7 +36475,7 @@ var engine83 = {
 };
 
 // packages/games/trivia/manifest.ts
-var manifest83 = defineManifest({
+var manifest84 = defineManifest({
   id: "trivia",
   version: 1,
   category: "party",
@@ -36234,7 +36555,7 @@ var LINES = [
   [0, 4, 8],
   [2, 4, 6]
 ];
-var configFrom40 = (raw) => ({
+var configFrom41 = (raw) => ({
   mode: raw?.mode === "classic" ? "classic" : "ultimate"
 });
 function lineOf(marks, seat) {
@@ -36251,9 +36572,9 @@ function movesFor6(state) {
     (b) => smallBoard(state.cells, b).flatMap((v, c) => v === EMPTY9 ? [b * 9 + c] : [])
   );
 }
-var engine84 = {
+var engine85 = {
   initialState(config) {
-    const { mode } = configFrom40(config);
+    const { mode } = configFrom41(config);
     return {
       mode,
       cells: Array.from({ length: mode === "classic" ? 9 : 81 }, () => EMPTY9),
@@ -36308,7 +36629,7 @@ var engine84 = {
 };
 
 // packages/games/ultimate-ttt/manifest.ts
-var manifest84 = defineManifest({
+var manifest85 = defineManifest({
   id: "ultimate-ttt",
   version: 1,
   category: "strategy",
@@ -36469,7 +36790,7 @@ function view23(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine85 = {
+var engine86 = {
   initialState: initialState39,
   legalActions: legalActions23,
   applyAction: applyAction23,
@@ -36479,7 +36800,7 @@ var engine85 = {
 };
 
 // packages/games/war/manifest.ts
-var manifest85 = defineManifest({
+var manifest86 = defineManifest({
   id: "war",
   version: 1,
   category: "cards",
@@ -36617,7 +36938,7 @@ function view24(s, seat) {
 function viewAction12(action, seat, viewer) {
   return "vote" in action && viewer !== seat ? null : action;
 }
-var engine86 = {
+var engine87 = {
   initialState: initialState40,
   legalActions: legalActions24,
   sideActions: sideActions2,
@@ -36629,7 +36950,7 @@ var engine86 = {
 };
 
 // packages/games/whos-the-spy/manifest.ts
-var manifest86 = defineManifest({
+var manifest87 = defineManifest({
   id: "whos-the-spy",
   version: 1,
   category: "party",
@@ -36671,7 +36992,7 @@ var manifest86 = defineManifest({
 
 // packages/games/word-builder/engine/index.ts
 var PACKS10 = ["en", "bg"];
-function configFrom41(raw) {
+function configFrom42(raw) {
   const r = raw;
   return { pack: PACKS10.find((p) => p === r?.pack) ?? "en" };
 }
@@ -36778,7 +37099,7 @@ function fullBag(pack) {
   return bag2;
 }
 function initialState41(raw, seats, seed) {
-  const config = configFrom41(raw);
+  const config = configFrom42(raw);
   const rng = Rng.fromSeed(`word-builder:${seed}`);
   const bag2 = rng.shuffle(fullBag(config.pack));
   const racks = Array.from({ length: seats }, () => bag2.splice(-RACK, RACK));
@@ -37001,7 +37322,7 @@ function view25(s, seat) {
 function viewAction13(action, seat, viewer) {
   return "exchange" in action && viewer !== seat ? { exchange: action.exchange.map(() => HIDDEN9) } : action;
 }
-var engine87 = {
+var engine88 = {
   initialState: initialState41,
   legalActions: legalActions25,
   accepts: accepts4,
@@ -37013,7 +37334,7 @@ var engine87 = {
 };
 
 // packages/games/word-builder/manifest.ts
-var manifest87 = defineManifest({
+var manifest88 = defineManifest({
   id: "word-builder",
   version: 1,
   category: "word",
@@ -37060,7 +37381,7 @@ var manifest87 = defineManifest({
 
 // packages/games/word-chain/engine/index.ts
 var PACKS11 = ["en", "bg"];
-function configFrom42(raw) {
+function configFrom43(raw) {
   const pack = raw?.pack;
   return { pack: PACKS11.find((p) => p === pack) ?? "en" };
 }
@@ -37078,7 +37399,7 @@ function lastLetter(pack, word) {
   return chars.at(-1) ?? "";
 }
 function initialState42(raw, seats, seed) {
-  const config = configFrom42(raw);
+  const config = configFrom43(raw);
   const rng = Rng.fromSeed(`word-chain:${seed}`);
   return {
     players: seats,
@@ -37149,7 +37470,7 @@ function result42(s) {
     outcome: rank2.map((r) => r === best ? top2 === 1 ? 1 : 0.5 : 0)
   };
 }
-var engine88 = {
+var engine89 = {
   initialState: initialState42,
   legalActions: legalActions26,
   accepts: accepts5,
@@ -37159,7 +37480,7 @@ var engine88 = {
 };
 
 // packages/games/word-chain/manifest.ts
-var manifest88 = defineManifest({
+var manifest89 = defineManifest({
   id: "word-chain",
   version: 1,
   category: "word",
@@ -38288,7 +38609,7 @@ function answerWord(pack, raw) {
   const word = wordOf(pack, raw);
   return word !== null && charsOf(word).length === LENGTH ? word : null;
 }
-var configFrom43 = (raw) => {
+var configFrom44 = (raw) => {
   const r = raw;
   const pack = PACKS12.find((p) => p === r?.pack) ?? "en";
   const d = r?.daily;
@@ -38314,7 +38635,7 @@ function marksFor(guess, answer) {
   return marks;
 }
 function initialState43(raw, seed) {
-  const config = configFrom43(raw);
+  const config = configFrom44(raw);
   const { pack } = config;
   const answer = config.daily?.word ?? Rng.fromSeed(`word-of-the-day:${pack}:${seed}`).pick(ANSWERS[pack]);
   return {
@@ -38352,7 +38673,7 @@ var scoreOf4 = (s) => s.won ? TRIES + 1 - s.guesses.length : 0;
 function result43(s) {
   return s.over ? { completed: s.won, score: scoreOf4(s) } : null;
 }
-var engine89 = {
+var engine90 = {
   initialState: initialState43,
   apply: apply17,
   progress: (s) => s.over ? 1 : s.guesses.length / TRIES,
@@ -38361,7 +38682,7 @@ var engine89 = {
 };
 
 // packages/games/word-of-the-day/manifest.ts
-var manifest89 = defineManifest({
+var manifest90 = defineManifest({
   id: "word-of-the-day",
   version: 1,
   category: "word",
@@ -38815,7 +39136,7 @@ var en_default9 = {
 // packages/games/word-search/engine/index.ts
 var PACKS13 = ["en", "bg"];
 var SIZES9 = [10, 8, 12];
-var configFrom44 = (raw) => {
+var configFrom45 = (raw) => {
   const r = raw;
   return {
     pack: PACKS13.find((p) => p === r?.pack) ?? "en",
@@ -38856,7 +39177,7 @@ function fit(grid, size, word, row2, col2, [dr, dc]) {
   return cells2;
 }
 function initialState44(raw, seed) {
-  const { pack, size } = configFrom44(raw);
+  const { pack, size } = configFrom45(raw);
   const rng = Rng.fromSeed(`word-search:${pack}:${String(size)}:${seed}`);
   const theme = rng.int(0, THEMES[pack].length - 1);
   const pool = rng.shuffle(
@@ -38918,7 +39239,7 @@ function apply18(s, raw) {
 function result44(s) {
   return isSolved3(s) ? { completed: true } : null;
 }
-var engine90 = {
+var engine91 = {
   initialState: initialState44,
   apply: apply18,
   progress: (s) => s.found.filter((f) => f !== null).length / Math.max(1, s.words.length),
@@ -38926,7 +39247,7 @@ var engine90 = {
 };
 
 // packages/games/word-search/manifest.ts
-var manifest90 = defineManifest({
+var manifest91 = defineManifest({
   id: "word-search",
   version: 1,
   category: "word",
@@ -38980,18 +39301,18 @@ var manifest90 = defineManifest({
 });
 
 // packages/games/worm-rush/engine/world.ts
-var TICKS_PER_SECOND14 = 30;
+var TICKS_PER_SECOND15 = 30;
 var SNAPSHOTS_PER_SECOND = 15;
-var TRAIL_EVERY = TICKS_PER_SECOND14 / SNAPSHOTS_PER_SECOND;
+var TRAIL_EVERY = TICKS_PER_SECOND15 / SNAPSHOTS_PER_SECOND;
 var ARENA_RADIUS = 3e3;
 var CAPACITY = 30;
 var POSITION_SCALE = 4;
 var START_MASS = 20;
 var BOOST_MIN_MASS = 15;
 var BOOST_MASS_PER_SECOND = 5;
-var BOOST_MASS_PER_TICK = BOOST_MASS_PER_SECOND / TICKS_PER_SECOND14;
-var SPEED_PER_TICK = 150 / TICKS_PER_SECOND14;
-var BOOST_SPEED_PER_TICK = 280 / TICKS_PER_SECOND14;
+var BOOST_MASS_PER_TICK = BOOST_MASS_PER_SECOND / TICKS_PER_SECOND15;
+var SPEED_PER_TICK = 150 / TICKS_PER_SECOND15;
+var BOOST_SPEED_PER_TICK = 280 / TICKS_PER_SECOND15;
 var NATURAL_ORBS = 1e3;
 var MAX_ORBS = 2500;
 var DROP_SHARE = 0.7;
@@ -39001,7 +39322,7 @@ var SUCTION = 6;
 var CELL_SIZE = 120;
 var wormLength = (mass) => 100 + 40 * Math.sqrt(mass);
 var wormRadius = (mass) => 8 + 2 * Math.sqrt(Math.sqrt(mass));
-var turnPerTick = (mass) => 3.8 / (1 + mass / 2e3) / TICKS_PER_SECOND14;
+var turnPerTick = (mass) => 3.8 / (1 + mass / 2e3) / TICKS_PER_SECOND15;
 var viewRadius = (mass) => 900 + 0.25 * wormLength(mass);
 var orbRadius = (value2) => Math.min(14, 3 + 2 * Math.sqrt(value2));
 var MAX_WORM_RADIUS = wormRadius(1e5);
@@ -39242,7 +39563,7 @@ function join(world, joiner) {
 function leave(world, id) {
   world.worms.delete(id);
 }
-function respawn(world, id) {
+function respawn2(world, id) {
   const worm = world.worms.get(id);
   if (!worm || worm.alive) return false;
   spawn3(world, worm);
@@ -39272,7 +39593,7 @@ function step3(world, inputs) {
   for (let i = 0; i < 3 && world.naturalOrbs < NATURAL_ORBS && world.orbs.size < MAX_ORBS; i++) {
     addNaturalOrb(world, rng);
   }
-  world.knockouts = world.knockouts.filter((k) => k.tick > world.tick - TICKS_PER_SECOND14);
+  world.knockouts = world.knockouts.filter((k) => k.tick > world.tick - TICKS_PER_SECOND15);
   world.rng = rng.state;
   return events;
 }
@@ -39371,7 +39692,7 @@ function knockOut(world, worm, by) {
 function lifeResult(world, worm) {
   return {
     score: worm.best,
-    timeMs: Math.round((world.tick - worm.bornTick) * 1e3 / TICKS_PER_SECOND14),
+    timeMs: Math.round((world.tick - worm.bornTick) * 1e3 / TICKS_PER_SECOND15),
     completed: true
   };
 }
@@ -39531,7 +39852,7 @@ var arenaHost = {
     // Bots wear the free looks; which one follows from their number.
     look: (n * 5 + difficulty.length) % 4
   }),
-  botRespawnTicks: 3 * TICKS_PER_SECOND14
+  botRespawnTicks: 3 * TICKS_PER_SECOND15
 };
 
 // packages/games/worm-rush/engine/bots.ts
@@ -39616,21 +39937,21 @@ function bot(style) {
     }
   };
 }
-var bots9 = {
+var bots10 = {
   easy: bot(STYLES.easy),
   medium: bot(STYLES.medium),
   hard: bot(STYLES.hard)
 };
 
 // packages/games/worm-rush/engine/index.ts
-var engine91 = {
-  ticksPerSecond: TICKS_PER_SECOND14,
+var engine92 = {
+  ticksPerSecond: TICKS_PER_SECOND15,
   snapshotsPerSecond: SNAPSHOTS_PER_SECOND,
   capacity: CAPACITY,
   createWorld: (_config, seed) => createWorld2(seed),
   join,
   leave,
-  respawn,
+  respawn: respawn2,
   alive: alive3,
   step: step3,
   snapshot,
@@ -39640,7 +39961,7 @@ var engine91 = {
 };
 
 // packages/games/worm-rush/manifest.ts
-var manifest91 = defineManifest({
+var manifest92 = defineManifest({
   id: "worm-rush",
   // Stored with every result; the arena server reports it with online lives.
   version: 1,
@@ -39739,30 +40060,31 @@ var GAMES = {
   "pipe-link": { manifest: manifest65, engine: engine65 },
   "reaction-flash": { manifest: manifest66, engine: engine66 },
   "reversi": { manifest: manifest67, engine: engine67 },
-  "rps-tournament": { manifest: manifest68, engine: engine68 },
-  "santase": { manifest: manifest69, engine: engine69 },
-  "sea-battle": { manifest: manifest70, engine: engine70 },
-  "sequence-memory": { manifest: manifest71, engine: engine71 },
-  "shape-claim": { manifest: manifest72, engine: engine72 },
-  "sky-jumper": { manifest: manifest73, engine: engine73 },
-  "snake": { manifest: manifest74, engine: engine74 },
-  "space-defenders": { manifest: manifest75, engine: engine75, bots: bots7 },
-  "spades": { manifest: manifest76, engine: engine76 },
-  "speed-typing": { manifest: manifest77, engine: engine77 },
-  "spider": { manifest: manifest78, engine: engine78 },
-  "split-or-steal": { manifest: manifest79, engine: engine79 },
-  "sudoku": { manifest: manifest80, engine: engine80 },
-  "tap-frenzy": { manifest: manifest81, engine: engine81 },
-  "tennis": { manifest: manifest82, engine: engine82, bots: bots8 },
-  "trivia": { manifest: manifest83, engine: engine83 },
-  "ultimate-ttt": { manifest: manifest84, engine: engine84 },
-  "war": { manifest: manifest85, engine: engine85 },
-  "whos-the-spy": { manifest: manifest86, engine: engine86 },
-  "word-builder": { manifest: manifest87, engine: engine87 },
-  "word-chain": { manifest: manifest88, engine: engine88 },
-  "word-of-the-day": { manifest: manifest89, engine: engine89 },
-  "word-search": { manifest: manifest90, engine: engine90 },
-  "worm-rush": { manifest: manifest91, engine: engine91, bots: bots9, host: arenaHost }
+  "river-cross": { manifest: manifest68, engine: engine68, bots: bots7 },
+  "rps-tournament": { manifest: manifest69, engine: engine69 },
+  "santase": { manifest: manifest70, engine: engine70 },
+  "sea-battle": { manifest: manifest71, engine: engine71 },
+  "sequence-memory": { manifest: manifest72, engine: engine72 },
+  "shape-claim": { manifest: manifest73, engine: engine73 },
+  "sky-jumper": { manifest: manifest74, engine: engine74 },
+  "snake": { manifest: manifest75, engine: engine75 },
+  "space-defenders": { manifest: manifest76, engine: engine76, bots: bots8 },
+  "spades": { manifest: manifest77, engine: engine77 },
+  "speed-typing": { manifest: manifest78, engine: engine78 },
+  "spider": { manifest: manifest79, engine: engine79 },
+  "split-or-steal": { manifest: manifest80, engine: engine80 },
+  "sudoku": { manifest: manifest81, engine: engine81 },
+  "tap-frenzy": { manifest: manifest82, engine: engine82 },
+  "tennis": { manifest: manifest83, engine: engine83, bots: bots9 },
+  "trivia": { manifest: manifest84, engine: engine84 },
+  "ultimate-ttt": { manifest: manifest85, engine: engine85 },
+  "war": { manifest: manifest86, engine: engine86 },
+  "whos-the-spy": { manifest: manifest87, engine: engine87 },
+  "word-builder": { manifest: manifest88, engine: engine88 },
+  "word-chain": { manifest: manifest89, engine: engine89 },
+  "word-of-the-day": { manifest: manifest90, engine: engine90 },
+  "word-search": { manifest: manifest91, engine: engine91 },
+  "worm-rush": { manifest: manifest92, engine: engine92, bots: bots10, host: arenaHost }
 };
 export {
   ARENA_REPLAY_SECONDS,

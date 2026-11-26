@@ -3978,6 +3978,18 @@ The owner answered "continue", so the recommended answers stand:
     - the server's replay fixture: a person against a medium bot, against each other, 3 waves (991 ticks; separate results). Deno 173/173.
   - **For the owner to review:** the Bulgarian name "Астероиден взрив".
 
+- [x] **Step 24, River Cross** (`packages/games/river-cross`): hop across a road and a river to the bays on the far bank, 1 to 4 together (co-op, one side), with bot partners, on one device or online.
+  - **Rules:** an 11 × 13 grid: five lanes of traffic, a bank, five river lanes of drifting logs, and five bays in the far bank. A hop is one cell; a car on you, water under you (a log's middle must be under you), being carried right off the edge, or landing on the far bank outside an empty bay costs a shared life (three, plus one for each extra player). Land in an empty bay to fill it and start again from the near bank; fill all five to clear the level; each level is faster, with shorter logs and more cars. Clear 3 levels (or 5 or 8) to win. 30 ticks a second, deterministic.
+  - **Input:** one byte: a hop's number (it changes with every tap, swipe or key press) and its direction, so no hop is lost on the way to the server. A tap hops forward, a swipe hops its way, every press of an arrow (or WASD) is a hop.
+  - **Found while tuning:** in the tick of a hop the engine carried a player with the log they were leaving, so a hop that looked safe landed in the water (for the bots, and for people); the hop now comes first, then the new lane carries. Bots also stood still before a car because they judged every escape over a long look-ahead; they now take the move that stays safe longest. And a bot riding a log away from the last bay never got there; like a person, it now drops to the lane below that flows the other way.
+  - **Bots** (partners) hop forward when the cell ahead stays safe a moment after they land, step towards the nearest empty bay, leave a log that is going to carry them off, and choose the longest-safe move when they must. Three levels: easy and medium clear 9 times in 10, hard 10 (about 4 minutes); four easy bots together 8 in 10.
+  - **Checked:**
+    - alone, signed in (8/8): the setup offers playing alone and on one device, lost lives announced, the game replayed by `submit-match` and counted, axe; two on a tablet: a tap on the left hops the left player only, a swipe right hops right;
+    - online, two accounts together on the local arena server (8/8): both seated, 30 snapshots a second, one player's hop reaching the other, the same end and result for both, replayed and recorded once for both accounts, the result shown;
+    - every layout in both themes and Arabic (24/24) and the accessibility sweep (12/12);
+    - the server's replay fixture: a person alone hopping forward and to the sides (lost after 185 ticks). Deno 174/174.
+  - **For the owner to review:** the Bulgarian name "През реката".
+
 ## Known issues
 
 - **Speed games on a real phone (Phase 13):** timing was measured in desktop Chrome with the CPU slowed up to six times, not on a phone, whose touch screen and display add their own delay. Play Reaction Flash and Tap Frenzy on a real mid-range phone once they're live.
