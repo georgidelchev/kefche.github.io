@@ -355,6 +355,20 @@ if (process.argv.includes("--fixtures")) {
         jump: tick % 47 === 0,
       }),
     },
+    // Alone, 3 levels: the paddle follows the lowest ball, meeting it at a
+    // different place on the paddle every so often, and sends held balls.
+    "brick-breaker": {
+      config: { levels: 3 },
+      seats: [null],
+      next: (world, _seat, _random, tick) => {
+        const ball = world.balls.reduce((low, b) => (!low || b.y > low.y ? b : low), null);
+        return {
+          target: ball ? ball.x + ((Math.floor(tick / 40) * 7919) % 9) - 4 : 30,
+          dx: 0,
+          launch: true,
+        };
+      },
+    },
     "air-hockey": {
       config: { points: 5 },
       seats: [null, "medium"],

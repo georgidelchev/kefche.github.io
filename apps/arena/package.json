@@ -22,6 +22,7 @@
     "@kefche/game-backgammon": "workspace:*",
     "@kefche/game-beach-volley": "workspace:*",
     "@kefche/game-belote": "workspace:*",
+    "@kefche/game-brick-breaker": "workspace:*",
     "@kefche/game-categories": "workspace:*",
     "@kefche/game-conquest": "workspace:*",
     "@kefche/game-crazy-colors": "workspace:*",

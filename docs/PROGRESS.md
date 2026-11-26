@@ -3939,6 +3939,20 @@ The owner answered "continue", so the recommended answers stand:
     - every layout in both themes and Arabic (24/24) and the accessibility sweep (12/12);
     - the server's replay fixture: a person running at the ball and tapping at the goal against a medium bot, 2 minutes (3,600 ticks). Deno 170/170.
 
+- [x] **Step 21, Brick Breaker** (`packages/games/brick-breaker`): the wall of bricks, a ball and a paddle, level after level with power-ups; the first co-op arcade game: alone, or two together with a paddle each in their half of the bottom, with a bot partner, on one device or online.
+  - **Co-op as a match:** everyone on one side (`teamOf` 0); clearing the last level (3, or 5 or 8) puts everyone first, losing the shared lives everyone second, so both partners win or lose together. Played alone, a match has one seat and no bots (the judge already allows it).
+  - **Rules:** ten columns of bricks, mirrored left to right so both halves are fair; six shapes (a block, a pyramid, a checkerboard, rings, bands, a hollow); more rows, more strong bricks (two hits, framed, cracked once hit) and, from level 3, steel ones (never break, not needed to clear) as the levels go on; the ball a little faster each level. Where the ball meets the paddle steers it, with a hair of the match's chance in every hit. Three shared lives; a new ball waits on the next player's paddle until a touch, a click or a key sends it (or 3 seconds pass). A broken brick drops a power-up one time in seven: a wider paddle, three balls, a slower ball (12 seconds each) or, rarest, a life. 30 ticks a second, three steps each, only + − × ÷ and square roots.
+  - **Input:** where the paddle should be (or keys) and a launch, two bytes.
+  - **Found while tuning:** the first bots never missed and took 9 to 13 minutes for 3 levels, chasing the last bricks; levels are smaller and the ball faster, bots aim the ball at the bricks still standing, and they misjudge more (more for a faster ball). A paddle standing still could send the ball round the same path for ever (a scripted player hitting dead centre never finished); every hit now varies the angle by a hair. And the browser check found its own bug: the game's "Ball lost" read as the end of the game.
+  - **Bots** (partners) read where the lowest ball coming down will reach the paddles and meet it off centre, to send it on towards the middle of the bricks left; otherwise they go for a falling power-up in their lane. Three levels: medium and hard clear 10 of 10 alone (about 5½ minutes), easy 8 of 10; two medium partners 10 of 10, two easy 5 of 10.
+  - **The view:** the wall in the category colours, power-ups as coloured discs with a mark (arrows, three dots, bars, a heart), the paddles in the seats' colours and a dashed line where the lanes meet; level, lives and score above. Levels and lost balls are announced.
+  - **Checked:**
+    - alone, signed in (7/7): the setup offers playing alone and on one device, lost balls announced, the game replayed by `submit-match` and counted, axe; two on a tablet each moving the paddle in their half;
+    - online, two accounts together on the local arena server (8/8): both seated, two paddles, 30 snapshots a second, one player's paddle reaching the other, the same end for both with the same result (both lost, 0 and 0), replayed and recorded once for both accounts, the result shown;
+    - every layout in both themes and Arabic (24/24) and the accessibility sweep (12/12);
+    - the server's replay fixture: a person alone following the lowest ball, 3 levels cleared (8,671 ticks). Deno 171/171.
+  - **For the owner to review:** the Bulgarian name "Разбий тухлите".
+
 ## Known issues
 
 - **Speed games on a real phone (Phase 13):** timing was measured in desktop Chrome with the CPU slowed up to six times, not on a phone, whose touch screen and display add their own delay. Play Reaction Flash and Tap Frenzy on a real mid-range phone once they're live.

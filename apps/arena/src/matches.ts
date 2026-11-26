@@ -5,6 +5,8 @@ import { bots as airBots, engine as airEngine } from "@kefche/game-air-hockey/en
 import { manifest as airManifest } from "@kefche/game-air-hockey/manifest";
 import { bots as volleyBots, engine as volleyEngine } from "@kefche/game-beach-volley/engine";
 import { manifest as volleyManifest } from "@kefche/game-beach-volley/manifest";
+import { bots as brickBots, engine as brickEngine } from "@kefche/game-brick-breaker/engine";
+import { manifest as brickManifest } from "@kefche/game-brick-breaker/manifest";
 import { bots as soccerBots, engine as soccerEngine } from "@kefche/game-mini-soccer/engine";
 import { manifest as soccerManifest } from "@kefche/game-mini-soccer/manifest";
 import { bots as paddleBots, engine as paddleEngine } from "@kefche/game-paddle-duel/engine";
@@ -33,6 +35,7 @@ const matchGame = <World, Input, Config, Snapshot>(
 export const MATCH_GAMES: Readonly<Record<string, MatchGame>> = {
   "air-hockey": matchGame(airManifest, airEngine, airBots),
   "beach-volley": matchGame(volleyManifest, volleyEngine, volleyBots),
+  "brick-breaker": matchGame(brickManifest, brickEngine, brickBots),
   "mini-soccer": matchGame(soccerManifest, soccerEngine, soccerBots),
   "paddle-duel": matchGame(paddleManifest, paddleEngine, paddleBots),
   tennis: matchGame(tennisManifest, tennisEngine, tennisBots),
