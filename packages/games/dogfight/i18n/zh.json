@@ -1,0 +1,70 @@
+{
+  "name": "空中格斗",
+  "tagline": "转弯、追击、连发射击；两分钟内击落最多的飞机。",
+  "description": "在浏览器里免费玩空中格斗：俯视无边天空里的飞机，三连发射击，2 到 8 名玩家，各自为战或分两队。",
+  "about": [
+    "Dogfight is a sky seen from above with up to eight planes in it. A plane never stops: it flies on at one speed and turns, only so fast, towards where you point. Its guns fire ahead in bursts of three, and four hits bring a plane down.",
+    "Two seconds after going down a plane is back, at the spot farthest from its rivals, and can't be hit for a moment unless it fires first. The sky wraps round: fly off one edge and you come in at the other, and so do bullets.",
+    "Two to eight play, each for themselves or in two teams (seats one, three, five and seven against two, four, six and eight), against bots, two on one device, or online. After two minutes whoever shot down the most planes wins; in teams, the team's planes count together."
+  ],
+  "howToPlay": [
+    "Hold a finger (or the mouse) where you want to head; let go and the plane flies straight on. The arrows or WASD steer too.",
+    "A quick tap fires a burst ahead; so do a second finger, Space and Enter.",
+    "Four hits bring a plane down; it's back two seconds later.",
+    "Get behind a rival, where it can't fire back, and line up your shot.",
+    "After two minutes the most planes shot down wins."
+  ],
+  "controls": [
+    "Phones and tablets: hold where you want to head; tap to fire a burst (or use a second finger). Two on one device: each uses the half of the screen on their side.",
+    "Mouse: hold the button where you want to head, click to fire.",
+    "Keyboard: the arrows or WASD to steer, Space or Enter to fire. Two on one device: WASD and Space for one plane, the arrows and Enter for the other."
+  ],
+  "tips": [
+    "Bullets take a moment to arrive: aim where the rival is going, not where it is.",
+    "A rival on your tail can fire and you can't: turn hard, or fly off an edge.",
+    "Head-on passes trade hits; coming from the side or behind is safer.",
+    "Coming back you're safe until you fire, so pick your moment.",
+    "In teams, two planes on one rival win the fight."
+  ],
+  "faq": [
+    {
+      "question": "Is Dogfight free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "Can planes crash into each other?",
+      "answer": "No. They fly at different heights and pass each other; only bullets bring a plane down."
+    },
+    {
+      "question": "How do teams work?",
+      "answer": "Choose teams before the start: seats one, three, five and seven play against two, four, six and eight. Your team's bullets pass you by, and the planes each team shoots down count together."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+    }
+  ],
+  "ui": {
+    "skyLabel": "空中格斗。剩余 {time}。你的飞机还能承受 {hp} 次命中。已击落 {count}。",
+    "healthShown": "飞机 {hp}/{max}",
+    "killsShown": "击落：{count}",
+    "teamsShown": "我方 {mine} – {theirs} 对方",
+    "downBy": "{other} 击落了 {name}。",
+    "downSaid": "{name} 坠落了。",
+    "controlsHint": "按住想飞去的方向；轻点（或空格）开火。按键：方向键或 WASD。",
+    "modeOption": "玩法",
+    "modeFree": "各自为战",
+    "modeTeams": "两队"
+  },
+  "achievements": {
+    "champion": {
+      "name": "王牌",
+      "description": "赢得 {count, plural, other {# 场}}空中格斗"
+    },
+    "regular": {
+      "name": "常客",
+      "description": "玩 {count, plural, other {# 场}}空中格斗"
+    }
+  },
+  "leaderboards": {}
+}

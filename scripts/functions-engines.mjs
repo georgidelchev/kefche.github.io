@@ -482,6 +482,17 @@ if (process.argv.includes("--fixtures")) {
         return { target: 30 + ((Math.floor(tick / 30) * 7919) % 41) - 20, dx: 0 };
       },
     },
+    // Each for themselves against three medium bots: the person heads a new
+    // way every second and fires a burst every two thirds of a second.
+    dogfight: {
+      config: { mode: "free" },
+      seats: [null, "medium", "medium", "medium"],
+      next: (_world, _seat, _random, tick) => ({
+        hx: ((Math.floor(tick / 30) * 7) % 11) / 5 - 1,
+        hy: ((Math.floor(tick / 30) * 13) % 11) / 5 - 1,
+        fire: Math.floor(tick / 20) & 255,
+      }),
+    },
     // Each for themselves against three medium bots: the person drives to a
     // new spot every second and fires at the nearest tank still in, a little
     // off, twice a second.

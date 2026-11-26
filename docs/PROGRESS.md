@@ -4039,6 +4039,19 @@ The owner answered "continue", so the recommended answers stand:
     - the server's replay fixture: a person against three medium bots, each for themselves (622 ticks). Deno 178/178.
   - **For step 35:** on a landscape phone (844 × 390) the board of every real-time battle is about 140 px, and the line above it wraps; worth a look across all of them together.
   - **For the owner to review:** the Bulgarian name "Танкова битка".
+- [x] **Step 29, Dogfight** (`packages/games/dogfight`): 2 to 8 planes seen from above, each for themselves or in two teams, against bots, two on one device, or online; after two minutes the most planes shot down wins.
+  - **Rules:** a sky of 100 that wraps at its edges, for planes and bullets alike. A plane never stops: it flies at 24 a second and turns at most 6 degrees a tick (180 a second; a rotation by a fixed cosine and sine, so no trigonometry in the engine) towards the heading its person gives. Guns fire ahead in bursts of three (a sixth of a second apart, then two thirds of a second to reload); bullets fly about 45 units. Four hits bring a plane down; two seconds later it's back at the start spot farthest from its rivals, safe for a second and a half unless it fires. Planes pass each other. Placings by planes shot down (a team's together), equal scores sharing. 30 ticks a second, deterministic.
+  - **Teams:** as in Tank Battle (the "Play" option, odd seats against even, `teamOf` with the config, a ring in each side's colour); the line above the sky shows your side's score first.
+  - **Input:** a heading (two parts, −1 to 1, or none to fly straight on) and a burst count, three bytes. Hold a finger (or the mouse) where to head, the short way round the sky, steering again as the plane moves; let go and it flies straight. A quick tap, a second finger, Space or Enter fires a burst.
+  - **Found while tuning:** at first planes that met both went down, and bots, heading straight at each other, did that about 74 times a match; planes now pass each other. Two equal bots then locked into a circle, each on the other's tail (7 ties in 10); a bot with its rival off its nose now flies straight on for a moment now and then, at a time drawn per match (a first try keyed it to the seat number, and seat 1 won 16 of 20 against seat 2).
+  - **Bots:** they turn away from a close rival aiming at them that they can't shoot back at; otherwise they head for where their bullets would meet the nearest rival (give or take a grudge drawn at the start, as in Tank Battle), a little off by their skill, and fire when that's nearly straight ahead and within range. In 20 matches each, hard beat medium 14 times (3 shared), medium beat easy 18 (1 shared); four medium bots in 100 matches won 25, 34, 31 and 23. Most kills are still trades in head-on passes, so the tiers are closer in planes shot down (16 against 14 a match) than in wins.
+  - **Checked:**
+    - against three bots, signed in (8/8): the setup offers bots and one device, a held finger turns the plane, planes going down announced with who shot them ("Ravi shot down You."), the match replayed by `submit-match` and counted, axe; two on a tablet each turning their plane;
+    - teams against bots (4/4): both modes offered, rings in both sides' colours, axe;
+    - online, two accounts on the local arena server (8/8): both seated, 30 snapshots a second, one player's turn reaching the other, the same results for both, each their own, replayed and recorded once for both accounts, the result shown;
+    - every layout in both themes and Arabic (24/24) and the accessibility sweep (288/288);
+    - the server's replay fixture: a person against three medium bots, each for themselves (3,600 ticks). Deno 179/179.
+  - **For the owner to review:** the Bulgarian name "Въздушен бой".
 
 ## Known issues
 

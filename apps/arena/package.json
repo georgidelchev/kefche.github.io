@@ -30,6 +30,7 @@
     "@kefche/game-conquest": "workspace:*",
     "@kefche/game-crazy-colors": "workspace:*",
     "@kefche/game-draw-guess": "workspace:*",
+    "@kefche/game-dogfight": "workspace:*",
     "@kefche/game-durak": "workspace:*",
     "@kefche/game-floor-is-lava": "workspace:*",
     "@kefche/game-gin-rummy": "workspace:*",

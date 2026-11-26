@@ -1,0 +1,70 @@
+{
+  "name": "ドッグファイト",
+  "tagline": "旋回し、追いかけ、連射。2分間でいちばん多く撃墜しよう。",
+  "description": "ブラウザで無料のドッグファイト。端のない空を見下ろして飛ぶ飛行機、3連射の機銃。2〜8人、個人戦かチーム戦で。",
+  "about": [
+    "Dogfight is a sky seen from above with up to eight planes in it. A plane never stops: it flies on at one speed and turns, only so fast, towards where you point. Its guns fire ahead in bursts of three, and four hits bring a plane down.",
+    "Two seconds after going down a plane is back, at the spot farthest from its rivals, and can't be hit for a moment unless it fires first. The sky wraps round: fly off one edge and you come in at the other, and so do bullets.",
+    "Two to eight play, each for themselves or in two teams (seats one, three, five and seven against two, four, six and eight), against bots, two on one device, or online. After two minutes whoever shot down the most planes wins; in teams, the team's planes count together."
+  ],
+  "howToPlay": [
+    "Hold a finger (or the mouse) where you want to head; let go and the plane flies straight on. The arrows or WASD steer too.",
+    "A quick tap fires a burst ahead; so do a second finger, Space and Enter.",
+    "Four hits bring a plane down; it's back two seconds later.",
+    "Get behind a rival, where it can't fire back, and line up your shot.",
+    "After two minutes the most planes shot down wins."
+  ],
+  "controls": [
+    "Phones and tablets: hold where you want to head; tap to fire a burst (or use a second finger). Two on one device: each uses the half of the screen on their side.",
+    "Mouse: hold the button where you want to head, click to fire.",
+    "Keyboard: the arrows or WASD to steer, Space or Enter to fire. Two on one device: WASD and Space for one plane, the arrows and Enter for the other."
+  ],
+  "tips": [
+    "Bullets take a moment to arrive: aim where the rival is going, not where it is.",
+    "A rival on your tail can fire and you can't: turn hard, or fly off an edge.",
+    "Head-on passes trade hits; coming from the side or behind is safer.",
+    "Coming back you're safe until you fire, so pick your moment.",
+    "In teams, two planes on one rival win the fight."
+  ],
+  "faq": [
+    {
+      "question": "Is Dogfight free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "Can planes crash into each other?",
+      "answer": "No. They fly at different heights and pass each other; only bullets bring a plane down."
+    },
+    {
+      "question": "How do teams work?",
+      "answer": "Choose teams before the start: seats one, three, five and seven play against two, four, six and eight. Your team's bullets pass you by, and the planes each team shoots down count together."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+    }
+  ],
+  "ui": {
+    "skyLabel": "ドッグファイト。残り {time}。あと {hp} 発まで耐えられる。撃墜 {count}。",
+    "healthShown": "機体 {hp}/{max}",
+    "killsShown": "撃墜 {count}",
+    "teamsShown": "味方 {mine} – {theirs} 敵",
+    "downBy": "{other}が{name}を撃墜。",
+    "downSaid": "{name}が墜落。",
+    "controlsHint": "飛びたい方向を押さえ、タップ(かスペース)で発射。キー:矢印かWASD。",
+    "modeOption": "遊び方",
+    "modeFree": "個人戦",
+    "modeTeams": "2チーム"
+  },
+  "achievements": {
+    "champion": {
+      "name": "エース",
+      "description": "ドッグファイトで{count, plural, other {#回}}勝つ"
+    },
+    "regular": {
+      "name": "常連",
+      "description": "ドッグファイトを{count, plural, other {#回}}遊ぶ"
+    }
+  },
+  "leaderboards": {}
+}
