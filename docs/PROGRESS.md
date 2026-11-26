@@ -4014,6 +4014,18 @@ The owner answered "continue", so the recommended answers stand:
     - the server's replay fixture: a person against three medium bots (694 ticks). Deno 176/176.
   - **For the owner to review:** the Bulgarian name "Подът е лава".
 
+- [x] **Step 27, Bumper Cars** (`packages/games/bumper-cars`): 2 to 8 cars on a round platform, each for themselves, against bots, two on one device, or online; shove the others off, the last car on wins.
+  - **Rules:** cars are balls of the physics kit (ADR-0054) that accelerate where their person steers, up to a top speed, and bounce off each other; a boost is a sudden push the way they're steering (back after 2½ seconds). From 30 seconds to 2 minutes the platform shrinks from a radius of 44 to 14. A car whose middle goes over the edge is out; after 2½ minutes those still on share first, the rest placed by how long they lasted. 30 ticks a second, deterministic.
+  - **Input:** a direction (two parts, −1 to 1) and a boost count, three bytes. Hold a finger (or the mouse) where to drive: the page steers from the car towards it, again each time the car moves; a quick tap, a second finger, Space or Enter boosts. The SDK's arena joystick keeps its heading when the thumb lifts, so the battles use the split controls instead, which also give two on one device.
+  - **Found while tuning:** the first cars were too bouncy and fast (matches of 7 seconds); bumps are softer, cars slower, the boost smaller, and bots turn back from the edge sooner. With eight good bots many matches still reach the time limit; the platform now finishes shrinking at 2 minutes.
+  - **Bots:** near the edge (counting how fast they're heading out), back to the middle; otherwise they pick the rival nearest the edge and nearest them, come at it from the middle's side and boost when lined up and close. Hard beat medium 20 times in 20, medium beat easy 18; with four (hard, two medium, easy) hard won 17 of 20.
+  - **Checked:**
+    - against three bots, signed in (8/8): the setup offers bots and one device, a held finger drives the car, cars going off announced, the match replayed by `submit-match` and counted, axe (after the boost's waiting label stopped being drawn faded, which failed contrast); two on a tablet each driving their car;
+    - online, two accounts on the local arena server (8/8): both seated, 30 snapshots a second, one player's car moving for the other, the same results for both, each their own, replayed and recorded once for both accounts, the result shown;
+    - every layout in both themes and Arabic (24/24) and the accessibility sweep (12/12);
+    - the server's replay fixture: a person against three medium bots (4,500 ticks). Deno 177/177.
+  - **For the owner to review:** the Bulgarian name "Блъскащи колички".
+
 ## Known issues
 
 - **Speed games on a real phone (Phase 13):** timing was measured in desktop Chrome with the CPU slowed up to six times, not on a phone, whose touch screen and display add their own delay. Play Reaction Flash and Tap Frenzy on a real mid-range phone once they're live.

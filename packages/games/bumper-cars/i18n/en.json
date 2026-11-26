@@ -1,0 +1,65 @@
+{
+  "name": "Bumper Cars",
+  "tagline": "Shove the other cars off a shrinking platform, and stay on yourself.",
+  "description": "Play Bumper Cars free in your browser: 2 to 8 cars on a round platform that shrinks; boost, bump the others off the edge and be the last one on.",
+  "about": [
+    "Bumper Cars is a round platform and up to eight cars. Drive into the others to shove them towards the edge; a car whose middle goes over the edge drops off and is out. Cars really bounce off each other, so a hit from the side or behind sends a car flying, and a head-on bump stops you both.",
+    "A boost gives your car a sudden push the way you're steering: the hardest shove there is, but it takes a few seconds to come back. After thirty seconds the platform starts to shrink, slowly, until there's barely room for two.",
+    "Two to eight play, each for themselves, against bots, two on one device, or online. The last car on wins; if more than one is still on after two and a half minutes, they share first place."
+  ],
+  "howToPlay": [
+    "Hold a finger (or the mouse) where you want to drive; the arrows or WASD drive too.",
+    "Bump the other cars towards the edge: a car over the edge is out.",
+    "A quick tap, a second finger, Space or Enter boosts: a hard push the way you're heading. It comes back after a couple of seconds.",
+    "After thirty seconds the platform shrinks.",
+    "Be the last car on."
+  ],
+  "controls": [
+    "Phones and tablets: hold where you want to drive; tap to boost (or use a second finger). Two on one device: each uses the half of the screen on their side.",
+    "Mouse: hold the button where you want to drive, click to boost.",
+    "Keyboard: the arrows or WASD to drive, Space or Enter to boost. Two on one device: WASD and Space for one car, the arrows and Enter for the other."
+  ],
+  "tips": [
+    "Hit from the middle's side: the shove sends them outwards.",
+    "Keep away from the edge, and slow down before you get there.",
+    "Save the boost for a car near the edge.",
+    "A head-on bump stops both cars: hit from the side instead.",
+    "When the platform is small, stay in the middle and let the others come."
+  ],
+  "faq": [
+    {
+      "question": "Is Bumper Cars free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "When is a car out?",
+      "answer": "When its middle goes over the edge of the platform."
+    },
+    {
+      "question": "What if several cars are left when the time runs out?",
+      "answer": "After two and a half minutes, every car still on shares first place."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+    }
+  ],
+  "ui": {
+    "rinkLabel": "Bumper Cars. Time left {time}. Cars still on: {count}.",
+    "onShown": "On: {count}",
+    "boostShown": "Boost",
+    "outSaid": "Off: {name}.",
+    "controlsHint": "Hold where you want to drive; tap (or Space) to boost. Keys: the arrows or WASD."
+  },
+  "achievements": {
+    "champion": {
+      "name": "Last Car On",
+      "description": "Win {count, plural, one {# round} other {# rounds}} of Bumper Cars"
+    },
+    "regular": {
+      "name": "Regular",
+      "description": "Play {count, plural, one {# round} other {# rounds}} of Bumper Cars"
+    }
+  },
+  "leaderboards": {}
+}

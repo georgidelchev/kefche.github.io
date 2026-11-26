@@ -25,6 +25,7 @@
     "@kefche/game-belote": "workspace:*",
     "@kefche/game-blast-arena": "workspace:*",
     "@kefche/game-brick-breaker": "workspace:*",
+    "@kefche/game-bumper-cars": "workspace:*",
     "@kefche/game-categories": "workspace:*",
     "@kefche/game-conquest": "workspace:*",
     "@kefche/game-crazy-colors": "workspace:*",

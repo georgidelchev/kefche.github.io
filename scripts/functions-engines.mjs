@@ -407,6 +407,17 @@ if (process.argv.includes("--fixtures")) {
         aim: { x: (random() - 0.5) * 22, y: -12 - random() * 22 },
       }),
     },
+    // Against three medium bots: the person steers a new way every second and
+    // boosts every so often.
+    "bumper-cars": {
+      config: undefined,
+      seats: [null, "medium", "medium", "medium"],
+      next: (_world, _seat, _random, tick) => ({
+        x: ((Math.floor(tick / 30) * 7) % 11) / 5 - 1,
+        y: ((Math.floor(tick / 30) * 13) % 11) / 5 - 1,
+        boost: Math.floor(tick / 80) & 255,
+      }),
+    },
     // Against three medium bots: the person heads for a spot near the middle
     // that moves every two seconds, and drops a bomb every three.
     "blast-arena": {
