@@ -407,6 +407,17 @@ if (process.argv.includes("--fixtures")) {
         aim: { x: (random() - 0.5) * 22, y: -12 - random() * 22 },
       }),
     },
+    // Against three medium bots: the person heads for a spot near the middle
+    // that moves every two seconds, and drops a bomb every three.
+    "blast-arena": {
+      config: undefined,
+      seats: [null, "medium", "medium", "medium"],
+      next: (_world, _seat, _random, tick) => ({
+        target: { x: 6.5 + ((Math.floor(tick / 60) * 7) % 5) - 2, y: 5.5 },
+        dir: 0,
+        bomb: Math.floor(tick / 90) & 255,
+      }),
+    },
     // One against one with a medium bot, for 2 minutes: the person runs at
     // the ball from below and taps a kick at the top goal now and then.
     "mini-soccer": {

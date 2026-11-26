@@ -3990,6 +3990,18 @@ The owner answered "continue", so the recommended answers stand:
     - the server's replay fixture: a person alone hopping forward and to the sides (lost after 185 ticks). Deno 174/174.
   - **For the owner to review:** the Bulgarian name "През реката".
 
+- [x] **Step 25, Blast Arena** (`packages/games/blast-arena`): the first battle: 2 to 4 players in the corners of a 13 × 11 grid of walls and crates, each for themselves, against bots, two on one device, or online.
+  - **Rules:** a bomb bursts after 2½ seconds in a cross as far as its fire reaches (2 at first), stopped by walls; it breaks the first crate each way, sets off other bombs it reaches, burns power-ups, and puts out anyone in the fire, its owner too. A third of the crates leave a power-up: one more bomb at a time (up to 5), a longer fire (up to 6) or faster feet (up to 3). Players walk along the grid (turning at cell centres, rounding corners), and can't walk through bombs except the one they stand on. The last one standing wins; after 3 minutes those still standing share first, the rest placed by how long they lasted. 30 ticks a second, deterministic.
+  - **Input:** where to walk (or keys) and a bomb count that each press raises, four bytes. Hold a finger (or the mouse) where to go; a quick tap, a second finger, Space or Enter drops a bomb.
+  - **Found while tuning:** the first bots blew themselves up within 8 seconds: they aimed straight at a safe cell round a corner and walked into a dead end, and their path search went through fire still burning (and through cells that would be burning when they got there). They now follow a breadth-first path that avoids every cell on fire while they'd pass, check a way out before dropping a bomb, and chase rivals by those paths too. Matches now last about a minute.
+  - **Bots** run from any cell a fire will reach; next to a crate, or with a rival in line within reach, they drop a bomb if a way out stays open (easy ones sometimes don't look); otherwise they head for power-ups, crates, then rivals. Hard reacts every 3 ticks, medium 6, easy 9.
+  - **Checked:**
+    - against three bots, signed in (8/8): the setup offers bots and one device, a held finger walks the player, players going out announced ("Out: Teo."; "You is out" read badly at first), the match replayed by `submit-match` and counted, axe; two on a tablet each walking the player on their side;
+    - online, two accounts on the local arena server (8/8): both seated, 30 snapshots a second, one player's moves reaching the other, the same results for both, each their own, replayed and recorded once for both accounts, the result shown;
+    - every layout in both themes and Arabic (24/24) and the accessibility sweep (12/12);
+    - the server's replay fixture: a person against three medium bots (948 ticks). Deno 175/175.
+  - **For the owner to review:** the Bulgarian name "Взривна арена".
+
 ## Known issues
 
 - **Speed games on a real phone (Phase 13):** timing was measured in desktop Chrome with the CPU slowed up to six times, not on a phone, whose touch screen and display add their own delay. Play Reaction Flash and Tap Frenzy on a real mid-range phone once they're live.
