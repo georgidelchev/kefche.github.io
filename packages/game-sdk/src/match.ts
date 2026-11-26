@@ -45,6 +45,16 @@ export interface MatchEngine<World, Input, Config = undefined, Snapshot = unknow
    */
   snapshot(world: World): Snapshot;
   readonly inputCodec: InputCodec<Input>;
+  /** A team game's sides (seats on a side share their result); without it each seat plays for itself. */
+  teamOf?(seat: number, seats: number): number;
+}
+
+/** Each seat's team for an engine with `count` seats. */
+export function matchTeams(
+  engine: { teamOf?(seat: number, seats: number): number },
+  count: number,
+): number[] {
+  return Array.from({ length: count }, (_, i) => (engine.teamOf ? engine.teamOf(i, count) : i));
 }
 
 /** A match bot: like an arena's, it thinks every few ticks (its reaction time) inside the world. */
@@ -57,9 +67,13 @@ export type MatchBots<World, Input> = Readonly<
   Partial<Record<BotDifficulty, MatchBot<World, Input>>>
 >;
 
-/** A seat's result from the placings: 1 alone in first place, 0.5 sharing it, 0 otherwise. */
-export function matchOutcome(placings: readonly number[]): number[] {
-  const firsts = placings.filter((p) => p === 1).length;
+/**
+ * A seat's result from the placings: 1 when its side alone is in first
+ * place, 0.5 sharing it with another side, 0 otherwise. A side is the seat's
+ * team (`teams`), or the seat itself.
+ */
+export function matchOutcome(placings: readonly number[], teams?: readonly number[]): number[] {
+  const firsts = new Set(placings.flatMap((p, i) => (p === 1 ? [teams?.[i] ?? i] : []))).size;
   return placings.map((p) => (p !== 1 ? 0 : firsts === 1 ? 1 : 0.5));
 }
 
@@ -169,5 +183,5 @@ export function replayMatch<World, Input, Config>(
   }
   if (!runner.over) return null;
   const placings = runner.placings();
-  return { runner, placings, outcome: matchOutcome(placings) };
+  return { runner, placings, outcome: matchOutcome(placings, matchTeams(engine, seats.length)) };
 }

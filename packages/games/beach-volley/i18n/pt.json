@@ -1,0 +1,70 @@
+{
+  "name": "Vôlei de Praia",
+  "tagline": "Corra, pule e passe a bola por cima da rede: um contra um ou dois contra dois.",
+  "description": "Jogue vôlei de praia grátis: um contra um ou dois contra dois, contra bots, com um amigo num aparelho ou online. Vence quem chegar primeiro a sete.",
+  "about": [
+    "Beach Volleyball on kefche is seen from the side: a net in the middle of the sand, a light ball, and round players who run and jump to knock it over. Where the ball meets your player sends it off: straight up if it lands on top of them, further and flatter the further it meets them from the top. Run or jump into it and it goes harder.",
+    "Every rally wins a point. You win it when the ball lands on the sand on the other side, or when the other side touches it more than three times in a row before sending it back. The side that wins a point serves the next one: the ball drops onto their server's head. The first to seven points wins, two clear, or five or eleven if you choose.",
+    "Play one against one or two against two (seats one and three against two and four; three players make two against one), against bots of three strengths, with a friend on one device, or online with people and bots on either side."
+  ],
+  "howToPlay": [
+    "Run along the sand to where the ball will come down, and let it bounce off your player.",
+    "Stand behind the ball to send it forward over the net: the further behind, the flatter and further it goes.",
+    "Jump into a ball near the net to send it over hard.",
+    "Your side may touch the ball three times in a row before it must go over; a fourth touch loses the point.",
+    "A ball landing on your side's sand is a point to the other side. The first to seven points wins, two clear."
+  ],
+  "controls": [
+    "Phones and tablets: hold your finger on the beach where you want your player to stand; slide it up above the top of the net to jump. Two on one device: each has the half on their side.",
+    "Mouse: hold the button down where you want to stand, and move it above the net to jump.",
+    "Keyboard: A and D or the arrows to run, W, the Up arrow or Space to jump. Two on one device: WASD and Space for the left side, the arrows and Enter for the right."
+  ],
+  "tips": [
+    "Get under the ball early and a little behind it.",
+    "Far from the net, stand further behind the ball, so it carries over.",
+    "Aim for where the other side isn't: a ball in the corner is hard to reach.",
+    "Near the net, a jump turns a gentle ball into a hard one.",
+    "On the third touch, make sure it goes over."
+  ],
+  "faq": [
+    {
+      "question": "Is Beach Volleyball free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "How do I choose where the ball goes?",
+      "answer": "By where it meets your player: on top it goes straight up; the further it meets them from the top, towards the net side, the flatter and further it goes. Running or jumping into it hits harder."
+    },
+    {
+      "question": "Can four people play?",
+      "answer": "Online, yes: two against two, seats one and three against two and four, with bots in any empty seats. On one device two people play, one on each side; make the other seats bots."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+    }
+  ],
+  "ui": {
+    "beachLabel": "Vôlei de Praia. {a} {sa}, {b} {sb}.",
+    "pointSaid": "Ponto para {name}. {a} {sa}, {b} {sb}.",
+    "touchesSaid": "Quatro toques. Ponto para {name}. {a} {sa}, {b} {sb}.",
+    "callTouches": "Quatro toques",
+    "pair": "{a} e {b}",
+    "controlsHint": "Segure onde quer ficar; acima da rede você pula. Teclas: A e D ou setas, W, Cima ou Espaço para pular.",
+    "pointsOption": "Pontos para vencer",
+    "points5": "5 pontos",
+    "points7": "7 pontos",
+    "points11": "11 pontos"
+  },
+  "achievements": {
+    "champion": {
+      "name": "Campeão",
+      "description": "Vença {count, plural, one {# partida} other {# partidas}} de vôlei de praia"
+    },
+    "regular": {
+      "name": "Frequente",
+      "description": "Jogue {count, plural, one {# partida} other {# partidas}} de vôlei de praia"
+    }
+  },
+  "leaderboards": {}
+}

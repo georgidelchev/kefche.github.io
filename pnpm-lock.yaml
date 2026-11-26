@@ -208,6 +208,9 @@ importers:
       '@kefche/game-backgammon':
         specifier: workspace:*
         version: link:../../packages/games/backgammon
+      '@kefche/game-beach-volley':
+        specifier: workspace:*
+        version: link:../../packages/games/beach-volley
       '@kefche/game-belote':
         specifier: workspace:*
         version: link:../../packages/games/belote
@@ -646,6 +649,31 @@ importers:
         version: 6.0.3
 
   packages/games/basketball-shots:
+    dependencies:
+      '@kefche/game-sdk':
+        specifier: workspace:*
+        version: link:../../game-sdk
+      react:
+        specifier: 19.3.1
+        version: 19.3.1
+      react-dom:
+        specifier: 19.3.1
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@kefche/config':
+        specifier: workspace:*
+        version: link:../../config
+      '@types/react':
+        specifier: 19.3.0
+        version: 19.3.0
+      '@types/react-dom':
+        specifier: 19.3.0
+        version: 19.3.0(@types/react@19.3.0)
+      typescript:
+        specifier: 6.0.3
+        version: 6.0.3
+
+  packages/games/beach-volley:
     dependencies:
       '@kefche/game-sdk':
         specifier: workspace:*

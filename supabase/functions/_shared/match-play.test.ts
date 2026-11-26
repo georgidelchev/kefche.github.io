@@ -3,6 +3,7 @@
 // rope (−1, 0 or 1); first to drag it 300 their way wins.
 // Run: deno test _shared/match-play.test.ts
 import type { ServerGame } from "./engines.ts";
+import { replayMatch } from "./engines.ts";
 import { judgeMatch, type MatchRecord } from "./match-play.ts";
 import type { IssuedPlay } from "./solo-play.ts";
 import { equal } from "./test-utils.ts";
@@ -127,4 +128,27 @@ Deno.test("a match faster than its clock is set aside", () => {
     "too-fast",
     "too fast",
   );
+});
+
+Deno.test("a team game: both seats of the winning side win", () => {
+  // Two a side, seats 0 and 2 against 1 and 3, each side pulling as one.
+  const teams = {
+    ...tug,
+    step(world: Rope, inputs: readonly (number | undefined)[]) {
+      world.at += (inputs[0] ?? 0) + (inputs[2] ?? 0) - (inputs[1] ?? 0) - (inputs[3] ?? 0);
+      world.tick++;
+    },
+    placings: (world: Rope) =>
+      world.at > 0 ? [1, 2, 1, 2] : world.at < 0 ? [2, 1, 2, 1] : [1, 1, 1, 1],
+    teamOf: (seat: number) => seat % 2,
+  };
+  const seats = [0, 1, 2, 3].map((i) => ({
+    name: "",
+    bot: i === 0 ? null : ("medium" as const),
+    team: i,
+  }));
+  const ticks = Array.from({ length: 3000 }, () => ["02"]);
+  const replay = replayMatch(teams, bots, undefined, seats, "teams", ticks);
+  equal(replay?.placings, [1, 2, 1, 2], "placings");
+  equal(replay?.outcome, [1, 0, 1, 0], "the winning side's two seats each win");
 });

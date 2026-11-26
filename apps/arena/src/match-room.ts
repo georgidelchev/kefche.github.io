@@ -24,6 +24,7 @@ import {
   MatchRunner,
   matchClientText,
   matchOutcome,
+  matchTeams,
   packActions,
   parseTableText,
   recordTick,
@@ -185,7 +186,7 @@ export class MatchRoom extends DurableObject<Env> {
       return {
         name: "",
         bot: bot ? (BOT_LEVELS.find((l) => l === level) ?? "medium") : null,
-        team: seat,
+        team: game.engine.teamOf ? game.engine.teamOf(seat, entry.players) : seat,
       };
     });
     const config = game.manifest.options?.length ? (entry.settings.options ?? {}) : undefined;
@@ -264,7 +265,8 @@ export class MatchRoom extends DurableObject<Env> {
   private endText(): MatchServerText {
     const run = this.running;
     const placings = run ? run.runner.placings() : [];
-    return { t: "end", placings, outcome: matchOutcome(placings) };
+    const teams = run ? matchTeams(run.game.engine, placings.length) : [];
+    return { t: "end", placings, outcome: matchOutcome(placings, teams) };
   }
 
   private finish(run: Running): void {

@@ -3,6 +3,8 @@
 // room is the same code for all of them.
 import { bots as airBots, engine as airEngine } from "@kefche/game-air-hockey/engine";
 import { manifest as airManifest } from "@kefche/game-air-hockey/manifest";
+import { bots as volleyBots, engine as volleyEngine } from "@kefche/game-beach-volley/engine";
+import { manifest as volleyManifest } from "@kefche/game-beach-volley/manifest";
 import { bots as paddleBots, engine as paddleEngine } from "@kefche/game-paddle-duel/engine";
 import { manifest as paddleManifest } from "@kefche/game-paddle-duel/manifest";
 import type { GameManifest, MatchBots, MatchEngine } from "@kefche/game-sdk";
@@ -28,6 +30,7 @@ const matchGame = <World, Input, Config, Snapshot>(
 
 export const MATCH_GAMES: Readonly<Record<string, MatchGame>> = {
   "air-hockey": matchGame(airManifest, airEngine, airBots),
+  "beach-volley": matchGame(volleyManifest, volleyEngine, volleyBots),
   "paddle-duel": matchGame(paddleManifest, paddleEngine, paddleBots),
   tennis: matchGame(tennisManifest, tennisEngine, tennisBots),
 };

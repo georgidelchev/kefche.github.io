@@ -1,0 +1,70 @@
+{
+  "name": "沙滩排球",
+  "tagline": "奔跑、跳跃，把球打过网：一对一或二对二。",
+  "description": "在浏览器里免费玩沙滩排球：一对一或二对二，对战机器人、在一台设备上和朋友对战或在线对战。先得七分者获胜。",
+  "about": [
+    "Beach Volleyball on kefche is seen from the side: a net in the middle of the sand, a light ball, and round players who run and jump to knock it over. Where the ball meets your player sends it off: straight up if it lands on top of them, further and flatter the further it meets them from the top. Run or jump into it and it goes harder.",
+    "Every rally wins a point. You win it when the ball lands on the sand on the other side, or when the other side touches it more than three times in a row before sending it back. The side that wins a point serves the next one: the ball drops onto their server's head. The first to seven points wins, two clear, or five or eleven if you choose.",
+    "Play one against one or two against two (seats one and three against two and four; three players make two against one), against bots of three strengths, with a friend on one device, or online with people and bots on either side."
+  ],
+  "howToPlay": [
+    "Run along the sand to where the ball will come down, and let it bounce off your player.",
+    "Stand behind the ball to send it forward over the net: the further behind, the flatter and further it goes.",
+    "Jump into a ball near the net to send it over hard.",
+    "Your side may touch the ball three times in a row before it must go over; a fourth touch loses the point.",
+    "A ball landing on your side's sand is a point to the other side. The first to seven points wins, two clear."
+  ],
+  "controls": [
+    "Phones and tablets: hold your finger on the beach where you want your player to stand; slide it up above the top of the net to jump. Two on one device: each has the half on their side.",
+    "Mouse: hold the button down where you want to stand, and move it above the net to jump.",
+    "Keyboard: A and D or the arrows to run, W, the Up arrow or Space to jump. Two on one device: WASD and Space for the left side, the arrows and Enter for the right."
+  ],
+  "tips": [
+    "Get under the ball early and a little behind it.",
+    "Far from the net, stand further behind the ball, so it carries over.",
+    "Aim for where the other side isn't: a ball in the corner is hard to reach.",
+    "Near the net, a jump turns a gentle ball into a hard one.",
+    "On the third touch, make sure it goes over."
+  ],
+  "faq": [
+    {
+      "question": "Is Beach Volleyball free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "How do I choose where the ball goes?",
+      "answer": "By where it meets your player: on top it goes straight up; the further it meets them from the top, towards the net side, the flatter and further it goes. Running or jumping into it hits harder."
+    },
+    {
+      "question": "Can four people play?",
+      "answer": "Online, yes: two against two, seats one and three against two and four, with bots in any empty seats. On one device two people play, one on each side; make the other seats bots."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+    }
+  ],
+  "ui": {
+    "beachLabel": "沙滩排球。{a} {sa}，{b} {sb}。",
+    "pointSaid": "{name} 得分。{a} {sa}，{b} {sb}。",
+    "touchesSaid": "四次击球。{name} 得分。{a} {sa}，{b} {sb}。",
+    "callTouches": "四次击球",
+    "pair": "{a} 和 {b}",
+    "controlsHint": "按住想站的位置；移到网上方即跳起。按键：A 和 D 或方向键，W、上或空格跳起。",
+    "pointsOption": "获胜分数",
+    "points5": "5 分",
+    "points7": "7 分",
+    "points11": "11 分"
+  },
+  "achievements": {
+    "champion": {
+      "name": "冠军",
+      "description": "赢得 {count, plural, other {# 场}}沙滩排球"
+    },
+    "regular": {
+      "name": "常客",
+      "description": "玩 {count, plural, other {# 场}}沙滩排球"
+    }
+  },
+  "leaderboards": {}
+}

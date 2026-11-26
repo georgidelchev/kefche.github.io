@@ -344,6 +344,17 @@ if (process.argv.includes("--fixtures")) {
    */
   const matchPolicies = {
     // Chases the puck in its half, a little loosely, against a medium bot, to 5.
+    // Two against two (a person and a medium bot against two medium bots), to 5:
+    // the person runs a little behind where the ball is and jumps now and then.
+    "beach-volley": {
+      config: { points: 5 },
+      seats: [null, "medium", "medium", "medium"],
+      next: (world, _seat, random, tick) => ({
+        target: world.ball.x - 2 - random() * 3,
+        dx: 0,
+        jump: tick % 47 === 0,
+      }),
+    },
     "air-hockey": {
       config: { points: 5 },
       seats: [null, "medium"],
@@ -1172,7 +1183,10 @@ if (process.argv.includes("--fixtures")) {
         ticks,
         expected: {
           placings: runner.placings(),
-          outcome: matchKit.matchOutcome(runner.placings()),
+          outcome: matchKit.matchOutcome(
+            runner.placings(),
+            matchKit.matchTeams(engine, seats.length),
+          ),
           ticks: runner.tick,
           state: hash(runner.world),
         },

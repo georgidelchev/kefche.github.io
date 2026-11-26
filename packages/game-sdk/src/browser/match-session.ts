@@ -107,7 +107,11 @@ export function createMatchSession<World, Input, Config, Snapshot>(
   const seats: MatchSeat[] = setup.map((seat, i) => ({
     name: names[i] ?? "",
     bot: seat.kind === "bot" ? seat.difficulty : null,
-    team: options.teamOf ? options.teamOf(i, setup.length) : i,
+    team: options.teamOf
+      ? options.teamOf(i, setup.length)
+      : options.engine.teamOf
+        ? options.engine.teamOf(i, setup.length)
+        : i,
   }));
   const table = context.online?.table;
   return match?.mode === "online" && table
@@ -140,7 +144,10 @@ function localSession<World, Input, Config, Snapshot>(
     loop.stop();
     alpha = 1;
     const placings = runner.placings();
-    const outcome = matchOutcome(placings);
+    const outcome = matchOutcome(
+      placings,
+      seats.map((s) => s.team),
+    );
     options.onEnd?.(placings, outcome);
     const log: MatchLog = {
       config,
