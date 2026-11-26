@@ -17,6 +17,7 @@
     "wrangler": "4.151.3"
   },
   "dependencies": {
+    "@kefche/game-air-hockey": "workspace:*",
     "@kefche/game-associations": "workspace:*",
     "@kefche/game-backgammon": "workspace:*",
     "@kefche/game-belote": "workspace:*",

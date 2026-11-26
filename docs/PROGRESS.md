@@ -3886,6 +3886,19 @@ The owner answered "continue", so the recommended answers stand:
     - every layout in both themes and Arabic (24/24) and the accessibility sweep (12/12, after giving the court a little less height: at 360 × 740 it made the player's stage scroll);
     - the server's replay fixture: a person following the ball loosely against a medium bot to 5 (4,525 ticks).
 
+- [x] **Step 17, Air Hockey** (`packages/games/air-hockey`): a mallet each, a puck that glides and bounces, against a bot, two on one device, or online.
+  - **Rules:** a rink 60 × 100 standing up, a goal mouth 28 wide in each end; first to 5 goals (or 7 or 10). The puck and mallets are balls of the physics kit (ADR-0054): a mallet is heavy (an eighth of the puck's inverse mass) and is given a velocity toward where its player wants it, at most 55 units a second, kept in its own half; the puck slows a little, is capped at 120, and bounces off the boards. After a goal, a short pause, and the puck is placed in the half of the player who conceded. A puck that stays in one half for 8 seconds goes over to the other player. 30 ticks a second.
+  - **Input:** a target anywhere in the player's half (rounded to half a unit) or keys in two directions, three bytes.
+  - **Found while checking:** the puck could be pinned in a corner, with nobody able to strike it, and the match never ended: the 8-second rule moves it, and the bots knock a puck off the boards before shooting. And the first bots took over five minutes to reach 5 and their strengths barely differed: the goals are wider now, and the bots were rewritten.
+  - **Bots** guard a line in front of their goal when the puck comes at them (where it will cross, with the bounces unfolded), and otherwise get behind the puck and strike it at a random point of the goal or a banked shot off a side board; their misjudgement grows with the puck's speed. They think every 10, 6 or 3 ticks. Over 20 matches: hard beat medium 20 of 20, medium beat easy 20 of 20; medium against medium is close (9 of 20; about 5½ minutes to 7).
+  - **The view:** Paddle Duel's: the rink on a Canvas, turned round online for the player at the top, their own mallet drawn from their own input at once; goals announced with the score.
+  - **Controls:** a finger or the mouse (held) anywhere in the player's half, WASD or the arrows; two on one device each have the half by their goal and their keys.
+  - **Checked:**
+    - against a bot, signed in (7/7): the setup offers a bot and one device, goals announced, the match replayed by `submit-match` and counted, axe; two fingers on a tablet each moving their own mallet;
+    - online with two accounts on the local arena server (10/10): both seated, 30 snapshots a second, a mallet reaching the other player, at most ten inputs a second, the rink turned round, one player scoring to 5, the same end for both, replayed and recorded once for both accounts, the result shown;
+    - every layout in both themes and Arabic (24/24) and the accessibility sweep (12/12);
+    - the server's replay fixture: a person chasing the puck against a medium bot to 5 (11,249 ticks). Deno 166/166.
+
 ## Known issues
 
 - **Speed games on a real phone (Phase 13):** timing was measured in desktop Chrome with the CPU slowed up to six times, not on a phone, whose touch screen and display add their own delay. Play Reaction Flash and Tap Frenzy on a real mid-range phone once they're live.

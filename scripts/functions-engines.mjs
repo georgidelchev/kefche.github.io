@@ -343,6 +343,22 @@ if (process.argv.includes("--fixtures")) {
    * records a match (match.ts recordTick) and replayed by MatchRunner.
    */
   const matchPolicies = {
+    // Chases the puck in its half, a little loosely, against a medium bot, to 5.
+    "air-hockey": {
+      config: { points: 5 },
+      seats: [null, "medium"],
+      next: (world, _seat, random) => {
+        const puck = world.physics.balls[0];
+        return {
+          target: {
+            x: puck.x + (random() - 0.5) * 10,
+            y: Math.max(52, puck.y + 4 + (random() - 0.5) * 6),
+          },
+          dx: 0,
+          dy: 0,
+        };
+      },
+    },
     // Follows the ball across, a little loosely, against a medium bot, to 5.
     "paddle-duel": {
       config: { points: 5 },

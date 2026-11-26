@@ -149,13 +149,13 @@ function botsWanted(people, minimum, capacity) {
 
 // packages/game-sdk/src/arena-host.ts
 var ArenaHost = class {
-  constructor(engine85, bots3, options) {
-    this.engine = engine85;
-    this.bots = bots3;
+  constructor(engine86, bots4, options) {
+    this.engine = engine86;
+    this.bots = bots4;
     this.options = options;
-    this.world = engine85.createWorld(options.config, options.seed);
+    this.world = engine86.createWorld(options.config, options.seed);
     this.rng = Rng.fromSeed(`${options.seed}:bots`);
-    this.snapshotEvery = Math.max(1, Math.round(engine85.ticksPerSecond / engine85.snapshotsPerSecond));
+    this.snapshotEvery = Math.max(1, Math.round(engine86.ticksPerSecond / engine86.snapshotsPerSecond));
     this.balance();
   }
   engine;
@@ -712,7 +712,7 @@ function lexiconOf(lang, name) {
 }
 
 // packages/game-sdk/src/manifest.ts
-var defineManifest = (manifest85) => manifest85;
+var defineManifest = (manifest86) => manifest86;
 
 // packages/game-sdk/src/match.ts
 function matchOutcome(placings) {
@@ -720,11 +720,11 @@ function matchOutcome(placings) {
   return placings.map((p) => p !== 1 ? 0 : firsts === 1 ? 1 : 0.5);
 }
 var MatchRunner = class {
-  constructor(engine85, bots3, config, seats, seed) {
-    this.engine = engine85;
-    this.bots = bots3;
+  constructor(engine86, bots4, config, seats, seed) {
+    this.engine = engine86;
+    this.bots = bots4;
     this.seats = seats;
-    this.world = engine85.createWorld(config, seats, seed);
+    this.world = engine86.createWorld(config, seats, seed);
     this.rng = Rng.fromSeed(`${seed}:match-bots`);
     this.botInputs = seats.map(() => void 0);
   }
@@ -760,8 +760,8 @@ var MatchRunner = class {
     return this.engine.placings(this.world);
   }
 };
-function replayMatch(engine85, bots3, config, seats, seed, ticks) {
-  const runner = new MatchRunner(engine85, bots3, config, seats, seed);
+function replayMatch(engine86, bots4, config, seats, seed, ticks) {
+  const runner = new MatchRunner(engine86, bots4, config, seats, seed);
   const people = seats.flatMap((seat, i) => seat.bot === null ? [i] : []);
   const current = seats.map(() => void 0);
   for (const tick of ticks) {
@@ -777,7 +777,7 @@ function replayMatch(engine85, bots3, config, seats, seed, ticks) {
       }
       if (typeof hex !== "string") throw new Error("bad tick");
       const bytes = hexInput(hex);
-      const input = bytes ? engine85.inputCodec.decode(bytes) : null;
+      const input = bytes ? engine86.inputCodec.decode(bytes) : null;
       if (input === null) throw new Error("bad input");
       current[seat] = input;
     }
@@ -863,10 +863,10 @@ function stepPhysics(world, dt, force) {
     if (move4 > fastest) fastest = move4;
     if (ball.r < smallest) smallest = ball.r;
   }
-  const reach2 = smallest === Infinity ? 1 : smallest * settings.maxMove;
+  const reach3 = smallest === Infinity ? 1 : smallest * settings.maxMove;
   const substeps = Math.min(
     settings.maxSubsteps,
-    Math.max(settings.minSubsteps, Math.ceil(fastest * dt / reach2))
+    Math.max(settings.minSubsteps, Math.ceil(fastest * dt / reach3))
   );
   const h = dt / substeps;
   const resting = Math.max(
@@ -953,9 +953,9 @@ function detect(world) {
       if (!b?.active || (a.layers & b.layers) === 0 || a.sleeping && b.sleeping) continue;
       const dx = b.x - a.x;
       const dy = b.y - a.y;
-      const reach2 = a.r + b.r;
+      const reach3 = a.r + b.r;
       const d2 = dx * dx + dy * dy;
-      if (d2 >= reach2 * reach2) continue;
+      if (d2 >= reach3 * reach3) continue;
       const d = Math.sqrt(d2);
       const nx = d > 0 ? dx / d : 1;
       const ny = d > 0 ? dy / d : 0;
@@ -995,9 +995,9 @@ function detect(world) {
       }
       const dx = cx - a.x;
       const dy = cy - a.y;
-      const reach2 = a.r + wall.r;
+      const reach3 = a.r + wall.r;
       const d2 = dx * dx + dy * dy;
-      if (d2 >= reach2 * reach2) continue;
+      if (d2 >= reach3 * reach3) continue;
       const d = Math.sqrt(d2);
       let nx;
       let ny;
@@ -1133,12 +1133,12 @@ function castCircle(world, x, y, dx, dy, radius, maxDistance, skip = -1, layers 
     if (distance2 >= 0 && distance2 <= maxDistance && (!best || distance2 < best.distance))
       best = { distance: distance2, ball, wall, nx, ny };
   };
-  const circle = (cx, cy, reach2, ball, wall) => {
-    const t2 = rayCircle(x, y, dx, dy, cx, cy, reach2);
+  const circle = (cx, cy, reach3, ball, wall) => {
+    const t2 = rayCircle(x, y, dx, dy, cx, cy, reach3);
     if (t2 === null) return;
     const hx = x + dx * t2 - cx;
     const hy = y + dy * t2 - cy;
-    consider(t2, ball, wall, hx / reach2, hy / reach2);
+    consider(t2, ball, wall, hx / reach3, hy / reach3);
   };
   world.balls.forEach((ball, index) => {
     if (index !== skip && ball.active && (ball.layers & layers) !== 0)
@@ -1146,13 +1146,13 @@ function castCircle(world, x, y, dx, dy, radius, maxDistance, skip = -1, layers 
   });
   world.walls.forEach((wall, index) => {
     if ((wall.layers & layers) === 0) return;
-    const reach2 = radius + wall.r;
+    const reach3 = radius + wall.r;
     if (wall.kind === "circle") {
-      circle(wall.x, wall.y, reach2, -1, index);
+      circle(wall.x, wall.y, reach3, -1, index);
       return;
     }
-    circle(wall.ax, wall.ay, reach2, -1, index);
-    circle(wall.bx, wall.by, reach2, -1, index);
+    circle(wall.ax, wall.ay, reach3, -1, index);
+    circle(wall.bx, wall.by, reach3, -1, index);
     const ex = wall.bx - wall.ax;
     const ey = wall.by - wall.ay;
     const len = speedOf(ex, ey);
@@ -1165,17 +1165,17 @@ function castCircle(world, x, y, dx, dy, radius, maxDistance, skip = -1, layers 
     const ds = dx * mx + dy * my;
     const side = s0 >= 0 ? 1 : -1;
     if (ds * side >= 0) return;
-    const t2 = (side * reach2 - s0) / ds;
+    const t2 = (side * reach3 - s0) / ds;
     const along = (x + dx * t2 - wall.ax) * ux + (y + dy * t2 - wall.ay) * uy;
     if (along >= 0 && along <= len) consider(t2, -1, index, mx * side, my * side);
   });
   return best;
 }
-function rayCircle(x, y, dx, dy, cx, cy, reach2) {
+function rayCircle(x, y, dx, dy, cx, cy, reach3) {
   const mx = x - cx;
   const my = y - cy;
   const b = mx * dx + my * dy;
-  const c = mx * mx + my * my - reach2 * reach2;
+  const c = mx * mx + my * my - reach3 * reach3;
   if (c > 0 && b > 0) return null;
   const disc = b * b - c;
   if (disc < 0) return null;
@@ -1533,6 +1533,296 @@ var manifest2 = defineManifest({
   // Every click carries where and when it landed; the engine judges it.
   scoreValidation: { kind: "replay", maxActionsPerSecond: 15 },
   tags: ["speed", "reflex", "aim", "single-player"]
+});
+
+// packages/games/air-hockey/engine/index.ts
+var WIDTH = 60;
+var HEIGHT = 100;
+var GOAL_W = 28;
+var PUCK_R = 2.6;
+var MALLET_R = 4.2;
+var TICKS_PER_SECOND = 30;
+var DT = 1 / TICKS_PER_SECOND;
+var MALLET_SPEED = 55;
+var PUCK_MAX = 120;
+var GOAL_PAUSE = 30;
+var POSSESSION = 8 * 30;
+var MAX_TICKS = 10 * 60 * TICKS_PER_SECOND;
+var configFrom = (raw) => {
+  const p = raw?.points;
+  return { points: p === 7 || p === 10 ? p : 5 };
+};
+var TAG_BOARD = 1;
+var round2 = (v) => Math.round(v * 100) / 100;
+function boards() {
+  const b = { restitution: 0.88, friction: 0.02, tag: TAG_BOARD, r: 0.4 };
+  const g0 = (WIDTH - GOAL_W) / 2;
+  const g1 = (WIDTH + GOAL_W) / 2;
+  return [
+    segmentWall(0, 0, 0, HEIGHT, b),
+    segmentWall(WIDTH, 0, WIDTH, HEIGHT, b),
+    segmentWall(0, 0, g0, 0, b),
+    segmentWall(g1, 0, WIDTH, 0, b),
+    segmentWall(0, HEIGHT, g0, HEIGHT, b),
+    segmentWall(g1, HEIGHT, WIDTH, HEIGHT, b),
+    // The posts, so a puck at the corner of a goal mouth bounces cleanly.
+    circleWall(g0, 0, 0.6, b),
+    circleWall(g1, 0, 0.6, b),
+    circleWall(g0, HEIGHT, 0.6, b),
+    circleWall(g1, HEIGHT, 0.6, b),
+    // Behind each goal, so the puck never leaves the world.
+    segmentWall(g0 - 2, -8, g1 + 2, -8, b),
+    segmentWall(g0 - 2, HEIGHT + 8, g1 + 2, HEIGHT + 8, b)
+  ];
+}
+var reach = (seat) => seat === 0 ? { y0: HEIGHT / 2 + MALLET_R, y1: HEIGHT - MALLET_R } : { y0: MALLET_R, y1: HEIGHT / 2 - MALLET_R };
+var placePuck = (world, side) => {
+  const puck = world.physics.balls[0];
+  if (!puck) return;
+  Object.assign(puck, {
+    x: WIDTH / 2,
+    y: side === 0 ? HEIGHT * 0.7 : HEIGHT * 0.3,
+    vx: 0,
+    vy: 0,
+    w: 0,
+    active: true,
+    sleeping: false,
+    still: 0
+  });
+};
+var engine3 = {
+  ticksPerSecond: TICKS_PER_SECOND,
+  ticksPerSnapshot: 1,
+  maxTicks: MAX_TICKS,
+  createWorld(config, _seats, seed) {
+    const rng = Rng.fromSeed(`${seed}:air-hockey`);
+    const puck = makeBall(WIDTH / 2, HEIGHT / 2, PUCK_R, {
+      invMass: 1,
+      restitution: 0.92,
+      friction: 0.02
+    });
+    const mallets = [0, 1].map(
+      (seat) => makeBall(WIDTH / 2, seat === 0 ? HEIGHT * 0.88 : HEIGHT * 0.12, MALLET_R, {
+        invMass: 1 / 8,
+        restitution: 0.6,
+        friction: 0.02
+      })
+    );
+    const world = {
+      points: configFrom(config).points,
+      tick: 0,
+      rng: rng.state,
+      physics: createWorld([puck, ...mallets], boards(), {
+        drag: 0.25,
+        maxMove: 0.3,
+        iterations: 6,
+        sleepSpeed: 0.05
+      }),
+      score: [0, 0],
+      pause: GOAL_PAUSE,
+      half: 0,
+      halfTicks: 0,
+      hit: null
+    };
+    placePuck(world, rng.next() < 0.5 ? 0 : 1);
+    world.rng = rng.state;
+    return world;
+  },
+  step(world, inputs) {
+    world.tick++;
+    world.hit = null;
+    const [puck, ...mallets] = world.physics.balls;
+    if (!puck) return;
+    mallets.forEach((mallet, seat) => {
+      const input = inputs[seat];
+      const { y0, y1 } = reach(seat);
+      let vx = 0;
+      let vy = 0;
+      if (input?.target) {
+        const tx = Math.max(MALLET_R, Math.min(WIDTH - MALLET_R, input.target.x));
+        const ty = Math.max(y0, Math.min(y1, input.target.y));
+        vx = (tx - mallet.x) / DT;
+        vy = (ty - mallet.y) / DT;
+      } else if (input) {
+        vx = input.dx * MALLET_SPEED;
+        vy = input.dy * MALLET_SPEED;
+      }
+      const speed2 = Math.sqrt(vx * vx + vy * vy);
+      if (speed2 > MALLET_SPEED) {
+        vx = vx / speed2 * MALLET_SPEED;
+        vy = vy / speed2 * MALLET_SPEED;
+      }
+      mallet.vx = vx;
+      mallet.vy = vy;
+      mallet.w = 0;
+      mallet.sleeping = false;
+      mallet.still = 0;
+    });
+    if (world.pause > 0) {
+      world.pause--;
+      puck.vx = 0;
+      puck.vy = 0;
+    }
+    const contacts = stepPhysics(world.physics, DT);
+    mallets.forEach((mallet, seat) => {
+      const { y0, y1 } = reach(seat);
+      mallet.x = Math.max(MALLET_R, Math.min(WIDTH - MALLET_R, mallet.x));
+      mallet.y = Math.max(y0, Math.min(y1, mallet.y));
+    });
+    const speed = Math.sqrt(puck.vx * puck.vx + puck.vy * puck.vy);
+    if (speed > PUCK_MAX) {
+      puck.vx = puck.vx / speed * PUCK_MAX;
+      puck.vy = puck.vy / speed * PUCK_MAX;
+    }
+    for (const contact of contacts) {
+      if (contact.a !== 0 && contact.b !== 0) continue;
+      if (contact.b > 0 || contact.a > 0) world.hit = "mallet";
+      else if (contact.tag === TAG_BOARD && contact.impulse > 2) world.hit ??= "board";
+    }
+    const half = puck.y > HEIGHT / 2 ? 0 : 1;
+    world.halfTicks = half === world.half ? world.halfTicks + 1 : 0;
+    world.half = half;
+    if (world.halfTicks > POSSESSION && world.pause === 0) {
+      world.pause = GOAL_PAUSE / 2;
+      world.halfTicks = 0;
+      placePuck(world, half === 0 ? 1 : 0);
+      world.half = half === 0 ? 1 : 0;
+    }
+    const scored = puck.y > HEIGHT + PUCK_R ? 1 : puck.y < -PUCK_R ? 0 : null;
+    if (scored !== null) {
+      world.score[scored]++;
+      world.hit = "goal";
+      world.pause = GOAL_PAUSE;
+      placePuck(world, scored === 0 ? 1 : 0);
+    }
+  },
+  over: (world) => world.score[0] >= world.points || world.score[1] >= world.points,
+  placings: (world) => world.score[0] === world.score[1] ? [1, 1] : world.score[0] > world.score[1] ? [1, 2] : [2, 1],
+  snapshot(world) {
+    const [puck, m0, m1] = world.physics.balls;
+    const at = (b) => [round2(b?.x ?? 0), round2(b?.y ?? 0)];
+    return {
+      k: at(puck),
+      m: [at(m0), at(m1)],
+      s: [world.score[0], world.score[1]],
+      w: world.pause,
+      h: world.hit === "mallet" ? 1 : world.hit === "board" ? 2 : world.hit === "goal" ? 3 : 0
+    };
+  },
+  // Three bytes: the keys (0–2 each way, ×3) plus 9 with a target, then the target in half units.
+  inputCodec: {
+    encode: (input) => new Uint8Array([
+      input.dx + 1 + (input.dy + 1) * 3 + (input.target ? 9 : 0),
+      input.target ? Math.round(Math.max(0, Math.min(WIDTH, input.target.x)) * 2) : 0,
+      input.target ? Math.round(Math.max(0, Math.min(HEIGHT, input.target.y)) * 2) : 0
+    ]),
+    decode(bytes) {
+      if (bytes.length !== 3) return null;
+      const [a = 99, x = 255, y = 255] = bytes;
+      if (a > 17 || x > WIDTH * 2 || y > HEIGHT * 2) return null;
+      const keys = a % 9;
+      return {
+        dx: keys % 3 - 1,
+        dy: Math.floor(keys / 3) - 1,
+        target: a >= 9 ? { x: x / 2, y: y / 2 } : null
+      };
+    }
+  }
+};
+var player = (thinkEvery, error) => ({
+  thinkEvery,
+  steer(world, seat, { rng }) {
+    const [puck, ...mallets] = world.physics.balls;
+    const me = mallets[seat];
+    if (!puck || !me) return { target: null, dx: 0, dy: 0 };
+    const off = () => (rng.next() + rng.next() - 1) * error;
+    const toward = seat === 0 ? 1 : -1;
+    const guardY = seat === 0 ? HEIGHT - 12 : 12;
+    const mine = seat === 0 ? puck.y > HEIGHT / 2 : puck.y < HEIGHT / 2;
+    const coming = puck.vy * toward > 8;
+    const speed = Math.sqrt(puck.vx * puck.vx + puck.vy * puck.vy);
+    if (coming) {
+      const hurry = 1 + speed / 35;
+      const ticks = (guardY - puck.y) / puck.vy;
+      const span = WIDTH - 2 * PUCK_R;
+      let across2 = puck.x - PUCK_R + puck.vx * Math.max(0, ticks);
+      across2 = (across2 % (2 * span) + 2 * span) % (2 * span);
+      const x = PUCK_R + (across2 > span ? 2 * span - across2 : across2);
+      return { target: { x: x + off() * hurry, y: guardY }, dx: 0, dy: 0 };
+    }
+    if (mine) {
+      const theirY = seat === 0 ? 0 : HEIGHT;
+      let aimX = WIDTH / 2 + (rng.next() - 0.5) * GOAL_W * 0.7;
+      const bank = rng.next();
+      if (bank < 0.2) aimX = -aimX;
+      else if (bank < 0.4) aimX = 2 * WIDTH - aimX;
+      const dx = puck.x - aimX;
+      const dy = puck.y - theirY;
+      const d = Math.sqrt(dx * dx + dy * dy) || 1;
+      const ux = dx / d;
+      const uy = dy / d;
+      const gap = MALLET_R + PUCK_R;
+      const behindX = puck.x + ux * gap;
+      const behindY = puck.y + uy * gap;
+      const offRink = behindX < MALLET_R || behindX > WIDTH - MALLET_R || behindY < MALLET_R || behindY > HEIGHT - MALLET_R;
+      const lined = (me.x - behindX) * (me.x - behindX) + (me.y - behindY) * (me.y - behindY) < 9;
+      if (offRink) {
+        return {
+          target: { x: puck.x + (puck.x < WIDTH / 2 ? -2 : 2), y: puck.y - toward * 2 },
+          dx: 0,
+          dy: 0
+        };
+      }
+      return lined ? { target: { x: puck.x - ux * 8 + off(), y: puck.y - uy * 8 + off() }, dx: 0, dy: 0 } : { target: { x: behindX + off() * 0.3, y: behindY + off() * 0.3 }, dx: 0, dy: 0 };
+    }
+    return {
+      target: { x: WIDTH / 2 + (puck.x - WIDTH / 2) * 0.45 + off(), y: guardY },
+      dx: 0,
+      dy: 0
+    };
+  }
+});
+var bots = {
+  easy: player(10, 10),
+  medium: player(6, 5),
+  hard: player(3, 2)
+};
+
+// packages/games/air-hockey/manifest.ts
+var manifest3 = defineManifest({
+  id: "air-hockey",
+  version: 1,
+  category: "sports",
+  kind: "match",
+  players: { min: 2, max: 2, default: 2 },
+  modes: ["solo-bots", "hotseat", "online-private", "online-public", "quick-match"],
+  bots: { supported: true, difficulties: ["easy", "medium", "hard"], canFillSeats: true },
+  timers: [{ kind: "none" }],
+  options: [
+    {
+      key: "points",
+      label: "pointsOption",
+      values: [
+        { value: 5, label: "points5" },
+        { value: 7, label: "points7" },
+        { value: 10, label: "points10" }
+      ]
+    }
+  ],
+  rated: false,
+  hiddenInformation: false,
+  orientation: "portrait",
+  controls: ["drag", "mouse", "keyboard"],
+  renderer: "canvas",
+  estimatedMinutes: [2, 6],
+  leaderboards: [],
+  achievements: [
+    { id: "champion", icon: "crown", metric: "wins", tiers: [1, 25, 100] },
+    { id: "regular", icon: "repeat", metric: "played", tiers: [10, 50, 200] }
+  ],
+  // The person's input at every tick, replayed with the same bots.
+  scoreValidation: { kind: "replay" },
+  tags: ["sports", "reflexes", "two-player", "multiplayer"]
 });
 
 // packages/games/anagrams/content/bg.json
@@ -3985,7 +4275,7 @@ var en_default = {
 
 // packages/games/anagrams/engine/index.ts
 var PACKS = ["en", "bg"];
-var configFrom = (raw) => {
+var configFrom2 = (raw) => {
   const pack = raw?.pack;
   return { pack: PACKS.find((p) => p === pack) ?? "en" };
 };
@@ -3994,7 +4284,7 @@ var MIN_LENGTH = 3;
 var POINTS = { 3: 1, 4: 2, 5: 4, 6: 7, 7: 12 };
 var SEEDS = { en: en_default.seeds, bg: bg_default.seeds };
 function initialState2(raw, seed) {
-  const { pack } = configFrom(raw);
+  const { pack } = configFrom2(raw);
   const rng = Rng.fromSeed(`anagrams:${pack}:${seed}`);
   const word = rng.pick(SEEDS[pack]);
   return {
@@ -4033,7 +4323,7 @@ function apply2(s, action) {
 function result2(s) {
   return s.over ? { completed: false, score: s.points } : null;
 }
-var engine3 = {
+var engine4 = {
   initialState: initialState2,
   apply: apply2,
   progress: (s) => s.over ? 1 : s.last / DURATION_MS,
@@ -4047,7 +4337,7 @@ var engine3 = {
 };
 
 // packages/games/anagrams/manifest.ts
-var manifest3 = defineManifest({
+var manifest4 = defineManifest({
   id: "anagrams",
   version: 1,
   category: "word",
@@ -4088,7 +4378,7 @@ var manifest3 = defineManifest({
 });
 
 // packages/games/archery/engine/index.ts
-var configFrom2 = (raw) => {
+var configFrom3 = (raw) => {
   const e = raw ?? {};
   return { ends: e.ends === 3 || e.ends === 10 ? e.ends : 6 };
 };
@@ -4126,9 +4416,9 @@ function nextArcher(state, rng) {
   if (end >= state.ends) return { ...state, volley: [], over: true };
   return { ...state, turn, end, volley: [], wind: windFor(rng), rng: rng.state };
 }
-var engine4 = {
+var engine5 = {
   initialState(config, seats, seed) {
-    const { ends } = configFrom2(config);
+    const { ends } = configFrom3(config);
     const rng = Rng.fromSeed(`${seed}:archery`);
     const wind = windFor(rng);
     return {
@@ -4189,7 +4479,7 @@ function standings(state) {
 }
 
 // packages/games/archery/manifest.ts
-var manifest4 = defineManifest({
+var manifest5 = defineManifest({
   id: "archery",
   version: 1,
   category: "sports",
@@ -4306,7 +4596,7 @@ function view(s, seat) {
 function viewAction(action, seat, viewer) {
   return viewer === seat ? action : null;
 }
-var engine5 = {
+var engine6 = {
   initialState: initialState3,
   legalActions,
   accepts,
@@ -4318,7 +4608,7 @@ var engine5 = {
 };
 
 // packages/games/associations/manifest.ts
-var manifest5 = defineManifest({
+var manifest6 = defineManifest({
   id: "associations",
   version: 1,
   category: "party",
@@ -4582,7 +4872,7 @@ function result4(s) {
 function view2(s) {
   return { ...s, rng: [0, 0, 0, 0] };
 }
-var engine6 = {
+var engine7 = {
   initialState: initialState4,
   legalActions: legalActions2,
   applyAction: applyAction2,
@@ -4592,7 +4882,7 @@ var engine6 = {
 };
 
 // packages/games/backgammon/manifest.ts
-var manifest6 = defineManifest({
+var manifest7 = defineManifest({
   id: "backgammon",
   version: 1,
   category: "board",
@@ -4641,10 +4931,10 @@ var manifest6 = defineManifest({
 });
 
 // packages/games/basketball-shots/engine/index.ts
-var TICKS_PER_SECOND = 30;
-var TICK_MS = 1e3 / TICKS_PER_SECOND;
-var DT = 1 / TICKS_PER_SECOND;
-var ROUND_TICKS = 60 * TICKS_PER_SECOND;
+var TICKS_PER_SECOND2 = 30;
+var TICK_MS = 1e3 / TICKS_PER_SECOND2;
+var DT2 = 1 / TICKS_PER_SECOND2;
+var ROUND_TICKS = 60 * TICKS_PER_SECOND2;
 var HOOP_X = 15.775;
 var RIM_Y = 3.05;
 var RIM_R = 0.26;
@@ -4667,7 +4957,7 @@ var pointsFor2 = (spot, run) => (SPOT_POINTS[spot] ?? 2) + (run >= STREAK ? 1 : 
 var releaseX = (spot) => HOOP_X - (SPOTS[spot] ?? 4);
 var TAG_FLOOR = 1;
 var TAG_RIM = 2;
-var TAG_BOARD = 3;
+var TAG_BOARD2 = 3;
 var court = () => createWorld(
   Array.from({ length: SLOTS }, () => {
     const ball = makeBall(0, -5, BALL_R, { restitution: 0.72, friction: 0.25 });
@@ -4696,7 +4986,7 @@ var court = () => createWorld(
       r: 0.03,
       restitution: 0.6,
       friction: 0.2,
-      tag: TAG_BOARD
+      tag: TAG_BOARD2
     })
   ],
   { gravityY: -9.8, drag: 0.02, maxMove: 0.4, iterations: 6 }
@@ -4708,7 +4998,7 @@ var net = (ball) => {
   }
 };
 var done = (ball, shot, ticks) => ball.sleeping || ticks - shot.at > BALL_TICKS || ball.x < VIEW_LEFT - 1 || ball.x > BOARD_X + 2;
-var engine7 = {
+var engine8 = {
   initialState: (_config, seed) => ({
     seed,
     ticks: 0,
@@ -4762,7 +5052,7 @@ var engine7 = {
     }
     const ticks = state.ticks + 1;
     const world = cloneWorld(state.world);
-    const contacts = stepPhysics(world, DT, net);
+    const contacts = stepPhysics(world, DT2, net);
     const hits2 = contacts.filter((c) => c.tag > 0 && c.impulse > 0.4).map((c) => c.tag);
     let { spot, run, score: score8, makes } = state;
     const shots = [];
@@ -4794,7 +5084,7 @@ var engine7 = {
 };
 
 // packages/games/basketball-shots/manifest.ts
-var manifest7 = defineManifest({
+var manifest8 = defineManifest({
   id: "basketball-shots",
   version: 1,
   category: "sports",
@@ -5138,7 +5428,7 @@ function view3(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine8 = {
+var engine9 = {
   initialState: initialState5,
   legalActions: legalActions3,
   applyAction: applyAction3,
@@ -5148,7 +5438,7 @@ var engine8 = {
 };
 
 // packages/games/belote/manifest.ts
-var manifest8 = defineManifest({
+var manifest9 = defineManifest({
   id: "belote",
   version: 1,
   category: "cards",
@@ -5388,7 +5678,7 @@ function spotFor(balls, [sx, sy]) {
   }
   return [sx, sy];
 }
-var engine9 = {
+var engine10 = {
   initialState(_config, seats, seed) {
     const rng = Rng.fromSeed(`${seed}:billiards`);
     return {
@@ -5508,7 +5798,7 @@ var engine9 = {
 };
 
 // packages/games/billiards/manifest.ts
-var manifest9 = defineManifest({
+var manifest10 = defineManifest({
   id: "billiards",
   version: 1,
   category: "sports",
@@ -5540,11 +5830,11 @@ var manifest9 = defineManifest({
 });
 
 // packages/games/bird-hop/engine/index.ts
-var HEIGHT = 100;
+var HEIGHT2 = 100;
 var BIRD_X = 30;
 var BIRD_R = 3.4;
-var TICKS_PER_SECOND2 = 30;
-var TICK_MS2 = 1e3 / TICKS_PER_SECOND2;
+var TICKS_PER_SECOND3 = 30;
+var TICK_MS2 = 1e3 / TICKS_PER_SECOND3;
 var SPEED = 1.35;
 var GRAVITY = 0.3;
 var HOP = -2.55;
@@ -5559,7 +5849,7 @@ var GAP_MARGIN = 14;
 function gapAt(seed, index) {
   const [r] = rngNext(seedRng(`${seed}:gap:${String(index)}`));
   const size = Math.max(GAP_MIN, GAP_START - index * GAP_SHRINK);
-  const centre = GAP_MARGIN + size / 2 + r * (HEIGHT - 2 * GAP_MARGIN - size);
+  const centre = GAP_MARGIN + size / 2 + r * (HEIGHT2 - 2 * GAP_MARGIN - size);
   return { x: FIRST_X + index * SPACING, top: centre - size / 2, bottom: centre + size / 2 };
 }
 var scrolled = (ticks) => ticks * SPEED;
@@ -5568,12 +5858,12 @@ function touches(cx, cy, x0, y0, x1, y1) {
   const dy = cy - Math.max(y0, Math.min(cy, y1));
   return dx * dx + dy * dy < BIRD_R * BIRD_R;
 }
-var hits = (bx, by, gap) => touches(bx, by, gap.x, -HEIGHT, gap.x + COLUMN_W, gap.top) || touches(bx, by, gap.x, gap.bottom, gap.x + COLUMN_W, 2 * HEIGHT);
-var engine10 = {
+var hits = (bx, by, gap) => touches(bx, by, gap.x, -HEIGHT2, gap.x + COLUMN_W, gap.top) || touches(bx, by, gap.x, gap.bottom, gap.x + COLUMN_W, 2 * HEIGHT2);
+var engine11 = {
   initialState: (_config, seed) => ({
     seed,
     ticks: 0,
-    y: HEIGHT * 0.42,
+    y: HEIGHT2 * 0.42,
     // Every flight starts with a hop.
     vy: HOP,
     score: 0,
@@ -5594,7 +5884,7 @@ var engine10 = {
     if (atCeiling) y = ceiling;
     const x = BIRD_X + scrolled(ticks);
     const index = Math.floor((x - FIRST_X + BIRD_R) / SPACING);
-    let crashed = y + BIRD_R >= HEIGHT;
+    let crashed = y + BIRD_R >= HEIGHT2;
     for (const i of [index - 1, index]) {
       if (i >= 0 && hits(x, y, gapAt(state.seed, i))) crashed = true;
     }
@@ -5602,7 +5892,7 @@ var engine10 = {
     return {
       ...state,
       ticks,
-      y: crashed ? Math.min(y, HEIGHT - BIRD_R) : y,
+      y: crashed ? Math.min(y, HEIGHT2 - BIRD_R) : y,
       vy: atCeiling ? 0 : vy,
       score: Math.max(state.score, passed),
       over: crashed
@@ -5615,7 +5905,7 @@ var engine10 = {
 };
 
 // packages/games/bird-hop/manifest.ts
-var manifest10 = defineManifest({
+var manifest11 = defineManifest({
   id: "bird-hop",
   version: 1,
   category: "arcade",
@@ -5699,7 +5989,7 @@ function result6(s) {
   if (s.over === null && s.played < MAX_ROWS) return null;
   return { completed: false, score: s.played };
 }
-var engine11 = {
+var engine12 = {
   initialState: initialState6,
   apply: apply3,
   // No end in sight: progress grows with the rows, slowly.
@@ -5714,7 +6004,7 @@ var engine11 = {
 };
 
 // packages/games/black-keys/manifest.ts
-var manifest11 = defineManifest({
+var manifest12 = defineManifest({
   id: "black-keys",
   version: 1,
   category: "speed",
@@ -5741,7 +6031,7 @@ var manifest11 = defineManifest({
 });
 
 // packages/games/bowling/engine/index.ts
-var configFrom3 = (raw) => {
+var configFrom4 = (raw) => {
   const f = raw ?? {};
   return { frames: f.frames === 5 ? 5 : 10 };
 };
@@ -5924,9 +6214,9 @@ function nextBowler(state) {
   if (frame2 >= state.frames) return { ...state, standing: ALL_PINS, over: true };
   return { ...state, turn, frame: frame2, standing: ALL_PINS };
 }
-var engine12 = {
+var engine13 = {
   initialState(config, seats, seed) {
-    const { frames } = configFrom3(config);
+    const { frames } = configFrom4(config);
     return {
       seats,
       frames,
@@ -5997,7 +6287,7 @@ function standings2(state) {
 }
 
 // packages/games/bowling/manifest.ts
-var manifest12 = defineManifest({
+var manifest13 = defineManifest({
   id: "bowling",
   version: 1,
   category: "sports",
@@ -6166,9 +6456,9 @@ function farthest(floor, w, goals2, budget, rng) {
   const n = floor.length;
   const k = goals2.length;
   const B = 128;
-  const encode = (boxes, player2) => {
+  const encode = (boxes, player3) => {
     const sorted = [...boxes].sort((a, b) => a - b);
-    let key2 = player2;
+    let key2 = player3;
     for (const b of sorted) key2 = key2 * B + b;
     return key2;
   };
@@ -6203,15 +6493,15 @@ function farthest(floor, w, goals2, budget, rng) {
     const next4 = [];
     level++;
     for (const key2 of queue) {
-      const { boxes, player: player2 } = decode(key2);
+      const { boxes, player: player3 } = decode(key2);
       for (const b of boxes) blocked3[b] = 1;
-      flood(floor, blocked3, player2, w, seen);
-      const reach2 = seen.slice();
+      flood(floor, blocked3, player3, w, seen);
+      const reach3 = seen.slice();
       for (const [i, b] of boxes.entries()) {
         for (const d of [-w, w, -1, 1]) {
           const p1 = b + d;
           const p2 = b + 2 * d;
-          if (!reach2[p1] || !floor[p2] || blocked3[p2]) continue;
+          if (!reach3[p1] || !floor[p2] || blocked3[p2]) continue;
           const moved = boxes.map((x, j) => j === i ? p1 : x);
           blocked3[b] = 0;
           blocked3[p1] = 1;
@@ -6229,8 +6519,8 @@ function farthest(floor, w, goals2, budget, rng) {
     const fresh = next4.filter((key2) => decode(key2).boxes.every((b) => !goalSet.has(b)));
     if (fresh.length > 0) {
       const pickKey = rng.pick(fresh);
-      const { boxes, player: player2 } = decode(pickKey);
-      best = { boxes, player: player2, pushes: level };
+      const { boxes, player: player3 } = decode(pickKey);
+      best = { boxes, player: player3, pushes: level };
     }
     queue = next4;
   }
@@ -6281,7 +6571,7 @@ function fromText(text, pushes) {
   const floor = [];
   const goals2 = [];
   const boxes = [];
-  let player2 = 0;
+  let player3 = 0;
   rows.forEach((row2, r) => {
     for (let c = 0; c < width; c++) {
       const ch = row2[c] ?? "#";
@@ -6289,10 +6579,10 @@ function fromText(text, pushes) {
       floor.push(ch === "#" ? 0 : 1);
       if (ch === "." || ch === "*" || ch === "+") goals2.push(x);
       if (ch === "$" || ch === "*") boxes.push(x);
-      if (ch === "@" || ch === "+") player2 = x;
+      if (ch === "@" || ch === "+") player3 = x;
     }
   });
-  return { width, height: rows.length, floor, goals: goals2, boxes, player: player2, pushes };
+  return { width, height: rows.length, floor, goals: goals2, boxes, player: player3, pushes };
 }
 
 // packages/games/box-pusher/engine/index.ts
@@ -6304,7 +6594,7 @@ var SPECS = {
   hard: { inner: 7, boxes: 3, walls: 0.3, minPushes: 22, rooms: 40, budget: 15e4 }
 };
 var DIRS = ["up", "down", "left", "right"];
-var configFrom4 = (raw) => {
+var configFrom5 = (raw) => {
   const r = raw ?? {};
   const difficulty = DIFFICULTIES.find((d) => d === r.difficulty) ?? "easy";
   const level = typeof r.level === "number" && Number.isInteger(r.level) && r.level >= 0 && r.level <= LEVELS ? r.level : 0;
@@ -6370,9 +6660,9 @@ function step(state, dir2, push2) {
   }
   return { ...state, player: to, trail: [...state.trail, DIRS.indexOf(dir2) * 2] };
 }
-var engine13 = {
+var engine14 = {
   initialState(raw, seed) {
-    const config = configFrom4(raw);
+    const config = configFrom5(raw);
     const level = levelFor(config, seed);
     return { config, level, boxes: level.boxes, player: level.player, trail: [], pushes: 0 };
   },
@@ -6420,7 +6710,7 @@ var engine13 = {
 };
 
 // packages/games/box-pusher/manifest.ts
-var manifest13 = defineManifest({
+var manifest14 = defineManifest({
   id: "box-pusher",
   version: 1,
   category: "logic",
@@ -9086,7 +9376,7 @@ var en_default2 = {
 
 // packages/games/categories/engine/index.ts
 var PACKS2 = ["en", "bg"];
-function configFrom5(raw) {
+function configFrom6(raw) {
   const r = raw;
   return {
     pack: PACKS2.find((p) => p === r?.pack) ?? "en",
@@ -9151,7 +9441,7 @@ function startRound(s, round) {
   };
 }
 function initialState7(raw, seats, seed) {
-  const config = configFrom5(raw);
+  const config = configFrom6(raw);
   const rng = Rng.fromSeed(`categories:${seed}`);
   const categories = rng.shuffle(CATEGORIES.map((_, i) => i)).slice(0, SLOTS2).sort((a, b) => a - b);
   const letters2 = rng.shuffle([...KNOWN[config.pack].letters]).slice(0, config.rounds);
@@ -9317,7 +9607,7 @@ function view4(s, seat) {
 function viewAction2(action, seat, viewer) {
   return viewer === seat ? action : null;
 }
-var engine14 = {
+var engine15 = {
   initialState: initialState7,
   legalActions: legalActions4,
   accepts: accepts2,
@@ -9329,7 +9619,7 @@ var engine14 = {
 };
 
 // packages/games/categories/manifest.ts
-var manifest14 = defineManifest({
+var manifest15 = defineManifest({
   id: "categories",
   version: 1,
   category: "word",
@@ -9397,7 +9687,7 @@ var DIAGONALS = [
   [1, -1],
   [1, 1]
 ];
-function configFrom6(raw) {
+function configFrom7(raw) {
   const variant = raw?.variant;
   return { variant: VARIANTS.find((v) => v === variant) ?? "russian" };
 }
@@ -9479,9 +9769,9 @@ function initialBoard(variant) {
     return EMPTY;
   });
 }
-var engine15 = {
+var engine16 = {
   initialState(config) {
-    const { variant } = configFrom6(config);
+    const { variant } = configFrom7(config);
     const board = initialBoard(variant);
     return {
       variant,
@@ -9543,7 +9833,7 @@ var engine15 = {
 };
 
 // packages/games/checkers/manifest.ts
-var manifest15 = defineManifest({
+var manifest16 = defineManifest({
   id: "checkers",
   version: 1,
   category: "board",
@@ -13098,12 +13388,12 @@ function replay(moves) {
   for (const uci of moves) if (!play3(chess, uci)) return null;
   return chess;
 }
-var boards = /* @__PURE__ */ new WeakMap();
+var boards2 = /* @__PURE__ */ new WeakMap();
 function boardOf(state) {
-  const known2 = boards.get(state);
+  const known2 = boards2.get(state);
   if (known2) return known2;
   const chess = replay(state.moves) ?? new Chess(state.fen);
-  boards.set(state, chess);
+  boards2.set(state, chess);
   return chess;
 }
 function ending(chess) {
@@ -13121,7 +13411,7 @@ function canMate(state, seat) {
   return !(mine.length === 1 && /[nbNB]/.test(mine[0]));
 }
 var withBoard = (state, chess) => {
-  boards.set(state, chess);
+  boards2.set(state, chess);
   return state;
 };
 function takeBack(state, seat) {
@@ -13136,7 +13426,7 @@ function takeBack(state, seat) {
   );
 }
 var hasMoved = (state, seat) => state.moves.length > seat;
-var engine16 = {
+var engine17 = {
   initialState(config) {
     return { config, moves: [], fen: START_FEN, drawOffer: null, takeback: null, end: null };
   },
@@ -13169,7 +13459,7 @@ var engine16 = {
         const chess = boardOf(state);
         const move4 = play3(chess, action.uci);
         if (!move4) return state;
-        boards.delete(state);
+        boards2.delete(state);
         return withBoard(
           {
             ...state,
@@ -13225,7 +13515,7 @@ var engine16 = {
 };
 
 // packages/games/chess/manifest.ts
-var manifest16 = defineManifest({
+var manifest17 = defineManifest({
   id: "chess",
   version: 1,
   category: "board",
@@ -13331,7 +13621,7 @@ var opposite = (arm) => (arm + 3) % 6;
 var armHoles = (arm) => HOLES.flatMap((h, i) => h.arm === arm ? [i] : []);
 var homeOf2 = (seats, seat) => HOMES[seats]?.[seat] ?? 0;
 var goalOf = (seats, seat) => opposite(homeOf2(seats, seat));
-function reach(state, from) {
+function reach2(state, from) {
   const { board } = state;
   const seat = board[from] ?? EMPTY3;
   const home = homeOf2(state.seats, seat);
@@ -13364,7 +13654,7 @@ function movesFor2(state, seat) {
   const out = [];
   state.board.forEach((v, from) => {
     if (v !== seat) return;
-    for (const to of reach(state, from).keys()) out.push({ from, to });
+    for (const to of reach2(state, from).keys()) out.push({ from, to });
   });
   return out;
 }
@@ -13373,7 +13663,7 @@ function finished(state, seat) {
   const goal = armHoles(goalOf(state.seats, seat));
   return goal.every((h) => state.board[h] !== EMPTY3) && goal.some((h) => state.board[h] === seat);
 }
-var engine17 = {
+var engine18 = {
   initialState(_config, seats) {
     const board = HOLES.map(() => EMPTY3);
     for (let seat = 0; seat < seats; seat++) {
@@ -13387,7 +13677,7 @@ var engine17 = {
   },
   applyAction(state, seat, { from, to }) {
     if (state.over || seat !== state.turn || state.board[from] !== seat) return state;
-    const route = reach(state, from).get(to);
+    const route = reach2(state, from).get(to);
     if (!route) return state;
     const board = state.board.slice();
     board[from] = EMPTY3;
@@ -13420,7 +13710,7 @@ var engine17 = {
 };
 
 // packages/games/chinese-checkers/manifest.ts
-var manifest17 = defineManifest({
+var manifest18 = defineManifest({
   id: "chinese-checkers",
   version: 1,
   category: "strategy",
@@ -13495,7 +13785,7 @@ function apply4(s, action) {
 function result8(s) {
   return s.over ? { completed: false, score: s.points } : null;
 }
-var engine18 = {
+var engine19 = {
   initialState: initialState8,
   apply: apply4,
   progress: (s) => s.over ? 1 : s.last / DURATION_MS2,
@@ -13509,7 +13799,7 @@ var engine18 = {
 };
 
 // packages/games/color-clash/manifest.ts
-var manifest18 = defineManifest({
+var manifest19 = defineManifest({
   id: "color-clash",
   version: 1,
   category: "speed",
@@ -13808,7 +14098,7 @@ function result9(s) {
 function view5(s) {
   return { ...s, rng: [0, 0, 0, 0] };
 }
-var engine19 = {
+var engine20 = {
   initialState: initialState9,
   legalActions: legalActions5,
   applyAction: applyAction5,
@@ -13818,7 +14108,7 @@ var engine19 = {
 };
 
 // packages/games/conquest/manifest.ts
-var manifest19 = defineManifest({
+var manifest20 = defineManifest({
   id: "conquest",
   version: 1,
   category: "strategy",
@@ -14017,7 +14307,7 @@ function view6(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine20 = {
+var engine21 = {
   initialState: initialState10,
   legalActions: legalActions6,
   applyAction: applyAction6,
@@ -14027,7 +14317,7 @@ var engine20 = {
 };
 
 // packages/games/crazy-colors/manifest.ts
-var manifest20 = defineManifest({
+var manifest21 = defineManifest({
   id: "crazy-colors",
   version: 1,
   category: "cards",
@@ -18591,7 +18881,7 @@ var BANKS = { en: en_default3, bg: bg_default3 };
 var DAILY_ID = /^d\d{3}$/;
 var solutionOf = (puzzle) => Array.from(puzzle.rows.join(""));
 var dailyPuzzle = (pack, id) => BANKS[pack].daily.find((p) => p.id === id) ?? null;
-var configFrom7 = (raw) => {
+var configFrom8 = (raw) => {
   const r = raw;
   const pack = PACKS3.find((p) => p === r?.pack) ?? "en";
   const d = r?.daily;
@@ -18605,7 +18895,7 @@ function letterOf(pack, raw) {
   return word !== null && Array.from(word).length === 1 ? word : null;
 }
 function initialState11(raw, seed) {
-  const config = configFrom7(raw);
+  const config = configFrom8(raw);
   const { pack } = config;
   const puzzle = (config.daily && dailyPuzzle(pack, config.daily.puzzle)) ?? Rng.fromSeed(`crossword:${pack}:${seed}`).pick(BANKS[pack].practice);
   const solution = solutionOf(puzzle);
@@ -18680,7 +18970,7 @@ var whiteCount = (s) => s.letters.filter((ch) => ch !== BLACK2).length;
 function result11(s) {
   return s.over ? { completed: s.solved } : null;
 }
-var engine21 = {
+var engine22 = {
   initialState: initialState11,
   apply: apply5,
   // Squares filled, for the others in a race (not whether they're right).
@@ -18689,7 +18979,7 @@ var engine21 = {
 };
 
 // packages/games/crossword/manifest.ts
-var manifest21 = defineManifest({
+var manifest22 = defineManifest({
   id: "crossword",
   version: 1,
   category: "word",
@@ -18731,7 +19021,7 @@ var manifest21 = defineManifest({
 });
 
 // packages/games/darts/engine/index.ts
-var configFrom8 = (raw) => {
+var configFrom9 = (raw) => {
   const v = raw ?? {};
   return { variant: v.variant === "301" || v.variant === "clock" ? v.variant : "501" };
 };
@@ -18822,9 +19112,9 @@ function nextVisit(state, left) {
     visitStart: left[turn] ?? 0
   };
 }
-var engine22 = {
+var engine23 = {
   initialState(config, seats, seed) {
-    const { variant } = configFrom8(config);
+    const { variant } = configFrom9(config);
     const start = START2[variant];
     return {
       variant,
@@ -18905,7 +19195,7 @@ function standings3(state) {
 }
 
 // packages/games/darts/manifest.ts
-var manifest22 = defineManifest({
+var manifest23 = defineManifest({
   id: "darts",
   version: 1,
   category: "sports",
@@ -19002,7 +19292,7 @@ var score3 = (s) => s.answers.reduce((n, a) => n + a.points, 0);
 function result12(s) {
   return isOver2(s) ? { completed: false, score: score3(s) } : null;
 }
-var engine23 = {
+var engine24 = {
   initialState: initialState12,
   apply: apply6,
   progress: (s) => s.answers.length / ROUNDS2,
@@ -19013,7 +19303,7 @@ var engine23 = {
 };
 
 // packages/games/dot-count/manifest.ts
-var manifest23 = defineManifest({
+var manifest24 = defineManifest({
   id: "dot-count",
   version: 1,
   category: "speed",
@@ -19075,7 +19365,7 @@ function boxesOf(s, line2) {
 var sidesDrawn = (s, box) => sidesOf(s, box).reduce((n, line2) => s.lines[line2] === -1 ? n : n + 1, 0);
 var isOver3 = (s) => s.moves === s.lines.length;
 var score4 = (s, seat) => s.boxes.reduce((n, owner) => owner === seat ? n + 1 : n, 0);
-var engine24 = {
+var engine25 = {
   initialState(_config, seats) {
     const [cols, rows] = sizeFor(seats);
     const size = { cols, rows };
@@ -19126,7 +19416,7 @@ var engine24 = {
 };
 
 // packages/games/dots-and-boxes/manifest.ts
-var manifest24 = defineManifest({
+var manifest25 = defineManifest({
   id: "dots-and-boxes",
   version: 1,
   category: "board",
@@ -19157,10 +19447,10 @@ var manifest24 = defineManifest({
 });
 
 // packages/games/downhill-ski/engine/index.ts
-var WIDTH = 60;
+var WIDTH2 = 60;
 var FENCE = 2;
-var TICKS_PER_SECOND3 = 30;
-var TICK_MS3 = 1e3 / TICKS_PER_SECOND3;
+var TICKS_PER_SECOND4 = 30;
+var TICK_MS3 = 1e3 / TICKS_PER_SECOND4;
 var TURN2 = 0.075;
 var MAX_HEADING = 1.3;
 var GRAVITY2 = 0.014;
@@ -19177,14 +19467,14 @@ var STEERS = /* @__PURE__ */ new Set([-2, -1, 0, 1, 2]);
 function gateAt(seed, index) {
   const [r] = rngNext(seedRng(`${seed}:gate:${String(index)}`));
   const side = index % 2 === 0 ? 1 : -1;
-  return { x: WIDTH / 2 + side * (5 + r * 14), y: FIRST_GATE + index * GATE_GAP };
+  return { x: WIDTH2 / 2 + side * (5 + r * 14), y: FIRST_GATE + index * GATE_GAP };
 }
 var runTime = (state) => Math.round(state.ticks * TICK_MS3);
-var engine25 = {
+var engine26 = {
   initialState: (_config, seed) => ({
     seed,
     ticks: 0,
-    x: WIDTH / 2,
+    x: WIDTH2 / 2,
     y: 0,
     heading: 0,
     speed: 0,
@@ -19219,8 +19509,8 @@ var engine25 = {
     let x = state.x + speed * across2;
     const y = state.y + speed * down;
     let { passed, missed, bumps, held } = state;
-    if (x < FENCE || x > WIDTH - FENCE) {
-      x = Math.max(FENCE, Math.min(WIDTH - FENCE, x));
+    if (x < FENCE || x > WIDTH2 - FENCE) {
+      x = Math.max(FENCE, Math.min(WIDTH2 - FENCE, x));
       speed *= BUMP;
       bumps += 1;
     }
@@ -19257,7 +19547,7 @@ var engine25 = {
 };
 
 // packages/games/downhill-ski/manifest.ts
-var manifest25 = defineManifest({
+var manifest26 = defineManifest({
   id: "downhill-ski",
   version: 1,
   category: "sports",
@@ -19814,7 +20104,7 @@ var en_default4 = {
 
 // packages/games/draw-guess/engine/index.ts
 var PACKS4 = ["en", "bg"];
-function configFrom9(raw) {
+function configFrom10(raw) {
   const r = raw;
   return {
     pack: PACKS4.find((p) => p === r?.pack) ?? "en",
@@ -19837,7 +20127,7 @@ function choicesFor(order, turn) {
   return order.slice(turn * CHOICES, turn * CHOICES + CHOICES);
 }
 function initialState13(raw, seats, seed) {
-  const config = configFrom9(raw);
+  const config = configFrom10(raw);
   const order = Rng.fromSeed(`draw-guess:${seed}`).shuffle(WORDS[config.pack].map((_, i) => i));
   return {
     players: seats,
@@ -19974,7 +20264,7 @@ function view7(s, seat) {
 function viewAction3(action, seat, viewer) {
   return "end" in action || viewer === seat ? action : null;
 }
-var engine26 = {
+var engine27 = {
   initialState: initialState13,
   legalActions: legalActions7,
   acceptsSide,
@@ -19986,7 +20276,7 @@ var engine26 = {
 };
 
 // packages/games/draw-guess/manifest.ts
-var manifest26 = defineManifest({
+var manifest27 = defineManifest({
   id: "draw-guess",
   version: 1,
   category: "party",
@@ -20268,7 +20558,7 @@ function view8(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine27 = {
+var engine28 = {
   initialState: initialState14,
   legalActions: legalActions8,
   applyAction: applyAction8,
@@ -20278,7 +20568,7 @@ var engine27 = {
 };
 
 // packages/games/durak/manifest.ts
-var manifest27 = defineManifest({
+var manifest28 = defineManifest({
   id: "durak",
   version: 1,
   category: "cards",
@@ -20321,8 +20611,8 @@ var manifest27 = defineManifest({
 var COLS = 10;
 var ROWS = 22;
 var HIDDEN5 = 2;
-var TICKS_PER_SECOND4 = 30;
-var TICK_MS4 = 1e3 / TICKS_PER_SECOND4;
+var TICKS_PER_SECOND5 = 30;
+var TICK_MS4 = 1e3 / TICKS_PER_SECOND5;
 var LOCK_TICKS = 15;
 var LOCK_RESETS = 15;
 var DAS = 5;
@@ -20533,7 +20823,7 @@ function move(state, piece) {
   };
 }
 var sideways = (state, dir2) => state.piece ? move(state, { ...state.piece, x: state.piece.x + dir2 }) : state;
-var engine28 = {
+var engine29 = {
   initialState: (config, seed) => spawn2({
     seed,
     garbage: config?.garbage === true,
@@ -20641,7 +20931,7 @@ var engine28 = {
 };
 
 // packages/games/falling-blocks/manifest.ts
-var manifest28 = defineManifest({
+var manifest29 = defineManifest({
   id: "falling-blocks",
   version: 1,
   category: "arcade",
@@ -20686,7 +20976,7 @@ var manifest28 = defineManifest({
 
 // packages/games/fifteen/engine/index.ts
 var SIZES2 = [4, 3, 5];
-var configFrom10 = (raw) => {
+var configFrom11 = (raw) => {
   const size = raw?.size;
   return { size: SIZES2.find((s) => s === size) ?? 4 };
 };
@@ -20707,9 +20997,9 @@ function slide2(tiles, size, cell) {
   out[cell] = 0;
   return out;
 }
-var engine29 = {
+var engine30 = {
   initialState(config, seed) {
-    const { size } = configFrom10(config);
+    const { size } = configFrom11(config);
     const n = size * size;
     let tiles = Array.from({ length: n }, (_, i) => i === n - 1 ? 0 : i + 1);
     const rng = Rng.fromSeed(`${seed}:fifteen:${String(size)}`);
@@ -20739,7 +21029,7 @@ var engine29 = {
 };
 
 // packages/games/fifteen/manifest.ts
-var manifest29 = defineManifest({
+var manifest30 = defineManifest({
   id: "fifteen",
   version: 1,
   category: "logic",
@@ -20867,22 +21157,22 @@ function lineEngine(rulesFor3) {
 }
 
 // packages/games/gomoku/engine/index.ts
-var configFrom11 = (raw) => ({
+var configFrom12 = (raw) => ({
   exactFive: raw?.exactFive === true
 });
 var rulesFor = (raw) => ({
   size: 15,
   line: 5,
-  exact: configFrom11(raw).exactFive
+  exact: configFrom12(raw).exactFive
 });
-var engine30 = lineEngine(rulesFor);
+var engine31 = lineEngine(rulesFor);
 
 // packages/games/five-colors/engine/index.ts
 var rulesFor2 = (_config, seats) => seats === 2 ? { size: 15, line: 5, exact: false } : { size: seats === 3 ? 15 : 17, line: 4, exact: false };
-var engine31 = lineEngine(rulesFor2);
+var engine32 = lineEngine(rulesFor2);
 
 // packages/games/five-colors/manifest.ts
-var manifest30 = defineManifest({
+var manifest31 = defineManifest({
   id: "five-colors",
   version: 1,
   category: "strategy",
@@ -20944,7 +21234,7 @@ function lineThrough(state, col2, row2, seat) {
   return null;
 }
 var isOver4 = (state) => state.winner !== null || state.moves === state.cols * state.rows;
-var engine32 = {
+var engine33 = {
   initialState(_config, seats) {
     const [cols, rows] = sizeFor2(seats);
     return {
@@ -21000,7 +21290,7 @@ var engine32 = {
 };
 
 // packages/games/four-in-a-row/manifest.ts
-var manifest31 = defineManifest({
+var manifest32 = defineManifest({
   id: "four-in-a-row",
   version: 1,
   category: "board",
@@ -21254,7 +21544,7 @@ function view9(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine33 = {
+var engine34 = {
   initialState: initialState15,
   legalActions: legalActions9,
   applyAction: applyAction9,
@@ -21264,7 +21554,7 @@ var engine33 = {
 };
 
 // packages/games/gin-rummy/manifest.ts
-var manifest32 = defineManifest({
+var manifest33 = defineManifest({
   id: "gin-rummy",
   version: 1,
   category: "cards",
@@ -21578,7 +21868,7 @@ function territory(cells2, size, dead) {
 // packages/games/go/engine/index.ts
 var SIZES4 = [9, 13];
 var KOMI = 6.5;
-function configFrom12(raw) {
+function configFrom13(raw) {
   const size = raw?.size;
   return { size: SIZES4.find((s) => s === size) ?? 9 };
 }
@@ -21651,9 +21941,9 @@ function scoreOf(state, dead) {
   };
 }
 var groupAt = (state, point) => groups(state.board, state.size).find((g) => g.includes(point)) ?? [];
-var engine34 = {
+var engine35 = {
   initialState(config, _seats, seed) {
-    const { size } = configFrom12(config);
+    const { size } = configFrom13(config);
     return {
       size,
       seed,
@@ -21763,7 +22053,7 @@ var engine34 = {
   // Online, an away player passes (or, while scoring, accepts the count).
   skipTurn(state, seat) {
     if (state.phase === "over" || seat !== state.turn) return state;
-    return engine34.applyAction(state, seat, { type: state.phase === "scoring" ? "accept" : "pass" });
+    return engine35.applyAction(state, seat, { type: state.phase === "scoring" ? "accept" : "pass" });
   },
   result(state) {
     if (state.phase !== "over") return null;
@@ -21776,7 +22066,7 @@ var engine34 = {
 };
 
 // packages/games/go/manifest.ts
-var manifest33 = defineManifest({
+var manifest34 = defineManifest({
   id: "go",
   version: 1,
   category: "board",
@@ -21825,7 +22115,7 @@ var manifest33 = defineManifest({
 });
 
 // packages/games/gomoku/manifest.ts
-var manifest34 = defineManifest({
+var manifest35 = defineManifest({
   id: "gomoku",
   version: 1,
   category: "board",
@@ -22281,7 +22571,7 @@ var en_default5 = {
 
 // packages/games/hangman/engine/index.ts
 var PACKS5 = ["en", "bg"];
-function configFrom13(raw) {
+function configFrom14(raw) {
   const r = raw;
   return {
     pack: PACKS5.find((p) => p === r?.pack) ?? "en",
@@ -22346,7 +22636,7 @@ function startRound2(s, round) {
   };
 }
 function initialState16(raw, seats, seed) {
-  const chosen = configFrom13(raw);
+  const chosen = configFrom14(raw);
   const config = seats > 1 ? chosen : { ...chosen, mode: "pack" };
   const pack = PACK_WORDS[config.pack];
   const rounds = config.mode === "versus" ? seats : config.rounds;
@@ -22454,7 +22744,7 @@ function view10(s, seat) {
 function viewAction4(action, seat, viewer) {
   return "set" in action && viewer !== seat ? null : action;
 }
-var engine35 = {
+var engine36 = {
   initialState: initialState16,
   legalActions: legalActions10,
   accepts: accepts3,
@@ -22466,7 +22756,7 @@ var engine35 = {
 };
 
 // packages/games/hangman/manifest.ts
-var manifest35 = defineManifest({
+var manifest36 = defineManifest({
   id: "hangman",
   version: 1,
   category: "word",
@@ -22527,7 +22817,7 @@ var manifest35 = defineManifest({
 
 // packages/games/hanoi/engine/index.ts
 var DISCS = [4, 3, 5, 6, 7, 8];
-var configFrom14 = (raw) => {
+var configFrom15 = (raw) => {
   const discs = raw?.discs;
   return { discs: DISCS.find((d) => d === discs) ?? 4 };
 };
@@ -22543,9 +22833,9 @@ function canMove2(state, from, to) {
   return under === void 0 || under > disc;
 }
 var solved3 = (state) => state.pegs[2].length === state.discs;
-var engine36 = {
+var engine37 = {
   initialState(config) {
-    const { discs } = configFrom14(config);
+    const { discs } = configFrom15(config);
     return { discs, pegs: [Array.from({ length: discs }, (_, i) => discs - i), [], []], moves: 0 };
   },
   apply(state, { from, to }) {
@@ -22569,7 +22859,7 @@ var engine36 = {
 };
 
 // packages/games/hanoi/manifest.ts
-var manifest36 = defineManifest({
+var manifest37 = defineManifest({
   id: "hanoi",
   version: 1,
   category: "logic",
@@ -22796,7 +23086,7 @@ function view11(state, seat) {
 function viewAction5(action, seat, viewer) {
   return "pass" in action && seat !== viewer ? { pass: [HIDDEN, HIDDEN, HIDDEN] } : action;
 }
-var engine37 = {
+var engine38 = {
   initialState: initialState17,
   legalActions: legalActions11,
   applyAction: applyAction11,
@@ -22807,7 +23097,7 @@ var engine37 = {
 };
 
 // packages/games/hearts/manifest.ts
-var manifest37 = defineManifest({
+var manifest38 = defineManifest({
   id: "hearts",
   version: 1,
   category: "cards",
@@ -22849,7 +23139,7 @@ var manifest37 = defineManifest({
 // packages/games/hex/engine/index.ts
 var SIZE3 = 11;
 var EMPTY6 = -1;
-var configFrom15 = (raw) => ({
+var configFrom16 = (raw) => ({
   swap: raw?.swap === true
 });
 var neighbourCache = /* @__PURE__ */ new Map();
@@ -22910,14 +23200,14 @@ function winningChain(board, size, seat) {
   return null;
 }
 var mirror = (cell, size) => cell % size * size + Math.floor(cell / size);
-var engine38 = {
+var engine39 = {
   initialState(config) {
     return {
       size: SIZE3,
       board: Array.from({ length: SIZE3 * SIZE3 }, () => EMPTY6),
       turn: 0,
       moves: 0,
-      swapRule: configFrom15(config).swap,
+      swapRule: configFrom16(config).swap,
       swapped: false,
       last: null,
       winner: null,
@@ -22964,7 +23254,7 @@ var engine38 = {
 };
 
 // packages/games/hex/manifest.ts
-var manifest38 = defineManifest({
+var manifest39 = defineManifest({
   id: "hex",
   version: 1,
   category: "board",
@@ -23010,7 +23300,7 @@ var manifest38 = defineManifest({
 var WINNABLE = { "1": ["klondike:bank1-1", "klondike:bank1-2", "klondike:bank1-3", "klondike:bank1-4", "klondike:bank1-6", "klondike:bank1-7", "klondike:bank1-8", "klondike:bank1-10", "klondike:bank1-11", "klondike:bank1-12", "klondike:bank1-13", "klondike:bank1-14", "klondike:bank1-17", "klondike:bank1-21", "klondike:bank1-23", "klondike:bank1-24", "klondike:bank1-27", "klondike:bank1-28", "klondike:bank1-29", "klondike:bank1-30", "klondike:bank1-31", "klondike:bank1-32", "klondike:bank1-33", "klondike:bank1-34", "klondike:bank1-36", "klondike:bank1-37", "klondike:bank1-39", "klondike:bank1-40", "klondike:bank1-41", "klondike:bank1-42", "klondike:bank1-45", "klondike:bank1-46", "klondike:bank1-48", "klondike:bank1-49", "klondike:bank1-50", "klondike:bank1-51", "klondike:bank1-52", "klondike:bank1-53", "klondike:bank1-54", "klondike:bank1-55", "klondike:bank1-57", "klondike:bank1-58", "klondike:bank1-59", "klondike:bank1-61", "klondike:bank1-63", "klondike:bank1-64", "klondike:bank1-65", "klondike:bank1-67", "klondike:bank1-70", "klondike:bank1-71", "klondike:bank1-76", "klondike:bank1-77", "klondike:bank1-78", "klondike:bank1-79", "klondike:bank1-80", "klondike:bank1-82", "klondike:bank1-84", "klondike:bank1-85", "klondike:bank1-86", "klondike:bank1-88", "klondike:bank1-89", "klondike:bank1-90", "klondike:bank1-92", "klondike:bank1-93", "klondike:bank1-94", "klondike:bank1-95", "klondike:bank1-96", "klondike:bank1-98", "klondike:bank1-99", "klondike:bank1-101", "klondike:bank1-102", "klondike:bank1-103", "klondike:bank1-104", "klondike:bank1-105", "klondike:bank1-106", "klondike:bank1-107", "klondike:bank1-108", "klondike:bank1-109", "klondike:bank1-110", "klondike:bank1-111", "klondike:bank1-112", "klondike:bank1-113", "klondike:bank1-116", "klondike:bank1-117", "klondike:bank1-118", "klondike:bank1-122", "klondike:bank1-123", "klondike:bank1-124", "klondike:bank1-126", "klondike:bank1-127", "klondike:bank1-128", "klondike:bank1-130", "klondike:bank1-131", "klondike:bank1-136", "klondike:bank1-137", "klondike:bank1-138", "klondike:bank1-140", "klondike:bank1-141", "klondike:bank1-142", "klondike:bank1-145", "klondike:bank1-147", "klondike:bank1-148", "klondike:bank1-152", "klondike:bank1-153", "klondike:bank1-154", "klondike:bank1-155", "klondike:bank1-158", "klondike:bank1-159", "klondike:bank1-160", "klondike:bank1-161", "klondike:bank1-162", "klondike:bank1-163", "klondike:bank1-164", "klondike:bank1-165", "klondike:bank1-166", "klondike:bank1-167", "klondike:bank1-169", "klondike:bank1-170", "klondike:bank1-171", "klondike:bank1-172"], "3": ["klondike:bank3-1", "klondike:bank3-2", "klondike:bank3-3", "klondike:bank3-4", "klondike:bank3-6", "klondike:bank3-8", "klondike:bank3-9", "klondike:bank3-10", "klondike:bank3-11", "klondike:bank3-12", "klondike:bank3-15", "klondike:bank3-16", "klondike:bank3-19", "klondike:bank3-23", "klondike:bank3-26", "klondike:bank3-27", "klondike:bank3-28", "klondike:bank3-29", "klondike:bank3-30", "klondike:bank3-31", "klondike:bank3-32", "klondike:bank3-33", "klondike:bank3-36", "klondike:bank3-37", "klondike:bank3-40", "klondike:bank3-42", "klondike:bank3-43", "klondike:bank3-45", "klondike:bank3-47", "klondike:bank3-50", "klondike:bank3-51", "klondike:bank3-54", "klondike:bank3-56", "klondike:bank3-58", "klondike:bank3-60", "klondike:bank3-61", "klondike:bank3-62", "klondike:bank3-64", "klondike:bank3-67", "klondike:bank3-70", "klondike:bank3-71", "klondike:bank3-74", "klondike:bank3-75", "klondike:bank3-76", "klondike:bank3-77", "klondike:bank3-79", "klondike:bank3-80", "klondike:bank3-82", "klondike:bank3-83", "klondike:bank3-84", "klondike:bank3-85", "klondike:bank3-86", "klondike:bank3-87", "klondike:bank3-91", "klondike:bank3-93", "klondike:bank3-95", "klondike:bank3-96", "klondike:bank3-97", "klondike:bank3-98", "klondike:bank3-99", "klondike:bank3-103", "klondike:bank3-105", "klondike:bank3-106", "klondike:bank3-107", "klondike:bank3-108", "klondike:bank3-113", "klondike:bank3-114", "klondike:bank3-116", "klondike:bank3-118", "klondike:bank3-119", "klondike:bank3-120", "klondike:bank3-122", "klondike:bank3-123", "klondike:bank3-125", "klondike:bank3-126", "klondike:bank3-127", "klondike:bank3-128", "klondike:bank3-130", "klondike:bank3-131", "klondike:bank3-133", "klondike:bank3-134", "klondike:bank3-137", "klondike:bank3-141", "klondike:bank3-142", "klondike:bank3-145", "klondike:bank3-149", "klondike:bank3-153", "klondike:bank3-154", "klondike:bank3-160", "klondike:bank3-162", "klondike:bank3-165", "klondike:bank3-166", "klondike:bank3-169", "klondike:bank3-170", "klondike:bank3-172", "klondike:bank3-173", "klondike:bank3-176", "klondike:bank3-177", "klondike:bank3-180", "klondike:bank3-181", "klondike:bank3-182", "klondike:bank3-188", "klondike:bank3-189", "klondike:bank3-190", "klondike:bank3-191", "klondike:bank3-192", "klondike:bank3-193", "klondike:bank3-195", "klondike:bank3-196", "klondike:bank3-197", "klondike:bank3-198", "klondike:bank3-201", "klondike:bank3-204", "klondike:bank3-208", "klondike:bank3-209", "klondike:bank3-214", "klondike:bank3-217", "klondike:bank3-218", "klondike:bank3-220", "klondike:bank3-222"] };
 
 // packages/games/klondike/engine/index.ts
-var configFrom16 = (raw) => {
+var configFrom17 = (raw) => {
   const r = raw ?? {};
   return { draw: r.draw === 3 ? 3 : 1, deal: r.deal === "random" ? "random" : "winnable" };
 };
@@ -23115,9 +23405,9 @@ function finish2(s) {
   }
   return cur;
 }
-var engine39 = {
+var engine40 = {
   initialState(config, seed) {
-    const c = configFrom16(config);
+    const c = configFrom17(config);
     return { ...deal4(dealSeed(c, seed)), draw: c.draw, moves: 0, history: [] };
   },
   apply(state, action) {
@@ -23166,7 +23456,7 @@ var engine39 = {
 };
 
 // packages/games/klondike/manifest.ts
-var manifest39 = defineManifest({
+var manifest40 = defineManifest({
   id: "klondike",
   version: 1,
   category: "cards",
@@ -23220,7 +23510,7 @@ var manifest39 = defineManifest({
 
 // packages/games/letter-grid/engine/index.ts
 var PACKS6 = ["en", "bg"];
-var configFrom17 = (raw) => {
+var configFrom18 = (raw) => {
   const r = raw;
   return {
     pack: PACKS6.find((p) => p === r?.pack) ?? "en",
@@ -23280,7 +23570,7 @@ function gridWords(lexicon, letters2, size) {
   return [...out].sort((a, b) => charsOf(b).length - charsOf(a).length || (a < b ? -1 : 1));
 }
 function initialState18(raw, seed) {
-  const { pack, size } = configFrom17(raw);
+  const { pack, size } = configFrom18(raw);
   const rng = Rng.fromSeed(`letter-grid:${pack}:${String(size)}:${seed}`);
   const bag2 = charsOf(BAG[pack]);
   const lexicon = lexiconOf(pack, "all");
@@ -23320,7 +23610,7 @@ function apply7(s, action) {
 function result18(s) {
   return s.over ? { completed: false, score: s.points } : null;
 }
-var engine40 = {
+var engine41 = {
   initialState: initialState18,
   apply: apply7,
   progress: (s) => s.over ? 1 : s.last / DURATION_MS3,
@@ -23334,7 +23624,7 @@ var engine40 = {
 };
 
 // packages/games/letter-grid/manifest.ts
-var manifest40 = defineManifest({
+var manifest41 = defineManifest({
   id: "letter-grid",
   version: 1,
   category: "word",
@@ -23511,7 +23801,7 @@ function view12(s, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine41 = {
+var engine42 = {
   initialState: initialState19,
   legalActions: legalActions12,
   applyAction: applyAction12,
@@ -23521,7 +23811,7 @@ var engine41 = {
 };
 
 // packages/games/liars-dice/manifest.ts
-var manifest41 = defineManifest({
+var manifest42 = defineManifest({
   id: "liars-dice",
   version: 1,
   category: "party",
@@ -23570,7 +23860,7 @@ var manifest41 = defineManifest({
 
 // packages/games/lights-off/engine/index.ts
 var SIZES5 = [5, 4, 6, 7];
-var configFrom18 = (raw) => {
+var configFrom19 = (raw) => {
   const size = raw?.size;
   return { size: SIZES5.find((s) => s === size) ?? 5 };
 };
@@ -23643,9 +23933,9 @@ function fewestPresses(lights, size) {
   return best;
 }
 var isDark2 = (lights) => lights.every((v) => v === 0);
-var engine42 = {
+var engine43 = {
   initialState(config, seed) {
-    const { size } = configFrom18(config);
+    const { size } = configFrom19(config);
     const n = size * size;
     const rng = Rng.fromSeed(`${seed}:lights:${String(size)}`);
     let lights = Array.from({ length: n }, () => 0);
@@ -23666,7 +23956,7 @@ var engine42 = {
 };
 
 // packages/games/lights-off/manifest.ts
-var manifest42 = defineManifest({
+var manifest43 = defineManifest({
   id: "lights-off",
   version: 1,
   category: "logic",
@@ -23770,7 +24060,7 @@ function view13(s, seat) {
 function viewAction6(action, seat, viewer) {
   return viewer === seat ? action : null;
 }
-var engine43 = {
+var engine44 = {
   initialState: initialState20,
   legalActions: legalActions13,
   applyAction: applyAction13,
@@ -23781,7 +24071,7 @@ var engine43 = {
 };
 
 // packages/games/lowest-unique/manifest.ts
-var manifest43 = defineManifest({
+var manifest44 = defineManifest({
   id: "lowest-unique",
   version: 1,
   category: "party",
@@ -23925,7 +24215,7 @@ function result21(s) {
 function view14(s) {
   return { ...s, rng: [0, 0, 0, 0] };
 }
-var engine44 = {
+var engine45 = {
   initialState: initialState21,
   legalActions: legalActions14,
   applyAction: applyAction14,
@@ -23935,7 +24225,7 @@ var engine44 = {
 };
 
 // packages/games/ludo/manifest.ts
-var manifest44 = defineManifest({
+var manifest45 = defineManifest({
   id: "ludo",
   version: 1,
   category: "board",
@@ -24149,7 +24439,7 @@ function view15(s, seat) {
 function viewAction7(action, seat, viewer) {
   return viewer === seat || "ready" in action ? action : null;
 }
-var engine45 = {
+var engine46 = {
   initialState: initialState22,
   legalActions: legalActions15,
   applyAction: applyAction15,
@@ -24160,7 +24450,7 @@ var engine45 = {
 };
 
 // packages/games/mafia/manifest.ts
-var manifest45 = defineManifest({
+var manifest46 = defineManifest({
   id: "mafia",
   version: 1,
   category: "party",
@@ -24194,7 +24484,7 @@ var manifest45 = defineManifest({
 var PITS = 6;
 var STORE = [6, 13];
 var SEEDS2 = [4, 3, 5, 6];
-var configFrom19 = (raw) => {
+var configFrom20 = (raw) => {
   const seeds = raw?.seeds;
   return { seeds: SEEDS2.find((s) => s === seeds) ?? 4 };
 };
@@ -24206,9 +24496,9 @@ function movesFor3(state, seat) {
 }
 var sideTotal = (holes, seat) => pitsOf(seat).reduce((n, p) => n + (holes[p] ?? 0), 0);
 var score5 = (state, seat) => state.holes[STORE[seat === 0 ? 0 : 1]] ?? 0;
-var engine46 = {
+var engine47 = {
   initialState(config) {
-    const { seeds } = configFrom19(config);
+    const { seeds } = configFrom20(config);
     const holes = Array.from({ length: 14 }, (_, i) => i === 6 || i === 13 ? 0 : seeds);
     return { holes, turn: 0, moves: 0, last: null, over: false };
   },
@@ -24267,7 +24557,7 @@ var engine46 = {
 };
 
 // packages/games/mancala/manifest.ts
-var manifest46 = defineManifest({
+var manifest47 = defineManifest({
   id: "mancala",
   version: 1,
   category: "board",
@@ -24314,7 +24604,7 @@ var manifest46 = defineManifest({
 var LEVELS2 = ["easy", "medium", "hard"];
 var DURATION_MS4 = 6e4;
 var PROBLEMS = 400;
-var configFrom20 = (raw) => {
+var configFrom21 = (raw) => {
   const level = raw?.level;
   return { level: LEVELS2.find((l) => l === level) ?? "easy" };
 };
@@ -24351,7 +24641,7 @@ function problem(rng, level) {
   return make(rng.int(100, 500), rng.next() < 0.5 ? "+" : "-", rng.int(25, 99));
 }
 function initialState23(config, seed) {
-  const level = configFrom20(config).level;
+  const level = configFrom21(config).level;
   const rng = Rng.fromSeed(`math-sprint:${level}:${seed}`);
   return {
     level,
@@ -24390,7 +24680,7 @@ function apply8(s, action) {
 function result23(s) {
   return s.over ? { completed: false, score: s.right } : null;
 }
-var engine47 = {
+var engine48 = {
   initialState: initialState23,
   apply: apply8,
   progress: (s) => s.over ? 1 : s.last / DURATION_MS4,
@@ -24404,7 +24694,7 @@ var engine47 = {
 };
 
 // packages/games/math-sprint/manifest.ts
-var manifest47 = defineManifest({
+var manifest48 = defineManifest({
   id: "math-sprint",
   version: 1,
   category: "speed",
@@ -24446,7 +24736,7 @@ var manifest47 = defineManifest({
 
 // packages/games/memory-match/engine/index.ts
 var SIZES6 = [20, 12, 30];
-var configFrom21 = (raw) => {
+var configFrom22 = (raw) => {
   const cards = raw?.cards;
   return { cards: SIZES6.find((s) => s === cards) ?? 20 };
 };
@@ -24471,9 +24761,9 @@ function flip(table, card2) {
   return { table: { ...table, up: [first2, card2], flips }, outcome: "miss" };
 }
 var cleared2 = (table) => table.matched.every(Boolean);
-var engine48 = {
+var engine49 = {
   initialState(config, seed) {
-    const { cards } = configFrom21(config);
+    const { cards } = configFrom22(config);
     return { cards, ...deal5(cards, seed) };
   },
   apply(state, action) {
@@ -24509,7 +24799,7 @@ function partyWinners(party) {
 }
 
 // packages/games/memory-match/manifest.ts
-var manifest48 = defineManifest({
+var manifest49 = defineManifest({
   id: "memory-match",
   version: 1,
   category: "logic",
@@ -24594,7 +24884,7 @@ function view16(s) {
     )
   };
 }
-var engine49 = {
+var engine50 = {
   initialState: initialState24,
   legalActions: legalActions16,
   applyAction: applyAction16,
@@ -24604,7 +24894,7 @@ var engine49 = {
 };
 
 // packages/games/memory-pairs/manifest.ts
-var manifest49 = defineManifest({
+var manifest50 = defineManifest({
   id: "memory-pairs",
   version: 1,
   category: "logic",
@@ -24651,7 +24941,7 @@ var LEVELS3 = {
   expert: { cols: 16, rows: 30, mines: 99 }
 };
 var LEVEL_ORDER = ["beginner", "intermediate", "expert"];
-var configFrom22 = (raw) => {
+var configFrom23 = (raw) => {
   const level = raw?.level;
   return { level: LEVEL_ORDER.find((l) => l === level) ?? "beginner" };
 };
@@ -24746,9 +25036,9 @@ function layMines(seed, level, first2) {
 }
 var safeLeft = (s) => s.open.reduce((n, v, i) => n + (v || s.mines[i] ? 0 : 1), 0);
 var done2 = (s) => s.exploded !== null || s.won;
-var engine50 = {
+var engine51 = {
   initialState(config, seed) {
-    const { level } = configFrom22(config);
+    const { level } = configFrom23(config);
     const { cols, rows, mines: count3 } = LEVELS3[level];
     const rng = Rng.fromSeed(`${seed}:start:${level}`);
     const start = rng.int(2, rows - 3) * cols + rng.int(2, cols - 3);
@@ -24813,7 +25103,7 @@ var engine50 = {
 };
 
 // packages/games/minesweeper/manifest.ts
-var manifest50 = defineManifest({
+var manifest51 = defineManifest({
   id: "minesweeper",
   version: 1,
   category: "logic",
@@ -25075,7 +25365,7 @@ var HOLES2 = [
 ];
 
 // packages/games/mini-golf/engine/index.ts
-var configFrom23 = (raw) => {
+var configFrom24 = (raw) => {
   const c = raw ?? {};
   return { holes: c.holes === 9 ? 9 : 18, play: c.play === "together" ? "together" : "turns" };
 };
@@ -25203,9 +25493,9 @@ function nextHole(state) {
   if (hole >= state.holes) return { ...state, cards, over: true };
   return { ...state, cards, hole, turn: 0, balls: teed(state, hole) };
 }
-var engine51 = {
+var engine52 = {
   initialState(config, seats) {
-    const { holes, play: play4 } = configFrom23(config);
+    const { holes, play: play4 } = configFrom24(config);
     return {
       seats,
       holes,
@@ -25219,10 +25509,10 @@ var engine51 = {
       over: false
     };
   },
-  legalActions: (state, seat) => engine51.currentSeats(state).includes(seat) ? standIns(state, seat) : [],
-  accepts: (state, seat, action) => engine51.currentSeats(state).includes(seat) && validPutt(action),
+  legalActions: (state, seat) => engine52.currentSeats(state).includes(seat) ? standIns(state, seat) : [],
+  accepts: (state, seat, action) => engine52.currentSeats(state).includes(seat) && validPutt(action),
   applyAction(state, seat, action) {
-    if (!engine51.currentSeats(state).includes(seat) || !validPutt(action)) return state;
+    if (!engine52.currentSeats(state).includes(seat) || !validPutt(action)) return state;
     const ball = state.balls[seat];
     if (!ball) return state;
     const from = [ball.x, ball.y];
@@ -25255,7 +25545,7 @@ var engine51 = {
   },
   // An absent player's ball is picked up on this hole (SPEC §10.5).
   skipTurn(state, seat) {
-    if (!engine51.currentSeats(state).includes(seat)) return state;
+    if (!engine52.currentSeats(state).includes(seat)) return state;
     const balls = state.balls.map(
       (b, s) => s === seat ? { ...b, strokes: PICKED_UP, done: true } : b
     );
@@ -25282,7 +25572,7 @@ function standings4(state) {
 }
 
 // packages/games/mini-golf/manifest.ts
-var manifest51 = defineManifest({
+var manifest52 = defineManifest({
   id: "mini-golf",
   version: 1,
   category: "sports",
@@ -25333,7 +25623,7 @@ var manifest51 = defineManifest({
 
 // packages/games/morse-master/engine/index.ts
 var PACKS7 = ["en", "bg"];
-var configFrom24 = (raw) => {
+var configFrom25 = (raw) => {
   const r = raw;
   return {
     pack: PACKS7.find((p) => p === r?.pack) ?? "en",
@@ -25409,7 +25699,7 @@ var LETTERS = 400;
 var WRONG_PAUSE_MS = 1e3;
 var MAX_CODE = 4;
 function initialState25(raw, seed) {
-  const { pack, task } = configFrom24(raw);
+  const { pack, task } = configFrom25(raw);
   const rng = Rng.fromSeed(`morse-master:${pack}:${task}:${seed}`);
   const all = lettersIn(pack);
   const letters2 = [];
@@ -25455,7 +25745,7 @@ function apply9(s, action) {
 function result25(s) {
   return s.over ? { completed: false, score: s.right } : null;
 }
-var engine52 = {
+var engine53 = {
   initialState: initialState25,
   apply: apply9,
   progress: (s) => s.over ? 1 : s.last / DURATION_MS5,
@@ -25469,7 +25759,7 @@ var engine52 = {
 };
 
 // packages/games/morse-master/manifest.ts
-var manifest52 = defineManifest({
+var manifest53 = defineManifest({
   id: "morse-master",
   version: 1,
   category: "word",
@@ -25544,7 +25834,7 @@ var manifest52 = defineManifest({
 
 // packages/games/nim/engine/index.ts
 var CLASSIC = [1, 3, 5, 7];
-var configFrom25 = (raw) => {
+var configFrom26 = (raw) => {
   const c = raw ?? {};
   return { piles: c.piles === "random" ? "random" : "classic", misere: c.misere === true };
 };
@@ -25554,9 +25844,9 @@ function startingPiles(config, seed) {
   return Array.from({ length: rng.int(3, 5) }, () => rng.int(1, 7));
 }
 var total2 = (piles) => piles.reduce((n, p) => n + p, 0);
-var engine53 = {
+var engine54 = {
   initialState(config, seats, seed) {
-    const c = configFrom25(config);
+    const c = configFrom26(config);
     return {
       piles: startingPiles(c, seed),
       seats,
@@ -25601,7 +25891,7 @@ var engine53 = {
 };
 
 // packages/games/nim/manifest.ts
-var manifest53 = defineManifest({
+var manifest54 = defineManifest({
   id: "nim",
   version: 1,
   category: "strategy",
@@ -25705,7 +25995,7 @@ var inMill = (board, point) => {
   return seat !== EMPTY7 && (MILLS_AT[point] ?? []).some((m) => m.every((q) => board[q] === seat));
 };
 var countOf = (board, seat) => board.reduce((n, v) => v === seat ? n + 1 : n, 0);
-function configFrom26(raw) {
+function configFrom27(raw) {
   const flying = raw?.flying;
   return { flying: flying !== false };
 }
@@ -25745,9 +26035,9 @@ function movesFor4(state, seat) {
   return out;
 }
 var key = (state) => `${String(state.turn)}${state.inHand.join("")}:${state.board.map((v) => String(v + 1)).join("")}`;
-var engine54 = {
+var engine55 = {
   initialState(config) {
-    const { flying } = configFrom26(config);
+    const { flying } = configFrom27(config);
     const board = Array.from({ length: POINTS2 }, () => EMPTY7);
     const state = {
       board,
@@ -25817,7 +26107,7 @@ var engine54 = {
 };
 
 // packages/games/nine-mens-morris/manifest.ts
-var manifest54 = defineManifest({
+var manifest55 = defineManifest({
   id: "nine-mens-morris",
   version: 1,
   category: "board",
@@ -25861,7 +26151,7 @@ var manifest54 = defineManifest({
 
 // packages/games/nonogram/engine/index.ts
 var SIZES7 = [10, 5, 15];
-var configFrom27 = (raw) => {
+var configFrom28 = (raw) => {
   const size = raw?.size;
   return { size: SIZES7.find((s) => s === size) ?? 10 };
 };
@@ -26000,9 +26290,9 @@ function makePuzzle(seed, size) {
   return best ?? { solution: [], rowClues: [], colClues: [] };
 }
 var solved4 = (s) => s.solution.every((v, i) => v === 1 === (s.marks[i] === 1));
-var engine55 = {
+var engine56 = {
   initialState(config, seed) {
-    const { size } = configFrom27(config);
+    const { size } = configFrom28(config);
     return {
       size,
       ...makePuzzle(seed, size),
@@ -26036,7 +26326,7 @@ var engine55 = {
 };
 
 // packages/games/nonogram/manifest.ts
-var manifest55 = defineManifest({
+var manifest56 = defineManifest({
   id: "nonogram",
   version: 1,
   category: "logic",
@@ -26114,7 +26404,7 @@ var score6 = (s) => s.last + s.mistakes * PENALTY_MS;
 function result26(s) {
   return isDone(s) ? { completed: true, score: score6(s) } : null;
 }
-var engine56 = {
+var engine57 = {
   initialState: initialState26,
   apply: apply10,
   progress: (s) => (s.next - 1) / COUNT,
@@ -26126,7 +26416,7 @@ var engine56 = {
 };
 
 // packages/games/number-hunt/manifest.ts
-var manifest56 = defineManifest({
+var manifest57 = defineManifest({
   id: "number-hunt",
   version: 1,
   category: "speed",
@@ -26203,7 +26493,7 @@ function apply11(s, action) {
 function result27(s) {
   return s.over ? { completed: false, score: s.cleared } : null;
 }
-var engine57 = {
+var engine58 = {
   initialState: initialState27,
   apply: apply11,
   progress: (s) => s.over ? 1 : Math.min(1, s.last / DURATION_MS6),
@@ -26217,7 +26507,7 @@ var engine57 = {
 };
 
 // packages/games/odd-one-out/manifest.ts
-var manifest57 = defineManifest({
+var manifest58 = defineManifest({
   id: "odd-one-out",
   version: 1,
   category: "speed",
@@ -26244,46 +26534,46 @@ var manifest57 = defineManifest({
 });
 
 // packages/games/paddle-duel/engine/index.ts
-var WIDTH2 = 60;
-var HEIGHT2 = 100;
+var WIDTH3 = 60;
+var HEIGHT3 = 100;
 var PADDLE_W = 13;
-var LINE = [HEIGHT2 - 5, 5];
+var LINE = [HEIGHT3 - 5, 5];
 var BALL_R5 = 1.2;
-var TICKS_PER_SECOND5 = 30;
+var TICKS_PER_SECOND6 = 30;
 var PADDLE_SPEED = 1.5;
 var SERVE_SPEED = 1;
 var GAIN = 1.06;
 var MAX_SPEED3 = 3;
 var MAX_SLANT = 1.2;
 var SERVE_PAUSE = 30;
-var MAX_TICKS = 10 * 60 * TICKS_PER_SECOND5;
-var configFrom28 = (raw) => {
+var MAX_TICKS2 = 10 * 60 * TICKS_PER_SECOND6;
+var configFrom29 = (raw) => {
   const p = raw?.points;
   return { points: p === 7 || p === 11 ? p : 5 };
 };
-var clampX = (x) => Math.max(PADDLE_W / 2, Math.min(WIDTH2 - PADDLE_W / 2, x));
-var round2 = (v) => Math.round(v * 100) / 100;
+var clampX = (x) => Math.max(PADDLE_W / 2, Math.min(WIDTH3 - PADDLE_W / 2, x));
+var round22 = (v) => Math.round(v * 100) / 100;
 function serve(world) {
   const rng = new Rng(world.rng);
   const slant = (rng.next() - 0.5) * 0.9;
   world.rng = rng.state;
   const down = world.serveTo === 0 ? 1 : -1;
-  world.ball = { x: WIDTH2 / 2, y: HEIGHT2 / 2, vx: slant * SERVE_SPEED, vy: down * SERVE_SPEED };
+  world.ball = { x: WIDTH3 / 2, y: HEIGHT3 / 2, vx: slant * SERVE_SPEED, vy: down * SERVE_SPEED };
   world.rally = 0;
 }
-var engine58 = {
-  ticksPerSecond: TICKS_PER_SECOND5,
+var engine59 = {
+  ticksPerSecond: TICKS_PER_SECOND6,
   ticksPerSnapshot: 1,
-  maxTicks: MAX_TICKS,
+  maxTicks: MAX_TICKS2,
   createWorld(config, _seats, seed) {
     const rng = Rng.fromSeed(`${seed}:paddle-duel`);
     const serveTo = rng.next() < 0.5 ? 0 : 1;
     return {
-      points: configFrom28(config).points,
+      points: configFrom29(config).points,
       tick: 0,
       rng: rng.state,
-      paddles: [WIDTH2 / 2, WIDTH2 / 2],
-      ball: { x: WIDTH2 / 2, y: HEIGHT2 / 2, vx: 0, vy: 0 },
+      paddles: [WIDTH3 / 2, WIDTH3 / 2],
+      ball: { x: WIDTH3 / 2, y: HEIGHT3 / 2, vx: 0, vy: 0 },
       score: [0, 0],
       serveIn: SERVE_PAUSE * 2,
       serveTo,
@@ -26313,8 +26603,8 @@ var engine58 = {
       x = 2 * BALL_R5 - x;
       ball.vx = -ball.vx;
       world.hit = "wall";
-    } else if (x > WIDTH2 - BALL_R5) {
-      x = 2 * (WIDTH2 - BALL_R5) - x;
+    } else if (x > WIDTH3 - BALL_R5) {
+      x = 2 * (WIDTH3 - BALL_R5) - x;
       ball.vx = -ball.vx;
       world.hit = "wall";
     }
@@ -26342,7 +26632,7 @@ var engine58 = {
     }
     ball.x = x;
     ball.y = y;
-    const lost = y > HEIGHT2 + BALL_R5 ? 0 : y < -BALL_R5 ? 1 : null;
+    const lost = y > HEIGHT3 + BALL_R5 ? 0 : y < -BALL_R5 ? 1 : null;
     if (lost !== null) {
       const winner = lost === 0 ? 1 : 0;
       world.score[winner]++;
@@ -26351,15 +26641,15 @@ var engine58 = {
       world.serveIn = SERVE_PAUSE;
       ball.vx = 0;
       ball.vy = 0;
-      ball.x = WIDTH2 / 2;
-      ball.y = HEIGHT2 / 2;
+      ball.x = WIDTH3 / 2;
+      ball.y = HEIGHT3 / 2;
     }
   },
   over: (world) => world.score[0] >= world.points || world.score[1] >= world.points,
   placings: (world) => world.score[0] === world.score[1] ? [1, 1] : world.score[0] > world.score[1] ? [1, 2] : [2, 1],
   snapshot: (world) => ({
-    b: [round2(world.ball.x), round2(world.ball.y)],
-    p: [round2(world.paddles[0]), round2(world.paddles[1])],
+    b: [round22(world.ball.x), round22(world.ball.y)],
+    p: [round22(world.paddles[0]), round22(world.paddles[1])],
     s: [world.score[0], world.score[1]],
     w: world.serveIn,
     h: world.hit === "paddle" ? 1 : world.hit === "wall" ? 2 : world.hit === "point" ? 3 : 0,
@@ -26369,12 +26659,12 @@ var engine58 = {
   inputCodec: {
     encode: (input) => new Uint8Array([
       input.dir + 1 + (input.target === null ? 0 : 3),
-      input.target === null ? 0 : Math.round(Math.max(0, Math.min(WIDTH2, input.target)) * 2)
+      input.target === null ? 0 : Math.round(Math.max(0, Math.min(WIDTH3, input.target)) * 2)
     ]),
     decode(bytes) {
       if (bytes.length !== 2) return null;
       const [a = 9, b = 255] = bytes;
-      if (a > 5 || b > WIDTH2 * 2) return null;
+      if (a > 5 || b > WIDTH3 * 2) return null;
       return { dir: a % 3 - 1, target: a >= 3 ? b / 2 : null };
     }
   }
@@ -26384,31 +26674,31 @@ function landing2(world, seat) {
   const face2 = seat === 0 ? LINE[0] - BALL_R5 : LINE[1] + BALL_R5;
   if (world.serveIn > 0 || vy === 0 || (seat === 0 ? vy < 0 : vy > 0)) return null;
   const ticks = (face2 - y) / vy;
-  const span = WIDTH2 - 2 * BALL_R5;
+  const span = WIDTH3 - 2 * BALL_R5;
   let across2 = x - BALL_R5 + vx * ticks;
   across2 = (across2 % (2 * span) + 2 * span) % (2 * span);
   return BALL_R5 + (across2 > span ? 2 * span - across2 : across2);
 }
-var player = (thinkEvery, error, aim) => ({
+var player2 = (thinkEvery, error, aim) => ({
   thinkEvery,
   steer(world, seat, { rng }) {
     const side = seat === 0 ? 0 : 1;
     const land = landing2(world, side);
-    if (land === null) return { target: WIDTH2 / 2 + (rng.next() - 0.5) * 6, dir: 0 };
+    if (land === null) return { target: WIDTH3 / 2 + (rng.next() - 0.5) * 6, dir: 0 };
     const speed = Math.abs(world.ball.vy) / SERVE_SPEED;
     const miss = (rng.next() + rng.next() + rng.next() - 1.5) * 2 * error * (1 + 0.8 * (speed - 1));
     const angle = (rng.next() - 0.5) * aim;
-    return { target: Math.max(0, Math.min(WIDTH2, land + miss - angle)), dir: 0 };
+    return { target: Math.max(0, Math.min(WIDTH3, land + miss - angle)), dir: 0 };
   }
 });
-var bots = {
-  easy: player(10, 6, 2),
-  medium: player(6, 3.6, 6),
-  hard: player(4, 2.3, 9)
+var bots2 = {
+  easy: player2(10, 6, 2),
+  medium: player2(6, 3.6, 6),
+  hard: player2(4, 2.3, 9)
 };
 
 // packages/games/paddle-duel/manifest.ts
-var manifest58 = defineManifest({
+var manifest59 = defineManifest({
   id: "paddle-duel",
   version: 1,
   category: "arcade",
@@ -26503,8 +26793,8 @@ function applyAction17(s, seat, action) {
   const rng = new Rng(s.rng);
   const spot = next4.shot;
   const dive = next4.dive;
-  const reach2 = columnOf(spot) === dive && !(isHigh(spot) && columnOf(spot) !== 1);
-  const result46 = rng.next() < overChance(spot) ? "over" : reach2 ? "saved" : "goal";
+  const reach3 = columnOf(spot) === dive && !(isHigh(spot) && columnOf(spot) !== 1);
+  const result46 = rng.next() < overChance(spot) ? "over" : reach3 ? "saved" : "goal";
   const kick = { shooter: shooterOf(s), spot, dive, result: result46 };
   return decide({ ...next4, shot: null, dive: null, kicks: [...s.kicks, kick], rng: rng.state });
 }
@@ -26528,7 +26818,7 @@ function view17(s, seat) {
 function viewAction8(action, seat, viewer) {
   return viewer === seat ? action : null;
 }
-var engine59 = {
+var engine60 = {
   initialState: initialState28,
   legalActions: legalActions17,
   applyAction: applyAction17,
@@ -26539,7 +26829,7 @@ var engine59 = {
 };
 
 // packages/games/penalty-shootout/manifest.ts
-var manifest59 = defineManifest({
+var manifest60 = defineManifest({
   id: "penalty-shootout",
   version: 1,
   category: "sports",
@@ -26580,7 +26870,7 @@ var BANK2 = {
 
 // packages/games/pipe-link/engine/index.ts
 var SIZES8 = [6, 5, 7, 8, 9];
-var configFrom29 = (raw) => {
+var configFrom30 = (raw) => {
   const size = raw?.size;
   return { size: SIZES8.find((s) => s === size) ?? 6 };
 };
@@ -26639,9 +26929,9 @@ function validPath(state, colour, cells2) {
   }
   return out;
 }
-var engine60 = {
+var engine61 = {
   initialState(config, seed) {
-    const { size } = configFrom29(config);
+    const { size } = configFrom30(config);
     const ends = puzzleFor(size, seed);
     return { size, ends, paths: ends.map(() => []), moves: 0 };
   },
@@ -26662,7 +26952,7 @@ var engine60 = {
 };
 
 // packages/games/pipe-link/manifest.ts
-var manifest60 = defineManifest({
+var manifest61 = defineManifest({
   id: "pipe-link",
   version: 1,
   category: "logic",
@@ -26749,7 +27039,7 @@ function result29(s) {
   if (s.times.length < ROUNDS3) return { completed: false };
   return { completed: false, score: average(s) ?? 0 };
 }
-var engine61 = {
+var engine62 = {
   initialState: initialState29,
   apply: apply12,
   progress: (s) => s.times.length / ROUNDS3,
@@ -26762,7 +27052,7 @@ var engine61 = {
 };
 
 // packages/games/reaction-flash/manifest.ts
-var manifest61 = defineManifest({
+var manifest62 = defineManifest({
   id: "reaction-flash",
   version: 1,
   category: "speed",
@@ -26831,7 +27121,7 @@ function movesFor5(board, seat) {
   return moves;
 }
 var countDiscs = (board, seat) => board.reduce((n, v) => v === seat ? n + 1 : n, 0);
-var engine62 = {
+var engine63 = {
   initialState() {
     const board = Array.from({ length: SIZE5 * SIZE5 }, () => -1);
     board[3 * SIZE5 + 3] = 1;
@@ -26874,7 +27164,7 @@ var engine62 = {
 };
 
 // packages/games/reversi/manifest.ts
-var manifest62 = defineManifest({
+var manifest63 = defineManifest({
   id: "reversi",
   version: 1,
   category: "board",
@@ -27010,7 +27300,7 @@ function view18(s, seat) {
 function viewAction9(action, seat, viewer) {
   return viewer === seat ? action : null;
 }
-var engine63 = {
+var engine64 = {
   initialState: initialState30,
   legalActions: legalActions18,
   applyAction: applyAction18,
@@ -27021,7 +27311,7 @@ var engine63 = {
 };
 
 // packages/games/rps-tournament/manifest.ts
-var manifest63 = defineManifest({
+var manifest64 = defineManifest({
   id: "rps-tournament",
   version: 1,
   category: "party",
@@ -27244,7 +27534,7 @@ function view19(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine64 = {
+var engine65 = {
   initialState: initialState31,
   legalActions: legalActions19,
   applyAction: applyAction19,
@@ -27254,7 +27544,7 @@ var engine64 = {
 };
 
 // packages/games/santase/manifest.ts
-var manifest64 = defineManifest({
+var manifest65 = defineManifest({
   id: "santase",
   version: 1,
   category: "cards",
@@ -27442,7 +27732,7 @@ function view20(s, seat) {
 function viewAction10(action, seat, viewer) {
   return "place" in action && viewer !== seat ? null : action;
 }
-var engine65 = {
+var engine66 = {
   initialState: initialState32,
   legalActions: legalActions20,
   sideActions,
@@ -27454,7 +27744,7 @@ var engine65 = {
 };
 
 // packages/games/sea-battle/manifest.ts
-var manifest65 = defineManifest({
+var manifest66 = defineManifest({
   id: "sea-battle",
   version: 1,
   category: "board",
@@ -27522,7 +27812,7 @@ var score7 = (s) => s.length - 1;
 function result33(s) {
   return isOver6(s) ? { completed: false, score: score7(s) } : null;
 }
-var engine66 = {
+var engine67 = {
   initialState: initialState33,
   apply: apply13,
   progress: (s) => Math.min(1, score7(s) / 20),
@@ -27533,7 +27823,7 @@ var engine66 = {
 };
 
 // packages/games/sequence-memory/manifest.ts
-var manifest66 = defineManifest({
+var manifest67 = defineManifest({
   id: "sequence-memory",
   version: 1,
   category: "speed",
@@ -27808,7 +28098,7 @@ function isShape(state, slot, cells2) {
   const rc = cells2.map((cell) => [Math.floor(cell / size), cell % size]);
   return SHAPE_KEYS[shape2]?.has(keyOf(rc)) ?? false;
 }
-var engine67 = {
+var engine68 = {
   initialState(_config, seats, seed) {
     const size = sizeFor3(seats);
     const rng = Rng.fromSeed(`${seed}:bag`);
@@ -27893,7 +28183,7 @@ var engine67 = {
 };
 
 // packages/games/shape-claim/manifest.ts
-var manifest67 = defineManifest({
+var manifest68 = defineManifest({
   id: "shape-claim",
   version: 1,
   category: "strategy",
@@ -27923,10 +28213,10 @@ var manifest67 = defineManifest({
 });
 
 // packages/games/sky-jumper/engine/index.ts
-var WIDTH3 = 60;
+var WIDTH4 = 60;
 var JUMPER_R = 2.2;
-var TICKS_PER_SECOND6 = 30;
-var TICK_MS5 = 1e3 / TICKS_PER_SECOND6;
+var TICKS_PER_SECOND7 = 30;
+var TICK_MS5 = 1e3 / TICKS_PER_SECOND7;
 var GRAVITY4 = 0.11;
 var BOUNCE = 2.4;
 var SPRING = 4;
@@ -27940,8 +28230,8 @@ var STEERS2 = /* @__PURE__ */ new Set([-2, -1, 0, 1, 2]);
 function platformAt(seed, row2, ticks) {
   if (row2 < 0) return null;
   if (row2 === 0) {
-    const mid = WIDTH3 / 2;
-    return { row: row2, kind: "plain", y: 0, width: WIDTH3, x: mid, from: mid, to: mid };
+    const mid = WIDTH4 / 2;
+    return { row: row2, kind: "plain", y: 0, width: WIDTH4, x: mid, from: mid, to: mid };
   }
   let rng = seedRng(`${seed}:row:${String(row2)}`);
   const next4 = () => {
@@ -27956,11 +28246,11 @@ function platformAt(seed, row2, ticks) {
   const kind = row2 > 3 && pick < 0.07 ? "spring" : pick < 0.07 + Math.min(0.3, Math.max(0, (row2 - 30) / 300)) ? "moving" : pick > 1 - Math.min(0.22, Math.max(0, (row2 - 60) / 400)) ? "crumbly" : "plain";
   const y = row2 * ROW2;
   if (kind !== "moving") {
-    const x = half + place2 * (WIDTH3 - width);
+    const x = half + place2 * (WIDTH4 - width);
     return { row: row2, kind, y, width, x, from: x, to: x };
   }
   const span = 14 + place2 * 18;
-  const from = half + phase * (WIDTH3 - width - span);
+  const from = half + phase * (WIDTH4 - width - span);
   const to = from + span;
   const period = Math.max(50, 110 - row2 / 6) + pace * 30;
   const along = (ticks / period + phase * 2) % 2;
@@ -27968,16 +28258,16 @@ function platformAt(seed, row2, ticks) {
   return { row: row2, kind, y, width, x: from + (to - from) * k, from, to };
 }
 var cameraBottom = (top2) => Math.max(0, top2 - CAMERA_LIFT);
-var wrap = (x) => x < 0 ? x + WIDTH3 : x >= WIDTH3 ? x - WIDTH3 : x;
+var wrap = (x) => x < 0 ? x + WIDTH4 : x >= WIDTH4 ? x - WIDTH4 : x;
 function across(a, b) {
   const d = a - b;
-  return d > WIDTH3 / 2 ? d - WIDTH3 : d < -WIDTH3 / 2 ? d + WIDTH3 : d;
+  return d > WIDTH4 / 2 ? d - WIDTH4 : d < -WIDTH4 / 2 ? d + WIDTH4 : d;
 }
-var engine68 = {
+var engine69 = {
   initialState: (_config, seed) => ({
     seed,
     ticks: 0,
-    x: WIDTH3 / 2,
+    x: WIDTH4 / 2,
     y: 0,
     vx: 0,
     // Every climb starts with a bounce off the ground.
@@ -28038,7 +28328,7 @@ var engine68 = {
 };
 
 // packages/games/sky-jumper/manifest.ts
-var manifest68 = defineManifest({
+var manifest69 = defineManifest({
   id: "sky-jumper",
   version: 1,
   category: "arcade",
@@ -28108,7 +28398,7 @@ function neighbor(cell, direction, walls2) {
   c = (c + COLS2) % COLS2;
   return r * COLS2 + c;
 }
-var engine69 = {
+var engine70 = {
   initialState(config, seed) {
     const middle = Math.floor(ROWS2 / 2) * COLS2 + Math.floor(COLS2 / 2) - 3;
     const snake = [middle, middle - 1, middle - 2];
@@ -28175,7 +28465,7 @@ var engine69 = {
 var stepMs2 = (state) => Math.round(STEP_MS[state.config.speed] * Math.max(0.6, 0.98 ** state.eaten));
 
 // packages/games/snake/manifest.ts
-var manifest69 = defineManifest({
+var manifest70 = defineManifest({
   id: "snake",
   version: 1,
   category: "arcade",
@@ -28389,7 +28679,7 @@ function view21(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine70 = {
+var engine71 = {
   initialState: initialState34,
   legalActions: legalActions21,
   applyAction: applyAction21,
@@ -28399,7 +28689,7 @@ var engine70 = {
 };
 
 // packages/games/spades/manifest.ts
-var manifest70 = defineManifest({
+var manifest71 = defineManifest({
   id: "spades",
   version: 1,
   category: "cards",
@@ -28701,7 +28991,7 @@ var en_default6 = {
 
 // packages/games/speed-typing/engine/index.ts
 var PACKS8 = ["en", "bg"];
-var configFrom30 = (raw) => {
+var configFrom31 = (raw) => {
   const r = raw;
   return {
     pack: PACKS8.find((p) => p === r?.pack) ?? "en",
@@ -28726,7 +29016,7 @@ function wordsFor(text, length) {
   return words;
 }
 function initialState35(raw, seed) {
-  const { pack, length } = configFrom30(raw);
+  const { pack, length } = configFrom31(raw);
   const rng = Rng.fromSeed(`speed-typing:${pack}:${length}:${seed}`);
   const all = PASSAGES[pack].map((_, i) => i);
   const fits5 = all.filter(
@@ -28762,7 +29052,7 @@ var scoreOf3 = (s) => finished2(s) ? wpm(charsDone(s), s.last) : 0;
 function result35(s) {
   return s.over ? { completed: false, score: scoreOf3(s) } : null;
 }
-var engine71 = {
+var engine72 = {
   initialState: initialState35,
   apply: apply14,
   progress: (s) => s.words.length === 0 ? 1 : s.done / s.words.length,
@@ -28775,7 +29065,7 @@ var engine71 = {
 };
 
 // packages/games/speed-typing/manifest.ts
-var manifest71 = defineManifest({
+var manifest72 = defineManifest({
   id: "speed-typing",
   version: 1,
   category: "word",
@@ -28849,7 +29139,7 @@ var manifest71 = defineManifest({
 });
 
 // packages/games/spider/engine/index.ts
-var configFrom31 = (raw) => {
+var configFrom32 = (raw) => {
   const s = raw?.suits;
   return { suits: s === 2 || s === 4 ? s : 1 };
 };
@@ -28911,9 +29201,9 @@ function settle(s) {
 }
 var layout2 = (s) => ({ columns: s.columns, stock: s.stock, done: s.done });
 var canDeal = (s) => s.stock.length >= 10 && s.columns.every((c) => c.up.length > 0);
-var engine72 = {
+var engine73 = {
   initialState(config, seed) {
-    const c = configFrom31(config);
+    const c = configFrom32(config);
     return { ...deal8(c, seed), suits: c.suits, moves: 0, history: [] };
   },
   apply(state, action) {
@@ -28959,7 +29249,7 @@ var engine72 = {
 };
 
 // packages/games/spider/manifest.ts
-var manifest72 = defineManifest({
+var manifest73 = defineManifest({
   id: "spider",
   version: 1,
   category: "cards",
@@ -29116,7 +29406,7 @@ function view22(s, seat) {
 function viewAction11(action, seat, viewer) {
   return viewer === seat ? action : null;
 }
-var engine73 = {
+var engine74 = {
   initialState: initialState36,
   legalActions: legalActions22,
   applyAction: applyAction22,
@@ -29127,7 +29417,7 @@ var engine73 = {
 };
 
 // packages/games/split-or-steal/manifest.ts
-var manifest73 = defineManifest({
+var manifest74 = defineManifest({
   id: "split-or-steal",
   version: 1,
   category: "party",
@@ -29524,7 +29814,7 @@ function commit(state, next4, extra = {}) {
     ]
   };
 }
-var engine74 = {
+var engine75 = {
   initialState(config, seed) {
     return fromPuzzle(generate(seed, config.difficulty));
   },
@@ -29581,7 +29871,7 @@ var engine74 = {
 };
 
 // packages/games/sudoku/manifest.ts
-var manifest74 = defineManifest({
+var manifest75 = defineManifest({
   id: "sudoku",
   version: 1,
   category: "logic",
@@ -29668,7 +29958,7 @@ function result37(s) {
   if (machineLike(s)) return { completed: false };
   return { completed: false, score: s.taps.length };
 }
-var engine75 = {
+var engine76 = {
   initialState: initialState37,
   apply: apply15,
   progress: (s) => s.over ? 1 : Math.min(1, s.last / DURATION_MS7),
@@ -29681,7 +29971,7 @@ var engine75 = {
 };
 
 // packages/games/tap-frenzy/manifest.ts
-var manifest75 = defineManifest({
+var manifest76 = defineManifest({
   id: "tap-frenzy",
   version: 1,
   category: "speed",
@@ -33457,7 +33747,7 @@ var CATEGORIES3 = [
   "food"
 ];
 var TOPICS = ["mixed", ...CATEGORIES3];
-var configFrom32 = (raw) => {
+var configFrom33 = (raw) => {
   const r = raw;
   return {
     pack: PACKS9.find((p) => p === r?.pack) ?? "en",
@@ -33478,7 +33768,7 @@ function pointsFor5(level, ms) {
   return base / 2 + Math.round(base / 2 * left);
 }
 function initialState38(raw, seed) {
-  const { pack, topic } = configFrom32(raw);
+  const { pack, topic } = configFrom33(raw);
   const rng = Rng.fromSeed(`trivia:${pack}:${topic}:${seed}`);
   const bank = BANK3[pack];
   const picks = [];
@@ -33530,7 +33820,7 @@ function apply16(s, action) {
 function result38(s) {
   return s.over ? { completed: true, score: s.score } : null;
 }
-var engine76 = {
+var engine77 = {
   initialState: initialState38,
   apply: apply16,
   progress: (s) => s.picks.length === 0 ? 1 : s.index / s.picks.length,
@@ -33544,7 +33834,7 @@ var engine76 = {
 };
 
 // packages/games/trivia/manifest.ts
-var manifest76 = defineManifest({
+var manifest77 = defineManifest({
   id: "trivia",
   version: 1,
   category: "party",
@@ -33624,7 +33914,7 @@ var LINES = [
   [0, 4, 8],
   [2, 4, 6]
 ];
-var configFrom33 = (raw) => ({
+var configFrom34 = (raw) => ({
   mode: raw?.mode === "classic" ? "classic" : "ultimate"
 });
 function lineOf(marks, seat) {
@@ -33641,9 +33931,9 @@ function movesFor6(state) {
     (b) => smallBoard(state.cells, b).flatMap((v, c) => v === EMPTY9 ? [b * 9 + c] : [])
   );
 }
-var engine77 = {
+var engine78 = {
   initialState(config) {
-    const { mode } = configFrom33(config);
+    const { mode } = configFrom34(config);
     return {
       mode,
       cells: Array.from({ length: mode === "classic" ? 9 : 81 }, () => EMPTY9),
@@ -33673,15 +33963,15 @@ var engine77 = {
       return base;
     }
     const board = Math.floor(cell / 9);
-    const boards2 = state.boards.slice();
+    const boards3 = state.boards.slice();
     const small = smallBoard(cells2, board);
-    if (lineOf(small, seat)) boards2[board] = seat;
-    else if (small.every((v) => v !== EMPTY9)) boards2[board] = 2;
+    if (lineOf(small, seat)) boards3[board] = seat;
+    else if (small.every((v) => v !== EMPTY9)) boards3[board] = 2;
     const next4 = cell % 9;
-    const after = { ...base, boards: boards2, next: next4 };
-    const line2 = lineOf(boards2, seat);
+    const after = { ...base, boards: boards3, next: next4 };
+    const line2 = lineOf(boards3, seat);
     if (line2) return { ...after, turn: seat, winner: seat, over: true, line: line2 };
-    if (boards2.every((b) => b !== EMPTY9)) return { ...after, turn: seat, over: true };
+    if (boards3.every((b) => b !== EMPTY9)) return { ...after, turn: seat, over: true };
     return after;
   },
   currentSeats: (state) => state.over ? [] : [state.turn],
@@ -33698,7 +33988,7 @@ var engine77 = {
 };
 
 // packages/games/ultimate-ttt/manifest.ts
-var manifest77 = defineManifest({
+var manifest78 = defineManifest({
   id: "ultimate-ttt",
   version: 1,
   category: "strategy",
@@ -33859,7 +34149,7 @@ function view23(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine78 = {
+var engine79 = {
   initialState: initialState39,
   legalActions: legalActions23,
   applyAction: applyAction23,
@@ -33869,7 +34159,7 @@ var engine78 = {
 };
 
 // packages/games/war/manifest.ts
-var manifest78 = defineManifest({
+var manifest79 = defineManifest({
   id: "war",
   version: 1,
   category: "cards",
@@ -34007,7 +34297,7 @@ function view24(s, seat) {
 function viewAction12(action, seat, viewer) {
   return "vote" in action && viewer !== seat ? null : action;
 }
-var engine79 = {
+var engine80 = {
   initialState: initialState40,
   legalActions: legalActions24,
   sideActions: sideActions2,
@@ -34019,7 +34309,7 @@ var engine79 = {
 };
 
 // packages/games/whos-the-spy/manifest.ts
-var manifest79 = defineManifest({
+var manifest80 = defineManifest({
   id: "whos-the-spy",
   version: 1,
   category: "party",
@@ -34061,7 +34351,7 @@ var manifest79 = defineManifest({
 
 // packages/games/word-builder/engine/index.ts
 var PACKS10 = ["en", "bg"];
-function configFrom34(raw) {
+function configFrom35(raw) {
   const r = raw;
   return { pack: PACKS10.find((p) => p === r?.pack) ?? "en" };
 }
@@ -34168,7 +34458,7 @@ function fullBag(pack) {
   return bag2;
 }
 function initialState41(raw, seats, seed) {
-  const config = configFrom34(raw);
+  const config = configFrom35(raw);
   const rng = Rng.fromSeed(`word-builder:${seed}`);
   const bag2 = rng.shuffle(fullBag(config.pack));
   const racks = Array.from({ length: seats }, () => bag2.splice(-RACK, RACK));
@@ -34391,7 +34681,7 @@ function view25(s, seat) {
 function viewAction13(action, seat, viewer) {
   return "exchange" in action && viewer !== seat ? { exchange: action.exchange.map(() => HIDDEN9) } : action;
 }
-var engine80 = {
+var engine81 = {
   initialState: initialState41,
   legalActions: legalActions25,
   accepts: accepts4,
@@ -34403,7 +34693,7 @@ var engine80 = {
 };
 
 // packages/games/word-builder/manifest.ts
-var manifest80 = defineManifest({
+var manifest81 = defineManifest({
   id: "word-builder",
   version: 1,
   category: "word",
@@ -34450,7 +34740,7 @@ var manifest80 = defineManifest({
 
 // packages/games/word-chain/engine/index.ts
 var PACKS11 = ["en", "bg"];
-function configFrom35(raw) {
+function configFrom36(raw) {
   const pack = raw?.pack;
   return { pack: PACKS11.find((p) => p === pack) ?? "en" };
 }
@@ -34468,7 +34758,7 @@ function lastLetter(pack, word) {
   return chars.at(-1) ?? "";
 }
 function initialState42(raw, seats, seed) {
-  const config = configFrom35(raw);
+  const config = configFrom36(raw);
   const rng = Rng.fromSeed(`word-chain:${seed}`);
   return {
     players: seats,
@@ -34539,7 +34829,7 @@ function result42(s) {
     outcome: rank2.map((r) => r === best ? top2 === 1 ? 1 : 0.5 : 0)
   };
 }
-var engine81 = {
+var engine82 = {
   initialState: initialState42,
   legalActions: legalActions26,
   accepts: accepts5,
@@ -34549,7 +34839,7 @@ var engine81 = {
 };
 
 // packages/games/word-chain/manifest.ts
-var manifest81 = defineManifest({
+var manifest82 = defineManifest({
   id: "word-chain",
   version: 1,
   category: "word",
@@ -35678,7 +35968,7 @@ function answerWord(pack, raw) {
   const word = wordOf(pack, raw);
   return word !== null && charsOf(word).length === LENGTH ? word : null;
 }
-var configFrom36 = (raw) => {
+var configFrom37 = (raw) => {
   const r = raw;
   const pack = PACKS12.find((p) => p === r?.pack) ?? "en";
   const d = r?.daily;
@@ -35704,7 +35994,7 @@ function marksFor(guess, answer) {
   return marks;
 }
 function initialState43(raw, seed) {
-  const config = configFrom36(raw);
+  const config = configFrom37(raw);
   const { pack } = config;
   const answer = config.daily?.word ?? Rng.fromSeed(`word-of-the-day:${pack}:${seed}`).pick(ANSWERS[pack]);
   return {
@@ -35742,7 +36032,7 @@ var scoreOf4 = (s) => s.won ? TRIES + 1 - s.guesses.length : 0;
 function result43(s) {
   return s.over ? { completed: s.won, score: scoreOf4(s) } : null;
 }
-var engine82 = {
+var engine83 = {
   initialState: initialState43,
   apply: apply17,
   progress: (s) => s.over ? 1 : s.guesses.length / TRIES,
@@ -35751,7 +36041,7 @@ var engine82 = {
 };
 
 // packages/games/word-of-the-day/manifest.ts
-var manifest82 = defineManifest({
+var manifest83 = defineManifest({
   id: "word-of-the-day",
   version: 1,
   category: "word",
@@ -36205,7 +36495,7 @@ var en_default9 = {
 // packages/games/word-search/engine/index.ts
 var PACKS13 = ["en", "bg"];
 var SIZES9 = [10, 8, 12];
-var configFrom37 = (raw) => {
+var configFrom38 = (raw) => {
   const r = raw;
   return {
     pack: PACKS13.find((p) => p === r?.pack) ?? "en",
@@ -36246,7 +36536,7 @@ function fit(grid, size, word, row2, col2, [dr, dc]) {
   return cells2;
 }
 function initialState44(raw, seed) {
-  const { pack, size } = configFrom37(raw);
+  const { pack, size } = configFrom38(raw);
   const rng = Rng.fromSeed(`word-search:${pack}:${String(size)}:${seed}`);
   const theme = rng.int(0, THEMES[pack].length - 1);
   const pool = rng.shuffle(
@@ -36308,7 +36598,7 @@ function apply18(s, raw) {
 function result44(s) {
   return isSolved3(s) ? { completed: true } : null;
 }
-var engine83 = {
+var engine84 = {
   initialState: initialState44,
   apply: apply18,
   progress: (s) => s.found.filter((f) => f !== null).length / Math.max(1, s.words.length),
@@ -36316,7 +36606,7 @@ var engine83 = {
 };
 
 // packages/games/word-search/manifest.ts
-var manifest83 = defineManifest({
+var manifest84 = defineManifest({
   id: "word-search",
   version: 1,
   category: "word",
@@ -36370,18 +36660,18 @@ var manifest83 = defineManifest({
 });
 
 // packages/games/worm-rush/engine/world.ts
-var TICKS_PER_SECOND7 = 30;
+var TICKS_PER_SECOND8 = 30;
 var SNAPSHOTS_PER_SECOND = 15;
-var TRAIL_EVERY = TICKS_PER_SECOND7 / SNAPSHOTS_PER_SECOND;
+var TRAIL_EVERY = TICKS_PER_SECOND8 / SNAPSHOTS_PER_SECOND;
 var ARENA_RADIUS = 3e3;
 var CAPACITY = 30;
 var POSITION_SCALE = 4;
 var START_MASS = 20;
 var BOOST_MIN_MASS = 15;
 var BOOST_MASS_PER_SECOND = 5;
-var BOOST_MASS_PER_TICK = BOOST_MASS_PER_SECOND / TICKS_PER_SECOND7;
-var SPEED_PER_TICK = 150 / TICKS_PER_SECOND7;
-var BOOST_SPEED_PER_TICK = 280 / TICKS_PER_SECOND7;
+var BOOST_MASS_PER_TICK = BOOST_MASS_PER_SECOND / TICKS_PER_SECOND8;
+var SPEED_PER_TICK = 150 / TICKS_PER_SECOND8;
+var BOOST_SPEED_PER_TICK = 280 / TICKS_PER_SECOND8;
 var NATURAL_ORBS = 1e3;
 var MAX_ORBS = 2500;
 var DROP_SHARE = 0.7;
@@ -36391,7 +36681,7 @@ var SUCTION = 6;
 var CELL_SIZE = 120;
 var wormLength = (mass) => 100 + 40 * Math.sqrt(mass);
 var wormRadius = (mass) => 8 + 2 * Math.sqrt(Math.sqrt(mass));
-var turnPerTick = (mass) => 3.8 / (1 + mass / 2e3) / TICKS_PER_SECOND7;
+var turnPerTick = (mass) => 3.8 / (1 + mass / 2e3) / TICKS_PER_SECOND8;
 var viewRadius = (mass) => 900 + 0.25 * wormLength(mass);
 var orbRadius = (value2) => Math.min(14, 3 + 2 * Math.sqrt(value2));
 var MAX_WORM_RADIUS = wormRadius(1e5);
@@ -36662,7 +36952,7 @@ function step3(world, inputs) {
   for (let i = 0; i < 3 && world.naturalOrbs < NATURAL_ORBS && world.orbs.size < MAX_ORBS; i++) {
     addNaturalOrb(world, rng);
   }
-  world.knockouts = world.knockouts.filter((k) => k.tick > world.tick - TICKS_PER_SECOND7);
+  world.knockouts = world.knockouts.filter((k) => k.tick > world.tick - TICKS_PER_SECOND8);
   world.rng = rng.state;
   return events;
 }
@@ -36691,11 +36981,11 @@ function move3(world, worm, rng) {
 function eat(world) {
   for (const worm of world.worms.values()) {
     if (!worm.alive) continue;
-    const reach2 = wormRadius(worm.mass) + SUCTION;
+    const reach3 = wormRadius(worm.mass) + SUCTION;
     const eaten = [];
-    world.orbGrid.forEach(worm.x, worm.y, reach2 + 14, (id, _x, _y, d2) => {
+    world.orbGrid.forEach(worm.x, worm.y, reach3 + 14, (id, _x, _y, d2) => {
       const orb = world.orbs.get(id);
-      if (orb && d2 <= (reach2 + orbRadius(orb.value)) ** 2) eaten.push(id);
+      if (orb && d2 <= (reach3 + orbRadius(orb.value)) ** 2) eaten.push(id);
     });
     for (const id of eaten) {
       const orb = world.orbs.get(id);
@@ -36761,7 +37051,7 @@ function knockOut(world, worm, by) {
 function lifeResult(world, worm) {
   return {
     score: worm.best,
-    timeMs: Math.round((world.tick - worm.bornTick) * 1e3 / TICKS_PER_SECOND7),
+    timeMs: Math.round((world.tick - worm.bornTick) * 1e3 / TICKS_PER_SECOND8),
     completed: true
   };
 }
@@ -36846,8 +37136,8 @@ function snapshot(world, id) {
   const worms = [];
   for (const worm of world.worms.values()) {
     if (!worm.alive) continue;
-    const reach2 = view26 + wormLength(worm.mass) + wormRadius(worm.mass);
-    if ((worm.x - cx) ** 2 + (worm.y - cy) ** 2 > reach2 * reach2) continue;
+    const reach3 = view26 + wormLength(worm.mass) + wormRadius(worm.mass);
+    if ((worm.x - cx) ** 2 + (worm.y - cy) ** 2 > reach3 * reach3) continue;
     worms.push({
       id: worm.id,
       x: worm.x,
@@ -36921,7 +37211,7 @@ var arenaHost = {
     // Bots wear the free looks; which one follows from their number.
     look: (n * 5 + difficulty.length) % 4
   }),
-  botRespawnTicks: 3 * TICKS_PER_SECOND7
+  botRespawnTicks: 3 * TICKS_PER_SECOND8
 };
 
 // packages/games/worm-rush/engine/bots.ts
@@ -37006,15 +37296,15 @@ function bot(style) {
     }
   };
 }
-var bots2 = {
+var bots3 = {
   easy: bot(STYLES.easy),
   medium: bot(STYLES.medium),
   hard: bot(STYLES.hard)
 };
 
 // packages/games/worm-rush/engine/index.ts
-var engine84 = {
-  ticksPerSecond: TICKS_PER_SECOND7,
+var engine85 = {
+  ticksPerSecond: TICKS_PER_SECOND8,
   snapshotsPerSecond: SNAPSHOTS_PER_SECOND,
   capacity: CAPACITY,
   createWorld: (_config, seed) => createWorld2(seed),
@@ -37030,7 +37320,7 @@ var engine84 = {
 };
 
 // packages/games/worm-rush/manifest.ts
-var manifest84 = defineManifest({
+var manifest85 = defineManifest({
   id: "worm-rush",
   // Stored with every result; the arena server reports it with online lives.
   version: 1,
@@ -37064,88 +37354,89 @@ var manifest84 = defineManifest({
 var GAMES = {
   "2048": { manifest, engine },
   "aim-trainer": { manifest: manifest2, engine: engine2 },
-  "anagrams": { manifest: manifest3, engine: engine3 },
-  "archery": { manifest: manifest4, engine: engine4 },
-  "associations": { manifest: manifest5, engine: engine5 },
-  "backgammon": { manifest: manifest6, engine: engine6 },
-  "basketball-shots": { manifest: manifest7, engine: engine7 },
-  "belote": { manifest: manifest8, engine: engine8 },
-  "billiards": { manifest: manifest9, engine: engine9 },
-  "bird-hop": { manifest: manifest10, engine: engine10 },
-  "black-keys": { manifest: manifest11, engine: engine11 },
-  "bowling": { manifest: manifest12, engine: engine12 },
-  "box-pusher": { manifest: manifest13, engine: engine13 },
-  "categories": { manifest: manifest14, engine: engine14 },
-  "checkers": { manifest: manifest15, engine: engine15 },
-  "chess": { manifest: manifest16, engine: engine16 },
-  "chinese-checkers": { manifest: manifest17, engine: engine17 },
-  "color-clash": { manifest: manifest18, engine: engine18 },
-  "conquest": { manifest: manifest19, engine: engine19 },
-  "crazy-colors": { manifest: manifest20, engine: engine20 },
-  "crossword": { manifest: manifest21, engine: engine21 },
-  "darts": { manifest: manifest22, engine: engine22 },
-  "dot-count": { manifest: manifest23, engine: engine23 },
-  "dots-and-boxes": { manifest: manifest24, engine: engine24 },
-  "downhill-ski": { manifest: manifest25, engine: engine25 },
-  "draw-guess": { manifest: manifest26, engine: engine26 },
-  "durak": { manifest: manifest27, engine: engine27 },
-  "falling-blocks": { manifest: manifest28, engine: engine28 },
-  "fifteen": { manifest: manifest29, engine: engine29 },
-  "five-colors": { manifest: manifest30, engine: engine31 },
-  "four-in-a-row": { manifest: manifest31, engine: engine32 },
-  "gin-rummy": { manifest: manifest32, engine: engine33 },
-  "go": { manifest: manifest33, engine: engine34 },
-  "gomoku": { manifest: manifest34, engine: engine30 },
-  "hangman": { manifest: manifest35, engine: engine35 },
-  "hanoi": { manifest: manifest36, engine: engine36 },
-  "hearts": { manifest: manifest37, engine: engine37 },
-  "hex": { manifest: manifest38, engine: engine38 },
-  "klondike": { manifest: manifest39, engine: engine39 },
-  "letter-grid": { manifest: manifest40, engine: engine40 },
-  "liars-dice": { manifest: manifest41, engine: engine41 },
-  "lights-off": { manifest: manifest42, engine: engine42 },
-  "lowest-unique": { manifest: manifest43, engine: engine43 },
-  "ludo": { manifest: manifest44, engine: engine44 },
-  "mafia": { manifest: manifest45, engine: engine45 },
-  "mancala": { manifest: manifest46, engine: engine46 },
-  "math-sprint": { manifest: manifest47, engine: engine47 },
-  "memory-match": { manifest: manifest48, engine: engine48 },
-  "memory-pairs": { manifest: manifest49, engine: engine49 },
-  "minesweeper": { manifest: manifest50, engine: engine50 },
-  "mini-golf": { manifest: manifest51, engine: engine51 },
-  "morse-master": { manifest: manifest52, engine: engine52 },
-  "nim": { manifest: manifest53, engine: engine53 },
-  "nine-mens-morris": { manifest: manifest54, engine: engine54 },
-  "nonogram": { manifest: manifest55, engine: engine55 },
-  "number-hunt": { manifest: manifest56, engine: engine56 },
-  "odd-one-out": { manifest: manifest57, engine: engine57 },
-  "paddle-duel": { manifest: manifest58, engine: engine58, bots },
-  "penalty-shootout": { manifest: manifest59, engine: engine59 },
-  "pipe-link": { manifest: manifest60, engine: engine60 },
-  "reaction-flash": { manifest: manifest61, engine: engine61 },
-  "reversi": { manifest: manifest62, engine: engine62 },
-  "rps-tournament": { manifest: manifest63, engine: engine63 },
-  "santase": { manifest: manifest64, engine: engine64 },
-  "sea-battle": { manifest: manifest65, engine: engine65 },
-  "sequence-memory": { manifest: manifest66, engine: engine66 },
-  "shape-claim": { manifest: manifest67, engine: engine67 },
-  "sky-jumper": { manifest: manifest68, engine: engine68 },
-  "snake": { manifest: manifest69, engine: engine69 },
-  "spades": { manifest: manifest70, engine: engine70 },
-  "speed-typing": { manifest: manifest71, engine: engine71 },
-  "spider": { manifest: manifest72, engine: engine72 },
-  "split-or-steal": { manifest: manifest73, engine: engine73 },
-  "sudoku": { manifest: manifest74, engine: engine74 },
-  "tap-frenzy": { manifest: manifest75, engine: engine75 },
-  "trivia": { manifest: manifest76, engine: engine76 },
-  "ultimate-ttt": { manifest: manifest77, engine: engine77 },
-  "war": { manifest: manifest78, engine: engine78 },
-  "whos-the-spy": { manifest: manifest79, engine: engine79 },
-  "word-builder": { manifest: manifest80, engine: engine80 },
-  "word-chain": { manifest: manifest81, engine: engine81 },
-  "word-of-the-day": { manifest: manifest82, engine: engine82 },
-  "word-search": { manifest: manifest83, engine: engine83 },
-  "worm-rush": { manifest: manifest84, engine: engine84, bots: bots2, host: arenaHost }
+  "air-hockey": { manifest: manifest3, engine: engine3, bots },
+  "anagrams": { manifest: manifest4, engine: engine4 },
+  "archery": { manifest: manifest5, engine: engine5 },
+  "associations": { manifest: manifest6, engine: engine6 },
+  "backgammon": { manifest: manifest7, engine: engine7 },
+  "basketball-shots": { manifest: manifest8, engine: engine8 },
+  "belote": { manifest: manifest9, engine: engine9 },
+  "billiards": { manifest: manifest10, engine: engine10 },
+  "bird-hop": { manifest: manifest11, engine: engine11 },
+  "black-keys": { manifest: manifest12, engine: engine12 },
+  "bowling": { manifest: manifest13, engine: engine13 },
+  "box-pusher": { manifest: manifest14, engine: engine14 },
+  "categories": { manifest: manifest15, engine: engine15 },
+  "checkers": { manifest: manifest16, engine: engine16 },
+  "chess": { manifest: manifest17, engine: engine17 },
+  "chinese-checkers": { manifest: manifest18, engine: engine18 },
+  "color-clash": { manifest: manifest19, engine: engine19 },
+  "conquest": { manifest: manifest20, engine: engine20 },
+  "crazy-colors": { manifest: manifest21, engine: engine21 },
+  "crossword": { manifest: manifest22, engine: engine22 },
+  "darts": { manifest: manifest23, engine: engine23 },
+  "dot-count": { manifest: manifest24, engine: engine24 },
+  "dots-and-boxes": { manifest: manifest25, engine: engine25 },
+  "downhill-ski": { manifest: manifest26, engine: engine26 },
+  "draw-guess": { manifest: manifest27, engine: engine27 },
+  "durak": { manifest: manifest28, engine: engine28 },
+  "falling-blocks": { manifest: manifest29, engine: engine29 },
+  "fifteen": { manifest: manifest30, engine: engine30 },
+  "five-colors": { manifest: manifest31, engine: engine32 },
+  "four-in-a-row": { manifest: manifest32, engine: engine33 },
+  "gin-rummy": { manifest: manifest33, engine: engine34 },
+  "go": { manifest: manifest34, engine: engine35 },
+  "gomoku": { manifest: manifest35, engine: engine31 },
+  "hangman": { manifest: manifest36, engine: engine36 },
+  "hanoi": { manifest: manifest37, engine: engine37 },
+  "hearts": { manifest: manifest38, engine: engine38 },
+  "hex": { manifest: manifest39, engine: engine39 },
+  "klondike": { manifest: manifest40, engine: engine40 },
+  "letter-grid": { manifest: manifest41, engine: engine41 },
+  "liars-dice": { manifest: manifest42, engine: engine42 },
+  "lights-off": { manifest: manifest43, engine: engine43 },
+  "lowest-unique": { manifest: manifest44, engine: engine44 },
+  "ludo": { manifest: manifest45, engine: engine45 },
+  "mafia": { manifest: manifest46, engine: engine46 },
+  "mancala": { manifest: manifest47, engine: engine47 },
+  "math-sprint": { manifest: manifest48, engine: engine48 },
+  "memory-match": { manifest: manifest49, engine: engine49 },
+  "memory-pairs": { manifest: manifest50, engine: engine50 },
+  "minesweeper": { manifest: manifest51, engine: engine51 },
+  "mini-golf": { manifest: manifest52, engine: engine52 },
+  "morse-master": { manifest: manifest53, engine: engine53 },
+  "nim": { manifest: manifest54, engine: engine54 },
+  "nine-mens-morris": { manifest: manifest55, engine: engine55 },
+  "nonogram": { manifest: manifest56, engine: engine56 },
+  "number-hunt": { manifest: manifest57, engine: engine57 },
+  "odd-one-out": { manifest: manifest58, engine: engine58 },
+  "paddle-duel": { manifest: manifest59, engine: engine59, bots: bots2 },
+  "penalty-shootout": { manifest: manifest60, engine: engine60 },
+  "pipe-link": { manifest: manifest61, engine: engine61 },
+  "reaction-flash": { manifest: manifest62, engine: engine62 },
+  "reversi": { manifest: manifest63, engine: engine63 },
+  "rps-tournament": { manifest: manifest64, engine: engine64 },
+  "santase": { manifest: manifest65, engine: engine65 },
+  "sea-battle": { manifest: manifest66, engine: engine66 },
+  "sequence-memory": { manifest: manifest67, engine: engine67 },
+  "shape-claim": { manifest: manifest68, engine: engine68 },
+  "sky-jumper": { manifest: manifest69, engine: engine69 },
+  "snake": { manifest: manifest70, engine: engine70 },
+  "spades": { manifest: manifest71, engine: engine71 },
+  "speed-typing": { manifest: manifest72, engine: engine72 },
+  "spider": { manifest: manifest73, engine: engine73 },
+  "split-or-steal": { manifest: manifest74, engine: engine74 },
+  "sudoku": { manifest: manifest75, engine: engine75 },
+  "tap-frenzy": { manifest: manifest76, engine: engine76 },
+  "trivia": { manifest: manifest77, engine: engine77 },
+  "ultimate-ttt": { manifest: manifest78, engine: engine78 },
+  "war": { manifest: manifest79, engine: engine79 },
+  "whos-the-spy": { manifest: manifest80, engine: engine80 },
+  "word-builder": { manifest: manifest81, engine: engine81 },
+  "word-chain": { manifest: manifest82, engine: engine82 },
+  "word-of-the-day": { manifest: manifest83, engine: engine83 },
+  "word-search": { manifest: manifest84, engine: engine84 },
+  "worm-rush": { manifest: manifest85, engine: engine85, bots: bots3, host: arenaHost }
 };
 export {
   ARENA_REPLAY_SECONDS,

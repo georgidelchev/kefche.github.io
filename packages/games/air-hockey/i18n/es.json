@@ -1,0 +1,67 @@
+{
+  "name": "Hockey de Aire",
+  "tagline": "Golpea el disco, haz carambolas en las bandas y defiende tu portería.",
+  "description": "Juega gratis al hockey de aire: mete el disco en la portería rival contra un bot, con un amigo en una tableta u online. Gana el primero en llegar a cinco.",
+  "about": [
+    "Air Hockey is a fast game on a slippery rink. Each player has a mallet and a goal at their end of the rink; the puck glides between them, bouncing off the boards. Drive your mallet into the puck to send it at your rival's goal, and get back to guard your own. Get the puck into your rival's goal to score; the first to five wins, or seven or ten if you choose.",
+    "The puck really glides and bounces: the harder you strike it, the faster it goes, and a shot off the side boards can come at the goal from an angle the defender doesn't expect. You keep to your own half. If the puck sits in one half for eight seconds, it goes over to the other player, so nobody can just hold it.",
+    "Play against a bot of three strengths, lay a tablet flat between two people with a half each, or play online. Online, the match runs on the server so both players see the same puck, and your own mallet answers your finger at once."
+  ],
+  "howToPlay": [
+    "Move your mallet with your finger, the mouse held down, or the keys. You keep to your half of the rink.",
+    "Strike the puck into your rival's goal at the far end to score.",
+    "Guard your own goal: stay between the puck and the goal mouth.",
+    "A puck left in one half for eight seconds goes over to the other player.",
+    "The first to five goals wins (or seven or ten, as chosen)."
+  ],
+  "controls": [
+    "Phones and tablets: touch the rink and drag; your mallet follows your finger. Two on one device: each has the half by their goal.",
+    "Mouse: hold the button down on the rink and move.",
+    "Keyboard: W, A, S and D, or the arrows. Two on one device: WASD for the bottom mallet, the arrows for the top."
+  ],
+  "tips": [
+    "Strike through the puck, not at it: the faster your mallet is moving, the harder the shot.",
+    "Aim off a side board: a banked shot comes at the goal from an angle.",
+    "After a shot, get back in front of your goal.",
+    "Meet a fast puck square on, between it and your goal.",
+    "Don't trap the puck in a corner: you can't strike it from there."
+  ],
+  "faq": [
+    {
+      "question": "Is Air Hockey free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "Can two people play on one device?",
+      "answer": "Yes. Choose Play on this device and lay a tablet flat between you: each player takes the half by their own goal (or WASD and the arrows on a keyboard)."
+    },
+    {
+      "question": "Why did the puck change sides by itself?",
+      "answer": "A puck kept in one half for eight seconds goes over to the other player, as at a real table, so nobody can hold it forever."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "Against a bot or on one device, yes, with the player's pause button. Online the match goes on."
+    }
+  ],
+  "ui": {
+    "rinkLabel": "Hockey de Aire. {a} {sa}, {b} {sb}.",
+    "scoreSaid": "Gol. {a} {sa}, {b} {sb}.",
+    "controlsHint": "Muévete con el botón del ratón pulsado, WASD o las flechas.",
+    "pointsOption": "Goles para ganar",
+    "points5": "5 goles",
+    "points7": "7 goles",
+    "points10": "10 goles"
+  },
+  "achievements": {
+    "champion": {
+      "name": "Campeón",
+      "description": "Gana {count, plural, one {# partido} other {# partidos}} de hockey de aire"
+    },
+    "regular": {
+      "name": "Habitual",
+      "description": "Juega {count, plural, one {# partido} other {# partidos}} de hockey de aire"
+    }
+  },
+  "leaderboards": {}
+}
