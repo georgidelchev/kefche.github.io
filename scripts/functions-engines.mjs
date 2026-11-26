@@ -409,6 +409,18 @@ if (process.argv.includes("--fixtures")) {
         };
       },
     },
+    // Alone, 3 waves: the ship sweeps to and fro across the bottom, and steps
+    // aside from a bomb about to land on it.
+    "space-defenders": {
+      config: { waves: 3 },
+      seats: [null],
+      next: (world, _seat, _random, tick) => {
+        const ship = world.ships[0];
+        const bomb = world.bombs.find((b) => Math.abs(b.x - ship.x) < 5 && b.y > 60);
+        if (bomb) return { target: bomb.x < ship.x ? ship.x + 8 : ship.x - 8, dx: 0 };
+        return { target: 30 + ((Math.floor(tick / 30) * 7919) % 41) - 20, dx: 0 };
+      },
+    },
     // Follows the ball across, a little loosely, against a medium bot, to 5.
     "paddle-duel": {
       config: { points: 5 },

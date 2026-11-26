@@ -12,6 +12,8 @@ import { manifest as soccerManifest } from "@kefche/game-mini-soccer/manifest";
 import { bots as paddleBots, engine as paddleEngine } from "@kefche/game-paddle-duel/engine";
 import { manifest as paddleManifest } from "@kefche/game-paddle-duel/manifest";
 import type { GameManifest, MatchBots, MatchEngine } from "@kefche/game-sdk";
+import { bots as spaceBots, engine as spaceEngine } from "@kefche/game-space-defenders/engine";
+import { manifest as spaceManifest } from "@kefche/game-space-defenders/manifest";
 import { bots as tennisBots, engine as tennisEngine } from "@kefche/game-tennis/engine";
 import { manifest as tennisManifest } from "@kefche/game-tennis/manifest";
 
@@ -38,5 +40,6 @@ export const MATCH_GAMES: Readonly<Record<string, MatchGame>> = {
   "brick-breaker": matchGame(brickManifest, brickEngine, brickBots),
   "mini-soccer": matchGame(soccerManifest, soccerEngine, soccerBots),
   "paddle-duel": matchGame(paddleManifest, paddleEngine, paddleBots),
+  "space-defenders": matchGame(spaceManifest, spaceEngine, spaceBots),
   tennis: matchGame(tennisManifest, tennisEngine, tennisBots),
 };

@@ -1,0 +1,70 @@
+{
+  "name": "Defensores Espaciales",
+  "tagline": "Aguanta la línea ante una formación en marcha, oleada tras oleada, tras los búnkeres.",
+  "description": "Juega gratis a Defensores Espaciales: derriba una formación en marcha, oleada tras oleada, tras tus búnkeres, solo o con un amigo o un bot.",
+  "about": [
+    "Space Defenders is a fixed shooter. A formation of invaders (crowns, orbs and darts of kefche's own) marches from side to side, drops a step at each edge and fires back. Your ship along the bottom shoots up at it by itself, a shot at a time: all you do is move. Clear every invader to win the wave; the next one starts a little lower, marches faster and fires more.",
+    "Four bunkers shield you, but every hit wears them away, yours and the invaders' alike. The fewer invaders are left, the faster the formation marches. You share three lives (four with two ships); a bomb costs one, and if the formation reaches the bottom the game is lost.",
+    "Play alone or two together, each with a ship in their half of the bottom: with a bot partner, a friend on the same device, or online. Clear three waves to win, or five or eight if you choose."
+  ],
+  "howToPlay": [
+    "Move your ship with your finger, the mouse or the keys. It fires by itself, a shot at a time.",
+    "Shoot down every invader to clear the wave.",
+    "Hide behind the bunkers from the bombs, but they wear away with every hit.",
+    "A bomb costs a life. If the formation reaches the bottom, the game is lost.",
+    "Clear the last wave to win."
+  ],
+  "controls": [
+    "Phones and tablets: touch and slide; your ship follows your finger. Two on one device: each has the half of the screen on their side.",
+    "Mouse: hold the button and move.",
+    "Keyboard: A and D or the arrows. Two on one device: WASD for the left ship, the arrows for the right."
+  ],
+  "tips": [
+    "Thin out the edge columns first: the formation turns later and drops less often.",
+    "Watch the bombs, not just the invaders.",
+    "Shoot from under a bunker's edge, not straight through it.",
+    "The last few invaders are fast: lead them.",
+    "With a partner, keep to your half; the formation passes over both of you."
+  ],
+  "faq": [
+    {
+      "question": "Is Space Defenders free to play?",
+      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+    },
+    {
+      "question": "How do I shoot?",
+      "answer": "Your ship fires by itself, a shot at a time, as soon as the last one has hit something or left the screen. You only move."
+    },
+    {
+      "question": "Can two people play?",
+      "answer": "Yes, together: each has a ship in their half of the bottom and you share the lives. On one device, choose Play on this device; online, open a room. A bot can be your partner too."
+    },
+    {
+      "question": "Can I pause?",
+      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+    }
+  ],
+  "ui": {
+    "skyLabel": "Defensores Espaciales. Oleada {wave} de {waves}, vidas: {lives}, puntos {score}.",
+    "waveShown": "Oleada {wave} de {waves}",
+    "livesShown": "Vidas: {lives}",
+    "waveSaid": "Oleada {wave} de {waves}.",
+    "livesSaid": "Impacto. Vidas: {lives}.",
+    "controlsHint": "Desliza para mover tu nave; dispara sola. Teclas: A y D o flechas.",
+    "wavesOption": "Oleadas",
+    "waves3": "3 oleadas",
+    "waves5": "5 oleadas",
+    "waves8": "8 oleadas"
+  },
+  "achievements": {
+    "defender": {
+      "name": "Defensor",
+      "description": "Supera todas las oleadas {count, plural, one {# vez} other {# veces}}"
+    },
+    "regular": {
+      "name": "Habitual",
+      "description": "Juega {count, plural, one {# partida} other {# partidas}} de Defensores Espaciales"
+    }
+  },
+  "leaderboards": {}
+}

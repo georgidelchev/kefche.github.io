@@ -3953,6 +3953,18 @@ The owner answered "continue", so the recommended answers stand:
     - the server's replay fixture: a person alone following the lowest ball, 3 levels cleared (8,671 ticks). Deno 171/171.
   - **For the owner to review:** the Bulgarian name "Разбий тухлите".
 
+- [x] **Step 22, Space Defenders** (`packages/games/space-defenders`): a fixed shooter against a marching formation of kefche's own invaders (crowns, orbs and darts), co-op like Brick Breaker: alone, or two together with a ship each in their half, with a bot partner, on one device or online.
+  - **Rules:** an 8 × 4 formation marches side to side, drops a step at each edge and drops bombs from the lowest invader of a column; it marches faster as it thins out and wave by wave, and each wave starts a little lower. Ships fire by themselves, a shot at a time (so on a phone you only move). Four bunkers of blocks wear away under shots from both sides, and an invader reaching them wrecks them. Three shared lives, four with two ships; a hit ship blinks, safe for 2 seconds. Clear the chosen waves (3, or 5 or 8) to win; the lives running out or the formation reaching the ships' line loses. 30 ticks a second, deterministic.
+  - **Input:** where the ship should be (or keys), two bytes.
+  - **Found while tuning:** the first formation dropped too fast and fired about four bombs a second: every bot lost inside a minute. Then too easy (three waves in 1½ minutes without a life lost). Now: hard clears 3 waves 18 times in 20 alone, medium 15, easy 6; two medium partners 18, two easy 13; 8 waves is a real test (hard 4 in 10). Two ships first did worse than one, twice the targets on the same lives: a second ship brings a fourth life.
+  - **Bots** (partners) get under the invader they can reach soonest in their lane, leading it by the formation's march, and step aside from a bomb about to land on them; weaker ones react later, aim worse and see bombs later.
+  - **Checked:**
+    - alone, signed in (7/7): the setup offers playing alone and on one device, hits announced, the game replayed by `submit-match` and counted, axe; two on a tablet each moving the ship in their half;
+    - online, two accounts together on the local arena server (8/8): both seated, two ships, 30 snapshots a second, one player's ship reaching the other, the same end and result for both, replayed and recorded once for both accounts, the result shown;
+    - every layout in both themes and Arabic (24/24) and the accessibility sweep (12/12);
+    - the server's replay fixture: a person alone sweeping to and fro and stepping aside from bombs, 3 waves (lost after 1,170 ticks). Deno 172/172.
+  - **For the owner to review:** the Bulgarian name "Космически защитници".
+
 ## Known issues
 
 - **Speed games on a real phone (Phase 13):** timing was measured in desktop Chrome with the CPU slowed up to six times, not on a phone, whose touch screen and display add their own delay. Play Reaction Flash and Tap Frenzy on a real mid-range phone once they're live.
