@@ -1,6 +1,14 @@
 // The games the arena server runs, by id (their manifests' ids). Each is the
 // game's own engine and bots, with how its arenas are filled and how its
 // events tell that a life ended.
+import {
+  arenaHost as cellHost,
+  bots as cellBots,
+  engine as cellEngine,
+  lookUnlocked as cellLookUnlocked,
+  type Event as CellEvent,
+} from "@kefche/game-cell-clash/engine";
+import { manifest as cellManifest } from "@kefche/game-cell-clash/manifest";
 import type { ArenaBots, ArenaHostOptions, PlayerProgress, RealtimeEngine } from "@kefche/game-sdk";
 import {
   arenaHost as wormHost,
@@ -39,6 +47,15 @@ const erase = <World, Input, Snapshot, Event>(
 });
 
 export const GAMES: Readonly<Record<string, ArenaGame>> = {
+  "cell-clash": {
+    version: cellManifest.version,
+    ...erase(cellEngine, cellBots),
+    host: cellHost,
+    lookUnlocked: cellLookUnlocked,
+    // Cell Clash's only events are knockouts (a player's last cell swallowed).
+    lifeEnds: (events) =>
+      (events as readonly CellEvent[]).map(({ victim, by }) => ({ victim, by })),
+  },
   "worm-rush": {
     version: wormManifest.version,
     ...erase(wormEngine, wormBots),

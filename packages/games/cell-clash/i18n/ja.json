@@ -1,0 +1,128 @@
+{
+  "name": "セルクラッシュ",
+  "tagline": "光の粒を吸って大きくなり、小さなセルを飲み込もう。分裂して捕まえることも。",
+  "description": "セルクラッシュを無料でプレイ：光るアリーナでセルを動かし、粒を吸って成長、小さなプレイヤーを飲み込み、分裂して捕まえよう。オンラインでもソロでも。",
+  "about": [
+    "Cell Clash is an arena game for everyone at once. You steer a cell round a round arena scattered with glowing specks. Every speck you soak up makes it bigger, and the biggest players rise to the top of the live board. Other players' cells share the arena with yours, and bots join in, so there's always someone to chase or run from.",
+    "A cell swallows any other player's cell clearly smaller than it is, by covering it. Big cells are strong but slow, small ones quick but at risk. Split, and your cell becomes two halves, one shooting ahead: the way to catch a quick smaller cell, but each half is easier prey until they merge again a few seconds later.",
+    "Each life is a game. When your last cell is swallowed, you see how big you grew, how many players you swallowed and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+  ],
+  "howToPlay": [
+    "Choose the online arena or the solo arena.",
+    "Steer your cell to the specks to grow.",
+    "Cover a cell clearly smaller than yours to swallow it; keep away from bigger ones.",
+    "Split to shoot half of each of your cells ahead, to catch prey; the halves merge back after a few seconds.",
+    "Big cells slowly shrink, so keep eating.",
+    "When your last cell is swallowed, press Play again for a new life."
+  ],
+  "controls": [
+    "Phones and tablets: drag anywhere to steer, and tap the split button. The gear button lets you move the split button or switch to left-handed mode.",
+    "Mouse: the cell heads toward the pointer; click to split.",
+    "Keyboard: arrow keys or W, A, S, D to steer, and Space to split.",
+    "Escape opens the pause menu. Online, the arena doesn't stop, so your cell keeps moving."
+  ],
+  "tips": [
+    "Early on, keep away from bigger cells and soak up the scattered specks.",
+    "A cell needs to be a quarter bigger than another to swallow it: the minimap and the board help you judge.",
+    "Split only when the halves are still bigger than your prey, and when nothing big is near.",
+    "The edge of the arena doesn't hurt, but it can trap you: keep room to run.",
+    "Smaller cells are quicker: if something big is chasing you, turn often."
+  ],
+  "faq": [
+    {
+      "question": "Do I need an account to play online?",
+      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the biggest-cell board."
+    },
+    {
+      "question": "Who are the other cells?",
+      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+    },
+    {
+      "question": "What counts on the leaderboard?",
+      "answer": "The biggest mass you reach in one life in the online arena. Solo lives count toward your stats and XP, but not the leaderboard."
+    },
+    {
+      "question": "Why do other cells sometimes seem a little behind?",
+      "answer": "Online, cells are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps your cell in play for five seconds."
+    },
+    {
+      "question": "Is Cell Clash free to play?",
+      "answer": "Yes. kefche is free and has no ads."
+    }
+  ],
+  "ui": {
+    "mass": "質量",
+    "place": "{count}匹中{place}位",
+    "ping": "{ms} ms",
+    "map": "アリーナの地図",
+    "controls": "操作",
+    "board": "トップ10",
+    "you": "あなた",
+    "bot": "ボット",
+    "feedKnockout": "{by}が{victim}を飲み込んだ",
+    "feedOut": "{victim}が脱落",
+    "feedYouTook": "{victim}を飲み込んだ",
+    "feedTookYou": "{by}に飲み込まれた",
+    "feedYouOut": "脱落",
+    "connecting": "アリーナに入っています…",
+    "reconnecting": "接続が切れました。再接続しています…",
+    "touchHint": "タッチ：どこでもドラッグして操作、ボタンをタップして分裂。",
+    "keyboardHint": "マウスとキーボード：ポインターか矢印キーで操作、クリックかスペースで分裂。",
+    "leftHanded": "左利き",
+    "leftHandedHint": "分裂ボタンを左に、右手の親指で操作。",
+    "moveButton": "分裂ボタンを移動",
+    "moveHint": "分裂ボタンを好きな場所へドラッグ。",
+    "resetButton": "元に戻す",
+    "done": "完了",
+    "close": "閉じる",
+    "outTitle": "飲み込まれた",
+    "bestMass": "最大質量",
+    "knockouts": "飲み込んだ数",
+    "timeAlive": "時間",
+    "playAgain": "もう一度",
+    "xpEarned": "+{xp} XP",
+    "split": "分裂",
+    "modeTitle": "どこで遊びますか？",
+    "online": "オンラインアリーナ",
+    "onlineHint": "人と対戦。足りない分はボットが入ります。",
+    "solo": "ソロアリーナ",
+    "soloHint": "あなたとボットだけ。この端末で遊びます。",
+    "unavailable": "現在、オンラインアリーナに接続できません。",
+    "suspendedOnline": "あなたのアカウントは現在オンラインで遊べません。",
+    "outdated": "このページは古くなっています。オンラインで遊ぶには再読み込みしてください。",
+    "needsName": "オンラインで遊ぶには、ニックネームを決めてアカウントの設定を完了してください。",
+    "replaced": "別のタブでこのアリーナをプレイ中です。",
+    "tryAgain": "もう一度試す",
+    "playSolo": "ソロで遊ぶ",
+    "soloTitle": "アリーナへ行きましょう",
+    "skinTitle": "スキン",
+    "unlockLevel": "レベル{level}で解放",
+    "unlockMass": "質量{mass}で解放",
+    "unlockLives": "ライフを{count}回遊ぶと解放",
+    "skinEmber": "残り火",
+    "skinLagoon": "ラグーン",
+    "skinHoney": "はちみつ",
+    "skinDusk": "夕暮れ",
+    "skinSky": "空",
+    "skinMoss": "こけ",
+    "skinBerry": "ベリー",
+    "skinGlacier": "氷河",
+    "skinOrchid": "オーキッド",
+    "skinBee": "ミツバチ",
+    "skinSunset": "夕焼け",
+    "skinComet": "彗星"
+  },
+  "achievements": {
+    "big-cell": {
+      "name": "ビッグセル",
+      "description": "1回のライフで質量{count, number}に到達"
+    },
+    "regular": {
+      "name": "常連",
+      "description": "{count, number}回のライフを遊ぶ"
+    }
+  },
+  "leaderboards": {
+    "biggest": "最大のセル"
+  }
+}

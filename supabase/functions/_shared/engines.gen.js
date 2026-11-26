@@ -63,14 +63,14 @@ function frame(kind, header, headerBytes, body) {
   if (body) bytes.set(body, 1 + headerBytes);
   return bytes;
 }
-var encodeSnapshotFrame = (tick, ack, snapshot2) => frame(
+var encodeSnapshotFrame = (tick, ack, snapshot3) => frame(
   ARENA_FRAME.snapshot,
   (v) => {
     v.setUint32(1, tick >>> 0, true);
     v.setUint16(5, ack & 65535, true);
   },
   6,
-  snapshot2
+  snapshot3
 );
 var seqAfter = (a, b) => (a - b & 65535) !== 0 && (a - b & 65535) < 32768;
 
@@ -149,13 +149,13 @@ function botsWanted(people, minimum, capacity) {
 
 // packages/game-sdk/src/arena-host.ts
 var ArenaHost = class {
-  constructor(engine100, bots18, options) {
-    this.engine = engine100;
-    this.bots = bots18;
+  constructor(engine101, bots19, options) {
+    this.engine = engine101;
+    this.bots = bots19;
     this.options = options;
-    this.world = engine100.createWorld(options.config, options.seed);
+    this.world = engine101.createWorld(options.config, options.seed);
     this.rng = Rng.fromSeed(`${options.seed}:bots`);
-    this.snapshotEvery = Math.max(1, Math.round(engine100.ticksPerSecond / engine100.snapshotsPerSecond));
+    this.snapshotEvery = Math.max(1, Math.round(engine101.ticksPerSecond / engine101.snapshotsPerSecond));
     this.balance();
   }
   engine;
@@ -237,9 +237,9 @@ var ArenaHost = class {
     const frames = /* @__PURE__ */ new Map();
     if (this.tickCount % this.snapshotEvery === 0) {
       for (const [id, person] of this.people) {
-        const snapshot2 = this.engine.snapshot(this.world, id);
-        const bytes = this.engine.snapshotCodec.encode(snapshot2, person.previous);
-        person.previous = snapshot2;
+        const snapshot3 = this.engine.snapshot(this.world, id);
+        const bytes = this.engine.snapshotCodec.encode(snapshot3, person.previous);
+        person.previous = snapshot3;
         frames.set(id, encodeSnapshotFrame(this.tickCount, person.ack, bytes));
       }
     }
@@ -387,11 +387,11 @@ var ByteReader = class {
     return v;
   }
   varint() {
-    let result46 = 0;
+    let result47 = 0;
     for (let shift = 0; shift < 35; shift += 7) {
       const byte = this.u8();
-      result46 |= (byte & 127) << shift;
-      if (byte < 128) return result46 >>> 0;
+      result47 |= (byte & 127) << shift;
+      if (byte < 128) return result47 >>> 0;
     }
     throw new RangeError("varint longer than 5 bytes");
   }
@@ -712,13 +712,13 @@ function lexiconOf(lang, name) {
 }
 
 // packages/game-sdk/src/manifest.ts
-var defineManifest = (manifest100) => manifest100;
+var defineManifest = (manifest101) => manifest101;
 
 // packages/game-sdk/src/match.ts
-function matchTeams(engine100, count3, config) {
+function matchTeams(engine101, count3, config) {
   return Array.from(
     { length: count3 },
-    (_, i) => engine100.teamOf ? engine100.teamOf(i, count3, config) : i
+    (_, i) => engine101.teamOf ? engine101.teamOf(i, count3, config) : i
   );
 }
 function matchOutcome(placings, teams) {
@@ -726,12 +726,12 @@ function matchOutcome(placings, teams) {
   return placings.map((p) => p !== 1 ? 0 : firsts === 1 ? 1 : 0.5);
 }
 var MatchRunner = class {
-  constructor(engine100, bots18, config, seats, seed) {
-    this.engine = engine100;
-    this.bots = bots18;
+  constructor(engine101, bots19, config, seats, seed) {
+    this.engine = engine101;
+    this.bots = bots19;
     this.seats = seats;
-    this.world = engine100.createWorld(config, seats, seed);
-    this.teams = matchTeams(engine100, seats.length, config);
+    this.world = engine101.createWorld(config, seats, seed);
+    this.teams = matchTeams(engine101, seats.length, config);
     this.rng = Rng.fromSeed(`${seed}:match-bots`);
     this.botInputs = seats.map(() => void 0);
   }
@@ -755,9 +755,9 @@ var MatchRunner = class {
     if (this.over) return;
     const inputs = this.seats.map((seat, i) => {
       if (seat.bot === null) return people[i];
-      const bot2 = this.bots[seat.bot];
-      if (bot2 && (this.ticks + i) % bot2.thinkEvery === 0) {
-        this.botInputs[i] = bot2.steer(this.world, i, { rng: this.rng });
+      const bot3 = this.bots[seat.bot];
+      if (bot3 && (this.ticks + i) % bot3.thinkEvery === 0) {
+        this.botInputs[i] = bot3.steer(this.world, i, { rng: this.rng });
       }
       return this.botInputs[i];
     });
@@ -769,8 +769,8 @@ var MatchRunner = class {
     return this.engine.placings(this.world);
   }
 };
-function replayMatch(engine100, bots18, config, seats, seed, ticks) {
-  const runner = new MatchRunner(engine100, bots18, config, seats, seed);
+function replayMatch(engine101, bots19, config, seats, seed, ticks) {
+  const runner = new MatchRunner(engine101, bots19, config, seats, seed);
   const people = seats.flatMap((seat, i) => seat.bot === null ? [i] : []);
   const current = seats.map(() => void 0);
   for (const tick of ticks) {
@@ -786,7 +786,7 @@ function replayMatch(engine100, bots18, config, seats, seed, ticks) {
       }
       if (typeof hex !== "string") throw new Error("bad tick");
       const bytes = hexInput(hex);
-      const input = bytes ? engine100.inputCodec.decode(bytes) : null;
+      const input = bytes ? engine101.inputCodec.decode(bytes) : null;
       if (input === null) throw new Error("bad input");
       current[seat] = input;
     }
@@ -868,8 +868,8 @@ function stepPhysics(world, dt, force) {
   let smallest = Infinity;
   for (const ball of balls) {
     if (!ball.active || ball.sleeping) continue;
-    const move4 = speedOf(ball.vx, ball.vy) + abs(ball.w) * ball.r;
-    if (move4 > fastest) fastest = move4;
+    const move5 = speedOf(ball.vx, ball.vy) + abs(ball.w) * ball.r;
+    if (move5 > fastest) fastest = move5;
     if (ball.r < smallest) smallest = ball.r;
   }
   const reach3 = smallest === Infinity ? 1 : smallest * settings.maxMove;
@@ -926,8 +926,8 @@ function integrate(world, h, force) {
     }
     ball.w *= spinKeep;
     const speed = speedOf(ball.vx, ball.vy);
-    const move4 = speed * h;
-    if (move4 > ball.r * s.maxMove * 2) {
+    const move5 = speed * h;
+    if (move5 > ball.r * s.maxMove * 2) {
       const hit = castCircle(
         world,
         ball.x,
@@ -935,12 +935,12 @@ function integrate(world, h, force) {
         ball.vx / speed,
         ball.vy / speed,
         ball.r,
-        move4,
+        move5,
         index,
         ball.layers
       );
       if (hit) {
-        const travel = Math.min(move4, hit.distance + ball.r * SWEEP_OVERLAP);
+        const travel = Math.min(move5, hit.distance + ball.r * SWEEP_OVERLAP);
         ball.x += ball.vx / speed * travel;
         ball.y += ball.vy / speed * travel;
         return;
@@ -1089,12 +1089,12 @@ function solve(world, pending, contacts, resting) {
       const apart = b ? (b.x - a.x) * p.nx + (b.y - a.y) * p.ny - b.r : (p.cx - a.x) * p.nx + (p.cy - a.y) * p.ny - p.wallR;
       const excess = a.r - apart - SLOP * a.r;
       if (excess <= 0) continue;
-      const move4 = excess * SEPARATE / kn;
-      a.x -= p.nx * move4 * ia;
-      a.y -= p.ny * move4 * ia;
+      const move5 = excess * SEPARATE / kn;
+      a.x -= p.nx * move5 * ia;
+      a.y -= p.ny * move5 * ia;
       if (b) {
-        b.x += p.nx * move4 * ib;
-        b.y += p.ny * move4 * ib;
+        b.x += p.nx * move5 * ib;
+        b.y += p.ny * move5 * ib;
       }
     }
   }
@@ -1318,32 +1318,32 @@ function levelProgress(xp) {
 // packages/games/2048/engine/index.ts
 var SIZE = 4;
 var GOAL = 2048;
-function spawn(snapshot2) {
-  const taken2 = new Set(snapshot2.tiles.map((t2) => t2.row * SIZE + t2.col));
+function spawn(snapshot3) {
+  const taken2 = new Set(snapshot3.tiles.map((t2) => t2.row * SIZE + t2.col));
   const free = Array.from({ length: SIZE * SIZE }, (_, i) => i).filter((i) => !taken2.has(i));
-  if (free.length === 0) return snapshot2;
-  const rng = new Rng(snapshot2.rng);
+  if (free.length === 0) return snapshot3;
+  const rng = new Rng(snapshot3.rng);
   const cell = rng.pick(free);
   const value2 = rng.next() < 0.9 ? 2 : 4;
   return {
     tiles: [
-      ...snapshot2.tiles,
-      { id: snapshot2.nextId, value: value2, row: Math.floor(cell / SIZE), col: cell % SIZE, spawned: true }
+      ...snapshot3.tiles,
+      { id: snapshot3.nextId, value: value2, row: Math.floor(cell / SIZE), col: cell % SIZE, spawned: true }
     ],
-    score: snapshot2.score,
+    score: snapshot3.score,
     rng: rng.state,
-    nextId: snapshot2.nextId + 1
+    nextId: snapshot3.nextId + 1
   };
 }
-function slide(snapshot2, direction) {
+function slide(snapshot3, direction) {
   const vertical = direction === "up" || direction === "down";
   const reverse = direction === "right" || direction === "down";
-  let nextId = snapshot2.nextId;
+  let nextId = snapshot3.nextId;
   let gained = 0;
   let moved = false;
   const out = [];
   for (let line2 = 0; line2 < SIZE; line2++) {
-    const inLine = snapshot2.tiles.filter((t2) => (vertical ? t2.col : t2.row) === line2).sort((a, b) => (vertical ? a.row - b.row : a.col - b.col) * (reverse ? -1 : 1));
+    const inLine = snapshot3.tiles.filter((t2) => (vertical ? t2.col : t2.row) === line2).sort((a, b) => (vertical ? a.row - b.row : a.col - b.col) * (reverse ? -1 : 1));
     let slot = 0;
     for (let i = 0; i < inLine.length; i++) {
       const tile = inLine[i];
@@ -1351,22 +1351,22 @@ function slide(snapshot2, direction) {
       const next4 = inLine[i + 1];
       const value2 = next4?.value === tile.value ? tile.value * 2 : tile.value;
       const index = reverse ? SIZE - 1 - slot : slot;
-      const place2 = vertical ? { row: index, col: line2 } : { row: line2, col: index };
-      if (place2.row !== tile.row || place2.col !== tile.col || next4?.value === tile.value)
+      const place3 = vertical ? { row: index, col: line2 } : { row: line2, col: index };
+      if (place3.row !== tile.row || place3.col !== tile.col || next4?.value === tile.value)
         moved = true;
       if (next4?.value === tile.value) {
-        out.push({ id: nextId++, value: value2, ...place2, merged: true });
+        out.push({ id: nextId++, value: value2, ...place3, merged: true });
         gained += value2;
         i++;
       } else {
-        out.push({ id: tile.id, value: value2, ...place2 });
+        out.push({ id: tile.id, value: value2, ...place3 });
       }
       slot++;
     }
   }
-  return moved ? { tiles: out, score: snapshot2.score + gained, rng: snapshot2.rng, nextId } : null;
+  return moved ? { tiles: out, score: snapshot3.score + gained, rng: snapshot3.rng, nextId } : null;
 }
-var canMove = (snapshot2) => ["up", "down", "left", "right"].some((d) => slide(snapshot2, d) !== null);
+var canMove = (snapshot3) => ["up", "down", "left", "right"].some((d) => slide(snapshot3, d) !== null);
 var snapshotOf = (s) => ({
   tiles: s.tiles,
   score: s.score,
@@ -4790,9 +4790,9 @@ var engine7 = {
           const dy = across(ship.y, rock.y, HEIGHT2);
           const d = dx * dx + dy * dy;
           if (d >= RANGE * RANGE) continue;
-          const lead = Math.sqrt(d) / SHOT_SPEED;
-          const lx = dx + rock.vx * lead;
-          const ly = dy + rock.vy * lead;
+          const lead2 = Math.sqrt(d) / SHOT_SPEED;
+          const lx = dx + rock.vx * lead2;
+          const ly = dy + rock.vy * lead2;
           if (!best || d < best.d) best = { dx: lx, dy: ly, d };
         }
         if (best) {
@@ -5063,17 +5063,17 @@ function allHome(s, seat) {
   const home2 = new Set(homeOf2(seat));
   return s.points.every((n, i) => !own(seat, n) || home2.has(i));
 }
-function target(s, seat, step4) {
+function target(s, seat, step5) {
   const me = seat;
-  if (s.bar[me] > 0 && step4.from !== BAR) return null;
-  if (step4.from === BAR) {
+  if (s.bar[me] > 0 && step5.from !== BAR) return null;
+  if (step5.from === BAR) {
     if (s.bar[me] === 0) return null;
-    const to2 = seat === 0 ? 24 - step4.die : step4.die - 1;
+    const to2 = seat === 0 ? 24 - step5.die : step5.die - 1;
     return count(other(seat), s.points[to2] ?? 0) >= 2 ? null : to2;
   }
-  const from = step4.from;
+  const from = step5.from;
   if (!own(seat, s.points[from] ?? 0)) return null;
-  const to = from + dir(seat) * step4.die;
+  const to = from + dir(seat) * step5.die;
   if (to < 0 || to > 23) {
     if (!allHome(s, seat)) return null;
     const exact = seat === 0 ? to === -1 : to === 24;
@@ -5083,16 +5083,16 @@ function target(s, seat, step4) {
   }
   return count(other(seat), s.points[to] ?? 0) >= 2 ? null : to;
 }
-function play(s, seat, step4) {
-  const to = target(s, seat, step4);
+function play(s, seat, step5) {
+  const to = target(s, seat, step5);
   if (to === null) return s;
   const points2 = [...s.points];
   const bar = [...s.bar];
   const off = [...s.off];
   const me = seat;
   const sign = seat === 0 ? 1 : -1;
-  if (step4.from === BAR) bar[me] -= 1;
-  else points2[step4.from] = (points2[step4.from] ?? 0) - sign;
+  if (step5.from === BAR) bar[me] -= 1;
+  else points2[step5.from] = (points2[step5.from] ?? 0) - sign;
   if (to === "off") off[me] += 1;
   else {
     if (count(other(seat), points2[to] ?? 0) === 1) {
@@ -5118,10 +5118,10 @@ function stepsFor(s, seat, dice) {
 }
 function longest(s, seat, dice) {
   let best = 0;
-  for (const step4 of stepsFor(s, seat, dice)) {
+  for (const step5 of stepsFor(s, seat, dice)) {
     const rest = [...dice];
-    rest.splice(rest.indexOf(step4.die), 1);
-    best = Math.max(best, 1 + longest(play(s, seat, step4), seat, rest));
+    rest.splice(rest.indexOf(step5.die), 1);
+    best = Math.max(best, 1 + longest(play(s, seat, step5), seat, rest));
     if (best === dice.length) break;
   }
   return best;
@@ -5130,10 +5130,10 @@ function legalSteps(s, seat) {
   const steps3 = stepsFor(s, seat, s.dice);
   if (steps3.length === 0) return [];
   const max = longest(s, seat, s.dice);
-  let ok = steps3.filter((step4) => {
+  let ok = steps3.filter((step5) => {
     const rest = [...s.dice];
-    rest.splice(rest.indexOf(step4.die), 1);
-    return 1 + longest(play(s, seat, step4), seat, rest) === max;
+    rest.splice(rest.indexOf(step5.die), 1);
+    return 1 + longest(play(s, seat, step5), seat, rest) === max;
   });
   if (max === 1 && s.dice.length === 2 && s.dice[0] !== s.dice[1]) {
     const high = Math.max(...s.dice);
@@ -5219,7 +5219,7 @@ function legalActions2(s, seat) {
   if (s.phase === "roll")
     return canDouble(s, seat) ? [{ roll: true }, { double: true }] : [{ roll: true }];
   if (s.phase === "respond") return [{ take: true }, { drop: true }];
-  return legalSteps(s, seat).map((step4) => ({ move: step4 }));
+  return legalSteps(s, seat).map((step5) => ({ move: step5 }));
 }
 var currentSeat = (s) => s.phase === "respond" ? other(s.turn) : s.turn;
 function applyAction2(s, seat, action) {
@@ -6369,7 +6369,7 @@ function play2(balls, shot, record = false) {
   let firstHit = null;
   const frames = record ? [] : void 0;
   const cueIndex = live2.findIndex((b) => b.n === 0);
-  for (let step4 = 0; step4 < MAX_STEPS; step4++) {
+  for (let step5 = 0; step5 < MAX_STEPS; step5++) {
     const contacts = stepPhysics(world, STEP);
     if (firstHit === null && cue) {
       for (const contact of contacts) {
@@ -6395,7 +6395,7 @@ function play2(balls, shot, record = false) {
         }
       }
     });
-    if (frames && step4 % 2 === 0) {
+    if (frames && step5 % 2 === 0) {
       frames.push(
         live2.map((b, i) => ({
           n: b.n,
@@ -6468,12 +6468,12 @@ var engine12 = {
     const at2 = state.inHand ? [HEAD[0], HEAD[1]] : [cueBall?.x ?? HEAD[0], cueBall?.y ?? HEAD[1]];
     const far = (b) => (b.x - at2[0]) * (b.x - at2[0]) + (b.y - at2[1]) * (b.y - at2[1]);
     const targets = state.balls.filter((b) => b.n !== 0 && !b.down).sort((a, b) => far(a) - far(b));
-    const place2 = state.inHand && canPlace(state, HEAD[0], HEAD[1]) ? { x: Math.round(HEAD[0] * 1e3), y: Math.round(HEAD[1] * 1e3) } : null;
-    if (state.inHand && !place2) return [];
+    const place3 = state.inHand && canPlace(state, HEAD[0], HEAD[1]) ? { x: Math.round(HEAD[0] * 1e3), y: Math.round(HEAD[1] * 1e3) } : null;
+    if (state.inHand && !place3) return [];
     return targets.slice(0, 3).map((b) => {
       const degrees = detAtan2(b.y - at2[1], b.x - at2[0]) * 180 / Math.PI;
       const angle = Math.round((degrees + 360) % 360 * 10) % TURNS;
-      return { angle, power: 300, spin: 0, ...place2 ?? {} };
+      return { angle, power: 300, spin: 0, ...place3 ?? {} };
     });
   },
   accepts: (state, seat, action) => !state.over && seat === state.turn && validShot(state, action),
@@ -6871,27 +6871,27 @@ function wayTo(world, p, target2) {
 function walk(world, p, dir2) {
   if (dir2 === 0) return;
   const [dx, dy] = DIRS[dir2 - 1] ?? [0, 0];
-  let step4 = (SPEED2 + p.speed * SPEED_UP) * DT5;
+  let step5 = (SPEED2 + p.speed * SPEED_UP) * DT5;
   const cell = cellOf(p);
   const cx = cell.x + 0.5;
   const cy = cell.y + 0.5;
   if (dx !== 0 && Math.abs(p.y - cy) > 1e-3) {
-    const move4 = Math.min(step4, Math.abs(p.y - cy));
-    p.y += p.y < cy ? move4 : -move4;
-    step4 -= move4;
+    const move5 = Math.min(step5, Math.abs(p.y - cy));
+    p.y += p.y < cy ? move5 : -move5;
+    step5 -= move5;
   } else if (dy !== 0 && Math.abs(p.x - cx) > 1e-3) {
-    const move4 = Math.min(step4, Math.abs(p.x - cx));
-    p.x += p.x < cx ? move4 : -move4;
-    step4 -= move4;
+    const move5 = Math.min(step5, Math.abs(p.x - cx));
+    p.x += p.x < cx ? move5 : -move5;
+    step5 -= move5;
   }
-  if (step4 <= 0) return;
+  if (step5 <= 0) return;
   const ahead = open(world, cell.x + dx, cell.y + dy, cell);
   if (dx !== 0) {
     const limit = ahead ? Infinity : Math.max(0, (cx - p.x) * dx);
-    p.x += dx * Math.min(step4, limit);
+    p.x += dx * Math.min(step5, limit);
   } else {
     const limit = ahead ? Infinity : Math.max(0, (cy - p.y) * dy);
-    p.y += dy * Math.min(step4, limit);
+    p.y += dy * Math.min(step5, limit);
   }
 }
 function burst(world, bomb, rng) {
@@ -7309,7 +7309,7 @@ function roll2(standing, thrown, record = false) {
   const force = forcesFor(thrown.hook);
   let gutter = false;
   const frames = record ? [] : void 0;
-  for (let step4 = 0; step4 < MAX_STEPS2; step4++) {
+  for (let step5 = 0; step5 < MAX_STEPS2; step5++) {
     if (ball.active && ball.y < HEAD_PIN - 0.2 && Math.abs(ball.x) > LANE_HALF) {
       ball.active = false;
       gutter = true;
@@ -7828,10 +7828,10 @@ function walkTo(state, to) {
   if (!seen.has(to)) return null;
   const path = [];
   for (let at2 = to; at2 !== from; ) {
-    const step4 = prev.get(at2);
-    if (!step4) return null;
-    path.unshift(step4[1]);
-    at2 = step4[0];
+    const step5 = prev.get(at2);
+    if (!step5) return null;
+    path.unshift(step5[1]);
+    at2 = step5[0];
   }
   return path;
 }
@@ -8587,9 +8587,9 @@ var player6 = (thinkEvery, error, boostChance) => ({
     const target2 = best;
     if (!target2) return { ...unit(CENTRE - me.x, CENTRE - me.y), boost: car.pressed };
     const out = unit(target2.x - CENTRE, target2.y - CENTRE);
-    const lead = 0.25;
-    const aimX = target2.x + target2.vx * lead + out.x * CAR_R + off();
-    const aimY = target2.y + target2.vy * lead + out.y * CAR_R + off();
+    const lead2 = 0.25;
+    const aimX = target2.x + target2.vx * lead2 + out.x * CAR_R + off();
+    const aimY = target2.y + target2.vy * lead2 + out.y * CAR_R + off();
     const dir2 = unit(aimX - me.x, aimY - me.y);
     const dist = Math.sqrt(
       (target2.x - me.x) * (target2.x - me.x) + (target2.y - me.y) * (target2.y - me.y)
@@ -11535,6 +11535,682 @@ var manifest20 = defineManifest({
   tags: ["words", "party", "family", "multiplayer"]
 });
 
+// packages/games/cell-clash/engine/world.ts
+var TICKS_PER_SECOND9 = 30;
+var SNAPSHOTS_PER_SECOND = 15;
+var ARENA_RADIUS = 1600;
+var CAPACITY = 30;
+var POSITION_SCALE = 4;
+var START_MASS = 20;
+var SPLIT_MIN_MASS = 36;
+var MAX_CELLS = 16;
+var SPLIT_SPEED = 22;
+var SPLIT_DRAG = 0.88;
+var MERGE_TICKS = 12 * TICKS_PER_SECOND9;
+var EAT_RATIO = 1.25;
+var DECAY_FROM = 150;
+var DECAY_PER_TICK = 4e-5;
+var NATURAL_SPECKS = 700;
+var MAX_SPECKS = 1e3;
+var CELL_SIZE = 160;
+var cellRadius = (mass) => 4 + 6 * Math.sqrt(mass);
+var cellSpeed = (mass) => 260 / (1 + 0.12 * Math.sqrt(mass)) / TICKS_PER_SECOND9;
+var viewRadius = (mass) => 900 + 25 * Math.sqrt(mass);
+var speckRadius = (value2) => 5 + 2 * value2;
+var MAX_CELL_RADIUS = cellRadius(4e4);
+var quantize = (v) => Math.round(v * POSITION_SCALE) / POSITION_SCALE;
+var SPECK_HUES = 6;
+var massOf = (player14) => player14.cells.reduce((sum, cell) => sum + cell.mass, 0);
+
+// packages/games/cell-clash/engine/codec.ts
+var Q = POSITION_SCALE;
+function mentioned(s) {
+  return /* @__PURE__ */ new Set([
+    ...s.cells.map((c) => c.owner),
+    ...s.board.map((b) => b.id),
+    ...s.feed.flatMap((f) => f.by ? [f.victim, f.by] : [f.victim])
+  ]);
+}
+function writeIds(w, ids) {
+  w.varint(ids.length);
+  let last = 0;
+  for (const id of ids) {
+    w.varint(id - last);
+    last = id;
+  }
+}
+function readIds(r) {
+  const ids = [];
+  let last = 0;
+  for (let n = r.varint(); n > 0; n--) {
+    last += r.varint();
+    ids.push(last);
+  }
+  return ids;
+}
+var snapshotCodec = {
+  encode(s, previous) {
+    const w = new ByteWriter(512);
+    const { self } = s;
+    w.u8(self.alive ? 1 : 0).varint(self.mass).varint(self.best).varint(self.kills);
+    w.varint(self.rank).varint(self.of).varint(self.by).i16(self.x * Q).i16(self.y * Q);
+    w.varint(s.cells.length);
+    let lastId = 0;
+    for (const cell of s.cells) {
+      w.varint(cell.id - lastId);
+      lastId = cell.id;
+      w.varint(cell.owner).i16(cell.x * Q).i16(cell.y * Q).varint(cell.mass);
+    }
+    const had = new Set(previous?.specks.map((o) => o.id) ?? []);
+    const has = new Set(s.specks.map((o) => o.id));
+    writeIds(
+      w,
+      [...had].filter((id) => !has.has(id)).sort((a, b) => a - b)
+    );
+    const added = s.specks.filter((o) => !had.has(o.id));
+    writeIds(
+      w,
+      added.map((o) => o.id)
+    );
+    for (const speck of added)
+      w.i16(speck.x * Q).i16(speck.y * Q).u8(speck.value).u8(speck.hue);
+    w.u8(s.board.length);
+    for (const b of s.board) w.varint(b.id).varint(b.mass);
+    w.varint(s.feed.length);
+    for (const f of s.feed) w.varint(f.victim).varint(f.by);
+    const known2 = new Map(previous?.names.map((n) => [n.id, n]) ?? []);
+    const named = new Set(s.names.map((n) => n.id));
+    writeIds(
+      w,
+      [...mentioned(s)].filter((id) => known2.has(id) && !named.has(id)).sort((a, b) => a - b)
+    );
+    const fresh = s.names.filter((n) => !known2.has(n.id));
+    writeIds(
+      w,
+      fresh.map((n) => n.id)
+    );
+    for (const n of fresh)
+      w.u8(n.bot ? 1 : 0).u8(n.look).string(n.name);
+    return w.finish();
+  },
+  decode(bytes, previous) {
+    const r = new ByteReader(bytes);
+    const self = {
+      alive: r.u8() === 1,
+      mass: r.varint(),
+      best: r.varint(),
+      kills: r.varint(),
+      rank: r.varint(),
+      of: r.varint(),
+      by: r.varint(),
+      x: r.i16() / Q,
+      y: r.i16() / Q
+    };
+    const cells2 = [];
+    let lastId = 0;
+    for (let n = r.varint(); n > 0; n--) {
+      const id = lastId += r.varint();
+      cells2.push({ id, owner: r.varint(), x: r.i16() / Q, y: r.i16() / Q, mass: r.varint() });
+    }
+    const gone = new Set(readIds(r));
+    const specks = (previous?.specks ?? []).filter((o) => !gone.has(o.id));
+    for (const id of readIds(r))
+      specks.push({ id, x: r.i16() / Q, y: r.i16() / Q, value: r.u8(), hue: r.u8() });
+    specks.sort((a, b) => a.id - b.id);
+    const board = Array.from({ length: r.u8() }, () => ({ id: r.varint(), mass: r.varint() }));
+    const feed = Array.from({ length: r.varint() }, () => ({ victim: r.varint(), by: r.varint() }));
+    const dropped = new Set(readIds(r));
+    const known2 = new Map(previous?.names.map((n) => [n.id, n]) ?? []);
+    for (const id of readIds(r)) {
+      const bot3 = r.u8() === 1;
+      const look = r.u8();
+      known2.set(id, { id, name: r.string(), look, bot: bot3 });
+    }
+    const names = [...mentioned({ cells: cells2, board, feed })].filter((id) => !dropped.has(id)).map((id) => known2.get(id)).filter((n) => n !== void 0).sort((a, b) => a.id - b.id);
+    if (!r.done) throw new RangeError("bytes left over after a snapshot");
+    return { self, cells: cells2, specks, board, feed, names };
+  }
+};
+var inputCodec = {
+  encode: (input) => new Uint8Array([angleToByte(input.heading), input.split & 255]),
+  decode(bytes) {
+    if (bytes.length !== 2) return null;
+    return { heading: byteToAngle(bytes[0] ?? 0), split: bytes[1] ?? 0 };
+  }
+};
+
+// packages/games/cell-clash/engine/rules.ts
+function createWorld2(seed) {
+  const world = {
+    rng: seedRng(seed),
+    tick: 0,
+    players: /* @__PURE__ */ new Map(),
+    nextPlayer: 1,
+    nextCell: 1,
+    specks: /* @__PURE__ */ new Map(),
+    nextSpeck: 1,
+    knockouts: [],
+    cellGrid: new SpatialGrid(CELL_SIZE),
+    speckGrid: new SpatialGrid(CELL_SIZE)
+  };
+  const rng = new Rng(world.rng);
+  let natural = 0;
+  while (natural < NATURAL_SPECKS) if (addSpeck(world, rng)) natural++;
+  world.rng = rng.state;
+  rebuildGrids(world);
+  return world;
+}
+function join(world, joiner) {
+  if (world.players.size >= CAPACITY) return null;
+  const id = world.nextPlayer++;
+  const player14 = {
+    id,
+    name: joiner.name,
+    look: joiner.look,
+    bot: joiner.bot !== null,
+    alive: false,
+    heading: 0,
+    splits: 0,
+    cells: [],
+    best: START_MASS,
+    kills: 0,
+    bornTick: world.tick,
+    by: null,
+    lastLife: null
+  };
+  world.players.set(id, player14);
+  spawn2(world, player14);
+  return id;
+}
+function leave(world, id) {
+  world.players.delete(id);
+  rebuildGrids(world);
+}
+function respawn(world, id) {
+  const player14 = world.players.get(id);
+  if (!player14 || player14.alive) return false;
+  spawn2(world, player14);
+  return true;
+}
+var alive = (world, id) => world.players.get(id)?.alive === true;
+function step2(world, inputs) {
+  const rng = new Rng(world.rng);
+  world.tick++;
+  for (const player14 of world.players.values()) {
+    if (!player14.alive) continue;
+    const input = inputs.get(player14.id);
+    if (input) {
+      player14.heading = input.heading;
+      if (input.split !== player14.splits) {
+        player14.splits = input.split;
+        split(world, player14);
+      }
+    }
+    move(world, player14);
+  }
+  rebuildGrids(world);
+  eatSpecks(world);
+  const events = eatCells(world);
+  for (let i = 0; i < 3 && world.specks.size < NATURAL_SPECKS; i++) addSpeck(world, rng);
+  world.knockouts = world.knockouts.filter((k) => k.tick > world.tick - TICKS_PER_SECOND9);
+  world.rng = rng.state;
+  return events;
+}
+function split(world, player14) {
+  const fx = detCos(player14.heading);
+  const fy = detSin(player14.heading);
+  const born = [];
+  for (const cell of player14.cells) {
+    if (player14.cells.length + born.length >= MAX_CELLS) break;
+    if (cell.mass < SPLIT_MIN_MASS) continue;
+    const half2 = cell.mass / 2;
+    cell.mass = half2;
+    const r = cellRadius(half2);
+    const merge = world.tick + MERGE_TICKS + Math.floor(half2 / 4);
+    cell.mergeAt = merge;
+    born.push({
+      id: world.nextCell++,
+      x: quantize(cell.x + fx * r),
+      y: quantize(cell.y + fy * r),
+      mass: half2,
+      vx: fx * SPLIT_SPEED,
+      vy: fy * SPLIT_SPEED,
+      mergeAt: merge
+    });
+  }
+  player14.cells.push(...born);
+}
+function move(world, player14) {
+  const fx = detCos(player14.heading);
+  const fy = detSin(player14.heading);
+  const total4 = massOf(player14);
+  let mx = 0;
+  let my = 0;
+  for (const cell of player14.cells) {
+    mx += cell.x * cell.mass;
+    my += cell.y * cell.mass;
+  }
+  mx /= total4 || 1;
+  my /= total4 || 1;
+  for (const cell of player14.cells) {
+    const speed = cellSpeed(cell.mass);
+    let dx = fx * speed + cell.vx;
+    let dy = fy * speed + cell.vy;
+    if (player14.cells.length > 1) {
+      const px = mx - cell.x;
+      const py = my - cell.y;
+      const d = Math.sqrt(px * px + py * py);
+      if (d > 1) {
+        dx += px / d * speed * 0.3;
+        dy += py / d * speed * 0.3;
+      }
+    }
+    cell.vx *= SPLIT_DRAG;
+    cell.vy *= SPLIT_DRAG;
+    if (Math.abs(cell.vx) < 0.05) cell.vx = 0;
+    if (Math.abs(cell.vy) < 0.05) cell.vy = 0;
+    if (cell.mass > DECAY_FROM) cell.mass -= cell.mass * DECAY_PER_TICK;
+    place(cell, cell.x + dx, cell.y + dy);
+  }
+  for (let i = 0; i < player14.cells.length; i++) {
+    for (let j = i + 1; j < player14.cells.length; j++) {
+      const a = player14.cells[i];
+      const b = player14.cells[j];
+      if (!a || !b || a.mass <= 0 || b.mass <= 0) continue;
+      const dx = b.x - a.x;
+      const dy = b.y - a.y;
+      const d = Math.sqrt(dx * dx + dy * dy);
+      const ra = cellRadius(a.mass);
+      const rb = cellRadius(b.mass);
+      const ready = world.tick >= a.mergeAt && world.tick >= b.mergeAt;
+      if (ready) {
+        if (d < Math.max(ra, rb) * 0.6) {
+          const [big, small] = a.mass >= b.mass ? [a, b] : [b, a];
+          big.mass += small.mass;
+          small.mass = 0;
+        }
+        continue;
+      }
+      const overlap2 = ra + rb - d;
+      if (overlap2 <= 0) continue;
+      const nx = d > 0 ? dx / d : 1;
+      const ny = d > 0 ? dy / d : 0;
+      const share = b.mass / (a.mass + b.mass);
+      place(a, a.x - nx * overlap2 * share * 0.5, a.y - ny * overlap2 * share * 0.5);
+      place(b, b.x + nx * overlap2 * (1 - share) * 0.5, b.y + ny * overlap2 * (1 - share) * 0.5);
+    }
+  }
+  player14.cells = player14.cells.filter((c) => c.mass > 0);
+}
+function place(cell, x, y) {
+  const limit = ARENA_RADIUS - cellRadius(cell.mass);
+  const d = Math.sqrt(x * x + y * y);
+  const scale = d > limit && d > 0 ? Math.max(0, limit) / d : 1;
+  cell.x = quantize(x * scale);
+  cell.y = quantize(y * scale);
+}
+function eatSpecks(world) {
+  for (const player14 of world.players.values()) {
+    if (!player14.alive) continue;
+    for (const cell of player14.cells) {
+      const r = cellRadius(cell.mass);
+      const eaten = [];
+      world.speckGrid.forEach(cell.x, cell.y, r + 10, (id, _x, _y, d2) => {
+        const speck = world.specks.get(id);
+        if (speck && d2 <= (r + speckRadius(speck.value) * 0.5) ** 2) eaten.push(id);
+      });
+      for (const id of eaten) {
+        const speck = world.specks.get(id);
+        if (!speck) continue;
+        world.specks.delete(id);
+        cell.mass += speck.value;
+      }
+    }
+    player14.best = Math.max(player14.best, Math.round(massOf(player14)));
+  }
+}
+function eatCells(world) {
+  const owners = /* @__PURE__ */ new Map();
+  const cells2 = /* @__PURE__ */ new Map();
+  for (const player14 of world.players.values()) {
+    if (!player14.alive) continue;
+    for (const cell of player14.cells) {
+      owners.set(cell.id, player14);
+      cells2.set(cell.id, cell);
+    }
+  }
+  const swallowed = /* @__PURE__ */ new Set();
+  const order = [...cells2.values()].sort((a, b) => b.mass - a.mass || a.id - b.id);
+  for (const eater of order) {
+    if (swallowed.has(eater.id)) continue;
+    const owner = owners.get(eater.id);
+    const r = cellRadius(eater.mass);
+    const prey = [];
+    world.cellGrid.forEach(eater.x, eater.y, r, (id) => {
+      const other6 = cells2.get(id);
+      if (!other6 || swallowed.has(id) || owners.get(id) === owner) return;
+      if (eater.mass < other6.mass * EAT_RATIO) return;
+      const dx = other6.x - eater.x;
+      const dy = other6.y - eater.y;
+      const reach3 = r - cellRadius(other6.mass) * 0.35;
+      if (dx * dx + dy * dy < reach3 * reach3) prey.push(other6);
+    });
+    prey.sort((a, b) => a.id - b.id);
+    for (const other6 of prey) {
+      swallowed.add(other6.id);
+      eater.mass += other6.mass;
+      other6.mass = 0;
+      const victim = owners.get(other6.id);
+      if (victim && owner) victim.by = owner.id;
+    }
+  }
+  const events = [];
+  for (const player14 of world.players.values()) {
+    if (!player14.alive) continue;
+    player14.cells = player14.cells.filter((c) => c.mass > 0);
+    player14.best = Math.max(player14.best, Math.round(massOf(player14)));
+    if (player14.cells.length > 0) {
+      player14.by = null;
+      continue;
+    }
+    const by = player14.by !== null ? world.players.get(player14.by) ?? null : null;
+    events.push({ type: "knockout", victim: player14.id, by: by?.id ?? null, mass: player14.best });
+    knockOut(world, player14, by);
+  }
+  return events;
+}
+function knockOut(world, player14, by) {
+  player14.alive = false;
+  player14.by = by?.id ?? null;
+  player14.lastLife = lifeResult(world, player14);
+  if (by) by.kills++;
+  world.knockouts.push({
+    tick: world.tick,
+    victim: player14.id,
+    by: by?.id ?? null
+  });
+}
+function lifeResult(world, player14) {
+  return {
+    score: player14.best,
+    timeMs: Math.round((world.tick - player14.bornTick) * 1e3 / TICKS_PER_SECOND9),
+    completed: true
+  };
+}
+function result8(world, id) {
+  const player14 = world.players.get(id);
+  if (!player14) return null;
+  return player14.alive ? lifeResult(world, player14) : player14.lastLife;
+}
+function spawn2(world, player14) {
+  const rng = new Rng(world.rng);
+  let x = 0;
+  let y = 0;
+  for (let attempt = 0; attempt < 20; attempt++) {
+    const angle = rng.next() * Math.PI * 2;
+    const r = Math.sqrt(rng.next()) * ARENA_RADIUS * 0.8;
+    x = quantize(detCos(angle) * r);
+    y = quantize(detSin(angle) * r);
+    if (world.cellGrid.query(x, y, 500).length === 0) break;
+  }
+  world.rng = rng.state;
+  Object.assign(player14, {
+    alive: true,
+    heading: detAtan2(-y, -x),
+    cells: [{ id: world.nextCell++, x, y, mass: START_MASS, vx: 0, vy: 0, mergeAt: 0 }],
+    best: START_MASS,
+    kills: 0,
+    bornTick: world.tick,
+    by: null
+  });
+  rebuildGrids(world);
+}
+function rebuildGrids(world) {
+  world.cellGrid.clear();
+  for (const player14 of world.players.values()) {
+    if (!player14.alive) continue;
+    for (const cell of player14.cells) world.cellGrid.insert(cell.id, cell.x, cell.y);
+  }
+  world.speckGrid.clear();
+  for (const speck of world.specks.values()) world.speckGrid.insert(speck.id, speck.x, speck.y);
+}
+function addSpeck(world, rng) {
+  if (world.specks.size >= MAX_SPECKS) return false;
+  const angle = rng.next() * Math.PI * 2;
+  const r = Math.sqrt(rng.next()) * (ARENA_RADIUS - 30);
+  const value2 = rng.next() < 0.8 ? 1 : 2;
+  const speck = {
+    id: world.nextSpeck++,
+    x: quantize(detCos(angle) * r),
+    y: quantize(detSin(angle) * r),
+    value: value2,
+    hue: rng.int(0, SPECK_HUES - 1)
+  };
+  world.specks.set(speck.id, speck);
+  return true;
+}
+function middleOf(player14) {
+  const total4 = massOf(player14);
+  let x = 0;
+  let y = 0;
+  for (const cell of player14.cells) {
+    x += cell.x * cell.mass;
+    y += cell.y * cell.mass;
+  }
+  return total4 > 0 ? { x: quantize(x / total4), y: quantize(y / total4) } : { x: 0, y: 0 };
+}
+function snapshot(world, id) {
+  const me = world.players.get(id);
+  const ranked = [...world.players.values()].filter((p) => p.alive).map((p) => ({ p, mass: Math.round(massOf(p)) })).sort((a, b) => b.mass - a.mass || a.p.id - b.p.id);
+  const centre = me?.alive ? middleOf(me) : { x: 0, y: 0 };
+  const myMass = me?.alive ? massOf(me) : START_MASS;
+  const view26 = viewRadius(myMass);
+  const cells2 = [];
+  for (const player14 of world.players.values()) {
+    if (!player14.alive) continue;
+    for (const cell of player14.cells) {
+      const reach3 = view26 + cellRadius(cell.mass);
+      if ((cell.x - centre.x) ** 2 + (cell.y - centre.y) ** 2 > reach3 * reach3) continue;
+      cells2.push({
+        id: cell.id,
+        owner: player14.id,
+        x: cell.x,
+        y: cell.y,
+        mass: Math.max(1, Math.round(cell.mass))
+      });
+    }
+  }
+  cells2.sort((a, b) => a.id - b.id);
+  const specks = world.speckGrid.query(centre.x, centre.y, view26 + 20).map((speckId) => world.specks.get(speckId)).filter((speck) => speck !== void 0).map(({ id: speckId, x, y, value: value2, hue }) => ({ id: speckId, x, y, value: value2, hue })).sort((a, b) => a.id - b.id);
+  const board = ranked.slice(0, 10).map((r) => ({ id: r.p.id, mass: r.mass }));
+  const feed = world.knockouts.filter((k) => k.tick > world.tick - TICKS_PER_SECOND9 / 15).map((k) => ({ victim: k.victim, by: k.by ?? 0 }));
+  const mentioned3 = /* @__PURE__ */ new Set([
+    ...cells2.map((c) => c.owner),
+    ...board.map((b) => b.id),
+    ...feed.flatMap((f) => f.by ? [f.victim, f.by] : [f.victim])
+  ]);
+  const names = [...mentioned3].map((pid) => world.players.get(pid)).filter((p) => p !== void 0).map((p) => ({ id: p.id, name: p.name, look: p.look, bot: p.bot })).sort((a, b) => a.id - b.id);
+  const rank2 = me?.alive ? ranked.findIndex((r) => r.p === me) + 1 : 0;
+  return {
+    self: {
+      alive: me?.alive === true,
+      mass: me?.alive ? Math.round(massOf(me)) : 0,
+      best: me?.best ?? 0,
+      kills: me?.kills ?? 0,
+      rank: rank2,
+      of: ranked.length,
+      by: me?.by ?? 0,
+      x: centre.x,
+      y: centre.y
+    },
+    cells: cells2,
+    specks,
+    board,
+    feed,
+    names
+  };
+}
+
+// packages/games/cell-clash/engine/arena.ts
+var BOT_NAMES = [
+  "Mila",
+  "Teo",
+  "Ana",
+  "Kai",
+  "Lena",
+  "Omar",
+  "Yuki",
+  "Nia",
+  "Ivo",
+  "Sara",
+  "Leo",
+  "Ema",
+  "Rafa",
+  "Zoe",
+  "Niko",
+  "Aya",
+  "Dani",
+  "Iris",
+  "Mateo",
+  "Lia"
+];
+var arenaHost = {
+  minimumPopulation: 10,
+  maxPeople: 30,
+  botDifficulties: ["easy", "medium", "easy", "hard", "medium"],
+  botJoiner: (n, difficulty) => ({
+    name: BOT_NAMES[n % BOT_NAMES.length] ?? "Bot",
+    // Bots wear the free looks; which one follows from their number.
+    look: (n * 5 + difficulty.length) % 4
+  }),
+  botRespawnTicks: 3 * TICKS_PER_SECOND9
+};
+
+// packages/games/cell-clash/engine/bots.ts
+var STYLES = {
+  easy: { thinkEvery: 15, sight: 350, fear: 80, wobble: 0.8, hunts: false, lunge: 0 },
+  medium: { thinkEvery: 6, sight: 600, fear: 260, wobble: 0.25, hunts: true, lunge: 110 },
+  hard: { thinkEvery: 3, sight: 850, fear: 420, wobble: 0.08, hunts: true, lunge: 180 }
+};
+var FRESH_TICKS = 6 * TICKS_PER_SECOND9;
+var lead = (me) => me.cells.reduce((a, c) => !a || c.mass > a.mass ? c : a, void 0);
+function bot(style) {
+  return {
+    thinkEvery: style.thinkEvery,
+    steer(world, id, { rng }) {
+      const me = world.players.get(id);
+      const idle = { heading: me?.heading ?? 0, split: me?.splits ?? 0 };
+      const cell = me?.alive ? lead(me) : void 0;
+      if (!me || !cell) return idle;
+      const small = me.cells.reduce((m, c) => Math.min(m, c.mass), Infinity);
+      const r = cellRadius(cell.mass);
+      let threat = null;
+      let prey = null;
+      let risky = false;
+      for (const other6 of world.players.values()) {
+        if (!other6.alive || other6.id === id) continue;
+        const fresh = world.tick - other6.bornTick < FRESH_TICKS;
+        for (const c of other6.cells) {
+          const dx = c.x - cell.x;
+          const dy = c.y - cell.y;
+          const d = Math.sqrt(dx * dx + dy * dy) - cellRadius(c.mass) - r;
+          if (d < 500 && c.mass >= cell.mass / 2 * EAT_RATIO) risky = true;
+          if (c.mass >= small * EAT_RATIO && d < style.fear && (!threat || d < threat.d)) {
+            threat = { x: c.x, y: c.y, d };
+          }
+          if (style.hunts && !fresh && cell.mass >= c.mass * EAT_RATIO && d < style.sight * 0.6 && (!prey || c.mass / (d + 50) > prey.mass / (prey.d + 50))) {
+            prey = { x: c.x, y: c.y, d, mass: c.mass };
+          }
+        }
+      }
+      let heading;
+      let split2 = me.splits;
+      if (threat) {
+        heading = detAtan2(cell.y - threat.y, cell.x - threat.x);
+        const out = Math.sqrt(cell.x * cell.x + cell.y * cell.y);
+        if (out > ARENA_RADIUS * 0.8) {
+          heading = wrapAngle(
+            heading + (wrapAngle(detAtan2(-cell.y, -cell.x) - heading) > 0 ? 0.6 : -0.6)
+          );
+        }
+      } else if (prey) {
+        heading = detAtan2(prey.y - cell.y, prey.x - cell.x);
+        if (style.lunge > 0 && !risky && me.cells.length <= 2 && cell.mass >= SPLIT_MIN_MASS && cell.mass / 2 >= prey.mass * EAT_RATIO && prey.d < style.lunge + r) {
+          split2 = me.splits + 1 & 255;
+        }
+      } else {
+        let best = -1;
+        heading = me.heading;
+        world.speckGrid.forEach(cell.x, cell.y, style.sight, (sid, x, y, d2) => {
+          const speck = world.specks.get(sid);
+          if (!speck) return;
+          const worth = speck.value / (Math.sqrt(d2) + 40);
+          if (worth > best) {
+            best = worth;
+            heading = detAtan2(y - cell.y, x - cell.x);
+          }
+        });
+        if (best < 0) heading = wrapAngle(detAtan2(-cell.y, -cell.x) + 0.6);
+      }
+      heading = wrapAngle(heading + (rng.next() - 0.5) * style.wobble);
+      return { heading, split: split2 };
+    }
+  };
+}
+var bots7 = {
+  easy: bot(STYLES.easy),
+  medium: bot(STYLES.medium),
+  hard: bot(STYLES.hard)
+};
+
+// packages/games/cell-clash/engine/index.ts
+var engine21 = {
+  ticksPerSecond: TICKS_PER_SECOND9,
+  snapshotsPerSecond: SNAPSHOTS_PER_SECOND,
+  capacity: CAPACITY,
+  createWorld: (_config, seed) => createWorld2(seed),
+  join,
+  leave,
+  respawn,
+  alive,
+  step: step2,
+  snapshot,
+  result: result8,
+  snapshotCodec,
+  inputCodec
+};
+
+// packages/games/cell-clash/manifest.ts
+var manifest21 = defineManifest({
+  id: "cell-clash",
+  // Stored with every result; the arena server reports it with online lives.
+  version: 1,
+  category: "arenas",
+  kind: "realtime",
+  // People in one online arena; bots fill it to 10 (apps/arena, engine/arena.ts).
+  players: { min: 1, max: 30, default: 1 },
+  // The solo arena against bots, and the online arenas (joined through the
+  // arena server's directory, not rooms).
+  modes: ["solo-bots", "online-public"],
+  bots: { supported: true, difficulties: ["easy", "medium", "hard"], canFillSeats: true },
+  timers: [],
+  rated: false,
+  hiddenInformation: false,
+  orientation: "any",
+  controls: ["joystick", "mouse", "keyboard"],
+  renderer: "pixi",
+  estimatedMinutes: [2, 15],
+  // Online lives only: the arena server decides them.
+  leaderboards: [{ id: "biggest", metric: "score", order: "desc" }],
+  achievements: [
+    { id: "big-cell", icon: "trophy", metric: "bestScore", tiers: [250, 1e3, 3e3] },
+    { id: "regular", icon: "repeat", metric: "played", tiers: [10, 50, 200] }
+  ],
+  // Solo lives replay from the seed and the inputs by tick.
+  scoreValidation: { kind: "replay" },
+  tags: ["arena", "multiplayer", "reflexes", "bots", "strategy"]
+});
+
 // packages/games/checkers/engine/index.ts
 var VARIANTS = ["russian", "international"];
 var EMPTY2 = -1;
@@ -11555,7 +12231,7 @@ function configFrom10(raw) {
 }
 var forward = (seat) => seat === 0 ? -1 : 1;
 var farRow = (seat, size) => seat === 0 ? 0 : size - 1;
-function step2(square2, size, dr, dc) {
+function step3(square2, size, dr, dc) {
   const r = Math.floor(square2 / size) + dr;
   const c = square2 % size + dc;
   return r >= 0 && r < size && c >= 0 && c < size ? r * size + c : null;
@@ -11568,19 +12244,19 @@ function captures(state, from) {
   const walk3 = (at2, king, path, taken2) => {
     const found = [];
     for (const [dr, dc] of DIAGONALS) {
-      let sq = step2(at2, size, dr, dc);
-      while (king && sq !== null && empty(sq)) sq = step2(sq, size, dr, dc);
+      let sq = step3(at2, size, dr, dc);
+      while (king && sq !== null && empty(sq)) sq = step3(sq, size, dr, dc);
       if (sq === null) continue;
       const target2 = board[sq] ?? EMPTY2;
       if (empty(sq) || seatOf(target2) === seat || taken2.includes(sq)) continue;
       const lines = [];
-      let land = step2(sq, size, dr, dc);
+      let land = step3(sq, size, dr, dc);
       while (land !== null && empty(land)) {
         const crowned = king || variant === "russian" && Math.floor(land / size) === farRow(seat, size);
         const next4 = walk3(land, crowned, [...path, land], [...taken2, sq]);
         lines.push(next4.length > 0 ? next4 : [{ path: [...path, land], captures: [...taken2, sq] }]);
         if (!king) break;
-        land = step2(land, size, dr, dc);
+        land = step3(land, size, dr, dc);
       }
       const onward = lines.filter((line2) => line2.some((m) => m.captures.length > taken2.length + 1));
       for (const line2 of onward.length > 0 ? onward : lines) found.push(...line2);
@@ -11596,11 +12272,11 @@ function steps(state, from) {
   const out = [];
   for (const [dr, dc] of DIAGONALS) {
     if (!isKing(piece) && dr !== forward(seat)) continue;
-    let sq = step2(from, size, dr, dc);
+    let sq = step3(from, size, dr, dc);
     while (sq !== null && board[sq] === EMPTY2) {
       out.push({ path: [from, sq], captures: [] });
       if (!isKing(piece)) break;
-      sq = step2(sq, size, dr, dc);
+      sq = step3(sq, size, dr, dc);
     }
   }
   return out;
@@ -11631,7 +12307,7 @@ function initialBoard(variant) {
     return EMPTY2;
   });
 }
-var engine21 = {
+var engine22 = {
   initialState(config) {
     const { variant } = configFrom10(config);
     const board = initialBoard(variant);
@@ -11654,25 +12330,25 @@ var engine21 = {
   },
   applyAction(state, seat, action) {
     if (state.over || seat !== state.turn || !Array.isArray(action.path)) return state;
-    const move4 = movesFor(state, seat).find((m) => samePath(m.path, action.path));
-    if (!move4) return state;
+    const move5 = movesFor(state, seat).find((m) => samePath(m.path, action.path));
+    if (!move5) return state;
     const { size } = state;
     const board = state.board.slice();
-    const from = move4.path[0] ?? 0;
-    const to = move4.path.at(-1) ?? from;
+    const from = move5.path[0] ?? 0;
+    const to = move5.path.at(-1) ?? from;
     let piece = board[from] ?? EMPTY2;
     const wasMan = !isKing(piece);
     board[from] = EMPTY2;
-    for (const square2 of move4.captures) board[square2] = EMPTY2;
-    const crossed = state.variant === "russian" ? move4.path.slice(1) : [to];
+    for (const square2 of move5.captures) board[square2] = EMPTY2;
+    const crossed = state.variant === "russian" ? move5.path.slice(1) : [to];
     if (crossed.some((sq) => Math.floor(sq / size) === farRow(seat, size))) piece |= 1;
     board[to] = piece;
     const other6 = 1 - seat;
-    const irreversible = move4.captures.length > 0 || wasMan;
+    const irreversible = move5.captures.length > 0 || wasMan;
     const quiet = irreversible ? 0 : state.quiet + 1;
     const key2 = positionKey(board, other6);
     const seen = irreversible ? [key2] : [...state.seen, key2];
-    const base = { ...state, board, turn: other6, moves: state.moves + 1, last: move4, quiet, seen };
+    const base = { ...state, board, turn: other6, moves: state.moves + 1, last: move5, quiet, seen };
     if (movesFor({ board, size, variant: state.variant }, other6).length === 0) {
       return { ...base, over: true, winner: seat };
     }
@@ -11695,7 +12371,7 @@ var engine21 = {
 };
 
 // packages/games/checkers/manifest.ts
-var manifest21 = defineManifest({
+var manifest22 = defineManifest({
   id: "checkers",
   version: 1,
   category: "board",
@@ -11751,8 +12427,8 @@ var manifest21 = defineManifest({
 function rootNode(comment) {
   return comment !== null ? { comment, variations: [] } : { variations: [] };
 }
-function node(move4, suffix, nag, comment, variations) {
-  const node2 = { move: move4, variations };
+function node(move5, suffix, nag, comment, variations) {
+  const node2 = { move: move5, variations };
   if (suffix) {
     node2.suffix = suffix;
   }
@@ -12021,8 +12697,8 @@ function peg$parse(input, options) {
   var peg$f9 = function(line2) {
     return line2;
   };
-  var peg$f10 = function(result46, comment) {
-    return { result: result46, comment };
+  var peg$f10 = function(result47, comment) {
+    return { result: result47, comment };
   };
   var peg$currPos = options.peg$currPos | 0;
   var peg$posDetailsCache = [{ line: 1, column: 1 }];
@@ -13009,12 +13685,12 @@ function xoroshiro128(state) {
   return function() {
     let s0 = BigInt(state & MASK64);
     let s1 = BigInt(state >> 64n & MASK64);
-    const result46 = wrappingMul(rotl(wrappingMul(s0, 5n), 7n), 9n);
+    const result47 = wrappingMul(rotl(wrappingMul(s0, 5n), 7n), 9n);
     s1 ^= s0;
     s0 = (rotl(s0, 24n) ^ s1 ^ s1 << 16n) & MASK64;
     s1 = rotl(s1, 37n);
     state = s1 << 64n | s0;
-    return result46;
+    return result47;
   };
 }
 var rand = xoroshiro128(0xa187eb39cdcaed8f31c4b365b102e01en);
@@ -13853,10 +14529,10 @@ function validateFen(fen) {
   }
   return { ok: true };
 }
-function getDisambiguator(move4, moves) {
-  const from = move4.from;
-  const to = move4.to;
-  const piece = move4.piece;
+function getDisambiguator(move5, moves) {
+  const from = move5.from;
+  const to = move5.to;
+  const piece = move5.piece;
   let ambiguities = 0;
   let sameRank = 0;
   let sameFile = 0;
@@ -13926,8 +14602,8 @@ function inferPieceType(san) {
   }
   return pieceType;
 }
-function strippedSan(move4) {
-  return move4.replace(/=/, "").replace(/[+#]?[?!]*$/, "");
+function strippedSan(move5) {
+  return move5.replace(/=/, "").replace(/[+#]?[?!]*$/, "");
 }
 var Chess = class {
   _board = new Array(128);
@@ -14409,9 +15085,9 @@ var Chess = class {
   moves({ verbose = false, square: square2 = void 0, piece = void 0 } = {}) {
     const moves = this._moves({ square: square2, piece });
     if (verbose) {
-      return moves.map((move4) => new Move(this, move4));
+      return moves.map((move5) => new Move(this, move5));
     } else {
-      return moves.map((move4) => this._moveToSan(move4, moves));
+      return moves.map((move5) => this._moveToSan(move5, moves));
     }
   }
   _moves({ legal = true, piece = void 0, square: square2 = void 0 } = {}) {
@@ -14517,26 +15193,26 @@ var Chess = class {
     }
     return legalMoves;
   }
-  move(move4, { strict: strict2 = false } = {}) {
+  move(move5, { strict: strict2 = false } = {}) {
     let moveObj = null;
-    if (typeof move4 === "string") {
-      moveObj = this._moveFromSan(move4, strict2);
-    } else if (move4 === null) {
+    if (typeof move5 === "string") {
+      moveObj = this._moveFromSan(move5, strict2);
+    } else if (move5 === null) {
       moveObj = this._moveFromSan(SAN_NULLMOVE, strict2);
-    } else if (typeof move4 === "object") {
+    } else if (typeof move5 === "object") {
       const moves = this._moves();
       for (let i = 0, len = moves.length; i < len; i++) {
-        if (move4.from === algebraic(moves[i].from) && move4.to === algebraic(moves[i].to) && (!("promotion" in moves[i]) || move4.promotion === moves[i].promotion)) {
+        if (move5.from === algebraic(moves[i].from) && move5.to === algebraic(moves[i].to) && (!("promotion" in moves[i]) || move5.promotion === moves[i].promotion)) {
           moveObj = moves[i];
           break;
         }
       }
     }
     if (!moveObj) {
-      if (typeof move4 === "string") {
-        throw new Error(`Invalid move: ${move4}`);
+      if (typeof move5 === "string") {
+        throw new Error(`Invalid move: ${move5}`);
       } else {
-        throw new Error(`Invalid move: ${JSON.stringify(move4)}`);
+        throw new Error(`Invalid move: ${JSON.stringify(move5)}`);
       }
     }
     if (this.isCheck() && moveObj.flags & BITS.NULL_MOVE) {
@@ -14547,9 +15223,9 @@ var Chess = class {
     this._incPositionCount();
     return prettyMove;
   }
-  _push(move4) {
+  _push(move5) {
     this._history.push({
-      move: move4,
+      move: move5,
       kings: { b: this._kings.b, w: this._kings.w },
       turn: this._turn,
       castling: { b: this._castling.b, w: this._castling.w },
@@ -14564,11 +15240,11 @@ var Chess = class {
     delete this._board[from];
     this._hash ^= this._pieceKey(to);
   }
-  _makeMove(move4) {
+  _makeMove(move5) {
     const us = this._turn;
     const them = swapColor(us);
-    this._push(move4);
-    if (move4.flags & BITS.NULL_MOVE) {
+    this._push(move5);
+    if (move5.flags & BITS.NULL_MOVE) {
       if (us === BLACK) {
         this._moveNumber++;
       }
@@ -14579,37 +15255,37 @@ var Chess = class {
     }
     this._hash ^= this._epKey();
     this._hash ^= this._castlingKey();
-    if (move4.captured) {
-      this._hash ^= this._pieceKey(move4.to);
+    if (move5.captured) {
+      this._hash ^= this._pieceKey(move5.to);
     }
-    this._movePiece(move4.from, move4.to);
-    if (move4.flags & BITS.EP_CAPTURE) {
+    this._movePiece(move5.from, move5.to);
+    if (move5.flags & BITS.EP_CAPTURE) {
       if (this._turn === BLACK) {
-        this._clear(move4.to - 16);
+        this._clear(move5.to - 16);
       } else {
-        this._clear(move4.to + 16);
+        this._clear(move5.to + 16);
       }
     }
-    if (move4.promotion) {
-      this._clear(move4.to);
-      this._set(move4.to, { type: move4.promotion, color: us });
+    if (move5.promotion) {
+      this._clear(move5.to);
+      this._set(move5.to, { type: move5.promotion, color: us });
     }
-    if (this._board[move4.to].type === KING2) {
-      this._kings[us] = move4.to;
-      if (move4.flags & BITS.KSIDE_CASTLE) {
-        const castlingTo = move4.to - 1;
-        const castlingFrom = move4.to + 1;
+    if (this._board[move5.to].type === KING2) {
+      this._kings[us] = move5.to;
+      if (move5.flags & BITS.KSIDE_CASTLE) {
+        const castlingTo = move5.to - 1;
+        const castlingFrom = move5.to + 1;
         this._movePiece(castlingFrom, castlingTo);
-      } else if (move4.flags & BITS.QSIDE_CASTLE) {
-        const castlingTo = move4.to + 1;
-        const castlingFrom = move4.to - 2;
+      } else if (move5.flags & BITS.QSIDE_CASTLE) {
+        const castlingTo = move5.to + 1;
+        const castlingFrom = move5.to - 2;
         this._movePiece(castlingFrom, castlingTo);
       }
       this._castling[us] = 0;
     }
     if (this._castling[us]) {
       for (let i = 0, len = ROOKS[us].length; i < len; i++) {
-        if (move4.from === ROOKS[us][i].square && this._castling[us] & ROOKS[us][i].flag) {
+        if (move5.from === ROOKS[us][i].square && this._castling[us] & ROOKS[us][i].flag) {
           this._castling[us] ^= ROOKS[us][i].flag;
           break;
         }
@@ -14617,21 +15293,21 @@ var Chess = class {
     }
     if (this._castling[them]) {
       for (let i = 0, len = ROOKS[them].length; i < len; i++) {
-        if (move4.to === ROOKS[them][i].square && this._castling[them] & ROOKS[them][i].flag) {
+        if (move5.to === ROOKS[them][i].square && this._castling[them] & ROOKS[them][i].flag) {
           this._castling[them] ^= ROOKS[them][i].flag;
           break;
         }
       }
     }
     this._hash ^= this._castlingKey();
-    if (move4.flags & BITS.BIG_PAWN) {
+    if (move5.flags & BITS.BIG_PAWN) {
       let epSquare;
       if (us === BLACK) {
-        epSquare = move4.to - 16;
+        epSquare = move5.to - 16;
       } else {
-        epSquare = move4.to + 16;
+        epSquare = move5.to + 16;
       }
-      if (!(move4.to - 1 & 136) && this._board[move4.to - 1]?.type === PAWN && this._board[move4.to - 1]?.color === them || !(move4.to + 1 & 136) && this._board[move4.to + 1]?.type === PAWN && this._board[move4.to + 1]?.color === them) {
+      if (!(move5.to - 1 & 136) && this._board[move5.to - 1]?.type === PAWN && this._board[move5.to - 1]?.color === them || !(move5.to + 1 & 136) && this._board[move5.to + 1]?.type === PAWN && this._board[move5.to + 1]?.color === them) {
         this._epSquare = epSquare;
         this._hash ^= this._epKey();
       } else {
@@ -14640,9 +15316,9 @@ var Chess = class {
     } else {
       this._epSquare = EMPTY3;
     }
-    if (move4.piece === PAWN) {
+    if (move5.piece === PAWN) {
       this._halfMoves = 0;
-    } else if (move4.flags & (BITS.CAPTURE | BITS.EP_CAPTURE)) {
+    } else if (move5.flags & (BITS.CAPTURE | BITS.EP_CAPTURE)) {
       this._halfMoves = 0;
     } else {
       this._halfMoves++;
@@ -14655,9 +15331,9 @@ var Chess = class {
   }
   undo() {
     const hash = this._hash;
-    const move4 = this._undoMove();
-    if (move4) {
-      const prettyMove = new Move(this, move4);
+    const move5 = this._undoMove();
+    if (move5) {
+      const prettyMove = new Move(this, move5);
       this._decPositionCount(hash);
       return prettyMove;
     }
@@ -14670,7 +15346,7 @@ var Chess = class {
     }
     this._hash ^= this._epKey();
     this._hash ^= this._castlingKey();
-    const move4 = old.move;
+    const move5 = old.move;
     this._kings = old.kings;
     this._turn = old.turn;
     this._castling = old.castling;
@@ -14682,51 +15358,51 @@ var Chess = class {
     this._hash ^= SIDE_KEY;
     const us = this._turn;
     const them = swapColor(us);
-    if (move4.flags & BITS.NULL_MOVE) {
-      return move4;
+    if (move5.flags & BITS.NULL_MOVE) {
+      return move5;
     }
-    this._movePiece(move4.to, move4.from);
-    if (move4.piece) {
-      this._clear(move4.from);
-      this._set(move4.from, { type: move4.piece, color: us });
+    this._movePiece(move5.to, move5.from);
+    if (move5.piece) {
+      this._clear(move5.from);
+      this._set(move5.from, { type: move5.piece, color: us });
     }
-    if (move4.captured) {
-      if (move4.flags & BITS.EP_CAPTURE) {
+    if (move5.captured) {
+      if (move5.flags & BITS.EP_CAPTURE) {
         let index;
         if (us === BLACK) {
-          index = move4.to - 16;
+          index = move5.to - 16;
         } else {
-          index = move4.to + 16;
+          index = move5.to + 16;
         }
         this._set(index, { type: PAWN, color: them });
       } else {
-        this._set(move4.to, { type: move4.captured, color: them });
+        this._set(move5.to, { type: move5.captured, color: them });
       }
     }
-    if (move4.flags & (BITS.KSIDE_CASTLE | BITS.QSIDE_CASTLE)) {
+    if (move5.flags & (BITS.KSIDE_CASTLE | BITS.QSIDE_CASTLE)) {
       let castlingTo, castlingFrom;
-      if (move4.flags & BITS.KSIDE_CASTLE) {
-        castlingTo = move4.to + 1;
-        castlingFrom = move4.to - 1;
+      if (move5.flags & BITS.KSIDE_CASTLE) {
+        castlingTo = move5.to + 1;
+        castlingFrom = move5.to - 1;
       } else {
-        castlingTo = move4.to - 2;
-        castlingFrom = move4.to + 1;
+        castlingTo = move5.to - 2;
+        castlingFrom = move5.to + 1;
       }
       this._movePiece(castlingFrom, castlingTo);
     }
-    return move4;
+    return move5;
   }
   pgn({ newline = "\n", maxWidth = 0 } = {}) {
-    const result46 = [];
+    const result47 = [];
     let headerExists = false;
     for (const i in this._header) {
       const headerTag = this._header[i];
       if (headerTag)
-        result46.push(`[${i} "${this._header[i]}"]` + newline);
+        result47.push(`[${i} "${this._header[i]}"]` + newline);
       headerExists = true;
     }
     if (headerExists && this._history.length) {
-      result46.push(newline);
+      result47.push(newline);
     }
     const appendComment = (moveString2) => {
       const comment = this._comments[this.fen()];
@@ -14747,38 +15423,38 @@ var Chess = class {
     }
     while (reversedHistory.length > 0) {
       moveString = appendComment(moveString);
-      const move4 = reversedHistory.pop();
-      if (!move4) {
+      const move5 = reversedHistory.pop();
+      if (!move5) {
         break;
       }
-      if (!this._history.length && move4.color === "b") {
+      if (!this._history.length && move5.color === "b") {
         const prefix = `${this._moveNumber}. ...`;
         moveString = moveString ? `${moveString} ${prefix}` : prefix;
-      } else if (move4.color === "w") {
+      } else if (move5.color === "w") {
         if (moveString.length) {
           moves.push(moveString);
         }
         moveString = this._moveNumber + ".";
       }
-      moveString = moveString + " " + this._moveToSan(move4, this._moves({ legal: true }));
-      this._makeMove(move4);
+      moveString = moveString + " " + this._moveToSan(move5, this._moves({ legal: true }));
+      this._makeMove(move5);
     }
     if (moveString.length) {
       moves.push(appendComment(moveString));
     }
     moves.push(this._header.Result || "*");
     if (maxWidth === 0) {
-      return result46.join("") + moves.join(" ");
+      return result47.join("") + moves.join(" ");
     }
     const strip = function() {
-      if (result46.length > 0 && result46[result46.length - 1] === " ") {
-        result46.pop();
+      if (result47.length > 0 && result47[result47.length - 1] === " ") {
+        result47.pop();
         return true;
       }
       return false;
     };
-    const wrapComment = function(width, move4) {
-      for (const token of move4.split(" ")) {
+    const wrapComment = function(width, move5) {
+      for (const token of move5.split(" ")) {
         if (!token) {
           continue;
         }
@@ -14786,12 +15462,12 @@ var Chess = class {
           while (strip()) {
             width--;
           }
-          result46.push(newline);
+          result47.push(newline);
           width = 0;
         }
-        result46.push(token);
+        result47.push(token);
         width += token.length;
-        result46.push(" ");
+        result47.push(" ");
         width++;
       }
       if (strip()) {
@@ -14808,19 +15484,19 @@ var Chess = class {
         }
       }
       if (currentWidth + moves[i].length > maxWidth && i !== 0) {
-        if (result46[result46.length - 1] === " ") {
-          result46.pop();
+        if (result47[result47.length - 1] === " ") {
+          result47.pop();
         }
-        result46.push(newline);
+        result47.push(newline);
         currentWidth = 0;
       } else if (i !== 0) {
-        result46.push(" ");
+        result47.push(" ");
         currentWidth++;
       }
-      result46.push(moves[i]);
+      result47.push(moves[i]);
       currentWidth += moves[i].length;
     }
-    return result46.join("");
+    return result47.join("");
   }
   /**
    * @deprecated Use `setHeader` and `getHeaders` instead. This method will return null header tags (which is not what you want)
@@ -14884,11 +15560,11 @@ var Chess = class {
     let node2 = parsedPgn.root;
     while (node2) {
       if (node2.move) {
-        const move4 = this._moveFromSan(node2.move, strict2);
-        if (move4 == null) {
+        const move5 = this._moveFromSan(node2.move, strict2);
+        if (move5 == null) {
           throw new Error(`Invalid move in PGN: ${node2.move}`);
         } else {
-          this._makeMove(move4);
+          this._makeMove(move5);
           this._incPositionCount();
         }
       }
@@ -14897,9 +15573,9 @@ var Chess = class {
       }
       node2 = node2.variations[0];
     }
-    const result46 = parsedPgn.result;
-    if (result46 && Object.keys(this._header).length && this._header["Result"] !== result46) {
-      this.setHeader("Result", result46);
+    const result47 = parsedPgn.result;
+    if (result47 && Object.keys(this._header).length && this._header["Result"] !== result47) {
+      this.setHeader("Result", result47);
     }
   }
   /*
@@ -14913,31 +15589,31 @@ var Chess = class {
    * 4. ... Nge7 is overly disambiguated because the knight on c6 is pinned
    * 4. ... Ne7 is technically the valid SAN
    */
-  _moveToSan(move4, moves) {
+  _moveToSan(move5, moves) {
     let output = "";
-    if (move4.flags & BITS.KSIDE_CASTLE) {
+    if (move5.flags & BITS.KSIDE_CASTLE) {
       output = "O-O";
-    } else if (move4.flags & BITS.QSIDE_CASTLE) {
+    } else if (move5.flags & BITS.QSIDE_CASTLE) {
       output = "O-O-O";
-    } else if (move4.flags & BITS.NULL_MOVE) {
+    } else if (move5.flags & BITS.NULL_MOVE) {
       return SAN_NULLMOVE;
     } else {
-      if (move4.piece !== PAWN) {
-        const disambiguator = getDisambiguator(move4, moves);
-        output += move4.piece.toUpperCase() + disambiguator;
+      if (move5.piece !== PAWN) {
+        const disambiguator = getDisambiguator(move5, moves);
+        output += move5.piece.toUpperCase() + disambiguator;
       }
-      if (move4.flags & (BITS.CAPTURE | BITS.EP_CAPTURE)) {
-        if (move4.piece === PAWN) {
-          output += algebraic(move4.from)[0];
+      if (move5.flags & (BITS.CAPTURE | BITS.EP_CAPTURE)) {
+        if (move5.piece === PAWN) {
+          output += algebraic(move5.from)[0];
         }
         output += "x";
       }
-      output += algebraic(move4.to);
-      if (move4.promotion) {
-        output += "=" + move4.promotion.toUpperCase();
+      output += algebraic(move5.to);
+      if (move5.promotion) {
+        output += "=" + move5.promotion.toUpperCase();
       }
     }
-    this._makeMove(move4);
+    this._makeMove(move5);
     if (this.isCheck()) {
       if (this.isCheckmate()) {
         output += "#";
@@ -14949,8 +15625,8 @@ var Chess = class {
     return output;
   }
   // convert a move from Standard Algebraic Notation (SAN) to 0x88 coordinates
-  _moveFromSan(move4, strict2 = false) {
-    let cleanMove = strippedSan(move4);
+  _moveFromSan(move5, strict2 = false) {
+    let cleanMove = strippedSan(move5);
     if (!strict2) {
       if (cleanMove === "0-0") {
         cleanMove = "O-O";
@@ -15114,16 +15790,16 @@ var Chess = class {
       reversedHistory.push(this._undoMove());
     }
     while (true) {
-      const move4 = reversedHistory.pop();
-      if (!move4) {
+      const move5 = reversedHistory.pop();
+      if (!move5) {
         break;
       }
       if (verbose) {
-        moveHistory.push(new Move(this, move4));
+        moveHistory.push(new Move(this, move5));
       } else {
-        moveHistory.push(this._moveToSan(move4, this._moves()));
+        moveHistory.push(this._moveToSan(move5, this._moves()));
       }
-      this._makeMove(move4);
+      this._makeMove(move5);
     }
     return moveHistory;
   }
@@ -15158,11 +15834,11 @@ var Chess = class {
     }
     copyComment(this.fen());
     while (true) {
-      const move4 = reversedHistory.pop();
-      if (!move4) {
+      const move5 = reversedHistory.pop();
+      if (!move5) {
         break;
       }
-      this._makeMove(move4);
+      this._makeMove(move5);
       copyComment(this.fen());
     }
     this._comments = currentComments;
@@ -15215,8 +15891,8 @@ var Chess = class {
       }
     }
     this._updateCastlingRights();
-    const result46 = this.getCastlingRights(color);
-    return (rights[KING2] === void 0 || rights[KING2] === result46[KING2]) && (rights[QUEEN2] === void 0 || rights[QUEEN2] === result46[QUEEN2]);
+    const result47 = this.getCastlingRights(color);
+    return (rights[KING2] === void 0 || rights[KING2] === result47[KING2]) && (rights[QUEEN2] === void 0 || rights[QUEEN2] === result47[QUEEN2]);
   }
   getCastlingRights(color) {
     return {
@@ -15234,7 +15910,7 @@ var START_FEN = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1";
 var seatOf2 = (color) => color === "w" ? 0 : 1;
 var turnOf = (state) => state.fen.split(" ")[1] === "b" ? 1 : 0;
 var other3 = (seat) => 1 - seat;
-var uciOf = (move4) => `${move4.from}${move4.to}${move4.promotion ?? ""}`;
+var uciOf = (move5) => `${move5.from}${move5.to}${move5.promotion ?? ""}`;
 function play3(chess, uci) {
   const from = uci.slice(0, 2);
   const to = uci.slice(2, 4);
@@ -15288,7 +15964,7 @@ function takeBack(state, seat) {
   );
 }
 var hasMoved = (state, seat) => state.moves.length > seat;
-var engine22 = {
+var engine23 = {
   initialState(config) {
     return { config, moves: [], fen: START_FEN, drawOffer: null, takeback: null, end: null };
   },
@@ -15319,13 +15995,13 @@ var engine22 = {
       case "move": {
         if (seat !== turnOf(state)) return state;
         const chess = boardOf(state);
-        const move4 = play3(chess, action.uci);
-        if (!move4) return state;
+        const move5 = play3(chess, action.uci);
+        if (!move5) return state;
         boards2.delete(state);
         return withBoard(
           {
             ...state,
-            moves: [...state.moves, uciOf(move4)],
+            moves: [...state.moves, uciOf(move5)],
             fen: chess.fen(),
             // Moving answers the other side's offer with a no; a takeback request lapses.
             drawOffer: state.drawOffer === seat ? seat : null,
@@ -15377,7 +16053,7 @@ var engine22 = {
 };
 
 // packages/games/chess/manifest.ts
-var manifest22 = defineManifest({
+var manifest23 = defineManifest({
   id: "chess",
   version: 1,
   category: "board",
@@ -15525,7 +16201,7 @@ function finished(state, seat) {
   const goal = armHoles(goalOf(state.seats, seat));
   return goal.every((h) => state.board[h] !== EMPTY4) && goal.some((h) => state.board[h] === seat);
 }
-var engine23 = {
+var engine24 = {
   initialState(_config, seats) {
     const board = HOLES.map(() => EMPTY4);
     for (let seat = 0; seat < seats; seat++) {
@@ -15572,7 +16248,7 @@ var engine23 = {
 };
 
 // packages/games/chinese-checkers/manifest.ts
-var manifest23 = defineManifest({
+var manifest24 = defineManifest({
   id: "chinese-checkers",
   version: 1,
   category: "strategy",
@@ -15644,14 +16320,14 @@ function apply4(s, action) {
     points: right ? s.points + 1 : Math.max(0, s.points - 1)
   };
 }
-function result8(s) {
+function result9(s) {
   return s.over ? { completed: false, score: s.points } : null;
 }
-var engine24 = {
+var engine25 = {
   initialState: initialState8,
   apply: apply4,
   progress: (s) => s.over ? 1 : s.last / DURATION_MS2,
-  result: result8,
+  result: result9,
   score: (s) => s.points,
   actionMs: (s, action) => {
     const r = read4(s, action);
@@ -15661,7 +16337,7 @@ var engine24 = {
 };
 
 // packages/games/color-clash/manifest.ts
-var manifest24 = defineManifest({
+var manifest25 = defineManifest({
   id: "color-clash",
   version: 1,
   category: "speed",
@@ -15692,7 +16368,7 @@ var REGIONS = 6;
 var PER_REGION = 5;
 var TERRITORIES = REGIONS * PER_REGION;
 var BONUS = [3, 3, 4, 2, 3, 3];
-var t = (region, place2) => region * PER_REGION + place2;
+var t = (region, place3) => region * PER_REGION + place3;
 var HUB = 0;
 var N = 1;
 var E = 2;
@@ -15817,7 +16493,7 @@ function legalActions5(s, seat) {
   const armies = (i) => s.armies[i] ?? 0;
   switch (s.phase) {
     case "reinforce":
-      return own2.flatMap((place2) => amounts(1, s.pending).map((n) => ({ place: place2, n })));
+      return own2.flatMap((place3) => amounts(1, s.pending).map((n) => ({ place: place3, n })));
     case "attack": {
       const out = [];
       for (const from of own2) {
@@ -15856,11 +16532,11 @@ function nextPlayer(s, seat) {
 }
 function finish(s) {
   const counts2 = Array.from({ length: s.players }, (_, p) => territoriesOf(s, p).length);
-  const alive4 = counts2.flatMap((c, p) => c > 0 ? [p] : []);
+  const alive5 = counts2.flatMap((c, p) => c > 0 ? [p] : []);
   const goal = goalOf2(s);
   const leader = counts2.findIndex((c) => c >= goal);
-  if (alive4.length === 1 || leader >= 0) {
-    const winner = alive4.length === 1 ? alive4[0] ?? 0 : leader;
+  if (alive5.length === 1 || leader >= 0) {
+    const winner = alive5.length === 1 ? alive5[0] ?? 0 : leader;
     return { ...s, winner, outcome: counts2.map((_, p) => p === winner ? 1 : 0) };
   }
   return s;
@@ -15954,23 +16630,23 @@ function applyAction5(s, seat, action) {
 function currentSeats5(s) {
   return s.outcome === null ? [s.turn] : [];
 }
-function result9(s) {
+function result10(s) {
   return s.outcome === null ? null : { completed: true, outcome: s.outcome };
 }
 function view5(s) {
   return { ...s, rng: [0, 0, 0, 0] };
 }
-var engine25 = {
+var engine26 = {
   initialState: initialState9,
   legalActions: legalActions5,
   applyAction: applyAction5,
   currentSeats: currentSeats5,
-  result: result9,
+  result: result10,
   view: view5
 };
 
 // packages/games/conquest/manifest.ts
-var manifest25 = defineManifest({
+var manifest26 = defineManifest({
   id: "conquest",
   version: 1,
   category: "strategy",
@@ -16149,7 +16825,7 @@ function applyAction6(state, seat, action) {
 function currentSeats6(state) {
   return over5(state) ? [] : [state.turn];
 }
-function result10(state) {
+function result11(state) {
   if (!over5(state)) return null;
   const fewest = Math.min(...state.hands.map((h) => h.length));
   const winners = state.winner !== null ? [state.winner] : state.hands.flatMap((h, i) => h.length === fewest ? [i] : []);
@@ -16169,17 +16845,17 @@ function view6(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine26 = {
+var engine27 = {
   initialState: initialState10,
   legalActions: legalActions6,
   applyAction: applyAction6,
   currentSeats: currentSeats6,
-  result: result10,
+  result: result11,
   view: view6
 };
 
 // packages/games/crazy-colors/manifest.ts
-var manifest26 = defineManifest({
+var manifest27 = defineManifest({
   id: "crazy-colors",
   version: 1,
   category: "cards",
@@ -20829,19 +21505,19 @@ function apply5(s, action) {
   return s;
 }
 var whiteCount = (s) => s.letters.filter((ch) => ch !== BLACK2).length;
-function result11(s) {
+function result12(s) {
   return s.over ? { completed: s.solved } : null;
 }
-var engine27 = {
+var engine28 = {
   initialState: initialState11,
   apply: apply5,
   // Squares filled, for the others in a race (not whether they're right).
   progress: (s) => s.over && s.solved ? 1 : Math.min(0.99, s.letters.filter((ch) => ch !== "" && ch !== BLACK2).length / whiteCount(s)),
-  result: result11
+  result: result12
 };
 
 // packages/games/crossword/manifest.ts
-var manifest27 = defineManifest({
+var manifest28 = defineManifest({
   id: "crossword",
   version: 1,
   category: "word",
@@ -20974,7 +21650,7 @@ function nextVisit(state, left) {
     visitStart: left[turn] ?? 0
   };
 }
-var engine28 = {
+var engine29 = {
   initialState(config, seats, seed) {
     const { variant } = configFrom12(config);
     const start = START2[variant];
@@ -21057,7 +21733,7 @@ function standings3(state) {
 }
 
 // packages/games/darts/manifest.ts
-var manifest28 = defineManifest({
+var manifest29 = defineManifest({
   id: "darts",
   version: 1,
   category: "sports",
@@ -21101,8 +21777,8 @@ var manifest28 = defineManifest({
 
 // packages/games/dogfight/engine/index.ts
 var SIZE4 = 100;
-var TICKS_PER_SECOND9 = 30;
-var DT8 = 1 / TICKS_PER_SECOND9;
+var TICKS_PER_SECOND10 = 30;
+var DT8 = 1 / TICKS_PER_SECOND10;
 var PLANE_R = 2.4;
 var SPEED3 = 24;
 var TURN_COS = 0.9945218953682733;
@@ -21116,7 +21792,7 @@ var RELOAD2 = 18;
 var HEALTH = 4;
 var DOWN_TICKS = 60;
 var SAFE_TICKS2 = 45;
-var MATCH_TICKS3 = 120 * TICKS_PER_SECOND9;
+var MATCH_TICKS3 = 120 * TICKS_PER_SECOND10;
 var MAX_TICKS7 = MATCH_TICKS3 + 10;
 var configFrom13 = (raw) => ({
   mode: raw?.mode === "teams" ? "teams" : "free"
@@ -21192,8 +21868,8 @@ function comeBack(world, seat) {
   const [x, y, fx, fy] = SPOTS2[at2] ?? [50, 50, 1, 0];
   Object.assign(plane, { x, y, fx, fy, hp: HEALTH, safe: SAFE_TICKS2, burst: 0, gap: 0, reload: 0 });
 }
-var engine29 = {
-  ticksPerSecond: TICKS_PER_SECOND9,
+var engine30 = {
+  ticksPerSecond: TICKS_PER_SECOND10,
   ticksPerSnapshot: 1,
   maxTicks: MAX_TICKS7,
   teamOf: (seat, _seats, config) => sideOf2(seat, configFrom13(config).mode),
@@ -21315,7 +21991,7 @@ var engine29 = {
         p.kills
       ]),
       b: world.bullets.map((b) => [round27(b.x), round27(b.y)]),
-      t: Math.max(0, Math.ceil((MATCH_TICKS3 - world.tick) / TICKS_PER_SECOND9)),
+      t: Math.max(0, Math.ceil((MATCH_TICKS3 - world.tick) / TICKS_PER_SECOND10)),
       m: world.mode === "teams" ? 1 : 0,
       h: world.hit === "fire" ? 1 : world.hit === "hit" ? 2 : world.hit === "down" ? 3 : 0
     };
@@ -21370,9 +22046,9 @@ var pilot = (thinkEvery, error, cone, wary) => ({
     const dx = across2(me.x, rival.x);
     const dy = across2(me.y, rival.y);
     const d = Math.sqrt(dx * dx + dy * dy) || 1;
-    const lead = d / BULLET_SPEED;
-    const px = dx + rival.fx * SPEED3 * lead;
-    const py = dy + rival.fy * SPEED3 * lead;
+    const lead2 = d / BULLET_SPEED;
+    const px = dx + rival.fx * SPEED3 * lead2;
+    const py = dy + rival.fy * SPEED3 * lead2;
     const pl = Math.sqrt(px * px + py * py) || 1;
     const offNose = (me.fx * px + me.fy * py) / pl < 0;
     if (offNose && d < 35 && (world.tick + Math.floor((world.grudge[seat]?.[seat] ?? 0) * 150)) % 150 < 40) {
@@ -21389,14 +22065,14 @@ var pilot = (thinkEvery, error, cone, wary) => ({
     return { hx: hx / hl, hy: hy / hl, fire };
   }
 });
-var bots7 = {
+var bots8 = {
   easy: pilot(10, 0.6, 0.8, 0.1),
   medium: pilot(6, 0.35, 0.9, 0.5),
   hard: pilot(3, 0.03, 0.97, 0.9)
 };
 
 // packages/games/dogfight/manifest.ts
-var manifest29 = defineManifest({
+var manifest30 = defineManifest({
   id: "dogfight",
   version: 1,
   category: "arcade",
@@ -21483,21 +22159,21 @@ function apply6(s, action) {
   return { ...s, answers: [...s.answers, { guess, points: pointsFor3(guess, actual) }] };
 }
 var score3 = (s) => s.answers.reduce((n, a) => n + a.points, 0);
-function result12(s) {
+function result13(s) {
   return isOver2(s) ? { completed: false, score: score3(s) } : null;
 }
-var engine30 = {
+var engine31 = {
   initialState: initialState12,
   apply: apply6,
   progress: (s) => s.answers.length / ROUNDS2,
-  result: result12,
+  result: result13,
   score: score3,
   // Each answer follows its round's showing.
   actionMs: (s, action) => read5(s, action) === null ? 0 : SHOW_MS
 };
 
 // packages/games/dot-count/manifest.ts
-var manifest30 = defineManifest({
+var manifest31 = defineManifest({
   id: "dot-count",
   version: 1,
   category: "speed",
@@ -21559,7 +22235,7 @@ function boxesOf(s, line2) {
 var sidesDrawn = (s, box) => sidesOf(s, box).reduce((n, line2) => s.lines[line2] === -1 ? n : n + 1, 0);
 var isOver3 = (s) => s.moves === s.lines.length;
 var score4 = (s, seat) => s.boxes.reduce((n, owner) => owner === seat ? n + 1 : n, 0);
-var engine31 = {
+var engine32 = {
   initialState(_config, seats) {
     const [cols, rows] = sizeFor(seats);
     const size = { cols, rows };
@@ -21610,7 +22286,7 @@ var engine31 = {
 };
 
 // packages/games/dots-and-boxes/manifest.ts
-var manifest31 = defineManifest({
+var manifest32 = defineManifest({
   id: "dots-and-boxes",
   version: 1,
   category: "board",
@@ -21643,8 +22319,8 @@ var manifest31 = defineManifest({
 // packages/games/downhill-ski/engine/index.ts
 var WIDTH5 = 60;
 var FENCE = 2;
-var TICKS_PER_SECOND10 = 30;
-var TICK_MS3 = 1e3 / TICKS_PER_SECOND10;
+var TICKS_PER_SECOND11 = 30;
+var TICK_MS3 = 1e3 / TICKS_PER_SECOND11;
 var TURN2 = 0.075;
 var MAX_HEADING = 1.3;
 var GRAVITY2 = 0.014;
@@ -21664,7 +22340,7 @@ function gateAt(seed, index) {
   return { x: WIDTH5 / 2 + side * (5 + r * 14), y: FIRST_GATE + index * GATE_GAP };
 }
 var runTime = (state) => Math.round(state.ticks * TICK_MS3);
-var engine32 = {
+var engine33 = {
   initialState: (_config, seed) => ({
     seed,
     ticks: 0,
@@ -21741,7 +22417,7 @@ var engine32 = {
 };
 
 // packages/games/downhill-ski/manifest.ts
-var manifest32 = defineManifest({
+var manifest33 = defineManifest({
   id: "downhill-ski",
   version: 1,
   category: "sports",
@@ -22428,7 +23104,7 @@ function applyAction7(s, seat, action) {
 function currentSeats7(s) {
   return over6(s) ? [] : [drawerOf(s)];
 }
-function result13(s) {
+function result14(s) {
   if (!over6(s)) return null;
   const best = Math.max(...s.scores);
   const top2 = s.scores.filter((v) => v === best).length;
@@ -22458,19 +23134,19 @@ function view7(s, seat) {
 function viewAction3(action, seat, viewer) {
   return "end" in action || viewer === seat ? action : null;
 }
-var engine33 = {
+var engine34 = {
   initialState: initialState13,
   legalActions: legalActions7,
   acceptsSide,
   applyAction: applyAction7,
   currentSeats: currentSeats7,
-  result: result13,
+  result: result14,
   view: view7,
   viewAction: viewAction3
 };
 
 // packages/games/draw-guess/manifest.ts
-var manifest33 = defineManifest({
+var manifest34 = defineManifest({
   id: "draw-guess",
   version: 1,
   category: "party",
@@ -22657,13 +23333,13 @@ function endBout(state, took) {
     firstBout: false,
     lastBout: { defender: state.defender, took }
   };
-  const lead = took ? nextIn(next4, state.defender) : active(next4, state.defender) ? state.defender : nextIn(next4, state.defender);
-  const defender = nextIn(next4, lead);
+  const lead2 = took ? nextIn(next4, state.defender) : active(next4, state.defender) ? state.defender : nextIn(next4, state.defender);
+  const defender = nextIn(next4, lead2);
   return {
     ...next4,
-    attacker: lead,
+    attacker: lead2,
     defender,
-    turn: lead,
+    turn: lead2,
     phase: "attack",
     limit: Math.min(6, next4.hands[defender]?.length ?? 0)
   };
@@ -22730,7 +23406,7 @@ function applyAction8(state, seat, action) {
   if (passes >= count3) return { ...endBout({ ...state, moves }, state.phase === "pile"), moves };
   return { ...state, passes, turn: nextThrower(state, seat), moves };
 }
-function result14(state) {
+function result15(state) {
   if (!over7(state)) return null;
   const left = Array.from({ length: state.players }, (_, s) => s).filter(
     (s) => (state.hands[s]?.length ?? 0) > 0
@@ -22752,17 +23428,17 @@ function view8(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine34 = {
+var engine35 = {
   initialState: initialState14,
   legalActions: legalActions8,
   applyAction: applyAction8,
   currentSeats: currentSeats8,
-  result: result14,
+  result: result15,
   view: view8
 };
 
 // packages/games/durak/manifest.ts
-var manifest34 = defineManifest({
+var manifest35 = defineManifest({
   id: "durak",
   version: 1,
   category: "cards",
@@ -22805,8 +23481,8 @@ var manifest34 = defineManifest({
 var COLS3 = 10;
 var ROWS3 = 22;
 var HIDDEN5 = 2;
-var TICKS_PER_SECOND11 = 30;
-var TICK_MS4 = 1e3 / TICKS_PER_SECOND11;
+var TICKS_PER_SECOND12 = 30;
+var TICK_MS4 = 1e3 / TICKS_PER_SECOND12;
 var LOCK_TICKS = 15;
 var LOCK_RESETS = 15;
 var DAS = 5;
@@ -22944,7 +23620,7 @@ function landing3(board, piece) {
   }
 }
 var gravityTicks = (level) => GRAVITY3[Math.min(level, GRAVITY3.length) - 1] ?? 1;
-function spawn2(state, kind) {
+function spawn3(state, kind) {
   const next4 = kind ?? pieceAt(state.seed, state.drawn);
   const piece = spawnAt(next4);
   const drawn = kind === void 0 ? state.drawn + 1 : state.drawn;
@@ -23003,9 +23679,9 @@ function lock(state) {
     sent: state.sent + attack,
     cleared: cleared3
   };
-  return topped ? { ...after, over: true } : spawn2(after);
+  return topped ? { ...after, over: true } : spawn3(after);
 }
-function move(state, piece) {
+function move2(state, piece) {
   if (!state.piece || !fits2(state.board, piece)) return state;
   const grounded = !fits2(state.board, { ...piece, y: piece.y + 1 });
   const reset = state.resting > 0 && state.resets < LOCK_RESETS;
@@ -23016,9 +23692,9 @@ function move(state, piece) {
     resets: reset ? state.resets + 1 : state.resets
   };
 }
-var sideways = (state, dir2) => state.piece ? move(state, { ...state.piece, x: state.piece.x + dir2 }) : state;
-var engine35 = {
-  initialState: (config, seed) => spawn2({
+var sideways = (state, dir2) => state.piece ? move2(state, { ...state.piece, x: state.piece.x + dir2 }) : state;
+var engine36 = {
+  initialState: (config, seed) => spawn3({
     seed,
     garbage: config?.garbage === true,
     ticks: 0,
@@ -23062,7 +23738,7 @@ var engine35 = {
         const rot = (piece.rot + dir2 + 4) % 4;
         for (const [dx, dy] of KICKS) {
           const turned = { ...piece, rot, x: piece.x + dx, y: piece.y + dy };
-          if (fits2(state.board, turned)) return move(state, turned);
+          if (fits2(state.board, turned)) return move2(state, turned);
         }
         return state;
       }
@@ -23073,7 +23749,7 @@ var engine35 = {
       }
       case "hold": {
         if (!piece || state.held) return state;
-        const swapped = state.hold === null ? spawn2(state) : spawn2(state, state.hold);
+        const swapped = state.hold === null ? spawn3(state) : spawn3(state, state.hold);
         return { ...swapped, hold: piece.kind, held: true };
       }
       case "garbage": {
@@ -23125,7 +23801,7 @@ var engine35 = {
 };
 
 // packages/games/falling-blocks/manifest.ts
-var manifest35 = defineManifest({
+var manifest36 = defineManifest({
   id: "falling-blocks",
   version: 1,
   category: "arcade",
@@ -23181,17 +23857,17 @@ function slide2(tiles, size, cell) {
   const [gr, gc] = [Math.floor(gap / size), gap % size];
   const [r, c] = [Math.floor(cell / size), cell % size];
   if (r !== gr && c !== gc) return null;
-  const step4 = r === gr ? c < gc ? -1 : 1 : c === gc ? r < gr ? -size : size : 0;
+  const step5 = r === gr ? c < gc ? -1 : 1 : c === gc ? r < gr ? -size : size : 0;
   const out = tiles.slice();
   let at2 = gap;
   while (at2 !== cell) {
-    out[at2] = out[at2 + step4] ?? 0;
-    at2 += step4;
+    out[at2] = out[at2 + step5] ?? 0;
+    at2 += step5;
   }
   out[cell] = 0;
   return out;
 }
-var engine36 = {
+var engine37 = {
   initialState(config, seed) {
     const { size } = configFrom15(config);
     const n = size * size;
@@ -23223,7 +23899,7 @@ var engine36 = {
 };
 
 // packages/games/fifteen/manifest.ts
-var manifest36 = defineManifest({
+var manifest37 = defineManifest({
   id: "fifteen",
   version: 1,
   category: "logic",
@@ -23359,14 +24035,14 @@ var rulesFor = (raw) => ({
   line: 5,
   exact: configFrom16(raw).exactFive
 });
-var engine37 = lineEngine(rulesFor);
+var engine38 = lineEngine(rulesFor);
 
 // packages/games/five-colors/engine/index.ts
 var rulesFor2 = (_config, seats) => seats === 2 ? { size: 15, line: 5, exact: false } : { size: seats === 3 ? 15 : 17, line: 4, exact: false };
-var engine38 = lineEngine(rulesFor2);
+var engine39 = lineEngine(rulesFor2);
 
 // packages/games/five-colors/manifest.ts
-var manifest37 = defineManifest({
+var manifest38 = defineManifest({
   id: "five-colors",
   version: 1,
   category: "strategy",
@@ -23401,15 +24077,15 @@ var COLS4 = 11;
 var ROWS4 = 11;
 var TILE = 5;
 var SIZE5 = COLS4 * TILE;
-var TICKS_PER_SECOND12 = 30;
-var DT9 = 1 / TICKS_PER_SECOND12;
+var TICKS_PER_SECOND13 = 30;
+var DT9 = 1 / TICKS_PER_SECOND13;
 var PLAYER_R2 = 1.6;
 var RUN2 = 16;
 var WEAR = 20;
 var CRACK = 40;
 var JUMP_TICKS = 15;
 var JUMP_WAIT = 60;
-var MATCH_TICKS4 = 150 * TICKS_PER_SECOND12;
+var MATCH_TICKS4 = 150 * TICKS_PER_SECOND13;
 var MAX_TICKS8 = MATCH_TICKS4 + 10;
 var round28 = (v) => Math.round(v * 100) / 100;
 var clamp5 = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
@@ -23429,8 +24105,8 @@ function startOf3(seat, seats) {
   const [c, r] = spots[order[seat] ?? seat] ?? [5, 5];
   return { x: (c + 0.5) * TILE, y: (r + 0.5) * TILE };
 }
-var engine39 = {
-  ticksPerSecond: TICKS_PER_SECOND12,
+var engine40 = {
+  ticksPerSecond: TICKS_PER_SECOND13,
   ticksPerSnapshot: 1,
   maxTicks: MAX_TICKS8,
   createWorld(_config, seats, seed) {
@@ -23561,7 +24237,7 @@ var engine39 = {
         (t2) => t2 < 0 ? "x" : t2 === 0 ? "0" : String(Math.min(9, Math.ceil((CRACK - t2 + 1) / CRACK * 9)))
       ).join(""),
       p: world.players.map((p) => [round28(p.x), round28(p.y), p.air, p.out ? 1 : 0]),
-      t: Math.max(0, Math.ceil((MATCH_TICKS4 - world.tick) / TICKS_PER_SECOND12)),
+      t: Math.max(0, Math.ceil((MATCH_TICKS4 - world.tick) / TICKS_PER_SECOND13)),
       h: world.hit === "jump" ? 1 : world.hit === "crack" ? 2 : world.hit === "fall" ? 3 : 0
     };
   },
@@ -23605,7 +24281,7 @@ var player7 = (thinkEvery, reach3, care) => ({
       for (let at2 = 0.25; at2 < len + 0.5; at2 += 0.5) {
         const k = tileAt(me.x + dx2 / len * at2, me.y + dy2 / len * at2);
         const state = world.tiles[k] ?? -1;
-        const passing = at2 / RUN2 * TICKS_PER_SECOND12 + 8;
+        const passing = at2 / RUN2 * TICKS_PER_SECOND13 + 8;
         if (state < 0 || state > 0 && state < passing) over19 += 0.5;
       }
       return over19;
@@ -23692,11 +24368,11 @@ var player7 = (thinkEvery, reach3, care) => ({
     const dx = target2.x - me.x;
     const dy = target2.y - me.y;
     const d = Math.sqrt(dx * dx + dy * dy) || 1;
-    const soon = thinkEvery / TICKS_PER_SECOND12 * RUN2 + TILE * 0.5;
+    const soon = thinkEvery / TICKS_PER_SECOND13 * RUN2 + TILE * 0.5;
     let gapSoon = false;
     for (let at2 = 0.25; at2 < Math.min(d, soon); at2 += 0.5) {
       const state = world.tiles[tileAt(me.x + dx / d * at2, me.y + dy / d * at2)] ?? -1;
-      if (state < 0 || state > 0 && state < at2 / RUN2 * TICKS_PER_SECOND12 + 8) gapSoon = true;
+      if (state < 0 || state > 0 && state < at2 / RUN2 * TICKS_PER_SECOND13 + 8) gapSoon = true;
     }
     const underfoot = world.tiles[here] ?? -1;
     const gap = gapSoon || underfoot > 0 && underfoot < 6;
@@ -23704,14 +24380,14 @@ var player7 = (thinkEvery, reach3, care) => ({
     return { target: target2, dx: 0, dy: 0, jump };
   }
 });
-var bots8 = {
+var bots9 = {
   easy: player7(9, 1, 0.6),
   medium: player7(6, 2, 1),
   hard: player7(3, 3, 1.4)
 };
 
 // packages/games/floor-is-lava/manifest.ts
-var manifest38 = defineManifest({
+var manifest39 = defineManifest({
   id: "floor-is-lava",
   version: 1,
   category: "arcade",
@@ -23768,7 +24444,7 @@ function lineThrough(state, col2, row2, seat) {
   return null;
 }
 var isOver4 = (state) => state.winner !== null || state.moves === state.cols * state.rows;
-var engine40 = {
+var engine41 = {
   initialState(_config, seats) {
     const [cols, rows] = sizeFor2(seats);
     return {
@@ -23824,7 +24500,7 @@ var engine40 = {
 };
 
 // packages/games/four-in-a-row/manifest.ts
-var manifest39 = defineManifest({
+var manifest40 = defineManifest({
   id: "four-in-a-row",
   version: 1,
   category: "board",
@@ -24063,7 +24739,7 @@ function applyAction9(state, seat, action) {
 function currentSeats9(state) {
   return over8(state) ? [] : [state.turn];
 }
-function result15(state) {
+function result16(state) {
   if (!over8(state)) return null;
   return { completed: true, outcome: state.scores[0] >= state.scores[1] ? [1, 0] : [0, 1] };
 }
@@ -24078,17 +24754,17 @@ function view9(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine41 = {
+var engine42 = {
   initialState: initialState15,
   legalActions: legalActions9,
   applyAction: applyAction9,
   currentSeats: currentSeats9,
-  result: result15,
+  result: result16,
   view: view9
 };
 
 // packages/games/gin-rummy/manifest.ts
-var manifest40 = defineManifest({
+var manifest41 = defineManifest({
   id: "gin-rummy",
   version: 1,
   category: "cards",
@@ -24274,7 +24950,7 @@ var FastBoard = class _FastBoard {
     const order = new Int16Array(n);
     let passes = 0;
     let turn = colour;
-    for (let move4 = 0; move4 < maxMoves && passes < 2; move4++) {
+    for (let move5 = 0; move5 < maxMoves && passes < 2; move5++) {
       let count3 = 0;
       for (let p = 0; p < n; p++) if (this.cells[p] === EMPTY6) order[count3++] = p;
       let played = false;
@@ -24475,7 +25151,7 @@ function scoreOf(state, dead) {
   };
 }
 var groupAt = (state, point) => groups(state.board, state.size).find((g) => g.includes(point)) ?? [];
-var engine42 = {
+var engine43 = {
   initialState(config, _seats, seed) {
     const { size } = configFrom17(config);
     return {
@@ -24587,7 +25263,7 @@ var engine42 = {
   // Online, an away player passes (or, while scoring, accepts the count).
   skipTurn(state, seat) {
     if (state.phase === "over" || seat !== state.turn) return state;
-    return engine42.applyAction(state, seat, { type: state.phase === "scoring" ? "accept" : "pass" });
+    return engine43.applyAction(state, seat, { type: state.phase === "scoring" ? "accept" : "pass" });
   },
   result(state) {
     if (state.phase !== "over") return null;
@@ -24600,7 +25276,7 @@ var engine42 = {
 };
 
 // packages/games/go/manifest.ts
-var manifest41 = defineManifest({
+var manifest42 = defineManifest({
   id: "go",
   version: 1,
   category: "board",
@@ -24649,7 +25325,7 @@ var manifest41 = defineManifest({
 });
 
 // packages/games/gomoku/manifest.ts
-var manifest42 = defineManifest({
+var manifest43 = defineManifest({
   id: "gomoku",
   version: 1,
   category: "board",
@@ -25254,7 +25930,7 @@ function currentSeats10(s) {
   return s.phase === "set" && s.setter !== null ? [s.setter] : [s.turn];
 }
 var solved2 = (s) => s.history.filter((r) => r.by !== null).length;
-function result16(s) {
+function result17(s) {
   if (!over9(s)) return null;
   if (s.players === 1) return { completed: true, outcome: [solved2(s) * 2 > s.rounds ? 1 : 0] };
   const best = Math.max(...s.scores);
@@ -25278,19 +25954,19 @@ function view10(s, seat) {
 function viewAction4(action, seat, viewer) {
   return "set" in action && viewer !== seat ? null : action;
 }
-var engine43 = {
+var engine44 = {
   initialState: initialState16,
   legalActions: legalActions10,
   accepts: accepts3,
   applyAction: applyAction10,
   currentSeats: currentSeats10,
-  result: result16,
+  result: result17,
   view: view10,
   viewAction: viewAction4
 };
 
 // packages/games/hangman/manifest.ts
-var manifest43 = defineManifest({
+var manifest44 = defineManifest({
   id: "hangman",
   version: 1,
   category: "word",
@@ -25367,7 +26043,7 @@ function canMove2(state, from, to) {
   return under2 === void 0 || under2 > disc;
 }
 var solved3 = (state) => state.pegs[2].length === state.discs;
-var engine44 = {
+var engine45 = {
   initialState(config) {
     const { discs } = configFrom19(config);
     return { discs, pegs: [Array.from({ length: discs }, (_, i) => discs - i), [], []], moves: 0 };
@@ -25393,7 +26069,7 @@ var engine44 = {
 };
 
 // packages/games/hanoi/manifest.ts
-var manifest44 = defineManifest({
+var manifest45 = defineManifest({
   id: "hanoi",
   version: 1,
   category: "logic",
@@ -25599,7 +26275,7 @@ function currentSeats11(state) {
   if (state.phase === "pass") return state.passes.flatMap((p, i) => p === null ? [i] : []);
   return [state.turn];
 }
-function result17(state) {
+function result18(state) {
   if (!over10(state)) return null;
   const low4 = Math.min(...state.scores);
   const winners = state.scores.filter((s) => s === low4).length;
@@ -25620,18 +26296,18 @@ function view11(state, seat) {
 function viewAction5(action, seat, viewer) {
   return "pass" in action && seat !== viewer ? { pass: [HIDDEN, HIDDEN, HIDDEN] } : action;
 }
-var engine45 = {
+var engine46 = {
   initialState: initialState17,
   legalActions: legalActions11,
   applyAction: applyAction11,
   currentSeats: currentSeats11,
-  result: result17,
+  result: result18,
   view: view11,
   viewAction: viewAction5
 };
 
 // packages/games/hearts/manifest.ts
-var manifest45 = defineManifest({
+var manifest46 = defineManifest({
   id: "hearts",
   version: 1,
   category: "cards",
@@ -25734,7 +26410,7 @@ function winningChain(board, size, seat) {
   return null;
 }
 var mirror = (cell, size) => cell % size * size + Math.floor(cell / size);
-var engine46 = {
+var engine47 = {
   initialState(config) {
     return {
       size: SIZE6,
@@ -25788,7 +26464,7 @@ var engine46 = {
 };
 
 // packages/games/hex/manifest.ts
-var manifest46 = defineManifest({
+var manifest47 = defineManifest({
   id: "hex",
   version: 1,
   category: "board",
@@ -25946,8 +26622,8 @@ var TRACKS = {
 
 // packages/games/kart-race/engine/index.ts
 var SIZE7 = 100;
-var TICKS_PER_SECOND13 = 30;
-var DT10 = 1 / TICKS_PER_SECOND13;
+var TICKS_PER_SECOND14 = 30;
+var DT10 = 1 / TICKS_PER_SECOND14;
 var KART_R = 1.8;
 var TOP2 = 24;
 var GRASS = 11;
@@ -25957,16 +26633,16 @@ var SLOW = 30;
 var TURN_COS2 = 0.9961946980917455;
 var TURN_SIN2 = 0.08715574274765817;
 var LAPS = 3;
-var GO_TICKS = 3 * TICKS_PER_SECOND13;
-var AFTER_FIRST = 15 * TICKS_PER_SECOND13;
-var RACE_TICKS = 180 * TICKS_PER_SECOND13;
+var GO_TICKS = 3 * TICKS_PER_SECOND14;
+var AFTER_FIRST = 15 * TICKS_PER_SECOND14;
+var RACE_TICKS = 180 * TICKS_PER_SECOND14;
 var MAX_TICKS9 = GO_TICKS + RACE_TICKS + 10;
 var BOX_R = 1.4;
-var BOX_BACK = 3 * TICKS_PER_SECOND13;
+var BOX_BACK = 3 * TICKS_PER_SECOND14;
 var BOOST_TICKS = 45;
 var SPIN_TICKS = 30;
 var OIL_R = 2;
-var OIL_LIFE = 20 * TICKS_PER_SECOND13;
+var OIL_LIFE = 20 * TICKS_PER_SECOND14;
 var OIL_SAFE = 30;
 var SPARK_R = 0.8;
 var SPARK_SPEED = 50;
@@ -26049,8 +26725,8 @@ function spinOut(world, kart) {
   world.sound = "spin";
 }
 var racing = (world) => world.tick > GO_TICKS;
-var engine47 = {
-  ticksPerSecond: TICKS_PER_SECOND13,
+var engine48 = {
+  ticksPerSecond: TICKS_PER_SECOND14,
   ticksPerSnapshot: 1,
   maxTicks: MAX_TICKS9,
   createWorld(config, seats, seed) {
@@ -26091,7 +26767,7 @@ var engine47 = {
     const track = TRACKS[world.track];
     const count3 = track.points.length;
     if (!racing(world)) {
-      if ((GO_TICKS - world.tick) % TICKS_PER_SECOND13 === 0) world.sound = "beep";
+      if ((GO_TICKS - world.tick) % TICKS_PER_SECOND14 === 0) world.sound = "beep";
       world.karts.forEach((kart, seat) => {
         kart.pressed = inputs[seat]?.use ?? kart.pressed;
       });
@@ -26214,7 +26890,7 @@ var engine47 = {
     });
   },
   snapshot(world) {
-    const places = engine47.placings(world);
+    const places = engine48.placings(world);
     return {
       k: world.karts.map((k, i) => [
         round29(k.x),
@@ -26231,7 +26907,7 @@ var engine47 = {
       x: world.boxes.reduce((bits, b, i) => b === 0 ? bits | 1 << i : bits, 0),
       o: world.oils.map((o) => [round29(o.x), round29(o.y)]),
       s: world.sparks.map((s) => [round29(s.x), round29(s.y)]),
-      g: racing(world) ? 0 : Math.ceil((GO_TICKS - world.tick) / TICKS_PER_SECOND13),
+      g: racing(world) ? 0 : Math.ceil((GO_TICKS - world.tick) / TICKS_PER_SECOND14),
       t: Math.max(0, world.tick - GO_TICKS),
       h: ["beep", "item", "use", "spin", "lap", "home"].indexOf(world.sound ?? "") + 1
     };
@@ -26300,14 +26976,14 @@ var driver = (thinkEvery, ahead, error, apex) => ({
     return { hx: hx / hl, hy: hy / hl, use };
   }
 });
-var bots9 = {
+var bots10 = {
   easy: driver(8, 4, 0.7, 0),
   medium: driver(5, 6, 0.3, 0.5),
   hard: driver(2, 7, 0.05, 1)
 };
 
 // packages/games/kart-race/manifest.ts
-var manifest47 = defineManifest({
+var manifest48 = defineManifest({
   id: "kart-race",
   version: 1,
   category: "arcade",
@@ -26410,7 +27086,7 @@ function canMove3(s, from, to, count3) {
   }
   return false;
 }
-function move2(s, from, to, count3) {
+function move3(s, from, to, count3) {
   const cards = lift(s, from, count3) ?? [];
   const columns = s.columns.map((c) => ({ down: [...c.down], up: [...c.up] }));
   const foundations = s.foundations.map((f) => [...f]);
@@ -26445,14 +27121,14 @@ function finish2(s) {
       if (top2 === void 0) continue;
       const f = suitIndex(top2);
       if (fitsFoundation(cur, top2, f)) {
-        cur = move2(cur, { column: i }, { foundation: f }, 1);
+        cur = move3(cur, { column: i }, { foundation: f }, 1);
         changed = true;
       }
     }
   }
   return cur;
 }
-var engine48 = {
+var engine49 = {
   initialState(config, seed) {
     const c = configFrom22(config);
     return { ...deal4(dealSeed(c, seed)), draw: c.draw, moves: 0, history: [] };
@@ -26488,7 +27164,7 @@ var engine48 = {
     }
     const { from, to, count: count3 } = action.move;
     if (!canMove3(state, from, to, count3)) return state;
-    return save(move2(state, from, to, count3));
+    return save(move3(state, from, to, count3));
   },
   progress(state) {
     return state.foundations.reduce((n, f) => n + f.length, 0) / 52;
@@ -26503,7 +27179,7 @@ var engine48 = {
 };
 
 // packages/games/klondike/manifest.ts
-var manifest48 = defineManifest({
+var manifest49 = defineManifest({
   id: "klondike",
   version: 1,
   category: "cards",
@@ -26587,19 +27263,19 @@ function neighbours2(size, cell) {
 }
 function trace(letters2, size, word) {
   const chars = charsOf(word);
-  const step4 = (path) => {
+  const step5 = (path) => {
     if (path.length === chars.length) return path;
     const next4 = chars[path.length];
     const from = path.at(-1);
     const options = from === void 0 ? letters2.map((_, i) => i) : neighbours2(size, from);
     for (const cell of options) {
       if (letters2[cell] !== next4 || path.includes(cell)) continue;
-      const done3 = step4([...path, cell]);
+      const done3 = step5([...path, cell]);
       if (done3) return done3;
     }
     return null;
   };
-  return chars.length === 0 ? null : step4([]);
+  return chars.length === 0 ? null : step5([]);
 }
 function gridWords(lexicon, letters2, size) {
   const out = /* @__PURE__ */ new Set();
@@ -26654,14 +27330,14 @@ function apply7(s, action) {
   if ("stop" in r) return { ...s, last: DURATION_MS3, over: true };
   return { ...s, found: [...s.found, r.word], points: s.points + pointsFor4(r.word), last: r.ms };
 }
-function result18(s) {
+function result19(s) {
   return s.over ? { completed: false, score: s.points } : null;
 }
-var engine49 = {
+var engine50 = {
   initialState: initialState18,
   apply: apply7,
   progress: (s) => s.over ? 1 : s.last / DURATION_MS3,
-  result: result18,
+  result: result19,
   score: (s) => s.points,
   actionMs: (s, action) => {
     const r = read6(s, action);
@@ -26671,7 +27347,7 @@ var engine49 = {
 };
 
 // packages/games/letter-grid/manifest.ts
-var manifest49 = defineManifest({
+var manifest50 = defineManifest({
   id: "letter-grid",
   version: 1,
   category: "word",
@@ -26728,11 +27404,11 @@ function countFace(dice, face2, wild) {
 }
 var totalDice = (s) => s.dice.reduce((n, cup) => n + cup.length, 0);
 var higher = (b, over19) => over19 === null ? b.qty >= 1 : b.qty > over19.qty || b.qty === over19.qty && b.face > over19.face;
-var alive = (s, seat) => (s.dice[seat]?.length ?? 0) > 0;
+var alive2 = (s, seat) => (s.dice[seat]?.length ?? 0) > 0;
 function nextAlive(s, from) {
   for (let i = 1; i <= s.players; i++) {
     const seat = (from + i) % s.players;
-    if (alive(s, seat)) return seat;
+    if (alive2(s, seat)) return seat;
   }
   return from;
 }
@@ -26828,13 +27504,13 @@ function applyAction12(s, seat, action) {
   const left = dice.flatMap((cup, i) => cup.length > 0 ? [i] : []);
   if (left.length === 1) return { ...after, winner: left[0] ?? 0 };
   const starter = loser ?? seat;
-  const turn = alive(after, starter) ? starter : nextAlive(after, starter);
+  const turn = alive2(after, starter) ? starter : nextAlive(after, starter);
   return roll3({ ...after, turn, round: s.round + 1 });
 }
 function currentSeats12(s) {
   return s.winner === null ? [s.turn] : [];
 }
-function result19(s) {
+function result20(s) {
   if (s.winner === null) return null;
   return {
     completed: true,
@@ -26848,17 +27524,17 @@ function view12(s, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine50 = {
+var engine51 = {
   initialState: initialState19,
   legalActions: legalActions12,
   applyAction: applyAction12,
   currentSeats: currentSeats12,
-  result: result19,
+  result: result20,
   view: view12
 };
 
 // packages/games/liars-dice/manifest.ts
-var manifest50 = defineManifest({
+var manifest51 = defineManifest({
   id: "liars-dice",
   version: 1,
   category: "party",
@@ -26980,7 +27656,7 @@ function fewestPresses(lights, size) {
   return best;
 }
 var isDark2 = (lights) => lights.every((v) => v === 0);
-var engine51 = {
+var engine52 = {
   initialState(config, seed) {
     const { size } = configFrom24(config);
     const n = size * size;
@@ -27003,7 +27679,7 @@ var engine51 = {
 };
 
 // packages/games/lights-off/manifest.ts
-var manifest51 = defineManifest({
+var manifest52 = defineManifest({
   id: "lights-off",
   version: 1,
   category: "logic",
@@ -27092,7 +27768,7 @@ function applyAction13(s, seat, action) {
 function currentSeats13(s) {
   return over11(s) ? [] : s.picks.flatMap((p, seat) => p === null ? [seat] : []);
 }
-function result20(s) {
+function result21(s) {
   if (!over11(s)) return null;
   const best = Math.max(...s.scores);
   const top2 = s.scores.filter((v) => v === best).length;
@@ -27107,18 +27783,18 @@ function view13(s, seat) {
 function viewAction6(action, seat, viewer) {
   return viewer === seat ? action : null;
 }
-var engine52 = {
+var engine53 = {
   initialState: initialState20,
   legalActions: legalActions13,
   applyAction: applyAction13,
   currentSeats: currentSeats13,
-  result: result20,
+  result: result21,
   view: view13,
   viewAction: viewAction6
 };
 
 // packages/games/lowest-unique/manifest.ts
-var manifest52 = defineManifest({
+var manifest53 = defineManifest({
   id: "lowest-unique",
   version: 1,
   category: "party",
@@ -27252,7 +27928,7 @@ function applyAction14(s, seat, action) {
 function currentSeats14(s) {
   return s.winner === null ? [s.turn] : [];
 }
-function result21(s) {
+function result22(s) {
   if (s.winner === null) return null;
   return {
     completed: true,
@@ -27262,17 +27938,17 @@ function result21(s) {
 function view14(s) {
   return { ...s, rng: [0, 0, 0, 0] };
 }
-var engine53 = {
+var engine54 = {
   initialState: initialState21,
   legalActions: legalActions14,
   applyAction: applyAction14,
   currentSeats: currentSeats14,
-  result: result21,
+  result: result22,
   view: view14
 };
 
 // packages/games/ludo/manifest.ts
-var manifest53 = defineManifest({
+var manifest54 = defineManifest({
   id: "ludo",
   version: 1,
   category: "board",
@@ -27363,10 +28039,10 @@ function legalActions15(s, seat) {
   return [...others.map((vote) => ({ vote })), { vote: NOBODY }];
 }
 function finish3(s) {
-  const alive4 = living(s);
-  const mafia = alive4.filter((x) => s.roles[x] === "mafia").length;
+  const alive5 = living(s);
+  const mafia = alive5.filter((x) => s.roles[x] === "mafia").length;
   if (mafia === 0) return { ...s, winner: "town" };
-  if (mafia >= alive4.length - mafia) return { ...s, winner: "mafia" };
+  if (mafia >= alive5.length - mafia) return { ...s, winner: "mafia" };
   return s;
 }
 function plurality(picks) {
@@ -27399,10 +28075,10 @@ function dawn(s) {
     ...s.events,
     killed !== null && role !== void 0 && role !== HIDDEN7 ? { kind: "killed", day: s.day, seat: killed, role } : { kind: "saved", day: s.day }
   ];
-  const alive4 = s.alive.map((a, x) => a && x !== killed);
+  const alive5 = s.alive.map((a, x) => a && x !== killed);
   return finish3({
     ...s,
-    alive: alive4,
+    alive: alive5,
     checks,
     events,
     phase: "talk",
@@ -27423,10 +28099,10 @@ function dusk(s) {
     ...s.events,
     out !== null && role !== void 0 && role !== HIDDEN7 ? { kind: "executed", day: s.day, seat: out, role, votes } : { kind: "spared", day: s.day, votes }
   ];
-  const alive4 = s.alive.map((a, x) => a && x !== out);
+  const alive5 = s.alive.map((a, x) => a && x !== out);
   const next4 = finish3({
     ...s,
-    alive: alive4,
+    alive: alive5,
     events,
     votes: s.votes.map(() => null),
     phase: "night",
@@ -27461,7 +28137,7 @@ function currentSeats15(s) {
     (x) => s.phase === "night" ? s.night[x] === null : s.phase === "talk" ? !s.ready[x] : s.votes[x] === null
   );
 }
-function result22(s) {
+function result23(s) {
   if (s.winner === null) return null;
   if (s.winner === "draw") return { completed: true, outcome: s.roles.map(() => 0.5) };
   return {
@@ -27486,18 +28162,18 @@ function view15(s, seat) {
 function viewAction7(action, seat, viewer) {
   return viewer === seat || "ready" in action ? action : null;
 }
-var engine54 = {
+var engine55 = {
   initialState: initialState22,
   legalActions: legalActions15,
   applyAction: applyAction15,
   currentSeats: currentSeats15,
-  result: result22,
+  result: result23,
   view: view15,
   viewAction: viewAction7
 };
 
 // packages/games/mafia/manifest.ts
-var manifest54 = defineManifest({
+var manifest55 = defineManifest({
   id: "mafia",
   version: 1,
   category: "party",
@@ -27543,7 +28219,7 @@ function movesFor3(state, seat) {
 }
 var sideTotal = (holes, seat) => pitsOf(seat).reduce((n, p) => n + (holes[p] ?? 0), 0);
 var score5 = (state, seat) => state.holes[STORE[seat === 0 ? 0 : 1]] ?? 0;
-var engine55 = {
+var engine56 = {
   initialState(config) {
     const { seeds } = configFrom25(config);
     const holes = Array.from({ length: 14 }, (_, i) => i === 6 || i === 13 ? 0 : seeds);
@@ -27604,7 +28280,7 @@ var engine55 = {
 };
 
 // packages/games/mancala/manifest.ts
-var manifest55 = defineManifest({
+var manifest56 = defineManifest({
   id: "mancala",
   version: 1,
   category: "board",
@@ -27724,14 +28400,14 @@ function apply8(s, action) {
     answers: [...s.answers, { given: r.answer, right }]
   };
 }
-function result23(s) {
+function result24(s) {
   return s.over ? { completed: false, score: s.right } : null;
 }
-var engine56 = {
+var engine57 = {
   initialState: initialState23,
   apply: apply8,
   progress: (s) => s.over ? 1 : s.last / DURATION_MS4,
-  result: result23,
+  result: result24,
   score: (s) => s.right,
   actionMs: (s, action) => {
     const r = read7(s, action);
@@ -27741,7 +28417,7 @@ var engine56 = {
 };
 
 // packages/games/math-sprint/manifest.ts
-var manifest56 = defineManifest({
+var manifest57 = defineManifest({
   id: "math-sprint",
   version: 1,
   category: "speed",
@@ -27808,7 +28484,7 @@ function flip(table, card2) {
   return { table: { ...table, up: [first2, card2], flips }, outcome: "miss" };
 }
 var cleared2 = (table) => table.matched.every(Boolean);
-var engine57 = {
+var engine58 = {
   initialState(config, seed) {
     const { cards } = configFrom27(config);
     return { cards, ...deal5(cards, seed) };
@@ -27846,7 +28522,7 @@ function partyWinners(party) {
 }
 
 // packages/games/memory-match/manifest.ts
-var manifest57 = defineManifest({
+var manifest58 = defineManifest({
   id: "memory-match",
   version: 1,
   category: "logic",
@@ -27914,7 +28590,7 @@ function applyAction16(s, seat, action) {
 function currentSeats16(s) {
   return over12(s) ? [] : [s.turn];
 }
-function result24(s) {
+function result25(s) {
   const winners = partyWinners(s);
   if (!winners) return null;
   const share = winners.length === 1 ? 1 : 0.5;
@@ -27931,17 +28607,17 @@ function view16(s) {
     )
   };
 }
-var engine58 = {
+var engine59 = {
   initialState: initialState24,
   legalActions: legalActions16,
   applyAction: applyAction16,
   currentSeats: currentSeats16,
-  result: result24,
+  result: result25,
   view: view16
 };
 
 // packages/games/memory-pairs/manifest.ts
-var manifest58 = defineManifest({
+var manifest59 = defineManifest({
   id: "memory-pairs",
   version: 1,
   category: "logic",
@@ -28083,7 +28759,7 @@ function layMines(seed, level, first2) {
 }
 var safeLeft = (s) => s.open.reduce((n, v, i) => n + (v || s.mines[i] ? 0 : 1), 0);
 var done2 = (s) => s.exploded !== null || s.won;
-var engine59 = {
+var engine60 = {
   initialState(config, seed) {
     const { level } = configFrom28(config);
     const { cols, rows, mines: count3 } = LEVELS3[level];
@@ -28150,7 +28826,7 @@ var engine59 = {
 };
 
 // packages/games/minesweeper/manifest.ts
-var manifest59 = defineManifest({
+var manifest60 = defineManifest({
   id: "minesweeper",
   version: 1,
   category: "logic",
@@ -28485,7 +29161,7 @@ function roll4(index, from, putt, record = false) {
   };
   const frames = record ? [] : void 0;
   const [cx, cy] = hole.cup;
-  for (let step4 = 0; step4 < MAX_STEPS3; step4++) {
+  for (let step5 = 0; step5 < MAX_STEPS3; step5++) {
     stepPhysics(world, STEP4, forces);
     frames?.push([ball.x, ball.y]);
     const dx = ball.x - cx;
@@ -28540,7 +29216,7 @@ function nextHole(state) {
   if (hole >= state.holes) return { ...state, cards, over: true };
   return { ...state, cards, hole, turn: 0, balls: teed(state, hole) };
 }
-var engine60 = {
+var engine61 = {
   initialState(config, seats) {
     const { holes, play: play4 } = configFrom29(config);
     return {
@@ -28556,10 +29232,10 @@ var engine60 = {
       over: false
     };
   },
-  legalActions: (state, seat) => engine60.currentSeats(state).includes(seat) ? standIns(state, seat) : [],
-  accepts: (state, seat, action) => engine60.currentSeats(state).includes(seat) && validPutt(action),
+  legalActions: (state, seat) => engine61.currentSeats(state).includes(seat) ? standIns(state, seat) : [],
+  accepts: (state, seat, action) => engine61.currentSeats(state).includes(seat) && validPutt(action),
   applyAction(state, seat, action) {
-    if (!engine60.currentSeats(state).includes(seat) || !validPutt(action)) return state;
+    if (!engine61.currentSeats(state).includes(seat) || !validPutt(action)) return state;
     const ball = state.balls[seat];
     if (!ball) return state;
     const from = [ball.x, ball.y];
@@ -28592,7 +29268,7 @@ var engine60 = {
   },
   // An absent player's ball is picked up on this hole (SPEC §10.5).
   skipTurn(state, seat) {
-    if (!engine60.currentSeats(state).includes(seat)) return state;
+    if (!engine61.currentSeats(state).includes(seat)) return state;
     const balls = state.balls.map(
       (b, s) => s === seat ? { ...b, strokes: PICKED_UP, done: true } : b
     );
@@ -28619,7 +29295,7 @@ function standings4(state) {
 }
 
 // packages/games/mini-golf/manifest.ts
-var manifest60 = defineManifest({
+var manifest61 = defineManifest({
   id: "mini-golf",
   version: 1,
   category: "sports",
@@ -28674,8 +29350,8 @@ var HEIGHT5 = 100;
 var GOAL_W2 = 24;
 var BALL_R7 = 1.8;
 var PLAYER_R3 = 3.2;
-var TICKS_PER_SECOND14 = 30;
-var DT11 = 1 / TICKS_PER_SECOND14;
+var TICKS_PER_SECOND15 = 30;
+var DT11 = 1 / TICKS_PER_SECOND15;
 var RUN3 = 26;
 var KICK = 76;
 var BALL_MAX3 = 95;
@@ -28687,7 +29363,7 @@ var IN_AIR = 2;
 var GOAL_PAUSE2 = 45;
 var STUCK_NEAR = 6;
 var STUCK_TICKS = 150;
-var MAX_TICKS10 = 5 * 60 * TICKS_PER_SECOND14;
+var MAX_TICKS10 = 5 * 60 * TICKS_PER_SECOND15;
 var configFrom30 = (raw) => {
   const m = raw?.minutes;
   return { minutes: m === 2 || m === 5 ? m : 3 };
@@ -28753,8 +29429,8 @@ function kickOff(world) {
   world.air = 0;
   if (ball) ball.layers = ON_GROUND;
 }
-var engine61 = {
-  ticksPerSecond: TICKS_PER_SECOND14,
+var engine62 = {
+  ticksPerSecond: TICKS_PER_SECOND15,
   ticksPerSnapshot: 1,
   maxTicks: MAX_TICKS10,
   teamOf: (seat) => sideOf3(seat),
@@ -28773,7 +29449,7 @@ var engine61 = {
       })
     );
     const world = {
-      length: configFrom30(config).minutes * 60 * TICKS_PER_SECOND14,
+      length: configFrom30(config).minutes * 60 * TICKS_PER_SECOND15,
       tick: 0,
       rng: rng.state,
       physics: createWorld([ball, ...players], boards3(), {
@@ -28912,7 +29588,7 @@ var engine61 = {
       a: world.air,
       p: players.map((p) => [round210(p.x), round210(p.y)]),
       s: [world.score[0], world.score[1]],
-      t: Math.max(0, Math.ceil((world.length - world.tick) / TICKS_PER_SECOND14)),
+      t: Math.max(0, Math.ceil((world.length - world.tick) / TICKS_PER_SECOND15)),
       w: world.pause,
       h: world.hit === "kick" ? 1 : world.hit === "touch" ? 2 : world.hit === "board" ? 3 : world.hit === "goal" ? 4 : 0,
       o: world.scorer
@@ -29039,14 +29715,14 @@ var player8 = (thinkEvery, error, shoot, press2) => ({
     };
   }
 });
-var bots10 = {
+var bots11 = {
   easy: player8(9, 3.5, 30, 25),
   medium: player8(6, 2, 45, 45),
   hard: player8(3, 0.8, 65, 70)
 };
 
 // packages/games/mini-soccer/manifest.ts
-var manifest61 = defineManifest({
+var manifest62 = defineManifest({
   id: "mini-soccer",
   version: 1,
   category: "sports",
@@ -29203,14 +29879,14 @@ function apply9(s, action) {
     answers: [...s.answers, { given: r.answer, right }]
   };
 }
-function result25(s) {
+function result26(s) {
   return s.over ? { completed: false, score: s.right } : null;
 }
-var engine62 = {
+var engine63 = {
   initialState: initialState25,
   apply: apply9,
   progress: (s) => s.over ? 1 : s.last / DURATION_MS5,
-  result: result25,
+  result: result26,
   score: (s) => s.right,
   actionMs: (s, action) => {
     const r = read8(s, action);
@@ -29220,7 +29896,7 @@ var engine62 = {
 };
 
 // packages/games/morse-master/manifest.ts
-var manifest62 = defineManifest({
+var manifest63 = defineManifest({
   id: "morse-master",
   version: 1,
   category: "word",
@@ -29305,7 +29981,7 @@ function startingPiles(config, seed) {
   return Array.from({ length: rng.int(3, 5) }, () => rng.int(1, 7));
 }
 var total2 = (piles) => piles.reduce((n, p) => n + p, 0);
-var engine63 = {
+var engine64 = {
   initialState(config, seats, seed) {
     const c = configFrom32(config);
     return {
@@ -29352,7 +30028,7 @@ var engine63 = {
 };
 
 // packages/games/nim/manifest.ts
-var manifest63 = defineManifest({
+var manifest64 = defineManifest({
   id: "nim",
   version: 1,
   category: "strategy",
@@ -29496,7 +30172,7 @@ function movesFor4(state, seat) {
   return out;
 }
 var key = (state) => `${String(state.turn)}${state.inHand.join("")}:${state.board.map((v) => String(v + 1)).join("")}`;
-var engine64 = {
+var engine65 = {
   initialState(config) {
     const { flying } = configFrom33(config);
     const board = Array.from({ length: POINTS2 }, () => EMPTY8);
@@ -29520,30 +30196,30 @@ var engine64 = {
   },
   applyAction(state, seat, action) {
     if (state.over || seat !== state.turn) return state;
-    const move4 = movesFor4(state, seat).find(
+    const move5 = movesFor4(state, seat).find(
       (m) => m.from === action.from && m.to === action.to && m.remove === action.remove
     );
-    if (!move4) return state;
+    if (!move5) return state;
     const board = state.board.slice();
-    if (move4.from !== null) board[move4.from] = EMPTY8;
-    board[move4.to] = seat;
-    if (move4.remove !== null) board[move4.remove] = EMPTY8;
+    if (move5.from !== null) board[move5.from] = EMPTY8;
+    board[move5.to] = seat;
+    if (move5.remove !== null) board[move5.remove] = EMPTY8;
     const inHand = [state.inHand[0], state.inHand[1]];
-    if (move4.from === null) inHand[seat === 0 ? 0 : 1] -= 1;
+    if (move5.from === null) inHand[seat === 0 ? 0 : 1] -= 1;
     const other6 = 1 - seat;
     const placing = inHand[0] > 0 || inHand[1] > 0;
-    const quiet = move4.remove !== null || placing ? 0 : state.quiet + 1;
+    const quiet = move5.remove !== null || placing ? 0 : state.quiet + 1;
     const next4 = {
       ...state,
       board,
       inHand,
       turn: other6,
       moves: state.moves + 1,
-      last: move4,
+      last: move5,
       quiet
     };
     const k = key(next4);
-    const seen = move4.remove !== null || move4.from === null ? [k] : [...state.seen, k];
+    const seen = move5.remove !== null || move5.from === null ? [k] : [...state.seen, k];
     const done3 = { ...next4, seen };
     if (inHand[other6] === 0 && countOf(board, other6) < 3)
       return { ...done3, over: true, winner: seat };
@@ -29568,7 +30244,7 @@ var engine64 = {
 };
 
 // packages/games/nine-mens-morris/manifest.ts
-var manifest64 = defineManifest({
+var manifest65 = defineManifest({
   id: "nine-mens-morris",
   version: 1,
   category: "board",
@@ -29648,10 +30324,10 @@ function solveLine(clue, known2) {
       if (i < n && known2[i] !== 1 && fits5(i + 1, j)) ok = true;
       const len = clue[j] ?? 0;
       if (!ok && i + len <= n) {
-        let place2 = true;
-        for (let x = i; x < i + len; x++) if (known2[x] === 0) place2 = false;
-        if (place2 && i + len < n && known2[i + len] === 1) place2 = false;
-        if (place2) ok = i + len === n ? j + 1 === k : fits5(i + len + 1, j + 1);
+        let place3 = true;
+        for (let x = i; x < i + len; x++) if (known2[x] === 0) place3 = false;
+        if (place3 && i + len < n && known2[i + len] === 1) place3 = false;
+        if (place3) ok = i + len === n ? j + 1 === k : fits5(i + len + 1, j + 1);
       }
     }
     memo[key2] = ok ? 1 : 0;
@@ -29677,11 +30353,11 @@ function solveLine(clue, known2) {
     }
     const len = clue[j] ?? 0;
     if (i + len <= n) {
-      let place2 = true;
-      for (let x = i; x < i + len; x++) if (known2[x] === 0) place2 = false;
-      if (place2 && i + len < n && known2[i + len] === 1) place2 = false;
+      let place3 = true;
+      for (let x = i; x < i + len; x++) if (known2[x] === 0) place3 = false;
+      if (place3 && i + len < n && known2[i + len] === 1) place3 = false;
       const next4 = i + len === n ? [n, j + 1] : [i + len + 1, j + 1];
-      if (place2 && (i + len === n ? j + 1 === k : fits5(next4[0], next4[1]))) {
+      if (place3 && (i + len === n ? j + 1 === k : fits5(next4[0], next4[1]))) {
         for (let x = i; x < i + len; x++) can1[x] = 1;
         if (i + len < n) can0[i + len] = 1;
         stack.push(next4);
@@ -29751,7 +30427,7 @@ function makePuzzle(seed, size) {
   return best ?? { solution: [], rowClues: [], colClues: [] };
 }
 var solved4 = (s) => s.solution.every((v, i) => v === 1 === (s.marks[i] === 1));
-var engine65 = {
+var engine66 = {
   initialState(config, seed) {
     const { size } = configFrom34(config);
     return {
@@ -29787,7 +30463,7 @@ var engine65 = {
 };
 
 // packages/games/nonogram/manifest.ts
-var manifest65 = defineManifest({
+var manifest66 = defineManifest({
   id: "nonogram",
   version: 1,
   category: "logic",
@@ -29862,14 +30538,14 @@ function apply10(s, action) {
   return { ...s, mistakes: s.mistakes + 1, last: r.ms };
 }
 var score6 = (s) => s.last + s.mistakes * PENALTY_MS;
-function result26(s) {
+function result27(s) {
   return isDone(s) ? { completed: true, score: score6(s) } : null;
 }
-var engine66 = {
+var engine67 = {
   initialState: initialState26,
   apply: apply10,
   progress: (s) => (s.next - 1) / COUNT,
-  result: result26,
+  result: result27,
   actionMs: (s, action) => {
     const r = read9(s, action);
     return r ? r.ms - s.last : 0;
@@ -29877,7 +30553,7 @@ var engine66 = {
 };
 
 // packages/games/number-hunt/manifest.ts
-var manifest66 = defineManifest({
+var manifest67 = defineManifest({
   id: "number-hunt",
   version: 1,
   category: "speed",
@@ -29951,14 +30627,14 @@ function apply11(s, action) {
   }
   return { ...s, mistakes: s.mistakes + 1, last: r.tap.ms };
 }
-function result27(s) {
+function result28(s) {
   return s.over ? { completed: false, score: s.cleared } : null;
 }
-var engine67 = {
+var engine68 = {
   initialState: initialState27,
   apply: apply11,
   progress: (s) => s.over ? 1 : Math.min(1, s.last / DURATION_MS6),
-  result: result27,
+  result: result28,
   score: (s) => s.cleared,
   actionMs: (s, action) => {
     const r = read10(s, action);
@@ -29968,7 +30644,7 @@ var engine67 = {
 };
 
 // packages/games/odd-one-out/manifest.ts
-var manifest67 = defineManifest({
+var manifest68 = defineManifest({
   id: "odd-one-out",
   version: 1,
   category: "speed",
@@ -30000,14 +30676,14 @@ var HEIGHT6 = 100;
 var PADDLE_W2 = 13;
 var LINE = [HEIGHT6 - 5, 5];
 var BALL_R8 = 1.2;
-var TICKS_PER_SECOND15 = 30;
+var TICKS_PER_SECOND16 = 30;
 var PADDLE_SPEED2 = 1.5;
 var SERVE_SPEED = 1;
 var GAIN = 1.06;
 var MAX_SPEED3 = 3;
 var MAX_SLANT = 1.2;
 var SERVE_PAUSE = 30;
-var MAX_TICKS11 = 10 * 60 * TICKS_PER_SECOND15;
+var MAX_TICKS11 = 10 * 60 * TICKS_PER_SECOND16;
 var configFrom35 = (raw) => {
   const p = raw?.points;
   return { points: p === 7 || p === 11 ? p : 5 };
@@ -30022,8 +30698,8 @@ function serve2(world) {
   world.ball = { x: WIDTH7 / 2, y: HEIGHT6 / 2, vx: slant * SERVE_SPEED, vy: down * SERVE_SPEED };
   world.rally = 0;
 }
-var engine68 = {
-  ticksPerSecond: TICKS_PER_SECOND15,
+var engine69 = {
+  ticksPerSecond: TICKS_PER_SECOND16,
   ticksPerSnapshot: 1,
   maxTicks: MAX_TICKS11,
   createWorld(config, _seats, seed) {
@@ -30049,8 +30725,8 @@ var engine68 = {
       const input = inputs[seat];
       if (!input) continue;
       const x2 = world.paddles[seat];
-      const move4 = input.target !== null ? Math.max(-PADDLE_SPEED2, Math.min(PADDLE_SPEED2, input.target - x2)) : input.dir * PADDLE_SPEED2;
-      world.paddles[seat] = clampX(x2 + move4);
+      const move5 = input.target !== null ? Math.max(-PADDLE_SPEED2, Math.min(PADDLE_SPEED2, input.target - x2)) : input.dir * PADDLE_SPEED2;
+      world.paddles[seat] = clampX(x2 + move5);
     }
     if (world.serveIn > 0) {
       world.serveIn--;
@@ -30152,14 +30828,14 @@ var player9 = (thinkEvery, error, aim) => ({
     return { target: Math.max(0, Math.min(WIDTH7, land + miss - angle)), dir: 0 };
   }
 });
-var bots11 = {
+var bots12 = {
   easy: player9(10, 6, 2),
   medium: player9(6, 3.6, 6),
   hard: player9(4, 2.3, 9)
 };
 
 // packages/games/paddle-duel/manifest.ts
-var manifest68 = defineManifest({
+var manifest69 = defineManifest({
   id: "paddle-duel",
   version: 1,
   category: "arcade",
@@ -30255,15 +30931,15 @@ function applyAction17(s, seat, action) {
   const spot = next4.shot;
   const dive = next4.dive;
   const reach3 = columnOf(spot) === dive && !(isHigh(spot) && columnOf(spot) !== 1);
-  const result46 = rng.next() < overChance(spot) ? "over" : reach3 ? "saved" : "goal";
-  const kick = { shooter: shooterOf(s), spot, dive, result: result46 };
+  const result47 = rng.next() < overChance(spot) ? "over" : reach3 ? "saved" : "goal";
+  const kick = { shooter: shooterOf(s), spot, dive, result: result47 };
   return decide({ ...next4, shot: null, dive: null, kicks: [...s.kicks, kick], rng: rng.state });
 }
 function currentSeats17(s) {
   if (over13(s)) return [];
   return [shooterOf(s), keeperOf(s)].filter((seat) => seat === shooterOf(s) ? s.shot === null : s.dive === null).sort((x, y) => x - y);
 }
-function result28(s) {
+function result29(s) {
   if (s.draw) return { completed: true, outcome: [0.5, 0.5] };
   if (s.winner === null) return null;
   return { completed: true, outcome: [0, 1].map((seat) => seat === s.winner ? 1 : 0) };
@@ -30279,18 +30955,18 @@ function view17(s, seat) {
 function viewAction8(action, seat, viewer) {
   return viewer === seat ? action : null;
 }
-var engine69 = {
+var engine70 = {
   initialState: initialState28,
   legalActions: legalActions17,
   applyAction: applyAction17,
   currentSeats: currentSeats17,
-  result: result28,
+  result: result29,
   view: view17,
   viewAction: viewAction8
 };
 
 // packages/games/penalty-shootout/manifest.ts
-var manifest69 = defineManifest({
+var manifest70 = defineManifest({
   id: "penalty-shootout",
   version: 1,
   category: "sports",
@@ -30390,7 +31066,7 @@ function validPath(state, colour, cells2) {
   }
   return out;
 }
-var engine70 = {
+var engine71 = {
   initialState(config, seed) {
     const { size } = configFrom36(config);
     const ends = puzzleFor(size, seed);
@@ -30413,7 +31089,7 @@ var engine70 = {
 };
 
 // packages/games/pipe-link/manifest.ts
-var manifest70 = defineManifest({
+var manifest71 = defineManifest({
   id: "pipe-link",
   version: 1,
   category: "logic",
@@ -30495,16 +31171,16 @@ function apply12(s, action) {
   return { ...s, tries: s.tries + 1, times: [...s.times, verdict.reaction] };
 }
 var average = (s) => s.times.length === 0 ? null : Math.round(mean(s.times));
-function result29(s) {
+function result30(s) {
   if (!isOver5(s)) return null;
   if (s.times.length < ROUNDS3) return { completed: false };
   return { completed: false, score: average(s) ?? 0 };
 }
-var engine71 = {
+var engine72 = {
   initialState: initialState29,
   apply: apply12,
   progress: (s) => s.times.length / ROUNDS3,
-  result: result29,
+  result: result30,
   actionMs: (s, action) => {
     const wait = currentWait(s);
     if (wait === null) return 0;
@@ -30513,7 +31189,7 @@ var engine71 = {
 };
 
 // packages/games/reaction-flash/manifest.ts
-var manifest71 = defineManifest({
+var manifest72 = defineManifest({
   id: "reaction-flash",
   version: 1,
   category: "speed",
@@ -30582,7 +31258,7 @@ function movesFor5(board, seat) {
   return moves;
 }
 var countDiscs = (board, seat) => board.reduce((n, v) => v === seat ? n + 1 : n, 0);
-var engine72 = {
+var engine73 = {
   initialState() {
     const board = Array.from({ length: SIZE9 * SIZE9 }, () => -1);
     board[3 * SIZE9 + 3] = 1;
@@ -30625,7 +31301,7 @@ var engine72 = {
 };
 
 // packages/games/reversi/manifest.ts
-var manifest72 = defineManifest({
+var manifest73 = defineManifest({
   id: "reversi",
   version: 1,
   category: "board",
@@ -30663,8 +31339,8 @@ var ROWS5 = 13;
 var CELL = 6;
 var WIDTH8 = COLS5 * CELL;
 var HEIGHT7 = ROWS5 * CELL;
-var TICKS_PER_SECOND16 = 30;
-var DT12 = 1 / TICKS_PER_SECOND16;
+var TICKS_PER_SECOND17 = 30;
+var DT12 = 1 / TICKS_PER_SECOND17;
 var RIVER = [1, 2, 3, 4, 5];
 var ROAD = [7, 8, 9, 10, 11];
 var START4 = 12;
@@ -30674,7 +31350,7 @@ var HALF = CELL * 0.3;
 var HOP_TICKS = 5;
 var RESPAWN = 30;
 var LEVEL_PAUSE = 45;
-var MAX_TICKS12 = 25 * 60 * TICKS_PER_SECOND16;
+var MAX_TICKS12 = 25 * 60 * TICKS_PER_SECOND17;
 var configFrom37 = (raw) => {
   const l = raw?.levels;
   return { levels: l === 5 || l === 8 ? l : 3 };
@@ -30717,7 +31393,7 @@ function under(lane3, x, half2) {
     return false;
   });
 }
-function respawn(world, seat, delay) {
+function respawn2(world, seat, delay) {
   const p = world.players[seat];
   if (!p) return;
   p.x = startX(seat, world.players.length);
@@ -30729,7 +31405,7 @@ function startLevel2(world, rng) {
   world.lanes = makeLanes(world.level, rng);
   world.bays = BAYS.map(() => false);
   world.players.forEach((_, seat) => {
-    respawn(world, seat, LEVEL_PAUSE);
+    respawn2(world, seat, LEVEL_PAUSE);
   });
 }
 function danger(world, x, row2) {
@@ -30741,8 +31417,8 @@ function danger(world, x, row2) {
   }
   return under(lane3, x, HALF) !== void 0;
 }
-var engine73 = {
-  ticksPerSecond: TICKS_PER_SECOND16,
+var engine74 = {
+  ticksPerSecond: TICKS_PER_SECOND17,
   ticksPerSnapshot: 1,
   maxTicks: MAX_TICKS12,
   // Everyone plays together, on one side.
@@ -30812,19 +31488,19 @@ var engine73 = {
           world.bays[bay] = true;
           world.score += 50;
           world.hit = "bay";
-          respawn(world, seat, 0);
+          respawn2(world, seat, 0);
           return;
         }
         world.lives--;
         world.hit = "splash";
-        respawn(world, seat, RESPAWN);
+        respawn2(world, seat, RESPAWN);
         return;
       }
       const off = p.x < 0 || p.x > WIDTH8;
       if (off || danger(world, p.x, p.row)) {
         world.lives--;
         world.hit = p.row <= RIVER_END ? "splash" : "crash";
-        respawn(world, seat, RESPAWN);
+        respawn2(world, seat, RESPAWN);
       }
     });
     if (world.lives <= 0) {
@@ -30901,7 +31577,7 @@ var player10 = (thinkEvery, ahead) => ({
       return ticks;
     };
     const safeAt = (x, row2, ticks) => safeFor(x, row2, ticks) >= ticks;
-    const look = Math.round(ahead * TICKS_PER_SECOND16);
+    const look = Math.round(ahead * TICKS_PER_SECOND17);
     const stay = look * 2.5;
     const upX = p.row - 1 > RIVER_END ? (Math.floor(p.x / CELL) + 0.5) * CELL : p.x;
     if (safeAt(upX, p.row - 1, look)) return hop(0);
@@ -30935,14 +31611,14 @@ var player10 = (thinkEvery, ahead) => ({
     return { n: p.done, dir: 0 };
   }
 });
-var bots12 = {
+var bots13 = {
   easy: player10(8, 0.4),
   medium: player10(5, 0.7),
   hard: player10(3, 0.8)
 };
 
 // packages/games/river-cross/manifest.ts
-var manifest73 = defineManifest({
+var manifest74 = defineManifest({
   id: "river-cross",
   version: 1,
   category: "arcade",
@@ -31058,7 +31734,7 @@ function currentSeats18(s) {
     return [m.pending[0] === null ? m.a : null, m.pending[1] === null ? m.b : null];
   }).filter((seat) => seat !== null).sort((p, q) => p - q);
 }
-function result30(s) {
+function result31(s) {
   if (s.champion === null) return null;
   return {
     completed: true,
@@ -31082,18 +31758,18 @@ function view18(s, seat) {
 function viewAction9(action, seat, viewer) {
   return viewer === seat ? action : null;
 }
-var engine74 = {
+var engine75 = {
   initialState: initialState30,
   legalActions: legalActions18,
   applyAction: applyAction18,
   currentSeats: currentSeats18,
-  result: result30,
+  result: result31,
   view: view18,
   viewAction: viewAction9
 };
 
 // packages/games/rps-tournament/manifest.ts
-var manifest74 = defineManifest({
+var manifest75 = defineManifest({
   id: "rps-tournament",
   version: 1,
   category: "party",
@@ -31260,12 +31936,12 @@ function applyAction19(state, seat, action) {
   if (points2[me] >= 66)
     return finish4(next4, me, gamePoints(points2[other4(me)], state.tricks[other4(me)]));
   if (trick.length < 2) return { ...next4, trick, turn: other4(seat) };
-  const [lead, reply] = trick;
-  const winner = beats3(state, reply.card, lead.card) ? reply.seat : lead.seat;
+  const [lead2, reply] = trick;
+  const winner = beats3(state, reply.card, lead2.card) ? reply.seat : lead2.seat;
   const w = winner;
   const lastOut = hands[0].length === 0 && hands[1].length === 0;
   const taken2 = [...next4.points];
-  taken2[w] += value(lead.card) + value(reply.card) + next4.pending[w] + (lastOut && next4.closed === null ? 10 : 0);
+  taken2[w] += value(lead2.card) + value(reply.card) + next4.pending[w] + (lastOut && next4.closed === null ? 10 : 0);
   const stillPending = [...next4.pending];
   stillPending[w] = 0;
   const tricks = [...state.tricks];
@@ -31300,7 +31976,7 @@ function applyAction19(state, seat, action) {
 function currentSeats19(state) {
   return over14(state) ? [] : [state.turn];
 }
-function result31(state) {
+function result32(state) {
   if (!over14(state)) return null;
   return { completed: true, outcome: state.scores[0] > state.scores[1] ? [1, 0] : [0, 1] };
 }
@@ -31316,17 +31992,17 @@ function view19(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine75 = {
+var engine76 = {
   initialState: initialState31,
   legalActions: legalActions19,
   applyAction: applyAction19,
   currentSeats: currentSeats19,
-  result: result31,
+  result: result32,
   view: view19
 };
 
 // packages/games/santase/manifest.ts
-var manifest75 = defineManifest({
+var manifest76 = defineManifest({
   id: "santase",
   version: 1,
   category: "cards",
@@ -31429,7 +32105,7 @@ function legalActions20(s, seat) {
     const fleet = fleetOf(s, seat);
     const unplaced = FLEET.flatMap((_, i) => fleet[i] ? [] : [i]);
     if (unplaced.length === 0) return [{ ready: true }];
-    return unplaced.flatMap((i) => placements(fleet, i).map((place2) => ({ place: place2 })));
+    return unplaced.flatMap((i) => placements(fleet, i).map((place3) => ({ place: place3 })));
   }
   if (seat !== s.turn) return [];
   const shot = new Set((s.shots[seat] ?? []).map((x) => x.cell));
@@ -31442,7 +32118,7 @@ function sideActions(s, seat) {
     return [];
   const fleet = fleetOf(s, seat);
   return FLEET.flatMap(
-    (_, i) => fleet[i] ? placements(fleet, i).map((place2) => ({ place: place2 })) : []
+    (_, i) => fleet[i] ? placements(fleet, i).map((place3) => ({ place: place3 })) : []
   );
 }
 function applyAction20(s, seat, action) {
@@ -31497,7 +32173,7 @@ function currentSeats20(s) {
   if (s.phase === "place") return [0, 1].filter((seat) => !s.ready[seat]);
   return [s.turn];
 }
-function result32(s) {
+function result33(s) {
   if (s.winner === null) return null;
   return { completed: true, outcome: [0, 1].map((seat) => seat === s.winner ? 1 : 0) };
 }
@@ -31514,19 +32190,19 @@ function view20(s, seat) {
 function viewAction10(action, seat, viewer) {
   return "place" in action && viewer !== seat ? null : action;
 }
-var engine76 = {
+var engine77 = {
   initialState: initialState32,
   legalActions: legalActions20,
   sideActions,
   applyAction: applyAction20,
   currentSeats: currentSeats20,
-  result: result32,
+  result: result33,
   view: view20,
   viewAction: viewAction10
 };
 
 // packages/games/sea-battle/manifest.ts
-var manifest76 = defineManifest({
+var manifest77 = defineManifest({
   id: "sea-battle",
   version: 1,
   category: "board",
@@ -31591,21 +32267,21 @@ function apply13(s, action) {
   return s.pos + 1 === s.length ? { ...s, length: s.length + 1, pos: 0 } : { ...s, pos: s.pos + 1 };
 }
 var score7 = (s) => s.length - 1;
-function result33(s) {
+function result34(s) {
   return isOver6(s) ? { completed: false, score: score7(s) } : null;
 }
-var engine77 = {
+var engine78 = {
   initialState: initialState33,
   apply: apply13,
   progress: (s) => Math.min(1, score7(s) / 20),
-  result: result33,
+  result: result34,
   score: score7,
   // The round's first press comes after its sequence was shown.
   actionMs: (s, action) => read11(s, action) !== null && s.pos === 0 ? showMs(s.length) : 0
 };
 
 // packages/games/sequence-memory/manifest.ts
-var manifest77 = defineManifest({
+var manifest78 = defineManifest({
   id: "sequence-memory",
   version: 1,
   category: "speed",
@@ -31880,7 +32556,7 @@ function isShape(state, slot, cells2) {
   const rc = cells2.map((cell) => [Math.floor(cell / size), cell % size]);
   return SHAPE_KEYS[shape3]?.has(keyOf(rc)) ?? false;
 }
-var engine78 = {
+var engine79 = {
   initialState(_config, seats, seed) {
     const size = sizeFor3(seats);
     const rng = Rng.fromSeed(`${seed}:bag`);
@@ -31965,7 +32641,7 @@ var engine78 = {
 };
 
 // packages/games/shape-claim/manifest.ts
-var manifest78 = defineManifest({
+var manifest79 = defineManifest({
   id: "shape-claim",
   version: 1,
   category: "strategy",
@@ -31997,8 +32673,8 @@ var manifest78 = defineManifest({
 // packages/games/sky-jumper/engine/index.ts
 var WIDTH9 = 60;
 var JUMPER_R = 2.2;
-var TICKS_PER_SECOND17 = 30;
-var TICK_MS5 = 1e3 / TICKS_PER_SECOND17;
+var TICKS_PER_SECOND18 = 30;
+var TICK_MS5 = 1e3 / TICKS_PER_SECOND18;
 var GRAVITY4 = 0.11;
 var BOUNCE = 2.4;
 var SPRING = 4;
@@ -32021,17 +32697,17 @@ function platformAt(seed, row2, ticks) {
     rng = after;
     return value2;
   };
-  const [gap, pick, place2, phase, pace] = [next4(), next4(), next4(), next4(), next4()];
+  const [gap, pick, place3, phase, pace] = [next4(), next4(), next4(), next4(), next4()];
   if (row2 > 4 && row2 % 2 === 1 && gap < Math.min(0.5, row2 / 300)) return null;
   const width = Math.max(7, 12 - row2 / 80);
   const half2 = width / 2;
   const kind = row2 > 3 && pick < 0.07 ? "spring" : pick < 0.07 + Math.min(0.3, Math.max(0, (row2 - 30) / 300)) ? "moving" : pick > 1 - Math.min(0.22, Math.max(0, (row2 - 60) / 400)) ? "crumbly" : "plain";
   const y = row2 * ROW2;
   if (kind !== "moving") {
-    const x = half2 + place2 * (WIDTH9 - width);
+    const x = half2 + place3 * (WIDTH9 - width);
     return { row: row2, kind, y, width, x, from: x, to: x };
   }
-  const span = 14 + place2 * 18;
+  const span = 14 + place3 * 18;
   const from = half2 + phase * (WIDTH9 - width - span);
   const to = from + span;
   const period = Math.max(50, 110 - row2 / 6) + pace * 30;
@@ -32045,7 +32721,7 @@ function across3(a, b) {
   const d = a - b;
   return d > WIDTH9 / 2 ? d - WIDTH9 : d < -WIDTH9 / 2 ? d + WIDTH9 : d;
 }
-var engine79 = {
+var engine80 = {
   initialState: (_config, seed) => ({
     seed,
     ticks: 0,
@@ -32110,7 +32786,7 @@ var engine79 = {
 };
 
 // packages/games/sky-jumper/manifest.ts
-var manifest79 = defineManifest({
+var manifest80 = defineManifest({
   id: "sky-jumper",
   version: 1,
   category: "arcade",
@@ -32180,7 +32856,7 @@ function neighbor(cell, direction, walls2) {
   c = (c + COLS6) % COLS6;
   return r * COLS6 + c;
 }
-var engine80 = {
+var engine81 = {
   initialState(config, seed) {
     const middle = Math.floor(ROWS6 / 2) * COLS6 + Math.floor(COLS6 / 2) - 3;
     const snake = [middle, middle - 1, middle - 2];
@@ -32247,7 +32923,7 @@ var engine80 = {
 var stepMs2 = (state) => Math.round(STEP_MS[state.config.speed] * Math.max(0.6, 0.98 ** state.eaten));
 
 // packages/games/snake/manifest.ts
-var manifest80 = defineManifest({
+var manifest81 = defineManifest({
   id: "snake",
   version: 1,
   category: "arcade",
@@ -32312,8 +32988,8 @@ var LAND_Y = 76;
 var SHIP_Y = 84;
 var SHIP_W = 4.6;
 var SHIP_H = 2.4;
-var TICKS_PER_SECOND18 = 30;
-var DT13 = 1 / TICKS_PER_SECOND18;
+var TICKS_PER_SECOND19 = 30;
+var DT13 = 1 / TICKS_PER_SECOND19;
 var SHIP_SPEED2 = 40;
 var SHOT_SPEED2 = 100;
 var BOMB_SPEED = 30;
@@ -32323,7 +32999,7 @@ var BLOCK = 1.6;
 var LIVES2 = 3;
 var SAFE_TICKS3 = 60;
 var WAVE_PAUSE2 = 45;
-var MAX_TICKS13 = 25 * 60 * TICKS_PER_SECOND18;
+var MAX_TICKS13 = 25 * 60 * TICKS_PER_SECOND19;
 var configFrom38 = (raw) => {
   const w = raw?.waves;
   return { waves: w === 5 || w === 8 ? w : 3 };
@@ -32363,8 +33039,8 @@ function marchSpeed(world) {
   const left = world.alive.filter(Boolean).length;
   return 3.5 + world.wave * 0.5 + (COLS7 * ROWS7 - left) * 0.4;
 }
-var engine81 = {
-  ticksPerSecond: TICKS_PER_SECOND18,
+var engine82 = {
+  ticksPerSecond: TICKS_PER_SECOND19,
   ticksPerSnapshot: 1,
   maxTicks: MAX_TICKS13,
   // Everyone plays together, on one side.
@@ -32406,8 +33082,8 @@ var engine81 = {
       const input = inputs[seat];
       const { x0, x1 } = lane2(seat, n);
       const want = input?.target !== null && input?.target !== void 0 ? clamp8(input.target, x0, x1) - ship.x : (input?.dx ?? 0) * SHIP_SPEED2 * DT13;
-      const step4 = Math.max(-SHIP_SPEED2 * DT13, Math.min(SHIP_SPEED2 * DT13, want));
-      ship.x = clamp8(ship.x + step4, x0, x1);
+      const step5 = Math.max(-SHIP_SPEED2 * DT13, Math.min(SHIP_SPEED2 * DT13, want));
+      ship.x = clamp8(ship.x + step5, x0, x1);
       if (ship.safe > 0) ship.safe--;
       if (ship.reload > 0) ship.reload--;
       if (ship.reload === 0 && world.pause === 0 && !world.shots.some((s) => s.seat === seat)) {
@@ -32590,14 +33266,14 @@ var player11 = (thinkEvery, error, sight) => ({
     return { target: clamp8((best ? best.x : (x0 + x1) / 2) + off, x0, x1), dx: 0 };
   }
 });
-var bots13 = {
+var bots14 = {
   easy: player11(9, 3, 0.3),
   medium: player11(6, 2, 0.55),
   hard: player11(3, 0.6, 1)
 };
 
 // packages/games/space-defenders/manifest.ts
-var manifest81 = defineManifest({
+var manifest82 = defineManifest({
   id: "space-defenders",
   version: 1,
   category: "arcade",
@@ -32783,7 +33459,7 @@ function applyAction21(state, seat, action) {
 function currentSeats21(state) {
   return over15(state) ? [] : [state.turn];
 }
-function result34(state) {
+function result35(state) {
   if (!over15(state)) return null;
   const [a, b] = state.scores;
   const winner = a <= MERCY ? 1 : b <= MERCY ? 0 : a > b ? 0 : 1;
@@ -32796,17 +33472,17 @@ function view21(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine82 = {
+var engine83 = {
   initialState: initialState34,
   legalActions: legalActions21,
   applyAction: applyAction21,
   currentSeats: currentSeats21,
-  result: result34,
+  result: result35,
   view: view21
 };
 
 // packages/games/spades/manifest.ts
-var manifest82 = defineManifest({
+var manifest83 = defineManifest({
   id: "spades",
   version: 1,
   category: "cards",
@@ -33166,14 +33842,14 @@ function apply14(s, action) {
   return { ...s, done: done3, typos: s.typos + r.typos, last: r.ms, over: done3 === s.words.length };
 }
 var scoreOf3 = (s) => finished2(s) ? wpm(charsDone(s), s.last) : 0;
-function result35(s) {
+function result36(s) {
   return s.over ? { completed: false, score: scoreOf3(s) } : null;
 }
-var engine83 = {
+var engine84 = {
   initialState: initialState35,
   apply: apply14,
   progress: (s) => s.words.length === 0 ? 1 : s.done / s.words.length,
-  result: result35,
+  result: result36,
   score: scoreOf3,
   actionMs: (s, action) => {
     const r = read12(s, action);
@@ -33182,7 +33858,7 @@ var engine83 = {
 };
 
 // packages/games/speed-typing/manifest.ts
-var manifest83 = defineManifest({
+var manifest84 = defineManifest({
   id: "speed-typing",
   version: 1,
   category: "word",
@@ -33318,7 +33994,7 @@ function settle(s) {
 }
 var layout2 = (s) => ({ columns: s.columns, stock: s.stock, done: s.done });
 var canDeal = (s) => s.stock.length >= 10 && s.columns.every((c) => c.up.length > 0);
-var engine84 = {
+var engine85 = {
   initialState(config, seed) {
     const c = configFrom40(config);
     return { ...deal8(c, seed), suits: c.suits, moves: 0, history: [] };
@@ -33366,7 +34042,7 @@ var engine84 = {
 };
 
 // packages/games/spider/manifest.ts
-var manifest84 = defineManifest({
+var manifest85 = defineManifest({
   id: "spider",
   version: 1,
   category: "cards",
@@ -33497,7 +34173,7 @@ function currentSeats22(s) {
   if (over16(s)) return [];
   return s.pairs.flatMap((p) => [p.choices[0] === null ? p.a : null, p.choices[1] === null ? p.b : null]).filter((seat) => seat !== null).sort((x, y) => x - y);
 }
-function result36(s) {
+function result37(s) {
   if (!over16(s)) return null;
   const best = Math.max(...s.scores);
   const top2 = s.scores.filter((v) => v === best).length;
@@ -33523,18 +34199,18 @@ function view22(s, seat) {
 function viewAction11(action, seat, viewer) {
   return viewer === seat ? action : null;
 }
-var engine85 = {
+var engine86 = {
   initialState: initialState36,
   legalActions: legalActions22,
   applyAction: applyAction22,
   currentSeats: currentSeats22,
-  result: result36,
+  result: result37,
   view: view22,
   viewAction: viewAction11
 };
 
 // packages/games/split-or-steal/manifest.ts
-var manifest85 = defineManifest({
+var manifest86 = defineManifest({
   id: "split-or-steal",
   version: 1,
   category: "party",
@@ -33805,7 +34481,7 @@ function search(grid, order, onSolution) {
     cols[k] = (cols[k] ?? 0) | bit;
     boxes[b] = (boxes[b] ?? 0) | bit;
   }
-  const step4 = () => {
+  const step5 = () => {
     let best = -1;
     let bestMask = 0;
     let bestCount = 10;
@@ -33832,7 +34508,7 @@ function search(grid, order, onSolution) {
       rows[r] = (rows[r] ?? 0) | bit;
       cols[k] = (cols[k] ?? 0) | bit;
       boxes[b] = (boxes[b] ?? 0) | bit;
-      if (step4()) return true;
+      if (step5()) return true;
       cells2[best] = 0;
       rows[r] = (rows[r] ?? 0) & ~bit;
       cols[k] = (cols[k] ?? 0) & ~bit;
@@ -33840,7 +34516,7 @@ function search(grid, order, onSolution) {
     }
     return false;
   };
-  step4();
+  step5();
   return true;
 }
 var DIGITS = [1, 2, 3, 4, 5, 6, 7, 8, 9];
@@ -33911,7 +34587,7 @@ function fromPuzzle(puzzle) {
 var isSolved2 = (state) => state.values.every((v, c) => v === state.solution[c]);
 var inBoard = (cell) => Number.isInteger(cell) && cell >= 0 && cell < CELLS4;
 var isDigit2 = (digit) => Number.isInteger(digit) && digit >= 1 && digit <= 9;
-function place(state, cell, digit) {
+function place2(state, cell, digit) {
   const values = [...state.values];
   const notes = [...state.notes];
   values[cell] = digit;
@@ -33931,7 +34607,7 @@ function commit(state, next4, extra = {}) {
     ]
   };
 }
-var engine86 = {
+var engine87 = {
   initialState(config, seed) {
     return fromPuzzle(generate(seed, config.difficulty));
   },
@@ -33947,7 +34623,7 @@ var engine86 = {
       const chosen = action.cell !== void 0 && inBoard(action.cell) && state.values[action.cell] !== state.solution[action.cell] ? action.cell : nextSingle(correct)?.cell ?? correct.indexOf(0);
       const digit = state.solution[chosen];
       if (chosen < 0 || digit === void 0) return state;
-      return commit(state, place(state, chosen, digit), {
+      return commit(state, place2(state, chosen, digit), {
         hinted: [...state.hinted, chosen],
         hints: state.hints + 1
       });
@@ -33969,9 +34645,9 @@ var engine86 = {
       notes[action.cell] = (notes[action.cell] ?? 0) ^ 1 << action.digit;
       return commit(state, { values: state.values, notes });
     }
-    if (current === action.digit) return commit(state, place(state, action.cell, 0));
+    if (current === action.digit) return commit(state, place2(state, action.cell, 0));
     const wrong = action.digit !== state.solution[action.cell];
-    return commit(state, place(state, action.cell, action.digit), {
+    return commit(state, place2(state, action.cell, action.digit), {
       mistakes: state.mistakes + (wrong ? 1 : 0)
     });
   },
@@ -33988,7 +34664,7 @@ var engine86 = {
 };
 
 // packages/games/sudoku/manifest.ts
-var manifest86 = defineManifest({
+var manifest87 = defineManifest({
   id: "sudoku",
   version: 1,
   category: "logic",
@@ -34040,8 +34716,8 @@ var manifest86 = defineManifest({
 
 // packages/games/tank-battle/engine/index.ts
 var SIZE11 = 100;
-var TICKS_PER_SECOND19 = 30;
-var DT14 = 1 / TICKS_PER_SECOND19;
+var TICKS_PER_SECOND20 = 30;
+var DT14 = 1 / TICKS_PER_SECOND20;
 var TANK_R = 2.6;
 var SPEED4 = 18;
 var SHELL_R = 0.6;
@@ -34051,7 +34727,7 @@ var RELOAD4 = 20;
 var IN_FLIGHT = 3;
 var HEALTH2 = 3;
 var SAFE_TICKS4 = 20;
-var MATCH_TICKS5 = 180 * TICKS_PER_SECOND19;
+var MATCH_TICKS5 = 180 * TICKS_PER_SECOND20;
 var MAX_TICKS14 = MATCH_TICKS5 + 10;
 var configFrom41 = (raw) => ({
   mode: raw?.mode === "teams" ? "teams" : "free"
@@ -34138,8 +34814,8 @@ function moveShell(s, h) {
   }
   return true;
 }
-var engine87 = {
-  ticksPerSecond: TICKS_PER_SECOND19,
+var engine88 = {
+  ticksPerSecond: TICKS_PER_SECOND20,
   ticksPerSnapshot: 1,
   maxTicks: MAX_TICKS14,
   teamOf: (seat, _seats, config) => sideOf4(seat, configFrom41(config).mode),
@@ -34304,7 +34980,7 @@ var engine87 = {
         t2.out ? 1 : 0
       ]),
       s: world.shells.map((s) => [round214(s.x), round214(s.y)]),
-      t: Math.max(0, Math.ceil((MATCH_TICKS5 - world.tick) / TICKS_PER_SECOND19)),
+      t: Math.max(0, Math.ceil((MATCH_TICKS5 - world.tick) / TICKS_PER_SECOND20)),
       m: world.mode === "teams" ? 1 : 0,
       h: world.hit === "fire" ? 1 : world.hit === "bounce" ? 2 : world.hit === "hit" ? 3 : world.hit === "out" ? 4 : 0
     };
@@ -34436,8 +35112,8 @@ var player12 = (thinkEvery, error, sight) => ({
     let ax = 0;
     let ay = 0;
     if (clear && me.reload === 0) {
-      const lead = d / SHELL_SPEED;
-      const off = (rng.next() + rng.next() - 1) * error * (1 + lead);
+      const lead2 = d / SHELL_SPEED;
+      const off = (rng.next() + rng.next() - 1) * error * (1 + lead2);
       ax = dx / d + -dy / d * off;
       ay = dy / d + dx / d * off;
       fire = me.pressed + 1 & 255;
@@ -34445,14 +35121,14 @@ var player12 = (thinkEvery, error, sight) => ({
     return { mx, my, ax, ay, fire };
   }
 });
-var bots14 = {
+var bots15 = {
   easy: player12(9, 0.35, 0.3),
   medium: player12(6, 0.18, 0.6),
   hard: player12(3, 0.08, 0.9)
 };
 
 // packages/games/tank-battle/manifest.ts
-var manifest87 = defineManifest({
+var manifest88 = defineManifest({
   id: "tank-battle",
   version: 1,
   category: "arcade",
@@ -34519,16 +35195,16 @@ function apply15(s, action) {
     return { ...s, last: t2, ignored: s.ignored + 1 };
   return { ...s, taps: [...s.taps, t2], last: t2 };
 }
-function result37(s) {
+function result38(s) {
   if (!s.over) return null;
   if (machineLike(s)) return { completed: false };
   return { completed: false, score: s.taps.length };
 }
-var engine88 = {
+var engine89 = {
   initialState: initialState37,
   apply: apply15,
   progress: (s) => s.over ? 1 : Math.min(1, s.last / DURATION_MS7),
-  result: result37,
+  result: result38,
   actionMs: (s, action) => {
     const read_ = read13(s, action);
     if (!read_) return 0;
@@ -34537,7 +35213,7 @@ var engine88 = {
 };
 
 // packages/games/tap-frenzy/manifest.ts
-var manifest88 = defineManifest({
+var manifest89 = defineManifest({
   id: "tap-frenzy",
   version: 1,
   category: "speed",
@@ -34570,8 +35246,8 @@ var COURT = { left: 9, right: 41, top: 12, bottom: 88 };
 var NET_Y = 50;
 var NET_H = 2.8;
 var BALL_R9 = 0.9;
-var TICKS_PER_SECOND20 = 30;
-var DT15 = 1 / TICKS_PER_SECOND20;
+var TICKS_PER_SECOND21 = 30;
+var DT15 = 1 / TICKS_PER_SECOND21;
 var GRAVITY5 = 40;
 var RUN_SPEED = 15;
 var REACTION = 8;
@@ -34583,7 +35259,7 @@ var POINT_PAUSE2 = 45;
 var SERVE_WAIT = 90;
 var SERVE_Z = 7;
 var SERVE_SPEED2 = 56;
-var MAX_TICKS15 = 15 * 60 * TICKS_PER_SECOND20;
+var MAX_TICKS15 = 15 * 60 * TICKS_PER_SECOND21;
 var SWIPE_MIN = 3;
 var configFrom42 = (raw) => {
   const g = raw?.games;
@@ -34603,11 +35279,11 @@ function walk2(p, to, seat) {
   const dy = to.y - p.y;
   const d = Math.sqrt(dx * dx + dy * dy);
   if (d === 0) return 0;
-  const step4 = Math.min(d, RUN_SPEED * DT15);
+  const step5 = Math.min(d, RUN_SPEED * DT15);
   const { y0, y1 } = half(seat);
-  p.x = clamp10(p.x + dx / d * step4, 1, WIDTH11 - 1);
-  p.y = clamp10(p.y + dy / d * step4, y0, y1);
-  return step4;
+  p.x = clamp10(p.x + dx / d * step5, 1, WIDTH11 - 1);
+  p.y = clamp10(p.y + dy / d * step5, y0, y1);
+  return step5;
 }
 function setUpPoint(world) {
   const side = world.played % 2 === 0 ? 1 : -1;
@@ -34726,8 +35402,8 @@ function meetingPoint(world, seat) {
   }
   return last;
 }
-var engine89 = {
-  ticksPerSecond: TICKS_PER_SECOND20,
+var engine90 = {
+  ticksPerSecond: TICKS_PER_SECOND21,
   ticksPerSnapshot: 1,
   maxTicks: MAX_TICKS15,
   createWorld(config, _seats, seed) {
@@ -34892,14 +35568,14 @@ var player13 = (thinkEvery, margin, noise, daring) => ({
     return { n, aim: swipeFor(from, seat, to) };
   }
 });
-var bots15 = {
+var bots16 = {
   easy: player13(8, 6, 7, 0.3),
   medium: player13(6, 5, 3, 0.45),
   hard: player13(4, 3.5, 1.5, 0.75)
 };
 
 // packages/games/tennis/manifest.ts
-var manifest89 = defineManifest({
+var manifest90 = defineManifest({
   id: "tennis",
   version: 1,
   category: "sports",
@@ -34939,13 +35615,13 @@ var manifest89 = defineManifest({
 var SIZE12 = 100;
 var GRID2 = 10;
 var CELL3 = SIZE12 / GRID2;
-var TICKS_PER_SECOND21 = 30;
-var DT16 = 1 / TICKS_PER_SECOND21;
+var TICKS_PER_SECOND22 = 30;
+var DT16 = 1 / TICKS_PER_SECOND22;
 var LIVES3 = 20;
 var START_COINS = 60;
-var FIRST_BREAK = 15 * TICKS_PER_SECOND21;
-var BREAK = 6 * TICKS_PER_SECOND21;
-var MAX_TICKS16 = 20 * 60 * TICKS_PER_SECOND21;
+var FIRST_BREAK = 15 * TICKS_PER_SECOND22;
+var BREAK = 6 * TICKS_PER_SECOND22;
+var MAX_TICKS16 = 20 * 60 * TICKS_PER_SECOND22;
 var MAP_IDS = ["meadow", "canyon"];
 var PATHS = {
   meadow: [
@@ -35067,8 +35743,8 @@ function act(world, seat, input) {
     world.sound = "sell";
   }
 }
-var engine90 = {
-  ticksPerSecond: TICKS_PER_SECOND21,
+var engine91 = {
+  ticksPerSecond: TICKS_PER_SECOND22,
   ticksPerSnapshot: 1,
   maxTicks: MAX_TICKS16,
   teamOf: () => 0,
@@ -35211,7 +35887,7 @@ var engine90 = {
       v: world.wave,
       w: world.waves,
       c: [...world.coins],
-      n: world.resting && !world.done ? Math.max(0, Math.ceil(world.timer / TICKS_PER_SECOND21)) : 0,
+      n: world.resting && !world.done ? Math.max(0, Math.ceil(world.timer / TICKS_PER_SECOND22)) : 0,
       t: world.towers.map((t2) => [t2.cell, t2.kind, t2.level, t2.owner]),
       e: world.creeps.map((c) => {
         const p = pointAt(map, c.s);
@@ -35297,14 +35973,14 @@ var builder = (thinkEvery, choices, upgrades) => ({
     return { cell, act: kind, n: n + 1 & 255 };
   }
 });
-var bots16 = {
+var bots17 = {
   easy: builder(90, 1, 0),
   medium: builder(30, 8, 0.3),
   hard: builder(15, 100, 0.5)
 };
 
 // packages/games/tower-defense/manifest.ts
-var manifest90 = defineManifest({
+var manifest91 = defineManifest({
   id: "tower-defense",
   version: 1,
   category: "strategy",
@@ -39167,14 +39843,14 @@ function apply16(s, action) {
     over: index >= s.picks.length
   };
 }
-function result38(s) {
+function result39(s) {
   return s.over ? { completed: true, score: s.score } : null;
 }
-var engine91 = {
+var engine92 = {
   initialState: initialState38,
   apply: apply16,
   progress: (s) => s.picks.length === 0 ? 1 : s.index / s.picks.length,
-  result: result38,
+  result: result39,
   score: (s) => s.score,
   actionMs: (s, action) => {
     const r = read14(s, action);
@@ -39184,7 +39860,7 @@ var engine91 = {
 };
 
 // packages/games/trivia/manifest.ts
-var manifest91 = defineManifest({
+var manifest92 = defineManifest({
   id: "trivia",
   version: 1,
   category: "party",
@@ -39281,7 +39957,7 @@ function movesFor6(state) {
     (b) => smallBoard(state.cells, b).flatMap((v, c) => v === EMPTY10 ? [b * 9 + c] : [])
   );
 }
-var engine92 = {
+var engine93 = {
   initialState(config) {
     const { mode } = configFrom45(config);
     return {
@@ -39338,7 +40014,7 @@ var engine92 = {
 };
 
 // packages/games/ultimate-ttt/manifest.ts
-var manifest92 = defineManifest({
+var manifest93 = defineManifest({
   id: "ultimate-ttt",
   version: 1,
   category: "strategy",
@@ -39469,7 +40145,7 @@ function currentSeats23(state) {
   if (over17(state)) return [];
   return [0, 1].filter((s) => !state.flipped[s]);
 }
-function result39(state) {
+function result40(state) {
   if (!over17(state)) return null;
   if (state.outOfCards !== null) {
     return { completed: true, outcome: state.outOfCards === 0 ? [0, 1] : [1, 0] };
@@ -39499,17 +40175,17 @@ function view23(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine93 = {
+var engine94 = {
   initialState: initialState39,
   legalActions: legalActions23,
   applyAction: applyAction23,
   currentSeats: currentSeats23,
-  result: result39,
+  result: result40,
   view: view23
 };
 
 // packages/games/war/manifest.ts
-var manifest93 = defineManifest({
+var manifest94 = defineManifest({
   id: "war",
   version: 1,
   category: "cards",
@@ -39624,7 +40300,7 @@ function currentSeats24(s) {
   if (s.phase === "vote") return s.votes.flatMap((v, seat) => v === null ? [seat] : []);
   return [s.spy];
 }
-function result40(s) {
+function result41(s) {
   if (s.winner === null) return null;
   return {
     completed: true,
@@ -39647,19 +40323,19 @@ function view24(s, seat) {
 function viewAction12(action, seat, viewer) {
   return "vote" in action && viewer !== seat ? null : action;
 }
-var engine94 = {
+var engine95 = {
   initialState: initialState40,
   legalActions: legalActions24,
   sideActions: sideActions2,
   applyAction: applyAction24,
   currentSeats: currentSeats24,
-  result: result40,
+  result: result41,
   view: view24,
   viewAction: viewAction12
 };
 
 // packages/games/whos-the-spy/manifest.ts
-var manifest94 = defineManifest({
+var manifest95 = defineManifest({
   id: "whos-the-spy",
   version: 1,
   category: "party",
@@ -39857,10 +40533,10 @@ function judge4(pack, board, blanks, tiles, lexicon = lexiconOf(pack, "all")) {
   if (!across4 && !down) return { ok: false, reason: "line" };
   const placed2 = new Map(tiles.map((t2) => [t2.cell, t2]));
   const at2 = (cell) => placed2.get(cell)?.letter ?? board[cell] ?? "";
-  const step4 = (dir3) => dir3 === "across" ? 1 : SIZE13;
+  const step5 = (dir3) => dir3 === "across" ? 1 : SIZE13;
   const inLine = (from, to, dir3) => valid(to) && (dir3 === "down" || row(from) === row(to));
   const dir2 = tiles.length > 1 ? across4 ? "across" : "down" : [first2 - 1, first2 + 1].some((c) => inLine(first2, c, "across") && at2(c) !== "") ? "across" : "down";
-  const d = step4(dir2);
+  const d = step5(dir2);
   const lo = Math.min(...cells2);
   const hi = Math.max(...cells2);
   for (let c = lo; c <= hi; c += d) if (at2(c) === "") return { ok: false, reason: "gap" };
@@ -39877,7 +40553,7 @@ function judge4(pack, board, blanks, tiles, lexicon = lexiconOf(pack, "all")) {
   }
   const blank2 = new Set(blanks);
   const wordAt = (cell, dirOf) => {
-    const s = step4(dirOf);
+    const s = step5(dirOf);
     let start = cell;
     while (inLine(start, start - s, dirOf) && at2(start - s) !== "") start -= s;
     const span = [];
@@ -40010,7 +40686,7 @@ function legalActions25(s, seat) {
 function currentSeats25(s) {
   return over18(s) ? [] : [s.turn];
 }
-function result41(s) {
+function result42(s) {
   if (!over18(s)) return null;
   const best = Math.max(...s.scores);
   const top2 = s.scores.filter((v) => v === best).length;
@@ -40031,19 +40707,19 @@ function view25(s, seat) {
 function viewAction13(action, seat, viewer) {
   return "exchange" in action && viewer !== seat ? { exchange: action.exchange.map(() => HIDDEN9) } : action;
 }
-var engine95 = {
+var engine96 = {
   initialState: initialState41,
   legalActions: legalActions25,
   accepts: accepts4,
   applyAction: applyAction25,
   currentSeats: currentSeats25,
-  result: result41,
+  result: result42,
   view: view25,
   viewAction: viewAction13
 };
 
 // packages/games/word-builder/manifest.ts
-var manifest95 = defineManifest({
+var manifest96 = defineManifest({
   id: "word-builder",
   version: 1,
   category: "word",
@@ -40121,8 +40797,8 @@ function initialState42(raw, seats, seed) {
     moves: 0
   };
 }
-var alive2 = (s) => s.lives.flatMap((l, seat) => l > 0 ? [seat] : []);
-var isOver7 = (s) => alive2(s).length <= 1 || s.words.length >= MAX_WORDS;
+var alive3 = (s) => s.lives.flatMap((l, seat) => l > 0 ? [seat] : []);
+var isOver7 = (s) => alive3(s).length <= 1 || s.words.length >= MAX_WORDS;
 function judge5(s, raw) {
   const pack = s.config.pack;
   const word = wordOf(pack, raw);
@@ -40168,7 +40844,7 @@ function currentSeats26(s) {
   return isOver7(s) ? [] : [s.turn];
 }
 var wordsBy = (s) => s.lives.map((_, seat) => s.by.filter((b) => b === seat).length);
-function result42(s) {
+function result43(s) {
   if (!isOver7(s)) return null;
   const said = wordsBy(s);
   const rank2 = s.lives.map((l, i) => l * 1e3 + (said[i] ?? 0));
@@ -40179,17 +40855,17 @@ function result42(s) {
     outcome: rank2.map((r) => r === best ? top2 === 1 ? 1 : 0.5 : 0)
   };
 }
-var engine96 = {
+var engine97 = {
   initialState: initialState42,
   legalActions: legalActions26,
   accepts: accepts5,
   applyAction: applyAction26,
   currentSeats: currentSeats26,
-  result: result42
+  result: result43
 };
 
 // packages/games/word-chain/manifest.ts
-var manifest96 = defineManifest({
+var manifest97 = defineManifest({
   id: "word-chain",
   version: 1,
   category: "word",
@@ -41379,19 +42055,19 @@ function apply17(s, action) {
   };
 }
 var scoreOf4 = (s) => s.won ? TRIES + 1 - s.guesses.length : 0;
-function result43(s) {
+function result44(s) {
   return s.over ? { completed: s.won, score: scoreOf4(s) } : null;
 }
-var engine97 = {
+var engine98 = {
   initialState: initialState43,
   apply: apply17,
   progress: (s) => s.over ? 1 : s.guesses.length / TRIES,
-  result: result43,
+  result: result44,
   score: scoreOf4
 };
 
 // packages/games/word-of-the-day/manifest.ts
-var manifest97 = defineManifest({
+var manifest98 = defineManifest({
   id: "word-of-the-day",
   version: 1,
   category: "word",
@@ -41945,18 +42621,18 @@ function apply18(s, raw) {
   if (index === null) return { ...s, misses: s.misses + 1 };
   return { ...s, found: s.found.map((f, i) => i === index ? { from, to } : f) };
 }
-function result44(s) {
+function result45(s) {
   return isSolved3(s) ? { completed: true } : null;
 }
-var engine98 = {
+var engine99 = {
   initialState: initialState44,
   apply: apply18,
   progress: (s) => s.found.filter((f) => f !== null).length / Math.max(1, s.words.length),
-  result: result44
+  result: result45
 };
 
 // packages/games/word-search/manifest.ts
-var manifest98 = defineManifest({
+var manifest99 = defineManifest({
   id: "word-search",
   version: 1,
   category: "word",
@@ -42010,32 +42686,32 @@ var manifest98 = defineManifest({
 });
 
 // packages/games/worm-rush/engine/world.ts
-var TICKS_PER_SECOND22 = 30;
-var SNAPSHOTS_PER_SECOND = 15;
-var TRAIL_EVERY = TICKS_PER_SECOND22 / SNAPSHOTS_PER_SECOND;
-var ARENA_RADIUS = 3e3;
-var CAPACITY = 30;
-var POSITION_SCALE = 4;
-var START_MASS = 20;
+var TICKS_PER_SECOND23 = 30;
+var SNAPSHOTS_PER_SECOND2 = 15;
+var TRAIL_EVERY = TICKS_PER_SECOND23 / SNAPSHOTS_PER_SECOND2;
+var ARENA_RADIUS2 = 3e3;
+var CAPACITY2 = 30;
+var POSITION_SCALE2 = 4;
+var START_MASS2 = 20;
 var BOOST_MIN_MASS = 15;
 var BOOST_MASS_PER_SECOND = 5;
-var BOOST_MASS_PER_TICK = BOOST_MASS_PER_SECOND / TICKS_PER_SECOND22;
-var SPEED_PER_TICK = 150 / TICKS_PER_SECOND22;
-var BOOST_SPEED_PER_TICK = 280 / TICKS_PER_SECOND22;
+var BOOST_MASS_PER_TICK = BOOST_MASS_PER_SECOND / TICKS_PER_SECOND23;
+var SPEED_PER_TICK = 150 / TICKS_PER_SECOND23;
+var BOOST_SPEED_PER_TICK = 280 / TICKS_PER_SECOND23;
 var NATURAL_ORBS = 1e3;
 var MAX_ORBS = 2500;
 var DROP_SHARE = 0.7;
 var MAX_DROPS = 60;
 var HIT_SHARE = 0.8;
 var SUCTION = 6;
-var CELL_SIZE = 120;
+var CELL_SIZE2 = 120;
 var wormLength = (mass) => 100 + 40 * Math.sqrt(mass);
 var wormRadius = (mass) => 8 + 2 * Math.sqrt(Math.sqrt(mass));
-var turnPerTick = (mass) => 3.8 / (1 + mass / 2e3) / TICKS_PER_SECOND22;
-var viewRadius = (mass) => 900 + 0.25 * wormLength(mass);
+var turnPerTick = (mass) => 3.8 / (1 + mass / 2e3) / TICKS_PER_SECOND23;
+var viewRadius2 = (mass) => 900 + 0.25 * wormLength(mass);
 var orbRadius = (value2) => Math.min(14, 3 + 2 * Math.sqrt(value2));
 var MAX_WORM_RADIUS = wormRadius(1e5);
-var quantize = (v) => Math.round(v * POSITION_SCALE) / POSITION_SCALE;
+var quantize2 = (v) => Math.round(v * POSITION_SCALE2) / POSITION_SCALE2;
 var ORB_HUES = 6;
 function trimTrail(headX, headY, trail, length) {
   let travelled = 0;
@@ -42055,7 +42731,7 @@ function trimTrail(headX, headY, trail, length) {
 }
 
 // packages/games/worm-rush/engine/codec.ts
-var Q = POSITION_SCALE;
+var Q2 = POSITION_SCALE2;
 var CONTINUING = 1;
 var BOOSTING = 2;
 function rebuiltTrail(previous, x, y, mass) {
@@ -42064,14 +42740,14 @@ function rebuiltTrail(previous, x, y, mass) {
   return trail;
 }
 var sameTrail = (a, b) => a.length === b.length && a.every((v, i) => v === b[i]);
-function mentioned(s) {
+function mentioned2(s) {
   return /* @__PURE__ */ new Set([
     ...s.worms.map((w) => w.id),
     ...s.board.map((b) => b.id),
     ...s.feed.flatMap((f) => f.by ? [f.victim, f.by] : [f.victim])
   ]);
 }
-function writeIds(w, ids) {
+function writeIds2(w, ids) {
   w.varint(ids.length);
   let last = 0;
   for (const id of ids) {
@@ -42079,7 +42755,7 @@ function writeIds(w, ids) {
     last = id;
   }
 }
-function readIds(r) {
+function readIds2(r) {
   const ids = [];
   let last = 0;
   for (let n = r.varint(); n > 0; n--) {
@@ -42088,12 +42764,12 @@ function readIds(r) {
   }
   return ids;
 }
-var snapshotCodec = {
+var snapshotCodec2 = {
   encode(s, previous) {
     const w = new ByteWriter(512);
     const { self } = s;
     w.u8(self.alive ? 1 : 0).varint(self.mass).varint(self.best).varint(self.kills);
-    w.varint(self.rank).varint(self.of).varint(self.by).i16(self.x * Q).i16(self.y * Q);
+    w.varint(self.rank).varint(self.of).varint(self.by).i16(self.x * Q2).i16(self.y * Q2);
     const before = new Map(previous?.worms.map((x) => [x.id, x]) ?? []);
     w.varint(s.worms.length);
     let lastId = 0;
@@ -42103,47 +42779,47 @@ var snapshotCodec = {
       const p = before.get(worm.id);
       const boost = worm.boosting ? BOOSTING : 0;
       if (p && sameTrail(rebuiltTrail(p, worm.x, worm.y, worm.mass), worm.trail)) {
-        w.u8(CONTINUING | boost).svarint((worm.x - p.x) * Q).svarint((worm.y - p.y) * Q);
+        w.u8(CONTINUING | boost).svarint((worm.x - p.x) * Q2).svarint((worm.y - p.y) * Q2);
         w.u8(worm.heading).svarint(worm.mass - p.mass);
         continue;
       }
-      w.u8(boost).i16(worm.x * Q).i16(worm.y * Q).u8(worm.heading).varint(worm.mass);
+      w.u8(boost).i16(worm.x * Q2).i16(worm.y * Q2).u8(worm.heading).varint(worm.mass);
       w.varint(worm.trail.length / 2);
       let px = worm.x;
       let py = worm.y;
       for (let i = 0; i < worm.trail.length; i += 2) {
         const x = worm.trail[i] ?? 0;
         const y = worm.trail[i + 1] ?? 0;
-        w.svarint((x - px) * Q).svarint((y - py) * Q);
+        w.svarint((x - px) * Q2).svarint((y - py) * Q2);
         px = x;
         py = y;
       }
     }
     const had = new Set(previous?.orbs.map((o) => o.id) ?? []);
     const has = new Set(s.orbs.map((o) => o.id));
-    writeIds(
+    writeIds2(
       w,
       [...had].filter((id) => !has.has(id)).sort((a, b) => a - b)
     );
     const added = s.orbs.filter((o) => !had.has(o.id));
-    writeIds(
+    writeIds2(
       w,
       added.map((o) => o.id)
     );
     for (const orb of added)
-      w.i16(orb.x * Q).i16(orb.y * Q).varint(orb.value).u8(orb.hue);
+      w.i16(orb.x * Q2).i16(orb.y * Q2).varint(orb.value).u8(orb.hue);
     w.u8(s.board.length);
     for (const b of s.board) w.varint(b.id).varint(b.mass);
     w.varint(s.feed.length);
     for (const f of s.feed) w.varint(f.victim).varint(f.by);
     const known2 = new Map(previous?.names.map((n) => [n.id, n]) ?? []);
     const named = new Set(s.names.map((n) => n.id));
-    writeIds(
+    writeIds2(
       w,
-      [...mentioned(s)].filter((id) => known2.has(id) && !named.has(id)).sort((a, b) => a - b)
+      [...mentioned2(s)].filter((id) => known2.has(id) && !named.has(id)).sort((a, b) => a - b)
     );
     const fresh = s.names.filter((n) => !known2.has(n.id));
-    writeIds(
+    writeIds2(
       w,
       fresh.map((n) => n.id)
     );
@@ -42161,8 +42837,8 @@ var snapshotCodec = {
       rank: r.varint(),
       of: r.varint(),
       by: r.varint(),
-      x: r.i16() / Q,
-      y: r.i16() / Q
+      x: r.i16() / Q2,
+      y: r.i16() / Q2
     };
     const before = new Map(previous?.worms.map((x) => [x.id, x]) ?? []);
     const worms = [];
@@ -42174,47 +42850,47 @@ var snapshotCodec = {
       if (flags & CONTINUING) {
         const p = before.get(id);
         if (!p) throw new RangeError(`worm ${String(id)} continues but wasn't in view`);
-        const x2 = p.x + r.svarint() / Q;
-        const y2 = p.y + r.svarint() / Q;
+        const x2 = p.x + r.svarint() / Q2;
+        const y2 = p.y + r.svarint() / Q2;
         const heading2 = r.u8();
         const mass2 = p.mass + r.svarint();
         worms.push({ id, x: x2, y: y2, heading: heading2, mass: mass2, boosting, trail: rebuiltTrail(p, x2, y2, mass2) });
         continue;
       }
-      const x = r.i16() / Q;
-      const y = r.i16() / Q;
+      const x = r.i16() / Q2;
+      const y = r.i16() / Q2;
       const heading = r.u8();
       const mass = r.varint();
       const trail = [];
       let px = x;
       let py = y;
       for (let k = r.varint(); k > 0; k--) {
-        px += r.svarint() / Q;
-        py += r.svarint() / Q;
+        px += r.svarint() / Q2;
+        py += r.svarint() / Q2;
         trail.push(px, py);
       }
       worms.push({ id, x, y, heading, mass, boosting, trail });
     }
-    const gone = new Set(readIds(r));
+    const gone = new Set(readIds2(r));
     const orbs = (previous?.orbs ?? []).filter((o) => !gone.has(o.id));
-    for (const id of readIds(r))
-      orbs.push({ id, x: r.i16() / Q, y: r.i16() / Q, value: r.varint(), hue: r.u8() });
+    for (const id of readIds2(r))
+      orbs.push({ id, x: r.i16() / Q2, y: r.i16() / Q2, value: r.varint(), hue: r.u8() });
     orbs.sort((a, b) => a.id - b.id);
     const board = Array.from({ length: r.u8() }, () => ({ id: r.varint(), mass: r.varint() }));
     const feed = Array.from({ length: r.varint() }, () => ({ victim: r.varint(), by: r.varint() }));
-    const dropped = new Set(readIds(r));
+    const dropped = new Set(readIds2(r));
     const known2 = new Map(previous?.names.map((n) => [n.id, n]) ?? []);
-    for (const id of readIds(r)) {
-      const bot2 = r.u8() === 1;
+    for (const id of readIds2(r)) {
+      const bot3 = r.u8() === 1;
       const look = r.u8();
-      known2.set(id, { id, name: r.string(), look, bot: bot2 });
+      known2.set(id, { id, name: r.string(), look, bot: bot3 });
     }
-    const names = [...mentioned({ worms, board, feed })].filter((id) => !dropped.has(id)).map((id) => known2.get(id)).filter((n) => n !== void 0).sort((a, b) => a.id - b.id);
+    const names = [...mentioned2({ worms, board, feed })].filter((id) => !dropped.has(id)).map((id) => known2.get(id)).filter((n) => n !== void 0).sort((a, b) => a.id - b.id);
     if (!r.done) throw new RangeError("bytes left over after a snapshot");
     return { self, worms, orbs, board, feed, names };
   }
 };
-var inputCodec = {
+var inputCodec2 = {
   encode: (input) => new Uint8Array([angleToByte(input.heading), input.boost ? 1 : 0]),
   decode(bytes) {
     if (bytes.length !== 2 || (bytes[1] ?? 0) > 1) return null;
@@ -42223,7 +42899,7 @@ var inputCodec = {
 };
 
 // packages/games/worm-rush/engine/rules.ts
-function createWorld2(seed) {
+function createWorld3(seed) {
   const world = {
     rng: seedRng(seed),
     tick: 0,
@@ -42233,17 +42909,17 @@ function createWorld2(seed) {
     nextOrb: 1,
     naturalOrbs: 0,
     knockouts: [],
-    bodies: new SpatialGrid(CELL_SIZE),
-    orbGrid: new SpatialGrid(CELL_SIZE)
+    bodies: new SpatialGrid(CELL_SIZE2),
+    orbGrid: new SpatialGrid(CELL_SIZE2)
   };
   const rng = new Rng(world.rng);
   while (world.naturalOrbs < NATURAL_ORBS) addNaturalOrb(world, rng);
   world.rng = rng.state;
-  rebuildGrids(world);
+  rebuildGrids2(world);
   return world;
 }
-function join(world, joiner) {
-  if (world.worms.size >= CAPACITY) return null;
+function join2(world, joiner) {
+  if (world.worms.size >= CAPACITY2) return null;
   const id = world.nextWorm++;
   const worm = {
     id,
@@ -42256,30 +42932,30 @@ function join(world, joiner) {
     heading: 0,
     target: 0,
     boosting: false,
-    mass: START_MASS,
+    mass: START_MASS2,
     boostDebt: 0,
     trail: [],
-    best: START_MASS,
+    best: START_MASS2,
     kills: 0,
     bornTick: world.tick,
     by: null,
     lastLife: null
   };
   world.worms.set(id, worm);
-  spawn3(world, worm);
+  spawn4(world, worm);
   return id;
 }
-function leave(world, id) {
+function leave2(world, id) {
   world.worms.delete(id);
 }
-function respawn2(world, id) {
+function respawn3(world, id) {
   const worm = world.worms.get(id);
   if (!worm || worm.alive) return false;
-  spawn3(world, worm);
+  spawn4(world, worm);
   return true;
 }
-var alive3 = (world, id) => world.worms.get(id)?.alive === true;
-function step3(world, inputs) {
+var alive4 = (world, id) => world.worms.get(id)?.alive === true;
+function step4(world, inputs) {
   const rng = new Rng(world.rng);
   world.tick++;
   const trailTick = world.tick % TRAIL_EVERY === 0;
@@ -42290,19 +42966,19 @@ function step3(world, inputs) {
       worm.target = input.heading;
       worm.boosting = input.boost;
     }
-    move3(world, worm, rng);
+    move4(world, worm, rng);
     if (trailTick) {
       worm.trail.unshift(worm.x, worm.y);
       trimTrail(worm.x, worm.y, worm.trail, wormLength(worm.mass));
     }
   }
-  rebuildGrids(world);
+  rebuildGrids2(world);
   eat(world);
   const events = collide(world);
   for (let i = 0; i < 3 && world.naturalOrbs < NATURAL_ORBS && world.orbs.size < MAX_ORBS; i++) {
     addNaturalOrb(world, rng);
   }
-  world.knockouts = world.knockouts.filter((k) => k.tick > world.tick - TICKS_PER_SECOND22);
+  world.knockouts = world.knockouts.filter((k) => k.tick > world.tick - TICKS_PER_SECOND23);
   world.rng = rng.state;
   return events;
 }
@@ -42312,11 +42988,11 @@ function moveHead(head, target2, boost) {
   head.heading = wrapAngle(head.heading + Math.max(-turn, Math.min(turn, diff)));
   const boosting = boost && head.mass > BOOST_MIN_MASS;
   const speed = boosting ? BOOST_SPEED_PER_TICK : SPEED_PER_TICK;
-  head.x = quantize(head.x + detCos(head.heading) * speed);
-  head.y = quantize(head.y + detSin(head.heading) * speed);
+  head.x = quantize2(head.x + detCos(head.heading) * speed);
+  head.y = quantize2(head.y + detSin(head.heading) * speed);
   return boosting;
 }
-function move3(world, worm, rng) {
+function move4(world, worm, rng) {
   if (moveHead(worm, worm.target, worm.boosting)) {
     worm.boostDebt += BOOST_MASS_PER_TICK;
     while (worm.boostDebt >= 1 && worm.mass > BOOST_MIN_MASS) {
@@ -42352,7 +43028,7 @@ function collide(world) {
   for (const worm of world.worms.values()) {
     if (!worm.alive) continue;
     const head = wormRadius(worm.mass);
-    if (worm.x * worm.x + worm.y * worm.y >= (ARENA_RADIUS - head) ** 2) {
+    if (worm.x * worm.x + worm.y * worm.y >= (ARENA_RADIUS2 - head) ** 2) {
       hits2.push({ worm, by: null });
       continue;
     }
@@ -42367,14 +43043,14 @@ function collide(world) {
   const events = [];
   for (const { worm, by } of hits2) {
     events.push({ type: "knockout", victim: worm.id, by: by?.id ?? null, mass: worm.mass });
-    knockOut(world, worm, by);
+    knockOut2(world, worm, by);
   }
   return events;
 }
-function knockOut(world, worm, by) {
+function knockOut2(world, worm, by) {
   worm.alive = false;
   worm.by = by?.id ?? null;
-  worm.lastLife = lifeResult(world, worm);
+  worm.lastLife = lifeResult2(world, worm);
   if (by) by.kills++;
   world.knockouts.push({
     tick: world.tick,
@@ -42398,27 +43074,27 @@ function knockOut(world, worm, by) {
   }
   world.rng = rng.state;
 }
-function lifeResult(world, worm) {
+function lifeResult2(world, worm) {
   return {
     score: worm.best,
-    timeMs: Math.round((world.tick - worm.bornTick) * 1e3 / TICKS_PER_SECOND22),
+    timeMs: Math.round((world.tick - worm.bornTick) * 1e3 / TICKS_PER_SECOND23),
     completed: true
   };
 }
-function result45(world, id) {
+function result46(world, id) {
   const worm = world.worms.get(id);
   if (!worm) return null;
-  return worm.alive ? lifeResult(world, worm) : worm.lastLife;
+  return worm.alive ? lifeResult2(world, worm) : worm.lastLife;
 }
-function spawn3(world, worm) {
+function spawn4(world, worm) {
   const rng = new Rng(world.rng);
   let x = 0;
   let y = 0;
   for (let attempt = 0; attempt < 20; attempt++) {
     const angle = rng.next() * Math.PI * 2;
-    const r = Math.sqrt(rng.next()) * ARENA_RADIUS * 0.75;
-    x = quantize(detCos(angle) * r);
-    y = quantize(detSin(angle) * r);
+    const r = Math.sqrt(rng.next()) * ARENA_RADIUS2 * 0.75;
+    x = quantize2(detCos(angle) * r);
+    y = quantize2(detSin(angle) * r);
     if (world.bodies.query(x, y, 300).length === 0) break;
   }
   world.rng = rng.state;
@@ -42430,16 +43106,16 @@ function spawn3(world, worm) {
     heading,
     target: heading,
     boosting: false,
-    mass: START_MASS,
+    mass: START_MASS2,
     boostDebt: 0,
     trail: [x, y],
-    best: START_MASS,
+    best: START_MASS2,
     kills: 0,
     bornTick: world.tick,
     by: null
   });
 }
-function rebuildGrids(world) {
+function rebuildGrids2(world) {
   world.bodies.clear();
   for (const worm of world.worms.values()) {
     if (!worm.alive) continue;
@@ -42453,7 +43129,7 @@ function rebuildGrids(world) {
 }
 function addNaturalOrb(world, rng) {
   const angle = rng.next() * Math.PI * 2;
-  const r = Math.sqrt(rng.next()) * (ARENA_RADIUS - 40);
+  const r = Math.sqrt(rng.next()) * (ARENA_RADIUS2 - 40);
   const roll5 = rng.next();
   const value2 = roll5 < 0.6 ? 1 : roll5 < 0.85 ? 2 : 3;
   if (addOrb(world, detCos(angle) * r, detSin(angle) * r, value2, rng.int(0, ORB_HUES - 1), true)) {
@@ -42462,13 +43138,13 @@ function addNaturalOrb(world, rng) {
 }
 function addOrb(world, x, y, value2, hue, natural) {
   if (world.orbs.size >= MAX_ORBS) return false;
-  const limit = ARENA_RADIUS - 30;
+  const limit = ARENA_RADIUS2 - 30;
   const d = Math.sqrt(x * x + y * y);
   const scale = d > limit ? limit / d : 1;
   const orb = {
     id: world.nextOrb++,
-    x: quantize(x * scale),
-    y: quantize(y * scale),
+    x: quantize2(x * scale),
+    y: quantize2(y * scale),
     value: value2,
     hue,
     natural
@@ -42477,12 +43153,12 @@ function addOrb(world, x, y, value2, hue, natural) {
   return true;
 }
 var hueOf = (worm) => worm.look % ORB_HUES;
-function snapshot(world, id) {
+function snapshot2(world, id) {
   const me = world.worms.get(id);
   const ranked = [...world.worms.values()].filter((w) => w.alive).sort((a, b) => b.mass - a.mass || a.id - b.id);
   const cx = me?.x ?? 0;
   const cy = me?.y ?? 0;
-  const view26 = viewRadius(me?.mass ?? START_MASS);
+  const view26 = viewRadius2(me?.mass ?? START_MASS2);
   const worms = [];
   for (const worm of world.worms.values()) {
     if (!worm.alive) continue;
@@ -42502,12 +43178,12 @@ function snapshot(world, id) {
   const orbs = world.orbGrid.query(cx, cy, view26 + 20).map((orbId) => world.orbs.get(orbId)).filter((orb) => orb !== void 0).map(({ id: orbId, x, y, value: value2, hue }) => ({ id: orbId, x, y, value: value2, hue })).sort((a, b) => a.id - b.id);
   const board = ranked.slice(0, 10).map((w) => ({ id: w.id, mass: w.mass }));
   const feed = world.knockouts.filter((k) => k.tick > world.tick - TRAIL_EVERY).map((k) => ({ victim: k.victim, by: k.by ?? 0 }));
-  const mentioned2 = /* @__PURE__ */ new Set([
+  const mentioned3 = /* @__PURE__ */ new Set([
     ...worms.map((w) => w.id),
     ...board.map((b) => b.id),
     ...feed.flatMap((f) => f.by ? [f.victim, f.by] : [f.victim])
   ]);
-  const names = [...mentioned2].map((wid) => world.worms.get(wid)).filter((w) => w !== void 0).map((w) => ({ id: w.id, name: w.name, look: w.look, bot: w.bot })).sort((a, b) => a.id - b.id);
+  const names = [...mentioned3].map((wid) => world.worms.get(wid)).filter((w) => w !== void 0).map((w) => ({ id: w.id, name: w.name, look: w.look, bot: w.bot })).sort((a, b) => a.id - b.id);
   const rank2 = me?.alive ? ranked.indexOf(me) + 1 : 0;
   return {
     self: {
@@ -42530,7 +43206,7 @@ function snapshot(world, id) {
 }
 
 // packages/games/worm-rush/engine/arena.ts
-var BOT_NAMES = [
+var BOT_NAMES2 = [
   "Mila",
   "Teo",
   "Ana",
@@ -42552,20 +43228,20 @@ var BOT_NAMES = [
   "Mateo",
   "Lia"
 ];
-var arenaHost = {
+var arenaHost2 = {
   minimumPopulation: 10,
   maxPeople: 15,
   botDifficulties: ["easy", "medium", "easy", "hard", "medium"],
   botJoiner: (n, difficulty) => ({
-    name: BOT_NAMES[n % BOT_NAMES.length] ?? "Bot",
+    name: BOT_NAMES2[n % BOT_NAMES2.length] ?? "Bot",
     // Bots wear the free looks; which one follows from their number.
     look: (n * 5 + difficulty.length) % 4
   }),
-  botRespawnTicks: 3 * TICKS_PER_SECOND22
+  botRespawnTicks: 3 * TICKS_PER_SECOND23
 };
 
 // packages/games/worm-rush/engine/bots.ts
-var STYLES = {
+var STYLES2 = {
   easy: { thinkEvery: 12, sight: 220, caution: 0, wobble: 0.7, hunts: false },
   medium: { thinkEvery: 6, sight: 450, caution: 120, wobble: 0.25, hunts: false },
   hard: { thinkEvery: 4, sight: 650, caution: 180, wobble: 0.08, hunts: true }
@@ -42574,7 +43250,7 @@ var TURNS3 = [0, 0.4, -0.4, 0.8, -0.8, 1.3, -1.3, 2, -2, 2.8];
 function wanted(world, me, style) {
   const toCentre = detAtan2(-me.y, -me.x);
   const fromCentre = Math.sqrt(me.x * me.x + me.y * me.y);
-  if (fromCentre > ARENA_RADIUS - 250) return { heading: toCentre, boost: false };
+  if (fromCentre > ARENA_RADIUS2 - 250) return { heading: toCentre, boost: false };
   if (style.hunts && me.mass > 120) {
     let prey = null;
     let nearest2 = 400 * 400;
@@ -42612,15 +43288,15 @@ function wanted(world, me, style) {
 }
 function blocked2(world, me, heading, distance2) {
   const mine = wormRadius(me.mass);
-  for (const step4 of [0.5, 1]) {
-    const x = me.x + detCos(heading) * distance2 * step4;
-    const y = me.y + detSin(heading) * distance2 * step4;
-    if (x * x + y * y > (ARENA_RADIUS - mine - 40) ** 2) return true;
+  for (const step5 of [0.5, 1]) {
+    const x = me.x + detCos(heading) * distance2 * step5;
+    const y = me.y + detSin(heading) * distance2 * step5;
+    if (x * x + y * y > (ARENA_RADIUS2 - mine - 40) ** 2) return true;
     if (world.bodies.query(x, y, mine + 40).some((id) => id !== me.id)) return true;
   }
   return false;
 }
-function bot(style) {
+function bot2(style) {
   return {
     thinkEvery: style.thinkEvery,
     steer(world, id, { rng }) {
@@ -42646,31 +43322,31 @@ function bot(style) {
     }
   };
 }
-var bots17 = {
-  easy: bot(STYLES.easy),
-  medium: bot(STYLES.medium),
-  hard: bot(STYLES.hard)
+var bots18 = {
+  easy: bot2(STYLES2.easy),
+  medium: bot2(STYLES2.medium),
+  hard: bot2(STYLES2.hard)
 };
 
 // packages/games/worm-rush/engine/index.ts
-var engine99 = {
-  ticksPerSecond: TICKS_PER_SECOND22,
-  snapshotsPerSecond: SNAPSHOTS_PER_SECOND,
-  capacity: CAPACITY,
-  createWorld: (_config, seed) => createWorld2(seed),
-  join,
-  leave,
-  respawn: respawn2,
-  alive: alive3,
-  step: step3,
-  snapshot,
-  result: result45,
-  snapshotCodec,
-  inputCodec
+var engine100 = {
+  ticksPerSecond: TICKS_PER_SECOND23,
+  snapshotsPerSecond: SNAPSHOTS_PER_SECOND2,
+  capacity: CAPACITY2,
+  createWorld: (_config, seed) => createWorld3(seed),
+  join: join2,
+  leave: leave2,
+  respawn: respawn3,
+  alive: alive4,
+  step: step4,
+  snapshot: snapshot2,
+  result: result46,
+  snapshotCodec: snapshotCodec2,
+  inputCodec: inputCodec2
 };
 
 // packages/games/worm-rush/manifest.ts
-var manifest99 = defineManifest({
+var manifest100 = defineManifest({
   id: "worm-rush",
   // Stored with every result; the arena server reports it with online lives.
   version: 1,
@@ -42722,85 +43398,86 @@ var GAMES = {
   "brick-breaker": { manifest: manifest18, engine: engine18, bots: bots5 },
   "bumper-cars": { manifest: manifest19, engine: engine19, bots: bots6 },
   "categories": { manifest: manifest20, engine: engine20 },
-  "checkers": { manifest: manifest21, engine: engine21 },
-  "chess": { manifest: manifest22, engine: engine22 },
-  "chinese-checkers": { manifest: manifest23, engine: engine23 },
-  "color-clash": { manifest: manifest24, engine: engine24 },
-  "conquest": { manifest: manifest25, engine: engine25 },
-  "crazy-colors": { manifest: manifest26, engine: engine26 },
-  "crossword": { manifest: manifest27, engine: engine27 },
-  "darts": { manifest: manifest28, engine: engine28 },
-  "dogfight": { manifest: manifest29, engine: engine29, bots: bots7 },
-  "dot-count": { manifest: manifest30, engine: engine30 },
-  "dots-and-boxes": { manifest: manifest31, engine: engine31 },
-  "downhill-ski": { manifest: manifest32, engine: engine32 },
-  "draw-guess": { manifest: manifest33, engine: engine33 },
-  "durak": { manifest: manifest34, engine: engine34 },
-  "falling-blocks": { manifest: manifest35, engine: engine35 },
-  "fifteen": { manifest: manifest36, engine: engine36 },
-  "five-colors": { manifest: manifest37, engine: engine38 },
-  "floor-is-lava": { manifest: manifest38, engine: engine39, bots: bots8 },
-  "four-in-a-row": { manifest: manifest39, engine: engine40 },
-  "gin-rummy": { manifest: manifest40, engine: engine41 },
-  "go": { manifest: manifest41, engine: engine42 },
-  "gomoku": { manifest: manifest42, engine: engine37 },
-  "hangman": { manifest: manifest43, engine: engine43 },
-  "hanoi": { manifest: manifest44, engine: engine44 },
-  "hearts": { manifest: manifest45, engine: engine45 },
-  "hex": { manifest: manifest46, engine: engine46 },
-  "kart-race": { manifest: manifest47, engine: engine47, bots: bots9 },
-  "klondike": { manifest: manifest48, engine: engine48 },
-  "letter-grid": { manifest: manifest49, engine: engine49 },
-  "liars-dice": { manifest: manifest50, engine: engine50 },
-  "lights-off": { manifest: manifest51, engine: engine51 },
-  "lowest-unique": { manifest: manifest52, engine: engine52 },
-  "ludo": { manifest: manifest53, engine: engine53 },
-  "mafia": { manifest: manifest54, engine: engine54 },
-  "mancala": { manifest: manifest55, engine: engine55 },
-  "math-sprint": { manifest: manifest56, engine: engine56 },
-  "memory-match": { manifest: manifest57, engine: engine57 },
-  "memory-pairs": { manifest: manifest58, engine: engine58 },
-  "minesweeper": { manifest: manifest59, engine: engine59 },
-  "mini-golf": { manifest: manifest60, engine: engine60 },
-  "mini-soccer": { manifest: manifest61, engine: engine61, bots: bots10 },
-  "morse-master": { manifest: manifest62, engine: engine62 },
-  "nim": { manifest: manifest63, engine: engine63 },
-  "nine-mens-morris": { manifest: manifest64, engine: engine64 },
-  "nonogram": { manifest: manifest65, engine: engine65 },
-  "number-hunt": { manifest: manifest66, engine: engine66 },
-  "odd-one-out": { manifest: manifest67, engine: engine67 },
-  "paddle-duel": { manifest: manifest68, engine: engine68, bots: bots11 },
-  "penalty-shootout": { manifest: manifest69, engine: engine69 },
-  "pipe-link": { manifest: manifest70, engine: engine70 },
-  "reaction-flash": { manifest: manifest71, engine: engine71 },
-  "reversi": { manifest: manifest72, engine: engine72 },
-  "river-cross": { manifest: manifest73, engine: engine73, bots: bots12 },
-  "rps-tournament": { manifest: manifest74, engine: engine74 },
-  "santase": { manifest: manifest75, engine: engine75 },
-  "sea-battle": { manifest: manifest76, engine: engine76 },
-  "sequence-memory": { manifest: manifest77, engine: engine77 },
-  "shape-claim": { manifest: manifest78, engine: engine78 },
-  "sky-jumper": { manifest: manifest79, engine: engine79 },
-  "snake": { manifest: manifest80, engine: engine80 },
-  "space-defenders": { manifest: manifest81, engine: engine81, bots: bots13 },
-  "spades": { manifest: manifest82, engine: engine82 },
-  "speed-typing": { manifest: manifest83, engine: engine83 },
-  "spider": { manifest: manifest84, engine: engine84 },
-  "split-or-steal": { manifest: manifest85, engine: engine85 },
-  "sudoku": { manifest: manifest86, engine: engine86 },
-  "tank-battle": { manifest: manifest87, engine: engine87, bots: bots14 },
-  "tap-frenzy": { manifest: manifest88, engine: engine88 },
-  "tennis": { manifest: manifest89, engine: engine89, bots: bots15 },
-  "tower-defense": { manifest: manifest90, engine: engine90, bots: bots16 },
-  "trivia": { manifest: manifest91, engine: engine91 },
-  "ultimate-ttt": { manifest: manifest92, engine: engine92 },
-  "war": { manifest: manifest93, engine: engine93 },
-  "whos-the-spy": { manifest: manifest94, engine: engine94 },
-  "word-builder": { manifest: manifest95, engine: engine95 },
-  "word-chain": { manifest: manifest96, engine: engine96 },
-  "word-of-the-day": { manifest: manifest97, engine: engine97 },
-  "word-search": { manifest: manifest98, engine: engine98 },
-  "worm-rush": { manifest: manifest99, engine: engine99, bots: bots17, host: arenaHost }
+  "cell-clash": { manifest: manifest21, engine: engine21, bots: bots7, host: arenaHost },
+  "checkers": { manifest: manifest22, engine: engine22 },
+  "chess": { manifest: manifest23, engine: engine23 },
+  "chinese-checkers": { manifest: manifest24, engine: engine24 },
+  "color-clash": { manifest: manifest25, engine: engine25 },
+  "conquest": { manifest: manifest26, engine: engine26 },
+  "crazy-colors": { manifest: manifest27, engine: engine27 },
+  "crossword": { manifest: manifest28, engine: engine28 },
+  "darts": { manifest: manifest29, engine: engine29 },
+  "dogfight": { manifest: manifest30, engine: engine30, bots: bots8 },
+  "dot-count": { manifest: manifest31, engine: engine31 },
+  "dots-and-boxes": { manifest: manifest32, engine: engine32 },
+  "downhill-ski": { manifest: manifest33, engine: engine33 },
+  "draw-guess": { manifest: manifest34, engine: engine34 },
+  "durak": { manifest: manifest35, engine: engine35 },
+  "falling-blocks": { manifest: manifest36, engine: engine36 },
+  "fifteen": { manifest: manifest37, engine: engine37 },
+  "five-colors": { manifest: manifest38, engine: engine39 },
+  "floor-is-lava": { manifest: manifest39, engine: engine40, bots: bots9 },
+  "four-in-a-row": { manifest: manifest40, engine: engine41 },
+  "gin-rummy": { manifest: manifest41, engine: engine42 },
+  "go": { manifest: manifest42, engine: engine43 },
+  "gomoku": { manifest: manifest43, engine: engine38 },
+  "hangman": { manifest: manifest44, engine: engine44 },
+  "hanoi": { manifest: manifest45, engine: engine45 },
+  "hearts": { manifest: manifest46, engine: engine46 },
+  "hex": { manifest: manifest47, engine: engine47 },
+  "kart-race": { manifest: manifest48, engine: engine48, bots: bots10 },
+  "klondike": { manifest: manifest49, engine: engine49 },
+  "letter-grid": { manifest: manifest50, engine: engine50 },
+  "liars-dice": { manifest: manifest51, engine: engine51 },
+  "lights-off": { manifest: manifest52, engine: engine52 },
+  "lowest-unique": { manifest: manifest53, engine: engine53 },
+  "ludo": { manifest: manifest54, engine: engine54 },
+  "mafia": { manifest: manifest55, engine: engine55 },
+  "mancala": { manifest: manifest56, engine: engine56 },
+  "math-sprint": { manifest: manifest57, engine: engine57 },
+  "memory-match": { manifest: manifest58, engine: engine58 },
+  "memory-pairs": { manifest: manifest59, engine: engine59 },
+  "minesweeper": { manifest: manifest60, engine: engine60 },
+  "mini-golf": { manifest: manifest61, engine: engine61 },
+  "mini-soccer": { manifest: manifest62, engine: engine62, bots: bots11 },
+  "morse-master": { manifest: manifest63, engine: engine63 },
+  "nim": { manifest: manifest64, engine: engine64 },
+  "nine-mens-morris": { manifest: manifest65, engine: engine65 },
+  "nonogram": { manifest: manifest66, engine: engine66 },
+  "number-hunt": { manifest: manifest67, engine: engine67 },
+  "odd-one-out": { manifest: manifest68, engine: engine68 },
+  "paddle-duel": { manifest: manifest69, engine: engine69, bots: bots12 },
+  "penalty-shootout": { manifest: manifest70, engine: engine70 },
+  "pipe-link": { manifest: manifest71, engine: engine71 },
+  "reaction-flash": { manifest: manifest72, engine: engine72 },
+  "reversi": { manifest: manifest73, engine: engine73 },
+  "river-cross": { manifest: manifest74, engine: engine74, bots: bots13 },
+  "rps-tournament": { manifest: manifest75, engine: engine75 },
+  "santase": { manifest: manifest76, engine: engine76 },
+  "sea-battle": { manifest: manifest77, engine: engine77 },
+  "sequence-memory": { manifest: manifest78, engine: engine78 },
+  "shape-claim": { manifest: manifest79, engine: engine79 },
+  "sky-jumper": { manifest: manifest80, engine: engine80 },
+  "snake": { manifest: manifest81, engine: engine81 },
+  "space-defenders": { manifest: manifest82, engine: engine82, bots: bots14 },
+  "spades": { manifest: manifest83, engine: engine83 },
+  "speed-typing": { manifest: manifest84, engine: engine84 },
+  "spider": { manifest: manifest85, engine: engine85 },
+  "split-or-steal": { manifest: manifest86, engine: engine86 },
+  "sudoku": { manifest: manifest87, engine: engine87 },
+  "tank-battle": { manifest: manifest88, engine: engine88, bots: bots15 },
+  "tap-frenzy": { manifest: manifest89, engine: engine89 },
+  "tennis": { manifest: manifest90, engine: engine90, bots: bots16 },
+  "tower-defense": { manifest: manifest91, engine: engine91, bots: bots17 },
+  "trivia": { manifest: manifest92, engine: engine92 },
+  "ultimate-ttt": { manifest: manifest93, engine: engine93 },
+  "war": { manifest: manifest94, engine: engine94 },
+  "whos-the-spy": { manifest: manifest95, engine: engine95 },
+  "word-builder": { manifest: manifest96, engine: engine96 },
+  "word-chain": { manifest: manifest97, engine: engine97 },
+  "word-of-the-day": { manifest: manifest98, engine: engine98 },
+  "word-search": { manifest: manifest99, engine: engine99 },
+  "worm-rush": { manifest: manifest100, engine: engine100, bots: bots18, host: arenaHost2 }
 };
 export {
   ARENA_REPLAY_SECONDS,

@@ -1285,13 +1285,53 @@ if (process.argv.includes("--fixtures")) {
   const MAX_ACTIONS = 400;
   /** Real-time games: 20 s of a solo arena, the player steering at random. */
   const ARENA_TICKS = 600;
-  /** What a replay compares: the arena's tick, randomness, worms and orbs. */
+  /** What a replay compares: the arena's tick, randomness, and each of its maps (Worm Rush's worms and orbs). */
   const arenaState = (world) => ({
     tick: world.tick,
     rng: world.rng,
-    worms: [...world.worms.values()],
-    orbs: [...world.orbs.values()],
+    ...Object.fromEntries(
+      Object.entries(world).flatMap(([key, value]) =>
+        value instanceof Map ? [[key, [...value.values()]]] : [],
+      ),
+    ),
   });
+  /** Real-time games: the player's input every 10 ticks. */
+  const arenaInputs = {
+    // At random.
+    "worm-rush": (random) => ({ heading: random() * Math.PI * 2, boost: random() < 0.15 }),
+    // Away from the nearest cell that's bigger, else a little off the way to
+    // the nearest speck; a split every five seconds (each new count splits).
+    "cell-clash": (random, tick, world, self) => {
+      const me = world.players.get(self);
+      const cell = me?.cells[0];
+      const split = Math.floor(tick / 150) & 255;
+      if (!cell) return { heading: 0, split };
+      let away = null;
+      let near = Infinity;
+      for (const other of world.players.values()) {
+        if (other.id === self || !other.alive) continue;
+        for (const c of other.cells) {
+          const d = Math.hypot(c.x - cell.x, c.y - cell.y);
+          if (c.mass > cell.mass && d < 300 && d < near) {
+            near = d;
+            away = Math.atan2(cell.y - c.y, cell.x - c.x);
+          }
+        }
+      }
+      if (away !== null) return { heading: away, split: me.splits };
+      let speck = null;
+      near = Infinity;
+      for (const s of world.specks.values()) {
+        const d = Math.hypot(s.x - cell.x, s.y - cell.y);
+        if (d < near) {
+          near = d;
+          speck = s;
+        }
+      }
+      const toward = speck ? Math.atan2(speck.y - cell.y, speck.x - cell.x) : 0;
+      return { heading: toward + (random() - 0.5) * 0.6, split };
+    },
+  };
   const hash = (state) => createHash("sha256").update(canonicalJson(state)).digest("hex");
 
   const fixtures = ids.map((id) => {
@@ -1310,7 +1350,9 @@ if (process.argv.includes("--fixtures")) {
       let seq = 0;
       for (let tick = 0; tick < ARENA_TICKS && engine.alive(host.world, self); tick++) {
         if (tick % 10 === 0) {
-          const input = { heading: random() * Math.PI * 2, boost: random() < 0.15 };
+          const policy = arenaInputs[id];
+          if (!policy) throw new Error(`Add an input policy for the real-time game "${id}".`);
+          const input = policy(random, tick, host.world, self);
           const bytes = engine.inputCodec.encode(input);
           current = inputHex(bytes);
           host.input(self, ++seq, bytes);

@@ -272,19 +272,14 @@ export function replayArena(
     }
     host.step();
   }
-  const world = host.world as {
-    tick: number;
-    rng: unknown;
-    worms: Map<number, unknown>;
-    orbs: Map<number, unknown>;
-  };
+  // The arena's tick, randomness, and each of its maps (Worm Rush's worms
+  // and orbs, Cell Clash's players and specks), as the fixtures hash it.
+  const world = host.world as { tick: number; rng: unknown } & Record<string, unknown>;
+  const maps = Object.entries(world).flatMap(([key, value]) =>
+    value instanceof Map ? [[key, [...value.values()]] as const] : [],
+  );
   return {
-    state: {
-      tick: world.tick,
-      rng: world.rng,
-      worms: [...world.worms.values()],
-      orbs: [...world.orbs.values()],
-    },
+    state: { tick: world.tick, rng: world.rng, ...Object.fromEntries(maps) },
     result: game.engine.result(host.world, self),
     ticks: tick,
     alive: game.engine.alive(host.world, self),

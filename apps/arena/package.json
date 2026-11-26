@@ -27,6 +27,7 @@
     "@kefche/game-brick-breaker": "workspace:*",
     "@kefche/game-bumper-cars": "workspace:*",
     "@kefche/game-categories": "workspace:*",
+    "@kefche/game-cell-clash": "workspace:*",
     "@kefche/game-conquest": "workspace:*",
     "@kefche/game-crazy-colors": "workspace:*",
     "@kefche/game-draw-guess": "workspace:*",
