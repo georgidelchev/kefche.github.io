@@ -4100,6 +4100,7 @@ The owner answered "continue", so the recommended answers stand:
     - every layout in both themes and Arabic (30/34, the 4 "left to right" checks not applying, as for Cell Clash), axe in play at each;
     - the server's replay fixture: a solo life painting small square loops, claiming land, until a bot cuts it off (97 ticks). Deno 183/183.
   - **For the owner to review:** the Bulgarian name "Боядисай земя".
+- [x] **Step 34, the catalog at 101 games:** 101 in English and Bulgarian and 86 in the other nine languages (all 28 of this phase's games are everywhere; the 15 games with word packs only where their packs are). Checked in Chrome, 178/178: the counts, no repeats, no pack game where its packs aren't, every card's art and name, the art loading, the category chips adding up (the word chip only where word games are), no sideways scroll and axe, in English, Bulgarian, Arabic and German at 360 to 1280 px in both themes. The online arenas page now lists Cell Clash, Turf Painter and Worm Rush.
 
 ## Known issues
 
