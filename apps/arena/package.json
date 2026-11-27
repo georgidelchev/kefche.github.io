@@ -57,6 +57,7 @@
     "@kefche/game-tank-battle": "workspace:*",
     "@kefche/game-tennis": "workspace:*",
     "@kefche/game-tower-defense": "workspace:*",
+    "@kefche/game-turf-painter": "workspace:*",
     "@kefche/game-war": "workspace:*",
     "@kefche/game-whos-the-spy": "workspace:*",
     "@kefche/game-word-builder": "workspace:*",

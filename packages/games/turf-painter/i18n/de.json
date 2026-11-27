@@ -1,0 +1,129 @@
+{
+  "name": "Revier-Maler",
+  "tagline": "Mal eine Schleife aus deinem Gebiet und schließ sie, um alles darin zu bekommen.",
+  "description": "Spiele Revier-Maler kostenlos: Verlass dein Gebiet, mal eine Schleife, schließ sie, um das Land darin zu holen, und schneide Rivalen ab. Online oder solo.",
+  "about": [
+    "Turf Painter is an arena game for everyone at once, on a square of ground seen from above. You start with a small patch of your own. Leave it and you paint a trail behind you; come back onto your ground and the trail, and everything it closes in, becomes yours. The players with the most land rise to the top of the live board.",
+    "Out on the open ground you're at risk: anyone who runs into your trail before you're home cuts you off, and your land is lost. The same goes for you: cross a rival's trail and they're out. Your own trail stops you too, and so does the edge. Hold the sprint button to move faster for a moment, to get home or to catch someone.",
+    "Each life is a game. When you're cut off, you see how much land you held, how many players you cut off and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+  ],
+  "howToPlay": [
+    "Choose the online arena or the solo arena.",
+    "Steer off your ground to paint a trail, and come back to it to claim the trail and everything it closes in.",
+    "Cross a rival's trail to cut them off; if anyone crosses yours before you're home, you're out.",
+    "Don't run into your own trail or the edge.",
+    "Hold sprint to move faster for a moment; it charges back up.",
+    "When you're out, press Play again for a new life."
+  ],
+  "controls": [
+    "Phones and tablets: drag anywhere to steer, and hold the sprint button. The gear button lets you move the sprint button or switch to left-handed mode.",
+    "Mouse: steer toward the pointer; hold the mouse button to sprint.",
+    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to sprint.",
+    "Escape opens the pause menu. Online, the arena doesn't stop, so you keep moving."
+  ],
+  "tips": [
+    "Small loops are safe; big ones claim more but leave you open longer.",
+    "Paint along the edge of your ground, so home is never far.",
+    "Watch the heads near your trail: if one gets close, go home now.",
+    "Sprint to close a loop before a rival reaches your trail, or to catch theirs.",
+    "Claiming a rival's land shrinks them, too: paint into their ground."
+  ],
+  "faq": [
+    {
+      "question": "Do I need an account to play online?",
+      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the most-land board."
+    },
+    {
+      "question": "Who are the other players?",
+      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+    },
+    {
+      "question": "What counts on the leaderboard?",
+      "answer": "The most land you hold at once in one life in the online arena, in squares. Solo lives count toward your stats and XP, but not the leaderboard."
+    },
+    {
+      "question": "Why do other players sometimes seem a little behind?",
+      "answer": "Online, others are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps you in play for five seconds."
+    },
+    {
+      "question": "Is Turf Painter free to play?",
+      "answer": "Yes. kefche is free and has no ads."
+    }
+  ],
+  "ui": {
+    "mass": "Land",
+    "place": "Platz {place} von {count}",
+    "ping": "{ms} ms",
+    "map": "Karte der Arena",
+    "controls": "Steuerung",
+    "board": "Top 10",
+    "you": "Du",
+    "bot": "Bot",
+    "feedKnockout": "{by} hat {victim} abgeschnitten",
+    "feedOut": "{victim} ist raus",
+    "feedYouTook": "Du hast {victim} abgeschnitten",
+    "feedTookYou": "{by} hat dich abgeschnitten",
+    "feedYouOut": "Du bist raus",
+    "connecting": "Betrete die Arena…",
+    "reconnecting": "Verbindung verloren. Verbinde neu…",
+    "touchHint": "Touch: irgendwo ziehen zum Lenken, die Taste halten zum Sprinten.",
+    "keyboardHint": "Maus und Tastatur: mit dem Zeiger oder den Pfeiltasten lenken, Maustaste oder Leertaste halten zum Sprinten.",
+    "leftHanded": "Linkshänder",
+    "leftHandedHint": "Die Sprint-Taste links, gelenkt mit dem rechten Daumen.",
+    "moveButton": "Sprint-Taste verschieben",
+    "moveHint": "Zieh die Sprint-Taste dorthin, wo du sie haben willst.",
+    "resetButton": "Zurücksetzen",
+    "done": "Fertig",
+    "close": "Schließen",
+    "outTitle": "Raus",
+    "bestMass": "Meistes Land",
+    "knockouts": "Abgeschnitten",
+    "timeAlive": "Zeit",
+    "playAgain": "Nochmal spielen",
+    "xpEarned": "+{xp} XP",
+    "sprint": "Sprint",
+    "sprintShown": "Sprint {charge}",
+    "modeTitle": "Wo möchtest du spielen?",
+    "online": "Online-Arena",
+    "onlineHint": "Spiel gegen Menschen, Bots füllen die Arena auf.",
+    "solo": "Solo-Arena",
+    "soloHint": "Nur du und Bots, auf diesem Gerät.",
+    "unavailable": "Die Online-Arena ist gerade nicht erreichbar.",
+    "suspendedOnline": "Dein Konto kann gerade nicht online spielen.",
+    "outdated": "Diese Seite ist veraltet. Lade sie neu, um online zu spielen.",
+    "needsName": "Richte dein Konto mit einem Spitznamen fertig ein, um online zu spielen.",
+    "replaced": "Du spielst diese Arena in einem anderen Tab.",
+    "tryAgain": "Nochmal versuchen",
+    "playSolo": "Solo spielen",
+    "soloTitle": "Bereit für die Arena?",
+    "skinTitle": "Skin",
+    "unlockLevel": "Freigeschaltet ab Level {level}",
+    "unlockMass": "Freigeschaltet ab {mass} Feldern Land",
+    "unlockLives": "Freigeschaltet nach {count} Leben",
+    "skinEmber": "Glut",
+    "skinLagoon": "Lagune",
+    "skinHoney": "Honig",
+    "skinDusk": "Dämmerung",
+    "skinSky": "Himmel",
+    "skinMoss": "Moos",
+    "skinBerry": "Beere",
+    "skinGlacier": "Gletscher",
+    "skinOrchid": "Orchidee",
+    "skinBee": "Biene",
+    "skinSunset": "Abendrot",
+    "skinComet": "Komet"
+  },
+  "achievements": {
+    "big-turf": {
+      "name": "Landbesitzer",
+      "description": "Halte in einem Leben {count, number} Felder Land"
+    },
+    "regular": {
+      "name": "Stammgast",
+      "description": "Spiele {count, plural, one {# Leben} other {# Leben}}"
+    }
+  },
+  "leaderboards": {
+    "largest": "Meistes Land"
+  }
+}

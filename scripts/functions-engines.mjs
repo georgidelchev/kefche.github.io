@@ -1331,6 +1331,13 @@ if (process.argv.includes("--fixtures")) {
       const toward = speck ? Math.atan2(speck.y - cell.y, speck.x - cell.x) : 0;
       return { heading: toward + (random() - 0.5) * 0.6, split };
     },
+    // Square loops: right, down, left and up in turn, about three squares
+    // each (after the new life's wait), so it comes home and claims them; a
+    // sprint now and then.
+    "turf-painter": (_random, tick) => ({
+      dir: Math.floor(Math.max(0, tick - 40) / 10) % 4,
+      sprint: tick % 400 >= 360,
+    }),
   };
   const hash = (state) => createHash("sha256").update(canonicalJson(state)).digest("hex");
 

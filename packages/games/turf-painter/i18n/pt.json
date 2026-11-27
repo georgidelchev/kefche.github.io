@@ -1,0 +1,129 @@
+{
+  "name": "Pintor de Terreno",
+  "tagline": "Pinte um laço a partir do seu terreno e feche-o para ficar com tudo lá dentro.",
+  "description": "Jogue grátis: saia do seu terreno, pinte um laço e feche-o para ficar com a terra lá dentro, e corte rivais cruzando o rasto deles. Online ou a solo.",
+  "about": [
+    "Turf Painter is an arena game for everyone at once, on a square of ground seen from above. You start with a small patch of your own. Leave it and you paint a trail behind you; come back onto your ground and the trail, and everything it closes in, becomes yours. The players with the most land rise to the top of the live board.",
+    "Out on the open ground you're at risk: anyone who runs into your trail before you're home cuts you off, and your land is lost. The same goes for you: cross a rival's trail and they're out. Your own trail stops you too, and so does the edge. Hold the sprint button to move faster for a moment, to get home or to catch someone.",
+    "Each life is a game. When you're cut off, you see how much land you held, how many players you cut off and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+  ],
+  "howToPlay": [
+    "Choose the online arena or the solo arena.",
+    "Steer off your ground to paint a trail, and come back to it to claim the trail and everything it closes in.",
+    "Cross a rival's trail to cut them off; if anyone crosses yours before you're home, you're out.",
+    "Don't run into your own trail or the edge.",
+    "Hold sprint to move faster for a moment; it charges back up.",
+    "When you're out, press Play again for a new life."
+  ],
+  "controls": [
+    "Phones and tablets: drag anywhere to steer, and hold the sprint button. The gear button lets you move the sprint button or switch to left-handed mode.",
+    "Mouse: steer toward the pointer; hold the mouse button to sprint.",
+    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to sprint.",
+    "Escape opens the pause menu. Online, the arena doesn't stop, so you keep moving."
+  ],
+  "tips": [
+    "Small loops are safe; big ones claim more but leave you open longer.",
+    "Paint along the edge of your ground, so home is never far.",
+    "Watch the heads near your trail: if one gets close, go home now.",
+    "Sprint to close a loop before a rival reaches your trail, or to catch theirs.",
+    "Claiming a rival's land shrinks them, too: paint into their ground."
+  ],
+  "faq": [
+    {
+      "question": "Do I need an account to play online?",
+      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the most-land board."
+    },
+    {
+      "question": "Who are the other players?",
+      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+    },
+    {
+      "question": "What counts on the leaderboard?",
+      "answer": "The most land you hold at once in one life in the online arena, in squares. Solo lives count toward your stats and XP, but not the leaderboard."
+    },
+    {
+      "question": "Why do other players sometimes seem a little behind?",
+      "answer": "Online, others are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps you in play for five seconds."
+    },
+    {
+      "question": "Is Turf Painter free to play?",
+      "answer": "Yes. kefche is free and has no ads."
+    }
+  ],
+  "ui": {
+    "mass": "Terreno",
+    "place": "N.º {place} de {count}",
+    "ping": "{ms} ms",
+    "map": "Mapa da arena",
+    "controls": "Controles",
+    "board": "Top 10",
+    "you": "Você",
+    "bot": "bot",
+    "feedKnockout": "{by} cortou {victim}",
+    "feedOut": "{victim} está fora",
+    "feedYouTook": "Cortou {victim}",
+    "feedTookYou": "{by} cortou-o",
+    "feedYouOut": "Está fora",
+    "connecting": "Entrando na arena…",
+    "reconnecting": "Conexão perdida. Reconectando…",
+    "touchHint": "Toque: arraste em qualquer lado para virar, mantenha o botão para acelerar.",
+    "keyboardHint": "Rato e teclado: guie com o ponteiro ou as setas, mantenha o botão do rato ou Espaço para acelerar.",
+    "leftHanded": "Canhoto",
+    "leftHandedHint": "O botão de acelerar à esquerda, a guiar com o polegar direito.",
+    "moveButton": "Mover o botão de acelerar",
+    "moveHint": "Arraste o botão de acelerar para onde o quer.",
+    "resetButton": "Redefinir",
+    "done": "Pronto",
+    "close": "Fechar",
+    "outTitle": "Fora",
+    "bestMass": "Mais terreno",
+    "knockouts": "Cortados",
+    "timeAlive": "Tempo",
+    "playAgain": "Jogar de novo",
+    "xpEarned": "+{xp} XP",
+    "sprint": "Acelerar",
+    "sprintShown": "Aceleração {charge}",
+    "modeTitle": "Onde você quer jogar?",
+    "online": "Arena online",
+    "onlineHint": "Jogue contra pessoas, com bots completando a arena.",
+    "solo": "Arena solo",
+    "soloHint": "Só você e bots, neste dispositivo.",
+    "unavailable": "Não é possível acessar a arena online agora.",
+    "suspendedOnline": "Sua conta não pode jogar online agora.",
+    "outdated": "Esta página está desatualizada. Recarregue-a para jogar online.",
+    "needsName": "Termine de configurar sua conta, com um apelido, para jogar online.",
+    "replaced": "Você está jogando esta arena em outra aba.",
+    "tryAgain": "Tentar de novo",
+    "playSolo": "Jogar solo",
+    "soloTitle": "Vamos para a arena?",
+    "skinTitle": "Visual",
+    "unlockLevel": "Desbloqueia no nível {level}",
+    "unlockMass": "Desbloqueia com {mass} casas de terreno",
+    "unlockLives": "Desbloqueia após {count} vidas",
+    "skinEmber": "Brasa",
+    "skinLagoon": "Lagoa",
+    "skinHoney": "Mel",
+    "skinDusk": "Crepúsculo",
+    "skinSky": "Céu",
+    "skinMoss": "Musgo",
+    "skinBerry": "Amora",
+    "skinGlacier": "Geleira",
+    "skinOrchid": "Orquídea",
+    "skinBee": "Abelha",
+    "skinSunset": "Pôr do sol",
+    "skinComet": "Cometa"
+  },
+  "achievements": {
+    "big-turf": {
+      "name": "Proprietário",
+      "description": "Tenha {count, number} casas de terreno numa vida"
+    },
+    "regular": {
+      "name": "Frequente",
+      "description": "Jogue {count, plural, one {# vida} other {# vidas}}"
+    }
+  },
+  "leaderboards": {
+    "largest": "Mais terreno"
+  }
+}

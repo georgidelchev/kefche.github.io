@@ -1,0 +1,129 @@
+{
+  "name": "Захват земли",
+  "tagline": "Выйдите со своей земли, обведите петлю и замкните её, чтобы забрать всё внутри.",
+  "description": "Играйте бесплатно: выйдите со своей земли, обведите петлю и замкните её, чтобы забрать землю внутри, и отрезайте соперников, пересекая их след. Онлайн или в одиночку.",
+  "about": [
+    "Turf Painter is an arena game for everyone at once, on a square of ground seen from above. You start with a small patch of your own. Leave it and you paint a trail behind you; come back onto your ground and the trail, and everything it closes in, becomes yours. The players with the most land rise to the top of the live board.",
+    "Out on the open ground you're at risk: anyone who runs into your trail before you're home cuts you off, and your land is lost. The same goes for you: cross a rival's trail and they're out. Your own trail stops you too, and so does the edge. Hold the sprint button to move faster for a moment, to get home or to catch someone.",
+    "Each life is a game. When you're cut off, you see how much land you held, how many players you cut off and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+  ],
+  "howToPlay": [
+    "Choose the online arena or the solo arena.",
+    "Steer off your ground to paint a trail, and come back to it to claim the trail and everything it closes in.",
+    "Cross a rival's trail to cut them off; if anyone crosses yours before you're home, you're out.",
+    "Don't run into your own trail or the edge.",
+    "Hold sprint to move faster for a moment; it charges back up.",
+    "When you're out, press Play again for a new life."
+  ],
+  "controls": [
+    "Phones and tablets: drag anywhere to steer, and hold the sprint button. The gear button lets you move the sprint button or switch to left-handed mode.",
+    "Mouse: steer toward the pointer; hold the mouse button to sprint.",
+    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to sprint.",
+    "Escape opens the pause menu. Online, the arena doesn't stop, so you keep moving."
+  ],
+  "tips": [
+    "Small loops are safe; big ones claim more but leave you open longer.",
+    "Paint along the edge of your ground, so home is never far.",
+    "Watch the heads near your trail: if one gets close, go home now.",
+    "Sprint to close a loop before a rival reaches your trail, or to catch theirs.",
+    "Claiming a rival's land shrinks them, too: paint into their ground."
+  ],
+  "faq": [
+    {
+      "question": "Do I need an account to play online?",
+      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the most-land board."
+    },
+    {
+      "question": "Who are the other players?",
+      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+    },
+    {
+      "question": "What counts on the leaderboard?",
+      "answer": "The most land you hold at once in one life in the online arena, in squares. Solo lives count toward your stats and XP, but not the leaderboard."
+    },
+    {
+      "question": "Why do other players sometimes seem a little behind?",
+      "answer": "Online, others are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps you in play for five seconds."
+    },
+    {
+      "question": "Is Turf Painter free to play?",
+      "answer": "Yes. kefche is free and has no ads."
+    }
+  ],
+  "ui": {
+    "mass": "Земля",
+    "place": "№{place} из {count}",
+    "ping": "{ms} мс",
+    "map": "Карта арены",
+    "controls": "Управление",
+    "board": "Топ-10",
+    "you": "Вы",
+    "bot": "бот",
+    "feedKnockout": "{by} отрезал {victim}",
+    "feedOut": "{victim} выбывает",
+    "feedYouTook": "Вы отрезали {victim}",
+    "feedTookYou": "{by} отрезал вас",
+    "feedYouOut": "Вы выбыли",
+    "connecting": "Вход в арену…",
+    "reconnecting": "Связь потеряна. Переподключение…",
+    "touchHint": "Касание: ведите пальцем где угодно, удерживайте кнопку для рывка.",
+    "keyboardHint": "Мышь и клавиатура: ведите указателем или стрелками, удерживайте кнопку мыши или пробел для рывка.",
+    "leftHanded": "Для левшей",
+    "leftHandedHint": "Кнопка рывка слева, управление правым большим пальцем.",
+    "moveButton": "Переместить кнопку рывка",
+    "moveHint": "Перетащите кнопку рывка, куда удобно.",
+    "resetButton": "Сбросить",
+    "done": "Готово",
+    "close": "Закрыть",
+    "outTitle": "Выбыли",
+    "bestMass": "Больше всего земли",
+    "knockouts": "Отрезано",
+    "timeAlive": "Время",
+    "playAgain": "Играть снова",
+    "xpEarned": "+{xp} XP",
+    "sprint": "Рывок",
+    "sprintShown": "Рывок {charge}",
+    "modeTitle": "Где хотите играть?",
+    "online": "Онлайн-арена",
+    "onlineHint": "Играйте против людей, боты заполняют арену.",
+    "solo": "Одиночная арена",
+    "soloHint": "Только вы и боты, на этом устройстве.",
+    "unavailable": "Онлайн-арена сейчас недоступна.",
+    "suspendedOnline": "Ваш аккаунт сейчас не может играть онлайн.",
+    "outdated": "Эта страница устарела. Перезагрузите её, чтобы играть онлайн.",
+    "needsName": "Завершите настройку аккаунта и выберите ник, чтобы играть онлайн.",
+    "replaced": "Вы играете на этой арене в другой вкладке.",
+    "tryAgain": "Повторить",
+    "playSolo": "Играть одному",
+    "soloTitle": "Готовы выйти на арену?",
+    "skinTitle": "Облик",
+    "unlockLevel": "Откроется на уровне {level}",
+    "unlockMass": "Открывается при {mass} клетках земли",
+    "unlockLives": "Откроется после {count} жизней",
+    "skinEmber": "Уголёк",
+    "skinLagoon": "Лагуна",
+    "skinHoney": "Мёд",
+    "skinDusk": "Сумерки",
+    "skinSky": "Небо",
+    "skinMoss": "Мох",
+    "skinBerry": "Ягода",
+    "skinGlacier": "Ледник",
+    "skinOrchid": "Орхидея",
+    "skinBee": "Пчела",
+    "skinSunset": "Закат",
+    "skinComet": "Комета"
+  },
+  "achievements": {
+    "big-turf": {
+      "name": "Землевладелец",
+      "description": "Владейте {count, number} клетками земли за одну жизнь"
+    },
+    "regular": {
+      "name": "Завсегдатай",
+      "description": "Сыграйте {count, plural, one {# жизнь} few {# жизни} many {# жизней} other {# жизни}}"
+    }
+  },
+  "leaderboards": {
+    "largest": "Больше всего земли"
+  }
+}

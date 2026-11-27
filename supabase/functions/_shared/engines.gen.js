@@ -63,14 +63,14 @@ function frame(kind, header, headerBytes, body) {
   if (body) bytes.set(body, 1 + headerBytes);
   return bytes;
 }
-var encodeSnapshotFrame = (tick, ack, snapshot3) => frame(
+var encodeSnapshotFrame = (tick, ack, snapshot4) => frame(
   ARENA_FRAME.snapshot,
   (v) => {
     v.setUint32(1, tick >>> 0, true);
     v.setUint16(5, ack & 65535, true);
   },
   6,
-  snapshot3
+  snapshot4
 );
 var seqAfter = (a, b) => (a - b & 65535) !== 0 && (a - b & 65535) < 32768;
 
@@ -149,13 +149,13 @@ function botsWanted(people, minimum, capacity) {
 
 // packages/game-sdk/src/arena-host.ts
 var ArenaHost = class {
-  constructor(engine101, bots19, options) {
-    this.engine = engine101;
-    this.bots = bots19;
+  constructor(engine102, bots20, options) {
+    this.engine = engine102;
+    this.bots = bots20;
     this.options = options;
-    this.world = engine101.createWorld(options.config, options.seed);
+    this.world = engine102.createWorld(options.config, options.seed);
     this.rng = Rng.fromSeed(`${options.seed}:bots`);
-    this.snapshotEvery = Math.max(1, Math.round(engine101.ticksPerSecond / engine101.snapshotsPerSecond));
+    this.snapshotEvery = Math.max(1, Math.round(engine102.ticksPerSecond / engine102.snapshotsPerSecond));
     this.balance();
   }
   engine;
@@ -237,9 +237,9 @@ var ArenaHost = class {
     const frames = /* @__PURE__ */ new Map();
     if (this.tickCount % this.snapshotEvery === 0) {
       for (const [id, person] of this.people) {
-        const snapshot3 = this.engine.snapshot(this.world, id);
-        const bytes = this.engine.snapshotCodec.encode(snapshot3, person.previous);
-        person.previous = snapshot3;
+        const snapshot4 = this.engine.snapshot(this.world, id);
+        const bytes = this.engine.snapshotCodec.encode(snapshot4, person.previous);
+        person.previous = snapshot4;
         frames.set(id, encodeSnapshotFrame(this.tickCount, person.ack, bytes));
       }
     }
@@ -387,11 +387,11 @@ var ByteReader = class {
     return v;
   }
   varint() {
-    let result47 = 0;
+    let result48 = 0;
     for (let shift = 0; shift < 35; shift += 7) {
       const byte = this.u8();
-      result47 |= (byte & 127) << shift;
-      if (byte < 128) return result47 >>> 0;
+      result48 |= (byte & 127) << shift;
+      if (byte < 128) return result48 >>> 0;
     }
     throw new RangeError("varint longer than 5 bytes");
   }
@@ -635,8 +635,8 @@ var Lexicon = class _Lexicon {
   step(node2, letter) {
     const c = this.letters.get(letter);
     if (c === void 0 || node2 === 0) return null;
-    for (let at2 = node2; at2 < this.edges.length; at2++) {
-      const e = this.edges[at2] ?? 0;
+    for (let at3 = node2; at3 < this.edges.length; at3++) {
+      const e = this.edges[at3] ?? 0;
       if ((e & LETTER) === c) return { node: e >>> 7, word: (e & FINAL) !== 0 };
       if ((e & LAST) !== 0) return null;
     }
@@ -644,13 +644,13 @@ var Lexicon = class _Lexicon {
   }
   /** The node a prefix leads to, or null when no word starts with it. */
   walk(prefix, from = this.root) {
-    let at2 = { node: from, word: false };
+    let at3 = { node: from, word: false };
     for (const ch of prefix) {
-      const next4 = this.step(at2.node, ch);
+      const next4 = this.step(at3.node, ch);
       if (!next4) return null;
-      at2 = next4;
+      at3 = next4;
     }
-    return at2;
+    return at3;
   }
   /** Whether a (folded) word is in the list. */
   has(word) {
@@ -664,8 +664,8 @@ var Lexicon = class _Lexicon {
   next(node2) {
     const out = [];
     if (node2 === 0) return out;
-    for (let at2 = node2; at2 < this.edges.length; at2++) {
-      const e = this.edges[at2] ?? 0;
+    for (let at3 = node2; at3 < this.edges.length; at3++) {
+      const e = this.edges[at3] ?? 0;
       out.push({
         letter: this.alphabet[e & LETTER] ?? "",
         node: e >>> 7,
@@ -712,13 +712,13 @@ function lexiconOf(lang, name) {
 }
 
 // packages/game-sdk/src/manifest.ts
-var defineManifest = (manifest101) => manifest101;
+var defineManifest = (manifest102) => manifest102;
 
 // packages/game-sdk/src/match.ts
-function matchTeams(engine101, count3, config) {
+function matchTeams(engine102, count3, config) {
   return Array.from(
     { length: count3 },
-    (_, i) => engine101.teamOf ? engine101.teamOf(i, count3, config) : i
+    (_, i) => engine102.teamOf ? engine102.teamOf(i, count3, config) : i
   );
 }
 function matchOutcome(placings, teams) {
@@ -726,12 +726,12 @@ function matchOutcome(placings, teams) {
   return placings.map((p) => p !== 1 ? 0 : firsts === 1 ? 1 : 0.5);
 }
 var MatchRunner = class {
-  constructor(engine101, bots19, config, seats, seed) {
-    this.engine = engine101;
-    this.bots = bots19;
+  constructor(engine102, bots20, config, seats, seed) {
+    this.engine = engine102;
+    this.bots = bots20;
     this.seats = seats;
-    this.world = engine101.createWorld(config, seats, seed);
-    this.teams = matchTeams(engine101, seats.length, config);
+    this.world = engine102.createWorld(config, seats, seed);
+    this.teams = matchTeams(engine102, seats.length, config);
     this.rng = Rng.fromSeed(`${seed}:match-bots`);
     this.botInputs = seats.map(() => void 0);
   }
@@ -755,9 +755,9 @@ var MatchRunner = class {
     if (this.over) return;
     const inputs = this.seats.map((seat, i) => {
       if (seat.bot === null) return people[i];
-      const bot3 = this.bots[seat.bot];
-      if (bot3 && (this.ticks + i) % bot3.thinkEvery === 0) {
-        this.botInputs[i] = bot3.steer(this.world, i, { rng: this.rng });
+      const bot4 = this.bots[seat.bot];
+      if (bot4 && (this.ticks + i) % bot4.thinkEvery === 0) {
+        this.botInputs[i] = bot4.steer(this.world, i, { rng: this.rng });
       }
       return this.botInputs[i];
     });
@@ -769,8 +769,8 @@ var MatchRunner = class {
     return this.engine.placings(this.world);
   }
 };
-function replayMatch(engine101, bots19, config, seats, seed, ticks) {
-  const runner = new MatchRunner(engine101, bots19, config, seats, seed);
+function replayMatch(engine102, bots20, config, seats, seed, ticks) {
+  const runner = new MatchRunner(engine102, bots20, config, seats, seed);
   const people = seats.flatMap((seat, i) => seat.bot === null ? [i] : []);
   const current = seats.map(() => void 0);
   for (const tick of ticks) {
@@ -786,7 +786,7 @@ function replayMatch(engine101, bots19, config, seats, seed, ticks) {
       }
       if (typeof hex !== "string") throw new Error("bad tick");
       const bytes = hexInput(hex);
-      const input = bytes ? engine101.inputCodec.decode(bytes) : null;
+      const input = bytes ? engine102.inputCodec.decode(bytes) : null;
       if (input === null) throw new Error("bad input");
       current[seat] = input;
     }
@@ -1318,32 +1318,32 @@ function levelProgress(xp) {
 // packages/games/2048/engine/index.ts
 var SIZE = 4;
 var GOAL = 2048;
-function spawn(snapshot3) {
-  const taken2 = new Set(snapshot3.tiles.map((t2) => t2.row * SIZE + t2.col));
+function spawn(snapshot4) {
+  const taken2 = new Set(snapshot4.tiles.map((t2) => t2.row * SIZE + t2.col));
   const free = Array.from({ length: SIZE * SIZE }, (_, i) => i).filter((i) => !taken2.has(i));
-  if (free.length === 0) return snapshot3;
-  const rng = new Rng(snapshot3.rng);
+  if (free.length === 0) return snapshot4;
+  const rng = new Rng(snapshot4.rng);
   const cell = rng.pick(free);
   const value2 = rng.next() < 0.9 ? 2 : 4;
   return {
     tiles: [
-      ...snapshot3.tiles,
-      { id: snapshot3.nextId, value: value2, row: Math.floor(cell / SIZE), col: cell % SIZE, spawned: true }
+      ...snapshot4.tiles,
+      { id: snapshot4.nextId, value: value2, row: Math.floor(cell / SIZE), col: cell % SIZE, spawned: true }
     ],
-    score: snapshot3.score,
+    score: snapshot4.score,
     rng: rng.state,
-    nextId: snapshot3.nextId + 1
+    nextId: snapshot4.nextId + 1
   };
 }
-function slide(snapshot3, direction) {
+function slide(snapshot4, direction) {
   const vertical = direction === "up" || direction === "down";
   const reverse = direction === "right" || direction === "down";
-  let nextId = snapshot3.nextId;
+  let nextId = snapshot4.nextId;
   let gained = 0;
   let moved = false;
   const out = [];
   for (let line2 = 0; line2 < SIZE; line2++) {
-    const inLine = snapshot3.tiles.filter((t2) => (vertical ? t2.col : t2.row) === line2).sort((a, b) => (vertical ? a.row - b.row : a.col - b.col) * (reverse ? -1 : 1));
+    const inLine = snapshot4.tiles.filter((t2) => (vertical ? t2.col : t2.row) === line2).sort((a, b) => (vertical ? a.row - b.row : a.col - b.col) * (reverse ? -1 : 1));
     let slot = 0;
     for (let i = 0; i < inLine.length; i++) {
       const tile = inLine[i];
@@ -1364,9 +1364,9 @@ function slide(snapshot3, direction) {
       slot++;
     }
   }
-  return moved ? { tiles: out, score: snapshot3.score + gained, rng: snapshot3.rng, nextId } : null;
+  return moved ? { tiles: out, score: snapshot4.score + gained, rng: snapshot4.rng, nextId } : null;
 }
-var canMove = (snapshot3) => ["up", "down", "left", "right"].some((d) => slide(snapshot3, d) !== null);
+var canMove = (snapshot4) => ["up", "down", "left", "right"].some((d) => slide(snapshot4, d) !== null);
 var snapshotOf = (s) => ({
   tiles: s.tiles,
   score: s.score,
@@ -1709,10 +1709,10 @@ var engine3 = {
   placings: (world) => world.score[0] === world.score[1] ? [1, 1] : world.score[0] > world.score[1] ? [1, 2] : [2, 1],
   snapshot(world) {
     const [puck, m0, m1] = world.physics.balls;
-    const at2 = (b) => [round2(b?.x ?? 0), round2(b?.y ?? 0)];
+    const at3 = (b) => [round2(b?.x ?? 0), round2(b?.y ?? 0)];
     return {
-      k: at2(puck),
-      m: [at2(m0), at2(m1)],
+      k: at3(puck),
+      m: [at3(m0), at3(m1)],
       s: [world.score[0], world.score[1]],
       w: world.pause,
       h: world.hit === "mallet" ? 1 : world.hit === "board" ? 2 : world.hit === "goal" ? 3 : 0
@@ -1745,10 +1745,10 @@ var player = (thinkEvery, error) => ({
     const me = mallets[seat];
     if (!puck || !me) return { target: null, dx: 0, dy: 0 };
     const off = () => (rng.next() + rng.next() - 1) * error;
-    const toward2 = seat === 0 ? 1 : -1;
+    const toward3 = seat === 0 ? 1 : -1;
     const guardY = seat === 0 ? HEIGHT - 12 : 12;
     const mine = seat === 0 ? puck.y > HEIGHT / 2 : puck.y < HEIGHT / 2;
-    const coming = puck.vy * toward2 > 8;
+    const coming = puck.vy * toward3 > 8;
     const speed = Math.sqrt(puck.vx * puck.vx + puck.vy * puck.vy);
     if (coming) {
       const hurry = 1 + speed / 35;
@@ -1777,7 +1777,7 @@ var player = (thinkEvery, error) => ({
       const lined = (me.x - behindX) * (me.x - behindX) + (me.y - behindY) * (me.y - behindY) < 9;
       if (offRink) {
         return {
-          target: { x: puck.x + (puck.x < WIDTH / 2 ? -2 : 2), y: puck.y - toward2 * 2 },
+          target: { x: puck.x + (puck.x < WIDTH / 2 ? -2 : 2), y: puck.y - toward3 * 2 },
           dx: 0,
           dy: 0
         };
@@ -5063,17 +5063,17 @@ function allHome(s, seat) {
   const home2 = new Set(homeOf2(seat));
   return s.points.every((n, i) => !own(seat, n) || home2.has(i));
 }
-function target(s, seat, step5) {
+function target(s, seat, step6) {
   const me = seat;
-  if (s.bar[me] > 0 && step5.from !== BAR) return null;
-  if (step5.from === BAR) {
+  if (s.bar[me] > 0 && step6.from !== BAR) return null;
+  if (step6.from === BAR) {
     if (s.bar[me] === 0) return null;
-    const to2 = seat === 0 ? 24 - step5.die : step5.die - 1;
+    const to2 = seat === 0 ? 24 - step6.die : step6.die - 1;
     return count(other(seat), s.points[to2] ?? 0) >= 2 ? null : to2;
   }
-  const from = step5.from;
+  const from = step6.from;
   if (!own(seat, s.points[from] ?? 0)) return null;
-  const to = from + dir(seat) * step5.die;
+  const to = from + dir(seat) * step6.die;
   if (to < 0 || to > 23) {
     if (!allHome(s, seat)) return null;
     const exact = seat === 0 ? to === -1 : to === 24;
@@ -5083,16 +5083,16 @@ function target(s, seat, step5) {
   }
   return count(other(seat), s.points[to] ?? 0) >= 2 ? null : to;
 }
-function play(s, seat, step5) {
-  const to = target(s, seat, step5);
+function play(s, seat, step6) {
+  const to = target(s, seat, step6);
   if (to === null) return s;
   const points2 = [...s.points];
   const bar = [...s.bar];
   const off = [...s.off];
   const me = seat;
   const sign = seat === 0 ? 1 : -1;
-  if (step5.from === BAR) bar[me] -= 1;
-  else points2[step5.from] = (points2[step5.from] ?? 0) - sign;
+  if (step6.from === BAR) bar[me] -= 1;
+  else points2[step6.from] = (points2[step6.from] ?? 0) - sign;
   if (to === "off") off[me] += 1;
   else {
     if (count(other(seat), points2[to] ?? 0) === 1) {
@@ -5118,10 +5118,10 @@ function stepsFor(s, seat, dice) {
 }
 function longest(s, seat, dice) {
   let best = 0;
-  for (const step5 of stepsFor(s, seat, dice)) {
+  for (const step6 of stepsFor(s, seat, dice)) {
     const rest = [...dice];
-    rest.splice(rest.indexOf(step5.die), 1);
-    best = Math.max(best, 1 + longest(play(s, seat, step5), seat, rest));
+    rest.splice(rest.indexOf(step6.die), 1);
+    best = Math.max(best, 1 + longest(play(s, seat, step6), seat, rest));
     if (best === dice.length) break;
   }
   return best;
@@ -5130,10 +5130,10 @@ function legalSteps(s, seat) {
   const steps3 = stepsFor(s, seat, s.dice);
   if (steps3.length === 0) return [];
   const max = longest(s, seat, s.dice);
-  let ok = steps3.filter((step5) => {
+  let ok = steps3.filter((step6) => {
     const rest = [...s.dice];
-    rest.splice(rest.indexOf(step5.die), 1);
-    return 1 + longest(play(s, seat, step5), seat, rest) === max;
+    rest.splice(rest.indexOf(step6.die), 1);
+    return 1 + longest(play(s, seat, step6), seat, rest) === max;
   });
   if (max === 1 && s.dice.length === 2 && s.dice[0] !== s.dice[1]) {
     const high = Math.max(...s.dice);
@@ -5219,7 +5219,7 @@ function legalActions2(s, seat) {
   if (s.phase === "roll")
     return canDouble(s, seat) ? [{ roll: true }, { double: true }] : [{ roll: true }];
   if (s.phase === "respond") return [{ take: true }, { drop: true }];
-  return legalSteps(s, seat).map((step5) => ({ move: step5 }));
+  return legalSteps(s, seat).map((step6) => ({ move: step6 }));
 }
 var currentSeat = (s) => s.phase === "respond" ? other(s.turn) : s.turn;
 function applyAction2(s, seat, action) {
@@ -6369,7 +6369,7 @@ function play2(balls, shot, record = false) {
   let firstHit = null;
   const frames = record ? [] : void 0;
   const cueIndex = live2.findIndex((b) => b.n === 0);
-  for (let step5 = 0; step5 < MAX_STEPS; step5++) {
+  for (let step6 = 0; step6 < MAX_STEPS; step6++) {
     const contacts = stepPhysics(world, STEP);
     if (firstHit === null && cue) {
       for (const contact of contacts) {
@@ -6395,7 +6395,7 @@ function play2(balls, shot, record = false) {
         }
       }
     });
-    if (frames && step5 % 2 === 0) {
+    if (frames && step6 % 2 === 0) {
       frames.push(
         live2.map((b, i) => ({
           n: b.n,
@@ -6465,13 +6465,13 @@ var engine12 = {
   legalActions(state, seat) {
     if (state.over || seat !== state.turn) return [];
     const cueBall = state.balls.find((b) => b.n === 0);
-    const at2 = state.inHand ? [HEAD[0], HEAD[1]] : [cueBall?.x ?? HEAD[0], cueBall?.y ?? HEAD[1]];
-    const far = (b) => (b.x - at2[0]) * (b.x - at2[0]) + (b.y - at2[1]) * (b.y - at2[1]);
+    const at3 = state.inHand ? [HEAD[0], HEAD[1]] : [cueBall?.x ?? HEAD[0], cueBall?.y ?? HEAD[1]];
+    const far = (b) => (b.x - at3[0]) * (b.x - at3[0]) + (b.y - at3[1]) * (b.y - at3[1]);
     const targets = state.balls.filter((b) => b.n !== 0 && !b.down).sort((a, b) => far(a) - far(b));
     const place3 = state.inHand && canPlace(state, HEAD[0], HEAD[1]) ? { x: Math.round(HEAD[0] * 1e3), y: Math.round(HEAD[1] * 1e3) } : null;
     if (state.inHand && !place3) return [];
     return targets.slice(0, 3).map((b) => {
-      const degrees = detAtan2(b.y - at2[1], b.x - at2[0]) * 180 / Math.PI;
+      const degrees = detAtan2(b.y - at3[1], b.x - at3[0]) * 180 / Math.PI;
       const angle = Math.round((degrees + 360) % 360 * 10) % TURNS;
       return { angle, power: 300, spin: 0, ...place3 ?? {} };
     });
@@ -6838,8 +6838,8 @@ function makeTiles(rng) {
       const edge = x === 0 || y === 0 || x === COLS - 1 || y === ROWS - 1;
       const pillar = x % 2 === 0 && y % 2 === 0;
       const nearCorner = (dx, dy) => dx + dy <= 2;
-      const safe = nearCorner(x - 1, y - 1) || nearCorner(COLS - 2 - x, ROWS - 2 - y) || nearCorner(COLS - 2 - x, y - 1) || nearCorner(x - 1, ROWS - 2 - y);
-      tiles.push(edge || pillar ? WALL : !safe && rng.next() < 0.7 ? CRATE : EMPTY);
+      const safe2 = nearCorner(x - 1, y - 1) || nearCorner(COLS - 2 - x, ROWS - 2 - y) || nearCorner(COLS - 2 - x, y - 1) || nearCorner(x - 1, ROWS - 2 - y);
+      tiles.push(edge || pillar ? WALL : !safe2 && rng.next() < 0.7 ? CRATE : EMPTY);
     }
   }
   return tiles;
@@ -6871,27 +6871,27 @@ function wayTo(world, p, target2) {
 function walk(world, p, dir2) {
   if (dir2 === 0) return;
   const [dx, dy] = DIRS[dir2 - 1] ?? [0, 0];
-  let step5 = (SPEED2 + p.speed * SPEED_UP) * DT5;
+  let step6 = (SPEED2 + p.speed * SPEED_UP) * DT5;
   const cell = cellOf(p);
   const cx = cell.x + 0.5;
   const cy = cell.y + 0.5;
   if (dx !== 0 && Math.abs(p.y - cy) > 1e-3) {
-    const move5 = Math.min(step5, Math.abs(p.y - cy));
+    const move5 = Math.min(step6, Math.abs(p.y - cy));
     p.y += p.y < cy ? move5 : -move5;
-    step5 -= move5;
+    step6 -= move5;
   } else if (dy !== 0 && Math.abs(p.x - cx) > 1e-3) {
-    const move5 = Math.min(step5, Math.abs(p.x - cx));
+    const move5 = Math.min(step6, Math.abs(p.x - cx));
     p.x += p.x < cx ? move5 : -move5;
-    step5 -= move5;
+    step6 -= move5;
   }
-  if (step5 <= 0) return;
+  if (step6 <= 0) return;
   const ahead = open(world, cell.x + dx, cell.y + dy, cell);
   if (dx !== 0) {
     const limit = ahead ? Infinity : Math.max(0, (cx - p.x) * dx);
-    p.x += dx * Math.min(step5, limit);
+    p.x += dx * Math.min(step6, limit);
   } else {
     const limit = ahead ? Infinity : Math.max(0, (cy - p.y) * dy);
-    p.y += dy * Math.min(step5, limit);
+    p.y += dy * Math.min(step6, limit);
   }
 }
 function burst(world, bomb, rng) {
@@ -7115,7 +7115,7 @@ var player4 = (thinkEvery, careless) => ({
     const steps3 = (SPEED2 + me.speed * SPEED_UP) / TICKS_PER_SECOND6;
     const danger2 = dangerMap(world);
     const { dist, first: first2 } = paths(world, here, danger2, steps3);
-    const toward2 = (k) => {
+    const toward3 = (k) => {
       const [dx, dy] = DIRS[(first2[k] ?? 1) - 1] ?? [0, 0];
       return { x: here.x + dx + 0.5, y: here.y + dy + 0.5 };
     };
@@ -7130,8 +7130,8 @@ var player4 = (thinkEvery, careless) => ({
     };
     const hereDanger = danger2[at(here.x, here.y)] ?? Infinity;
     if (hereDanger !== Infinity) {
-      const safe = safeFrom(danger2);
-      return safe >= 0 ? { ...idle, target: toward2(safe) } : idle;
+      const safe2 = safeFrom(danger2);
+      return safe2 >= 0 ? { ...idle, target: toward3(safe2) } : idle;
     }
     const nearCrate = DIRS.some(([dx, dy]) => world.tiles[at(here.x + dx, here.y + dy)] === CRATE);
     const rivalInLine = world.players.some((q, i) => {
@@ -7188,9 +7188,9 @@ var player4 = (thinkEvery, careless) => ({
           near = k;
         }
       });
-      return near >= 0 ? { ...idle, target: toward2(near) } : idle;
+      return near >= 0 ? { ...idle, target: toward3(near) } : idle;
     }
-    return { ...idle, target: toward2(goal) };
+    return { ...idle, target: toward3(goal) };
   }
 });
 var bots4 = {
@@ -7309,7 +7309,7 @@ function roll2(standing, thrown, record = false) {
   const force = forcesFor(thrown.hook);
   let gutter = false;
   const frames = record ? [] : void 0;
-  for (let step5 = 0; step5 < MAX_STEPS2; step5++) {
+  for (let step6 = 0; step6 < MAX_STEPS2; step6++) {
     if (ball.active && ball.y < HEAD_PIN - 0.2 && Math.abs(ball.x) > LANE_HALF) {
       ball.active = false;
       gutter = true;
@@ -7600,8 +7600,8 @@ var flood = (floor, blocked3, from, w, seen) => {
   seen[from] = 1;
   let min = from;
   while (stack.length > 0) {
-    const at2 = stack.pop() ?? 0;
-    for (const y of [at2 - w, at2 + w, at2 - 1, at2 + 1]) {
+    const at3 = stack.pop() ?? 0;
+    for (const y of [at3 - w, at3 + w, at3 - 1, at3 + 1]) {
       if (seen[y] || !floor[y] || blocked3[y]) continue;
       seen[y] = 1;
       if (y < min) min = y;
@@ -7815,23 +7815,23 @@ function walkTo(state, to) {
   const queue = [from];
   const seen = /* @__PURE__ */ new Set([from]);
   while (queue.length > 0) {
-    const at2 = queue.shift() ?? from;
-    if (at2 === to) break;
+    const at3 = queue.shift() ?? from;
+    if (at3 === to) break;
     for (const dir2 of DIRS2) {
-      const y = at2 + offset(dir2, width);
+      const y = at3 + offset(dir2, width);
       if (seen.has(y) || !floor[y] || state.boxes.includes(y)) continue;
       seen.add(y);
-      prev.set(y, [at2, dir2]);
+      prev.set(y, [at3, dir2]);
       queue.push(y);
     }
   }
   if (!seen.has(to)) return null;
   const path = [];
-  for (let at2 = to; at2 !== from; ) {
-    const step5 = prev.get(at2);
-    if (!step5) return null;
-    path.unshift(step5[1]);
-    at2 = step5[0];
+  for (let at3 = to; at3 !== from; ) {
+    const step6 = prev.get(at3);
+    if (!step6) return null;
+    path.unshift(step6[1]);
+    at3 = step6[0];
   }
   return path;
 }
@@ -8435,8 +8435,8 @@ var engine19 = {
   createWorld(_config, seats, seed) {
     const rng = Rng.fromSeed(`${seed}:bumper-cars`);
     const balls = seats.map((_, seat) => {
-      const at2 = startOf(seat, seats.length);
-      return makeBall(at2.x, at2.y, CAR_R, { invMass: 1, restitution: 0.6, friction: 0.02 });
+      const at3 = startOf(seat, seats.length);
+      return makeBall(at3.x, at3.y, CAR_R, { invMass: 1, restitution: 0.6, friction: 0.02 });
     });
     return {
       tick: 0,
@@ -11662,9 +11662,9 @@ var snapshotCodec = {
     const dropped = new Set(readIds(r));
     const known2 = new Map(previous?.names.map((n) => [n.id, n]) ?? []);
     for (const id of readIds(r)) {
-      const bot3 = r.u8() === 1;
+      const bot4 = r.u8() === 1;
       const look = r.u8();
-      known2.set(id, { id, name: r.string(), look, bot: bot3 });
+      known2.set(id, { id, name: r.string(), look, bot: bot4 });
     }
     const names = [...mentioned({ cells: cells2, board, feed })].filter((id) => !dropped.has(id)).map((id) => known2.get(id)).filter((n) => n !== void 0).sort((a, b) => a.id - b.id);
     if (!r.done) throw new RangeError("bytes left over after a snapshot");
@@ -12024,12 +12024,12 @@ function snapshot(world, id) {
   const specks = world.speckGrid.query(centre.x, centre.y, view26 + 20).map((speckId) => world.specks.get(speckId)).filter((speck) => speck !== void 0).map(({ id: speckId, x, y, value: value2, hue }) => ({ id: speckId, x, y, value: value2, hue })).sort((a, b) => a.id - b.id);
   const board = ranked.slice(0, 10).map((r) => ({ id: r.p.id, mass: r.mass }));
   const feed = world.knockouts.filter((k) => k.tick > world.tick - TICKS_PER_SECOND9 / 15).map((k) => ({ victim: k.victim, by: k.by ?? 0 }));
-  const mentioned3 = /* @__PURE__ */ new Set([
+  const mentioned4 = /* @__PURE__ */ new Set([
     ...cells2.map((c) => c.owner),
     ...board.map((b) => b.id),
     ...feed.flatMap((f) => f.by ? [f.victim, f.by] : [f.victim])
   ]);
-  const names = [...mentioned3].map((pid) => world.players.get(pid)).filter((p) => p !== void 0).map((p) => ({ id: p.id, name: p.name, look: p.look, bot: p.bot })).sort((a, b) => a.id - b.id);
+  const names = [...mentioned4].map((pid) => world.players.get(pid)).filter((p) => p !== void 0).map((p) => ({ id: p.id, name: p.name, look: p.look, bot: p.bot })).sort((a, b) => a.id - b.id);
   const rank2 = me?.alive ? ranked.findIndex((r) => r.p === me) + 1 : 0;
   return {
     self: {
@@ -12241,10 +12241,10 @@ function captures(state, from) {
   const piece = board[from] ?? EMPTY2;
   const seat = seatOf(piece);
   const empty = (sq) => board[sq] === EMPTY2 || sq === from;
-  const walk3 = (at2, king, path, taken2) => {
+  const walk3 = (at3, king, path, taken2) => {
     const found = [];
     for (const [dr, dc] of DIAGONALS) {
-      let sq = step3(at2, size, dr, dc);
+      let sq = step3(at3, size, dr, dc);
       while (king && sq !== null && empty(sq)) sq = step3(sq, size, dr, dc);
       if (sq === null) continue;
       const target2 = board[sq] ?? EMPTY2;
@@ -12697,8 +12697,8 @@ function peg$parse(input, options) {
   var peg$f9 = function(line2) {
     return line2;
   };
-  var peg$f10 = function(result47, comment) {
-    return { result: result47, comment };
+  var peg$f10 = function(result48, comment) {
+    return { result: result48, comment };
   };
   var peg$currPos = options.peg$currPos | 0;
   var peg$posDetailsCache = [{ line: 1, column: 1 }];
@@ -13685,12 +13685,12 @@ function xoroshiro128(state) {
   return function() {
     let s0 = BigInt(state & MASK64);
     let s1 = BigInt(state >> 64n & MASK64);
-    const result47 = wrappingMul(rotl(wrappingMul(s0, 5n), 7n), 9n);
+    const result48 = wrappingMul(rotl(wrappingMul(s0, 5n), 7n), 9n);
     s1 ^= s0;
     s0 = (rotl(s0, 24n) ^ s1 ^ s1 << 16n) & MASK64;
     s1 = rotl(s1, 37n);
     state = s1 << 64n | s0;
-    return result47;
+    return result48;
   };
 }
 var rand = xoroshiro128(0xa187eb39cdcaed8f31c4b365b102e01en);
@@ -15393,16 +15393,16 @@ var Chess = class {
     return move5;
   }
   pgn({ newline = "\n", maxWidth = 0 } = {}) {
-    const result47 = [];
+    const result48 = [];
     let headerExists = false;
     for (const i in this._header) {
       const headerTag = this._header[i];
       if (headerTag)
-        result47.push(`[${i} "${this._header[i]}"]` + newline);
+        result48.push(`[${i} "${this._header[i]}"]` + newline);
       headerExists = true;
     }
     if (headerExists && this._history.length) {
-      result47.push(newline);
+      result48.push(newline);
     }
     const appendComment = (moveString2) => {
       const comment = this._comments[this.fen()];
@@ -15444,11 +15444,11 @@ var Chess = class {
     }
     moves.push(this._header.Result || "*");
     if (maxWidth === 0) {
-      return result47.join("") + moves.join(" ");
+      return result48.join("") + moves.join(" ");
     }
     const strip = function() {
-      if (result47.length > 0 && result47[result47.length - 1] === " ") {
-        result47.pop();
+      if (result48.length > 0 && result48[result48.length - 1] === " ") {
+        result48.pop();
         return true;
       }
       return false;
@@ -15462,12 +15462,12 @@ var Chess = class {
           while (strip()) {
             width--;
           }
-          result47.push(newline);
+          result48.push(newline);
           width = 0;
         }
-        result47.push(token);
+        result48.push(token);
         width += token.length;
-        result47.push(" ");
+        result48.push(" ");
         width++;
       }
       if (strip()) {
@@ -15484,19 +15484,19 @@ var Chess = class {
         }
       }
       if (currentWidth + moves[i].length > maxWidth && i !== 0) {
-        if (result47[result47.length - 1] === " ") {
-          result47.pop();
+        if (result48[result48.length - 1] === " ") {
+          result48.pop();
         }
-        result47.push(newline);
+        result48.push(newline);
         currentWidth = 0;
       } else if (i !== 0) {
-        result47.push(" ");
+        result48.push(" ");
         currentWidth++;
       }
-      result47.push(moves[i]);
+      result48.push(moves[i]);
       currentWidth += moves[i].length;
     }
-    return result47.join("");
+    return result48.join("");
   }
   /**
    * @deprecated Use `setHeader` and `getHeaders` instead. This method will return null header tags (which is not what you want)
@@ -15573,9 +15573,9 @@ var Chess = class {
       }
       node2 = node2.variations[0];
     }
-    const result47 = parsedPgn.result;
-    if (result47 && Object.keys(this._header).length && this._header["Result"] !== result47) {
-      this.setHeader("Result", result47);
+    const result48 = parsedPgn.result;
+    if (result48 && Object.keys(this._header).length && this._header["Result"] !== result48) {
+      this.setHeader("Result", result48);
     }
   }
   /*
@@ -15891,8 +15891,8 @@ var Chess = class {
       }
     }
     this._updateCastlingRights();
-    const result47 = this.getCastlingRights(color);
-    return (rights[KING2] === void 0 || rights[KING2] === result47[KING2]) && (rights[QUEEN2] === void 0 || rights[QUEEN2] === result47[QUEEN2]);
+    const result48 = this.getCastlingRights(color);
+    return (rights[KING2] === void 0 || rights[KING2] === result48[KING2]) && (rights[QUEEN2] === void 0 || rights[QUEEN2] === result48[QUEEN2]);
   }
   getCastlingRights(color) {
     return {
@@ -16175,8 +16175,8 @@ function reach2(state, from) {
   const seen = /* @__PURE__ */ new Set([from]);
   const queue = [[from, []]];
   while (queue.length > 0) {
-    const [at2, path] = queue.shift() ?? [from, []];
-    (NEXT[at2] ?? []).forEach((over19, d) => {
+    const [at3, path] = queue.shift() ?? [from, []];
+    (NEXT[at3] ?? []).forEach((over19, d) => {
       if (over19 < 0 || over19 === from || board[over19] === EMPTY4) return;
       const land = NEXT[over19]?.[d] ?? -1;
       if (land < 0 || seen.has(land) || board[land] !== EMPTY4 && land !== from) return;
@@ -16462,8 +16462,8 @@ function initialState9(config, seats, seed) {
   for (let seat = 0; seat < seats; seat++) {
     const own2 = owner.flatMap((o, i) => o === seat ? [i] : []);
     for (let extra = (START[seats] ?? 11) - own2.length; extra > 0; extra--) {
-      const at2 = rng.pick(own2);
-      armies[at2] = (armies[at2] ?? 0) + 1;
+      const at3 = rng.pick(own2);
+      armies[at3] = (armies[at3] ?? 0) + 1;
     }
   }
   const s = {
@@ -16532,11 +16532,11 @@ function nextPlayer(s, seat) {
 }
 function finish(s) {
   const counts2 = Array.from({ length: s.players }, (_, p) => territoriesOf(s, p).length);
-  const alive5 = counts2.flatMap((c, p) => c > 0 ? [p] : []);
+  const alive6 = counts2.flatMap((c, p) => c > 0 ? [p] : []);
   const goal = goalOf2(s);
   const leader = counts2.findIndex((c) => c >= goal);
-  if (alive5.length === 1 || leader >= 0) {
-    const winner = alive5.length === 1 ? alive5[0] ?? 0 : leader;
+  if (alive6.length === 1 || leader >= 0) {
+    const winner = alive6.length === 1 ? alive6[0] ?? 0 : leader;
     return { ...s, winner, outcome: counts2.map((_, p) => p === winner ? 1 : 0) };
   }
   return s;
@@ -21851,7 +21851,7 @@ function comeBack(world, seat) {
   const plane = world.planes[seat];
   if (!plane) return;
   let best = -1;
-  let at2 = 0;
+  let at3 = 0;
   SPOTS2.forEach(([x2, y2], i) => {
     let near = Infinity;
     world.planes.forEach((o, j) => {
@@ -21862,10 +21862,10 @@ function comeBack(world, seat) {
     });
     if (near > best) {
       best = near;
-      at2 = i;
+      at3 = i;
     }
   });
-  const [x, y, fx, fy] = SPOTS2[at2] ?? [50, 50, 1, 0];
+  const [x, y, fx, fy] = SPOTS2[at3] ?? [50, 50, 1, 0];
   Object.assign(plane, { x, y, fx, fy, hp: HEALTH, safe: SAFE_TICKS2, burst: 0, gap: 0, reload: 0 });
 }
 var engine30 = {
@@ -22388,8 +22388,8 @@ var engine33 = {
     if (index >= 0 && index < GATES) {
       const gate = gateAt(state.seed, index);
       if (state.y < gate.y && y >= gate.y) {
-        const at2 = state.x + (x - state.x) * (gate.y - state.y) / (y - state.y);
-        if (Math.abs(at2 - gate.x) <= GATE_HALF) passed += 1;
+        const at3 = state.x + (x - state.x) * (gate.y - state.y) / (y - state.y);
+        if (Math.abs(at3 - gate.x) <= GATE_HALF) passed += 1;
         else {
           missed += 1;
           speed = 0;
@@ -23612,11 +23612,11 @@ var spawnAt = (kind) => ({
   y: HIDDEN5 - 1
 });
 function landing3(board, piece) {
-  let at2 = piece;
+  let at3 = piece;
   for (; ; ) {
-    const below = { ...at2, y: at2.y + 1 };
-    if (!fits2(board, below)) return at2;
-    at2 = below;
+    const below = { ...at3, y: at3.y + 1 };
+    if (!fits2(board, below)) return at3;
+    at3 = below;
   }
 }
 var gravityTicks = (level) => GRAVITY3[Math.min(level, GRAVITY3.length) - 1] ?? 1;
@@ -23857,12 +23857,12 @@ function slide2(tiles, size, cell) {
   const [gr, gc] = [Math.floor(gap / size), gap % size];
   const [r, c] = [Math.floor(cell / size), cell % size];
   if (r !== gr && c !== gc) return null;
-  const step5 = r === gr ? c < gc ? -1 : 1 : c === gc ? r < gr ? -size : size : 0;
+  const step6 = r === gr ? c < gc ? -1 : 1 : c === gc ? r < gr ? -size : size : 0;
   const out = tiles.slice();
-  let at2 = gap;
-  while (at2 !== cell) {
-    out[at2] = out[at2 + step5] ?? 0;
-    at2 += step5;
+  let at3 = gap;
+  while (at3 !== cell) {
+    out[at3] = out[at3 + step6] ?? 0;
+    at3 += step6;
   }
   out[cell] = 0;
   return out;
@@ -24278,10 +24278,10 @@ var player7 = (thinkEvery, reach3, care) => ({
       const dy2 = y - me.y;
       const len = Math.sqrt(dx2 * dx2 + dy2 * dy2);
       let over19 = 0;
-      for (let at2 = 0.25; at2 < len + 0.5; at2 += 0.5) {
-        const k = tileAt(me.x + dx2 / len * at2, me.y + dy2 / len * at2);
+      for (let at3 = 0.25; at3 < len + 0.5; at3 += 0.5) {
+        const k = tileAt(me.x + dx2 / len * at3, me.y + dy2 / len * at3);
         const state = world.tiles[k] ?? -1;
-        const passing = at2 / RUN2 * TICKS_PER_SECOND13 + 8;
+        const passing = at3 / RUN2 * TICKS_PER_SECOND13 + 8;
         if (state < 0 || state > 0 && state < passing) over19 += 0.5;
       }
       return over19;
@@ -24370,9 +24370,9 @@ var player7 = (thinkEvery, reach3, care) => ({
     const d = Math.sqrt(dx * dx + dy * dy) || 1;
     const soon = thinkEvery / TICKS_PER_SECOND13 * RUN2 + TILE * 0.5;
     let gapSoon = false;
-    for (let at2 = 0.25; at2 < Math.min(d, soon); at2 += 0.5) {
-      const state = world.tiles[tileAt(me.x + dx / d * at2, me.y + dy / d * at2)] ?? -1;
-      if (state < 0 || state > 0 && state < at2 / RUN2 * TICKS_PER_SECOND13 + 8) gapSoon = true;
+    for (let at3 = 0.25; at3 < Math.min(d, soon); at3 += 0.5) {
+      const state = world.tiles[tileAt(me.x + dx / d * at3, me.y + dy / d * at3)] ?? -1;
+      if (state < 0 || state > 0 && state < at3 / RUN2 * TICKS_PER_SECOND13 + 8) gapSoon = true;
     }
     const underfoot = world.tiles[here] ?? -1;
     const gap = gapSoon || underfoot > 0 && underfoot < 6;
@@ -26167,8 +26167,8 @@ function playable2(state, seat) {
   const led = state.trick[0];
   if (!led) {
     if (firstTrick(state)) return hand.includes(TWO_OF_CLUBS) ? [TWO_OF_CLUBS] : [];
-    const safe = hand.filter((c) => suitOf(c) !== "hearts");
-    return state.heartsBroken || safe.length === 0 ? hand : safe;
+    const safe2 = hand.filter((c) => suitOf(c) !== "hearts");
+    return state.heartsBroken || safe2.length === 0 ? hand : safe2;
   }
   const follow = hand.filter((c) => suitOf(c) === suitOf(led.card));
   if (follow.length > 0) return follow;
@@ -26393,10 +26393,10 @@ function winningChain(board, size, seat) {
     const c = cell % size;
     if (seat === 0 && r === size - 1 || seat === 1 && c === size - 1) {
       const chain = [cell];
-      let at2 = from[cell] ?? -1;
-      while (at2 >= 0) {
-        chain.push(at2);
-        at2 = from[at2] ?? -1;
+      let at3 = from[cell] ?? -1;
+      while (at3 >= 0) {
+        chain.push(at3);
+        at3 = from[at3] ?? -1;
       }
       return chain;
     }
@@ -26567,13 +26567,13 @@ var CONTROL = {
 function build(id) {
   const control = CONTROL[id];
   const n = control.length;
-  const at2 = (i) => control[(i % n + n) % n] ?? [50, 50];
+  const at3 = (i) => control[(i % n + n) % n] ?? [50, 50];
   const fine = [];
   for (let i = 0; i < n; i++) {
-    const [x0, y0] = at2(i - 1);
-    const [x1, y1] = at2(i);
-    const [x2, y2] = at2(i + 1);
-    const [x3, y3] = at2(i + 2);
+    const [x0, y0] = at3(i - 1);
+    const [x1, y1] = at3(i);
+    const [x2, y2] = at3(i + 1);
+    const [x3, y3] = at3(i + 2);
     for (let k = 0; k < 24; k++) {
       const t2 = k / 24;
       const t22 = t2 * t2;
@@ -26653,18 +26653,18 @@ var configFrom21 = (raw) => {
 };
 var round29 = (v) => Math.round(v * 100) / 100;
 var clamp6 = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
-var quarterOf = (at2, count3) => Math.floor(at2 * 4 / count3);
+var quarterOf = (at3, count3) => Math.floor(at3 * 4 / count3);
 function nearest(track, x, y) {
-  let at2 = 0;
+  let at3 = 0;
   let d2 = Infinity;
   track.points.forEach(([px, py], i) => {
     const d = (px - x) * (px - x) + (py - y) * (py - y);
     if (d < d2) {
       d2 = d;
-      at2 = i;
+      at3 = i;
     }
   });
-  return { at: at2, d2 };
+  return { at: at3, d2 };
 }
 function progressOf(kart, count3) {
   const base = kart.quarter * count3 / 4;
@@ -27031,13 +27031,13 @@ var low2 = (c) => rankOf(c) === ACE ? 1 : rankOf(c);
 var suitIndex = (c) => SUITS.indexOf(suitOf(c));
 function deal4(seed) {
   const deck2 = shuffledDeck(Rng.fromSeed(seed), 52);
-  let at2 = 0;
+  let at3 = 0;
   const columns = Array.from({ length: 7 }, (_, i) => {
-    const cards = deck2.slice(at2, at2 + i + 1);
-    at2 += i + 1;
+    const cards = deck2.slice(at3, at3 + i + 1);
+    at3 += i + 1;
     return { down: cards.slice(0, -1), up: cards.slice(-1) };
   });
-  return { columns, stock: deck2.slice(at2), waste: [], foundations: [[], [], [], []] };
+  return { columns, stock: deck2.slice(at3), waste: [], foundations: [[], [], [], []] };
 }
 function dealSeed(config, seed) {
   if (config.deal === "random") return `klondike:${seed}`;
@@ -27263,19 +27263,19 @@ function neighbours2(size, cell) {
 }
 function trace(letters2, size, word) {
   const chars = charsOf(word);
-  const step5 = (path) => {
+  const step6 = (path) => {
     if (path.length === chars.length) return path;
     const next4 = chars[path.length];
     const from = path.at(-1);
     const options = from === void 0 ? letters2.map((_, i) => i) : neighbours2(size, from);
     for (const cell of options) {
       if (letters2[cell] !== next4 || path.includes(cell)) continue;
-      const done3 = step5([...path, cell]);
+      const done3 = step6([...path, cell]);
       if (done3) return done3;
     }
     return null;
   };
-  return chars.length === 0 ? null : step5([]);
+  return chars.length === 0 ? null : step6([]);
 }
 function gridWords(lexicon, letters2, size) {
   const out = /* @__PURE__ */ new Set();
@@ -28039,10 +28039,10 @@ function legalActions15(s, seat) {
   return [...others.map((vote) => ({ vote })), { vote: NOBODY }];
 }
 function finish3(s) {
-  const alive5 = living(s);
-  const mafia = alive5.filter((x) => s.roles[x] === "mafia").length;
+  const alive6 = living(s);
+  const mafia = alive6.filter((x) => s.roles[x] === "mafia").length;
   if (mafia === 0) return { ...s, winner: "town" };
-  if (mafia >= alive5.length - mafia) return { ...s, winner: "mafia" };
+  if (mafia >= alive6.length - mafia) return { ...s, winner: "mafia" };
   return s;
 }
 function plurality(picks) {
@@ -28075,10 +28075,10 @@ function dawn(s) {
     ...s.events,
     killed !== null && role !== void 0 && role !== HIDDEN7 ? { kind: "killed", day: s.day, seat: killed, role } : { kind: "saved", day: s.day }
   ];
-  const alive5 = s.alive.map((a, x) => a && x !== killed);
+  const alive6 = s.alive.map((a, x) => a && x !== killed);
   return finish3({
     ...s,
-    alive: alive5,
+    alive: alive6,
     checks,
     events,
     phase: "talk",
@@ -28099,10 +28099,10 @@ function dusk(s) {
     ...s.events,
     out !== null && role !== void 0 && role !== HIDDEN7 ? { kind: "executed", day: s.day, seat: out, role, votes } : { kind: "spared", day: s.day, votes }
   ];
-  const alive5 = s.alive.map((a, x) => a && x !== out);
+  const alive6 = s.alive.map((a, x) => a && x !== out);
   const next4 = finish3({
     ...s,
-    alive: alive5,
+    alive: alive6,
     events,
     votes: s.votes.map(() => null),
     phase: "night",
@@ -28237,22 +28237,22 @@ var engine56 = {
     const theirs = STORE[seat === 0 ? 1 : 0];
     const mine = STORE[seat === 0 ? 0 : 1];
     const path = [];
-    let at2 = pit;
+    let at3 = pit;
     while (seeds > 0) {
-      at2 = (at2 + 1) % 14;
-      if (at2 === theirs) continue;
-      holes[at2] = (holes[at2] ?? 0) + 1;
-      path.push(at2);
+      at3 = (at3 + 1) % 14;
+      if (at3 === theirs) continue;
+      holes[at3] = (holes[at3] ?? 0) + 1;
+      path.push(at3);
       seeds--;
     }
     let captured = 0;
-    if (at2 !== mine && ownerOf(at2) === seat && holes[at2] === 1 && (holes[opposite2(at2)] ?? 0) > 0) {
-      captured = 1 + (holes[opposite2(at2)] ?? 0);
+    if (at3 !== mine && ownerOf(at3) === seat && holes[at3] === 1 && (holes[opposite2(at3)] ?? 0) > 0) {
+      captured = 1 + (holes[opposite2(at3)] ?? 0);
       holes[mine] = (holes[mine] ?? 0) + captured;
-      holes[at2] = 0;
-      holes[opposite2(at2)] = 0;
+      holes[at3] = 0;
+      holes[opposite2(at3)] = 0;
     }
-    const again = at2 === mine;
+    const again = at3 === mine;
     const last = { seat, pit, path, captured, again };
     const base = { ...state, holes, moves: state.moves + 1, last };
     if (sideTotal(holes, 0) === 0 || sideTotal(holes, 1) === 0) {
@@ -28687,12 +28687,12 @@ function flood2(mines, open2, flags, cell, cols, rows) {
   const out = open2.slice();
   const stack = [cell];
   while (stack.length > 0) {
-    const at2 = stack.pop() ?? 0;
-    if (out[at2] || flags[at2]) continue;
-    out[at2] = 1;
-    if (mines[at2]) continue;
-    if (countAround(mines, at2, cols, rows) === 0) {
-      for (const n of around(at2, cols, rows)) if (!out[n]) stack.push(n);
+    const at3 = stack.pop() ?? 0;
+    if (out[at3] || flags[at3]) continue;
+    out[at3] = 1;
+    if (mines[at3]) continue;
+    if (countAround(mines, at3, cols, rows) === 0) {
+      for (const n of around(at3, cols, rows)) if (!out[n]) stack.push(n);
     }
   }
   return out;
@@ -28746,8 +28746,8 @@ var ATTEMPTS = 60;
 function layMines(seed, level, first2) {
   const { cols, rows, mines: count3 } = LEVELS3[level];
   const n = cols * rows;
-  const clear = /* @__PURE__ */ new Set([first2, ...around(first2, cols, rows)]);
-  const spots = Array.from({ length: n }, (_, i) => i).filter((i) => !clear.has(i));
+  const clear2 = /* @__PURE__ */ new Set([first2, ...around(first2, cols, rows)]);
+  const spots = Array.from({ length: n }, (_, i) => i).filter((i) => !clear2.has(i));
   let board = [];
   for (let attempt = 0; attempt < ATTEMPTS; attempt++) {
     const rng = Rng.fromSeed(`${seed}:mines:${level}:${String(first2)}:${String(attempt)}`);
@@ -28815,8 +28815,8 @@ var engine60 = {
     return { ...next4, won: exploded === null && safeLeft(next4) === 0 };
   },
   progress(state) {
-    const safe = state.cols * state.rows - state.count;
-    return state.mines.length === 0 ? 0 : (safe - safeLeft(state)) / safe;
+    const safe2 = state.cols * state.rows - state.count;
+    return state.mines.length === 0 ? 0 : (safe2 - safeLeft(state)) / safe2;
   },
   result(state) {
     if (state.won) return { completed: true };
@@ -29161,7 +29161,7 @@ function roll4(index, from, putt, record = false) {
   };
   const frames = record ? [] : void 0;
   const [cx, cy] = hole.cup;
-  for (let step5 = 0; step5 < MAX_STEPS3; step5++) {
+  for (let step6 = 0; step6 < MAX_STEPS3; step6++) {
     stepPhysics(world, STEP4, forces);
     frames?.push([ball.x, ball.y]);
     const dx = ball.x - cx;
@@ -30751,8 +30751,8 @@ var engine69 = {
       const crosses = seat === 0 ? ball.y <= face2 && y >= face2 : ball.y >= face2 && y <= face2;
       if (!towards || !crosses) continue;
       const t2 = (face2 - ball.y) / (y - ball.y);
-      const at2 = ball.x + (x - ball.x) * t2;
-      const offset2 = at2 - world.paddles[seat];
+      const at3 = ball.x + (x - ball.x) * t2;
+      const offset2 = at3 - world.paddles[seat];
       if (Math.abs(offset2) > PADDLE_W2 / 2 + BALL_R8) continue;
       const speed = Math.min(MAX_SPEED3, Math.abs(ball.vy) * GAIN);
       const slant = Math.max(
@@ -30761,7 +30761,7 @@ var engine69 = {
       );
       ball.vy = seat === 0 ? -speed : speed;
       ball.vx = slant * speed;
-      ball.x = at2;
+      ball.x = at3;
       ball.y = face2;
       world.rally++;
       world.hit = "paddle";
@@ -30931,8 +30931,8 @@ function applyAction17(s, seat, action) {
   const spot = next4.shot;
   const dive = next4.dive;
   const reach3 = columnOf(spot) === dive && !(isHigh(spot) && columnOf(spot) !== 1);
-  const result47 = rng.next() < overChance(spot) ? "over" : reach3 ? "saved" : "goal";
-  const kick = { shooter: shooterOf(s), spot, dive, result: result47 };
+  const result48 = rng.next() < overChance(spot) ? "over" : reach3 ? "saved" : "goal";
+  const kick = { shooter: shooterOf(s), spot, dive, result: result48 };
   return decide({ ...next4, shot: null, dive: null, kicks: [...s.kicks, kick], rng: rng.state });
 }
 function currentSeats17(s) {
@@ -33082,8 +33082,8 @@ var engine82 = {
       const input = inputs[seat];
       const { x0, x1 } = lane2(seat, n);
       const want = input?.target !== null && input?.target !== void 0 ? clamp8(input.target, x0, x1) - ship.x : (input?.dx ?? 0) * SHIP_SPEED2 * DT13;
-      const step5 = Math.max(-SHIP_SPEED2 * DT13, Math.min(SHIP_SPEED2 * DT13, want));
-      ship.x = clamp8(ship.x + step5, x0, x1);
+      const step6 = Math.max(-SHIP_SPEED2 * DT13, Math.min(SHIP_SPEED2 * DT13, want));
+      ship.x = clamp8(ship.x + step6, x0, x1);
       if (ship.safe > 0) ship.safe--;
       if (ship.reload > 0) ship.reload--;
       if (ship.reload === 0 && world.pause === 0 && !world.shots.some((s) => s.seat === seat)) {
@@ -33950,14 +33950,14 @@ function deal8(config, seed) {
     for (let r = 2; r <= 14; r++) cards.push(card(suit, r));
   }
   const deck2 = Rng.fromSeed(`spider:${seed}`).shuffle(cards);
-  let at2 = 0;
+  let at3 = 0;
   const columns = Array.from({ length: 10 }, (_, i) => {
     const n = i < 4 ? 6 : 5;
-    const col2 = deck2.slice(at2, at2 + n);
-    at2 += n;
+    const col2 = deck2.slice(at3, at3 + n);
+    at3 += n;
     return { down: col2.slice(0, -1), up: col2.slice(-1) };
   });
-  return { columns, stock: deck2.slice(at2), done: 0 };
+  return { columns, stock: deck2.slice(at3), done: 0 };
 }
 function movable2(col2) {
   let n = col2.up.length > 0 ? 1 : 0;
@@ -34344,9 +34344,9 @@ var LogicSolver = class {
   hiddenSingle() {
     for (const unit of UNITS) {
       for (let d = 1; d <= 9; d++) {
-        const at2 = this.places(unit, d);
-        if (at2.length === 1 && at2[0] !== void 0) {
-          this.place(at2[0], d);
+        const at3 = this.places(unit, d);
+        if (at3.length === 1 && at3[0] !== void 0) {
+          this.place(at3[0], d);
           return true;
         }
       }
@@ -34357,15 +34357,15 @@ var LogicSolver = class {
   locked() {
     for (const unit of UNITS) {
       for (let d = 1; d <= 9; d++) {
-        const at2 = this.places(unit, d);
-        if (at2.length < 2) continue;
+        const at3 = this.places(unit, d);
+        if (at3.length < 2) continue;
         for (const unitOf of [rowOf3, colOf3, boxOf]) {
-          const first2 = unitOf(at2[0] ?? 0);
-          if (!at2.every((c) => unitOf(c) === first2)) continue;
+          const first2 = unitOf(at3[0] ?? 0);
+          if (!at3.every((c) => unitOf(c) === first2)) continue;
           const other6 = UNITS.find((u) => u !== unit && u.every((c) => unitOf(c) === first2));
           if (!other6) continue;
           if (this.eliminate(
-            other6.filter((c) => !at2.includes(c)),
+            other6.filter((c) => !at3.includes(c)),
             1 << d
           ))
             return true;
@@ -34390,12 +34390,12 @@ var LogicSolver = class {
         }
       }
       for (const [a, b] of combinations([1, 2, 3, 4, 5, 6, 7, 8, 9], 2)) {
-        const at2 = this.places(unit, a);
+        const at3 = this.places(unit, a);
         const bt = this.places(unit, b);
-        if (at2.length !== 2 || bt.length !== 2 || at2.some((c) => !bt.includes(c))) continue;
+        if (at3.length !== 2 || bt.length !== 2 || at3.some((c) => !bt.includes(c))) continue;
         const keep = 1 << a | 1 << b;
         let changed = false;
-        for (const c of at2) {
+        for (const c of at3) {
           const before = this.cand[c] ?? 0;
           if (before & ~keep) {
             this.cand[c] = before & keep;
@@ -34416,7 +34416,7 @@ var LogicSolver = class {
     ]) {
       if (!base) continue;
       for (let d = 1; d <= 9; d++) {
-        const pairs = base.map((line2) => this.places(line2, d)).filter((at2) => at2.length === 2).map((at2) => ({ at: at2, key: at2.map(cross).join() }));
+        const pairs = base.map((line2) => this.places(line2, d)).filter((at3) => at3.length === 2).map((at3) => ({ at: at3, key: at3.map(cross).join() }));
         for (const [p, q] of combinations(pairs, 2)) {
           if (p.key !== q.key) continue;
           const crossLines = p.at.map(cross);
@@ -34481,7 +34481,7 @@ function search(grid, order, onSolution) {
     cols[k] = (cols[k] ?? 0) | bit;
     boxes[b] = (boxes[b] ?? 0) | bit;
   }
-  const step5 = () => {
+  const step6 = () => {
     let best = -1;
     let bestMask = 0;
     let bestCount = 10;
@@ -34508,7 +34508,7 @@ function search(grid, order, onSolution) {
       rows[r] = (rows[r] ?? 0) | bit;
       cols[k] = (cols[k] ?? 0) | bit;
       boxes[b] = (boxes[b] ?? 0) | bit;
-      if (step5()) return true;
+      if (step6()) return true;
       cells2[best] = 0;
       rows[r] = (rows[r] ?? 0) & ~bit;
       cols[k] = (cols[k] ?? 0) & ~bit;
@@ -34516,7 +34516,7 @@ function search(grid, order, onSolution) {
     }
     return false;
   };
-  step5();
+  step6();
   return true;
 }
 var DIGITS = [1, 2, 3, 4, 5, 6, 7, 8, 9];
@@ -35095,12 +35095,12 @@ var player12 = (thinkEvery, error, sight) => ({
     const dx = rival.x - me.x;
     const dy = rival.y - me.y;
     const d = Math.sqrt(dx * dx + dy * dy) || 1;
-    const clear = clearLine(me.x, me.y, rival.x, rival.y);
+    const clear2 = clearLine(me.x, me.y, rival.x, rival.y);
     const want = d - 30;
     const side = (rng.next() < 0.5 ? 1 : -1) * 0.4;
     let mx = dx / d * clamp9(want / 10, -1, 1) + -dy / d * side;
     let my = dy / d * clamp9(want / 10, -1, 1) + dx / d * side;
-    if (!clear) {
+    if (!clear2) {
       const next4 = wayTowards(me.x, me.y, rival.x, rival.y);
       const nx = next4.x - me.x;
       const ny = next4.y - me.y;
@@ -35111,7 +35111,7 @@ var player12 = (thinkEvery, error, sight) => ({
     let fire = me.pressed;
     let ax = 0;
     let ay = 0;
-    if (clear && me.reload === 0) {
+    if (clear2 && me.reload === 0) {
       const lead2 = d / SHELL_SPEED;
       const off = (rng.next() + rng.next() - 1) * error * (1 + lead2);
       ax = dx / d + -dy / d * off;
@@ -35279,11 +35279,11 @@ function walk2(p, to, seat) {
   const dy = to.y - p.y;
   const d = Math.sqrt(dx * dx + dy * dy);
   if (d === 0) return 0;
-  const step5 = Math.min(d, RUN_SPEED * DT15);
+  const step6 = Math.min(d, RUN_SPEED * DT15);
   const { y0, y1 } = half(seat);
-  p.x = clamp10(p.x + dx / d * step5, 1, WIDTH11 - 1);
-  p.y = clamp10(p.y + dy / d * step5, y0, y1);
-  return step5;
+  p.x = clamp10(p.x + dx / d * step6, 1, WIDTH11 - 1);
+  p.y = clamp10(p.y + dy / d * step6, y0, y1);
+  return step6;
 }
 function setUpPoint(world) {
   const side = world.played % 2 === 0 ? 1 : -1;
@@ -35514,10 +35514,10 @@ var engine90 = {
   },
   snapshot(world) {
     const { ball, players } = world;
-    const at2 = (p) => [round215(p.x), round215(p.y)];
+    const at3 = (p) => [round215(p.x), round215(p.y)];
     return {
       b: [round215(ball.x), round215(ball.y), round215(ball.z)],
-      p: [at2(players[0]), at2(players[1])],
+      p: [at3(players[0]), at3(players[1])],
       s: [world.score[0], world.score[1]],
       q: [world.points[0], world.points[1]],
       v: world.server,
@@ -35722,8 +35722,8 @@ function act(world, seat, input) {
   const map = MAPS[world.map];
   const cell = input.cell;
   if (cell < 0 || cell >= GRID2 * GRID2 || map.path.has(cell)) return;
-  const at2 = world.towers.findIndex((t2) => t2.cell === cell);
-  const tower = world.towers[at2];
+  const at3 = world.towers.findIndex((t2) => t2.cell === cell);
+  const tower = world.towers[at3];
   const coins = world.coins[seat] ?? 0;
   if (input.act >= 1 && input.act <= 3 && !tower) {
     const kind = input.act;
@@ -35739,7 +35739,7 @@ function act(world, seat, input) {
     world.sound = "build";
   } else if (input.act === 5 && tower?.owner === seat) {
     world.coins[seat] = coins + refundOf(tower.kind, tower.level);
-    world.towers.splice(at2, 1);
+    world.towers.splice(at3, 1);
     world.sound = "sell";
   }
 }
@@ -39928,6 +39928,678 @@ var manifest92 = defineManifest({
   tags: ["quiz", "knowledge", "brain", "multiplayer"]
 });
 
+// packages/games/turf-painter/engine/world.ts
+var TICKS_PER_SECOND23 = 30;
+var SNAPSHOTS_PER_SECOND2 = 15;
+var GRID3 = 100;
+var CAPACITY2 = 30;
+var MOVE_EVERY = 3;
+var SPRINT_EVERY = 2;
+var CHARGE_MAX = 3 * 30 * 3;
+var START_SIZE = 5;
+var VIEW_HALF = 24;
+var VIEW_BLOCK = 8;
+var VIEW_SIZE = 2 * VIEW_HALF + VIEW_BLOCK;
+var DX = [1, 0, -1, 0];
+var DY = [0, 1, 0, -1];
+var opposite3 = (d) => (d + 2) % 4;
+var at2 = (x, y) => y * GRID3 + x;
+var viewCorner = (v) => Math.max(0, Math.min(GRID3 - VIEW_SIZE, Math.floor((v - VIEW_HALF) / VIEW_BLOCK) * VIEW_BLOCK));
+
+// packages/games/turf-painter/engine/codec.ts
+function mentioned2(s) {
+  return /* @__PURE__ */ new Set([
+    ...s.rows.flatMap((runs) => runs.filter((_, i) => i % 2 === 0 && runs[i] !== 0)),
+    ...s.trails.map((t2) => t2.id),
+    ...s.heads.map((h) => h.id),
+    ...s.board.map((b) => b.id),
+    ...s.feed.flatMap((f) => f.by ? [f.victim, f.by] : [f.victim])
+  ]);
+}
+function writeIds2(w, ids) {
+  w.varint(ids.length);
+  let last = 0;
+  for (const id of ids) {
+    w.varint(id - last);
+    last = id;
+  }
+}
+function readIds2(r) {
+  const ids = [];
+  let last = 0;
+  for (let n = r.varint(); n > 0; n--) {
+    last += r.varint();
+    ids.push(last);
+  }
+  return ids;
+}
+var sameRuns = (a, b) => a?.length === b.length && a.every((v, i) => v === b[i]);
+var snapshotCodec2 = {
+  encode(s, previous) {
+    const w = new ByteWriter(512);
+    const { self } = s;
+    w.u8(self.alive ? 1 : 0).varint(self.land).varint(self.best).varint(self.kills);
+    w.varint(self.rank).varint(self.of).varint(self.by).u8(self.charge).u8(self.x).u8(self.y);
+    w.u8(s.x0).u8(s.y0);
+    const kept = previous?.x0 === s.x0 && previous.y0 === s.y0 ? previous.rows : null;
+    s.rows.forEach((runs, y) => {
+      if (kept && sameRuns(kept[y], runs)) {
+        w.u8(0);
+        return;
+      }
+      w.u8(1).varint(runs.length / 2);
+      for (let i = 0; i < runs.length; i += 2) w.varint(runs[i] ?? 0).varint(runs[i + 1] ?? 0);
+    });
+    w.varint(s.trails.length);
+    for (const t2 of s.trails) {
+      w.varint(t2.id).varint(t2.cells.length);
+      for (const c of t2.cells) w.varint(c);
+    }
+    w.varint(s.heads.length);
+    for (const h of s.heads)
+      w.varint(h.id).u8(h.x).u8(h.y).u8(h.dir | (h.sprinting ? 4 : 0));
+    w.u8(s.board.length);
+    for (const b of s.board) w.varint(b.id).varint(b.land);
+    w.varint(s.feed.length);
+    for (const f of s.feed) w.varint(f.victim).varint(f.by);
+    const known2 = new Map(previous?.names.map((n) => [n.id, n]) ?? []);
+    const named = new Set(s.names.map((n) => n.id));
+    writeIds2(
+      w,
+      [...mentioned2(s)].filter((id) => known2.has(id) && !named.has(id)).sort((a, b) => a - b)
+    );
+    const fresh = s.names.filter((n) => !known2.has(n.id));
+    writeIds2(
+      w,
+      fresh.map((n) => n.id)
+    );
+    for (const n of fresh)
+      w.u8(n.bot ? 1 : 0).u8(n.look).string(n.name);
+    return w.finish();
+  },
+  decode(bytes, previous) {
+    const r = new ByteReader(bytes);
+    const self = {
+      alive: r.u8() === 1,
+      land: r.varint(),
+      best: r.varint(),
+      kills: r.varint(),
+      rank: r.varint(),
+      of: r.varint(),
+      by: r.varint(),
+      charge: r.u8(),
+      x: r.u8(),
+      y: r.u8()
+    };
+    const x0 = r.u8();
+    const y0 = r.u8();
+    const kept = previous?.x0 === x0 && previous.y0 === y0 ? previous.rows : null;
+    const rows = [];
+    for (let y = 0; y < VIEW_SIZE; y++) {
+      if (r.u8() === 0) {
+        const row2 = kept?.[y];
+        if (!row2) throw new RangeError(`row ${String(y)} kept but not had`);
+        rows.push(row2);
+        continue;
+      }
+      const runs = [];
+      for (let n = r.varint(); n > 0; n--) runs.push(r.varint(), r.varint());
+      rows.push(runs);
+    }
+    const trails = Array.from({ length: r.varint() }, () => {
+      const id = r.varint();
+      return { id, cells: Array.from({ length: r.varint() }, () => r.varint()) };
+    });
+    const heads = Array.from({ length: r.varint() }, () => {
+      const id = r.varint();
+      const x = r.u8();
+      const y = r.u8();
+      const d = r.u8();
+      return { id, x, y, dir: d & 3, sprinting: (d & 4) !== 0 };
+    });
+    const board = Array.from({ length: r.u8() }, () => ({ id: r.varint(), land: r.varint() }));
+    const feed = Array.from({ length: r.varint() }, () => ({ victim: r.varint(), by: r.varint() }));
+    const dropped = new Set(readIds2(r));
+    const known2 = new Map(previous?.names.map((n) => [n.id, n]) ?? []);
+    for (const id of readIds2(r)) {
+      const bot4 = r.u8() === 1;
+      const look = r.u8();
+      known2.set(id, { id, name: r.string(), look, bot: bot4 });
+    }
+    const names = [...mentioned2({ rows, trails, heads, board, feed })].filter((id) => !dropped.has(id)).map((id) => known2.get(id)).filter((n) => n !== void 0).sort((a, b) => a.id - b.id);
+    if (!r.done) throw new RangeError("bytes left over after a snapshot");
+    return { self, x0, y0, rows, trails, heads, board, feed, names };
+  }
+};
+var inputCodec2 = {
+  encode: (input) => new Uint8Array([input.dir | (input.sprint ? 4 : 0)]),
+  decode(bytes) {
+    const b = bytes[0] ?? 8;
+    if (bytes.length !== 1 || b > 7) return null;
+    return { dir: b & 3, sprint: (b & 4) !== 0 };
+  }
+};
+
+// packages/games/turf-painter/engine/rules.ts
+function createWorld3(seed) {
+  return {
+    rng: seedRng(seed),
+    tick: 0,
+    players: /* @__PURE__ */ new Map(),
+    nextPlayer: 1,
+    ground: Array.from({ length: GRID3 * GRID3 }, () => 0),
+    trails: Array.from({ length: GRID3 * GRID3 }, () => 0),
+    knockouts: []
+  };
+}
+function join2(world, joiner) {
+  if (world.players.size >= CAPACITY2) return null;
+  const id = world.nextPlayer++;
+  const player14 = {
+    id,
+    name: joiner.name,
+    look: joiner.look,
+    bot: joiner.bot !== null,
+    alive: false,
+    x: 0,
+    y: 0,
+    dir: 0,
+    want: 0,
+    sprint: false,
+    sprinting: false,
+    charge: CHARGE_MAX,
+    wait: MOVE_EVERY,
+    trail: [],
+    land: 0,
+    best: 0,
+    kills: 0,
+    bornTick: world.tick,
+    by: null,
+    lastLife: null
+  };
+  world.players.set(id, player14);
+  spawn4(world, player14);
+  return id;
+}
+function leave2(world, id) {
+  const player14 = world.players.get(id);
+  if (player14?.alive) clear(world, player14);
+  world.players.delete(id);
+}
+function respawn3(world, id) {
+  const player14 = world.players.get(id);
+  if (!player14 || player14.alive) return false;
+  spawn4(world, player14);
+  return true;
+}
+var alive3 = (world, id) => world.players.get(id)?.alive === true;
+function step4(world, inputs) {
+  world.tick++;
+  const moving2 = [];
+  for (const player14 of world.players.values()) {
+    if (!player14.alive) continue;
+    const input = inputs.get(player14.id);
+    if (input) {
+      player14.want = input.dir;
+      player14.sprint = input.sprint;
+    }
+    player14.sprinting = player14.sprint && player14.charge >= 3;
+    player14.charge = player14.sprinting ? player14.charge - 3 : Math.min(CHARGE_MAX, player14.charge + 1);
+    player14.wait--;
+    if (player14.wait <= 0) {
+      player14.wait = player14.sprinting ? SPRINT_EVERY : MOVE_EVERY;
+      moving2.push(player14);
+    }
+  }
+  const events = [];
+  if (moving2.length > 0) {
+    const out = /* @__PURE__ */ new Map();
+    const all = [...world.players.values()].filter((p) => p.alive);
+    for (const p of moving2) {
+      if (p.want !== opposite3(p.dir) || p.trail.length === 0) p.dir = p.want;
+      const x = p.x + DX[p.dir];
+      const y = p.y + DY[p.dir];
+      if (x < 0 || y < 0 || x >= GRID3 || y >= GRID3) {
+        out.set(p, null);
+        continue;
+      }
+      p.x = x;
+      p.y = y;
+    }
+    for (const p of moving2) {
+      if (out.has(p)) continue;
+      const c = at2(p.x, p.y);
+      const painter = world.trails[c] ?? 0;
+      if (painter === p.id) out.set(p, null);
+      else if (painter !== 0) {
+        const victim = world.players.get(painter);
+        if (victim?.alive && !out.has(victim)) out.set(victim, p);
+      }
+      for (const q of all) {
+        if (q === p || out.has(q) || out.has(p)) continue;
+        if (q.x !== p.x || q.y !== p.y) continue;
+        const owner = world.ground[c] ?? 0;
+        if (owner !== p.id) out.set(p, q);
+        if (owner !== q.id) out.set(q, p);
+      }
+    }
+    for (const [victim, by] of out) {
+      events.push({ type: "knockout", victim: victim.id, by: by?.id ?? null, land: victim.best });
+      knockOut2(world, victim, by);
+    }
+    for (const p of moving2) {
+      if (!p.alive) continue;
+      const c = at2(p.x, p.y);
+      if (world.ground[c] === p.id) {
+        if (p.trail.length > 0) capture(world, p);
+      } else {
+        world.trails[c] = p.id;
+        p.trail.push(c);
+      }
+    }
+  }
+  world.knockouts = world.knockouts.filter((k) => k.tick > world.tick - TICKS_PER_SECOND23);
+  return events;
+}
+function capture(world, p) {
+  const take = (c) => {
+    const owner = world.ground[c] ?? 0;
+    if (owner === p.id) return;
+    const before = world.players.get(owner);
+    if (before) before.land--;
+    world.ground[c] = p.id;
+    p.land++;
+  };
+  for (const c of p.trail) {
+    take(c);
+    if (world.trails[c] === p.id) world.trails[c] = 0;
+  }
+  p.trail = [];
+  let x0 = GRID3;
+  let y0 = GRID3;
+  let x1 = -1;
+  let y1 = -1;
+  for (let c = 0; c < GRID3 * GRID3; c++) {
+    if (world.ground[c] !== p.id) continue;
+    const x = c % GRID3;
+    const y = Math.floor(c / GRID3);
+    x0 = Math.min(x0, x);
+    y0 = Math.min(y0, y);
+    x1 = Math.max(x1, x);
+    y1 = Math.max(y1, y);
+  }
+  x0 = Math.max(0, x0 - 1);
+  y0 = Math.max(0, y0 - 1);
+  x1 = Math.min(GRID3 - 1, x1 + 1);
+  y1 = Math.min(GRID3 - 1, y1 + 1);
+  const w = x1 - x0 + 1;
+  const h = y1 - y0 + 1;
+  const outside = new Uint8Array(w * h);
+  const queue = [];
+  const visit = (x, y) => {
+    const i = (y - y0) * w + (x - x0);
+    if (outside[i] || world.ground[at2(x, y)] === p.id) return;
+    outside[i] = 1;
+    queue.push(x, y);
+  };
+  for (let x = x0; x <= x1; x++) {
+    visit(x, y0);
+    visit(x, y1);
+  }
+  for (let y = y0; y <= y1; y++) {
+    visit(x0, y);
+    visit(x1, y);
+  }
+  for (let q = 0; q < queue.length; q += 2) {
+    const x = queue[q] ?? 0;
+    const y = queue[q + 1] ?? 0;
+    if (x > x0) visit(x - 1, y);
+    if (x < x1) visit(x + 1, y);
+    if (y > y0) visit(x, y - 1);
+    if (y < y1) visit(x, y + 1);
+  }
+  for (let y = y0; y <= y1; y++) {
+    for (let x = x0; x <= x1; x++) {
+      if (!outside[(y - y0) * w + (x - x0)]) take(at2(x, y));
+    }
+  }
+  p.best = Math.max(p.best, p.land);
+}
+function clear(world, p) {
+  for (let c = 0; c < GRID3 * GRID3; c++) {
+    if (world.ground[c] === p.id) world.ground[c] = 0;
+  }
+  for (const c of p.trail) if (world.trails[c] === p.id) world.trails[c] = 0;
+  p.trail = [];
+  p.land = 0;
+}
+function knockOut2(world, p, by) {
+  p.alive = false;
+  p.by = by?.id ?? null;
+  p.lastLife = lifeResult2(world, p);
+  if (by) by.kills++;
+  world.knockouts.push({ tick: world.tick, victim: p.id, by: by?.id ?? null });
+  clear(world, p);
+}
+function lifeResult2(world, p) {
+  return {
+    score: p.best,
+    timeMs: Math.round((world.tick - p.bornTick) * 1e3 / TICKS_PER_SECOND23),
+    completed: true
+  };
+}
+function result40(world, id) {
+  const player14 = world.players.get(id);
+  if (!player14) return null;
+  return player14.alive ? lifeResult2(world, player14) : player14.lastLife;
+}
+var SPAWN_MARGIN = 10;
+var START_WAIT = 45;
+function spawn4(world, p) {
+  const rng = new Rng(world.rng);
+  const half2 = Math.floor(START_SIZE / 2);
+  let cx = Math.floor(GRID3 / 2);
+  let cy = Math.floor(GRID3 / 2);
+  for (let attempt = 0; attempt < 30; attempt++) {
+    const x = rng.int(SPAWN_MARGIN, GRID3 - 1 - SPAWN_MARGIN);
+    const y = rng.int(SPAWN_MARGIN, GRID3 - 1 - SPAWN_MARGIN);
+    let free = true;
+    for (let dy = -half2 - 2; dy <= half2 + 2 && free; dy++) {
+      for (let dx = -half2 - 2; dx <= half2 + 2; dx++) {
+        const c = at2(x + dx, y + dy);
+        if ((world.ground[c] ?? 0) !== 0 || (world.trails[c] ?? 0) !== 0) {
+          free = false;
+          break;
+        }
+      }
+    }
+    cx = x;
+    cy = y;
+    if (free) break;
+  }
+  world.rng = rng.state;
+  const mx = Math.floor(GRID3 / 2) - cx;
+  const my = Math.floor(GRID3 / 2) - cy;
+  const dir2 = Math.abs(mx) >= Math.abs(my) ? mx >= 0 ? 0 : 2 : my >= 0 ? 1 : 3;
+  Object.assign(p, {
+    alive: true,
+    x: cx,
+    y: cy,
+    dir: dir2,
+    want: dir2,
+    sprint: false,
+    sprinting: false,
+    charge: CHARGE_MAX,
+    wait: START_WAIT,
+    trail: [],
+    land: 0,
+    best: 0,
+    kills: 0,
+    bornTick: world.tick,
+    by: null
+  });
+  for (let dy = -half2; dy <= half2; dy++) {
+    for (let dx = -half2; dx <= half2; dx++) {
+      const c = at2(cx + dx, cy + dy);
+      const owner = world.ground[c] ?? 0;
+      const before = world.players.get(owner);
+      if (before && before !== p) before.land--;
+      const painter = world.trails[c] ?? 0;
+      if (painter !== 0) {
+        const q = world.players.get(painter);
+        if (q) q.trail = q.trail.filter((t2) => t2 !== c);
+        world.trails[c] = 0;
+      }
+      world.ground[c] = p.id;
+      p.land++;
+    }
+  }
+  p.best = p.land;
+}
+function snapshot2(world, id) {
+  const me = world.players.get(id);
+  const ranked = [...world.players.values()].filter((p) => p.alive).sort((a, b) => b.land - a.land || a.id - b.id);
+  const cx = me?.alive ? me.x : Math.floor(GRID3 / 2);
+  const cy = me?.alive ? me.y : Math.floor(GRID3 / 2);
+  const x0 = viewCorner(cx);
+  const y0 = viewCorner(cy);
+  const rows = [];
+  for (let y = y0; y < y0 + VIEW_SIZE; y++) {
+    const runs = [];
+    for (let x = x0; x < x0 + VIEW_SIZE; x++) {
+      const owner = world.ground[at2(x, y)] ?? 0;
+      if (runs.length > 0 && runs[runs.length - 2] === owner) {
+        runs[runs.length - 1] = (runs[runs.length - 1] ?? 0) + 1;
+      } else runs.push(owner, 1);
+    }
+    rows.push(runs);
+  }
+  const inView = (c) => {
+    const x = c % GRID3;
+    const y = Math.floor(c / GRID3);
+    return x >= x0 && x < x0 + VIEW_SIZE && y >= y0 && y < y0 + VIEW_SIZE;
+  };
+  const trails = [];
+  const heads = [];
+  for (const p of world.players.values()) {
+    if (!p.alive) continue;
+    const cells2 = p.trail.filter(inView).map((c) => (Math.floor(c / GRID3) - y0) * VIEW_SIZE + (c % GRID3 - x0));
+    if (cells2.length > 0) trails.push({ id: p.id, cells: cells2 });
+    if (inView(at2(p.x, p.y))) {
+      heads.push({ id: p.id, x: p.x, y: p.y, dir: p.dir, sprinting: p.sprinting });
+    }
+  }
+  const board = ranked.slice(0, 10).map((p) => ({ id: p.id, land: p.land }));
+  const feed = world.knockouts.filter((k) => k.tick > world.tick - TICKS_PER_SECOND23 / 15).map((k) => ({ victim: k.victim, by: k.by ?? 0 }));
+  const mentioned4 = /* @__PURE__ */ new Set([
+    ...rows.flatMap((runs) => runs.filter((_, i) => i % 2 === 0 && runs[i] !== 0)),
+    ...trails.map((t2) => t2.id),
+    ...heads.map((h) => h.id),
+    ...board.map((b) => b.id),
+    ...feed.flatMap((f) => f.by ? [f.victim, f.by] : [f.victim])
+  ]);
+  const names = [...mentioned4].map((pid) => world.players.get(pid)).filter((p) => p !== void 0).map((p) => ({ id: p.id, name: p.name, look: p.look, bot: p.bot })).sort((a, b) => a.id - b.id);
+  return {
+    self: {
+      alive: me?.alive === true,
+      land: me?.alive ? me.land : 0,
+      best: me?.best ?? 0,
+      kills: me?.kills ?? 0,
+      rank: me?.alive ? ranked.indexOf(me) + 1 : 0,
+      of: ranked.length,
+      by: me?.by ?? 0,
+      charge: me?.alive ? Math.round(me.charge * 100 / CHARGE_MAX) : 0,
+      x: cx,
+      y: cy
+    },
+    x0,
+    y0,
+    rows,
+    trails: trails.sort((a, b) => a.id - b.id),
+    heads: heads.sort((a, b) => a.id - b.id),
+    board,
+    feed,
+    names
+  };
+}
+
+// packages/games/turf-painter/engine/arena.ts
+var BOT_NAMES2 = [
+  "Mila",
+  "Teo",
+  "Ana",
+  "Kai",
+  "Lena",
+  "Omar",
+  "Yuki",
+  "Nia",
+  "Ivo",
+  "Sara",
+  "Leo",
+  "Ema",
+  "Rafa",
+  "Zoe",
+  "Niko",
+  "Aya",
+  "Dani",
+  "Iris",
+  "Mateo",
+  "Lia"
+];
+var arenaHost2 = {
+  minimumPopulation: 10,
+  maxPeople: 20,
+  botDifficulties: ["easy", "medium", "easy", "hard", "medium"],
+  botJoiner: (n, difficulty) => ({
+    name: BOT_NAMES2[n % BOT_NAMES2.length] ?? "Bot",
+    // Bots wear the free looks; which one follows from their number.
+    look: (n * 5 + difficulty.length) % 4
+  }),
+  botRespawnTicks: 3 * TICKS_PER_SECOND23
+};
+
+// packages/games/turf-painter/engine/bots.ts
+var STYLES2 = {
+  easy: { thinkEvery: 6, reach: 10, wary: false, hunt: 0, slip: 0.08, sprints: "never" },
+  medium: { thinkEvery: 3, reach: 16, wary: true, hunt: 3, slip: 0.02, sprints: "hunting" },
+  hard: { thinkEvery: 3, reach: 24, wary: true, hunt: 6, slip: 0, sprints: "always" }
+};
+var DIRECTIONS5 = [0, 1, 2, 3];
+function safe(world, me, dir2) {
+  const x = me.x + DX[dir2];
+  const y = me.y + DY[dir2];
+  if (x < 0 || y < 0 || x >= GRID3 || y >= GRID3) return false;
+  if (me.trail.length > 0 && dir2 === opposite3(me.dir)) return false;
+  return world.trails[at2(x, y)] !== me.id;
+}
+function toward2(world, me, tx, ty) {
+  let best = me.dir;
+  let score8 = Infinity;
+  for (const dir2 of [me.dir, ...DIRECTIONS5.filter((d) => d !== me.dir)]) {
+    if (!safe(world, me, dir2)) continue;
+    const d = Math.abs(me.x + DX[dir2] - tx) + Math.abs(me.y + DY[dir2] - ty);
+    if (d < score8) {
+      score8 = d;
+      best = dir2;
+    }
+  }
+  return best;
+}
+function bot2(style) {
+  return {
+    thinkEvery: style.thinkEvery,
+    steer(world, id, { rng }) {
+      const me = world.players.get(id);
+      if (!me?.alive) return { dir: 0, sprint: false };
+      let hx = me.x;
+      let hy = me.y;
+      let home2 = Infinity;
+      for (let c = 0; c < GRID3 * GRID3; c++) {
+        if (world.ground[c] !== id) continue;
+        const d = Math.abs(c % GRID3 - me.x) + Math.abs(Math.floor(c / GRID3) - me.y);
+        if (d < home2) {
+          home2 = d;
+          hx = c % GRID3;
+          hy = Math.floor(c / GRID3);
+        }
+      }
+      if (style.hunt > 0) {
+        for (const other6 of world.players.values()) {
+          if (!other6.alive || other6.id === id || other6.trail.length < 3) continue;
+          for (const c of other6.trail) {
+            const x2 = c % GRID3;
+            const y2 = Math.floor(c / GRID3);
+            if (Math.abs(x2 - me.x) + Math.abs(y2 - me.y) <= style.hunt) {
+              return { dir: toward2(world, me, x2, y2), sprint: style.sprints !== "never" };
+            }
+          }
+        }
+      }
+      let danger2 = false;
+      if (style.wary && me.trail.length > 0) {
+        for (const other6 of world.players.values()) {
+          if (!other6.alive || other6.id === id) continue;
+          if (Math.abs(other6.x - me.x) + Math.abs(other6.y - me.y) <= home2 + 4) danger2 = true;
+        }
+      }
+      if (me.trail.length > 0 && (danger2 || me.trail.length >= style.reach * 2 / 3)) {
+        return { dir: toward2(world, me, hx, hy), sprint: danger2 && style.sprints === "always" };
+      }
+      if (me.trail.length >= style.reach / 3) {
+        const a = me.trail[0] ?? 0;
+        const b = me.trail[1] ?? a;
+        const out = DIRECTIONS5.find((d) => b - a === DX[d] + DY[d] * GRID3) ?? me.dir;
+        const side = (out + 1) % 4;
+        if (safe(world, me, side)) return { dir: side, sprint: false };
+      }
+      let dir2 = me.dir;
+      if (!safe(world, me, dir2) || rng.next() < style.slip || me.trail.length === 0 && rng.next() < 0.15) {
+        const turns2 = DIRECTIONS5.filter((d) => d !== opposite3(me.dir) && safe(world, me, d));
+        dir2 = turns2[Math.floor(rng.next() * turns2.length)] ?? me.dir;
+      }
+      const ahead = 4;
+      const x = me.x + DX[dir2] * ahead;
+      const y = me.y + DY[dir2] * ahead;
+      if (x < 1 || y < 1 || x > GRID3 - 2 || y > GRID3 - 2)
+        dir2 = toward2(world, me, GRID3 / 2, GRID3 / 2);
+      return { dir: dir2, sprint: false };
+    }
+  };
+}
+var bots18 = {
+  easy: bot2(STYLES2.easy),
+  medium: bot2(STYLES2.medium),
+  hard: bot2(STYLES2.hard)
+};
+
+// packages/games/turf-painter/engine/index.ts
+var engine93 = {
+  ticksPerSecond: TICKS_PER_SECOND23,
+  snapshotsPerSecond: SNAPSHOTS_PER_SECOND2,
+  capacity: CAPACITY2,
+  createWorld: (_config, seed) => createWorld3(seed),
+  join: join2,
+  leave: leave2,
+  respawn: respawn3,
+  alive: alive3,
+  step: step4,
+  snapshot: snapshot2,
+  result: result40,
+  snapshotCodec: snapshotCodec2,
+  inputCodec: inputCodec2
+};
+
+// packages/games/turf-painter/manifest.ts
+var manifest93 = defineManifest({
+  id: "turf-painter",
+  // Stored with every result; the arena server reports it with online lives.
+  version: 1,
+  category: "arenas",
+  kind: "realtime",
+  // People in one online arena; bots fill it to 10 (apps/arena, engine/arena.ts).
+  players: { min: 1, max: 20, default: 1 },
+  // The solo arena against bots, and the online arenas (joined through the
+  // arena server's directory, not rooms).
+  modes: ["solo-bots", "online-public"],
+  bots: { supported: true, difficulties: ["easy", "medium", "hard"], canFillSeats: true },
+  timers: [],
+  rated: false,
+  hiddenInformation: false,
+  orientation: "any",
+  controls: ["joystick", "mouse", "keyboard"],
+  renderer: "pixi",
+  estimatedMinutes: [2, 15],
+  // Online lives only: the arena server decides them. The score is land, in squares.
+  leaderboards: [{ id: "largest", metric: "score", order: "desc" }],
+  achievements: [
+    { id: "big-turf", icon: "trophy", metric: "bestScore", tiers: [500, 1500, 3e3] },
+    { id: "regular", icon: "repeat", metric: "played", tiers: [10, 50, 200] }
+  ],
+  // Solo lives replay from the seed and the inputs by tick.
+  scoreValidation: { kind: "replay" },
+  tags: ["arena", "multiplayer", "strategy", "bots", "reflexes"]
+});
+
 // packages/games/ultimate-ttt/engine/index.ts
 var EMPTY10 = -1;
 var LINES = [
@@ -39957,7 +40629,7 @@ function movesFor6(state) {
     (b) => smallBoard(state.cells, b).flatMap((v, c) => v === EMPTY10 ? [b * 9 + c] : [])
   );
 }
-var engine93 = {
+var engine94 = {
   initialState(config) {
     const { mode } = configFrom45(config);
     return {
@@ -40014,7 +40686,7 @@ var engine93 = {
 };
 
 // packages/games/ultimate-ttt/manifest.ts
-var manifest93 = defineManifest({
+var manifest94 = defineManifest({
   id: "ultimate-ttt",
   version: 1,
   category: "strategy",
@@ -40145,7 +40817,7 @@ function currentSeats23(state) {
   if (over17(state)) return [];
   return [0, 1].filter((s) => !state.flipped[s]);
 }
-function result40(state) {
+function result41(state) {
   if (!over17(state)) return null;
   if (state.outOfCards !== null) {
     return { completed: true, outcome: state.outOfCards === 0 ? [0, 1] : [1, 0] };
@@ -40175,17 +40847,17 @@ function view23(state, seat) {
     rng: [0, 0, 0, 0]
   };
 }
-var engine94 = {
+var engine95 = {
   initialState: initialState39,
   legalActions: legalActions23,
   applyAction: applyAction23,
   currentSeats: currentSeats23,
-  result: result40,
+  result: result41,
   view: view23
 };
 
 // packages/games/war/manifest.ts
-var manifest94 = defineManifest({
+var manifest95 = defineManifest({
   id: "war",
   version: 1,
   category: "cards",
@@ -40300,7 +40972,7 @@ function currentSeats24(s) {
   if (s.phase === "vote") return s.votes.flatMap((v, seat) => v === null ? [seat] : []);
   return [s.spy];
 }
-function result41(s) {
+function result42(s) {
   if (s.winner === null) return null;
   return {
     completed: true,
@@ -40323,19 +40995,19 @@ function view24(s, seat) {
 function viewAction12(action, seat, viewer) {
   return "vote" in action && viewer !== seat ? null : action;
 }
-var engine95 = {
+var engine96 = {
   initialState: initialState40,
   legalActions: legalActions24,
   sideActions: sideActions2,
   applyAction: applyAction24,
   currentSeats: currentSeats24,
-  result: result41,
+  result: result42,
   view: view24,
   viewAction: viewAction12
 };
 
 // packages/games/whos-the-spy/manifest.ts
-var manifest95 = defineManifest({
+var manifest96 = defineManifest({
   id: "whos-the-spy",
   version: 1,
   category: "party",
@@ -40507,17 +41179,17 @@ function initialState41(raw, seats, seed) {
 function holds(rack2, tiles) {
   const left = [...rack2];
   for (const t2 of tiles) {
-    const at2 = left.indexOf(t2);
-    if (at2 < 0) return false;
-    left.splice(at2, 1);
+    const at3 = left.indexOf(t2);
+    if (at3 < 0) return false;
+    left.splice(at3, 1);
   }
   return true;
 }
 function without(rack2, tiles) {
   const left = [...rack2];
   for (const t2 of tiles) {
-    const at2 = left.indexOf(t2);
-    if (at2 >= 0) left.splice(at2, 1);
+    const at3 = left.indexOf(t2);
+    if (at3 >= 0) left.splice(at3, 1);
   }
   return left;
 }
@@ -40532,14 +41204,14 @@ function judge4(pack, board, blanks, tiles, lexicon = lexiconOf(pack, "all")) {
   const down = cells2.every((c) => col(c) === col(first2));
   if (!across4 && !down) return { ok: false, reason: "line" };
   const placed2 = new Map(tiles.map((t2) => [t2.cell, t2]));
-  const at2 = (cell) => placed2.get(cell)?.letter ?? board[cell] ?? "";
-  const step5 = (dir3) => dir3 === "across" ? 1 : SIZE13;
+  const at3 = (cell) => placed2.get(cell)?.letter ?? board[cell] ?? "";
+  const step6 = (dir3) => dir3 === "across" ? 1 : SIZE13;
   const inLine = (from, to, dir3) => valid(to) && (dir3 === "down" || row(from) === row(to));
-  const dir2 = tiles.length > 1 ? across4 ? "across" : "down" : [first2 - 1, first2 + 1].some((c) => inLine(first2, c, "across") && at2(c) !== "") ? "across" : "down";
-  const d = step5(dir2);
+  const dir2 = tiles.length > 1 ? across4 ? "across" : "down" : [first2 - 1, first2 + 1].some((c) => inLine(first2, c, "across") && at3(c) !== "") ? "across" : "down";
+  const d = step6(dir2);
   const lo = Math.min(...cells2);
   const hi = Math.max(...cells2);
-  for (let c = lo; c <= hi; c += d) if (at2(c) === "") return { ok: false, reason: "gap" };
+  for (let c = lo; c <= hi; c += d) if (at3(c) === "") return { ok: false, reason: "gap" };
   const empty = board.every((l) => l === "");
   if (empty) {
     if (!placed2.has(CENTRE2)) return { ok: false, reason: "centre" };
@@ -40553,24 +41225,24 @@ function judge4(pack, board, blanks, tiles, lexicon = lexiconOf(pack, "all")) {
   }
   const blank2 = new Set(blanks);
   const wordAt = (cell, dirOf) => {
-    const s = step5(dirOf);
+    const s = step6(dirOf);
     let start = cell;
-    while (inLine(start, start - s, dirOf) && at2(start - s) !== "") start -= s;
+    while (inLine(start, start - s, dirOf) && at3(start - s) !== "") start -= s;
     const span = [];
-    for (let c = start; valid(c) && at2(c) !== "" && (span.length === 0 || inLine(c - s, c, dirOf)); c += s)
+    for (let c = start; valid(c) && at3(c) !== "" && (span.length === 0 || inLine(c - s, c, dirOf)); c += s)
       span.push(c);
     if (span.length < 2) return null;
     let sum = 0;
     let times = 1;
     for (const c of span) {
       const tile = placed2.get(c);
-      const worth = tile ? tile.blank ? 0 : valueOf(pack, tile.letter) : blank2.has(c) ? 0 : valueOf(pack, at2(c));
+      const worth = tile ? tile.blank ? 0 : valueOf(pack, tile.letter) : blank2.has(c) ? 0 : valueOf(pack, at3(c));
       const bonus = tile ? BONUSES[c] : "";
       sum += worth * (bonus === "dl" ? 2 : bonus === "tl" ? 3 : 1);
       if (bonus === "dw") times *= 2;
       if (bonus === "tw") times *= 3;
     }
-    return { word: span.map(at2).join(""), cells: span, points: sum * times };
+    return { word: span.map(at3).join(""), cells: span, points: sum * times };
   };
   const words = [];
   const main = wordAt(first2, dir2);
@@ -40686,7 +41358,7 @@ function legalActions25(s, seat) {
 function currentSeats25(s) {
   return over18(s) ? [] : [s.turn];
 }
-function result42(s) {
+function result43(s) {
   if (!over18(s)) return null;
   const best = Math.max(...s.scores);
   const top2 = s.scores.filter((v) => v === best).length;
@@ -40707,19 +41379,19 @@ function view25(s, seat) {
 function viewAction13(action, seat, viewer) {
   return "exchange" in action && viewer !== seat ? { exchange: action.exchange.map(() => HIDDEN9) } : action;
 }
-var engine96 = {
+var engine97 = {
   initialState: initialState41,
   legalActions: legalActions25,
   accepts: accepts4,
   applyAction: applyAction25,
   currentSeats: currentSeats25,
-  result: result42,
+  result: result43,
   view: view25,
   viewAction: viewAction13
 };
 
 // packages/games/word-builder/manifest.ts
-var manifest96 = defineManifest({
+var manifest97 = defineManifest({
   id: "word-builder",
   version: 1,
   category: "word",
@@ -40797,8 +41469,8 @@ function initialState42(raw, seats, seed) {
     moves: 0
   };
 }
-var alive3 = (s) => s.lives.flatMap((l, seat) => l > 0 ? [seat] : []);
-var isOver7 = (s) => alive3(s).length <= 1 || s.words.length >= MAX_WORDS;
+var alive4 = (s) => s.lives.flatMap((l, seat) => l > 0 ? [seat] : []);
+var isOver7 = (s) => alive4(s).length <= 1 || s.words.length >= MAX_WORDS;
 function judge5(s, raw) {
   const pack = s.config.pack;
   const word = wordOf(pack, raw);
@@ -40844,7 +41516,7 @@ function currentSeats26(s) {
   return isOver7(s) ? [] : [s.turn];
 }
 var wordsBy = (s) => s.lives.map((_, seat) => s.by.filter((b) => b === seat).length);
-function result43(s) {
+function result44(s) {
   if (!isOver7(s)) return null;
   const said = wordsBy(s);
   const rank2 = s.lives.map((l, i) => l * 1e3 + (said[i] ?? 0));
@@ -40855,17 +41527,17 @@ function result43(s) {
     outcome: rank2.map((r) => r === best ? top2 === 1 ? 1 : 0.5 : 0)
   };
 }
-var engine97 = {
+var engine98 = {
   initialState: initialState42,
   legalActions: legalActions26,
   accepts: accepts5,
   applyAction: applyAction26,
   currentSeats: currentSeats26,
-  result: result43
+  result: result44
 };
 
 // packages/games/word-chain/manifest.ts
-var manifest97 = defineManifest({
+var manifest98 = defineManifest({
   id: "word-chain",
   version: 1,
   category: "word",
@@ -42055,19 +42727,19 @@ function apply17(s, action) {
   };
 }
 var scoreOf4 = (s) => s.won ? TRIES + 1 - s.guesses.length : 0;
-function result44(s) {
+function result45(s) {
   return s.over ? { completed: s.won, score: scoreOf4(s) } : null;
 }
-var engine98 = {
+var engine99 = {
   initialState: initialState43,
   apply: apply17,
   progress: (s) => s.over ? 1 : s.guesses.length / TRIES,
-  result: result44,
+  result: result45,
   score: scoreOf4
 };
 
 // packages/games/word-of-the-day/manifest.ts
-var manifest98 = defineManifest({
+var manifest99 = defineManifest({
   id: "word-of-the-day",
   version: 1,
   category: "word",
@@ -42538,7 +43210,7 @@ var FILLER = {
   en: "eeeeeeeeeeeeaaaaaaaaarrrrrrrriiiiiiiioooooooottttttttnnnnnnnsssssslllllcccccuuuudddppmmhhggbbffyywkvxzjq",
   bg: "\u0430\u0430\u0430\u0430\u0430\u0430\u0430\u0430\u043E\u043E\u043E\u043E\u043E\u043E\u043E\u043E\u0435\u0435\u0435\u0435\u0435\u0435\u0435\u0435\u0438\u0438\u0438\u0438\u0438\u0438\u0438\u0438\u0442\u0442\u0442\u0442\u0442\u0442\u043D\u043D\u043D\u043D\u043D\u043D\u043D\u0440\u0440\u0440\u0440\u0440\u0440\u0441\u0441\u0441\u0441\u0441\u0441\u0432\u0432\u0432\u0432\u0432\u043B\u043B\u043B\u043B\u043A\u043A\u043A\u043A\u043A\u0434\u0434\u0434\u0434\u0434\u043F\u043F\u043F\u043F\u043F\u043C\u043C\u043C\u043C\u0437\u0437\u0437\u0437\u044F\u044F\u044F\u0431\u0431\u0433\u0433\u0443\u0443\u0447\u0447\u044A\u044A\u0436\u0436\u0439\u0448\u0449\u0446\u0444\u0445\u044C\u044E\u044F"
 };
-var DIRECTIONS5 = [
+var DIRECTIONS6 = [
   [0, 1],
   [1, 0],
   [1, 1],
@@ -42574,7 +43246,7 @@ function initialState44(raw, seed) {
     if (words.length >= WORDS_FOR[size]) break;
     const letters3 = charsOf(word);
     for (let attempt = 0; attempt < 300; attempt++) {
-      const dir2 = DIRECTIONS5[rng.int(0, DIRECTIONS5.length - 1)] ?? [0, 1];
+      const dir2 = DIRECTIONS6[rng.int(0, DIRECTIONS6.length - 1)] ?? [0, 1];
       const cells2 = fit(grid, size, letters3, rng.int(0, size - 1), rng.int(0, size - 1), dir2);
       if (!cells2) continue;
       cells2.forEach((cell, i) => {
@@ -42621,18 +43293,18 @@ function apply18(s, raw) {
   if (index === null) return { ...s, misses: s.misses + 1 };
   return { ...s, found: s.found.map((f, i) => i === index ? { from, to } : f) };
 }
-function result45(s) {
+function result46(s) {
   return isSolved3(s) ? { completed: true } : null;
 }
-var engine99 = {
+var engine100 = {
   initialState: initialState44,
   apply: apply18,
   progress: (s) => s.found.filter((f) => f !== null).length / Math.max(1, s.words.length),
-  result: result45
+  result: result46
 };
 
 // packages/games/word-search/manifest.ts
-var manifest99 = defineManifest({
+var manifest100 = defineManifest({
   id: "word-search",
   version: 1,
   category: "word",
@@ -42686,18 +43358,18 @@ var manifest99 = defineManifest({
 });
 
 // packages/games/worm-rush/engine/world.ts
-var TICKS_PER_SECOND23 = 30;
-var SNAPSHOTS_PER_SECOND2 = 15;
-var TRAIL_EVERY = TICKS_PER_SECOND23 / SNAPSHOTS_PER_SECOND2;
+var TICKS_PER_SECOND24 = 30;
+var SNAPSHOTS_PER_SECOND3 = 15;
+var TRAIL_EVERY = TICKS_PER_SECOND24 / SNAPSHOTS_PER_SECOND3;
 var ARENA_RADIUS2 = 3e3;
-var CAPACITY2 = 30;
+var CAPACITY3 = 30;
 var POSITION_SCALE2 = 4;
 var START_MASS2 = 20;
 var BOOST_MIN_MASS = 15;
 var BOOST_MASS_PER_SECOND = 5;
-var BOOST_MASS_PER_TICK = BOOST_MASS_PER_SECOND / TICKS_PER_SECOND23;
-var SPEED_PER_TICK = 150 / TICKS_PER_SECOND23;
-var BOOST_SPEED_PER_TICK = 280 / TICKS_PER_SECOND23;
+var BOOST_MASS_PER_TICK = BOOST_MASS_PER_SECOND / TICKS_PER_SECOND24;
+var SPEED_PER_TICK = 150 / TICKS_PER_SECOND24;
+var BOOST_SPEED_PER_TICK = 280 / TICKS_PER_SECOND24;
 var NATURAL_ORBS = 1e3;
 var MAX_ORBS = 2500;
 var DROP_SHARE = 0.7;
@@ -42707,7 +43379,7 @@ var SUCTION = 6;
 var CELL_SIZE2 = 120;
 var wormLength = (mass) => 100 + 40 * Math.sqrt(mass);
 var wormRadius = (mass) => 8 + 2 * Math.sqrt(Math.sqrt(mass));
-var turnPerTick = (mass) => 3.8 / (1 + mass / 2e3) / TICKS_PER_SECOND23;
+var turnPerTick = (mass) => 3.8 / (1 + mass / 2e3) / TICKS_PER_SECOND24;
 var viewRadius2 = (mass) => 900 + 0.25 * wormLength(mass);
 var orbRadius = (value2) => Math.min(14, 3 + 2 * Math.sqrt(value2));
 var MAX_WORM_RADIUS = wormRadius(1e5);
@@ -42740,14 +43412,14 @@ function rebuiltTrail(previous, x, y, mass) {
   return trail;
 }
 var sameTrail = (a, b) => a.length === b.length && a.every((v, i) => v === b[i]);
-function mentioned2(s) {
+function mentioned3(s) {
   return /* @__PURE__ */ new Set([
     ...s.worms.map((w) => w.id),
     ...s.board.map((b) => b.id),
     ...s.feed.flatMap((f) => f.by ? [f.victim, f.by] : [f.victim])
   ]);
 }
-function writeIds2(w, ids) {
+function writeIds3(w, ids) {
   w.varint(ids.length);
   let last = 0;
   for (const id of ids) {
@@ -42755,7 +43427,7 @@ function writeIds2(w, ids) {
     last = id;
   }
 }
-function readIds2(r) {
+function readIds3(r) {
   const ids = [];
   let last = 0;
   for (let n = r.varint(); n > 0; n--) {
@@ -42764,7 +43436,7 @@ function readIds2(r) {
   }
   return ids;
 }
-var snapshotCodec2 = {
+var snapshotCodec3 = {
   encode(s, previous) {
     const w = new ByteWriter(512);
     const { self } = s;
@@ -42797,12 +43469,12 @@ var snapshotCodec2 = {
     }
     const had = new Set(previous?.orbs.map((o) => o.id) ?? []);
     const has = new Set(s.orbs.map((o) => o.id));
-    writeIds2(
+    writeIds3(
       w,
       [...had].filter((id) => !has.has(id)).sort((a, b) => a - b)
     );
     const added = s.orbs.filter((o) => !had.has(o.id));
-    writeIds2(
+    writeIds3(
       w,
       added.map((o) => o.id)
     );
@@ -42814,12 +43486,12 @@ var snapshotCodec2 = {
     for (const f of s.feed) w.varint(f.victim).varint(f.by);
     const known2 = new Map(previous?.names.map((n) => [n.id, n]) ?? []);
     const named = new Set(s.names.map((n) => n.id));
-    writeIds2(
+    writeIds3(
       w,
-      [...mentioned2(s)].filter((id) => known2.has(id) && !named.has(id)).sort((a, b) => a - b)
+      [...mentioned3(s)].filter((id) => known2.has(id) && !named.has(id)).sort((a, b) => a - b)
     );
     const fresh = s.names.filter((n) => !known2.has(n.id));
-    writeIds2(
+    writeIds3(
       w,
       fresh.map((n) => n.id)
     );
@@ -42871,26 +43543,26 @@ var snapshotCodec2 = {
       }
       worms.push({ id, x, y, heading, mass, boosting, trail });
     }
-    const gone = new Set(readIds2(r));
+    const gone = new Set(readIds3(r));
     const orbs = (previous?.orbs ?? []).filter((o) => !gone.has(o.id));
-    for (const id of readIds2(r))
+    for (const id of readIds3(r))
       orbs.push({ id, x: r.i16() / Q2, y: r.i16() / Q2, value: r.varint(), hue: r.u8() });
     orbs.sort((a, b) => a.id - b.id);
     const board = Array.from({ length: r.u8() }, () => ({ id: r.varint(), mass: r.varint() }));
     const feed = Array.from({ length: r.varint() }, () => ({ victim: r.varint(), by: r.varint() }));
-    const dropped = new Set(readIds2(r));
+    const dropped = new Set(readIds3(r));
     const known2 = new Map(previous?.names.map((n) => [n.id, n]) ?? []);
-    for (const id of readIds2(r)) {
-      const bot3 = r.u8() === 1;
+    for (const id of readIds3(r)) {
+      const bot4 = r.u8() === 1;
       const look = r.u8();
-      known2.set(id, { id, name: r.string(), look, bot: bot3 });
+      known2.set(id, { id, name: r.string(), look, bot: bot4 });
     }
-    const names = [...mentioned2({ worms, board, feed })].filter((id) => !dropped.has(id)).map((id) => known2.get(id)).filter((n) => n !== void 0).sort((a, b) => a.id - b.id);
+    const names = [...mentioned3({ worms, board, feed })].filter((id) => !dropped.has(id)).map((id) => known2.get(id)).filter((n) => n !== void 0).sort((a, b) => a.id - b.id);
     if (!r.done) throw new RangeError("bytes left over after a snapshot");
     return { self, worms, orbs, board, feed, names };
   }
 };
-var inputCodec2 = {
+var inputCodec3 = {
   encode: (input) => new Uint8Array([angleToByte(input.heading), input.boost ? 1 : 0]),
   decode(bytes) {
     if (bytes.length !== 2 || (bytes[1] ?? 0) > 1) return null;
@@ -42899,7 +43571,7 @@ var inputCodec2 = {
 };
 
 // packages/games/worm-rush/engine/rules.ts
-function createWorld3(seed) {
+function createWorld4(seed) {
   const world = {
     rng: seedRng(seed),
     tick: 0,
@@ -42918,8 +43590,8 @@ function createWorld3(seed) {
   rebuildGrids2(world);
   return world;
 }
-function join2(world, joiner) {
-  if (world.worms.size >= CAPACITY2) return null;
+function join3(world, joiner) {
+  if (world.worms.size >= CAPACITY3) return null;
   const id = world.nextWorm++;
   const worm = {
     id,
@@ -42942,20 +43614,20 @@ function join2(world, joiner) {
     lastLife: null
   };
   world.worms.set(id, worm);
-  spawn4(world, worm);
+  spawn5(world, worm);
   return id;
 }
-function leave2(world, id) {
+function leave3(world, id) {
   world.worms.delete(id);
 }
-function respawn3(world, id) {
+function respawn4(world, id) {
   const worm = world.worms.get(id);
   if (!worm || worm.alive) return false;
-  spawn4(world, worm);
+  spawn5(world, worm);
   return true;
 }
-var alive4 = (world, id) => world.worms.get(id)?.alive === true;
-function step4(world, inputs) {
+var alive5 = (world, id) => world.worms.get(id)?.alive === true;
+function step5(world, inputs) {
   const rng = new Rng(world.rng);
   world.tick++;
   const trailTick = world.tick % TRAIL_EVERY === 0;
@@ -42978,7 +43650,7 @@ function step4(world, inputs) {
   for (let i = 0; i < 3 && world.naturalOrbs < NATURAL_ORBS && world.orbs.size < MAX_ORBS; i++) {
     addNaturalOrb(world, rng);
   }
-  world.knockouts = world.knockouts.filter((k) => k.tick > world.tick - TICKS_PER_SECOND23);
+  world.knockouts = world.knockouts.filter((k) => k.tick > world.tick - TICKS_PER_SECOND24);
   world.rng = rng.state;
   return events;
 }
@@ -43043,14 +43715,14 @@ function collide(world) {
   const events = [];
   for (const { worm, by } of hits2) {
     events.push({ type: "knockout", victim: worm.id, by: by?.id ?? null, mass: worm.mass });
-    knockOut2(world, worm, by);
+    knockOut3(world, worm, by);
   }
   return events;
 }
-function knockOut2(world, worm, by) {
+function knockOut3(world, worm, by) {
   worm.alive = false;
   worm.by = by?.id ?? null;
-  worm.lastLife = lifeResult2(world, worm);
+  worm.lastLife = lifeResult3(world, worm);
   if (by) by.kills++;
   world.knockouts.push({
     tick: world.tick,
@@ -43074,19 +43746,19 @@ function knockOut2(world, worm, by) {
   }
   world.rng = rng.state;
 }
-function lifeResult2(world, worm) {
+function lifeResult3(world, worm) {
   return {
     score: worm.best,
-    timeMs: Math.round((world.tick - worm.bornTick) * 1e3 / TICKS_PER_SECOND23),
+    timeMs: Math.round((world.tick - worm.bornTick) * 1e3 / TICKS_PER_SECOND24),
     completed: true
   };
 }
-function result46(world, id) {
+function result47(world, id) {
   const worm = world.worms.get(id);
   if (!worm) return null;
-  return worm.alive ? lifeResult2(world, worm) : worm.lastLife;
+  return worm.alive ? lifeResult3(world, worm) : worm.lastLife;
 }
-function spawn4(world, worm) {
+function spawn5(world, worm) {
   const rng = new Rng(world.rng);
   let x = 0;
   let y = 0;
@@ -43153,7 +43825,7 @@ function addOrb(world, x, y, value2, hue, natural) {
   return true;
 }
 var hueOf = (worm) => worm.look % ORB_HUES;
-function snapshot2(world, id) {
+function snapshot3(world, id) {
   const me = world.worms.get(id);
   const ranked = [...world.worms.values()].filter((w) => w.alive).sort((a, b) => b.mass - a.mass || a.id - b.id);
   const cx = me?.x ?? 0;
@@ -43178,12 +43850,12 @@ function snapshot2(world, id) {
   const orbs = world.orbGrid.query(cx, cy, view26 + 20).map((orbId) => world.orbs.get(orbId)).filter((orb) => orb !== void 0).map(({ id: orbId, x, y, value: value2, hue }) => ({ id: orbId, x, y, value: value2, hue })).sort((a, b) => a.id - b.id);
   const board = ranked.slice(0, 10).map((w) => ({ id: w.id, mass: w.mass }));
   const feed = world.knockouts.filter((k) => k.tick > world.tick - TRAIL_EVERY).map((k) => ({ victim: k.victim, by: k.by ?? 0 }));
-  const mentioned3 = /* @__PURE__ */ new Set([
+  const mentioned4 = /* @__PURE__ */ new Set([
     ...worms.map((w) => w.id),
     ...board.map((b) => b.id),
     ...feed.flatMap((f) => f.by ? [f.victim, f.by] : [f.victim])
   ]);
-  const names = [...mentioned3].map((wid) => world.worms.get(wid)).filter((w) => w !== void 0).map((w) => ({ id: w.id, name: w.name, look: w.look, bot: w.bot })).sort((a, b) => a.id - b.id);
+  const names = [...mentioned4].map((wid) => world.worms.get(wid)).filter((w) => w !== void 0).map((w) => ({ id: w.id, name: w.name, look: w.look, bot: w.bot })).sort((a, b) => a.id - b.id);
   const rank2 = me?.alive ? ranked.indexOf(me) + 1 : 0;
   return {
     self: {
@@ -43206,7 +43878,7 @@ function snapshot2(world, id) {
 }
 
 // packages/games/worm-rush/engine/arena.ts
-var BOT_NAMES2 = [
+var BOT_NAMES3 = [
   "Mila",
   "Teo",
   "Ana",
@@ -43228,20 +43900,20 @@ var BOT_NAMES2 = [
   "Mateo",
   "Lia"
 ];
-var arenaHost2 = {
+var arenaHost3 = {
   minimumPopulation: 10,
   maxPeople: 15,
   botDifficulties: ["easy", "medium", "easy", "hard", "medium"],
   botJoiner: (n, difficulty) => ({
-    name: BOT_NAMES2[n % BOT_NAMES2.length] ?? "Bot",
+    name: BOT_NAMES3[n % BOT_NAMES3.length] ?? "Bot",
     // Bots wear the free looks; which one follows from their number.
     look: (n * 5 + difficulty.length) % 4
   }),
-  botRespawnTicks: 3 * TICKS_PER_SECOND23
+  botRespawnTicks: 3 * TICKS_PER_SECOND24
 };
 
 // packages/games/worm-rush/engine/bots.ts
-var STYLES2 = {
+var STYLES3 = {
   easy: { thinkEvery: 12, sight: 220, caution: 0, wobble: 0.7, hunts: false },
   medium: { thinkEvery: 6, sight: 450, caution: 120, wobble: 0.25, hunts: false },
   hard: { thinkEvery: 4, sight: 650, caution: 180, wobble: 0.08, hunts: true }
@@ -43288,15 +43960,15 @@ function wanted(world, me, style) {
 }
 function blocked2(world, me, heading, distance2) {
   const mine = wormRadius(me.mass);
-  for (const step5 of [0.5, 1]) {
-    const x = me.x + detCos(heading) * distance2 * step5;
-    const y = me.y + detSin(heading) * distance2 * step5;
+  for (const step6 of [0.5, 1]) {
+    const x = me.x + detCos(heading) * distance2 * step6;
+    const y = me.y + detSin(heading) * distance2 * step6;
     if (x * x + y * y > (ARENA_RADIUS2 - mine - 40) ** 2) return true;
     if (world.bodies.query(x, y, mine + 40).some((id) => id !== me.id)) return true;
   }
   return false;
 }
-function bot2(style) {
+function bot3(style) {
   return {
     thinkEvery: style.thinkEvery,
     steer(world, id, { rng }) {
@@ -43322,31 +43994,31 @@ function bot2(style) {
     }
   };
 }
-var bots18 = {
-  easy: bot2(STYLES2.easy),
-  medium: bot2(STYLES2.medium),
-  hard: bot2(STYLES2.hard)
+var bots19 = {
+  easy: bot3(STYLES3.easy),
+  medium: bot3(STYLES3.medium),
+  hard: bot3(STYLES3.hard)
 };
 
 // packages/games/worm-rush/engine/index.ts
-var engine100 = {
-  ticksPerSecond: TICKS_PER_SECOND23,
-  snapshotsPerSecond: SNAPSHOTS_PER_SECOND2,
-  capacity: CAPACITY2,
-  createWorld: (_config, seed) => createWorld3(seed),
-  join: join2,
-  leave: leave2,
-  respawn: respawn3,
-  alive: alive4,
-  step: step4,
-  snapshot: snapshot2,
-  result: result46,
-  snapshotCodec: snapshotCodec2,
-  inputCodec: inputCodec2
+var engine101 = {
+  ticksPerSecond: TICKS_PER_SECOND24,
+  snapshotsPerSecond: SNAPSHOTS_PER_SECOND3,
+  capacity: CAPACITY3,
+  createWorld: (_config, seed) => createWorld4(seed),
+  join: join3,
+  leave: leave3,
+  respawn: respawn4,
+  alive: alive5,
+  step: step5,
+  snapshot: snapshot3,
+  result: result47,
+  snapshotCodec: snapshotCodec3,
+  inputCodec: inputCodec3
 };
 
 // packages/games/worm-rush/manifest.ts
-var manifest100 = defineManifest({
+var manifest101 = defineManifest({
   id: "worm-rush",
   // Stored with every result; the arena server reports it with online lives.
   version: 1,
@@ -43470,14 +44142,15 @@ var GAMES = {
   "tennis": { manifest: manifest90, engine: engine90, bots: bots16 },
   "tower-defense": { manifest: manifest91, engine: engine91, bots: bots17 },
   "trivia": { manifest: manifest92, engine: engine92 },
-  "ultimate-ttt": { manifest: manifest93, engine: engine93 },
-  "war": { manifest: manifest94, engine: engine94 },
-  "whos-the-spy": { manifest: manifest95, engine: engine95 },
-  "word-builder": { manifest: manifest96, engine: engine96 },
-  "word-chain": { manifest: manifest97, engine: engine97 },
-  "word-of-the-day": { manifest: manifest98, engine: engine98 },
-  "word-search": { manifest: manifest99, engine: engine99 },
-  "worm-rush": { manifest: manifest100, engine: engine100, bots: bots18, host: arenaHost2 }
+  "turf-painter": { manifest: manifest93, engine: engine93, bots: bots18, host: arenaHost2 },
+  "ultimate-ttt": { manifest: manifest94, engine: engine94 },
+  "war": { manifest: manifest95, engine: engine95 },
+  "whos-the-spy": { manifest: manifest96, engine: engine96 },
+  "word-builder": { manifest: manifest97, engine: engine97 },
+  "word-chain": { manifest: manifest98, engine: engine98 },
+  "word-of-the-day": { manifest: manifest99, engine: engine99 },
+  "word-search": { manifest: manifest100, engine: engine100 },
+  "worm-rush": { manifest: manifest101, engine: engine101, bots: bots19, host: arenaHost3 }
 };
 export {
   ARENA_REPLAY_SECONDS,

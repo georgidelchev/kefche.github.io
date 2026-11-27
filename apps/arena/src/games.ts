@@ -11,6 +11,14 @@ import {
 import { manifest as cellManifest } from "@kefche/game-cell-clash/manifest";
 import type { ArenaBots, ArenaHostOptions, PlayerProgress, RealtimeEngine } from "@kefche/game-sdk";
 import {
+  arenaHost as turfHost,
+  bots as turfBots,
+  engine as turfEngine,
+  lookUnlocked as turfLookUnlocked,
+  type Event as TurfEvent,
+} from "@kefche/game-turf-painter/engine";
+import { manifest as turfManifest } from "@kefche/game-turf-painter/manifest";
+import {
   arenaHost as wormHost,
   bots as wormBots,
   engine as wormEngine,
@@ -55,6 +63,15 @@ export const GAMES: Readonly<Record<string, ArenaGame>> = {
     // Cell Clash's only events are knockouts (a player's last cell swallowed).
     lifeEnds: (events) =>
       (events as readonly CellEvent[]).map(({ victim, by }) => ({ victim, by })),
+  },
+  "turf-painter": {
+    version: turfManifest.version,
+    ...erase(turfEngine, turfBots),
+    host: turfHost,
+    lookUnlocked: turfLookUnlocked,
+    // Turf Painter's only events are knockouts (cut off, or into a trail or the edge).
+    lifeEnds: (events) =>
+      (events as readonly TurfEvent[]).map(({ victim, by }) => ({ victim, by })),
   },
   "worm-rush": {
     version: wormManifest.version,

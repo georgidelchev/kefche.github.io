@@ -1,0 +1,129 @@
+{
+  "name": "Turf Painter",
+  "tagline": "Paint a loop out from your ground and close it to claim everything inside.",
+  "description": "Play Turf Painter free in your browser: leave your ground, paint a loop and close it to claim the land inside, and cut rivals off by crossing their trail. Online or solo.",
+  "about": [
+    "Turf Painter is an arena game for everyone at once, on a square of ground seen from above. You start with a small patch of your own. Leave it and you paint a trail behind you; come back onto your ground and the trail, and everything it closes in, becomes yours. The players with the most land rise to the top of the live board.",
+    "Out on the open ground you're at risk: anyone who runs into your trail before you're home cuts you off, and your land is lost. The same goes for you: cross a rival's trail and they're out. Your own trail stops you too, and so does the edge. Hold the sprint button to move faster for a moment, to get home or to catch someone.",
+    "Each life is a game. When you're cut off, you see how much land you held, how many players you cut off and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+  ],
+  "howToPlay": [
+    "Choose the online arena or the solo arena.",
+    "Steer off your ground to paint a trail, and come back to it to claim the trail and everything it closes in.",
+    "Cross a rival's trail to cut them off; if anyone crosses yours before you're home, you're out.",
+    "Don't run into your own trail or the edge.",
+    "Hold sprint to move faster for a moment; it charges back up.",
+    "When you're out, press Play again for a new life."
+  ],
+  "controls": [
+    "Phones and tablets: drag anywhere to steer, and hold the sprint button. The gear button lets you move the sprint button or switch to left-handed mode.",
+    "Mouse: steer toward the pointer; hold the mouse button to sprint.",
+    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to sprint.",
+    "Escape opens the pause menu. Online, the arena doesn't stop, so you keep moving."
+  ],
+  "tips": [
+    "Small loops are safe; big ones claim more but leave you open longer.",
+    "Paint along the edge of your ground, so home is never far.",
+    "Watch the heads near your trail: if one gets close, go home now.",
+    "Sprint to close a loop before a rival reaches your trail, or to catch theirs.",
+    "Claiming a rival's land shrinks them, too: paint into their ground."
+  ],
+  "faq": [
+    {
+      "question": "Do I need an account to play online?",
+      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the most-land board."
+    },
+    {
+      "question": "Who are the other players?",
+      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+    },
+    {
+      "question": "What counts on the leaderboard?",
+      "answer": "The most land you hold at once in one life in the online arena, in squares. Solo lives count toward your stats and XP, but not the leaderboard."
+    },
+    {
+      "question": "Why do other players sometimes seem a little behind?",
+      "answer": "Online, others are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps you in play for five seconds."
+    },
+    {
+      "question": "Is Turf Painter free to play?",
+      "answer": "Yes. kefche is free and has no ads."
+    }
+  ],
+  "ui": {
+    "mass": "Land",
+    "place": "#{place} of {count}",
+    "ping": "{ms} ms",
+    "map": "Map of the arena",
+    "controls": "Controls",
+    "board": "Top 10",
+    "you": "You",
+    "bot": "bot",
+    "feedKnockout": "{by} cut off {victim}",
+    "feedOut": "{victim} is out",
+    "feedYouTook": "You cut off {victim}",
+    "feedTookYou": "{by} cut you off",
+    "feedYouOut": "You're out",
+    "connecting": "Joining the arena…",
+    "reconnecting": "Connection lost. Reconnecting…",
+    "touchHint": "Touch: drag anywhere to steer, hold the button to sprint.",
+    "keyboardHint": "Mouse and keyboard: steer with the pointer or the arrow keys, hold the mouse button or Space to sprint.",
+    "leftHanded": "Left-handed",
+    "leftHandedHint": "The sprint button on the left, steering with your right thumb.",
+    "moveButton": "Move the sprint button",
+    "moveHint": "Drag the sprint button to where you want it.",
+    "resetButton": "Reset",
+    "done": "Done",
+    "close": "Close",
+    "outTitle": "Out",
+    "bestMass": "Most land",
+    "knockouts": "Cut off",
+    "timeAlive": "Time",
+    "playAgain": "Play again",
+    "xpEarned": "+{xp} XP",
+    "sprint": "Sprint",
+    "sprintShown": "Sprint {charge}",
+    "modeTitle": "Where do you want to play?",
+    "online": "Online arena",
+    "onlineHint": "Play against people, with bots filling the arena.",
+    "solo": "Solo arena",
+    "soloHint": "Just you and bots, on this device.",
+    "unavailable": "The online arena can't be reached right now.",
+    "suspendedOnline": "Your account can't play online right now.",
+    "outdated": "This page is out of date. Reload it to play online.",
+    "needsName": "Finish setting up your account, with a nickname, to play online.",
+    "replaced": "You're playing this arena in another tab.",
+    "tryAgain": "Try again",
+    "playSolo": "Play solo",
+    "soloTitle": "Ready for the arena?",
+    "skinTitle": "Skin",
+    "unlockLevel": "Unlocks at level {level}",
+    "unlockMass": "Unlocks at {mass} squares of land",
+    "unlockLives": "Unlocks after {count} lives",
+    "skinEmber": "Ember",
+    "skinLagoon": "Lagoon",
+    "skinHoney": "Honey",
+    "skinDusk": "Dusk",
+    "skinSky": "Sky",
+    "skinMoss": "Moss",
+    "skinBerry": "Berry",
+    "skinGlacier": "Glacier",
+    "skinOrchid": "Orchid",
+    "skinBee": "Bee",
+    "skinSunset": "Sunset",
+    "skinComet": "Comet"
+  },
+  "achievements": {
+    "big-turf": {
+      "name": "Landowner",
+      "description": "Hold {count, number} squares of land in one life"
+    },
+    "regular": {
+      "name": "Regular",
+      "description": "Play {count, plural, one {# life} other {# lives}}"
+    }
+  },
+  "leaderboards": {
+    "largest": "Most land"
+  }
+}
