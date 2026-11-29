@@ -3,45 +3,45 @@
   "tagline": "Regatea, toca para chutar y bate al portero en un campo pequeño con vallas.",
   "description": "Juega gratis al minifútbol: uno contra uno o dos contra dos en un campo cerrado, contra bots, con un amigo en una tableta u online. Gana quien más marque en 3 minutos.",
   "about": [
-    "Mini Soccer is played on a small pitch seen from above, with boards all round and a goal at each end. Your player runs where you point, pushes the ball along when they run into it, and kicks it where you tap. A kicked ball flies for a moment, over a player standing right beside it, and then rolls and bounces off the boards.",
-    "Score in the far goal. A match lasts three minutes, or two or five if you choose, and the side with more goals when the time is up wins; level is a draw. After a goal everyone goes back to their places and the ball to the centre spot. A ball that gets stuck, pinned against a board or between players, goes back to the centre spot after five seconds.",
-    "Play one against one or two against two (seats one and three against two and four; three players make two against one), against bots of three strengths, with a friend on one tablet, or online with people and bots on either side."
+    "Minifútbol se juega en un campo pequeño visto desde arriba, con bandas alrededor y una portería en cada extremo. Tu jugador corre hacia donde señalas, empuja el balón cuando choca con él y lo patea hacia donde tocas. Un balón pateado vuela un momento, por encima de un jugador que esté justo al lado, y luego rueda y rebota en las bandas.",
+    "Marca en la portería del fondo. Un partido dura tres minutos, o dos o cinco si lo eliges, y gana el lado con más goles al acabar el tiempo; si van igualados, es un empate. Tras un gol, todos vuelven a sus posiciones y el balón al centro. Un balón que se queda atascado, contra una banda o entre jugadores, vuelve al centro a los cinco segundos.",
+    "Juega uno contra uno o dos contra dos (los puestos uno y tres contra dos y cuatro; con tres jugadores, dos contra uno), contra bots de tres niveles, con un amigo en una tableta u online con personas y bots en ambos lados."
   ],
   "howToPlay": [
-    "Hold your finger where you want your player to run. Run into the ball to push it along.",
-    "Tap near the ball to kick it towards where you tapped.",
-    "Score in the goal at the far end; defend the one behind you.",
-    "A kicked ball flies over a player right beside it, then rolls and bounces off the boards.",
-    "A match lasts three minutes; the side with more goals wins."
+    "Mantén el dedo donde quieras que corra tu jugador. Choca con el balón para empujarlo.",
+    "Toca cerca del balón para patearlo hacia donde tocaste.",
+    "Marca en la portería del fondo; defiende la que tienes detrás.",
+    "Un balón pateado vuela sobre un jugador que esté justo al lado, y luego rueda y rebota en las bandas.",
+    "Un partido dura tres minutos; gana el lado con más goles."
   ],
   "controls": [
-    "Phones and tablets: hold to run, tap to kick towards the tap. A second finger kicks the way you're running. Two on one device: each has the half by their goal.",
-    "Mouse: hold the button to run, click to kick towards the click.",
-    "Keyboard: WASD or the arrows to run, Space or Enter to kick the way you're running. Two on one device: WASD and Space for the bottom player, the arrows and Enter for the top."
+    "Teléfonos y tabletas: mantén pulsado para correr y toca para patear hacia el toque. Un segundo dedo patea hacia donde corres. Dos en un dispositivo: cada uno tiene la mitad junto a su portería.",
+    "Ratón: mantén pulsado el botón para correr y haz clic para patear hacia el clic.",
+    "Teclado: WASD o las flechas para correr, Espacio o Intro para patear hacia donde corres. Dos en un dispositivo: WASD y Espacio para el jugador de abajo, las flechas e Intro para el de arriba."
   ],
   "tips": [
-    "Get goal side of the ball before you go for it.",
-    "Aim for a corner of the goal, away from the defender.",
-    "A kick right past a defender beside the ball goes over them.",
-    "Don't all chase the ball: in two against two, one of you stays back.",
-    "Near your own goal, clear the ball towards a side board."
+    "Ponte entre el balón y tu portería antes de ir a por él.",
+    "Apunta a una esquina de la portería, lejos del defensor.",
+    "Un pateo justo al lado de un defensor junto al balón pasa por encima de él.",
+    "No persigan todos el balón: en dos contra dos, uno de ustedes se queda atrás.",
+    "Cerca de tu portería, despeja el balón hacia una banda lateral."
   ],
   "faq": [
     {
-      "question": "Is Mini Soccer free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Minifútbol es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Why did the ball jump to the middle?",
-      "answer": "A ball that hardly moves for five seconds, pinned against a board, between players or in a goal mouth, goes back to the centre spot, so play never gets stuck."
+      "question": "¿Por qué el balón saltó al centro?",
+      "answer": "Un balón que apenas se mueve durante cinco segundos, contra una banda, entre jugadores o en la boca de una portería, vuelve al centro, para que el juego nunca se atasque."
     },
     {
-      "question": "Can four people play?",
-      "answer": "Online, yes: two against two, seats one and three against two and four, with bots in any empty seats. On one device two people play, one on each side; make the other seats bots."
+      "question": "¿Pueden jugar cuatro personas?",
+      "answer": "Online, sí: dos contra dos, los puestos uno y tres contra dos y cuatro, con bots en los puestos vacíos. En un dispositivo juegan dos personas, una en cada lado; pon bots en los demás puestos."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "¿Puedo pausar?",
+      "answer": "Contra bots o en un dispositivo, sí, con el botón de pausa del juego. Online, el partido sigue."
     }
   ],
   "ui": {

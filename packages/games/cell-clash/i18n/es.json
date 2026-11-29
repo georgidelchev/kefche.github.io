@@ -1,53 +1,53 @@
 {
-  "name": "Choque de Células",
+  "name": "Choque de células",
   "tagline": "Absorbe chispas, crece y trágate células más pequeñas, o divídete para atraparlas.",
   "description": "Juega gratis: guía una célula por una arena luminosa, crece con chispas, trágate a jugadores más pequeños y divídete para atraparlos. Online o en solitario.",
   "about": [
-    "Cell Clash is an arena game for everyone at once. You steer a cell round a round arena scattered with glowing specks. Every speck you soak up makes it bigger, and the biggest players rise to the top of the live board. Other players' cells share the arena with yours, and bots join in, so there's always someone to chase or run from.",
-    "A cell swallows any other player's cell clearly smaller than it is, by covering it. Big cells are strong but slow, small ones quick but at risk. Split, and your cell becomes two halves, one shooting ahead: the way to catch a quick smaller cell, but each half is easier prey until they merge again a few seconds later.",
-    "Each life is a game. When your last cell is swallowed, you see how big you grew, how many players you swallowed and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "Choque de células es un juego de arena para todos a la vez. Guías una célula por una arena redonda llena de chispas brillantes. Cada chispa que absorbes la hace más grande, y los jugadores más grandes suben a lo alto de la clasificación en vivo. Las células de otros jugadores comparten la arena con la tuya, y también hay bots, así que siempre hay alguien a quien perseguir o de quien huir.",
+    "Una célula se traga a cualquier célula de otro jugador claramente más pequeña que ella cubriéndola. Las células grandes son fuertes pero lentas; las pequeñas, rápidas pero vulnerables. Si te divides, tu célula se convierte en dos mitades y una sale disparada hacia delante: así se atrapa a una célula pequeña y rápida, pero cada mitad es una presa más fácil hasta que vuelven a unirse unos segundos después.",
+    "Cada vida es una partida. Cuando se tragan tu última célula, ves cuánto creciste, a cuántos jugadores te tragaste y cuánto duraste, y vuelves en un momento. Juega online en una arena con otras personas, o en una arena en solitario con bots en este dispositivo. No necesitas cuenta: los invitados eligen un nombre y juegan al momento."
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer your cell to the specks to grow.",
-    "Cover a cell clearly smaller than yours to swallow it; keep away from bigger ones.",
-    "Split to shoot half of each of your cells ahead, to catch prey; the halves merge back after a few seconds.",
-    "Big cells slowly shrink, so keep eating.",
-    "When your last cell is swallowed, press Play again for a new life."
+    "Elige la arena online o la arena en solitario.",
+    "Lleva tu célula hasta las chispas para crecer.",
+    "Cubre una célula claramente más pequeña que la tuya para tragártela; aléjate de las más grandes.",
+    "Divídete para lanzar hacia delante la mitad de cada una de tus células y atrapar una presa; las mitades se vuelven a unir a los pocos segundos.",
+    "Las células grandes encogen poco a poco, así que sigue comiendo.",
+    "Cuando se tragan tu última célula, pulsa Jugar otra vez para una nueva vida."
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and tap the split button. The gear button lets you move the split button or switch to left-handed mode.",
-    "Mouse: the cell heads toward the pointer; click to split.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and Space to split.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so your cell keeps moving."
+    "Teléfonos y tabletas: arrastra en cualquier parte para guiar y toca el botón Dividir. El botón del engranaje permite mover el botón de dividir o cambiar al modo para zurdos.",
+    "Ratón: la célula va hacia el puntero; haz clic para dividirte.",
+    "Teclado: las flechas o W, A, S, D para guiar, y Espacio para dividirte.",
+    "Escape abre el menú de pausa. Online, la arena no se detiene, así que tu célula sigue moviéndose."
   ],
   "tips": [
-    "Early on, keep away from bigger cells and soak up the scattered specks.",
-    "A cell needs to be a quarter bigger than another to swallow it: the minimap and the board help you judge.",
-    "Split only when the halves are still bigger than your prey, and when nothing big is near.",
-    "The edge of the arena doesn't hurt, but it can trap you: keep room to run.",
-    "Smaller cells are quicker: if something big is chasing you, turn often."
+    "Al principio, aléjate de las células más grandes y absorbe las chispas sueltas.",
+    "Una célula tiene que ser una cuarta parte más grande que otra para tragársela: el minimapa y la clasificación te ayudan a calcularlo.",
+    "Divídete solo cuando las mitades sigan siendo más grandes que tu presa y no haya nada grande cerca.",
+    "El borde de la arena no hace daño, pero puede acorralarte: guarda espacio para huir.",
+    "Las células pequeñas son más rápidas: si te persigue algo grande, cambia de dirección a menudo."
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the biggest-cell board."
+      "question": "¿Necesito una cuenta para jugar online?",
+      "answer": "No. Los invitados eligen un nombre y juegan al momento. Con una cuenta, tus vidas online también cuentan para tus estadísticas, tu XP y la clasificación de la célula más grande."
     },
     {
-      "question": "Who are the other cells?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "¿Quiénes son las demás células?",
+      "answer": "Personas jugando online, y bots que mantienen cada arena animada. Los bots se marcan en el top 10."
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The biggest mass you reach in one life in the online arena. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "¿Qué cuenta para la clasificación?",
+      "answer": "La mayor masa que alcanzas en una vida en la arena online. Las vidas en solitario cuentan para tus estadísticas y tu XP, pero no para la clasificación."
     },
     {
-      "question": "Why do other cells sometimes seem a little behind?",
-      "answer": "Online, cells are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps your cell in play for five seconds."
+      "question": "¿Por qué las otras células a veces parecen ir un poco atrasadas?",
+      "answer": "Online, las células se dibujan una fracción de segundo en el pasado para que su movimiento sea fluido. Si se cae tu conexión, el juego se reconecta solo y mantiene tu célula en juego durante cinco segundos."
     },
     {
-      "question": "Is Cell Clash free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "¿Choque de células es gratis?",
+      "answer": "Sí. kefche es gratis y no tiene anuncios."
     }
   ],
   "ui": {

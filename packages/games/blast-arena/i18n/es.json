@@ -1,51 +1,51 @@
 {
-  "name": "Arena Explosiva",
-  "tagline": "Pon bombas, rompe cajas, coge mejoras y sé el último en pie.",
-  "description": "Juega gratis: pon bombas en un tablero de muros y cajas, coge mejoras y sé el último en pie, contra bots, un amigo u online.",
+  "name": "Arena explosiva",
+  "tagline": "Pon bombas, rompe cajas, recoge mejoras y sé el último en pie.",
+  "description": "Juega gratis: pon bombas en un tablero de muros y cajas, recoge mejoras y sé el último en pie, contra bots, un amigo u online.",
   "about": [
-    "Blast Arena is a grid of solid walls and wooden crates with a player in each corner. Drop a bomb and step away: a moment later it bursts in a cross, as far as its fire reaches, stopped by walls. The fire breaks the first crate in each direction, sets off any other bomb it reaches, and puts out any player standing in it.",
-    "Broken crates sometimes leave a power-up: one more bomb at a time, a longer fire, or faster feet. Walk over it to take it; fire burns it away.",
-    "Two to four play, each for themselves, against bots, two on one device, or online. The last one standing wins; if more than one is still standing after three minutes, they share first place."
+    "Arena explosiva es una cuadrícula de muros sólidos y cajas de madera con un jugador en cada esquina. Pon una bomba y apártate: un momento después estalla en cruz, hasta donde llega su fuego, que los muros detienen. El fuego rompe la primera caja en cada dirección, hace estallar cualquier otra bomba que alcance y elimina a cualquier jugador que esté en él.",
+    "Las cajas rotas a veces dejan una mejora: una bomba más a la vez, un fuego más largo o pies más rápidos. Pasa por encima para recogerla; el fuego la quema.",
+    "Juegan de dos a cuatro, cada uno por su cuenta, contra bots, dos en un dispositivo u online. Gana el último que quede en pie; si queda más de uno a los tres minutos, comparten el primer puesto."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to go and your player walks there along the grid; the arrows or WASD walk too.",
-    "A quick tap, a second finger, Space or Enter drops a bomb where you stand.",
-    "Get out of its cross before it bursts: the fire reaches as far as its power, and walls stop it.",
-    "Break crates for power-ups: an extra bomb, a longer fire, faster feet.",
-    "Anyone caught in the fire is out. Be the last one standing."
+    "Mantén un dedo (o el ratón) donde quieras ir y tu jugador camina hasta allí por la cuadrícula; las flechas o WASD también sirven.",
+    "Un toque rápido, un segundo dedo, Espacio o Intro pone una bomba donde estás.",
+    "Sal de su cruz antes de que estalle: el fuego llega tan lejos como su potencia, y los muros lo detienen.",
+    "Rompe cajas para conseguir mejoras: una bomba extra, un fuego más largo, pies más rápidos.",
+    "Quien queda atrapado en el fuego queda eliminado. Sé el último en pie."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to go; tap to drop a bomb (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to go, click to drop a bomb.",
-    "Keyboard: the arrows or WASD to walk, Space or Enter to drop a bomb. Two on one device: WASD and Space for one player, the arrows and Enter for the other."
+    "Teléfonos y tabletas: mantén el dedo donde quieras ir; toca para poner una bomba (o usa un segundo dedo). Dos en un dispositivo: cada uno usa la mitad de la pantalla de su lado.",
+    "Ratón: mantén pulsado el botón donde quieras ir y haz clic para poner una bomba.",
+    "Teclado: las flechas o WASD para caminar, Espacio o Intro para poner una bomba. Dos en un dispositivo: WASD y Espacio para un jugador, las flechas e Intro para el otro."
   ],
   "tips": [
-    "Always know where you'll run before you drop a bomb.",
-    "A bomb blocks the way: use it to trap a rival in a corridor.",
-    "One bomb can set off another: watch for chains.",
-    "Longer fire is great until it reaches you in a narrow corridor.",
-    "Grab the power-ups early, while the crates are still between you."
+    "Sabe siempre hacia dónde vas a correr antes de poner una bomba.",
+    "Una bomba bloquea el paso: úsala para encerrar a un rival en un pasillo.",
+    "Una bomba puede hacer estallar otra: atento a las reacciones en cadena.",
+    "Un fuego más largo es genial, hasta que te alcanza en un pasillo estrecho.",
+    "Recoge las mejoras pronto, mientras aún hay cajas entre ustedes."
   ],
   "faq": [
     {
-      "question": "Is Blast Arena free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Arena explosiva es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Can my own bomb get me?",
-      "answer": "Yes: fire puts out whoever stands in it, the bomb's owner too. Step out of the cross in time."
+      "question": "¿Me puede alcanzar mi propia bomba?",
+      "answer": "Sí: el fuego elimina a quien esté en él, también a quien puso la bomba. Sal de la cruz a tiempo."
     },
     {
-      "question": "What if two players are left when the time runs out?",
-      "answer": "After three minutes, everyone still standing shares first place."
+      "question": "¿Y si quedan dos jugadores cuando se acaba el tiempo?",
+      "answer": "A los tres minutos, todos los que siguen en pie comparten el primer puesto."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "¿Puedo pausar?",
+      "answer": "Contra bots o en un dispositivo, sí, con el botón de pausa del juego. Online, la partida sigue."
     }
   ],
   "ui": {
-    "boardLabel": "Arena Explosiva. Quedan {time}. Tus bombas: {bombs}, fuego: {fire}.",
+    "boardLabel": "Arena explosiva. Quedan {time}. Tus bombas: {bombs}, fuego: {fire}.",
     "powersShown": "Bombas {bombs} · Fuego {fire} · Velocidad {speed}",
     "outSaid": "Fuera: {name}.",
     "controlsHint": "Mantén donde quieres ir; toca (o Espacio) para poner una bomba. Teclas: flechas o WASD."
@@ -53,11 +53,11 @@
   "achievements": {
     "champion": {
       "name": "El último en pie",
-      "description": "Gana {count, plural, one {# partida} other {# partidas}} de Arena Explosiva"
+      "description": "Gana {count, plural, one {# partida} other {# partidas}} de Arena explosiva"
     },
     "regular": {
       "name": "Habitual",
-      "description": "Juega {count, plural, one {# partida} other {# partidas}} de Arena Explosiva"
+      "description": "Juega {count, plural, one {# partida} other {# partidas}} de Arena explosiva"
     }
   },
   "leaderboards": {}

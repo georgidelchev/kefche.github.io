@@ -3,50 +3,50 @@
   "tagline": "Rechaza cada ataque y no te quedes el último con cartas.",
   "description": "Juega al Durak gratis: ataca, defiende y añade cartas, con traspaso opcional, y no seas el tonto. Contra bots, en un dispositivo o en línea.",
   "about": [
-    "Durak, \"the fool\", is the card game everybody plays in Russia, Bulgaria and much of Eastern Europe. You don't try to win; you try not to lose. Play uses 36 cards, six to ace. Each player gets six cards, and the next card is turned up to show trumps, lying under the deck.",
-    "The attacker plays a card; the defender must beat it with a higher card of the same suit or any trump, or pick up everything on the table. Once a card is beaten, the attackers may throw in more cards of ranks already on the table, and the defender has to beat those too. If the defender beats everything, the cards are discarded and the defender attacks next; if they take, the next player attacks. After each bout everyone draws back up to six.",
-    "When the deck runs out, players who play their last card are out, safe. The last player left holding cards is the durak. This is Podkidnoy, the throw-in version, for 2 to 6 players, with transfers as an option: before beating anything, the defender may add a card of the same rank to pass the attack on. Play against bots, with friends on one device, or online."
+    "El durak, «el tonto», es el juego de cartas al que todo el mundo juega en Rusia, Bulgaria y buena parte de Europa del Este. No intentas ganar; intentas no perder. Se juega con 36 cartas, del seis al as. Cada jugador recibe seis cartas, y la siguiente se pone boca arriba para mostrar el triunfo, debajo del mazo.",
+    "El atacante juega una carta; el defensor debe matarla con una carta más alta del mismo palo o con cualquier triunfo, o recoger todo lo que hay en la mesa. Una vez matada una carta, los atacantes pueden añadir más cartas de valores que ya están en la mesa, y el defensor tiene que matarlas también. Si el defensor mata todo, las cartas se descartan y el defensor ataca después; si recoge, ataca el siguiente jugador. Tras cada ronda, todos roban hasta tener seis.",
+    "Cuando se acaba el mazo, los jugadores que juegan su última carta salen, a salvo. El último que se queda con cartas es el durak. Esta es la variante podkidnoy, la de añadir cartas, para 2 a 6 jugadores, con traspasos opcionales: antes de matar nada, el defensor puede añadir una carta del mismo valor para pasar el ataque. Juega contra bots, con amigos en un dispositivo u online."
   ],
   "howToPlay": [
-    "Choose whether transfers are allowed, then Play vs bots or Play on this device. The player with the lowest trump attacks first.",
-    "The attacker plays a card. The defender beats it with a higher card of the same suit or a trump (a trump only by a higher trump), or takes everything.",
-    "Once a card is beaten, the attackers may throw in cards of ranks already on the table, up to six (five in the first bout) and never more than the defender holds. Tap Done when you don't want to add more.",
-    "If the defender beats everything, the cards go away and the defender attacks next. If they take, the attackers may add more for them to pick up, and the next player attacks.",
-    "With transfers on, a defender who hasn't beaten anything may add a card of the same rank to pass the attack to the next player.",
-    "Everyone draws back to six after each bout. When the deck is gone, a player without cards is out. The last one holding cards is the durak."
+    "Elige si se permiten traspasos y luego Jugar contra bots o Jugar en este dispositivo. Ataca primero quien tenga el triunfo más bajo.",
+    "El atacante juega una carta. El defensor la mata con una carta más alta del mismo palo o con un triunfo (un triunfo solo con un triunfo más alto), o recoge todo.",
+    "Una vez matada una carta, los atacantes pueden añadir cartas de valores que ya están en la mesa, hasta seis (cinco en la primera ronda) y nunca más de las que tiene el defensor. Toca Listo cuando no quieras añadir más.",
+    "Si el defensor mata todo, las cartas se retiran y el defensor ataca después. Si recoge, los atacantes pueden añadirle más para recoger, y ataca el siguiente jugador.",
+    "Con traspasos, un defensor que aún no ha matado nada puede añadir una carta del mismo valor para pasar el ataque al siguiente jugador.",
+    "Tras cada ronda todos roban hasta tener seis. Cuando se acaba el mazo, un jugador sin cartas sale. El último con cartas es el durak."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Take, Done and Transfer are buttons below your hand.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter; Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Teléfonos y tabletas: toca una carta para levantarla y otra vez para jugarla, o arrástrala hacia arriba. Recoger, Listo y Traspasar son botones bajo tu mano.",
+    "Ratón: haz clic en una carta para jugarla.",
+    "Teclado: recorre tu mano con las flechas y pulsa Intro; Tab llega a los botones.",
+    "En un dispositivo, la pantalla tapa tu mano entre turnos: pasa el dispositivo, y el siguiente jugador toca para ver la suya."
   ],
   "tips": [
-    "Attack with low cards and keep your trumps for defending.",
-    "Taking early isn't a disaster while the deck is long: spending a high trump on a seven usually is.",
-    "Throw in cards the defender is likely missing: if they took hearts before, they may be short of something else.",
-    "Remember which trumps have gone: the endgame is decided by them."
+    "Ataca con cartas bajas y guarda tus triunfos para defenderte.",
+    "Recoger pronto no es un desastre mientras el mazo es largo: gastar un triunfo alto en un siete, en cambio, suele serlo.",
+    "Añade cartas que probablemente le falten al defensor: si antes recogió corazones, quizá le falte otra cosa.",
+    "Recuerda qué triunfos han salido: deciden el final."
   ],
   "faq": [
     {
-      "question": "Is Durak free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿El durak es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Who wins in Durak?",
-      "answer": "Everyone except the durak, the last player left with cards. There's no single winner, only one loser."
+      "question": "¿Quién gana en el durak?",
+      "answer": "Todos menos el durak, el último jugador que se queda con cartas. No hay un solo ganador, solo un perdedor."
     },
     {
-      "question": "How many cards can be thrown in?",
-      "answer": "Up to six in a bout (five in the very first), and never more than the defender holds when the bout starts."
+      "question": "¿Cuántas cartas se pueden añadir?",
+      "answer": "Hasta seis por ronda (cinco en la primera) y nunca más de las que tenía el defensor al empezar la ronda."
     },
     {
-      "question": "What is a transfer?",
-      "answer": "With transfers on, a defender who hasn't beaten anything yet may add a card of the same rank, and the next player becomes the defender."
+      "question": "¿Qué es un traspaso?",
+      "answer": "Con traspasos activados, un defensor que aún no ha matado nada puede añadir una carta del mismo valor, y el siguiente jugador pasa a ser el defensor."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and the trump card."
+      "question": "¿Pueden ver otros jugadores mis cartas online?",
+      "answer": "No. Online, las cartas se reparten en nuestro servidor, que envía a cada jugador solo su mano y la carta de triunfo."
     }
   ],
   "ui": {

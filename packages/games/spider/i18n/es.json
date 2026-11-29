@@ -1,51 +1,51 @@
 {
   "name": "Solitario Spider",
   "tagline": "Dos barajas, diez columnas: forma ocho escaleras del rey al as.",
-  "description": "Juega al Solitario Spider gratis con 1, 2 o 4 palos, deshacer y cartas compactas para el móvil. A solas contra el reloj o en carrera con amigos en línea.",
+  "description": "Juega al Solitario Spider gratis con 1, 2 o 4 palos, deshacer y cartas compactas para el teléfono. A solas contra el reloj o en carrera con amigos en línea.",
   "about": [
-    "Spider is the solitaire played with two decks: 104 cards in ten columns. The first four columns get six cards and the rest five, only the top card face up, and the other 50 cards wait in the stock. The goal is to build eight complete runs, king down to ace in one suit, which then leave the table.",
-    "You can put any card on a card one rank higher, whatever its suit. But only a run that's all one suit, in order, can be moved together, so mixing suits gets in your way later. Any card or run can go into an empty column. When you're stuck, deal from the stock: one new card on every column, as long as none of them is empty.",
-    "With one suit, Spider is a relaxed game you'll usually win. With two suits it takes thought, and with four it's one of the hardest solitaires there is. Undo takes back your last move. Play alone against the clock, or race friends online on the same deal."
+    "El Spider es el solitario que se juega con dos barajas: 104 cartas en diez columnas. Las cuatro primeras columnas reciben seis cartas y el resto cinco, solo la de arriba boca arriba, y las otras 50 cartas esperan en el mazo. El objetivo es formar ocho escaleras completas, del rey al as en un mismo palo, que luego salen de la mesa.",
+    "Puedes poner cualquier carta sobre otra de un valor más, sea cual sea su palo. Pero solo una escalera de un mismo palo y en orden se puede mover entera, así que mezclar palos te estorbará después. Cualquier carta o escalera puede ir a una columna vacía. Cuando te atascas, reparte del mazo: una carta nueva en cada columna, siempre que ninguna esté vacía.",
+    "Con un palo, el Spider es un juego relajado que casi siempre ganarás. Con dos palos exige pensar, y con cuatro es uno de los solitarios más difíciles que existen. Deshacer anula tu último movimiento. Juega solo contra el reloj o compite online con amigos en el mismo reparto."
   ],
   "howToPlay": [
-    "Choose 1, 2 or 4 suits.",
-    "Put a card on one a rank higher, of any suit. Move several cards together only when they're one suit in order.",
-    "Any card or run can go into an empty column.",
-    "Tap the stock to deal one card onto each column (no column may be empty).",
-    "A run from king to ace in one suit leaves the table. Clear eight runs to win."
+    "Elige 1, 2 o 4 palos.",
+    "Pon una carta sobre otra de un valor más, de cualquier palo. Mueve varias cartas juntas solo cuando sean de un mismo palo y estén en orden.",
+    "Cualquier carta o escalera puede ir a una columna vacía.",
+    "Toca el mazo para repartir una carta en cada columna (ninguna columna puede estar vacía).",
+    "Una escalera del rey al as de un mismo palo sale de la mesa. Retira ocho escaleras para ganar."
   ],
   "controls": [
-    "Phones and tablets: tap a card to pick up the run from it, then tap the column it goes on. Tap a picked card again to send it to the best column.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the cards and the stock; Enter picks up and puts down.",
-    "Undo takes back a move (not in races). New game goes back to the choices."
+    "Teléfonos y tabletas: toca una carta para tomar la escalera desde ella y luego toca la columna donde va. Toca otra vez una carta tomada para enviarla a la mejor columna.",
+    "Ratón: lo mismo, con clics.",
+    "Teclado: Tab recorre las cartas y el mazo; Intro toma y deja.",
+    "Deshacer anula un movimiento (no en carreras). Nueva partida vuelve a las opciones."
   ],
   "tips": [
-    "Build in one suit whenever you can: a mixed run can't be moved as a whole.",
-    "An empty column is your most valuable space: use it to rearrange, not to park a single card.",
-    "Turn up face-down cards early, before the stock runs out.",
-    "Deal only when you've done what you can: every deal covers all ten columns."
+    "Construye en un mismo palo siempre que puedas: una escalera mezclada no se puede mover entera.",
+    "Una columna vacía es tu espacio más valioso: úsala para reordenar, no para aparcar una sola carta.",
+    "Destapa pronto las cartas boca abajo, antes de que se acabe el mazo.",
+    "Reparte solo cuando hayas hecho todo lo posible: cada reparto cubre las diez columnas."
   ],
   "faq": [
     {
-      "question": "Is Spider free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿El Spider es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "How many suits should I choose?",
-      "answer": "One suit for a relaxed game, two for a challenge, four for one of the hardest solitaires there is."
+      "question": "¿Cuántos palos elijo?",
+      "answer": "Un palo para una partida relajada, dos para un reto, cuatro para uno de los solitarios más difíciles que existen."
     },
     {
-      "question": "Why can't I deal?",
-      "answer": "Every column needs at least one card before you deal from the stock."
+      "question": "¿Por qué no puedo repartir?",
+      "answer": "Cada columna necesita al menos una carta antes de repartir del mazo."
     },
     {
-      "question": "Why is there no undo in races?",
-      "answer": "Undo could show a face-down card and hide it again, which wouldn't be fair when racing on the same deal."
+      "question": "¿Por qué no hay deshacer en las carreras?",
+      "answer": "Deshacer podría mostrar una carta boca abajo y volver a ocultarla, lo que no sería justo al competir en el mismo reparto."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same deal and the same suits; the fastest to clear the table takes first place."
+      "question": "¿Cómo funcionan las carreras?",
+      "answer": "Todos en la sala reciben el mismo reparto y los mismos palos; el más rápido en despejar la mesa se lleva el primer puesto."
     }
   ],
   "ui": {

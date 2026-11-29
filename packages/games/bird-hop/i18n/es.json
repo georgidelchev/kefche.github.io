@@ -1,54 +1,54 @@
 {
-  "name": "Pájaro Saltarín",
+  "name": "Pájaro saltarín",
   "tagline": "Toca para saltar entre los huecos. ¿Hasta dónde volarás?",
-  "description": "Juega gratis a Pájaro Saltarín: toca para que el pajarito salte entre los huecos el mayor tiempo posible, solo para tu récord o en una carrera con pájaros fantasma.",
+  "description": "Juega gratis a Pájaro saltarín: toca para que el pajarito salte entre los huecos el mayor tiempo posible, solo para tu récord o en una carrera con pájaros fantasma.",
   "about": [
-    "Bird Hop is a one-button flight. A small round bird flies steadily forward, gravity pulls it down, and every tap gives it a quick hop upwards. Columns stand in the way, each with a gap, and every gap you fly through scores a point. Touch a column or the ground and the flight is over.",
-    "The gaps start wide and slowly close up as you go, and each one sits at a different height, so the rhythm keeps changing. The trick is small, well-timed hops rather than many: the bird rises quickly and falls faster the longer it drops.",
-    "Fly alone to beat your best, or race up to seven friends online. In a race everyone flies the very same gaps at the same moment, and the other racers appear as see-through ghost birds beside yours, so you can see who's ahead. When everyone has crashed, or the time runs out, the most gaps wins."
+    "Pájaro saltarín es un vuelo de un solo botón. Un pajarito redondo vuela hacia delante sin parar, la gravedad tira de él hacia abajo y cada toque le da un saltito hacia arriba. Hay columnas en el camino, cada una con un hueco, y cada hueco que atraviesas suma un punto. Si tocas una columna o el suelo, el vuelo termina.",
+    "Los huecos empiezan anchos y se van estrechando poco a poco, y cada uno está a una altura distinta, así que el ritmo cambia sin parar. El truco está en saltitos pocos y bien medidos, no en muchos: el pájaro sube rápido y cae cada vez más deprisa.",
+    "Vuela solo para batir tu récord o compite online con hasta siete amigos. En una carrera, todos vuelan por exactamente los mismos huecos al mismo tiempo, y los demás aparecen como pájaros fantasma transparentes junto al tuyo, para que veas quién va delante. Cuando todos se han estrellado, o se acaba el tiempo, gana quien haya pasado más huecos."
   ],
   "howToPlay": [
-    "Tap the screen, click, or press Space or the Up arrow to hop.",
-    "Alone, your first hop starts the flight. In a race, everyone sets off together.",
-    "Fly through the gaps in the columns: each one scores a point.",
-    "Hitting a column or the ground ends your flight. The sky stops you but doesn't end it.",
-    "In a race, the most gaps wins. Ghost birds show where the other racers are."
+    "Toca la pantalla, haz clic o pulsa Espacio o la flecha arriba para saltar.",
+    "Solo, tu primer salto empieza el vuelo. En una carrera, todos salen a la vez.",
+    "Atraviesa los huecos de las columnas: cada uno suma un punto.",
+    "Chocar con una columna o con el suelo termina tu vuelo. El cielo te frena, pero no lo termina.",
+    "En una carrera gana quien pase más huecos. Los pájaros fantasma muestran dónde van los demás."
   ],
   "controls": [
-    "Phones and tablets: tap anywhere on the game to hop.",
-    "Mouse: click on the game to hop.",
-    "Keyboard: Space, the Up arrow or W hops."
+    "Teléfonos y tabletas: toca en cualquier parte del juego para saltar.",
+    "Ratón: haz clic en el juego para saltar.",
+    "Teclado: Espacio, la flecha arriba o W para saltar."
   ],
   "tips": [
-    "Hop a little before you need to: the bird rises for a moment after each hop, then falls faster and faster.",
-    "Aim to pass each gap low and rising rather than high and falling.",
-    "Don't tap too fast: two quick hops shoot the bird into the column above.",
-    "The gaps narrow over the first 30 or so; after that they stay the same size.",
-    "In a race, ignore the ghosts when a gap is close. They can't touch you."
+    "Salta un poco antes de lo necesario: el pájaro sube un momento tras cada salto y luego cae cada vez más rápido.",
+    "Intenta pasar cada hueco bajo y subiendo, en vez de alto y cayendo.",
+    "No toques demasiado rápido: dos saltos seguidos lanzan al pájaro contra la columna de arriba.",
+    "Los huecos se estrechan durante los primeros 30 más o menos; después mantienen el mismo tamaño.",
+    "En una carrera, ignora a los fantasmas cuando haya un hueco cerca. No pueden tocarte."
   ],
   "faq": [
     {
-      "question": "Is Bird Hop free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Pájaro saltarín es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Do the ghost birds get in my way?",
-      "answer": "No. They only show where the other racers are; nothing touches you but the columns and the ground."
+      "question": "¿Me estorban los pájaros fantasma?",
+      "answer": "No. Solo muestran dónde van los demás; a ti solo te tocan las columnas y el suelo."
     },
     {
-      "question": "Is every race the same course?",
-      "answer": "Every racer in one race flies exactly the same gaps. A new race, or a new flight alone, brings new ones."
+      "question": "¿Todas las carreras tienen el mismo recorrido?",
+      "answer": "Todos los participantes de una carrera vuelan por exactamente los mismos huecos. Una carrera nueva, o un vuelo nuevo en solitario, trae huecos nuevos."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the flight waits. In a race the clock keeps running for everyone."
+      "question": "¿Puedo pausar?",
+      "answer": "Solo, sí: usa el botón de pausa del juego, o cambia de pestaña y el vuelo espera. En una carrera, el reloj sigue corriendo para todos."
     }
   ],
   "ui": {
     "score": "Puntos",
     "bestLabel": "Récord",
     "startHint": "Toca, haz clic o pulsa Espacio para empezar",
-    "boardLabel": "Pájaro Saltarín. Puntos: {score}.",
+    "boardLabel": "Pájaro saltarín. Puntos: {score}.",
     "crashed": "Te has estrellado. Puntos: {score}."
   },
   "achievements": {

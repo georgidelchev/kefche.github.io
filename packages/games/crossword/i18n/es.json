@@ -3,50 +3,50 @@
   "tagline": "Un pequeño crucigrama de 5 × 5 cada día.",
   "description": "Juega gratis al Minicrucigrama: un crucigrama diario de 5 × 5 con palabras cotidianas, una racha que mantener y práctica cuando quieras.",
   "about": [
-    "Mini Crossword is a small daily crossword: a 5 × 5 grid with about ten clues, across and down, that you can solve over a cup of coffee. Every answer is an everyday word, and every clue was written for kefche.",
-    "Everyone gets the same puzzle each day in their language, and a new one comes at midnight UTC. Solve it day after day to build your streak; your games, wins and times are kept for you. When you're done, share your time with friends without giving away a single answer.",
-    "Want more? Practice gives you another puzzle whenever you like, and you can race friends in a room on the same grid. Stuck? Check your letters, reveal a square, or reveal the lot. Mini Crossword is played in English and Bulgarian."
+    "Minicrucigrama es un pequeño crucigrama diario: una cuadrícula de 5 × 5 con unas diez definiciones, horizontales y verticales, que puedes resolver con un café. Cada respuesta es una palabra cotidiana, y cada definición se escribió para kefche.",
+    "Todos reciben el mismo crucigrama cada día en su idioma, y a la medianoche UTC llega uno nuevo. Resuélvelo día tras día para hacer tu racha; tus partidas, victorias y tiempos se guardan para ti. Cuando termines, comparte tu tiempo con amigos sin revelar ni una respuesta.",
+    "¿Quieres más? Práctica te da otro crucigrama cuando quieras, y puedes competir con amigos en una sala en la misma cuadrícula. ¿Atascado? Comprueba tus letras, revela una casilla o revélalo todo. Minicrucigrama se juega en inglés y búlgaro."
   ],
   "howToPlay": [
-    "Choose today's puzzle or practice.",
-    "Pick a square: the clue for its word shows above the grid, and the word is highlighted. Pick the same square again to switch between across and down.",
-    "Type the letters. Each one moves you on to the next empty square of the word, and at the end of a word on to the next clue.",
-    "Check marks wrong letters with a slash; Reveal shows the chosen square's letter, with a corner mark. Reveal all gives up and shows the answers.",
-    "The puzzle is solved when every square holds its letter. Today's puzzle counts once a day towards your streak."
+    "Elige el crucigrama de hoy o la práctica.",
+    "Elige una casilla: la definición de su palabra aparece sobre la cuadrícula y la palabra se resalta. Vuelve a elegir la misma casilla para cambiar entre horizontal y vertical.",
+    "Escribe las letras. Cada una te lleva a la siguiente casilla vacía de la palabra y, al final de una palabra, a la siguiente definición.",
+    "Comprobar marca las letras incorrectas con una barra; Revelar muestra la letra de la casilla elegida, con una marca en la esquina. Revelar todo se rinde y muestra las respuestas.",
+    "El crucigrama está resuelto cuando cada casilla tiene su letra. El crucigrama de hoy cuenta una vez al día para tu racha."
   ],
   "controls": [
-    "Phones and tablets: tap a square, then the letters on the keyboard below. Tap the square again to switch direction.",
-    "Keyboard: type the letters, Backspace to delete, the arrow keys to move, Enter for the next clue.",
-    "Mouse: click a square or a clue in the lists.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А), and the on-screen keyboard can switch between the phonetic and БДС layouts."
+    "Teléfonos y tabletas: toca una casilla y luego las letras del teclado de abajo. Toca otra vez la casilla para cambiar de dirección.",
+    "Teclado: escribe las letras, Retroceso para borrar, las flechas para moverte, Intro para la siguiente definición.",
+    "Ratón: haz clic en una casilla o en una definición de las listas.",
+    "En búlgaro, un teclado sin cirílico escribe de forma fonética (A da А), y el teclado en pantalla puede cambiar entre la distribución fonética y la БДС."
   ],
   "tips": [
-    "Start with the clues you're sure of: every letter you place helps the words that cross it.",
-    "Short words fill fastest. A three-letter answer often unlocks two longer ones.",
-    "Read a clue's tense and number: a clue in the past wants an answer in the past.",
-    "A blank in a clue (___) is a word that fills it.",
-    "Practice puzzles are a good warm-up that won't touch your streak."
+    "Empieza por las definiciones de las que estés seguro: cada letra que pones ayuda a las palabras que la cruzan.",
+    "Las palabras cortas se llenan antes. Una respuesta de tres letras suele desbloquear dos más largas.",
+    "Fíjate en el tiempo verbal y el número de la definición: una definición en pasado pide una respuesta en pasado.",
+    "Un hueco en una definición (___) es una palabra que lo completa.",
+    "Los crucigramas de práctica son un buen calentamiento que no toca tu racha."
   ],
   "faq": [
     {
-      "question": "Is Mini Crossword free?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Minicrucigrama es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "When does the puzzle change?",
-      "answer": "At midnight UTC, the same moment for everyone. The menu shows how long until the next one."
+      "question": "¿Cuándo cambia el crucigrama?",
+      "answer": "A la medianoche UTC, en el mismo momento para todos. El menú muestra cuánto falta para el siguiente."
     },
     {
-      "question": "How is my streak kept?",
-      "answer": "With an account, on your profile, so it follows you to any device. As a guest, on this device. A streak counts the days in a row you solved the puzzle; revealing it all ends the streak."
+      "question": "¿Cómo se guarda mi racha?",
+      "answer": "Con una cuenta, en tu perfil, así que te acompaña en cualquier dispositivo. Como invitado, en este dispositivo. Una racha cuenta los días seguidos en que resolviste el crucigrama; revelarlo todo termina la racha."
     },
     {
-      "question": "Can I leave and come back?",
-      "answer": "Yes. Today's puzzle is kept on this device as you go, with your time so far, so it carries on where you left it."
+      "question": "¿Puedo salir y volver?",
+      "answer": "Sí. El crucigrama de hoy se guarda en este dispositivo mientras juegas, con tu tiempo hasta entonces, y sigue donde lo dejaste."
     },
     {
-      "question": "Does using help count against me?",
-      "answer": "Checks and revealed squares still count as solved, and the end screen says how much help you used. Only Reveal all counts as a loss."
+      "question": "¿Usar ayuda cuenta en mi contra?",
+      "answer": "Con comprobaciones y casillas reveladas el crucigrama sigue contando como resuelto, y la pantalla final dice cuánta ayuda usaste. Solo Revelar todo cuenta como derrota."
     }
   ],
   "ui": {

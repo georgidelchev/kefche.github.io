@@ -3,46 +3,46 @@
   "tagline": "Cada pulsación cambia una luz y sus vecinas. Apágalas todas.",
   "description": "Juega a Apaga las luces gratis: cada pulsación cambia una luz y sus vecinas. Deja la cuadrícula a oscuras, solo o compitiendo en línea.",
   "about": [
-    "Lights Off is a small grid of lights with one simple rule: pressing a light switches it, and also switches the lights directly above, below, left and right of it. Some lights start on. Your job is to turn every one of them off.",
-    "It sounds easy until you try. Every press changes up to five lights, so fixing one corner tends to undo another. There's a pattern to it, though: the order of presses doesn't matter, and pressing the same light twice does nothing at all, so every solution is really just a set of lights to press once.",
-    "Each puzzle is made by pressing random lights on a dark board, so there is always a way back. When you finish, the game tells you the fewest presses that would have done it. Play 4 × 4 up to 7 × 7, alone or racing friends online."
+    "Apaga las luces es una pequeña cuadrícula de luces con una regla sencilla: pulsar una luz la cambia, y también las luces que tiene justo encima, debajo, a la izquierda y a la derecha. Algunas luces empiezan encendidas. Tu tarea es apagarlas todas.",
+    "Parece fácil hasta que lo intentas. Cada pulsación cambia hasta cinco luces, así que arreglar una esquina suele estropear otra. Pero hay un patrón: el orden de las pulsaciones no importa, y pulsar dos veces la misma luz no hace nada, así que cada solución es en realidad un conjunto de luces que se pulsan una vez.",
+    "Cada rompecabezas se crea pulsando luces al azar en un tablero apagado, así que siempre hay un camino de vuelta. Al terminar, el juego te dice el menor número de pulsaciones que lo habría resuelto. Juega de 4 × 4 a 7 × 7, solo o compitiendo online con amigos."
   ],
   "howToPlay": [
-    "Choose a size to start. The clock starts with the puzzle.",
-    "Tap a light to press it. It switches on or off, and so do its neighbours above, below, left and right.",
-    "Lights on the edge have fewer neighbours, and corner lights fewer still.",
-    "Turn every light off to finish.",
-    "Your time and presses are shown at the end, along with the fewest presses possible."
+    "Elige un tamaño para empezar. El reloj empieza con el rompecabezas.",
+    "Toca una luz para pulsarla. Se enciende o se apaga, y también sus vecinas de arriba, abajo, izquierda y derecha.",
+    "Las luces del borde tienen menos vecinas, y las de las esquinas todavía menos.",
+    "Apaga todas las luces para terminar.",
+    "Al final se muestran tu tiempo y tus pulsaciones, junto con el mínimo posible."
   ],
   "controls": [
-    "Phones and tablets: tap a light.",
-    "Mouse: click a light.",
-    "Keyboard: move with the arrow keys and press Enter or Space to press a light.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Teléfonos y tabletas: toca una luz.",
+    "Ratón: haz clic en una luz.",
+    "Teclado: muévete con las flechas y pulsa Intro o Espacio para pulsar una luz.",
+    "Pausa o empieza un rompecabezas nuevo desde la barra sobre el juego."
   ],
   "tips": [
-    "Work row by row: for each light still on, press the one directly below it. At the end, only the bottom row is left.",
-    "The bottom row's pattern tells you which lights in the top row to press first; then sweep down again.",
-    "Pressing a light twice undoes it, so never press the same light twice in a row.",
-    "The order doesn't matter: you can press the lights of a solution in any order.",
-    "On larger grids, the row-by-row method is reliable even when you can't see the shortcut."
+    "Trabaja fila a fila: por cada luz que siga encendida, pulsa la que tiene justo debajo. Al final solo queda la fila de abajo.",
+    "El patrón de la fila de abajo te dice qué luces de la fila de arriba pulsar primero; luego vuelve a bajar.",
+    "Pulsar dos veces una luz la deshace, así que nunca pulses la misma luz dos veces seguidas.",
+    "El orden no importa: puedes pulsar las luces de una solución en cualquier orden.",
+    "En cuadrículas grandes, el método fila a fila es fiable aunque no veas el atajo."
   ],
   "faq": [
     {
-      "question": "Is Lights Off free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Apaga las luces es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Can every puzzle be solved?",
-      "answer": "Yes. Each puzzle is made by pressing random lights on a dark board, so pressing the same lights again would always clear it."
+      "question": "¿Todos los rompecabezas tienen solución?",
+      "answer": "Sí. Cada rompecabezas se crea pulsando luces al azar en un tablero apagado, así que pulsar de nuevo esas mismas luces siempre lo resolvería."
     },
     {
-      "question": "What is the 'fewest presses' at the end?",
-      "answer": "The smallest number of presses that solves that starting position, worked out by the game. Matching it is a good challenge."
+      "question": "¿Qué es el «mínimo de pulsaciones» del final?",
+      "answer": "El menor número de pulsaciones que resuelve esa posición inicial, calculado por el juego. Igualarlo es un buen reto."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same lights at the same moment, and the first to turn them all off wins."
+      "question": "¿Cómo funcionan las carreras?",
+      "answer": "Todos en la sala reciben las mismas luces en el mismo momento, y gana el primero en apagarlas todas."
     }
   ],
   "ui": {

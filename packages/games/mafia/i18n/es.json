@@ -3,45 +3,45 @@
   "tagline": "Descubre a la mafia antes de que te descubra: roles secretos, noches y votaciones.",
   "description": "Juega a Mafia gratis de 5 a 12 jugadores: roles secretos, Médico y Detective, acciones nocturnas y votaciones de día, con narrador. Con bots o en línea.",
   "about": [
-    "Mafia is the classic party game of hidden roles for 5 to 12 players. Most players are the town: Villagers, a Doctor and a Detective. A few are the Mafia, who know each other and want the town gone.",
-    "At night the Mafia choose someone to eliminate, the Doctor protects someone, and the Detective checks whether someone is Mafia. In the morning the narrator tells what happened. By day everyone talks, in the room's chat or aloud on one device, then votes in secret for who to eliminate, or for no one.",
-    "The town wins when the last Mafia is out; the Mafia win when they're as many as everyone else. A player's role is shown when they're eliminated. Online, roles and night choices are kept on our server, so nobody can peek."
+    "Mafia es el clásico juego de fiesta de roles ocultos para 5 a 12 jugadores. La mayoría son el pueblo: ciudadanos, un médico y un detective. Unos pocos son la mafia, que se conocen entre sí y quieren acabar con el pueblo.",
+    "De noche, la mafia elige a alguien para eliminar, el médico protege a alguien y el detective investiga si alguien es de la mafia. Por la mañana, el narrador cuenta lo que pasó. De día todos hablan, en el chat de la sala o en voz alta en un dispositivo, y luego votan en secreto a quién eliminar, o a nadie.",
+    "El pueblo gana cuando cae el último mafioso; la mafia gana cuando son tantos como todos los demás. El rol de un jugador se muestra cuando lo eliminan. Online, los roles y las decisiones nocturnas se guardan en nuestro servidor, así que nadie puede espiar."
   ],
   "howToPlay": [
-    "Choose Play vs bots, Play on this device, or create a room, with 5 to 12 players.",
-    "Look at your role card. On one device, pass it around so each person sees only their own.",
-    "At night, do what your role does: eliminate, protect, check, or sleep.",
-    "In the morning, hear what happened. Then talk: who's lying?",
-    "When you're ready, press Ready to vote, then vote for someone, or for no one.",
-    "Keep going until the town or the Mafia wins."
+    "Elige Jugar contra bots, Jugar en este dispositivo o crea una sala, con 5 a 12 jugadores.",
+    "Mira tu carta de rol. En un dispositivo, pásalo para que cada persona vea solo la suya.",
+    "De noche, haz lo que hace tu rol: eliminar, proteger, investigar o dormir.",
+    "Por la mañana, escucha lo que pasó. Luego hablen: ¿quién miente?",
+    "Cuando quieras, pulsa Listo para votar y vota a alguien, o a nadie.",
+    "Sigan hasta que gane el pueblo o la mafia."
   ],
   "controls": [
-    "Phones and tablets: tap the buttons.",
-    "Mouse: click the buttons.",
-    "Keyboard: Tab between the buttons; Enter or Space presses one."
+    "Teléfonos y tabletas: toca los botones.",
+    "Ratón: haz clic en los botones.",
+    "Teclado: Tab recorre los botones; Intro o Espacio pulsa uno."
   ],
   "tips": [
-    "Watch the votes: who voted to eliminate players who turned out innocent?",
-    "As the Detective, use what you find, but you can't say how you know without giving yourself away.",
-    "As the Mafia, vote like the town would, and agree on your target at night.",
-    "Voting for no one gives the Mafia another free night."
+    "Fíjate en los votos: ¿quién votó para eliminar a jugadores que resultaron inocentes?",
+    "Como detective, usa lo que descubres, pero no puedes decir cómo lo sabes sin delatarte.",
+    "Como mafia, vota como lo haría el pueblo y pónganse de acuerdo de noche en el objetivo.",
+    "Votar a nadie le regala a la mafia otra noche gratis."
   ],
   "faq": [
     {
-      "question": "Is Mafia free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Mafia es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "How many Mafia are there?",
-      "answer": "One for every four players: one with 5 to 7, two with 8 to 11, three with 12."
+      "question": "¿Cuántos mafiosos hay?",
+      "answer": "Uno por cada cuatro jugadores: uno con 5 a 7, dos con 8 a 11, tres con 12."
     },
     {
-      "question": "Do bots talk?",
-      "answer": "No. Bots act and vote from what's been revealed, and never talk. Mafia is best with people."
+      "question": "¿Hablan los bots?",
+      "answer": "No. Los bots actúan y votan según lo que se ha revelado, y nunca hablan. Mafia es mejor con personas."
     },
     {
-      "question": "Can anyone see the roles online?",
-      "answer": "No. Roles and night choices are kept on our server; your browser learns only your own role, and the roles of players who are out."
+      "question": "¿Puede alguien ver los roles online?",
+      "answer": "No. Los roles y las decisiones nocturnas se guardan en nuestro servidor; tu navegador solo conoce tu propio rol y los roles de los jugadores eliminados."
     }
   ],
   "ui": {
@@ -60,8 +60,8 @@
     "nightVillager": "Cierra los ojos",
     "sleep": "Dormir",
     "partnerChose": "Tu cómplice lo eligió.",
-    "talkChat": "Hablad en el chat de la sala: ¿quién es de la mafia?",
-    "talkAloud": "Hablad en voz alta: ¿quién es de la mafia?",
+    "talkChat": "Hablen en el chat de la sala: ¿quién es de la mafia?",
+    "talkAloud": "Hablen en voz alta: ¿quién es de la mafia?",
     "talkBots": "Los bots no hablan: la historia de abajo es tu prueba.",
     "ready": "Listo para votar",
     "readyCount": "Listos para votar: {n} de {total}",

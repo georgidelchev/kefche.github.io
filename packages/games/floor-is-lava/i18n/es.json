@@ -1,51 +1,51 @@
 {
-  "name": "El Suelo Es Lava",
+  "name": "El suelo es lava",
   "tagline": "No pares: cada baldosa que pisas se desmorona en la lava.",
   "description": "Juega gratis: un suelo de baldosas que se hunden en la lava, de 2 a 8 jugadores; no pares, salta los huecos y sé el último en pie.",
   "about": [
-    "Floor Is Lava is a floor of stone tiles over glowing lava. Every tile wears as you stand on it: stay too long and it cracks, and a moment later it drops into the lava. Run across it quickly and it holds. As time goes on, tiles start cracking by themselves too, so the floor keeps shrinking.",
-    "If there's nothing under you, you fall. A jump carries you over a gap (one tile wide or so), but you can't jump again straight away. Players bump into each other, so mind the edges when others are near.",
-    "Two to eight play, each for themselves, against bots, two on one device, or online. The last one standing wins; if more than one is still standing after two and a half minutes, they share first place."
+    "El suelo es lava es un suelo de baldosas de piedra sobre lava incandescente. Cada baldosa se desgasta mientras estás encima: quédate demasiado y se agrieta, y un momento después cae a la lava. Pásala rápido y aguanta. Con el tiempo, las baldosas también empiezan a agrietarse solas, así que el suelo no deja de encoger.",
+    "Si no hay nada bajo tus pies, caes. Un salto te lleva por encima de un hueco (de una baldosa más o menos), pero no puedes volver a saltar enseguida. Los jugadores chocan entre sí, así que cuidado con los bordes cuando hay otros cerca.",
+    "Juegan de dos a ocho, cada uno por su cuenta, contra bots, dos en un dispositivo u online. Gana el último en pie; si queda más de uno a los dos minutos y medio, comparten el primer puesto."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to run; the arrows or WASD run too.",
-    "Keep moving: a tile you stand on too long cracks and falls.",
-    "A quick tap, a second finger, Space or Enter jumps, over a gap about a tile wide. Then you wait a moment before the next jump.",
-    "Nothing under you and not in the air: you fall into the lava.",
-    "Be the last one standing."
+    "Mantén un dedo (o el ratón) donde quieras correr; las flechas o WASD también sirven.",
+    "No pares: una baldosa en la que te quedas demasiado se agrieta y cae.",
+    "Un toque rápido, un segundo dedo, Espacio o Intro salta, sobre un hueco de una baldosa más o menos. Luego esperas un momento antes del siguiente salto.",
+    "Si no hay nada bajo tus pies y no estás en el aire, caes a la lava.",
+    "Sé el último en pie."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to run; tap to jump (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to run, click to jump.",
-    "Keyboard: the arrows or WASD to run, Space or Enter to jump. Two on one device: WASD and Space for one player, the arrows and Enter for the other."
+    "Teléfonos y tabletas: mantén el dedo donde quieras correr; toca para saltar (o usa un segundo dedo). Dos en un dispositivo: cada uno usa la mitad de la pantalla de su lado.",
+    "Ratón: mantén pulsado el botón donde quieras correr y haz clic para saltar.",
+    "Teclado: las flechas o WASD para correr, Espacio o Intro para saltar. Dos en un dispositivo: WASD y Espacio para un jugador, las flechas e Intro para el otro."
   ],
   "tips": [
-    "Stay where the floor is widest, away from the holes.",
-    "Don't trap yourself on an island: keep a way out.",
-    "Save your jump for when you need it.",
-    "A crowded tile wears fast: give the others room, or bump them off.",
-    "Late on, tiles crack by themselves: watch for the red ones."
+    "Quédate donde el suelo es más ancho, lejos de los agujeros.",
+    "No te encierres en una isla: guarda una salida.",
+    "Guarda el salto para cuando lo necesites.",
+    "Una baldosa llena de gente se desgasta rápido: deja espacio a los demás, o empújalos fuera.",
+    "Al final, las baldosas se agrietan solas: atento a las rojas."
   ],
   "faq": [
     {
-      "question": "Is Floor Is Lava free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿El suelo es lava es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Why did a tile fall when I wasn't on it?",
-      "answer": "After the first fifteen seconds, tiles start cracking by themselves, more and more often. A cracking tile shrinks and shows cracks before it falls."
+      "question": "¿Por qué cayó una baldosa si no estaba encima?",
+      "answer": "Tras los primeros quince segundos, las baldosas empiezan a agrietarse solas, cada vez más a menudo. Una baldosa que se agrieta encoge y muestra grietas antes de caer."
     },
     {
-      "question": "How far can I jump?",
-      "answer": "About one tile: a jump lasts half a second and carries you a little faster. Then you wait two seconds before the next."
+      "question": "¿Hasta dónde puedo saltar?",
+      "answer": "Una baldosa más o menos: un salto dura medio segundo y te lleva algo más rápido. Luego esperas dos segundos antes del siguiente."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "¿Puedo pausar?",
+      "answer": "Contra bots o en un dispositivo, sí, con el botón de pausa del juego. Online, la partida sigue."
     }
   ],
   "ui": {
-    "floorLabel": "El Suelo Es Lava. Quedan {time}. Aún en pie: {count}.",
+    "floorLabel": "El suelo es lava. Quedan {time}. Aún en pie: {count}.",
     "standingShown": "En pie: {count}",
     "fallSaid": "Cayó: {name}.",
     "controlsHint": "Mantén donde quieres correr; toca (o Espacio) para saltar. Teclas: flechas o WASD."
@@ -53,11 +53,11 @@
   "achievements": {
     "champion": {
       "name": "El último en pie",
-      "description": "Gana {count, plural, one {# ronda} other {# rondas}} de El Suelo Es Lava"
+      "description": "Gana {count, plural, one {# ronda} other {# rondas}} de El suelo es lava"
     },
     "regular": {
       "name": "Habitual",
-      "description": "Juega {count, plural, one {# ronda} other {# rondas}} de El Suelo Es Lava"
+      "description": "Juega {count, plural, one {# ronda} other {# rondas}} de El suelo es lava"
     }
   },
   "leaderboards": {}

@@ -1,54 +1,54 @@
 {
-  "name": "Saltador Celeste",
+  "name": "Saltador celeste",
   "tagline": "Rebota de plataforma en plataforma. ¿Hasta dónde subirás?",
-  "description": "Juega gratis a Saltador Celeste: rebota por una torre infinita de plataformas, girando con inclinación, toques o teclas, solo por tu récord o en una carrera.",
+  "description": "Juega gratis a Saltador celeste: rebota por una torre infinita de plataformas, girando con inclinación, toques o teclas, solo por tu récord o en una carrera.",
   "about": [
-    "Sky Jumper is an endless climb. Your little jumper bounces by itself every time it lands on a platform; all you do is steer it left and right so that each bounce lands on the next platform up. Miss, and you fall. Drop below the bottom of the screen and the climb is over.",
-    "The tower changes as you rise. Plain platforms stay put, ones with arrows slide from side to side, cracked ones hold you for a single bounce and then fall apart, and springs launch you far higher than a normal bounce. Higher up, platforms get narrower and further apart, and more of them move or crumble.",
-    "The sides of the tower wrap around: leave on the left and you come back on the right, which is often the quickest way to the next platform. Climb alone to beat your best height, or race up to seven friends online on the very same tower. When everyone has fallen, or the time runs out, the highest climber wins."
+    "Saltador celeste es una subida sin fin. Tu pequeño saltador rebota solo cada vez que cae en una plataforma; tú solo lo diriges a izquierda y derecha para que cada rebote caiga en la siguiente plataforma más alta. Si fallas, caes. Si caes por debajo del borde inferior de la pantalla, la subida termina.",
+    "La torre cambia a medida que subes. Las plataformas normales se quedan quietas, las que tienen flechas se deslizan de lado a lado, las agrietadas aguantan un solo rebote y luego se rompen, y los muelles te lanzan mucho más alto que un rebote normal. Más arriba, las plataformas son más estrechas y están más separadas, y más de ellas se mueven o se desmoronan.",
+    "Los lados de la torre se conectan: si sales por la izquierda, vuelves por la derecha, que a menudo es el camino más rápido a la siguiente plataforma. Sube solo para batir tu mejor altura o compite online con hasta siete amigos en exactamente la misma torre. Cuando todos han caído, o se acaba el tiempo, gana quien haya subido más alto."
   ],
   "howToPlay": [
-    "The jumper bounces by itself whenever it lands on a platform.",
-    "Steer left and right so that each bounce lands on a higher platform.",
-    "Alone, your first touch or key press starts the climb. In a race, everyone sets off together.",
-    "Falling below the bottom of the screen ends your climb. Your score is the height you reached.",
-    "Leave one side of the tower and you come back on the other."
+    "El saltador rebota solo cada vez que cae en una plataforma.",
+    "Dirígelo a izquierda y derecha para que cada rebote caiga en una plataforma más alta.",
+    "Solo, tu primer toque o tecla empieza la subida. En una carrera, todos salen a la vez.",
+    "Caer por debajo del borde inferior de la pantalla termina tu subida. Tu puntuación es la altura alcanzada.",
+    "Si sales por un lado de la torre, vuelves por el otro."
   ],
   "controls": [
-    "Phones and tablets: hold the left or right half of the game to steer that way. Or press Tilt to steer and tilt the device.",
-    "Mouse: hold the button down on the left or right half of the game.",
-    "Keyboard: hold the Left and Right arrows, or A and D. Space starts a climb."
+    "Teléfonos y tabletas: mantén pulsada la mitad izquierda o derecha del juego para girar hacia ese lado. O pulsa Inclinar para girar e inclina el dispositivo.",
+    "Ratón: mantén pulsado el botón sobre la mitad izquierda o derecha del juego.",
+    "Teclado: mantén las flechas izquierda y derecha, o A y D. Espacio empieza una subida."
   ],
   "tips": [
-    "Steer early: the jumper takes a moment to pick up speed sideways.",
-    "Look for the platform you'll land on while you're still rising, not when you're already falling.",
-    "Springs are worth a detour: one of them is worth several normal bounces.",
-    "A cracked platform only holds once, so don't plan to come back to it.",
-    "Going off the side is often shorter than crossing the whole screen."
+    "Gira pronto: el saltador tarda un momento en coger velocidad de lado.",
+    "Busca la plataforma en la que vas a caer mientras aún subes, no cuando ya estás cayendo.",
+    "Los muelles valen un desvío: uno vale varios rebotes normales.",
+    "Una plataforma agrietada solo aguanta una vez, así que no cuentes con volver a ella.",
+    "Salir por un lado suele ser más corto que cruzar toda la pantalla."
   ],
   "faq": [
     {
-      "question": "Is Sky Jumper free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Saltador celeste es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Why doesn't tilting work?",
-      "answer": "Press Tilt to steer first. Some phones ask your permission to use motion; if you say no, or your device has no tilt sensor, steer by holding the sides of the game instead."
+      "question": "¿Por qué no funciona la inclinación?",
+      "answer": "Primero pulsa Inclinar para girar. Algunos teléfonos piden permiso para usar el movimiento; si dices que no, o tu dispositivo no tiene sensor de inclinación, gira manteniendo pulsados los lados del juego."
     },
     {
-      "question": "Is every race the same tower?",
-      "answer": "Every racer in one race climbs exactly the same platforms. A new race, or a new climb alone, builds a new tower."
+      "question": "¿Todas las carreras tienen la misma torre?",
+      "answer": "Todos los participantes de una carrera suben exactamente las mismas plataformas. Una carrera nueva, o una subida nueva en solitario, construye una torre nueva."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the climb waits. In a race the clock keeps running for everyone."
+      "question": "¿Puedo pausar?",
+      "answer": "Solo, sí: usa el botón de pausa del juego, o cambia de pestaña y la subida espera. En una carrera, el reloj sigue corriendo para todos."
     }
   ],
   "ui": {
     "height": "Altura",
     "bestLabel": "Récord",
     "startHint": "Toca, haz clic o pulsa una flecha para empezar",
-    "boardLabel": "Saltador Celeste. Altura {score}.",
+    "boardLabel": "Saltador celeste. Altura {score}.",
     "fell": "Te has caído. Altura {score}.",
     "tilt": "Inclinar para girar",
     "tiltDenied": "El movimiento no está permitido: mantén pulsados los lados del juego para girar.",

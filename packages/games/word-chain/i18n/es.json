@@ -3,49 +3,49 @@
   "tagline": "Cada palabra empieza por la última letra de la anterior.",
   "description": "Juega gratis a Cadena de palabras: enlaza palabras por su última letra con amigos en un dispositivo, online o contra bots.",
   "about": [
-    "Word Chain is the word game of linking words: each word must start with the last letter of the word before. Say \"apple\" and the next player needs a word starting with E, such as \"eagle\", and the next one with E again.",
-    "Every word must be a real word from the dictionary, three letters or more, and not said already this game. Stuck? Pass, and lose one of your three lives. Lose all three and you're out; the last player in wins.",
-    "Play with two to eight players: friends on one device or online, or bots at three levels. Word Chain is played in English and Bulgarian. A game ends after 80 words at most, and then the most lives left wins, then the most words said."
+    "Cadena de palabras es el juego de enlazar palabras: cada palabra debe empezar por la última letra de la anterior. Di «casa» y el siguiente necesita una palabra que empiece por A, como «árbol», y el siguiente una por L.",
+    "Cada palabra debe ser una palabra real del diccionario, de tres letras o más, y no dicha ya en esta partida. ¿Atascado? Pasa y pierde una de tus tres vidas. Si pierdes las tres, quedas fuera; gana el último que siga en juego.",
+    "Jueguen de dos a ocho: amigos en un dispositivo u online, o bots de tres niveles. Cadena de palabras se juega en inglés y búlgaro. Una partida termina tras 80 palabras como mucho, y entonces gana quien conserve más vidas, y después quien haya dicho más palabras."
   ],
   "howToPlay": [
-    "Choose the language of the words. The first letter is drawn at random.",
-    "On your turn, type a word that starts with the letter shown. It's checked as you type.",
-    "Press Enter or Play word. The word's last letter is the next player's first.",
-    "No word? Pass, and lose a life. With a clock on, running out of time passes for you.",
-    "Lose all three lives and you're out. The last player in wins; after 80 words, the most lives left wins."
+    "Elige el idioma de las palabras. La primera letra se sortea.",
+    "En tu turno, escribe una palabra que empiece por la letra mostrada. Se comprueba mientras escribes.",
+    "Pulsa Intro o Jugar palabra. La última letra de la palabra es la primera del siguiente jugador.",
+    "¿Sin palabra? Pasa y pierde una vida. Con reloj, quedarte sin tiempo pasa por ti.",
+    "Si pierdes las tres vidas, quedas fuera. Gana el último que siga en juego; tras 80 palabras, gana quien conserve más vidas."
   ],
   "controls": [
-    "Type a word with your keyboard or your phone's, and press Enter.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Play word plays it; Pass gives up your turn for a life."
+    "Escribe una palabra con tu teclado o el del teléfono y pulsa Intro.",
+    "En búlgaro, un teclado sin cirílico escribe de forma fonética (A da А).",
+    "Jugar palabra la juega; Pasar cede tu turno a cambio de una vida."
   ],
   "tips": [
-    "Hand on hard letters: words ending in X, Z, J or Q leave the next player few choices.",
-    "Long words aren't worth more, so a short, sure word is fine.",
-    "Keep a few words ready for the common letters, like S, T and E.",
-    "Words already said can't be used again, so the easy ones run out as the game goes on.",
-    "In Bulgarian, a word ending in Ь or Ъ hands on the letter before it."
+    "Pasa letras difíciles: las palabras que terminan en X, Z, J o Q dejan al siguiente pocas opciones.",
+    "Las palabras largas no valen más, así que una palabra corta y segura está bien.",
+    "Ten algunas palabras preparadas para las letras comunes, como A, S y O.",
+    "Las palabras ya dichas no se pueden repetir, así que las fáciles se agotan a medida que avanza la partida.",
+    "En búlgaro, una palabra que termina en Ь o Ъ pasa la letra anterior."
   ],
   "faq": [
     {
-      "question": "Is Word Chain free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Cadena de palabras es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Which words count?",
-      "answer": "Real words from the game's dictionary in that language, three letters or more, not offensive, and not said already this game. Plurals and other forms count."
+      "question": "¿Qué palabras cuentan?",
+      "answer": "Palabras reales del diccionario del juego en ese idioma, de tres letras o más, no ofensivas y no dichas ya en esta partida. Los plurales y otras formas cuentan."
     },
     {
-      "question": "What happens when I pass?",
-      "answer": "You lose one of your three lives, and the next player gets the same letter."
+      "question": "¿Qué pasa cuando paso?",
+      "answer": "Pierdes una de tus tres vidas, y el siguiente jugador recibe la misma letra."
     },
     {
-      "question": "Can I play alone?",
-      "answer": "Yes, against one to seven bots: easy, medium or hard."
+      "question": "¿Puedo jugar solo?",
+      "answer": "Sí, contra uno a siete bots: fácil, medio o difícil."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "question": "¿En qué idiomas puedo jugar?",
+      "answer": "Por ahora en inglés y búlgaro. Llegarán más idiomas con sus diccionarios."
     }
   ],
   "ui": {

@@ -1,48 +1,48 @@
 {
-  "name": "Empuja Cajas",
+  "name": "Empuja cajas",
   "tagline": "Empuja cada caja hasta su meta sin quedarte atascado.",
-  "description": "Juega a Empuja Cajas gratis: lleva cajas a su meta en un almacén estrecho, 60 niveles y más nuevos, todos con solución comprobada.",
+  "description": "Juega a Empuja cajas gratis: lleva cajas a su meta en un almacén estrecho, 60 niveles y más nuevos, todos con solución comprobada.",
   "about": [
-    "Box Pusher is a warehouse puzzle. You walk the floor and push crates, one at a time, onto the marked goals. You can push but never pull, so a crate shoved into a corner stays there: think before you push.",
-    "Every level here is made for kefche by working backwards from the solved warehouse, which proves it can be solved and finds the fewest pushes it needs. There are 20 fixed levels at each of three difficulties, from a few pushes to more than forty, and a fresh level whenever you want one.",
-    "Play the levels in order and try to beat your fewest moves, or race friends online on the same fresh level."
+    "Empuja cajas es un rompecabezas de almacén. Recorres el suelo y empujas cajas, de una en una, hasta las metas marcadas. Puedes empujar pero nunca tirar, así que una caja que metes en una esquina se queda ahí: piensa antes de empujar.",
+    "Cada nivel se creó para kefche trabajando hacia atrás desde el almacén resuelto, lo que demuestra que tiene solución y encuentra el menor número de empujes que necesita. Hay 20 niveles fijos en cada una de tres dificultades, de unos pocos empujes a más de cuarenta, y un nivel nuevo cuando quieras.",
+    "Juega los niveles en orden e intenta batir tu récord de movimientos, o compite online con amigos en el mismo nivel nuevo."
   ],
   "howToPlay": [
-    "Choose a fixed level, or a new level at a difficulty. The clock starts with the level.",
-    "Walk into a crate to push it one cell. You can't push two crates at once or pull one back.",
-    "A crate turns green with a tick when it's on a goal.",
-    "Undo takes back your last step, and Restart puts the level back as it began.",
-    "The level is solved when every goal has a crate."
+    "Elige un nivel fijo, o un nivel nuevo en una dificultad. El reloj empieza con el nivel.",
+    "Camina contra una caja para empujarla una casilla. No puedes empujar dos cajas a la vez ni tirar de una.",
+    "Una caja se vuelve verde con una marca cuando está en una meta.",
+    "Deshacer anula tu último paso, y Reiniciar devuelve el nivel a como empezó.",
+    "El nivel está resuelto cuando cada meta tiene una caja."
   ],
   "controls": [
-    "Phones and tablets: swipe on the board or use the arrow pad to step. Tap a cell to walk there, or a crate next to you to push it.",
-    "Mouse: click a cell to walk there, or a crate next to you to push it.",
-    "Keyboard: arrow keys or WASD move, Z or Backspace undoes, R restarts.",
-    "Pause or start again from the bar above the game."
+    "Teléfonos y tabletas: desliza sobre el tablero o usa la cruceta para dar un paso. Toca una casilla para ir hasta ella, o una caja junto a ti para empujarla.",
+    "Ratón: haz clic en una casilla para ir hasta ella, o en una caja junto a ti para empujarla.",
+    "Teclado: las flechas o WASD mueven, Z o Retroceso deshace, R reinicia.",
+    "Pausa o vuelve a empezar desde la barra sobre el juego."
   ],
   "tips": [
-    "Never push a crate into a corner that isn't a goal: it can't come out.",
-    "A crate against a wall can only slide along it. If that wall has no goal, the crate is stuck there.",
-    "Two crates side by side against a wall can't be separated.",
-    "Plan the last crates first: work out which crate goes on which goal before you start.",
-    "Undo is free. Use it as soon as a push looks wrong."
+    "Nunca empujes una caja a una esquina que no sea una meta: no podrá salir.",
+    "Una caja contra una pared solo puede deslizarse a lo largo de ella. Si esa pared no tiene meta, la caja queda atascada ahí.",
+    "Dos cajas juntas contra una pared no se pueden separar.",
+    "Planea primero las últimas cajas: decide qué caja va a qué meta antes de empezar.",
+    "Deshacer no cuesta nada. Úsalo en cuanto un empuje parezca mal."
   ],
   "faq": [
     {
-      "question": "Is Box Pusher free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Empuja cajas es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Can every level be solved?",
-      "answer": "Yes. Each level is made by working backwards from the solved warehouse, so it always has a solution."
+      "question": "¿Todos los niveles tienen solución?",
+      "answer": "Sí. Cada nivel se crea trabajando hacia atrás desde el almacén resuelto, así que siempre tiene solución."
     },
     {
-      "question": "What's the difference between fixed and new levels?",
-      "answer": "The 60 fixed levels are the same for everyone and remember your fewest moves. A new level is made fresh each time, and its best times count on the leaderboards."
+      "question": "¿Qué diferencia hay entre niveles fijos y nuevos?",
+      "answer": "Los 60 niveles fijos son iguales para todos y recuerdan tu récord de movimientos. Un nivel nuevo se crea cada vez, y sus mejores tiempos cuentan en las clasificaciones."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same fresh level at the same moment, and the first to put every crate on a goal wins."
+      "question": "¿Cómo funcionan las carreras?",
+      "answer": "Todos en la sala reciben el mismo nivel nuevo en el mismo momento, y gana el primero en poner cada caja en una meta."
     }
   ],
   "ui": {

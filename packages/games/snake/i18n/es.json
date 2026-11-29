@@ -3,44 +3,44 @@
   "tagline": "Come, crece y no te muerdas la cola.",
   "description": "Juega a la serpiente gratis en tu navegador: guíala hasta la comida y crece todo lo que puedas. Tres velocidades, con paredes o sin bordes.",
   "about": [
-    "Snake is one of the oldest arcade ideas there is. You steer a snake around a grid toward a piece of food. Each piece you eat makes the snake one segment longer and adds to your score, and a new piece appears somewhere else. The longer the snake gets, the less room you have, and the game ends when the snake runs into its own body.",
-    "This version has three speeds. Slow is relaxed and good for learning, normal is the classic pace, and fast is for quick reflexes. Faster speeds earn more points per piece of food, and the snake speeds up a little more with every piece it eats. You can also choose the edges: with walls the game ends if you hit the border, and with wrap-around the snake comes out on the opposite side.",
-    "The game runs in your browser, with nothing to install and no account, and your best score for each speed and edge setting is kept on this device."
+    "Serpiente es una de las ideas arcade más antiguas que existen. Guías una serpiente por una cuadrícula hacia un trozo de comida. Cada trozo que te comes alarga la serpiente un segmento y suma puntos, y aparece otro trozo en otro sitio. Cuanto más larga es la serpiente, menos espacio tienes, y la partida termina cuando la serpiente choca con su propio cuerpo.",
+    "Esta versión tiene tres velocidades. Lenta es relajada y buena para aprender, Normal es el ritmo clásico y Rápida es para reflejos ágiles. Las velocidades más altas dan más puntos por trozo, y la serpiente acelera un poco más con cada trozo que come. También puedes elegir los bordes: con paredes, la partida termina si chocas con el borde; sin bordes, la serpiente sale por el lado contrario.",
+    "El juego funciona en tu navegador, sin nada que instalar y sin cuenta, y tu récord para cada velocidad y tipo de borde se guarda en este dispositivo."
   ],
   "howToPlay": [
-    "Choose a speed and whether the edges are walls or wrap around, then press Start.",
-    "The snake waits until you give it a direction. Swipe, tap an arrow or press an arrow key to set off.",
-    "Steer toward the food. Each piece makes the snake longer and adds points: 1 at slow speed, 2 at normal and 3 at fast.",
-    "The snake can't turn back on itself. It can turn left or right, and quick turns are remembered in order.",
-    "The game ends when the snake hits its own body, or a wall when walls are on."
+    "Elige una velocidad y si los bordes son paredes o sin bordes, y pulsa Empezar.",
+    "La serpiente espera hasta que le das una dirección. Desliza, toca una flecha o pulsa una flecha del teclado para arrancar.",
+    "Dirígete a la comida. Cada trozo alarga la serpiente y suma puntos: 1 en Lenta, 2 en Normal y 3 en Rápida.",
+    "La serpiente no puede darse la vuelta sobre sí misma. Puede girar a izquierda o derecha, y los giros rápidos se recuerdan en orden.",
+    "La partida termina cuando la serpiente choca con su propio cuerpo, o con una pared cuando hay paredes."
   ],
   "controls": [
-    "Phones and tablets: swipe on the board, or use the arrow buttons below it.",
-    "Keyboard: arrow keys or W, A, S, D.",
-    "Escape pauses the game."
+    "Teléfonos y tabletas: desliza sobre el tablero o usa los botones de flecha de debajo.",
+    "Teclado: flechas o W, A, S, D.",
+    "Escape pausa la partida."
   ],
   "tips": [
-    "Stay near the edges early on and keep the middle of the board open for later.",
-    "When the snake gets long, move in wide loops so the tail always has room to clear the way.",
-    "Plan two turns ahead at fast speed: you can press both turns quickly, and the snake takes them in order.",
-    "Try wrap-around to learn the game. The edges can't end your run there, so only your own tail can."
+    "Al principio quédate cerca de los bordes y deja el centro del tablero libre para después.",
+    "Cuando la serpiente sea larga, muévete en vueltas amplias para que la cola siempre tenga espacio para despejar el camino.",
+    "En Rápida, planea dos giros por delante: puedes pulsar ambos rápido y la serpiente los hace en orden.",
+    "Prueba sin bordes para aprender. Ahí los bordes no pueden acabar con tu partida, solo tu propia cola."
   ],
   "faq": [
     {
-      "question": "Why didn't the snake turn when I pressed the opposite direction?",
-      "answer": "Turning straight back would run into its own body, so the game ignores it. Turn left or right first, then turn again."
+      "question": "¿Por qué la serpiente no giró cuando pulsé la dirección contraria?",
+      "answer": "Darse la vuelta de golpe chocaría con su propio cuerpo, así que el juego lo ignora. Gira primero a izquierda o derecha, y luego otra vez."
     },
     {
-      "question": "Does the snake speed up?",
-      "answer": "Yes. Each piece of food makes it a little faster, up to a limit, so long games get harder."
+      "question": "¿La serpiente acelera?",
+      "answer": "Sí. Cada trozo de comida la hace un poco más rápida, hasta un límite, así que las partidas largas se vuelven más difíciles."
     },
     {
-      "question": "Is my best score saved?",
-      "answer": "Yes, on this device, separately for each speed and edge setting."
+      "question": "¿Se guarda mi récord?",
+      "answer": "Sí, en este dispositivo, por separado para cada velocidad y tipo de borde."
     },
     {
-      "question": "Is Snake free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Serpiente es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     }
   ],
   "ui": {

@@ -3,46 +3,46 @@
   "tagline": "Rellena la cuadrícula según las pistas y descubre una imagen oculta.",
   "description": "Juega al nonograma gratis: rellena casillas según las pistas de filas y columnas para revelar una imagen, de 5 × 5 a 15 × 15, todas lógicas.",
   "about": [
-    "A nonogram is a picture puzzle solved by logic. Each row and each column has a clue: the lengths of the runs of filled cells in that line, in order. A clue of 3 1 means a run of three filled cells, then at least one empty cell, then a single filled cell. Work out which cells are filled, and a picture appears.",
-    "Every puzzle here is generated for you and checked so that it has exactly one answer, reachable by logic alone, one line at a time. You never need to guess. The sizes go from a quick 5 × 5 to a long 15 × 15.",
-    "Mark cells you know are empty with a cross; crosses are only notes and don't count. Play alone to beat your best time, or race friends online on the same puzzle."
+    "Un nonograma es un rompecabezas de imagen que se resuelve con lógica. Cada fila y cada columna tienen una pista: las longitudes de los tramos de casillas rellenas de esa línea, en orden. Una pista 3 1 significa un tramo de tres casillas rellenas, luego al menos una vacía, y luego una sola rellena. Deduce qué casillas van rellenas y aparecerá una imagen.",
+    "Cada rompecabezas se genera para ti y se comprueba para que tenga exactamente una solución, alcanzable solo con lógica, línea a línea. Nunca necesitas adivinar. Los tamaños van de un rápido 5 × 5 a un largo 15 × 15.",
+    "Marca con una cruz las casillas que sabes que están vacías; las cruces son solo notas y no cuentan. Juega solo para batir tu mejor tiempo o compite online con amigos en el mismo rompecabezas."
   ],
   "howToPlay": [
-    "Choose a size. The clock starts with the puzzle.",
-    "Read the clues: the numbers beside each row and above each column are the runs of filled cells in that line, in order, separated by at least one empty cell.",
-    "Fill the cells that must be filled. Switch to Cross to mark cells that must be empty.",
-    "A clue dims when its line matches it.",
-    "The puzzle is solved when the filled cells match the picture exactly."
+    "Elige un tamaño. El reloj empieza con el rompecabezas.",
+    "Lee las pistas: los números junto a cada fila y sobre cada columna son los tramos de casillas rellenas de esa línea, en orden, separados por al menos una casilla vacía.",
+    "Rellena las casillas que deben estar rellenas. Cambia a Tachar para marcar las que deben estar vacías.",
+    "Una pista se atenúa cuando su línea coincide con ella.",
+    "El rompecabezas está resuelto cuando las casillas rellenas coinciden exactamente con la imagen."
   ],
   "controls": [
-    "Phones and tablets: tap a cell to fill it, or switch to Cross first; tap again to clear.",
-    "Mouse: click to fill, or switch to Cross.",
-    "Keyboard: move with the arrow keys, press Enter or Space to fill, and X to cross.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Teléfonos y tabletas: toca una casilla para rellenarla, o cambia antes a Tachar; toca otra vez para vaciarla.",
+    "Ratón: haz clic para rellenar, o cambia a Tachar.",
+    "Teclado: muévete con las flechas, pulsa Intro o Espacio para rellenar y X para tachar.",
+    "Pausa o empieza un rompecabezas nuevo desde la barra sobre el juego."
   ],
   "tips": [
-    "Start with big runs: in a line of 10, a run of 7 must cover the middle four cells wherever it sits.",
-    "A clue of 0 means the whole line is empty: cross it out.",
-    "When the runs plus their gaps fill a line exactly, the whole line is known.",
-    "Cross cells you've ruled out. Crosses at the edges often fix where a run can start.",
-    "Switch between rows and columns: each new cell gives the crossing line more to work with."
+    "Empieza por los tramos grandes: en una línea de 10, un tramo de 7 tiene que cubrir las cuatro casillas centrales esté donde esté.",
+    "Una pista de 0 significa que toda la línea está vacía: táchala.",
+    "Cuando los tramos más sus huecos llenan una línea exactamente, toda la línea es conocida.",
+    "Tacha las casillas que has descartado. Las cruces en los bordes suelen fijar dónde puede empezar un tramo.",
+    "Alterna entre filas y columnas: cada casilla nueva le da más información a la línea que la cruza."
   ],
   "faq": [
     {
-      "question": "Is Nonogram free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Nonograma es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Do I ever have to guess?",
-      "answer": "No. Every puzzle is checked to be solvable one line at a time, by logic alone."
+      "question": "¿Tendré que adivinar alguna vez?",
+      "answer": "No. Cada rompecabezas se comprueba para que pueda resolverse línea a línea, solo con lógica."
     },
     {
-      "question": "Do crosses count?",
-      "answer": "No. Crosses are notes for cells you know are empty. Only the filled cells have to match the picture."
+      "question": "¿Cuentan las cruces?",
+      "answer": "No. Las cruces son notas para casillas que sabes que están vacías. Solo las casillas rellenas tienen que coincidir con la imagen."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same puzzle at the same moment, and the first to finish the picture wins."
+      "question": "¿Cómo funcionan las carreras?",
+      "answer": "Todos en la sala reciben el mismo rompecabezas en el mismo momento, y gana el primero en completar la imagen."
     }
   ],
   "ui": {

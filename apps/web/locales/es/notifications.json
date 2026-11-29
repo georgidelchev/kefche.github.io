@@ -16,7 +16,7 @@
     "message": "{name} te envió un mensaje.",
     "achievement": "Logro desbloqueado: {name} ({tier}).",
     "rating": "Tu puntuación en {game} ({pool}) llegó a {rating}.",
-    "daily": "Desafío diario del {date} ({game}): quedaste en el puesto {rank} de {total}."
+    "daily": "Reto diario del {date} ({game}): quedaste en el puesto {rank} de {total}."
   },
   "moderation": {
     "warn": "Los moderadores te enviaron una advertencia.",
@@ -24,7 +24,7 @@
     "mute": "No puedes escribir en el chat.",
     "suspendUntil": "No puedes jugar en línea hasta {until}.",
     "suspend": "No puedes jugar en línea.",
-    "ban": "Tu cuenta está bloqueada.",
+    "ban": "Tu cuenta está suspendida de forma permanente.",
     "reason": "Motivo: {reason}.",
     "reset": {
       "nickname": "Un moderador restableció tu apodo. Puedes elegir otro en los ajustes.",

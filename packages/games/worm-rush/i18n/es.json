@@ -3,51 +3,51 @@
   "tagline": "Come orbes brillantes, crece y córtales el paso a otros gusanos.",
   "description": "Juega gratis a Carrera de gusanos: guía un gusano por una arena brillante, come orbes para crecer y córtales el paso a tus rivales. En línea o contra bots.",
   "about": [
-    "Worm Rush is an arena game for everyone at once. You steer a worm through a round arena full of glowing orbs. Every orb you eat makes the worm longer, and the longest worms rise to the top of the live board. Other players' worms share the arena with yours, and bots join in, so there is always someone to race.",
-    "The worms never stop moving. When a worm's head touches another worm's body, it's out, and its whole body turns into orbs for everyone else to eat. That is the heart of the game: a long worm is strong, but it is also a big meal. Slip in front of a rival, curl around a smaller worm, or keep a careful distance and grow slowly.",
-    "Each life is a game. When you're knocked out, you see how long you grew, how many worms you took out and how long you lasted, and you're back in the arena in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "Carrera de gusanos es un juego de arena para todos a la vez. Guías un gusano por una arena redonda llena de orbes brillantes. Cada orbe que te comes alarga el gusano, y los gusanos más largos suben a lo alto de la clasificación en vivo. Los gusanos de otros jugadores comparten la arena con el tuyo, y también hay bots, así que siempre hay alguien con quien competir.",
+    "Los gusanos nunca se detienen. Cuando la cabeza de un gusano toca el cuerpo de otro, queda fuera, y todo su cuerpo se convierte en orbes para que se los coman los demás. Ese es el corazón del juego: un gusano largo es fuerte, pero también es un gran banquete. Cuélate delante de un rival, rodea a un gusano más pequeño o mantén una distancia prudente y crece despacio.",
+    "Cada vida es una partida. Cuando te eliminan, ves cuánto creciste, a cuántos gusanos eliminaste y cuánto duraste, y vuelves a la arena en un momento. Juega online en una arena con otras personas, o en una arena en solitario con bots en este dispositivo. No necesitas cuenta: los invitados eligen un nombre y juegan al momento."
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer your worm toward the orbs. Bigger orbs are worth more.",
-    "Boost to move almost twice as fast. Boosting costs length, which you leave behind as small orbs.",
-    "If your head touches another worm's body or the edge of the arena, you're out. Two heads that meet both go out.",
-    "Take out other worms by making them run into you: cross in front of them, or circle around them.",
-    "When you're out, press Play again for a new life."
+    "Elige la arena online o la arena en solitario.",
+    "Lleva tu gusano hasta los orbes. Los orbes más grandes valen más.",
+    "El turbo te permite ir casi el doble de rápido. Cuesta longitud, que dejas atrás como orbes pequeños.",
+    "Si tu cabeza toca el cuerpo de otro gusano o el borde de la arena, quedas fuera. Dos cabezas que chocan quedan fuera las dos.",
+    "Elimina a otros gusanos haciendo que choquen contigo: cruza delante de ellos o rodéalos.",
+    "Cuando quedes fuera, pulsa Jugar otra vez para una nueva vida."
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and hold the boost button. The gear button lets you move the boost button or switch to left-handed mode.",
-    "Mouse: the worm heads toward the pointer; hold the mouse button to boost.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to boost.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so your worm keeps moving."
+    "Teléfonos y tabletas: arrastra en cualquier parte para guiar, y mantén pulsado el botón de turbo. El botón del engranaje permite mover el botón de turbo o cambiar al modo para zurdos.",
+    "Ratón: el gusano va hacia el puntero; mantén pulsado el botón del ratón para el turbo.",
+    "Teclado: las flechas o W, A, S, D para guiar, y mantén Espacio para el turbo.",
+    "Escape abre el menú de pausa. Online, la arena no se detiene, así que tu gusano sigue moviéndose."
   ],
   "tips": [
-    "Early on, keep away from big worms and eat the scattered orbs. Remember that longer worms turn wider.",
-    "Watch the heads, not the bodies: you only go out when your head touches something, so keep the space in front of you clear.",
-    "Boost in short bursts to cut in front of a rival, then let it run into you.",
-    "When a big worm goes out, a trail of large orbs appears where it was. Get there fast, and watch for others doing the same.",
-    "The edge ends a worm too: the minimap shows where you are, and the red ring marks the end of the arena."
+    "Al principio, aléjate de los gusanos grandes y cómete los orbes sueltos. Recuerda que los gusanos más largos giran más abiertos.",
+    "Mira las cabezas, no los cuerpos: solo quedas fuera cuando tu cabeza toca algo, así que mantén libre el espacio delante de ti.",
+    "Usa el turbo en ráfagas cortas para cruzarte delante de un rival, y deja que choque contigo.",
+    "Cuando cae un gusano grande, aparece un rastro de orbes grandes donde estaba. Llega rápido, y atento a otros que hagan lo mismo.",
+    "El borde también acaba con un gusano: el minimapa muestra dónde estás, y el anillo rojo marca el final de la arena."
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the longest-worm board."
+      "question": "¿Necesito una cuenta para jugar online?",
+      "answer": "No. Los invitados eligen un nombre y juegan al momento. Con una cuenta, tus vidas online también cuentan para tus estadísticas, tu XP y la clasificación del gusano más largo."
     },
     {
-      "question": "Who are the other worms?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "¿Quiénes son los demás gusanos?",
+      "answer": "Personas jugando online, y bots que mantienen cada arena animada. Los bots se marcan en el top 10."
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The longest length you reach in one life in the online arena. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "¿Qué cuenta para la clasificación?",
+      "answer": "La mayor longitud que alcanzas en una vida en la arena online. Las vidas en solitario cuentan para tus estadísticas y tu XP, pero no para la clasificación."
     },
     {
-      "question": "Why do other worms sometimes seem a little behind?",
-      "answer": "Online, other worms are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps your worm in play for five seconds."
+      "question": "¿Por qué los otros gusanos a veces parecen ir un poco atrasados?",
+      "answer": "Online, los otros gusanos se dibujan una fracción de segundo en el pasado para que su movimiento sea fluido. Si se cae tu conexión, el juego se reconecta solo y mantiene tu gusano en juego durante cinco segundos."
     },
     {
-      "question": "Is Worm Rush free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "¿Carrera de gusanos es gratis?",
+      "answer": "Sí. kefche es gratis y no tiene anuncios."
     }
   ],
   "ui": {

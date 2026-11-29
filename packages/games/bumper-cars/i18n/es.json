@@ -1,51 +1,51 @@
 {
-  "name": "Autos de Choque",
+  "name": "Autos de choque",
   "tagline": "Saca a los demás coches de una plataforma que encoge y quédate tú.",
   "description": "Juega gratis a los autos de choque: de 2 a 8 coches en una plataforma redonda que encoge; acelera, empuja a los demás al borde y sé el último.",
   "about": [
-    "Bumper Cars is a round platform and up to eight cars. Drive into the others to shove them towards the edge; a car whose middle goes over the edge drops off and is out. Cars really bounce off each other, so a hit from the side or behind sends a car flying, and a head-on bump stops you both.",
-    "A boost gives your car a sudden push the way you're steering: the hardest shove there is, but it takes a few seconds to come back. After thirty seconds the platform starts to shrink, slowly, until there's barely room for two.",
-    "Two to eight play, each for themselves, against bots, two on one device, or online. The last car on wins; if more than one is still on after two and a half minutes, they share first place."
+    "Autos de choque es una plataforma redonda con hasta ocho coches. Choca contra los demás para empujarlos hacia el borde; un coche cuyo centro pasa el borde cae y queda eliminado. Los coches rebotan de verdad entre sí, así que un golpe de lado o por detrás manda un coche volando, y un choque de frente los frena a ambos.",
+    "El turbo da a tu coche un empujón repentino hacia donde giras: el empujón más fuerte que hay, pero tarda unos segundos en volver. A los treinta segundos la plataforma empieza a encogerse, poco a poco, hasta que apenas caben dos.",
+    "Juegan de dos a ocho, cada uno por su cuenta, contra bots, dos en un dispositivo u online. Gana el último coche en pie; si queda más de uno a los dos minutos y medio, comparten el primer puesto."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to drive; the arrows or WASD drive too.",
-    "Bump the other cars towards the edge: a car over the edge is out.",
-    "A quick tap, a second finger, Space or Enter boosts: a hard push the way you're heading. It comes back after a couple of seconds.",
-    "After thirty seconds the platform shrinks.",
-    "Be the last car on."
+    "Mantén un dedo (o el ratón) donde quieras conducir; las flechas o WASD también sirven.",
+    "Empuja a los demás coches hacia el borde: un coche que pasa el borde queda eliminado.",
+    "Un toque rápido, un segundo dedo, Espacio o Intro activa el turbo: un empujón fuerte hacia donde vas. Vuelve tras un par de segundos.",
+    "A los treinta segundos, la plataforma se encoge.",
+    "Sé el último coche en pie."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to drive; tap to boost (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to drive, click to boost.",
-    "Keyboard: the arrows or WASD to drive, Space or Enter to boost. Two on one device: WASD and Space for one car, the arrows and Enter for the other."
+    "Teléfonos y tabletas: mantén el dedo donde quieras conducir; toca para el turbo (o usa un segundo dedo). Dos en un dispositivo: cada uno usa la mitad de la pantalla de su lado.",
+    "Ratón: mantén pulsado el botón donde quieras conducir y haz clic para el turbo.",
+    "Teclado: las flechas o WASD para conducir, Espacio o Intro para el turbo. Dos en un dispositivo: WASD y Espacio para un coche, las flechas e Intro para el otro."
   ],
   "tips": [
-    "Hit from the middle's side: the shove sends them outwards.",
-    "Keep away from the edge, and slow down before you get there.",
-    "Save the boost for a car near the edge.",
-    "A head-on bump stops both cars: hit from the side instead.",
-    "When the platform is small, stay in the middle and let the others come."
+    "Golpea desde el lado del centro: el empujón los manda hacia fuera.",
+    "Aléjate del borde y frena antes de llegar a él.",
+    "Guarda el turbo para un coche cerca del borde.",
+    "Un choque de frente frena a los dos coches: golpea de lado.",
+    "Cuando la plataforma sea pequeña, quédate en el centro y deja que vengan los demás."
   ],
   "faq": [
     {
-      "question": "Is Bumper Cars free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Autos de choque es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "When is a car out?",
-      "answer": "When its middle goes over the edge of the platform."
+      "question": "¿Cuándo queda eliminado un coche?",
+      "answer": "Cuando su centro pasa el borde de la plataforma."
     },
     {
-      "question": "What if several cars are left when the time runs out?",
-      "answer": "After two and a half minutes, every car still on shares first place."
+      "question": "¿Y si quedan varios coches cuando se acaba el tiempo?",
+      "answer": "A los dos minutos y medio, todos los coches que siguen en la plataforma comparten el primer puesto."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "¿Puedo pausar?",
+      "answer": "Contra bots o en un dispositivo, sí, con el botón de pausa del juego. Online, la partida sigue."
     }
   ],
   "ui": {
-    "rinkLabel": "Autos de Choque. Quedan {time}. Aún dentro: {count}.",
+    "rinkLabel": "Autos de choque. Quedan {time}. Aún dentro: {count}.",
     "onShown": "Dentro: {count}",
     "boostShown": "Turbo",
     "outSaid": "Fuera: {name}.",
@@ -54,11 +54,11 @@
   "achievements": {
     "champion": {
       "name": "El último coche",
-      "description": "Gana {count, plural, one {# ronda} other {# rondas}} de Autos de Choque"
+      "description": "Gana {count, plural, one {# ronda} other {# rondas}} de Autos de choque"
     },
     "regular": {
       "name": "Habitual",
-      "description": "Juega {count, plural, one {# ronda} other {# rondas}} de Autos de Choque"
+      "description": "Juega {count, plural, one {# ronda} other {# rondas}} de Autos de choque"
     }
   },
   "leaderboards": {}

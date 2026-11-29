@@ -3,46 +3,46 @@
   "tagline": "Despeja el campo sin tocar una mina, pista a pista.",
   "description": "Juega al Buscaminas gratis: primer clic seguro, banderas con pulsación larga y tres niveles. Mejora tu tiempo o compite con amigos en línea.",
   "about": [
-    "Minesweeper is a logic puzzle on a grid of hidden cells, some of which hide mines. Reveal a cell without a mine and it shows how many of its eight neighbours do. Use those numbers to work out where the mines are, and reveal every safe cell to win. Reveal a mine and the game is over.",
-    "Three levels are on offer: Beginner, 9 × 9 with 10 mines; Intermediate, 16 × 16 with 40; and Expert, 16 × 30 with 99, set upright to fit a phone. The mines are laid only after your first reveal, never on it or next to it, and the field is checked so that it can almost always be cleared by logic alone, without guessing.",
-    "Play alone to beat your best time on each level, or race friends online. In a race everyone starts on the same marked cell, so everyone gets the same field."
+    "Buscaminas es un rompecabezas de lógica en una cuadrícula de casillas ocultas, algunas de las cuales esconden minas. Destapa una casilla sin mina y muestra cuántas de sus ocho vecinas tienen una. Usa esos números para deducir dónde están las minas, y destapa todas las casillas seguras para ganar. Si destapas una mina, la partida termina.",
+    "Hay tres niveles: Principiante, 9 × 9 con 10 minas; Intermedio, 16 × 16 con 40; y Experto, 16 × 30 con 99, en vertical para que quepa en un teléfono. Las minas se colocan después de tu primera jugada, nunca en esa casilla ni junto a ella, y el campo se comprueba para que casi siempre pueda despejarse solo con lógica, sin adivinar.",
+    "Juega solo para batir tu mejor tiempo en cada nivel o compite online con amigos. En una carrera todos empiezan en la misma casilla marcada, así que todos reciben el mismo campo."
   ],
   "howToPlay": [
-    "Choose a level. The clock starts with the field.",
-    "Reveal a cell. A number tells you how many mines touch it; a blank opens its neighbours for you.",
-    "Mark a cell you know hides a mine with a flag.",
-    "When a number already has all its mines flagged, tap it to reveal its other neighbours at once (chording).",
-    "Reveal every cell without a mine to win. Revealing a mine ends the game."
+    "Elige un nivel. El reloj empieza con el campo.",
+    "Destapa una casilla. Un número te dice cuántas minas la tocan; una casilla vacía destapa sus vecinas por ti.",
+    "Marca con una bandera una casilla que sabes que esconde una mina.",
+    "Cuando un número ya tiene todas sus minas marcadas, tócalo para destapar sus otras vecinas de una vez.",
+    "Destapa todas las casillas sin mina para ganar. Destapar una mina termina la partida."
   ],
   "controls": [
-    "Phones and tablets: tap to reveal; press and hold to place or remove a flag, or turn on Flag mode so taps flag.",
-    "Mouse: click to reveal, right-click to flag, click a number to chord.",
-    "Keyboard: move with the arrow keys, press Enter or Space to reveal (or chord a number), and F to flag.",
-    "Pause or start a new field from the bar above the game."
+    "Teléfonos y tabletas: toca para destapar; mantén pulsado para poner o quitar una bandera, o activa el Modo bandera para que los toques pongan banderas.",
+    "Ratón: clic para destapar, clic derecho para la bandera, clic en un número para destapar sus vecinas.",
+    "Teclado: muévete con las flechas, pulsa Intro o Espacio para destapar (o para destapar las vecinas de un número) y F para la bandera.",
+    "Pausa o empieza un campo nuevo desde la barra sobre el juego."
   ],
   "tips": [
-    "A 1 with only one hidden neighbour means that neighbour is a mine.",
-    "A number whose mines are all found makes every other neighbour safe.",
-    "Look for patterns along a wall of numbers: 1-2-1 and 1-2-2-1 show exactly where the mines are.",
-    "Flag only what you need. Chording with correct flags is the fastest way to clear ground.",
-    "On Expert, open the easy areas first; the numbers there often solve the hard spots."
+    "Un 1 con una sola vecina oculta significa que esa vecina es una mina.",
+    "Un número con todas sus minas encontradas hace seguras a todas sus demás vecinas.",
+    "Busca patrones a lo largo de una pared de números: 1-2-1 y 1-2-2-1 muestran exactamente dónde están las minas.",
+    "Marca solo lo que necesites. Destapar vecinas con banderas correctas es la forma más rápida de avanzar.",
+    "En Experto, abre primero las zonas fáciles; los números de ahí suelen resolver los puntos difíciles."
   ],
   "faq": [
     {
-      "question": "Is Minesweeper free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Buscaminas es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Can my first click hit a mine?",
-      "answer": "No. Mines are laid after your first reveal and never on that cell or its neighbours."
+      "question": "¿Puede mi primer clic dar en una mina?",
+      "answer": "No. Las minas se colocan después de tu primera jugada y nunca en esa casilla ni en sus vecinas."
     },
     {
-      "question": "Will I ever have to guess?",
-      "answer": "Rarely. Each field is checked to be clearable by logic from the start; if the check can't find one in time, the field may need a guess."
+      "question": "¿Tendré que adivinar alguna vez?",
+      "answer": "Rara vez. Cada campo se comprueba para que pueda despejarse con lógica desde el principio; si la comprobación no encuentra uno a tiempo, el campo puede requerir adivinar."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone starts on the same marked cell, so everyone gets the same field, and the first to clear it wins."
+      "question": "¿Cómo funcionan las carreras?",
+      "answer": "Todos empiezan en la misma casilla marcada, así que todos reciben el mismo campo, y gana el primero en despejarlo."
     }
   ],
   "ui": {

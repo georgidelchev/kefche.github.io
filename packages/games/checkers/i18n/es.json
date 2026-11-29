@@ -3,46 +3,46 @@
   "tagline": "Salta las piezas del rival, corona las tuyas y limpia el tablero.",
   "description": "Juega a las Damas gratis en el navegador: rusas 8 × 8 o internacionales 10 × 10, con captura obligatoria. Contra un bot, con un amigo o en línea.",
   "about": [
-    "Checkers is one of the oldest board games in the world: two players, a chequered board, and pieces that move diagonally on the dark squares. Each side tries to capture all of the other's pieces, or to leave them with no move at all. The rules fit on a page, but the game rewards planning many moves ahead.",
-    "You can play two of the best-known variants. Russian checkers is played on an 8 × 8 board with 12 pieces each, and suits a phone screen well. International checkers uses a 10 × 10 board with 20 pieces each, and adds one strict rule: when you capture, you must take the most pieces possible. In both, men capture backwards as well as forwards, kings fly along whole diagonals, and capturing is never optional.",
-    "A man that reaches the far side of the board is crowned and becomes a king. In Russian checkers this can even happen in the middle of a capture, and the new king carries on capturing straight away. Here you can play against a bot on three levels, with a friend on one device, or online, with an optional timer or a chess-style clock."
+    "Las damas son uno de los juegos de tablero más antiguos del mundo: dos jugadores, un tablero a cuadros y piezas que se mueven en diagonal por las casillas oscuras. Cada bando intenta capturar todas las piezas del otro o dejarlo sin movimientos. Las reglas caben en una página, pero el juego premia planear muchas jugadas por delante.",
+    "Puedes jugar dos de las variantes más conocidas. Las damas rusas se juegan en un tablero de 8 × 8 con 12 piezas por bando, y se adaptan bien a la pantalla del teléfono. Las damas internacionales usan un tablero de 10 × 10 con 20 piezas por bando y añaden una regla estricta: al capturar, hay que tomar el máximo de piezas posible. En ambas, los peones capturan hacia atrás y hacia delante, las damas recorren diagonales enteras y capturar nunca es opcional.",
+    "Un peón que llega al otro lado del tablero se corona y se convierte en dama. En las damas rusas esto puede pasar incluso en mitad de una captura, y la nueva dama sigue capturando al momento. Aquí puedes jugar contra un bot de tres niveles, con un amigo en un dispositivo u online, con un tiempo por jugada opcional o un reloj como en el ajedrez."
   ],
   "howToPlay": [
-    "Choose the variant, then Play vs bots or Play on this device. Light pieces move first.",
-    "Men move one square diagonally forward onto an empty dark square.",
-    "To capture, jump diagonally over an opponent's piece onto the empty square behind it. If you can jump again from there, you must, so one move can take several pieces. Captures are mandatory, and in International checkers you must choose the capture that takes the most.",
-    "A man that ends its move on the far row becomes a king. Kings move and capture any distance along a diagonal.",
-    "You win when your opponent has no pieces left or can't move. The game is drawn if the same position appears three times, or after 25 moves each with only kings moving and nothing captured."
+    "Elige la variante y luego Jugar contra bots o Jugar en este dispositivo. Las piezas claras mueven primero.",
+    "Los peones avanzan una casilla en diagonal hacia delante a una casilla oscura vacía.",
+    "Para capturar, salta en diagonal sobre una pieza rival a la casilla vacía de detrás. Si desde ahí puedes saltar de nuevo, debes hacerlo, así que una jugada puede tomar varias piezas. Capturar es obligatorio, y en las internacionales hay que elegir la captura que toma más piezas.",
+    "Un peón que termina su jugada en la última fila se convierte en dama. Las damas se mueven y capturan a cualquier distancia en diagonal.",
+    "Ganas cuando tu rival no tiene piezas o no puede mover. Hay tablas si la misma posición aparece tres veces, o tras 25 jugadas por bando moviendo solo damas y sin capturas."
   ],
   "controls": [
-    "Phones and tablets: tap a piece, then tap where it should go. Pieces that can move are outlined.",
-    "For a capture of several pieces, tap each landing square in turn; the move plays as soon as it's complete.",
-    "Keyboard: move around the dark squares with the arrow keys, and press Enter or Space to pick a piece and its destination.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Teléfonos y tabletas: toca una pieza y luego adónde debe ir. Las piezas que pueden mover están marcadas.",
+    "Para una captura de varias piezas, toca cada casilla de llegada por turno; la jugada se hace en cuanto está completa.",
+    "Teclado: muévete por las casillas oscuras con las flechas y pulsa Intro o Espacio para elegir una pieza y su destino.",
+    "Contra bots, Deshacer anula tu última jugada y la respuesta del bot."
   ],
   "tips": [
-    "Keep your back row covered for as long as you can: it stops your opponent's men from being crowned.",
-    "Control the centre. Pieces there have more moves and support each other.",
-    "Because captures are mandatory, you can force your opponent to jump into a position where you take back more.",
-    "Move in groups. A lone man on the side of the board is easy to trap.",
-    "A king is worth about three men in these variants, so a race to be crowned is often worth a sacrifice."
+    "Mantén cubierta tu última fila todo lo que puedas: impide que los peones rivales se coronen.",
+    "Controla el centro. Las piezas ahí tienen más movimientos y se protegen entre sí.",
+    "Como capturar es obligatorio, puedes forzar a tu rival a saltar a una posición donde tú recuperas más.",
+    "Muévete en grupo. Un peón solo en el lateral es fácil de encerrar.",
+    "En estas variantes una dama vale unos tres peones, así que una carrera por coronar a menudo merece un sacrificio."
   ],
   "faq": [
     {
-      "question": "Is Checkers free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Las damas son gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Which variant should I choose?",
-      "answer": "Russian checkers on 8 × 8 is quicker and fits a small screen. International checkers on 10 × 10 is longer and more strategic, and you must always take the most pieces you can."
+      "question": "¿Qué variante elijo?",
+      "answer": "Las damas rusas en 8 × 8 son más rápidas y caben en una pantalla pequeña. Las internacionales en 10 × 10 son más largas y estratégicas, y siempre hay que tomar el máximo de piezas posible."
     },
     {
-      "question": "Do I have to capture?",
-      "answer": "Yes. If a capture is possible, you must make one, and keep jumping while you can. The game only lets you pick pieces that can capture."
+      "question": "¿Tengo que capturar?",
+      "answer": "Sí. Si hay una captura posible, debes hacerla y seguir saltando mientras puedas. El juego solo te deja elegir piezas que pueden capturar."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy often plays carelessly. Medium looks a few moves ahead and counts pieces. Hard looks as far ahead as its time allows and also weighs kings, the centre and the back row."
+      "question": "¿Qué tan fuertes son los bots?",
+      "answer": "Fácil juega a menudo sin cuidado. Media mira unas jugadas por delante y cuenta piezas. Difícil mira tan lejos como su tiempo le permite y también valora las damas, el centro y la última fila."
     }
   ],
   "ui": {

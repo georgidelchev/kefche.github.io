@@ -3,49 +3,49 @@
   "tagline": "Iguala el color o el símbolo y vacía tu mano el primero.",
   "description": "Juega a Crazy Colors gratis en tu navegador: iguala colores y símbolos, juega comodines y termina primero. Contra bots, en un dispositivo o en línea.",
   "about": [
-    "Crazy Colors is kefche's own take on a family of card games played all over the world, the one Crazy Eights belongs to. Everyone starts with seven cards, and the goal is simple: be the first to get rid of all of them. On your turn you play a card that matches the top card of the pile, by colour or by symbol.",
-    "The deck is ours: four colours, each with its own shape, so the cards read just as well for colour-blind players. Each colour has numbers from 1 to 9 and three action cards. Skip passes over the next player, Turn reverses the order of play, and +2 makes the next player draw two cards and miss their turn. Wild cards go on anything and let you name the next colour.",
-    "When you can't play, or would rather not, draw a card: if it fits you may play it at once, or keep it. Play with 2 to 8 players, against bots on three levels, with friends passing one device, or online, where hands are dealt on our server so no one can see yours. Choose 7 cards for a full game or 5 for a quick one."
+    "Crazy Colors es la versión propia de kefche de una familia de juegos de cartas que se juega en todo el mundo, la misma a la que pertenece el Ocho loco. Cada jugador empieza con siete cartas y el objetivo es sencillo: ser el primero en quedarse sin ellas. En tu turno juegas una carta que coincida con la de arriba del montón, por color o por símbolo.",
+    "La baraja es nuestra: cuatro colores, cada uno con su propia forma, para que las cartas se lean igual de bien si eres daltónico. Cada color tiene números del 1 al 9 y tres cartas de acción. Salto se salta al siguiente jugador, Cambio de sentido invierte el orden de juego y +2 hace que el siguiente jugador robe dos cartas y pierda su turno. Los comodines van sobre cualquier carta y te dejan elegir el siguiente color.",
+    "Cuando no puedes jugar, o prefieres no hacerlo, roba una carta: si encaja puedes jugarla al momento o quedártela. Juega de 2 a 8 personas, contra bots de tres niveles, con amigos pasándose un dispositivo u online, donde las manos se reparten en nuestro servidor para que nadie vea la tuya. Elige 7 cartas para una partida completa o 5 para una rápida."
   ],
   "howToPlay": [
-    "Choose 7 or 5 cards a hand, then Play vs bots or Play on this device. One card is turned up to start the pile.",
-    "On your turn, play a card of the same colour or the same symbol as the top card. A Wild goes on anything: then choose the next colour.",
-    "Skip passes over the next player. Turn reverses the order of play (with two players, you go again). +2 makes the next player draw two cards and miss their turn.",
-    "If you can't or don't want to play, tap the pile to draw a card. If it fits, you may play it; otherwise keep it, and your turn ends.",
-    "The first player to play their last card wins."
+    "Elige 7 o 5 cartas por mano y luego Jugar contra bots o Jugar en este dispositivo. Se da la vuelta a una carta para empezar el montón.",
+    "En tu turno, juega una carta del mismo color o el mismo símbolo que la de arriba. Un comodín va sobre cualquier carta: luego elige el siguiente color.",
+    "Salto se salta al siguiente jugador. Cambio de sentido invierte el orden de juego (con dos jugadores, vuelves a jugar). +2 hace que el siguiente jugador robe dos cartas y pierda su turno.",
+    "Si no puedes o no quieres jugar, toca el mazo para robar una carta. Si encaja, puedes jugarla; si no, te la quedas y tu turno termina.",
+    "Gana el primero en jugar su última carta."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Tap the face-down pile to draw.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter to play. Tab reaches the pile and the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Teléfonos y tabletas: toca una carta para levantarla y otra vez para jugarla, o arrástrala hacia arriba. Toca el mazo boca abajo para robar.",
+    "Ratón: haz clic en una carta para jugarla.",
+    "Teclado: recorre tu mano con las flechas y pulsa Intro para jugar. Tab llega al mazo y a los botones.",
+    "En un dispositivo, la pantalla tapa tu mano entre turnos: pasa el dispositivo, y el siguiente jugador toca para ver la suya."
   ],
   "tips": [
-    "Keep your Wilds for when nothing else fits: they always do.",
-    "When you name a colour, choose the one you hold most of.",
-    "Save Skip and +2 for a player who is close to going out.",
-    "Watch how many cards the others hold: a player with one card left is about to win."
+    "Guarda tus comodines para cuando no encaje nada más: siempre encajan.",
+    "Cuando elijas un color, elige el que más tengas.",
+    "Guarda Salto y +2 para un jugador que está a punto de quedarse sin cartas.",
+    "Fíjate en cuántas cartas tienen los demás: quien tiene una sola está a punto de ganar."
   ],
   "faq": [
     {
-      "question": "Is Crazy Colors free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Crazy Colors es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Is this Crazy Eights?",
-      "answer": "It belongs to the same family: match the colour or the symbol, and Wild cards change the colour. The deck, the names and the cards are kefche's own."
+      "question": "¿Es el Ocho loco?",
+      "answer": "Pertenece a la misma familia: se juega por color o por símbolo, y los comodines cambian el color. La baraja, los nombres y las cartas son propios de kefche."
     },
     {
-      "question": "Can I draw a card even if I could play?",
-      "answer": "Yes. Drawing is always allowed. If the card you draw fits, you may play it straight away, or keep it."
+      "question": "¿Puedo robar aunque pueda jugar?",
+      "answer": "Sí. Robar siempre está permitido. Si la carta que robas encaja, puedes jugarla al momento o quedártela."
     },
     {
-      "question": "What happens when the draw pile runs out?",
-      "answer": "The played cards, except the top one, are shuffled to make a new draw pile."
+      "question": "¿Qué pasa cuando se acaba el mazo?",
+      "answer": "Las cartas jugadas, salvo la de arriba, se barajan para formar un mazo nuevo."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and how many cards the others hold."
+      "question": "¿Pueden ver otros jugadores mis cartas online?",
+      "answer": "No. Online, las cartas se reparten en nuestro servidor, que envía a cada jugador solo su mano y cuántas cartas tienen los demás."
     }
   ],
   "ui": {

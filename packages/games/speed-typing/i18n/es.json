@@ -3,50 +3,50 @@
   "tagline": "Escribe el texto palabra a palabra: ¿cuántas por minuto?",
   "description": "Juega gratis a Mecanografía veloz: un test de escritura con textos clásicos y originales, solo o en carrera con amigos.",
   "about": [
-    "Speed Typing is a typing test and a race: type a passage exactly, word by word, as fast as you can. Your speed is measured in words per minute, counting a word as five characters with spaces, and your accuracy shows how many of your key presses were right.",
-    "The passages come from public-domain classics, such as Jane Austen, Charles Dickens, Lewis Carroll and H. G. Wells, and from short texts written for kefche about everyday things. Choose a short text, a sentence or two, or a whole passage. Speed Typing is played in English and Bulgarian, with Bulgarian classics by Botev, Vazov, Yavorov and Aleko Konstantinov.",
-    "Practise alone and beat your best on this device, or race up to seven friends in a private or public room on the same text. Leaderboards keep the best speeds for each language and length. Speeds are measured on each player's own device."
+    "Mecanografía veloz es una prueba de escritura y una carrera: escribe un texto exactamente, palabra por palabra, lo más rápido que puedas. Tu velocidad se mide en palabras por minuto, contando como palabra cada cinco caracteres con espacios, y tu precisión muestra cuántas de tus pulsaciones fueron correctas.",
+    "Los textos vienen de clásicos de dominio público, como Jane Austen, Charles Dickens, Lewis Carroll y H. G. Wells, y de textos breves sobre cosas cotidianas escritos para kefche. Elige un texto corto, de una o dos frases, o un pasaje entero. Mecanografía veloz se juega en inglés y búlgaro, con clásicos búlgaros de Bótev, Vázov, Yavorov y Aleko Konstantínov.",
+    "Practica solo y bate tu récord en este dispositivo, o compite con hasta siete amigos en una sala privada o pública con el mismo texto. Las clasificaciones guardan las mejores velocidades de cada idioma y longitud. Las velocidades se miden en el dispositivo de cada jugador."
   ],
   "howToPlay": [
-    "Choose a short text or a long one. The text appears with a box to type in below it.",
-    "The clock starts with your first key. Type each word exactly, with its capitals and punctuation, and press Space to go on.",
-    "Each letter shows as you type it: right, wrong, or still to come. A wrong word can't be finished until you fix it.",
-    "The last word needs no space. Your speed is the whole text's characters over your time, and your accuracy counts every wrong key.",
-    "In a race, everyone types the same text, and the fastest speed wins."
+    "Elige un texto corto o uno largo. El texto aparece con un campo para escribir debajo.",
+    "El reloj empieza con tu primera tecla. Escribe cada palabra exactamente, con sus mayúsculas y signos, y pulsa Espacio para seguir.",
+    "Cada letra se marca al escribirla: correcta, incorrecta o pendiente. Una palabra con errores no se puede terminar hasta que la corrijas.",
+    "La última palabra no necesita espacio. Tu velocidad son los caracteres de todo el texto entre tu tiempo, y tu precisión cuenta cada tecla equivocada.",
+    "En una carrera, todos escriben el mismo texto y gana la velocidad más alta."
   ],
   "controls": [
-    "Use a real keyboard for your best speed; a phone's keyboard works too.",
-    "Backspace takes a letter back. Pasting doesn't work.",
-    "Curly quotes and long dashes from a phone keyboard count as the plain ones.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А)."
+    "Usa un teclado de verdad para tu mejor velocidad; el teclado del teléfono también funciona.",
+    "Retroceso borra una letra. Pegar no funciona.",
+    "Las comillas tipográficas y las rayas largas del teclado del teléfono cuentan como las simples.",
+    "En búlgaro, un teclado sin cirílico escribe de forma fonética (A da А)."
   ],
   "tips": [
-    "Look at the text, not at your hands, and keep your fingers on the middle row.",
-    "Accuracy first: fixing a mistake costs more time than typing steadily.",
-    "Read a word or two ahead while you type the current one.",
-    "Keep a steady rhythm rather than bursts of speed.",
-    "Short texts suit warming up; long ones show your real speed."
+    "Mira el texto, no tus manos, y mantén los dedos en la fila central.",
+    "Primero la precisión: corregir un error cuesta más tiempo que escribir con calma.",
+    "Lee una o dos palabras por delante mientras escribes la actual.",
+    "Mantén un ritmo constante en vez de ráfagas de velocidad.",
+    "Los textos cortos sirven para calentar; los largos muestran tu velocidad real."
   ],
   "faq": [
     {
-      "question": "Is Speed Typing free?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Mecanografía veloz es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "How is my speed counted?",
-      "answer": "In words per minute: every five characters you typed, spaces included, count as one word, over the time from your first key to the last word."
+      "question": "¿Cómo se calcula mi velocidad?",
+      "answer": "En palabras por minuto: cada cinco caracteres escritos, espacios incluidos, cuentan como una palabra, sobre el tiempo que va de tu primera tecla a la última palabra."
     },
     {
-      "question": "Where do the texts come from?",
-      "answer": "From public-domain classics, with their author and work shown, and from texts written for kefche."
+      "question": "¿De dónde salen los textos?",
+      "answer": "De clásicos de dominio público, con su autor y su obra a la vista, y de textos escritos para kefche."
     },
     {
-      "question": "Can I race my friends?",
-      "answer": "Yes. Make a room, invite up to seven friends, and you all type the same text at the same time."
+      "question": "¿Puedo competir con mis amigos?",
+      "answer": "Sí. Crea una sala, invita a hasta siete amigos y todos escribirán el mismo texto a la vez."
     },
     {
-      "question": "Why are speeds marked as measured on the device?",
-      "answer": "Each player's own browser times their typing, so a speed depends a little on the device. Speeds no human could type don't count."
+      "question": "¿Por qué las velocidades se marcan como medidas en el dispositivo?",
+      "answer": "El navegador de cada jugador cronometra su escritura, así que una velocidad depende un poco del dispositivo. Las velocidades que ninguna persona podría alcanzar no cuentan."
     }
   ],
   "ui": {

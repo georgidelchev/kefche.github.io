@@ -1,52 +1,52 @@
 {
-  "name": "Tres en raya definitivo",
-  "tagline": "Tres en raya dentro de tres en raya: cada jugada decide dónde juega tu rival.",
-  "description": "Juega al tres en raya definitivo gratis: nueve tableros pequeños, una gran partida. También el clásico. Contra un bot, con un amigo o en línea.",
+  "name": "Tres en línea definitivo",
+  "tagline": "Tres en línea dentro de tres en línea: cada jugada decide dónde juega tu rival.",
+  "description": "Juega gratis al tres en línea definitivo: nueve tableros pequeños, una gran partida. También el clásico. Contra un bot, con un amigo o en línea.",
   "about": [
-    "Ultimate Tic-Tac-Toe takes the game everyone knows and makes it a real strategy game. The board is nine small tic-tac-toe boards arranged in a big 3 × 3 grid. Win a small board by getting three in a row on it, and win the game by winning three small boards in a row.",
-    "The twist is where you're allowed to play. The cell you choose inside a small board sends your opponent to the small board in the same position on the big grid. Play in the top-right cell, and your opponent must play in the top-right board. So every move is two decisions: what it does on its own board, and where it sends the other player. If you're sent to a board that's already won or full, you may play in any open board.",
-    "If you just want a quick game, classic tic-tac-toe is here too, on a single 3 × 3 board. Play against a bot on three levels, with a friend on one device, or online."
+    "Tres en línea definitivo toma el juego que todos conocen y lo convierte en un verdadero juego de estrategia. El tablero son nueve pequeños tableros de tres en línea dispuestos en una gran cuadrícula de 3 × 3. Gana un tablero pequeño haciendo tres en línea en él, y gana la partida ganando tres tableros pequeños en línea.",
+    "El giro está en dónde puedes jugar. La casilla que eliges dentro de un tablero pequeño manda a tu rival al tablero pequeño que ocupa la misma posición en la gran cuadrícula. Si juegas en la casilla de arriba a la derecha, tu rival tiene que jugar en el tablero de arriba a la derecha. Así que cada jugada son dos decisiones: lo que hace en su tablero y adónde manda al otro jugador. Si te mandan a un tablero ya ganado o lleno, puedes jugar en cualquier tablero abierto.",
+    "Si solo quieres una partida rápida, aquí también está el tres en línea clásico, en un solo tablero de 3 × 3. Juega contra un bot de tres niveles, con un amigo en un dispositivo u online."
   ],
   "howToPlay": [
-    "Choose Ultimate or Classic, then Play vs bots or Play on this device. The first player starts and may play anywhere.",
-    "Place your mark in an empty cell of the highlighted board or boards.",
-    "Where you play inside a small board decides which small board your opponent plays in next.",
-    "Three in a row on a small board wins it. A board that fills up with no line counts for nobody. If you're sent to a won or full board, play in any open one.",
-    "Win three small boards in a row, across, down or diagonally, to win the game. If no line of boards is possible, it's a draw. In Classic, three in a row on the one board wins."
+    "Elige Definitivo o Clásico, y luego Jugar contra bots o Jugar en este dispositivo. El primer jugador empieza y puede jugar en cualquier sitio.",
+    "Pon tu marca en una casilla vacía del tablero o los tableros resaltados.",
+    "Dónde juegas dentro de un tablero pequeño decide en qué tablero pequeño jugará tu rival después.",
+    "Tres en línea en un tablero pequeño lo ganan. Un tablero que se llena sin línea no cuenta para nadie. Si te mandan a un tablero ganado o lleno, juega en cualquiera abierto.",
+    "Gana tres tableros pequeños en línea, en horizontal, vertical o diagonal, para ganar la partida. Si ya no es posible ninguna línea de tableros, es un empate. En Clásico, tres en línea en el único tablero gana."
   ],
   "controls": [
-    "Phones and tablets: tap a cell in a highlighted board.",
-    "Mouse: click a cell in a highlighted board.",
-    "Keyboard: move across the whole grid with the arrow keys and press Enter or Space to play.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Teléfonos y tabletas: toca una casilla de un tablero resaltado.",
+    "Ratón: haz clic en una casilla de un tablero resaltado.",
+    "Teclado: muévete por toda la cuadrícula con las flechas y pulsa Intro o Espacio para jugar.",
+    "Contra bots, Deshacer anula tu última jugada y la respuesta del bot."
   ],
   "tips": [
-    "Before you play a cell, look at the board it sends your opponent to. A good move on one board can hand them an easy win on another.",
-    "Sending your opponent to a board that's already won lets them play anywhere, which is usually a gift.",
-    "The centre board matters most, as it's part of four lines of boards.",
-    "Sometimes it's worth giving up a small board to keep your opponent away from the one you need.",
-    "In Classic, the first player can't be beaten by perfect play, but never wins against it either: take the centre or a corner."
+    "Antes de jugar una casilla, mira el tablero al que manda a tu rival. Una buena jugada en un tablero puede regalarle una victoria fácil en otro.",
+    "Mandar a tu rival a un tablero ya ganado le deja jugar en cualquier parte, lo que suele ser un regalo.",
+    "El tablero central es el que más importa, porque forma parte de cuatro líneas de tableros.",
+    "A veces compensa ceder un tablero pequeño para mantener a tu rival lejos del que necesitas.",
+    "En Clásico, con un juego perfecto el primer jugador no puede perder, pero tampoco gana: toma el centro o una esquina."
   ],
   "faq": [
     {
-      "question": "Is Ultimate Tic-Tac-Toe free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Tres en línea definitivo es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Where can I play?",
-      "answer": "In the board the highlighting shows: the one matching the cell your opponent last played. If that board is won or full, any open board is highlighted."
+      "question": "¿Dónde puedo jugar?",
+      "answer": "En el tablero que marca el resaltado: el que corresponde a la casilla que jugó tu rival por última vez. Si ese tablero está ganado o lleno, se resalta cualquier tablero abierto."
     },
     {
-      "question": "What happens to a full board with no winner?",
-      "answer": "It counts for nobody. If no line of three won boards is still possible, the game is a draw."
+      "question": "¿Qué pasa con un tablero lleno sin ganador?",
+      "answer": "No cuenta para nadie. Si ya no es posible ninguna línea de tres tableros ganados, la partida es un empate."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "In Ultimate they play out many random games to choose a move; easy also plays at random now and then. In Classic, hard never loses."
+      "question": "¿Qué tan fuertes son los bots?",
+      "answer": "En Definitivo juegan muchas partidas al azar para elegir una jugada; Fácil además juega al azar de vez en cuando. En Clásico, Difícil nunca pierde."
     }
   ],
   "ui": {
-    "boardLabel": "Tablero de tres en raya",
+    "boardLabel": "Tablero de tres en línea",
     "cellClassic": "casilla {cell}",
     "cellUltimate": "tablero {board}, casilla {cell}",
     "cellEmpty": "{cell}, vacía",

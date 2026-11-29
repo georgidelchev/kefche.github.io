@@ -3,49 +3,49 @@
   "tagline": "Dibuja una palabra secreta mientras tus amigos compiten por adivinarla.",
   "description": "Juega gratis a Dibuja y adivina en línea: por turnos, dibuja una palabra secreta mientras de 3 a 10 amigos compiten por adivinarla, en inglés y búlgaro.",
   "about": [
-    "Dibuja y adivina es el juego de fiesta de bocetos rápidos y respuestas locas. En cada turno un jugador dibuja una palabra secreta y todos los demás compiten por adivinarla a medida que el dibujo aparece en su pantalla.",
-    "Quien dibuja elige una de tres palabras y la dibuja con el dedo, el ratón o un lápiz: diez colores, tres grosores, deshacer y borrar. Nada de letras ni números en el dibujo, palabra de honor. Los demás escriben respuestas; una que falla por una letra recibe una pista privada de que está cerca.",
-    "Adivina primero para ganar más puntos: 10, luego 8, 7, 6 y 5 para todos los demás. Quien dibuja gana 4 por cada jugador que acierta, así que un dibujo claro compensa. Todos dibujan una vez por ronda, de una a tres rondas, y gana quien tenga más puntos. Se juega en línea con 3 a 10 amigos, en inglés o búlgaro. El dibujo llega a los jugadores mientras se hace y no se guarda."
+    "Dibuja y adivina es el juego de fiesta de bocetos rápidos y respuestas locas. En cada turno un jugador dibuja una palabra secreta y todos los demás compiten por adivinarla a partir del dibujo mientras aparece en su pantalla.",
+    "Quien dibuja elige una de tres palabras y la dibuja con el dedo, el ratón o un lápiz: diez colores, tres tamaños de pincel, deshacer y borrar. Nada de letras ni números en el dibujo, por honor. Los demás escriben sus respuestas; una que se queda a una letra recibe un aviso privado de que está cerca.",
+    "Acertar primero da más puntos: 10, luego 8, 7, 6, y 5 para todos los demás. Quien dibuja suma 4 por cada jugador que acierta, así que un dibujo claro compensa. Todos dibujan una vez por ronda, de una a tres rondas, y gana quien sume más puntos. Dibuja y adivina se juega online con 3 a 10 amigos, en inglés o en búlgaro. El dibujo se envía a los jugadores mientras se hace y nunca se guarda."
   ],
   "howToPlay": [
     "Crea una sala con 3 a 10 jugadores y elige el idioma de las palabras y cuántas rondas.",
-    "En tu turno, elige una de tres palabras y dibújala antes de que se acabe el tiempo.",
-    "Los demás escriben respuestas. Una respuesta cercana recibe una pista que solo ves tú.",
-    "El primero que acierta gana 10, luego 8, 7, 6 y 5 para todos los demás. Quien dibuja gana 4 por cada acierto.",
-    "El turno acaba cuando todos han acertado o se acaba el tiempo. Tras todas las rondas, gana quien tenga más puntos."
+    "En tu turno, elige una de tres palabras y dibújala antes de que se acabe el reloj.",
+    "Los demás escriben respuestas. Una respuesta cercana recibe un aviso que solo tú ves.",
+    "Quien acierta primero suma 10, luego 8, 7, 6, y 5 para todos los demás. Quien dibuja suma 4 por cada jugador que acierta.",
+    "El turno termina cuando todos han acertado o se acaba el tiempo. Cuando cada jugador ha dibujado en cada ronda, gana quien sume más puntos."
   ],
   "controls": [
-    "Dibuja con el dedo, el ratón o un lápiz en el papel blanco. Dibujar necesita un puntero; adivinar funciona con cualquier teclado.",
-    "Elige color y grosor; Deshacer quita el último trazo y Borrar limpia el papel.",
-    "Escribe una respuesta y pulsa Enter o Adivinar. En búlgaro, un teclado sin cirílico escribe fonéticamente."
+    "Dibuja con el dedo, el ratón o un lápiz sobre el papel blanco. Dibujar requiere un puntero; adivinar funciona con cualquier teclado.",
+    "Elige un color y un tamaño de pincel; Deshacer anula el último trazo y Borrar limpia el papel.",
+    "Escribe una respuesta y pulsa Intro o Adivinar. En búlgaro, un teclado sin cirílico escribe de forma fonética."
   ],
   "tips": [
     "Dibuja primero la forma grande y luego los detalles: los demás empiezan a adivinar desde las primeras líneas.",
     "Usa el color: un círculo amarillo con rayos dice sol más rápido que uno negro.",
-    "Adivina a menudo: las respuestas equivocadas no cuestan nada y tienes doce por turno.",
-    "Mira los huecos: dicen cuántas letras tiene la palabra.",
-    "Una pista de cerca significa que una letra no coincide: prueba otra forma de la palabra."
+    "Responde a menudo: las respuestas equivocadas no cuestan nada, y tienes doce por turno.",
+    "Fíjate en los huecos: te dicen cuántas letras tiene la palabra.",
+    "Un aviso de cerca significa que falla una letra: prueba el plural u otra forma de escribirla."
   ],
   "faq": [
     {
       "question": "¿Dibuja y adivina es gratis?",
-      "answer": "Sí. kefche es gratis, sin anuncios, y no necesitas cuenta para jugar como invitado en la sala de un amigo."
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar como invitado en la sala de un amigo."
     },
     {
       "question": "¿Cuántos jugadores necesito?",
-      "answer": "De tres a diez, en línea. No hay bots: dibujar y adivinar un dibujo es cosa de personas."
+      "answer": "De tres a diez, online. No hay bots: dibujar y adivinar un dibujo es cosa de personas."
     },
     {
       "question": "¿Se guarda mi dibujo?",
-      "answer": "No. Tus trazos llegan a los demás mientras dibujas y no se guardan en ningún sitio; para el resultado solo cuentan las palabras y las respuestas."
+      "answer": "No. Tus trazos van a los demás jugadores mientras dibujas y no se guardan en ningún sitio; para el resultado solo cuentan las palabras y las respuestas."
     },
     {
-      "question": "¿Puedo jugar en el móvil?",
-      "answer": "Sí. Dibuja con el dedo y escribe con el teclado del móvil."
+      "question": "¿Puedo jugar en el teléfono?",
+      "answer": "Sí. Dibuja con el dedo y escribe tus respuestas con el teclado del teléfono."
     },
     {
       "question": "¿En qué idiomas puedo jugar?",
-      "answer": "Por ahora en inglés y búlgaro, cada uno con sus palabras. Llegarán más idiomas."
+      "answer": "Por ahora en inglés y búlgaro, cada uno con sus propias palabras. Llegarán más idiomas."
     }
   ],
   "ui": {

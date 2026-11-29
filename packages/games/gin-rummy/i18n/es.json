@@ -3,50 +3,50 @@
   "tagline": "Forma combinaciones, reduce tus puntos sueltos y llama, o haz gin.",
   "description": "Juega al Gin Rummy gratis: forma combinaciones, reduce los puntos sueltos, llama o haz gin y cuidado con el corte. Contra un bot, en un dispositivo o en línea.",
   "about": [
-    "Gin Rummy is a two-player card game about building melds: three or four cards of the same rank, or three or more cards in a row of the same suit. Each player gets ten cards. On your turn you draw one card, from the face-down stock or from the top of the face-up discard pile, and then discard one.",
-    "Cards that aren't part of a meld are your deadwood: an ace counts 1, face cards 10, and the others their number. Once your deadwood is 10 or less, you may knock: you discard and lay your hand down. Your opponent then lays off cards that fit your melds, and the deadwood is compared. If your opponent has as little deadwood as you, or less, it's an undercut and they score instead.",
-    "Knocking with no deadwood at all is gin, worth a 25-point bonus. If only two cards are left in the stock and nobody has knocked, the hand is a draw. The first player to 100 points (or 50) wins. Play against a bot, with a friend on one device, or online, where the cards are dealt on our server."
+    "El gin rummy es un juego de cartas para dos que consiste en formar combinaciones: tres o cuatro cartas del mismo valor, o tres o más cartas seguidas del mismo palo. Cada jugador recibe diez cartas. En tu turno robas una carta, del mazo boca abajo o de lo alto del descarte boca arriba, y luego descartas una.",
+    "Las cartas que no forman parte de una combinación son tus puntos sueltos: un as cuenta 1, las figuras 10 y las demás su número. Cuando tus puntos sueltos son 10 o menos, puedes llamar: descartas y bajas tu mano. Tu rival coloca entonces las cartas que encajan en tus combinaciones, y se comparan los puntos sueltos. Si tu rival tiene tantos puntos sueltos como tú, o menos, es un corte y puntúa él.",
+    "Llamar sin ningún punto suelto es gin, con 25 puntos de bonificación. Si solo quedan dos cartas en el mazo y nadie ha llamado, la mano es un empate. Gana el primero en llegar a 100 puntos (o 50). Juega contra un bot, con un amigo en un dispositivo u online, donde las cartas se reparten en nuestro servidor."
   ],
   "howToPlay": [
-    "Choose a game to 100 or 50, then Play vs bots or Play on this device. Each player gets ten cards; one card starts the discard pile.",
-    "On your turn, draw the top card of the stock or of the discard pile, then discard a card (not the one you just took from the pile).",
-    "Make melds: three or four of a kind, or three or more in a row of one suit (ace low). Everything else is deadwood: ace 1, face cards 10, others their number.",
-    "With 10 or less deadwood, turn on Knock and discard: your hand is laid down. Your opponent lays off what fits on your melds.",
-    "The knocker scores the difference in deadwood. If the opponent has the same or less, it's an undercut: they score the difference plus 25. Gin (no deadwood) scores 25 plus the opponent's deadwood.",
-    "With two cards left in the stock and no knock, the hand is a draw. The first to the target wins."
+    "Elige una partida a 100 o a 50 y luego Jugar contra bots o Jugar en este dispositivo. Cada jugador recibe diez cartas; una carta empieza el descarte.",
+    "En tu turno, roba la carta de arriba del mazo o del descarte, y luego descarta una carta (no la que acabas de tomar del descarte).",
+    "Forma combinaciones: tres o cuatro iguales, o tres o más seguidas de un palo (el as es bajo). Todo lo demás son puntos sueltos: as 1, figuras 10, las demás su número.",
+    "Con 10 o menos puntos sueltos, activa Llamar y descarta: tu mano queda a la vista. Tu rival coloca lo que encaje en tus combinaciones.",
+    "Quien llama suma la diferencia de puntos sueltos. Si el rival tiene los mismos o menos, es un corte: suma la diferencia más 25. Gin (sin puntos sueltos) suma 25 más los puntos sueltos del rival.",
+    "Con dos cartas en el mazo y sin llamada, la mano es un empate. Gana el primero en llegar al objetivo."
   ],
   "controls": [
-    "Phones and tablets: tap the stock or the discard pile to draw, then tap a card to lift it and again to discard it, or drag it up.",
-    "Mouse: click the stock or the discard to draw, and a card to discard.",
-    "Keyboard: Tab to the stock or discard and press Enter; move through your hand with the arrow keys and press Enter to discard.",
-    "Your hand is always sorted into your best melds, then your deadwood, with its total shown."
+    "Teléfonos y tabletas: toca el mazo o el descarte para robar, luego toca una carta para levantarla y otra vez para descartarla, o arrástrala hacia arriba.",
+    "Ratón: haz clic en el mazo o el descarte para robar, y en una carta para descartarla.",
+    "Teclado: Tab hasta el mazo o el descarte y pulsa Intro; recorre tu mano con las flechas y pulsa Intro para descartar.",
+    "Tu mano siempre se ordena en tus mejores combinaciones y luego tus puntos sueltos, con su total a la vista."
   ],
   "tips": [
-    "Take from the discard pile only when the card helps a meld: it tells your opponent what you're collecting.",
-    "Throw away high deadwood early: face cards cost 10 each if your opponent knocks.",
-    "Watch what your opponent picks up, and don't discard cards next to it.",
-    "Knock early when you can: waiting for gin is worth it only when you're very close."
+    "Toma del descarte solo cuando la carta ayude a una combinación: le dice a tu rival qué estás juntando.",
+    "Descarta pronto los puntos sueltos altos: las figuras cuestan 10 cada una si tu rival llama.",
+    "Fíjate en lo que recoge tu rival y no descartes cartas vecinas.",
+    "Llama pronto cuando puedas: esperar el gin solo compensa si estás muy cerca."
   ],
   "faq": [
     {
-      "question": "Is Gin Rummy free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿El gin rummy es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "What is deadwood?",
-      "answer": "The cards in your hand that aren't part of a meld. Aces count 1, face cards 10, and the rest their number."
+      "question": "¿Qué son los puntos sueltos?",
+      "answer": "Las cartas de tu mano que no forman parte de una combinación. Los ases cuentan 1, las figuras 10 y las demás su número."
     },
     {
-      "question": "What is an undercut?",
-      "answer": "When the player who didn't knock has as little deadwood as the knocker, or less. They score the difference plus 25."
+      "question": "¿Qué es un corte?",
+      "answer": "Cuando el jugador que no llamó tiene tantos puntos sueltos como quien llamó, o menos. Suma la diferencia más 25."
     },
     {
-      "question": "Do I have to find my melds myself?",
-      "answer": "No. kefche always sorts your hand into the melds with the least deadwood, and lays off cards for the defender."
+      "question": "¿Tengo que encontrar yo mis combinaciones?",
+      "answer": "No. kefche ordena siempre tu mano en las combinaciones con menos puntos sueltos, y coloca cartas por el defensor."
     },
     {
-      "question": "Can the other player see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and the discard pile."
+      "question": "¿Puede ver el otro jugador mis cartas online?",
+      "answer": "No. Online, las cartas se reparten en nuestro servidor, que envía a cada jugador solo su mano y el descarte."
     }
   ],
   "ui": {
@@ -56,7 +56,7 @@
     "yourHand": "Tu mano",
     "score": "{score} pts",
     "drawStock": "Robar del mazo (quedan {count})",
-    "takeDiscard": "Coger {card} del descarte",
+    "takeDiscard": "Tomar {card} del descarte",
     "deadwood": "Puntos sueltos: {points}",
     "to": "Partida a {target}",
     "drawPrompt": "Roba una carta",

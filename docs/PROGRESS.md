@@ -4294,6 +4294,21 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
     - **Smaller things:** "Brotkrümelnavigation", the record in the play-streak line ("Rekord"), "pushen" in the guidelines, one wording for "last updated", and no space before "…" (8 strings).
     - **In every language:** the settings said sound and animation settings apply to "games, which arrive soon" (true in Phase 2). Now they apply to all games, in all 11 locales.
     - **The allowlist:** German keeps 112 entries that are rightly English (names such as Backgammon or Sudoku, words German uses: Avatar, Chat, Level, Bot, Blitz). Two went stale with the fixes and were removed. The glossaries were regenerated from the corrected strings.
+- [x] **Step 4, Spanish:**
+  - **The game pages:** the long sections of all 101 games in neutral Spanish (_tú_, about 48,000 words), with each board's Spanish labels quoted exactly. Spanish has no text left in English. Tips made Spanish where they depended on English (Hangman's common letters E, A, O, S, R, N, I; the endings -AR, -ER, -IR, -OS, -AS), and familiar generic names mentioned: Basta or Stop for Categories, Ocho loco for Crazy Colors, parchís for Ludo, cacho or perudo for Liar's Dice.
+  - **Neutral Spanish** (the glossary): the site mixed Spain-only words and forms into strings read across Latin America.
+    - **Vosotros forms** (unknown in Latin America): eight strings ("Hablad", "Construid… frenad", "Preguntad… votad", "no miréis", "ya sois amigos", the block confirmation) now use _ustedes_, which Spain understands too.
+    - **Words:** "coger" (vulgar in parts of Latin America) became "recoger" and "tomar"; "móvil" and "ordenador" became "teléfono" and "PC"; "puzle" became "rompecabezas".
+  - **Game names:** 40 names used English-style Title Case ("Entrenador de Puntería"); Spanish capitalises only the first word now. Four names changed too:
+    - "Trivial" was close to Trivial Pursuit, a trademark: now "Juego de preguntas".
+    - "Hundir la flota", "Cuatro en raya" and "Tres en raya definitivo" are Spain's names: now "Batalla naval", "Cuatro en línea" and "Tres en línea definitivo".
+    - "Puzle del 15" is now "Juego del 15".
+    - Descriptions and board labels follow; the push wording was regenerated.
+  - **The interface** read through:
+    - **One term each:** "puesto" for a seat (two strings said "asiento"), "reto diario" for the daily challenge (three said "desafío"), and "expulsión" for a ban (the staff pages said "Veto", notices said "bloqueada", which clashes with blocking a player).
+    - **A room that's locked:** it read "Cerrar la sala", like a room that has closed; now "Bloquear la entrada" and "Permitir la entrada".
+    - **Smaller things:** "Espectadores" instead of "Mirando", "Aparece en las salas públicas", and no "#" in "Tu puesto".
+    - **The allowlist:** Spanish keeps 75 entries that are rightly English (names such as Gomoku or Sudoku, words Spanish uses: Chat, Bot, Blitz, Avatar).
 
 ## Known issues
 

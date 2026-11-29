@@ -3,43 +3,43 @@
   "tagline": "Forma palabras cruzadas con tus fichas de letras y suma más puntos.",
   "description": "Juega gratis a Constructor de palabras: forma palabras cruzadas con fichas de letras en un tablero de 15 × 15, con amigos, en línea o contra bots.",
   "about": [
-    "Constructor de palabras es un juego de crucigramas para dos a cuatro jugadores. Cada uno tiene un atril con siete fichas de letras y, por turnos, coloca algunas en un tablero de 15 × 15 para formar palabras que se unen a las que ya están, como un crucigrama que crece mientras juegas.",
-    "Cada ficha vale puntos, más las letras raras, y las casillas de colores duplican o triplican una letra o una palabra entera. Cada palabra que forma una jugada debe estar en el diccionario del juego, y todas puntúan, así que una ficha que forma dos palabras a la vez cuenta dos veces. Usa las siete fichas en una jugada y ganas 50 puntos más.",
-    "Juega con amigos en un dispositivo, pasándolo entre turnos para que nadie vea las fichas de los demás, en línea o contra bots de tres niveles. Constructor de palabras se juega en inglés y búlgaro, cada uno con sus propias fichas: cuántas hay de cada letra y cuánto vale salen del diccionario del idioma. El tablero y sus casillas de bonificación son un diseño propio de kefche."
+    "Constructor de palabras es un juego de palabras cruzadas para dos a cuatro jugadores. Cada jugador tiene un atril con siete fichas de letras y, por turnos, coloca algunas en un tablero de 15 × 15 para formar palabras que se unan a las que ya hay, como un crucigrama que crece mientras juegas.",
+    "Cada ficha tiene puntos, más las letras más raras, y las casillas de colores del tablero doblan o triplican una letra o toda una palabra. Cada palabra que forma una jugada debe estar en el diccionario del juego, y cada una puntúa, así que una ficha que forma dos palabras a la vez cuenta dos veces. Usa las siete fichas en una jugada y suma 50 puntos más.",
+    "Juega con amigos en un dispositivo, pasándolo entre turnos para que nadie vea las fichas de nadie, online o contra bots de tres niveles. Constructor de palabras se juega en inglés y búlgaro, cada uno con sus propias fichas: cuántas hay de cada letra y cuánto vale salen del propio diccionario del idioma. El tablero y sus casillas de bonificación son diseño propio de kefche."
   ],
   "howToPlay": [
     "Elige el idioma de las palabras. Todos sacan siete fichas de la bolsa.",
-    "La primera palabra pasa por la casilla central ★ y tiene dos letras o más.",
-    "En tu turno, pon fichas de tu atril en una fila o columna, sin huecos, de modo que se unan a una palabra del tablero. Cada palabra que formen, a lo largo y de través, debe estar en el diccionario.",
-    "Una palabra suma los puntos de sus letras; una casilla 2L o 3L duplica o triplica su ficha, y una casilla 2P o 3P la palabra entera. Las bonificaciones solo cuentan en el turno en que se cubren. Las siete fichas a la vez suman 50 más.",
-    "Tras jugar, vuelves a tener siete fichas. En lugar de jugar, puedes cambiar fichas mientras la bolsa tenga siete o más, o pasar.",
-    "La partida acaba cuando alguien usa su última ficha con la bolsa vacía, o cuando todos han pasado o cambiado dos veces seguidas. Las fichas que te quedan restan, y quien terminó se las suma. Gana quien tenga más puntos."
+    "La primera palabra pasa por la casilla central ★, con dos letras o más.",
+    "En tu turno, pon fichas de tu atril en una fila o columna, sin huecos, de forma que se unan a una palabra del tablero. Cada palabra que formen, en horizontal y en vertical, debe estar en el diccionario.",
+    "Una palabra suma los puntos de sus letras; una casilla 2L o 3L dobla o triplica su ficha, y una 2P o 3P toda la palabra. Las bonificaciones solo cuentan en el turno en que se cubren. Las siete fichas a la vez suman 50 más.",
+    "Tras jugar, robas hasta tener siete. En lugar de jugar, puedes cambiar fichas mientras la bolsa tenga siete o más, o pasar.",
+    "La partida termina cuando alguien usa su última ficha con la bolsa vacía, o cuando todos han pasado o cambiado dos veces seguidas. Las fichas que te quedan en el atril cuentan en tu contra, y quien terminó las suma. Gana quien tenga más puntos."
   ],
   "controls": [
-    "Toca una ficha de tu atril y luego una casilla del tablero. Toca una ficha colocada para recuperarla.",
-    "Teclado: muévete por el tablero con las flechas y escribe una letra para colocarla; la siguiente casilla sigue hacia la derecha o hacia abajo (pulsa Espacio en la casilla, o tócala otra vez, para cambiar). Retroceso recupera la última ficha y Enter juega.",
-    "Una ficha en blanco puede ser cualquier letra: eliges cuál al colocarla. No vale puntos.",
-    "Recoger devuelve todas tus fichas colocadas, Mezclar mezcla tu atril, Cambiar cambia las fichas que elijas y Pasar termina tu turno."
+    "Toca una ficha de tu atril y luego una casilla del tablero. Toca una ficha que hayas puesto para recuperarla.",
+    "Teclado: muévete por el tablero con las flechas y escribe una letra para ponerla; la siguiente casilla avanza en horizontal o vertical (pulsa Espacio en la casilla, o tócala otra vez, para cambiar). Retroceso recupera la última ficha, e Intro juega.",
+    "Una ficha en blanco puede ser cualquier letra: eliges cuál al colocarla. No suma puntos.",
+    "Recoger recupera todas las fichas que has puesto, Mezclar reordena tu atril, Cambiar sustituye las fichas que elijas y Pasar termina tu turno."
   ],
   "tips": [
-    "Busca palabras paralelas a otra que formen varias palabras cortas a la vez: cada una puntúa.",
-    "Guarda las letras raras y valiosas para una casilla de bonificación, sobre todo 2P o 3P.",
-    "Mantén una buena mezcla de vocales y consonantes, y cambia cuando no haya remedio.",
-    "Vale la pena guardar una ficha en blanco para una gran jugada, como usar las siete fichas por 50 más.",
-    "Las palabras cortas son tus amigas: las de dos y tres letras encajan en huecos estrechos."
+    "Busca palabras que corran junto a otra formando varias palabras cortas a la vez: cada una puntúa.",
+    "Guarda las letras raras y valiosas para una casilla de bonificación, sobre todo una 2P o 3P.",
+    "Mantén una buena mezcla de vocales y consonantes en tu atril, y cambia cuando no haya remedio.",
+    "Vale la pena guardar una ficha en blanco para una gran jugada, como usar las siete fichas y sumar 50 más.",
+    "Las palabras cortas son tus amigas: las de dos y tres letras te permiten meter fichas en huecos estrechos."
   ],
   "faq": [
     {
       "question": "¿Constructor de palabras es gratis?",
-      "answer": "Sí. kefche es gratis, sin anuncios, y no necesitas una cuenta para jugar."
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "¿Qué palabras valen?",
-      "answer": "Las del diccionario del juego en ese idioma, incluidos plurales y otras formas. Los nombres, las abreviaturas y las palabras con mayúscula no valen."
+      "question": "¿Qué palabras cuentan?",
+      "answer": "Las palabras del diccionario del juego para ese idioma, incluidos plurales y otras formas. Los nombres propios, las abreviaturas y las palabras con mayúsculas no cuentan."
     },
     {
-      "question": "¿Ven los demás mis fichas?",
-      "answer": "No. En línea, el servidor reparte las fichas y solo tú ves las tuyas. En un dispositivo, el juego te pide pasarlo antes de cada turno."
+      "question": "¿Pueden ver otros jugadores mis fichas?",
+      "answer": "No. Online, el servidor reparte las fichas y solo tú ves las tuyas. En un dispositivo, el juego te pide pasarlo antes de cada turno."
     },
     {
       "question": "¿Puedo jugar solo?",
@@ -47,7 +47,7 @@
     },
     {
       "question": "¿En qué idiomas puedo jugar?",
-      "answer": "Por ahora en inglés y búlgaro, cada uno con sus fichas. Llegarán más idiomas con sus diccionarios."
+      "answer": "Por ahora en inglés y búlgaro, cada uno con sus propias fichas. Llegarán más idiomas con sus diccionarios."
     }
   ],
   "ui": {

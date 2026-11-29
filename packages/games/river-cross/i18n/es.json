@@ -1,51 +1,51 @@
 {
-  "name": "Cruza el Río",
+  "name": "Cruza el río",
   "tagline": "Salta entre el tráfico y cruza en troncos hasta las calas de la otra orilla.",
   "description": "Juega gratis: salta una carretera transitada y cruza el río sobre troncos a la deriva hasta las calas de la otra orilla, solo o con amigos o bots.",
   "about": [
-    "River Cross is a road and a river between you and home. Hop lane by lane across the traffic, rest on the bank in the middle, then cross the river on the drifting logs: stand on a log and it carries you along; fall in the water, get caught by a car, or ride a log off the edge, and it costs a life.",
-    "On the far bank are five bays. Land in an empty one to fill it and start again from the near bank; landing anywhere else on that bank costs a life too. Fill all five to clear the level: the next one moves faster, with shorter logs and more cars. Clear three levels to win, or five or eight if you choose.",
-    "Play alone or with up to three more, sharing the lives (three, plus one for each extra player): with bots, two on one device, or online. Every bay anyone fills counts for all of you."
+    "Cruza el río es una carretera y un río entre tú y tu casa. Salta carril a carril entre el tráfico, descansa en la orilla del medio y cruza luego el río sobre los troncos a la deriva: sobre un tronco, te arrastra; si caes al agua, te atropella un coche o un tronco te saca por el borde, pierdes una vida.",
+    "En la otra orilla hay cinco calas. Llega a una vacía para llenarla y vuelve a empezar desde la orilla de salida; caer en cualquier otro sitio de esa orilla también cuesta una vida. Llena las cinco para superar el nivel: el siguiente va más rápido, con troncos más cortos y más coches. Supera tres niveles para ganar, o cinco u ocho si lo eliges.",
+    "Juega solo o con hasta tres más, compartiendo las vidas (tres, más una por cada jugador extra): con bots, dos en un dispositivo u online. Cada cala que llena cualquiera cuenta para todos."
   ],
   "howToPlay": [
-    "Tap to hop forward; swipe to hop left, right or back. Each press of an arrow key is a hop.",
-    "On the road, hop between the cars. In the river, hop from log to log: the water costs a life.",
-    "A log carries you along; don't ride it off the edge.",
-    "Land in an empty bay on the far bank to fill it, then start again from the near bank.",
-    "Fill all five bays to clear the level. Clear the last level to win."
+    "Toca para saltar hacia delante; desliza para saltar a la izquierda, a la derecha o atrás. Cada pulsación de una flecha es un salto.",
+    "En la carretera, salta entre los coches. En el río, salta de tronco en tronco: el agua cuesta una vida.",
+    "Un tronco te arrastra; no dejes que te saque por el borde.",
+    "Llega a una cala vacía de la otra orilla para llenarla, y vuelve a empezar desde la orilla de salida.",
+    "Llena las cinco calas para superar el nivel. Supera el último nivel para ganar."
   ],
   "controls": [
-    "Phones and tablets: tap to hop forward, swipe to hop any way. Two on one device: each taps and swipes in the half of the screen on their side.",
-    "Mouse: click to hop forward, drag and let go to hop that way.",
-    "Keyboard: the arrows or WASD, a hop for each press. Two on one device: WASD for one hopper, the arrows for the other."
+    "Teléfonos y tabletas: toca para saltar hacia delante, desliza para saltar en cualquier dirección. Dos en un dispositivo: cada uno toca y desliza en la mitad de la pantalla de su lado.",
+    "Ratón: haz clic para saltar hacia delante; arrastra y suelta para saltar en esa dirección.",
+    "Teclado: las flechas o WASD, un salto por pulsación. Dos en un dispositivo: WASD para un saltarín, las flechas para el otro."
   ],
   "tips": [
-    "Wait for a gap, then hop: one lane at a time.",
-    "On the river, watch where the log is taking you, not just where you are.",
-    "If a log is carrying you away from the bay you want, hop down to a log going the other way.",
-    "Rest on the middle bank before the river.",
-    "Together, aim for different bays."
+    "Espera un hueco y salta: carril a carril.",
+    "En el río, fíjate en adónde te lleva el tronco, no solo en dónde estás.",
+    "Si un tronco te aleja de la cala que quieres, salta a otro que vaya en sentido contrario.",
+    "Descansa en la orilla del medio antes del río.",
+    "Juntos, apunten a calas distintas."
   ],
   "faq": [
     {
-      "question": "Is River Cross free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Cruza el río es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Why did I lose a life on the far bank?",
-      "answer": "Only the five bays are safe there, and only while empty. Landing beside them, or in a bay already filled, costs a life."
+      "question": "¿Por qué perdí una vida en la otra orilla?",
+      "answer": "Allí solo son seguras las cinco calas, y solo mientras están vacías. Caer al lado, o en una cala ya llena, cuesta una vida."
     },
     {
-      "question": "Can friends play?",
-      "answer": "Yes, up to four together, sharing the lives and filling the bays for all. On one device two can play; online, open a room. Bots can join too."
+      "question": "¿Pueden jugar amigos?",
+      "answer": "Sí, hasta cuatro juntos, compartiendo las vidas y llenando las calas para todos. En un dispositivo pueden jugar dos; online, abre una sala. También pueden unirse bots."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "¿Puedo pausar?",
+      "answer": "Solo o en un dispositivo, sí, con el botón de pausa del juego. Online, la partida sigue."
     }
   ],
   "ui": {
-    "riverLabel": "Cruza el Río. Nivel {level} de {levels}, vidas: {lives}, puntos {score}.",
+    "riverLabel": "Cruza el río. Nivel {level} de {levels}, vidas: {lives}, puntos {score}.",
     "levelShown": "Nivel {level} de {levels}",
     "livesShown": "Vidas: {lives}",
     "levelSaid": "Nivel {level} de {levels}.",
@@ -63,7 +63,7 @@
     },
     "regular": {
       "name": "Habitual",
-      "description": "Juega {count, plural, one {# partida} other {# partidas}} de Cruza el Río"
+      "description": "Juega {count, plural, one {# partida} other {# partidas}} de Cruza el río"
     }
   },
   "leaderboards": {}

@@ -3,46 +3,46 @@
   "tagline": "Hasta cinco jugadores compiten por alinear sus piedras primero.",
   "description": "Juega a Cinco colores gratis: cinco en línea para dos jugadores, cuatro en línea para tres o más. Con bots, amigos o en línea.",
   "about": [
-    "Five Colors is a line game for two to five players. Everyone has stones of their own colour and shape, and takes turns placing one on an empty point of a large grid. The first to make an unbroken line, across, down or diagonally, wins.",
-    "Two players need five in a row on a 15 × 15 board, as in Gomoku. From three players on, four in a row is enough, because with more than one opponent to block it, a line is much harder to keep open; with four or five players the board grows to 17 × 17. Blocking matters as much as building: if you don't stop a rival's line, the next player might not either.",
-    "You can fill any seat with a bot on one of three levels, play with friends on one device, or play online. A per-move timer keeps games moving when there are several players."
+    "Cinco colores es un juego de líneas para dos a cinco jugadores. Cada uno tiene piedras de su propio color y forma, y por turnos coloca una en un punto vacío de una cuadrícula grande. Gana el primero en formar una línea sin cortes, en horizontal, vertical o diagonal.",
+    "Dos jugadores necesitan cinco en línea en un tablero de 15 × 15, como en el gomoku. Desde tres jugadores bastan cuatro en línea, porque con más de un rival que la bloquee una línea es mucho más difícil de mantener abierta; con cuatro o cinco jugadores el tablero crece a 17 × 17. Bloquear importa tanto como construir: si no frenas la línea de un rival, puede que el siguiente tampoco lo haga.",
+    "Puedes poner en cualquier puesto un bot de tres niveles, jugar con amigos en un dispositivo u online. Un tiempo por jugada mantiene el ritmo cuando hay varios jugadores."
   ],
   "howToPlay": [
-    "Choose the number of players and who sits where, then start. The first seat moves first and turns go round in order.",
-    "On your turn, place one stone on any empty point.",
-    "With two players, five stones in an unbroken line win. With three or more players, four in a line win.",
-    "Lines count across, down and diagonally.",
-    "If the board fills up with no winning line, the game is a draw for everyone."
+    "Elige el número de jugadores y quién se sienta dónde, y empieza. El primer puesto mueve primero y los turnos van en orden.",
+    "En tu turno, coloca una piedra en cualquier punto vacío.",
+    "Con dos jugadores, ganan cinco piedras en una línea sin cortes. Con tres o más, ganan cuatro.",
+    "Las líneas cuentan en horizontal, en vertical y en diagonal.",
+    "Si el tablero se llena sin ninguna línea ganadora, la partida es un empate para todos."
   ],
   "controls": [
-    "Phones and tablets: tap a point to see where your stone would go, then tap it again to place it.",
-    "Mouse: click a point to place a stone there.",
-    "Keyboard: move around the board with the arrow keys and press Enter or Space to place a stone.",
-    "Against bots, Undo takes back your last move and the bots' replies."
+    "Teléfonos y tabletas: toca un punto para ver dónde iría tu piedra y tócalo otra vez para colocarla.",
+    "Ratón: haz clic en un punto para colocar una piedra ahí.",
+    "Teclado: muévete por el tablero con las flechas y pulsa Intro o Espacio para colocar una piedra.",
+    "Contra bots, Deshacer anula tu última jugada y las respuestas de los bots."
   ],
   "tips": [
-    "Watch every player, not just the one after you. A line can grow while two others play.",
-    "Block an open line one short of winning at once; you can't count on someone else to do it.",
-    "Build where your stones help two lines at once, so one block can't stop both.",
-    "With three or more players, threes are already dangerous: four wins.",
-    "Stay near the action. Stones far from the others rarely become part of a line."
+    "Vigila a todos los jugadores, no solo al que va después de ti. Una línea puede crecer mientras juegan otros dos.",
+    "Bloquea al momento una línea abierta a una piedra de ganar; no cuentes con que lo haga otro.",
+    "Construye donde tus piedras ayuden a dos líneas a la vez, para que un solo bloqueo no pueda frenar ambas.",
+    "Con tres o más jugadores, los tríos ya son peligrosos: cuatro ganan.",
+    "Quédate cerca de la acción. Las piedras lejos de las demás rara vez acaban en una línea."
   ],
   "faq": [
     {
-      "question": "Is Five Colors free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Cinco colores es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "How long a line do I need?",
-      "answer": "Five in a row with two players, and four in a row with three or more, since there's more than one opponent to block you."
+      "question": "¿Qué longitud de línea necesito?",
+      "answer": "Cinco en línea con dos jugadores, y cuatro en línea con tres o más, ya que hay más de un rival para bloquearte."
     },
     {
-      "question": "Can bots fill the empty seats?",
-      "answer": "Yes. Any seat can be a bot on easy, medium or hard, alone or mixed with people on one device."
+      "question": "¿Pueden los bots ocupar los puestos vacíos?",
+      "answer": "Sí. Cualquier puesto puede ser un bot en fácil, media o difícil, solo o mezclado con personas en un dispositivo."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Every bot takes a win and blocks one it sees. Easy picks loosely among good points, medium plays the strongest point, and hard also weighs the next player's best reply."
+      "question": "¿Qué tan fuertes son los bots?",
+      "answer": "Todos los bots aprovechan una victoria y bloquean la que ven. Fácil elige con soltura entre buenos puntos, Media juega el punto más fuerte y Difícil también valora la mejor respuesta del siguiente jugador."
     }
   ],
   "ui": {

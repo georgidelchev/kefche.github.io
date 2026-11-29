@@ -3,46 +3,46 @@
   "tagline": "Traza líneas entre puntos y cierra más cajas que nadie.",
   "description": "Juega a Puntos y cajas gratis en el navegador: traza líneas, cierra cajas y vuelve a jugar. Contra bots o amigos en un dispositivo, de 2 a 5 jugadores.",
   "about": [
-    "Dots and Boxes is a pencil-and-paper classic. The board is a grid of dots. Players take turns drawing one line between two neighbouring dots, across or down. Whoever draws the fourth side of a box claims it, marks it with their colour, and must draw another line straight away. When every line is drawn, the player with the most boxes wins.",
-    "Early on, the game seems calm: everyone draws lines that don't give anything away. Then the safe lines run out, and every new line hands boxes to someone. From that moment the game is about chains, rows of boxes that fall one after another once the first is opened. Good players count chains long before then, and sometimes give away two boxes on purpose to win the rest.",
-    "Here you can play against bots on three levels, or pass one device around for up to five players. The grid grows with the number of players: 4 × 4 boxes for two, 5 × 5 for three, 6 × 5 for four and 6 × 6 for five. Every player's boxes show their shape as well as a colour."
+    "Puntos y cajas es un clásico de lápiz y papel. El tablero es una cuadrícula de puntos. Por turnos, cada jugador traza una línea entre dos puntos vecinos, en horizontal o en vertical. Quien traza el cuarto lado de una caja se la queda, la marca con su color y debe trazar otra línea enseguida. Cuando están todas las líneas, gana quien tenga más cajas.",
+    "Al principio el juego parece tranquilo: todos trazan líneas que no regalan nada. Luego se acaban las líneas seguras, y cada línea nueva regala cajas a alguien. A partir de ahí el juego va de cadenas, filas de cajas que caen una tras otra en cuanto se abre la primera. Los buenos jugadores cuentan las cadenas mucho antes, y a veces regalan dos cajas a propósito para ganar el resto.",
+    "Aquí puedes jugar contra bots de tres niveles, o pasar un dispositivo entre hasta cinco jugadores. La cuadrícula crece con el número de jugadores: 4 × 4 cajas para dos, 5 × 5 para tres, 6 × 5 para cuatro y 6 × 6 para cinco. Las cajas de cada jugador muestran su forma además de un color."
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device, and the number of players.",
-    "On your turn, draw one line between two neighbouring dots, across or down.",
-    "If your line closes a box, the box is yours and you draw again. One line can close two boxes at once.",
-    "If your line closes no box, the next player goes.",
-    "When every line is drawn, the most boxes wins. Players tied for the most share the win."
+    "Elige Jugar contra bots o Jugar en este dispositivo, y el número de jugadores.",
+    "En tu turno, traza una línea entre dos puntos vecinos, en horizontal o en vertical.",
+    "Si tu línea cierra una caja, la caja es tuya y vuelves a trazar. Una línea puede cerrar dos cajas a la vez.",
+    "Si tu línea no cierra ninguna caja, le toca al siguiente.",
+    "Cuando están todas las líneas, gana quien tenga más cajas. Los empatados en cabeza comparten la victoria."
   ],
   "controls": [
-    "Phones and tablets: tap a line between two dots.",
-    "Mouse: click a line; it lights up in your colour first.",
-    "Keyboard: move between lines with the arrow keys and press Enter or Space to draw.",
-    "Against bots, Undo takes back your last line and the bots' replies."
+    "Teléfonos y tabletas: toca una línea entre dos puntos.",
+    "Ratón: haz clic en una línea; antes se ilumina con tu color.",
+    "Teclado: muévete entre líneas con las flechas y pulsa Intro o Espacio para trazar.",
+    "Contra bots, Deshacer anula tu última línea y las respuestas de los bots."
   ],
   "tips": [
-    "Avoid drawing the third side of a box. The next player will close it and go again.",
-    "Count the safe lines left. Whoever draws the last safe line forces the next player to open a chain.",
-    "When you have to give something away, open the shortest chain.",
-    "When you take a long chain, consider leaving the last two boxes: the other player takes them and must open the next chain for you.",
-    "With more players, watch who goes after you: they get whatever you leave open."
+    "Evita trazar el tercer lado de una caja. El siguiente la cerrará y volverá a jugar.",
+    "Cuenta las líneas seguras que quedan. Quien traza la última línea segura obliga al siguiente a abrir una cadena.",
+    "Cuando tengas que regalar algo, abre la cadena más corta.",
+    "Cuando te lleves una cadena larga, piensa en dejar las dos últimas cajas: el otro las toma y tiene que abrirte la siguiente cadena.",
+    "Con más jugadores, fíjate en quién juega después de ti: se lleva todo lo que dejes abierto."
   ],
   "faq": [
     {
-      "question": "Is Dots and Boxes free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Puntos y cajas es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "How many players can play?",
-      "answer": "Two to five. Play against bots, share one phone, tablet or computer, or play online in a room or a quick match."
+      "question": "¿Cuántos pueden jugar?",
+      "answer": "De dos a cinco. Juega contra bots, compartan un teléfono, una tableta o un PC, o jueguen online en una sala o una partida rápida."
     },
     {
-      "question": "Why did I get another turn?",
-      "answer": "Closing a box always earns another line. If that line closes a box too, you keep going."
+      "question": "¿Por qué me tocó otra vez?",
+      "answer": "Cerrar una caja siempre da otra línea. Si esa línea también cierra una caja, sigues jugando."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy often gives boxes away. Medium never draws a third side while it can avoid it. Hard also plays the endgame, counting chains and giving away two boxes on purpose to keep control."
+      "question": "¿Qué tan fuertes son los bots?",
+      "answer": "Fácil regala cajas a menudo. Media nunca traza un tercer lado si puede evitarlo. Difícil además juega el final, cuenta cadenas y regala dos cajas a propósito para mantener el control."
     }
   ],
   "ui": {

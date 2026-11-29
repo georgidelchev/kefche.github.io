@@ -36,21 +36,21 @@
     "ready": "Listo",
     "notReady": "No está listo",
     "away": "Ausente",
-    "watching": "Mirando: {count}",
+    "watching": "Espectadores: {count}",
     "setReady": "Estoy listo",
     "unsetReady": "Aún no estoy listo",
     "start": "Empezar",
     "startHint": "Esperando a que todos estén listos",
-    "seatsEmptyPlayers": "Primero ocupa cada asiento con un jugador o elige menos jugadores.",
+    "seatsEmptyPlayers": "Primero ocupa cada puesto con un jugador o elige menos jugadores.",
     "countdown": "Empieza en {seconds}…",
     "settings": "Ajustes",
     "visibility": "Quién puede encontrar esta sala",
     "private": "Solo con invitación",
-    "public": "En las salas públicas",
+    "public": "Aparece en las salas públicas",
     "allowSpectators": "Permitir espectadores",
-    "lock": "Cerrar la sala",
-    "unlock": "Abrir la sala",
-    "locked": "Cerrada: nadie nuevo puede entrar",
+    "lock": "Bloquear la entrada",
+    "unlock": "Permitir la entrada",
+    "locked": "Entrada bloqueada: nadie nuevo puede entrar",
     "makeBot": "Poner un bot",
     "openSeat": "Liberar el puesto",
     "kick": "Quitar a {name}",
@@ -157,7 +157,7 @@
   "errors": {
     "room_not_found": "No hay ninguna sala con este código.",
     "room_closed": "Esta sala está cerrada.",
-    "room_locked": "Esta sala está cerrada con llave.",
+    "room_locked": "Esta sala no admite a nadie nuevo.",
     "room_full": "Esta sala está llena.",
     "room_kicked": "Te han quitado de esta sala.",
     "room_blocked": "No puedes unirte a esta sala.",
@@ -169,7 +169,7 @@
     "rate_limited": "Demasiados intentos. Espera un momento y vuelve a intentarlo.",
     "connection": "Se perdió la conexión con la sala. Reintentando…",
     "accounts_only": "Las partidas puntuadas son solo para cuentas. Inicia sesión para jugar.",
-    "rated_guests": "Para una partida puntuada, todos los que ocupan un asiento necesitan una cuenta.",
+    "rated_guests": "Para una partida puntuada, todos los que ocupan un puesto necesitan una cuenta.",
     "suspended": "No puedes jugar en línea.",
     "unknown": "Algo salió mal. Inténtalo de nuevo.",
     "game_disabled": "Este juego está desactivado por ahora.",
@@ -186,7 +186,7 @@
     "errors": {
       "unavailable": "Este jugador no acepta tus invitaciones.",
       "already_here": "Ya está en esta sala.",
-      "room_locked": "Abre la sala para invitar amigos."
+      "room_locked": "Permite la entrada a la sala para invitar amigos."
     }
   }
 }

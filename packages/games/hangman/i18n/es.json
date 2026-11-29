@@ -1,52 +1,52 @@
 {
-  "name": "El Ahorcado",
+  "name": "El ahorcado",
   "tagline": "Adivina la palabra letra a letra antes de que se complete la horca.",
-  "description": "Juega gratis a El Ahorcado: adivina palabras de paquetes temáticos solo, con amigos en un dispositivo u online, o poneos palabras.",
+  "description": "Juega gratis a El ahorcado: adivina palabras de paquetes temáticos solo, con amigos en un dispositivo u online, o poneos palabras.",
   "about": [
-    "Hangman is the classic word-guessing game. A word is hidden behind blank tiles; guess it one letter at a time. Every right letter appears in its places, every wrong one adds a part to the gallows, and six wrong letters lose the word.",
-    "Play alone against the gallows with words from eight themes, such as animals, food or music, and the theme shown as a clue. Or play with friends on one device or online: take turns guessing, score a point for every time your letter appears, and three more for revealing the last letter.",
-    "In versus mode, each player sets a word for the others to guess. Set words must be real words from the dictionary, four to twelve letters long, and the setter scores for every wrong guess and three more if the word survives. Hangman is played in English and Bulgarian."
+    "El ahorcado es el clásico juego de adivinar palabras. Una palabra se esconde tras casillas en blanco; adivínala letra a letra. Cada letra acertada aparece en sus lugares, cada fallo añade una parte a la horca, y seis letras falladas pierden la palabra.",
+    "Juega solo contra la horca con palabras de ocho temas, como animales, comida o música, y el tema como pista. O juega con amigos en un dispositivo u online: adivinen por turnos, sumen un punto por cada vez que aparece su letra y tres más por descubrir la última letra.",
+    "En el modo duelo, cada jugador pone una palabra para que la adivinen los demás. Las palabras puestas deben ser palabras reales del diccionario, de cuatro a doce letras, y quien la pone suma por cada fallo y tres más si la palabra sobrevive. El ahorcado se juega en inglés y búlgaro."
   ],
   "howToPlay": [
-    "Choose the language of the words, how many words, and whether to use the themed packs or set words for each other.",
-    "On your turn, pick a letter. If it's in the word, it shows in every place it appears and you guess again.",
-    "If it isn't, a part is added to the gallows and the turn passes on. Six wrong letters and the word is lost.",
-    "With others, a right letter scores a point for each time it appears, and revealing the last letter scores three more.",
-    "In versus, the setter scores a point for each wrong letter and three if the word survives. The most points win."
+    "Elige el idioma de las palabras, cuántas palabras y si usar los paquetes temáticos o ponerse palabras entre ustedes.",
+    "En tu turno, elige una letra. Si está en la palabra, aparece en todos sus lugares y vuelves a probar.",
+    "Si no está, se añade una parte a la horca y pasa el turno. Con seis letras falladas, la palabra se pierde.",
+    "Con otros jugadores, una letra acertada suma un punto por cada vez que aparece, y descubrir la última letra suma tres más.",
+    "En duelo, quien pone la palabra suma un punto por cada letra fallada y tres si la palabra sobrevive. Gana quien sume más puntos."
   ],
   "controls": [
-    "Phones and tablets: tap the letters on the on-screen keyboard.",
-    "Keyboard: type a letter. In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Bulgarian has two on-screen layouts, phonetic and БДС; the choice is kept on this device.",
-    "To set a word in versus, type it in the box and press Enter."
+    "Teléfonos y tabletas: toca las letras del teclado en pantalla.",
+    "Teclado: escribe una letra. En búlgaro, un teclado sin cirílico escribe de forma fonética (A da А).",
+    "El búlgaro tiene dos distribuciones en pantalla, fonética y БДС; la elección se guarda en este dispositivo.",
+    "Para poner una palabra en duelo, escríbela en el campo y pulsa Intro."
   ],
   "tips": [
-    "Start with common letters: in English E, A, I, O, S, R and T.",
-    "Use the theme: a five-letter animal narrows things down fast.",
-    "Look at the shape: a word ending in a double letter or with one vowel left often has only a few answers.",
-    "In versus, set words with rare letters (J, Q, X, Z) and few vowels.",
-    "Short words are harder than long ones: there are fewer letters to find and many possible answers."
+    "Empieza por las letras comunes: en español, E, A, O, S, R, N e I.",
+    "Usa el tema: un animal de cinco letras reduce mucho las opciones.",
+    "Fíjate en la forma: una palabra que termina en letra doble o a la que le falta una sola vocal suele tener pocas respuestas.",
+    "En duelo, pon palabras con letras raras (J, Q, X, Z) y pocas vocales.",
+    "Las palabras cortas son más difíciles que las largas: hay menos letras que encontrar y muchas respuestas posibles."
   ],
   "faq": [
     {
-      "question": "Is Hangman free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿El ahorcado es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "How many wrong guesses do I get?",
-      "answer": "Six. Each wrong letter adds a part to the gallows: head, body, two arms and two legs."
+      "question": "¿Cuántos fallos tengo?",
+      "answer": "Seis. Cada letra fallada añade una parte a la horca: cabeza, cuerpo, dos brazos y dos piernas."
     },
     {
-      "question": "Can I set any word in versus?",
-      "answer": "It has to be a real word from the game's dictionary in that language, four to twelve letters, and not an offensive word."
+      "question": "¿Puedo poner cualquier palabra en duelo?",
+      "answer": "Tiene que ser una palabra real del diccionario del juego en ese idioma, de cuatro a doce letras, y no una palabra ofensiva."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their word packs."
+      "question": "¿En qué idiomas puedo jugar?",
+      "answer": "Por ahora en inglés y búlgaro. Llegarán más idiomas con sus paquetes de palabras."
     },
     {
-      "question": "How do I win alone?",
-      "answer": "Solve more than half of the words in the game."
+      "question": "¿Cómo gano jugando solo?",
+      "answer": "Resuelve más de la mitad de las palabras de la partida."
     }
   ],
   "ui": {

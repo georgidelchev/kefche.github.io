@@ -3,49 +3,49 @@
   "tagline": "Tira el dado, saca tus fichas, manda otras a casa y corre al centro.",
   "description": "Juega al Ludo gratis en tu navegador, de 2 a 4 jugadores, con cuatro o dos fichas y dado justo del servidor en línea. Contra bots, en un dispositivo o en línea.",
   "about": [
-    "Ludo is the family race game played around the world, from the old Indian game of Pachisi. Two to four players each bring their tokens out of their yard, once around the cross-shaped board, up their own home column and into the middle.",
-    "The die decides how far you go. A 6 brings a token out of the yard and gives you another roll, but a third 6 in a row ends your turn. Land on a lone token of another colour and it goes back to its yard, unless it stands on a start square or a star, which are safe. Two of one colour together can't be hit.",
-    "You need the exact number to reach home. The first player with every token home wins. Play with four tokens each, or two for a quicker game. Online, the die is rolled on our server, so nobody can know the next roll."
+    "El ludo, conocido también como parchís en muchos países, es el juego familiar de carreras que se juega en todo el mundo, heredero del antiguo pachisi indio. De dos a cuatro jugadores sacan sus fichas de la base, dan una vuelta al tablero en forma de cruz, suben por su propia columna y llegan al centro.",
+    "El dado decide cuánto avanzas. Un 6 saca una ficha de la base y te da otra tirada, pero un tercer 6 seguido termina tu turno. Si caes sobre una ficha solitaria de otro color, vuelve a su base, salvo que esté en una casilla de salida o en una estrella, que son seguras. Dos fichas del mismo color juntas no se pueden comer.",
+    "Necesitas el número exacto para llegar a casa. Gana el primero en llevar todas sus fichas a casa. Juega con cuatro fichas cada uno, o con dos para una partida más rápida. Online, el dado se tira en nuestro servidor, así que nadie puede saber la próxima tirada."
   ],
   "howToPlay": [
-    "Choose four tokens or two, then Play vs bots, Play on this device, or create a room.",
-    "The die is rolled for you at the start of each turn.",
-    "Tap one of your ringed tokens to move it by the roll. You need a 6 to bring a token out of the yard.",
-    "If no token can move, the turn passes on by itself.",
-    "Landing on a lone token of another colour sends it back to its yard, except on start squares and stars.",
-    "Go once around the board and up your home column; the last steps need the exact number."
+    "Elige cuatro fichas o dos, y luego Jugar contra bots, Jugar en este dispositivo o crea una sala.",
+    "El dado se tira por ti al empezar cada turno.",
+    "Toca una de tus fichas marcadas para moverla según la tirada. Necesitas un 6 para sacar una ficha de la base.",
+    "Si ninguna ficha puede moverse, el turno pasa solo.",
+    "Caer sobre una ficha solitaria de otro color la devuelve a su base, salvo en casillas de salida y estrellas.",
+    "Da una vuelta al tablero y sube por tu columna; los últimos pasos necesitan el número exacto."
   ],
   "controls": [
-    "Phones and tablets: tap a ringed token to move it.",
-    "Mouse: click a ringed token.",
-    "Keyboard: Tab moves between the tokens that can move; Enter or Space moves one."
+    "Teléfonos y tabletas: toca una ficha marcada para moverla.",
+    "Ratón: haz clic en una ficha marcada.",
+    "Teclado: Tab recorre las fichas que pueden moverse; Intro o Espacio mueve una."
   ],
   "tips": [
-    "Bring a second token out early: two tokens in play give you a choice on every roll.",
-    "A token just in front of an opponent is in danger; a token on a star or a start square is safe.",
-    "Two of your tokens on one square form a block that can't be hit.",
-    "Hit when you can, above all a token that has gone a long way."
+    "Saca pronto una segunda ficha: dos fichas en juego te dan opciones con cada tirada.",
+    "Una ficha justo delante de un rival corre peligro; una ficha en una estrella o una casilla de salida está a salvo.",
+    "Dos fichas tuyas en una casilla forman una barrera que no se puede comer.",
+    "Come cuando puedas, sobre todo una ficha que ha avanzado mucho."
   ],
   "faq": [
     {
-      "question": "Is Ludo free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿El ludo es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Is the die fair?",
-      "answer": "Yes. Online it's rolled on our server, and the seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "¿El dado es justo?",
+      "answer": "Sí. Online se tira en nuestro servidor, y la semilla de las tiradas se revela al final, coincidiendo con la huella mostrada al principio."
     },
     {
-      "question": "Why can't I move?",
-      "answer": "A token in the yard needs a 6 to come out, and a token near home needs the exact number. When no token can move, the turn passes on."
+      "question": "¿Por qué no puedo mover?",
+      "answer": "Una ficha en la base necesita un 6 para salir, y una ficha cerca de casa necesita el número exacto. Cuando ninguna ficha puede moverse, el turno pasa."
     },
     {
-      "question": "Which squares are safe?",
-      "answer": "Every start square (in a player's colour) and the squares with a star. A token there can't be hit."
+      "question": "¿Qué casillas son seguras?",
+      "answer": "Todas las casillas de salida (del color de un jugador) y las casillas con una estrella. Una ficha ahí no se puede comer."
     },
     {
-      "question": "Can I play with fewer tokens?",
-      "answer": "Yes. Choose two tokens each for a quicker game."
+      "question": "¿Puedo jugar con menos fichas?",
+      "answer": "Sí. Elige dos fichas cada uno para una partida más rápida."
     }
   ],
   "ui": {

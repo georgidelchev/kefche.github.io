@@ -3,46 +3,46 @@
   "tagline": "Lleva toda la torre a la varilla derecha, disco a disco.",
   "description": "Juega a la Torre de Hanói gratis: mueve de 3 a 8 discos a la varilla derecha, nunca uno grande sobre uno pequeño. Mejora tu tiempo o compite.",
   "about": [
-    "The Tower of Hanoi is a classic puzzle from 1883. A tower of discs, each smaller than the one below, sits on the left of three pegs. Move the whole tower to the right peg. You may move only one disc at a time, always the top disc of a peg, and you may never put a disc on top of a smaller one.",
-    "The puzzle has a famous answer: a tower of n discs takes at least 2ⁿ − 1 moves, so three discs take seven moves, eight discs take 255. The game shows the fewest possible next to your own count, so you can see how close you came.",
-    "Choose from 3 to 8 discs. Play alone to beat your best time, or race friends online: everyone starts at the same moment, and the first to finish wins."
+    "La torre de Hanói es un rompecabezas clásico de 1883. Una torre de discos, cada uno más pequeño que el de abajo, está en la primera de tres varillas, a la izquierda. Lleva toda la torre a la varilla derecha. Solo puedes mover un disco cada vez, siempre el de arriba de una varilla, y nunca puedes poner un disco sobre otro más pequeño.",
+    "El rompecabezas tiene una respuesta famosa: una torre de n discos necesita al menos 2ⁿ − 1 movimientos, así que tres discos necesitan siete movimientos y ocho discos, 255. El juego muestra el mínimo posible junto a tu propio recuento, para que veas lo cerca que te quedaste.",
+    "Elige de 3 a 8 discos. Juega solo para batir tu mejor tiempo o compite online con amigos: todos empiezan en el mismo momento y gana el primero en terminar."
   ],
   "howToPlay": [
-    "Choose how many discs to play with. The clock starts with the puzzle.",
-    "Tap a peg to lift its top disc, then tap another peg to put it down there.",
-    "You can't put a disc on a smaller one; the game won't let you.",
-    "Tap the same peg again to put a lifted disc back.",
-    "Move the whole tower to the right peg to finish. Your time and moves are shown, with the fewest moves possible."
+    "Elige con cuántos discos jugar. El reloj empieza con el rompecabezas.",
+    "Toca una varilla para levantar su disco de arriba y luego otra varilla para dejarlo ahí.",
+    "No puedes poner un disco sobre otro más pequeño; el juego no te deja.",
+    "Toca otra vez la misma varilla para devolver un disco levantado.",
+    "Lleva toda la torre a la varilla derecha para terminar. Se muestran tu tiempo y tus movimientos, junto con el mínimo posible."
   ],
   "controls": [
-    "Phones and tablets: tap a peg to lift, then another to drop.",
-    "Mouse: click a peg to lift, then another to drop.",
-    "Keyboard: move between pegs with the arrow keys and press Enter or Space to lift or drop.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Teléfonos y tabletas: toca una varilla para levantar y otra para soltar.",
+    "Ratón: haz clic en una varilla para levantar y en otra para soltar.",
+    "Teclado: muévete entre varillas con las flechas y pulsa Intro o Espacio para levantar o soltar.",
+    "Pausa o empieza un rompecabezas nuevo desde la barra sobre el juego."
   ],
   "tips": [
-    "The smallest disc moves every other turn, always in the same direction around the pegs.",
-    "With an odd number of discs, move the smallest disc to the right peg first; with an even number, to the middle one.",
-    "Between moves of the smallest disc there is only ever one legal move. Make it.",
-    "Think of a tower of n discs as a tower of n − 1 moved aside, the biggest disc moved, then the smaller tower moved back on top.",
-    "Speed comes from rhythm: once you see the pattern, you hardly need to think."
+    "El disco más pequeño se mueve un turno sí y otro no, siempre en la misma dirección alrededor de las varillas.",
+    "Con un número impar de discos, mueve primero el más pequeño a la varilla derecha; con uno par, a la del medio.",
+    "Entre dos movimientos del disco más pequeño solo hay un movimiento válido. Hazlo.",
+    "Piensa en una torre de n discos como una torre de n − 1 apartada, el disco más grande movido y la torre pequeña de vuelta encima.",
+    "La velocidad viene del ritmo: cuando ves el patrón, apenas tienes que pensar."
   ],
   "faq": [
     {
-      "question": "Is the Tower of Hanoi free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿La torre de Hanói es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "What is the fewest number of moves?",
-      "answer": "2ⁿ − 1 for n discs: 7 for three, 15 for four, up to 255 for eight."
+      "question": "¿Cuál es el mínimo de movimientos?",
+      "answer": "2ⁿ − 1 para n discos: 7 para tres, 15 para cuatro, hasta 255 para ocho."
     },
     {
-      "question": "Can I put a disc on the middle peg?",
-      "answer": "Yes. Any peg is fine, as long as the disc below is bigger."
+      "question": "¿Puedo poner un disco en la varilla del medio?",
+      "answer": "Sí. Cualquier varilla vale, siempre que el disco de abajo sea más grande."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room starts the same tower at the same moment, and the first to finish wins."
+      "question": "¿Cómo funcionan las carreras?",
+      "answer": "Todos en la sala empiezan la misma torre en el mismo momento, y gana el primero en terminar."
     }
   ],
   "ui": {

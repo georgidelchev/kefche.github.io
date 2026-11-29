@@ -10,7 +10,7 @@
     "label": "Añade un amigo por su apodo",
     "submit": "Enviar solicitud",
     "requested": "Solicitud de amistad enviada a {name}.",
-    "friends": "{name} y tú ya sois amigos.",
+    "friends": "{name} y tú ya son amigos.",
     "notFound": "No hay ningún jugador con ese apodo."
   },
   "list": {
@@ -46,7 +46,7 @@
     "removeTitle": "¿Quitar a {name} de tus amigos?",
     "removeBody": "Más adelante puedes enviarle una nueva solicitud de amistad.",
     "blockTitle": "¿Bloquear a {name}?",
-    "blockBody": "No veréis los mensajes del otro, no podréis enviaros solicitudes de amistad, mensajes ni invitaciones, y no coincidiréis en salas en línea. Bloquear también pone fin a vuestra amistad. No se le avisa.",
+    "blockBody": "No verán los mensajes del otro, no podrán enviarse solicitudes de amistad, mensajes ni invitaciones, y no coincidirán en salas en línea. Bloquear también pone fin a su amistad. No se le avisa.",
     "keep": "Cancelar",
     "close": "Cerrar"
   },

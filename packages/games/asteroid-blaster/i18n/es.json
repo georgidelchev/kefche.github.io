@@ -1,52 +1,52 @@
 {
-  "name": "Lluvia de Asteroides",
+  "name": "Lluvia de asteroides",
   "tagline": "Esquiva un campo de rocas que se parten mientras tu nave las reduce a polvo.",
-  "description": "Juega gratis a Lluvia de Asteroides: esquiva rocas que se parten al disparar, solo, junto a amigos o bots, o contra ellos por puntos.",
+  "description": "Juega gratis a Lluvia de asteroides: esquiva rocas que se parten al disparar, solo, junto a amigos o bots, o contra ellos por puntos.",
   "about": [
-    "Asteroid Blaster is a field of drifting rocks that wraps round at the edges: fly off one side and you come back on the other. Your ship fires by itself at the nearest rock in range, aiming where the rock will be, so all you do is steer: close enough to hit, far enough to stay clear. A big rock splits into two middling ones, those into two small ones, and the small ones break up.",
-    "Clear every rock to finish a wave; the next has one more rock, a little faster. A rock that hits your ship costs a life (and the ship is safe for a moment while it blinks); a cleared wave brings a life back.",
-    "Play alone or with up to three more, with bots, two on one device, or online. Together, you share the lives and clear the waves (three, or five or eight) as one. Against each other, rocks score for whoever breaks them (small ones most), each ship has its own lives, and the most points at the end wins."
+    "Lluvia de asteroides es un campo de rocas a la deriva cuyos bordes se conectan: si sales por un lado, entras por el otro. Tu nave dispara sola a la roca más cercana a su alcance, apuntando adonde estará, así que tú solo diriges: lo bastante cerca para acertar, lo bastante lejos para no recibir. Una roca grande se parte en dos medianas, esas en dos pequeñas, y las pequeñas se deshacen.",
+    "Elimina todas las rocas para terminar una oleada; la siguiente tiene una roca más y va un poco más rápido. Una roca que choca con tu nave cuesta una vida (y la nave queda a salvo un momento mientras parpadea); cada oleada superada devuelve una vida.",
+    "Juega solo o con hasta tres más, con bots, dos en un dispositivo u online. Juntos, comparten las vidas y superan las oleadas (tres, cinco u ocho) como un equipo. Unos contra otros, cada roca puntúa para quien la rompe (las pequeñas, más), cada nave tiene sus propias vidas y gana quien sume más puntos al final."
   ],
   "howToPlay": [
-    "Move your ship with your finger, the mouse or the keys; it fires by itself at the nearest rock in range.",
-    "Shot rocks split in two, smaller and faster, until the smallest break up.",
-    "Don't let a rock hit you: each hit costs a life. The edges wrap round.",
-    "Clear every rock to finish the wave; a cleared wave brings a life back.",
-    "Together, clear the last wave to win. Against each other, the most points wins."
+    "Mueve tu nave con el dedo, el ratón o las teclas; dispara sola a la roca más cercana a su alcance.",
+    "Las rocas alcanzadas se parten en dos, más pequeñas y rápidas, hasta que las más pequeñas se deshacen.",
+    "Que no te alcance ninguna roca: cada impacto cuesta una vida. Los bordes se conectan.",
+    "Elimina todas las rocas para terminar la oleada; cada oleada superada devuelve una vida.",
+    "Juntos, superen la última oleada para ganar. Unos contra otros, gana quien sume más puntos."
   ],
   "controls": [
-    "Phones and tablets: touch and slide; your ship flies to your finger. Two on one device: each points in the half of the screen on their side.",
-    "Mouse: hold the button where you want your ship.",
-    "Keyboard: WASD or the arrows. Two on one device: WASD for one ship, the arrows for the other."
+    "Teléfonos y tabletas: toca y desliza; tu nave vuela hacia tu dedo. Dos en un dispositivo: cada uno apunta en la mitad de la pantalla de su lado.",
+    "Ratón: mantén pulsado el botón donde quieras tu nave.",
+    "Teclado: WASD o las flechas. Dos en un dispositivo: WASD para una nave y las flechas para la otra."
   ],
   "tips": [
-    "Stay at the edge of your range: close enough to shoot, far enough to dodge.",
-    "Split the big rocks one at a time, or the field fills with small ones.",
-    "Move across a rock's path, not along it.",
-    "Remember the edges wrap: a rock leaving the bottom comes back at the top.",
-    "Against each other, small rocks are worth the most."
+    "Quédate en el límite de tu alcance: lo bastante cerca para disparar, lo bastante lejos para esquivar.",
+    "Parte las rocas grandes de una en una, o el campo se llenará de pequeñas.",
+    "Muévete de través a la trayectoria de una roca, no a lo largo de ella.",
+    "Recuerda que los bordes se conectan: una roca que sale por abajo vuelve por arriba.",
+    "Unos contra otros, las rocas pequeñas son las que más valen."
   ],
   "faq": [
     {
-      "question": "Is Asteroid Blaster free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Lluvia de asteroides es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "How do I shoot?",
-      "answer": "Your ship fires by itself at the nearest rock in range, leading it. You steer, and choose which rocks to get near."
+      "question": "¿Cómo disparo?",
+      "answer": "Tu nave dispara sola a la roca más cercana a su alcance, anticipando su movimiento. Tú diriges y eliges a qué rocas acercarte."
     },
     {
-      "question": "What's the difference between together and against each other?",
-      "answer": "Together, everyone shares the lives and wins or loses as one. Against each other, each ship has its own lives and points, and the most points wins."
+      "question": "¿Qué diferencia hay entre jugar juntos y unos contra otros?",
+      "answer": "Juntos, todos comparten las vidas y ganan o pierden como uno. Unos contra otros, cada nave tiene sus propias vidas y puntos, y gana quien sume más puntos."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "¿Puedo pausar?",
+      "answer": "Solo o en un dispositivo, sí, con el botón de pausa del juego. Online, la partida sigue."
     }
   ],
   "ui": {
-    "fieldLabel": "Lluvia de Asteroides. Oleada {wave} de {waves}, vidas: {lives}.",
-    "fieldVersusLabel": "Lluvia de Asteroides. Oleada {wave} de {waves}. Puntos: {scores}.",
+    "fieldLabel": "Lluvia de asteroides. Oleada {wave} de {waves}, vidas: {lives}.",
+    "fieldVersusLabel": "Lluvia de asteroides. Oleada {wave} de {waves}. Puntos: {scores}.",
     "waveShown": "Oleada {wave} de {waves}",
     "livesShown": "Vidas: {lives}",
     "waveSaid": "Oleada {wave} de {waves}.",
@@ -63,11 +63,11 @@
   "achievements": {
     "champion": {
       "name": "Rompepiedras",
-      "description": "Gana {count, plural, one {# partida} other {# partidas}} de Lluvia de Asteroides"
+      "description": "Gana {count, plural, one {# partida} other {# partidas}} de Lluvia de asteroides"
     },
     "regular": {
       "name": "Habitual",
-      "description": "Juega {count, plural, one {# partida} other {# partidas}} de Lluvia de Asteroides"
+      "description": "Juega {count, plural, one {# partida} other {# partidas}} de Lluvia de asteroides"
     }
   },
   "leaderboards": {}

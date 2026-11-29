@@ -3,46 +3,46 @@
   "tagline": "Toma formas de una fila compartida y conquista el tablero de esquina a esquina.",
   "description": "Juega a Conquista de formas gratis: de 2 a 4 jugadores colocan formas de una fila común, tocándose solo por las esquinas. Con bots o en línea.",
   "about": [
-    "Shape Claim is a territory game for two to four players, made for kefche. Everyone builds outwards from their own corner of a square board with pieces of one to five squares, and whoever covers the most squares at the end wins.",
-    "Two rules make it tense. First, your pieces may touch each other only at the corners, never along an edge, so you grow in diagonal chains that are easy to cut. Second, there are no personal sets: everyone takes from the same row of four pieces, refilled from a bag after each turn, so taking the big piece you need can also be about keeping it from someone else.",
-    "The board is 14 × 14 for two players, 17 × 17 for three and 20 × 20 for four. If none of the pieces on offer fit, you pass and the row changes. Here you can play against bots on three levels, with friends on one device, or online."
+    "Conquista de formas es un juego de territorio para dos a cuatro jugadores, creado para kefche. Cada uno crece desde su propia esquina de un tablero cuadrado con piezas de uno a cinco cuadrados, y gana quien cubra más casillas al final.",
+    "Dos reglas lo hacen tenso. Primero, tus piezas solo pueden tocarse entre sí por las esquinas, nunca por un lado, así que creces en cadenas diagonales fáciles de cortar. Segundo, no hay juegos de piezas propios: todos toman de la misma fila de cuatro piezas, que se rellena desde una bolsa tras cada turno, así que tomar la pieza grande que necesitas también puede servir para quitársela a otro.",
+    "El tablero es de 14 × 14 para dos jugadores, 17 × 17 para tres y 20 × 20 para cuatro. Si ninguna de las piezas disponibles cabe, pasas y la fila cambia. Aquí puedes jugar contra bots de tres niveles, con amigos en un dispositivo u online."
   ],
   "howToPlay": [
-    "Choose the number of players and who sits where, then start. Turns go round in order.",
-    "On your turn, take any piece from the row of four. Turn or flip it as you like.",
-    "Your first piece must cover your starting corner, which is tinted in your colour.",
-    "Every later piece must touch one of your pieces at a corner and must not touch any of yours along an edge. It may touch other players' pieces any way.",
-    "If no piece in the row fits, pass: the oldest piece is set aside and a new one drawn. When the pieces run out, or everyone passes with the bag empty, the most squares covered wins."
+    "Elige el número de jugadores y quién se sienta dónde, y empieza. Los turnos van en orden.",
+    "En tu turno, toma cualquier pieza de la fila de cuatro. Gírala o voltéala como quieras.",
+    "Tu primera pieza debe cubrir tu esquina de salida, teñida de tu color.",
+    "Cada pieza siguiente debe tocar una de tus piezas por una esquina y no tocar ninguna tuya por un lado. Puede tocar las piezas de los demás como sea.",
+    "Si ninguna pieza de la fila cabe, pasa: la pieza más antigua se aparta y se saca una nueva. Cuando se acaban las piezas, o todos pasan con la bolsa vacía, gana quien cubra más casillas."
   ],
   "controls": [
-    "Pick a piece from the row under the board. Turn and Flip change how it lies.",
-    "Phones and tablets: tap the board to preview the piece there (green where it fits, red where it doesn't), and tap again to place it.",
-    "Mouse: point at the board to preview the piece and click to place it.",
-    "Keyboard: arrow keys move over the board, Enter places, R turns, F flips, and 1 to 4 pick from the row."
+    "Elige una pieza de la fila bajo el tablero. Girar y Voltear cambian cómo queda.",
+    "Teléfonos y tabletas: toca el tablero para ver la pieza ahí (verde donde cabe, roja donde no), y toca otra vez para colocarla.",
+    "Ratón: señala el tablero para ver la pieza y haz clic para colocarla.",
+    "Teclado: las flechas se mueven por el tablero, Intro coloca, R gira, F voltea, y 1 a 4 eligen de la fila."
   ],
   "tips": [
-    "Race towards the middle early: open space there gives you the most corners to grow from.",
-    "Place big pieces while there's room. Late in the game only small ones still fit.",
-    "Every piece of yours should leave new free corners for your next one.",
-    "Block an opponent's free corners with your own pieces: their colour can't use a corner you've covered.",
-    "Watch the row. Sometimes the best move is taking the piece another player is waiting for."
+    "Corre hacia el centro al principio: el espacio abierto ahí te da más esquinas desde donde crecer.",
+    "Coloca las piezas grandes mientras hay sitio. Al final de la partida solo caben las pequeñas.",
+    "Cada pieza tuya debería dejar esquinas libres nuevas para la siguiente.",
+    "Bloquea las esquinas libres de un rival con tus piezas: su color no puede usar una esquina que tú hayas cubierto.",
+    "Vigila la fila. A veces la mejor jugada es tomar la pieza que otro jugador está esperando."
   ],
   "faq": [
     {
-      "question": "Is Shape Claim free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Conquista de formas es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Can my pieces touch other players' pieces?",
-      "answer": "Yes, any way you like. Only your own pieces must meet at corners and never along an edge."
+      "question": "¿Pueden mis piezas tocar las de otros jugadores?",
+      "answer": "Sí, como quieras. Solo tus propias piezas deben encontrarse por las esquinas y nunca por un lado."
     },
     {
-      "question": "What happens when nothing fits?",
-      "answer": "You pass. The oldest piece in the row is set aside and a new one comes from the bag, so the next player may find something that fits."
+      "question": "¿Qué pasa cuando no cabe nada?",
+      "answer": "Pasas. La pieza más antigua de la fila se aparta y llega una nueva de la bolsa, así que quizá el siguiente jugador encuentre algo que quepa."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy places a large piece wherever it can. Medium also keeps room to grow. Hard adds blocking the other players' room."
+      "question": "¿Qué tan fuertes son los bots?",
+      "answer": "Fácil coloca una pieza grande donde pueda. Media además se guarda espacio para crecer. Difícil añade bloquear el espacio de los demás."
     }
   ],
   "ui": {

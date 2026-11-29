@@ -3,46 +3,46 @@
   "tagline": "Alinea tres fichas para quitarle una a tu rival.",
   "description": "Juega al Molino gratis en el navegador: coloca, mueve y vuela tus fichas para formar molinos. Contra un bot, con un amigo o en línea.",
   "about": [
-    "Nine Men's Morris is a strategy game for two players that goes back to the Roman Empire. The board is three squares, one inside the other, joined at the middle of each side, for 24 points in all. Each player has nine pieces, and the aim is to line up three of them along a line of the board, a mill.",
-    "Every mill you close lets you remove one of your opponent's pieces. The game has three phases: first you take turns placing your nine pieces on empty points; then you move them, one step along a line at a time; and when a player is down to three pieces, they may fly a piece to any empty point. That last phase is an option you can turn off.",
-    "You win when your opponent has only two pieces left, or can't make a move. Here you can play against a bot on three levels, with a friend on one device, or online, with an optional timer or a chess-style clock."
+    "El molino es un juego de estrategia para dos que se remonta al Imperio romano. El tablero son tres cuadrados, uno dentro de otro, unidos por el centro de cada lado, con 24 puntos en total. Cada jugador tiene nueve fichas, y el objetivo es alinear tres de ellas a lo largo de una línea del tablero: un molino.",
+    "Cada molino que cierras te permite quitar una ficha de tu rival. El juego tiene tres fases: primero colocan por turnos sus nueve fichas en puntos vacíos; luego las mueven, un paso cada vez por una línea; y cuando a un jugador le quedan tres fichas, puede hacer volar una ficha a cualquier punto vacío. Esa última fase es una opción que puedes desactivar.",
+    "Ganas cuando a tu rival le quedan solo dos fichas o no puede mover. Aquí puedes jugar contra un bot de tres niveles, con un amigo en un dispositivo u online, con un tiempo por jugada opcional o un reloj como en el ajedrez."
   ],
   "howToPlay": [
-    "Choose whether flying is on, then Play vs bots or Play on this device. The first player starts.",
-    "Placing: take turns putting a piece on any empty point until both players have placed all nine.",
-    "Moving: on your turn, move one of your pieces along a line to the next empty point.",
-    "When you line up three of your pieces, remove one of your opponent's. Pieces in a mill are safe unless every piece they have is in one.",
-    "With flying on, a player with three pieces may move one to any empty point. A player with two pieces, or with no legal move, loses. The game is drawn if the same position appears three times, or after 50 moves without a capture."
+    "Elige si el vuelo está activo y luego Jugar contra bots o Jugar en este dispositivo. Empieza el primer jugador.",
+    "Colocar: pongan por turnos una ficha en cualquier punto vacío hasta que ambos hayan colocado las nueve.",
+    "Mover: en tu turno, mueve una de tus fichas por una línea hasta el siguiente punto vacío.",
+    "Cuando alineas tres de tus fichas, quita una de tu rival. Las fichas de un molino están a salvo, salvo que todas las suyas estén en molinos.",
+    "Con el vuelo activo, un jugador con tres fichas puede mover una a cualquier punto vacío. Un jugador con dos fichas, o sin movimientos válidos, pierde. Hay tablas si la misma posición aparece tres veces, o tras 50 jugadas sin capturas."
   ],
   "controls": [
-    "Phones and tablets: tap an empty point to place a piece. Later, tap one of your pieces, then the point it should move to.",
-    "When a move closes a mill, the pieces you may take are outlined in red: tap one to remove it.",
-    "Keyboard: move between points with the arrow keys and press Enter or Space to choose.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Teléfonos y tabletas: toca un punto vacío para colocar una ficha. Después, toca una de tus fichas y luego el punto al que debe ir.",
+    "Cuando una jugada cierra un molino, las fichas que puedes quitar se marcan en rojo: toca una para quitarla.",
+    "Teclado: muévete entre puntos con las flechas y pulsa Intro o Espacio para elegir.",
+    "Contra bots, Deshacer anula tu última jugada y la respuesta del bot."
   ],
   "tips": [
-    "Don't rush to make mills while placing. Points where several lines meet, like the middle of each side, give you more choices later.",
-    "A double mill, where moving one piece back and forth opens and closes a mill every turn, usually wins the game.",
-    "Keep your pieces mobile. A player whose pieces are all blocked loses.",
-    "Watch for two of your opponent's pieces on a line with an empty third point, and block it.",
-    "When your opponent is down to three pieces and flying, they can close a mill anywhere: block every line they're one piece away from."
+    "No tengas prisa por hacer molinos al colocar. Los puntos donde se cruzan varias líneas, como el centro de cada lado, te dan más opciones después.",
+    "Un molino doble, donde mover una ficha adelante y atrás abre y cierra un molino cada turno, suele ganar la partida.",
+    "Mantén tus fichas móviles. Un jugador con todas sus fichas bloqueadas pierde.",
+    "Atento a dos fichas de tu rival en una línea con el tercer punto vacío, y bloquéalo.",
+    "Cuando a tu rival le quedan tres fichas y vuela, puede cerrar un molino en cualquier parte: bloquea todas las líneas a las que le falte una ficha."
   ],
   "faq": [
     {
-      "question": "Is Nine Men's Morris free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿El molino es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Can I remove a piece that's in a mill?",
-      "answer": "Only if all of your opponent's pieces are in mills. Otherwise you must take one that isn't."
+      "question": "¿Puedo quitar una ficha que está en un molino?",
+      "answer": "Solo si todas las fichas de tu rival están en molinos. Si no, tienes que quitar una que no lo esté."
     },
     {
-      "question": "What is flying?",
-      "answer": "When a player has only three pieces left, they may move a piece to any empty point instead of along a line. You can turn this rule off before you start."
+      "question": "¿Qué es el vuelo?",
+      "answer": "Cuando a un jugador solo le quedan tres fichas, puede mover una ficha a cualquier punto vacío en lugar de por una línea. Puedes desactivar esta regla antes de empezar."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy takes mills when it sees them but often plays carelessly. Medium looks a few moves ahead. Hard looks as far ahead as its time allows and also values mobility and blocking."
+      "question": "¿Qué tan fuertes son los bots?",
+      "answer": "Fácil hace molinos cuando los ve, pero a menudo juega sin cuidado. Media mira unas jugadas por delante. Difícil mira tan lejos como su tiempo le permite y también valora la movilidad y los bloqueos."
     }
   ],
   "ui": {

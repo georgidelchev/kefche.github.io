@@ -3,51 +3,51 @@
   "tagline": "Adivina la palabra del día, de cinco letras, en seis intentos.",
   "description": "Juega gratis a Palabra del día: adivina la palabra diaria de cinco letras en seis intentos, mantén tu racha y comparte tu cuadrícula.",
   "about": [
-    "Word of the Day is a daily word puzzle: guess the five-letter word in six tries. Type any word and press Enter, and each letter is marked: in the right place, in the word but somewhere else, or not in the word at all. Use what you learn to narrow it down before your tries run out.",
-    "Everyone gets the same word each day in their language, and a new one comes at midnight UTC. Solve it day after day to build your streak; your games, wins and how many tries they took are kept for you. When you're done, share your grid of colours with friends: it shows how you got there without giving away a single letter.",
-    "Want more? Practice gives you a random word as often as you like, and you can race friends in a room on the same word. Word of the Day is played in English and Bulgarian, with every guess checked against a full dictionary of the language."
+    "Palabra del día es un juego de palabras diario: adivina la palabra de cinco letras en seis intentos. Escribe cualquier palabra y pulsa Intro, y cada letra se marca: en su sitio, en la palabra pero en otro sitio, o fuera de la palabra. Usa lo que aprendes para acotar antes de quedarte sin intentos.",
+    "Todos reciben la misma palabra cada día en su idioma, y a la medianoche UTC llega una nueva. Resuélvela día tras día para hacer tu racha; tus partidas, victorias y cuántos intentos necesitaste se guardan para ti. Cuando termines, comparte tu cuadrícula de colores con amigos: muestra cómo llegaste sin revelar ni una letra.",
+    "¿Quieres más? Práctica te da una palabra al azar tantas veces como quieras, y puedes competir con amigos en una sala con la misma palabra. Palabra del día se juega en inglés y búlgaro, y cada intento se comprueba con un diccionario completo del idioma."
   ],
   "howToPlay": [
-    "Choose today's word or practice.",
-    "Type a five-letter word and press Enter. It has to be a real word.",
-    "Each letter is marked: green with a bar if it's in the right place, yellow with a dot if it's in the word but elsewhere, grey if it isn't in the word.",
-    "A letter the word holds once is marked once, so a double letter in your guess can show one mark and one grey.",
-    "Find the word within six guesses. Today's word counts once a day towards your streak.",
-    "Points: 6 for finding the word at the first guess, 5 at the second, down to 1 at the sixth; nothing if you miss."
+    "Elige la palabra de hoy o la práctica.",
+    "Escribe una palabra de cinco letras y pulsa Intro. Tiene que ser una palabra real.",
+    "Cada letra se marca: verde con una barra si está en su sitio, amarilla con un punto si está en la palabra pero en otro sitio, gris si no está en la palabra.",
+    "Una letra que la palabra tiene una vez se marca una vez, así que una letra doble en tu intento puede mostrar una marca y un gris.",
+    "Encuentra la palabra en seis intentos como máximo. La palabra de hoy cuenta una vez al día para tu racha.",
+    "Puntos: 6 por encontrar la palabra al primer intento, 5 al segundo, hasta 1 al sexto; nada si no la encuentras."
   ],
   "controls": [
-    "Phones and tablets: tap the letters on the keyboard below, then Enter.",
-    "Keyboard: type the letters, Backspace to delete, Enter to guess.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А), and the on-screen keyboard can switch between the phonetic and БДС layouts.",
-    "The keyboard's keys take the colours of your guesses, so you can see which letters are left."
+    "Teléfonos y tabletas: toca las letras del teclado de abajo y luego Intro.",
+    "Teclado: escribe las letras, Retroceso para borrar, Intro para probar.",
+    "En búlgaro, un teclado sin cirílico escribe de forma fonética (A da А), y el teclado en pantalla puede cambiar entre la distribución fonética y la БДС.",
+    "Las teclas del teclado toman los colores de tus intentos, para que veas qué letras quedan."
   ],
   "tips": [
-    "Start with a word that has several common letters, like vowels and R, S, T or N.",
-    "Use your second guess to test new letters rather than to win straight away.",
-    "Remember that letters can repeat: the answer may have two of the same.",
-    "A grey key means the letter is out: don't spend a guess on it again.",
-    "Practice is a good way to try out opening words without risking your streak."
+    "Empieza con una palabra que tenga varias letras comunes, como vocales y R, S, T o N.",
+    "Usa tu segundo intento para probar letras nuevas en vez de intentar ganar al momento.",
+    "Recuerda que las letras pueden repetirse: la respuesta puede tener dos iguales.",
+    "Una tecla gris significa que esa letra está fuera: no gastes otro intento en ella.",
+    "La práctica es una buena forma de probar palabras de inicio sin arriesgar tu racha."
   ],
   "faq": [
     {
-      "question": "Is Word of the Day free?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Palabra del día es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "When does the word change?",
-      "answer": "At midnight UTC, the same moment for everyone. The menu shows how long until the next one."
+      "question": "¿Cuándo cambia la palabra?",
+      "answer": "A la medianoche UTC, en el mismo momento para todos. El menú muestra cuánto falta para la siguiente."
     },
     {
-      "question": "How is my streak kept?",
-      "answer": "With an account, on your profile, so it follows you to any device. As a guest, on this device. A streak counts the days in a row you solved the word."
+      "question": "¿Cómo se guarda mi racha?",
+      "answer": "Con una cuenta, en tu perfil, así que te acompaña en cualquier dispositivo. Como invitado, en este dispositivo. Una racha cuenta los días seguidos en que resolviste la palabra."
     },
     {
-      "question": "Does sharing give the word away?",
-      "answer": "No. What you share is only the grid of colours, with no letters."
+      "question": "¿Compartir revela la palabra?",
+      "answer": "No. Lo que compartes es solo la cuadrícula de colores, sin letras."
     },
     {
-      "question": "Can I play more than once a day?",
-      "answer": "Today's word counts once, but practice has a new random word as often as you like."
+      "question": "¿Puedo jugar más de una vez al día?",
+      "answer": "La palabra de hoy cuenta una vez, pero la práctica tiene una palabra nueva al azar tantas veces como quieras."
     }
   ],
   "ui": {

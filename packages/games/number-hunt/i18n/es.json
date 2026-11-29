@@ -1,55 +1,55 @@
 {
-  "name": "Caza de Números",
+  "name": "Caza de números",
   "tagline": "Encuentra del 1 al 25 en una cuadrícula revuelta, lo más rápido posible.",
-  "description": "Juega gratis a Caza de Números: toca los números del 1 al 25 en orden en una cuadrícula revuelta. Entrena la vista o compite online.",
+  "description": "Juega gratis a Caza de números: toca los números del 1 al 25 en orden en una cuadrícula revuelta. Entrena la vista o compite online.",
   "about": [
-    "Number Hunt hides the numbers 1 to 25 in a shuffled five-by-five grid. Find them in order and tap each one: 1, then 2, then 3, all the way to 25. The clock runs from the moment the grid appears until you tap the last number.",
-    "It's a classic exercise for attention and quick eyes, known as a Schulte table. At first you search the whole grid for every number; with practice you start to take in the grid at a glance and your times drop fast. A wrong tap adds a second to your time, so accuracy matters as much as speed.",
-    "Found numbers fade so you can see your progress, and your best time is kept on this device. Race friends online and everyone gets the same grid at the same moment, so the quickest eyes win."
+    "Caza de números esconde los números del 1 al 25 en una cuadrícula revuelta de cinco por cinco. Encuéntralos en orden y toca cada uno: el 1, luego el 2, luego el 3, hasta el 25. El reloj corre desde que aparece la cuadrícula hasta que tocas el último número.",
+    "Es un ejercicio clásico de atención y vista rápida, conocido como tabla de Schulte. Al principio buscas cada número por toda la cuadrícula; con práctica empiezas a abarcarla de un vistazo y tus tiempos bajan rápido. Un toque equivocado suma un segundo a tu tiempo, así que la precisión importa tanto como la velocidad.",
+    "Los números encontrados se atenúan para que veas tu avance, y tu mejor tiempo se guarda en este dispositivo. Compite online con amigos y todos recibirán la misma cuadrícula en el mismo momento, así que gana la vista más rápida."
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the grid of numbers appears and the clock starts.",
-    "Tap 1, then 2, then 3, and so on up to 25.",
-    "Numbers you've found fade. A wrong tap flashes red and adds one second.",
-    "Your time ends when you tap 25. Lower is better."
+    "Pulsa Empezar. Tras una cuenta atrás de 3, 2, 1 aparece la cuadrícula de números y empieza el reloj.",
+    "Toca el 1, luego el 2, luego el 3, y así hasta el 25.",
+    "Los números que has encontrado se atenúan. Un toque equivocado parpadea en rojo y suma un segundo.",
+    "Tu tiempo termina cuando tocas el 25. Menos es mejor."
   ],
   "controls": [
-    "Phones and tablets: tap the numbers.",
-    "Mouse: click the numbers.",
-    "Keyboard: move with the arrow keys and press Enter or Space on a number.",
-    "Pause or start again from the bar above the game. Pausing starts the grid over."
+    "Teléfonos y tabletas: toca los números.",
+    "Ratón: haz clic en los números.",
+    "Teclado: muévete con las flechas y pulsa Intro o Espacio sobre un número.",
+    "Pausa o vuelve a empezar desde la barra sobre el juego. Al pausar, la cuadrícula empieza de nuevo."
   ],
   "tips": [
-    "Keep your eyes near the centre of the grid and use the edges of your vision to spot the next number.",
-    "While tapping one number, already look for the next.",
-    "Don't guess: a wrong tap costs a whole second.",
-    "Play a few rounds in a row; times usually drop quickly at first.",
-    "On a keyboard, it's often faster to tap than to move, so a touch screen or mouse helps."
+    "Mantén la vista cerca del centro de la cuadrícula y usa la visión periférica para encontrar el siguiente número.",
+    "Mientras tocas un número, busca ya el siguiente.",
+    "No adivines: un toque equivocado cuesta un segundo entero.",
+    "Juega unas cuantas rondas seguidas; los tiempos suelen bajar rápido al principio.",
+    "Con teclado, tocar suele ser más rápido que moverse, así que ayuda una pantalla táctil o un ratón."
   ],
   "faq": [
     {
-      "question": "Is Number Hunt free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Caza de números es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "What is a good time?",
-      "answer": "Around 25 to 35 seconds is typical at first. Under 15 seconds is very quick."
+      "question": "¿Qué es un buen tiempo?",
+      "answer": "Al principio lo habitual es de 25 a 35 segundos. Menos de 15 segundos es muy rápido."
     },
     {
-      "question": "What happens if I tap the wrong number?",
-      "answer": "It flashes red and adds one second to your time. You keep looking for the same number."
+      "question": "¿Qué pasa si toco un número equivocado?",
+      "answer": "Parpadea en rojo y suma un segundo a tu tiempo. Sigues buscando el mismo número."
     },
     {
-      "question": "Is this a Schulte table?",
-      "answer": "Yes: finding numbers in order on a shuffled grid is the Schulte table, a traditional attention exercise."
+      "question": "¿Es una tabla de Schulte?",
+      "answer": "Sí: encontrar números en orden en una cuadrícula revuelta es la tabla de Schulte, un ejercicio tradicional de atención."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid, starting together. The lowest time wins."
+      "question": "¿Cómo funcionan las carreras?",
+      "answer": "Todos en la sala reciben la misma cuadrícula y empiezan a la vez. Gana el menor tiempo."
     }
   ],
   "ui": {
-    "chooseTitle": "Caza de Números",
+    "chooseTitle": "Caza de números",
     "start": "Empezar",
     "startDetail": "Del 1 al 25",
     "best": "Mejor: {time} s",

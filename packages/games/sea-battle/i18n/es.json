@@ -1,51 +1,51 @@
 {
-  "name": "Hundir la flota",
+  "name": "Batalla naval",
   "tagline": "Esconde tu flota y luego encuentra y hunde la otra, casilla a casilla.",
-  "description": "Juega a Hundir la flota gratis: esconde cinco barcos en una cuadrícula de 10 × 10 y hunde la otra flota primero. Contra bots, en un dispositivo o en línea.",
+  "description": "Juega a Batalla naval gratis: esconde cinco barcos en una cuadrícula de 10 × 10 y hunde la otra flota primero. Contra bots, en un dispositivo o en línea.",
   "about": [
-    "Sea Battle is the pencil-and-paper game of hidden ships, played on squared paper in classrooms everywhere. Each player hides a fleet on a 10 × 10 grid and takes turns firing at the other's waters, one square at a time.",
-    "Your fleet has five ships, of 5, 4, 3, 3 and 2 squares, each in a straight line across or down; ships can't overlap. A shot is a miss, a hit, or, when the last square of a ship is hit, a sinking, and the whole ship is shown.",
-    "Sink all five ships before the other player sinks yours. Play taking turns, or let a hit fire again. Online, both fleets are kept on our server, so nobody can peek at the other's grid."
+    "Batalla naval es el juego de lápiz y papel de barcos escondidos, jugado en papel cuadriculado en aulas de todo el mundo. Cada jugador esconde una flota en una cuadrícula de 10 × 10 y dispara por turnos a las aguas del otro, casilla a casilla.",
+    "Tu flota tiene cinco barcos, de 5, 4, 3, 3 y 2 casillas, cada uno en línea recta en horizontal o vertical; los barcos no pueden solaparse. Un disparo es agua, tocado o, cuando se alcanza la última casilla de un barco, hundido, y se muestra el barco entero.",
+    "Hunde los cinco barcos antes de que el otro jugador hunda los tuyos. Jueguen por turnos o dejen que un tocado vuelva a disparar. Online, las dos flotas se guardan en nuestro servidor, así que nadie puede espiar la cuadrícula del otro."
   ],
   "howToPlay": [
-    "Choose taking turns or shooting again after a hit, then Play vs bots, Play on this device, or create a room.",
-    "Place your fleet: pick a ship, then tap the square where it starts. Rotate turns it across or down.",
-    "Drag a placed ship to move it, or press Random to place the rest. Press Ready when all five are in.",
-    "Then fire: tap a square of the other player's waters. A dot is a miss, a cross a hit.",
-    "A sunk ship is shown whole. Your own waters, below, show where the other player has fired.",
-    "On one device, pass it on when asked, so nobody sees the other fleet."
+    "Elige disparar por turnos o volver a disparar tras un tocado, y luego Jugar contra bots, Jugar en este dispositivo o crea una sala.",
+    "Coloca tu flota: elige un barco y toca la casilla donde empieza. Girar lo pone en horizontal o vertical.",
+    "Arrastra un barco colocado para moverlo, o pulsa Al azar para colocar el resto. Pulsa Listo cuando estén los cinco.",
+    "Luego dispara: toca una casilla de las aguas del otro jugador. Un punto es agua; una cruz, tocado.",
+    "Un barco hundido se muestra entero. Tus aguas, abajo, muestran dónde ha disparado el otro jugador.",
+    "En un dispositivo, pásalo cuando se te pida, para que nadie vea la otra flota."
   ],
   "controls": [
-    "Phones and tablets: tap to place and fire; drag a placed ship to move it.",
-    "Mouse: click to place and fire; drag a placed ship to move it.",
-    "Keyboard: Tab to a grid, the arrow keys to move between squares, Enter to place or fire."
+    "Teléfonos y tabletas: toca para colocar y disparar; arrastra un barco colocado para moverlo.",
+    "Ratón: haz clic para colocar y disparar; arrastra un barco colocado para moverlo.",
+    "Teclado: Tab hasta una cuadrícula, las flechas para moverte entre casillas, Intro para colocar o disparar."
   ],
   "tips": [
-    "Every ship covers a square of each colour on a checkerboard: hunt on one colour first.",
-    "After a hit, try the four squares around it; after two in a line, keep going along it.",
-    "Don't line your ships up along the edges: that's where many players look first.",
-    "Ships far apart are harder to find than a cluster."
+    "Todo barco cubre una casilla de cada color en un tablero de ajedrez: busca primero en un solo color.",
+    "Tras un tocado, prueba las cuatro casillas de alrededor; tras dos en línea, sigue por esa línea.",
+    "No alinees tus barcos a lo largo de los bordes: es donde muchos miran primero.",
+    "Los barcos separados son más difíciles de encontrar que un grupo."
   ],
   "faq": [
     {
-      "question": "Is Sea Battle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Batalla naval es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Can ships touch?",
-      "answer": "Yes, they may touch, but not overlap. Each ship lies in a straight line across or down."
+      "question": "¿Pueden tocarse los barcos?",
+      "answer": "Sí, pueden tocarse, pero no solaparse. Cada barco va en línea recta en horizontal o vertical."
     },
     {
-      "question": "Can the other player see my fleet?",
-      "answer": "No. Online, both fleets are kept on our server; your browser only learns where your own shots landed."
+      "question": "¿Puede el otro jugador ver mi flota?",
+      "answer": "No. Online, las dos flotas se guardan en nuestro servidor; tu navegador solo sabe dónde cayeron tus propios disparos."
     },
     {
-      "question": "What does \"shoot again\" do?",
-      "answer": "With it on, a hit fires again at once, as in many schoolyard rules. With it off, players simply take turns."
+      "question": "¿Qué hace «volver a disparar»?",
+      "answer": "Si está activado, un tocado vuelve a disparar al momento, como en muchas reglas de patio de colegio. Si no, los jugadores simplemente se turnan."
     },
     {
-      "question": "Can I play on one phone with a friend?",
-      "answer": "Yes. Play on this device asks you to pass the phone between turns, so neither of you sees the other's ships."
+      "question": "¿Puedo jugar en un solo teléfono con un amigo?",
+      "answer": "Sí. Jugar en este dispositivo les pide pasarse el teléfono entre turnos, para que ninguno vea los barcos del otro."
     }
   ],
   "ui": {

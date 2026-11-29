@@ -1,48 +1,48 @@
 {
-  "name": "Puzle del 15",
+  "name": "Juego del 15",
   "tagline": "Desliza las fichas hasta ordenarlas, con un solo hueco.",
-  "description": "Juega al puzle del 15 gratis: ordena las fichas numeradas en 3 × 3, 4 × 4 o 5 × 5. Mejora tu tiempo o compite con amigos en línea.",
+  "description": "Juega gratis al juego del 15: ordena las fichas numeradas en 3 × 3, 4 × 4 o 5 × 5. Mejora tu tiempo o compite con amigos en línea.",
   "about": [
-    "The 15 Puzzle is the classic sliding puzzle: fifteen numbered tiles in a 4 × 4 frame, with one empty space. Slide tiles into the gap until they read 1 to 15 in order, row by row, with the gap in the bottom-right corner. It became a craze in the 1880s and has been on desks and in pockets ever since.",
-    "Here you can also play the quicker 3 × 3 version, with eight tiles, or the much harder 5 × 5, with twenty-four. Every shuffle is made by sliding tiles at random from the solved position, so every puzzle can be solved. The clock and the move counter run from your first slide.",
-    "Play alone to beat your best time for each size, or race friends online: everyone gets the same shuffle, and the first to finish wins."
+    "El juego del 15 es el clásico rompecabezas de deslizar: quince fichas numeradas en un marco de 4 × 4, con un hueco vacío. Desliza fichas hacia el hueco hasta que queden del 1 al 15 en orden, fila a fila, con el hueco en la esquina inferior derecha. Causó furor en la década de 1880 y desde entonces no ha faltado en escritorios y bolsillos.",
+    "Aquí también puedes jugar la versión rápida de 3 × 3, con ocho fichas, o la mucho más difícil de 5 × 5, con veinticuatro. Cada mezcla se hace deslizando fichas al azar desde la posición resuelta, así que todos los rompecabezas tienen solución. El reloj y el contador de movimientos corren desde tu primer deslizamiento.",
+    "Juega solo para batir tu mejor tiempo en cada tamaño o compite online con amigos: todos reciben la misma mezcla y gana el primero en terminar."
   ],
   "howToPlay": [
-    "Choose a size to start. The clock starts with the puzzle.",
-    "Tap a tile next to the gap to slide it in. Tap a tile further along the same row or column to slide the whole line at once.",
-    "Tiles already in their final place are highlighted.",
-    "Put the tiles in order from 1, left to right and top to bottom, with the gap last.",
-    "Your time and moves are shown when you finish, and your best time for each size is kept."
+    "Elige un tamaño para empezar. El reloj empieza con el rompecabezas.",
+    "Toca una ficha junto al hueco para deslizarla dentro. Toca una ficha más lejos en la misma fila o columna para deslizar toda la línea de una vez.",
+    "Las fichas que ya están en su lugar final se resaltan.",
+    "Ordena las fichas desde el 1, de izquierda a derecha y de arriba abajo, con el hueco al final.",
+    "Al terminar ves tu tiempo y tus movimientos, y se guarda tu mejor tiempo en cada tamaño."
   ],
   "controls": [
-    "Phones and tablets: tap a tile in the gap's row or column.",
-    "Mouse: click a tile in the gap's row or column.",
-    "Keyboard: move between tiles with the arrow keys and press Enter or Space to slide the focused one.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Teléfonos y tabletas: toca una ficha de la fila o la columna del hueco.",
+    "Ratón: haz clic en una ficha de la fila o la columna del hueco.",
+    "Teclado: muévete entre fichas con las flechas y pulsa Intro o Espacio para deslizar la elegida.",
+    "Pausa o empieza un rompecabezas nuevo desde la barra sobre el juego."
   ],
   "tips": [
-    "Solve the top row first, then the left column. What's left is a smaller puzzle of the same kind.",
-    "Place the last two tiles of a row together: bring them into position as a pair rather than one by one.",
-    "Don't undo finished rows. You can almost always work in the rest of the frame.",
-    "On 5 × 5, the same plan works: two rows and two columns, and you're left with a 3 × 3.",
-    "Speed comes from planning a few slides ahead, not from tapping fast."
+    "Resuelve primero la fila de arriba y luego la columna izquierda. Lo que queda es un rompecabezas más pequeño del mismo tipo.",
+    "Coloca juntas las dos últimas fichas de una fila: llévalas a su sitio como pareja y no una a una.",
+    "No deshagas filas terminadas. Casi siempre puedes trabajar en el resto del marco.",
+    "En 5 × 5 sirve el mismo plan: dos filas y dos columnas, y te queda un 3 × 3.",
+    "La velocidad viene de planear unos deslizamientos por delante, no de tocar rápido."
   ],
   "faq": [
     {
-      "question": "Is the 15 Puzzle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿El juego del 15 es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Can every puzzle be solved?",
-      "answer": "Yes. Each start is made by sliding tiles at random from the finished picture, so a way back always exists."
+      "question": "¿Todos los rompecabezas tienen solución?",
+      "answer": "Sí. Cada inicio se hace deslizando fichas al azar desde la imagen terminada, así que siempre hay un camino de vuelta."
     },
     {
-      "question": "Can I slide more than one tile?",
-      "answer": "Yes. Tap any tile in the gap's row or column, and every tile between it and the gap moves with it."
+      "question": "¿Puedo deslizar más de una ficha?",
+      "answer": "Sí. Toca cualquier ficha de la fila o la columna del hueco, y todas las fichas entre ella y el hueco se mueven con ella."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same shuffle at the same moment, and the first to finish wins."
+      "question": "¿Cómo funcionan las carreras?",
+      "answer": "Todos en la sala reciben la misma mezcla en el mismo momento, y gana el primero en terminar."
     }
   ],
   "ui": {
@@ -51,7 +51,7 @@
     "moves": "Movimientos",
     "newBest": "¡Nuevo mejor tiempo!",
     "changeSize": "Cambiar tamaño",
-    "boardLabel": "Puzle del 15",
+    "boardLabel": "Juego del 15",
     "chooseSize": "Elige un tamaño",
     "sizeLabel": "{size} × {size}",
     "cellName": "fila {row}, columna {col}",

@@ -1,56 +1,56 @@
 {
-  "name": "Cuenta Puntos",
+  "name": "Cuenta puntos",
   "tagline": "Un destello de puntos: ¿cuántos había?",
-  "description": "Juega gratis a Cuenta Puntos: los puntos aparecen un instante y tú dices cuántos había. Diez rondas de contar y estimar, solo o en carrera online.",
+  "description": "Juega gratis a Cuenta puntos: los puntos aparecen un instante y tú dices cuántos había. Diez rondas de contar y estimar, solo o en carrera online.",
   "about": [
-    "Dot Count flashes a field of dots for just over a second, then hides it and asks: how many were there? The first rounds have few enough dots to count if you're quick. By the end there are up to forty, far too many to count, and you have to trust your sense of quantity.",
-    "Every round is scored by how close you got. An exact answer earns 100 points; a near miss still earns most of them, and the points fall away the further off you are. Ten rounds make a game, so the best possible score is 1,000.",
-    "Estimating at a glance is a real skill that gets better with practice: you learn to see small groups, like five or six, as a single shape and add them up. Race friends online and you'll all see the same dots in the same places."
+    "Cuenta puntos muestra un campo de puntos durante poco más de un segundo, luego lo oculta y pregunta: ¿cuántos había? Las primeras rondas tienen pocos puntos, los justos para contarlos si eres rápido. Al final hay hasta cuarenta, demasiados para contar, y tienes que confiar en tu sentido de la cantidad.",
+    "Cada ronda se puntúa según lo cerca que estuviste. Una respuesta exacta vale 100 puntos; quedarse cerca aún da la mayoría, y los puntos bajan cuanto más te alejas. Diez rondas forman una partida, así que la mejor puntuación posible es 1000.",
+    "Estimar de un vistazo es una habilidad real que mejora con la práctica: aprendes a ver grupos pequeños, como cinco o seis, como una sola forma y a sumarlos. Compite online con amigos y todos verán los mismos puntos en los mismos lugares."
   ],
   "howToPlay": [
-    "Press Start. Each round, dots appear for 1.2 seconds and then disappear.",
-    "Type how many you think there were and press OK.",
-    "The dots come back with the real count and your points.",
-    "An exact answer scores 100. Close answers score less, the further off the fewer.",
-    "After ten rounds you see your total out of 1,000."
+    "Pulsa Empezar. En cada ronda aparecen puntos durante 1,2 segundos y luego desaparecen.",
+    "Escribe cuántos crees que había y pulsa OK.",
+    "Los puntos vuelven con la cantidad real y tus puntos.",
+    "Una respuesta exacta vale 100. Las cercanas valen menos, cuanto más lejos, menos.",
+    "Tras diez rondas ves tu total sobre 1000."
   ],
   "controls": [
-    "Phones and tablets: tap the number keys under the field, then OK.",
-    "Mouse: click the number keys, then OK.",
-    "Keyboard: type the digits, Backspace to correct, Enter to answer.",
-    "Pause or start again from the bar above the game. Pausing during a showing shows the dots again on return."
+    "Teléfonos y tabletas: toca las teclas numéricas bajo el campo y luego OK.",
+    "Ratón: haz clic en las teclas numéricas y luego en OK.",
+    "Teclado: escribe los dígitos, Retroceso para corregir, Intro para responder.",
+    "Pausa o vuelve a empezar desde la barra sobre el juego. Si pausas mientras se muestran los puntos, se muestran de nuevo al volver."
   ],
   "tips": [
-    "Don't count one by one: look for small groups of three, four or five and add them up.",
-    "Split the field into quarters in your mind and estimate each.",
-    "On the big rounds, a quick estimate beats a count you can't finish.",
-    "Being a little off still scores well, so always answer something.",
-    "Take a breath before each round: the dots show only once."
+    "No cuentes uno a uno: busca grupos pequeños de tres, cuatro o cinco y súmalos.",
+    "Divide mentalmente el campo en cuartos y estima cada uno.",
+    "En las rondas grandes, una estimación rápida vale más que un conteo que no terminas.",
+    "Quedarse un poco lejos aún puntúa bien, así que responde siempre algo.",
+    "Respira antes de cada ronda: los puntos solo se muestran una vez."
   ],
   "faq": [
     {
-      "question": "Is Dot Count free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Cuenta puntos es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 600 is typical. Over 800 means your estimates are sharp; 900 and up is excellent."
+      "question": "¿Qué es una buena puntuación?",
+      "answer": "Unos 600 es lo habitual. Más de 800 significa que tus estimaciones son finas; de 900 para arriba es excelente."
     },
     {
-      "question": "How are points worked out?",
-      "answer": "An exact answer is 100. Otherwise you get up to 90, falling the further you are from the real count, to nothing at half the count away."
+      "question": "¿Cómo se calculan los puntos?",
+      "answer": "Una respuesta exacta vale 100. Si no, consigues hasta 90, menos cuanto más te alejas de la cantidad real, hasta cero cuando te desvías la mitad de la cantidad."
     },
     {
-      "question": "Can I see the dots again?",
-      "answer": "Only after you answer, when they come back with the real count. Each round shows them once."
+      "question": "¿Puedo ver los puntos otra vez?",
+      "answer": "Solo después de responder, cuando vuelven con la cantidad real. Cada ronda los muestra una vez."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room sees the same ten fields of dots. The most points wins."
+      "question": "¿Cómo funcionan las carreras?",
+      "answer": "Todos en la sala ven los mismos diez campos de puntos. Gana quien sume más puntos."
     }
   ],
   "ui": {
-    "chooseTitle": "Cuenta Puntos",
+    "chooseTitle": "Cuenta puntos",
     "start": "Empezar",
     "startDetail": "Diez rondas",
     "best": "Mejor: {n} puntos",

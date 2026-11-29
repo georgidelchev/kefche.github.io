@@ -1,51 +1,51 @@
 {
-  "name": "Carrera de Karts",
+  "name": "Carrera de karts",
   "tagline": "Tres vueltas, ocho karts, cajas de objetos en la pista: gana el primero en cruzar la meta.",
   "description": "Juega gratis: karts vistos desde arriba, tres pistas, objetos justos de cajas en la pista, de 1 a 8 jugadores contra bots, en un dispositivo u online.",
   "about": [
-    "Kart Race is a track seen from above with up to eight karts on it. A kart drives itself forward and turns, only so fast, towards where you point; off the road the grass slows it right down. Three laps, and the first across the line wins.",
-    "Boxes on the road give an item: a boost, a patch of oil to drop behind you, or a spark to fire ahead. Oil and sparks spin a kart round for a second. Every kart has the same chances from a box, whatever its place, so no item is there to help whoever is last or first.",
-    "One to eight play, against bots, two on one device, or online, on three tracks: Ring Road, The Hook and Switchbacks. The grid order is drawn by chance. The race ends when everyone is home, or 15 seconds after the winner."
+    "Carrera de karts es una pista vista desde arriba con hasta ocho karts. Un kart avanza solo y gira, solo a cierta rapidez, hacia donde señalas; fuera de la carretera, la hierba lo frena mucho. Tres vueltas, y gana el primero en cruzar la meta.",
+    "Las cajas de la carretera dan un objeto: un turbo, una mancha de aceite para soltar detrás o una chispa para disparar hacia delante. El aceite y las chispas hacen girar un kart durante un segundo. Todos los karts tienen las mismas probabilidades en una caja, sea cual sea su posición, así que ningún objeto está ahí para ayudar al último o al primero.",
+    "Juegan de uno a ocho, contra bots, dos en un dispositivo u online, en tres pistas: Circunvalación, El Gancho y Curvas Cerradas. El orden de salida se sortea. La carrera termina cuando todos han llegado, o 15 segundos después del ganador."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to go; let go and the kart drives straight on. The arrows or WASD steer too.",
-    "Drive over a box to get an item; a quick tap uses it, and so do a second finger, Space and Enter.",
-    "A boost speeds you up for a moment, oil drops behind you, and a spark flies straight ahead.",
-    "Keep to the road: the grass is slow.",
-    "A lap counts only all the way round. After three laps the first across the line wins."
+    "Mantén un dedo (o el ratón) hacia donde quieras ir; suelta y el kart sigue recto. Las flechas o WASD también dirigen.",
+    "Pasa por una caja para conseguir un objeto; un toque rápido lo usa, igual que un segundo dedo, Espacio o Intro.",
+    "El turbo te acelera un momento, el aceite cae detrás de ti y la chispa sale recta hacia delante.",
+    "No salgas de la carretera: la hierba es lenta.",
+    "Una vuelta solo cuenta si das la vuelta completa. Tras tres vueltas, gana el primero en cruzar la meta."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to go; tap to use your item (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to go, click to use your item.",
-    "Keyboard: the arrows or WASD to steer, Space or Enter to use your item. Two on one device: WASD and Space for one kart, the arrows and Enter for the other."
+    "Teléfonos y tabletas: mantén el dedo hacia donde quieras ir; toca para usar tu objeto (o usa un segundo dedo). Dos en un dispositivo: cada uno usa la mitad de la pantalla de su lado.",
+    "Ratón: mantén pulsado el botón hacia donde quieras ir y haz clic para usar tu objeto.",
+    "Teclado: las flechas o WASD para dirigir, Espacio o Intro para usar tu objeto. Dos en un dispositivo: WASD y Espacio para un kart, las flechas e Intro para el otro."
   ],
   "tips": [
-    "Point a little ahead of the bend, not at it: the kart needs room to turn.",
-    "Take bends on the inside and you go round in less road.",
-    "Save a boost for a straight; in a bend it can push you onto the grass.",
-    "Drop oil just before a bend, where the kart behind can't go round it.",
-    "Fire a spark only with a kart straight ahead: it flies in a line."
+    "Apunta un poco por delante de la curva, no a ella: el kart necesita espacio para girar.",
+    "Toma las curvas por dentro y recorrerás menos carretera.",
+    "Guarda un turbo para una recta; en una curva puede sacarte a la hierba.",
+    "Suelta aceite justo antes de una curva, donde el kart de detrás no puede esquivarlo.",
+    "Dispara una chispa solo con un kart justo delante: vuela en línea recta."
   ],
   "faq": [
     {
-      "question": "Is Kart Race free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Carrera de karts es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Do the items help whoever is behind?",
-      "answer": "No. Every kart has the same chances from a box whatever its place, so the race is won on the road."
+      "question": "¿Los objetos ayudan al que va detrás?",
+      "answer": "No. Todos los karts tienen las mismas probabilidades en una caja, sea cual sea su posición, así que la carrera se gana en la carretera."
     },
     {
-      "question": "Can I cut across the grass?",
-      "answer": "You can drive on it, but it's slow, and a lap counts only once you've been all the way round the track."
+      "question": "¿Puedo atajar por la hierba?",
+      "answer": "Puedes conducir por ella, pero es lenta, y una vuelta solo cuenta cuando has dado la vuelta completa a la pista."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the race goes on."
+      "question": "¿Puedo pausar?",
+      "answer": "Contra bots o en un dispositivo, sí, con el botón de pausa del juego. Online, la carrera sigue."
     }
   ],
   "ui": {
-    "trackLabel": "Carrera de Karts. Vuelta {lap} de {laps}, puesto {place} de {count}. Objeto: {item}.",
+    "trackLabel": "Carrera de karts. Vuelta {lap} de {laps}, puesto {place} de {count}. Objeto: {item}.",
     "lapShown": "Vuelta {lap}/{laps}",
     "placeShown": "Puesto {place}/{count}",
     "itemNone": "Sin objeto",

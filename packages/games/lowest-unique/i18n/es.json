@@ -3,43 +3,43 @@
   "tagline": "Elige el número más bajo que nadie más elija: un juego rápido de adivinar.",
   "description": "Juega a El número único más bajo gratis: de 2 a 10 eligen en secreto y gana la ronda el número único más bajo. Contra bots, en un dispositivo o en línea.",
   "about": [
-    "Lowest Unique Number is a quick party game of second-guessing for 2 to 10 players. Each round, everyone picks a number from 1 to 10 at the same time, in secret.",
-    "The lowest number that nobody else picked wins the round. Pick 1 and you win, unless someone else picked 1 too; then both of you are out of that round, and maybe a lone 3 wins. If every number was picked more than once, nobody scores.",
-    "Play 5 or 10 rounds; the most rounds won wins the game, and a tie is shared. Online, every pick is held on our server until all are in, so nobody can wait and see."
+    "El número único más bajo es un juego de fiesta rápido de adivinar lo que harán los demás, para 2 a 10 jugadores. En cada ronda, todos eligen a la vez y en secreto un número del 1 al 10.",
+    "Gana la ronda el número más bajo que nadie más eligió. Si eliges el 1, ganas, salvo que otro también haya elegido el 1; entonces ambos quedan fuera de esa ronda, y quizá gane un 3 solitario. Si todos los números se eligieron más de una vez, nadie puntúa.",
+    "Jueguen 5 o 10 rondas; gana la partida quien gane más rondas, y un empate se comparte. Online, cada elección se guarda en nuestro servidor hasta que todas están hechas, así que nadie puede esperar a ver."
   ],
   "howToPlay": [
-    "Choose 5 or 10 rounds, then Play vs bots, Play on this device, or create a room.",
-    "Each round, tap a number from 1 to 10. Your pick stays hidden until everyone has picked.",
-    "Then all the numbers are shown: the lowest one that only one player picked wins the round.",
-    "After the last round, the most rounds won wins."
+    "Elige 5 o 10 rondas, y luego Jugar contra bots, Jugar en este dispositivo o crea una sala.",
+    "En cada ronda, toca un número del 1 al 10. Tu elección queda oculta hasta que todos han elegido.",
+    "Luego se muestran todos los números: gana la ronda el más bajo que eligió un solo jugador.",
+    "Tras la última ronda, gana quien haya ganado más rondas."
   ],
   "controls": [
-    "Phones and tablets: tap a number.",
-    "Mouse: click a number.",
-    "Keyboard: Tab to a number; Enter or Space picks it."
+    "Teléfonos y tabletas: toca un número.",
+    "Ratón: haz clic en un número.",
+    "Teclado: Tab hasta un número; Intro o Espacio lo elige."
   ],
   "tips": [
-    "1 is tempting, so it's often taken twice.",
-    "With more players, aim a little higher: the low numbers fill up.",
-    "Watch the history: people repeat what worked for them.",
-    "Don't always pick the same way, or you'll be read."
+    "El 1 tienta, así que a menudo lo eligen dos.",
+    "Con más jugadores, apunta un poco más alto: los números bajos se llenan.",
+    "Fíjate en el historial: la gente repite lo que le funcionó.",
+    "No elijas siempre igual, o te leerán."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Can others see my number first?",
-      "answer": "No. Online, every pick is held on our server until everyone has picked, then all are shown at once."
+      "question": "¿Pueden ver los demás mi número antes?",
+      "answer": "No. Online, cada elección se guarda en nuestro servidor hasta que todos han elegido, y luego se muestran todas a la vez."
     },
     {
-      "question": "What if nobody has a unique number?",
-      "answer": "Then nobody scores that round."
+      "question": "¿Y si nadie tiene un número único?",
+      "answer": "Entonces nadie puntúa en esa ronda."
     },
     {
-      "question": "How do the bots play?",
-      "answer": "Easy ones pick nearly at random; medium ones favour low numbers; hard ones learn how each player picks and play the odds."
+      "question": "¿Cómo juegan los bots?",
+      "answer": "Los fáciles eligen casi al azar; los medios prefieren números bajos; los difíciles aprenden cómo elige cada jugador y juegan con las probabilidades."
     }
   ],
   "ui": {

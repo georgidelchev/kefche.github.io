@@ -3,46 +3,46 @@
   "tagline": "Quita palillos de un montón cada vez y llévate el último.",
   "description": "Juega al Nim gratis en el navegador: de 2 a 5 jugadores quitan palillos de montones, con opción misère. Contra bots, con amigos o en línea.",
   "about": [
-    "Nim is one of the oldest strategy games: a few piles of sticks, and players taking turns to remove as many sticks as they like from one pile. In the usual game, whoever takes the last stick wins. It was the first game ever completely solved by mathematics, in 1901, which makes it a favourite puzzle for anyone who likes to find the trick.",
-    "You can start from the classic piles of 1, 3, 5 and 7 sticks, or from a random set of three to five piles. In misère Nim the rule is turned round: whoever is left with the last stick loses. With two players there is a perfect strategy to find; with three or more, alliances and timing come into it, since you can't control everyone else's moves.",
-    "Games take a minute or two, so it's easy to play several in a row. Here two to five players can play, against bots on three levels, with friends on one device, or online."
+    "El Nim es uno de los juegos de estrategia más antiguos: unos montones de palillos, y los jugadores quitan por turnos tantos palillos como quieran de un montón. En el juego normal, gana quien se lleva el último palillo. Fue el primer juego resuelto por completo con matemáticas, en 1901, y por eso es un rompecabezas favorito de quienes disfrutan encontrando el truco.",
+    "Puedes empezar con los montones clásicos de 1, 3, 5 y 7 palillos, o con un grupo al azar de tres a cinco montones. En el Nim misère la regla se invierte: quien se queda con el último palillo pierde. Con dos jugadores hay una estrategia perfecta por descubrir; con tres o más entran en juego las alianzas y el momento, porque no controlas las jugadas de los demás.",
+    "Las partidas duran un par de minutos, así que es fácil jugar varias seguidas. Aquí pueden jugar de dos a cinco personas, contra bots de tres niveles, con amigos en un dispositivo u online."
   ],
   "howToPlay": [
-    "Choose the piles and whether the last stick wins or loses, then pick the players and start.",
-    "On your turn, take one or more sticks from a single pile. You can take a whole pile.",
-    "Turns go round the players in order.",
-    "Normal play: the player who takes the last stick wins.",
-    "Misère: the player who takes the last stick loses, and everyone else wins."
+    "Elige los montones y si el último palillo gana o pierde, luego los jugadores, y empieza.",
+    "En tu turno, quita uno o más palillos de un solo montón. Puedes quitar un montón entero.",
+    "Los turnos van en orden entre los jugadores.",
+    "Juego normal: gana quien se lleva el último palillo.",
+    "Misère: quien se lleva el último palillo pierde, y todos los demás ganan."
   ],
   "controls": [
-    "Phones and tablets: tap a stick to take it and every stick after it in that row.",
-    "Mouse: point at a stick to see which sticks you'd take, then click.",
-    "Keyboard: move between sticks with the arrow keys; the sticks you'd take light up. Press Enter or Space to take them.",
-    "Against bots, Undo takes back your last move and the bots' replies."
+    "Teléfonos y tabletas: toca un palillo para quitarlo junto con todos los que le siguen en esa fila.",
+    "Ratón: señala un palillo para ver cuáles quitarías y luego haz clic.",
+    "Teclado: muévete entre palillos con las flechas; se iluminan los que quitarías. Pulsa Intro o Espacio para quitarlos.",
+    "Contra bots, Deshacer anula tu última jugada y las respuestas de los bots."
   ],
   "tips": [
-    "Write each pile size in binary and add the columns without carrying (the nim-sum). Leave your opponent a nim-sum of zero and you can't lose a two-player game.",
-    "From the classic 1, 3, 5, 7, the nim-sum is already zero: the first player is the one under pressure.",
-    "In misère, play exactly as in normal Nim until only piles of one are left (or one bigger pile), then leave an odd number of single sticks.",
-    "With three or more players, perfect play isn't possible alone. Watch who would win if nobody stops them.",
-    "Two equal piles are a mirror: whatever your opponent takes from one, take the same from the other."
+    "Escribe el tamaño de cada montón en binario y suma las columnas sin llevar (la suma nim). Deja a tu rival una suma nim de cero y no puedes perder una partida de dos.",
+    "Con los clásicos 1, 3, 5, 7, la suma nim ya es cero: quien está en apuros es el primer jugador.",
+    "En misère, juega exactamente como en el Nim normal hasta que solo queden montones de uno (o un montón mayor), y entonces deja un número impar de palillos sueltos.",
+    "Con tres o más jugadores, el juego perfecto no es posible en solitario. Fíjate en quién ganaría si nadie lo frena.",
+    "Dos montones iguales son un espejo: lo que tu rival quite de uno, quítalo tú del otro."
   ],
   "faq": [
     {
-      "question": "Is Nim free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿El Nim es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "What is misère?",
-      "answer": "A version where taking the last stick loses instead of wins. It changes the endgame, not the rest of the strategy."
+      "question": "¿Qué es misère?",
+      "answer": "Una versión en la que llevarse el último palillo pierde en vez de ganar. Cambia el final, no el resto de la estrategia."
     },
     {
-      "question": "Is there a way to always win?",
-      "answer": "With two players, yes, if the position allows it: leave your opponent piles whose nim-sum is zero. The hard bot plays this way."
+      "question": "¿Hay una forma de ganar siempre?",
+      "answer": "Con dos jugadores, sí, si la posición lo permite: deja a tu rival montones cuya suma nim sea cero. El bot difícil juega así."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy plays at random but takes an obvious win. With two players, medium usually plays perfectly and hard always does. With more players, they search the possible moves."
+      "question": "¿Qué tan fuertes son los bots?",
+      "answer": "Fácil juega al azar pero aprovecha una victoria evidente. Con dos jugadores, Media suele jugar perfecto y Difícil siempre. Con más jugadores, exploran las jugadas posibles."
     }
   ],
   "ui": {

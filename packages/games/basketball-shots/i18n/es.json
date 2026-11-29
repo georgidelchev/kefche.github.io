@@ -1,47 +1,47 @@
 {
-  "name": "Tiros a Canasta",
+  "name": "Tiros a canasta",
   "tagline": "Desliza para lanzar. ¿Cuántas canastas metes en un minuto?",
-  "description": "Juega gratis a Tiros a Canasta: desliza para lanzar a canasta durante 60 segundos, desde cinco puntos y en racha, solo por tu récord o en una carrera.",
+  "description": "Juega gratis a Tiros a canasta: desliza para lanzar a canasta durante 60 segundos, desde cinco puntos y en racha, solo por tu récord o en una carrera.",
   "about": [
-    "Basketball Shots is a minute at the hoop. Swipe to throw: the direction of your swipe sets the angle and its length the power, and the first moments of the ball's flight are drawn while you aim. The ball flies, spins and bounces for real, off the rim, the backboard and the floor, so a shot that's a little short can still roll in.",
-    "Every basket moves you to the next of five spots, from close under the hoop out to the long one, where a basket is worth three. Make three in a row and you're on a streak: every basket is worth a point more until you miss. A new ball is ready almost at once, so the quicker you find your rhythm, the more you score.",
-    "Shoot alone to beat your best, or race up to three friends online: everyone shoots for the same minute, and the highest score wins."
+    "Tiros a canasta es un minuto frente al aro. Desliza para lanzar: la dirección del deslizamiento marca el ángulo y su longitud la fuerza, y mientras apuntas se dibujan los primeros instantes del vuelo del balón. El balón vuela, gira y rebota de verdad en el aro, el tablero y el suelo, así que un tiro un poco corto todavía puede entrar.",
+    "Cada canasta te lleva a la siguiente de cinco posiciones, desde justo debajo del aro hasta la lejana, donde una canasta vale tres. Encadena tres seguidas y estás en racha: cada canasta vale un punto más hasta que falles. Un balón nuevo está listo casi al instante, así que cuanto antes encuentres el ritmo, más puntos sumas.",
+    "Lanza solo para batir tu récord o compite online con hasta tres amigos: todos lanzan durante el mismo minuto y gana la puntuación más alta."
   ],
   "howToPlay": [
-    "Swipe up and towards the hoop: the swipe's direction is the angle, and a longer swipe throws harder.",
-    "The dotted arc shows how the ball will leave your hands.",
-    "A basket is worth 2 points, or 3 from the far spot. Each basket moves you to the next spot.",
-    "Three baskets in a row start a streak: each basket is worth one point more until a miss.",
-    "You have 60 seconds. Balls still in the air when the time runs out count if they go in."
+    "Desliza hacia arriba y hacia el aro: la dirección es el ángulo, y un deslizamiento más largo lanza más fuerte.",
+    "El arco punteado muestra cómo sale el balón de tus manos.",
+    "Una canasta vale 2 puntos, o 3 desde la posición lejana. Cada canasta te lleva a la siguiente posición.",
+    "Tres canastas seguidas empiezan una racha: cada canasta vale un punto más hasta que falles.",
+    "Tienes 60 segundos. Los balones que siguen en el aire al acabarse el tiempo cuentan si entran."
   ],
   "controls": [
-    "Phones and tablets: swipe anywhere on the court.",
-    "Mouse: press, drag and let go.",
-    "Keyboard: Left and Right raise and lower the angle, Up and Down set the power (hold Shift for bigger steps), Space or Enter shoots."
+    "Teléfonos y tabletas: desliza en cualquier parte de la cancha.",
+    "Ratón: pulsa, arrastra y suelta.",
+    "Teclado: Izquierda y Derecha suben y bajan el ángulo, Arriba y Abajo ajustan la fuerza (con Mayús, en pasos más grandes), Espacio o Intro lanza."
   ],
   "tips": [
-    "Aim high: a ball that drops steeply into the hoop clears the rim more easily than a flat one.",
-    "Each spot needs a little more power than the one before. Find a swipe that works, then repeat it.",
-    "Don't wait to see whether a shot goes in: the next ball is ready almost at once.",
-    "The backboard is your friend from close in: a ball off the board drops into the net.",
-    "A streak is worth protecting near the end: three points a basket add up fast."
+    "Apunta alto: un balón que cae empinado en el aro supera el aro más fácilmente que uno plano.",
+    "Cada posición necesita algo más de fuerza que la anterior. Encuentra un lanzamiento que funcione y repítelo.",
+    "No esperes a ver si un tiro entra: el siguiente balón está listo casi al instante.",
+    "De cerca, el tablero es tu amigo: un balón que lo toca cae en la red.",
+    "Al final vale la pena proteger una racha: tres puntos por canasta suman rápido."
   ],
   "faq": [
     {
-      "question": "Is Basketball Shots free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Tiros a canasta es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Why did my shot bounce out?",
-      "answer": "The ball bounces off the rim and the board as a real one would. A flatter shot is more likely to catch the front of the rim; try a higher arc."
+      "question": "¿Por qué mi tiro rebotó hacia fuera?",
+      "answer": "El balón rebota en el aro y el tablero como uno de verdad. Un tiro más plano suele chocar con la parte delantera del aro; prueba con un arco más alto."
     },
     {
-      "question": "When does the clock start?",
-      "answer": "Alone, with your first shot. In a race, everyone starts together."
+      "question": "¿Cuándo empieza el reloj?",
+      "answer": "Solo, con tu primer lanzamiento. En una carrera, todos empiezan a la vez."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the game waits. In a race the clock keeps running for everyone."
+      "question": "¿Puedo pausar?",
+      "answer": "Solo, sí: usa el botón de pausa del juego, o cambia de pestaña y el juego espera. En una carrera, el reloj sigue corriendo para todos."
     }
   ],
   "ui": {
@@ -49,7 +49,7 @@
     "timeLeft": "Tiempo",
     "bestLabel": "Récord",
     "streak": "Racha: +{points} por canasta",
-    "boardLabel": "Tiros a Canasta. Puntos {score}. Tiempo restante: {left} s.",
+    "boardLabel": "Tiros a canasta. Puntos {score}. Tiempo restante: {left} s.",
     "startHint": "Desliza hacia arriba y hacia la canasta para lanzar. El reloj empieza con tu primer tiro.",
     "keysHint": "Teclas: Izquierda y Derecha para el ángulo, Arriba y Abajo para la fuerza, Espacio para lanzar.",
     "basket": "¡Canasta! {points} puntos.",

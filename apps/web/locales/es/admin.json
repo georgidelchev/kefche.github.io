@@ -117,7 +117,7 @@
       "any": "Cualquier sanción vigente",
       "mute": "Silenciados",
       "suspend": "Suspendidos",
-      "ban": "Vetados"
+      "ban": "Expulsados"
     },
     "account": "Cuenta",
     "anyAccount": "Cuentas e invitados",
@@ -155,7 +155,7 @@
       "warn": "Advertencia",
       "mute": "Silencio",
       "suspend": "Suspensión",
-      "ban": "Veto"
+      "ban": "Expulsión"
     },
     "reason": "Motivo",
     "reasonFilter": "Filtro de palabras (automático)",

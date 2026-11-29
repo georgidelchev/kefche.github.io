@@ -1,49 +1,49 @@
 {
-  "name": "Trivial",
+  "name": "Juego de preguntas",
   "tagline": "Diez preguntas, cuatro respuestas y puntos por rapidez.",
-  "description": "Juega gratis a Trivial: diez preguntas de geografía, historia, ciencia, deporte y más, con puntos por rapidez. Solo o en carrera con amigos.",
+  "description": "Juego de preguntas gratis: diez preguntas de geografía, historia, ciencia, deporte y más, con puntos por rapidez. Solo o en carrera con amigos.",
   "about": [
-    "Trivia is a quick quiz of ten questions, from geography, history, science, nature, sport, art and books, music, and food and drink. Every question has four answers and 15 seconds.",
-    "A right answer scores 100, 150 or 200 points, for an easy, medium or hard question: half for being right, and half that shrinks as the seconds pass. A wrong answer, or none, scores nothing. Each game has three easy questions, four medium and three hard, easiest first.",
-    "Play alone for your best score, or race friends in a room on the same ten questions. The questions are written for kefche in English and Bulgarian, the same in both, and each was checked against an encyclopedia."
+    "Juego de preguntas es un concurso rápido de diez preguntas de geografía, historia, ciencia, naturaleza, deporte, arte y libros, música, y comida y bebida. Cada pregunta tiene cuatro respuestas y 15 segundos.",
+    "Una respuesta correcta vale 100, 150 o 200 puntos, según la pregunta sea fácil, media o difícil: la mitad por acertar, y otra mitad que se reduce a medida que pasan los segundos. Una respuesta incorrecta, o ninguna, no suma nada. Cada partida tiene tres preguntas fáciles, cuatro medias y tres difíciles, de la más fácil a la más difícil.",
+    "Juega solo para lograr tu mejor puntuación o compite con amigos en una sala con las mismas diez preguntas. Las preguntas se escribieron para kefche en inglés y búlgaro, iguales en ambos idiomas, y cada una se comprobó en una enciclopedia."
   ],
   "howToPlay": [
-    "Choose a topic: Mixed for questions from every category, or one category.",
-    "After a 3-2-1 countdown, the first question appears with four answers and a 15-second bar.",
-    "Tap or click an answer, or press 1 to 4. The faster a right answer, the more points.",
-    "The right answer shows for a moment, then the next question comes. After ten, see your score and every answer."
+    "Elige un tema: Variado para preguntas de todas las categorías, o una sola categoría.",
+    "Tras una cuenta atrás de 3-2-1, aparece la primera pregunta con cuatro respuestas y una barra de 15 segundos.",
+    "Toca o haz clic en una respuesta, o pulsa del 1 al 4. Cuanto más rápida sea una respuesta correcta, más puntos.",
+    "La respuesta correcta se muestra un momento y luego llega la siguiente pregunta. Tras diez, ves tu puntuación y todas las respuestas."
   ],
   "controls": [
-    "Phones and tablets: tap an answer.",
-    "Mouse: click an answer.",
-    "Keyboard: press 1, 2, 3 or 4, or Tab to an answer and press Enter or Space."
+    "Teléfonos y tabletas: toca una respuesta.",
+    "Ratón: haz clic en una respuesta.",
+    "Teclado: pulsa 1, 2, 3 o 4, o Tab hasta una respuesta y pulsa Intro o Espacio."
   ],
   "tips": [
-    "Read all four answers before you choose: half the points are for being right.",
-    "If you don't know, rule out the answers you're sure are wrong.",
-    "Pausing gives up the question on screen, so finish it first.",
-    "Play a single topic to learn it: the end of each game shows every right answer."
+    "Lee las cuatro respuestas antes de elegir: la mitad de los puntos es por acertar.",
+    "Si no lo sabes, descarta las respuestas que tengas claro que son incorrectas.",
+    "Pausar te hace perder la pregunta en pantalla, así que respóndela antes.",
+    "Juega un solo tema para aprenderlo: al final de cada partida ves todas las respuestas correctas."
   ],
   "faq": [
     {
-      "question": "Is Trivia free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Juego de preguntas es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Where do the questions come from?",
-      "answer": "They're written for kefche, in English and Bulgarian, and each answer was checked against an encyclopedia."
+      "question": "¿De dónde salen las preguntas?",
+      "answer": "Se escribieron para kefche, en inglés y búlgaro, y cada respuesta se comprobó en una enciclopedia."
     },
     {
-      "question": "How are points worked out?",
-      "answer": "An easy question is worth up to 100 points, a medium one 150 and a hard one 200. Half comes for a right answer, and the other half shrinks over the 15 seconds."
+      "question": "¿Cómo se calculan los puntos?",
+      "answer": "Una pregunta fácil vale hasta 100 puntos, una media 150 y una difícil 200. La mitad es por acertar, y la otra mitad se reduce a lo largo de los 15 segundos."
     },
     {
-      "question": "Can I play with friends?",
-      "answer": "Yes. Create a room and race on the same ten questions; the most points win."
+      "question": "¿Puedo jugar con amigos?",
+      "answer": "Sí. Crea una sala y compitan con las mismas diez preguntas; gana quien sume más puntos."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their questions."
+      "question": "¿En qué idiomas puedo jugar?",
+      "answer": "Por ahora en inglés y búlgaro. Llegarán más idiomas con sus preguntas."
     }
   ],
   "ui": {

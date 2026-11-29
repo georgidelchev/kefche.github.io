@@ -1,46 +1,46 @@
 {
   "name": "Sudoku",
   "tagline": "Rellena la cuadrícula para que cada fila, columna y caja tenga del 1 al 9.",
-  "description": "Juega al sudoku gratis en tu navegador: puzles nuevos de fácil a experto, con notas, pistas y deshacer. En móvil, tableta y ordenador.",
+  "description": "Juega al sudoku gratis en tu navegador: rompecabezas nuevos de fácil a experto, con notas, pistas y deshacer. En teléfono, tableta y PC.",
   "about": [
-    "Sudoku is a logic puzzle played on a 9 × 9 grid divided into nine 3 × 3 boxes. Some cells start with a digit. Your job is to fill every empty cell so that each row, each column and each box contains the digits 1 to 9 exactly once. There is no arithmetic: the numbers are just symbols, and every step comes from working out where a digit can and cannot go.",
-    "Every puzzle here is created fresh when you start, and each one has exactly one solution, so you never need to guess. The four levels are graded by the techniques a person needs. Easy and medium puzzles fall to singles, the only place left for a digit. Hard puzzles need pointing pairs and naked pairs, and expert puzzles call for advanced patterns such as the X-wing.",
-    "The game runs in your browser, with nothing to install and no account. Your unfinished puzzle and your best time for each level stay on this device, so you can close the page and continue later."
+    "El sudoku es un rompecabezas de lógica en una cuadrícula de 9 × 9 dividida en nueve cajas de 3 × 3. Algunas casillas empiezan con un número. Tu tarea es rellenar cada casilla vacía para que cada fila, cada columna y cada caja contengan los números del 1 al 9 exactamente una vez. No hay cálculos: los números son solo símbolos, y cada paso sale de deducir dónde puede ir un número y dónde no.",
+    "Cada rompecabezas se crea nuevo al empezar, y cada uno tiene exactamente una solución, así que nunca necesitas adivinar. Los cuatro niveles se gradúan según las técnicas que hacen falta. Los fáciles y medios se resuelven con únicos, el único sitio que le queda a un número. Los difíciles necesitan parejas apuntadas y parejas desnudas, y los de experto piden patrones avanzados como el X-wing.",
+    "El juego funciona en tu navegador, sin nada que instalar y sin cuenta. Tu rompecabezas a medias y tu mejor tiempo en cada nivel se quedan en este dispositivo, así que puedes cerrar la página y seguir después."
   ],
   "howToPlay": [
-    "Choose a difficulty, or continue the puzzle you left.",
-    "Tap a cell to select it, then tap a number to place it. Tap the same number again to remove it.",
-    "Each row, each column and each 3 × 3 box must end up with the digits 1 to 9, each exactly once.",
-    "Turn on Notes to pencil in the digits a cell could still take. Placing a digit removes it from the notes in the same row, column and box.",
-    "The puzzle is solved when every cell is filled in correctly. Your time is shown at the end."
+    "Elige una dificultad, o continúa el rompecabezas que dejaste.",
+    "Toca una casilla para seleccionarla y luego toca un número para ponerlo. Toca otra vez el mismo número para quitarlo.",
+    "Cada fila, cada columna y cada caja de 3 × 3 tiene que acabar con los números del 1 al 9, cada uno exactamente una vez.",
+    "Activa Notas para apuntar los números que una casilla aún puede tener. Al poner un número, se borra de las notas de la misma fila, columna y caja.",
+    "El rompecabezas está resuelto cuando todas las casillas están bien rellenas. Al final se muestra tu tiempo."
   ],
   "controls": [
-    "Phones and tablets: tap a cell, then a number on the pad below the grid. The small number under each digit shows how many are left to place.",
-    "Keyboard: the arrow keys move, 1 to 9 place a digit, Shift with a digit adds a note, and Backspace or Delete clears a cell.",
-    "Shortcuts: N switches notes on and off, H gives a hint, and Ctrl+Z or U undoes the last change."
+    "Teléfonos y tabletas: toca una casilla y luego un número del teclado bajo la cuadrícula. El número pequeño bajo cada cifra muestra cuántas quedan por poner.",
+    "Teclado: las flechas mueven, del 1 al 9 ponen un número, Mayús con un número añade una nota, y Retroceso o Supr vacían una casilla.",
+    "Atajos: N activa y desactiva las notas, H da una pista y Ctrl+Z o U deshacen el último cambio."
   ],
   "tips": [
-    "Start with the digit that already appears most often, and look for the one box, row or column where it still fits.",
-    "When a cell has only one possible digit left, fill it in. When a digit has only one possible cell left in a row, column or box, it goes there.",
-    "Use notes on the harder levels. When two cells in a row, column or box can only hold the same two digits, those digits can't go anywhere else in that row, column or box.",
-    "Turn off Highlight mistakes for a real challenge. With it on, a wrong digit shows in red right away."
+    "Empieza por el número que más aparece y busca la única caja, fila o columna donde aún cabe.",
+    "Cuando a una casilla solo le queda un número posible, ponlo. Cuando un número solo tiene una casilla posible en una fila, columna o caja, va ahí.",
+    "Usa notas en los niveles difíciles. Cuando dos casillas de una fila, columna o caja solo pueden tener los mismos dos números, esos números no pueden ir en ningún otro sitio de esa fila, columna o caja.",
+    "Desactiva Resaltar errores para un reto de verdad. Si está activado, un número incorrecto se muestra en rojo al momento."
   ],
   "faq": [
     {
-      "question": "Does every puzzle have exactly one solution?",
-      "answer": "Yes. Each puzzle is checked when it is created, and only puzzles with exactly one solution are used."
+      "question": "¿Cada rompecabezas tiene exactamente una solución?",
+      "answer": "Sí. Cada rompecabezas se comprueba al crearlo, y solo se usan los que tienen exactamente una solución."
     },
     {
-      "question": "What does a hint do?",
-      "answer": "It fills in the selected cell if it is empty or wrong. If that cell is already right, it fills a cell you could work out next from the current grid."
+      "question": "¿Qué hace una pista?",
+      "answer": "Rellena la casilla seleccionada si está vacía o mal. Si esa casilla ya está bien, rellena una casilla que podrías deducir a continuación a partir de la cuadrícula actual."
     },
     {
-      "question": "Will I lose my puzzle if I close the page?",
-      "answer": "No. Your current puzzle and time are saved on this device. Press Play again and choose Continue."
+      "question": "¿Pierdo mi rompecabezas si cierro la página?",
+      "answer": "No. Tu rompecabezas actual y tu tiempo se guardan en este dispositivo. Pulsa Jugar otra vez y elige Continuar."
     },
     {
-      "question": "Is Sudoku free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿El sudoku es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     }
   ],
   "ui": {
@@ -53,8 +53,8 @@
     "best": "Mejor {time}",
     "continue": "Continuar",
     "continueDetail": "{difficulty} · {time}",
-    "generating": "Creando tu puzle…",
-    "generateFailed": "No se pudo crear el puzle. Elige una dificultad para volver a intentarlo.",
+    "generating": "Creando tu rompecabezas…",
+    "generateFailed": "No se pudo crear el rompecabezas. Elige una dificultad para volver a intentarlo.",
     "time": "Tiempo",
     "mistakes": "Errores",
     "highlightMistakes": "Resaltar errores",

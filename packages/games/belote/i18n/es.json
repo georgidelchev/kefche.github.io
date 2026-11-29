@@ -3,50 +3,50 @@
   "tagline": "Belote búlgaro por parejas: declara, canta y juega hasta 151.",
   "description": "Juega al belote búlgaro gratis: declara, dobla, canta tercerillas y belote y juega hasta 151 con tu pareja. Contra bots, en un dispositivo o en línea.",
   "about": [
-    "Belote is the most popular card game in Bulgaria, and this is the Bulgarian version, sometimes called bridge-belote. Four players play in two teams of two, partners sitting opposite each other, with a deck of 32 cards from seven to ace. Play goes counter-clockwise, to the right.",
-    "Each player is dealt five cards, and then the bidding begins. You can pass or call a contract higher than the last one: clubs, diamonds, hearts and spades make that suit trumps, No Trumps has no trumps and counts double, and All Trumps makes every suit a trump suit. The other team may double, and the bidders may redouble. When three players pass after a call, everyone gets three more cards and play begins.",
-    "You must follow suit; in a suit contract you must trump when you can't follow (and over-trump if you can) unless your partner is already winning. Points come from the cards taken, the last trick, declarations (sequences of three or more, four of a kind) and belote, the king and queen of trumps. The bidders must score more than their opponents, or everything goes to the opponents: they are inside. The first team to 151 game points wins. Play against bots, with friends on one device, or online, where the cards are dealt on our server."
+    "El belote es el juego de cartas más popular de Bulgaria, y esta es la variante búlgara, a veces llamada bridge-belote. Juegan cuatro personas en dos equipos de dos, con los compañeros sentados frente a frente, con una baraja de 32 cartas del siete al as. Se juega en sentido contrario a las agujas del reloj, hacia la derecha.",
+    "Cada jugador recibe cinco cartas y empieza la subasta. Puedes pasar o declarar un contrato más alto que el anterior: tréboles, diamantes, corazones y picas hacen triunfo a ese palo, Sin triunfo no tiene triunfo y cuenta doble, y Todo triunfo hace triunfo a todos los palos. El otro equipo puede doblar, y los declarantes redoblar. Cuando tres jugadores pasan tras una declaración, todos reciben tres cartas más y empieza el juego.",
+    "Hay que seguir el palo; en un contrato de palo hay que fallar con triunfo si no puedes seguir (y sobrefallar si puedes), salvo que tu compañero ya vaya ganando. Los puntos vienen de las cartas ganadas, la última baza, los cantes (escaleras de tres o más, cuatro iguales) y el belote, el rey y la dama de triunfo. Los declarantes deben sumar más que sus rivales, o todo va para los rivales: quedan dentro. Gana el primer equipo en llegar a 151 puntos de partida. Juega contra bots, con amigos en un dispositivo u online, donde las cartas se reparten en nuestro servidor."
   ],
   "howToPlay": [
-    "Play vs bots or Play on this device. You and the player opposite are a team; play goes counter-clockwise.",
-    "With five cards each, bid: pass, or call a higher contract (clubs, diamonds, hearts, spades, No Trumps, All Trumps). Opponents may double; the bidders may redouble.",
-    "After three passes, everyone gets three more cards. Declarations are made automatically: tierce 20, quarte 50, quinte 100, four jacks 200, four nines 150, four aces, kings, queens or tens 100. Only the team with the best sequence scores its sequences.",
-    "Follow suit. In a suit contract, if you can't, trump (and over-trump if you can), unless your partner is winning. On a trump lead, and in All Trumps, play higher if you can.",
-    "Trumps: J 20, 9 14, A 11, 10 10, K 4, Q 3. Other suits: A 11, 10 10, K 4, Q 3, J 2. The last trick is 10, belote 20, all eight tricks 90 more. No Trumps counts double.",
-    "The bidders must score more than the opponents, or all points go to the opponents. The first team to 151 wins."
+    "Jugar contra bots o Jugar en este dispositivo. Tú y el jugador de enfrente forman equipo; se juega en sentido contrario a las agujas del reloj.",
+    "Con cinco cartas cada uno, declara: pasa o declara un contrato más alto (tréboles, diamantes, corazones, picas, Sin triunfo, Todo triunfo). Los rivales pueden doblar; los declarantes, redoblar.",
+    "Tras tres pases, todos reciben tres cartas más. Los cantes se hacen solos: tercerilla 20, cuarta 50, quinta 100, cuatro jotas 200, cuatro nueves 150, cuatro ases, reyes, damas o dieces 100. Solo el equipo con la mejor escalera puntúa sus escaleras.",
+    "Sigue el palo. En un contrato de palo, si no puedes, falla con triunfo (y sobrefalla si puedes), salvo que gane tu compañero. Si se sale de triunfo, y en Todo triunfo, juega más alto si puedes.",
+    "Triunfo: J 20, 9 14, A 11, 10 10, K 4, Q 3. Otros palos: A 11, 10 10, K 4, Q 3, J 2. La última baza vale 10, el belote 20, las ocho bazas 90 más. Sin triunfo cuenta doble.",
+    "Los declarantes deben sumar más que los rivales, o todos los puntos van a los rivales. Gana el primer equipo en llegar a 151."
   ],
   "controls": [
-    "Phones and tablets: tap a call to bid. Tap a card to lift it and tap it again to play, or drag it up.",
-    "Mouse: click a call or a card.",
-    "Keyboard: Tab to the calls and press Enter. Move through your hand with the arrow keys and press Enter to play.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Teléfonos y tabletas: toca una declaración para declarar. Toca una carta para levantarla y otra vez para jugarla, o arrástrala hacia arriba.",
+    "Ratón: haz clic en una declaración o en una carta.",
+    "Teclado: Tab hasta las declaraciones e Intro. Recorre tu mano con las flechas y pulsa Intro para jugar.",
+    "En un dispositivo, la pantalla tapa tu mano entre turnos: pasa el dispositivo, y el siguiente jugador toca para ver la suya."
   ],
   "tips": [
-    "The jack and nine are the strongest trumps: with both, a suit contract is usually safe.",
-    "No Trumps wants aces and guarded tens; All Trumps wants jacks and nines.",
-    "Give points to your partner when they're winning the trick: a ten or an ace is worth 10 or 11.",
-    "Double only when you're sure: a doubled contract that's made scores double for the bidders."
+    "La jota y el nueve son los triunfos más fuertes: con ambos, un contrato de palo suele ser seguro.",
+    "Sin triunfo quiere ases y dieces protegidos; Todo triunfo quiere jotas y nueves.",
+    "Dale puntos a tu compañero cuando gana la baza: un diez o un as valen 10 u 11.",
+    "Dobla solo cuando estés seguro: un contrato doblado que se cumple puntúa doble para los declarantes."
   ],
   "faq": [
     {
-      "question": "Is Belote free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿El belote es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Which rules does this Belote use?",
-      "answer": "Bulgarian rules: 32 cards, teams of two, play counter-clockwise, contracts from clubs to All Trumps with double and redouble, declarations and belote, and a game to 151."
+      "question": "¿Qué reglas usa este belote?",
+      "answer": "Las búlgaras: 32 cartas, equipos de dos, juego en sentido contrario a las agujas del reloj, contratos de tréboles a Todo triunfo con doble y redoble, cantes y belote, y una partida a 151."
     },
     {
-      "question": "What does it mean to be inside?",
-      "answer": "The bidding team scored no more than the opponents. Then all the points of the deal go to the opponents."
+      "question": "¿Qué significa quedar dentro?",
+      "answer": "Que el equipo declarante no sumó más que los rivales. Entonces todos los puntos de la mano van a los rivales."
     },
     {
-      "question": "Do I have to announce declarations?",
-      "answer": "No. kefche announces tierces, quartes, quintes, carrés and belote for you, as play starts and when you play the king or queen of trumps."
+      "question": "¿Tengo que anunciar los cantes?",
+      "answer": "No. kefche anuncia por ti tercerillas, cuartas, quintas, póqueres y el belote, al empezar el juego y cuando juegas el rey o la dama de triunfo."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand. Calls and declarations are public, as at a real table."
+      "question": "¿Pueden ver otros jugadores mis cartas online?",
+      "answer": "No. Online, las cartas se reparten en nuestro servidor, que envía a cada jugador solo su propia mano. Las declaraciones y los cantes son públicos, como en una mesa de verdad."
     }
   ],
   "ui": {

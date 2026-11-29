@@ -3,50 +3,50 @@
   "tagline": "Apuesta tus bazas con tu pareja: las picas siempre son triunfo.",
   "description": "Juega a Picas gratis: apuesta con tu pareja, cumple el contrato, vigila las bolsas o declara nulo. Contra bots, en un dispositivo o en línea.",
   "about": [
-    "Spades is a partnership trick-taking game for four players: you and the player opposite you are a team. Each player gets 13 cards, and spades are always trumps. Before playing, everyone bids how many tricks they expect to take, and the team's two bids add up to its contract.",
-    "The player to the dealer's left leads the first trick. You must follow the suit led if you can; if you can't, you may play any card, and a spade beats every other suit. Spades can't be led until one has been played on an earlier trick, unless you hold nothing but spades.",
-    "A team that makes its contract scores 10 points for each trick bid and 1 point for each extra trick, called a bag. Ten bags cost 100 points, so bidding too low is risky too. A team that falls short loses 10 points for each trick bid. A player can also bid nil, promising to take no tricks at all: it scores 100 points, or loses 100. The first team to 500 (or 300) wins. Play against bots, with friends on one device, or online, where the cards are dealt on our server."
+    "Picas es un juego de bazas por parejas para cuatro jugadores: tú y el jugador de enfrente forman equipo. Cada jugador recibe 13 cartas, y las picas son siempre triunfo. Antes de jugar, todos apuestan cuántas bazas esperan ganar, y las dos apuestas del equipo suman su contrato.",
+    "El jugador a la izquierda del que reparte sale en la primera baza. Debes seguir el palo de salida si puedes; si no, puedes jugar cualquier carta, y una pica gana a cualquier otro palo. No se puede salir con picas hasta que se haya jugado una en una baza anterior, salvo que solo tengas picas.",
+    "Un equipo que cumple su contrato suma 10 puntos por cada baza apostada y 1 punto por cada baza extra, llamada saco. Diez sacos cuestan 100 puntos, así que apostar demasiado bajo también es arriesgado. Un equipo que no llega pierde 10 puntos por cada baza apostada. Un jugador también puede apostar nulo, prometiendo no ganar ninguna baza: suma 100 puntos, o pierde 100. Gana el primer equipo en llegar a 500 (o 300). Juega contra bots, con amigos en un dispositivo u online, donde las cartas se reparten en nuestro servidor."
   ],
   "howToPlay": [
-    "Choose a game to 500 or 300, then Play vs bots or Play on this device. You and the player opposite are a team.",
-    "Bid the number of tricks you expect to take, from 1 to 13, or Nil to take none.",
-    "The player left of the dealer leads. Follow suit if you can; otherwise play any card. A spade beats any other suit.",
-    "Spades can't be led until a spade has been played, unless you hold only spades.",
-    "Making the team's bid scores 10 a trick bid plus 1 a bag; falling short loses 10 a trick bid. Nil scores 100, or loses 100. Every 10 bags cost 100.",
-    "The first team to reach the target wins; a team down to −200 loses."
+    "Elige una partida a 500 o a 300, y luego Jugar contra bots o Jugar en este dispositivo. Tú y el jugador de enfrente forman equipo.",
+    "Apuesta el número de bazas que esperas ganar, de 1 a 13, o Nulo para no ganar ninguna.",
+    "Sale el jugador a la izquierda del que reparte. Sigue el palo si puedes; si no, juega cualquier carta. Una pica gana a cualquier otro palo.",
+    "No se puede salir con picas hasta que se haya jugado una, salvo que solo tengas picas.",
+    "Cumplir la apuesta del equipo suma 10 por baza apostada más 1 por saco; no llegar resta 10 por baza apostada. Nulo suma 100, o resta 100. Cada 10 sacos cuestan 100.",
+    "Gana el primer equipo en llegar al objetivo; un equipo que baja a −200 pierde."
   ],
   "controls": [
-    "Phones and tablets: tap a number to bid. Tap a card to lift it and tap it again to play, or drag it up.",
-    "Mouse: click a number to bid and a card to play it.",
-    "Keyboard: Tab to the bids and press Enter. Move through your hand with the arrow keys and press Enter to play.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Teléfonos y tabletas: toca un número para apostar. Toca una carta para levantarla y otra vez para jugarla, o arrástrala hacia arriba.",
+    "Ratón: haz clic en un número para apostar y en una carta para jugarla.",
+    "Teclado: Tab hasta las apuestas y pulsa Intro. Recorre tu mano con las flechas y pulsa Intro para jugar.",
+    "En un dispositivo, la pantalla tapa tu mano entre turnos: pasa el dispositivo, y el siguiente jugador toca para ver la suya."
   ],
   "tips": [
-    "Count your sure tricks: aces, kings with a guard, and long spades. Bid what you're confident of.",
-    "Bags add up: once your team has made its bid, try not to take extra tricks.",
-    "When your partner bids nil, help: win the tricks they might otherwise be forced to take.",
-    "A short side suit is valuable when you hold spades: you can trump that suit early."
+    "Cuenta tus bazas seguras: ases, reyes protegidos y picas largas. Apuesta lo que tengas claro.",
+    "Los sacos se acumulan: cuando tu equipo ha cumplido su apuesta, intenta no ganar bazas de más.",
+    "Cuando tu compañero apuesta nulo, ayúdalo: gana las bazas que él podría verse obligado a llevarse.",
+    "Un palo corto es valioso cuando tienes picas: puedes fallar ese palo pronto."
   ],
   "faq": [
     {
-      "question": "Is Spades free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Picas es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "What is a bag?",
-      "answer": "A trick taken above the team's bid. Each one scores a point, but every 10 bags cost the team 100 points."
+      "question": "¿Qué es un saco?",
+      "answer": "Una baza ganada por encima de la apuesta del equipo. Cada una suma un punto, pero cada 10 sacos le cuestan al equipo 100 puntos."
     },
     {
-      "question": "How does nil work?",
-      "answer": "A player who bids nil promises to take no tricks: 100 points if they succeed, minus 100 if they don't. Their partner's bid is scored on its own."
+      "question": "¿Cómo funciona el nulo?",
+      "answer": "Un jugador que apuesta nulo promete no ganar ninguna baza: 100 puntos si lo consigue, menos 100 si no. La apuesta de su compañero se puntúa aparte."
     },
     {
-      "question": "Is blind nil included?",
-      "answer": "Not yet. Nil is bid after looking at your cards."
+      "question": "¿Se incluye el nulo a ciegas?",
+      "answer": "Todavía no. El nulo se apuesta después de mirar tus cartas."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand. Bids are public, as at a real table."
+      "question": "¿Pueden ver otros jugadores mis cartas online?",
+      "answer": "No. Online, las cartas se reparten en nuestro servidor, que envía a cada jugador solo su mano. Las apuestas son públicas, como en una mesa de verdad."
     }
   ],
   "ui": {

@@ -1,56 +1,56 @@
 {
-  "name": "El Diferente",
+  "name": "El diferente",
   "tagline": "Un anillo mira hacia otro lado. ¿Lo encuentras?",
-  "description": "Juega gratis a El Diferente: encuentra el anillo girado de otra forma en cuadrículas que crecen. Cuarenta y cinco segundos, solo u online.",
+  "description": "Juega gratis a El diferente: encuentra el anillo girado de otra forma en cuadrículas que crecen. Cuarenta y cinco segundos, solo u online.",
   "about": [
-    "Odd One Out fills a grid with rings, each with a small gap. Every ring's gap faces the same way, except one. Find the odd ring and tap it, and the next grid appears: a little bigger, and with an odd ring that's harder to tell apart.",
-    "The first grids are easy, a three-by-three square with one ring turned right around. By the later levels there are sixty-four rings and the odd one is turned only a few degrees. You have forty-five seconds to clear as many grids as you can, and a wrong tap costs two of them.",
-    "The rings are the shape eye doctors use, and they differ only in which way they face, never in colour, so the game is the same for everyone. Race friends online and you'll all get the same grids in the same order."
+    "El diferente llena una cuadrícula de anillos, cada uno con una pequeña abertura. La abertura de todos los anillos mira hacia el mismo lado, menos la de uno. Encuentra el anillo diferente y tócalo, y aparece la siguiente cuadrícula: un poco más grande, y con un anillo diferente más difícil de distinguir.",
+    "Las primeras cuadrículas son fáciles, un cuadrado de tres por tres con un anillo totalmente girado. En los niveles avanzados hay sesenta y cuatro anillos y el diferente está girado solo unos grados. Tienes cuarenta y cinco segundos para superar tantas cuadrículas como puedas, y un toque equivocado te cuesta dos de ellos.",
+    "Los anillos tienen la forma que usan los oftalmólogos y solo se diferencian en hacia dónde miran, nunca en el color, así que el juego es igual para todos. Compite online con amigos y todos recibirán las mismas cuadrículas en el mismo orden."
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first grid of rings appears and the clock starts.",
-    "Find the ring whose gap faces a different way from all the others, and tap it.",
-    "Each grid you clear brings a bigger one, with an odd ring that's closer to the rest.",
-    "A wrong tap flashes and takes two seconds off your time.",
-    "When the forty-five seconds are up, your score is the number of grids you cleared."
+    "Pulsa Empezar. Tras una cuenta atrás de 3, 2, 1 aparece la primera cuadrícula de anillos y empieza el reloj.",
+    "Encuentra el anillo cuya abertura mira hacia un lado distinto al de todos los demás, y tócalo.",
+    "Cada cuadrícula superada trae otra más grande, con un anillo diferente más parecido al resto.",
+    "Un toque equivocado parpadea y resta dos segundos a tu tiempo.",
+    "Cuando se acaban los cuarenta y cinco segundos, tu puntuación es el número de cuadrículas que superaste."
   ],
   "controls": [
-    "Phones and tablets: tap the odd ring.",
-    "Mouse: click the odd ring.",
-    "Keyboard: move with the arrow keys and press Enter or Space on a ring.",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "Teléfonos y tabletas: toca el anillo diferente.",
+    "Ratón: haz clic en el anillo diferente.",
+    "Teclado: muévete con las flechas y pulsa Intro o Espacio sobre un anillo.",
+    "Pausa o vuelve a empezar desde la barra sobre el juego. Al pausar, la ronda empieza de nuevo."
   ],
   "tips": [
-    "Don't look at each ring in turn: relax your eyes and let the odd one stand out.",
-    "Look at the gaps, not the rings: a gap in the wrong place is what catches the eye.",
-    "If you can't spot it in a couple of seconds, scan row by row.",
-    "Guessing costs two seconds, which is usually more than a careful look.",
-    "On big grids, a larger screen or sitting a little further back helps."
+    "No mires los anillos uno a uno: relaja la vista y deja que el diferente destaque.",
+    "Fíjate en las aberturas, no en los anillos: una abertura en el sitio equivocado es lo que llama la atención.",
+    "Si no lo encuentras en un par de segundos, recorre la cuadrícula fila a fila.",
+    "Adivinar cuesta dos segundos, normalmente más que mirar con calma.",
+    "En las cuadrículas grandes ayuda una pantalla más grande o sentarse un poco más lejos."
   ],
   "faq": [
     {
-      "question": "Is Odd One Out free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿El diferente es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around ten grids is typical. Clearing eighteen or more in forty-five seconds is very sharp."
+      "question": "¿Qué es una buena puntuación?",
+      "answer": "Unas diez cuadrículas es lo habitual. Superar dieciocho o más en cuarenta y cinco segundos es tener muy buena vista."
     },
     {
-      "question": "Why rings with gaps?",
-      "answer": "They're the shape used in eye tests: only the direction of the gap differs, so the game depends on looking, not on telling colours apart."
+      "question": "¿Por qué anillos con aberturas?",
+      "answer": "Es la forma que se usa en los exámenes de la vista: solo cambia la dirección de la abertura, así que el juego depende de mirar, no de distinguir colores."
     },
     {
-      "question": "What happens if I tap the wrong ring?",
-      "answer": "It flashes red and two seconds come off your time. The grid stays until you find the right one."
+      "question": "¿Qué pasa si toco el anillo equivocado?",
+      "answer": "Parpadea en rojo y se restan dos segundos de tu tiempo. La cuadrícula sigue hasta que encuentres el correcto."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grids in the same order. The most grids cleared wins."
+      "question": "¿Cómo funcionan las carreras?",
+      "answer": "Todos en la sala reciben las mismas cuadrículas en el mismo orden. Gana quien supere más cuadrículas."
     }
   ],
   "ui": {
-    "chooseTitle": "El Diferente",
+    "chooseTitle": "El diferente",
     "start": "Empezar",
     "startDetail": "Cuarenta y cinco segundos",
     "best": "Mejor: {n} cuadrículas",

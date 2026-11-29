@@ -1,51 +1,51 @@
 {
-  "name": "Batalla de Tanques",
+  "name": "Batalla de tanques",
   "tagline": "Conduce, apunta y haz rebotar tus proyectiles en los muros; gana el último tanque.",
   "description": "Juega gratis: tanques vistos desde arriba en una arena con muros, proyectiles que rebotan, de 2 a 8 jugadores, cada uno por su cuenta o en dos equipos.",
   "about": [
-    "Tank Battle is a walled arena with blocks to hide behind and up to eight tanks. Drive where you point and fire: shells bounce off walls twice before they burst, so a shot can come round a corner, and so can one back at you. Three hits and a tank is out.",
-    "After a hit a tank blinks for a moment and can't be hit again until it stops. A tank can have three shells in the air at once, with a short wait between shots. Shells from your own team pass your teammates by; your own shell can catch you once it has bounced.",
-    "Two to eight play, each for themselves or in two teams (seats one, three, five and seven against two, four, six and eight), against bots, two on one device, or online. The last tank or team standing wins; after three minutes, those still in share first place."
+    "Batalla de tanques es una arena amurallada con bloques para cubrirse y hasta ocho tanques. Conduce hacia donde señalas y dispara: los proyectiles rebotan dos veces en los muros antes de estallar, así que un disparo puede doblar una esquina, y uno contra ti también. Tres impactos y un tanque queda fuera.",
+    "Tras un impacto, un tanque parpadea un momento y no puede recibir otro hasta que deja de parpadear. Un tanque puede tener tres proyectiles en el aire a la vez, con una breve espera entre disparos. Los proyectiles de tu equipo pasan junto a tus compañeros; tu propio proyectil puede alcanzarte cuando ya ha rebotado.",
+    "Juegan de dos a ocho, cada uno por su cuenta o en dos equipos (los puestos uno, tres, cinco y siete contra dos, cuatro, seis y ocho), contra bots, dos en un dispositivo u online. Gana el último tanque o equipo en pie; a los tres minutos, los que siguen en juego comparten el primer puesto."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to drive; the arrows or WASD drive too.",
-    "A quick tap fires towards where you tapped. A second finger, Space or Enter fires the way your tank faces.",
-    "Shells bounce off walls twice: bank them round corners.",
-    "Three hits and a tank is out; after a hit it blinks and can't be hit for a moment.",
-    "Be the last tank (or team) standing."
+    "Mantén un dedo (o el ratón) donde quieras conducir; las flechas o WASD también sirven.",
+    "Un toque rápido dispara hacia donde tocaste. Un segundo dedo, Espacio o Intro dispara hacia donde mira tu tanque.",
+    "Los proyectiles rebotan dos veces en los muros: úsalos para doblar esquinas.",
+    "Tres impactos y un tanque queda fuera; tras un impacto parpadea y no se le puede dar durante un momento.",
+    "Sé el último tanque (o equipo) en pie."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to drive; tap to fire there (or a second finger to fire ahead). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to drive, click to fire towards the click.",
-    "Keyboard: the arrows or WASD to drive, Space or Enter to fire ahead. Two on one device: WASD and Space for one tank, the arrows and Enter for the other."
+    "Teléfonos y tabletas: mantén el dedo donde quieras conducir; toca para disparar ahí (o un segundo dedo para disparar al frente). Dos en un dispositivo: cada uno usa la mitad de la pantalla de su lado.",
+    "Ratón: mantén pulsado el botón donde quieras conducir y haz clic para disparar hacia el clic.",
+    "Teclado: las flechas o WASD para conducir, Espacio o Intro para disparar al frente. Dos en un dispositivo: WASD y Espacio para un tanque, las flechas e Intro para el otro."
   ],
   "tips": [
-    "Keep a block between you and the others while you line up a shot.",
-    "A bank shot off a wall reaches a tank hiding behind a block.",
-    "Keep moving across a shell's path, not along it.",
-    "Watch your own shells: after a bounce they can hit you.",
-    "In teams, stay near your teammates and pick off one tank together."
+    "Mantén un bloque entre tú y los demás mientras alineas un disparo.",
+    "Un disparo de rebote en un muro alcanza a un tanque escondido tras un bloque.",
+    "Muévete de través a la trayectoria de un proyectil, no a lo largo de ella.",
+    "Vigila tus propios proyectiles: tras un rebote pueden darte a ti.",
+    "En equipos, quédate cerca de tus compañeros y acaben juntos con un tanque cada vez."
   ],
   "faq": [
     {
-      "question": "Is Tank Battle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Batalla de tanques es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Can my own shell hit me?",
-      "answer": "Yes, once it has bounced off a wall. A shell leaving your barrel can't."
+      "question": "¿Me puede dar mi propio proyectil?",
+      "answer": "Sí, cuando ya ha rebotado en un muro. Un proyectil que acaba de salir de tu cañón no."
     },
     {
-      "question": "How do teams work?",
-      "answer": "Choose teams before the start: seats one, three, five and seven play against two, four, six and eight. Your team's shells pass you by, and the last team with a tank left wins."
+      "question": "¿Cómo funcionan los equipos?",
+      "answer": "Elige equipos antes de empezar: los puestos uno, tres, cinco y siete juegan contra dos, cuatro, seis y ocho. Los proyectiles de tu equipo pasan a tu lado, y gana el último equipo al que le quede un tanque."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "¿Puedo pausar?",
+      "answer": "Contra bots o en un dispositivo, sí, con el botón de pausa del juego. Online, la partida sigue."
     }
   ],
   "ui": {
-    "arenaLabel": "Batalla de Tanques. Quedan {time}. Tu blindaje: {hp}. Tanques en juego: {count}.",
+    "arenaLabel": "Batalla de tanques. Quedan {time}. Tu blindaje: {hp}. Tanques en juego: {count}.",
     "armourShown": "Blindaje {hp}/{max}",
     "inShown": "Tanques: {count}",
     "outSaid": "Fuera: {name}.",
@@ -57,11 +57,11 @@
   "achievements": {
     "champion": {
       "name": "El último tanque",
-      "description": "Gana {count, plural, one {# batalla} other {# batallas}} de Batalla de Tanques"
+      "description": "Gana {count, plural, one {# batalla} other {# batallas}} de Batalla de tanques"
     },
     "regular": {
       "name": "Habitual",
-      "description": "Juega {count, plural, one {# batalla} other {# batallas}} de Batalla de Tanques"
+      "description": "Juega {count, plural, one {# batalla} other {# batallas}} de Batalla de tanques"
     }
   },
   "leaderboards": {}

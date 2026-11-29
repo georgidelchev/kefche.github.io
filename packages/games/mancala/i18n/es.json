@@ -3,46 +3,46 @@
   "tagline": "Siembra semillas por el tablero y reúne más en tu almacén.",
   "description": "Juega al mancala gratis en el navegador con reglas Kalah: siembra, gana turnos extra y captura. Contra un bot, con un amigo o en línea.",
   "about": [
-    "Mancala is one of the oldest families of board games, played across Africa and Asia for centuries. This version uses Kalah rules, the most common in Europe and America. The board has two rows of six pits, one row for each player, and a large store at each end. Every pit starts with the same number of seeds.",
-    "On your turn you scoop up all the seeds from one of your pits and sow them one at a time into the following holes, counter-clockwise, including your own store but skipping your opponent's. If your last seed lands in your store, you play again. If it lands in an empty pit on your side, you capture it along with every seed in the pit opposite.",
-    "When one player's pits are all empty, the game ends, and the other player adds the seeds left on their side to their store. Whoever has more seeds in their store wins. Here you can choose 3 to 6 seeds a pit, and play against a bot on three levels, with a friend on one device, or online."
+    "El mancala es una de las familias de juegos de tablero más antiguas, jugada en África y Asia desde hace siglos. Esta versión usa las reglas del kalah, las más comunes en Europa y América. El tablero tiene dos filas de seis hoyos, una por jugador, y un gran almacén en cada extremo. Cada hoyo empieza con el mismo número de semillas.",
+    "En tu turno tomas todas las semillas de uno de tus hoyos y las siembras de una en una en los huecos siguientes, en sentido contrario a las agujas del reloj, incluido tu almacén pero saltándote el de tu rival. Si tu última semilla cae en tu almacén, vuelves a jugar. Si cae en un hoyo vacío de tu lado, la capturas junto con todas las semillas del hoyo de enfrente.",
+    "Cuando todos los hoyos de un jugador están vacíos, la partida termina y el otro jugador suma a su almacén las semillas que quedan en su lado. Gana quien tenga más semillas en su almacén. Aquí puedes elegir de 3 a 6 semillas por hoyo y jugar contra un bot de tres niveles, con un amigo en un dispositivo u online."
   ],
   "howToPlay": [
-    "Choose how many seeds go in each pit, then Play vs bots or Play on this device. The first player starts.",
-    "Tap one of your pits that has seeds. They are sown one by one counter-clockwise, into your store but never your opponent's.",
-    "If the last seed lands in your store, take another turn.",
-    "If the last seed lands in an empty pit on your side and the pit opposite has seeds, you capture both into your store.",
-    "When either side is empty, the remaining seeds go to the player whose side they're on. The player with more seeds in their store wins; equal stores are a draw."
+    "Elige cuántas semillas van en cada hoyo y luego Jugar contra bots o Jugar en este dispositivo. Empieza el primer jugador.",
+    "Toca uno de tus hoyos con semillas. Se siembran de una en una en sentido contrario a las agujas del reloj, en tu almacén pero nunca en el de tu rival.",
+    "Si la última semilla cae en tu almacén, juegas otro turno.",
+    "Si la última semilla cae en un hoyo vacío de tu lado y el hoyo de enfrente tiene semillas, capturas ambas para tu almacén.",
+    "Cuando un lado se vacía, las semillas que quedan van al jugador de ese lado. Gana quien tenga más semillas en su almacén; almacenes iguales son un empate."
   ],
   "controls": [
-    "Phones and tablets: tap one of your pits to sow it. Your pits are along the bottom; your store is on the right.",
-    "Mouse: click one of your pits.",
-    "Keyboard: move between your pits with the arrow keys and press Enter or Space to sow.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Teléfonos y tabletas: toca uno de tus hoyos para sembrarlo. Tus hoyos están abajo; tu almacén, a la derecha.",
+    "Ratón: haz clic en uno de tus hoyos.",
+    "Teclado: muévete entre tus hoyos con las flechas y pulsa Intro o Espacio para sembrar.",
+    "Contra bots, Deshacer anula tu última jugada y la respuesta del bot."
   ],
   "tips": [
-    "Count before you sow: a pit whose seeds end exactly in your store gives you another turn.",
-    "Chain extra turns. Sowing a pit close to your store first often sets up another one.",
-    "Keep an empty pit on your side opposite a full one of your opponent's: it's a capture waiting to happen.",
-    "Watch your opponent's empty pits. Leaving seeds opposite them invites a capture.",
-    "Near the end, keeping seeds on your side can be worth more than sowing them across."
+    "Cuenta antes de sembrar: un hoyo cuyas semillas terminan justo en tu almacén te da otro turno.",
+    "Encadena turnos extra. Sembrar primero un hoyo cercano a tu almacén a menudo prepara otro.",
+    "Mantén un hoyo vacío en tu lado frente a uno lleno de tu rival: es una captura esperando.",
+    "Vigila los hoyos vacíos de tu rival. Dejar semillas frente a ellos invita a una captura.",
+    "Cerca del final, guardar semillas en tu lado puede valer más que sembrarlas al otro."
   ],
   "faq": [
     {
-      "question": "Is Mancala free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿El mancala es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Which rules does this Mancala use?",
-      "answer": "Kalah rules: six pits a side, extra turns for a last seed in your store, and captures from an empty pit of your own when the pit opposite has seeds."
+      "question": "¿Qué reglas usa este mancala?",
+      "answer": "Las del kalah: seis hoyos por lado, turno extra si la última semilla cae en tu almacén y capturas desde un hoyo vacío propio cuando el de enfrente tiene semillas."
     },
     {
-      "question": "Do I sow into my opponent's store?",
-      "answer": "No. Seeds go into your own store as they pass it, but your opponent's store is skipped."
+      "question": "¿Siembro en el almacén de mi rival?",
+      "answer": "No. Las semillas entran en tu propio almacén al pasar por él, pero el de tu rival se salta."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy likes extra turns and captures but often plays carelessly. Medium looks a few moves ahead. Hard looks as far ahead as its time allows, extra turns included."
+      "question": "¿Qué tan fuertes son los bots?",
+      "answer": "Fácil busca turnos extra y capturas, pero a menudo juega sin cuidado. Media mira unas jugadas por delante. Difícil mira tan lejos como su tiempo le permite, turnos extra incluidos."
     }
   ],
   "ui": {

@@ -3,50 +3,50 @@
   "tagline": "Siete letras, dos minutos: ¿cuántas palabras formas?",
   "description": "Juega gratis a Anagramas: forma todas las palabras que puedas con siete letras en dos minutos, comprobadas en un diccionario. En inglés o búlgaro.",
   "about": [
-    "Anagrams gives you seven letters and two minutes. Make as many words as you can from them, three letters or longer, using each letter at most once in a word. Every set of letters hides at least one seven-letter word, and finding it is worth the most.",
-    "Longer words score more: a three-letter word is worth one point, four letters two, five letters four, six letters seven and the full seven twelve. Every word is checked against the game's dictionary as you send it, so you know straight away whether it counts.",
-    "When the time is up you see the seven-letter word and the common words you could have made. Play in English or Bulgarian, keep your best on this device, or race friends online with the very same letters."
+    "Anagramas te da siete letras y dos minutos. Forma con ellas todas las palabras que puedas, de tres letras o más, usando cada letra como mucho una vez por palabra. Cada grupo de letras esconde al menos una palabra de siete letras, y encontrarla es lo que más vale.",
+    "Las palabras más largas puntúan más: una de tres letras vale un punto, de cuatro dos, de cinco cuatro, de seis siete y la de siete, doce. Cada palabra se comprueba con el diccionario del juego al enviarla, así que sabes al momento si cuenta.",
+    "Cuando se acaba el tiempo ves la palabra de siete letras y las palabras comunes que podías haber formado. Juega en inglés o en búlgaro, guarda tu récord en este dispositivo o compite online con amigos con exactamente las mismas letras."
   ],
   "howToPlay": [
-    "Press Start. Seven letters appear and two minutes begin.",
-    "Tap letters (or type them) to build a word, then press Enter.",
-    "A word counts if it's in the dictionary, has three letters or more, and you haven't found it already.",
-    "Longer words score more; the seven-letter word scores 12.",
-    "When the time runs out, you see your points, the seven-letter word and words you missed."
+    "Pulsa Empezar. Aparecen siete letras y empiezan dos minutos.",
+    "Toca letras (o escríbelas) para formar una palabra y pulsa Intro.",
+    "Una palabra cuenta si está en el diccionario, tiene tres letras o más y no la has encontrado ya.",
+    "Las palabras más largas puntúan más; la de siete letras vale 12.",
+    "Cuando se acaba el tiempo ves tus puntos, la palabra de siete letras y las palabras que se te escaparon."
   ],
   "controls": [
-    "Phones and tablets: tap the letter tiles, then Enter. ⌫ takes a letter back; Shuffle mixes the tiles.",
-    "Keyboard: type the letters, Backspace to take one back, Enter to send the word.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Pause from the bar above the game; paused time doesn't count."
+    "Teléfonos y tabletas: toca las fichas de letras y luego Intro. ⌫ quita una letra; Mezclar reordena las fichas.",
+    "Teclado: escribe las letras, Retroceso para quitar una, Intro para enviar la palabra.",
+    "En búlgaro, un teclado sin cirílico escribe de forma fonética (A da А).",
+    "Pausa desde la barra sobre el juego; el tiempo en pausa no cuenta."
   ],
   "tips": [
-    "Shuffle the tiles when you're stuck: a new order shows new words.",
-    "Look for common endings: -ING, -ED, -ER and -S make many words.",
-    "Find the seven-letter word early: it's worth as much as a dozen short ones.",
-    "Short words add up: three-letter words are quick to spot.",
-    "Every word you find suggests others: swap one letter, or add one."
+    "Mezcla las fichas cuando te atasques: un orden nuevo muestra palabras nuevas.",
+    "Busca terminaciones comunes: -AR, -ER, -IR, -OS y -AS forman muchas palabras.",
+    "Encuentra pronto la palabra de siete letras: vale tanto como una docena de cortas.",
+    "Las palabras cortas suman: las de tres letras se ven rápido.",
+    "Cada palabra que encuentras sugiere otras: cambia una letra o añade una."
   ],
   "faq": [
     {
-      "question": "Is Anagrams free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Anagramas es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Which words count?",
-      "answer": "Any word in the game's dictionary for that language, three letters or longer, made from the seven letters with each used at most once."
+      "question": "¿Qué palabras cuentan?",
+      "answer": "Cualquier palabra del diccionario del juego para ese idioma, de tres letras o más, formada con las siete letras y usando cada una como mucho una vez."
     },
     {
-      "question": "Is there always a seven-letter word?",
-      "answer": "Yes. Every set of letters is made from a seven-letter word, and sometimes there's more than one."
+      "question": "¿Siempre hay una palabra de siete letras?",
+      "answer": "Sí. Cada grupo de letras sale de una palabra de siete letras, y a veces hay más de una."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "question": "¿En qué idiomas puedo jugar?",
+      "answer": "Por ahora en inglés y búlgaro. Llegarán más idiomas con sus diccionarios."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same seven letters at the same moment. The most points after two minutes wins."
+      "question": "¿Cómo funcionan las carreras?",
+      "answer": "Todos en la sala reciben las mismas siete letras en el mismo momento. Gana quien tenga más puntos tras dos minutos."
     }
   ],
   "ui": {

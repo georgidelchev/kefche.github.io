@@ -3,44 +3,44 @@
   "tagline": "Voltead cartas por turnos: quien encuentra pareja, repite.",
   "description": "Juega a Parejas gratis: el juego de cartas de parejas para 2 a 6, por turnos con amigos, bots o en línea, con 12, 20 o 30 cartas.",
   "about": [
-    "Memory Pairs is the card game of pairs, played taking turns: Memory Match's cards for 2 to 6 players, with friends, bots, or online. The cards lie face down in pairs; turn two over, and if they match, they're yours and you go again.",
-    "A miss shows both cards for a moment and passes the turn, so everyone gets a look: the game is remembering where each symbol was. When the table is clear, the most pairs win; a tie is shared.",
-    "Choose 12, 20 or 30 cards. Online, the layout is kept on our server and each card is turned as it's chosen, so nobody can peek at the face-down cards. For a race against the clock, play Memory Match."
+    "Parejas es el juego de cartas de parejas jugado por turnos: las cartas de Memoria para 2 a 6 jugadores, con amigos, bots u online. Las cartas están boca abajo por parejas; da la vuelta a dos y, si coinciden, son tuyas y vuelves a jugar.",
+    "Un fallo muestra las dos cartas un momento y pasa el turno, así que todos pueden verlas: el juego consiste en recordar dónde estaba cada símbolo. Cuando la mesa queda vacía, gana quien tenga más parejas; un empate se comparte.",
+    "Elige 12, 20 o 30 cartas. Online, la disposición se guarda en nuestro servidor y cada carta se gira al elegirla, así que nadie puede espiar las cartas boca abajo. Para una carrera contra el reloj, juega a Memoria."
   ],
   "howToPlay": [
-    "Choose 12, 20 or 30 cards, then Play vs bots, Play on this device, or create a room.",
-    "On your turn, tap a face-down card, then a second one.",
-    "A pair stays face up and scores, and you go again.",
-    "A miss shows both cards for a moment, then turns them back; the next player goes.",
-    "When every pair is found, the most pairs win."
+    "Elige 12, 20 o 30 cartas, y luego Jugar contra bots, Jugar en este dispositivo o crea una sala.",
+    "En tu turno, toca una carta boca abajo y luego otra.",
+    "Una pareja queda boca arriba y suma, y vuelves a jugar.",
+    "Un fallo muestra las dos cartas un momento y luego las gira; juega el siguiente.",
+    "Cuando se han encontrado todas las parejas, gana quien tenga más."
   ],
   "controls": [
-    "Phones and tablets: tap a card to turn it.",
-    "Mouse: click a card.",
-    "Keyboard: Tab or the arrow keys move between cards; Enter or Space turns one."
+    "Teléfonos y tabletas: toca una carta para darle la vuelta.",
+    "Ratón: haz clic en una carta.",
+    "Teclado: Tab o las flechas recorren las cartas; Intro o Espacio gira una."
   ],
   "tips": [
-    "Watch the other players' turns: every card they turn is a free look for you.",
-    "Turn a card you've never seen first; if it matches one you remember, you know where to go.",
-    "Late in the game, a known pair is worth more than a guess.",
-    "Bots forget too: easy ones a lot, hard ones hardly at all."
+    "Fíjate en los turnos de los demás: cada carta que giran es un vistazo gratis para ti.",
+    "Gira primero una carta que nunca hayas visto; si coincide con una que recuerdas, sabes adónde ir.",
+    "Al final, una pareja conocida vale más que una apuesta.",
+    "Los bots también olvidan: los fáciles mucho, los difíciles casi nada."
   ],
   "faq": [
     {
-      "question": "Is Memory Pairs free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Parejas es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "How is it different from Memory Match?",
-      "answer": "Memory Match is a race against the clock, alone or against others on the same layout. Memory Pairs is taking turns at one table, and the most pairs win."
+      "question": "¿En qué se diferencia de Memoria?",
+      "answer": "Memoria es una carrera contra el reloj, solo o contra otros en la misma disposición. Parejas se juega por turnos en una misma mesa, y gana quien tenga más parejas."
     },
     {
-      "question": "Can anyone see the face-down cards online?",
-      "answer": "No. The layout is kept on our server, and each card is turned only when it's chosen. The seed is revealed at the end, matching the fingerprint shown at the start."
+      "question": "¿Puede alguien ver las cartas boca abajo online?",
+      "answer": "No. La disposición se guarda en nuestro servidor, y cada carta solo se gira cuando se elige. La semilla se revela al final, coincidiendo con la huella mostrada al principio."
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "Everyone with the most pairs shares the win."
+      "question": "¿Qué pasa en un empate?",
+      "answer": "Todos los que tienen más parejas comparten la victoria."
     }
   ],
   "ui": {

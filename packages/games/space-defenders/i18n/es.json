@@ -1,51 +1,51 @@
 {
-  "name": "Defensores Espaciales",
+  "name": "Defensores espaciales",
   "tagline": "Aguanta la línea ante una formación en marcha, oleada tras oleada, tras los búnkeres.",
-  "description": "Juega gratis a Defensores Espaciales: derriba una formación en marcha, oleada tras oleada, tras tus búnkeres, solo o con un amigo o un bot.",
+  "description": "Juega gratis a Defensores espaciales: derriba una formación en marcha, oleada tras oleada, tras tus búnkeres, solo o con un amigo o un bot.",
   "about": [
-    "Space Defenders is a fixed shooter. A formation of invaders (crowns, orbs and darts of kefche's own) marches from side to side, drops a step at each edge and fires back. Your ship along the bottom shoots up at it by itself, a shot at a time: all you do is move. Clear every invader to win the wave; the next one starts a little lower, marches faster and fires more.",
-    "Four bunkers shield you, but every hit wears them away, yours and the invaders' alike. The fewer invaders are left, the faster the formation marches. You share three lives (four with two ships); a bomb costs one, and if the formation reaches the bottom the game is lost.",
-    "Play alone or two together, each with a ship in their half of the bottom: with a bot partner, a friend on the same device, or online. Clear three waves to win, or five or eight if you choose."
+    "Defensores espaciales es un juego de disparos de posición fija. Una formación de invasores (coronas, orbes y dardos propios de kefche) marcha de lado a lado, baja un escalón en cada borde y devuelve el fuego. Tu nave, abajo, les dispara sola, un disparo cada vez: tú solo te mueves. Elimina a todos los invasores para ganar la oleada; la siguiente empieza un poco más abajo, marcha más rápido y dispara más.",
+    "Cuatro búnkeres te protegen, pero cada impacto los desgasta, tanto los tuyos como los de los invasores. Cuantos menos invasores quedan, más rápido marcha la formación. Comparten tres vidas (cuatro con dos naves); una bomba cuesta una, y si la formación llega abajo, la partida se pierde.",
+    "Juega solo o dos juntos, cada uno con una nave en su mitad de abajo: con un bot de compañero, con un amigo en el mismo dispositivo u online. Supera tres oleadas para ganar, o cinco u ocho si lo eliges."
   ],
   "howToPlay": [
-    "Move your ship with your finger, the mouse or the keys. It fires by itself, a shot at a time.",
-    "Shoot down every invader to clear the wave.",
-    "Hide behind the bunkers from the bombs, but they wear away with every hit.",
-    "A bomb costs a life. If the formation reaches the bottom, the game is lost.",
-    "Clear the last wave to win."
+    "Mueve tu nave con el dedo, el ratón o las teclas. Dispara sola, un disparo cada vez.",
+    "Derriba a todos los invasores para superar la oleada.",
+    "Escóndete tras los búnkeres de las bombas, pero se desgastan con cada impacto.",
+    "Una bomba cuesta una vida. Si la formación llega abajo, la partida se pierde.",
+    "Supera la última oleada para ganar."
   ],
   "controls": [
-    "Phones and tablets: touch and slide; your ship follows your finger. Two on one device: each has the half of the screen on their side.",
-    "Mouse: hold the button and move.",
-    "Keyboard: A and D or the arrows. Two on one device: WASD for the left ship, the arrows for the right."
+    "Teléfonos y tabletas: toca y desliza; tu nave sigue a tu dedo. Dos en un dispositivo: cada uno tiene la mitad de la pantalla de su lado.",
+    "Ratón: mantén pulsado el botón y mueve.",
+    "Teclado: A y D o las flechas. Dos en un dispositivo: WASD para la nave izquierda, las flechas para la derecha."
   ],
   "tips": [
-    "Thin out the edge columns first: the formation turns later and drops less often.",
-    "Watch the bombs, not just the invaders.",
-    "Shoot from under a bunker's edge, not straight through it.",
-    "The last few invaders are fast: lead them.",
-    "With a partner, keep to your half; the formation passes over both of you."
+    "Despeja primero las columnas de los extremos: la formación gira más tarde y baja menos a menudo.",
+    "Vigila las bombas, no solo a los invasores.",
+    "Dispara desde debajo del borde de un búnker, no a través de él.",
+    "Los últimos invasores son rápidos: anticípate a ellos.",
+    "Con un compañero, quédate en tu mitad; la formación pasa por encima de los dos."
   ],
   "faq": [
     {
-      "question": "Is Space Defenders free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Defensores espaciales es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "How do I shoot?",
-      "answer": "Your ship fires by itself, a shot at a time, as soon as the last one has hit something or left the screen. You only move."
+      "question": "¿Cómo disparo?",
+      "answer": "Tu nave dispara sola, un disparo cada vez, en cuanto el anterior ha dado en algo o ha salido de la pantalla. Tú solo te mueves."
     },
     {
-      "question": "Can two people play?",
-      "answer": "Yes, together: each has a ship in their half of the bottom and you share the lives. On one device, choose Play on this device; online, open a room. A bot can be your partner too."
+      "question": "¿Pueden jugar dos personas?",
+      "answer": "Sí, juntas: cada una tiene una nave en su mitad de abajo y comparten las vidas. En un dispositivo, elige Jugar en este dispositivo; online, abre una sala. Un bot también puede ser tu compañero."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "¿Puedo pausar?",
+      "answer": "Solo o en un dispositivo, sí, con el botón de pausa del juego. Online, la partida sigue."
     }
   ],
   "ui": {
-    "skyLabel": "Defensores Espaciales. Oleada {wave} de {waves}, vidas: {lives}, puntos {score}.",
+    "skyLabel": "Defensores espaciales. Oleada {wave} de {waves}, vidas: {lives}, puntos {score}.",
     "waveShown": "Oleada {wave} de {waves}",
     "livesShown": "Vidas: {lives}",
     "waveSaid": "Oleada {wave} de {waves}.",
@@ -63,7 +63,7 @@
     },
     "regular": {
       "name": "Habitual",
-      "description": "Juega {count, plural, one {# partida} other {# partidas}} de Defensores Espaciales"
+      "description": "Juega {count, plural, one {# partida} other {# partidas}} de Defensores espaciales"
     }
   },
   "leaderboards": {}

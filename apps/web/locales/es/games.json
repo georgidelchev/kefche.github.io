@@ -59,7 +59,7 @@
   },
   "catalog": {
     "intro": "Juegos gratis que funcionan directamente en tu navegador. Sin descargas y sin necesidad de cuenta.",
-    "description": "Juegos gratis en el navegador de tu móvil, tableta u ordenador. Sin descargas ni registro. Elige un juego y pulsa Jugar.",
+    "description": "Juegos gratis en el navegador de tu teléfono, tableta o PC. Sin descargas ni registro. Elige un juego y pulsa Jugar.",
     "search": "Buscar juegos",
     "searchPlaceholder": "Buscar por nombre",
     "categories": "Categorías",
@@ -79,8 +79,8 @@
       "description": "Juegos de cartas para todos los gustos, gratis en tu navegador, sin apuestas ni dinero."
     },
     "logic": {
-      "name": "Lógica y puzles",
-      "description": "Puzles que te hacen pensar, desde juegos de números hasta cuadrículas de lógica, gratis en tu navegador."
+      "name": "Lógica y rompecabezas",
+      "description": "Rompecabezas que te hacen pensar, desde juegos de números hasta cuadrículas de lógica, gratis en tu navegador."
     },
     "arcade": {
       "name": "Arcade",
@@ -150,7 +150,7 @@
     "draw": "Empate",
     "outOfTime": "A {name} se le acabó el tiempo",
     "handoffTitle": "Pasa el dispositivo a {name}",
-    "handoffBody": "Los demás, no miréis: lo que viene es solo para {name}.",
+    "handoffBody": "Los demás, no miren: lo que viene es solo para {name}.",
     "handoffReady": "Soy {name}, muéstramelo"
   },
   "bots": {

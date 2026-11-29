@@ -3,51 +3,51 @@
   "tagline": "Lee y envía código Morse, letra a letra, durante un minuto.",
   "description": "Juega gratis a Maestro del Morse: aprende el código Morse con la vista y el oído, leyendo y enviando letras contra el reloj.",
   "about": [
-    "Morse Master is a minute of Morse code, one letter at a time. Read a code, drawn as dots and dashes and played as beeps, and answer with its letter; or see a letter and send its code yourself with the dot and dash keys. Every right answer is a point, and the next letter comes straight away.",
-    "In English you learn International Morse, the code radio amateurs still use, for the 26 letters from A to Z. In Bulgarian it's the Cyrillic table for all 30 letters of the Bulgarian alphabet, from А to Я. The code chart under the menu shows every letter with its code, so you can learn before you play and check the ones you missed afterwards.",
-    "A wrong answer shows you the right code and rests the keys for a second, so guessing doesn't pay. Beat your best on this device for each task, or race up to seven friends in a private or public room on the same letters. Leaderboards keep the best scores for each alphabet and task, measured on each player's own device."
+    "Maestro del Morse es un minuto de código Morse, letra a letra. Lee un código, dibujado como puntos y rayas y reproducido como pitidos, y responde con su letra; o mira una letra y envía tú su código con las teclas de punto y raya. Cada acierto es un punto, y la siguiente letra llega al momento.",
+    "En inglés aprendes el Morse internacional, el código que los radioaficionados aún usan, para las 26 letras de la A a la Z. En búlgaro es la tabla cirílica para las 30 letras del alfabeto búlgaro, de la А a la Я. La tabla del código bajo el menú muestra cada letra con su código, para que aprendas antes de jugar y repases después las que fallaste.",
+    "Una respuesta equivocada te muestra el código correcto y bloquea las teclas un segundo, así que adivinar no compensa. Bate tu récord en este dispositivo en cada tarea, o compite con hasta siete amigos en una sala privada o pública con las mismas letras. Las clasificaciones guardan las mejores puntuaciones de cada alfabeto y tarea, medidas en el dispositivo de cada jugador."
   ],
   "howToPlay": [
-    "Choose a task: Read or Send. After a 3, 2, 1 countdown the first letter comes and the minute starts.",
-    "Read: a code appears as dots and dashes and plays as beeps. Tap its letter on the keyboard below, or type it.",
-    "Send: a letter appears. Key its code with the dot and dash keys; it's judged as soon as it's complete or goes wrong.",
-    "A right answer is a point, and the next letter comes at once. A wrong one shows the right code, and the keys rest for a second.",
-    "When the minute is up you see your right and wrong answers."
+    "Elige una tarea: Leer o Enviar. Tras una cuenta atrás de 3, 2, 1 llega la primera letra y empieza el minuto.",
+    "Leer: aparece un código como puntos y rayas y suena como pitidos. Toca su letra en el teclado de abajo, o escríbela.",
+    "Enviar: aparece una letra. Teclea su código con las teclas de punto y raya; se evalúa en cuanto está completo o se equivoca.",
+    "Un acierto es un punto y la siguiente letra llega al momento. Un error muestra el código correcto y las teclas descansan un segundo.",
+    "Cuando se acaba el minuto ves tus aciertos y tus errores."
   ],
   "controls": [
-    "Phones and tablets: tap the letter keys (Read) or the dot and dash keys (Send).",
-    "Keyboard: type the letter (Read), or press . for a dot and - for a dash (Send).",
-    "Play again repeats the beeps. They follow your sound settings, and the code is always drawn too.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Pause or start again from the bar above the game. Pausing starts the minute over."
+    "Teléfonos y tabletas: toca las teclas de letras (Leer) o las de punto y raya (Enviar).",
+    "Teclado: escribe la letra (Leer), o pulsa . para un punto y - para una raya (Enviar).",
+    "Volver a oír repite los pitidos. Siguen tus ajustes de sonido, y el código siempre se dibuja también.",
+    "En búlgaro, un teclado sin cirílico escribe de forma fonética (A da А).",
+    "Pausa o vuelve a empezar desde la barra sobre el juego. Al pausar, el minuto empieza de nuevo."
   ],
   "tips": [
-    "Learn the short letters first: E is one dot, T is one dash, and I, A, N and M have two symbols each.",
-    "Learn each letter as a rhythm rather than counting: A sounds like \"di-dah\", N like \"dah-dit\".",
-    "Many letters mirror each other: A (·−) and N (−·), D (−··) and U (··−).",
-    "In Send, hum the rhythm in your head as you key it.",
-    "Open the code chart under the menu between games to go over the letters you missed."
+    "Aprende primero las letras cortas: la E es un punto, la T una raya, y la I, la A, la N y la M tienen dos signos cada una.",
+    "Aprende cada letra como un ritmo en vez de contar: la A suena «ti-taa», la N «taa-ti».",
+    "Muchas letras son el espejo de otras: A (·−) y N (−·), D (−··) y U (··−).",
+    "En Enviar, tararea el ritmo en tu cabeza mientras lo tecleas.",
+    "Abre la tabla del código bajo el menú entre partidas para repasar las letras que fallaste."
   ],
   "faq": [
     {
-      "question": "Is Morse Master free?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Maestro del Morse es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "What is Morse code?",
-      "answer": "A way of sending letters as short and long signals, dots and dashes, by sound, light or radio. It was made for the electric telegraph in the 19th century and radio amateurs still use it."
+      "question": "¿Qué es el código Morse?",
+      "answer": "Una forma de enviar letras como señales cortas y largas, puntos y rayas, por sonido, luz o radio. Se creó para el telégrafo eléctrico en el siglo XIX y los radioaficionados aún lo usan."
     },
     {
-      "question": "Which Morse code does the game use?",
-      "answer": "In English, International Morse (the ITU standard) for the letters A to Z. In Bulgarian, the Cyrillic table as Bulgaria uses it, where Ъ and Ь take the codes of X and Y."
+      "question": "¿Qué código Morse usa el juego?",
+      "answer": "En inglés, el Morse internacional (el estándar de la UIT) para las letras de la A a la Z. En búlgaro, la tabla cirílica tal como la usa Bulgaria, donde la Ъ y la Ь toman los códigos de la X y la Y."
     },
     {
-      "question": "Is there a penalty for a wrong answer?",
-      "answer": "A wrong answer scores nothing, and your next answer only counts a second later, while the right code shows."
+      "question": "¿Hay penalización por un error?",
+      "answer": "Un error no suma, y tu siguiente respuesta solo cuenta un segundo después, mientras se muestra el código correcto."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room plays the same alphabet and task and gets the same letters. The most right answers in the minute wins."
+      "question": "¿Cómo funcionan las carreras?",
+      "answer": "Todos en la sala juegan el mismo alfabeto y la misma tarea y reciben las mismas letras. Gana quien acierte más en el minuto."
     }
   ],
   "ui": {

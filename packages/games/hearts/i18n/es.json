@@ -3,50 +3,50 @@
   "tagline": "Esquiva los corazones y la reina de picas, o dispara a la luna.",
   "description": "Juega a Corazones gratis: pasa tres cartas, esquiva corazones y la reina de picas o dispara a la luna. Contra bots, en un dispositivo o en línea.",
   "about": [
-    "Hearts is a classic card game for four players in which you want to take as few points as possible. Each player gets 13 cards. Before each hand, everyone passes three cards: to the left, then to the right, then across the table, and every fourth hand nobody passes.",
-    "The player holding the two of clubs leads the first trick. Everyone must follow suit if they can; otherwise they may play any card. The highest card of the suit led wins the trick and leads the next. Every heart you take is worth one point and the queen of spades is worth thirteen. Hearts can't be led until someone has played one, and nobody may throw points on the very first trick.",
-    "If you take every heart and the queen of spades, you shoot the moon: you score nothing and everyone else gets 26. The game ends when someone reaches 100 points (or 50 for a quicker game), and the lowest score wins. Play against bots on three levels, with friends on one device, or online, where the cards are dealt on our server so nobody can see anyone else's hand."
+    "Corazones es un juego de cartas clásico para cuatro en el que quieres sumar los menos puntos posibles. Cada jugador recibe 13 cartas. Antes de cada mano, todos pasan tres cartas: a la izquierda, luego a la derecha, luego al de enfrente, y cada cuarta mano nadie pasa.",
+    "Quien tiene el dos de tréboles sale en la primera baza. Todos deben seguir el palo si pueden; si no, pueden jugar cualquier carta. La carta más alta del palo de salida gana la baza y sale en la siguiente. Cada corazón que te llevas vale un punto y la dama de picas, trece. No se puede salir con corazones hasta que alguien haya jugado uno, y nadie puede tirar puntos en la primera baza.",
+    "Si te llevas todos los corazones y la dama de picas, das la luna: tú no sumas nada y todos los demás suman 26. La partida termina cuando alguien llega a 100 puntos (o 50 para una partida más rápida), y gana la puntuación más baja. Juega contra bots de tres niveles, con amigos en un dispositivo u online, donde las cartas se reparten en nuestro servidor para que nadie vea la mano de otro."
   ],
   "howToPlay": [
-    "Choose a game to 100 or 50, then Play vs bots or Play on this device.",
-    "Choose three cards to pass, then tap Pass. The direction changes every hand: left, right, across, then no pass.",
-    "The two of clubs leads the first trick. Follow suit if you can; if you can't, play any card.",
-    "The highest card of the suit led takes the trick. Each heart is 1 point and the queen of spades is 13.",
-    "Hearts can't be led until one has been played, and no points may be played on the first trick if you have another choice.",
-    "Take all 26 points to shoot the moon: everyone else scores 26 instead. When someone reaches the target, the lowest score wins."
+    "Elige una partida a 100 o a 50 y luego Jugar contra bots o Jugar en este dispositivo.",
+    "Elige tres cartas para pasar y toca Pasar. La dirección cambia cada mano: izquierda, derecha, enfrente y luego sin pase.",
+    "El dos de tréboles sale en la primera baza. Sigue el palo si puedes; si no, juega cualquier carta.",
+    "La carta más alta del palo de salida se lleva la baza. Cada corazón vale 1 punto y la dama de picas, 13.",
+    "No se puede salir con corazones hasta que se haya jugado uno, y no se pueden jugar puntos en la primera baza si tienes otra opción.",
+    "Llévate los 26 puntos para dar la luna: todos los demás suman 26. Cuando alguien llega al objetivo, gana la puntuación más baja."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. When passing, tap three cards, then Pass.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter. Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Teléfonos y tabletas: toca una carta para levantarla y otra vez para jugarla, o arrástrala hacia arriba. Al pasar, toca tres cartas y luego Pasar.",
+    "Ratón: haz clic en una carta para jugarla.",
+    "Teclado: recorre tu mano con las flechas y pulsa Intro. Tab llega a los botones.",
+    "En un dispositivo, la pantalla tapa tu mano entre turnos: pasa el dispositivo, y el siguiente jugador toca para ver la suya."
   ],
   "tips": [
-    "Pass the queen of spades, or the ace and king of spades that might be forced to take her.",
-    "Empty a short suit when passing: being void lets you throw away hearts and the queen later.",
-    "Play your highest card under the one winning the trick to get rid of it safely.",
-    "Watch for a player taking every heart: one point given to someone else stops a moon."
+    "Pasa la dama de picas, o el as y el rey de picas, que podrían verse obligados a llevársela.",
+    "Vacía un palo corto al pasar: quedarte sin él te permite tirar corazones y la dama más tarde.",
+    "Juega tu carta más alta por debajo de la que gana la baza para deshacerte de ella sin riesgo.",
+    "Atento a un jugador que se lleva todos los corazones: un solo punto para otro jugador impide la luna."
   ],
   "faq": [
     {
-      "question": "Is Hearts free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Corazones es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "What is shooting the moon?",
-      "answer": "Taking every heart and the queen of spades in one hand. Instead of 26 points for you, everyone else gets 26."
+      "question": "¿Qué es dar la luna?",
+      "answer": "Llevarte en una mano todos los corazones y la dama de picas. En vez de 26 puntos para ti, todos los demás suman 26."
     },
     {
-      "question": "Why can't I lead a heart?",
-      "answer": "Hearts can't be led until a heart has been played on an earlier trick, unless you hold nothing but hearts."
+      "question": "¿Por qué no puedo salir con un corazón?",
+      "answer": "No se puede salir con corazones hasta que se haya jugado uno en una baza anterior, salvo que solo tengas corazones."
     },
     {
-      "question": "Who wins?",
-      "answer": "When anyone reaches the target score (100, or 50), the game ends and the player with the lowest score wins."
+      "question": "¿Quién gana?",
+      "answer": "Cuando alguien llega a la puntuación objetivo (100, o 50), la partida termina y gana el jugador con la puntuación más baja."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand, and the cards passed to you only to you."
+      "question": "¿Pueden ver otros jugadores mis cartas online?",
+      "answer": "No. Online, las cartas se reparten en nuestro servidor, que envía a cada jugador solo su mano, y las cartas que te pasan solo a ti."
     }
   ],
   "ui": {

@@ -1,47 +1,47 @@
 {
-  "name": "Defensa de Torres Coop",
-  "tagline": "Construid torres juntos junto al camino y frenad cada oleada antes de que pase.",
+  "name": "Defensa de torres coop",
+  "tagline": "Construyan torres en equipo junto al camino y frenen cada oleada antes de que pase.",
   "description": "Juega gratis: de 1 a 4 jugadores construyen torres en un mismo mapa contra oleadas que crecen con el equipo, con bots, en un dispositivo u online.",
   "about": [
-    "Tower Defense Co-op is one map held together. Creeps walk a path from one edge to another in waves, and every one that gets through costs the team lives. Clear every wave and you all win; lose all twenty lives and you all lose.",
-    "Each player has their own coins and builds their own towers on the grass beside the path: an arrow tower, quick and aimed at one creep at a time; a cannon, slow but hitting a group; and a frost tower, which slows every creep round it. Towers go up two levels, and you can sell your own. Every creep stopped pays every player, so nobody needs to fight over the kills.",
-    "One to four play, with bots as teammates, two on one device, or online, on two maps (Meadow and Canyon), for 6 waves or 10. Waves grow with the players: more people bring more coins, and the creeps get tougher to match."
+    "Defensa de torres coop es un mapa que se defiende entre todos. Los enemigos recorren un camino de un borde a otro en oleadas, y cada uno que pasa le cuesta vidas al equipo. Superen todas las oleadas y ganan todos; pierdan las veinte vidas y pierden todos.",
+    "Cada jugador tiene sus propias monedas y construye sus propias torres en la hierba junto al camino: una torre de flechas, rápida y apuntando a un enemigo cada vez; un cañón, lento pero que alcanza a un grupo; y una torre de hielo, que frena a todos los enemigos a su alrededor. Las torres se mejoran dos niveles, y puedes vender las tuyas. Cada enemigo detenido paga a todos los jugadores, así que nadie tiene que pelearse por las bajas.",
+    "Juegan de uno a cuatro, con bots como compañeros, dos en un dispositivo u online, en dos mapas (Pradera y Cañón), con 6 o 10 oleadas. Las oleadas crecen con los jugadores: más gente trae más monedas, y los enemigos se vuelven más duros en proporción."
   ],
   "howToPlay": [
-    "Tap a square of grass to choose it, then build an arrow tower, a cannon or a frost tower there, if you have the coins.",
-    "Choose one of your towers to upgrade it or sell it.",
-    "Creeps walk the path in waves; each one that gets through costs lives, and the team has 20.",
-    "Every creep stopped pays everyone, and each wave cleared pays a bonus.",
-    "Clear every wave to win together."
+    "Toca una casilla de hierba para elegirla y construye ahí una torre de flechas, un cañón o una torre de hielo, si tienes las monedas.",
+    "Elige una de tus torres para mejorarla o venderla.",
+    "Los enemigos recorren el camino en oleadas; cada uno que pasa cuesta vidas, y el equipo tiene 20.",
+    "Cada enemigo detenido paga a todos, y cada oleada superada da una bonificación.",
+    "Superen todas las oleadas para ganar juntos."
   ],
   "controls": [
-    "Phones and tablets: tap a square, then the buttons below the map. Two on one device: switch who is building with the names above the buttons.",
-    "Mouse: click a square, then the buttons.",
-    "Keyboard: focus the map and choose a square with the arrows; 1, 2 and 3 build, U upgrades, S sells."
+    "Teléfonos y tabletas: toca una casilla y luego los botones bajo el mapa. Dos en un dispositivo: cambien quién construye con los nombres sobre los botones.",
+    "Ratón: haz clic en una casilla y luego en los botones.",
+    "Teclado: enfoca el mapa y elige una casilla con las flechas; 1, 2 y 3 construyen, U mejora, S vende."
   ],
   "tips": [
-    "Build where the path bends: a tower there reaches it twice.",
-    "Arrow towers are cheap and quick; start with a few.",
-    "A frost tower before your cannons keeps creeps in their blast.",
-    "Spread out with your teammates so every stretch of the path is covered.",
-    "Upgrading a well-placed tower often beats building a new one."
+    "Construye donde el camino hace una curva: una torre ahí lo alcanza dos veces.",
+    "Las torres de flechas son baratas y rápidas; empieza con unas cuantas.",
+    "Una torre de hielo antes de tus cañones mantiene a los enemigos dentro de su explosión.",
+    "Repártanse con sus compañeros para que cada tramo del camino esté cubierto.",
+    "Mejorar una torre bien colocada suele ser mejor que construir otra nueva."
   ],
   "faq": [
     {
-      "question": "Is Tower Defense Co-op free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Defensa de torres coop es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Do we share coins?",
-      "answer": "No, each player has their own, but every creep stopped pays everyone the same, so it doesn't matter whose tower stopped it."
+      "question": "¿Compartimos las monedas?",
+      "answer": "No, cada jugador tiene las suyas, pero cada enemigo detenido paga lo mismo a todos, así que da igual qué torre lo detuvo."
     },
     {
-      "question": "Does it get harder with more players?",
-      "answer": "Yes. Each extra player brings more coins, so the waves have more creeps and tougher ones to match."
+      "question": "¿Es más difícil con más jugadores?",
+      "answer": "Sí. Cada jugador extra trae más monedas, así que las oleadas tienen más enemigos, y más duros en proporción."
     },
     {
-      "question": "Can I pause?",
-      "answer": "With bots or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "¿Puedo pausar?",
+      "answer": "Con bots o en un dispositivo, sí, con el botón de pausa del juego. Online, la partida sigue."
     }
   ],
   "ui": {

@@ -3,46 +3,46 @@
   "tagline": "El clásico juego de estrategia: da jaque mate al rey antes de que caiga el tuyo.",
   "description": "Juega al ajedrez gratis en tu navegador: contra bots de Stockfish, con un amigo en un dispositivo u online, con relojes, partidas puntuadas y análisis.",
   "about": [
-    "Chess is a strategy game for two players on an 8 × 8 board. Each side starts with sixteen pieces: a king, a queen, two rooks, two bishops, two knights and eight pawns. White moves first, and the players take turns moving one piece at a time. The goal is to checkmate the other king: to attack it so that it has no way to escape.",
-    "Every piece moves in its own way, and the game grows out of how they work together. Pawns march forward and can become a queen on the far side of the board. Kings can castle with a rook to reach safety, and a pawn that has just moved two squares can be captured in passing. A game can also end in a draw: by stalemate, by agreement, by repeating the same position three times, by fifty moves without a capture or a pawn move, or when neither side has enough pieces left to checkmate.",
-    "Here you can play against Stockfish, one of the strongest chess engines, on easy, medium or hard, or choose its level yourself. You can also play with a friend on one device, or online in a private room, a public lobby or a quick match, with the usual bullet, blitz, rapid and classical clocks. Signed-in players can play rated games, and every finished game can be stepped through move by move, with Stockfish's evaluation beside it."
+    "El ajedrez es un juego de estrategia para dos en un tablero de 8 × 8. Cada bando empieza con dieciséis piezas: un rey, una dama, dos torres, dos alfiles, dos caballos y ocho peones. Las blancas mueven primero, y los jugadores mueven por turnos una pieza cada vez. El objetivo es dar jaque mate al rey rival: atacarlo de forma que no tenga escapatoria.",
+    "Cada pieza se mueve a su manera, y el juego nace de cómo colaboran. Los peones avanzan y pueden convertirse en dama al otro lado del tablero. El rey puede enrocar con una torre para ponerse a salvo, y un peón que acaba de avanzar dos casillas puede capturarse al paso. Una partida también puede terminar en tablas: por ahogado, por acuerdo, por repetir la misma posición tres veces, por cincuenta jugadas sin captura ni movimiento de peón, o cuando a ningún bando le quedan piezas suficientes para dar mate.",
+    "Aquí puedes jugar contra Stockfish, uno de los motores de ajedrez más fuertes, en fácil, media o difícil, o elegir tú su nivel. También puedes jugar con un amigo en un dispositivo, u online en una sala privada, una sala pública o una partida rápida, con los ritmos habituales de bala, blitz, rápida y clásica. Los jugadores con sesión iniciada pueden jugar partidas puntuadas, y cada partida terminada puede repasarse jugada a jugada, con la evaluación de Stockfish al lado."
   ],
   "howToPlay": [
-    "Choose how to play: against a bot, on this device with a friend, or online. White moves first.",
-    "Tap or drag a piece to see where it can go, then tap or drop it on a highlighted square.",
-    "Kings move one square in any direction, queens any distance in a straight line or diagonal, rooks along lines, bishops along diagonals, and knights in an L shape, jumping over other pieces.",
-    "Pawns move one square forward, or two from their starting square, and capture one square diagonally forward. A pawn that reaches the last row becomes a queen, rook, bishop or knight of your choice.",
-    "Put the other king in check so that no move can save it, and you win. You can also win when your opponent resigns or runs out of time."
+    "Elige cómo jugar: contra un bot, en este dispositivo con un amigo u online. Las blancas mueven primero.",
+    "Toca o arrastra una pieza para ver adónde puede ir, y luego tócala o suéltala en una casilla resaltada.",
+    "El rey se mueve una casilla en cualquier dirección, la dama cualquier distancia en línea recta o diagonal, la torre en líneas, el alfil en diagonales y el caballo en forma de L, saltando sobre otras piezas.",
+    "Los peones avanzan una casilla, o dos desde su casilla inicial, y capturan una casilla en diagonal hacia delante. Un peón que llega a la última fila se convierte en dama, torre, alfil o caballo, a tu elección.",
+    "Da jaque al rey rival de forma que ninguna jugada pueda salvarlo, y ganas. También ganas cuando tu rival abandona o se queda sin tiempo."
   ],
   "controls": [
-    "Phones and tablets: tap a piece and then a square, or drag the piece there.",
-    "Mouse: click or drag. Dots mark every square the chosen piece can move to.",
-    "Keyboard: move around the board with the arrow keys, press Enter or Space to pick up a piece, and again to put it down.",
-    "Resign, offer a draw and, in casual games, ask to take back a move with the buttons beside the board."
+    "Teléfonos y tabletas: toca una pieza y luego una casilla, o arrastra la pieza hasta allí.",
+    "Ratón: haz clic o arrastra. Unos puntos marcan cada casilla a la que puede ir la pieza elegida.",
+    "Teclado: muévete por el tablero con las flechas, pulsa Intro o Espacio para tomar una pieza y otra vez para dejarla.",
+    "Abandona, ofrece tablas y, en partidas no puntuadas, pide deshacer una jugada con los botones junto al tablero."
   ],
   "tips": [
-    "Control the centre early: pawns and pieces on the middle squares reach the most of the board.",
-    "Bring out your knights and bishops before moving the same piece twice, and castle to keep your king safe.",
-    "Before every move, check what your opponent is threatening: captures, checks and attacks on undefended pieces.",
-    "Count the material when you trade: a pawn is worth about 1, a knight or bishop 3, a rook 5 and a queen 9.",
-    "In the endgame, the king becomes a strong piece. Bring it towards the centre and help your pawns forward."
+    "Controla pronto el centro: los peones y piezas en las casillas centrales alcanzan más tablero.",
+    "Saca los caballos y alfiles antes de mover dos veces la misma pieza, y enroca para proteger a tu rey.",
+    "Antes de cada jugada, mira qué amenaza tu rival: capturas, jaques y ataques a piezas sin defensa.",
+    "Cuenta el material al cambiar: un peón vale más o menos 1, un caballo o alfil 3, una torre 5 y la dama 9.",
+    "En el final, el rey se vuelve una pieza fuerte. Llévalo al centro y ayuda a tus peones a avanzar."
   ],
   "faq": [
     {
-      "question": "Is chess free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play. Rated games need a free account."
+      "question": "¿El ajedrez es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar. Las partidas puntuadas requieren una cuenta gratuita."
     },
     {
-      "question": "What is a rated game?",
-      "answer": "A rated game changes your rating, a number that shows how strong you play. Ratings use the Glicko-2 system and are kept separately for bullet, blitz, rapid and classical."
+      "question": "¿Qué es una partida puntuada?",
+      "answer": "Una partida puntuada cambia tu puntuación, un número que muestra lo fuerte que juegas. Las puntuaciones usan el sistema Glicko-2 y se llevan por separado para bala, blitz, rápida y clásica."
     },
     {
-      "question": "What happens if I run out of time?",
-      "answer": "You lose the game, unless your opponent has only their king left, or a king and a single knight or bishop. They can't checkmate with that, so the game is a draw."
+      "question": "¿Qué pasa si me quedo sin tiempo?",
+      "answer": "Pierdes la partida, salvo que a tu rival solo le quede el rey, o el rey y un solo caballo o alfil. Con eso no puede dar mate, así que la partida es tablas."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "The bots are Stockfish, set to play weaker on easy and medium. Hard is a tough opponent for most club players, and you can also pick any of its 21 levels yourself."
+      "question": "¿Qué tan fuertes son los bots?",
+      "answer": "Los bots son Stockfish, ajustado para jugar más flojo en fácil y media. Difícil es un rival duro para la mayoría de jugadores de club, y también puedes elegir tú cualquiera de sus 21 niveles."
     }
   ],
   "ui": {

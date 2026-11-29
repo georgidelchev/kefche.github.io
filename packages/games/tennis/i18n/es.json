@@ -3,45 +3,45 @@
   "tagline": "Desliza tus golpes lejos del rival: al fondo de las esquinas o cortos sobre la red.",
   "description": "Juega gratis al tenis: desliza hacia donde quieres la bola contra un bot, con un amigo en una tableta u online. 15, 30, 40, iguales: gana quien llegue a tres juegos.",
   "about": [
-    "Tennis on kefche is seen from above, the court standing up with you at the bottom. Your player runs to the ball by themselves; what you choose is the shot. Swipe towards where you want the ball to go before it reaches you: the direction is where it lands, and the length of the swipe how deep and how hard. A ring on the court shows where you're aiming.",
-    "Points are counted as in tennis: 15, 30, 40 and game, with deuce and advantage when it's level at 40. The first to win three games takes the match, or two or four if you choose. The serve changes ends with every game, and may land anywhere in the other half of the court.",
-    "A hard shot near the lines is how you win points, and how you lose them: the harder you hit, and the more your player has to stretch or hit on the run, the more the ball strays, and a ball that lands outside the lines is out. Play against a bot of three strengths, two on one tablet, or online."
+    "En kefche, el tenis se ve desde arriba, con la pista en vertical y tú abajo. Tu jugador corre solo hacia la bola; lo que eliges tú es el golpe. Desliza hacia donde quieres que vaya la bola antes de que te llegue: la dirección es dónde cae, y la longitud del deslizamiento, lo profunda y fuerte que va. Un anillo en la pista muestra adónde apuntas.",
+    "Los puntos se cuentan como en el tenis: 15, 30, 40 y juego, con iguales y ventaja cuando se empata a 40. Gana el partido el primero en ganar tres juegos, o dos o cuatro si lo eliges. El saque cambia de lado en cada juego y puede caer en cualquier parte de la otra mitad de la pista.",
+    "Un golpe fuerte cerca de las líneas es como se ganan los puntos, y como se pierden: cuanto más fuerte golpeas, y cuanto más tiene que estirarse o golpear corriendo tu jugador, más se desvía la bola, y una bola que cae fuera de las líneas es fuera. Juega contra un bot de tres niveles, dos en una tableta u online."
   ],
   "howToPlay": [
-    "Your player runs to the ball by themselves. Before it reaches them, swipe towards where you want it to go.",
-    "A longer swipe hits deeper and harder; a short one drops the ball just over the net.",
-    "Without a swipe, your player sends it back down the middle.",
-    "Win a point when the ball bounces twice on your rival's side, or when your rival hits it out or into the net.",
-    "Points go 15, 30, 40 and game; at 40 all it's deuce, and you need two points in a row. The first to three games wins."
+    "Tu jugador corre solo hacia la bola. Antes de que llegue, desliza hacia donde quieres que vaya.",
+    "Un deslizamiento más largo golpea más profundo y más fuerte; uno corto deja la bola justo pasada la red.",
+    "Sin deslizar, tu jugador la devuelve por el centro.",
+    "Ganas un punto cuando la bota dos veces en el lado de tu rival, o cuando tu rival la manda fuera o a la red.",
+    "Los puntos van 15, 30, 40 y juego; con 40 iguales hay que ganar dos puntos seguidos. Gana el primero en llegar a tres juegos."
   ],
   "controls": [
-    "Phones and tablets: swipe on the court. Two on one device: each swipes in the half by them.",
-    "Mouse: hold the button down, drag the way you want the ball to go, and let go.",
-    "Keyboard: the arrows aim (towards your rival for deep, back for short, left and right for the sides), Space or Enter down the middle. Two on one device: WASD and Space for the bottom player, the arrows and Enter for the top."
+    "Teléfonos y tabletas: desliza sobre la pista. Dos en un dispositivo: cada uno desliza en su mitad.",
+    "Ratón: mantén pulsado el botón, arrastra hacia donde quieres que vaya la bola y suelta.",
+    "Teclado: las flechas apuntan (hacia tu rival para profundo, hacia atrás para corto, izquierda y derecha para los lados), Espacio o Intro por el centro. Dos en un dispositivo: WASD y Espacio para el jugador de abajo, las flechas e Intro para el de arriba."
   ],
   "tips": [
-    "Aim away from your rival: a ball to the side they've just left is hard to reach.",
-    "A short ball after a deep one catches a rival standing far back.",
-    "Swipe early: your player hits the shot you chose last, as soon as the ball is in reach.",
-    "When your player has to run for the ball, play safe: a shot on the run strays more.",
-    "Leave yourself room inside the lines: the hardest shots stray furthest."
+    "Apunta lejos de tu rival: una bola al lado que acaba de dejar es difícil de alcanzar.",
+    "Una bola corta tras una profunda sorprende a un rival que está muy atrás.",
+    "Desliza pronto: tu jugador hace el último golpe que elegiste en cuanto la bola está a su alcance.",
+    "Cuando tu jugador tiene que correr hacia la bola, juega seguro: un golpe en carrera se desvía más.",
+    "Déjate margen dentro de las líneas: los golpes más fuertes son los que más se desvían."
   ],
   "faq": [
     {
-      "question": "Is Tennis free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Tenis es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Why doesn't my player move where I swipe?",
-      "answer": "Your player runs to the ball by themselves. A swipe chooses where the ball goes when they hit it, not where they run."
+      "question": "¿Por qué mi jugador no va adonde deslizo?",
+      "answer": "Tu jugador corre solo hacia la bola. Un deslizamiento elige adónde va la bola cuando la golpea, no adónde corre él."
     },
     {
-      "question": "Can two people play on one device?",
-      "answer": "Yes. Choose Play on this device and lay a tablet flat between you: each player swipes in the half by them (or uses WASD or the arrows on a keyboard)."
+      "question": "¿Pueden jugar dos personas en un dispositivo?",
+      "answer": "Sí. Elige Jugar en este dispositivo y pon una tableta plana entre ustedes: cada jugador desliza en su mitad (o usa WASD o las flechas en un teclado)."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against a bot or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "¿Puedo pausar?",
+      "answer": "Contra un bot o en un dispositivo, sí, con el botón de pausa del juego. Online, el partido sigue."
     }
   ],
   "ui": {

@@ -1,52 +1,52 @@
 {
-  "name": "Sopa de Letras",
+  "name": "Sopa de letras",
   "tagline": "Encuentra las palabras ocultas, en cualquier dirección.",
-  "description": "Juega gratis a Sopa de Letras: encuentra las palabras de un tema en una cuadrícula, en ocho direcciones. Tres tamaños, en inglés o búlgaro.",
+  "description": "Juega gratis a Sopa de letras: encuentra las palabras de un tema en una cuadrícula, en ocho direcciones. Tres tamaños, en inglés o búlgaro.",
   "about": [
-    "Word Search hides a theme's words in a grid of letters. They run in straight lines in any of eight directions: left to right, right to left, up, down and along the diagonals. The words are listed under the grid; find each one and mark it.",
-    "Choose a small grid with six words for a quick break, or a big one with ten words hidden among a hundred and forty-four letters. The empty squares are filled with letters chosen the way they appear in real words, so the grid is full of false starts and near misses.",
-    "Each grid is made fresh from one of eight themes, such as animals, food, travel or music, in English or Bulgarian. Your best time for each size is kept on this device, and you can race friends online on the very same grid."
+    "Sopa de letras esconde las palabras de un tema en una cuadrícula de letras. Van en línea recta en cualquiera de ocho direcciones: de izquierda a derecha, de derecha a izquierda, hacia arriba, hacia abajo y en diagonal. Las palabras aparecen bajo la cuadrícula; encuentra cada una y márcala.",
+    "Elige una cuadrícula pequeña con seis palabras para un descanso rápido, o una grande con diez palabras escondidas entre ciento cuarenta y cuatro letras. Las casillas vacías se rellenan con letras elegidas tal como aparecen en las palabras reales, así que la cuadrícula está llena de comienzos falsos y casi aciertos.",
+    "Cada cuadrícula se crea nueva a partir de uno de ocho temas, como animales, comida, viajes o música, en inglés o en búlgaro. Tu mejor tiempo en cada tamaño se guarda en este dispositivo, y puedes competir online con amigos en exactamente la misma cuadrícula."
   ],
   "howToPlay": [
-    "Choose a size. The grid and its list of words appear, and the clock starts.",
-    "Find a word in the grid: it runs in a straight line, in any direction.",
-    "Mark it by dragging from its first letter to its last, or by tapping both ends.",
-    "Found words stay highlighted and are crossed off the list.",
-    "Find every word to finish. Your time is shown at the end."
+    "Elige un tamaño. Aparecen la cuadrícula y su lista de palabras, y empieza el reloj.",
+    "Encuentra una palabra en la cuadrícula: va en línea recta, en cualquier dirección.",
+    "Márcala arrastrando de su primera letra a la última, o tocando los dos extremos.",
+    "Las palabras encontradas quedan resaltadas y se tachan de la lista.",
+    "Encuentra todas las palabras para terminar. Al final se muestra tu tiempo."
   ],
   "controls": [
-    "Phones and tablets: drag across a word, or tap its first letter and then its last.",
-    "Mouse: drag across a word, or click both ends.",
-    "Keyboard: move with the arrow keys, press Enter or Space on the first letter and again on the last.",
-    "Tap the first letter again to change your mind."
+    "Teléfonos y tabletas: arrastra sobre una palabra, o toca su primera letra y luego la última.",
+    "Ratón: arrastra sobre una palabra, o haz clic en los dos extremos.",
+    "Teclado: muévete con las flechas, pulsa Intro o Espacio sobre la primera letra y otra vez sobre la última.",
+    "Toca otra vez la primera letra si cambias de idea."
   ],
   "tips": [
-    "Look for the rarest letter of a word first: a single K or Z is easier to spot than an E.",
-    "Long words are easier to find; save the short ones for last.",
-    "Scan the grid in strips, one row at a time, then column by column.",
-    "Remember words can run backwards and up.",
-    "On a phone, a quick drag is faster than tapping both ends."
+    "Busca primero la letra más rara de una palabra: una K o una Z sola se ve antes que una E.",
+    "Las palabras largas se encuentran más fácil; deja las cortas para el final.",
+    "Recorre la cuadrícula por franjas, fila a fila y luego columna a columna.",
+    "Recuerda que las palabras pueden ir al revés y hacia arriba.",
+    "En el teléfono, un arrastre rápido es más veloz que tocar los dos extremos."
   ],
   "faq": [
     {
-      "question": "Is Word Search free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Sopa de letras es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Can words go backwards?",
-      "answer": "Yes. Words can run in any of eight directions, including right to left, upwards and diagonally."
+      "question": "¿Pueden ir las palabras al revés?",
+      "answer": "Sí. Las palabras pueden ir en cualquiera de ocho direcciones, también de derecha a izquierda, hacia arriba y en diagonal."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their word packs."
+      "question": "¿En qué idiomas puedo jugar?",
+      "answer": "Por ahora en inglés y búlgaro. Llegarán más idiomas con sus paquetes de palabras."
     },
     {
-      "question": "What if a word appears twice?",
-      "answer": "Either place counts. The filler letters sometimes spell a word again by chance."
+      "question": "¿Y si una palabra aparece dos veces?",
+      "answer": "Vale cualquiera de las dos. A veces las letras de relleno forman por casualidad una palabra otra vez."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid at the same moment. The first to find every word wins."
+      "question": "¿Cómo funcionan las carreras?",
+      "answer": "Todos en la sala reciben la misma cuadrícula en el mismo momento. Gana el primero en encontrar todas las palabras."
     }
   ],
   "ui": {

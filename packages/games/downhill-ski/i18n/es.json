@@ -1,47 +1,47 @@
 {
-  "name": "Descenso en Esquí",
+  "name": "Descenso en esquí",
   "tagline": "Pasa por las puertas y gánale al reloj cuesta abajo.",
-  "description": "Juega gratis a Descenso en Esquí: gira entre 30 puertas de eslalon con inclinación, toques o teclas, solo contra el reloj o en una carrera con esquiadores fantasma.",
+  "description": "Juega gratis a Descenso en esquí: gira entre 30 puertas de eslalon con inclinación, toques o teclas, solo contra el reloj o en una carrera con esquiadores fantasma.",
   "about": [
-    "Downhill Ski is a slalom against the clock. Your skier heads down a course of 30 gates, each a pair of flags, and you steer left and right to pass between every one of them on the way to the finish line. The faster you reach the bottom, the better.",
-    "Speed comes from the slope. Pointing your skis straight downhill builds it fast; turning across the hill carves it away. The art is a smooth line: turn early, cut close to each gate, and point back downhill as soon as you can. Miss a gate and your skier stops for two seconds before setting off again, and clipping the fences at the sides slows you right down.",
-    "Ski alone to lower your best time, or race up to seven friends online. In a race everyone skis the very same gates at the same moment, and the other racers appear as see-through ghost skiers, so you can see who's ahead. The fastest to the finish wins."
+    "Descenso en esquí es un eslalon contra el reloj. Bajas por un recorrido de 30 puertas, cada una un par de banderas, y giras a izquierda y derecha para pasar entre todas ellas camino de la meta. Cuanto antes llegues abajo, mejor.",
+    "La velocidad viene de la pendiente. Apuntar los esquís recto cuesta abajo la aumenta rápido; girar a través de la ladera la reduce. El arte está en una línea fluida: gira pronto, pasa pegado a cada puerta y vuelve a apuntar cuesta abajo lo antes posible. Si fallas una puerta te detienes dos segundos antes de seguir, y rozar las vallas de los lados te frena mucho.",
+    "Esquía solo para bajar tu mejor tiempo o compite online con hasta siete amigos. En una carrera, todos bajan por exactamente las mismas puertas al mismo tiempo, y los demás aparecen como esquiadores fantasma transparentes, para que veas quién va delante. Gana el más rápido en llegar a la meta."
   ],
   "howToPlay": [
-    "Steer left and right to pass between the two flags of every gate.",
-    "Alone, your first touch or key press starts the run. In a race, everyone sets off together.",
-    "Skiing straight down builds speed; turning across the hill slows you.",
-    "Miss a gate and your skier stops for two seconds. The fences at the sides slow you down.",
-    "Cross the finish line below the 30th gate. The fastest time wins."
+    "Gira a izquierda y derecha para pasar entre las dos banderas de cada puerta.",
+    "Solo, tu primer toque o tecla empieza la bajada. En una carrera, todos salen a la vez.",
+    "Bajar recto da velocidad; girar a través de la ladera te frena.",
+    "Si fallas una puerta te detienes dos segundos. Las vallas de los lados te frenan.",
+    "Cruza la meta por debajo de la puerta 30. Gana el mejor tiempo."
   ],
   "controls": [
-    "Phones and tablets: hold the left or right half of the game to turn that way. Or press Tilt to steer and tilt the device.",
-    "Mouse: hold the button down on the left or right half of the game.",
-    "Keyboard: hold the Left and Right arrows, or A and D. Space starts a run."
+    "Teléfonos y tabletas: mantén pulsada la mitad izquierda o derecha del juego para girar hacia ese lado. O pulsa Inclinar para girar e inclina el dispositivo.",
+    "Ratón: mantén pulsado el botón sobre la mitad izquierda o derecha del juego.",
+    "Teclado: mantén las flechas izquierda y derecha, o A y D. Espacio empieza una bajada."
   ],
   "tips": [
-    "Start each turn before you reach the gate, not when you're beside it.",
-    "Short taps keep your line tight; long turns across the hill cost speed.",
-    "Look at the gate after next: the best line through one sets up the next.",
-    "A missed gate costs about three seconds in all, more than a slow, careful turn.",
-    "In a race, ignore the ghosts. They can't touch you."
+    "Empieza cada giro antes de llegar a la puerta, no cuando ya estás a su lado.",
+    "Los toques cortos mantienen ajustada tu línea; los giros largos a través de la ladera cuestan velocidad.",
+    "Mira la puerta siguiente a la próxima: la mejor línea por una prepara la siguiente.",
+    "Una puerta fallada cuesta unos tres segundos en total, más que un giro lento y cuidadoso.",
+    "En una carrera, ignora a los fantasmas. No pueden tocarte."
   ],
   "faq": [
     {
-      "question": "Is Downhill Ski free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Descenso en esquí es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Why doesn't tilting work?",
-      "answer": "Press Tilt to steer first. Some phones ask your permission to use motion; if you say no, or your device has no tilt sensor, steer by holding the sides of the game instead."
+      "question": "¿Por qué no funciona la inclinación?",
+      "answer": "Primero pulsa Inclinar para girar. Algunos teléfonos piden permiso para usar el movimiento; si dices que no, o tu dispositivo no tiene sensor de inclinación, gira manteniendo pulsados los lados del juego."
     },
     {
-      "question": "Is every race the same course?",
-      "answer": "Every racer in one race skis exactly the same gates. A new race, or a new run alone, sets a new course."
+      "question": "¿Todas las carreras tienen el mismo recorrido?",
+      "answer": "Todos los participantes de una carrera bajan por exactamente las mismas puertas. Una carrera nueva, o una bajada nueva en solitario, traza un recorrido nuevo."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the run waits. In a race the clock keeps running for everyone."
+      "question": "¿Puedo pausar?",
+      "answer": "Solo, sí: usa el botón de pausa del juego, o cambia de pestaña y la bajada espera. En una carrera, el reloj sigue corriendo para todos."
     }
   ],
   "ui": {
@@ -50,7 +50,7 @@
     "gatesCount": "{passed}/{total}",
     "bestLabel": "Récord",
     "startHint": "Toca, haz clic o pulsa una flecha para empezar",
-    "boardLabel": "Descenso en Esquí. Puertas superadas: {passed}.",
+    "boardLabel": "Descenso en esquí. Puertas superadas: {passed}.",
     "missedGate": "Puerta fallada.",
     "finished": "Meta en {time} segundos. Puertas falladas: {missed}.",
     "tilt": "Inclinar para girar",

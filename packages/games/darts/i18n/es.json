@@ -3,51 +3,51 @@
   "tagline": "Apunta, mantén el pulso y cierra en un doble.",
   "description": "Juega a los dardos gratis en tu navegador: 501, 301 o Vuelta al reloj para 1 a 4 jugadores. Apunta, elige el momento y cierra en un doble. Bots, amigos u online.",
   "about": [
-    "Darts is the pub game played the world over: three darts a visit, a round board split into twenty numbers, and a lot of arithmetic at the end. The thin outer ring doubles a number and the inner ring trebles it, so treble 20, worth 60, is the best single dart on the board. The bull at the centre is worth 50, and the green ring around it 25.",
-    "In 501 everyone starts on 501 points and counts down. The last dart must land on a double (or the bull) and take you to exactly zero. Score more than you have left, leave yourself on 1, or reach zero without a double, and that's a bust: the whole visit is cancelled. 301 is the same game, shorter. Around the Clock is gentler: hit 1, then 2, then 3, all the way to 20, and finish on the bull.",
-    "Your aim sways a little, as a real hand does, so the moment you let go matters as much as where you point. You can play alone to practise, against bots on three levels, with friends on one device, or online with up to four players. A match lasts a few minutes."
+    "Los dardos son el juego de bar que se juega en todo el mundo: tres dardos por turno, una diana redonda dividida en veinte números y mucha aritmética al final. El anillo exterior fino dobla un número y el interior lo triplica, así que el triple 20, que vale 60, es el mejor dardo de la diana. El centro vale 50 y el anillo verde que lo rodea, 25.",
+    "En 501 todos empiezan con 501 puntos y cuentan hacia atrás. El último dardo debe caer en un doble (o en el centro) y dejarte exactamente en cero. Si sumas más de lo que te queda, te quedas en 1 o llegas a cero sin un doble, te has pasado: se anula todo el turno. 301 es el mismo juego, más corto. Vuelta al reloj es más tranquilo: acierta el 1, luego el 2, luego el 3, hasta el 20, y termina en el centro.",
+    "Tu puntería oscila un poco, como una mano de verdad, así que el momento en que sueltas importa tanto como adónde apuntas. Puedes jugar solo para practicar, contra bots de tres niveles, con amigos en un dispositivo u online con hasta cuatro jugadores. Una partida dura unos minutos."
   ],
   "howToPlay": [
-    "Choose 501, 301 or Around the Clock, then pick the players and start.",
-    "On your visit you throw three darts. Aim at the board, wait for the sway to bring the aim where you want it, and throw.",
-    "A dart in the outer ring counts double, in the inner ring treble. The bull is 50 and the ring around it 25.",
-    "501 and 301: take your score down to exactly zero, with the last dart in a double or the bull. Going below zero, to 1, or to zero without a double is a bust, and your score goes back to where the visit started.",
-    "Around the Clock: hit each number from 1 to 20 in order (any ring counts), then the bull.",
-    "The first player to finish wins. If nobody has finished after 30 visits each, whoever got furthest wins."
+    "Elige 501, 301 o Vuelta al reloj, luego los jugadores, y empieza.",
+    "En tu turno lanzas tres dardos. Apunta a la diana, espera a que la oscilación lleve la mira adonde quieres y lanza.",
+    "Un dardo en el anillo exterior cuenta doble; en el interior, triple. El centro vale 50 y el anillo que lo rodea, 25.",
+    "501 y 301: baja tu puntuación exactamente a cero, con el último dardo en un doble o en el centro. Bajar de cero, quedarte en 1 o llegar a cero sin doble es pasarse, y tu puntuación vuelve a la del inicio del turno.",
+    "Vuelta al reloj: acierta cada número del 1 al 20 en orden (vale cualquier anillo) y luego el centro.",
+    "Gana el primero en terminar. Si nadie ha terminado tras 30 turnos cada uno, gana quien haya llegado más lejos."
   ],
   "controls": [
-    "Phones and tablets: press on the board and drag to aim (the aim sits just above your finger, so you can see it), then lift your finger to throw.",
-    "Mouse: the aim follows the pointer; click to throw.",
-    "Keyboard: move the aim with the arrow keys (hold Shift for bigger steps) and press Space or Enter to throw. \"Aim at\" jumps to any number, double, treble or the bull.",
-    "Throw also throws, from wherever the aim is. Against bots, Undo takes back your last dart and the bots' replies."
+    "Teléfonos y tabletas: pulsa sobre la diana y arrastra para apuntar (la mira queda justo encima de tu dedo para que la veas) y levanta el dedo para lanzar.",
+    "Ratón: la mira sigue al puntero; haz clic para lanzar.",
+    "Teclado: mueve la mira con las flechas (con Mayús, en pasos más grandes) y pulsa Espacio o Intro para lanzar. «Apuntar a» salta a cualquier número, doble, triple o al centro.",
+    "Lanzar también lanza, desde donde esté la mira. Contra bots, Deshacer anula tu último dardo y las respuestas de los bots."
   ],
   "tips": [
-    "Watch the sway for a moment before throwing: it moves in a steady rhythm, and you can learn when it passes through your target.",
-    "Treble 20 scores the most, but when you keep missing into the 1 and the 5, treble 19 is a safer place to score.",
-    "Plan your finish: from 40 you need one dart (double 20), and a miss into single 20 leaves double 10. Even numbers below 40 are good to leave.",
-    "With an odd number left, hit a single first to make it even. From 41, single 1 leaves double 20.",
-    "In Around the Clock, aim for the wide single areas between the rings: any part of the number counts."
+    "Observa la oscilación un momento antes de lanzar: sigue un ritmo constante, y puedes aprender cuándo pasa por tu objetivo.",
+    "El triple 20 es lo que más puntúa, pero si sigues fallando hacia el 1 y el 5, el triple 19 es un lugar más seguro para sumar.",
+    "Planea tu cierre: desde 40 necesitas un dardo (doble 20), y un fallo al 20 simple deja doble 10. Los números pares por debajo de 40 son buenos para dejar.",
+    "Con un número impar pendiente, acierta primero un simple para hacerlo par. Desde 41, el 1 simple deja doble 20.",
+    "En Vuelta al reloj, apunta a las zonas simples anchas entre los anillos: cualquier parte del número cuenta."
   ],
   "faq": [
     {
-      "question": "Is this darts game free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Este juego de dardos es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Why did my score go back after a visit?",
-      "answer": "That was a bust: the dart took you below zero, left you on 1, or reached zero without landing on a double. In 501 and 301 the whole visit then counts for nothing."
+      "question": "¿Por qué volvió atrás mi puntuación tras un turno?",
+      "answer": "Te pasaste: el dardo te dejó por debajo de cero, en 1, o llegó a cero sin caer en un doble. En 501 y 301 todo el turno no cuenta entonces."
     },
     {
-      "question": "Why didn't my dart land exactly where I aimed?",
-      "answer": "Two reasons: the aim sways, so it may have moved just as you threw, and every dart lands a few millimetres from the aim, as real darts do."
+      "question": "¿Por qué mi dardo no cayó justo donde apunté?",
+      "answer": "Por dos motivos: la mira oscila, así que pudo moverse justo al lanzar, y cada dardo cae a unos milímetros de la mira, como los de verdad."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy scores about 35 points a visit, medium about 45 and hard about 75, and they plan their finishes the way players do."
+      "question": "¿Qué tan fuertes son los bots?",
+      "answer": "Fácil hace unos 35 puntos por turno, Media unos 45 y Difícil unos 75, y planean sus cierres como lo hacen los jugadores."
     },
     {
-      "question": "Can I play alone?",
-      "answer": "Yes: choose one player to practise 501, 301 or Around the Clock. Your result is how many darts you needed."
+      "question": "¿Puedo jugar solo?",
+      "answer": "Sí: elige un jugador para practicar 501, 301 o Vuelta al reloj. Tu resultado es cuántos dardos necesitaste."
     }
   ],
   "ui": {

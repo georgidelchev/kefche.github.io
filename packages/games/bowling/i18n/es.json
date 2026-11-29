@@ -3,45 +3,45 @@
   "tagline": "Apunta, dale efecto y tíralos todos.",
   "description": "Juega gratis a los bolos en tu navegador: diez entradas con bolos que vuelan de verdad, efecto y semiplenos, solo contra bots, en un dispositivo u online con hasta seis.",
   "about": [
-    "Bowling is ten-pin bowling on a lane in your browser. Choose where the ball starts at the foul line, the line it takes, how much it hooks and how fast it goes, then throw and watch it roll into the pins. The pins really scatter: they knock each other down, bounce off the side boards and drop into the pit, so the same pocket hit can leave a different pin.",
-    "A game is ten frames, two throws each. Knock all ten down with your first throw for a strike, or with both throws for a spare, and the next throws add to that frame's score. In the tenth frame a strike or spare earns the extra throws to finish it. A perfect game, twelve strikes in a row, is 300.",
-    "Bowl alone against bots of three strengths, pass one device round for up to six, or play online with friends. A short game of five frames is there when time is short."
+    "Aquí los bolos son bowling de diez bolos en una pista en tu navegador. Elige dónde sale la bola en la línea de falta, la línea que toma, cuánto efecto lleva y a qué velocidad va; luego lánzala y mira cómo rueda hasta los bolos. Los bolos saltan de verdad: se derriban entre ellos, rebotan en los laterales y caen al foso, así que el mismo golpe en el bolsillo puede dejar un bolo distinto en pie.",
+    "Una partida son diez entradas de dos lanzamientos. Derriba los diez con el primer lanzamiento y es un pleno; con los dos, un semipleno, y los lanzamientos siguientes se suman a esa entrada. En la décima entrada, un pleno o semipleno da los lanzamientos extra para terminarla. Una partida perfecta, doce plenos seguidos, son 300.",
+    "Juega solo contra bots de tres niveles, pasa un dispositivo entre hasta seis jugadores o juega online con amigos. Si tienes poco tiempo, hay una partida corta de cinco entradas."
   ],
   "howToPlay": [
-    "Set where the ball starts across the lane, its aim, its hook and its speed.",
-    "Press Throw. The ball rolls down the lane, hooking near the end if you gave it hook.",
-    "Two throws a frame: all ten with the first is a strike, with both a spare.",
-    "A strike scores 10 plus your next two throws; a spare 10 plus your next one.",
-    "After ten frames, the highest total wins."
+    "Ajusta dónde sale la bola en la pista, su dirección, su efecto y su velocidad.",
+    "Pulsa Lanzar. La bola rueda por la pista y hace su curva cerca del final si le diste efecto.",
+    "Dos lanzamientos por entrada: los diez con el primero es un pleno; con los dos, un semipleno.",
+    "Un pleno vale 10 más tus dos lanzamientos siguientes; un semipleno, 10 más el siguiente.",
+    "Tras diez entradas gana el total más alto."
   ],
   "controls": [
-    "Phones and tablets: drag on the lane. Press near the foul line to move the ball, then drag up the lane to aim. Use the sliders for hook and speed.",
-    "Mouse: the same, or use the sliders.",
-    "Keyboard: Tab to a slider and use the arrow keys, then Tab to Throw and press Enter or Space."
+    "Teléfonos y tabletas: arrastra sobre la pista. Pulsa cerca de la línea de falta para mover la bola y arrastra pista arriba para apuntar. Usa los deslizadores para el efecto y la velocidad.",
+    "Ratón: lo mismo, o usa los deslizadores.",
+    "Teclado: Tab hasta un deslizador y usa las flechas, luego Tab hasta Lanzar y pulsa Intro o Espacio."
   ],
   "tips": [
-    "The pocket is just beside the head pin, between pins 1 and 3 (or 1 and 2). A ball straight into the head pin often leaves pins standing at the back.",
-    "A little hook makes the ball arrive at an angle, which scatters the pins better.",
-    "Use the arrows painted on the lane to line up: they are easier to aim at than the pins.",
-    "For a spare, aim at the pins left rather than the pocket, and go straight with no hook.",
-    "Faster isn't always better: a slower ball hooks more."
+    "El bolsillo está justo al lado del bolo delantero, entre los bolos 1 y 3 (o 1 y 2). Una bola recta al bolo delantero suele dejar bolos en pie al fondo.",
+    "Un poco de efecto hace que la bola llegue en ángulo, y así los bolos saltan mejor.",
+    "Usa las flechas pintadas en la pista para alinearte: son más fáciles de apuntar que los bolos.",
+    "Para un semipleno, apunta a los bolos que quedan en vez de al bolsillo, y lanza recto sin efecto.",
+    "Más rápido no siempre es mejor: una bola más lenta curva más."
   ],
   "faq": [
     {
-      "question": "Is Bowling free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "¿Bolos es gratis?",
+      "answer": "Sí. kefche es gratis, no tiene anuncios y no necesitas cuenta para jugar."
     },
     {
-      "question": "Why didn't the same throw give the same result?",
-      "answer": "Every throw leaves the hand a tiny bit differently, as a real one does, and pins scatter differently from a slightly different hit."
+      "question": "¿Por qué el mismo lanzamiento no dio el mismo resultado?",
+      "answer": "Cada lanzamiento sale de la mano un poquito distinto, como uno de verdad, y los bolos caen de otra manera con un golpe ligeramente diferente."
     },
     {
-      "question": "How does scoring work?",
-      "answer": "Each frame scores the pins you knock down. A strike adds your next two throws to its frame, a spare your next one, so strikes in a row add up fast. The best possible game is 300."
+      "question": "¿Cómo se puntúa?",
+      "answer": "Cada entrada suma los bolos que derribas. Un pleno suma tus dos lanzamientos siguientes a su entrada y un semipleno el siguiente, así que los plenos seguidos suman rápido. La mejor partida posible es 300."
     },
     {
-      "question": "Can I play with friends?",
-      "answer": "Yes: pass one device round for up to six bowlers, or make a room and invite friends online."
+      "question": "¿Puedo jugar con amigos?",
+      "answer": "Sí: pasa un dispositivo entre hasta seis jugadores, o crea una sala e invita a amigos online."
     }
   ],
   "ui": {
