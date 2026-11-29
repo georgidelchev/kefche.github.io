@@ -211,6 +211,65 @@ for (const id of gameIds) {
   }
 }
 
+// 5. Text left in English (Phase 15): a string with letters that reads exactly
+// as in English, unless the locale's allowlist has it (names, "GIF", words a
+// language took from English). Each language's own list is in
+// `scripts/i18n-same.json` ("*" for every language). It warns, and fails with
+// --strict (CI from the end of Phase 15). `--same=<locale>` lists one locale's.
+const strict = process.argv.includes("--strict");
+const listLocale = process.argv.find((a) => a.startsWith("--same="))?.slice("--same=".length);
+const allowed = JSON.parse(readFileSync(join(root, "scripts/i18n-same.json"), "utf8"));
+const hasWords = (text) => /\p{L}/u.test(text.replace(/\{[^}]*\}/g, ""));
+const left = new Map(LOCALES.filter((l) => l !== DEFAULT_LOCALE).map((l) => [l, []]));
+const leftIn = (locale, where, english, own) => {
+  if (own !== english || !hasWords(english)) return;
+  if (allowed["*"]?.includes(english) || allowed[locale]?.includes(english)) return;
+  left.get(locale)?.push([where, english]);
+};
+for (const [locale, byNs] of catalogs) {
+  if (locale === DEFAULT_LOCALE) continue;
+  for (const ns of namespaces) {
+    for (const [key, { message }] of source.get(ns)) {
+      leftIn(locale, `${ns}:${key}`, message, byNs.get(ns)?.get(key)?.message);
+    }
+  }
+}
+for (const id of gameIds) {
+  const dir = join(gamesDir, id, "i18n");
+  let en;
+  try {
+    en = flatten(JSON.parse(readFileSync(join(dir, "en.json"), "utf8")), id, "", new Map(), true);
+  } catch {
+    continue;
+  }
+  for (const locale of left.keys()) {
+    let own;
+    try {
+      own = flatten(
+        JSON.parse(readFileSync(join(dir, `${locale}.json`), "utf8")),
+        id,
+        "",
+        new Map(),
+        true,
+      );
+    } catch {
+      continue;
+    }
+    for (const [key, text] of en) leftIn(locale, `games/${id}:${key}`, text, own.get(key));
+  }
+}
+if (listLocale) {
+  for (const [where, text] of left.get(listLocale) ?? []) console.log(`${where}\t${text}`);
+  process.exit(0);
+}
+const leftCount = [...left.values()].reduce((n, list) => n + list.length, 0);
+if (leftCount > 0) {
+  const summary = [...left].map(([l, list]) => `${l} ${list.length}`).join(", ");
+  const line = `${leftCount} strings still in English (${summary}); list one locale's with --same=<locale>`;
+  if (strict) errors.push(line);
+  else console.warn(`i18n check warning: ${line}.`);
+}
+
 if (errors.length > 0) {
   console.error(`i18n check failed (${errors.length}):\n- ${errors.join("\n- ")}`);
   process.exit(1);

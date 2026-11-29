@@ -14,6 +14,7 @@ kefche is a multilingual, mobile-first browser games portal. **`docs/SPEC.md` is
 | `pnpm format` / `pnpm format:check`      | Prettier.                                                                         |
 | `pnpm check:contrast`                    | WCAG contrast of every token pair in both themes (`tokens.css`).                  |
 | `pnpm i18n:check`                        | All 11 locales match English: keys, ICU, placeholders, no unused keys.            |
+| `node scripts/i18n-check.mjs --same=de`  | List a locale's text still in English (allowlist: `scripts/i18n-same.json`).      |
 | `pnpm icons:generate`                    | Rebuild favicon and app icons from `packages/ui/src/brand/marks.ts`.              |
 | `pnpm avatars:generate`                  | Rebuild the 24 preset avatars in `apps/web/public/avatars/`.                      |
 | `pnpm new:game <id> --kind=race\|turn`   | Scaffold `packages/games/<id>/`; then replace every `TODO(new-game)`.             |
@@ -75,7 +76,7 @@ kefche is a multilingual, mobile-first browser games portal. **`docs/SPEC.md` is
 - **No HTML injection:** `dangerouslySetInnerHTML` and Astro `set:html` are lint errors.
 - **Validation:** Zod at every boundary (env, network messages, URL params, storage, forms). Pure functions with injected dependencies, so they stay testable.
 - **Env:** only `PUBLIC_*` vars reach the browser. The Supabase key must be a publishable key (`sb_publishable_…`); secret keys never go in client code.
-- **Strings:** no hard-coded user-facing text. Pages call `getT(locale)` and use full literal keys, `t("nav:home")`; never build keys dynamically (keep a literal map like `NAV_LABEL_KEYS`). Islands receive translated strings as props. A new key goes into all 11 locale files in the same commit. Every `TODO` references an entry in `docs/PROGRESS.md` ("TODO #n").
+- **Strings:** no hard-coded user-facing text. Pages call `getT(locale)` and use full literal keys, `t("nav:home")`; never build keys dynamically (keep a literal map like `NAV_LABEL_KEYS`). Islands receive translated strings as props. A new key goes into all 11 locale files in the same commit, worded by each language's glossary (`docs/i18n/<locale>.md`: form of address, punctuation, terms). Every `TODO` references an entry in `docs/PROGRESS.md` ("TODO #n").
 - **Client bundles:** use `zod/mini` in code that ships to the browser, and full `zod` on the server and at build time. Prefer static Astro markup plus a small `<script>` over a React island unless the component needs Radix or state.
 - **Components:** labels are props (no English defaults). Corner close buttons need a `closeLabel`. Pass `dir` to Radix components that use arrow keys.
 - **New pages:** wrap them in `AppShell`. A section's real page replaces its coming-soon entry: flip it to `available` in `features/shell/nav.ts`.

@@ -32,12 +32,15 @@ CJK languages use system font stacks; don't ship CJK webfonts.
 1. Copy `apps/web/locales/en/` to `apps/web/locales/xx/`.
 2. Translate every value. Keep ICU placeholders (`{section}`) and plural/select arguments exactly as they are in English. Plural categories follow CLDR for the language (`one`, `few`, `many`, `other`…).
 3. Never translate the brand name `kefche`.
-4. Games (Phase 3+): add `packages/games/<id>/i18n/xx.json`. Content packs (`content/xx.json`) are optional and need licensed sources in `CREDITS.md`. A game without a pack for a language isn't offered in that language.
+4. Write a glossary, `docs/i18n/xx.md`, like the others: the form of address, punctuation, loanwords, and the site's key terms. Translate against it, and keep to it afterwards.
+5. Text that is rightly the same as English (a name, "GIF", a word the language took from English) goes in the locale's list in `scripts/i18n-same.json`; `node scripts/i18n-check.mjs --same=xx` lists what's still in English.
+6. Games (Phase 3+): add `packages/games/<id>/i18n/xx.json`. Content packs (`content/xx.json`) are optional and need licensed sources in `CREDITS.md`. A game without a pack for a language isn't offered in that language.
 
 ## 4. Verify
 
 ```sh
-pnpm i18n:check   # fails until every key, placeholder and namespace matches English
+pnpm i18n:check   # fails until every key, placeholder and namespace matches English;
+                  # warns about text still in English (fails with --strict)
 pnpm typecheck && pnpm build
 pnpm dev          # open /xx/ and /xx/dev/ui/
 ```

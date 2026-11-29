@@ -21,7 +21,7 @@
 | 12    | Game batch 2: cards, dice and secrets                      | ✅ Done (owner signed off 2026-11-12) |
 | 13    | Game batch 3: words and speed                              | ✅ Done (owner signed off 2026-11-19) |
 | 14    | Game batch 4: real-time and physics                        | ✅ Done (owner signed off 2026-11-29) |
-| 15    | Translation pass & content packs                           | 📝 Planned, awaiting owner approval   |
+| 15    | Translation pass & content packs                           | 🔨 In progress                        |
 | 16    | PWA, audio & haptics polish                                | ⏳ Not started                        |
 | 17    | Consent, legal, analytics, monitoring                      | ⏳ Not started                        |
 | 18    | Performance & accessibility pass                           | ⏳ Not started                        |
@@ -4267,6 +4267,21 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
 - **Q2: Sources.** Hunspell dictionaries under MPL or LGPL where offered, and CC BY-SA frequency lists for common words: acceptable? German's dictionary is GPL only: use it, or leave German without the dictionary games for now?
 - **Q3: Native review.** Can you find reviewers for some languages (which?), or do the translations ship as mine with review tracked for before launch?
 
+### Owner's answers (2026-11-29)
+
+- **Q1 — Languages:** as proposed. The dictionary games come in German, Spanish, French, Portuguese, Russian and Arabic, and the other pack games in all nine. Morse Master comes where a code is in use.
+- **Q2 — Sources:** Hunspell dictionaries (MPL or LGPL where there's a choice) and CC BY-SA 4.0 frequency lists, credited. German's GPL-only dictionary is fine as a data file the code reads.
+- **Q3 — Review:** the translations ship as mine; native review is tracked for before launch (Phase 21).
+
+### Status
+
+- [x] **Step 1, the stricter check and the glossaries:**
+  - **The check:** `pnpm i18n:check` now also finds text left in English in each locale, meaning a string with letters that reads exactly as English, in the site's namespaces and in every game's text. Text that is rightly the same is allowed per locale in `scripts/i18n-same.json`: a name, "GIF", "{xp} XP", or a word the language took from English ("Avatar", "Blitz"). `"*"` holds what all languages share.
+  - **How it reports:** for now it warns with a count per locale (22,527 strings today, 2,503 in each of the nine languages, nearly all the game pages' long sections). With `--strict` it fails, which becomes the default in the last step. `--same=<locale>` lists one locale's.
+  - **The allowlists:** seeded from what's the same as English today outside the long sections (de 113, fr 134, pt 90, es 74, the rest under 10). Each language's step reads its list through and translates what shouldn't be there.
+  - **Glossaries:** `docs/i18n/<locale>.md` for the ten languages besides English. Each has the form of address the site already uses (checked across the locale files: _du_, _tú_, _vous_, _você_, _вы_, _ти_, _आप_, 你 and です/ます), punctuation, loanwords, the limits, and 43 key terms as each locale now says them, with their keys. CLAUDE.md and ADDING_A_LANGUAGE point to them.
+  - **Noticed:** Russian has two strings that address the player as _ты_ (step 7).
+
 ## Known issues
 
 - **Tables past Workers Free's daily limit (Phase 12):** a table game in a room (cards, Draw & Guess and the like) keeps trying to reach the arena server until 00:00 UTC, as real-time matches did before their fix. Its session could give up after 15 s and report `unreachable` the same way; a table has no bots on the device to offer, so the notice would offer Try again and leaving.
@@ -4291,7 +4306,7 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
 - **CSP for GIFs (Phase 17):** the full Content-Security-Policy must allow `https://media.giphy.com` in `img-src` (ADR-0032).
 - **The emoji picker is patched (Phase 8):** frimousse 0.4.0 numbers its grid from 0, which ARIA forbids, so `patches/frimousse@0.4.0.patch` shifts it by one. Upgrading frimousse means checking whether a release fixed it, then dropping or redoing the patch (`patches/README.md`). Worth reporting upstream.
 - **Game page prose is English in 9 locales (Phase 15):** each game's name, tagline, meta description and in-game UI strings are translated in all 11 locales. The long page sections (about, how to play, controls, tips, FAQ) are written in English and Bulgarian; the other 9 locales carry the English text until the Phase 15 translation pass (SPEC §15, §22 DoD rule).
-- **Translations need native review (Phase 15):** all strings in the 9 locales other than en/bg are my translations and haven't been reviewed by native speakers. Bulgarian should be reviewed by the owner.
+- **Translations need native review (before launch, Phase 21):** every string in the 9 locales other than English and Bulgarian is my translation, and nobody who speaks the language natively has reviewed it. The owner chose to ship them this way and review later (Phase 15, Q3); the glossaries in `docs/i18n/` are what a reviewer works from. Bulgarian is reviewed by the owner.
 - **Arenas: a real phone and the real limit (Phase 9):** step 12 ran on Chrome's phone emulation and simulated the free plan's daily limit locally. Once Worm Rush is live, play it on a real mid-range phone, and reaching the limit on production waits for the owner's word (it stops online arenas until 00:00 UTC).
 - **Small cells on phones (Phase 11):** on a 360 px screen, Hex cells are about 19 px, Gomoku's and Five Colors' points 20–22 px, Shape Claim's 20 × 20 board and Minesweeper's Expert about 16 px, and Nonogram's 15 × 15 about 19 px, under the 24 px target size. A touch screen aims first and places on a second tap, so a miss can be corrected; a zoomable board would fix it properly.
 - **Guest play off and online play (Phase 10):** with the `guest_play` flag off, a signed-out visitor who starts online play gets the room's general error, not a "sign in to play" prompt.
