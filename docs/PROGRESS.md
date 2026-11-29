@@ -20,8 +20,8 @@
 | 11    | Game batch 1: board, strategy, puzzles                     | ✅ Done (owner signed off 2026-11-10) |
 | 12    | Game batch 2: cards, dice and secrets                      | ✅ Done (owner signed off 2026-11-12) |
 | 13    | Game batch 3: words and speed                              | ✅ Done (owner signed off 2026-11-19) |
-| 14    | Game batch 4: real-time and physics                        | 🔨 Built, awaiting owner sign-off     |
-| 15    | Translation pass & content packs                           | ⏳ Not started                        |
+| 14    | Game batch 4: real-time and physics                        | ✅ Done (owner signed off 2026-11-29) |
+| 15    | Translation pass & content packs                           | 📝 Planned, awaiting owner approval   |
 | 16    | PWA, audio & haptics polish                                | ⏳ Not started                        |
 | 17    | Consent, legal, analytics, monitoring                      | ⏳ Not started                        |
 | 18    | Performance & accessibility pass                           | ⏳ Not started                        |
@@ -4121,6 +4121,151 @@ The owner answered "continue", so the recommended answers stand:
     - then, live: a duel and a battle with two accounts far apart (prediction at a real round trip), and Cell Clash and Turf Painter online.
   - **For the owner to review:** the Bulgarian names of Part 2's games (listed in each step), and whether eight bots in Bumper Cars should end sooner.
 - [x] **Past the daily limit, bots on the device** (a fix after step 35, closing the known issue it logged): a room's real-time match that can't reach the arena server for 15 s (past Workers Free's daily limit, or no network) stops trying and says so: "The match server can't be reached right now. Try again, or play against bots on this device." Try again reconnects; Play against bots leaves the room for the game's page, which offers bots. A player who reconnects within 15 s carries on as before. The SDK's game events gain `unreachable` (`match-session.ts` sends it; the room's match page shows the notice). Checked in Chrome with two accounts and the arena server off (9/9): nothing said for the first 8 s, the notice at about 17 s for both players, no more tries after it, Try again trying again and saying so again, Play against bots leaving the room for the game's page with bots offered, no page errors; and with the arena server on, the online Paddle Duel check again (10/10). Tables (Phase 12) still keep trying past the limit (Known issues).
+
+## Phase 15 — Translation pass & content packs
+
+**Goal (SPEC §5, §15, §19, §20.7, §22, §23):** every page reads as if it were written in its language, every game page has its full text in all 11 languages, and the word and party games come to the other nine languages wherever the game suits the script, with each source and its licence recorded.
+
+**DoD:** `pnpm i18n:check` passes for all locales, now also failing on English left in a locale (step 1); RTL and CJK layouts spot-checked. Plus the standing DoD.
+
+### Where things stand (measured 2026-11-29)
+
+- **The interface:** 1,426 strings (7,170 English words) in 16 namespaces, translated into all 11 locales as each phase went. Strings still the same as English: 7 or 8 in Arabic, Bulgarian, Hindi, Japanese, Russian and Chinese; 40 to 70 in German, Spanish, French and Portuguese (many rightly, like "OK" or "GIF"). Only Bulgarian has been reviewed by a native speaker (the owner).
+- **Game pages:** 101 games.
+  - **Short texts:** each game's name, tagline, description, achievements and in-game strings (13,300 English words) are in all 11 locales.
+  - **Long sections:** about, how to play, controls, tips and FAQ (50,000 English words, about 500 a game) are in English in the nine locales other than English and Bulgarian.
+- **Content packs:** 15 games are offered only in English and Bulgarian (`contentPacks`), so the catalog has 101 games in those two and 86 elsewhere.
+  - **Dictionaries:** Word Builder, Word of the Day, Anagrams, Letter Grid, Word Chain, Hangman and Categories read word lists (Draw & Guess only the blocklist).
+  - **Written content:**
+    - Trivia: 240 questions.
+    - Mini Crossword: 1,018 clues, 100 daily and 25 practice puzzles.
+    - Speed Typing: 43 passages.
+    - Word Search and Hangman: 8 themes each.
+    - Categories: 8 categories and 20 letters.
+    - Draw & Guess: 259 words.
+    - Associations: 30 prompts.
+    - Who's the Spy: 30 locations.
+    - Word of the Day: 620 answers.
+    - Anagrams: 2,402 seeds from the dictionary.
+    - Morse Master: each alphabet's code table.
+
+### Languages for the pack games (proposed, Q1)
+
+- **Content without a dictionary** (Trivia, Who's the Spy, Associations, Draw & Guess, Categories, Speed Typing, Word Search): all nine languages.
+  - **Speed Typing in Japanese and Chinese:** counts characters typed through the input method (Phase 13's composition events), not words.
+  - **Word Search:** kana in Japanese, characters in Chinese and one syllable (akshara) to a cell in Hindi. Each is confirmed in its step, and a language where it doesn't play well is left out.
+- **Dictionary games** (Word Builder, Word of the Day, Anagrams, Letter Grid, Word Chain, Hangman, Mini Crossword): German, Spanish, French, Portuguese, Russian and Arabic.
+  - **Why these six:** they are written with a small alphabet and have open spelling dictionaries.
+  - **Why not Hindi, Japanese or Chinese:** their scripts (letters with vowel signs, kana and kanji, characters) don't fit letter tiles or guessing letter by letter. The games stay hidden there, as now.
+  - **Letters:** each language follows its own word games' convention, checked in the step: accents folded in French and Portuguese, Spanish keeping ñ, German keeping ä, ö and ü as letters. Arabic letters are written without vowel marks.
+- **Morse Master:**
+  - International Morse with each alphabet's accented letters: German, Spanish, French and Portuguese;
+  - the Cyrillic table: Russian;
+  - Arabic Morse: Arabic;
+  - Wabun code over kana: Japanese;
+  - not Hindi or Chinese, which have no letter code in common use.
+- **Result:** 101 games in English, Bulgarian, German, Spanish, French, Portuguese, Russian and Arabic; 94 in Japanese; 93 in Hindi and Chinese.
+
+### Sources (proposed, Q2: SPEC §23's open item)
+
+- **Every valid word:** the Hunspell spelling dictionaries LibreOffice ships, each under the licence its own files state, checked in the step and recorded in `packages/lexicons/CREDITS.md` as Bulgarian's is. Where a dictionary offers a choice of licences, kefche takes the MPL, as with BgOffice. As far as I know (to confirm from the files):
+  - French: Grammalecte, MPL 2.0.
+  - Spanish: RLA-ES, GPL, LGPL or MPL.
+  - Portuguese (Brazil): VERO, LGPL or MPL.
+  - Arabic: Ayaspell, GPL, LGPL or MPL.
+  - Russian: Alexander Lebedev's, a BSD-style licence.
+  - German: igerman98, **GPL 2 or 3 only**. The built German list, a data file the code reads and the site serves beside it, would be under the GPL; the code would not be. Q2 asks whether that's acceptable, or German skips the dictionary games until a permissive list turns up.
+- **Words people know** (answers, daily words, bots' plays): a word-frequency list for each language, cut to the dictionary's words and read through by me.
+  - **Likely licence:** CC BY-SA 4.0. That means credit in the Credits page and the derived lists shared under the same licence; the code is unaffected (Q2).
+- **Written content** (questions, clues, passages, themes, words, locations, prompts): written for kefche in each language rather than translated word for word.
+  - **Trivia:** local to the language's culture where that's fair.
+  - **Crossword clues:** written for the language's own answer words.
+  - This is the same rule as English and Bulgarian (ADR-0049).
+
+### Review (Q3)
+
+The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other nine, I translate and write everything, then read each language through a second time against its glossary. Native review needs people:
+
+- the owner finds reviewers (friends or volunteers; a paid service would need the owner's yes);
+- or the text ships as mine, with native review tracked for before launch.
+
+### Decisions (proposed)
+
+- **Glossaries:** one per language in `docs/i18n/` with the site's terms (room, host, rated, match, guest, streak) and the form of address the locale already uses:
+  - informal: German _du_, Spanish _tú_, Bulgarian _ти_;
+  - formal: French _vous_, Russian _вы_;
+  - Brazilian Portuguese _você_.
+    Reviewers can work from them, and new strings keep to them.
+- **Portuguese stays Brazilian**, as the locale already is.
+- **Game page text:** translated for meaning and search, not word for word.
+  - **Search terms:** the words people in each language search for the game with, only where they're generic, never a trademark.
+  - **Limits:** descriptions ≤ 170 characters and taglines ≤ 90.
+- **The check gets stricter:** `i18n:check` lists text left in English in each locale, with a short allowlist (GIF, brand names, notation such as "e4"). It warns during the phase and fails from its last step.
+- **Packs per language** go into each manifest's `contentPacks` and the pack option, and leaderboards that are per pack (Anagrams, Morse Master) get one per new language.
+
+### Risks
+
+- **The servers' copies of the word lists:**
+  - **Today:** the arena Worker bundles every list for the tables (Word Builder, Word Chain, Hangman's versus, Categories). It is 845 KiB gzip of Workers Free's 3 MB script limit, and the two languages' lists are most of that.
+  - **The problem:** six more languages would pass the limit.
+  - **Proposed fix (step 2):** both servers fetch a list by its hash from the site's static files (`/lexicons/<file>`, immutable), check its SHA-256 and keep it in memory, as Phase 13's plan first had it. ADR-0050 gets amended; `submit-match` also gets smaller and starts faster.
+- **Volume:**
+  - **Game-page text:** about 450,000 words in all.
+  - **Written content:** per language, the 240 questions, about 1,000 clues and the rest.
+  - **How it's split:** steps go per language or per game, each a commit that leaves everything green.
+- **Daily puzzles:** Word of the Day and Mini Crossword schedules in new languages are migrations, applied to the hosted database only with the owner's word.
+- **Layout:**
+  - **Text length:** German and Russian run long in buttons and tabs.
+  - **Canvas games:** Arabic, Hindi, Japanese and Chinese text drawn on a canvas needs its fonts.
+  - **Checks:** RTL and CJK spot checks at every size, and a sweep for overflow.
+
+### Steps (one Conventional Commit each)
+
+1. **The stricter check:** English left in a locale reported per namespace and game, with the allowlist; glossaries for the nine languages.
+2. **Word lists fetched by hash on the servers** (Risks): the arena Worker and `submit-match`, the hash checked, an ADR amendment; the Worker's size measured.
+3. **German:** the interface read through and corrected, and the long sections of all 101 game pages.
+4. **Spanish:** the same.
+5. **French:** the same.
+6. **Portuguese:** the same.
+7. **Russian:** the same, with Russian's plural forms checked.
+8. **Arabic:** the same, with Arabic's six plural forms and RTL wording.
+9. **Hindi:** the same.
+10. **Japanese:** the same.
+11. **Chinese** (Simplified): the same.
+12. **Dictionaries** for German, Spanish, French, Portuguese, Russian and Arabic:
+    - sources, licences and the build;
+    - words people know and blocklists;
+    - letters, folding and an on-screen keyboard for each language in the word kit;
+    - sizes measured.
+13. **Trivia** in nine languages.
+14. **Who's the Spy and Associations.**
+15. **Draw & Guess.**
+16. **Categories.**
+17. **Speed Typing.**
+18. **Word Search and Hangman's themes.**
+19. **Hangman** in the six dictionary languages.
+20. **Word of the Day:** answers and a daily schedule for each new language (a migration), and the home page's card.
+21. **Anagrams.**
+22. **Letter Grid:** letter dice for each language.
+23. **Word Chain:** each language's rules for letters no word starts with.
+24. **Word Builder:** letter values and counts from each dictionary's letter frequencies.
+25. **Mini Crossword:** clues, daily and practice puzzles for each new language, and the schedule (a migration).
+26. **Morse Master:** the new code tables.
+27. **The catalog** checked in every language at its count.
+28. **Verification and docs:**
+    - `i18n:check` strict and green;
+    - RTL and CJK spot checks at 360, 768 and 1280 px in both themes, with axe;
+    - an overflow sweep in German and Russian;
+    - canvas text in every script;
+    - the servers' replays with each new list;
+    - SEO: titles, descriptions and hreflang in each language;
+    - docs: ADDING_A_LANGUAGE and ADDING_A_GAME (packs and translations), CONTENT.md.
+
+### Questions for the owner
+
+- **Q1: Languages for the pack games.** The dictionary games in German, Spanish, French, Portuguese, Russian and Arabic, and the other pack games in all nine, as above (recommended)? Or a smaller first set?
+- **Q2: Sources.** Hunspell dictionaries under MPL or LGPL where offered, and CC BY-SA frequency lists for common words: acceptable? German's dictionary is GPL only: use it, or leave German without the dictionary games for now?
+- **Q3: Native review.** Can you find reviewers for some languages (which?), or do the translations ship as mine with review tracked for before launch?
 
 ## Known issues
 
