@@ -4206,9 +4206,8 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
 ### Risks
 
 - **The servers' copies of the word lists:**
-  - **Today:** the arena Worker bundles every list for the tables (Word Builder, Word Chain, Hangman's versus, Categories). It is 845 KiB gzip of Workers Free's 3 MB script limit, and the two languages' lists are most of that.
-  - **The problem:** six more languages would pass the limit.
-  - **Proposed fix (step 2):** both servers fetch a list by its hash from the site's static files (`/lexicons/<file>`, immutable), check its SHA-256 and keep it in memory, as Phase 13's plan first had it. ADR-0050 gets amended; `submit-match` also gets smaller and starts faster.
+  - **Today:** the arena Worker bundles every list for the tables (Word Builder, Word Chain, Hangman's versus, Categories): 1.6 MiB uncompressed, 845 KiB gzip, the two languages' lists most of it.
+  - **Not a risk after all (step 2):** I planned against a 3 MB limit, but Cloudflare's limits page now gives a Worker 64 MiB uncompressed on Workers Free, with no compressed limit, and 1 s to start. Six more languages fit easily. The bundle and the time to start a table are measured again in step 12. If they ever grow too big, the arena can serve the lists as its own static assets, which stay out of the bundle.
 - **Volume:**
   - **Game-page text:** about 450,000 words in all.
   - **Written content:** per language, the 240 questions, about 1,000 clues and the rest.
@@ -4222,7 +4221,7 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
 ### Steps (one Conventional Commit each)
 
 1. **The stricter check:** English left in a locale reported per namespace and game, with the allowlist; glossaries for the nine languages.
-2. **Word lists fetched by hash on the servers** (Risks): the arena Worker and `submit-match`, the hash checked, an ADR amendment; the Worker's size measured.
+2. ~~**Word lists fetched by hash on the servers**~~: dropped, because current limits leave plenty of room (Risks).
 3. **German:** the interface read through and corrected, and the long sections of all 101 game pages.
 4. **Spanish:** the same.
 5. **French:** the same.
@@ -4281,6 +4280,7 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
   - **The allowlists:** seeded from what's the same as English today outside the long sections (de 113, fr 134, pt 90, es 74, the rest under 10). Each language's step reads its list through and translates what shouldn't be there.
   - **Glossaries:** `docs/i18n/<locale>.md` for the ten languages besides English. Each has the form of address the site already uses (checked across the locale files: _du_, _tú_, _vous_, _você_, _вы_, _ти_, _आप_, 你 and です/ます), punctuation, loanwords, the limits, and 43 key terms as each locale now says them, with their keys. CLAUDE.md and ADDING_A_LANGUAGE point to them.
   - **Noticed:** Russian has two strings that address the player as _ты_ (step 7).
+- [x] **Step 2, dropped:** I planned it against a 3 MB limit on Workers Free. Cloudflare's limits page today (read 2026-11-29) gives a Worker 64 MiB uncompressed on both plans, with no compressed limit, and 1 s to start. The arena bundle is 1.6 MiB uncompressed. The lists stay in the bundle as ADR-0050 has them, and step 12 measures the bundle and a table's start again with every new list.
 
 ## Known issues
 
