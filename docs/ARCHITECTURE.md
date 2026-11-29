@@ -320,6 +320,43 @@ flowchart LR
 - **Steering:** keys, a held side of the game, or tilt (`createSteering`), as one level from −2 to 2; only changes of level are recorded, and held input repeats in the engine, so a minute of play is a few dozen choices among the ticks.
 - **The daily challenge** rotates through 18 games, Part 1's five single-player races among them.
 
+## Real-time matches and more arenas (Phase 14, Part 2)
+
+Duels, team games, battles, a race and a co-op game share one engine kind, `match` (ADR-0056): fixed seats, a start, an end and placings, stepped at a fixed tick rate with only deterministic arithmetic, so a match replays exactly.
+
+```mermaid
+flowchart LR
+  subgraph Page
+    S["createMatchSession"]
+  end
+  S -- "against bots, one device" --> R1["MatchRunner in the page<br/>(ticks recorded)"]
+  S -- "online: inputs ≤ 10/s" --> M["Match room<br/>(arena Worker, a Durable Object per match)"]
+  M -- "snapshots, 30/s" --> S
+  R1 --> SM["submit-match:<br/>MatchRunner again"]
+  M -- "report" --> SM
+```
+
+- **One runner everywhere:** `MatchRunner` steps the world with the people's inputs and each bot thinking every few ticks from an Rng seeded by the match, in the page, in the match room and in `submit-match`'s replay. Bots keep no memory; what they need for a whole match is drawn into the world at the start, so a seat's number never decides anything.
+- **Drawing:** the page draws between the snapshots either side of now (`frame()`), 100 ms behind online. Two people on one device each get half the board and their own keys (`createSplitControls`).
+- **Sides:** `teamOf` (which may follow an option) gives teams their shared result; a co-op game is one side that wins or loses together.
+- **Arenas from Worm Rush's client:** Cell Clash and Turf Painter reuse its mode screen, skins, HUD, touch controls and solo-life recording, with their own rules, wire formats and PixiJS scenes. The server's replay of a solo life (`replayArena`) and the fixtures compare an arena's tick, randomness and every Map in its world, whatever the game names them.
+- **A phone on its side:** real-time boards subtract `--gk-chrome` (set on the player's stage: 15.5rem, or 12rem on a short landscape screen, where the seats line is compact and the games' `gk-hint`s give way).
+
+### Match cost (SPEC §10.9)
+
+Measured in step 35 on the local arena Worker with two accounts in Chrome, the test scripts moving all the time. Incoming messages bill 20 to a request, plus one for each WebSocket; sending is free; a match room is awake while its match runs (128 MB).
+
+| A whole match, measured                          | Messages from players | Requests | Duration                    |
+| ------------------------------------------------ | --------------------- | -------- | --------------------------- |
+| Duel: Paddle Duel to 3, 29 s                     | 37                    | about 4  | 29 s × 128 MB: **3.6 GB-s** |
+| Team match: Beach Volleyball 2 + 2 bots, 81 s    | 306                   | about 17 | **10 GB-s**                 |
+| Race: Kart Race, two people and three laps, 47 s | 729                   | about 38 | **5.9 GB-s**                |
+| At most: a 3-minute duel, both always moving     | 3,600                 | 182      | **22.5 GB-s**               |
+
+- **Workers Free** (100,000 requests and 13,000 GB-s a day): about 550 of the longest, busiest duels a day, both limits running out together; typical matches are well under that (about 2,200 three-lap kart races by duration). Matches share the day with arenas, tables and race relays.
+- **Past the limit** the arena Worker refuses connections until 00:00 UTC, and a room's match keeps trying to connect; nothing offers bots on the device instead yet (PROGRESS, Known issues).
+- **Feel** (step 35, Chrome, 1280 px): with eight in a battle, about 1 ms of main-thread work a frame (3 to 5 ms with the CPU 4× slower), no long tasks; Tower Defense, which re-renders its grid of buttons with each snapshot, 2 ms (9 ms at 4×); the arenas 1.4 to 1.6 ms (6 to 7 ms at 4×). From a key to the tank moving on screen: 17 to 51 ms, 41 to 53 ms at 4× slower.
+
 ## Internationalization
 
 - **Registry:** `src/i18n/locales.ts` lists every locale with its native name, BCP 47 tag, `dir`, script and OG locale. Routing, fonts, `<html lang dir>`, hreflang and the language switcher all derive from it.

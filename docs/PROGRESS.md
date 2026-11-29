@@ -20,7 +20,7 @@
 | 11    | Game batch 1: board, strategy, puzzles                     | ✅ Done (owner signed off 2026-11-10) |
 | 12    | Game batch 2: cards, dice and secrets                      | ✅ Done (owner signed off 2026-11-12) |
 | 13    | Game batch 3: words and speed                              | ✅ Done (owner signed off 2026-11-19) |
-| 14    | Game batch 4: real-time and physics                        | 🔨 In progress                        |
+| 14    | Game batch 4: real-time and physics                        | 🔨 Built, awaiting owner sign-off     |
 | 15    | Translation pass & content packs                           | ⏳ Not started                        |
 | 16    | PWA, audio & haptics polish                                | ⏳ Not started                        |
 | 17    | Consent, legal, analytics, monitoring                      | ⏳ Not started                        |
@@ -4101,8 +4101,30 @@ The owner answered "continue", so the recommended answers stand:
     - the server's replay fixture: a solo life painting small square loops, claiming land, until a bot cuts it off (97 ticks). Deno 183/183.
   - **For the owner to review:** the Bulgarian name "Боядисай земя".
 - [x] **Step 34, the catalog at 101 games:** 101 in English and Bulgarian and 86 in the other nine languages (all 28 of this phase's games are everywhere; the 15 games with word packs only where their packs are). Checked in Chrome, 178/178: the counts, no repeats, no pack game where its packs aren't, every card's art and name, the art loading, the category chips adding up (the word chip only where word games are), no sideways scroll and axe, in English, Bulgarian, Arabic and German at 360 to 1280 px in both themes. The online arenas page now lists Cell Clash, Turf Painter and Worm Rush.
+- [x] **Step 35, verification and docs:**
+  - **Feel** (Chrome, 1280 px, measured with the browser's own task counters, since headless frames aren't paced by the screen): with eight in a battle (Tank Battle, Dogfight, Kart Race, Bumper Cars), about 1 ms of main-thread work a frame at full speed and 3 to 5 ms with the CPU 4× slower, no long tasks; Asteroid Blaster less; Tower Defense, which re-renders its grid of buttons with each snapshot, 2 ms (9 ms at 4×); the three arenas 1.4 to 1.6 ms (6 to 7 ms at 4×). From a key to the player's tank moving on screen: 17 to 51 ms at full speed, 41 to 53 ms at 4× slower. Prediction at 100 and 200 ms of round trip couldn't be measured locally (the browser's network throttling doesn't delay WebSocket frames, and the local server answers in 1 or 2 ms): for the live server (Known issues).
+  - **Cost** on the local arena server (ARCHITECTURE, "Match cost"): a Paddle Duel of 29 s, 37 messages from the players (about 4 requests) and 3.6 GB-s; a Beach Volleyball team match (two people, two bots) of 81 s, 306 messages (about 17 requests) and 10 GB-s; a three-lap Kart Race for two of 47 s, 729 messages (about 38 requests) and 5.9 GB-s. At most, a 3-minute duel with both always moving: 182 requests and 22.5 GB-s, so about 550 of those a day on Workers Free.
+  - **Bots:**
+    - **Time:** with hard bots in every seat at each game's most players, engine and bots together take 0.001 to 0.05 ms a tick (Floor Is Lava's eight the most), against a tick of 33 ms.
+    - **Strength:** each game's self-play is in its step above. Floor Is Lava's hard and medium bots won about equally, so weaker bots now slip (a tile that isn't the best, a late jump) and hard ones look further: hard beats medium 25 to 5 in 30, medium beats easy 17 to 13, equal bots even by seat (a fix commit).
+    - **Left as they are:** eight good Bumper Cars bots often reach the time limit, and Dogfight's tiers differ more in planes shot down than in wins (head-on passes trade hits); both play fine and are noted for a later balance pass.
+  - **Accessibility:**
+    - **A phone on its side** (844 × 390): every real-time board was about 136 px. The games now size their boards with a shared reserve (`--gk-chrome` on the player's stage), smaller on a short landscape screen, where the seats line is compact and the hints give way; boards are about 190 px without running off the screen, and Tower Defense puts its panel beside the map (a fix commit). Other sizes are unchanged.
+    - **Flashes:** a tank, plane or ship that can't be hit yet blinked up to five times a second (Tank Battle, Dogfight; Space Defenders and Asteroid Blaster at 3.75); now three times a second at most, and still and half seen with reduced motion. Nothing else in Part 2 flashes.
+    - **The sweep:** all sixteen real-time match games at 1280 px light in English, 360 px dark in Bulgarian, 360 px light in English and 768 px dark in Arabic: axe, no sideways scroll, no errors, 312/312 after the landscape and blinking changes; the arenas at 360 to 1280 px in both themes and Arabic with axe (steps 32 and 33).
+  - **Docs:** ADDING_A_GAME (Part 2's seven worked examples; real-time matches: the engine, bots without memory or seat bias, the renderer, the shared reserve and `gk-hint`; fixture policies for matches and arenas; checklist items for seat-fair bots, a first second that can't be lost, landscape boards and blinking) and ARCHITECTURE ("Real-time matches and more arenas", with the measured match costs and feel). ADR-0056 (step 15) records the design; nothing in steps 16 to 35 changed a decision.
+  - **Release, waiting for the owner's word:**
+    - push the commits (51 ahead of `origin/main`);
+    - apply Part 1's `20261120100000_daily_races.sql` to the hosted database with a dry run first (with earlier phases' if still waiting); Part 2 added no migration;
+    - redeploy `submit-match` (every engine, and `replayArena` comparing any arena's Maps) and `send-push` (the new names);
+    - CI deploys the arena Worker once pushed: the `MatchRoom` (Durable Object migration v5) and the arenas Cell Clash and Turf Painter; `ARENA_SECRET` must be set (the owner) if it isn't yet;
+    - then, live: a duel and a battle with two accounts far apart (prediction at a real round trip), and Cell Clash and Turf Painter online.
+  - **For the owner to review:** the Bulgarian names of Part 2's games (listed in each step), and whether eight bots in Bumper Cars should end sooner.
 
 ## Known issues
+
+- **Room matches past Workers Free's daily limit (Phase 14):** when the arena Worker has used the day's requests, a room's real-time match can't connect and keeps trying until 00:00 UTC. The plan meant the game to offer bots on the device instead; the match session would need to give up after a few tries and say so.
+- **Duels at a real round trip (Phase 14):** the duels draw the ball 100 ms behind and predict the player's own paddle; whether a hit looks like a miss at 100 to 200 ms of round trip has only been reasoned about, not felt. Play Paddle Duel, Air Hockey and Tennis between two distant places once the arena server is live; the fallback (drawing the ball where the server will have it near your own paddle) is in the plan's risks.
 
 - **Speed games on a real phone (Phase 13):** timing was measured in desktop Chrome with the CPU slowed up to six times, not on a phone, whose touch screen and display add their own delay. Play Reaction Flash and Tap Frenzy on a real mid-range phone once they're live.
 - **Word Builder's bots on a table and Workers Free's CPU limit (Phase 13):** a bot's move on the table takes 2 ms of CPU on average but up to about 20 ms, over the free plan's 10 ms a request on a few moves, the same open question as the card games' bots (ADR-0047). The first live games will tell; Workers Paid, or a smaller step budget for table bots, are the levers.

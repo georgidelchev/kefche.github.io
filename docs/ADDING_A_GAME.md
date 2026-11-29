@@ -4,50 +4,57 @@ How to add game #4 through #101 and beyond without editing core code (SPEC §9, 
 
 The games built so far are worked examples. Copy from the one closest to yours:
 
-| Game                                                      | Shows                                                                                                                      |
-| --------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| [`2048`](../packages/games/2048/)                         | A React DOM board, swipe and arrow keys, undo, best score on the device                                                    |
-| [`sudoku`](../packages/games/sudoku/)                     | Generation in a Web Worker, a roving-focus grid, notes and hints, an unfinished game saved and resumed                     |
-| [`snake`](../packages/games/snake/)                       | Canvas 2D with the fixed-step loop and interpolation, a D-pad on touch screens, settings before play                       |
-| [`four-in-a-row`](../packages/games/four-in-a-row/)       | A turn game for 2–4 players: the board grows with players, search bots, column buttons with roving focus                   |
-| [`reversi`](../packages/games/reversi/)                   | Automatic passes, a move-hints toggle, chess-style clocks, a bot with an exact endgame                                     |
-| [`dots-and-boxes`](../packages/games/dots-and-boxes/)     | Extra turns, 2–5 players, rule-based bots with a chain endgame, wide tap areas on thin lines                               |
-| [`checkers`](../packages/games/checkers/)                 | A turn game with options (two variants), rated in one pool per variant (ADR-0046)                                          |
-| [`go`](../packages/games/go/)                             | Monte Carlo bots, a scoring phase both players accept, rated on 9 × 9                                                      |
-| [`hex`](../packages/games/hex/)                           | An SVG board with roving focus, a swap rule option, first tap previews and second tap places                               |
-| [`gomoku`](../packages/games/gomoku/)                     | A line engine and board shared with another game (`five-colors` imports it)                                                |
-| [`minesweeper`](../packages/games/minesweeper/)           | The puzzle kit, a generator checked by a solver, a marked start for races and the daily challenge                          |
-| [`pipe-link`](../packages/games/pipe-link/)               | A pre-generated bank of puzzles (too slow to make while someone waits), drag to draw                                       |
-| [`box-pusher`](../packages/games/box-pusher/)             | Fixed levels picked in the game's own menu (an option with `rooms: false`) beside fresh ones                               |
-| [`memory-match`](../packages/games/memory-match/)         | A race alone and online, plus a local mode for 2–4 players with bots                                                       |
-| [`war`](../packages/games/war/)                           | The smallest game on a table: hidden piles, a card hidden until both have flipped (`view`)                                 |
-| [`hearts`](../packages/games/hearts/)                     | The card kit (deck, hand, table, trick area), passing cards in secret, the cover on one device                             |
-| [`klondike`](../packages/games/klondike/)                 | Cards in a race game, with a bank of deals a solver proved winnable                                                        |
-| [`backgammon`](../packages/games/backgammon/)             | Dice on a table: nothing hidden but the next roll (the Rng blanked in every view)                                          |
-| [`sea-battle`](../packages/games/sea-battle/)             | Placing as moves: legal actions for unplaced ships, side actions to move them, then Ready                                  |
-| [`rps-tournament`](../packages/games/rps-tournament/)     | Simultaneous secret choices: several seats to move, each choice hidden until its match shows both                          |
-| [`memory-pairs`](../packages/games/memory-pairs/)         | A turn game built on another game's engine, board and bots (`memory-match` exports them)                                   |
-| [`associations`](../packages/games/associations/)         | Typed moves through `accepts` (ADR-0048) and content packs in two languages (ADR-0049)                                     |
-| [`mafia`](../packages/games/mafia/)                       | Secret roles, everyone acting at night so turns give nothing away, a narrator as the story                                 |
-| [`hangman`](../packages/games/hangman/)                   | The word kit: an on-screen keyboard for each language, word lists loaded before the first match (ADR-0050)                 |
-| [`word-of-the-day`](../packages/games/word-of-the-day/)   | A daily puzzle in each language (`dailyPuzzle`, `context.daily`), a streak, a share grid with no spoilers                  |
-| [`word-builder`](../packages/games/word-builder/)         | Bots that search the dictionary in a worker; plays judged against the lists in the browser, on the table and by the server |
-| [`reaction-flash`](../packages/games/reaction-flash/)     | The speed kit: a stimulus timed from the frame that draws it, false starts as rules, lower scores better                   |
-| [`tap-frenzy`](../packages/games/tap-frenzy/)             | Human limits in the engine (taps too close together, an autoclicker's even gaps), a board measured on the device           |
-| [`draw-guess`](../packages/games/draw-guess/)             | A table that relays what it never records, and typed side actions from many players at once (ADR-0051)                     |
-| [`bird-hop`](../packages/games/bird-hop/)                 | A race on ticks with the other racers drawn as ghosts from the race relay (`raceRelay`, `createGhosts`; ADR-0055)          |
-| [`sky-jumper`](../packages/games/sky-jumper/)             | Steering by keys, a held side or tilt (`createSteering`, `askTilt`), with touch whenever there's no sensor                 |
-| [`falling-blocks`](../packages/games/falling-blocks/)     | Held input as engine state (short logs), and a rooms-only option (`solo: false`) whose garbage comes through the relay     |
-| [`basketball-shots`](../packages/games/basketball-shots/) | The physics kit in a race: a shot is a launch speed, the engine flies it (ADR-0054)                                        |
-| [`bowling`](../packages/games/bowling/)                   | The physics kit in a turn game: each move rolled again in the browser and played back, with moves queued                   |
-| [`mini-golf`](../packages/games/mini-golf/)               | Course data, everyone moving at once, and bots that search with the engine's own physics and a distance map                |
-| [`billiards`](../packages/games/billiards/)               | A whole table on the kit, placing the cue ball as part of a move, and a view that turns upright on a phone                 |
+| Game                                                      | Shows                                                                                                                                       |
+| --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`2048`](../packages/games/2048/)                         | A React DOM board, swipe and arrow keys, undo, best score on the device                                                                     |
+| [`sudoku`](../packages/games/sudoku/)                     | Generation in a Web Worker, a roving-focus grid, notes and hints, an unfinished game saved and resumed                                      |
+| [`snake`](../packages/games/snake/)                       | Canvas 2D with the fixed-step loop and interpolation, a D-pad on touch screens, settings before play                                        |
+| [`four-in-a-row`](../packages/games/four-in-a-row/)       | A turn game for 2–4 players: the board grows with players, search bots, column buttons with roving focus                                    |
+| [`reversi`](../packages/games/reversi/)                   | Automatic passes, a move-hints toggle, chess-style clocks, a bot with an exact endgame                                                      |
+| [`dots-and-boxes`](../packages/games/dots-and-boxes/)     | Extra turns, 2–5 players, rule-based bots with a chain endgame, wide tap areas on thin lines                                                |
+| [`checkers`](../packages/games/checkers/)                 | A turn game with options (two variants), rated in one pool per variant (ADR-0046)                                                           |
+| [`go`](../packages/games/go/)                             | Monte Carlo bots, a scoring phase both players accept, rated on 9 × 9                                                                       |
+| [`hex`](../packages/games/hex/)                           | An SVG board with roving focus, a swap rule option, first tap previews and second tap places                                                |
+| [`gomoku`](../packages/games/gomoku/)                     | A line engine and board shared with another game (`five-colors` imports it)                                                                 |
+| [`minesweeper`](../packages/games/minesweeper/)           | The puzzle kit, a generator checked by a solver, a marked start for races and the daily challenge                                           |
+| [`pipe-link`](../packages/games/pipe-link/)               | A pre-generated bank of puzzles (too slow to make while someone waits), drag to draw                                                        |
+| [`box-pusher`](../packages/games/box-pusher/)             | Fixed levels picked in the game's own menu (an option with `rooms: false`) beside fresh ones                                                |
+| [`memory-match`](../packages/games/memory-match/)         | A race alone and online, plus a local mode for 2–4 players with bots                                                                        |
+| [`war`](../packages/games/war/)                           | The smallest game on a table: hidden piles, a card hidden until both have flipped (`view`)                                                  |
+| [`hearts`](../packages/games/hearts/)                     | The card kit (deck, hand, table, trick area), passing cards in secret, the cover on one device                                              |
+| [`klondike`](../packages/games/klondike/)                 | Cards in a race game, with a bank of deals a solver proved winnable                                                                         |
+| [`backgammon`](../packages/games/backgammon/)             | Dice on a table: nothing hidden but the next roll (the Rng blanked in every view)                                                           |
+| [`sea-battle`](../packages/games/sea-battle/)             | Placing as moves: legal actions for unplaced ships, side actions to move them, then Ready                                                   |
+| [`rps-tournament`](../packages/games/rps-tournament/)     | Simultaneous secret choices: several seats to move, each choice hidden until its match shows both                                           |
+| [`memory-pairs`](../packages/games/memory-pairs/)         | A turn game built on another game's engine, board and bots (`memory-match` exports them)                                                    |
+| [`associations`](../packages/games/associations/)         | Typed moves through `accepts` (ADR-0048) and content packs in two languages (ADR-0049)                                                      |
+| [`mafia`](../packages/games/mafia/)                       | Secret roles, everyone acting at night so turns give nothing away, a narrator as the story                                                  |
+| [`hangman`](../packages/games/hangman/)                   | The word kit: an on-screen keyboard for each language, word lists loaded before the first match (ADR-0050)                                  |
+| [`word-of-the-day`](../packages/games/word-of-the-day/)   | A daily puzzle in each language (`dailyPuzzle`, `context.daily`), a streak, a share grid with no spoilers                                   |
+| [`word-builder`](../packages/games/word-builder/)         | Bots that search the dictionary in a worker; plays judged against the lists in the browser, on the table and by the server                  |
+| [`reaction-flash`](../packages/games/reaction-flash/)     | The speed kit: a stimulus timed from the frame that draws it, false starts as rules, lower scores better                                    |
+| [`tap-frenzy`](../packages/games/tap-frenzy/)             | Human limits in the engine (taps too close together, an autoclicker's even gaps), a board measured on the device                            |
+| [`draw-guess`](../packages/games/draw-guess/)             | A table that relays what it never records, and typed side actions from many players at once (ADR-0051)                                      |
+| [`bird-hop`](../packages/games/bird-hop/)                 | A race on ticks with the other racers drawn as ghosts from the race relay (`raceRelay`, `createGhosts`; ADR-0055)                           |
+| [`sky-jumper`](../packages/games/sky-jumper/)             | Steering by keys, a held side or tilt (`createSteering`, `askTilt`), with touch whenever there's no sensor                                  |
+| [`falling-blocks`](../packages/games/falling-blocks/)     | Held input as engine state (short logs), and a rooms-only option (`solo: false`) whose garbage comes through the relay                      |
+| [`basketball-shots`](../packages/games/basketball-shots/) | The physics kit in a race: a shot is a launch speed, the engine flies it (ADR-0054)                                                         |
+| [`bowling`](../packages/games/bowling/)                   | The physics kit in a turn game: each move rolled again in the browser and played back, with moves queued                                    |
+| [`mini-golf`](../packages/games/mini-golf/)               | Course data, everyone moving at once, and bots that search with the engine's own physics and a distance map                                 |
+| [`billiards`](../packages/games/billiards/)               | A whole table on the kit, placing the cue ball as part of a move, and a view that turns upright on a phone                                  |
+| [`paddle-duel`](../packages/games/paddle-duel/)           | A real-time match (`MatchEngine`; ADR-0056): fixed ticks, run in the page or on the arena server, two on one device (`createSplitControls`) |
+| [`beach-volley`](../packages/games/beach-volley/)         | Teams in a real-time match (`teamOf`): 1 against 1 or 2 against 2, teammates sharing the result                                             |
+| [`tank-battle`](../packages/games/tank-battle/)           | Each for themselves or in teams as an option, and bots that break ties by a grudge drawn per match, not by seat                             |
+| [`kart-race`](../packages/games/kart-race/)               | Tracks smoothed into points at load (the same in every engine), items with the same chances for every place, a countdown                    |
+| [`tower-defense`](../packages/games/tower-defense/)       | One side for everyone (co-op), each player's own coins, a grid of buttons over a canvas, its panel beside the map on a phone on its side    |
+| [`cell-clash`](../packages/games/cell-clash/)             | A drop-in arena on Worm Rush's client (mode screen, skins, HUD, controls) with its own rules, wire format and PixiJS scene                  |
+| [`turf-painter`](../packages/games/turf-painter/)         | An arena on a grid: a view sent as rows of runs whose corner moves seldom, so an unchanged row costs a byte                                 |
 
 ## Steps
 
 1. **Scaffold.** `pnpm new:game <id> --kind=race|turn [--category=<category>]`, then `pnpm install`.
    - The id is kebab-case and permanent: it's the URL (`/<locale>/games/<id>/`) and the database key. It can't be a category name (the build fails if it is).
-   - `realtime` arrived in Phase 9; simultaneous choices are turn games with several seats to move (Phase 12).
+   - `realtime` arrived in Phase 9 and `match` in Phase 14, neither with a scaffold yet: copy the closest game of the kind (Worm Rush, Cell Clash or Turf Painter for an arena; a match from the table above). Simultaneous choices are turn games with several seats to move (Phase 12).
 2. **Manifest** (`manifest.ts`). Fill in players, modes, controls, renderer, minutes, leaderboards and score validation (SPEC §9.3). Use `modes: ["solo"]` for a game with no opponent. The build validates it with Zod.
    - Achievements: each has an id, an icon, a metric from the player's stats in the game (`played`, `wins`, `bestScore`, `bestTime`, `bestStreak` or `rating`) and goals for bronze, silver and gold. Give each one a name and an ICU description (`{count}`, or `{time}` for a best time) under `achievements.<id>` in every `i18n/<locale>.json`. The server unlocks them after each counted game.
 3. **Engine** (`engine/index.ts`). Implement `RaceEngine` or `TurnEngine` from `@kefche/game-sdk` as pure functions.
@@ -70,6 +77,12 @@ The games built so far are worked examples. Copy from the one closest to yours:
    - **Physics** (`physics.ts` in `@kefche/game-sdk`; ADR-0054): balls and walls (segments with a thickness, circles), friction that spins balls, substeps and a swept move so nothing tunnels, sleeping, `castCircle` for aiming lines and bots, and a `ForceHook` for a game's own forces (a hook, slopes, sand, a net). A world is plain data: `cloneWorld` before stepping one that sits in a state. Engines use only + − × ÷, `Math.sqrt`, rounding and det-math (`detSin`, `detCos`, `detAtan2`), never `Math.sin`, `Math.cos`, `Math.atan2`, `Math.pow` or `**`, which differ between browsers. A move is the shot's numbers (angle, power, spin) in whole units, and the engine plays it; a turn game's renderer rolls the same move again (the engine's exported `roll` or `play` with frames recorded) to draw it, queuing moves that arrive while one plays (`store.subscribe`) and letting the person act only once the drawing has caught up.
    - **Ghosts and other racers' frames** (manifest `raceRelay: true`; ADR-0055): a race in a room gets `context.race.relay` (send small JSON frames, listen to the others'), passed through the arena server and never recorded. `createGhosts` draws the others a little behind, between their frames. Anything that changes a racer's game (Falling Blocks' garbage) must also be recorded as that racer's action, so the replay sees it.
    - **Steering** (`createSteering`, `canTilt`, `askTilt`): one level from −2 to 2 from arrow keys, a held side of the board, or the device's tilt. iOS asks permission from a click, and some devices have no sensor, so always offer touch too; record only changes of level, and repeat held input in the engine rather than in the log.
+   - **Real-time matches** (kind `match`, Phase 14; ADR-0056): fixed seats, a start, an end and placings, stepped at a fixed tick rate.
+     - **Engine** (`MatchEngine`): `createWorld(config, seats, seed)`, `step(world, inputs)` in place, `over`, `placings` (1 is first; seats level or on a team share a place), `snapshot` (small, plain JSON: what every player draws), an input codec, `maxTicks`, and `teamOf` for sides (which may follow an option). Rotations use fixed cosines and sines, never `Math.sin`. A co-op game places everyone first when they win together and second when they lose.
+     - **Bots** (`MatchBot`: `thinkEvery` and `steer(world, seat, { rng })`) keep no memory: anything a bot needs for the whole match (a grudge between seats, a lane, a phase) is drawn into the world at the start. Never break ties or time behaviour by seat number; check wins by seat in self-play.
+     - **Renderer:** `createMatchSession(context, { engine, bots, config, onFrame })` runs the match in the page or connects to the arena server, and `frame()` gives the snapshots either side of now to draw between; `createSplitControls` gives each of two people on one device half the board and their own keys. Send inputs as they change (the session sends at most ten a second online) and put them through the codec in the page as well, so the replay reads what the page played.
+     - **Layout:** size the board with `calc(100dvh - var(--gk-chrome, 15.5rem))` (plus anything extra the game shows above or below it), and give the hint under the board the class `gk-hint`: on a phone on its side the player shrinks `--gk-chrome` and hides hints, so the board grows.
+     - **Online:** add the game to `apps/arena/src/matches.ts` and its package to `apps/arena/package.json`.
    - **Options for rooms only:** mark an option `solo: false` when it only makes sense against other people (garbage from other racers). Rooms offer it; a game alone plays its first value, and the server refuses another value from a game played alone.
    - **Generators:** the server replays every game from its seed and config, so making the puzzle must be deterministic and quick (tens of milliseconds). When proving a puzzle takes longer (Pipe Link's solver at 9 × 9), generate a bank in advance with a script (`scripts/<id>-bank.mjs`, into `engine/bank.gen.ts`, which Prettier skips) and let the seed pick and transform one.
 5. **Turn-based games and bots.** `--kind=turn` scaffolds a working two-player game, with bots and a worker, to replace piece by piece.
@@ -100,7 +113,8 @@ The games built so far are worked examples. Copy from the one closest to yours:
     - Add a fixture policy for the game in `scripts/functions-engines.mjs`: a config, plus a plausible next action for a race game, and for a turn game that isn't played by two, its usual seat count in `turnSeats`.
     - Run `pnpm functions:engines --fixtures` and commit the bundle and `engines.fixtures.json`.
     - The Deno tests fail until every game has a fixture.
-    - A real-time game (kind `realtime`, Phase 9) needs no policy: its engine module exports `bots` and `arenaHost` (how its arenas fill) beside `engine`, and its fixture is a solo life with random steering, recorded as the page records one: the input in effect at each tick, as hex (`arena-log.ts` in the SDK; `replayArena` in `_shared/engines.ts`). Its solo lives count through `context.lives` (Worm Rush's `renderer/mount.ts` shows how), judged by `_shared/arena-solo.ts`.
+    - A real-time match (kind `match`) needs a policy in `matchPolicies`: its config, its seats (`null` for the person, a difficulty for each bot) and the person's input at a tick.
+    - A real-time game (kind `realtime`, Phase 9) needs an input policy in `arenaInputs` (the player's input every 10 ticks, from the tick and the world), and its engine module exports `bots` and `arenaHost` (how its arenas fill) beside `engine`. Its fixture is a solo life recorded as the page records one: the input in effect at each tick, as hex (`arena-log.ts` in the SDK; `replayArena` in `_shared/engines.ts`). Its solo lives count through `context.lives` (Worm Rush's `renderer/mount.ts` shows how), judged by `_shared/arena-solo.ts`.
 11. **Check it.** Run the green checks from `CLAUDE.md`, then play it in `pnpm dev` (see "Verify" below).
 
 ## Checklist
@@ -134,14 +148,16 @@ Tick every item before the game ships (SPEC §20). Items marked _(later)_ apply 
 - [ ] A real cost of time for a penalty: a result's claimed time can't exceed the time the play took, so a penalty must be time spent (Downhill Ski's hold), not time added
 - [ ] Ghosts and garbage through the race relay only in rooms; what changes a racer's game is recorded as their action; an option that needs other people is `solo: false`
 - [ ] Bots always have a legal move (with the cue ball in hand, any position the engine allows), checked against random play
+- [ ] Real-time matches: bots draw what they need for a match into the world (never keyed to the seat), wins by seat about even in self-play, each difficulty clearly stronger than the one below; a match always ends (`maxTicks`)
+- [ ] Real-time games: a new life or player doesn't start somewhere it can lose in the first second (a margin from edges, a moment to look, no hunting the newly arrived)
 
 **Layout and accessibility**
 
-- [ ] Board fits the screen at 360, 768 and 1280 px, in portrait and landscape, with no page scroll
+- [ ] Board fits the screen at 360, 768 and 1280 px, in portrait and landscape, with no page scroll; a real-time board sizes with `--gk-chrome` and its hint has `gk-hint`, so a phone on its side (844 × 390) gets a usable board
 - [ ] Light and dark themes, colours from tokens (`var(--surface)`, `var(--text)`)
 - [ ] Arabic: the page is right-to-left, the board and direction pads stay left-to-right (`direction: ltr` on both)
 - [ ] Keyboard: focus visible, every action reachable; screen-reader labels on the board and controls
-- [ ] Colour is never the only signal; motion respects `context.settings.reducedMotion`; no more than three flashes a second
+- [ ] Colour is never the only signal; motion respects `context.settings.reducedMotion`; no more than three flashes a second (something blinking while it can't be hit too, and still with reduced motion)
 - [ ] A score table that scrolls sideways on a phone is a focusable region with a label (axe's `scrollable-region-focusable`)
 - [ ] Tilt controls have a touch and keyboard alternative, and say so when motion is refused or missing
 - [ ] Typed answers work with a phone's keyboard (composition) and the on-screen keyboard, whose keys fit at 360 px
