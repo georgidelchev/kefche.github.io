@@ -336,7 +336,7 @@ export function Game({ context, handle, sounds }: Props) {
       >
         <canvas ref={canvasRef} />
       </div>
-      <p className="gbv-hint">{t("controlsHint")}</p>
+      <p className="gbv-hint gk-hint">{t("controlsHint")}</p>
       <p className="gk-sr" aria-live="polite">
         {said}
       </p>
@@ -346,7 +346,7 @@ export function Game({ context, handle, sounds }: Props) {
 
 // Scoped by the gbv- prefix; the beach reads the same in every language.
 const CSS = `
-.gbv { --gbv-w: min(100%, 44rem, calc((100dvh - 15.5rem) * ${String(WIDTH / HEIGHT)})); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
+.gbv { --gbv-w: min(100%, 44rem, calc((100dvh - var(--gk-chrome, 15.5rem)) * ${String(WIDTH / HEIGHT)})); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
 .gbv-score { direction: ltr; display: flex; justify-content: center; align-items: baseline; gap: 0.75rem; margin: 0; font-variant-numeric: tabular-nums; }
 .gbv-side { display: inline-flex; align-items: baseline; gap: 0.4rem; }
 .gbv-side strong { font-size: 1.6rem; }

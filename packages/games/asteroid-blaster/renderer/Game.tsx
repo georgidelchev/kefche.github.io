@@ -65,6 +65,7 @@ export function Game({ context, handle, sounds }: Props) {
     if (!canvas || !field) return;
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
+    const still = context.settings.reducedMotion;
     let last: { wave: number; lives: number; scores: number[] } | null = null;
     const session = createMatchSession(context, {
       engine,
@@ -195,7 +196,9 @@ export function Game({ context, handle, sounds }: Props) {
         // Ships pointing at the nearest rock; one just hit blinks. Your own online moves as you do.
         b.p.forEach(([x, y, safe, , , out], seat) => {
           if (out) return;
-          if (safe > 0 && Math.floor(safe / 4) % 2 === 1) return;
+          // Can't be hit yet: it blinks, three times a second (half seen, still, with reduced motion).
+          if (safe > 0 && !still && Math.floor(safe / 5) % 2 === 1) return;
+          ctx.globalAlpha = safe > 0 && still ? 0.45 : 1;
           const from = a.p[seat];
           let sx = from ? blend(from[0], x, alpha, WIDTH) : x;
           let sy = from ? blend(from[1], y, alpha, HEIGHT) : y;
@@ -247,6 +250,7 @@ export function Game({ context, handle, sounds }: Props) {
           ctx.fill();
           ctx.stroke();
         });
+        ctx.globalAlpha = 1;
       }
       frame = requestAnimationFrame(draw);
     };
@@ -310,7 +314,7 @@ export function Game({ context, handle, sounds }: Props) {
       >
         <canvas ref={canvasRef} />
       </div>
-      <p className="gab-hint">{t("controlsHint")}</p>
+      <p className="gab-hint gk-hint">{t("controlsHint")}</p>
       <p className="gk-sr" aria-live="polite">
         {said}
       </p>
@@ -320,7 +324,7 @@ export function Game({ context, handle, sounds }: Props) {
 
 // Scoped by the gab- prefix; the field reads the same in every language.
 const CSS = `
-.gab { --gab-w: min(100%, 27rem, calc((100dvh - 15.5rem) * ${String(WIDTH / HEIGHT)})); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
+.gab { --gab-w: min(100%, 27rem, calc((100dvh - var(--gk-chrome, 15.5rem)) * ${String(WIDTH / HEIGHT)})); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
 .gab-hud { display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem; width: var(--gab-w); margin: 0; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .gab-hud strong { color: var(--text); font-size: 1.2rem; }
 .gab-score { display: inline-flex; align-items: center; gap: 0.3rem; }

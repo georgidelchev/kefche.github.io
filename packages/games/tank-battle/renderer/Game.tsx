@@ -62,6 +62,7 @@ export function Game({ context, handle, sounds }: Props) {
     if (!canvas || !arena) return;
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
+    const still = context.settings.reducedMotion;
     let last: Snapshot | null = null;
     const session = createMatchSession(context, {
       engine,
@@ -226,7 +227,9 @@ export function Game({ context, handle, sounds }: Props) {
         const { previous: a, current: b, alpha } = f;
         b.k.forEach(([x, y, fx, fy, hp, safe, out], seat) => {
           if (out) return;
-          if (safe > 0 && Math.floor(safe / 3) % 2 === 1) return;
+          // Can't be hit yet: it blinks, three times a second (half seen, still, with reduced motion).
+          if (safe > 0 && !still && Math.floor(safe / 5) % 2 === 1) return;
+          ctx.globalAlpha = safe > 0 && still ? 0.45 : 1;
           const from = a.k[seat];
           const px = from ? from[0] + (x - from[0]) * alpha : x;
           const py = from ? from[1] + (y - from[1]) * alpha : y;
@@ -262,6 +265,7 @@ export function Game({ context, handle, sounds }: Props) {
             ctx.fillRect(px - TANK_R + i * 1.9, py - TANK_R - 1.4, 1.4, 0.7);
           }
         });
+        ctx.globalAlpha = 1;
         ctx.fillStyle = SHELL;
         ctx.strokeStyle = colors.ink;
         ctx.lineWidth = 0.2;
@@ -312,7 +316,7 @@ export function Game({ context, handle, sounds }: Props) {
       >
         <canvas ref={canvasRef} />
       </div>
-      <p className="gtb-hint">{t("controlsHint")}</p>
+      <p className="gtb-hint gk-hint">{t("controlsHint")}</p>
       <p className="gk-sr" aria-live="polite">
         {said}
       </p>
@@ -322,7 +326,7 @@ export function Game({ context, handle, sounds }: Props) {
 
 // Scoped by the gtb- prefix; the arena reads the same in every language.
 const CSS = `
-.gtb { --gtb-w: min(100%, 36rem, calc(100dvh - 15.5rem)); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
+.gtb { --gtb-w: min(100%, 36rem, calc(100dvh - var(--gk-chrome, 15.5rem))); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
 .gtb-hud { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; width: var(--gtb-w); margin: 0; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .gtb-hud strong { color: var(--text); font-size: 1.3rem; }
 .gtb-arena { direction: ltr; width: var(--gtb-w); aspect-ratio: 1; border-radius: 1rem; overflow: hidden; touch-action: none; border: 3px solid var(--border-strong); }

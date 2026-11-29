@@ -371,7 +371,7 @@ export function OnlineMatch({
       {spectating && <p className="bg-surface-2 px-3 py-1 text-center text-sm">{s.spectating}</p>}
 
       <div className="relative flex min-h-0 flex-1 items-center justify-center overflow-auto p-3">
-        <div ref={stageRef} className="flex h-full w-full items-center justify-center" />
+        <div ref={stageRef} className="gk-stage flex h-full w-full items-center justify-center" />
 
         {count > 0 && (
           <Overlay>

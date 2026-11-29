@@ -70,6 +70,7 @@ export function Game({ context, handle, sounds }: Props) {
     if (!canvas || !sky) return;
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
+    const still = context.settings.reducedMotion;
     let last: { wave: number; lives: number; score: number } | null = null;
     const session = createMatchSession(context, {
       engine,
@@ -222,7 +223,9 @@ export function Game({ context, handle, sounds }: Props) {
         }
         // Ships; one just hit blinks. Your own online moves as you do.
         b.p.forEach(([x, safe], seat) => {
-          if (safe > 0 && Math.floor(safe / 4) % 2 === 1) return;
+          // Can't be hit yet: it blinks, three times a second (half seen, still, with reduced motion).
+          if (safe > 0 && !still && Math.floor(safe / 5) % 2 === 1) return;
+          ctx.globalAlpha = safe > 0 && still ? 0.45 : 1;
           let sx = lerp(a.p[seat]?.[0] ?? x, x, alpha);
           if (session.online && session.local[0] === seat) {
             const { x0, x1 } = lane(seat, seats);
@@ -244,6 +247,7 @@ export function Game({ context, handle, sounds }: Props) {
           ctx.fill();
           ctx.fillRect(sx - SHIP_W / 2, SHIP_Y - 0.4, SHIP_W, 0.8);
         });
+        ctx.globalAlpha = 1;
       }
       frame = requestAnimationFrame(draw);
     };
@@ -284,7 +288,7 @@ export function Game({ context, handle, sounds }: Props) {
       >
         <canvas ref={canvasRef} />
       </div>
-      <p className="gsd-hint">{t("controlsHint")}</p>
+      <p className="gsd-hint gk-hint">{t("controlsHint")}</p>
       <p className="gk-sr" aria-live="polite">
         {said}
       </p>
@@ -294,7 +298,7 @@ export function Game({ context, handle, sounds }: Props) {
 
 // Scoped by the gsd- prefix; the sky reads the same in every language.
 const CSS = `
-.gsd { --gsd-w: min(100%, 27rem, calc((100dvh - 15.5rem) * ${String(WIDTH / HEIGHT)})); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
+.gsd { --gsd-w: min(100%, 27rem, calc((100dvh - var(--gk-chrome, 15.5rem)) * ${String(WIDTH / HEIGHT)})); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
 .gsd-hud { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; width: var(--gsd-w); margin: 0; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .gsd-hud strong { color: var(--text); font-size: 1.3rem; }
 .gsd-sky { direction: ltr; width: var(--gsd-w); aspect-ratio: ${String(WIDTH)} / ${String(HEIGHT)}; border-radius: 1rem; overflow: hidden; touch-action: none; border: 3px solid var(--border-strong); }

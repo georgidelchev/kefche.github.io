@@ -299,7 +299,7 @@ export function Game({ context, handle, sounds }: Props) {
       >
         <canvas ref={canvasRef} />
       </div>
-      <p className="grc-hint">{t("controlsHint")}</p>
+      <p className="grc-hint gk-hint">{t("controlsHint")}</p>
       <p className="gk-sr" aria-live="polite">
         {said}
       </p>
@@ -309,7 +309,7 @@ export function Game({ context, handle, sounds }: Props) {
 
 // Scoped by the grc- prefix; the lanes read the same in every language.
 const CSS = `
-.grc { --grc-w: min(100%, 30rem, calc((100dvh - 15.5rem) * ${String(COLS / 13)})); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
+.grc { --grc-w: min(100%, 30rem, calc((100dvh - var(--gk-chrome, 15.5rem)) * ${String(COLS / 13)})); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
 .grc-hud { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; width: var(--grc-w); margin: 0; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .grc-hud strong { color: var(--text); font-size: 1.3rem; }
 .grc-river { direction: ltr; width: var(--grc-w); aspect-ratio: ${String(WIDTH)} / ${String(HEIGHT)}; border-radius: 1rem; overflow: hidden; touch-action: none; border: 3px solid var(--border-strong); }

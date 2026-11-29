@@ -305,7 +305,7 @@ export function Game({ context, handle, sounds }: Props) {
       >
         <canvas ref={canvasRef} />
       </div>
-      <p className="gba-hint">{t("controlsHint")}</p>
+      <p className="gba-hint gk-hint">{t("controlsHint")}</p>
       <p className="gk-sr" aria-live="polite">
         {said}
       </p>
@@ -315,7 +315,7 @@ export function Game({ context, handle, sounds }: Props) {
 
 // Scoped by the gba- prefix; the board reads the same in every language.
 const CSS = `
-.gba { --gba-w: min(100%, 44rem, calc((100dvh - 15.5rem) * ${String(COLS / ROWS)})); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
+.gba { --gba-w: min(100%, 44rem, calc((100dvh - var(--gk-chrome, 15.5rem)) * ${String(COLS / ROWS)})); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
 .gba-hud { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; width: var(--gba-w); margin: 0; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .gba-hud strong { color: var(--text); font-size: 1.3rem; }
 .gba-board { direction: ltr; width: var(--gba-w); aspect-ratio: ${String(COLS)} / ${String(ROWS)}; border-radius: 0.75rem; overflow: hidden; touch-action: none; border: 3px solid var(--border-strong); }

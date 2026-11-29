@@ -563,7 +563,7 @@ export function GamePlayer({
 
         <div className="relative flex min-h-0 flex-1 items-center justify-center overflow-auto p-3">
           {/* The game centred by auto margins: one taller than the screen starts at the top and scrolls. */}
-          <div ref={stageRef} className="flex h-full w-full [&>*]:m-auto" />
+          <div ref={stageRef} className="gk-stage flex h-full w-full [&>*]:m-auto" />
 
           {naming && arena && (
             <div className="absolute inset-0 z-20 overflow-auto bg-bg p-4">

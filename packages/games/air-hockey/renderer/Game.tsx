@@ -303,7 +303,7 @@ export function Game({ context, handle, sounds }: Props) {
       >
         <canvas ref={canvasRef} />
       </div>
-      <p className="gah-hint">{t("controlsHint")}</p>
+      <p className="gah-hint gk-hint">{t("controlsHint")}</p>
       <p className="gk-sr" aria-live="polite">
         {said}
       </p>
@@ -313,7 +313,7 @@ export function Game({ context, handle, sounds }: Props) {
 
 // Scoped by the gah- prefix; the rink reads the same in every language.
 const CSS = `
-.gah { --gah-w: min(100%, 26rem, calc((100dvh - 15.5rem) * ${String(WIDTH / HEIGHT)})); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
+.gah { --gah-w: min(100%, 26rem, calc((100dvh - var(--gk-chrome, 15.5rem)) * ${String(WIDTH / HEIGHT)})); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
 .gah-score { display: flex; justify-content: center; align-items: baseline; gap: 0.75rem; margin: 0; font-variant-numeric: tabular-nums; }
 .gah-side { display: inline-flex; align-items: baseline; gap: 0.4rem; }
 .gah-side strong { font-size: 1.6rem; }

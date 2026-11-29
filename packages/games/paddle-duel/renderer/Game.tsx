@@ -265,7 +265,7 @@ export function Game({ context, handle, sounds }: Props) {
       >
         <canvas ref={canvasRef} />
       </div>
-      <p className="gpd-hint">{t("controlsHint")}</p>
+      <p className="gpd-hint gk-hint">{t("controlsHint")}</p>
       <p className="gk-sr" aria-live="polite">
         {said}
       </p>
@@ -275,7 +275,7 @@ export function Game({ context, handle, sounds }: Props) {
 
 // Scoped by the gpd- prefix; the court reads the same in every language.
 const CSS = `
-.gpd { --gpd-w: min(100%, 26rem, calc((100dvh - 15.5rem) * ${String(WIDTH / HEIGHT)})); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
+.gpd { --gpd-w: min(100%, 26rem, calc((100dvh - var(--gk-chrome, 15.5rem)) * ${String(WIDTH / HEIGHT)})); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
 .gpd-score { display: flex; justify-content: center; align-items: baseline; gap: 0.75rem; margin: 0; font-variant-numeric: tabular-nums; }
 .gpd-side { display: inline-flex; align-items: baseline; gap: 0.4rem; }
 .gpd-side strong { font-size: 1.6rem; }

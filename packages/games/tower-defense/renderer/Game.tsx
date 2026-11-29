@@ -510,7 +510,7 @@ export function Game({ context, handle, sounds }: Props) {
           ) : null}
         </div>
       </div>
-      <p className="gtd-hint">{t("controlsHint")}</p>
+      <p className="gtd-hint gk-hint">{t("controlsHint")}</p>
       <p className="gk-sr" aria-live="polite">
         {said}
       </p>
@@ -520,7 +520,7 @@ export function Game({ context, handle, sounds }: Props) {
 
 // Scoped by the gtd- prefix; the map reads the same in every language.
 const CSS = `
-.gtd { --gtd-w: min(100%, 34rem, calc(100dvh - 21rem)); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
+.gtd { --gtd-w: min(100%, 34rem, calc(100dvh - var(--gk-chrome, 15.5rem) - 5.5rem)); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
 .gtd-hud { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; column-gap: 1rem; width: var(--gtd-w); min-width: min(100%, 18rem); margin: 0; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .gtd-hud strong { color: var(--text); font-size: 1.2rem; }
 .gtd-map { position: relative; direction: ltr; width: var(--gtd-w); min-width: min(100%, 18rem); aspect-ratio: 1; border-radius: 0.75rem; overflow: hidden; border: 3px solid var(--border-strong); }
@@ -538,4 +538,12 @@ const CSS = `
 .gtd-panel button[aria-pressed="true"] { border-color: var(--brand); box-shadow: inset 0 0 0 2px var(--brand); }
 .gtd-hint { width: var(--gtd-w); min-width: min(100%, 18rem); margin: 0; color: var(--text-muted); font-size: 0.85rem; text-align: center; }
 .gk-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* A phone on its side: the map on the left as tall as the screen allows, the line above and the panel beside it. */
+@media (orientation: landscape) and (max-height: 520px) {
+  .gtd { --gtd-w: min(55vw, calc(100dvh - var(--gk-chrome, 15.5rem) + 1.5rem)); grid-template-columns: var(--gtd-w) minmax(12rem, 18rem); align-items: start; column-gap: 1rem; }
+  .gtd-map { grid-column: 1; grid-row: 1 / span 3; min-width: 0; }
+  .gtd-hud, .gtd-panel { grid-column: 2; width: 100%; min-width: 0; }
+  .gtd-hud { grid-row: 1; }
+  .gtd-panel { grid-row: 2; }
+}
 `;

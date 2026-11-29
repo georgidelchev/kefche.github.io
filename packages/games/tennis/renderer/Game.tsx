@@ -396,7 +396,7 @@ export function Game({ context, handle, sounds }: Props) {
       >
         <canvas ref={canvasRef} />
       </div>
-      <p className="gtn-hint">{t("controlsHint")}</p>
+      <p className="gtn-hint gk-hint">{t("controlsHint")}</p>
       <p className="gk-sr" aria-live="polite">
         {said}
       </p>
@@ -406,7 +406,7 @@ export function Game({ context, handle, sounds }: Props) {
 
 // Scoped by the gtn- prefix; the court reads the same in every language.
 const CSS = `
-.gtn { --gtn-w: min(100%, 26rem, calc((100dvh - 19.5rem) * ${String(WIDTH / HEIGHT)})); display: grid; justify-items: center; gap: 0.4rem; width: 100%; user-select: none; -webkit-user-select: none; }
+.gtn { --gtn-w: min(100%, 26rem, calc((100dvh - var(--gk-chrome, 15.5rem) - 4rem) * ${String(WIDTH / HEIGHT)})); display: grid; justify-items: center; gap: 0.4rem; width: 100%; user-select: none; -webkit-user-select: none; }
 .gtn-score { display: grid; justify-items: center; gap: 0.1rem; }
 .gtn-games { display: flex; justify-content: center; align-items: baseline; gap: 0.75rem; margin: 0; font-variant-numeric: tabular-nums; }
 .gtn-side { display: inline-flex; align-items: baseline; gap: 0.4rem; }

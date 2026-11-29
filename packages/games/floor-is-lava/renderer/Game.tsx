@@ -306,7 +306,7 @@ export function Game({ context, handle, sounds }: Props) {
       >
         <canvas ref={canvasRef} />
       </div>
-      <p className="gfl-hint">{t("controlsHint")}</p>
+      <p className="gfl-hint gk-hint">{t("controlsHint")}</p>
       <p className="gk-sr" aria-live="polite">
         {said}
       </p>
@@ -316,7 +316,7 @@ export function Game({ context, handle, sounds }: Props) {
 
 // Scoped by the gfl- prefix; the floor reads the same in every language.
 const CSS = `
-.gfl { --gfl-w: min(100%, 36rem, calc(100dvh - 15.5rem)); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
+.gfl { --gfl-w: min(100%, 36rem, calc(100dvh - var(--gk-chrome, 15.5rem))); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
 .gfl-hud { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; width: var(--gfl-w); margin: 0; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .gfl-hud strong { color: var(--text); font-size: 1.3rem; }
 .gfl-floor { direction: ltr; width: var(--gfl-w); aspect-ratio: 1; border-radius: 1rem; overflow: hidden; touch-action: none; border: 3px solid var(--border-strong); }

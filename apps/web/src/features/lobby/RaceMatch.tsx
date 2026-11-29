@@ -558,7 +558,7 @@ export function RaceMatch({
         </section>
 
         <div className="relative flex min-h-0 flex-1 items-center justify-center overflow-auto p-3">
-          <div ref={stageRef} className="flex h-full w-full items-center justify-center" />
+          <div ref={stageRef} className="gk-stage flex h-full w-full items-center justify-center" />
 
           {showCount && (
             <Overlay>

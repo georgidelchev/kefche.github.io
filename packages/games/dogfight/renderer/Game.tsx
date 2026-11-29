@@ -101,6 +101,7 @@ export function Game({ context, handle, sounds }: Props) {
     if (!canvas || !sky) return;
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
+    const still = context.settings.reducedMotion;
     let last: Snapshot | null = null;
     const session = createMatchSession(context, {
       engine,
@@ -303,7 +304,9 @@ export function Game({ context, handle, sounds }: Props) {
             ctx.globalAlpha = 1;
             return;
           }
-          if (safe > 0 && Math.floor(safe / 3) % 2 === 1) return;
+          // Can't be hit yet: it blinks, three times a second (half seen, still, with reduced motion).
+          if (safe > 0 && !still && Math.floor(safe / 5) % 2 === 1) return;
+          ctx.globalAlpha = safe > 0 && still ? 0.45 : 1;
           wrapped(px, py, PLANE_R * 2, (qx, qy) => {
             ctx.setTransform(k, 0, 0, canvas.height / SIZE, 0, 0);
             // In teams, a ring of the team's colour.
@@ -330,6 +333,7 @@ export function Game({ context, handle, sounds }: Props) {
             }
           });
         });
+        ctx.globalAlpha = 1;
         ctx.setTransform(k, 0, 0, canvas.height / SIZE, 0, 0);
         ctx.fillStyle = BULLET;
         ctx.strokeStyle = colors.ink;
@@ -385,7 +389,7 @@ export function Game({ context, handle, sounds }: Props) {
       >
         <canvas ref={canvasRef} />
       </div>
-      <p className="gdf-hint">{t("controlsHint")}</p>
+      <p className="gdf-hint gk-hint">{t("controlsHint")}</p>
       <p className="gk-sr" aria-live="polite">
         {said}
       </p>
@@ -395,7 +399,7 @@ export function Game({ context, handle, sounds }: Props) {
 
 // Scoped by the gdf- prefix; the sky reads the same in every language.
 const CSS = `
-.gdf { --gdf-w: min(100%, 36rem, calc(100dvh - 15.5rem)); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
+.gdf { --gdf-w: min(100%, 36rem, calc(100dvh - var(--gk-chrome, 15.5rem))); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
 .gdf-hud { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; width: var(--gdf-w); margin: 0; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .gdf-hud strong { color: var(--text); font-size: 1.3rem; }
 .gdf-sky { direction: ltr; width: var(--gdf-w); aspect-ratio: 1; border-radius: 1rem; overflow: hidden; touch-action: none; border: 3px solid var(--border-strong); }

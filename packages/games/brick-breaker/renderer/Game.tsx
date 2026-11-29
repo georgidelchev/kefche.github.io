@@ -318,7 +318,7 @@ export function Game({ context, handle, sounds }: Props) {
       >
         <canvas ref={canvasRef} />
       </div>
-      <p className="gbb-hint">{t("controlsHint")}</p>
+      <p className="gbb-hint gk-hint">{t("controlsHint")}</p>
       <p className="gk-sr" aria-live="polite">
         {said}
       </p>
@@ -328,7 +328,7 @@ export function Game({ context, handle, sounds }: Props) {
 
 // Scoped by the gbb- prefix; the wall reads the same in every language.
 const CSS = `
-.gbb { --gbb-w: min(100%, 27rem, calc((100dvh - 15.5rem) * ${String(WIDTH / HEIGHT)})); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
+.gbb { --gbb-w: min(100%, 27rem, calc((100dvh - var(--gk-chrome, 15.5rem)) * ${String(WIDTH / HEIGHT)})); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
 .gbb-hud { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; width: var(--gbb-w); margin: 0; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .gbb-hud strong { color: var(--text); font-size: 1.3rem; }
 .gbb-wall { direction: ltr; width: var(--gbb-w); aspect-ratio: ${String(WIDTH)} / ${String(HEIGHT)}; border-radius: 1rem; overflow: hidden; touch-action: none; border: 3px solid var(--border-strong); }

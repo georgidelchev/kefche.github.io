@@ -281,7 +281,7 @@ export function Game({ context, handle, sounds }: Props) {
       >
         <canvas ref={canvasRef} />
       </div>
-      <p className="gbc-hint">{t("controlsHint")}</p>
+      <p className="gbc-hint gk-hint">{t("controlsHint")}</p>
       <p className="gk-sr" aria-live="polite">
         {said}
       </p>
@@ -291,7 +291,7 @@ export function Game({ context, handle, sounds }: Props) {
 
 // Scoped by the gbc- prefix; the rink reads the same in every language.
 const CSS = `
-.gbc { --gbc-w: min(100%, 36rem, calc(100dvh - 15.5rem)); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
+.gbc { --gbc-w: min(100%, 36rem, calc(100dvh - var(--gk-chrome, 15.5rem))); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
 .gbc-hud { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; width: var(--gbc-w); margin: 0; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .gbc-hud strong { color: var(--text); font-size: 1.3rem; }
 .gbc-ready { color: var(--text); font-weight: 600; }

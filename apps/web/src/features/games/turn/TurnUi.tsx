@@ -287,7 +287,8 @@ function TurnHud({ seats, locale, timer, report, strings: s, away }: HudProps) {
           });
 
   return (
-    <div className="flex flex-wrap items-center justify-center gap-2 border-b border-border bg-surface px-3 py-2">
+    // On a short landscape screen (a phone on its side), a compact line.
+    <div className="flex flex-wrap items-center justify-center gap-2 border-b border-border bg-surface px-3 py-2 [@media(orientation:landscape)_and_(max-height:520px)]:py-0.5">
       <ol className="flex flex-wrap items-center justify-center gap-2">
         {seats.map((seat, i) => {
           const active = report?.toMove.includes(i) ?? false;
@@ -300,7 +301,7 @@ function TurnHud({ seats, locale, timer, report, strings: s, away }: HudProps) {
               // eslint-disable-next-line @eslint-react/no-array-index-key -- seats are positional: the index is the seat
               key={i}
               aria-current={active ? "true" : undefined}
-              className={`flex min-h-11 items-center gap-2 rounded-full border-2 py-1 ps-1 pe-3 text-sm ${
+              className={`flex min-h-11 items-center gap-2 rounded-full border-2 py-1 ps-1 pe-3 text-sm [@media(orientation:landscape)_and_(max-height:520px)]:min-h-8 [@media(orientation:landscape)_and_(max-height:520px)]:py-0 ${
                 active ? "border-text bg-surface-2 font-semibold" : "border-transparent text-muted"
               }`}
             >

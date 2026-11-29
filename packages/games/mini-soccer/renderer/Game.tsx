@@ -399,7 +399,7 @@ export function Game({ context, handle, sounds }: Props) {
       >
         <canvas ref={canvasRef} />
       </div>
-      <p className="gms-hint">{t("controlsHint")}</p>
+      <p className="gms-hint gk-hint">{t("controlsHint")}</p>
       <p className="gk-sr" aria-live="polite">
         {said}
       </p>
@@ -413,7 +413,7 @@ const clock = (seconds: number) =>
 
 // Scoped by the gms- prefix; the pitch reads the same in every language.
 const CSS = `
-.gms { --gms-w: min(100%, 26rem, calc((100dvh - 17rem) * ${String(WIDTH / HEIGHT)})); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
+.gms { --gms-w: min(100%, 26rem, calc((100dvh - var(--gk-chrome, 15.5rem) - 1.5rem) * ${String(WIDTH / HEIGHT)})); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
 .gms-score { display: flex; justify-content: center; align-items: baseline; gap: 0.75rem; margin: 0; font-variant-numeric: tabular-nums; }
 .gms-side { display: inline-flex; align-items: baseline; gap: 0.4rem; }
 .gms-side strong { font-size: 1.6rem; }

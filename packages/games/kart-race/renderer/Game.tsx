@@ -416,7 +416,7 @@ export function Game({ context, handle, sounds }: Props) {
           </span>
         ) : null}
       </div>
-      <p className="gkr-hint">{t("controlsHint")}</p>
+      <p className="gkr-hint gk-hint">{t("controlsHint")}</p>
       <p className="gk-sr" aria-live="polite">
         {said}
       </p>
@@ -426,7 +426,7 @@ export function Game({ context, handle, sounds }: Props) {
 
 // Scoped by the gkr- prefix; the track reads the same in every language.
 const CSS = `
-.gkr { --gkr-w: min(100%, 36rem, calc(100dvh - 15.5rem)); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
+.gkr { --gkr-w: min(100%, 36rem, calc(100dvh - var(--gk-chrome, 15.5rem))); display: grid; justify-items: center; gap: 0.5rem; width: 100%; user-select: none; -webkit-user-select: none; }
 .gkr-hud { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; column-gap: 1rem; width: var(--gkr-w); margin: 0; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .gkr-hud strong { color: var(--text); font-size: 1.3rem; }
 .gkr-item { padding: 0 0.5rem; border-radius: 999px; border: 1px solid var(--border); }

@@ -34,3 +34,20 @@ html[data-flags-off~="online_arenas"] [data-flag-notice="online_arenas"],
 html[data-flags-off~="guest_sign_in"] [data-flag-notice="guest_sign_in"] {
   display: block;
 }
+
+/* A game's stage (GamePlayer): how much of the screen the player's own parts
+   and a game's HUD and hint take, which real-time games size their boards
+   with (calc(100dvh - var(--gk-chrome))). On a short landscape screen (a
+   phone on its side) there's less of it: the seats line is compact and the
+   games' hints give way (the controls are on each game's page). */
+.gk-stage {
+  --gk-chrome: 15.5rem;
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  .gk-stage {
+    --gk-chrome: 12rem;
+  }
+  .gk-stage .gk-hint {
+    display: none;
+  }
+}
