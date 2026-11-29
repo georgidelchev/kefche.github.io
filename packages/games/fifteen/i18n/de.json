@@ -3,46 +3,46 @@
   "tagline": "Schiebe die Plättchen durch die Lücke wieder in die richtige Reihenfolge.",
   "description": "Spiele das Schiebepuzzle kostenlos: nummerierte Plättchen ordnen auf 3 × 3, 4 × 4 oder 5 × 5. Schlag deine Bestzeit oder spiele online gegen Freunde.",
   "about": [
-    "The 15 Puzzle is the classic sliding puzzle: fifteen numbered tiles in a 4 × 4 frame, with one empty space. Slide tiles into the gap until they read 1 to 15 in order, row by row, with the gap in the bottom-right corner. It became a craze in the 1880s and has been on desks and in pockets ever since.",
-    "Here you can also play the quicker 3 × 3 version, with eight tiles, or the much harder 5 × 5, with twenty-four. Every shuffle is made by sliding tiles at random from the solved position, so every puzzle can be solved. The clock and the move counter run from your first slide.",
-    "Play alone to beat your best time for each size, or race friends online: everyone gets the same shuffle, and the first to finish wins."
+    "Das Schiebepuzzle ist der Klassiker, den viele als 15-Puzzle kennen: fünfzehn nummerierte Kacheln in einem 4 × 4 großen Rahmen mit einem freien Feld. Schieb Kacheln in die Lücke, bis sie Reihe für Reihe von 1 bis 15 geordnet sind, mit der Lücke unten rechts. In den 1880er-Jahren löste es eine regelrechte Begeisterung aus und liegt seitdem auf Schreibtischen und in Hosentaschen.",
+    "Hier kannst du auch die schnellere 3 × 3-Version mit acht Kacheln spielen oder die viel schwerere 5 × 5-Version mit vierundzwanzig. Jede Mischung entsteht, indem von der gelösten Stellung aus zufällig Kacheln geschoben werden, deshalb ist jedes Puzzle lösbar. Uhr und Zugzähler laufen ab deinem ersten Schieben.",
+    "Spiel allein, um deine Bestzeit in jeder Größe zu schlagen, oder tritt online gegen Freunde an: Alle bekommen dieselbe Mischung, und wer zuerst fertig ist, gewinnt."
   ],
   "howToPlay": [
-    "Choose a size to start. The clock starts with the puzzle.",
-    "Tap a tile next to the gap to slide it in. Tap a tile further along the same row or column to slide the whole line at once.",
-    "Tiles already in their final place are highlighted.",
-    "Put the tiles in order from 1, left to right and top to bottom, with the gap last.",
-    "Your time and moves are shown when you finish, and your best time for each size is kept."
+    "Wähle eine Größe, um zu starten. Die Uhr startet mit dem Puzzle.",
+    "Tippe auf eine Kachel neben der Lücke, um sie hineinzuschieben. Tippe auf eine Kachel weiter entfernt in derselben Reihe oder Spalte, um die ganze Linie auf einmal zu schieben.",
+    "Kacheln, die schon an ihrem endgültigen Platz liegen, sind hervorgehoben.",
+    "Ordne die Kacheln ab 1, von links nach rechts und von oben nach unten, mit der Lücke zuletzt.",
+    "Am Ende siehst du deine Zeit und deine Züge, und deine Bestzeit für jede Größe wird gespeichert."
   ],
   "controls": [
-    "Phones and tablets: tap a tile in the gap's row or column.",
-    "Mouse: click a tile in the gap's row or column.",
-    "Keyboard: move between tiles with the arrow keys and press Enter or Space to slide the focused one.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Smartphone und Tablet: Tippe auf eine Kachel in der Reihe oder Spalte der Lücke.",
+    "Maus: Klicke auf eine Kachel in der Reihe oder Spalte der Lücke.",
+    "Tastatur: Bewege dich mit den Pfeiltasten zwischen den Kacheln und drücke Enter oder Leertaste, um die gewählte zu schieben.",
+    "Pausieren oder ein neues Puzzle starten kannst du über die Leiste über dem Spiel."
   ],
   "tips": [
-    "Solve the top row first, then the left column. What's left is a smaller puzzle of the same kind.",
-    "Place the last two tiles of a row together: bring them into position as a pair rather than one by one.",
-    "Don't undo finished rows. You can almost always work in the rest of the frame.",
-    "On 5 × 5, the same plan works: two rows and two columns, and you're left with a 3 × 3.",
-    "Speed comes from planning a few slides ahead, not from tapping fast."
+    "Lös zuerst die oberste Reihe, dann die linke Spalte. Was übrig bleibt, ist ein kleineres Puzzle derselben Art.",
+    "Setz die letzten beiden Kacheln einer Reihe gemeinsam: Bring sie als Paar in Position statt einzeln.",
+    "Zerstör keine fertigen Reihen. Du kannst fast immer im übrigen Rahmen arbeiten.",
+    "Bei 5 × 5 funktioniert derselbe Plan: zwei Reihen und zwei Spalten, und übrig bleibt ein 3 × 3.",
+    "Tempo kommt davon, ein paar Züge vorauszuplanen, nicht vom schnellen Tippen."
   ],
   "faq": [
     {
-      "question": "Is the 15 Puzzle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist das Schiebepuzzle kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Can every puzzle be solved?",
-      "answer": "Yes. Each start is made by sliding tiles at random from the finished picture, so a way back always exists."
+      "question": "Ist jedes Puzzle lösbar?",
+      "answer": "Ja. Jeder Start entsteht, indem vom fertigen Bild aus zufällig Kacheln geschoben werden, es gibt also immer einen Weg zurück."
     },
     {
-      "question": "Can I slide more than one tile?",
-      "answer": "Yes. Tap any tile in the gap's row or column, and every tile between it and the gap moves with it."
+      "question": "Kann ich mehr als eine Kachel schieben?",
+      "answer": "Ja. Tippe auf eine beliebige Kachel in der Reihe oder Spalte der Lücke, und jede Kachel zwischen ihr und der Lücke bewegt sich mit."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same shuffle at the same moment, and the first to finish wins."
+      "question": "Wie funktionieren Rennen?",
+      "answer": "Alle im Raum bekommen im selben Moment dieselbe Mischung, und wer zuerst fertig ist, gewinnt."
     }
   ],
   "ui": {

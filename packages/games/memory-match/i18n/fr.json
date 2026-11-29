@@ -1,7 +1,7 @@
 {
-  "name": "Memory",
+  "name": "Jeu de mémoire",
   "tagline": "Retournez deux cartes à la fois et trouvez toutes les paires.",
-  "description": "Jouez au Memory gratuitement : trouvez les paires parmi 12, 20 ou 30 cartes, seul contre la montre, en course en ligne ou entre amis.",
+  "description": "Jouez au jeu de mémoire gratuitement : trouvez les paires parmi 12, 20 ou 30 cartes, seul contre la montre, en course en ligne ou entre amis.",
   "about": [
     "Memory Match is the classic game of pairs. The cards lie face down, and every symbol is on exactly two of them. Turn two over: if they match, they stay up; if not, they turn back, and you try to remember where they were.",
     "Play alone to clear the table in the fewest flips and the least time, or race friends online on the same layout. To play together on one device, pick 2 to 4 players and take turns, or play against bots that remember more of what they've seen at each difficulty.",
@@ -34,7 +34,7 @@
     },
     {
       "question": "Can I play with friends?",
-      "answer": "Yes. Play together on one device with 2 to 4 players, or race friends online on the same layout. Taking turns online is coming later."
+      "answer": "Yes. Play together on one device with 2 to 4 players, or race friends online on the same layout. To take turns online, play Memory Pairs."
     },
     {
       "question": "How good are the bots?",

@@ -3,50 +3,50 @@
   "tagline": "Warte auf Grün, dann drück. Wie schnell sind deine Reflexe?",
   "description": "Spiele Reaktionsblitz kostenlos: Drück, sobald das Feld grün wird. Fünf Runden, dein Schnitt in Millisekunden, allein oder im Online-Rennen.",
   "about": [
-    "Reaction Flash measures one thing: how quickly you respond to what you see. The pad in front of you stays dark for a moment, then flashes bright green. Press it the instant it changes. Five rounds, and your score is your average reaction time in milliseconds, so lower is better.",
-    "The wait before the green is different every round, between one and a half and four seconds, so you can't count your way to a good time. Press too early and it's a false start: that round is played again, and three false starts end the game. Anything faster than a tenth of a second counts as a guess, because nobody sees and reacts that quickly.",
-    "Most people react in about a quarter of a second. Race friends online and you'll all get the same waits at the same moment, so the fastest eyes and fingers win. Your time is measured on your own device, from the frame that shows the green to the moment your press arrives."
+    "Reaktionsblitz misst eine Sache: wie schnell du auf das reagierst, was du siehst. Das Feld vor dir bleibt einen Moment dunkel und blitzt dann leuchtend grün auf. Drück es in dem Augenblick, in dem es sich ändert. Fünf Runden, und dein Ergebnis ist deine durchschnittliche Reaktionszeit in Millisekunden, weniger ist also besser.",
+    "Die Wartezeit vor dem Grün ist jede Runde anders, zwischen anderthalb und vier Sekunden, du kannst dich also nicht zu einer guten Zeit zählen. Drückst du zu früh, ist das ein Fehlstart: Die Runde wird wiederholt, und drei Fehlstarts beenden das Spiel. Alles schneller als eine Zehntelsekunde zählt als geraten, denn so schnell sieht und reagiert niemand.",
+    "Die meisten Menschen reagieren in etwa einer Viertelsekunde. Tritt online gegen Freunde an, dann bekommt ihr alle im selben Moment dieselben Wartezeiten, und die schnellsten Augen und Finger gewinnen. Deine Zeit wird auf deinem eigenen Gerät gemessen, vom Bild, das das Grün zeigt, bis zu dem Moment, in dem dein Druck ankommt."
   ],
   "howToPlay": [
-    "Press Start. A short break, then the pad goes dark: wait.",
-    "When the pad turns bright green, press it as fast as you can.",
-    "Your reaction time shows, then the next round begins.",
-    "Pressing before the green is a false start: the round is played again. Three false starts end the game.",
-    "After five rounds you get your average, your fastest round and all five times."
+    "Drücke auf Start. Eine kurze Pause, dann wird das Feld dunkel: Warte.",
+    "Wenn das Feld leuchtend grün wird, drück es so schnell du kannst.",
+    "Deine Reaktionszeit erscheint, dann beginnt die nächste Runde.",
+    "Vor dem Grün zu drücken ist ein Fehlstart: Die Runde wird wiederholt. Drei Fehlstarts beenden das Spiel.",
+    "Nach fünf Runden bekommst du deinen Durchschnitt, deine schnellste Runde und alle fünf Zeiten."
   ],
   "controls": [
-    "Phones and tablets: tap anywhere on the pad. It reacts the moment your finger touches, not when you lift it.",
-    "Mouse: press the button down on the pad.",
-    "Keyboard: Space or Enter, with the pad focused (it is when a game starts).",
-    "Pause or start again from the bar above the game. Pausing calls off the round in play."
+    "Smartphone und Tablet: Tippe irgendwo auf das Feld. Es reagiert im Moment der Berührung, nicht beim Loslassen.",
+    "Maus: Drücke die Taste auf dem Feld.",
+    "Tastatur: Leertaste oder Enter, wenn das Feld den Fokus hat (das hat es, sobald ein Spiel beginnt).",
+    "Pausieren oder neu starten kannst du über die Leiste über dem Spiel. Eine Pause bricht die laufende Runde ab."
   ],
   "tips": [
-    "Watch the middle of the pad and keep your finger resting just above it.",
-    "Don't try to guess the timing: the wait is random every round, and early presses cost you a round.",
-    "Play in a quiet moment: you react faster when you're not distracted.",
-    "A screen that refreshes faster can save you a few milliseconds.",
-    "Your best average is kept on this device, so you can see yourself improve."
+    "Schau auf die Mitte des Felds und halte deinen Finger knapp darüber bereit.",
+    "Versuch nicht, den Zeitpunkt zu erraten: Die Wartezeit ist jede Runde zufällig, und frühes Drücken kostet dich eine Runde.",
+    "Spiel in einem ruhigen Moment: Du reagierst schneller, wenn du nicht abgelenkt bist.",
+    "Ein Bildschirm mit höherer Bildwiederholrate kann dir ein paar Millisekunden sparen.",
+    "Dein bester Durchschnitt wird auf diesem Gerät gespeichert, damit du siehst, wie du besser wirst."
   ],
   "faq": [
     {
-      "question": "Is Reaction Flash free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Reaktionsblitz kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "What is a good reaction time?",
-      "answer": "Most people average between 200 and 300 milliseconds. Under 200 is very quick."
+      "question": "Was ist eine gute Reaktionszeit?",
+      "answer": "Die meisten liegen im Schnitt zwischen 200 und 300 Millisekunden. Unter 200 ist sehr schnell."
     },
     {
-      "question": "Why was my press a false start when the pad was already green?",
-      "answer": "A press within a tenth of a second of the green counts as a false start, because no one can see the change and react that fast: it must have been a guess."
+      "question": "Warum war mein Druck ein Fehlstart, obwohl das Feld schon grün war?",
+      "answer": "Ein Druck innerhalb einer Zehntelsekunde nach dem Grün zählt als Fehlstart, denn niemand kann die Änderung so schnell sehen und reagieren: Es muss geraten gewesen sein."
     },
     {
-      "question": "Are the times accurate?",
-      "answer": "Each time runs from the screen frame that shows the green to the moment your touch, click or key arrives, as your device measures it. Different screens and phones add a little delay, so the leaderboard notes that times are measured on each player's device."
+      "question": "Sind die Zeiten genau?",
+      "answer": "Jede Zeit läuft vom Bild, das das Grün zeigt, bis zu dem Moment, in dem deine Berührung, dein Klick oder deine Taste ankommt, so wie dein Gerät es misst. Verschiedene Bildschirme und Smartphones fügen etwas Verzögerung hinzu, deshalb vermerkt die Bestenliste, dass die Zeiten auf dem Gerät jedes Spielers gemessen werden."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room plays the same five rounds with the same waits, starting together. The lowest average wins."
+      "question": "Wie funktionieren Rennen?",
+      "answer": "Alle im Raum spielen dieselben fünf Runden mit denselben Wartezeiten und starten gemeinsam. Der niedrigste Durchschnitt gewinnt."
     }
   ],
   "ui": {

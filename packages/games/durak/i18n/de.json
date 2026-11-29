@@ -3,50 +3,50 @@
   "tagline": "Wehre jeden Angriff ab und bleib nicht als Letzter mit Karten sitzen.",
   "description": "Spiele Durak kostenlos im Browser: angreifen, abwehren, nachlegen, auf Wunsch mit Weiterschieben, und sei nicht der Narr. Gegen Bots, an einem Gerät oder online.",
   "about": [
-    "Durak, \"the fool\", is the card game everybody plays in Russia, Bulgaria and much of Eastern Europe. You don't try to win; you try not to lose. Play uses 36 cards, six to ace. Each player gets six cards, and the next card is turned up to show trumps, lying under the deck.",
-    "The attacker plays a card; the defender must beat it with a higher card of the same suit or any trump, or pick up everything on the table. Once a card is beaten, the attackers may throw in more cards of ranks already on the table, and the defender has to beat those too. If the defender beats everything, the cards are discarded and the defender attacks next; if they take, the next player attacks. After each bout everyone draws back up to six.",
-    "When the deck runs out, players who play their last card are out, safe. The last player left holding cards is the durak. This is Podkidnoy, the throw-in version, for 2 to 6 players, with transfers as an option: before beating anything, the defender may add a card of the same rank to pass the attack on. Play against bots, with friends on one device, or online."
+    "Durak, „der Dummkopf“, ist das Kartenspiel, das in Russland, Bulgarien und weiten Teilen Osteuropas alle spielen. Du versuchst nicht zu gewinnen, sondern nicht zu verlieren. Gespielt wird mit 36 Karten von der Sechs bis zum Ass. Jeder bekommt sechs Karten, und die nächste Karte wird aufgedeckt und zeigt Trumpf; sie liegt unter dem Stapel.",
+    "Der Angreifer spielt eine Karte; der Verteidiger muss sie mit einer höheren Karte derselben Farbe oder einem beliebigen Trumpf schlagen oder alles auf dem Tisch aufnehmen. Ist eine Karte geschlagen, dürfen die Angreifer weitere Karten mit Werten nachlegen, die schon auf dem Tisch liegen, und der Verteidiger muss auch diese schlagen. Schlägt er alles, werden die Karten abgelegt, und der Verteidiger greift als Nächster an; nimmt er auf, greift der nächste Spieler an. Nach jeder Runde füllen alle auf sechs Karten auf.",
+    "Ist der Stapel aufgebraucht, sind Spieler, die ihre letzte Karte ausspielen, in Sicherheit und raus. Wer als Letzter noch Karten in der Hand hat, ist der Durak. Dies ist Podkidnoy, die Variante mit Nachlegen, für 2 bis 6 Personen, wahlweise mit Weiterschieben: Bevor er etwas schlägt, darf der Verteidiger eine Karte desselben Werts dazulegen und den Angriff weitergeben. Spiel gegen Bots, mit Freunden an einem Gerät oder online."
   ],
   "howToPlay": [
-    "Choose whether transfers are allowed, then Play vs bots or Play on this device. The player with the lowest trump attacks first.",
-    "The attacker plays a card. The defender beats it with a higher card of the same suit or a trump (a trump only by a higher trump), or takes everything.",
-    "Once a card is beaten, the attackers may throw in cards of ranks already on the table, up to six (five in the first bout) and never more than the defender holds. Tap Done when you don't want to add more.",
-    "If the defender beats everything, the cards go away and the defender attacks next. If they take, the attackers may add more for them to pick up, and the next player attacks.",
-    "With transfers on, a defender who hasn't beaten anything may add a card of the same rank to pass the attack to the next player.",
-    "Everyone draws back to six after each bout. When the deck is gone, a player without cards is out. The last one holding cards is the durak."
+    "Wähle, ob Weiterschieben erlaubt ist, dann „Gegen Bots spielen“ oder „Auf diesem Gerät spielen“. Wer den niedrigsten Trumpf hat, greift zuerst an.",
+    "Der Angreifer spielt eine Karte. Der Verteidiger schlägt sie mit einer höheren Karte derselben Farbe oder einem Trumpf (einen Trumpf nur mit einem höheren Trumpf) oder nimmt alles auf.",
+    "Ist eine Karte geschlagen, dürfen die Angreifer Karten mit Werten nachlegen, die schon auf dem Tisch liegen, bis zu sechs (fünf in der ersten Runde) und nie mehr, als der Verteidiger in der Hand hat. Tippe auf „Fertig“, wenn du nichts mehr nachlegen willst.",
+    "Schlägt der Verteidiger alles, kommen die Karten weg, und er greift als Nächster an. Nimmt er auf, dürfen die Angreifer noch mehr zum Aufnehmen dazulegen, und der nächste Spieler greift an.",
+    "Mit Weiterschieben darf ein Verteidiger, der noch nichts geschlagen hat, eine Karte desselben Werts dazulegen und den Angriff an den nächsten Spieler weitergeben.",
+    "Nach jeder Runde füllen alle auf sechs auf. Ist der Stapel weg, ist ein Spieler ohne Karten raus. Wer als Letzter Karten hat, ist der Durak."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Take, Done and Transfer are buttons below your hand.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter; Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Smartphone und Tablet: Tippe auf eine Karte, um sie anzuheben, und noch einmal, um sie zu spielen, oder zieh sie nach oben. „Nehmen“, „Fertig“ und „Weiterschieben“ sind Schaltflächen unter deiner Hand.",
+    "Maus: Klicke auf eine Karte, um sie zu spielen.",
+    "Tastatur: Mit den Pfeiltasten durch deine Hand und Enter drücken; mit Tab erreichst du die Schaltflächen.",
+    "An einem Gerät verdeckt der Bildschirm zwischen den Zügen deine Hand: Gib das Gerät weiter, und die nächste Person tippt, um ihre zu sehen."
   ],
   "tips": [
-    "Attack with low cards and keep your trumps for defending.",
-    "Taking early isn't a disaster while the deck is long: spending a high trump on a seven usually is.",
-    "Throw in cards the defender is likely missing: if they took hearts before, they may be short of something else.",
-    "Remember which trumps have gone: the endgame is decided by them."
+    "Greif mit niedrigen Karten an und heb dir deine Trümpfe zum Verteidigen auf.",
+    "Früh aufzunehmen ist keine Katastrophe, solange der Stapel noch dick ist: einen hohen Trumpf für eine Sieben auszugeben meist schon.",
+    "Leg Karten nach, die dem Verteidiger wahrscheinlich fehlen: Hat er vorhin Herz aufgenommen, fehlt ihm vielleicht etwas anderes.",
+    "Merk dir, welche Trümpfe schon weg sind: Sie entscheiden das Endspiel."
   ],
   "faq": [
     {
-      "question": "Is Durak free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Durak kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Who wins in Durak?",
-      "answer": "Everyone except the durak, the last player left with cards. There's no single winner, only one loser."
+      "question": "Wer gewinnt bei Durak?",
+      "answer": "Alle außer dem Durak, dem letzten Spieler mit Karten. Es gibt keinen einzelnen Sieger, nur einen Verlierer."
     },
     {
-      "question": "How many cards can be thrown in?",
-      "answer": "Up to six in a bout (five in the very first), and never more than the defender holds when the bout starts."
+      "question": "Wie viele Karten dürfen nachgelegt werden?",
+      "answer": "Bis zu sechs in einer Runde (fünf in der allerersten) und nie mehr, als der Verteidiger zu Beginn der Runde in der Hand hat."
     },
     {
-      "question": "What is a transfer?",
-      "answer": "With transfers on, a defender who hasn't beaten anything yet may add a card of the same rank, and the next player becomes the defender."
+      "question": "Was ist Weiterschieben?",
+      "answer": "Ist Weiterschieben an, darf ein Verteidiger, der noch nichts geschlagen hat, eine Karte desselben Werts dazulegen, und der nächste Spieler wird Verteidiger."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and the trump card."
+      "question": "Können andere online meine Karten sehen?",
+      "answer": "Nein. Online werden die Karten auf unserem Server gegeben, der jedem nur seine eigene Hand und die Trumpfkarte schickt."
     }
   ],
   "ui": {

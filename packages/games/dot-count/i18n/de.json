@@ -3,50 +3,50 @@
   "tagline": "Ein Blitz voller Punkte: Wie viele waren es?",
   "description": "Spiele Punkte zählen kostenlos: Punkte blitzen kurz auf, dann sagst du, wie viele es waren. Zehn Runden Zählen und Schätzen, auch online.",
   "about": [
-    "Dot Count flashes a field of dots for just over a second, then hides it and asks: how many were there? The first rounds have few enough dots to count if you're quick. By the end there are up to forty, far too many to count, and you have to trust your sense of quantity.",
-    "Every round is scored by how close you got. An exact answer earns 100 points; a near miss still earns most of them, and the points fall away the further off you are. Ten rounds make a game, so the best possible score is 1,000.",
-    "Estimating at a glance is a real skill that gets better with practice: you learn to see small groups, like five or six, as a single shape and add them up. Race friends online and you'll all see the same dots in the same places."
+    "Bei Punkte zählen blitzt ein Feld voller Punkte etwas länger als eine Sekunde auf, verschwindet dann und fragt: Wie viele waren es? In den ersten Runden sind es wenige genug, um sie zu zählen, wenn du schnell bist. Am Ende sind es bis zu vierzig, viel zu viele zum Zählen, und du musst deinem Gefühl für Mengen vertrauen.",
+    "Jede Runde wird danach bewertet, wie nah du dran warst. Eine genaue Antwort bringt 100 Punkte; knapp daneben bringt immer noch die meisten, und die Punkte schwinden, je weiter du danebenliegst. Zehn Runden sind ein Spiel, das beste mögliche Ergebnis ist also 1.000.",
+    "Auf einen Blick zu schätzen ist eine echte Fähigkeit, die mit Übung besser wird: Du lernst, kleine Gruppen wie fünf oder sechs als eine einzige Form zu sehen und zusammenzuzählen. Tritt online gegen Freunde an, dann seht ihr alle dieselben Punkte an denselben Stellen."
   ],
   "howToPlay": [
-    "Press Start. Each round, dots appear for 1.2 seconds and then disappear.",
-    "Type how many you think there were and press OK.",
-    "The dots come back with the real count and your points.",
-    "An exact answer scores 100. Close answers score less, the further off the fewer.",
-    "After ten rounds you see your total out of 1,000."
+    "Drücke auf Start. In jeder Runde erscheinen Punkte für 1,2 Sekunden und verschwinden dann.",
+    "Gib ein, wie viele es deiner Meinung nach waren, und drücke OK.",
+    "Die Punkte kommen mit der echten Zahl und deinen Punkten zurück.",
+    "Eine genaue Antwort bringt 100. Knappe Antworten bringen weniger, je weiter daneben, desto weniger.",
+    "Nach zehn Runden siehst du deine Summe von 1.000 möglichen."
   ],
   "controls": [
-    "Phones and tablets: tap the number keys under the field, then OK.",
-    "Mouse: click the number keys, then OK.",
-    "Keyboard: type the digits, Backspace to correct, Enter to answer.",
-    "Pause or start again from the bar above the game. Pausing during a showing shows the dots again on return."
+    "Smartphone und Tablet: Tippe auf die Zifferntasten unter dem Feld, dann auf OK.",
+    "Maus: Klicke auf die Zifferntasten, dann auf OK.",
+    "Tastatur: Gib die Ziffern ein, Rücktaste zum Korrigieren, Enter zum Antworten.",
+    "Pausieren oder neu starten kannst du über die Leiste über dem Spiel. Pausierst du, während die Punkte gezeigt werden, erscheinen sie bei der Rückkehr noch einmal."
   ],
   "tips": [
-    "Don't count one by one: look for small groups of three, four or five and add them up.",
-    "Split the field into quarters in your mind and estimate each.",
-    "On the big rounds, a quick estimate beats a count you can't finish.",
-    "Being a little off still scores well, so always answer something.",
-    "Take a breath before each round: the dots show only once."
+    "Zähl nicht einzeln: Such nach kleinen Gruppen von drei, vier oder fünf und zähl sie zusammen.",
+    "Teil das Feld im Kopf in Viertel und schätz jedes einzeln.",
+    "In den großen Runden schlägt eine schnelle Schätzung eine Zählung, die du nicht zu Ende bringst.",
+    "Wer knapp danebenliegt, punktet trotzdem gut, also antworte immer etwas.",
+    "Atme vor jeder Runde einmal durch: Die Punkte erscheinen nur einmal."
   ],
   "faq": [
     {
-      "question": "Is Dot Count free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Punkte zählen kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 600 is typical. Over 800 means your estimates are sharp; 900 and up is excellent."
+      "question": "Was ist ein gutes Ergebnis?",
+      "answer": "Rund 600 sind üblich. Über 800 heißt, dass deine Schätzungen sitzen; ab 900 ist es hervorragend."
     },
     {
-      "question": "How are points worked out?",
-      "answer": "An exact answer is 100. Otherwise you get up to 90, falling the further you are from the real count, to nothing at half the count away."
+      "question": "Wie werden die Punkte berechnet?",
+      "answer": "Eine genaue Antwort bringt 100. Sonst bekommst du bis zu 90, weniger, je weiter du von der echten Zahl entfernt bist, bis zu null bei einer Abweichung um die halbe Zahl."
     },
     {
-      "question": "Can I see the dots again?",
-      "answer": "Only after you answer, when they come back with the real count. Each round shows them once."
+      "question": "Kann ich die Punkte noch einmal sehen?",
+      "answer": "Erst nach deiner Antwort, wenn sie mit der echten Zahl zurückkommen. Jede Runde zeigt sie einmal."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room sees the same ten fields of dots. The most points wins."
+      "question": "Wie funktionieren Rennen?",
+      "answer": "Alle im Raum sehen dieselben zehn Felder voller Punkte. Die meisten Punkte gewinnen."
     }
   ],
   "ui": {

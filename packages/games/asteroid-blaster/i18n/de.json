@@ -3,45 +3,45 @@
   "tagline": "Steuere durch ein Feld zerfallender Felsen, während dein Schiff sie zu Staub schießt.",
   "description": "Spiele Asteroidensturm kostenlos: steuere durch Felsen, die beim Treffer zerfallen, allein, mit Freunden oder Bots zusammen oder gegeneinander um Punkte.",
   "about": [
-    "Asteroid Blaster is a field of drifting rocks that wraps round at the edges: fly off one side and you come back on the other. Your ship fires by itself at the nearest rock in range, aiming where the rock will be, so all you do is steer: close enough to hit, far enough to stay clear. A big rock splits into two middling ones, those into two small ones, and the small ones break up.",
-    "Clear every rock to finish a wave; the next has one more rock, a little faster. A rock that hits your ship costs a life (and the ship is safe for a moment while it blinks); a cleared wave brings a life back.",
-    "Play alone or with up to three more, with bots, two on one device, or online. Together, you share the lives and clear the waves (three, or five or eight) as one. Against each other, rocks score for whoever breaks them (small ones most), each ship has its own lives, and the most points at the end wins."
+    "Asteroidensturm ist ein Feld treibender Felsbrocken, dessen Ränder ineinander übergehen: Fliegst du an einer Seite hinaus, kommst du auf der anderen wieder herein. Dein Schiff schießt von selbst auf den nächsten Brocken in Reichweite und zielt dorthin, wo er gleich sein wird, du musst also nur steuern: nah genug, um zu treffen, weit genug, um nicht getroffen zu werden. Ein großer Brocken zerfällt in zwei mittlere, diese in zwei kleine, und die kleinen zerbröseln.",
+    "Räum alle Brocken weg, um eine Welle zu beenden; die nächste hat einen Brocken mehr und ist etwas schneller. Ein Brocken, der dein Schiff trifft, kostet ein Leben (und das Schiff ist kurz sicher, solange es blinkt); eine geschaffte Welle bringt ein Leben zurück.",
+    "Spiel allein oder mit bis zu drei weiteren, mit Bots, zu zweit an einem Gerät oder online. Miteinander teilt ihr die Leben und räumt die Wellen (drei, fünf oder acht) gemeinsam. Gegeneinander zählt jeder Brocken für den, der ihn zerschießt (kleine am meisten), jedes Schiff hat eigene Leben, und die meisten Punkte am Ende gewinnen."
   ],
   "howToPlay": [
-    "Move your ship with your finger, the mouse or the keys; it fires by itself at the nearest rock in range.",
-    "Shot rocks split in two, smaller and faster, until the smallest break up.",
-    "Don't let a rock hit you: each hit costs a life. The edges wrap round.",
-    "Clear every rock to finish the wave; a cleared wave brings a life back.",
-    "Together, clear the last wave to win. Against each other, the most points wins."
+    "Steuere dein Schiff mit dem Finger, der Maus oder den Tasten; es schießt von selbst auf den nächsten Brocken in Reichweite.",
+    "Getroffene Brocken zerfallen in zwei kleinere, schnellere, bis die kleinsten zerbröseln.",
+    "Lass dich von keinem Brocken treffen: Jeder Treffer kostet ein Leben. Die Ränder gehen ineinander über.",
+    "Räum alle Brocken weg, um die Welle zu beenden; eine geschaffte Welle bringt ein Leben zurück.",
+    "Miteinander gewinnt ihr mit der letzten Welle. Gegeneinander gewinnen die meisten Punkte."
   ],
   "controls": [
-    "Phones and tablets: touch and slide; your ship flies to your finger. Two on one device: each points in the half of the screen on their side.",
-    "Mouse: hold the button where you want your ship.",
-    "Keyboard: WASD or the arrows. Two on one device: WASD for one ship, the arrows for the other."
+    "Smartphone und Tablet: Berühren und wischen; dein Schiff fliegt zu deinem Finger. Zu zweit an einem Gerät: Jeder zeigt in die Bildschirmhälfte auf seiner Seite.",
+    "Maus: Halte die Taste dort gedrückt, wo dein Schiff hinsoll.",
+    "Tastatur: WASD oder die Pfeiltasten. Zu zweit an einem Gerät: WASD für ein Schiff, die Pfeiltasten für das andere."
   ],
   "tips": [
-    "Stay at the edge of your range: close enough to shoot, far enough to dodge.",
-    "Split the big rocks one at a time, or the field fills with small ones.",
-    "Move across a rock's path, not along it.",
-    "Remember the edges wrap: a rock leaving the bottom comes back at the top.",
-    "Against each other, small rocks are worth the most."
+    "Bleib am Rand deiner Reichweite: nah genug zum Schießen, weit genug zum Ausweichen.",
+    "Zerleg die großen Brocken einzeln, sonst füllt sich das Feld mit kleinen.",
+    "Flieg quer zur Bahn eines Brockens, nicht an ihr entlang.",
+    "Denk daran, dass die Ränder ineinander übergehen: Ein Brocken, der unten verschwindet, kommt oben wieder.",
+    "Gegeneinander sind kleine Brocken am meisten wert."
   ],
   "faq": [
     {
-      "question": "Is Asteroid Blaster free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Asteroidensturm kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "How do I shoot?",
-      "answer": "Your ship fires by itself at the nearest rock in range, leading it. You steer, and choose which rocks to get near."
+      "question": "Wie schieße ich?",
+      "answer": "Dein Schiff schießt von selbst auf den nächsten Brocken in Reichweite und hält dabei vor. Du steuerst und entscheidest, welchen Brocken du dich näherst."
     },
     {
-      "question": "What's the difference between together and against each other?",
-      "answer": "Together, everyone shares the lives and wins or loses as one. Against each other, each ship has its own lives and points, and the most points wins."
+      "question": "Was ist der Unterschied zwischen miteinander und gegeneinander?",
+      "answer": "Miteinander teilen sich alle die Leben und gewinnen oder verlieren gemeinsam. Gegeneinander hat jedes Schiff eigene Leben und Punkte, und die meisten Punkte gewinnen."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "Kann ich pausieren?",
+      "answer": "Allein oder an einem Gerät ja, mit der Pausetaste des Spiels. Online läuft das Spiel weiter."
     }
   ],
   "ui": {

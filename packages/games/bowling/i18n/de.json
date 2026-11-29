@@ -3,45 +3,45 @@
   "tagline": "Ziel, Drall, und alle zehn fallen.",
   "description": "Spiele Bowling kostenlos im Browser: zehn Frames mit echter Kegelaction, Drall und Spares, allein gegen Bots, auf einem Gerät oder online mit bis zu sechs.",
   "about": [
-    "Bowling is ten-pin bowling on a lane in your browser. Choose where the ball starts at the foul line, the line it takes, how much it hooks and how fast it goes, then throw and watch it roll into the pins. The pins really scatter: they knock each other down, bounce off the side boards and drop into the pit, so the same pocket hit can leave a different pin.",
-    "A game is ten frames, two throws each. Knock all ten down with your first throw for a strike, or with both throws for a spare, and the next throws add to that frame's score. In the tenth frame a strike or spare earns the extra throws to finish it. A perfect game, twelve strikes in a row, is 300.",
-    "Bowl alone against bots of three strengths, pass one device round for up to six, or play online with friends. A short game of five frames is there when time is short."
+    "Bowling ist hier Zehn-Pin-Bowling auf einer Bahn in deinem Browser. Wähle, wo die Kugel an der Foullinie startet, welche Linie sie nimmt, wie stark sie einen Bogen macht und wie schnell sie ist, dann wirf und sieh zu, wie sie in die Pins rollt. Die Pins fliegen wirklich durcheinander: Sie werfen sich gegenseitig um, prallen von den Seitenwänden ab und fallen in den Schacht, sodass derselbe Treffer in die Tasche einen anderen Pin stehen lassen kann.",
+    "Ein Spiel hat zehn Frames mit je zwei Würfen. Wirfst du alle zehn mit dem ersten Wurf um, ist das ein Strike, mit beiden ein Spare, und die nächsten Würfe zählen zu diesem Frame dazu. Im zehnten Frame bringt ein Strike oder Spare die Extrawürfe, um ihn abzuschließen. Ein perfektes Spiel, zwölf Strikes in Folge, bringt 300.",
+    "Spiel allein gegen Bots in drei Stärken, gebt ein Gerät unter bis zu sechs Personen herum oder spiel online mit Freunden. Für wenig Zeit gibt es ein kurzes Spiel mit fünf Frames."
   ],
   "howToPlay": [
-    "Set where the ball starts across the lane, its aim, its hook and its speed.",
-    "Press Throw. The ball rolls down the lane, hooking near the end if you gave it hook.",
-    "Two throws a frame: all ten with the first is a strike, with both a spare.",
-    "A strike scores 10 plus your next two throws; a spare 10 plus your next one.",
-    "After ten frames, the highest total wins."
+    "Stell ein, wo die Kugel auf der Bahn startet, wohin sie zielt, wie viel Bogen und welches Tempo sie hat.",
+    "Drücke auf Werfen. Die Kugel rollt die Bahn hinunter und zieht gegen Ende ihren Bogen, wenn du ihr einen gegeben hast.",
+    "Zwei Würfe pro Frame: alle zehn mit dem ersten ist ein Strike, mit beiden ein Spare.",
+    "Ein Strike zählt 10 plus deine nächsten zwei Würfe, ein Spare 10 plus deinen nächsten.",
+    "Nach zehn Frames gewinnt die höchste Summe."
   ],
   "controls": [
-    "Phones and tablets: drag on the lane. Press near the foul line to move the ball, then drag up the lane to aim. Use the sliders for hook and speed.",
-    "Mouse: the same, or use the sliders.",
-    "Keyboard: Tab to a slider and use the arrow keys, then Tab to Throw and press Enter or Space."
+    "Smartphone und Tablet: Zieh auf der Bahn. Drücke nahe der Foullinie, um die Kugel zu verschieben, und zieh dann die Bahn hinauf, um zu zielen. Bogen und Tempo stellst du mit den Schiebereglern ein.",
+    "Maus: genauso, oder mit den Schiebereglern.",
+    "Tastatur: Mit Tab zu einem Regler und die Pfeiltasten benutzen, dann mit Tab zu Werfen und Enter oder Leertaste drücken."
   ],
   "tips": [
-    "The pocket is just beside the head pin, between pins 1 and 3 (or 1 and 2). A ball straight into the head pin often leaves pins standing at the back.",
-    "A little hook makes the ball arrive at an angle, which scatters the pins better.",
-    "Use the arrows painted on the lane to line up: they are easier to aim at than the pins.",
-    "For a spare, aim at the pins left rather than the pocket, and go straight with no hook.",
-    "Faster isn't always better: a slower ball hooks more."
+    "Die Tasche liegt direkt neben dem Kopfpin, zwischen Pin 1 und 3 (oder 1 und 2). Eine Kugel genau auf den Kopfpin lässt hinten oft Pins stehen.",
+    "Ein wenig Bogen lässt die Kugel schräg ankommen, und dann fliegen die Pins besser.",
+    "Richte dich nach den Pfeilen auf der Bahn: Sie sind leichter anzuvisieren als die Pins.",
+    "Ziel bei einem Spare auf die stehenden Pins statt auf die Tasche, und wirf gerade ohne Bogen.",
+    "Schneller ist nicht immer besser: Eine langsamere Kugel zieht mehr Bogen."
   ],
   "faq": [
     {
-      "question": "Is Bowling free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Bowling kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Why didn't the same throw give the same result?",
-      "answer": "Every throw leaves the hand a tiny bit differently, as a real one does, and pins scatter differently from a slightly different hit."
+      "question": "Warum hat derselbe Wurf nicht dasselbe Ergebnis gebracht?",
+      "answer": "Jeder Wurf verlässt die Hand ein klein wenig anders, wie ein echter, und die Pins fliegen bei einem minimal anderen Treffer anders."
     },
     {
-      "question": "How does scoring work?",
-      "answer": "Each frame scores the pins you knock down. A strike adds your next two throws to its frame, a spare your next one, so strikes in a row add up fast. The best possible game is 300."
+      "question": "Wie wird gezählt?",
+      "answer": "Jeder Frame zählt die umgeworfenen Pins. Ein Strike rechnet deine nächsten zwei Würfe zu seinem Frame, ein Spare deinen nächsten, sodass Strikes in Folge schnell viel bringen. Das beste mögliche Spiel ist 300."
     },
     {
-      "question": "Can I play with friends?",
-      "answer": "Yes: pass one device round for up to six bowlers, or make a room and invite friends online."
+      "question": "Kann ich mit Freunden spielen?",
+      "answer": "Ja: Gebt ein Gerät unter bis zu sechs Personen herum, oder erstelle einen Raum und lade Freunde online ein."
     }
   ],
   "ui": {

@@ -3,49 +3,49 @@
   "tagline": "Erobere Gebiete mit Würfeln, halte ganze Regionen und erobere die Karte.",
   "description": "Spiele Eroberung kostenlos: eine eigene Karte mit 30 Gebieten für 2 bis 6, mit Verstärkung, Würfelschlachten und fairen Würfeln vom Server online. Auch Bots.",
   "about": [
-    "Conquest is kefche's own game of territory for 2 to 6 players, on an original map of thirty territories in six regions, joined by land borders and two sea lanes. The territories are dealt out at the start, and each player's armies spread over theirs.",
-    "Each turn has three parts. Reinforce: you get armies for the territories you hold, more for every whole region, and a little supply if you took a territory last turn. Attack: from one of your territories into a neighbouring enemy one; you roll up to three dice and the defender up to two, the highest are compared in pairs and ties go to the defender. Take a territory and move armies in. Fortify: once, move armies between two neighbouring territories of yours.",
-    "Hold most of the map (or all of it, if you choose) to win; a player with no territories is out. After 40 rounds, whoever holds the most territories wins. Online, the dice are rolled on our server, so nobody can know the next roll."
+    "Eroberung ist kefches eigenes Gebietsspiel für 2 bis 6 Personen, auf einer eigenen Karte mit dreißig Gebieten in sechs Regionen, verbunden durch Landgrenzen und zwei Seewege. Die Gebiete werden zu Beginn verteilt, und die Armeen jedes Spielers verteilen sich auf seine.",
+    "Jeder Zug hat drei Teile. Verstärken: Du bekommst Armeen für die Gebiete, die du hältst, mehr für jede ganze Region und etwas Nachschub, wenn du im letzten Zug ein Gebiet erobert hast. Angreifen: von einem deiner Gebiete in ein benachbartes feindliches; du würfelst mit bis zu drei Würfeln, der Verteidiger mit bis zu zwei, die höchsten werden paarweise verglichen, und bei Gleichstand gewinnt der Verteidiger. Erobere ein Gebiet und zieh Armeen hinein. Befestigen: einmal Armeen zwischen zwei benachbarten eigenen Gebieten verschieben.",
+    "Halte den Großteil der Karte (oder die ganze, wenn du das wählst), um zu gewinnen; wer keine Gebiete mehr hat, ist raus. Nach 40 Runden gewinnt, wer die meisten Gebiete hält. Online wird auf unserem Server gewürfelt, sodass niemand den nächsten Wurf kennen kann."
   ],
   "howToPlay": [
-    "Choose the goal, most of the map or all of it, then Play vs bots, Play on this device, or create a room.",
-    "Reinforce: tap one of your territories to place an army there; Place puts more on it at once.",
-    "Attack: tap one of your territories with two or more armies, then a ringed neighbouring enemy. Each tap rolls the dice once.",
-    "When you take a territory, choose how many armies move in. Attack again, or end attacks.",
-    "Fortify: tap one of your territories, then a neighbouring one of yours, and how many to move. Or end your turn.",
-    "A whole region adds its bonus to your armies each turn: the bonus is shown by its name."
+    "Wähle das Ziel, den Großteil der Karte oder die ganze, dann „Gegen Bots spielen“, „Auf diesem Gerät spielen“ oder erstelle einen Raum.",
+    "Verstärken: Tippe auf eines deiner Gebiete, um dort eine Armee aufzustellen; die Schaltfläche „… setzen“ stellt mehrere auf einmal dorthin.",
+    "Angreifen: Tippe auf eines deiner Gebiete mit zwei oder mehr Armeen, dann auf einen umrandeten feindlichen Nachbarn. Jedes Tippen würfelt einmal.",
+    "Eroberst du ein Gebiet, wähle, wie viele Armeen hineinziehen. Greif erneut an oder beende die Angriffe.",
+    "Befestigen: Tippe auf eines deiner Gebiete, dann auf ein benachbartes eigenes, und wie viele verschoben werden. Oder beende deinen Zug.",
+    "Eine ganze Region fügt deinen Armeen jeden Zug ihren Bonus hinzu: Der Bonus steht neben ihrem Namen."
   ],
   "controls": [
-    "Phones and tablets: tap territories, then the buttons below the map.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the territories you can use; Enter or Space taps one."
+    "Smartphone und Tablet: Tippe auf Gebiete, dann auf die Schaltflächen unter der Karte.",
+    "Maus: genauso, mit Klicks.",
+    "Tastatur: Mit Tab wechselst du zwischen den Gebieten, die du nutzen kannst; Enter oder Leertaste tippt eines an."
   ],
   "tips": [
-    "Go for one region at a time: its bonus every turn adds up fast.",
-    "Attack with a clear edge: three dice against one or two win most often.",
-    "Keep your borders strong and your interior thin; fortify towards the front.",
-    "Break up an opponent's whole region before its bonus snowballs."
+    "Nimm dir eine Region nach der anderen vor: Ihr Bonus in jedem Zug summiert sich schnell.",
+    "Greif mit klarem Vorteil an: Drei Würfel gegen einen oder zwei gewinnen am häufigsten.",
+    "Halte deine Grenzen stark und dein Hinterland dünn; befestige in Richtung Front.",
+    "Brich die ganze Region eines Gegners auf, bevor ihr Bonus zur Lawine wird."
   ],
   "faq": [
     {
-      "question": "Is Conquest free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Eroberung kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Are the dice fair?",
-      "answer": "Yes. Online they're rolled on our server, and the seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "Sind die Würfel fair?",
+      "answer": "Ja. Online wird auf unserem Server gewürfelt, und der Startwert der Würfe wird am Ende offengelegt, passend zum Fingerabdruck, der zu Beginn angezeigt wird."
     },
     {
-      "question": "How many dice are rolled?",
-      "answer": "The attacker rolls one die for each army that can attack, up to three; the defender one for each army, up to two. The highest are compared in pairs; ties go to the defender."
+      "question": "Mit wie vielen Würfeln wird gewürfelt?",
+      "answer": "Der Angreifer würfelt mit einem Würfel für jede Armee, die angreifen kann, bis zu drei; der Verteidiger mit einem für jede Armee, bis zu zwei. Die höchsten werden paarweise verglichen; bei Gleichstand gewinnt der Verteidiger."
     },
     {
-      "question": "How long does a game take?",
-      "answer": "Usually 15 to 45 minutes. A game ends when someone holds the goal, or after 40 rounds, when whoever holds the most territories wins."
+      "question": "Wie lange dauert ein Spiel?",
+      "answer": "Meist 15 bis 45 Minuten. Ein Spiel endet, wenn jemand das Ziel erreicht, oder nach 40 Runden, wenn gewinnt, wer die meisten Gebiete hält."
     },
     {
-      "question": "Is this map from another game?",
-      "answer": "No. Conquest's map, regions and rules are kefche's own, in the tradition of map-and-dice war games."
+      "question": "Stammt diese Karte aus einem anderen Spiel?",
+      "answer": "Nein. Karte, Regionen und Regeln von Eroberung sind kefches eigene, in der Tradition der Kriegsspiele mit Karte und Würfeln."
     }
   ],
   "ui": {

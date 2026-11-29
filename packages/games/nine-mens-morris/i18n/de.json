@@ -3,46 +3,46 @@
   "tagline": "Bilde eine Reihe aus drei Steinen und nimm dem Gegner einen weg.",
   "description": "Spiele Mühle kostenlos im Browser: Steine setzen, ziehen und springen, um Mühlen zu bilden. Gegen einen Bot, zu zweit oder online.",
   "about": [
-    "Nine Men's Morris is a strategy game for two players that goes back to the Roman Empire. The board is three squares, one inside the other, joined at the middle of each side, for 24 points in all. Each player has nine pieces, and the aim is to line up three of them along a line of the board, a mill.",
-    "Every mill you close lets you remove one of your opponent's pieces. The game has three phases: first you take turns placing your nine pieces on empty points; then you move them, one step along a line at a time; and when a player is down to three pieces, they may fly a piece to any empty point. That last phase is an option you can turn off.",
-    "You win when your opponent has only two pieces left, or can't make a move. Here you can play against a bot on three levels, with a friend on one device, or online, with an optional timer or a chess-style clock."
+    "Mühle ist ein Strategiespiel für zwei, das bis ins Römische Reich zurückreicht. Das Brett besteht aus drei ineinanderliegenden Quadraten, verbunden in der Mitte jeder Seite, mit insgesamt 24 Punkten. Jeder hat neun Steine, und das Ziel ist, drei davon entlang einer Linie des Bretts aufzureihen: eine Mühle.",
+    "Jede Mühle, die du schließt, erlaubt dir, einen Stein deines Gegners zu entfernen. Das Spiel hat drei Phasen: Zuerst setzt ihr abwechselnd eure neun Steine auf freie Punkte; dann zieht ihr sie, je einen Schritt entlang einer Linie; und hat ein Spieler nur noch drei Steine, darf er mit einem Stein auf jeden freien Punkt springen. Diese letzte Phase ist eine Option, die du ausschalten kannst.",
+    "Du gewinnst, wenn dein Gegner nur noch zwei Steine hat oder nicht mehr ziehen kann. Hier spielst du gegen einen Bot in drei Stufen, mit einem Freund an einem Gerät oder online, auf Wunsch mit Zugzeit oder einer Uhr wie beim Schach."
   ],
   "howToPlay": [
-    "Choose whether flying is on, then Play vs bots or Play on this device. The first player starts.",
-    "Placing: take turns putting a piece on any empty point until both players have placed all nine.",
-    "Moving: on your turn, move one of your pieces along a line to the next empty point.",
-    "When you line up three of your pieces, remove one of your opponent's. Pieces in a mill are safe unless every piece they have is in one.",
-    "With flying on, a player with three pieces may move one to any empty point. A player with two pieces, or with no legal move, loses. The game is drawn if the same position appears three times, or after 50 moves without a capture."
+    "Wähle, ob Springen erlaubt ist, dann „Gegen Bots spielen“ oder „Auf diesem Gerät spielen“. Der erste Spieler beginnt.",
+    "Setzen: Setzt abwechselnd einen Stein auf einen freien Punkt, bis beide alle neun gesetzt haben.",
+    "Ziehen: Zieh in deinem Zug einen deiner Steine entlang einer Linie auf den nächsten freien Punkt.",
+    "Reihst du drei deiner Steine auf, entfernst du einen deines Gegners. Steine in einer Mühle sind sicher, außer alle seine Steine stehen in Mühlen.",
+    "Mit Springen darf ein Spieler mit drei Steinen einen auf jeden freien Punkt setzen. Wer zwei Steine hat oder nicht ziehen kann, verliert. Remis ist es, wenn dieselbe Stellung dreimal vorkommt oder nach 50 Zügen ohne Schlagen."
   ],
   "controls": [
-    "Phones and tablets: tap an empty point to place a piece. Later, tap one of your pieces, then the point it should move to.",
-    "When a move closes a mill, the pieces you may take are outlined in red: tap one to remove it.",
-    "Keyboard: move between points with the arrow keys and press Enter or Space to choose.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Smartphone und Tablet: Tippe auf einen freien Punkt, um einen Stein zu setzen. Später tippe auf einen deiner Steine, dann auf den Punkt, auf den er ziehen soll.",
+    "Schließt ein Zug eine Mühle, sind die Steine, die du nehmen darfst, rot umrandet: Tippe auf einen, um ihn zu entfernen.",
+    "Tastatur: Wechsle mit den Pfeiltasten zwischen den Punkten und drücke Enter oder Leertaste, um zu wählen.",
+    "Gegen Bots nimmt „Rückgängig“ deinen letzten Zug und die Antwort des Bots zurück."
   ],
   "tips": [
-    "Don't rush to make mills while placing. Points where several lines meet, like the middle of each side, give you more choices later.",
-    "A double mill, where moving one piece back and forth opens and closes a mill every turn, usually wins the game.",
-    "Keep your pieces mobile. A player whose pieces are all blocked loses.",
-    "Watch for two of your opponent's pieces on a line with an empty third point, and block it.",
-    "When your opponent is down to three pieces and flying, they can close a mill anywhere: block every line they're one piece away from."
+    "Beeil dich beim Setzen nicht mit Mühlen. Punkte, an denen sich mehrere Linien treffen, etwa die Mitte jeder Seite, geben dir später mehr Möglichkeiten.",
+    "Eine Zwickmühle, bei der ein Stein hin und her zieht und jeden Zug eine Mühle öffnet und schließt, gewinnt meist das Spiel.",
+    "Halte deine Steine beweglich. Wer alle Steine blockiert hat, verliert.",
+    "Achte auf zwei Steine deines Gegners auf einer Linie mit einem freien dritten Punkt, und blockier ihn.",
+    "Hat dein Gegner nur noch drei Steine und springt, kann er überall eine Mühle schließen: Blockier jede Linie, der ihm nur ein Stein fehlt."
   ],
   "faq": [
     {
-      "question": "Is Nine Men's Morris free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Mühle kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Can I remove a piece that's in a mill?",
-      "answer": "Only if all of your opponent's pieces are in mills. Otherwise you must take one that isn't."
+      "question": "Darf ich einen Stein aus einer Mühle nehmen?",
+      "answer": "Nur wenn alle Steine deines Gegners in Mühlen stehen. Sonst musst du einen nehmen, der in keiner steht."
     },
     {
-      "question": "What is flying?",
-      "answer": "When a player has only three pieces left, they may move a piece to any empty point instead of along a line. You can turn this rule off before you start."
+      "question": "Was ist Springen?",
+      "answer": "Hat ein Spieler nur noch drei Steine, darf er einen Stein auf jeden freien Punkt setzen statt entlang einer Linie. Du kannst diese Regel vor dem Start ausschalten."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy takes mills when it sees them but often plays carelessly. Medium looks a few moves ahead. Hard looks as far ahead as its time allows and also values mobility and blocking."
+      "question": "Wie stark sind die Bots?",
+      "answer": "Leicht schließt Mühlen, wenn es sie sieht, spielt aber oft sorglos. Mittel schaut ein paar Züge voraus. Schwer schaut so weit voraus, wie seine Zeit erlaubt, und bewertet auch Beweglichkeit und Blockaden."
     }
   ],
   "ui": {

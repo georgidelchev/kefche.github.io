@@ -3,49 +3,49 @@
   "tagline": "Schauen, hören, wiederholen. Wie lange Folgen merkst du dir?",
   "description": "Spiele Folgengedächtnis kostenlos: Wiederhole eine wachsende Folge aus Lichtern und Tönen auf vier Feldern. Rekord oder Online-Rennen.",
   "about": [
-    "Sequence Memory is a game of watching, listening and remembering. Four pads sit in a square, each with its own colour, shape and sound. The game lights one pad; you press it. Then it lights two in a row, and you press both, in the same order. Each time you get it right, the sequence grows by one more step.",
-    "It gets hard quickly: most people manage seven or eight steps, and the sequences play a little faster as they grow. One wrong pad ends the game, and the game shows you which pad it should have been. Your score is the longest sequence you repeated.",
-    "You can follow the sequence by sight, by sound or both, since every pad has a different note and a different shape as well as a colour. Race friends online and everyone gets the very same sequence: who remembers the most?"
+    "Folgengedächtnis ist ein Spiel ums Zuschauen, Zuhören und Merken. Vier Felder liegen im Quadrat, jedes mit eigener Farbe, Form und eigenem Klang. Das Spiel lässt ein Feld aufleuchten; du drückst es. Dann leuchten zwei nacheinander auf, und du drückst beide in derselben Reihenfolge. Jedes Mal, wenn du richtig liegst, wird die Folge um einen Schritt länger.",
+    "Es wird schnell schwer: Die meisten schaffen sieben oder acht Schritte, und die Folgen werden mit wachsender Länge etwas schneller abgespielt. Ein falsches Feld beendet das Spiel, und das Spiel zeigt dir, welches es hätte sein müssen. Dein Ergebnis ist die längste Folge, die du wiederholt hast.",
+    "Du kannst der Folge mit den Augen, den Ohren oder beidem folgen, denn jedes Feld hat neben einer Farbe auch einen eigenen Ton und eine eigene Form. Tritt online gegen Freunde an, und alle bekommen genau dieselbe Folge: Wer merkt sich am meisten?"
   ],
   "howToPlay": [
-    "Press Start. Watch the pads: the game lights them one at a time, each with its sound.",
-    "When it says it's your turn, press the pads in the same order.",
-    "Get it right and the sequence plays again with one more step at the end.",
-    "One wrong pad ends the game. Your score is the longest sequence you repeated."
+    "Drücke auf Start. Schau auf die Felder: Das Spiel lässt sie nacheinander aufleuchten, jedes mit seinem Klang.",
+    "Wenn es sagt, dass du dran bist, drück die Felder in derselben Reihenfolge.",
+    "Liegst du richtig, wird die Folge noch einmal abgespielt, mit einem Schritt mehr am Ende.",
+    "Ein falsches Feld beendet das Spiel. Dein Ergebnis ist die längste Folge, die du wiederholt hast."
   ],
   "controls": [
-    "Phones and tablets: tap the pads.",
-    "Mouse: click the pads.",
-    "Keyboard: 1, 2, 3 and 4 press the pads, numbered in their corners.",
-    "Pause or start again from the bar above the game. Pausing replays the sequence when you return."
+    "Smartphone und Tablet: Tippe auf die Felder.",
+    "Maus: Klicke auf die Felder.",
+    "Tastatur: 1, 2, 3 und 4 drücken die Felder, nummeriert in ihren Ecken.",
+    "Pausieren oder neu starten kannst du über die Leiste über dem Spiel. Nach einer Pause wird die Folge noch einmal abgespielt."
   ],
   "tips": [
-    "Say the sequence to yourself as it plays: “circle, square, square, diamond.”",
-    "Group the steps in threes or fours, like a phone number.",
-    "Listen as well as look: each pad's sound is different, and tunes are easy to remember.",
-    "The sequence only ever adds one step at the end, so you just need to remember the newest one.",
-    "Take your time on your turn: there's no clock while you press."
+    "Sag dir die Folge beim Abspielen vor: „Kreis, Quadrat, Quadrat, Raute.“",
+    "Fass die Schritte in Dreier- oder Vierergruppen zusammen, wie eine Telefonnummer.",
+    "Hör hin und schau hin: Jedes Feld klingt anders, und Melodien merkt man sich leicht.",
+    "Die Folge bekommt immer nur einen Schritt am Ende dazu, du musst dir also nur den neuesten merken.",
+    "Lass dir in deinem Zug Zeit: Beim Drücken läuft keine Uhr."
   ],
   "faq": [
     {
-      "question": "Is Sequence Memory free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Folgengedächtnis kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Seven or eight is typical. Twelve and up is a strong memory; past twenty is rare."
+      "question": "Was ist ein gutes Ergebnis?",
+      "answer": "Sieben oder acht sind üblich. Ab zwölf ist es ein starkes Gedächtnis; über zwanzig ist selten."
     },
     {
-      "question": "Is there a time limit on my turn?",
-      "answer": "No. Take as long as you need to press each pad. Only the playback gets faster as the sequence grows."
+      "question": "Gibt es in meinem Zug ein Zeitlimit?",
+      "answer": "Nein. Lass dir für jedes Feld so viel Zeit, wie du brauchst. Nur das Abspielen wird schneller, je länger die Folge wird."
     },
     {
-      "question": "Can I play without colour or sound?",
-      "answer": "Yes: every pad has a different shape and position as well as a colour and a sound, so any one of them is enough to follow."
+      "question": "Kann ich ohne Farbe oder Ton spielen?",
+      "answer": "Ja: Jedes Feld hat neben Farbe und Klang auch eine eigene Form und Position, jedes davon reicht also zum Folgen."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same sequence. The longest one repeated wins."
+      "question": "Wie funktionieren Rennen?",
+      "answer": "Alle im Raum bekommen dieselbe Folge. Die längste wiederholte gewinnt."
     }
   ],
   "ui": {

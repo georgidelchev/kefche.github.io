@@ -3,49 +3,49 @@
   "tagline": "Farbe oder Symbol bedienen und als Erster die Hand leeren.",
   "description": "Spiele Crazy Colors kostenlos im Browser: Farben und Symbole bedienen, Joker spielen, als Erster fertig sein. Gegen Bots, an einem Gerät oder online.",
   "about": [
-    "Crazy Colors is kefche's own take on a family of card games played all over the world, the one Crazy Eights belongs to. Everyone starts with seven cards, and the goal is simple: be the first to get rid of all of them. On your turn you play a card that matches the top card of the pile, by colour or by symbol.",
-    "The deck is ours: four colours, each with its own shape, so the cards read just as well for colour-blind players. Each colour has numbers from 1 to 9 and three action cards. Skip passes over the next player, Turn reverses the order of play, and +2 makes the next player draw two cards and miss their turn. Wild cards go on anything and let you name the next colour.",
-    "When you can't play, or would rather not, draw a card: if it fits you may play it at once, or keep it. Play with 2 to 8 players, against bots on three levels, with friends passing one device, or online, where hands are dealt on our server so no one can see yours. Choose 7 cards for a full game or 5 for a quick one."
+    "Crazy Colors ist kefches eigene Version einer Familie von Kartenspielen, die überall auf der Welt gespielt wird und zu der auch Mau-Mau gehört. Jeder beginnt mit sieben Karten, und das Ziel ist einfach: als Erster alle loszuwerden. In deinem Zug spielst du eine Karte, die zur obersten Karte des Stapels passt, nach Farbe oder nach Symbol.",
+    "Das Blatt ist unser eigenes: vier Farben mit je einer eigenen Form, sodass die Karten auch für farbenblinde Spieler gut lesbar sind. Jede Farbe hat die Zahlen 1 bis 9 und drei Aktionskarten. Aussetzen überspringt den nächsten Spieler, Richtungswechsel kehrt die Spielrichtung um, und +2 lässt den nächsten Spieler zwei Karten ziehen und aussetzen. Joker passen auf alles und lassen dich die nächste Farbe wählen.",
+    "Kannst oder willst du nicht spielen, ziehst du eine Karte: Passt sie, darfst du sie sofort spielen oder behalten. Spielt zu zweit bis zu acht, gegen Bots in drei Stufen, mit Freunden, die ein Gerät weitergeben, oder online, wo die Karten auf unserem Server gegeben werden, damit niemand deine sieht. Wähle 7 Karten für ein volles Spiel oder 5 für ein schnelles."
   ],
   "howToPlay": [
-    "Choose 7 or 5 cards a hand, then Play vs bots or Play on this device. One card is turned up to start the pile.",
-    "On your turn, play a card of the same colour or the same symbol as the top card. A Wild goes on anything: then choose the next colour.",
-    "Skip passes over the next player. Turn reverses the order of play (with two players, you go again). +2 makes the next player draw two cards and miss their turn.",
-    "If you can't or don't want to play, tap the pile to draw a card. If it fits, you may play it; otherwise keep it, and your turn ends.",
-    "The first player to play their last card wins."
+    "Wähle 7 oder 5 Karten pro Hand, dann „Gegen Bots spielen“ oder „Auf diesem Gerät spielen“. Eine Karte wird aufgedeckt und beginnt den Stapel.",
+    "Spiel in deinem Zug eine Karte derselben Farbe oder mit demselben Symbol wie die oberste Karte. Ein Joker passt auf alles: Wähle dann die nächste Farbe.",
+    "Aussetzen überspringt den nächsten Spieler. Richtungswechsel kehrt die Spielrichtung um (zu zweit bist du gleich noch einmal dran). +2 lässt den nächsten Spieler zwei Karten ziehen und aussetzen.",
+    "Kannst oder willst du nicht spielen, tippe auf den Stapel, um eine Karte zu ziehen. Passt sie, darfst du sie spielen; sonst behältst du sie, und dein Zug endet.",
+    "Wer zuerst seine letzte Karte spielt, gewinnt."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Tap the face-down pile to draw.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter to play. Tab reaches the pile and the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Smartphone und Tablet: Tippe auf eine Karte, um sie anzuheben, und noch einmal, um sie zu spielen, oder zieh sie nach oben. Tippe auf den verdeckten Stapel, um zu ziehen.",
+    "Maus: Klicke auf eine Karte, um sie zu spielen.",
+    "Tastatur: Mit den Pfeiltasten durch deine Hand und Enter zum Spielen. Mit Tab erreichst du den Stapel und die Schaltflächen.",
+    "An einem Gerät verdeckt der Bildschirm zwischen den Zügen deine Hand: Gib das Gerät weiter, und die nächste Person tippt, um ihre zu sehen."
   ],
   "tips": [
-    "Keep your Wilds for when nothing else fits: they always do.",
-    "When you name a colour, choose the one you hold most of.",
-    "Save Skip and +2 for a player who is close to going out.",
-    "Watch how many cards the others hold: a player with one card left is about to win."
+    "Heb dir deine Joker auf, bis nichts anderes passt: Sie passen immer.",
+    "Wählst du eine Farbe, nimm die, von der du am meisten hast.",
+    "Heb dir Aussetzen und +2 für jemanden auf, der kurz vor dem Ausmachen steht.",
+    "Achte darauf, wie viele Karten die anderen haben: Wer nur noch eine hat, gewinnt gleich."
   ],
   "faq": [
     {
-      "question": "Is Crazy Colors free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Crazy Colors kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Is this Crazy Eights?",
-      "answer": "It belongs to the same family: match the colour or the symbol, and Wild cards change the colour. The deck, the names and the cards are kefche's own."
+      "question": "Ist das Mau-Mau?",
+      "answer": "Es gehört zur selben Familie: Farbe oder Symbol bedienen, und Joker wechseln die Farbe. Das Blatt, die Namen und die Karten sind kefches eigene."
     },
     {
-      "question": "Can I draw a card even if I could play?",
-      "answer": "Yes. Drawing is always allowed. If the card you draw fits, you may play it straight away, or keep it."
+      "question": "Darf ich ziehen, obwohl ich spielen könnte?",
+      "answer": "Ja. Ziehen ist immer erlaubt. Passt die gezogene Karte, darfst du sie sofort spielen oder behalten."
     },
     {
-      "question": "What happens when the draw pile runs out?",
-      "answer": "The played cards, except the top one, are shuffled to make a new draw pile."
+      "question": "Was passiert, wenn der Nachziehstapel leer ist?",
+      "answer": "Die gespielten Karten außer der obersten werden gemischt und bilden einen neuen Nachziehstapel."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and how many cards the others hold."
+      "question": "Können andere online meine Karten sehen?",
+      "answer": "Nein. Online werden die Karten auf unserem Server gegeben, der jedem nur seine eigene Hand schickt und wie viele Karten die anderen haben."
     }
   ],
   "ui": {

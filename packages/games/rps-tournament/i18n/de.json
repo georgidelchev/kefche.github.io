@@ -3,44 +3,44 @@
   "tagline": "Ein K.-o.-Turnier mit Schere, Stein, Papier: zwei Siege, und der Letzte gewinnt.",
   "description": "Spiele ein Schere-Stein-Papier-Turnier kostenlos: K.-o.-System für 2 bis 16, zwei Siege pro Match, verdeckte Würfe. Gegen Bots, an einem Gerät oder online.",
   "about": [
-    "Rock Paper Scissors Tournament is the hand game everybody knows, played as a knockout bracket for 2 to 16 players, with friends, bots, or online. Rock blunts scissors, scissors cut paper, and paper wraps rock.",
-    "Each match is best of three (or five): both players throw at once, in secret, and the same throw is thrown again. Win the match and you meet another winner in the next round; the last one standing is champion. With an odd number of players, some start with a bye.",
-    "It looks like pure luck, but people fall into patterns: a favourite throw, or the same move after a win. Online, each throw is held on our server until both are in, so nobody can wait to see yours."
+    "Schere-Stein-Papier-Turnier ist das Handspiel, das alle kennen, gespielt als K.-o.-Turnier für 2 bis 16 Personen, mit Freunden, Bots oder online. Stein macht die Schere stumpf, die Schere schneidet Papier, und Papier wickelt den Stein ein.",
+    "Ein Duell gewinnt, wer zuerst zwei Würfe gewinnt (oder drei). Beide werfen gleichzeitig und geheim, und bei gleichem Wurf wird wiederholt. Gewinnst du das Duell, triffst du in der nächsten Runde auf einen anderen Sieger; wer als Letzter übrig ist, wird Champion. Bei einer ungeraden Zahl von Spielern haben einige zu Beginn ein Freilos.",
+    "Es sieht nach reinem Glück aus, aber Menschen verfallen in Muster: ein Lieblingswurf oder derselbe Zug nach einem Sieg. Online liegt jeder Wurf auf unserem Server, bis beide geworfen haben, damit niemand auf deinen warten kann."
   ],
   "howToPlay": [
-    "Choose best of three or five, then Play vs bots, Play on this device, or create a room.",
-    "When your match is on, tap Rock, Paper or Scissors.",
-    "Your throw stays hidden until your opponent throws; then both are shown and the score changes.",
-    "The same throw is thrown again. First to two wins (three, in best of five) goes through.",
-    "Follow the bracket below: the last one standing is champion."
+    "Wähle „Zwei Siege“ oder „Drei Siege“, dann „Gegen Bots spielen“, „Auf diesem Gerät spielen“ oder erstelle einen Raum.",
+    "Wenn dein Duell dran ist, tippe auf Stein, Papier oder Schere.",
+    "Dein Wurf bleibt verborgen, bis dein Gegner wirft; dann werden beide gezeigt, und der Stand ändert sich.",
+    "Bei gleichem Wurf wird wiederholt. Wer zuerst zwei Würfe gewinnt (bei „Drei Siege“ drei), kommt weiter.",
+    "Verfolge den Turnierbaum unten: Wer als Letzter übrig ist, wird Champion."
   ],
   "controls": [
-    "Phones and tablets: tap a throw.",
-    "Mouse: click a throw.",
-    "Keyboard: Tab to a throw; Enter or Space throws it."
+    "Smartphone und Tablet: Tippe auf einen Wurf.",
+    "Maus: Klicke auf einen Wurf.",
+    "Tastatur: Mit Tab zu einem Wurf; Enter oder Leertaste wirft ihn."
   ],
   "tips": [
-    "Mix it up: any pattern you fall into can be read.",
-    "Many players repeat a throw that just won, and switch after a loss.",
-    "Watch the other matches: everyone's throws are shown in the bracket's history.",
-    "Against bots, easy ones throw at random; hard ones look for your habits."
+    "Wechsle ab: Jedes Muster, in das du verfällst, kann durchschaut werden.",
+    "Viele wiederholen einen Wurf, der gerade gewonnen hat, und wechseln nach einer Niederlage.",
+    "Achte auf die anderen Duelle: Die Würfe aller stehen im Verlauf des Turnierbaums.",
+    "Gegen Bots werfen leichte zufällig; schwere suchen nach deinen Gewohnheiten."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist das Spiel kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Can my opponent see my throw first?",
-      "answer": "No. Online, each throw is held on our server until both players have thrown, then both are shown at once."
+      "question": "Kann mein Gegner meinen Wurf vorher sehen?",
+      "answer": "Nein. Online liegt jeder Wurf auf unserem Server, bis beide geworfen haben, dann werden beide gleichzeitig gezeigt."
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "The same throw is thrown again, and doesn't count. A match still level after 15 throws goes to whoever has won more, then to the one drawn first."
+      "question": "Was passiert bei Gleichstand?",
+      "answer": "Bei gleichem Wurf wird wiederholt, und er zählt nicht. Ein Duell, das nach 15 Würfen noch gleich steht, gewinnt, wer mehr Würfe gewonnen hat, dann wer zuerst ausgelost wurde."
     },
     {
-      "question": "How many can play?",
-      "answer": "From 2 to 16. With a number that isn't 2, 4, 8 or 16, the first players drawn get a bye into the second round."
+      "question": "Wie viele können mitspielen?",
+      "answer": "Von 2 bis 16. Bei einer Zahl, die nicht 2, 4, 8 oder 16 ist, bekommen die zuerst Ausgelosten ein Freilos in die zweite Runde."
     }
   ],
   "ui": {

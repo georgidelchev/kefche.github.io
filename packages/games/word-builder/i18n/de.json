@@ -3,47 +3,47 @@
   "tagline": "Lege Wörter über Kreuz aus deinen Buchstabensteinen und hol die meisten Punkte.",
   "description": "Spiel Wortbaumeister kostenlos: Lege Wörter über Kreuz aus Buchstabensteinen auf einem 15 × 15-Brett, mit Freunden, online oder gegen Bots, auf Englisch und Bulgarisch.",
   "about": [
-    "Wortbaumeister ist ein Kreuzwortspiel für zwei bis vier Spieler. Jeder hat eine Bank mit sieben Buchstabensteinen und legt reihum einige davon auf ein 15 × 15-Brett, sodass Wörter entstehen, die an die vorhandenen anschließen: ein Kreuzworträtsel, das beim Spielen wächst.",
-    "Jeder Stein hat Punkte, seltene Buchstaben mehr, und farbige Felder verdoppeln oder verdreifachen einen Buchstaben oder ein ganzes Wort. Jedes Wort, das ein Zug bildet, muss im Wörterbuch des Spiels stehen, und jedes zählt, also zählt ein Stein, der zwei Wörter zugleich bildet, doppelt. Alle sieben Steine in einem Zug bringen 50 Punkte extra.",
-    "Spiel mit Freunden an einem Gerät, das ihr zwischen den Zügen weitergebt, damit niemand die Steine der anderen sieht, oder online, oder gegen Bots in drei Stufen. Wortbaumeister wird auf Englisch und Bulgarisch gespielt, jeweils mit eigenen Steinen: Wie viele es von jedem Buchstaben gibt und was er wert ist, ergibt sich aus dem Wörterbuch der Sprache. Brett und Bonusfelder sind kefches eigener Entwurf."
+    "Wortbaumeister ist ein Kreuzwortspiel für zwei bis vier Personen. Jeder hat eine Bank mit sieben Buchstabensteinen und legt abwechselnd einige davon auf ein 15 × 15 großes Brett, um Wörter zu bilden, die an die schon liegenden anschließen, wie ein Kreuzworträtsel, das beim Spielen wächst.",
+    "Jeder Stein hat Punkte, seltenere Buchstaben mehr, und farbige Felder auf dem Brett verdoppeln oder verdreifachen einen Buchstaben oder ein ganzes Wort. Jedes Wort, das ein Zug bildet, muss im Wörterbuch des Spiels stehen, und jedes zählt, ein Stein, der zwei Wörter auf einmal bildet, zählt also doppelt. Legst du alle sieben Steine in einem Zug, gibt es 50 Punkte extra.",
+    "Spiel mit Freunden an einem Gerät, das ihr zwischen den Zügen weitergebt, damit niemand die Steine der anderen sieht, oder online oder gegen Bots in drei Stufen. Wortbaumeister wird auf Englisch und Bulgarisch gespielt, jeweils mit eigenen Steinen: Wie viele es von jedem Buchstaben gibt und was er wert ist, ergibt sich aus dem Wörterbuch der Sprache. Das Brett und seine Bonusfelder sind kefches eigener Entwurf."
   ],
   "howToPlay": [
-    "Wähle die Sprache der Wörter. Alle ziehen sieben Steine aus dem Beutel.",
-    "Das erste Wort führt über das Mittelfeld ★ und hat mindestens zwei Buchstaben.",
-    "Lege in deinem Zug Steine von deiner Bank in eine Zeile oder Spalte, ohne Lücken, sodass sie an ein Wort auf dem Brett anschließen. Jedes Wort, das sie bilden, längs und quer, muss im Wörterbuch stehen.",
-    "Ein Wort zählt die Punkte seiner Buchstaben; ein Feld 2B oder 3B verdoppelt oder verdreifacht seinen Stein, ein Feld 2W oder 3W das ganze Wort. Bonusfelder zählen nur in dem Zug, in dem sie belegt werden. Alle sieben Steine auf einmal bringen 50 Punkte mehr.",
-    "Nach einem Zug ziehst du wieder auf sieben auf. Statt zu legen, kannst du Steine tauschen, solange der Beutel sieben oder mehr hat, oder passen.",
-    "Das Spiel endet, wenn jemand bei leerem Beutel seinen letzten Stein legt oder wenn alle zweimal hintereinander gepasst oder getauscht haben. Übrige Steine zählen gegen dich, und wer ausgespielt hat, bekommt sie. Die meisten Punkte gewinnen."
+    "Wähle die Sprache der Wörter. Jeder zieht sieben Steine aus dem Beutel.",
+    "Das erste Wort geht durch das Mittelfeld ★, mit zwei oder mehr Buchstaben.",
+    "Leg in deinem Zug Steine von deiner Bank in eine Zeile oder Spalte, ohne Lücken, sodass sie an ein Wort auf dem Brett anschließen. Jedes Wort, das sie bilden, waagerecht und senkrecht, muss im Wörterbuch stehen.",
+    "Ein Wort zählt die Punkte seiner Buchstaben; ein 2B- oder 3B-Feld verdoppelt oder verdreifacht seinen Stein, ein 2W- oder 3W-Feld das ganze Wort. Bonusfelder zählen nur in dem Zug, in dem sie belegt werden. Alle sieben Steine auf einmal bringen 50 extra.",
+    "Nach einem Zug ziehst du auf sieben nach. Statt zu legen, kannst du Steine tauschen, solange der Beutel sieben oder mehr hat, oder passen.",
+    "Das Spiel endet, wenn jemand bei leerem Beutel seinen letzten Stein legt oder wenn alle zweimal hintereinander gepasst oder getauscht haben. Steine auf deiner Bank zählen gegen dich, und wer ausgemacht hat, bekommt sie gutgeschrieben. Die meisten Punkte gewinnen."
   ],
   "controls": [
-    "Tippe einen Stein auf deiner Bank an, dann ein Feld auf dem Brett. Tippe einen gelegten Stein an, um ihn zurückzunehmen.",
-    "Tastatur: Mit den Pfeiltasten über das Brett gehen und einen Buchstaben tippen, um ihn zu legen; das nächste Feld folgt nach rechts oder unten (Leertaste auf dem Feld oder erneutes Antippen wechselt die Richtung). Rücktaste nimmt den letzten Stein zurück, Enter legt.",
+    "Tippe auf einen Stein deiner Bank, dann auf ein Feld des Bretts. Tippe auf einen gelegten Stein, um ihn zurückzunehmen.",
+    "Tastatur: Bewege dich mit den Pfeiltasten über das Brett und schreib einen Buchstaben, um ihn zu legen; das nächste Feld folgt waagerecht oder senkrecht (drücke die Leertaste auf dem Feld oder tippe es noch einmal an, um die Richtung zu wechseln). Die Rücktaste nimmt den letzten Stein zurück, Enter legt.",
     "Ein Joker kann jeder Buchstabe sein: Du wählst ihn beim Legen. Er bringt keine Punkte.",
-    "Zurück holt alle gelegten Steine zurück, Mischen mischt deine Bank, Tauschen tauscht die gewählten Steine, und Passen beendet deinen Zug."
+    "„Zurück“ holt alle gelegten Steine zurück, „Mischen“ ordnet deine Bank neu, „Tauschen“ wechselt die Steine, die du wählst, und „Passen“ beendet deinen Zug."
   ],
   "tips": [
-    "Such Wörter, die parallel zu einem anderen liegen und mehrere kurze Wörter zugleich bilden: Jedes zählt.",
-    "Heb seltene, wertvolle Buchstaben für ein Bonusfeld auf, vor allem 2W oder 3W.",
-    "Halte eine gute Mischung aus Vokalen und Konsonanten und tausche, wenn es hoffnungslos ist.",
-    "Ein Joker lohnt sich für einen großen Zug, etwa alle sieben Steine für 50 Punkte extra.",
-    "Kurze Wörter sind deine Freunde: Wörter aus zwei und drei Buchstaben passen in enge Lücken."
+    "Such nach Wörtern, die neben einem anderen entlanglaufen und dabei mehrere kurze Wörter auf einmal bilden: Jedes zählt.",
+    "Heb seltene, wertvolle Buchstaben für ein Bonusfeld auf, vor allem für ein 2W oder 3W.",
+    "Halte eine gute Mischung aus Vokalen und Konsonanten auf deiner Bank und tausch, wenn es hoffnungslos ist.",
+    "Einen Joker lohnt es sich für einen großen Zug aufzuheben, etwa alle sieben Steine für 50 extra.",
+    "Kurze Wörter sind deine Freunde: Wörter mit zwei oder drei Buchstaben bringen Steine auch in enge Lücken."
   ],
   "faq": [
     {
       "question": "Ist Wortbaumeister kostenlos?",
-      "answer": "Ja. kefche ist kostenlos, ohne Werbung, und du brauchst kein Konto zum Spielen."
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
       "question": "Welche Wörter zählen?",
-      "answer": "Wörter aus dem Wörterbuch des Spiels in dieser Sprache, auch Plural und andere Formen. Namen, Abkürzungen und großgeschriebene Wörter zählen nicht."
+      "answer": "Wörter aus dem Wörterbuch des Spiels für diese Sprache, einschließlich Mehrzahl und anderer Formen. Namen, Abkürzungen und Wörter mit Großbuchstaben zählen nicht."
     },
     {
-      "question": "Sehen andere meine Steine?",
-      "answer": "Nein. Online teilt der Server die Steine aus, und nur du siehst deine. An einem Gerät bittet dich das Spiel vor jedem Zug, es weiterzugeben."
+      "question": "Können andere meine Steine sehen?",
+      "answer": "Nein. Online verteilt der Server die Steine, und nur du siehst deine. An einem Gerät bittet dich das Spiel vor jedem Zug, es weiterzugeben."
     },
     {
       "question": "Kann ich allein spielen?",
-      "answer": "Ja, gegen ein bis drei Bots: leicht, mittel oder schwer."
+      "answer": "Ja, gegen einen bis drei Bots: Leicht, Mittel oder Schwer."
     },
     {
       "question": "In welchen Sprachen kann ich spielen?",

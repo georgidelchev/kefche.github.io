@@ -3,46 +3,46 @@
   "tagline": "Bilde vor deinem Gegner eine Reihe aus fünf Steinen.",
   "description": "Spiele Gomoku kostenlos im Browser: fünf in einer Reihe auf 15 × 15, mit der Option „genau fünf“. Gegen einen Bot, zu zweit oder online.",
   "about": [
-    "Gomoku, also called five in a row, is a strategy game for two players on a 15 × 15 grid. Black and White take turns placing a stone on an empty point, and the first to make an unbroken line of five stones, across, down or diagonally, wins. Stones are never moved or removed.",
-    "The rules take a minute to learn, but good play means thinking several moves ahead. A line of four with both ends open can't be stopped, and an open three soon becomes one, so much of the game is making threats your opponent must answer while building a second threat they can't. The first player has an advantage, which is why experienced players care so much about the opening.",
-    "By default five or more in a row wins. With the exactly-five option, a line of six or more doesn't count. Here you can play against a bot on three levels, with a friend on one device, or online, with an optional timer or a chess-style clock."
+    "Gomoku, auch Fünf in einer Reihe genannt, ist ein Strategiespiel für zwei auf einem 15 × 15 großen Gitter. Schwarz und Weiß setzen abwechselnd einen Stein auf einen freien Punkt, und wer zuerst eine ununterbrochene Linie aus fünf Steinen bildet, waagerecht, senkrecht oder diagonal, gewinnt. Steine werden nie verschoben oder entfernt.",
+    "Die Regeln lernst du in einer Minute, aber gutes Spiel heißt, mehrere Züge vorauszudenken. Eine Vierer-Linie mit zwei offenen Enden ist nicht mehr aufzuhalten, und eine offene Dreier wird bald zu einer, also besteht ein großer Teil des Spiels darin, Drohungen zu machen, die dein Gegner beantworten muss, während du eine zweite aufbaust, die er nicht mehr stoppen kann. Wer anfängt, ist im Vorteil, deshalb legen erfahrene Spieler so viel Wert auf die Eröffnung.",
+    "Standardmäßig gewinnen fünf oder mehr in einer Reihe. Mit der Option „genau fünf“ zählt eine Linie aus sechs oder mehr nicht. Hier spielst du gegen einen Bot in drei Stufen, mit einem Freund an einem Gerät oder online, auf Wunsch mit Zugzeit oder einer Uhr wie beim Schach."
   ],
   "howToPlay": [
-    "Choose the rule, then Play vs bots or Play on this device. Black moves first.",
-    "On your turn, place one stone on any empty point.",
-    "The first player with five stones in an unbroken line, across, down or diagonally, wins.",
-    "With the exactly-five option, a line of six or more doesn't win.",
-    "If the board fills up with no line of five, the game is a draw."
+    "Wähle die Regel, dann „Gegen Bots spielen“ oder „Auf diesem Gerät spielen“. Schwarz zieht zuerst.",
+    "Setz in deinem Zug einen Stein auf einen beliebigen freien Punkt.",
+    "Wer zuerst fünf Steine in einer ununterbrochenen Linie hat, waagerecht, senkrecht oder diagonal, gewinnt.",
+    "Mit der Option „genau fünf“ gewinnt eine Linie aus sechs oder mehr nicht.",
+    "Ist das Brett voll, ohne dass eine Fünfer-Linie entstanden ist, endet das Spiel unentschieden."
   ],
   "controls": [
-    "Phones and tablets: tap a point to see where your stone would go, then tap it again to place it.",
-    "Mouse: click a point to place a stone there.",
-    "Keyboard: move around the board with the arrow keys and press Enter or Space to place a stone.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Smartphone und Tablet: Tippe auf einen Punkt, um zu sehen, wo dein Stein hinkäme, und tippe noch einmal, um ihn zu setzen.",
+    "Maus: Klicke auf einen Punkt, um dort einen Stein zu setzen.",
+    "Tastatur: Bewege dich mit den Pfeiltasten über das Brett und drücke Enter oder Leertaste, um einen Stein zu setzen.",
+    "Gegen Bots nimmt „Rückgängig“ deinen letzten Zug und die Antwort des Bots zurück."
   ],
   "tips": [
-    "Block an open three at once: with both ends free it becomes an open four, which wins.",
-    "Make two threats with one stone, such as two open threes, and your opponent can only stop one.",
-    "Play near the centre early on. Stones there can join lines in every direction.",
-    "When you attack, make each move a threat. Your opponent has to answer, so they never get to build their own line.",
-    "Look along all four directions through every new stone, yours and your opponent's."
+    "Blockier eine offene Dreier sofort: Mit beiden Enden frei wird sie zu einer offenen Vierer, und die gewinnt.",
+    "Mach mit einem Stein zwei Drohungen, etwa zwei offene Dreier, und dein Gegner kann nur eine stoppen.",
+    "Spiel anfangs nahe der Mitte. Steine dort können sich in alle Richtungen zu Linien verbinden.",
+    "Mach beim Angriff jeden Zug zu einer Drohung. Dein Gegner muss antworten und kommt so nie dazu, seine eigene Linie zu bauen.",
+    "Schau bei jedem neuen Stein, deinem und dem deines Gegners, in alle vier Richtungen."
   ],
   "faq": [
     {
-      "question": "Is Gomoku free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Gomoku kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Does a line of six count?",
-      "answer": "By default, yes: five or more in a row wins. Choose the exactly-five rule before you start if you want only five to count."
+      "question": "Zählt eine Sechser-Linie?",
+      "answer": "Standardmäßig ja: Fünf oder mehr in einer Reihe gewinnen. Wähle vor dem Start die Regel „genau fünf“, wenn nur fünf zählen sollen."
     },
     {
-      "question": "Why do I need two taps on my phone?",
-      "answer": "The board's points are close together on a small screen, so the first tap shows where your stone would go and the second places it. With a mouse or the keyboard, one action is enough."
+      "question": "Warum muss ich auf dem Smartphone zweimal tippen?",
+      "answer": "Auf einem kleinen Bildschirm liegen die Punkte dicht beieinander, deshalb zeigt das erste Tippen, wo dein Stein hinkäme, und das zweite setzt ihn. Mit Maus oder Tastatur reicht eine Aktion."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Every bot takes a win and blocks yours when it sees one. Easy picks loosely among good points, medium plays the strongest point, and hard also weighs your best reply."
+      "question": "Wie stark sind die Bots?",
+      "answer": "Jeder Bot nimmt einen Sieg mit und blockiert deinen, wenn er ihn sieht. Leicht wählt locker unter guten Punkten, Mittel spielt den stärksten Punkt, und Schwer bedenkt auch deine beste Antwort."
     }
   ],
   "ui": {

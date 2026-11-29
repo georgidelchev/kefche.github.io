@@ -3,48 +3,48 @@
   "tagline": "Ein Buchstabe, sechs Kategorien, und alle antworten gleichzeitig.",
   "description": "Spiele Kategorien kostenlos: Land, Stadt, Tier und mehr zu einem zufälligen Buchstaben, gegen Bots, an einem Gerät oder online, auf Englisch und Bulgarisch.",
   "about": [
-    "Categories is the classic pencil-and-paper word game for 2 to 10 players. Each round a letter is drawn, and everyone at once names a country, a city, an animal and more that start with it.",
-    "Each game uses six of eight categories: country, city, animal, plant, food, first name, job and thing at home. An answer nobody else gave scores 10; one that others gave too scores 5 each. An empty answer, or one with the wrong first letter, scores nothing.",
-    "Answers the game knows count straight away. Any other answer goes to a vote: everyone else says whether it fits, and it counts unless most of them vote it out. Play against bots, with friends on one device, or online, where every sheet is held on our server until all are in."
+    "Kategorien ist der Klassiker mit Stift und Papier für 2 bis 10 Personen, den viele als Stadt, Land, Fluss kennen. In jeder Runde wird ein Buchstabe gezogen, und alle nennen gleichzeitig ein Land, eine Stadt, ein Tier und mehr, die damit anfangen.",
+    "Jedes Spiel nutzt sechs von acht Kategorien: Land, Stadt, Tier, Pflanze, Essen, Vorname, Beruf und Ding im Haushalt. Eine Antwort, die sonst niemand gegeben hat, bringt 10 Punkte; eine, die auch andere gegeben haben, bringt jedem 5. Eine leere Antwort oder eine mit falschem Anfangsbuchstaben bringt nichts.",
+    "Antworten, die das Spiel kennt, zählen sofort. Jede andere Antwort kommt zur Abstimmung: Alle anderen sagen, ob sie passt, und sie zählt, außer die meisten stimmen dagegen. Spiel gegen Bots, mit Freunden an einem Gerät oder online, wo jeder Zettel auf unserem Server bleibt, bis alle abgegeben haben."
   ],
   "howToPlay": [
-    "Choose the language of the answers and 3 or 5 rounds, then play against bots, on this device or in a room.",
-    "A letter is drawn. Type an answer for each category that starts with it, then press Done. Enter moves to the next field.",
-    "When everyone is done, all the answers are shown. Vote on the ones the game doesn't know: Counts or Doesn't count.",
-    "Unique answers score 10, shared ones 5. After the last round, the most points win.",
-    "With a clock on, your answers are sent as they are when time runs out."
+    "Wähle die Sprache der Antworten und 3 oder 5 Runden, dann spiel gegen Bots, auf diesem Gerät oder in einem Raum.",
+    "Ein Buchstabe wird gezogen. Schreib für jede Kategorie eine Antwort, die damit beginnt, und drücke dann auf Fertig. Mit Enter springst du ins nächste Feld.",
+    "Wenn alle fertig sind, werden alle Antworten gezeigt. Stimm über die ab, die das Spiel nicht kennt: „Zählt“ oder „Zählt nicht“.",
+    "Einzigartige Antworten bringen 10 Punkte, geteilte 5. Nach der letzten Runde gewinnen die meisten Punkte.",
+    "Mit Uhr werden deine Antworten so abgeschickt, wie sie sind, wenn die Zeit abläuft."
   ],
   "controls": [
-    "Type with your keyboard or your phone's; Enter moves to the next field.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Tap or click Counts or Doesn't count to vote, then Done voting."
+    "Schreib mit deiner Tastatur oder der deines Smartphones; Enter springt ins nächste Feld.",
+    "Auf Bulgarisch schreibt eine Tastatur ohne Kyrillisch lautgetreu (A ergibt А).",
+    "Tippe oder klicke auf „Zählt“ oder „Zählt nicht“, um abzustimmen, dann auf „Abstimmung fertig“."
   ],
   "tips": [
-    "Fill every field, even with a plain answer: 5 points beat none.",
-    "An unusual answer is worth double, if nobody else thinks of it.",
-    "Spelling matters: answers are compared letter by letter, so a typo isn't shared, but it may be voted out.",
-    "Keep an eye on the clock: what you've typed is sent when it runs out."
+    "Füll jedes Feld, auch mit einer schlichten Antwort: 5 Punkte schlagen keinen.",
+    "Eine ungewöhnliche Antwort zählt doppelt, wenn sonst niemand darauf kommt.",
+    "Die Rechtschreibung zählt: Antworten werden Buchstabe für Buchstabe verglichen, ein Tippfehler wird also nicht geteilt, kann aber abgewählt werden.",
+    "Behalte die Uhr im Blick: Was du geschrieben hast, wird beim Ablauf abgeschickt."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist das Spiel kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Who decides if an answer counts?",
-      "answer": "Answers in the game's own lists count at once. Any other goes to a vote of the other players; it counts unless most of them vote it out, so a tie lets it in."
+      "question": "Wer entscheidet, ob eine Antwort zählt?",
+      "answer": "Antworten aus den Listen des Spiels zählen sofort. Jede andere kommt zur Abstimmung der übrigen Spieler; sie zählt, außer die meisten stimmen dagegen, bei Gleichstand zählt sie also."
     },
     {
-      "question": "Can others see my answers before I'm done?",
-      "answer": "No. Answers stay hidden until everyone has sent theirs; online, they're held on our server."
+      "question": "Können andere meine Antworten sehen, bevor ich fertig bin?",
+      "answer": "Nein. Die Antworten bleiben verborgen, bis alle ihre abgeschickt haben; online liegen sie auf unserem Server."
     },
     {
-      "question": "How do the bots play?",
-      "answer": "They answer from the game's lists: easy ones leave many fields empty, hard ones fill nearly all with less obvious answers. Easy bots let every answer in; the others vote by how likely an answer looks."
+      "question": "Wie spielen die Bots?",
+      "answer": "Sie antworten aus den Listen des Spiels: Leichte lassen viele Felder leer, schwere füllen fast alle mit weniger naheliegenden Antworten. Leichte Bots lassen jede Antwort gelten; die anderen stimmen danach ab, wie wahrscheinlich eine Antwort aussieht."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their answer lists."
+      "question": "In welchen Sprachen kann ich spielen?",
+      "answer": "Vorerst auf Englisch und Bulgarisch. Weitere Sprachen kommen mit ihren Antwortlisten."
     }
   ],
   "ui": {

@@ -3,44 +3,44 @@
   "tagline": "Deckt abwechselnd Karten auf: Wer ein Paar findet, ist noch mal dran.",
   "description": "Spiele Paare finden kostenlos: das Kartenspiel der Paare für 2 bis 6, abwechselnd mit Freunden, Bots oder online, mit 12, 20 oder 30 Karten.",
   "about": [
-    "Memory Pairs is the card game of pairs, played taking turns: Memory Match's cards for 2 to 6 players, with friends, bots, or online. The cards lie face down in pairs; turn two over, and if they match, they're yours and you go again.",
-    "A miss shows both cards for a moment and passes the turn, so everyone gets a look: the game is remembering where each symbol was. When the table is clear, the most pairs win; a tie is shared.",
-    "Choose 12, 20 or 30 cards. Online, the layout is kept on our server and each card is turned as it's chosen, so nobody can peek at the face-down cards. For a race against the clock, play Memory Match."
+    "Paare finden ist das Kartenspiel der Paare, abwechselnd gespielt: die Karten des Gedächtnisspiels für 2 bis 6 Personen, mit Freunden, Bots oder online. Die Karten liegen verdeckt in Paaren; deck zwei auf, und passen sie zusammen, gehören sie dir, und du bist noch einmal dran.",
+    "Ein Fehlgriff zeigt beide Karten einen Moment und gibt den Zug weiter, also bekommen alle einen Blick darauf: Im Spiel geht es darum, sich zu merken, wo jedes Symbol lag. Ist der Tisch leer, gewinnen die meisten Paare; ein Gleichstand wird geteilt.",
+    "Wähle 12, 20 oder 30 Karten. Online liegt das Kartenbild auf unserem Server, und jede Karte wird erst aufgedeckt, wenn sie gewählt wird, damit niemand unter die verdeckten Karten spicken kann. Für ein Rennen gegen die Uhr spiel das Gedächtnisspiel."
   ],
   "howToPlay": [
-    "Choose 12, 20 or 30 cards, then Play vs bots, Play on this device, or create a room.",
-    "On your turn, tap a face-down card, then a second one.",
-    "A pair stays face up and scores, and you go again.",
-    "A miss shows both cards for a moment, then turns them back; the next player goes.",
-    "When every pair is found, the most pairs win."
+    "Wähle 12, 20 oder 30 Karten, dann „Gegen Bots spielen“, „Auf diesem Gerät spielen“ oder erstelle einen Raum.",
+    "Tippe in deinem Zug auf eine verdeckte Karte, dann auf eine zweite.",
+    "Ein Paar bleibt offen und zählt, und du bist noch einmal dran.",
+    "Ein Fehlgriff zeigt beide Karten einen Moment und dreht sie dann wieder um; der nächste Spieler ist dran.",
+    "Ist jedes Paar gefunden, gewinnen die meisten Paare."
   ],
   "controls": [
-    "Phones and tablets: tap a card to turn it.",
-    "Mouse: click a card.",
-    "Keyboard: Tab or the arrow keys move between cards; Enter or Space turns one."
+    "Smartphone und Tablet: Tippe auf eine Karte, um sie aufzudecken.",
+    "Maus: Klicke auf eine Karte.",
+    "Tastatur: Tab oder die Pfeiltasten wechseln zwischen den Karten; Enter oder Leertaste deckt eine auf."
   ],
   "tips": [
-    "Watch the other players' turns: every card they turn is a free look for you.",
-    "Turn a card you've never seen first; if it matches one you remember, you know where to go.",
-    "Late in the game, a known pair is worth more than a guess.",
-    "Bots forget too: easy ones a lot, hard ones hardly at all."
+    "Achte auf die Züge der anderen: Jede Karte, die sie aufdecken, ist ein kostenloser Blick für dich.",
+    "Deck zuerst eine Karte auf, die du noch nie gesehen hast; passt sie zu einer, die du dir gemerkt hast, weißt du, wohin.",
+    "Spät im Spiel ist ein bekanntes Paar mehr wert als ein Raten.",
+    "Auch Bots vergessen: leichte viel, schwere kaum etwas."
   ],
   "faq": [
     {
-      "question": "Is Memory Pairs free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Paare finden kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "How is it different from Memory Match?",
-      "answer": "Memory Match is a race against the clock, alone or against others on the same layout. Memory Pairs is taking turns at one table, and the most pairs win."
+      "question": "Was ist der Unterschied zum Gedächtnisspiel?",
+      "answer": "Das Gedächtnisspiel ist ein Rennen gegen die Uhr, allein oder gegen andere im selben Kartenbild. Bei Paare finden spielt ihr abwechselnd an einem Tisch, und die meisten Paare gewinnen."
     },
     {
-      "question": "Can anyone see the face-down cards online?",
-      "answer": "No. The layout is kept on our server, and each card is turned only when it's chosen. The seed is revealed at the end, matching the fingerprint shown at the start."
+      "question": "Kann online jemand die verdeckten Karten sehen?",
+      "answer": "Nein. Das Kartenbild liegt auf unserem Server, und jede Karte wird erst aufgedeckt, wenn sie gewählt wird. Der Startwert wird am Ende offengelegt, passend zum Fingerabdruck, der zu Beginn angezeigt wird."
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "Everyone with the most pairs shares the win."
+      "question": "Was passiert bei Gleichstand?",
+      "answer": "Alle mit den meisten Paaren teilen sich den Sieg."
     }
   ],
   "ui": {

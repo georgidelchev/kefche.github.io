@@ -3,50 +3,50 @@
   "tagline": "Errate das Wort Buchstabe für Buchstabe, bevor der Galgen steht.",
   "description": "Spiele Galgenmännchen kostenlos: Errate Wörter aus Themenpaketen allein, mit Freunden an einem Gerät oder online, oder stellt euch Wörter.",
   "about": [
-    "Hangman is the classic word-guessing game. A word is hidden behind blank tiles; guess it one letter at a time. Every right letter appears in its places, every wrong one adds a part to the gallows, and six wrong letters lose the word.",
-    "Play alone against the gallows with words from eight themes, such as animals, food or music, and the theme shown as a clue. Or play with friends on one device or online: take turns guessing, score a point for every time your letter appears, and three more for revealing the last letter.",
-    "In versus mode, each player sets a word for the others to guess. Set words must be real words from the dictionary, four to twelve letters long, and the setter scores for every wrong guess and three more if the word survives. Hangman is played in English and Bulgarian."
+    "Galgenmännchen ist das klassische Worträtselspiel. Ein Wort versteckt sich hinter leeren Feldern; rate es Buchstabe für Buchstabe. Jeder richtige Buchstabe erscheint an seinen Stellen, jeder falsche fügt dem Galgen ein Teil hinzu, und nach sechs falschen Buchstaben ist das Wort verloren.",
+    "Spiel allein gegen den Galgen, mit Wörtern aus acht Themen wie Tiere, Essen oder Musik, wobei das Thema als Hinweis angezeigt wird. Oder spiel mit Freunden an einem Gerät oder online: Ratet abwechselnd, jeder bekommt einen Punkt für jedes Vorkommen seines Buchstabens und drei extra, wenn er den letzten Buchstaben aufdeckt.",
+    "Im Duellmodus gibt jeder ein Wort vor, das die anderen raten. Vorgegebene Wörter müssen echte Wörter aus dem Wörterbuch sein, vier bis zwölf Buchstaben lang, und wer vorgibt, bekommt einen Punkt für jeden Fehlversuch und drei extra, wenn das Wort überlebt. Galgenmännchen wird auf Englisch und Bulgarisch gespielt."
   ],
   "howToPlay": [
-    "Choose the language of the words, how many words, and whether to use the themed packs or set words for each other.",
-    "On your turn, pick a letter. If it's in the word, it shows in every place it appears and you guess again.",
-    "If it isn't, a part is added to the gallows and the turn passes on. Six wrong letters and the word is lost.",
-    "With others, a right letter scores a point for each time it appears, and revealing the last letter scores three more.",
-    "In versus, the setter scores a point for each wrong letter and three if the word survives. The most points win."
+    "Wähle die Sprache der Wörter, wie viele Wörter und ob ihr die Themenpakete nutzt oder euch gegenseitig Wörter vorgebt.",
+    "Wähle in deinem Zug einen Buchstaben. Kommt er im Wort vor, erscheint er an jeder Stelle, und du rätst weiter.",
+    "Kommt er nicht vor, bekommt der Galgen ein Teil dazu, und der Zug geht weiter. Nach sechs falschen Buchstaben ist das Wort verloren.",
+    "Mit anderen bringt ein richtiger Buchstabe einen Punkt für jedes Vorkommen, und wer den letzten Buchstaben aufdeckt, bekommt drei extra.",
+    "Im Duell bekommt, wer das Wort vorgegeben hat, einen Punkt für jeden falschen Buchstaben und drei, wenn das Wort überlebt. Die meisten Punkte gewinnen."
   ],
   "controls": [
-    "Phones and tablets: tap the letters on the on-screen keyboard.",
-    "Keyboard: type a letter. In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Bulgarian has two on-screen layouts, phonetic and БДС; the choice is kept on this device.",
-    "To set a word in versus, type it in the box and press Enter."
+    "Smartphone und Tablet: Tippe auf die Buchstaben der Bildschirmtastatur.",
+    "Tastatur: Schreib einen Buchstaben. Auf Bulgarisch schreibt eine Tastatur ohne Kyrillisch lautgetreu (A ergibt А).",
+    "Für Bulgarisch gibt es zwei Bildschirmbelegungen, phonetisch und БДС; die Wahl wird auf diesem Gerät gespeichert.",
+    "Um im Duell ein Wort vorzugeben, schreib es ins Feld und drücke Enter."
   ],
   "tips": [
-    "Start with common letters: in English E, A, I, O, S, R and T.",
-    "Use the theme: a five-letter animal narrows things down fast.",
-    "Look at the shape: a word ending in a double letter or with one vowel left often has only a few answers.",
-    "In versus, set words with rare letters (J, Q, X, Z) and few vowels.",
-    "Short words are harder than long ones: there are fewer letters to find and many possible answers."
+    "Fang mit häufigen Buchstaben an: auf Deutsch E, N, I, S, R, A und T.",
+    "Nutze das Thema: Ein Tier mit fünf Buchstaben grenzt die Auswahl schnell ein.",
+    "Achte auf die Form: Ein Wort mit Doppelbuchstaben am Ende oder nur noch einem fehlenden Vokal hat oft nur wenige Lösungen.",
+    "Gib im Duell Wörter mit seltenen Buchstaben (J, Q, X, Y) und wenigen Vokalen vor.",
+    "Kurze Wörter sind schwerer als lange: Es gibt weniger Buchstaben zu finden und viele mögliche Lösungen."
   ],
   "faq": [
     {
-      "question": "Is Hangman free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Galgenmännchen kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "How many wrong guesses do I get?",
-      "answer": "Six. Each wrong letter adds a part to the gallows: head, body, two arms and two legs."
+      "question": "Wie viele Fehlversuche habe ich?",
+      "answer": "Sechs. Jeder falsche Buchstabe fügt dem Galgen ein Teil hinzu: Kopf, Körper, zwei Arme und zwei Beine."
     },
     {
-      "question": "Can I set any word in versus?",
-      "answer": "It has to be a real word from the game's dictionary in that language, four to twelve letters, and not an offensive word."
+      "question": "Kann ich im Duell jedes Wort vorgeben?",
+      "answer": "Es muss ein echtes Wort aus dem Wörterbuch des Spiels in dieser Sprache sein, vier bis zwölf Buchstaben lang und kein beleidigendes Wort."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their word packs."
+      "question": "In welchen Sprachen kann ich spielen?",
+      "answer": "Vorerst auf Englisch und Bulgarisch. Weitere Sprachen kommen mit ihren Wortpaketen."
     },
     {
-      "question": "How do I win alone?",
-      "answer": "Solve more than half of the words in the game."
+      "question": "Wie gewinne ich allein?",
+      "answer": "Löse mehr als die Hälfte der Wörter im Spiel."
     }
   ],
   "ui": {

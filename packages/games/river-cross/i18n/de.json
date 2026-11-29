@@ -3,45 +3,45 @@
   "tagline": "Hüpf durch den Verkehr und reite auf Baumstämmen zu den Buchten am anderen Ufer.",
   "description": "Spiele kostenlos: hüpf über eine belebte Straße und auf treibenden Stämmen über den Fluss zu den Buchten am anderen Ufer, allein oder mit Freunden oder Bots.",
   "about": [
-    "River Cross is a road and a river between you and home. Hop lane by lane across the traffic, rest on the bank in the middle, then cross the river on the drifting logs: stand on a log and it carries you along; fall in the water, get caught by a car, or ride a log off the edge, and it costs a life.",
-    "On the far bank are five bays. Land in an empty one to fill it and start again from the near bank; landing anywhere else on that bank costs a life too. Fill all five to clear the level: the next one moves faster, with shorter logs and more cars. Clear three levels to win, or five or eight if you choose.",
-    "Play alone or with up to three more, sharing the lives (three, plus one for each extra player): with bots, two on one device, or online. Every bay anyone fills counts for all of you."
+    "Flussüberquerung ist eine Straße und ein Fluss zwischen dir und deinem Zuhause. Hüpf Spur für Spur durch den Verkehr, ruh dich am Ufer in der Mitte aus und überquere dann den Fluss auf treibenden Baumstämmen: Stehst du auf einem Stamm, trägt er dich mit; fällst du ins Wasser, erwischt dich ein Auto oder treibst du auf einem Stamm über den Rand, kostet das ein Leben.",
+    "Am anderen Ufer liegen fünf Buchten. Lande in einer leeren, um sie zu füllen, und beginn wieder am nahen Ufer; wer sonst irgendwo an diesem Ufer landet, verliert ebenfalls ein Leben. Füll alle fünf, um das Level zu schaffen: Das nächste ist schneller, mit kürzeren Stämmen und mehr Autos. Schaff drei Level, um zu gewinnen, oder fünf oder acht, wenn du das wählst.",
+    "Spiel allein oder mit bis zu drei weiteren, mit gemeinsamen Leben (drei, plus eines für jeden weiteren Spieler): mit Bots, zu zweit an einem Gerät oder online. Jede Bucht, die jemand füllt, zählt für euch alle."
   ],
   "howToPlay": [
-    "Tap to hop forward; swipe to hop left, right or back. Each press of an arrow key is a hop.",
-    "On the road, hop between the cars. In the river, hop from log to log: the water costs a life.",
-    "A log carries you along; don't ride it off the edge.",
-    "Land in an empty bay on the far bank to fill it, then start again from the near bank.",
-    "Fill all five bays to clear the level. Clear the last level to win."
+    "Tippe, um vorwärts zu hüpfen; wische, um nach links, rechts oder zurück zu hüpfen. Jeder Druck auf eine Pfeiltaste ist ein Hüpfer.",
+    "Hüpf auf der Straße zwischen den Autos hindurch. Hüpf im Fluss von Stamm zu Stamm: Das Wasser kostet ein Leben.",
+    "Ein Stamm trägt dich mit; treib nicht über den Rand.",
+    "Lande in einer leeren Bucht am anderen Ufer, um sie zu füllen, und beginn dann wieder am nahen Ufer.",
+    "Füll alle fünf Buchten, um das Level zu schaffen. Schaff das letzte Level, um zu gewinnen."
   ],
   "controls": [
-    "Phones and tablets: tap to hop forward, swipe to hop any way. Two on one device: each taps and swipes in the half of the screen on their side.",
-    "Mouse: click to hop forward, drag and let go to hop that way.",
-    "Keyboard: the arrows or WASD, a hop for each press. Two on one device: WASD for one hopper, the arrows for the other."
+    "Smartphone und Tablet: Tippe, um vorwärts zu hüpfen, wische, um in jede Richtung zu hüpfen. Zu zweit an einem Gerät: Jeder tippt und wischt in der Bildschirmhälfte auf seiner Seite.",
+    "Maus: Klicke, um vorwärts zu hüpfen, zieh und lass los, um in diese Richtung zu hüpfen.",
+    "Tastatur: Pfeiltasten oder WASD, ein Hüpfer pro Druck. Zu zweit an einem Gerät: WASD für einen Hüpfer, die Pfeiltasten für den anderen."
   ],
   "tips": [
-    "Wait for a gap, then hop: one lane at a time.",
-    "On the river, watch where the log is taking you, not just where you are.",
-    "If a log is carrying you away from the bay you want, hop down to a log going the other way.",
-    "Rest on the middle bank before the river.",
-    "Together, aim for different bays."
+    "Warte auf eine Lücke, dann hüpf: eine Spur nach der anderen.",
+    "Achte im Fluss darauf, wohin dich der Stamm trägt, nicht nur darauf, wo du bist.",
+    "Trägt dich ein Stamm von deiner Bucht weg, hüpf zurück auf einen Stamm, der in die andere Richtung treibt.",
+    "Ruh dich vor dem Fluss am mittleren Ufer aus.",
+    "Zielt gemeinsam auf verschiedene Buchten."
   ],
   "faq": [
     {
-      "question": "Is River Cross free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Flussüberquerung kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Why did I lose a life on the far bank?",
-      "answer": "Only the five bays are safe there, and only while empty. Landing beside them, or in a bay already filled, costs a life."
+      "question": "Warum habe ich am anderen Ufer ein Leben verloren?",
+      "answer": "Dort sind nur die fünf Buchten sicher, und nur solange sie leer sind. Daneben oder in einer schon gefüllten Bucht zu landen kostet ein Leben."
     },
     {
-      "question": "Can friends play?",
-      "answer": "Yes, up to four together, sharing the lives and filling the bays for all. On one device two can play; online, open a room. Bots can join too."
+      "question": "Können Freunde mitspielen?",
+      "answer": "Ja, bis zu vier zusammen, mit gemeinsamen Leben und Buchten für alle. An einem Gerät können zwei spielen; online öffne einen Raum. Auch Bots können mitmachen."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "Kann ich pausieren?",
+      "answer": "Allein oder an einem Gerät ja, mit der Pausetaste des Spiels. Online läuft das Spiel weiter."
     }
   ],
   "ui": {

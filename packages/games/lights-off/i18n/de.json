@@ -3,46 +3,46 @@
   "tagline": "Jeder Druck schaltet ein Licht und seine Nachbarn um. Mach alle aus.",
   "description": "Spiele Licht aus kostenlos: jeder Druck schaltet ein Licht und seine Nachbarn um. Mach das ganze Gitter dunkel, allein oder im Online-Rennen.",
   "about": [
-    "Lights Off is a small grid of lights with one simple rule: pressing a light switches it, and also switches the lights directly above, below, left and right of it. Some lights start on. Your job is to turn every one of them off.",
-    "It sounds easy until you try. Every press changes up to five lights, so fixing one corner tends to undo another. There's a pattern to it, though: the order of presses doesn't matter, and pressing the same light twice does nothing at all, so every solution is really just a set of lights to press once.",
-    "Each puzzle is made by pressing random lights on a dark board, so there is always a way back. When you finish, the game tells you the fewest presses that would have done it. Play 4 × 4 up to 7 × 7, alone or racing friends online."
+    "Licht aus ist ein kleines Gitter aus Lichtern mit einer einfachen Regel: Ein Druck auf ein Licht schaltet es um und dazu die Lichter direkt darüber, darunter, links und rechts davon. Einige Lichter sind anfangs an. Deine Aufgabe ist es, jedes davon auszuschalten.",
+    "Klingt leicht, bis du es versuchst. Jeder Druck verändert bis zu fünf Lichter, und wer eine Ecke in Ordnung bringt, bringt oft eine andere durcheinander. Dahinter steckt aber ein Muster: Die Reihenfolge der Drücke ist egal, und zweimal auf dasselbe Licht zu drücken bewirkt gar nichts, jede Lösung ist also nur eine Menge von Lichtern, die je einmal gedrückt werden.",
+    "Jedes Rätsel entsteht, indem auf einem dunklen Brett zufällige Lichter gedrückt werden, es gibt also immer einen Weg zurück. Am Ende sagt dir das Spiel, wie viele Drücke mindestens gereicht hätten. Spiel 4 × 4 bis 7 × 7, allein oder online gegen Freunde."
   ],
   "howToPlay": [
-    "Choose a size to start. The clock starts with the puzzle.",
-    "Tap a light to press it. It switches on or off, and so do its neighbours above, below, left and right.",
-    "Lights on the edge have fewer neighbours, and corner lights fewer still.",
-    "Turn every light off to finish.",
-    "Your time and presses are shown at the end, along with the fewest presses possible."
+    "Wähle eine Größe, um zu starten. Die Uhr startet mit dem Rätsel.",
+    "Tippe auf ein Licht, um es zu drücken. Es geht an oder aus, und mit ihm seine Nachbarn darüber, darunter, links und rechts.",
+    "Lichter am Rand haben weniger Nachbarn, Lichter in den Ecken noch weniger.",
+    "Schalte jedes Licht aus, um fertig zu sein.",
+    "Am Ende siehst du deine Zeit und deine Drücke, zusammen mit der kleinstmöglichen Zahl."
   ],
   "controls": [
-    "Phones and tablets: tap a light.",
-    "Mouse: click a light.",
-    "Keyboard: move with the arrow keys and press Enter or Space to press a light.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Smartphone und Tablet: Tippe auf ein Licht.",
+    "Maus: Klicke auf ein Licht.",
+    "Tastatur: Bewege dich mit den Pfeiltasten und drücke Enter oder Leertaste, um ein Licht zu drücken.",
+    "Pausieren oder ein neues Rätsel starten kannst du über die Leiste über dem Spiel."
   ],
   "tips": [
-    "Work row by row: for each light still on, press the one directly below it. At the end, only the bottom row is left.",
-    "The bottom row's pattern tells you which lights in the top row to press first; then sweep down again.",
-    "Pressing a light twice undoes it, so never press the same light twice in a row.",
-    "The order doesn't matter: you can press the lights of a solution in any order.",
-    "On larger grids, the row-by-row method is reliable even when you can't see the shortcut."
+    "Arbeite Reihe für Reihe: Drück für jedes Licht, das noch an ist, das Licht direkt darunter. Am Ende bleibt nur die unterste Reihe übrig.",
+    "Das Muster der untersten Reihe verrät dir, welche Lichter der obersten Reihe du zuerst drücken musst; dann arbeite dich wieder nach unten.",
+    "Zweimal drücken hebt sich auf, also drück nie dasselbe Licht zweimal hintereinander.",
+    "Die Reihenfolge ist egal: Die Lichter einer Lösung kannst du in beliebiger Reihenfolge drücken.",
+    "Auf größeren Gittern ist die Methode Reihe für Reihe verlässlich, auch wenn du die Abkürzung nicht siehst."
   ],
   "faq": [
     {
-      "question": "Is Lights Off free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Licht aus kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Can every puzzle be solved?",
-      "answer": "Yes. Each puzzle is made by pressing random lights on a dark board, so pressing the same lights again would always clear it."
+      "question": "Ist jedes Rätsel lösbar?",
+      "answer": "Ja. Jedes Rätsel entsteht, indem auf einem dunklen Brett zufällige Lichter gedrückt werden, dieselben Lichter noch einmal zu drücken würde es also immer lösen."
     },
     {
-      "question": "What is the 'fewest presses' at the end?",
-      "answer": "The smallest number of presses that solves that starting position, worked out by the game. Matching it is a good challenge."
+      "question": "Was bedeutet „wenigste Drücke“ am Ende?",
+      "answer": "Die kleinste Zahl von Drücken, die diese Ausgangsstellung löst, vom Spiel berechnet. Sie zu erreichen ist eine gute Herausforderung."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same lights at the same moment, and the first to turn them all off wins."
+      "question": "Wie funktionieren Rennen?",
+      "answer": "Alle im Raum bekommen im selben Moment dieselben Lichter, und wer sie zuerst alle ausschaltet, gewinnt."
     }
   ],
   "ui": {

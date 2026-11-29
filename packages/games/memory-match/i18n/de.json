@@ -1,48 +1,48 @@
 {
-  "name": "Memory",
+  "name": "Gedächtnisspiel",
   "tagline": "Deck zwei Karten auf einmal auf und finde alle Paare.",
-  "description": "Spiele Memory kostenlos: finde die Paare unter 12, 20 oder 30 Karten, allein gegen die Uhr, online im Rennen oder mit Freunden und Bots.",
+  "description": "Spiel das Gedächtnisspiel kostenlos: finde die Paare unter 12, 20 oder 30 Karten, allein gegen die Uhr, online im Rennen oder mit Freunden und Bots.",
   "about": [
-    "Memory Match is the classic game of pairs. The cards lie face down, and every symbol is on exactly two of them. Turn two over: if they match, they stay up; if not, they turn back, and you try to remember where they were.",
-    "Play alone to clear the table in the fewest flips and the least time, or race friends online on the same layout. To play together on one device, pick 2 to 4 players and take turns, or play against bots that remember more of what they've seen at each difficulty.",
-    "There are 12, 20 or 30 cards, with 15 symbols drawn for kefche, each a different shape in a different colour."
+    "Das Gedächtnisspiel ist der Klassiker der Paare. Die Karten liegen verdeckt, und jedes Symbol ist auf genau zwei von ihnen. Deck zwei auf: Passen sie zusammen, bleiben sie offen; wenn nicht, werden sie wieder umgedreht, und du versuchst dir zu merken, wo sie lagen.",
+    "Spiel allein, um den Tisch mit möglichst wenigen Aufdeckungen in möglichst kurzer Zeit abzuräumen, oder tritt online im selben Kartenbild gegen Freunde an. Um zusammen an einem Gerät zu spielen, wähle 2 bis 4 Spieler und spielt abwechselnd, oder spiel gegen Bots, die sich je nach Schwierigkeit mehr von dem merken, was sie gesehen haben.",
+    "Es gibt 12, 20 oder 30 Karten mit 15 Symbolen, die für kefche gezeichnet wurden, jedes eine andere Form in einer anderen Farbe."
   ],
   "howToPlay": [
-    "Choose how many cards. Alone, the clock starts with the first layout.",
-    "Turn a card over, then another.",
-    "A matching pair stays face up. Two cards that don't match show for a moment and turn back.",
-    "Playing together, a player who finds a pair goes again; a miss passes the turn. The most pairs wins.",
-    "Alone, the game ends when every pair is found."
+    "Wähle, wie viele Karten. Allein startet die Uhr mit dem ersten Kartenbild.",
+    "Deck eine Karte auf, dann eine zweite.",
+    "Ein passendes Paar bleibt offen. Zwei Karten, die nicht zusammenpassen, bleiben einen Moment sichtbar und werden wieder umgedreht.",
+    "Beim gemeinsamen Spiel ist, wer ein Paar findet, noch einmal dran; ein Fehlgriff gibt den Zug weiter. Die meisten Paare gewinnen.",
+    "Allein endet das Spiel, wenn jedes Paar gefunden ist."
   ],
   "controls": [
-    "Phones and tablets: tap a card to turn it.",
-    "Mouse: click a card.",
-    "Keyboard: move between cards with the arrow keys, and press Enter or Space to turn one.",
-    "Pause or start again from the bar above the game."
+    "Smartphone und Tablet: Tippe auf eine Karte, um sie aufzudecken.",
+    "Maus: Klicke auf eine Karte.",
+    "Tastatur: Bewege dich mit den Pfeiltasten zwischen den Karten und drücke Enter oder Leertaste, um eine aufzudecken.",
+    "Pausieren oder neu starten kannst du über die Leiste über dem Spiel."
   ],
   "tips": [
-    "Turn the first card of each go somewhere new, and the second where you think its pair is.",
-    "Work along the rows: a fixed order makes places easier to remember.",
-    "Say the symbols to yourself as they turn: words stick better than pictures.",
-    "Against others, watch their flips too: every card they show is one you know.",
-    "Late in the game few cards are left, so a careful second flip is often a sure pair."
+    "Deck die erste Karte jedes Zugs an einer neuen Stelle auf und die zweite dort, wo du ihr Gegenstück vermutest.",
+    "Arbeite die Reihen entlang: Eine feste Reihenfolge macht Plätze leichter zu merken.",
+    "Sag dir die Symbole beim Aufdecken vor: Wörter bleiben besser hängen als Bilder.",
+    "Achte gegen andere auch auf deren Aufdeckungen: Jede Karte, die sie zeigen, kennst du dann auch.",
+    "Spät im Spiel liegen nur noch wenige Karten, also ist eine überlegte zweite Karte oft ein sicheres Paar."
   ],
   "faq": [
     {
-      "question": "Is Memory Match free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist das Gedächtnisspiel kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Can I play with friends?",
-      "answer": "Yes. Play together on one device with 2 to 4 players, or race friends online on the same layout. Taking turns online is coming later."
+      "question": "Kann ich mit Freunden spielen?",
+      "answer": "Ja. Spielt zusammen an einem Gerät mit 2 bis 4 Spielern oder tretet online im selben Kartenbild gegeneinander an. Um online abwechselnd zu spielen, nimm „Paare finden“."
     },
     {
-      "question": "How good are the bots?",
-      "answer": "Easy bots forget most of what they see, medium bots remember more, and hard bots remember nearly every card."
+      "question": "Wie gut sind die Bots?",
+      "answer": "Leichte Bots vergessen das meiste, was sie sehen, mittlere merken sich mehr, und schwere merken sich fast jede Karte."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same layout at the same moment, and the first to find every pair wins."
+      "question": "Wie funktionieren Rennen?",
+      "answer": "Alle im Raum bekommen im selben Moment dasselbe Kartenbild, und wer zuerst jedes Paar findet, gewinnt."
     }
   ],
   "ui": {

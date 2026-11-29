@@ -3,45 +3,45 @@
   "tagline": "Achtzehn Bahnen mit Kurven, Bumpern, Rampen und Wasser.",
   "description": "Spiele Minigolf kostenlos im Browser: 18 eigene Bahnen mit Rampen, Bumpern, Sand und Wasser, allein gegen Bots, auf einem Gerät oder online mit bis zu acht.",
   "about": [
-    "Mini Golf is a round of putting on kefche's own course of 18 holes. Pull back and let go to putt: the further you pull, the harder the ball goes, and its line is drawn while you aim. The ball rolls, slows, bounces off the rails and posts, and drops in when it reaches the cup gently enough.",
-    "Every hole has its own trick. Round a corner, through a narrow gate, over a bridge with water on both sides, up a ramp that rolls a weak putt back, across a green that leans, or into a funnel that helps you in. Bumpers kick the ball away harder than it came, sand stops it short, and water sends it back to where you putted from, with a stroke added.",
-    "Play the full 18 or the front nine, alone against bots of three strengths, passing one device round, or online with up to eight. Take turns as on a real course, or all putt the same hole at once for a faster round. Fewest strokes wins."
+    "Minigolf ist eine Runde Putten auf kefches eigenem Platz mit 18 Bahnen. Zieh zurück und lass los, um zu schlagen: Je weiter du ziehst, desto kräftiger rollt der Ball, und beim Zielen wird seine Linie eingezeichnet. Der Ball rollt, wird langsamer, prallt von Banden und Pfosten ab und fällt ins Loch, wenn er sanft genug ankommt.",
+    "Jede Bahn hat ihren eigenen Kniff. Um eine Ecke, durch ein enges Tor, über eine Brücke mit Wasser auf beiden Seiten, eine Rampe hinauf, die einen schwachen Schlag zurückrollen lässt, über ein schräges Grün oder in einen Trichter, der dir hineinhilft. Bumper stoßen den Ball härter weg, als er gekommen ist, Sand bremst ihn ab, und Wasser schickt ihn mit einem Strafschlag dorthin zurück, wo du geschlagen hast.",
+    "Spiel alle 18 Bahnen oder die ersten neun, allein gegen Bots in drei Stärken, mit einem Gerät, das herumgereicht wird, oder online mit bis zu acht Spielern. Spielt abwechselnd wie auf einem echten Platz oder alle gleichzeitig dieselbe Bahn für eine schnellere Runde. Die wenigsten Schläge gewinnen."
   ],
   "howToPlay": [
-    "Pull back from anywhere on the green and let go: the ball goes the other way, harder the further you pull.",
-    "Or set the direction and power with the sliders and press Putt.",
-    "Hole out in as few strokes as you can. Each hole shows its par, the strokes a good round takes.",
-    "Water sends the ball back to where you putted from, with a stroke added. After six putts the ball is picked up and scores seven.",
-    "After the last hole, the fewest strokes wins."
+    "Zieh von irgendwo auf dem Grün zurück und lass los: Der Ball rollt in die Gegenrichtung, umso kräftiger, je weiter du ziehst.",
+    "Oder stell Richtung und Kraft mit den Schiebereglern ein und drücke auf Schlagen.",
+    "Locht mit so wenigen Schlägen wie möglich ein. Jede Bahn zeigt ihr Par, die Schläge einer guten Runde.",
+    "Wasser schickt den Ball mit einem Strafschlag dorthin zurück, wo du geschlagen hast. Nach sechs Schlägen wird der Ball aufgenommen und zählt sieben.",
+    "Nach der letzten Bahn gewinnen die wenigsten Schläge."
   ],
   "controls": [
-    "Phones and tablets: press on the green, pull back and let go. Pull back to where you started to cancel.",
-    "Mouse: the same, pressing and dragging.",
-    "Keyboard: Tab to the Direction and Power sliders and use the arrow keys, then Tab to Putt and press Enter or Space."
+    "Smartphone und Tablet: Drücke auf das Grün, zieh zurück und lass los. Zieh bis zum Startpunkt zurück, um abzubrechen.",
+    "Maus: genauso, drücken und ziehen.",
+    "Tastatur: Mit Tab zu den Reglern Richtung und Kraft und dort die Pfeiltasten, dann mit Tab zu Schlagen und Enter oder Leertaste drücken."
   ],
   "tips": [
-    "Aim to stop the ball just past the cup rather than short: a ball that doesn't reach it never goes in.",
-    "Use the rails: a ball bounces off at the angle it came in, so you can bank it round a corner.",
-    "On a slope, aim uphill of the cup and let the slope bring the ball down to it.",
-    "Over water, give the ball enough to clear it: the bridge is narrower than it looks.",
-    "A hard putt rolls over the cup without dropping. Gentle is good near the hole."
+    "Lass den Ball lieber knapp hinter dem Loch liegen als davor: Ein Ball, der es nicht erreicht, geht nie hinein.",
+    "Nutze die Banden: Ein Ball prallt im selben Winkel ab, in dem er ankommt, so kannst du ihn um eine Ecke spielen.",
+    "Ziel am Hang oberhalb des Lochs und lass die Neigung den Ball hinunterbringen.",
+    "Gib dem Ball über Wasser genug Kraft: Die Brücke ist schmaler, als sie aussieht.",
+    "Ein harter Schlag rollt über das Loch hinweg. Nahe am Loch ist sanft gut."
   ],
   "faq": [
     {
-      "question": "Is Mini Golf free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Minigolf kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Can the balls hit each other?",
-      "answer": "No. Each player's ball rolls on its own, so nobody can knock yours away, even when everyone putts at once."
+      "question": "Können sich die Bälle treffen?",
+      "answer": "Nein. Der Ball jedes Spielers rollt für sich, niemand kann deinen wegschießen, auch wenn alle gleichzeitig schlagen."
     },
     {
-      "question": "What does putting together mean?",
-      "answer": "Everyone plays the same hole at the same time, each at their own pace, and the next hole starts when all are in. It makes a round with many players much quicker."
+      "question": "Was heißt gemeinsam spielen?",
+      "answer": "Alle spielen gleichzeitig dieselbe Bahn, jeder in seinem Tempo, und die nächste Bahn beginnt, wenn alle eingelocht haben. So geht eine Runde mit vielen Spielern viel schneller."
     },
     {
-      "question": "Why didn't my ball drop?",
-      "answer": "A ball has to reach the cup gently to drop in. One that's going too fast rolls straight over unless it hits the cup dead centre."
+      "question": "Warum ist mein Ball nicht ins Loch gefallen?",
+      "answer": "Ein Ball muss das Loch sanft erreichen, um hineinzufallen. Ein zu schneller rollt einfach darüber, außer er trifft genau die Mitte."
     }
   ],
   "ui": {

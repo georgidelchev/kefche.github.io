@@ -3,45 +3,45 @@
   "tagline": "Drei Runden, acht Karts, Itemboxen auf der Strecke: Wer zuerst ankommt, gewinnt.",
   "description": "Spiele Kartrennen kostenlos: Karts von oben, drei Strecken, faire Items aus Boxen, 1 bis 8 Spieler gegen Bots, an einem Gerät oder online.",
   "about": [
-    "Kart Race is a track seen from above with up to eight karts on it. A kart drives itself forward and turns, only so fast, towards where you point; off the road the grass slows it right down. Three laps, and the first across the line wins.",
-    "Boxes on the road give an item: a boost, a patch of oil to drop behind you, or a spark to fire ahead. Oil and sparks spin a kart round for a second. Every kart has the same chances from a box, whatever its place, so no item is there to help whoever is last or first.",
-    "One to eight play, against bots, two on one device, or online, on three tracks: Ring Road, The Hook and Switchbacks. The grid order is drawn by chance. The race ends when everyone is home, or 15 seconds after the winner."
+    "Kartrennen ist eine Strecke von oben gesehen, mit bis zu acht Karts darauf. Ein Kart fährt von selbst vorwärts und lenkt, nur so schnell es kann, dorthin, wohin du zeigst; abseits der Straße bremst das Gras es stark. Drei Runden, und wer zuerst über die Linie fährt, gewinnt.",
+    "Kisten auf der Straße geben einen Gegenstand: einen Boost, eine Öllache, die du hinter dir fallen lässt, oder einen Funken, den du nach vorn schießt. Öl und Funken lassen ein Kart eine Sekunde lang kreiseln. Jedes Kart hat aus einer Kiste dieselben Chancen, egal auf welchem Platz, es gibt also keinen Gegenstand, der dem Letzten oder dem Ersten hilft.",
+    "Ein bis acht spielen, gegen Bots, zu zweit an einem Gerät oder online, auf drei Strecken: Ringstraße, Der Haken und Serpentinen. Die Startaufstellung wird ausgelost. Das Rennen endet, wenn alle im Ziel sind, oder 15 Sekunden nach dem Sieger."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to go; let go and the kart drives straight on. The arrows or WASD steer too.",
-    "Drive over a box to get an item; a quick tap uses it, and so do a second finger, Space and Enter.",
-    "A boost speeds you up for a moment, oil drops behind you, and a spark flies straight ahead.",
-    "Keep to the road: the grass is slow.",
-    "A lap counts only all the way round. After three laps the first across the line wins."
+    "Halte einen Finger (oder die Maus) dorthin, wohin du fahren willst; lässt du los, fährt das Kart geradeaus weiter. Die Pfeiltasten oder WASD lenken auch.",
+    "Fahr über eine Kiste, um einen Gegenstand zu bekommen; ein kurzes Tippen setzt ihn ein, ebenso ein zweiter Finger, Leertaste und Enter.",
+    "Ein Boost beschleunigt dich kurz, Öl fällt hinter dich, und ein Funke fliegt geradeaus nach vorn.",
+    "Bleib auf der Straße: Das Gras ist langsam.",
+    "Eine Runde zählt nur ganz herum. Nach drei Runden gewinnt, wer zuerst über die Linie fährt."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to go; tap to use your item (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to go, click to use your item.",
-    "Keyboard: the arrows or WASD to steer, Space or Enter to use your item. Two on one device: WASD and Space for one kart, the arrows and Enter for the other."
+    "Smartphone und Tablet: Halte dorthin, wohin du fahren willst; tippe, um deinen Gegenstand einzusetzen (oder nimm einen zweiten Finger). Zu zweit an einem Gerät: Jeder nutzt die Bildschirmhälfte auf seiner Seite.",
+    "Maus: Halte die Taste dort gedrückt, wohin du fahren willst, und klicke, um deinen Gegenstand einzusetzen.",
+    "Tastatur: Pfeiltasten oder WASD zum Lenken, Leertaste oder Enter für den Gegenstand. Zu zweit an einem Gerät: WASD und Leertaste für ein Kart, die Pfeiltasten und Enter für das andere."
   ],
   "tips": [
-    "Point a little ahead of the bend, not at it: the kart needs room to turn.",
-    "Take bends on the inside and you go round in less road.",
-    "Save a boost for a straight; in a bend it can push you onto the grass.",
-    "Drop oil just before a bend, where the kart behind can't go round it.",
-    "Fire a spark only with a kart straight ahead: it flies in a line."
+    "Zeig etwas vor die Kurve, nicht auf sie: Das Kart braucht Platz zum Einlenken.",
+    "Nimm Kurven innen, dann fährst du weniger Strecke.",
+    "Heb dir einen Boost für eine Gerade auf; in einer Kurve kann er dich ins Gras schieben.",
+    "Lass Öl kurz vor einer Kurve fallen, wo das Kart hinter dir nicht ausweichen kann.",
+    "Schieß einen Funken nur, wenn ein Kart direkt vor dir ist: Er fliegt geradeaus."
   ],
   "faq": [
     {
-      "question": "Is Kart Race free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Kartrennen kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Do the items help whoever is behind?",
-      "answer": "No. Every kart has the same chances from a box whatever its place, so the race is won on the road."
+      "question": "Helfen die Gegenstände dem, der hinten liegt?",
+      "answer": "Nein. Jedes Kart hat aus einer Kiste dieselben Chancen, egal auf welchem Platz, das Rennen wird also auf der Straße entschieden."
     },
     {
-      "question": "Can I cut across the grass?",
-      "answer": "You can drive on it, but it's slow, and a lap counts only once you've been all the way round the track."
+      "question": "Kann ich übers Gras abkürzen?",
+      "answer": "Du kannst darauf fahren, aber es ist langsam, und eine Runde zählt erst, wenn du die Strecke ganz umrundet hast."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the race goes on."
+      "question": "Kann ich pausieren?",
+      "answer": "Gegen Bots oder an einem Gerät ja, mit der Pausetaste des Spiels. Online läuft das Rennen weiter."
     }
   ],
   "ui": {

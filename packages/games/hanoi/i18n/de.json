@@ -3,46 +3,46 @@
   "tagline": "Bring den ganzen Turm Scheibe für Scheibe auf den rechten Stab.",
   "description": "Spiele die Türme von Hanoi kostenlos: 3 bis 8 Scheiben auf den rechten Stab, nie eine größere auf eine kleinere. Schlag deine Zeit oder spiele online.",
   "about": [
-    "The Tower of Hanoi is a classic puzzle from 1883. A tower of discs, each smaller than the one below, sits on the left of three pegs. Move the whole tower to the right peg. You may move only one disc at a time, always the top disc of a peg, and you may never put a disc on top of a smaller one.",
-    "The puzzle has a famous answer: a tower of n discs takes at least 2ⁿ − 1 moves, so three discs take seven moves, eight discs take 255. The game shows the fewest possible next to your own count, so you can see how close you came.",
-    "Choose from 3 to 8 discs. Play alone to beat your best time, or race friends online: everyone starts at the same moment, and the first to finish wins."
+    "Die Türme von Hanoi sind ein klassisches Rätsel von 1883. Ein Turm aus Scheiben, jede kleiner als die darunter, steht links auf einem von drei Stäben. Bring den ganzen Turm auf den rechten Stab. Du darfst immer nur eine Scheibe bewegen, stets die oberste eines Stabs, und nie eine Scheibe auf eine kleinere legen.",
+    "Das Rätsel hat eine berühmte Antwort: Ein Turm aus n Scheiben braucht mindestens 2ⁿ − 1 Züge, drei Scheiben also sieben Züge, acht Scheiben 255. Das Spiel zeigt die kleinstmögliche Zahl neben deiner eigenen, damit du siehst, wie nah du drangekommen bist.",
+    "Wähle zwischen 3 und 8 Scheiben. Spiel allein, um deine Bestzeit zu schlagen, oder tritt online gegen Freunde an: Alle starten im selben Moment, und wer zuerst fertig ist, gewinnt."
   ],
   "howToPlay": [
-    "Choose how many discs to play with. The clock starts with the puzzle.",
-    "Tap a peg to lift its top disc, then tap another peg to put it down there.",
-    "You can't put a disc on a smaller one; the game won't let you.",
-    "Tap the same peg again to put a lifted disc back.",
-    "Move the whole tower to the right peg to finish. Your time and moves are shown, with the fewest moves possible."
+    "Wähle, mit wie vielen Scheiben du spielst. Die Uhr startet mit dem Rätsel.",
+    "Tippe auf einen Stab, um seine oberste Scheibe anzuheben, dann auf einen anderen Stab, um sie dort abzulegen.",
+    "Eine Scheibe auf eine kleinere zu legen geht nicht; das Spiel lässt es nicht zu.",
+    "Tippe noch einmal auf denselben Stab, um eine angehobene Scheibe zurückzulegen.",
+    "Bring den ganzen Turm auf den rechten Stab, um fertig zu sein. Deine Zeit und deine Züge werden angezeigt, mit der kleinstmöglichen Zugzahl."
   ],
   "controls": [
-    "Phones and tablets: tap a peg to lift, then another to drop.",
-    "Mouse: click a peg to lift, then another to drop.",
-    "Keyboard: move between pegs with the arrow keys and press Enter or Space to lift or drop.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Smartphone und Tablet: Tippe auf einen Stab zum Anheben, dann auf einen anderen zum Ablegen.",
+    "Maus: Klicke auf einen Stab zum Anheben, dann auf einen anderen zum Ablegen.",
+    "Tastatur: Wechsle mit den Pfeiltasten zwischen den Stäben und drücke Enter oder Leertaste zum Anheben oder Ablegen.",
+    "Pausieren oder ein neues Rätsel starten kannst du über die Leiste über dem Spiel."
   ],
   "tips": [
-    "The smallest disc moves every other turn, always in the same direction around the pegs.",
-    "With an odd number of discs, move the smallest disc to the right peg first; with an even number, to the middle one.",
-    "Between moves of the smallest disc there is only ever one legal move. Make it.",
-    "Think of a tower of n discs as a tower of n − 1 moved aside, the biggest disc moved, then the smaller tower moved back on top.",
-    "Speed comes from rhythm: once you see the pattern, you hardly need to think."
+    "Die kleinste Scheibe zieht jeden zweiten Zug, immer in dieselbe Richtung um die Stäbe herum.",
+    "Bei einer ungeraden Zahl von Scheiben zieh die kleinste zuerst auf den rechten Stab, bei einer geraden auf den mittleren.",
+    "Zwischen zwei Zügen der kleinsten Scheibe gibt es immer nur einen erlaubten Zug. Mach ihn.",
+    "Stell dir einen Turm aus n Scheiben als Turm aus n − 1 vor, der beiseitegestellt wird, dann wird die größte Scheibe bewegt und der kleinere Turm wieder obendrauf gesetzt.",
+    "Tempo kommt vom Rhythmus: Hast du das Muster erkannt, musst du kaum noch nachdenken."
   ],
   "faq": [
     {
-      "question": "Is the Tower of Hanoi free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Sind die Türme von Hanoi kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "What is the fewest number of moves?",
-      "answer": "2ⁿ − 1 for n discs: 7 for three, 15 for four, up to 255 for eight."
+      "question": "Was ist die kleinste Zugzahl?",
+      "answer": "2ⁿ − 1 bei n Scheiben: 7 bei drei, 15 bei vier, bis zu 255 bei acht."
     },
     {
-      "question": "Can I put a disc on the middle peg?",
-      "answer": "Yes. Any peg is fine, as long as the disc below is bigger."
+      "question": "Darf ich eine Scheibe auf den mittleren Stab legen?",
+      "answer": "Ja. Jeder Stab ist erlaubt, solange die Scheibe darunter größer ist."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room starts the same tower at the same moment, and the first to finish wins."
+      "question": "Wie funktionieren Rennen?",
+      "answer": "Alle im Raum beginnen im selben Moment denselben Turm, und wer zuerst fertig ist, gewinnt."
     }
   ],
   "ui": {

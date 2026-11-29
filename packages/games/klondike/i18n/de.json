@@ -3,49 +3,49 @@
   "tagline": "Das klassische Solitaire: vier Farben vom Ass bis zum König.",
   "description": "Spiele Klondike Solitaire kostenlos im Browser: 1 oder 3 ziehen, lösbare Spiele, Rückgängig und Auto-Fertig. Allein gegen die Uhr oder im Rennen online.",
   "about": [
-    "Klondike is the solitaire most people simply call solitaire: one deck, seven columns and four foundations. The columns start with one to seven cards, only the top one face up, and the rest of the deck is the stock. The goal is to move all 52 cards onto the foundations, one per suit, from ace to king.",
-    "In the columns, cards are built down in alternating colours: a red six on a black seven, a black five on that. You can move any face-up run together, and only a king, or a run starting with one, can fill an empty column. When you can't move, turn cards from the stock one at a time or three at a time; with three, only the top card of the waste can be played. When the stock runs out, turn the waste over and go again.",
-    "Not every deal of Klondike can be won, so here you can choose winnable deals: each one has been won by our solver before it reached you. Undo takes back your last move, and Finish plays every card up once they're all face up. Play alone against the clock, or race friends online on the same deal."
+    "Klondike ist die Patience, die die meisten einfach Solitaire nennen: ein Blatt, sieben Spalten und vier Ablagestapel. Die Spalten beginnen mit einer bis sieben Karten, nur die oberste offen, und der Rest des Blatts ist der Talon. Ziel ist es, alle 52 Karten auf die Ablagestapel zu bringen, einen pro Farbe, vom Ass bis zum König.",
+    "In den Spalten wird absteigend in wechselnden Farben angelegt: eine rote Sechs auf eine schwarze Sieben, eine schwarze Fünf darauf. Jede offene Folge kannst du gemeinsam verschieben, und nur ein König oder eine Folge, die mit einem beginnt, darf eine leere Spalte füllen. Kommst du nicht weiter, deckst du Karten aus dem Talon auf, eine oder drei auf einmal; bei drei ist nur die oberste Karte des Abwurfs spielbar. Ist der Talon leer, dreh den Abwurf um und mach weiter.",
+    "Nicht jedes Klondike-Spiel ist zu gewinnen, deshalb kannst du hier lösbare Spiele wählen: Jedes wurde von unserem Löser gewonnen, bevor es zu dir kam. „Rückgängig“ nimmt deinen letzten Zug zurück, und „Fertigstellen“ legt alle Karten ab, sobald sie offen liegen. Spiel allein gegen die Uhr oder tritt online im selben Spiel gegen Freunde an."
   ],
   "howToPlay": [
-    "Choose draw 1 or draw 3, and winnable deals or any deal.",
-    "Build the columns down in alternating colours. Move any face-up run; only a king goes into an empty column.",
-    "Build the four foundations up by suit, from ace to king.",
-    "Tap the stock to turn cards onto the waste (one or three at a time); when it's empty, tap it to turn the waste over.",
-    "Win by moving all 52 cards to the foundations. Finish does the rest once every card is face up."
+    "Wähle „1 ziehen“ oder „3 ziehen“ und lösbare oder beliebige Spiele.",
+    "Leg in den Spalten absteigend in wechselnden Farben an. Verschieb jede offene Folge; nur ein König kommt in eine leere Spalte.",
+    "Bau die vier Ablagestapel nach Farbe auf, vom Ass bis zum König.",
+    "Tippe auf den Talon, um Karten auf den Abwurf zu legen (eine oder drei auf einmal); ist er leer, tippe darauf, um den Abwurf umzudrehen.",
+    "Du gewinnst, wenn alle 52 Karten auf den Ablagestapeln liegen. „Fertigstellen“ erledigt den Rest, sobald jede Karte offen liegt."
   ],
   "controls": [
-    "Phones and tablets: tap a card to pick it up with the cards on it, then tap where it goes. Tap a picked card again to send it to the best place.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the piles and cards; Enter picks up and puts down.",
-    "Undo takes back a move (not in races). New game goes back to the choices."
+    "Smartphone und Tablet: Tippe auf eine Karte, um sie mit den Karten darauf aufzunehmen, dann auf ihr Ziel. Tippe noch einmal auf eine aufgenommene Karte, um sie an den besten Platz zu schicken.",
+    "Maus: genauso, mit Klicks.",
+    "Tastatur: Mit Tab wechselst du zwischen Stapeln und Karten; Enter nimmt auf und legt ab.",
+    "„Rückgängig“ nimmt einen Zug zurück (nicht in Rennen). „Neues Spiel“ führt zurück zur Auswahl."
   ],
   "tips": [
-    "Turn up face-down cards first: moves that free one are usually the best.",
-    "Don't empty a column unless you have a king ready to fill it.",
-    "Don't rush cards to the foundations: a low card in a column can still hold a run.",
-    "With draw 3, think about which card the next turn of the waste will bring up."
+    "Deck zuerst verdeckte Karten auf: Züge, die eine freilegen, sind meist die besten.",
+    "Leere keine Spalte, wenn du keinen König zum Füllen bereit hast.",
+    "Bring Karten nicht vorschnell auf die Ablagestapel: Eine niedrige Karte in einer Spalte kann noch eine Folge tragen.",
+    "Überleg bei „3 ziehen“, welche Karte das nächste Umdrehen des Abwurfs nach oben bringt."
   ],
   "faq": [
     {
-      "question": "Is Klondike free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Klondike kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Can every deal be won?",
-      "answer": "No: some Klondike deals can't be won. Choose winnable deals, and every deal you get has been won by our solver."
+      "question": "Ist jedes Spiel zu gewinnen?",
+      "answer": "Nein: Manche Klondike-Spiele sind nicht zu gewinnen. Wähle lösbare Spiele, dann wurde jedes, das du bekommst, von unserem Löser gewonnen."
     },
     {
-      "question": "What's the difference between draw 1 and draw 3?",
-      "answer": "With draw 3, three cards are turned at a time and only the top one can be played, which makes the game much harder."
+      "question": "Was ist der Unterschied zwischen „1 ziehen“ und „3 ziehen“?",
+      "answer": "Bei „3 ziehen“ werden drei Karten auf einmal aufgedeckt, und nur die oberste ist spielbar, was das Spiel deutlich schwerer macht."
     },
     {
-      "question": "Why is there no undo in races?",
-      "answer": "Undo could show a face-down card and hide it again, which wouldn't be fair when racing on the same deal."
+      "question": "Warum gibt es in Rennen kein Rückgängig?",
+      "answer": "Rückgängig könnte eine verdeckte Karte zeigen und wieder verbergen, und das wäre bei einem Rennen im selben Spiel nicht fair."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same deal and the same rules; the fastest to win takes first place."
+      "question": "Wie funktionieren Rennen?",
+      "answer": "Alle im Raum bekommen dasselbe Spiel mit denselben Regeln; wer am schnellsten gewinnt, belegt den ersten Platz."
     }
   ],
   "ui": {

@@ -3,44 +3,44 @@
   "tagline": "Fülle das Gitter so, dass jede Zeile, Spalte und jedes Kästchen 1 bis 9 enthält.",
   "description": "Spiele Sudoku kostenlos im Browser: neue Rätsel von leicht bis Experte, mit Notizen, Tipps und Rückgängig. Auf Handy, Tablet und Computer.",
   "about": [
-    "Sudoku is a logic puzzle played on a 9 × 9 grid divided into nine 3 × 3 boxes. Some cells start with a digit. Your job is to fill every empty cell so that each row, each column and each box contains the digits 1 to 9 exactly once. There is no arithmetic: the numbers are just symbols, and every step comes from working out where a digit can and cannot go.",
-    "Every puzzle here is created fresh when you start, and each one has exactly one solution, so you never need to guess. The four levels are graded by the techniques a person needs. Easy and medium puzzles fall to singles, the only place left for a digit. Hard puzzles need pointing pairs and naked pairs, and expert puzzles call for advanced patterns such as the X-wing.",
-    "The game runs in your browser, with nothing to install and no account. Your unfinished puzzle and your best time for each level stay on this device, so you can close the page and continue later."
+    "Sudoku ist ein Logikrätsel auf einem 9 × 9 großen Gitter, das in neun 3 × 3-Blöcke unterteilt ist. Einige Felder enthalten zu Beginn eine Ziffer. Deine Aufgabe ist es, jedes leere Feld so zu füllen, dass jede Zeile, jede Spalte und jeder Block die Ziffern 1 bis 9 genau einmal enthält. Gerechnet wird nicht: Die Zahlen sind nur Symbole, und jeder Schritt ergibt sich daraus, herauszufinden, wo eine Ziffer stehen kann und wo nicht.",
+    "Jedes Rätsel hier wird beim Start frisch erzeugt und hat genau eine Lösung, du musst also nie raten. Die vier Stufen sind nach den Techniken eingeteilt, die man braucht. Leichte und mittlere Rätsel lösen sich mit Singles, dem einzigen noch freien Platz für eine Ziffer. Schwere Rätsel brauchen zeigende Paare und nackte Paare, und Expertenrätsel verlangen fortgeschrittene Muster wie den X-Wing.",
+    "Das Spiel läuft in deinem Browser, ohne Installation und ohne Konto. Dein unfertiges Rätsel und deine Bestzeit für jede Stufe bleiben auf diesem Gerät, du kannst die Seite also schließen und später weitermachen."
   ],
   "howToPlay": [
-    "Choose a difficulty, or continue the puzzle you left.",
-    "Tap a cell to select it, then tap a number to place it. Tap the same number again to remove it.",
-    "Each row, each column and each 3 × 3 box must end up with the digits 1 to 9, each exactly once.",
-    "Turn on Notes to pencil in the digits a cell could still take. Placing a digit removes it from the notes in the same row, column and box.",
-    "The puzzle is solved when every cell is filled in correctly. Your time is shown at the end."
+    "Wähle eine Schwierigkeit oder spiel das Rätsel weiter, bei dem du aufgehört hast.",
+    "Tippe auf ein Feld, um es zu wählen, dann auf eine Zahl, um sie einzutragen. Tippe noch einmal auf dieselbe Zahl, um sie zu entfernen.",
+    "Jede Zeile, jede Spalte und jeder 3 × 3-Block muss am Ende die Ziffern 1 bis 9 enthalten, jede genau einmal.",
+    "Schalte Notizen ein, um die Ziffern einzutragen, die ein Feld noch annehmen kann. Trägst du eine Ziffer ein, verschwindet sie aus den Notizen derselben Zeile, Spalte und desselben Blocks.",
+    "Das Rätsel ist gelöst, wenn jedes Feld richtig gefüllt ist. Am Ende wird deine Zeit angezeigt."
   ],
   "controls": [
-    "Phones and tablets: tap a cell, then a number on the pad below the grid. The small number under each digit shows how many are left to place.",
-    "Keyboard: the arrow keys move, 1 to 9 place a digit, Shift with a digit adds a note, and Backspace or Delete clears a cell.",
-    "Shortcuts: N switches notes on and off, H gives a hint, and Ctrl+Z or U undoes the last change."
+    "Smartphone und Tablet: Tippe auf ein Feld, dann auf eine Zahl im Ziffernblock unter dem Gitter. Die kleine Zahl unter jeder Ziffer zeigt, wie viele noch einzutragen sind.",
+    "Tastatur: Pfeiltasten bewegen, 1 bis 9 tragen eine Ziffer ein, Umschalt mit einer Ziffer fügt eine Notiz hinzu, und Rücktaste oder Entf leeren ein Feld.",
+    "Kurzbefehle: N schaltet Notizen ein und aus, H gibt einen Tipp, und Strg+Z oder U macht die letzte Änderung rückgängig."
   ],
   "tips": [
-    "Start with the digit that already appears most often, and look for the one box, row or column where it still fits.",
-    "When a cell has only one possible digit left, fill it in. When a digit has only one possible cell left in a row, column or box, it goes there.",
-    "Use notes on the harder levels. When two cells in a row, column or box can only hold the same two digits, those digits can't go anywhere else in that row, column or box.",
-    "Turn off Highlight mistakes for a real challenge. With it on, a wrong digit shows in red right away."
+    "Fang mit der Ziffer an, die schon am häufigsten vorkommt, und such den einen Block, die eine Zeile oder Spalte, wo sie noch passt.",
+    "Hat ein Feld nur noch eine mögliche Ziffer, trag sie ein. Hat eine Ziffer in einer Zeile, Spalte oder einem Block nur noch ein mögliches Feld, gehört sie dorthin.",
+    "Nutze auf den schwereren Stufen Notizen. Können zwei Felder einer Zeile, Spalte oder eines Blocks nur dieselben zwei Ziffern enthalten, können diese Ziffern sonst nirgends in dieser Zeile, Spalte oder diesem Block stehen.",
+    "Schalte „Fehler markieren“ für eine echte Herausforderung aus. Ist es an, erscheint eine falsche Ziffer sofort rot."
   ],
   "faq": [
     {
-      "question": "Does every puzzle have exactly one solution?",
-      "answer": "Yes. Each puzzle is checked when it is created, and only puzzles with exactly one solution are used."
+      "question": "Hat jedes Rätsel genau eine Lösung?",
+      "answer": "Ja. Jedes Rätsel wird beim Erzeugen geprüft, und nur Rätsel mit genau einer Lösung werden verwendet."
     },
     {
-      "question": "What does a hint do?",
-      "answer": "It fills in the selected cell if it is empty or wrong. If that cell is already right, it fills a cell you could work out next from the current grid."
+      "question": "Was macht ein Tipp?",
+      "answer": "Er füllt das gewählte Feld, wenn es leer oder falsch ist. Ist dieses Feld schon richtig, füllt er ein Feld, das du als Nächstes aus dem aktuellen Gitter erschließen könntest."
     },
     {
-      "question": "Will I lose my puzzle if I close the page?",
-      "answer": "No. Your current puzzle and time are saved on this device. Press Play again and choose Continue."
+      "question": "Verliere ich mein Rätsel, wenn ich die Seite schließe?",
+      "answer": "Nein. Dein aktuelles Rätsel und deine Zeit werden auf diesem Gerät gespeichert. Drücke auf „Nochmal spielen“ und wähle „Weiterspielen“."
     },
     {
-      "question": "Is Sudoku free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Sudoku kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     }
   ],
   "ui": {

@@ -3,49 +3,49 @@
   "tagline": "Finde 1 bis 25 im gemischten Raster, so schnell du kannst.",
   "description": "Spiele Zahlenjagd kostenlos: Tippe die Zahlen 1 bis 25 der Reihe nach im gemischten Raster. Trainiere deinen Blick oder spiele online.",
   "about": [
-    "Number Hunt hides the numbers 1 to 25 in a shuffled five-by-five grid. Find them in order and tap each one: 1, then 2, then 3, all the way to 25. The clock runs from the moment the grid appears until you tap the last number.",
-    "It's a classic exercise for attention and quick eyes, known as a Schulte table. At first you search the whole grid for every number; with practice you start to take in the grid at a glance and your times drop fast. A wrong tap adds a second to your time, so accuracy matters as much as speed.",
-    "Found numbers fade so you can see your progress, and your best time is kept on this device. Race friends online and everyone gets the same grid at the same moment, so the quickest eyes win."
+    "Zahlenjagd versteckt die Zahlen 1 bis 25 in einem gemischten Gitter aus fünf mal fünf Feldern. Finde sie der Reihe nach und tippe jede an: 1, dann 2, dann 3, bis zur 25. Die Uhr läuft von dem Moment, in dem das Gitter erscheint, bis du die letzte Zahl antippst.",
+    "Es ist eine klassische Übung für Aufmerksamkeit und schnelle Augen, bekannt als Schulte-Tabelle. Anfangs suchst du für jede Zahl das ganze Gitter ab; mit Übung erfasst du das Gitter auf einen Blick, und deine Zeiten sinken schnell. Ein falsches Tippen kostet eine Sekunde, Genauigkeit zählt also so viel wie Tempo.",
+    "Gefundene Zahlen verblassen, damit du deinen Fortschritt siehst, und deine Bestzeit wird auf diesem Gerät gespeichert. Tritt online gegen Freunde an, dann bekommen alle im selben Moment dasselbe Gitter, und die schnellsten Augen gewinnen."
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the grid of numbers appears and the clock starts.",
-    "Tap 1, then 2, then 3, and so on up to 25.",
-    "Numbers you've found fade. A wrong tap flashes red and adds one second.",
-    "Your time ends when you tap 25. Lower is better."
+    "Drücke auf Start. Nach einem Countdown von 3, 2, 1 erscheint das Zahlengitter, und die Uhr startet.",
+    "Tippe auf 1, dann 2, dann 3 und so weiter bis 25.",
+    "Gefundene Zahlen verblassen. Ein falsches Tippen blinkt rot und kostet eine Sekunde.",
+    "Deine Zeit endet, wenn du die 25 antippst. Weniger ist besser."
   ],
   "controls": [
-    "Phones and tablets: tap the numbers.",
-    "Mouse: click the numbers.",
-    "Keyboard: move with the arrow keys and press Enter or Space on a number.",
-    "Pause or start again from the bar above the game. Pausing starts the grid over."
+    "Smartphone und Tablet: Tippe auf die Zahlen.",
+    "Maus: Klicke auf die Zahlen.",
+    "Tastatur: Bewege dich mit den Pfeiltasten und drücke Enter oder Leertaste auf einer Zahl.",
+    "Pausieren oder neu starten kannst du über die Leiste über dem Spiel. Eine Pause startet das Gitter neu."
   ],
   "tips": [
-    "Keep your eyes near the centre of the grid and use the edges of your vision to spot the next number.",
-    "While tapping one number, already look for the next.",
-    "Don't guess: a wrong tap costs a whole second.",
-    "Play a few rounds in a row; times usually drop quickly at first.",
-    "On a keyboard, it's often faster to tap than to move, so a touch screen or mouse helps."
+    "Halte den Blick nahe der Mitte des Gitters und nutze den Rand deines Sichtfelds, um die nächste Zahl zu entdecken.",
+    "Such schon nach der nächsten Zahl, während du eine antippst.",
+    "Rate nicht: Ein falsches Tippen kostet eine ganze Sekunde.",
+    "Spiel ein paar Runden hintereinander; die Zeiten sinken anfangs meist schnell.",
+    "Mit der Tastatur ist Antippen oft schneller als Bewegen, ein Touchscreen oder eine Maus hilft also."
   ],
   "faq": [
     {
-      "question": "Is Number Hunt free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Zahlenjagd kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "What is a good time?",
-      "answer": "Around 25 to 35 seconds is typical at first. Under 15 seconds is very quick."
+      "question": "Was ist eine gute Zeit?",
+      "answer": "Etwa 25 bis 35 Sekunden sind anfangs üblich. Unter 15 Sekunden ist sehr schnell."
     },
     {
-      "question": "What happens if I tap the wrong number?",
-      "answer": "It flashes red and adds one second to your time. You keep looking for the same number."
+      "question": "Was passiert, wenn ich die falsche Zahl antippe?",
+      "answer": "Sie blinkt rot, und deine Zeit erhöht sich um eine Sekunde. Du suchst weiter nach derselben Zahl."
     },
     {
-      "question": "Is this a Schulte table?",
-      "answer": "Yes: finding numbers in order on a shuffled grid is the Schulte table, a traditional attention exercise."
+      "question": "Ist das eine Schulte-Tabelle?",
+      "answer": "Ja: Zahlen der Reihe nach in einem gemischten Gitter zu finden ist die Schulte-Tabelle, eine traditionelle Aufmerksamkeitsübung."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid, starting together. The lowest time wins."
+      "question": "Wie funktionieren Rennen?",
+      "answer": "Alle im Raum bekommen dasselbe Gitter und starten gemeinsam. Die niedrigste Zeit gewinnt."
     }
   ],
   "ui": {

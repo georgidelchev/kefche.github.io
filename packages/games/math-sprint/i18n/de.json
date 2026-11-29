@@ -3,50 +3,50 @@
   "tagline": "Sechzig Sekunden Kopfrechnen. Wie viele schaffst du richtig?",
   "description": "Spiele Rechensprint kostenlos: eine Minute Kopfrechnen, leicht, mittel oder schwer. Schlag deinen Rekord auf jeder Stufe oder spiele online.",
   "about": [
-    "Math Sprint is sixty seconds of mental arithmetic. A problem appears, you type the answer, and the next one comes straight away. Every right answer is a point; a wrong one scores nothing and shows you the right answer, so you can keep going without losing your rhythm.",
-    "There are three levels. Easy is adding and taking away up to twenty, good for warming up or for younger players. Medium goes up to a hundred and adds the times tables to twelve. Hard mixes two-digit multiplication, exact division and three-digit sums. Each level has its own best score and leaderboard.",
-    "No answer is ever negative or a fraction, so you only ever type a whole number. Race friends online on the same level and you'll all get the very same problems at the same moment."
+    "Rechensprint sind sechzig Sekunden Kopfrechnen. Eine Aufgabe erscheint, du gibst die Antwort ein, und sofort kommt die nächste. Jede richtige Antwort ist ein Punkt; eine falsche bringt nichts und zeigt dir die richtige Antwort, damit du ohne Rhythmusverlust weitermachen kannst.",
+    "Es gibt drei Stufen. Leicht ist Plus und Minus bis zwanzig, gut zum Aufwärmen oder für jüngere Spieler. Mittel geht bis hundert und nimmt das Einmaleins bis zwölf dazu. Schwer mischt zweistellige Multiplikation, glatte Division und dreistellige Summen. Jede Stufe hat ihren eigenen Rekord und ihre eigene Bestenliste.",
+    "Keine Antwort ist je negativ oder ein Bruch, du gibst also immer nur eine ganze Zahl ein. Tritt online auf derselben Stufe gegen Freunde an, dann bekommt ihr alle im selben Moment genau dieselben Aufgaben."
   ],
   "howToPlay": [
-    "Choose a level. After a 3, 2, 1 countdown the first problem appears and the minute starts.",
-    "Type the answer and press OK (or Enter).",
-    "The next problem shows at once, with a note saying whether the last one was right.",
-    "A right answer is a point. A wrong one scores nothing; just carry on.",
-    "When the minute is up you see your right and wrong answers."
+    "Wähle eine Stufe. Nach einem Countdown von 3, 2, 1 erscheint die erste Aufgabe, und die Minute beginnt.",
+    "Gib die Antwort ein und drücke OK (oder Enter).",
+    "Die nächste Aufgabe erscheint sofort, mit einem Hinweis, ob die letzte richtig war.",
+    "Eine richtige Antwort ist ein Punkt. Eine falsche bringt nichts; mach einfach weiter.",
+    "Ist die Minute um, siehst du deine richtigen und falschen Antworten."
   ],
   "controls": [
-    "Phones and tablets: tap the number keys, then OK.",
-    "Mouse: click the number keys, then OK.",
-    "Keyboard: type the digits, Backspace to correct, Enter to answer.",
-    "Pause or start again from the bar above the game. Pausing starts the minute over."
+    "Smartphone und Tablet: Tippe auf die Zifferntasten, dann auf OK.",
+    "Maus: Klicke auf die Zifferntasten, dann auf OK.",
+    "Tastatur: Gib die Ziffern ein, Rücktaste zum Korrigieren, Enter zum Antworten.",
+    "Pausieren oder neu starten kannst du über die Leiste über dem Spiel. Eine Pause startet die Minute neu."
   ],
   "tips": [
-    "Break big sums into parts: 47 + 38 is 47 + 30 + 8.",
-    "For times tables, know the squares (7 × 7, 8 × 8) and work from them.",
-    "Division is multiplication backwards: 96 ÷ 8 asks what times 8 makes 96.",
-    "Don't stop after a wrong answer: there's no penalty, only a lost point.",
-    "On a computer, typing with the number keys is much faster than clicking."
+    "Zerleg große Summen: 47 + 38 ist 47 + 30 + 8.",
+    "Kenn beim Einmaleins die Quadratzahlen (7 × 7, 8 × 8) und rechne von dort aus.",
+    "Division ist Multiplikation rückwärts: 96 ÷ 8 fragt, was mal 8 gleich 96 ist.",
+    "Halt nach einer falschen Antwort nicht an: Es gibt keine Strafe, nur einen verlorenen Punkt.",
+    "Am Computer ist Tippen mit den Zifferntasten viel schneller als Klicken."
   ],
   "faq": [
     {
-      "question": "Is Math Sprint free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Rechensprint kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "What is a good score?",
-      "answer": "On easy, 30 or more in a minute is quick. On medium, 25; on hard, 15 is a strong score."
+      "question": "Was ist ein gutes Ergebnis?",
+      "answer": "Auf Leicht sind 30 oder mehr in einer Minute schnell. Auf Mittel 25; auf Schwer sind 15 ein starkes Ergebnis."
     },
     {
-      "question": "Are there negative numbers or fractions?",
-      "answer": "No. Every answer is a whole number of zero or more, and divisions always come out exactly."
+      "question": "Gibt es negative Zahlen oder Brüche?",
+      "answer": "Nein. Jede Antwort ist eine ganze Zahl von null an, und Divisionen gehen immer glatt auf."
     },
     {
-      "question": "Is there a penalty for a wrong answer?",
-      "answer": "No penalty: a wrong answer just doesn't score, and you see the right answer under the next problem."
+      "question": "Gibt es eine Strafe für eine falsche Antwort?",
+      "answer": "Keine Strafe: Eine falsche Antwort bringt einfach keinen Punkt, und du siehst die richtige Antwort unter der nächsten Aufgabe."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room plays the same level and gets the same problems. The most right answers in the minute wins."
+      "question": "Wie funktionieren Rennen?",
+      "answer": "Alle im Raum spielen dieselbe Stufe und bekommen dieselben Aufgaben. Die meisten richtigen Antworten in der Minute gewinnen."
     }
   ],
   "ui": {

@@ -3,45 +3,45 @@
   "tagline": "Schubs die anderen Wagen von einer schrumpfenden Plattform und bleib selbst drauf.",
   "description": "Spiele Autoscooter kostenlos: 2 bis 8 Wagen auf einer runden, schrumpfenden Plattform; gib Schub, rempel die anderen hinunter und bleib als Letzter drauf.",
   "about": [
-    "Bumper Cars is a round platform and up to eight cars. Drive into the others to shove them towards the edge; a car whose middle goes over the edge drops off and is out. Cars really bounce off each other, so a hit from the side or behind sends a car flying, and a head-on bump stops you both.",
-    "A boost gives your car a sudden push the way you're steering: the hardest shove there is, but it takes a few seconds to come back. After thirty seconds the platform starts to shrink, slowly, until there's barely room for two.",
-    "Two to eight play, each for themselves, against bots, two on one device, or online. The last car on wins; if more than one is still on after two and a half minutes, they share first place."
+    "Autoscooter ist eine runde Plattform mit bis zu acht Wagen. Fahr in die anderen hinein, um sie zum Rand zu drängen; ein Wagen, dessen Mitte über den Rand gerät, fällt hinunter und ist raus. Die Wagen prallen echt voneinander ab: Ein Stoß von der Seite oder von hinten schleudert einen Wagen davon, und ein Frontalzusammenstoß bremst euch beide.",
+    "Ein Boost gibt deinem Wagen einen plötzlichen Schub in die Richtung, in die du lenkst: der härteste Stoß, den es gibt, aber er braucht ein paar Sekunden, bis er wieder bereit ist. Nach dreißig Sekunden beginnt die Plattform zu schrumpfen, langsam, bis kaum noch Platz für zwei ist.",
+    "Zwei bis acht spielen, jeder für sich, gegen Bots, zu zweit an einem Gerät oder online. Der letzte Wagen auf der Plattform gewinnt; sind nach zweieinhalb Minuten noch mehrere drauf, teilen sie sich den ersten Platz."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to drive; the arrows or WASD drive too.",
-    "Bump the other cars towards the edge: a car over the edge is out.",
-    "A quick tap, a second finger, Space or Enter boosts: a hard push the way you're heading. It comes back after a couple of seconds.",
-    "After thirty seconds the platform shrinks.",
-    "Be the last car on."
+    "Halte einen Finger (oder die Maus) dorthin, wo du hinfahren willst; die Pfeiltasten oder WASD gehen auch.",
+    "Ramm die anderen Wagen zum Rand: Ein Wagen über dem Rand ist raus.",
+    "Ein kurzes Tippen, ein zweiter Finger, Leertaste oder Enter gibt Boost: einen kräftigen Schub in deine Fahrtrichtung. Nach ein paar Sekunden ist er wieder da.",
+    "Nach dreißig Sekunden schrumpft die Plattform.",
+    "Sei der letzte Wagen auf der Plattform."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to drive; tap to boost (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to drive, click to boost.",
-    "Keyboard: the arrows or WASD to drive, Space or Enter to boost. Two on one device: WASD and Space for one car, the arrows and Enter for the other."
+    "Smartphone und Tablet: Halte dorthin, wo du hinfahren willst; tippe für Boost (oder nimm einen zweiten Finger). Zu zweit an einem Gerät: Jeder nutzt die Bildschirmhälfte auf seiner Seite.",
+    "Maus: Halte die Taste dort gedrückt, wo du hinfahren willst, und klicke für Boost.",
+    "Tastatur: Pfeiltasten oder WASD zum Fahren, Leertaste oder Enter für Boost. Zu zweit an einem Gerät: WASD und Leertaste für einen Wagen, die Pfeiltasten und Enter für den anderen."
   ],
   "tips": [
-    "Hit from the middle's side: the shove sends them outwards.",
-    "Keep away from the edge, and slow down before you get there.",
-    "Save the boost for a car near the edge.",
-    "A head-on bump stops both cars: hit from the side instead.",
-    "When the platform is small, stay in the middle and let the others come."
+    "Ramm von der Seite der Mitte her: Der Stoß drückt sie nach außen.",
+    "Halte dich vom Rand fern und bremse, bevor du ihn erreichst.",
+    "Heb dir den Boost für einen Wagen nahe am Rand auf.",
+    "Ein Frontalzusammenstoß bremst beide Wagen: Ramm lieber von der Seite.",
+    "Ist die Plattform klein, bleib in der Mitte und lass die anderen kommen."
   ],
   "faq": [
     {
-      "question": "Is Bumper Cars free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Autoscooter kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "When is a car out?",
-      "answer": "When its middle goes over the edge of the platform."
+      "question": "Wann ist ein Wagen raus?",
+      "answer": "Wenn seine Mitte über den Rand der Plattform gerät."
     },
     {
-      "question": "What if several cars are left when the time runs out?",
-      "answer": "After two and a half minutes, every car still on shares first place."
+      "question": "Was, wenn beim Ablauf der Zeit noch mehrere Wagen übrig sind?",
+      "answer": "Nach zweieinhalb Minuten teilen sich alle Wagen, die noch auf der Plattform sind, den ersten Platz."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Kann ich pausieren?",
+      "answer": "Gegen Bots oder an einem Gerät ja, mit der Pausetaste des Spiels. Online läuft das Spiel weiter."
     }
   ],
   "ui": {

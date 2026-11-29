@@ -3,46 +3,46 @@
   "tagline": "Überspringe die Steine des Gegners, mach Damen und räum das Brett ab.",
   "description": "Spiele Dame kostenlos im Browser: russisch 8 × 8 oder international 10 × 10, mit Schlagzwang und fliegenden Damen. Gegen einen Bot, zu zweit an einem Gerät oder online.",
   "about": [
-    "Checkers is one of the oldest board games in the world: two players, a chequered board, and pieces that move diagonally on the dark squares. Each side tries to capture all of the other's pieces, or to leave them with no move at all. The rules fit on a page, but the game rewards planning many moves ahead.",
-    "You can play two of the best-known variants. Russian checkers is played on an 8 × 8 board with 12 pieces each, and suits a phone screen well. International checkers uses a 10 × 10 board with 20 pieces each, and adds one strict rule: when you capture, you must take the most pieces possible. In both, men capture backwards as well as forwards, kings fly along whole diagonals, and capturing is never optional.",
-    "A man that reaches the far side of the board is crowned and becomes a king. In Russian checkers this can even happen in the middle of a capture, and the new king carries on capturing straight away. Here you can play against a bot on three levels, with a friend on one device, or online, with an optional timer or a chess-style clock."
+    "Dame ist eines der ältesten Brettspiele der Welt: zwei Spieler, ein kariertes Brett und Steine, die diagonal auf den dunklen Feldern ziehen. Jede Seite versucht, alle Steine der anderen zu schlagen oder ihr keinen Zug mehr zu lassen. Die Regeln passen auf eine Seite, aber das Spiel belohnt, wer viele Züge vorausplant.",
+    "Du kannst zwei der bekanntesten Varianten spielen. Russische Dame wird auf einem 8 × 8 großen Brett mit je 12 Steinen gespielt und passt gut auf einen Smartphone-Bildschirm. Internationale Dame nutzt ein 10 × 10 großes Brett mit je 20 Steinen und hat eine strenge Zusatzregel: Wer schlägt, muss so viele Steine wie möglich nehmen. In beiden schlagen einfache Steine auch rückwärts, Damen ziehen über ganze Diagonalen, und Schlagen ist immer Pflicht.",
+    "Ein Stein, der die gegenüberliegende Seite erreicht, wird zur Dame. In der russischen Variante kann das sogar mitten in einem Schlagzug passieren, und die neue Dame schlägt sofort weiter. Hier spielst du gegen einen Bot in drei Stufen, mit einem Freund an einem Gerät oder online, auf Wunsch mit Zugzeit oder einer Uhr wie beim Schach."
   ],
   "howToPlay": [
-    "Choose the variant, then Play vs bots or Play on this device. Light pieces move first.",
-    "Men move one square diagonally forward onto an empty dark square.",
-    "To capture, jump diagonally over an opponent's piece onto the empty square behind it. If you can jump again from there, you must, so one move can take several pieces. Captures are mandatory, and in International checkers you must choose the capture that takes the most.",
-    "A man that ends its move on the far row becomes a king. Kings move and capture any distance along a diagonal.",
-    "You win when your opponent has no pieces left or can't move. The game is drawn if the same position appears three times, or after 25 moves each with only kings moving and nothing captured."
+    "Wähle die Variante, dann „Gegen Bots spielen“ oder „Auf diesem Gerät spielen“. Die hellen Steine ziehen zuerst.",
+    "Einfache Steine ziehen ein Feld diagonal vorwärts auf ein freies dunkles Feld.",
+    "Zum Schlagen springst du diagonal über einen gegnerischen Stein auf das freie Feld dahinter. Kannst du von dort erneut springen, musst du das, sodass ein Zug mehrere Steine nehmen kann. Schlagen ist Pflicht, und in der internationalen Variante musst du den Schlagzug wählen, der die meisten Steine nimmt.",
+    "Ein Stein, der seinen Zug auf der gegnerischen Grundreihe beendet, wird zur Dame. Damen ziehen und schlagen beliebig weit entlang einer Diagonale.",
+    "Du gewinnst, wenn dein Gegner keine Steine mehr hat oder nicht ziehen kann. Remis ist es, wenn dieselbe Stellung dreimal vorkommt oder nach je 25 Zügen, in denen nur Damen gezogen und nichts geschlagen wurde."
   ],
   "controls": [
-    "Phones and tablets: tap a piece, then tap where it should go. Pieces that can move are outlined.",
-    "For a capture of several pieces, tap each landing square in turn; the move plays as soon as it's complete.",
-    "Keyboard: move around the dark squares with the arrow keys, and press Enter or Space to pick a piece and its destination.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Smartphone und Tablet: Tippe auf einen Stein, dann auf sein Ziel. Steine, die ziehen können, sind umrandet.",
+    "Bei einem Schlagzug über mehrere Steine tippst du jedes Landefeld der Reihe nach an; der Zug wird ausgeführt, sobald er vollständig ist.",
+    "Tastatur: Bewege dich mit den Pfeiltasten über die dunklen Felder und drücke Enter oder Leertaste, um einen Stein und sein Ziel zu wählen.",
+    "Gegen Bots nimmt „Rückgängig“ deinen letzten Zug und die Antwort des Bots zurück."
   ],
   "tips": [
-    "Keep your back row covered for as long as you can: it stops your opponent's men from being crowned.",
-    "Control the centre. Pieces there have more moves and support each other.",
-    "Because captures are mandatory, you can force your opponent to jump into a position where you take back more.",
-    "Move in groups. A lone man on the side of the board is easy to trap.",
-    "A king is worth about three men in these variants, so a race to be crowned is often worth a sacrifice."
+    "Halte deine Grundreihe so lange wie möglich besetzt: Dann können die Steine deines Gegners keine Damen werden.",
+    "Beherrsche die Mitte. Steine dort haben mehr Züge und decken sich gegenseitig.",
+    "Weil Schlagen Pflicht ist, kannst du deinen Gegner zwingen, in eine Stellung zu springen, in der du mehr zurückschlägst.",
+    "Zieh in Gruppen. Ein einzelner Stein am Rand ist leicht einzusperren.",
+    "Eine Dame ist in diesen Varianten etwa drei einfache Steine wert, ein Wettlauf zur Damenreihe ist also oft ein Opfer wert."
   ],
   "faq": [
     {
-      "question": "Is Checkers free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Dame kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Which variant should I choose?",
-      "answer": "Russian checkers on 8 × 8 is quicker and fits a small screen. International checkers on 10 × 10 is longer and more strategic, and you must always take the most pieces you can."
+      "question": "Welche Variante soll ich wählen?",
+      "answer": "Russische Dame auf 8 × 8 geht schneller und passt auf einen kleinen Bildschirm. Internationale Dame auf 10 × 10 dauert länger, ist strategischer, und du musst immer so viele Steine schlagen wie möglich."
     },
     {
-      "question": "Do I have to capture?",
-      "answer": "Yes. If a capture is possible, you must make one, and keep jumping while you can. The game only lets you pick pieces that can capture."
+      "question": "Muss ich schlagen?",
+      "answer": "Ja. Ist ein Schlagzug möglich, musst du ihn machen und weiterspringen, solange es geht. Das Spiel lässt dich nur Steine wählen, die schlagen können."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy often plays carelessly. Medium looks a few moves ahead and counts pieces. Hard looks as far ahead as its time allows and also weighs kings, the centre and the back row."
+      "question": "Wie stark sind die Bots?",
+      "answer": "Leicht spielt oft sorglos. Mittel schaut ein paar Züge voraus und zählt Steine. Schwer schaut so weit voraus, wie seine Zeit erlaubt, und bewertet auch Damen, die Mitte und die Grundreihe."
     }
   ],
   "ui": {

@@ -3,46 +3,46 @@
   "tagline": "Wirf deine Steine ein und bilde als Erste oder Erster eine Viererreihe.",
   "description": "Spiele Vier in einer Reihe kostenlos im Browser: Steine einwerfen, vier in eine Reihe bringen, gegen einen Bot oder Freunde an einem Gerät. Für 2 bis 4 Spieler.",
   "about": [
-    "Four in a Row is a classic strategy game played on an upright grid. Players take turns dropping a disc into one of the columns, and the disc falls to the lowest free cell. The first player to line up four of their own discs in a row, across, up and down or diagonally, wins the game. If the grid fills up first, the game is a draw.",
-    "The rules take a minute to learn, but the game rewards planning. Because discs stack from the bottom, every move also decides which cells your opponent can reach next. Strong players build two threats at once, so the other side can only block one of them, and they avoid filling the cell right below their opponent's winning spot.",
-    "Here you can play against a bot on easy, medium or hard, or pass one device around for up to four players. With three players the grid grows to 9 × 7, and with four to 10 × 8, so there is room for everyone while the goal stays four in a row. Every disc carries its player's shape as well as a colour, so the board is easy to read for everyone."
+    "Vier in einer Reihe ist ein klassisches Strategiespiel auf einem aufrechten Gitter. Abwechselnd wirft jeder eine Scheibe in eine der Spalten, und sie fällt auf das unterste freie Feld. Wer zuerst vier eigene Scheiben in eine Reihe bringt, waagerecht, senkrecht oder diagonal, gewinnt. Ist das Gitter vorher voll, endet das Spiel unentschieden.",
+    "Die Regeln lernst du in einer Minute, aber das Spiel belohnt Planung. Weil sich die Scheiben von unten stapeln, entscheidet jeder Zug auch, welche Felder dein Gegner als Nächstes erreichen kann. Starke Spieler bauen zwei Drohungen auf einmal, sodass die andere Seite nur eine davon blockieren kann, und sie vermeiden es, das Feld direkt unter der Gewinnstelle ihres Gegners zu füllen.",
+    "Hier spielst du gegen einen Bot auf Leicht, Mittel oder Schwer, oder gebt ein Gerät unter bis zu vier Personen herum. Bei drei Spielern wächst das Gitter auf 9 × 7, bei vier auf 10 × 8, damit alle Platz haben, während das Ziel vier in einer Reihe bleibt. Jede Scheibe trägt neben einer Farbe auch die Form ihres Spielers, damit das Brett für alle gut lesbar ist."
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device, pick the number of players and, for each bot, how strong it plays.",
-    "On your turn, choose a column. Your disc drops to the lowest free cell in that column.",
-    "Line up four of your discs in a row, across, up and down, or diagonally, to win.",
-    "If every cell is filled and nobody has four in a row, the game is a draw.",
-    "With a timer on, a player who runs out of time gets a random move in a free column."
+    "Wähle „Gegen Bots spielen“ oder „Auf diesem Gerät spielen“, die Zahl der Spieler und für jeden Bot, wie stark er spielt.",
+    "Wähle in deinem Zug eine Spalte. Deine Scheibe fällt auf das unterste freie Feld dieser Spalte.",
+    "Bring vier deiner Scheiben in eine Reihe, waagerecht, senkrecht oder diagonal, um zu gewinnen.",
+    "Ist jedes Feld voll und hat niemand vier in einer Reihe, endet das Spiel unentschieden.",
+    "Mit Zugzeit bekommt, wem die Zeit abläuft, einen zufälligen Zug in eine freie Spalte."
   ],
   "controls": [
-    "Phones and tablets: tap a column to drop your disc there.",
-    "Mouse: click a column; the faded disc shows where yours will land.",
-    "Keyboard: move between columns with the left and right arrows and press Enter or Space to drop, or press a column's number (1–9, and 0 for the tenth).",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Smartphone und Tablet: Tippe auf eine Spalte, um deine Scheibe dort einzuwerfen.",
+    "Maus: Klicke auf eine Spalte; die blasse Scheibe zeigt, wo deine landen wird.",
+    "Tastatur: Wechsle mit den Pfeiltasten links und rechts zwischen den Spalten und drücke Enter oder Leertaste zum Einwerfen, oder drücke die Nummer einer Spalte (1–9 und 0 für die zehnte).",
+    "Gegen Bots nimmt „Rückgängig“ deinen letzten Zug und die Antwort des Bots zurück."
   ],
   "tips": [
-    "Start in the middle. The centre column is part of more lines of four than any other.",
-    "Before every move, check whether your opponent could win on their next turn, and block it.",
-    "Look one cell higher too: don't drop a disc right below a cell your opponent needs.",
-    "Build two threats at the same time. Your opponent can block only one.",
-    "With three or four players, watch everyone. The player after you can often block the player before you, but not always."
+    "Fang in der Mitte an. Die mittlere Spalte gehört zu mehr Vierer-Linien als jede andere.",
+    "Prüf vor jedem Zug, ob dein Gegner im nächsten Zug gewinnen könnte, und blockier das.",
+    "Schau auch ein Feld höher: Wirf keine Scheibe direkt unter ein Feld, das dein Gegner braucht.",
+    "Bau zwei Drohungen gleichzeitig. Dein Gegner kann nur eine blockieren.",
+    "Behalte zu dritt oder zu viert alle im Blick. Der Spieler nach dir kann den vor dir oft blockieren, aber nicht immer."
   ],
   "faq": [
     {
-      "question": "Is Four in a Row free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Vier in einer Reihe kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "How many players can play?",
-      "answer": "Two to four. Play against bots, or share one phone, tablet or computer with friends. Online games with friends are coming."
+      "question": "Wie viele können mitspielen?",
+      "answer": "Zwei bis vier. Spiel gegen Bots, teilt euch ein Smartphone, Tablet oder einen Computer mit Freunden oder spielt online in einem Raum oder einem schnellen Spiel."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy plays loosely and is good for learning. Medium looks a few moves ahead. Hard searches as deep as it can in about a second and rarely misses a threat."
+      "question": "Wie stark sind die Bots?",
+      "answer": "Leicht spielt locker und eignet sich zum Lernen. Mittel schaut ein paar Züge voraus. Schwer rechnet in etwa einer Sekunde so tief es kann und übersieht kaum eine Drohung."
     },
     {
-      "question": "Why is the board bigger with more players?",
-      "answer": "With three or four players there are more discs on the board, so the grid grows to 9 × 7 or 10 × 8. You still need four in a row to win."
+      "question": "Warum ist das Brett mit mehr Spielern größer?",
+      "answer": "Zu dritt oder zu viert liegen mehr Scheiben auf dem Brett, deshalb wächst das Gitter auf 9 × 7 oder 10 × 8. Zum Sieg brauchst du trotzdem vier in einer Reihe."
     }
   ],
   "ui": {

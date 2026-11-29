@@ -3,45 +3,45 @@
   "tagline": "Baut gemeinsam Türme am Weg und haltet jede Welle auf, bevor sie durchkommt.",
   "description": "Spiele Turmverteidigung Koop kostenlos: 1 bis 4 Spieler bauen Türme auf einer Karte gegen Wellen, die mit dem Team wachsen, mit Bots, an einem Gerät oder online.",
   "about": [
-    "Tower Defense Co-op is one map held together. Creeps walk a path from one edge to another in waves, and every one that gets through costs the team lives. Clear every wave and you all win; lose all twenty lives and you all lose.",
-    "Each player has their own coins and builds their own towers on the grass beside the path: an arrow tower, quick and aimed at one creep at a time; a cannon, slow but hitting a group; and a frost tower, which slows every creep round it. Towers go up two levels, and you can sell your own. Every creep stopped pays every player, so nobody needs to fight over the kills.",
-    "One to four play, with bots as teammates, two on one device, or online, on two maps (Meadow and Canyon), for 6 waves or 10. Waves grow with the players: more people bring more coins, and the creeps get tougher to match."
+    "Turmverteidigung Koop ist eine Karte, die ihr gemeinsam haltet. Monster laufen in Wellen einen Weg von einem Rand zum anderen, und jedes, das durchkommt, kostet das Team Leben. Schafft ihr jede Welle, gewinnt ihr alle; verliert ihr alle zwanzig Leben, verliert ihr alle.",
+    "Jeder hat seine eigenen Münzen und baut seine eigenen Türme auf dem Gras neben dem Weg: einen Pfeilturm, schnell und auf ein Monster nach dem anderen gerichtet; eine Kanone, langsam, aber trifft eine Gruppe; und einen Frostturm, der jedes Monster um sich herum bremst. Türme lassen sich zwei Stufen verbessern, und eigene kannst du verkaufen. Jedes gestoppte Monster bezahlt jeden Spieler, also muss niemand um die Abschüsse streiten.",
+    "Ein bis vier spielen, mit Bots als Teamkollegen, zu zweit an einem Gerät oder online, auf zwei Karten (Wiese und Schlucht), über 6 oder 10 Wellen. Die Wellen wachsen mit den Spielern: Mehr Leute bringen mehr Münzen, und die Monster werden passend zäher."
   ],
   "howToPlay": [
-    "Tap a square of grass to choose it, then build an arrow tower, a cannon or a frost tower there, if you have the coins.",
-    "Choose one of your towers to upgrade it or sell it.",
-    "Creeps walk the path in waves; each one that gets through costs lives, and the team has 20.",
-    "Every creep stopped pays everyone, and each wave cleared pays a bonus.",
-    "Clear every wave to win together."
+    "Tippe auf ein Grasfeld, um es zu wählen, und bau dort einen Pfeilturm, eine Kanone oder einen Frostturm, wenn du die Münzen hast.",
+    "Wähle einen deiner Türme, um ihn zu verbessern oder zu verkaufen.",
+    "Monster laufen in Wellen den Weg entlang; jedes, das durchkommt, kostet Leben, und das Team hat 20.",
+    "Jedes gestoppte Monster bezahlt alle, und jede geschaffte Welle bringt einen Bonus.",
+    "Schafft jede Welle, um gemeinsam zu gewinnen."
   ],
   "controls": [
-    "Phones and tablets: tap a square, then the buttons below the map. Two on one device: switch who is building with the names above the buttons.",
-    "Mouse: click a square, then the buttons.",
-    "Keyboard: focus the map and choose a square with the arrows; 1, 2 and 3 build, U upgrades, S sells."
+    "Smartphone und Tablet: Tippe auf ein Feld, dann auf die Schaltflächen unter der Karte. Zu zweit an einem Gerät: Wechselt mit den Namen über den Schaltflächen, wer gerade baut.",
+    "Maus: Klicke auf ein Feld, dann auf die Schaltflächen.",
+    "Tastatur: Setz den Fokus auf die Karte und wähle mit den Pfeiltasten ein Feld; 1, 2 und 3 bauen, U verbessert, S verkauft."
   ],
   "tips": [
-    "Build where the path bends: a tower there reaches it twice.",
-    "Arrow towers are cheap and quick; start with a few.",
-    "A frost tower before your cannons keeps creeps in their blast.",
-    "Spread out with your teammates so every stretch of the path is covered.",
-    "Upgrading a well-placed tower often beats building a new one."
+    "Bau dort, wo der Weg eine Kurve macht: Ein Turm dort erreicht ihn zweimal.",
+    "Pfeiltürme sind billig und schnell; fang mit ein paar davon an.",
+    "Ein Frostturm vor deinen Kanonen hält die Monster in ihrer Explosion.",
+    "Verteilt euch im Team, damit jeder Abschnitt des Wegs abgedeckt ist.",
+    "Einen gut platzierten Turm zu verbessern schlägt oft einen neuen zu bauen."
   ],
   "faq": [
     {
-      "question": "Is Tower Defense Co-op free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Turmverteidigung Koop kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Do we share coins?",
-      "answer": "No, each player has their own, but every creep stopped pays everyone the same, so it doesn't matter whose tower stopped it."
+      "question": "Teilen wir uns die Münzen?",
+      "answer": "Nein, jeder hat seine eigenen, aber jedes gestoppte Monster bezahlt alle gleich, es ist also egal, wessen Turm es gestoppt hat."
     },
     {
-      "question": "Does it get harder with more players?",
-      "answer": "Yes. Each extra player brings more coins, so the waves have more creeps and tougher ones to match."
+      "question": "Wird es mit mehr Spielern schwerer?",
+      "answer": "Ja. Jeder weitere Spieler bringt mehr Münzen, deshalb haben die Wellen mehr und passend zähere Monster."
     },
     {
-      "question": "Can I pause?",
-      "answer": "With bots or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "Kann ich pausieren?",
+      "answer": "Mit Bots oder an einem Gerät ja, mit der Pausetaste des Spiels. Online läuft das Spiel weiter."
     }
   ],
   "ui": {

@@ -3,44 +3,44 @@
   "tagline": "Wähle die Ecke, errate den Sprung: fünf Schüsse je, dann Sudden Death.",
   "description": "Spiele Elfmeterschießen kostenlos: schieß auf eine von sechs Stellen oder spring zur Parade, gleichzeitig und geheim. Gegen einen Bot, an einem Gerät oder online.",
   "about": [
-    "Penalty Shootout is a duel of guessing for two: against a friend, a bot, or online. You take turns to shoot and to keep goal, five kicks each, and then sudden death.",
-    "The shooter picks one of six spots, left, centre or right, low or high, while the keeper picks a dive: left, stay in the centre, or right. Both choose at once, in secret. A shot into the keeper's column is saved, except a high corner, which is out of reach; but a high corner goes over the bar one time in three, and a high centre one time in six.",
-    "The shootout ends as soon as one side can't catch up. Online, both choices are held on our server until both are in, and so are the rolls for the bar, so nobody can know them in advance."
+    "Elfmeterschießen ist ein Rateduell für zwei: gegen einen Freund, einen Bot oder online. Ihr schießt und haltet abwechselnd, fünf Schüsse pro Seite, dann geht es ins Sudden Death.",
+    "Der Schütze wählt eine von sechs Stellen, links, Mitte oder rechts, flach oder hoch, während der Torwart eine Richtung wählt: links springen, in der Mitte bleiben oder rechts springen. Beide wählen gleichzeitig und geheim. Ein Schuss in die Spalte des Torwarts wird gehalten, außer in ein hohes Eck, das außer Reichweite ist; dafür geht ein hohes Eck in einem von drei Fällen über die Latte und ein hoher Schuss in die Mitte in einem von sechs.",
+    "Das Elfmeterschießen endet, sobald eine Seite nicht mehr aufholen kann. Online liegen beide Entscheidungen auf unserem Server, bis beide abgegeben sind, ebenso die Würfe für die Latte, sodass niemand sie vorher kennen kann."
   ],
   "howToPlay": [
-    "Choose Play vs bots, Play on this device, or create a room.",
-    "When you shoot, tap one of the six spots in the goal.",
-    "When you're in goal, tap Dive left, Stay centre or Dive right.",
-    "Low shots are sure to be on target but can be saved; high corners can't be saved but can miss.",
-    "Five kicks each; if it's level, kicks go in pairs until one scores and the other doesn't."
+    "Wähle „Gegen Bots spielen“, „Auf diesem Gerät spielen“ oder erstelle einen Raum.",
+    "Tippe als Schütze auf eine der sechs Stellen im Tor.",
+    "Tippe im Tor auf „Links springen“, „Mitte bleiben“ oder „Rechts springen“.",
+    "Flache Schüsse gehen sicher aufs Tor, können aber gehalten werden; hohe Ecken sind unhaltbar, können aber danebengehen.",
+    "Fünf Schüsse pro Seite; steht es dann unentschieden, wird paarweise geschossen, bis einer trifft und der andere nicht."
   ],
   "controls": [
-    "Phones and tablets: tap a spot or a dive.",
-    "Mouse: click a spot or a dive.",
-    "Keyboard: Tab to a spot or a dive; Enter or Space chooses it."
+    "Smartphone und Tablet: Tippe auf eine Stelle oder eine Richtung.",
+    "Maus: Klicke auf eine Stelle oder eine Richtung.",
+    "Tastatur: Mit Tab zu einer Stelle oder Richtung; Enter oder Leertaste wählt sie."
   ],
   "tips": [
-    "Mix your shots: a keeper who reads you saves everything low.",
-    "A high corner is never saved, but misses a third of the time: save it for when it counts.",
-    "In goal, watch where the shooter has aimed so far; people have favourite sides.",
-    "Left and right are as the shooter sees the goal."
+    "Variier deine Schüsse: Ein Torwart, der dich durchschaut, hält alles Flache.",
+    "Ein hohes Eck wird nie gehalten, geht aber in einem Drittel der Fälle daneben: Heb es dir auf, wenn es drauf ankommt.",
+    "Achte im Tor darauf, wohin der Schütze bisher gezielt hat; Menschen haben Lieblingsseiten.",
+    "Links und rechts gelten so, wie der Schütze das Tor sieht."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist das Spiel kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Can my opponent see my choice first?",
-      "answer": "No. Online, both choices are held on our server until both are in, then shown at once."
+      "question": "Kann mein Gegner meine Wahl vorher sehen?",
+      "answer": "Nein. Online liegen beide Entscheidungen auf unserem Server, bis beide abgegeben sind, dann werden sie gleichzeitig gezeigt."
     },
     {
-      "question": "Why did my shot go over the bar?",
-      "answer": "A high shot is a risk: a high corner goes over one time in three, a high centre one time in six. In return, a high corner can't be saved."
+      "question": "Warum ging mein Schuss über die Latte?",
+      "answer": "Ein hoher Schuss ist ein Risiko: Ein hohes Eck geht in einem von drei Fällen drüber, ein hoher Schuss in die Mitte in einem von sechs. Dafür kann ein hohes Eck nicht gehalten werden."
     },
     {
-      "question": "How does sudden death work?",
-      "answer": "After five kicks each, if it's level, both take one more kick; if one scores and the other doesn't, it's over."
+      "question": "Wie funktioniert Sudden Death?",
+      "answer": "Steht es nach fünf Schüssen pro Seite unentschieden, schießen beide noch einmal; trifft einer und der andere nicht, ist es vorbei."
     }
   ],
   "ui": {

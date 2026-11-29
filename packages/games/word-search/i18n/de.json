@@ -3,50 +3,50 @@
   "tagline": "Finde die versteckten Wörter, in jeder Richtung.",
   "description": "Spiele Wortsuche kostenlos: Finde die Wörter eines Themas im Buchstabengitter, in acht Richtungen. Drei Größen, auf Englisch oder Bulgarisch.",
   "about": [
-    "Word Search hides a theme's words in a grid of letters. They run in straight lines in any of eight directions: left to right, right to left, up, down and along the diagonals. The words are listed under the grid; find each one and mark it.",
-    "Choose a small grid with six words for a quick break, or a big one with ten words hidden among a hundred and forty-four letters. The empty squares are filled with letters chosen the way they appear in real words, so the grid is full of false starts and near misses.",
-    "Each grid is made fresh from one of eight themes, such as animals, food, travel or music, in English or Bulgarian. Your best time for each size is kept on this device, and you can race friends online on the very same grid."
+    "Wortsuche versteckt die Wörter eines Themas in einem Gitter aus Buchstaben. Sie laufen in geraden Linien in eine von acht Richtungen: von links nach rechts, von rechts nach links, nach oben, nach unten und entlang der Diagonalen. Die Wörter stehen unter dem Gitter; finde jedes und markier es.",
+    "Wähle ein kleines Gitter mit sechs Wörtern für eine kurze Pause oder ein großes mit zehn Wörtern zwischen hundertvierundvierzig Buchstaben. Die leeren Felder werden mit Buchstaben gefüllt, die so gewählt sind, wie sie in echten Wörtern vorkommen, das Gitter steckt also voller falscher Fährten und Beinahe-Treffer.",
+    "Jedes Gitter entsteht frisch aus einem von acht Themen wie Tiere, Essen, Reisen oder Musik, auf Englisch oder Bulgarisch. Deine Bestzeit für jede Größe wird auf diesem Gerät gespeichert, und online kannst du im genau gleichen Gitter gegen Freunde antreten."
   ],
   "howToPlay": [
-    "Choose a size. The grid and its list of words appear, and the clock starts.",
-    "Find a word in the grid: it runs in a straight line, in any direction.",
-    "Mark it by dragging from its first letter to its last, or by tapping both ends.",
-    "Found words stay highlighted and are crossed off the list.",
-    "Find every word to finish. Your time is shown at the end."
+    "Wähle eine Größe. Das Gitter und seine Wortliste erscheinen, und die Uhr startet.",
+    "Finde ein Wort im Gitter: Es läuft in einer geraden Linie, in beliebiger Richtung.",
+    "Markier es, indem du vom ersten zum letzten Buchstaben ziehst oder beide Enden antippst.",
+    "Gefundene Wörter bleiben hervorgehoben und werden auf der Liste durchgestrichen.",
+    "Finde jedes Wort, um fertig zu sein. Am Ende wird deine Zeit angezeigt."
   ],
   "controls": [
-    "Phones and tablets: drag across a word, or tap its first letter and then its last.",
-    "Mouse: drag across a word, or click both ends.",
-    "Keyboard: move with the arrow keys, press Enter or Space on the first letter and again on the last.",
-    "Tap the first letter again to change your mind."
+    "Smartphone und Tablet: Zieh über ein Wort oder tippe auf seinen ersten und dann seinen letzten Buchstaben.",
+    "Maus: Zieh über ein Wort oder klicke beide Enden an.",
+    "Tastatur: Bewege dich mit den Pfeiltasten, drücke Enter oder Leertaste auf dem ersten Buchstaben und noch einmal auf dem letzten.",
+    "Tippe noch einmal auf den ersten Buchstaben, wenn du es dir anders überlegst."
   ],
   "tips": [
-    "Look for the rarest letter of a word first: a single K or Z is easier to spot than an E.",
-    "Long words are easier to find; save the short ones for last.",
-    "Scan the grid in strips, one row at a time, then column by column.",
-    "Remember words can run backwards and up.",
-    "On a phone, a quick drag is faster than tapping both ends."
+    "Such zuerst den seltensten Buchstaben eines Worts: Ein einzelnes Q oder Y fällt leichter auf als ein E.",
+    "Lange Wörter sind leichter zu finden; heb dir die kurzen für den Schluss auf.",
+    "Such das Gitter in Streifen ab, Zeile für Zeile, dann Spalte für Spalte.",
+    "Denk daran, dass Wörter rückwärts und nach oben laufen können.",
+    "Auf dem Smartphone ist schnelles Ziehen schneller, als beide Enden anzutippen."
   ],
   "faq": [
     {
-      "question": "Is Word Search free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Wortsuche kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Can words go backwards?",
-      "answer": "Yes. Words can run in any of eight directions, including right to left, upwards and diagonally."
+      "question": "Können Wörter rückwärts laufen?",
+      "answer": "Ja. Wörter können in jede der acht Richtungen laufen, auch von rechts nach links, nach oben und diagonal."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their word packs."
+      "question": "In welchen Sprachen kann ich spielen?",
+      "answer": "Vorerst auf Englisch und Bulgarisch. Weitere Sprachen kommen mit ihren Wortpaketen."
     },
     {
-      "question": "What if a word appears twice?",
-      "answer": "Either place counts. The filler letters sometimes spell a word again by chance."
+      "question": "Was, wenn ein Wort zweimal vorkommt?",
+      "answer": "Beide Stellen zählen. Die Füllbuchstaben ergeben manchmal zufällig noch einmal ein Wort."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid at the same moment. The first to find every word wins."
+      "question": "Wie funktionieren Rennen?",
+      "answer": "Alle im Raum bekommen im selben Moment dasselbe Gitter. Wer zuerst jedes Wort findet, gewinnt."
     }
   ],
   "ui": {

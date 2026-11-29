@@ -3,45 +3,45 @@
   "tagline": "Lauf, spring und schlag den Ball übers Netz: einer gegen einen oder zwei gegen zwei.",
   "description": "Spiele Beachvolleyball kostenlos im Browser: einer gegen einen oder zwei gegen zwei, gegen Bots, mit Freunden auf einem Gerät oder online. Sieben Punkte gewinnen.",
   "about": [
-    "Beach Volleyball on kefche is seen from the side: a net in the middle of the sand, a light ball, and round players who run and jump to knock it over. Where the ball meets your player sends it off: straight up if it lands on top of them, further and flatter the further it meets them from the top. Run or jump into it and it goes harder.",
-    "Every rally wins a point. You win it when the ball lands on the sand on the other side, or when the other side touches it more than three times in a row before sending it back. The side that wins a point serves the next one: the ball drops onto their server's head. The first to seven points wins, two clear, or five or eleven if you choose.",
-    "Play one against one or two against two (seats one and three against two and four; three players make two against one), against bots of three strengths, with a friend on one device, or online with people and bots on either side."
+    "Beachvolleyball siehst du bei kefche von der Seite: ein Netz mitten im Sand, ein leichter Ball und runde Spieler, die laufen und springen, um ihn hinüberzuspielen. Wo der Ball deinen Spieler trifft, bestimmt, wohin er fliegt: gerade nach oben, wenn er oben auf ihm landet, weiter und flacher, je weiter vom Scheitel er ihn trifft. Läufst oder springst du in ihn hinein, fliegt er härter.",
+    "Jeder Ballwechsel bringt einen Punkt. Du gewinnst ihn, wenn der Ball auf der anderen Seite im Sand landet oder wenn die andere Seite ihn mehr als dreimal hintereinander berührt, bevor sie ihn zurückspielt. Wer einen Punkt gewinnt, schlägt beim nächsten auf: Der Ball fällt auf den Kopf seines Aufschlägers. Wer zuerst sieben Punkte mit zwei Punkten Vorsprung hat, gewinnt, oder fünf oder elf, wenn du das wählst.",
+    "Spiel eins gegen eins oder zwei gegen zwei (Plätze eins und drei gegen zwei und vier; bei drei Personen zwei gegen eins), gegen Bots in drei Stärken, mit einem Freund an einem Gerät oder online mit Menschen und Bots auf beiden Seiten."
   ],
   "howToPlay": [
-    "Run along the sand to where the ball will come down, and let it bounce off your player.",
-    "Stand behind the ball to send it forward over the net: the further behind, the flatter and further it goes.",
-    "Jump into a ball near the net to send it over hard.",
-    "Your side may touch the ball three times in a row before it must go over; a fourth touch loses the point.",
-    "A ball landing on your side's sand is a point to the other side. The first to seven points wins, two clear."
+    "Lauf durch den Sand dorthin, wo der Ball herunterkommt, und lass ihn von deinem Spieler abprallen.",
+    "Stell dich hinter den Ball, um ihn nach vorn übers Netz zu spielen: Je weiter dahinter, desto flacher und weiter fliegt er.",
+    "Spring in einen Ball nahe am Netz, um ihn hart hinüberzuschlagen.",
+    "Deine Seite darf den Ball dreimal hintereinander berühren, dann muss er hinüber; eine vierte Berührung kostet den Punkt.",
+    "Ein Ball im Sand deiner Seite ist ein Punkt für die andere Seite. Wer zuerst sieben Punkte mit zwei Punkten Vorsprung hat, gewinnt."
   ],
   "controls": [
-    "Phones and tablets: hold your finger on the beach where you want your player to stand; slide it up above the top of the net to jump. Two on one device: each has the half on their side.",
-    "Mouse: hold the button down where you want to stand, and move it above the net to jump.",
-    "Keyboard: A and D or the arrows to run, W, the Up arrow or Space to jump. Two on one device: WASD and Space for the left side, the arrows and Enter for the right."
+    "Smartphone und Tablet: Halte den Finger dort auf den Strand, wo dein Spieler stehen soll; schieb ihn über die Netzkante, um zu springen. Zu zweit an einem Gerät: Jeder hat die Hälfte auf seiner Seite.",
+    "Maus: Halte die Taste dort gedrückt, wo du stehen willst, und bewege sie über das Netz, um zu springen.",
+    "Tastatur: A und D oder die Pfeiltasten zum Laufen, W, Pfeil nach oben oder Leertaste zum Springen. Zu zweit an einem Gerät: WASD und Leertaste für die linke Seite, die Pfeiltasten und Enter für die rechte."
   ],
   "tips": [
-    "Get under the ball early and a little behind it.",
-    "Far from the net, stand further behind the ball, so it carries over.",
-    "Aim for where the other side isn't: a ball in the corner is hard to reach.",
-    "Near the net, a jump turns a gentle ball into a hard one.",
-    "On the third touch, make sure it goes over."
+    "Sei früh unter dem Ball und ein wenig dahinter.",
+    "Weit vom Netz entfernt stell dich weiter hinter den Ball, damit er hinüberkommt.",
+    "Spiel dorthin, wo die andere Seite nicht ist: Ein Ball in der Ecke ist schwer zu erreichen.",
+    "Am Netz macht ein Sprung aus einem sanften Ball einen harten.",
+    "Sorg bei der dritten Berührung dafür, dass er hinübergeht."
   ],
   "faq": [
     {
-      "question": "Is Beach Volleyball free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Beachvolleyball kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "How do I choose where the ball goes?",
-      "answer": "By where it meets your player: on top it goes straight up; the further it meets them from the top, towards the net side, the flatter and further it goes. Running or jumping into it hits harder."
+      "question": "Wie bestimme ich, wohin der Ball fliegt?",
+      "answer": "Damit, wo er deinen Spieler trifft: Oben fliegt er gerade hoch; je weiter vom Scheitel er ihn zur Netzseite hin trifft, desto flacher und weiter fliegt er. Läufst oder springst du hinein, schlägst du härter."
     },
     {
-      "question": "Can four people play?",
-      "answer": "Online, yes: two against two, seats one and three against two and four, with bots in any empty seats. On one device two people play, one on each side; make the other seats bots."
+      "question": "Können vier Personen spielen?",
+      "answer": "Online ja: zwei gegen zwei, Plätze eins und drei gegen zwei und vier, mit Bots auf freien Plätzen. An einem Gerät spielen zwei Personen, eine auf jeder Seite; mach die übrigen Plätze zu Bots."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Kann ich pausieren?",
+      "answer": "Gegen Bots oder an einem Gerät ja, mit der Pausetaste des Spiels. Online läuft das Spiel weiter."
     }
   ],
   "ui": {

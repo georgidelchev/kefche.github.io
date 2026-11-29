@@ -3,45 +3,45 @@
   "tagline": "Tippe, um durch die Lücken zu hüpfen. Wie weit fliegst du?",
   "description": "Spiele Hüpfvogel kostenlos im Browser: Tippe, damit der kleine Vogel durch die Lücken hüpft, allein für deinen Rekord oder im Rennen mit Geistervögeln.",
   "about": [
-    "Bird Hop is a one-button flight. A small round bird flies steadily forward, gravity pulls it down, and every tap gives it a quick hop upwards. Columns stand in the way, each with a gap, and every gap you fly through scores a point. Touch a column or the ground and the flight is over.",
-    "The gaps start wide and slowly close up as you go, and each one sits at a different height, so the rhythm keeps changing. The trick is small, well-timed hops rather than many: the bird rises quickly and falls faster the longer it drops.",
-    "Fly alone to beat your best, or race up to seven friends online. In a race everyone flies the very same gaps at the same moment, and the other racers appear as see-through ghost birds beside yours, so you can see who's ahead. When everyone has crashed, or the time runs out, the most gaps wins."
+    "Hüpfvogel ist ein Flug mit nur einer Taste. Ein kleiner runder Vogel fliegt stetig vorwärts, die Schwerkraft zieht ihn nach unten, und jedes Tippen lässt ihn kurz nach oben hüpfen. Säulen stehen im Weg, jede mit einer Lücke, und jede Lücke, durch die du fliegst, bringt einen Punkt. Berührst du eine Säule oder den Boden, ist der Flug vorbei.",
+    "Die Lücken sind anfangs breit und werden nach und nach enger, und jede liegt auf einer anderen Höhe, sodass sich der Rhythmus ständig ändert. Der Trick sind wenige, gut getimte Hüpfer statt vieler: Der Vogel steigt schnell und fällt umso schneller, je länger er fällt.",
+    "Flieg allein, um deinen Rekord zu schlagen, oder tritt online gegen bis zu sieben Freunde an. In einem Rennen fliegen alle im selben Moment durch genau dieselben Lücken, und die anderen erscheinen als durchscheinende Geistervögel neben deinem, damit du siehst, wer vorn liegt. Sind alle abgestürzt oder ist die Zeit um, gewinnen die meisten Lücken."
   ],
   "howToPlay": [
-    "Tap the screen, click, or press Space or the Up arrow to hop.",
-    "Alone, your first hop starts the flight. In a race, everyone sets off together.",
-    "Fly through the gaps in the columns: each one scores a point.",
-    "Hitting a column or the ground ends your flight. The sky stops you but doesn't end it.",
-    "In a race, the most gaps wins. Ghost birds show where the other racers are."
+    "Tippe auf den Bildschirm, klicke oder drücke die Leertaste oder Pfeil nach oben, um zu hüpfen.",
+    "Allein startet dein erster Hüpfer den Flug. In einem Rennen fliegen alle gemeinsam los.",
+    "Flieg durch die Lücken in den Säulen: Jede bringt einen Punkt.",
+    "Triffst du eine Säule oder den Boden, endet dein Flug. Der Himmel hält dich auf, beendet den Flug aber nicht.",
+    "In einem Rennen gewinnen die meisten Lücken. Geistervögel zeigen, wo die anderen gerade sind."
   ],
   "controls": [
-    "Phones and tablets: tap anywhere on the game to hop.",
-    "Mouse: click on the game to hop.",
-    "Keyboard: Space, the Up arrow or W hops."
+    "Smartphone und Tablet: Tippe irgendwo auf das Spiel, um zu hüpfen.",
+    "Maus: Klicke auf das Spiel, um zu hüpfen.",
+    "Tastatur: Leertaste, Pfeil nach oben oder W lässt hüpfen."
   ],
   "tips": [
-    "Hop a little before you need to: the bird rises for a moment after each hop, then falls faster and faster.",
-    "Aim to pass each gap low and rising rather than high and falling.",
-    "Don't tap too fast: two quick hops shoot the bird into the column above.",
-    "The gaps narrow over the first 30 or so; after that they stay the same size.",
-    "In a race, ignore the ghosts when a gap is close. They can't touch you."
+    "Hüpf etwas früher als nötig: Der Vogel steigt nach jedem Hüpfer einen Moment und fällt dann immer schneller.",
+    "Versuch, jede Lücke tief und steigend zu durchfliegen statt hoch und fallend.",
+    "Tipp nicht zu schnell: Zwei schnelle Hüpfer schießen den Vogel in die obere Säule.",
+    "Die Lücken werden etwa über die ersten 30 enger; danach bleiben sie gleich groß.",
+    "Achte in einem Rennen nicht auf die Geister, wenn eine Lücke nah ist. Sie können dich nicht berühren."
   ],
   "faq": [
     {
-      "question": "Is Bird Hop free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Hüpfvogel kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Do the ghost birds get in my way?",
-      "answer": "No. They only show where the other racers are; nothing touches you but the columns and the ground."
+      "question": "Kommen mir die Geistervögel in die Quere?",
+      "answer": "Nein. Sie zeigen nur, wo die anderen sind; dich berühren nur die Säulen und der Boden."
     },
     {
-      "question": "Is every race the same course?",
-      "answer": "Every racer in one race flies exactly the same gaps. A new race, or a new flight alone, brings new ones."
+      "question": "Ist jedes Rennen dieselbe Strecke?",
+      "answer": "Alle in einem Rennen fliegen genau dieselben Lücken. Ein neues Rennen oder ein neuer Flug allein bringt neue."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the flight waits. In a race the clock keeps running for everyone."
+      "question": "Kann ich pausieren?",
+      "answer": "Allein ja: Nutze die Pausetaste des Spiels, oder wechsle den Tab, dann wartet der Flug. In einem Rennen läuft die Uhr für alle weiter."
     }
   ],
   "ui": {

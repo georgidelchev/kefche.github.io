@@ -1,7 +1,7 @@
 {
-  "name": "Мемори",
+  "name": "Игра на память",
   "tagline": "Открывайте по две карты и найдите все пары.",
-  "description": "Играйте в «Мемори» бесплатно: находите пары среди 12, 20 или 30 карт — одни на время, в онлайн-гонке или с друзьями и ботами.",
+  "description": "Играйте в «Игру на память» бесплатно: находите пары среди 12, 20 или 30 карт — одни на время, в онлайн-гонке или с друзьями и ботами.",
   "about": [
     "Memory Match is the classic game of pairs. The cards lie face down, and every symbol is on exactly two of them. Turn two over: if they match, they stay up; if not, they turn back, and you try to remember where they were.",
     "Play alone to clear the table in the fewest flips and the least time, or race friends online on the same layout. To play together on one device, pick 2 to 4 players and take turns, or play against bots that remember more of what they've seen at each difficulty.",
@@ -34,7 +34,7 @@
     },
     {
       "question": "Can I play with friends?",
-      "answer": "Yes. Play together on one device with 2 to 4 players, or race friends online on the same layout. Taking turns online is coming later."
+      "answer": "Yes. Play together on one device with 2 to 4 players, or race friends online on the same layout. To take turns online, play Memory Pairs."
     },
     {
       "question": "How good are the bots?",

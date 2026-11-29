@@ -3,46 +3,46 @@
   "tagline": "Tic-Tac-Toe im Tic-Tac-Toe: jeder Zug bestimmt, wo der Gegner spielt.",
   "description": "Spiele Ultimate Tic-Tac-Toe kostenlos: neun kleine Felder, ein großes Spiel. Auch klassisch. Gegen einen Bot, zu zweit oder online.",
   "about": [
-    "Ultimate Tic-Tac-Toe takes the game everyone knows and makes it a real strategy game. The board is nine small tic-tac-toe boards arranged in a big 3 × 3 grid. Win a small board by getting three in a row on it, and win the game by winning three small boards in a row.",
-    "The twist is where you're allowed to play. The cell you choose inside a small board sends your opponent to the small board in the same position on the big grid. Play in the top-right cell, and your opponent must play in the top-right board. So every move is two decisions: what it does on its own board, and where it sends the other player. If you're sent to a board that's already won or full, you may play in any open board.",
-    "If you just want a quick game, classic tic-tac-toe is here too, on a single 3 × 3 board. Play against a bot on three levels, with a friend on one device, or online."
+    "Ultimate Tic-Tac-Toe nimmt das Spiel, das alle kennen, und macht daraus ein echtes Strategiespiel. Das Brett besteht aus neun kleinen Tic-Tac-Toe-Feldern, angeordnet in einem großen 3 × 3-Gitter. Gewinn ein kleines Feld mit drei in einer Reihe darauf, und gewinn das Spiel mit drei kleinen Feldern in einer Reihe.",
+    "Der Kniff liegt darin, wo du spielen darfst. Das Kästchen, das du in einem kleinen Feld wählst, schickt deinen Gegner in das kleine Feld an derselben Position im großen Gitter. Spielst du ins Kästchen oben rechts, muss dein Gegner im Feld oben rechts spielen. Jeder Zug ist also zwei Entscheidungen: was er auf seinem Feld bewirkt und wohin er den anderen schickt. Wirst du in ein Feld geschickt, das schon gewonnen oder voll ist, darfst du in jedem offenen Feld spielen.",
+    "Wenn du nur schnell eine Runde willst, gibt es hier auch das klassische Tic-Tac-Toe auf einem einzigen 3 × 3-Feld. Spiel gegen einen Bot in drei Stufen, mit einem Freund an einem Gerät oder online."
   ],
   "howToPlay": [
-    "Choose Ultimate or Classic, then Play vs bots or Play on this device. The first player starts and may play anywhere.",
-    "Place your mark in an empty cell of the highlighted board or boards.",
-    "Where you play inside a small board decides which small board your opponent plays in next.",
-    "Three in a row on a small board wins it. A board that fills up with no line counts for nobody. If you're sent to a won or full board, play in any open one.",
-    "Win three small boards in a row, across, down or diagonally, to win the game. If no line of boards is possible, it's a draw. In Classic, three in a row on the one board wins."
+    "Wähle Ultimate oder Klassisch, dann „Gegen Bots spielen“ oder „Auf diesem Gerät spielen“. Der erste Spieler beginnt und darf überall spielen.",
+    "Setz dein Zeichen in ein leeres Kästchen des hervorgehobenen Felds oder der hervorgehobenen Felder.",
+    "Wo du in einem kleinen Feld spielst, entscheidet, in welchem kleinen Feld dein Gegner als Nächstes spielt.",
+    "Drei in einer Reihe auf einem kleinen Feld gewinnen es. Ein Feld, das sich ohne Reihe füllt, zählt für niemanden. Wirst du in ein gewonnenes oder volles Feld geschickt, spiel in einem beliebigen offenen.",
+    "Gewinn drei kleine Felder in einer Reihe, waagerecht, senkrecht oder diagonal, um das Spiel zu gewinnen. Ist keine Reihe von Feldern mehr möglich, ist es unentschieden. Bei Klassisch gewinnen drei in einer Reihe auf dem einen Feld."
   ],
   "controls": [
-    "Phones and tablets: tap a cell in a highlighted board.",
-    "Mouse: click a cell in a highlighted board.",
-    "Keyboard: move across the whole grid with the arrow keys and press Enter or Space to play.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Smartphone und Tablet: Tippe auf ein Kästchen in einem hervorgehobenen Feld.",
+    "Maus: Klicke auf ein Kästchen in einem hervorgehobenen Feld.",
+    "Tastatur: Bewege dich mit den Pfeiltasten über das ganze Gitter und drücke Enter oder Leertaste zum Setzen.",
+    "Gegen Bots nimmt „Rückgängig“ deinen letzten Zug und die Antwort des Bots zurück."
   ],
   "tips": [
-    "Before you play a cell, look at the board it sends your opponent to. A good move on one board can hand them an easy win on another.",
-    "Sending your opponent to a board that's already won lets them play anywhere, which is usually a gift.",
-    "The centre board matters most, as it's part of four lines of boards.",
-    "Sometimes it's worth giving up a small board to keep your opponent away from the one you need.",
-    "In Classic, the first player can't be beaten by perfect play, but never wins against it either: take the centre or a corner."
+    "Schau dir vor jedem Zug das Feld an, in das er deinen Gegner schickt. Ein guter Zug auf einem Feld kann ihm auf einem anderen einen leichten Sieg schenken.",
+    "Schickst du deinen Gegner in ein schon gewonnenes Feld, darf er überall spielen, und das ist meist ein Geschenk.",
+    "Das mittlere Feld zählt am meisten, denn es gehört zu vier Reihen von Feldern.",
+    "Manchmal lohnt es sich, ein kleines Feld aufzugeben, um deinen Gegner von dem fernzuhalten, das du brauchst.",
+    "Bei Klassisch kann der erste Spieler bei perfektem Spiel nicht geschlagen werden, gewinnt dagegen aber auch nie: Nimm die Mitte oder eine Ecke."
   ],
   "faq": [
     {
-      "question": "Is Ultimate Tic-Tac-Toe free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Ultimate Tic-Tac-Toe kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Where can I play?",
-      "answer": "In the board the highlighting shows: the one matching the cell your opponent last played. If that board is won or full, any open board is highlighted."
+      "question": "Wo darf ich spielen?",
+      "answer": "In dem Feld, das die Hervorhebung zeigt: dem, das zum zuletzt gespielten Kästchen deines Gegners passt. Ist dieses Feld gewonnen oder voll, wird jedes offene Feld hervorgehoben."
     },
     {
-      "question": "What happens to a full board with no winner?",
-      "answer": "It counts for nobody. If no line of three won boards is still possible, the game is a draw."
+      "question": "Was passiert mit einem vollen Feld ohne Sieger?",
+      "answer": "Es zählt für niemanden. Ist keine Reihe aus drei gewonnenen Feldern mehr möglich, ist das Spiel unentschieden."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "In Ultimate they play out many random games to choose a move; easy also plays at random now and then. In Classic, hard never loses."
+      "question": "Wie stark sind die Bots?",
+      "answer": "Bei Ultimate spielen sie viele zufällige Partien durch, um einen Zug zu wählen; Leicht setzt außerdem ab und zu zufällig. Bei Klassisch verliert Schwer nie."
     }
   ],
   "ui": {

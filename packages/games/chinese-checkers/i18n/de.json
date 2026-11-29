@@ -3,46 +3,46 @@
   "tagline": "Springe mit deinen Figuren über den Stern in die gegenüberliegende Spitze.",
   "description": "Spiele Halma auf dem Stern kostenlos: 2 bis 6 Spieler ziehen mit Sprungketten über den Stern. Mit Bots, zu mehreren auf einem Gerät oder online.",
   "about": [
-    "Chinese Checkers is a race across a six-pointed star. Each player starts with ten pieces in one point of the star, and the first to move all of them into the point directly opposite wins. Despite its name, the game was invented in Germany in the 1890s; the star-shaped board and the name came later.",
-    "Pieces move one hole at a time, or jump. A jump goes over a single neighbouring piece, yours or anyone's, into the empty hole straight behind it, and you can keep jumping from hole to hole as long as there are pieces to jump. Long chains of jumps are the heart of the game: a good ladder can carry a piece right across the board in one turn.",
-    "Two to six people can play. With two, three, four or six players everyone starts opposite someone or an empty point; with five, one point stays empty. Here you can fill any seat with a bot on three levels, play with friends on one device, or play online."
+    "Halma-Stern ist ein Wettlauf über einen sechszackigen Stern. Jeder beginnt mit zehn Steinen in einer Zacke des Sterns, und wer zuerst alle in die genau gegenüberliegende Zacke bringt, gewinnt. Das Spiel wurde in den 1890er-Jahren in Deutschland erfunden; das sternförmige Brett kam später, und viele kennen es auch als Sternhalma.",
+    "Steine ziehen ein Loch weiter oder springen. Ein Sprung geht über einen einzelnen benachbarten Stein, eigenen oder fremden, in das freie Loch direkt dahinter, und du kannst weiter von Loch zu Loch springen, solange es Steine zum Überspringen gibt. Lange Sprungketten sind das Herz des Spiels: Eine gute Leiter trägt einen Stein in einem Zug quer über das Brett.",
+    "Zwei bis sechs Personen können spielen. Bei zwei, drei, vier oder sechs Spielern startet jeder gegenüber einem anderen oder einer leeren Zacke; bei fünf bleibt eine Zacke leer. Hier kannst du jeden Platz mit einem Bot in drei Stufen besetzen, mit Freunden an einem Gerät spielen oder online."
   ],
   "howToPlay": [
-    "Choose the number of players and who sits where, then start. Turns go round in order.",
-    "On your turn, move one piece: a step into a neighbouring empty hole, or a jump over one neighbouring piece into the empty hole behind it.",
-    "After a jump you may jump again from where you landed, as many times as you can, and stop wherever you like.",
-    "A move can't end in a point of the star that is neither your own nor your goal, though you may jump through one.",
-    "The first player to fill the point opposite their start wins. If a rival's piece is left in your goal, the point counts as filled once the rest of it is yours. If nobody has finished after 100 turns each, the most pieces home wins."
+    "Wähle die Zahl der Spieler und wer wo sitzt, dann starte. Es wird reihum gezogen.",
+    "In deinem Zug bewegst du einen Stein: einen Schritt in ein benachbartes freies Loch oder einen Sprung über einen benachbarten Stein in das freie Loch dahinter.",
+    "Nach einem Sprung darfst du von deinem Landeplatz aus weiterspringen, so oft du kannst, und aufhören, wo du willst.",
+    "Ein Zug darf nicht in einer Zacke enden, die weder deine eigene noch dein Ziel ist, durchspringen darfst du sie aber.",
+    "Wer zuerst die Zacke gegenüber seinem Start füllt, gewinnt. Bleibt ein fremder Stein in deinem Ziel stehen, gilt die Zacke als gefüllt, sobald der Rest dir gehört. Hat nach je 100 Zügen niemand das Ziel erreicht, gewinnen die meisten Steine zu Hause."
   ],
   "controls": [
-    "Phones and tablets: tap one of your pieces, then one of the outlined holes it can reach.",
-    "Mouse: click a piece, then a hole it can reach.",
-    "Keyboard: move between holes with the arrow keys and press Enter or Space to pick a piece and where it goes.",
-    "Against bots, Undo takes back your last move and the bots' replies."
+    "Smartphone und Tablet: Tippe auf einen deiner Steine, dann auf eines der umrandeten Löcher, die er erreichen kann.",
+    "Maus: Klicke auf einen Stein, dann auf ein Loch, das er erreichen kann.",
+    "Tastatur: Bewege dich mit den Pfeiltasten zwischen den Löchern und drücke Enter oder Leertaste, um einen Stein und sein Ziel zu wählen.",
+    "Gegen Bots nimmt „Rückgängig“ deinen letzten Zug und die Antworten der Bots zurück."
   ],
   "tips": [
-    "Build ladders: pieces spaced one hole apart make chains you can jump along for many holes at once.",
-    "Don't leave pieces behind. The game is only won when every piece is home, and a lone straggler takes many turns.",
-    "Use your opponents' pieces as stepping stones; jumps over anyone's pieces count.",
-    "Avoid giving others an easy ladder. A piece left in the middle can carry a rival across.",
-    "Near the end, fill your goal from the far tip first, so later pieces have room to land."
+    "Bau Leitern: Steine mit einem Loch Abstand bilden Ketten, an denen du viele Löcher auf einmal entlangspringen kannst.",
+    "Lass keine Steine zurück. Gewonnen ist erst, wenn jeder Stein zu Hause ist, und ein einzelner Nachzügler braucht viele Züge.",
+    "Nutze die Steine deiner Gegner als Trittsteine; Sprünge über fremde Steine zählen auch.",
+    "Gib anderen keine bequeme Leiter. Ein Stein in der Mitte kann einen Gegner quer übers Brett tragen.",
+    "Füll dein Ziel gegen Ende von der äußersten Spitze her, damit spätere Steine Platz zum Landen haben."
   ],
   "faq": [
     {
-      "question": "Is Chinese Checkers free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Halma-Stern kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Can I jump over other players' pieces?",
-      "answer": "Yes. A jump can go over any single piece, yours or anyone's, and nothing is ever captured."
+      "question": "Kann ich über die Steine anderer springen?",
+      "answer": "Ja. Ein Sprung kann über jeden einzelnen Stein gehen, eigenen oder fremden, und geschlagen wird nie etwas."
     },
     {
-      "question": "What if someone's piece blocks my goal?",
-      "answer": "Once every hole in your goal is taken and the rest are yours, the point counts as filled and you win."
+      "question": "Was, wenn ein fremder Stein mein Ziel blockiert?",
+      "answer": "Sobald jedes Loch in deinem Ziel besetzt ist und der Rest dir gehört, gilt die Zacke als gefüllt, und du gewinnst."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "They move pieces towards the far tip of their goal. Easy often wanders, medium always takes the longest move forward, and hard also plans its next move and brings its stragglers along."
+      "question": "Wie stark sind die Bots?",
+      "answer": "Sie ziehen ihre Steine zur äußersten Spitze ihres Ziels. Leicht schweift oft ab, Mittel nimmt immer den längsten Zug nach vorn, und Schwer plant auch seinen nächsten Zug und holt seine Nachzügler nach."
     }
   ],
   "ui": {

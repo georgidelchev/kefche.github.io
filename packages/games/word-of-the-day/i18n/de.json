@@ -3,51 +3,51 @@
   "tagline": "Errate das Wort des Tages mit fünf Buchstaben in sechs Versuchen.",
   "description": "Spiele Wort des Tages kostenlos: errate das tägliche Wort mit fünf Buchstaben in sechs Versuchen, halte deine Serie und teile dein Raster.",
   "about": [
-    "Word of the Day is a daily word puzzle: guess the five-letter word in six tries. Type any word and press Enter, and each letter is marked: in the right place, in the word but somewhere else, or not in the word at all. Use what you learn to narrow it down before your tries run out.",
-    "Everyone gets the same word each day in their language, and a new one comes at midnight UTC. Solve it day after day to build your streak; your games, wins and how many tries they took are kept for you. When you're done, share your grid of colours with friends: it shows how you got there without giving away a single letter.",
-    "Want more? Practice gives you a random word as often as you like, and you can race friends in a room on the same word. Word of the Day is played in English and Bulgarian, with every guess checked against a full dictionary of the language."
+    "Wort des Tages ist ein tägliches Worträtsel: Errate das Wort aus fünf Buchstaben in sechs Versuchen. Schreib ein beliebiges Wort und drücke Enter, und jeder Buchstabe wird markiert: an der richtigen Stelle, im Wort, aber woanders, oder gar nicht im Wort. Nutze, was du erfährst, um die Auswahl einzugrenzen, bevor deine Versuche aufgebraucht sind.",
+    "Alle bekommen jeden Tag dasselbe Wort in ihrer Sprache, und um Mitternacht UTC kommt ein neues. Lös es Tag für Tag, um deine Serie aufzubauen; deine Spiele, Siege und wie viele Versuche sie gebraucht haben, werden für dich gespeichert. Wenn du fertig bist, teil dein Farbraster mit Freunden: Es zeigt deinen Weg, ohne einen einzigen Buchstaben zu verraten.",
+    "Lust auf mehr? „Übung“ gibt dir ein zufälliges Wort, so oft du willst, und in einem Raum kannst du mit demselben Wort gegen Freunde antreten. Wort des Tages wird auf Englisch und Bulgarisch gespielt, und jeder Versuch wird mit einem vollständigen Wörterbuch der Sprache geprüft."
   ],
   "howToPlay": [
-    "Choose today's word or practice.",
-    "Type a five-letter word and press Enter. It has to be a real word.",
-    "Each letter is marked: green with a bar if it's in the right place, yellow with a dot if it's in the word but elsewhere, grey if it isn't in the word.",
-    "A letter the word holds once is marked once, so a double letter in your guess can show one mark and one grey.",
-    "Find the word within six guesses. Today's word counts once a day towards your streak.",
-    "Points: 6 for finding the word at the first guess, 5 at the second, down to 1 at the sixth; nothing if you miss."
+    "Wähle das heutige Wort oder die Übung.",
+    "Schreib ein Wort aus fünf Buchstaben und drücke Enter. Es muss ein echtes Wort sein.",
+    "Jeder Buchstabe wird markiert: grün mit Balken, wenn er an der richtigen Stelle ist, gelb mit Punkt, wenn er im Wort ist, aber woanders, grau, wenn er nicht im Wort vorkommt.",
+    "Ein Buchstabe, der einmal im Wort steht, wird einmal markiert, ein doppelter Buchstabe in deinem Versuch kann also eine Markierung und ein Grau zeigen.",
+    "Finde das Wort in höchstens sechs Versuchen. Das heutige Wort zählt einmal am Tag für deine Serie.",
+    "Punkte: 6, wenn du das Wort im ersten Versuch findest, 5 im zweiten, bis 1 im sechsten; nichts, wenn du es nicht findest."
   ],
   "controls": [
-    "Phones and tablets: tap the letters on the keyboard below, then Enter.",
-    "Keyboard: type the letters, Backspace to delete, Enter to guess.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А), and the on-screen keyboard can switch between the phonetic and БДС layouts.",
-    "The keyboard's keys take the colours of your guesses, so you can see which letters are left."
+    "Smartphone und Tablet: Tippe auf die Buchstaben der Tastatur darunter, dann auf Enter.",
+    "Tastatur: Schreib die Buchstaben, Rücktaste zum Löschen, Enter zum Raten.",
+    "Auf Bulgarisch schreibt eine Tastatur ohne Kyrillisch lautgetreu (A ergibt А), und die Bildschirmtastatur kann zwischen der phonetischen und der БДС-Belegung wechseln.",
+    "Die Tasten der Tastatur nehmen die Farben deiner Versuche an, damit du siehst, welche Buchstaben noch übrig sind."
   ],
   "tips": [
-    "Start with a word that has several common letters, like vowels and R, S, T or N.",
-    "Use your second guess to test new letters rather than to win straight away.",
-    "Remember that letters can repeat: the answer may have two of the same.",
-    "A grey key means the letter is out: don't spend a guess on it again.",
-    "Practice is a good way to try out opening words without risking your streak."
+    "Fang mit einem Wort an, das mehrere häufige Buchstaben enthält, etwa Vokale und R, S, T oder N.",
+    "Nutze deinen zweiten Versuch, um neue Buchstaben zu testen, statt sofort gewinnen zu wollen.",
+    "Denk daran, dass sich Buchstaben wiederholen können: Die Lösung kann zwei gleiche enthalten.",
+    "Eine graue Taste heißt, dass der Buchstabe raus ist: Verschwende keinen Versuch mehr auf ihn.",
+    "Die Übung ist ein guter Weg, Eröffnungswörter auszuprobieren, ohne deine Serie zu riskieren."
   ],
   "faq": [
     {
-      "question": "Is Word of the Day free?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Wort des Tages kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "When does the word change?",
-      "answer": "At midnight UTC, the same moment for everyone. The menu shows how long until the next one."
+      "question": "Wann wechselt das Wort?",
+      "answer": "Um Mitternacht UTC, im selben Moment für alle. Das Menü zeigt, wie lange es bis zum nächsten dauert."
     },
     {
-      "question": "How is my streak kept?",
-      "answer": "With an account, on your profile, so it follows you to any device. As a guest, on this device. A streak counts the days in a row you solved the word."
+      "question": "Wie wird meine Serie gespeichert?",
+      "answer": "Mit Konto in deinem Profil, sodass sie dir auf jedes Gerät folgt. Als Gast auf diesem Gerät. Eine Serie zählt die Tage in Folge, an denen du das Wort gelöst hast."
     },
     {
-      "question": "Does sharing give the word away?",
-      "answer": "No. What you share is only the grid of colours, with no letters."
+      "question": "Verrät das Teilen das Wort?",
+      "answer": "Nein. Was du teilst, ist nur das Farbraster, ohne Buchstaben."
     },
     {
-      "question": "Can I play more than once a day?",
-      "answer": "Today's word counts once, but practice has a new random word as often as you like."
+      "question": "Kann ich mehr als einmal am Tag spielen?",
+      "answer": "Das heutige Wort zählt einmal, aber die Übung hat ein neues zufälliges Wort, so oft du willst."
     }
   ],
   "ui": {

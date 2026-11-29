@@ -3,50 +3,50 @@
   "tagline": "Bring deine 15 Steine heim, schlag Blots und würfle als Erster aus.",
   "description": "Spiele Backgammon kostenlos im Browser: Einzelspiel oder Match, Dopplerwürfel, faire Würfel vom Server online. Gegen Bots, an einem Gerät oder online.",
   "about": [
-    "Backgammon is one of the oldest board games in the world: a race of 15 checkers each around a board of 24 points, with dice deciding how far you go. You move toward your home board and then bear your checkers off; the first to bear them all off wins.",
-    "Each turn you roll two dice and move one checker by each number, or one checker by both; a double is played four times. You can land on any point that isn't held by two or more of your opponent's checkers. Landing on a single opposing checker hits it: it goes to the bar and has to come back in from the start. Once all your checkers are home, you start bearing off.",
-    "Win before your opponent has borne off any checker and it's a gammon, worth two; if they still have one on the bar or in your home board, it's a backgammon, worth three. Play a single game or a match to 3 or 5 points, with the doubling cube if you like (points only, never stakes). Online, the dice are rolled on our server, so nobody can know the next roll."
+    "Backgammon ist eines der ältesten Brettspiele der Welt: ein Wettlauf von je 15 Steinen über ein Brett mit 24 Feldern, bei dem die Würfel entscheiden, wie weit du ziehst. Du ziehst in dein Heimfeld und würfelst deine Steine dann aus; wer zuerst alle ausgewürfelt hat, gewinnt.",
+    "In jedem Zug würfelst du mit zwei Würfeln und ziehst einen Stein um jede Zahl oder einen Stein um beide; ein Pasch wird viermal gezogen. Du kannst auf jedes Feld ziehen, auf dem nicht zwei oder mehr Steine deines Gegners stehen. Ziehst du auf einen einzelnen gegnerischen Stein, schlägst du ihn: Er kommt auf die Bar und muss von vorn wieder einsetzen. Sobald alle deine Steine zu Hause sind, beginnst du mit dem Auswürfeln.",
+    "Gewinnst du, bevor dein Gegner auch nur einen Stein ausgewürfelt hat, ist das ein Gammon und zählt doppelt; steht bei ihm dann noch ein Stein auf der Bar oder in deinem Heimfeld, ist es ein Backgammon und zählt dreifach. Spiel eine einzelne Partie oder ein Match bis 3 oder 5 Punkte, auf Wunsch mit dem Dopplerwürfel (nur um Punkte, nie um Einsätze). Online wird auf unserem Server gewürfelt, sodass niemand den nächsten Wurf kennen kann."
   ],
   "howToPlay": [
-    "Choose a single game or a match, and whether to use the doubling cube. Then Play vs bots or Play on this device.",
-    "The opening roll is one die each; the higher plays both. After that the dice are rolled for you each turn.",
-    "Tap a point with one of your checkers, then a highlighted point to move there. A checker on the bar must come in first.",
-    "You must use both dice if you can, and the larger one if only one can be played. Doubles are played four times.",
-    "When all your checkers are in your home board, tap the tray on the right to bear them off.",
-    "With the cube on, you may double before rolling; your opponent takes (and owns the cube) or drops and loses the game."
+    "Wähle eine einzelne Partie oder ein Match und ob mit Dopplerwürfel gespielt wird. Dann „Gegen Bots spielen“ oder „Auf diesem Gerät spielen“.",
+    "Beim Eröffnungswurf würfelt jeder einen Würfel; der höhere spielt beide. Danach wird in jedem Zug für dich gewürfelt.",
+    "Tippe auf ein Feld mit einem deiner Steine, dann auf ein markiertes Feld, um dorthin zu ziehen. Ein Stein auf der Bar muss zuerst eingesetzt werden.",
+    "Du musst beide Würfel nutzen, wenn du kannst, und den größeren, wenn nur einer spielbar ist. Ein Pasch wird viermal gezogen.",
+    "Sind alle deine Steine in deinem Heimfeld, tippe auf die Ablage rechts, um sie auszuwürfeln.",
+    "Mit Dopplerwürfel darfst du vor dem Würfeln doppeln; dein Gegner nimmt an (und bekommt den Würfel) oder gibt auf und verliert die Partie."
   ],
   "controls": [
-    "Phones and tablets: tap a point with your checker, then where it goes. The tray on the right bears off.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the points you can play from and to; Enter picks and places.",
-    "Roll, Double, Take and Drop are buttons below the board."
+    "Smartphone und Tablet: Tippe auf ein Feld mit deinem Stein, dann auf sein Ziel. Die Ablage rechts würfelt aus.",
+    "Maus: genauso, mit Klicks.",
+    "Tastatur: Mit Tab wechselst du zwischen den Feldern, von denen und auf die du ziehen kannst; Enter wählt und setzt.",
+    "Würfeln, Doppeln, Annehmen und Aufgeben sind Schaltflächen unter dem Brett."
   ],
   "tips": [
-    "Make points, two or more checkers together: they're safe, and they block your opponent.",
-    "Avoid leaving single checkers where your opponent can hit them with a likely roll.",
-    "Building a row of points in front of an opposing checker, a prime, can trap it for many turns.",
-    "Keep count of the pips: when you're well ahead in the race, stop fighting and run home."
+    "Bau Punkte, also zwei oder mehr Steine zusammen: Sie sind sicher und blockieren deinen Gegner.",
+    "Lass keine einzelnen Steine dort stehen, wo dein Gegner sie mit einem wahrscheinlichen Wurf schlagen kann.",
+    "Eine Reihe von Punkten vor einem gegnerischen Stein, eine Prime, kann ihn viele Züge lang einsperren.",
+    "Zähl die Augen: Liegst du im Wettlauf klar vorn, hör auf zu kämpfen und lauf nach Hause."
   ],
   "faq": [
     {
-      "question": "Is Backgammon free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Backgammon kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Are the dice fair?",
-      "answer": "Yes. Online they're rolled on our server, and the seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "Sind die Würfel fair?",
+      "answer": "Ja. Online wird auf unserem Server gewürfelt, und der Startwert der Würfe wird am Ende offengelegt, passend zum Fingerabdruck, der zu Beginn angezeigt wird."
     },
     {
-      "question": "What is a gammon?",
-      "answer": "Winning before your opponent has borne off a single checker: worth two points. If they also still have a checker on the bar or in your home board, it's a backgammon, worth three."
+      "question": "Was ist ein Gammon?",
+      "answer": "Ein Sieg, bevor dein Gegner auch nur einen Stein ausgewürfelt hat: zwei Punkte wert. Steht bei ihm außerdem noch ein Stein auf der Bar oder in deinem Heimfeld, ist es ein Backgammon, drei Punkte wert."
     },
     {
-      "question": "How does the doubling cube work?",
-      "answer": "Before rolling, offer to double the value of the game. Your opponent takes and owns the cube, or drops and loses at the current value. It's for points only: kefche has no stakes."
+      "question": "Wie funktioniert der Dopplerwürfel?",
+      "answer": "Biete vor dem Würfeln an, den Wert der Partie zu verdoppeln. Dein Gegner nimmt an und bekommt den Würfel, oder er gibt auf und verliert zum aktuellen Wert. Es geht nur um Punkte: Bei kefche gibt es keine Einsätze."
     },
     {
-      "question": "Why must I use both dice?",
-      "answer": "That's the rule: if both numbers can be played, you must play both; if only one can, play the larger one when possible."
+      "question": "Warum muss ich beide Würfel nutzen?",
+      "answer": "So lautet die Regel: Können beide Zahlen gezogen werden, musst du beide ziehen; geht nur eine, ziehst du nach Möglichkeit die größere."
     }
   ],
   "ui": {

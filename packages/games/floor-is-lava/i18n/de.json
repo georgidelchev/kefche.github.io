@@ -3,45 +3,45 @@
   "tagline": "Bleib in Bewegung: jede Platte, auf der du stehst, bröckelt in die Lava.",
   "description": "Spiele kostenlos: ein Boden aus Platten, die in die Lava bröckeln, 2 bis 8 Spieler, bleib in Bewegung, spring über Lücken und bleib als Letzter stehen.",
   "about": [
-    "Floor Is Lava is a floor of stone tiles over glowing lava. Every tile wears as you stand on it: stay too long and it cracks, and a moment later it drops into the lava. Run across it quickly and it holds. As time goes on, tiles start cracking by themselves too, so the floor keeps shrinking.",
-    "If there's nothing under you, you fall. A jump carries you over a gap (one tile wide or so), but you can't jump again straight away. Players bump into each other, so mind the edges when others are near.",
-    "Two to eight play, each for themselves, against bots, two on one device, or online. The last one standing wins; if more than one is still standing after two and a half minutes, they share first place."
+    "Der Boden ist Lava ist ein Boden aus Steinplatten über glühender Lava. Jede Platte nutzt sich ab, während du darauf stehst: Bleib zu lange, und sie bekommt Risse und fällt einen Moment später in die Lava. Lauf schnell darüber, und sie hält. Mit der Zeit bekommen Platten auch von selbst Risse, der Boden schrumpft also immer weiter.",
+    "Ist nichts unter dir, fällst du. Ein Sprung trägt dich über eine Lücke (etwa eine Platte breit), aber du kannst nicht gleich wieder springen. Spieler rempeln einander an, also pass an den Rändern auf, wenn andere in der Nähe sind.",
+    "Zwei bis acht spielen, jeder für sich, gegen Bots, zu zweit an einem Gerät oder online. Wer als Letzter steht, gewinnt; stehen nach zweieinhalb Minuten noch mehrere, teilen sie sich den ersten Platz."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to run; the arrows or WASD run too.",
-    "Keep moving: a tile you stand on too long cracks and falls.",
-    "A quick tap, a second finger, Space or Enter jumps, over a gap about a tile wide. Then you wait a moment before the next jump.",
-    "Nothing under you and not in the air: you fall into the lava.",
-    "Be the last one standing."
+    "Halte einen Finger (oder die Maus) dorthin, wohin du laufen willst; die Pfeiltasten oder WASD gehen auch.",
+    "Bleib in Bewegung: Eine Platte, auf der du zu lange stehst, bekommt Risse und fällt.",
+    "Ein kurzes Tippen, ein zweiter Finger, Leertaste oder Enter lässt dich springen, über eine Lücke von etwa einer Platte. Danach wartest du einen Moment bis zum nächsten Sprung.",
+    "Nichts unter dir und nicht in der Luft: Du fällst in die Lava.",
+    "Sei als Letzter übrig."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to run; tap to jump (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to run, click to jump.",
-    "Keyboard: the arrows or WASD to run, Space or Enter to jump. Two on one device: WASD and Space for one player, the arrows and Enter for the other."
+    "Smartphone und Tablet: Halte dorthin, wohin du laufen willst; tippe zum Springen (oder nimm einen zweiten Finger). Zu zweit an einem Gerät: Jeder nutzt die Bildschirmhälfte auf seiner Seite.",
+    "Maus: Halte die Taste dort gedrückt, wohin du laufen willst, und klicke zum Springen.",
+    "Tastatur: Pfeiltasten oder WASD zum Laufen, Leertaste oder Enter zum Springen. Zu zweit an einem Gerät: WASD und Leertaste für einen Spieler, die Pfeiltasten und Enter für den anderen."
   ],
   "tips": [
-    "Stay where the floor is widest, away from the holes.",
-    "Don't trap yourself on an island: keep a way out.",
-    "Save your jump for when you need it.",
-    "A crowded tile wears fast: give the others room, or bump them off.",
-    "Late on, tiles crack by themselves: watch for the red ones."
+    "Bleib dort, wo der Boden am breitesten ist, weg von den Löchern.",
+    "Sperr dich nicht auf einer Insel ein: Lass dir einen Ausweg.",
+    "Heb dir deinen Sprung auf, bis du ihn brauchst.",
+    "Eine volle Platte nutzt sich schnell ab: Lass den anderen Platz oder schubs sie hinunter.",
+    "Später bekommen Platten von selbst Risse: Achte auf die roten."
   ],
   "faq": [
     {
-      "question": "Is Floor Is Lava free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Der Boden ist Lava kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Why did a tile fall when I wasn't on it?",
-      "answer": "After the first fifteen seconds, tiles start cracking by themselves, more and more often. A cracking tile shrinks and shows cracks before it falls."
+      "question": "Warum ist eine Platte gefallen, obwohl ich nicht darauf stand?",
+      "answer": "Nach den ersten fünfzehn Sekunden bekommen Platten von selbst Risse, immer öfter. Eine Platte mit Rissen schrumpft und zeigt Sprünge, bevor sie fällt."
     },
     {
-      "question": "How far can I jump?",
-      "answer": "About one tile: a jump lasts half a second and carries you a little faster. Then you wait two seconds before the next."
+      "question": "Wie weit kann ich springen?",
+      "answer": "Etwa eine Platte: Ein Sprung dauert eine halbe Sekunde und trägt dich etwas schneller. Danach wartest du zwei Sekunden bis zum nächsten."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Kann ich pausieren?",
+      "answer": "Gegen Bots oder an einem Gerät ja, mit der Pausetaste des Spiels. Online läuft das Spiel weiter."
     }
   ],
   "ui": {

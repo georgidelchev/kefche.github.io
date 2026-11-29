@@ -3,45 +3,45 @@
   "tagline": "Alle kennen den Ort, nur der Spion nicht. Fragt, blufft und stimmt ab.",
   "description": "Spiele Wer ist der Spion kostenlos: 3 bis 10 Spieler kennen einen geheimen Ort, einer nicht. Fragen, bluffen, abstimmen. An einem Gerät oder online.",
   "about": [
-    "Who's the Spy is a party game of questions and bluffing for 3 to 10 players. Everyone is told the same secret location, a beach, a hospital, a submarine, except one player: the spy, who isn't.",
-    "Take turns asking each other questions about the place, in the room's chat or out loud on one device. Answer so the others know you belong, but don't make it easy: the spy is listening, trying to blend in and to work out where you all are. At any moment the spy may stop and name the location; right, the spy wins.",
-    "When everyone is ready, vote in secret for who you think the spy is. Catch them and they still get one guess at the place; vote out anyone else, or tie, and the spy wins. Online, the roles and votes are kept on our server, so nobody can peek."
+    "Wer ist der Spion ist ein Partyspiel mit Fragen und Bluffen für 3 bis 10 Personen. Alle erfahren denselben geheimen Ort, einen Strand, ein Krankenhaus, ein U-Boot, bis auf eine Person: den Spion, der ihn nicht kennt.",
+    "Stellt euch abwechselnd Fragen über den Ort, im Chat des Raums oder laut an einem Gerät. Antworte so, dass die anderen merken, dass du dazugehörst, aber mach es nicht zu leicht: Der Spion hört mit, versucht nicht aufzufallen und herauszufinden, wo ihr alle seid. Jederzeit kann der Spion anhalten und den Ort nennen; stimmt er, gewinnt der Spion.",
+    "Wenn alle bereit sind, stimmt geheim ab, wen ihr für den Spion haltet. Erwischt ihr ihn, hat er noch einen Versuch, den Ort zu erraten; wählt ihr jemand anderen oder gibt es Gleichstand, gewinnt der Spion. Online liegen Rollen und Stimmen auf unserem Server, damit niemand spicken kann."
   ],
   "howToPlay": [
-    "Choose the language of the locations, then Play on this device or create a room. You need at least three people.",
-    "Look at your card: it shows the location, or tells you you're the spy. On one device, pass it around so each person sees their own.",
-    "Ask each other questions in turn, and answer them. Vague enough to fool the spy, clear enough to show you know.",
-    "The spy can name the location at any time: pick it in the list and confirm.",
-    "When you're ready, press Ready to vote. Once everyone is, vote for the spy.",
-    "Caught, the spy gets one last guess at the location."
+    "Wähle die Sprache der Orte, dann „Auf diesem Gerät spielen“ oder erstelle einen Raum. Ihr braucht mindestens drei Personen.",
+    "Schau dir deine Karte an: Sie zeigt den Ort oder sagt dir, dass du der Spion bist. An einem Gerät gebt es reihum weiter, damit jeder seine eigene sieht.",
+    "Stellt euch reihum Fragen und beantwortet sie. Vage genug, um den Spion zu täuschen, klar genug, um zu zeigen, dass ihr Bescheid wisst.",
+    "Der Spion kann jederzeit den Ort nennen: In der Liste auswählen und bestätigen.",
+    "Wenn du so weit bist, drücke „Bereit zur Abstimmung“. Sind alle bereit, stimmt für den Spion.",
+    "Erwischt, hat der Spion noch einen letzten Versuch, den Ort zu erraten."
   ],
   "controls": [
-    "Phones and tablets: tap the buttons.",
-    "Mouse: click the buttons.",
-    "Keyboard: Tab between the buttons; Enter or Space presses one."
+    "Smartphone und Tablet: Tippe auf die Schaltflächen.",
+    "Maus: Klicke auf die Schaltflächen.",
+    "Tastatur: Mit Tab zwischen den Schaltflächen wechseln; Enter oder Leertaste drückt eine."
   ],
   "tips": [
-    "Ask questions only someone at the location could answer, but don't name it.",
-    "As the spy, give answers that fit many places, and listen for clues.",
-    "A player whose answers are oddly general may be the spy, or just careful.",
-    "The full list of possible locations is on the screen for everyone."
+    "Stell Fragen, die nur jemand am Ort beantworten könnte, aber nenn ihn nicht.",
+    "Gib als Spion Antworten, die zu vielen Orten passen, und hör auf Hinweise.",
+    "Wer seltsam allgemein antwortet, ist vielleicht der Spion, oder einfach vorsichtig.",
+    "Die vollständige Liste der möglichen Orte steht für alle auf dem Bildschirm."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist das Spiel kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Why can't I play against bots?",
-      "answer": "Who's the Spy is all about talking and reading people, which bots can't do well. Play with friends on one device, or in a room online."
+      "question": "Warum kann ich nicht gegen Bots spielen?",
+      "answer": "Bei Wer ist der Spion dreht sich alles ums Reden und Menschenlesen, und das können Bots nicht gut. Spiel mit Freunden an einem Gerät oder online in einem Raum."
     },
     {
-      "question": "Which languages are there?",
-      "answer": "English and Bulgarian locations for now; more languages are coming."
+      "question": "Welche Sprachen gibt es?",
+      "answer": "Vorerst englische und bulgarische Orte; weitere Sprachen kommen."
     },
     {
-      "question": "Can anyone see the roles online?",
-      "answer": "No. The location and the spy are kept on our server; your browser learns only your own role."
+      "question": "Kann online jemand die Rollen sehen?",
+      "answer": "Nein. Der Ort und der Spion liegen auf unserem Server; dein Browser erfährt nur deine eigene Rolle."
     }
   ],
   "ui": {

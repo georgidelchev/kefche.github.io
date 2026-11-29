@@ -3,49 +3,49 @@
   "tagline": "Male ein geheimes Wort, während deine Freunde um die Wette raten.",
   "description": "Spiel Malen & Raten kostenlos online: Malt reihum ein geheimes Wort, während 3 bis 10 Freunde um die Wette raten, auf Englisch und Bulgarisch.",
   "about": [
-    "Malen & Raten ist das Partyspiel der schnellen Skizzen und wilden Vermutungen. In jedem Zug malt ein Spieler ein geheimes Wort, und alle anderen raten um die Wette, während die Zeichnung auf ihrem Bildschirm entsteht.",
-    "Wer malt, wählt eines von drei Wörtern und malt es mit Finger, Maus oder Stift: zehn Farben, drei Pinselgrößen, Rückgängig und Löschen. Buchstaben und Zahlen sind tabu, Ehrensache. Alle anderen tippen Vermutungen; liegt eine nur einen Buchstaben daneben, gibt es einen privaten Hinweis.",
-    "Wer zuerst rät, bekommt die meisten Punkte: 10, dann 8, 7, 6 und 5 für alle danach. Wer malt, bekommt 4 für jeden, der es errät, also lohnt sich eine klare Zeichnung. Jeder malt einmal pro Runde, für eine bis drei Runden; die meisten Punkte gewinnen. Gespielt wird online mit 3 bis 10 Freunden, auf Englisch oder Bulgarisch. Die Zeichnung geht beim Malen an die Mitspieler und wird nirgends gespeichert."
+    "Malen & Raten ist das Partyspiel der schnellen Skizzen und wilden Vermutungen. In jedem Zug malt eine Person ein geheimes Wort, und alle anderen raten um die Wette, was es ist, während die Zeichnung auf ihrem Bildschirm entsteht.",
+    "Wer malt, wählt eines von drei Wörtern und malt es mit Finger, Maus oder Stift: zehn Farben, drei Pinselgrößen, Rückgängig und Löschen. Buchstaben oder Zahlen in der Zeichnung sind Ehrensache tabu. Alle anderen schreiben Vermutungen; liegt eine nur einen Buchstaben daneben, gibt es einen privaten Hinweis, dass sie nah dran ist.",
+    "Wer zuerst richtig rät, bekommt die meisten Punkte: 10, dann 8, 7, 6 und 5 für alle danach. Wer malt, bekommt 4 für jeden, der es errät, eine klare Zeichnung zahlt sich also aus. Jeder malt einmal pro Runde, für eine bis drei Runden, und die meisten Punkte gewinnen. Malen & Raten wird online mit 3 bis 10 Freunden gespielt, auf Englisch oder Bulgarisch. Die Zeichnung wird beim Entstehen an die anderen weitergegeben und nie gespeichert."
   ],
   "howToPlay": [
-    "Erstelle einen Raum mit 3 bis 10 Spielern und wähle die Sprache der Wörter und die Zahl der Runden.",
-    "Wähle in deinem Zug eines von drei Wörtern und male es, bevor die Zeit abläuft.",
-    "Alle anderen tippen Vermutungen. Eine knappe Vermutung bekommt einen Hinweis, den nur du siehst.",
-    "Wer zuerst rät, bekommt 10, dann 8, 7, 6 und 5 für alle danach. Wer malt, bekommt 4 für jeden, der rät.",
-    "Der Zug endet, wenn alle geraten haben oder die Zeit um ist. Nach allen Runden gewinnen die meisten Punkte."
+    "Erstelle einen Raum mit 3 bis 10 Personen und wähle die Sprache der Wörter und die Zahl der Runden.",
+    "Wähle in deinem Zug eines von drei Wörtern und mal es, bevor die Zeit abläuft.",
+    "Alle anderen schreiben Vermutungen. Eine knappe Vermutung bekommt einen Hinweis, den nur du siehst.",
+    "Wer zuerst richtig rät, bekommt 10, dann 8, 7, 6 und 5 für alle danach. Wer malt, bekommt 4 für jeden, der es errät.",
+    "Der Zug endet, wenn alle es erraten haben oder die Zeit um ist. Hat jeder in jeder Runde gemalt, gewinnen die meisten Punkte."
   ],
   "controls": [
-    "Male mit Finger, Maus oder Stift auf dem weißen Papier. Malen braucht einen Zeiger; raten geht mit jeder Tastatur.",
-    "Wähle Farbe und Pinselgröße; Rückgängig nimmt den letzten Strich zurück, Löschen leert das Papier.",
-    "Tippe eine Vermutung und drücke Enter oder Raten. Auf Bulgarisch tippt eine Tastatur ohne Kyrillisch phonetisch."
+    "Mal mit Finger, Maus oder Stift auf dem weißen Papier. Zum Malen braucht es einen Zeiger; Raten geht mit jeder Tastatur.",
+    "Wähle eine Farbe und eine Pinselgröße; „Rückgängig“ nimmt den letzten Strich zurück, „Löschen“ wischt das Papier leer.",
+    "Schreib eine Vermutung und drücke Enter oder „Raten“. Auf Bulgarisch schreibt eine Tastatur ohne Kyrillisch lautgetreu."
   ],
   "tips": [
-    "Male zuerst die große Form, dann die Details: Die anderen raten ab den ersten Linien.",
+    "Mal zuerst die große Form, dann die Details: Die anderen raten schon ab den ersten Strichen.",
     "Nutze Farbe: Ein gelber Kreis mit Strahlen sagt schneller Sonne als ein schwarzer.",
     "Rate oft: Falsche Vermutungen kosten nichts, und du hast zwölf pro Zug.",
-    "Achte auf die Lücken: Sie zeigen, wie viele Buchstaben das Wort hat.",
-    "Ein Hinweis auf knapp heißt: Ein Buchstabe stimmt nicht. Versuch eine andere Form."
+    "Achte auf die Lücken: Sie verraten, wie viele Buchstaben das Wort hat.",
+    "Ein Hinweis „nah dran“ heißt, ein Buchstabe stimmt nicht: Versuch die Mehrzahl oder eine andere Schreibweise."
   ],
   "faq": [
     {
       "question": "Ist Malen & Raten kostenlos?",
-      "answer": "Ja. kefche ist kostenlos, ohne Werbung, und als Gast im Raum eines Freundes brauchst du kein Konto."
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und als Gast im Raum eines Freundes brauchst du kein Konto."
     },
     {
-      "question": "Wie viele Spieler brauche ich?",
-      "answer": "Drei bis zehn, online. Es gibt keine Bots: Malen und Raten ist etwas für Menschen."
+      "question": "Wie viele Leute brauche ich?",
+      "answer": "Drei bis zehn, online. Es gibt keine Bots: Malen und eine Zeichnung erraten ist etwas für Menschen."
     },
     {
       "question": "Wird meine Zeichnung gespeichert?",
-      "answer": "Nein. Deine Striche gehen beim Malen an die anderen und werden nirgends gespeichert; für das Ergebnis zählen nur Wörter und Vermutungen."
+      "answer": "Nein. Deine Striche gehen beim Malen an die anderen und werden nirgends gespeichert; für das Ergebnis zählen nur die Wörter und Vermutungen."
     },
     {
-      "question": "Kann ich auf dem Handy spielen?",
-      "answer": "Ja. Male mit dem Finger und tippe Vermutungen mit der Tastatur des Handys."
+      "question": "Kann ich auf dem Smartphone spielen?",
+      "answer": "Ja. Mal mit dem Finger und schreib Vermutungen mit der Tastatur des Smartphones."
     },
     {
       "question": "In welchen Sprachen kann ich spielen?",
-      "answer": "Vorerst auf Englisch und Bulgarisch, jeweils mit eigenen Wörtern. Weitere Sprachen folgen."
+      "answer": "Vorerst auf Englisch und Bulgarisch, jeweils mit eigenen Wörtern. Weitere Sprachen kommen."
     }
   ],
   "ui": {

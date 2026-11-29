@@ -3,50 +3,50 @@
   "tagline": "Tippe den Text Wort für Wort: wie viele Wörter pro Minute?",
   "description": "Spiele Schnelltippen kostenlos: ein Tipptest mit klassischen und eigenen Texten, allein oder im Rennen mit Freunden.",
   "about": [
-    "Speed Typing is a typing test and a race: type a passage exactly, word by word, as fast as you can. Your speed is measured in words per minute, counting a word as five characters with spaces, and your accuracy shows how many of your key presses were right.",
-    "The passages come from public-domain classics, such as Jane Austen, Charles Dickens, Lewis Carroll and H. G. Wells, and from short texts written for kefche about everyday things. Choose a short text, a sentence or two, or a whole passage. Speed Typing is played in English and Bulgarian, with Bulgarian classics by Botev, Vazov, Yavorov and Aleko Konstantinov.",
-    "Practise alone and beat your best on this device, or race up to seven friends in a private or public room on the same text. Leaderboards keep the best speeds for each language and length. Speeds are measured on each player's own device."
+    "Schnelltippen ist ein Tipptest und ein Rennen: Tipp einen Text exakt ab, Wort für Wort, so schnell du kannst. Deine Geschwindigkeit wird in Wörtern pro Minute gemessen, wobei ein Wort fünf Zeichen samt Leerzeichen zählt, und deine Genauigkeit zeigt, wie viele deiner Anschläge richtig waren.",
+    "Die Texte stammen aus gemeinfreien Klassikern wie Jane Austen, Charles Dickens, Lewis Carroll und H. G. Wells sowie aus kurzen Texten über Alltägliches, die für kefche geschrieben wurden. Wähle einen kurzen Text, ein, zwei Sätze, oder einen ganzen Absatz. Schnelltippen wird auf Englisch und Bulgarisch gespielt, mit bulgarischen Klassikern von Botew, Wasow, Jaworow und Aleko Konstantinow.",
+    "Übe allein und schlag deinen Rekord auf diesem Gerät, oder tritt in einem privaten oder öffentlichen Raum mit demselben Text gegen bis zu sieben Freunde an. Die Bestenlisten führen die besten Geschwindigkeiten für jede Sprache und Länge. Geschwindigkeiten werden auf dem Gerät jedes Spielers gemessen."
   ],
   "howToPlay": [
-    "Choose a short text or a long one. The text appears with a box to type in below it.",
-    "The clock starts with your first key. Type each word exactly, with its capitals and punctuation, and press Space to go on.",
-    "Each letter shows as you type it: right, wrong, or still to come. A wrong word can't be finished until you fix it.",
-    "The last word needs no space. Your speed is the whole text's characters over your time, and your accuracy counts every wrong key.",
-    "In a race, everyone types the same text, and the fastest speed wins."
+    "Wähle einen kurzen oder einen langen Text. Der Text erscheint mit einem Eingabefeld darunter.",
+    "Die Uhr startet mit deinem ersten Anschlag. Tipp jedes Wort exakt, mit Großbuchstaben und Satzzeichen, und drücke die Leertaste, um weiterzumachen.",
+    "Jeder Buchstabe zeigt beim Tippen, ob er richtig, falsch oder noch offen ist. Ein falsches Wort lässt sich erst abschließen, wenn du es korrigierst.",
+    "Das letzte Wort braucht kein Leerzeichen. Deine Geschwindigkeit sind die Zeichen des ganzen Texts geteilt durch deine Zeit, und deine Genauigkeit zählt jeden falschen Anschlag.",
+    "In einem Rennen tippen alle denselben Text, und die höchste Geschwindigkeit gewinnt."
   ],
   "controls": [
-    "Use a real keyboard for your best speed; a phone's keyboard works too.",
-    "Backspace takes a letter back. Pasting doesn't work.",
-    "Curly quotes and long dashes from a phone keyboard count as the plain ones.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А)."
+    "Nimm für deine beste Geschwindigkeit eine echte Tastatur; die Tastatur eines Smartphones geht auch.",
+    "Die Rücktaste nimmt einen Buchstaben zurück. Einfügen funktioniert nicht.",
+    "Typografische Anführungszeichen und lange Striche einer Smartphone-Tastatur zählen wie die einfachen.",
+    "Auf Bulgarisch schreibt eine Tastatur ohne Kyrillisch lautgetreu (A ergibt А)."
   ],
   "tips": [
-    "Look at the text, not at your hands, and keep your fingers on the middle row.",
-    "Accuracy first: fixing a mistake costs more time than typing steadily.",
-    "Read a word or two ahead while you type the current one.",
-    "Keep a steady rhythm rather than bursts of speed.",
-    "Short texts suit warming up; long ones show your real speed."
+    "Schau auf den Text, nicht auf deine Hände, und lass die Finger auf der mittleren Reihe.",
+    "Genauigkeit zuerst: Einen Fehler zu korrigieren kostet mehr Zeit als gleichmäßiges Tippen.",
+    "Lies ein, zwei Wörter voraus, während du das aktuelle tippst.",
+    "Halte einen gleichmäßigen Rhythmus statt kurzer Tempostöße.",
+    "Kurze Texte eignen sich zum Aufwärmen; lange zeigen deine echte Geschwindigkeit."
   ],
   "faq": [
     {
-      "question": "Is Speed Typing free?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Schnelltippen kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "How is my speed counted?",
-      "answer": "In words per minute: every five characters you typed, spaces included, count as one word, over the time from your first key to the last word."
+      "question": "Wie wird meine Geschwindigkeit berechnet?",
+      "answer": "In Wörtern pro Minute: Je fünf getippte Zeichen, Leerzeichen eingeschlossen, zählen als ein Wort, über die Zeit von deinem ersten Anschlag bis zum letzten Wort."
     },
     {
-      "question": "Where do the texts come from?",
-      "answer": "From public-domain classics, with their author and work shown, and from texts written for kefche."
+      "question": "Woher stammen die Texte?",
+      "answer": "Aus gemeinfreien Klassikern, mit Autor und Werk angegeben, und aus Texten, die für kefche geschrieben wurden."
     },
     {
-      "question": "Can I race my friends?",
-      "answer": "Yes. Make a room, invite up to seven friends, and you all type the same text at the same time."
+      "question": "Kann ich gegen meine Freunde antreten?",
+      "answer": "Ja. Erstelle einen Raum, lade bis zu sieben Freunde ein, und ihr tippt alle gleichzeitig denselben Text."
     },
     {
-      "question": "Why are speeds marked as measured on the device?",
-      "answer": "Each player's own browser times their typing, so a speed depends a little on the device. Speeds no human could type don't count."
+      "question": "Warum sind Geschwindigkeiten als auf dem Gerät gemessen markiert?",
+      "answer": "Der Browser jedes Spielers misst sein Tippen selbst, deshalb hängt eine Geschwindigkeit ein wenig vom Gerät ab. Geschwindigkeiten, die kein Mensch tippen könnte, zählen nicht."
     }
   ],
   "ui": {

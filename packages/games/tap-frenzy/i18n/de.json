@@ -3,49 +3,49 @@
   "tagline": "Wie oft kannst du in fünf Sekunden tippen?",
   "description": "Spiele Tipp-Rausch kostenlos: Tippe fünf Sekunden so schnell du kannst. Mit zwei Fingern, für deinen Rekord oder im Online-Rennen.",
   "about": [
-    "Tap Frenzy is five seconds of pure speed. Your first tap starts the clock, and every tap after it adds one to your count until the time runs out. That's the whole game: how many times can you tap in five seconds?",
-    "It's harder to keep up than it sounds. Most people manage six or seven taps a second at the start and slow down as their hand tires, so the trick is a relaxed, steady rhythm. On a phone you can use two fingers, alternating, which is usually faster than one.",
-    "The game is fair about speed: taps closer together than a twentieth of a second don't count, and tapping so perfectly evenly that only a machine could do it voids the run. Your best is kept on this device, and you can race friends online to see whose fingers are quickest."
+    "Tipp-Rausch sind fünf Sekunden reines Tempo. Dein erstes Tippen startet die Uhr, und jedes weitere zählt eins dazu, bis die Zeit abläuft. Das ist schon das ganze Spiel: Wie oft kannst du in fünf Sekunden tippen?",
+    "Durchzuhalten ist schwerer, als es klingt. Die meisten schaffen anfangs sechs oder sieben Tipper pro Sekunde und werden langsamer, wenn die Hand ermüdet, der Trick ist also ein lockerer, gleichmäßiger Rhythmus. Auf dem Smartphone kannst du zwei Finger abwechselnd nehmen, das ist meist schneller als einer.",
+    "Das Spiel ist fair beim Tempo: Tipper in weniger als einer Zwanzigstelsekunde Abstand zählen nicht, und wer so vollkommen gleichmäßig tippt, wie es nur eine Maschine kann, macht den Durchgang ungültig. Dein Rekord wird auf diesem Gerät gespeichert, und online kannst du gegen Freunde antreten, um zu sehen, wessen Finger am schnellsten sind."
   ],
   "howToPlay": [
-    "Press Start, then tap the big pad. Your first tap starts five seconds.",
-    "Keep tapping as fast as you can until the bar runs out.",
-    "Every tap counts one, unless it comes less than a twentieth of a second after the last.",
-    "When time is up you see your taps and your taps per second."
+    "Drücke auf Start und tippe dann auf das große Feld. Dein erstes Tippen startet fünf Sekunden.",
+    "Tipp so schnell du kannst weiter, bis der Balken abgelaufen ist.",
+    "Jedes Tippen zählt eins, außer es kommt weniger als eine Zwanzigstelsekunde nach dem letzten.",
+    "Ist die Zeit um, siehst du deine Tipper und deine Tipper pro Sekunde."
   ],
   "controls": [
-    "Phones and tablets: tap the pad. Two fingers, one after the other, both count.",
-    "Mouse: click the pad. Each press counts as it goes down.",
-    "Keyboard: press Space or Enter again and again (holding a key down doesn't repeat).",
-    "Pause or start again from the bar above the game. Pausing calls off the run in play."
+    "Smartphone und Tablet: Tippe auf das Feld. Zwei Finger nacheinander zählen beide.",
+    "Maus: Klicke auf das Feld. Jeder Druck zählt beim Herunterdrücken.",
+    "Tastatur: Drück immer wieder Leertaste oder Enter (gedrückt halten wiederholt nicht).",
+    "Pausieren oder neu starten kannst du über die Leiste über dem Spiel. Eine Pause bricht den laufenden Durchgang ab."
   ],
   "tips": [
-    "Use two fingers and alternate them: it's faster than one finger.",
-    "Stay relaxed. A tense hand tires before the five seconds are up.",
-    "Tap close to the screen with small movements rather than lifting your finger high.",
-    "Rest your phone on a table so it doesn't move as you tap.",
-    "Your first tap starts the clock, so get comfortable before you begin."
+    "Nimm zwei Finger und wechsle sie ab: Das ist schneller als ein Finger.",
+    "Bleib locker. Eine verkrampfte Hand ermüdet, bevor die fünf Sekunden um sind.",
+    "Tipp nah am Bildschirm mit kleinen Bewegungen, statt den Finger hoch zu heben.",
+    "Leg dein Smartphone auf einen Tisch, damit es beim Tippen nicht wackelt.",
+    "Dein erstes Tippen startet die Uhr, also mach es dir bequem, bevor du anfängst."
   ],
   "faq": [
     {
-      "question": "Is Tap Frenzy free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Tipp-Rausch kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 30 to 40 taps in five seconds is typical. Over 50 is very fast, usually with two fingers."
+      "question": "Was ist ein gutes Ergebnis?",
+      "answer": "Rund 30 bis 40 Tipper in fünf Sekunden sind üblich. Über 50 ist sehr schnell, meist mit zwei Fingern."
     },
     {
-      "question": "Why didn't some taps count?",
-      "answer": "Taps less than a twentieth of a second after the one before don't count, because no finger moves that fast: they're usually a bounce or a double touch."
+      "question": "Warum haben manche Tipper nicht gezählt?",
+      "answer": "Tipper weniger als eine Zwanzigstelsekunde nach dem vorigen zählen nicht, denn so schnell bewegt sich kein Finger: Meist sind es ein Prellen oder eine doppelte Berührung."
     },
     {
-      "question": "Why was my run not counted?",
-      "answer": "If twenty or more taps are spaced so evenly that they vary by less than three thousandths of a second, the game treats it as an autoclicker. No person taps that steadily."
+      "question": "Warum wurde mein Durchgang nicht gewertet?",
+      "answer": "Liegen zwanzig oder mehr Tipper so gleichmäßig auseinander, dass sie um weniger als drei Tausendstelsekunden abweichen, hält das Spiel es für einen Autoklicker. So gleichmäßig tippt kein Mensch."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room has five seconds from their own first tap. The most taps wins."
+      "question": "Wie funktionieren Rennen?",
+      "answer": "Alle im Raum haben fünf Sekunden ab ihrem eigenen ersten Tippen. Die meisten Tipper gewinnen."
     }
   ],
   "ui": {

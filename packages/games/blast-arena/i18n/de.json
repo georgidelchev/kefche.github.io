@@ -3,45 +3,45 @@
   "tagline": "Leg Bomben, zerbrich Kisten, schnapp Extras und bleib als Letzter stehen.",
   "description": "Spiele kostenlos: leg Bomben auf einem Feld aus Mauern und Kisten, schnapp Extras und bleib als Letzter stehen, gegen Bots, Freunde oder online.",
   "about": [
-    "Blast Arena is a grid of solid walls and wooden crates with a player in each corner. Drop a bomb and step away: a moment later it bursts in a cross, as far as its fire reaches, stopped by walls. The fire breaks the first crate in each direction, sets off any other bomb it reaches, and puts out any player standing in it.",
-    "Broken crates sometimes leave a power-up: one more bomb at a time, a longer fire, or faster feet. Walk over it to take it; fire burns it away.",
-    "Two to four play, each for themselves, against bots, two on one device, or online. The last one standing wins; if more than one is still standing after three minutes, they share first place."
+    "Explosionsarena ist ein Raster aus festen Mauern und Holzkisten mit einem Spieler in jeder Ecke. Leg eine Bombe und geh zur Seite: Einen Moment später explodiert sie kreuzförmig, so weit ihr Feuer reicht, aufgehalten von Mauern. Das Feuer zerschlägt in jeder Richtung die erste Kiste, zündet jede andere Bombe, die es erreicht, und wirft jeden Spieler raus, der darin steht.",
+    "Zerschlagene Kisten hinterlassen manchmal ein Extra: eine Bombe mehr gleichzeitig, ein längeres Feuer oder schnellere Füße. Lauf darüber, um es zu nehmen; Feuer verbrennt es.",
+    "Zwei bis vier spielen, jeder für sich, gegen Bots, zu zweit an einem Gerät oder online. Wer als Letzter übrig ist, gewinnt; stehen nach drei Minuten noch mehrere, teilen sie sich den ersten Platz."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to go and your player walks there along the grid; the arrows or WASD walk too.",
-    "A quick tap, a second finger, Space or Enter drops a bomb where you stand.",
-    "Get out of its cross before it bursts: the fire reaches as far as its power, and walls stop it.",
-    "Break crates for power-ups: an extra bomb, a longer fire, faster feet.",
-    "Anyone caught in the fire is out. Be the last one standing."
+    "Halte einen Finger (oder die Maus) dorthin, wo du hinwillst, und dein Spieler läuft am Raster entlang dorthin; die Pfeiltasten oder WASD gehen auch.",
+    "Ein kurzes Tippen, ein zweiter Finger, Leertaste oder Enter legt eine Bombe dort, wo du stehst.",
+    "Verlass ihr Kreuz, bevor sie explodiert: Das Feuer reicht so weit wie ihre Stärke, und Mauern halten es auf.",
+    "Zerschlag Kisten für Extras: eine zusätzliche Bombe, ein längeres Feuer, schnellere Füße.",
+    "Wer ins Feuer gerät, ist raus. Sei als Letzter übrig."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to go; tap to drop a bomb (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to go, click to drop a bomb.",
-    "Keyboard: the arrows or WASD to walk, Space or Enter to drop a bomb. Two on one device: WASD and Space for one player, the arrows and Enter for the other."
+    "Smartphone und Tablet: Halte dorthin, wo du hinwillst; tippe, um eine Bombe zu legen (oder nimm einen zweiten Finger). Zu zweit an einem Gerät: Jeder nutzt die Bildschirmhälfte auf seiner Seite.",
+    "Maus: Halte die Taste dort gedrückt, wo du hinwillst, und klicke, um eine Bombe zu legen.",
+    "Tastatur: Pfeiltasten oder WASD zum Laufen, Leertaste oder Enter für eine Bombe. Zu zweit an einem Gerät: WASD und Leertaste für einen Spieler, die Pfeiltasten und Enter für den anderen."
   ],
   "tips": [
-    "Always know where you'll run before you drop a bomb.",
-    "A bomb blocks the way: use it to trap a rival in a corridor.",
-    "One bomb can set off another: watch for chains.",
-    "Longer fire is great until it reaches you in a narrow corridor.",
-    "Grab the power-ups early, while the crates are still between you."
+    "Wisse immer, wohin du läufst, bevor du eine Bombe legst.",
+    "Eine Bombe versperrt den Weg: Nutze sie, um einen Gegner in einem Gang einzusperren.",
+    "Eine Bombe kann eine andere zünden: Achte auf Kettenreaktionen.",
+    "Längeres Feuer ist großartig, bis es dich in einem engen Gang erwischt.",
+    "Schnapp dir die Extras früh, solange noch Kisten zwischen euch stehen."
   ],
   "faq": [
     {
-      "question": "Is Blast Arena free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Explosionsarena kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Can my own bomb get me?",
-      "answer": "Yes: fire puts out whoever stands in it, the bomb's owner too. Step out of the cross in time."
+      "question": "Kann mich meine eigene Bombe erwischen?",
+      "answer": "Ja: Das Feuer wirft jeden raus, der darin steht, auch den, der die Bombe gelegt hat. Verlass das Kreuz rechtzeitig."
     },
     {
-      "question": "What if two players are left when the time runs out?",
-      "answer": "After three minutes, everyone still standing shares first place."
+      "question": "Was, wenn beim Ablauf der Zeit noch zwei übrig sind?",
+      "answer": "Nach drei Minuten teilen sich alle, die noch stehen, den ersten Platz."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Kann ich pausieren?",
+      "answer": "Gegen Bots oder an einem Gerät ja, mit der Pausetaste des Spiels. Online läuft das Spiel weiter."
     }
   ],
   "ui": {

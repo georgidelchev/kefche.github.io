@@ -3,50 +3,50 @@
   "tagline": "Wähle die Farbe der Schrift, nicht das Wort. Schwerer als gedacht.",
   "description": "Spiele Farbchaos kostenlos: der Stroop-Test als 30-Sekunden-Spiel. Wähle die Schriftfarbe, nicht das Wort, allein oder im Online-Rennen.",
   "about": [
-    "Color Clash is the Stroop test as a game. A colour's name appears, printed in a colour of ink, and your job is to pick the ink, not the word. When the word says RED and it's printed in blue, the right answer is blue. It sounds simple, but reading is so automatic that the word keeps pulling you the wrong way.",
-    "You have thirty seconds. Every right pick scores a point and every wrong one takes a point away, so guessing doesn't pay. A quarter of the time the word and the ink agree, just to keep you honest. Your score is the points you end with.",
-    "The four inks were chosen so that people with every common kind of colour blindness can still tell them apart, and the buttons always show each colour as a swatch with its name, in the same order. Play alone to train your focus, or race friends online through the same words."
+    "Farbchaos ist der Stroop-Test als Spiel. Der Name einer Farbe erscheint, gedruckt in einer Tintenfarbe, und deine Aufgabe ist es, die Tinte zu wählen, nicht das Wort. Steht dort ROT in blauer Schrift, ist Blau die richtige Antwort. Klingt einfach, aber Lesen läuft so automatisch, dass das Wort dich immer wieder in die falsche Richtung zieht.",
+    "Du hast dreißig Sekunden. Jede richtige Wahl bringt einen Punkt, jede falsche zieht einen ab, Raten lohnt sich also nicht. In einem Viertel der Fälle passen Wort und Tinte zusammen, nur damit du ehrlich bleibst. Dein Ergebnis sind die Punkte, mit denen du endest.",
+    "Die vier Tintenfarben sind so gewählt, dass auch Menschen mit den häufigen Formen von Farbenblindheit sie auseinanderhalten können, und die Schaltflächen zeigen jede Farbe immer als Feld mit ihrem Namen, in derselben Reihenfolge. Spiel allein, um deine Konzentration zu trainieren, oder tritt online mit denselben Wörtern gegen Freunde an."
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first word appears.",
-    "Look at the colour of the ink the word is printed in.",
-    "Press the button with that colour. Ignore what the word says.",
-    "A right pick scores a point; a wrong one takes a point away.",
-    "After thirty seconds you see your points, right and wrong picks, and accuracy."
+    "Drücke auf Start. Nach einem Countdown von 3, 2, 1 erscheint das erste Wort.",
+    "Achte auf die Farbe der Tinte, in der das Wort gedruckt ist.",
+    "Drücke die Schaltfläche mit dieser Farbe. Was das Wort sagt, ist egal.",
+    "Eine richtige Wahl bringt einen Punkt, eine falsche zieht einen ab.",
+    "Nach dreißig Sekunden siehst du deine Punkte, richtige und falsche Antworten und deine Trefferquote."
   ],
   "controls": [
-    "Phones and tablets: tap the colour buttons under the word.",
-    "Mouse: click the colour buttons.",
-    "Keyboard: 1, 2, 3 and 4 pick the buttons in order (red, blue, green, yellow).",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "Smartphone und Tablet: Tippe auf die Farbschaltflächen unter dem Wort.",
+    "Maus: Klicke auf die Farbschaltflächen.",
+    "Tastatur: 1, 2, 3 und 4 wählen die Schaltflächen der Reihe nach (Rot, Blau, Grün, Gelb).",
+    "Pausieren oder neu starten kannst du über die Leiste über dem Spiel. Eine Pause startet den Durchgang neu."
   ],
   "tips": [
-    "Blur the word slightly in your mind and look at the colour as a patch, not as letters.",
-    "Learn the button order once; then your fingers can go there without looking.",
-    "Don't rush: a wrong pick costs as much as a right one earns.",
-    "On a keyboard, rest four fingers on 1 to 4.",
-    "When word and ink agree, it's not a trick: just answer."
+    "Lass das Wort im Kopf etwas verschwimmen und sieh die Farbe als Fleck, nicht als Buchstaben.",
+    "Lern die Reihenfolge der Schaltflächen einmal; dann finden deine Finger sie ohne Hinsehen.",
+    "Hetz nicht: Eine falsche Wahl kostet so viel, wie eine richtige bringt.",
+    "Leg auf der Tastatur vier Finger auf 1 bis 4.",
+    "Passen Wort und Tinte zusammen, ist das kein Trick: Antworte einfach."
   ],
   "faq": [
     {
-      "question": "Is Color Clash free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Farbchaos kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 20 points in thirty seconds is typical. Over 35 means you're reading the ink, not the word."
+      "question": "Was ist ein gutes Ergebnis?",
+      "answer": "Rund 20 Punkte in dreißig Sekunden sind üblich. Über 35 heißt, dass du die Tinte liest, nicht das Wort."
     },
     {
-      "question": "Can I play if I'm colour-blind?",
-      "answer": "The four inks are from a colour-blind-safe palette and were checked to stay apart for the common kinds of colour blindness. Each button also shows its colour's name."
+      "question": "Kann ich mit Farbenblindheit spielen?",
+      "answer": "Die vier Tintenfarben stammen aus einer Palette, die für Farbenblindheit geeignet ist, und wurden geprüft, dass sie bei den häufigen Formen unterscheidbar bleiben. Jede Schaltfläche zeigt außerdem den Namen ihrer Farbe."
     },
     {
-      "question": "Why didn't a very fast pick count?",
-      "answer": "A pick within a tenth of a second of the word appearing doesn't count, because no one can read the colour and answer that fast."
+      "question": "Warum hat eine sehr schnelle Wahl nicht gezählt?",
+      "answer": "Eine Wahl innerhalb einer Zehntelsekunde nach dem Erscheinen des Worts zählt nicht, denn so schnell kann niemand die Farbe lesen und antworten."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same words in the same inks. The most points after thirty seconds wins."
+      "question": "Wie funktionieren Rennen?",
+      "answer": "Alle im Raum bekommen dieselben Wörter in denselben Farben. Die meisten Punkte nach dreißig Sekunden gewinnen."
     }
   ],
   "ui": {

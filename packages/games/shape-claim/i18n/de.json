@@ -3,46 +3,46 @@
   "tagline": "Nimm Formen aus einer gemeinsamen Reihe und erobere das Brett Ecke an Ecke.",
   "description": "Spiele Formen-Eroberung kostenlos: 2 bis 4 Spieler legen Formen aus einer gemeinsamen Reihe, die sich nur an den Ecken berühren. Mit Bots oder online.",
   "about": [
-    "Shape Claim is a territory game for two to four players, made for kefche. Everyone builds outwards from their own corner of a square board with pieces of one to five squares, and whoever covers the most squares at the end wins.",
-    "Two rules make it tense. First, your pieces may touch each other only at the corners, never along an edge, so you grow in diagonal chains that are easy to cut. Second, there are no personal sets: everyone takes from the same row of four pieces, refilled from a bag after each turn, so taking the big piece you need can also be about keeping it from someone else.",
-    "The board is 14 × 14 for two players, 17 × 17 for three and 20 × 20 for four. If none of the pieces on offer fit, you pass and the row changes. Here you can play against bots on three levels, with friends on one device, or online."
+    "Formen-Eroberung ist ein Gebietsspiel für zwei bis vier Personen, gemacht für kefche. Jeder baut von seiner eigenen Ecke eines quadratischen Bretts aus nach außen, mit Teilen aus einem bis fünf Quadraten, und wer am Ende die meisten Felder bedeckt, gewinnt.",
+    "Zwei Regeln machen es spannend. Erstens dürfen sich deine Teile nur an den Ecken berühren, nie entlang einer Kante, du wächst also in diagonalen Ketten, die leicht zu durchtrennen sind. Zweitens gibt es keine eigenen Sätze: Alle nehmen aus derselben Reihe von vier Teilen, die nach jedem Zug aus einem Beutel aufgefüllt wird, das große Teil zu nehmen, das du brauchst, kann also auch heißen, es einem anderen wegzuschnappen.",
+    "Das Brett ist 14 × 14 für zwei, 17 × 17 für drei und 20 × 20 für vier. Passt keines der angebotenen Teile, passt du, und die Reihe ändert sich. Hier spielst du gegen Bots in drei Stufen, mit Freunden an einem Gerät oder online."
   ],
   "howToPlay": [
-    "Choose the number of players and who sits where, then start. Turns go round in order.",
-    "On your turn, take any piece from the row of four. Turn or flip it as you like.",
-    "Your first piece must cover your starting corner, which is tinted in your colour.",
-    "Every later piece must touch one of your pieces at a corner and must not touch any of yours along an edge. It may touch other players' pieces any way.",
-    "If no piece in the row fits, pass: the oldest piece is set aside and a new one drawn. When the pieces run out, or everyone passes with the bag empty, the most squares covered wins."
+    "Wähle die Zahl der Spieler und wer wo sitzt, dann starte. Es geht reihum.",
+    "Nimm in deinem Zug ein beliebiges Teil aus der Reihe von vier. Dreh oder spiegle es nach Belieben.",
+    "Dein erstes Teil muss deine Startecke bedecken, die in deiner Farbe getönt ist.",
+    "Jedes spätere Teil muss eines deiner Teile an einer Ecke berühren und darf keines deiner Teile entlang einer Kante berühren. Teile anderer Spieler darf es beliebig berühren.",
+    "Passt kein Teil aus der Reihe, passe: Das älteste Teil wird beiseitegelegt und ein neues gezogen. Sind die Teile aufgebraucht oder passen alle bei leerem Beutel, gewinnen die meisten bedeckten Felder."
   ],
   "controls": [
-    "Pick a piece from the row under the board. Turn and Flip change how it lies.",
-    "Phones and tablets: tap the board to preview the piece there (green where it fits, red where it doesn't), and tap again to place it.",
-    "Mouse: point at the board to preview the piece and click to place it.",
-    "Keyboard: arrow keys move over the board, Enter places, R turns, F flips, and 1 to 4 pick from the row."
+    "Wähle ein Teil aus der Reihe unter dem Brett. „Drehen“ und „Spiegeln“ ändern, wie es liegt.",
+    "Smartphone und Tablet: Tippe auf das Brett, um das Teil dort als Vorschau zu sehen (grün, wo es passt, rot, wo nicht), und tippe noch einmal, um es zu legen.",
+    "Maus: Zeig auf das Brett für die Vorschau und klicke, um das Teil zu legen.",
+    "Tastatur: Pfeiltasten bewegen über das Brett, Enter legt, R dreht, F spiegelt, und 1 bis 4 wählen aus der Reihe."
   ],
   "tips": [
-    "Race towards the middle early: open space there gives you the most corners to grow from.",
-    "Place big pieces while there's room. Late in the game only small ones still fit.",
-    "Every piece of yours should leave new free corners for your next one.",
-    "Block an opponent's free corners with your own pieces: their colour can't use a corner you've covered.",
-    "Watch the row. Sometimes the best move is taking the piece another player is waiting for."
+    "Stoß früh zur Mitte vor: Freier Raum dort gibt dir die meisten Ecken zum Wachsen.",
+    "Leg große Teile, solange Platz ist. Spät im Spiel passen nur noch kleine.",
+    "Jedes deiner Teile sollte neue freie Ecken für das nächste lassen.",
+    "Blockier die freien Ecken eines Gegners mit deinen eigenen Teilen: Eine Ecke, die du bedeckt hast, kann seine Farbe nicht nutzen.",
+    "Behalte die Reihe im Blick. Manchmal ist der beste Zug, das Teil zu nehmen, auf das ein anderer wartet."
   ],
   "faq": [
     {
-      "question": "Is Shape Claim free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Formen-Eroberung kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Can my pieces touch other players' pieces?",
-      "answer": "Yes, any way you like. Only your own pieces must meet at corners and never along an edge."
+      "question": "Dürfen meine Teile die Teile anderer Spieler berühren?",
+      "answer": "Ja, ganz beliebig. Nur deine eigenen Teile müssen sich an Ecken treffen und dürfen sich nie entlang einer Kante berühren."
     },
     {
-      "question": "What happens when nothing fits?",
-      "answer": "You pass. The oldest piece in the row is set aside and a new one comes from the bag, so the next player may find something that fits."
+      "question": "Was passiert, wenn nichts passt?",
+      "answer": "Du passt. Das älteste Teil der Reihe wird beiseitegelegt, und ein neues kommt aus dem Beutel, damit der nächste Spieler vielleicht etwas Passendes findet."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy places a large piece wherever it can. Medium also keeps room to grow. Hard adds blocking the other players' room."
+      "question": "Wie stark sind die Bots?",
+      "answer": "Leicht legt ein großes Teil, wo immer es kann. Mittel hält sich außerdem Platz zum Wachsen frei. Schwer blockiert zusätzlich den Platz der anderen."
     }
   ],
   "ui": {

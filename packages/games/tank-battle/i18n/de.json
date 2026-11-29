@@ -3,45 +3,45 @@
   "tagline": "Fahr, ziel und lass Granaten von den Wänden prallen; der letzte Panzer gewinnt.",
   "description": "Spiele Panzerschlacht kostenlos: Panzer von oben in einer Arena mit Mauern, Granaten, die abprallen, 2 bis 8 Spieler, jeder für sich oder in zwei Teams.",
   "about": [
-    "Tank Battle is a walled arena with blocks to hide behind and up to eight tanks. Drive where you point and fire: shells bounce off walls twice before they burst, so a shot can come round a corner, and so can one back at you. Three hits and a tank is out.",
-    "After a hit a tank blinks for a moment and can't be hit again until it stops. A tank can have three shells in the air at once, with a short wait between shots. Shells from your own team pass your teammates by; your own shell can catch you once it has bounced.",
-    "Two to eight play, each for themselves or in two teams (seats one, three, five and seven against two, four, six and eight), against bots, two on one device, or online. The last tank or team standing wins; after three minutes, those still in share first place."
+    "Panzerschlacht ist eine ummauerte Arena mit Blöcken als Deckung und bis zu acht Panzern. Fahr, wohin du zeigst, und feuere: Granaten prallen zweimal von Wänden ab, bevor sie explodieren, ein Schuss kann also um eine Ecke kommen, und einer auf dich ebenso. Drei Treffer, und ein Panzer ist raus.",
+    "Nach einem Treffer blinkt ein Panzer einen Moment und kann nicht wieder getroffen werden, bis er aufhört. Ein Panzer kann drei Granaten gleichzeitig in der Luft haben, mit einer kurzen Pause zwischen den Schüssen. Granaten des eigenen Teams fliegen an deinen Teamkollegen vorbei; deine eigene Granate kann dich erwischen, sobald sie abgeprallt ist.",
+    "Zwei bis acht spielen, jeder für sich oder in zwei Teams (Plätze eins, drei, fünf und sieben gegen zwei, vier, sechs und acht), gegen Bots, zu zweit an einem Gerät oder online. Der letzte Panzer oder das letzte Team gewinnt; nach drei Minuten teilen sich alle, die noch übrig sind, den ersten Platz."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to drive; the arrows or WASD drive too.",
-    "A quick tap fires towards where you tapped. A second finger, Space or Enter fires the way your tank faces.",
-    "Shells bounce off walls twice: bank them round corners.",
-    "Three hits and a tank is out; after a hit it blinks and can't be hit for a moment.",
-    "Be the last tank (or team) standing."
+    "Halte einen Finger (oder die Maus) dorthin, wohin du fahren willst; die Pfeiltasten oder WASD gehen auch.",
+    "Ein kurzes Tippen feuert in Richtung des Tippens. Ein zweiter Finger, Leertaste oder Enter feuert in Fahrtrichtung.",
+    "Granaten prallen zweimal von Wänden ab: Spiel sie über Banden um Ecken.",
+    "Drei Treffer, und ein Panzer ist raus; nach einem Treffer blinkt er und kann einen Moment nicht getroffen werden.",
+    "Sei der letzte Panzer (oder das letzte Team)."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to drive; tap to fire there (or a second finger to fire ahead). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to drive, click to fire towards the click.",
-    "Keyboard: the arrows or WASD to drive, Space or Enter to fire ahead. Two on one device: WASD and Space for one tank, the arrows and Enter for the other."
+    "Smartphone und Tablet: Halte dorthin, wohin du fahren willst; tippe, um dorthin zu feuern (oder ein zweiter Finger feuert geradeaus). Zu zweit an einem Gerät: Jeder nutzt die Bildschirmhälfte auf seiner Seite.",
+    "Maus: Halte die Taste dort gedrückt, wohin du fahren willst, und klicke, um in Richtung des Klicks zu feuern.",
+    "Tastatur: Pfeiltasten oder WASD zum Fahren, Leertaste oder Enter feuert geradeaus. Zu zweit an einem Gerät: WASD und Leertaste für einen Panzer, die Pfeiltasten und Enter für den anderen."
   ],
   "tips": [
-    "Keep a block between you and the others while you line up a shot.",
-    "A bank shot off a wall reaches a tank hiding behind a block.",
-    "Keep moving across a shell's path, not along it.",
-    "Watch your own shells: after a bounce they can hit you.",
-    "In teams, stay near your teammates and pick off one tank together."
+    "Halte einen Block zwischen dir und den anderen, während du einen Schuss ausrichtest.",
+    "Ein Bandenschuss über eine Wand erreicht einen Panzer, der sich hinter einem Block versteckt.",
+    "Beweg dich quer zur Bahn einer Granate, nicht an ihr entlang.",
+    "Pass auf deine eigenen Granaten auf: Nach einem Abprall können sie dich treffen.",
+    "Bleib im Team nahe bei deinen Kollegen und erledigt gemeinsam einen Panzer nach dem anderen."
   ],
   "faq": [
     {
-      "question": "Is Tank Battle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Panzerschlacht kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Can my own shell hit me?",
-      "answer": "Yes, once it has bounced off a wall. A shell leaving your barrel can't."
+      "question": "Kann mich meine eigene Granate treffen?",
+      "answer": "Ja, sobald sie von einer Wand abgeprallt ist. Eine Granate, die gerade dein Rohr verlässt, nicht."
     },
     {
-      "question": "How do teams work?",
-      "answer": "Choose teams before the start: seats one, three, five and seven play against two, four, six and eight. Your team's shells pass you by, and the last team with a tank left wins."
+      "question": "Wie funktionieren Teams?",
+      "answer": "Wähle vor dem Start Teams: Die Plätze eins, drei, fünf und sieben spielen gegen zwei, vier, sechs und acht. Die Granaten deines Teams fliegen an dir vorbei, und das letzte Team mit einem Panzer gewinnt."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Kann ich pausieren?",
+      "answer": "Gegen Bots oder an einem Gerät ja, mit der Pausetaste des Spiels. Online läuft das Spiel weiter."
     }
   ],
   "ui": {

@@ -3,46 +3,46 @@
   "tagline": "Schließe gegnerische Steine ein und dreh sie auf deine Farbe.",
   "description": "Spiele Reversi kostenlos im Browser: gegnerische Steine umdrehen, Ecken besetzen und mit den meisten enden. Gegen einen Bot oder zu zweit an einem Gerät.",
   "about": [
-    "Reversi is a strategy game for two players on an 8 × 8 board. Each player has discs of one colour, and the game starts with two discs each in the centre. On your turn you place a disc so that one or more straight lines of your opponent's discs sit between it and another of your discs. Every disc in those lines flips over to your side.",
-    "The board changes hands quickly, which is what makes the game interesting. A move that flips many discs can still be a bad one, because it hands your opponent new places to play. Experienced players care more about which squares they hold than how many: the corners can never be flipped back, while the squares right next to an empty corner often give it away.",
-    "If you have no legal move, you pass, and the game tells you so. When neither player can move, usually with a full board, the game ends and whoever has more discs wins. Here you can play against a bot on three levels, or with a friend on one device, with move hints you can turn on and off and an optional timer or chess-style clock."
+    "Reversi ist ein Strategiespiel für zwei auf einem 8 × 8 großen Brett. Jeder hat Steine einer Farbe, und das Spiel beginnt mit je zwei Steinen in der Mitte. In deinem Zug setzt du einen Stein so, dass eine oder mehrere gerade Reihen gegnerischer Steine zwischen ihm und einem anderen deiner Steine liegen. Jeder Stein in diesen Reihen wird auf deine Seite umgedreht.",
+    "Das Brett wechselt schnell den Besitzer, und genau das macht das Spiel spannend. Ein Zug, der viele Steine umdreht, kann trotzdem schlecht sein, weil er deinem Gegner neue Felder zum Setzen gibt. Erfahrene Spieler achten mehr darauf, welche Felder sie halten, als wie viele: Die Ecken können nie zurückgedreht werden, während die Felder direkt neben einer leeren Ecke sie oft verschenken.",
+    "Hast du keinen erlaubten Zug, passt du, und das Spiel sagt es dir. Kann keiner mehr ziehen, meist bei vollem Brett, endet das Spiel, und wer mehr Steine hat, gewinnt. Hier spielst du gegen einen Bot in drei Stufen oder mit einem Freund an einem Gerät, mit Zughinweisen, die du ein- und ausschalten kannst, und auf Wunsch mit Zugzeit oder einer Uhr wie beim Schach."
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device. The first player moves first.",
-    "Place a disc on an empty square so that it traps at least one straight line of the other player's discs between it and one of yours: across, up and down, or diagonally.",
-    "All the trapped discs flip to your side. One move can flip several lines at once.",
-    "If you can't make a legal move, your turn passes automatically.",
-    "When neither player can move, the game ends. The player with more discs wins; equal counts are a draw."
+    "Wähle „Gegen Bots spielen“ oder „Auf diesem Gerät spielen“. Der erste Spieler beginnt.",
+    "Setz einen Stein auf ein freies Feld, sodass er mindestens eine gerade Reihe gegnerischer Steine zwischen sich und einem deiner Steine einschließt: waagerecht, senkrecht oder diagonal.",
+    "Alle eingeschlossenen Steine werden auf deine Seite gedreht. Ein Zug kann mehrere Reihen auf einmal umdrehen.",
+    "Kannst du keinen erlaubten Zug machen, geht dein Zug automatisch weiter.",
+    "Kann keiner mehr ziehen, endet das Spiel. Wer mehr Steine hat, gewinnt; bei gleicher Zahl ist es unentschieden."
   ],
   "controls": [
-    "Phones and tablets: tap a square. With hints on, dots mark every square where you can play.",
-    "Mouse: click a square.",
-    "Keyboard: move around the board with the arrow keys and press Enter or Space to play.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Smartphone und Tablet: Tippe auf ein Feld. Mit Hinweisen markieren Punkte jedes Feld, auf dem du setzen kannst.",
+    "Maus: Klicke auf ein Feld.",
+    "Tastatur: Bewege dich mit den Pfeiltasten über das Brett und drücke Enter oder Leertaste zum Setzen.",
+    "Gegen Bots nimmt „Rückgängig“ deinen letzten Zug und die Antwort des Bots zurück."
   ],
   "tips": [
-    "Take the corners. A disc in a corner can never be flipped.",
-    "Stay away from the squares next to an empty corner, especially the diagonal one. They often give your opponent the corner.",
-    "Don't chase big flips early. Fewer discs and more choices of where to play is usually better in the opening and middle game.",
-    "Try to leave your opponent with few moves. A player with only bad moves left has to make one.",
-    "Edges are strong once you control them, but a lone disc on an edge can be trapped."
+    "Nimm die Ecken. Ein Stein in einer Ecke kann nie umgedreht werden.",
+    "Halte dich von den Feldern neben einer leeren Ecke fern, vor allem vom diagonalen. Sie verschaffen deinem Gegner oft die Ecke.",
+    "Jag am Anfang nicht großen Umdrehungen hinterher. Weniger Steine und mehr Auswahl beim Setzen sind in Eröffnung und Mittelspiel meist besser.",
+    "Versuch, deinem Gegner wenige Züge zu lassen. Wer nur noch schlechte Züge hat, muss einen davon machen.",
+    "Ränder sind stark, sobald du sie beherrschst, aber ein einzelner Stein am Rand kann eingeschlossen werden."
   ],
   "faq": [
     {
-      "question": "Is Reversi free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Reversi kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "What happens if I can't move?",
-      "answer": "Your turn passes automatically and the game says so. If neither player can move, the game ends."
+      "question": "Was passiert, wenn ich nicht ziehen kann?",
+      "answer": "Dein Zug geht automatisch weiter, und das Spiel sagt es dir. Kann keiner mehr ziehen, endet das Spiel."
     },
     {
-      "question": "Is Reversi the same as Othello?",
-      "answer": "They're the same kind of game. Reversi is the traditional name; this version starts with the usual four discs in the centre."
+      "question": "Ist Reversi dasselbe wie Othello?",
+      "answer": "Es ist dieselbe Art von Spiel. Reversi ist der traditionelle Name; diese Version beginnt mit den üblichen vier Steinen in der Mitte."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy grabs corners and big flips but often plays carelessly. Medium values the right squares. Hard also counts how many moves each side has, and near the end it works out the game exactly."
+      "question": "Wie stark sind die Bots?",
+      "answer": "Leicht schnappt sich Ecken und große Umdrehungen, spielt aber oft sorglos. Mittel bewertet die richtigen Felder. Schwer zählt außerdem, wie viele Züge jede Seite hat, und rechnet das Spiel gegen Ende genau durch."
     }
   ],
   "ui": {

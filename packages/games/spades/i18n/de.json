@@ -3,50 +3,50 @@
   "tagline": "Sagt mit eurem Partner Stiche an – Pik ist immer Trumpf.",
   "description": "Spiele Spades kostenlos im Browser: mit dem Partner ansagen, den Kontrakt erfüllen, auf Bags achten oder Null ansagen. Gegen Bots, an einem Gerät oder online.",
   "about": [
-    "Spades is a partnership trick-taking game for four players: you and the player opposite you are a team. Each player gets 13 cards, and spades are always trumps. Before playing, everyone bids how many tricks they expect to take, and the team's two bids add up to its contract.",
-    "The player to the dealer's left leads the first trick. You must follow the suit led if you can; if you can't, you may play any card, and a spade beats every other suit. Spades can't be led until one has been played on an earlier trick, unless you hold nothing but spades.",
-    "A team that makes its contract scores 10 points for each trick bid and 1 point for each extra trick, called a bag. Ten bags cost 100 points, so bidding too low is risky too. A team that falls short loses 10 points for each trick bid. A player can also bid nil, promising to take no tricks at all: it scores 100 points, or loses 100. The first team to 500 (or 300) wins. Play against bots, with friends on one device, or online, where the cards are dealt on our server."
+    "Spades ist ein Stichspiel für vier in festen Partnerschaften: Du und die Person gegenüber seid ein Team. Jeder bekommt 13 Karten, und Pik ist immer Trumpf. Vor dem Spiel sagt jeder an, wie viele Stiche er erwartet, und die beiden Ansagen eines Teams ergeben zusammen seinen Kontrakt.",
+    "Die Person links vom Geber spielt zum ersten Stich aus. Du musst die ausgespielte Farbe bedienen, wenn du kannst; wenn nicht, darfst du jede Karte spielen, und ein Pik schlägt jede andere Farbe. Pik darf erst ausgespielt werden, wenn in einem früheren Stich eines gespielt wurde, außer du hast nur noch Pik.",
+    "Ein Team, das seinen Kontrakt erfüllt, bekommt 10 Punkte für jeden angesagten Stich und 1 Punkt für jeden zusätzlichen Stich, einen sogenannten Bag. Zehn Bags kosten 100 Punkte, zu niedrig anzusagen ist also auch riskant. Ein Team, das zu wenig macht, verliert 10 Punkte für jeden angesagten Stich. Ein Spieler kann auch Null ansagen und versprechen, gar keinen Stich zu machen: Das bringt 100 Punkte oder kostet 100. Das erste Team mit 500 (oder 300) gewinnt. Spiel gegen Bots, mit Freunden an einem Gerät oder online, wo die Karten auf unserem Server gegeben werden."
   ],
   "howToPlay": [
-    "Choose a game to 500 or 300, then Play vs bots or Play on this device. You and the player opposite are a team.",
-    "Bid the number of tricks you expect to take, from 1 to 13, or Nil to take none.",
-    "The player left of the dealer leads. Follow suit if you can; otherwise play any card. A spade beats any other suit.",
-    "Spades can't be led until a spade has been played, unless you hold only spades.",
-    "Making the team's bid scores 10 a trick bid plus 1 a bag; falling short loses 10 a trick bid. Nil scores 100, or loses 100. Every 10 bags cost 100.",
-    "The first team to reach the target wins; a team down to −200 loses."
+    "Wähle ein Spiel bis 500 oder 300, dann „Gegen Bots spielen“ oder „Auf diesem Gerät spielen“. Du und die Person gegenüber seid ein Team.",
+    "Sag die Zahl der Stiche an, die du erwartest, von 1 bis 13, oder Null für keinen.",
+    "Die Person links vom Geber spielt aus. Bediene die Farbe, wenn du kannst; sonst spiel eine beliebige Karte. Ein Pik schlägt jede andere Farbe.",
+    "Pik darf erst ausgespielt werden, wenn ein Pik gespielt wurde, außer du hast nur Pik.",
+    "Erfüllt das Team seine Ansage, gibt es 10 pro angesagtem Stich plus 1 pro Bag; macht es zu wenig, verliert es 10 pro angesagtem Stich. Null bringt 100 oder kostet 100. Je 10 Bags kosten 100.",
+    "Das erste Team, das das Ziel erreicht, gewinnt; ein Team bei −200 verliert."
   ],
   "controls": [
-    "Phones and tablets: tap a number to bid. Tap a card to lift it and tap it again to play, or drag it up.",
-    "Mouse: click a number to bid and a card to play it.",
-    "Keyboard: Tab to the bids and press Enter. Move through your hand with the arrow keys and press Enter to play.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Smartphone und Tablet: Tippe auf eine Zahl, um anzusagen. Tippe auf eine Karte, um sie anzuheben, und noch einmal, um sie zu spielen, oder zieh sie nach oben.",
+    "Maus: Klicke auf eine Zahl, um anzusagen, und auf eine Karte, um sie zu spielen.",
+    "Tastatur: Mit Tab zu den Ansagen und Enter drücken. Mit den Pfeiltasten durch deine Hand und Enter zum Spielen.",
+    "An einem Gerät verdeckt der Bildschirm zwischen den Zügen deine Hand: Gib das Gerät weiter, und die nächste Person tippt, um ihre zu sehen."
   ],
   "tips": [
-    "Count your sure tricks: aces, kings with a guard, and long spades. Bid what you're confident of.",
-    "Bags add up: once your team has made its bid, try not to take extra tricks.",
-    "When your partner bids nil, help: win the tricks they might otherwise be forced to take.",
-    "A short side suit is valuable when you hold spades: you can trump that suit early."
+    "Zähl deine sicheren Stiche: Asse, gedeckte Könige und lange Pik. Sag an, wessen du dir sicher bist.",
+    "Bags summieren sich: Hat dein Team seine Ansage erfüllt, versuch keine zusätzlichen Stiche zu machen.",
+    "Sagt dein Partner Null an, hilf ihm: Gewinn die Stiche, die er sonst nehmen müsste.",
+    "Eine kurze Nebenfarbe ist wertvoll, wenn du Pik hast: Du kannst diese Farbe früh stechen."
   ],
   "faq": [
     {
-      "question": "Is Spades free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Spades kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "What is a bag?",
-      "answer": "A trick taken above the team's bid. Each one scores a point, but every 10 bags cost the team 100 points."
+      "question": "Was ist ein Bag?",
+      "answer": "Ein Stich über der Ansage des Teams. Jeder bringt einen Punkt, aber je 10 Bags kosten das Team 100 Punkte."
     },
     {
-      "question": "How does nil work?",
-      "answer": "A player who bids nil promises to take no tricks: 100 points if they succeed, minus 100 if they don't. Their partner's bid is scored on its own."
+      "question": "Wie funktioniert Null?",
+      "answer": "Wer Null ansagt, verspricht, keinen Stich zu machen: 100 Punkte, wenn es klappt, minus 100, wenn nicht. Die Ansage des Partners wird für sich gewertet."
     },
     {
-      "question": "Is blind nil included?",
-      "answer": "Not yet. Nil is bid after looking at your cards."
+      "question": "Gibt es auch Blind-Null?",
+      "answer": "Noch nicht. Null wird angesagt, nachdem du deine Karten gesehen hast."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand. Bids are public, as at a real table."
+      "question": "Können andere online meine Karten sehen?",
+      "answer": "Nein. Online werden die Karten auf unserem Server gegeben, der jedem nur seine eigene Hand schickt. Ansagen sind öffentlich, wie an einem echten Tisch."
     }
   ],
   "ui": {

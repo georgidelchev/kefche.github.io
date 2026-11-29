@@ -3,51 +3,51 @@
   "tagline": "Friss leuchtende Kugeln, wachse und schneide anderen Würmern den Weg ab.",
   "description": "Spiel Wurm-Rennen gratis im Browser: Steuere einen Wurm durch eine leuchtende Arena, friss Kugeln und schneide Rivalen den Weg ab. Online oder solo gegen Bots.",
   "about": [
-    "Worm Rush is an arena game for everyone at once. You steer a worm through a round arena full of glowing orbs. Every orb you eat makes the worm longer, and the longest worms rise to the top of the live board. Other players' worms share the arena with yours, and bots join in, so there is always someone to race.",
-    "The worms never stop moving. When a worm's head touches another worm's body, it's out, and its whole body turns into orbs for everyone else to eat. That is the heart of the game: a long worm is strong, but it is also a big meal. Slip in front of a rival, curl around a smaller worm, or keep a careful distance and grow slowly.",
-    "Each life is a game. When you're knocked out, you see how long you grew, how many worms you took out and how long you lasted, and you're back in the arena in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "Wurm-Rennen ist ein Arenaspiel für alle gleichzeitig. Du steuerst einen Wurm durch eine runde Arena voller leuchtender Kugeln. Jede Kugel, die du frisst, macht den Wurm länger, und die längsten Würmer steigen in der Live-Tabelle nach oben. Die Würmer anderer Spieler teilen sich die Arena mit deinem, und Bots machen mit, es gibt also immer jemanden zum Wetteifern.",
+    "Die Würmer bleiben nie stehen. Berührt der Kopf eines Wurms den Körper eines anderen, ist er raus, und sein ganzer Körper wird zu Kugeln, die alle anderen fressen können. Das ist der Kern des Spiels: Ein langer Wurm ist stark, aber auch eine große Mahlzeit. Schlüpf vor einen Gegner, roll dich um einen kleineren Wurm oder halte vorsichtig Abstand und wachse langsam.",
+    "Jedes Leben ist ein Spiel. Fliegst du raus, siehst du, wie lang du geworden bist, wie viele Würmer du erledigt hast und wie lange du durchgehalten hast, und gleich bist du wieder in der Arena. Spiel online in einer Arena mit anderen Menschen oder in einer Solo-Arena mit Bots auf diesem Gerät. Du brauchst kein Konto: Gäste wählen einen Namen und spielen sofort."
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer your worm toward the orbs. Bigger orbs are worth more.",
-    "Boost to move almost twice as fast. Boosting costs length, which you leave behind as small orbs.",
-    "If your head touches another worm's body or the edge of the arena, you're out. Two heads that meet both go out.",
-    "Take out other worms by making them run into you: cross in front of them, or circle around them.",
-    "When you're out, press Play again for a new life."
+    "Wähle die Online-Arena oder die Solo-Arena.",
+    "Steuere deinen Wurm zu den Kugeln. Größere Kugeln sind mehr wert.",
+    "Mit Boost bist du fast doppelt so schnell. Boost kostet Länge, die du als kleine Kugeln zurücklässt.",
+    "Berührt dein Kopf den Körper eines anderen Wurms oder den Rand der Arena, bist du raus. Zwei Köpfe, die sich treffen, sind beide raus.",
+    "Erledige andere Würmer, indem du sie in dich hineinfahren lässt: Kreuze vor ihnen oder kreise sie ein.",
+    "Bist du raus, drücke auf „Nochmal spielen“ für ein neues Leben."
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and hold the boost button. The gear button lets you move the boost button or switch to left-handed mode.",
-    "Mouse: the worm heads toward the pointer; hold the mouse button to boost.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to boost.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so your worm keeps moving."
+    "Smartphone und Tablet: Zieh irgendwo, um zu steuern, und halte die Boost-Taste. Mit dem Zahnrad verschiebst du die Boost-Taste oder wechselst in den Linkshändermodus.",
+    "Maus: Der Wurm steuert auf den Zeiger zu; halte die Maustaste für Boost.",
+    "Tastatur: Pfeiltasten oder W, A, S, D zum Steuern und die Leertaste halten für Boost.",
+    "Escape öffnet das Pausenmenü. Online hält die Arena nicht an, dein Wurm bewegt sich also weiter."
   ],
   "tips": [
-    "Early on, keep away from big worms and eat the scattered orbs. Remember that longer worms turn wider.",
-    "Watch the heads, not the bodies: you only go out when your head touches something, so keep the space in front of you clear.",
-    "Boost in short bursts to cut in front of a rival, then let it run into you.",
-    "When a big worm goes out, a trail of large orbs appears where it was. Get there fast, and watch for others doing the same.",
-    "The edge ends a worm too: the minimap shows where you are, and the red ring marks the end of the arena."
+    "Halte dich am Anfang von großen Würmern fern und friss die verstreuten Kugeln. Denk daran, dass längere Würmer weitere Kurven fahren.",
+    "Achte auf die Köpfe, nicht auf die Körper: Du fliegst nur raus, wenn dein Kopf etwas berührt, also halte den Raum vor dir frei.",
+    "Boost in kurzen Stößen, um dich vor einen Gegner zu schieben, und lass ihn dann in dich hineinfahren.",
+    "Fliegt ein großer Wurm raus, erscheint an seiner Stelle eine Spur großer Kugeln. Sei schnell dort und achte auf andere, die dasselbe vorhaben.",
+    "Auch der Rand beendet einen Wurm: Die Minikarte zeigt, wo du bist, und der rote Ring markiert das Ende der Arena."
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the longest-worm board."
+      "question": "Brauche ich ein Konto, um online zu spielen?",
+      "answer": "Nein. Gäste wählen einen Namen und spielen sofort. Mit einem Konto zählen deine Online-Leben auch für deine Statistik, deine XP und die Bestenliste der längsten Würmer."
     },
     {
-      "question": "Who are the other worms?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "Wer sind die anderen Würmer?",
+      "answer": "Menschen, die online spielen, und Bots, die jede Arena belebt halten. Bots sind in den Top 10 gekennzeichnet."
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The longest length you reach in one life in the online arena. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "Was zählt für die Bestenliste?",
+      "answer": "Die größte Länge, die du in einem Leben in der Online-Arena erreichst. Solo-Leben zählen für deine Statistik und XP, aber nicht für die Bestenliste."
     },
     {
-      "question": "Why do other worms sometimes seem a little behind?",
-      "answer": "Online, other worms are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps your worm in play for five seconds."
+      "question": "Warum wirken andere Würmer manchmal etwas verzögert?",
+      "answer": "Online werden andere Würmer einen Sekundenbruchteil in der Vergangenheit gezeichnet, damit ihre Bewegung flüssig bleibt. Bricht deine Verbindung ab, verbindet sich das Spiel von selbst neu und hält deinen Wurm fünf Sekunden lang im Spiel."
     },
     {
-      "question": "Is Worm Rush free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "Ist Wurm-Rennen kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei."
     }
   ],
   "ui": {

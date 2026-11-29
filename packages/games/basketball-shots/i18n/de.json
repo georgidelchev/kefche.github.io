@@ -3,45 +3,45 @@
   "tagline": "Wische zum Werfen. Wie viele Körbe schaffst du in einer Minute?",
   "description": "Spiele Basketball-Würfe kostenlos im Browser: Wische 60 Sekunden lang Würfe auf den Korb, von fünf Punkten und mit Serien, allein oder im Rennen.",
   "about": [
-    "Basketball Shots is a minute at the hoop. Swipe to throw: the direction of your swipe sets the angle and its length the power, and the first moments of the ball's flight are drawn while you aim. The ball flies, spins and bounces for real, off the rim, the backboard and the floor, so a shot that's a little short can still roll in.",
-    "Every basket moves you to the next of five spots, from close under the hoop out to the long one, where a basket is worth three. Make three in a row and you're on a streak: every basket is worth a point more until you miss. A new ball is ready almost at once, so the quicker you find your rhythm, the more you score.",
-    "Shoot alone to beat your best, or race up to three friends online: everyone shoots for the same minute, and the highest score wins."
+    "Bei Basketball-Würfe hast du eine Minute am Korb. Wirf mit einer Wischbewegung: Ihre Richtung bestimmt den Winkel, ihre Länge die Kraft, und während du zielst, wird der Anfang der Flugbahn eingezeichnet. Der Ball fliegt, dreht sich und prallt echt ab, vom Ring, vom Brett und vom Boden, sodass auch ein etwas zu kurzer Wurf noch hineinrollen kann.",
+    "Jeder Korb bringt dich zur nächsten von fünf Positionen, von dicht unter dem Korb bis zur weiten, wo ein Korb drei Punkte zählt. Triffst du dreimal hintereinander, hast du eine Serie: Jeder Korb zählt einen Punkt mehr, bis du danebenwirfst. Ein neuer Ball ist fast sofort bereit, also gilt: Je schneller du deinen Rhythmus findest, desto mehr Punkte.",
+    "Wirf allein, um deinen Rekord zu schlagen, oder tritt online gegen bis zu drei Freunde an: Alle werfen in derselben Minute, und die meisten Punkte gewinnen."
   ],
   "howToPlay": [
-    "Swipe up and towards the hoop: the swipe's direction is the angle, and a longer swipe throws harder.",
-    "The dotted arc shows how the ball will leave your hands.",
-    "A basket is worth 2 points, or 3 from the far spot. Each basket moves you to the next spot.",
-    "Three baskets in a row start a streak: each basket is worth one point more until a miss.",
-    "You have 60 seconds. Balls still in the air when the time runs out count if they go in."
+    "Wische nach oben in Richtung Korb: Die Richtung ist der Winkel, ein längeres Wischen wirft kräftiger.",
+    "Der gepunktete Bogen zeigt, wie der Ball deine Hände verlässt.",
+    "Ein Korb zählt 2 Punkte, von der weiten Position 3. Jeder Korb bringt dich zur nächsten Position.",
+    "Drei Körbe hintereinander starten eine Serie: Jeder Korb zählt einen Punkt mehr, bis du danebenwirfst.",
+    "Du hast 60 Sekunden. Bälle, die beim Ablauf der Zeit noch in der Luft sind, zählen, wenn sie hineingehen."
   ],
   "controls": [
-    "Phones and tablets: swipe anywhere on the court.",
-    "Mouse: press, drag and let go.",
-    "Keyboard: Left and Right raise and lower the angle, Up and Down set the power (hold Shift for bigger steps), Space or Enter shoots."
+    "Smartphone und Tablet: Wische irgendwo auf dem Platz.",
+    "Maus: Drücken, ziehen und loslassen.",
+    "Tastatur: Links und Rechts heben und senken den Winkel, Hoch und Runter stellen die Kraft ein (mit Umschalt in größeren Schritten), Leertaste oder Enter wirft."
   ],
   "tips": [
-    "Aim high: a ball that drops steeply into the hoop clears the rim more easily than a flat one.",
-    "Each spot needs a little more power than the one before. Find a swipe that works, then repeat it.",
-    "Don't wait to see whether a shot goes in: the next ball is ready almost at once.",
-    "The backboard is your friend from close in: a ball off the board drops into the net.",
-    "A streak is worth protecting near the end: three points a basket add up fast."
+    "Wirf hoch: Ein Ball, der steil in den Korb fällt, kommt leichter über den Ring als ein flacher.",
+    "Jede Position braucht etwas mehr Kraft als die vorige. Finde einen Wurf, der klappt, und wiederhole ihn.",
+    "Warte nicht ab, ob ein Wurf trifft: Der nächste Ball ist fast sofort bereit.",
+    "Aus der Nähe ist das Brett dein Freund: Ein Ball vom Brett fällt ins Netz.",
+    "Gegen Ende lohnt es sich, eine Serie zu schützen: Drei Punkte pro Korb summieren sich schnell."
   ],
   "faq": [
     {
-      "question": "Is Basketball Shots free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Basketball-Würfe kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Why did my shot bounce out?",
-      "answer": "The ball bounces off the rim and the board as a real one would. A flatter shot is more likely to catch the front of the rim; try a higher arc."
+      "question": "Warum ist mein Wurf wieder herausgesprungen?",
+      "answer": "Der Ball prallt von Ring und Brett ab wie ein echter. Ein flacher Wurf bleibt eher vorn am Ring hängen; versuch einen höheren Bogen."
     },
     {
-      "question": "When does the clock start?",
-      "answer": "Alone, with your first shot. In a race, everyone starts together."
+      "question": "Wann startet die Uhr?",
+      "answer": "Allein mit deinem ersten Wurf. In einem Rennen starten alle gemeinsam."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the game waits. In a race the clock keeps running for everyone."
+      "question": "Kann ich pausieren?",
+      "answer": "Allein ja: Nutze die Pausetaste des Spiels, oder wechsle den Tab, dann wartet das Spiel. In einem Rennen läuft die Uhr für alle weiter."
     }
   ],
   "ui": {

@@ -3,49 +3,49 @@
   "tagline": "Zwei Decks, zehn Spalten: acht Reihen vom König bis zum Ass.",
   "description": "Spiele Spider Solitaire kostenlos im Browser mit 1, 2 oder 4 Farben, Rückgängig und kompakten Karten fürs Handy. Allein gegen die Uhr oder im Rennen online.",
   "about": [
-    "Spider is the solitaire played with two decks: 104 cards in ten columns. The first four columns get six cards and the rest five, only the top card face up, and the other 50 cards wait in the stock. The goal is to build eight complete runs, king down to ace in one suit, which then leave the table.",
-    "You can put any card on a card one rank higher, whatever its suit. But only a run that's all one suit, in order, can be moved together, so mixing suits gets in your way later. Any card or run can go into an empty column. When you're stuck, deal from the stock: one new card on every column, as long as none of them is empty.",
-    "With one suit, Spider is a relaxed game you'll usually win. With two suits it takes thought, and with four it's one of the hardest solitaires there is. Undo takes back your last move. Play alone against the clock, or race friends online on the same deal."
+    "Spider ist die Patience mit zwei Blättern: 104 Karten in zehn Spalten. Die ersten vier Spalten bekommen sechs Karten, die übrigen fünf, nur die oberste offen, und die anderen 50 Karten warten im Talon. Ziel ist es, acht vollständige Folgen vom König bis zum Ass in einer Farbe zu bilden, die dann den Tisch verlassen.",
+    "Du kannst jede Karte auf eine Karte legen, die einen Rang höher ist, egal welche Farbe. Aber nur eine Folge, die ganz in einer Farbe und geordnet ist, lässt sich gemeinsam verschieben, gemischte Farben stehen dir also später im Weg. Jede Karte oder Folge darf in eine leere Spalte. Kommst du nicht weiter, teil aus dem Talon aus: eine neue Karte auf jede Spalte, solange keine leer ist.",
+    "Mit einer Farbe ist Spider ein entspanntes Spiel, das du meist gewinnst. Mit zwei Farben braucht es Überlegung, und mit vier ist es eine der schwersten Patiencen überhaupt. „Rückgängig“ nimmt deinen letzten Zug zurück. Spiel allein gegen die Uhr oder tritt online im selben Spiel gegen Freunde an."
   ],
   "howToPlay": [
-    "Choose 1, 2 or 4 suits.",
-    "Put a card on one a rank higher, of any suit. Move several cards together only when they're one suit in order.",
-    "Any card or run can go into an empty column.",
-    "Tap the stock to deal one card onto each column (no column may be empty).",
-    "A run from king to ace in one suit leaves the table. Clear eight runs to win."
+    "Wähle 1, 2 oder 4 Farben.",
+    "Leg eine Karte auf eine, die einen Rang höher ist, in beliebiger Farbe. Mehrere Karten verschiebst du nur gemeinsam, wenn sie in einer Farbe geordnet sind.",
+    "Jede Karte oder Folge darf in eine leere Spalte.",
+    "Tippe auf den Talon, um auf jede Spalte eine Karte auszuteilen (keine Spalte darf leer sein).",
+    "Eine Folge vom König bis zum Ass in einer Farbe verlässt den Tisch. Räum acht Folgen ab, um zu gewinnen."
   ],
   "controls": [
-    "Phones and tablets: tap a card to pick up the run from it, then tap the column it goes on. Tap a picked card again to send it to the best column.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the cards and the stock; Enter picks up and puts down.",
-    "Undo takes back a move (not in races). New game goes back to the choices."
+    "Smartphone und Tablet: Tippe auf eine Karte, um die Folge ab ihr aufzunehmen, dann auf die Spalte, auf die sie kommt. Tippe noch einmal auf eine aufgenommene Karte, um sie in die beste Spalte zu schicken.",
+    "Maus: genauso, mit Klicks.",
+    "Tastatur: Mit Tab wechselst du zwischen den Karten und dem Talon; Enter nimmt auf und legt ab.",
+    "„Rückgängig“ nimmt einen Zug zurück (nicht in Rennen). „Neues Spiel“ führt zurück zur Auswahl."
   ],
   "tips": [
-    "Build in one suit whenever you can: a mixed run can't be moved as a whole.",
-    "An empty column is your most valuable space: use it to rearrange, not to park a single card.",
-    "Turn up face-down cards early, before the stock runs out.",
-    "Deal only when you've done what you can: every deal covers all ten columns."
+    "Bau in einer Farbe, wann immer du kannst: Eine gemischte Folge lässt sich nicht als Ganzes verschieben.",
+    "Eine leere Spalte ist dein wertvollster Platz: Nutze sie zum Umordnen, nicht um eine einzelne Karte zu parken.",
+    "Deck verdeckte Karten früh auf, bevor der Talon aufgebraucht ist.",
+    "Teil erst aus, wenn du alles getan hast, was geht: Jedes Austeilen bedeckt alle zehn Spalten."
   ],
   "faq": [
     {
-      "question": "Is Spider free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Spider kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "How many suits should I choose?",
-      "answer": "One suit for a relaxed game, two for a challenge, four for one of the hardest solitaires there is."
+      "question": "Wie viele Farben soll ich wählen?",
+      "answer": "Eine Farbe für ein entspanntes Spiel, zwei für eine Herausforderung, vier für eine der schwersten Patiencen überhaupt."
     },
     {
-      "question": "Why can't I deal?",
-      "answer": "Every column needs at least one card before you deal from the stock."
+      "question": "Warum kann ich nicht austeilen?",
+      "answer": "Jede Spalte braucht mindestens eine Karte, bevor du aus dem Talon austeilst."
     },
     {
-      "question": "Why is there no undo in races?",
-      "answer": "Undo could show a face-down card and hide it again, which wouldn't be fair when racing on the same deal."
+      "question": "Warum gibt es in Rennen kein Rückgängig?",
+      "answer": "Rückgängig könnte eine verdeckte Karte zeigen und wieder verbergen, und das wäre bei einem Rennen im selben Spiel nicht fair."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same deal and the same suits; the fastest to clear the table takes first place."
+      "question": "Wie funktionieren Rennen?",
+      "answer": "Alle im Raum bekommen dasselbe Spiel mit denselben Farben; wer den Tisch am schnellsten abräumt, belegt den ersten Platz."
     }
   ],
   "ui": {

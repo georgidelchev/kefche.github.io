@@ -3,46 +3,46 @@
   "tagline": "Räum das Feld, ohne eine Mine zu treffen, Hinweis für Hinweis.",
   "description": "Spiele Minensucher kostenlos: sicherer erster Klick, Flaggen per langem Druck, drei Level. Schlag deine Bestzeit oder spiele online gegen Freunde.",
   "about": [
-    "Minesweeper is a logic puzzle on a grid of hidden cells, some of which hide mines. Reveal a cell without a mine and it shows how many of its eight neighbours do. Use those numbers to work out where the mines are, and reveal every safe cell to win. Reveal a mine and the game is over.",
-    "Three levels are on offer: Beginner, 9 × 9 with 10 mines; Intermediate, 16 × 16 with 40; and Expert, 16 × 30 with 99, set upright to fit a phone. The mines are laid only after your first reveal, never on it or next to it, and the field is checked so that it can almost always be cleared by logic alone, without guessing.",
-    "Play alone to beat your best time on each level, or race friends online. In a race everyone starts on the same marked cell, so everyone gets the same field."
+    "Minensucher ist ein Logikrätsel auf einem Gitter verdeckter Felder, unter denen einige Minen verbergen. Deckst du ein Feld ohne Mine auf, zeigt es, wie viele seiner acht Nachbarn eine haben. Finde mit diesen Zahlen heraus, wo die Minen liegen, und deck jedes sichere Feld auf, um zu gewinnen. Deckst du eine Mine auf, ist das Spiel vorbei.",
+    "Es gibt drei Stufen: Anfänger, 9 × 9 mit 10 Minen; Fortgeschritten, 16 × 16 mit 40; und Experte, 16 × 30 mit 99, hochkant gestellt, damit es auf ein Smartphone passt. Die Minen werden erst nach deinem ersten Aufdecken gelegt, nie auf dieses Feld oder daneben, und das Feld wird geprüft, damit es sich fast immer allein mit Logik räumen lässt, ohne zu raten.",
+    "Spiel allein, um deine Bestzeit auf jeder Stufe zu schlagen, oder tritt online gegen Freunde an. In einem Rennen beginnen alle auf demselben markierten Feld, sodass alle dasselbe Feld bekommen."
   ],
   "howToPlay": [
-    "Choose a level. The clock starts with the field.",
-    "Reveal a cell. A number tells you how many mines touch it; a blank opens its neighbours for you.",
-    "Mark a cell you know hides a mine with a flag.",
-    "When a number already has all its mines flagged, tap it to reveal its other neighbours at once (chording).",
-    "Reveal every cell without a mine to win. Revealing a mine ends the game."
+    "Wähle eine Stufe. Die Uhr startet mit dem Feld.",
+    "Deck ein Feld auf. Eine Zahl sagt dir, wie viele Minen es berühren; ein leeres Feld öffnet seine Nachbarn für dich.",
+    "Markier ein Feld, von dem du weißt, dass es eine Mine verbirgt, mit einer Flagge.",
+    "Hat eine Zahl schon alle ihre Minen markiert, tippe auf sie, um ihre übrigen Nachbarn auf einmal aufzudecken (Akkord).",
+    "Deck jedes Feld ohne Mine auf, um zu gewinnen. Eine aufgedeckte Mine beendet das Spiel."
   ],
   "controls": [
-    "Phones and tablets: tap to reveal; press and hold to place or remove a flag, or turn on Flag mode so taps flag.",
-    "Mouse: click to reveal, right-click to flag, click a number to chord.",
-    "Keyboard: move with the arrow keys, press Enter or Space to reveal (or chord a number), and F to flag.",
-    "Pause or start a new field from the bar above the game."
+    "Smartphone und Tablet: Tippe zum Aufdecken; halte gedrückt, um eine Flagge zu setzen oder zu entfernen, oder schalte den Flaggenmodus ein, dann setzen Tipper Flaggen.",
+    "Maus: Klicke zum Aufdecken, Rechtsklick für eine Flagge, Klick auf eine Zahl für einen Akkord.",
+    "Tastatur: Bewege dich mit den Pfeiltasten, drücke Enter oder Leertaste zum Aufdecken (oder für einen Akkord auf einer Zahl) und F für eine Flagge.",
+    "Pausieren oder ein neues Feld starten kannst du über die Leiste über dem Spiel."
   ],
   "tips": [
-    "A 1 with only one hidden neighbour means that neighbour is a mine.",
-    "A number whose mines are all found makes every other neighbour safe.",
-    "Look for patterns along a wall of numbers: 1-2-1 and 1-2-2-1 show exactly where the mines are.",
-    "Flag only what you need. Chording with correct flags is the fastest way to clear ground.",
-    "On Expert, open the easy areas first; the numbers there often solve the hard spots."
+    "Eine 1 mit nur einem verdeckten Nachbarn heißt: Dieser Nachbar ist eine Mine.",
+    "Eine Zahl, deren Minen alle gefunden sind, macht jeden anderen Nachbarn sicher.",
+    "Such nach Mustern an einer Zahlenwand: 1-2-1 und 1-2-2-1 zeigen genau, wo die Minen liegen.",
+    "Markier nur, was du brauchst. Akkorde mit richtigen Flaggen sind der schnellste Weg, Boden zu gewinnen.",
+    "Öffne beim Experten zuerst die leichten Bereiche; die Zahlen dort lösen oft die schwierigen Stellen."
   ],
   "faq": [
     {
-      "question": "Is Minesweeper free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Minensucher kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Can my first click hit a mine?",
-      "answer": "No. Mines are laid after your first reveal and never on that cell or its neighbours."
+      "question": "Kann mein erster Klick eine Mine treffen?",
+      "answer": "Nein. Die Minen werden nach deinem ersten Aufdecken gelegt und nie auf dieses Feld oder seine Nachbarn."
     },
     {
-      "question": "Will I ever have to guess?",
-      "answer": "Rarely. Each field is checked to be clearable by logic from the start; if the check can't find one in time, the field may need a guess."
+      "question": "Muss ich jemals raten?",
+      "answer": "Selten. Jedes Feld wird geprüft, ob es sich von Anfang an mit Logik räumen lässt; findet die Prüfung nicht rechtzeitig eines, kann das Feld ein Raten erfordern."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone starts on the same marked cell, so everyone gets the same field, and the first to clear it wins."
+      "question": "Wie funktionieren Rennen?",
+      "answer": "Alle beginnen auf demselben markierten Feld, sodass alle dasselbe Feld bekommen, und wer es zuerst räumt, gewinnt."
     }
   ],
   "ui": {

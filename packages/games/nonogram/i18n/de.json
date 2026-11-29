@@ -3,46 +3,46 @@
   "tagline": "Füll das Gitter nach den Zahlen und deck ein verstecktes Bild auf.",
   "description": "Spiele Nonogramme kostenlos: Felder nach Zeilen- und Spaltenhinweisen füllen und ein Bild aufdecken, 5 × 5 bis 15 × 15, alle logisch lösbar.",
   "about": [
-    "A nonogram is a picture puzzle solved by logic. Each row and each column has a clue: the lengths of the runs of filled cells in that line, in order. A clue of 3 1 means a run of three filled cells, then at least one empty cell, then a single filled cell. Work out which cells are filled, and a picture appears.",
-    "Every puzzle here is generated for you and checked so that it has exactly one answer, reachable by logic alone, one line at a time. You never need to guess. The sizes go from a quick 5 × 5 to a long 15 × 15.",
-    "Mark cells you know are empty with a cross; crosses are only notes and don't count. Play alone to beat your best time, or race friends online on the same puzzle."
+    "Ein Nonogramm ist ein Bilderrätsel, das mit Logik gelöst wird. Jede Zeile und jede Spalte hat einen Hinweis: die Längen der gefüllten Abschnitte in dieser Linie, der Reihe nach. Ein Hinweis 3 1 bedeutet drei gefüllte Felder, dann mindestens ein leeres Feld, dann ein einzelnes gefülltes. Finde heraus, welche Felder gefüllt sind, und ein Bild erscheint.",
+    "Jedes Rätsel hier wird für dich erzeugt und geprüft, damit es genau eine Lösung hat, die sich allein mit Logik erreichen lässt, Linie für Linie. Du musst nie raten. Die Größen reichen von einem schnellen 5 × 5 bis zu einem langen 15 × 15.",
+    "Markier Felder, von denen du weißt, dass sie leer sind, mit einem Kreuz; Kreuze sind nur Notizen und zählen nicht. Spiel allein, um deine Bestzeit zu schlagen, oder tritt online im selben Rätsel gegen Freunde an."
   ],
   "howToPlay": [
-    "Choose a size. The clock starts with the puzzle.",
-    "Read the clues: the numbers beside each row and above each column are the runs of filled cells in that line, in order, separated by at least one empty cell.",
-    "Fill the cells that must be filled. Switch to Cross to mark cells that must be empty.",
-    "A clue dims when its line matches it.",
-    "The puzzle is solved when the filled cells match the picture exactly."
+    "Wähle eine Größe. Die Uhr startet mit dem Rätsel.",
+    "Lies die Hinweise: Die Zahlen neben jeder Zeile und über jeder Spalte sind die gefüllten Abschnitte dieser Linie, der Reihe nach, getrennt durch mindestens ein leeres Feld.",
+    "Füll die Felder, die gefüllt sein müssen. Wechsle zu Kreuz, um Felder zu markieren, die leer sein müssen.",
+    "Ein Hinweis wird blasser, wenn seine Linie zu ihm passt.",
+    "Das Rätsel ist gelöst, wenn die gefüllten Felder genau dem Bild entsprechen."
   ],
   "controls": [
-    "Phones and tablets: tap a cell to fill it, or switch to Cross first; tap again to clear.",
-    "Mouse: click to fill, or switch to Cross.",
-    "Keyboard: move with the arrow keys, press Enter or Space to fill, and X to cross.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Smartphone und Tablet: Tippe auf ein Feld, um es zu füllen, oder wechsle vorher zu Kreuz; tippe noch einmal, um es zu leeren.",
+    "Maus: Klicke zum Füllen oder wechsle zu Kreuz.",
+    "Tastatur: Bewege dich mit den Pfeiltasten, drücke Enter oder Leertaste zum Füllen und X für ein Kreuz.",
+    "Pausieren oder ein neues Rätsel starten kannst du über die Leiste über dem Spiel."
   ],
   "tips": [
-    "Start with big runs: in a line of 10, a run of 7 must cover the middle four cells wherever it sits.",
-    "A clue of 0 means the whole line is empty: cross it out.",
-    "When the runs plus their gaps fill a line exactly, the whole line is known.",
-    "Cross cells you've ruled out. Crosses at the edges often fix where a run can start.",
-    "Switch between rows and columns: each new cell gives the crossing line more to work with."
+    "Fang mit großen Abschnitten an: In einer Linie aus 10 muss ein Abschnitt aus 7 die mittleren vier Felder abdecken, wo auch immer er liegt.",
+    "Ein Hinweis 0 bedeutet, dass die ganze Linie leer ist: Streich sie durch.",
+    "Füllen die Abschnitte mit ihren Lücken eine Linie genau aus, ist die ganze Linie bekannt.",
+    "Kreuz Felder an, die du ausgeschlossen hast. Kreuze an den Rändern legen oft fest, wo ein Abschnitt beginnen kann.",
+    "Wechsle zwischen Zeilen und Spalten: Jedes neue Feld gibt der kreuzenden Linie mehr Anhaltspunkte."
   ],
   "faq": [
     {
-      "question": "Is Nonogram free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Nonogramm kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Do I ever have to guess?",
-      "answer": "No. Every puzzle is checked to be solvable one line at a time, by logic alone."
+      "question": "Muss ich jemals raten?",
+      "answer": "Nein. Jedes Rätsel wird geprüft, ob es sich Linie für Linie allein mit Logik lösen lässt."
     },
     {
-      "question": "Do crosses count?",
-      "answer": "No. Crosses are notes for cells you know are empty. Only the filled cells have to match the picture."
+      "question": "Zählen Kreuze?",
+      "answer": "Nein. Kreuze sind Notizen für Felder, von denen du weißt, dass sie leer sind. Nur die gefüllten Felder müssen dem Bild entsprechen."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same puzzle at the same moment, and the first to finish the picture wins."
+      "question": "Wie funktionieren Rennen?",
+      "answer": "Alle im Raum bekommen im selben Moment dasselbe Rätsel, und wer das Bild zuerst fertig hat, gewinnt."
     }
   ],
   "ui": {

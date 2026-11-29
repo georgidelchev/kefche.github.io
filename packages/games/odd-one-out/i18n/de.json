@@ -3,50 +3,50 @@
   "tagline": "Ein Ring zeigt in eine andere Richtung. Findest du ihn?",
   "description": "Spiele Der Andere kostenlos: Finde den anders gedrehten Ring in wachsenden Rastern. Fünfundvierzig Sekunden, allein oder im Online-Rennen.",
   "about": [
-    "Odd One Out fills a grid with rings, each with a small gap. Every ring's gap faces the same way, except one. Find the odd ring and tap it, and the next grid appears: a little bigger, and with an odd ring that's harder to tell apart.",
-    "The first grids are easy, a three-by-three square with one ring turned right around. By the later levels there are sixty-four rings and the odd one is turned only a few degrees. You have forty-five seconds to clear as many grids as you can, and a wrong tap costs two of them.",
-    "The rings are the shape eye doctors use, and they differ only in which way they face, never in colour, so the game is the same for everyone. Race friends online and you'll all get the same grids in the same order."
+    "Der Andere füllt ein Gitter mit Ringen, jeder mit einer kleinen Lücke. Die Lücke jedes Rings zeigt in dieselbe Richtung, bis auf einen. Finde den anderen Ring und tippe ihn an, dann erscheint das nächste Gitter: etwas größer und mit einem anderen Ring, der schwerer zu unterscheiden ist.",
+    "Die ersten Gitter sind leicht, ein Quadrat aus drei mal drei mit einem Ring, der ganz umgedreht ist. In den späteren Stufen sind es vierundsechzig Ringe, und der andere ist nur um wenige Grad gedreht. Du hast fünfundvierzig Sekunden, um so viele Gitter wie möglich zu schaffen, und ein falsches Tippen kostet zwei davon.",
+    "Die Ringe haben die Form, die Augenärzte verwenden, und unterscheiden sich nur in ihrer Richtung, nie in der Farbe, das Spiel ist also für alle gleich. Tritt online gegen Freunde an, dann bekommt ihr alle dieselben Gitter in derselben Reihenfolge."
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first grid of rings appears and the clock starts.",
-    "Find the ring whose gap faces a different way from all the others, and tap it.",
-    "Each grid you clear brings a bigger one, with an odd ring that's closer to the rest.",
-    "A wrong tap flashes and takes two seconds off your time.",
-    "When the forty-five seconds are up, your score is the number of grids you cleared."
+    "Drücke auf Start. Nach einem Countdown von 3, 2, 1 erscheint das erste Gitter aus Ringen, und die Uhr startet.",
+    "Finde den Ring, dessen Lücke in eine andere Richtung zeigt als bei allen anderen, und tippe ihn an.",
+    "Jedes geschaffte Gitter bringt ein größeres, mit einem anderen Ring, der den übrigen ähnlicher ist.",
+    "Ein falsches Tippen blinkt und zieht zwei Sekunden von deiner Zeit ab.",
+    "Sind die fünfundvierzig Sekunden um, ist dein Ergebnis die Zahl der geschafften Gitter."
   ],
   "controls": [
-    "Phones and tablets: tap the odd ring.",
-    "Mouse: click the odd ring.",
-    "Keyboard: move with the arrow keys and press Enter or Space on a ring.",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "Smartphone und Tablet: Tippe auf den anderen Ring.",
+    "Maus: Klicke auf den anderen Ring.",
+    "Tastatur: Bewege dich mit den Pfeiltasten und drücke Enter oder Leertaste auf einem Ring.",
+    "Pausieren oder neu starten kannst du über die Leiste über dem Spiel. Eine Pause startet den Durchgang neu."
   ],
   "tips": [
-    "Don't look at each ring in turn: relax your eyes and let the odd one stand out.",
-    "Look at the gaps, not the rings: a gap in the wrong place is what catches the eye.",
-    "If you can't spot it in a couple of seconds, scan row by row.",
-    "Guessing costs two seconds, which is usually more than a careful look.",
-    "On big grids, a larger screen or sitting a little further back helps."
+    "Schau nicht jeden Ring einzeln an: Entspann die Augen und lass den anderen herausstechen.",
+    "Achte auf die Lücken, nicht auf die Ringe: Eine Lücke an der falschen Stelle fällt ins Auge.",
+    "Findest du ihn nicht in ein, zwei Sekunden, such Reihe für Reihe.",
+    "Raten kostet zwei Sekunden, meist mehr als ein genauer Blick.",
+    "Bei großen Gittern hilft ein größerer Bildschirm oder etwas mehr Abstand."
   ],
   "faq": [
     {
-      "question": "Is Odd One Out free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Der Andere kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around ten grids is typical. Clearing eighteen or more in forty-five seconds is very sharp."
+      "question": "Was ist ein gutes Ergebnis?",
+      "answer": "Rund zehn Gitter sind üblich. Achtzehn oder mehr in fünfundvierzig Sekunden ist sehr scharf."
     },
     {
-      "question": "Why rings with gaps?",
-      "answer": "They're the shape used in eye tests: only the direction of the gap differs, so the game depends on looking, not on telling colours apart."
+      "question": "Warum Ringe mit Lücken?",
+      "answer": "Sie haben die Form aus Sehtests: Nur die Richtung der Lücke unterscheidet sich, das Spiel hängt also vom Hinsehen ab, nicht vom Unterscheiden von Farben."
     },
     {
-      "question": "What happens if I tap the wrong ring?",
-      "answer": "It flashes red and two seconds come off your time. The grid stays until you find the right one."
+      "question": "Was passiert, wenn ich den falschen Ring antippe?",
+      "answer": "Er blinkt rot, und zwei Sekunden gehen von deiner Zeit ab. Das Gitter bleibt, bis du den richtigen findest."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grids in the same order. The most grids cleared wins."
+      "question": "Wie funktionieren Rennen?",
+      "answer": "Alle im Raum bekommen dieselben Gitter in derselben Reihenfolge. Die meisten geschafften Gitter gewinnen."
     }
   ],
   "ui": {

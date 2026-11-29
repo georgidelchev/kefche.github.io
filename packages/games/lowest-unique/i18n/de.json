@@ -3,43 +3,43 @@
   "tagline": "Wähle die kleinste Zahl, die sonst keiner wählt: ein schnelles Spiel ums Erraten.",
   "description": "Spiele Kleinste einzige Zahl kostenlos: 2 bis 10 Spieler wählen geheim, die kleinste einmalige Zahl gewinnt die Runde. Gegen Bots, an einem Gerät oder online.",
   "about": [
-    "Lowest Unique Number is a quick party game of second-guessing for 2 to 10 players. Each round, everyone picks a number from 1 to 10 at the same time, in secret.",
-    "The lowest number that nobody else picked wins the round. Pick 1 and you win, unless someone else picked 1 too; then both of you are out of that round, and maybe a lone 3 wins. If every number was picked more than once, nobody scores.",
-    "Play 5 or 10 rounds; the most rounds won wins the game, and a tie is shared. Online, every pick is held on our server until all are in, so nobody can wait and see."
+    "Kleinste einzige Zahl ist ein schnelles Partyspiel ums Um-die-Ecke-Denken für 2 bis 10 Personen. In jeder Runde wählen alle gleichzeitig und geheim eine Zahl von 1 bis 10.",
+    "Die kleinste Zahl, die sonst niemand gewählt hat, gewinnt die Runde. Wählst du 1, gewinnst du, außer jemand anders hat auch 1 gewählt; dann seid ihr beide in dieser Runde raus, und vielleicht gewinnt eine einzelne 3. Wurde jede Zahl mehr als einmal gewählt, punktet niemand.",
+    "Spielt 5 oder 10 Runden; wer die meisten Runden gewinnt, gewinnt das Spiel, und ein Gleichstand wird geteilt. Online bleibt jede Wahl auf unserem Server, bis alle gewählt haben, damit niemand abwarten kann."
   ],
   "howToPlay": [
-    "Choose 5 or 10 rounds, then Play vs bots, Play on this device, or create a room.",
-    "Each round, tap a number from 1 to 10. Your pick stays hidden until everyone has picked.",
-    "Then all the numbers are shown: the lowest one that only one player picked wins the round.",
-    "After the last round, the most rounds won wins."
+    "Wähle 5 oder 10 Runden, dann „Gegen Bots spielen“, „Auf diesem Gerät spielen“ oder erstelle einen Raum.",
+    "Tippe in jeder Runde auf eine Zahl von 1 bis 10. Deine Wahl bleibt verborgen, bis alle gewählt haben.",
+    "Dann werden alle Zahlen gezeigt: Die kleinste, die nur ein Spieler gewählt hat, gewinnt die Runde.",
+    "Nach der letzten Runde gewinnen die meisten gewonnenen Runden."
   ],
   "controls": [
-    "Phones and tablets: tap a number.",
-    "Mouse: click a number.",
-    "Keyboard: Tab to a number; Enter or Space picks it."
+    "Smartphone und Tablet: Tippe auf eine Zahl.",
+    "Maus: Klicke auf eine Zahl.",
+    "Tastatur: Mit Tab zu einer Zahl; Enter oder Leertaste wählt sie."
   ],
   "tips": [
-    "1 is tempting, so it's often taken twice.",
-    "With more players, aim a little higher: the low numbers fill up.",
-    "Watch the history: people repeat what worked for them.",
-    "Don't always pick the same way, or you'll be read."
+    "Die 1 ist verlockend, deshalb wird sie oft doppelt gewählt.",
+    "Mit mehr Spielern ziel etwas höher: Die kleinen Zahlen sind schnell vergeben.",
+    "Achte auf den Verlauf: Leute wiederholen, was bei ihnen geklappt hat.",
+    "Wähl nicht immer auf dieselbe Art, sonst wirst du durchschaut."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist das Spiel kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Can others see my number first?",
-      "answer": "No. Online, every pick is held on our server until everyone has picked, then all are shown at once."
+      "question": "Können andere meine Zahl vorher sehen?",
+      "answer": "Nein. Online bleibt jede Wahl auf unserem Server, bis alle gewählt haben, dann werden alle gleichzeitig gezeigt."
     },
     {
-      "question": "What if nobody has a unique number?",
-      "answer": "Then nobody scores that round."
+      "question": "Was, wenn niemand eine einzige Zahl hat?",
+      "answer": "Dann punktet in dieser Runde niemand."
     },
     {
-      "question": "How do the bots play?",
-      "answer": "Easy ones pick nearly at random; medium ones favour low numbers; hard ones learn how each player picks and play the odds."
+      "question": "Wie spielen die Bots?",
+      "answer": "Leichte wählen fast zufällig, mittlere bevorzugen kleine Zahlen, schwere lernen, wie jeder Spieler wählt, und setzen auf die Wahrscheinlichkeiten."
     }
   ],
   "ui": {

@@ -3,46 +3,46 @@
   "tagline": "Zieh Linien zwischen Punkten und schließe die meisten Kästchen.",
   "description": "Spiele Käsekästchen kostenlos im Browser: Linien ziehen, Kästchen schließen und gleich noch einmal ziehen. Gegen Bots oder Freunde an einem Gerät, für 2 bis 5 Spieler.",
   "about": [
-    "Dots and Boxes is a pencil-and-paper classic. The board is a grid of dots. Players take turns drawing one line between two neighbouring dots, across or down. Whoever draws the fourth side of a box claims it, marks it with their colour, and must draw another line straight away. When every line is drawn, the player with the most boxes wins.",
-    "Early on, the game seems calm: everyone draws lines that don't give anything away. Then the safe lines run out, and every new line hands boxes to someone. From that moment the game is about chains, rows of boxes that fall one after another once the first is opened. Good players count chains long before then, and sometimes give away two boxes on purpose to win the rest.",
-    "Here you can play against bots on three levels, or pass one device around for up to five players. The grid grows with the number of players: 4 × 4 boxes for two, 5 × 5 for three, 6 × 5 for four and 6 × 6 for five. Every player's boxes show their shape as well as a colour."
+    "Käsekästchen ist ein Klassiker mit Stift und Papier. Das Spielfeld ist ein Raster aus Punkten. Abwechselnd zieht jeder einen Strich zwischen zwei benachbarten Punkten, waagerecht oder senkrecht. Wer die vierte Seite eines Kästchens zieht, bekommt es, markiert es mit seiner Farbe und muss sofort noch einen Strich ziehen. Sind alle Striche gezogen, gewinnt, wer die meisten Kästchen hat.",
+    "Am Anfang wirkt das Spiel ruhig: Alle ziehen Striche, die nichts verschenken. Dann gehen die sicheren Striche aus, und jeder neue Strich schenkt jemandem Kästchen. Ab da dreht sich alles um Ketten, Reihen von Kästchen, die nacheinander fallen, sobald das erste geöffnet ist. Gute Spieler zählen die Ketten lange vorher und verschenken manchmal absichtlich zwei Kästchen, um den Rest zu gewinnen.",
+    "Hier spielst du gegen Bots in drei Stufen oder gebt ein Gerät unter bis zu fünf Personen herum. Das Raster wächst mit der Zahl der Spieler: 4 × 4 Kästchen für zwei, 5 × 5 für drei, 6 × 5 für vier und 6 × 6 für fünf. Die Kästchen jedes Spielers zeigen neben einer Farbe auch seine Form."
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device, and the number of players.",
-    "On your turn, draw one line between two neighbouring dots, across or down.",
-    "If your line closes a box, the box is yours and you draw again. One line can close two boxes at once.",
-    "If your line closes no box, the next player goes.",
-    "When every line is drawn, the most boxes wins. Players tied for the most share the win."
+    "Wähle „Gegen Bots spielen“ oder „Auf diesem Gerät spielen“ und die Zahl der Spieler.",
+    "Zieh in deinem Zug einen Strich zwischen zwei benachbarten Punkten, waagerecht oder senkrecht.",
+    "Schließt dein Strich ein Kästchen, gehört es dir, und du ziehst noch einmal. Ein Strich kann zwei Kästchen auf einmal schließen.",
+    "Schließt dein Strich kein Kästchen, ist der Nächste dran.",
+    "Sind alle Striche gezogen, gewinnen die meisten Kästchen. Wer gleich viele hat, teilt sich den Sieg."
   ],
   "controls": [
-    "Phones and tablets: tap a line between two dots.",
-    "Mouse: click a line; it lights up in your colour first.",
-    "Keyboard: move between lines with the arrow keys and press Enter or Space to draw.",
-    "Against bots, Undo takes back your last line and the bots' replies."
+    "Smartphone und Tablet: Tippe auf eine Linie zwischen zwei Punkten.",
+    "Maus: Klicke auf eine Linie; sie leuchtet vorher in deiner Farbe auf.",
+    "Tastatur: Bewege dich mit den Pfeiltasten zwischen den Linien und drücke Enter oder Leertaste, um zu ziehen.",
+    "Gegen Bots nimmt „Rückgängig“ deinen letzten Strich und die Antworten der Bots zurück."
   ],
   "tips": [
-    "Avoid drawing the third side of a box. The next player will close it and go again.",
-    "Count the safe lines left. Whoever draws the last safe line forces the next player to open a chain.",
-    "When you have to give something away, open the shortest chain.",
-    "When you take a long chain, consider leaving the last two boxes: the other player takes them and must open the next chain for you.",
-    "With more players, watch who goes after you: they get whatever you leave open."
+    "Zieh nicht die dritte Seite eines Kästchens. Der Nächste schließt es und ist gleich noch einmal dran.",
+    "Zähl die verbleibenden sicheren Striche. Wer den letzten sicheren Strich zieht, zwingt den Nächsten, eine Kette zu öffnen.",
+    "Musst du etwas verschenken, öffne die kürzeste Kette.",
+    "Nimmst du eine lange Kette, überleg, die letzten zwei Kästchen liegen zu lassen: Der andere nimmt sie und muss dir die nächste Kette öffnen.",
+    "Achte bei mehreren Spielern darauf, wer nach dir dran ist: Er bekommt alles, was du offen lässt."
   ],
   "faq": [
     {
-      "question": "Is Dots and Boxes free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Käsekästchen kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "How many players can play?",
-      "answer": "Two to five. Play against bots, or share one phone, tablet or computer. Online games with friends are coming."
+      "question": "Wie viele können mitspielen?",
+      "answer": "Zwei bis fünf. Spiel gegen Bots, teilt euch ein Smartphone, Tablet oder einen Computer oder spielt online in einem Raum oder einem schnellen Spiel."
     },
     {
-      "question": "Why did I get another turn?",
-      "answer": "Closing a box always earns another line. If that line closes a box too, you keep going."
+      "question": "Warum war ich noch einmal dran?",
+      "answer": "Wer ein Kästchen schließt, zieht immer noch einen Strich. Schließt auch dieser ein Kästchen, geht es weiter."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy often gives boxes away. Medium never draws a third side while it can avoid it. Hard also plays the endgame, counting chains and giving away two boxes on purpose to keep control."
+      "question": "Wie stark sind die Bots?",
+      "answer": "Leicht verschenkt oft Kästchen. Mittel zieht nie eine dritte Seite, solange es sich vermeiden lässt. Schwer spielt auch das Endspiel, zählt Ketten und verschenkt absichtlich zwei Kästchen, um die Kontrolle zu behalten."
     }
   ],
   "ui": {

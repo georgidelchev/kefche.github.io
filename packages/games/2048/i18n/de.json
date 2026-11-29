@@ -3,44 +3,44 @@
   "tagline": "Schieben, verbinden und verdoppeln bis zur 2048-Kachel.",
   "description": "Spiele 2048 kostenlos im Browser: Kacheln schieben, gleiche Zahlen verbinden und 2048 erreichen. Auf Handy, Tablet und PC.",
   "about": [
-    "2048 is a sliding puzzle played on a 4 × 4 grid. Every move pushes all tiles as far as they can go in one direction. When two tiles with the same number collide, they merge into one tile worth their sum, and a new 2 or 4 appears in an empty cell.",
-    "The goal is simple to explain and hard to reach: build a single tile with the number 2048. Each merge also adds its value to your score, so even when the board fills up you can keep chasing a better result. Reaching 2048 doesn't end the game; you can keep going for 4096 and beyond.",
-    "The game here runs entirely in your browser. There is nothing to install and no account is needed, and your best score is remembered on this device."
+    "2048 ist ein Schiebepuzzle auf einem 4 × 4 großen Feld. Jeder Zug schiebt alle Kacheln so weit wie möglich in eine Richtung. Stoßen zwei Kacheln mit derselben Zahl zusammen, verschmelzen sie zu einer Kachel mit ihrer Summe, und auf einem freien Feld erscheint eine neue 2 oder 4.",
+    "Das Ziel ist leicht erklärt und schwer erreicht: eine einzige Kachel mit der Zahl 2048. Jede Verschmelzung bringt dir außerdem ihren Wert als Punkte, sodass du auch bei vollem Feld noch auf ein besseres Ergebnis hinarbeiten kannst. Mit 2048 ist das Spiel nicht vorbei: Du kannst weiter auf 4096 und mehr spielen.",
+    "Das Spiel läuft hier komplett in deinem Browser. Du musst nichts installieren und brauchst kein Konto, und dein Rekord wird auf diesem Gerät gespeichert."
   ],
   "howToPlay": [
-    "Swipe on the board, or press an arrow key or W, A, S or D, to slide every tile in that direction.",
-    "Two tiles with the same number that touch during a slide merge into one tile with double the value.",
-    "After every move that changes the board, a new tile (usually a 2, sometimes a 4) appears in an empty cell.",
-    "A tile can only merge once per move: 2, 2, 4 slides into 4, 4, not 8.",
-    "The game ends when the board is full and no slide can merge any tiles."
+    "Wische über das Feld oder drücke eine Pfeiltaste oder W, A, S oder D, um alle Kacheln in diese Richtung zu schieben.",
+    "Berühren sich beim Schieben zwei Kacheln mit derselben Zahl, verschmelzen sie zu einer Kachel mit dem doppelten Wert.",
+    "Nach jedem Zug, der das Feld verändert, erscheint auf einem freien Feld eine neue Kachel (meist eine 2, manchmal eine 4).",
+    "Eine Kachel kann pro Zug nur einmal verschmelzen: Aus 2, 2, 4 wird 4, 4, nicht 8.",
+    "Das Spiel endet, wenn das Feld voll ist und kein Zug mehr Kacheln verschmelzen kann."
   ],
   "controls": [
-    "Phones and tablets: swipe up, down, left or right on the board.",
-    "Keyboard: arrow keys or W, A, S, D.",
-    "Undo takes back your last move, once per game."
+    "Smartphone und Tablet: Wische auf dem Feld nach oben, unten, links oder rechts.",
+    "Tastatur: Pfeiltasten oder W, A, S, D.",
+    "Mit „Rückgängig“ nimmst du deinen letzten Zug zurück, einmal pro Spiel."
   ],
   "tips": [
-    "Pick a corner and keep your biggest tile in it. Most strong games build the large numbers along one edge.",
-    "Avoid the direction that would pull your big tile out of its corner, and use it only when nothing else works.",
-    "Keep the row next to your biggest tile filled and in order, so merges can roll toward the corner like a chain.",
-    "Save the undo for a real mistake late in the game, when one bad tile would end your run."
+    "Such dir eine Ecke aus und halte deine größte Kachel darin. Die meisten starken Spiele bauen die großen Zahlen an einem Rand entlang auf.",
+    "Meide die Richtung, die deine große Kachel aus ihrer Ecke ziehen würde, und nutze sie nur, wenn nichts anderes geht.",
+    "Halte die Reihe neben deiner größten Kachel voll und geordnet, damit die Verschmelzungen wie eine Kette in die Ecke rollen.",
+    "Heb dir das Rückgängigmachen für einen echten Fehler spät im Spiel auf, wenn eine einzige schlechte Kachel deinen Lauf beenden würde."
   ],
   "faq": [
     {
-      "question": "Is 2048 free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist 2048 kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "What happens after I reach 2048?",
-      "answer": "You win, and you can choose to keep playing to build 4096, 8192 or more."
+      "question": "Was passiert, wenn ich 2048 erreiche?",
+      "answer": "Du hast gewonnen und kannst weiterspielen, um 4096, 8192 oder mehr zu bauen."
     },
     {
-      "question": "Can I undo a move?",
-      "answer": "Yes, once per game. The undo button takes back your last move."
+      "question": "Kann ich einen Zug zurücknehmen?",
+      "answer": "Ja, einmal pro Spiel. Die Schaltfläche „Rückgängig“ nimmt deinen letzten Zug zurück."
     },
     {
-      "question": "Is my best score saved?",
-      "answer": "Yes. Your best score is kept on this device, so it's still there the next time you play here."
+      "question": "Wird mein Rekord gespeichert?",
+      "answer": "Ja. Dein Rekord bleibt auf diesem Gerät gespeichert und ist beim nächsten Mal noch da."
     }
   ],
   "ui": {

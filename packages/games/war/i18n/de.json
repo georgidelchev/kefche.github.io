@@ -3,49 +3,49 @@
   "tagline": "Aufdecken, vergleichen, die höhere Karte nimmt. Gleichstand heißt Krieg!",
   "description": "Spiele Krieg kostenlos im Browser: Karten aufdecken, Schlachten gewinnen und bei Gleichstand in den Krieg ziehen. Gegen einen Bot, zu zweit an einem Gerät oder online.",
   "about": [
-    "War is the card game many people learn first, and it needs no strategy at all: the deck decides. Two players split a shuffled deck of 52 cards face down. In each battle both flip their top card, and the higher card wins both. Aces are high, then kings, queens and jacks, down to the twos.",
-    "When the two cards are the same rank, it's war. Each player lays up to three cards face down, then flips another one, and the higher of those takes everything on the table. A war can follow a war, so a single battle can swing a dozen cards. Won cards go to the bottom of the winner's pile, and the game goes on until one player has every card.",
-    "A full game of War can take a very long time, so here you choose how long it lasts: 100 battles, 300, or to the end (stopping at 1000 battles). When the battles run out, the bigger pile wins. Play against a bot, with a friend on one device, or online, where the shuffles happen on our server so nobody can know the order of the cards. Turn on Play by itself and just watch the battles."
+    "Krieg ist das Kartenspiel, das viele als Erstes lernen, und es braucht überhaupt keine Strategie: Das Blatt entscheidet. Zwei Spieler teilen ein gemischtes Blatt aus 52 Karten verdeckt auf. In jeder Schlacht decken beide ihre oberste Karte auf, und die höhere gewinnt beide. Asse sind am höchsten, dann Könige, Damen und Buben, bis hinunter zu den Zweien.",
+    "Haben die beiden Karten denselben Rang, ist Krieg. Jeder legt bis zu drei Karten verdeckt hin und deckt dann eine weitere auf, und die höhere davon nimmt alles auf dem Tisch. Auf einen Krieg kann ein Krieg folgen, sodass eine einzige Schlacht ein Dutzend Karten bewegen kann. Gewonnene Karten kommen unter den Stapel des Gewinners, und das Spiel geht weiter, bis ein Spieler alle Karten hat.",
+    "Ein volles Spiel Krieg kann sehr lange dauern, deshalb wählst du hier, wie lange es geht: 100 Schlachten, 300 oder bis zum Ende (Schluss bei 1000 Schlachten). Sind die Schlachten aufgebraucht, gewinnt der größere Stapel. Spiel gegen einen Bot, mit einem Freund an einem Gerät oder online, wo auf unserem Server gemischt wird, damit niemand die Reihenfolge der Karten kennen kann. Schalte „Von selbst spielen“ ein und schau einfach den Schlachten zu."
   ],
   "howToPlay": [
-    "Choose how many battles to play, then Play vs bots or Play on this device. Each player gets 26 cards face down.",
-    "Both players flip their top card. The higher rank takes both cards; aces are high.",
-    "On a tie it's war: each player lays up to three cards face down and flips one more. The higher card takes everything.",
-    "Won cards go to the bottom of the winner's pile.",
-    "A player who runs out of cards loses. When the battles you chose are over, the player with more cards wins; equal piles are a draw."
+    "Wähle, wie viele Schlachten gespielt werden, dann „Gegen Bots spielen“ oder „Auf diesem Gerät spielen“. Jeder bekommt 26 Karten verdeckt.",
+    "Beide decken ihre oberste Karte auf. Der höhere Rang nimmt beide Karten; Asse sind am höchsten.",
+    "Bei Gleichstand ist Krieg: Jeder legt bis zu drei Karten verdeckt hin und deckt eine weitere auf. Die höhere Karte nimmt alles.",
+    "Gewonnene Karten kommen unter den Stapel des Gewinners.",
+    "Wer keine Karten mehr hat, verliert. Sind die gewählten Schlachten vorbei, gewinnt, wer mehr Karten hat; gleich große Stapel sind ein Unentschieden."
   ],
   "controls": [
-    "Phones and tablets: tap Flip when it's your turn.",
-    "Mouse: click Flip.",
-    "Keyboard: move to Flip with Tab and press Enter or Space.",
-    "Play by itself flips for you as soon as it's your turn."
+    "Smartphone und Tablet: Tippe auf Aufdecken, wenn du dran bist.",
+    "Maus: Klicke auf Aufdecken.",
+    "Tastatur: Geh mit Tab zu Aufdecken und drücke Enter oder Leertaste.",
+    "„Von selbst spielen“ deckt für dich auf, sobald du dran bist."
   ],
   "tips": [
-    "There's nothing to decide in War, so sit back: Play by itself turns a game into a show.",
-    "Aces only lose to wars. The more aces in your pile, the better your chances.",
-    "Short games of 100 battles end with a count of the piles, so a lucky war near the end can decide them.",
-    "Play online with a friend: the cards are shuffled on the server, so neither of you can know what's coming."
+    "Bei Krieg gibt es nichts zu entscheiden, also lehn dich zurück: „Von selbst spielen“ macht aus einem Spiel eine Show.",
+    "Asse verlieren nur in Kriegen. Je mehr Asse in deinem Stapel, desto besser deine Chancen.",
+    "Kurze Spiele mit 100 Schlachten enden mit dem Zählen der Stapel, ein glücklicher Krieg kurz vor Schluss kann sie also entscheiden.",
+    "Spiel online mit einem Freund: Die Karten werden auf dem Server gemischt, keiner von euch kann also wissen, was kommt."
   ],
   "faq": [
     {
-      "question": "Is War free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Krieg kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "It's war: each player lays up to three cards face down and flips another one. The higher card takes all of them. If that's a tie too, the war goes on."
+      "question": "Was passiert bei Gleichstand?",
+      "answer": "Dann ist Krieg: Jeder legt bis zu drei Karten verdeckt hin und deckt eine weitere auf. Die höhere Karte nimmt alle. Ist auch das ein Gleichstand, geht der Krieg weiter."
     },
     {
-      "question": "What if I run out of cards in a war?",
-      "answer": "You keep your last card to flip. If you have no card to flip, you lose the game."
+      "question": "Was, wenn mir in einem Krieg die Karten ausgehen?",
+      "answer": "Du behältst deine letzte Karte zum Aufdecken. Hast du keine Karte mehr zum Aufdecken, verlierst du das Spiel."
     },
     {
-      "question": "Why does the game stop before someone has every card?",
-      "answer": "A full game of War can last for hours. You choose 100 or 300 battles, or to the end, which stops at 1000 battles. Then the bigger pile wins."
+      "question": "Warum endet das Spiel, bevor jemand alle Karten hat?",
+      "answer": "Ein volles Spiel Krieg kann Stunden dauern. Du wählst 100 oder 300 Schlachten oder bis zum Ende, was bei 1000 Schlachten endet. Dann gewinnt der größere Stapel."
     },
     {
-      "question": "Can anyone cheat online?",
-      "answer": "No. Online, the deck is shuffled on our server, which shows each player only what's face up. When the game ends, the server reveals the seed of the shuffle, which matches the fingerprint it published at the start."
+      "question": "Kann online jemand schummeln?",
+      "answer": "Nein. Online wird das Blatt auf unserem Server gemischt, der jedem Spieler nur zeigt, was offen liegt. Am Ende legt der Server den Startwert des Mischens offen, passend zum Fingerabdruck, den er zu Beginn veröffentlicht hat."
     }
   ],
   "ui": {

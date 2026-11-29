@@ -3,49 +3,49 @@
   "tagline": "Versteck deine Flotte, dann finde und versenke die andere, Feld für Feld.",
   "description": "Spiele Schiffe versenken kostenlos im Browser: verstecke fünf Schiffe auf 10 × 10 Feldern und versenke die andere Flotte zuerst. Gegen Bots, an einem Gerät oder online.",
   "about": [
-    "Sea Battle is the pencil-and-paper game of hidden ships, played on squared paper in classrooms everywhere. Each player hides a fleet on a 10 × 10 grid and takes turns firing at the other's waters, one square at a time.",
-    "Your fleet has five ships, of 5, 4, 3, 3 and 2 squares, each in a straight line across or down; ships can't overlap. A shot is a miss, a hit, or, when the last square of a ship is hit, a sinking, and the whole ship is shown.",
-    "Sink all five ships before the other player sinks yours. Play taking turns, or let a hit fire again. Online, both fleets are kept on our server, so nobody can peek at the other's grid."
+    "Schiffe versenken ist das Spiel mit Stift und Papier um versteckte Schiffe, gespielt auf Karopapier in Klassenzimmern überall. Jeder versteckt eine Flotte in einem 10 × 10 großen Raster und schießt abwechselnd auf die Gewässer des anderen, ein Feld nach dem anderen.",
+    "Deine Flotte hat fünf Schiffe mit 5, 4, 3, 3 und 2 Feldern, jedes in einer geraden Linie waagerecht oder senkrecht; Schiffe dürfen sich nicht überlappen. Ein Schuss ist ein Fehlschuss, ein Treffer oder, wenn das letzte Feld eines Schiffs getroffen wird, ein Versenken, und das ganze Schiff wird gezeigt.",
+    "Versenk alle fünf Schiffe, bevor der andere deine versenkt. Spielt abwechselnd oder lasst nach einem Treffer noch einmal schießen. Online liegen beide Flotten auf unserem Server, damit niemand ins Raster des anderen spicken kann."
   ],
   "howToPlay": [
-    "Choose taking turns or shooting again after a hit, then Play vs bots, Play on this device, or create a room.",
-    "Place your fleet: pick a ship, then tap the square where it starts. Rotate turns it across or down.",
-    "Drag a placed ship to move it, or press Random to place the rest. Press Ready when all five are in.",
-    "Then fire: tap a square of the other player's waters. A dot is a miss, a cross a hit.",
-    "A sunk ship is shown whole. Your own waters, below, show where the other player has fired.",
-    "On one device, pass it on when asked, so nobody sees the other fleet."
+    "Wähle abwechselndes Schießen oder erneutes Schießen nach einem Treffer, dann „Gegen Bots spielen“, „Auf diesem Gerät spielen“ oder erstelle einen Raum.",
+    "Stell deine Flotte auf: Wähle ein Schiff, dann tippe auf das Feld, wo es beginnt. „Drehen“ stellt es waagerecht oder senkrecht.",
+    "Zieh ein aufgestelltes Schiff, um es zu verschieben, oder drücke „Zufällig“, um die übrigen zu platzieren. Drücke „Fertig“, wenn alle fünf stehen.",
+    "Dann schieß: Tippe auf ein Feld in den Gewässern des anderen. Ein Punkt ist ein Fehlschuss, ein Kreuz ein Treffer.",
+    "Ein versenktes Schiff wird ganz gezeigt. Deine eigenen Gewässer darunter zeigen, wohin der andere geschossen hat.",
+    "An einem Gerät gebt es weiter, wenn ihr dazu aufgefordert werdet, damit niemand die andere Flotte sieht."
   ],
   "controls": [
-    "Phones and tablets: tap to place and fire; drag a placed ship to move it.",
-    "Mouse: click to place and fire; drag a placed ship to move it.",
-    "Keyboard: Tab to a grid, the arrow keys to move between squares, Enter to place or fire."
+    "Smartphone und Tablet: Tippe zum Platzieren und Schießen; zieh ein aufgestelltes Schiff, um es zu verschieben.",
+    "Maus: Klicke zum Platzieren und Schießen; zieh ein aufgestelltes Schiff, um es zu verschieben.",
+    "Tastatur: Mit Tab zu einem Raster, mit den Pfeiltasten zwischen den Feldern, Enter zum Platzieren oder Schießen."
   ],
   "tips": [
-    "Every ship covers a square of each colour on a checkerboard: hunt on one colour first.",
-    "After a hit, try the four squares around it; after two in a line, keep going along it.",
-    "Don't line your ships up along the edges: that's where many players look first.",
-    "Ships far apart are harder to find than a cluster."
+    "Jedes Schiff bedeckt auf einem Schachbrettmuster ein Feld jeder Farbe: Such zuerst auf einer Farbe.",
+    "Probier nach einem Treffer die vier Felder darum herum; nach zwei in einer Linie mach in dieser Richtung weiter.",
+    "Reih deine Schiffe nicht an den Rändern auf: Dort schauen viele zuerst nach.",
+    "Weit verteilte Schiffe sind schwerer zu finden als ein Haufen."
   ],
   "faq": [
     {
-      "question": "Is Sea Battle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Schiffe versenken kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Can ships touch?",
-      "answer": "Yes, they may touch, but not overlap. Each ship lies in a straight line across or down."
+      "question": "Dürfen sich Schiffe berühren?",
+      "answer": "Ja, sie dürfen sich berühren, aber nicht überlappen. Jedes Schiff liegt in einer geraden Linie waagerecht oder senkrecht."
     },
     {
-      "question": "Can the other player see my fleet?",
-      "answer": "No. Online, both fleets are kept on our server; your browser only learns where your own shots landed."
+      "question": "Kann der andere meine Flotte sehen?",
+      "answer": "Nein. Online liegen beide Flotten auf unserem Server; dein Browser erfährt nur, wo deine eigenen Schüsse gelandet sind."
     },
     {
-      "question": "What does \"shoot again\" do?",
-      "answer": "With it on, a hit fires again at once, as in many schoolyard rules. With it off, players simply take turns."
+      "question": "Was bewirkt „noch einmal schießen“?",
+      "answer": "Ist es an, schießt ein Treffer sofort noch einmal, wie bei vielen Schulhofregeln. Ist es aus, wird einfach abwechselnd geschossen."
     },
     {
-      "question": "Can I play on one phone with a friend?",
-      "answer": "Yes. Play on this device asks you to pass the phone between turns, so neither of you sees the other's ships."
+      "question": "Kann ich mit einem Freund an einem Smartphone spielen?",
+      "answer": "Ja. „Auf diesem Gerät spielen“ bittet euch, das Smartphone zwischen den Zügen weiterzugeben, damit keiner die Schiffe des anderen sieht."
     }
   ],
   "ui": {

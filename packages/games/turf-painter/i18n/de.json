@@ -3,51 +3,51 @@
   "tagline": "Mal eine Schleife aus deinem Gebiet und schließ sie, um alles darin zu bekommen.",
   "description": "Spiele Revier-Maler kostenlos: Verlass dein Gebiet, mal eine Schleife, schließ sie, um das Land darin zu holen, und schneide Rivalen ab. Online oder solo.",
   "about": [
-    "Turf Painter is an arena game for everyone at once, on a square of ground seen from above. You start with a small patch of your own. Leave it and you paint a trail behind you; come back onto your ground and the trail, and everything it closes in, becomes yours. The players with the most land rise to the top of the live board.",
-    "Out on the open ground you're at risk: anyone who runs into your trail before you're home cuts you off, and your land is lost. The same goes for you: cross a rival's trail and they're out. Your own trail stops you too, and so does the edge. Hold the sprint button to move faster for a moment, to get home or to catch someone.",
-    "Each life is a game. When you're cut off, you see how much land you held, how many players you cut off and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "Revier-Maler ist ein Arenaspiel für alle gleichzeitig, auf einem quadratischen Gelände von oben gesehen. Du beginnst mit einem kleinen eigenen Stück. Verlässt du es, malst du eine Spur hinter dir; kommst du zurück auf deinen Boden, gehören die Spur und alles, was sie einschließt, dir. Die Spieler mit dem meisten Land steigen in der Live-Tabelle nach oben.",
+    "Draußen auf freiem Gelände bist du in Gefahr: Wer in deine Spur fährt, bevor du zu Hause bist, schneidet dich ab, und dein Land ist verloren. Umgekehrt genauso: Kreuzt du die Spur eines Gegners, ist er raus. Auch deine eigene Spur stoppt dich, und der Rand ebenso. Halte die Sprint-Taste, um dich einen Moment schneller zu bewegen, um nach Hause zu kommen oder jemanden zu erwischen.",
+    "Jedes Leben ist ein Spiel. Wirst du abgeschnitten, siehst du, wie viel Land du hattest, wie viele Spieler du abgeschnitten hast und wie lange du durchgehalten hast, und gleich bist du wieder drin. Spiel online in einer Arena mit anderen Menschen oder in einer Solo-Arena mit Bots auf diesem Gerät. Du brauchst kein Konto: Gäste wählen einen Namen und spielen sofort."
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer off your ground to paint a trail, and come back to it to claim the trail and everything it closes in.",
-    "Cross a rival's trail to cut them off; if anyone crosses yours before you're home, you're out.",
-    "Don't run into your own trail or the edge.",
-    "Hold sprint to move faster for a moment; it charges back up.",
-    "When you're out, press Play again for a new life."
+    "Wähle die Online-Arena oder die Solo-Arena.",
+    "Verlass deinen Boden, um eine Spur zu malen, und komm zu ihm zurück, um die Spur und alles, was sie einschließt, zu erobern.",
+    "Kreuze die Spur eines Gegners, um ihn abzuschneiden; kreuzt jemand deine, bevor du zu Hause bist, bist du raus.",
+    "Fahr nicht in deine eigene Spur oder an den Rand.",
+    "Halte Sprint, um dich einen Moment schneller zu bewegen; er lädt sich wieder auf.",
+    "Bist du raus, drücke auf „Nochmal spielen“ für ein neues Leben."
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and hold the sprint button. The gear button lets you move the sprint button or switch to left-handed mode.",
-    "Mouse: steer toward the pointer; hold the mouse button to sprint.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to sprint.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so you keep moving."
+    "Smartphone und Tablet: Zieh irgendwo, um zu steuern, und halte die Sprint-Taste. Mit dem Zahnrad verschiebst du die Sprint-Taste oder wechselst in den Linkshändermodus.",
+    "Maus: Steuere auf den Zeiger zu; halte die Maustaste zum Sprinten.",
+    "Tastatur: Pfeiltasten oder W, A, S, D zum Steuern und die Leertaste halten zum Sprinten.",
+    "Escape öffnet das Pausenmenü. Online hält die Arena nicht an, du bewegst dich also weiter."
   ],
   "tips": [
-    "Small loops are safe; big ones claim more but leave you open longer.",
-    "Paint along the edge of your ground, so home is never far.",
-    "Watch the heads near your trail: if one gets close, go home now.",
-    "Sprint to close a loop before a rival reaches your trail, or to catch theirs.",
-    "Claiming a rival's land shrinks them, too: paint into their ground."
+    "Kleine Schleifen sind sicher; große erobern mehr, lassen dich aber länger ungeschützt.",
+    "Mal am Rand deines Bodens entlang, dann ist dein Zuhause nie weit.",
+    "Achte auf die Köpfe nahe deiner Spur: Kommt einer nah, geh sofort nach Hause.",
+    "Sprinte, um eine Schleife zu schließen, bevor ein Gegner deine Spur erreicht, oder um seine zu erwischen.",
+    "Wer das Land eines Gegners erobert, lässt ihn auch schrumpfen: Mal in seinen Boden hinein."
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the most-land board."
+      "question": "Brauche ich ein Konto, um online zu spielen?",
+      "answer": "Nein. Gäste wählen einen Namen und spielen sofort. Mit einem Konto zählen deine Online-Leben auch für deine Statistik, deine XP und die Bestenliste des meisten Lands."
     },
     {
-      "question": "Who are the other players?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "Wer sind die anderen Spieler?",
+      "answer": "Menschen, die online spielen, und Bots, die jede Arena belebt halten. Bots sind in den Top 10 gekennzeichnet."
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The most land you hold at once in one life in the online arena, in squares. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "Was zählt für die Bestenliste?",
+      "answer": "Das meiste Land, das du in einem Leben in der Online-Arena gleichzeitig hältst, in Feldern. Solo-Leben zählen für deine Statistik und XP, aber nicht für die Bestenliste."
     },
     {
-      "question": "Why do other players sometimes seem a little behind?",
-      "answer": "Online, others are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps you in play for five seconds."
+      "question": "Warum wirken andere Spieler manchmal etwas verzögert?",
+      "answer": "Online werden andere einen Sekundenbruchteil in der Vergangenheit gezeichnet, damit ihre Bewegung flüssig bleibt. Bricht deine Verbindung ab, verbindet sich das Spiel von selbst neu und hält dich fünf Sekunden lang im Spiel."
     },
     {
-      "question": "Is Turf Painter free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "Ist Revier-Maler kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei."
     }
   ],
   "ui": {

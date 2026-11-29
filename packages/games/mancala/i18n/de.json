@@ -3,46 +3,46 @@
   "tagline": "Säe Samen über das Brett und sammle mehr in deinem Speicher.",
   "description": "Spiele Mancala kostenlos im Browser nach Kalah-Regeln: säen, extra Züge und Fänge. Gegen einen Bot, zu zweit oder online.",
   "about": [
-    "Mancala is one of the oldest families of board games, played across Africa and Asia for centuries. This version uses Kalah rules, the most common in Europe and America. The board has two rows of six pits, one row for each player, and a large store at each end. Every pit starts with the same number of seeds.",
-    "On your turn you scoop up all the seeds from one of your pits and sow them one at a time into the following holes, counter-clockwise, including your own store but skipping your opponent's. If your last seed lands in your store, you play again. If it lands in an empty pit on your side, you capture it along with every seed in the pit opposite.",
-    "When one player's pits are all empty, the game ends, and the other player adds the seeds left on their side to their store. Whoever has more seeds in their store wins. Here you can choose 3 to 6 seeds a pit, and play against a bot on three levels, with a friend on one device, or online."
+    "Mancala ist eine der ältesten Familien von Brettspielen und wird seit Jahrhunderten in Afrika und Asien gespielt. Diese Version nutzt die Kalah-Regeln, die in Europa und Amerika am verbreitetsten sind. Das Brett hat zwei Reihen mit je sechs Mulden, eine Reihe pro Spieler, und an jedem Ende einen großen Speicher. In jeder Mulde liegt anfangs dieselbe Zahl Samen.",
+    "In deinem Zug nimmst du alle Samen aus einer deiner Mulden und säst sie einzeln in die folgenden Mulden, gegen den Uhrzeigersinn, einschließlich deines eigenen Speichers, aber unter Auslassung des gegnerischen. Landet dein letzter Samen in deinem Speicher, bist du noch einmal dran. Landet er in einer leeren Mulde auf deiner Seite, fängst du ihn zusammen mit allen Samen in der gegenüberliegenden Mulde.",
+    "Sind alle Mulden eines Spielers leer, endet das Spiel, und der andere legt die Samen auf seiner Seite in seinen Speicher. Wer mehr Samen im Speicher hat, gewinnt. Hier wählst du 3 bis 6 Samen pro Mulde und spielst gegen einen Bot in drei Stufen, mit einem Freund an einem Gerät oder online."
   ],
   "howToPlay": [
-    "Choose how many seeds go in each pit, then Play vs bots or Play on this device. The first player starts.",
-    "Tap one of your pits that has seeds. They are sown one by one counter-clockwise, into your store but never your opponent's.",
-    "If the last seed lands in your store, take another turn.",
-    "If the last seed lands in an empty pit on your side and the pit opposite has seeds, you capture both into your store.",
-    "When either side is empty, the remaining seeds go to the player whose side they're on. The player with more seeds in their store wins; equal stores are a draw."
+    "Wähle, wie viele Samen in jede Mulde kommen, dann „Gegen Bots spielen“ oder „Auf diesem Gerät spielen“. Der erste Spieler beginnt.",
+    "Tippe auf eine deiner Mulden mit Samen. Sie werden einzeln gegen den Uhrzeigersinn gesät, in deinen Speicher, aber nie in den des Gegners.",
+    "Landet der letzte Samen in deinem Speicher, bist du noch einmal dran.",
+    "Landet der letzte Samen in einer leeren Mulde auf deiner Seite und liegen in der gegenüberliegenden Mulde Samen, fängst du beide in deinen Speicher.",
+    "Ist eine Seite leer, gehen die übrigen Samen an den Spieler, auf dessen Seite sie liegen. Wer mehr Samen im Speicher hat, gewinnt; gleich volle Speicher sind ein Unentschieden."
   ],
   "controls": [
-    "Phones and tablets: tap one of your pits to sow it. Your pits are along the bottom; your store is on the right.",
-    "Mouse: click one of your pits.",
-    "Keyboard: move between your pits with the arrow keys and press Enter or Space to sow.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Smartphone und Tablet: Tippe auf eine deiner Mulden, um sie zu säen. Deine Mulden liegen unten, dein Speicher rechts.",
+    "Maus: Klicke auf eine deiner Mulden.",
+    "Tastatur: Wechsle mit den Pfeiltasten zwischen deinen Mulden und drücke Enter oder Leertaste zum Säen.",
+    "Gegen Bots nimmt „Rückgängig“ deinen letzten Zug und die Antwort des Bots zurück."
   ],
   "tips": [
-    "Count before you sow: a pit whose seeds end exactly in your store gives you another turn.",
-    "Chain extra turns. Sowing a pit close to your store first often sets up another one.",
-    "Keep an empty pit on your side opposite a full one of your opponent's: it's a capture waiting to happen.",
-    "Watch your opponent's empty pits. Leaving seeds opposite them invites a capture.",
-    "Near the end, keeping seeds on your side can be worth more than sowing them across."
+    "Zähl vor dem Säen: Eine Mulde, deren Samen genau in deinem Speicher enden, schenkt dir einen weiteren Zug.",
+    "Verkette Extrazüge. Wer zuerst eine Mulde nahe am Speicher sät, bereitet oft den nächsten vor.",
+    "Halte auf deiner Seite eine leere Mulde gegenüber einer vollen deines Gegners: Da wartet ein Fang.",
+    "Achte auf die leeren Mulden deines Gegners. Samen gegenüber davon laden zum Fangen ein.",
+    "Gegen Ende kann es mehr wert sein, Samen auf deiner Seite zu behalten, als sie hinüberzusäen."
   ],
   "faq": [
     {
-      "question": "Is Mancala free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Mancala kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Which rules does this Mancala use?",
-      "answer": "Kalah rules: six pits a side, extra turns for a last seed in your store, and captures from an empty pit of your own when the pit opposite has seeds."
+      "question": "Nach welchen Regeln wird hier Mancala gespielt?",
+      "answer": "Nach Kalah-Regeln: sechs Mulden pro Seite, ein Extrazug für einen letzten Samen im Speicher und Fänge aus einer eigenen leeren Mulde, wenn in der gegenüberliegenden Samen liegen."
     },
     {
-      "question": "Do I sow into my opponent's store?",
-      "answer": "No. Seeds go into your own store as they pass it, but your opponent's store is skipped."
+      "question": "Säe ich in den Speicher meines Gegners?",
+      "answer": "Nein. Samen kommen in deinen eigenen Speicher, wenn sie an ihm vorbeikommen, aber der Speicher deines Gegners wird übersprungen."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy likes extra turns and captures but often plays carelessly. Medium looks a few moves ahead. Hard looks as far ahead as its time allows, extra turns included."
+      "question": "Wie stark sind die Bots?",
+      "answer": "Leicht mag Extrazüge und Fänge, spielt aber oft sorglos. Mittel schaut ein paar Züge voraus. Schwer schaut so weit voraus, wie seine Zeit erlaubt, Extrazüge eingeschlossen."
     }
   ],
   "ui": {

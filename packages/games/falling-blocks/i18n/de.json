@@ -3,45 +3,45 @@
   "tagline": "Dreh und setz die fallenden Teile. Eine volle Reihe verschwindet.",
   "description": "Spiele Fallende Blöcke kostenlos im Browser: Dreh und setz fallende Teile, um Reihen zu löschen, mit Halten und Schatten, allein oder im Rennen mit Müllreihen.",
   "about": [
-    "Falling Blocks is a puzzle against gravity. Pieces made of four squares drop one at a time into a well ten squares wide. Move them left and right, turn them, and fit them into the stack below: fill a whole row and it clears, and everything above drops down. Let the stack reach the top of the well and the game is over.",
-    "The longer you last, the faster the pieces fall: every ten rows cleared is a new level. Clearing several rows with one piece is worth far more than clearing them one by one, and four at once is the best of all. A faint outline shows where the piece will land, the next five pieces wait on the right, and you can put one piece aside in the hold box to swap in later.",
-    "Play alone to beat your best, or race up to seven friends online on the very same pieces. With garbage lines turned on in the room, clearing two or more rows at once pushes rows of grey squares up under another racer's stack. Clear rows quickly to cancel what's coming your way. The highest score when the time runs out, or the last one standing, wins."
+    "Fallende Blöcke ist ein Puzzle gegen die Schwerkraft. Teile aus vier Quadraten fallen einzeln in einen Schacht, der zehn Quadrate breit ist. Schieb sie nach links und rechts, dreh sie und füg sie in den Stapel darunter ein: Ist eine Reihe ganz voll, verschwindet sie, und alles darüber rutscht nach unten. Erreicht der Stapel den oberen Rand des Schachts, ist das Spiel vorbei.",
+    "Je länger du durchhältst, desto schneller fallen die Teile: Alle zehn geräumten Reihen beginnt ein neues Level. Mehrere Reihen mit einem Teil zu räumen bringt weit mehr, als sie einzeln zu räumen, und vier auf einmal sind das Beste überhaupt. Ein blasser Umriss zeigt, wo das Teil landen wird, die nächsten fünf Teile warten rechts, und ein Teil kannst du im Haltefeld zur Seite legen und später einwechseln.",
+    "Spiel allein, um deinen Rekord zu schlagen, oder tritt online mit genau denselben Teilen gegen bis zu sieben Freunde an. Sind im Raum Mülllinien eingeschaltet, schiebt das Räumen von zwei oder mehr Reihen auf einmal Reihen aus grauen Quadraten unter den Stapel eines anderen. Räum schnell Reihen, um abzuwehren, was auf dich zukommt. Die höchste Punktzahl bei Ablauf der Zeit oder wer als Letzter übrig ist, gewinnt."
   ],
   "howToPlay": [
-    "Move the falling piece left and right and turn it to fit the stack.",
-    "Fill a row from side to side and it clears. Several rows at once score far more.",
-    "Drop a piece straight down at once, or speed it up while you hold Down.",
-    "Put a piece aside with Hold and bring it back later: once per piece.",
-    "The game ends when the stack reaches the top. Every ten rows the pieces fall faster."
+    "Schieb das fallende Teil nach links und rechts und dreh es, damit es in den Stapel passt.",
+    "Füll eine Reihe von Rand zu Rand, und sie verschwindet. Mehrere Reihen auf einmal bringen weit mehr.",
+    "Lass ein Teil sofort ganz nach unten fallen oder beschleunige es, solange du Runter hältst.",
+    "Leg ein Teil mit „Halten“ zur Seite und hol es später zurück: einmal pro Teil.",
+    "Das Spiel endet, wenn der Stapel oben ankommt. Alle zehn Reihen fallen die Teile schneller."
   ],
   "controls": [
-    "Phones and tablets: the buttons under the well move, turn, drop and hold. Hold Left, Right or Down to keep going.",
-    "Mouse: the same buttons, pressed and held.",
-    "Keyboard: Left and Right (or A and D) move, Up, W or X turns clockwise, Z or Q turns the other way, Down or S drops faster, Space drops at once, C holds."
+    "Smartphone und Tablet: Die Schaltflächen unter dem Schacht schieben, drehen, lassen fallen und halten. Halte Links, Rechts oder Runter gedrückt, um weiterzumachen.",
+    "Maus: dieselben Schaltflächen, gedrückt und gehalten.",
+    "Tastatur: Links und Rechts (oder A und D) schieben, Hoch, W oder X dreht im Uhrzeigersinn, Z oder Q in die andere Richtung, Runter oder S lässt schneller fallen, die Leertaste sofort, C hält."
   ],
   "tips": [
-    "Keep the stack flat and leave one column open at the side for the long bar: four rows at once is worth the most.",
-    "Use the outline: it shows exactly where the piece will land before you drop it.",
-    "Hold the long bar for when your column is ready.",
-    "A gap covered by a piece is hard to clear. Plan two pieces ahead with the queue on the right.",
-    "In a race with garbage, clearing rows also cancels garbage on its way to you."
+    "Halte den Stapel flach und lass an der Seite eine Spalte für den langen Balken frei: Vier Reihen auf einmal bringen am meisten.",
+    "Nutze den Umriss: Er zeigt genau, wo das Teil landet, bevor du es fallen lässt.",
+    "Heb den langen Balken auf, bis deine Spalte bereit ist.",
+    "Eine Lücke, die von einem Teil überdeckt ist, lässt sich schwer räumen. Plane mit der Vorschau rechts zwei Teile voraus.",
+    "In einem Rennen mit Müll wehrt das Räumen von Reihen auch Müll ab, der auf dem Weg zu dir ist."
   ],
   "faq": [
     {
-      "question": "Is Falling Blocks free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Fallende Blöcke kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "What are garbage lines?",
-      "answer": "In a race in a room with garbage turned on, clearing two rows at once sends one grey row to another racer, three send two, and four send four. Grey rows rise under their stack with one gap each."
+      "question": "Was sind Mülllinien?",
+      "answer": "In einem Rennen in einem Raum mit eingeschaltetem Müll schickt das Räumen von zwei Reihen auf einmal eine graue Reihe an einen anderen, drei schicken zwei, und vier schicken vier. Graue Reihen steigen unter seinem Stapel auf, jede mit einer Lücke."
     },
     {
-      "question": "Does everyone in a race get the same pieces?",
-      "answer": "Yes. Every racer in one race gets exactly the same pieces in the same order."
+      "question": "Bekommen in einem Rennen alle dieselben Teile?",
+      "answer": "Ja. Alle in einem Rennen bekommen genau dieselben Teile in derselben Reihenfolge."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the game waits. In a race the clock keeps running for everyone."
+      "question": "Kann ich pausieren?",
+      "answer": "Allein ja: Nutze die Pausetaste des Spiels, oder wechsle den Tab, dann wartet das Spiel. In einem Rennen läuft die Uhr für alle weiter."
     }
   ],
   "ui": {

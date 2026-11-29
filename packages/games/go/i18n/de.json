@@ -3,46 +3,46 @@
   "tagline": "Umschließe mehr vom Brett als dein Gegner, Stein für Stein.",
   "description": "Spiele Go kostenlos im Browser: 9 × 9 oder 13 × 13 mit japanischer Zählung und Komi. Gegen einen Bot, zu zweit oder online.",
   "about": [
-    "Go is a strategy game for two players that has been played for thousands of years. Black and White take turns placing stones on the intersections of a grid, and stones never move once placed. The aim is to surround more of the board than your opponent: empty points you enclose become your territory, and stones that are completely surrounded are captured.",
-    "The rules are few, but the game is deep. A group of stones stays on the board while it has at least one empty point next to it, called a liberty. Fill a group's last liberty and it's captured. You may not play a stone that would have no liberties unless it captures something, and the ko rule stops both players from taking back the same single stone forever.",
-    "The game ends when both players pass. The board then shows the count: each side's territory and the stones that can't escape capture. You can mark groups dead or alive before accepting. Here you play on 9 × 9, the size most games online use, or on the larger 13 × 13 board, against a bot on three levels, with a friend on one device, or online."
+    "Go ist ein Strategiespiel für zwei, das seit Tausenden von Jahren gespielt wird. Schwarz und Weiß setzen abwechselnd Steine auf die Schnittpunkte eines Gitters, und einmal gesetzte Steine bewegen sich nie. Ziel ist es, mehr vom Brett zu umschließen als dein Gegner: Leere Punkte, die du einschließt, werden dein Gebiet, und vollständig umzingelte Steine werden gefangen.",
+    "Die Regeln sind wenige, aber das Spiel ist tief. Eine Gruppe von Steinen bleibt auf dem Brett, solange neben ihr mindestens ein leerer Punkt liegt, eine sogenannte Freiheit. Füllst du die letzte Freiheit einer Gruppe, wird sie gefangen. Du darfst keinen Stein setzen, der keine Freiheiten hätte, außer er fängt etwas, und die Ko-Regel verhindert, dass beide denselben einzelnen Stein endlos hin und her schlagen.",
+    "Das Spiel endet, wenn beide passen. Das Brett zeigt dann die Zählung: das Gebiet jeder Seite und die Steine, die der Gefangennahme nicht entkommen können. Vor dem Annehmen kannst du Gruppen als tot oder lebendig markieren. Hier spielst du auf 9 × 9, der Größe der meisten Online-Partien, oder auf dem größeren 13 × 13-Brett, gegen einen Bot in drei Stufen, mit einem Freund an einem Gerät oder online."
   ],
   "howToPlay": [
-    "Choose the board size, then Play vs bots or Play on this device. Black moves first.",
-    "On your turn, place a stone on any empty intersection, or pass.",
-    "A stone or a group of connected stones is captured when the other player fills every empty point next to it. Captured stones are prisoners.",
-    "You can't play a stone that would have no liberties, unless it captures. When one stone has just captured a single stone, the other player can't take it back at once (ko): play elsewhere first.",
-    "When both players pass, the count starts. Mark any group that can't live as dead, then accept. Each side scores its territory and prisoners, White adds 6.5 points of komi, and the higher score wins."
+    "Wähle die Brettgröße, dann „Gegen Bots spielen“ oder „Auf diesem Gerät spielen“. Schwarz zieht zuerst.",
+    "Setz in deinem Zug einen Stein auf einen beliebigen leeren Schnittpunkt oder passe.",
+    "Ein Stein oder eine Gruppe verbundener Steine wird gefangen, wenn der andere jeden leeren Punkt daneben besetzt. Gefangene Steine sind Gefangene.",
+    "Du darfst keinen Stein ohne Freiheiten setzen, außer er fängt. Hat ein Stein gerade einen einzelnen Stein gefangen, kann der andere ihn nicht sofort zurückschlagen (Ko): Spiel erst woanders.",
+    "Passen beide, beginnt die Zählung. Markier jede Gruppe, die nicht leben kann, als tot und nimm dann an. Jede Seite zählt ihr Gebiet und ihre Gefangenen, Weiß bekommt 6,5 Punkte Komi dazu, und die höhere Zahl gewinnt."
   ],
   "controls": [
-    "Phones and tablets: tap an intersection to play there. Use Pass when you have nothing useful left to play.",
-    "During the count, tap a group to mark it dead or alive, then Accept count or Resume play.",
-    "Keyboard: move around the board with the arrow keys, and press Enter or Space to play or to mark a group.",
-    "Against bots, Undo takes back your last move and the bot's reply. Resign asks you to tap again to be sure."
+    "Smartphone und Tablet: Tippe auf einen Schnittpunkt, um dort zu setzen. Nutze „Passen“, wenn du nichts Sinnvolles mehr zu spielen hast.",
+    "Tippe während der Zählung auf eine Gruppe, um sie als tot oder lebendig zu markieren, dann auf „Zählung annehmen“ oder „Weiterspielen“.",
+    "Tastatur: Bewege dich mit den Pfeiltasten über das Brett und drücke Enter oder Leertaste, um zu setzen oder eine Gruppe zu markieren.",
+    "Gegen Bots nimmt „Rückgängig“ deinen letzten Zug und die Antwort des Bots zurück. Bei „Aufgeben“ musst du zur Sicherheit noch einmal tippen."
   ],
   "tips": [
-    "Start in the corners, then the sides, then the centre: territory is easiest to enclose near the edge.",
-    "Keep your stones connected, or close enough to connect. Separate weak groups are easy to attack.",
-    "A group needs two separate eyes, two enclosed empty points, to live for good.",
-    "Count your opponent's liberties before you attack. The group with more liberties usually wins a fight.",
-    "Don't pass too early: check that every border between your territory and your opponent's is closed."
+    "Fang in den Ecken an, dann an den Seiten, dann in der Mitte: Am Rand lässt sich Gebiet am leichtesten einschließen.",
+    "Halte deine Steine verbunden oder nah genug, um sie zu verbinden. Getrennte schwache Gruppen sind leicht anzugreifen.",
+    "Eine Gruppe braucht zwei getrennte Augen, zwei eingeschlossene leere Punkte, um dauerhaft zu leben.",
+    "Zähl vor einem Angriff die Freiheiten deines Gegners. Die Gruppe mit mehr Freiheiten gewinnt einen Kampf meistens.",
+    "Pass nicht zu früh: Prüf, ob jede Grenze zwischen deinem und dem gegnerischen Gebiet geschlossen ist."
   ],
   "faq": [
     {
-      "question": "Is Go free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Go kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "How is the score counted?",
-      "answer": "With Japanese counting: each side scores the empty points it surrounds plus the stones it captured, including the other side's dead stones at the end. White gets 6.5 points of komi for moving second, so there are no draws."
+      "question": "Wie wird gezählt?",
+      "answer": "Nach japanischer Zählung: Jede Seite zählt die leeren Punkte, die sie umschließt, plus die Steine, die sie gefangen hat, einschließlich der toten Steine der anderen Seite am Ende. Weiß bekommt 6,5 Punkte Komi, weil es als Zweites zieht, deshalb gibt es kein Unentschieden."
     },
     {
-      "question": "What if we disagree about which stones are dead?",
-      "answer": "During the count, either player can mark a group dead or alive; the other then reviews it. If you can't agree, Resume play and settle it on the board."
+      "question": "Was, wenn wir uns uneinig sind, welche Steine tot sind?",
+      "answer": "Während der Zählung kann jeder eine Gruppe als tot oder lebendig markieren; der andere prüft das dann. Könnt ihr euch nicht einigen, wählt „Weiterspielen“ und klärt es auf dem Brett."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "They use Monte Carlo search, playing out many random games to choose a move. On 9 × 9 the hard bot is a fair test for a beginner; on 13 × 13 it's weaker."
+      "question": "Wie stark sind die Bots?",
+      "answer": "Sie nutzen Monte-Carlo-Suche und spielen viele zufällige Partien durch, um einen Zug zu wählen. Auf 9 × 9 ist der schwere Bot ein fairer Test für Anfänger; auf 13 × 13 ist er schwächer."
     }
   ],
   "ui": {

@@ -3,46 +3,46 @@
   "tagline": "Das klassische Strategiespiel: Setze den König matt, bevor deiner fällt.",
   "description": "Spiele Schach kostenlos im Browser: gegen Stockfish-Bots, zu zweit an einem Gerät oder online, mit Uhren, Wertungspartien und Analyse.",
   "about": [
-    "Chess is a strategy game for two players on an 8 × 8 board. Each side starts with sixteen pieces: a king, a queen, two rooks, two bishops, two knights and eight pawns. White moves first, and the players take turns moving one piece at a time. The goal is to checkmate the other king: to attack it so that it has no way to escape.",
-    "Every piece moves in its own way, and the game grows out of how they work together. Pawns march forward and can become a queen on the far side of the board. Kings can castle with a rook to reach safety, and a pawn that has just moved two squares can be captured in passing. A game can also end in a draw: by stalemate, by agreement, by repeating the same position three times, by fifty moves without a capture or a pawn move, or when neither side has enough pieces left to checkmate.",
-    "Here you can play against Stockfish, one of the strongest chess engines, on easy, medium or hard, or choose its level yourself. You can also play with a friend on one device, or online in a private room, a public lobby or a quick match, with the usual bullet, blitz, rapid and classical clocks. Signed-in players can play rated games, and every finished game can be stepped through move by move, with Stockfish's evaluation beside it."
+    "Schach ist ein Strategiespiel für zwei auf einem 8 × 8 großen Brett. Jede Seite beginnt mit sechzehn Figuren: König, Dame, zwei Türme, zwei Läufer, zwei Springer und acht Bauern. Weiß zieht zuerst, und abwechselnd wird je eine Figur gezogen. Ziel ist es, den gegnerischen König mattzusetzen: ihn so anzugreifen, dass er nicht mehr entkommen kann.",
+    "Jede Figur zieht auf ihre eigene Weise, und das Spiel entsteht aus ihrem Zusammenspiel. Bauern marschieren vorwärts und können auf der letzten Reihe zur Dame werden. Der König kann mit einem Turm rochieren, um in Sicherheit zu kommen, und ein Bauer, der gerade zwei Felder gezogen ist, kann im Vorbeigehen geschlagen werden. Eine Partie kann auch remis enden: durch Patt, durch Einigung, durch dreimalige Stellungswiederholung, nach fünfzig Zügen ohne Schlagen oder Bauernzug oder wenn keine Seite mehr genug Material zum Mattsetzen hat.",
+    "Hier spielst du gegen Stockfish, eine der stärksten Schach-Engines, auf Leicht, Mittel oder Schwer, oder du wählst seine Stufe selbst. Du kannst auch mit einem Freund an einem Gerät spielen oder online in einem privaten Raum, einer öffentlichen Lobby oder einem schnellen Spiel, mit den üblichen Bedenkzeiten Bullet, Blitz, Schnellschach und klassisch. Angemeldete Spieler können gewertete Partien spielen, und jede beendete Partie lässt sich Zug für Zug durchgehen, mit der Bewertung von Stockfish daneben."
   ],
   "howToPlay": [
-    "Choose how to play: against a bot, on this device with a friend, or online. White moves first.",
-    "Tap or drag a piece to see where it can go, then tap or drop it on a highlighted square.",
-    "Kings move one square in any direction, queens any distance in a straight line or diagonal, rooks along lines, bishops along diagonals, and knights in an L shape, jumping over other pieces.",
-    "Pawns move one square forward, or two from their starting square, and capture one square diagonally forward. A pawn that reaches the last row becomes a queen, rook, bishop or knight of your choice.",
-    "Put the other king in check so that no move can save it, and you win. You can also win when your opponent resigns or runs out of time."
+    "Wähle, wie du spielst: gegen einen Bot, auf diesem Gerät mit einem Freund oder online. Weiß zieht zuerst.",
+    "Tippe oder zieh eine Figur, um zu sehen, wohin sie kann, und tippe oder leg sie dann auf ein markiertes Feld.",
+    "Der König zieht ein Feld in jede Richtung, die Dame beliebig weit gerade oder diagonal, der Turm entlang der Linien, der Läufer entlang der Diagonalen und der Springer in L-Form, wobei er über andere Figuren springt.",
+    "Bauern ziehen ein Feld vorwärts, vom Startfeld aus auch zwei, und schlagen ein Feld diagonal nach vorn. Ein Bauer, der die letzte Reihe erreicht, wird zu Dame, Turm, Läufer oder Springer deiner Wahl.",
+    "Setz den gegnerischen König so ins Schach, dass ihn kein Zug mehr retten kann, und du gewinnst. Du gewinnst auch, wenn dein Gegner aufgibt oder seine Zeit abläuft."
   ],
   "controls": [
-    "Phones and tablets: tap a piece and then a square, or drag the piece there.",
-    "Mouse: click or drag. Dots mark every square the chosen piece can move to.",
-    "Keyboard: move around the board with the arrow keys, press Enter or Space to pick up a piece, and again to put it down.",
-    "Resign, offer a draw and, in casual games, ask to take back a move with the buttons beside the board."
+    "Smartphone und Tablet: Tippe auf eine Figur und dann auf ein Feld, oder zieh die Figur dorthin.",
+    "Maus: Klicken oder ziehen. Punkte markieren jedes Feld, auf das die gewählte Figur ziehen kann.",
+    "Tastatur: Bewege dich mit den Pfeiltasten über das Brett, drücke Enter oder Leertaste, um eine Figur aufzunehmen, und noch einmal, um sie abzusetzen.",
+    "Aufgeben, Remis anbieten und in ungewerteten Partien um Zugrücknahme bitten kannst du mit den Schaltflächen neben dem Brett."
   ],
   "tips": [
-    "Control the centre early: pawns and pieces on the middle squares reach the most of the board.",
-    "Bring out your knights and bishops before moving the same piece twice, and castle to keep your king safe.",
-    "Before every move, check what your opponent is threatening: captures, checks and attacks on undefended pieces.",
-    "Count the material when you trade: a pawn is worth about 1, a knight or bishop 3, a rook 5 and a queen 9.",
-    "In the endgame, the king becomes a strong piece. Bring it towards the centre and help your pawns forward."
+    "Kontrolliere früh die Mitte: Bauern und Figuren auf den zentralen Feldern erreichen den größten Teil des Bretts.",
+    "Entwickle Springer und Läufer, bevor du dieselbe Figur zweimal ziehst, und rochiere, um deinen König zu schützen.",
+    "Prüf vor jedem Zug, was dein Gegner droht: Schlagzüge, Schachgebote und Angriffe auf ungedeckte Figuren.",
+    "Zähl beim Abtauschen das Material: Ein Bauer ist etwa 1 wert, Springer oder Läufer 3, ein Turm 5 und die Dame 9.",
+    "Im Endspiel wird der König zu einer starken Figur. Bring ihn zur Mitte und hilf deinen Bauern nach vorn."
   ],
   "faq": [
     {
-      "question": "Is chess free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play. Rated games need a free account."
+      "question": "Ist Schach kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen. Für gewertete Partien brauchst du ein kostenloses Konto."
     },
     {
-      "question": "What is a rated game?",
-      "answer": "A rated game changes your rating, a number that shows how strong you play. Ratings use the Glicko-2 system and are kept separately for bullet, blitz, rapid and classical."
+      "question": "Was ist eine gewertete Partie?",
+      "answer": "Eine gewertete Partie verändert deine Wertung, eine Zahl, die zeigt, wie stark du spielst. Die Wertungen nutzen das Glicko-2-System und werden für Bullet, Blitz, Schnellschach und klassisch getrennt geführt."
     },
     {
-      "question": "What happens if I run out of time?",
-      "answer": "You lose the game, unless your opponent has only their king left, or a king and a single knight or bishop. They can't checkmate with that, so the game is a draw."
+      "question": "Was passiert, wenn meine Zeit abläuft?",
+      "answer": "Du verlierst die Partie, außer dein Gegner hat nur noch seinen König oder König und einen einzelnen Springer oder Läufer. Damit kann er nicht mattsetzen, also ist die Partie remis."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "The bots are Stockfish, set to play weaker on easy and medium. Hard is a tough opponent for most club players, and you can also pick any of its 21 levels yourself."
+      "question": "Wie stark sind die Bots?",
+      "answer": "Die Bots sind Stockfish, auf Leicht und Mittel schwächer eingestellt. Schwer ist für die meisten Vereinsspieler ein harter Gegner, und du kannst auch jede seiner 21 Stufen selbst wählen."
     }
   ],
   "ui": {

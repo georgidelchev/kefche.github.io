@@ -3,50 +3,50 @@
   "tagline": "Bulgarisches Belote für zwei Teams: reizen, melden, bis 151.",
   "description": "Spiele bulgarisches Belote kostenlos im Browser: reizen, kontrieren, Terzen und Belote melden und mit Partner bis 151 spielen. Gegen Bots, an einem Gerät oder online.",
   "about": [
-    "Belote is the most popular card game in Bulgaria, and this is the Bulgarian version, sometimes called bridge-belote. Four players play in two teams of two, partners sitting opposite each other, with a deck of 32 cards from seven to ace. Play goes counter-clockwise, to the right.",
-    "Each player is dealt five cards, and then the bidding begins. You can pass or call a contract higher than the last one: clubs, diamonds, hearts and spades make that suit trumps, No Trumps has no trumps and counts double, and All Trumps makes every suit a trump suit. The other team may double, and the bidders may redouble. When three players pass after a call, everyone gets three more cards and play begins.",
-    "You must follow suit; in a suit contract you must trump when you can't follow (and over-trump if you can) unless your partner is already winning. Points come from the cards taken, the last trick, declarations (sequences of three or more, four of a kind) and belote, the king and queen of trumps. The bidders must score more than their opponents, or everything goes to the opponents: they are inside. The first team to 151 game points wins. Play against bots, with friends on one device, or online, where the cards are dealt on our server."
+    "Belote ist das beliebteste Kartenspiel Bulgariens, und dies ist die bulgarische Variante, manchmal Bridge-Belote genannt. Vier Personen spielen in zwei Teams zu zweit, Partner sitzen sich gegenüber, mit einem Blatt aus 32 Karten von der Sieben bis zum Ass. Gespielt wird gegen den Uhrzeigersinn, also nach rechts.",
+    "Jeder bekommt fünf Karten, dann beginnt das Reizen. Du kannst passen oder eine höhere Ansage machen als die letzte: Kreuz, Karo, Herz und Pik machen diese Farbe zu Trumpf, Ohne Trumpf hat keinen Trumpf und zählt doppelt, und bei Alles Trumpf ist jede Farbe Trumpf. Das andere Team kann Kontra geben, die Ansagenden Rekontra. Passen nach einer Ansage drei Spieler, bekommt jeder drei weitere Karten, und das Spiel beginnt.",
+    "Es herrscht Farbzwang; bei einem Farbspiel musst du stechen, wenn du nicht bedienen kannst (und überstechen, wenn möglich), außer dein Partner liegt schon vorn. Punkte gibt es für die gewonnenen Karten, den letzten Stich, Meldungen (Folgen ab drei Karten, vier Gleiche) und Belote, König und Dame in Trumpf. Die Ansagenden müssen mehr Punkte machen als ihre Gegner, sonst geht alles an die Gegner: Sie sind „drin“. Das erste Team mit 151 Spielpunkten gewinnt. Spiel gegen Bots, mit Freunden an einem Gerät oder online, wo die Karten auf unserem Server gegeben werden."
   ],
   "howToPlay": [
-    "Play vs bots or Play on this device. You and the player opposite are a team; play goes counter-clockwise.",
-    "With five cards each, bid: pass, or call a higher contract (clubs, diamonds, hearts, spades, No Trumps, All Trumps). Opponents may double; the bidders may redouble.",
-    "After three passes, everyone gets three more cards. Declarations are made automatically: tierce 20, quarte 50, quinte 100, four jacks 200, four nines 150, four aces, kings, queens or tens 100. Only the team with the best sequence scores its sequences.",
-    "Follow suit. In a suit contract, if you can't, trump (and over-trump if you can), unless your partner is winning. On a trump lead, and in All Trumps, play higher if you can.",
-    "Trumps: J 20, 9 14, A 11, 10 10, K 4, Q 3. Other suits: A 11, 10 10, K 4, Q 3, J 2. The last trick is 10, belote 20, all eight tricks 90 more. No Trumps counts double.",
-    "The bidders must score more than the opponents, or all points go to the opponents. The first team to 151 wins."
+    "„Gegen Bots spielen“ oder „Auf diesem Gerät spielen“. Du und die Person gegenüber seid ein Team; gespielt wird gegen den Uhrzeigersinn.",
+    "Mit je fünf Karten wird gereizt: passen oder eine höhere Ansage machen (Kreuz, Karo, Herz, Pik, Ohne Trumpf, Alles Trumpf). Die Gegner können Kontra geben, die Ansagenden Rekontra.",
+    "Nach drei Pässen bekommt jeder drei weitere Karten. Meldungen werden automatisch gemacht: Terz 20, Quart 50, Quint 100, vier Buben 200, vier Neunen 150, vier Asse, Könige, Damen oder Zehnen 100. Nur das Team mit der besten Folge zählt seine Folgen.",
+    "Bediene die Farbe. Kannst du bei einem Farbspiel nicht bedienen, stich (und überstich, wenn möglich), außer dein Partner liegt vorn. Bei Trumpf-Ausspiel und bei Alles Trumpf spielst du höher, wenn du kannst.",
+    "Trumpf: B 20, 9 14, A 11, 10 10, K 4, D 3. Andere Farben: A 11, 10 10, K 4, D 3, B 2. Der letzte Stich zählt 10, Belote 20, alle acht Stiche 90 extra. Ohne Trumpf zählt doppelt.",
+    "Die Ansagenden müssen mehr Punkte machen als die Gegner, sonst gehen alle Punkte an die Gegner. Das erste Team mit 151 gewinnt."
   ],
   "controls": [
-    "Phones and tablets: tap a call to bid. Tap a card to lift it and tap it again to play, or drag it up.",
-    "Mouse: click a call or a card.",
-    "Keyboard: Tab to the calls and press Enter. Move through your hand with the arrow keys and press Enter to play.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Smartphone und Tablet: Tippe auf eine Ansage, um zu reizen. Tippe auf eine Karte, um sie anzuheben, und noch einmal, um sie zu spielen, oder zieh sie nach oben.",
+    "Maus: Klicke auf eine Ansage oder eine Karte.",
+    "Tastatur: Mit Tab zu den Ansagen und Enter drücken. Mit den Pfeiltasten durch deine Hand und Enter zum Spielen.",
+    "An einem Gerät verdeckt der Bildschirm zwischen den Zügen deine Hand: Gib das Gerät weiter, und die nächste Person tippt, um ihre zu sehen."
   ],
   "tips": [
-    "The jack and nine are the strongest trumps: with both, a suit contract is usually safe.",
-    "No Trumps wants aces and guarded tens; All Trumps wants jacks and nines.",
-    "Give points to your partner when they're winning the trick: a ten or an ace is worth 10 or 11.",
-    "Double only when you're sure: a doubled contract that's made scores double for the bidders."
+    "Bube und Neun sind die stärksten Trümpfe: Mit beiden ist ein Farbspiel meist sicher.",
+    "Ohne Trumpf braucht Asse und gedeckte Zehnen; Alles Trumpf braucht Buben und Neunen.",
+    "Gib deinem Partner Punkte, wenn er den Stich gewinnt: Eine Zehn oder ein Ass ist 10 oder 11 wert.",
+    "Gib nur Kontra, wenn du dir sicher bist: Ein gewonnenes Spiel mit Kontra zählt für die Ansagenden doppelt."
   ],
   "faq": [
     {
-      "question": "Is Belote free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Belote kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Which rules does this Belote use?",
-      "answer": "Bulgarian rules: 32 cards, teams of two, play counter-clockwise, contracts from clubs to All Trumps with double and redouble, declarations and belote, and a game to 151."
+      "question": "Nach welchen Regeln wird hier Belote gespielt?",
+      "answer": "Nach bulgarischen Regeln: 32 Karten, Teams zu zweit, Spiel gegen den Uhrzeigersinn, Ansagen von Kreuz bis Alles Trumpf mit Kontra und Rekontra, Meldungen und Belote und ein Spiel bis 151."
     },
     {
-      "question": "What does it mean to be inside?",
-      "answer": "The bidding team scored no more than the opponents. Then all the points of the deal go to the opponents."
+      "question": "Was heißt es, „drin“ zu sein?",
+      "answer": "Das ansagende Team hat nicht mehr Punkte gemacht als die Gegner. Dann gehen alle Punkte der Runde an die Gegner."
     },
     {
-      "question": "Do I have to announce declarations?",
-      "answer": "No. kefche announces tierces, quartes, quintes, carrés and belote for you, as play starts and when you play the king or queen of trumps."
+      "question": "Muss ich Meldungen selbst ansagen?",
+      "answer": "Nein. kefche sagt Terz, Quart, Quint, Carré und Belote für dich an, zu Spielbeginn und wenn du König oder Dame in Trumpf spielst."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand. Calls and declarations are public, as at a real table."
+      "question": "Können andere online meine Karten sehen?",
+      "answer": "Nein. Online werden die Karten auf unserem Server gegeben, der jedem nur seine eigene Hand schickt. Ansagen und Meldungen sind öffentlich, wie an einem echten Tisch."
     }
   ],
   "ui": {
@@ -71,7 +71,7 @@
     "tierce": "Terz",
     "quarte": "Quart",
     "quinte": "Quint",
-    "carre": "Viererpasch",
+    "carre": "Carré",
     "belote": "Belote",
     "playedBy": "{name}: {card}",
     "lastDeal": "Letzte Runde: {a} und {b}",

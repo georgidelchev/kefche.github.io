@@ -3,47 +3,47 @@
   "tagline": "Zehn Fragen, vier Antworten und Punkte für Tempo.",
   "description": "Spiele das Quiz kostenlos: zehn Fragen zu Erdkunde, Geschichte, Wissenschaft, Sport und mehr, mit Punkten für Tempo. Allein oder gegen Freunde.",
   "about": [
-    "Trivia is a quick quiz of ten questions, from geography, history, science, nature, sport, art and books, music, and food and drink. Every question has four answers and 15 seconds.",
-    "A right answer scores 100, 150 or 200 points, for an easy, medium or hard question: half for being right, and half that shrinks as the seconds pass. A wrong answer, or none, scores nothing. Each game has three easy questions, four medium and three hard, easiest first.",
-    "Play alone for your best score, or race friends in a room on the same ten questions. The questions are written for kefche in English and Bulgarian, the same in both, and each was checked against an encyclopedia."
+    "Quiz ist ein schnelles Ratespiel mit zehn Fragen aus Geografie, Geschichte, Wissenschaft, Natur, Sport, Kunst und Literatur, Musik sowie Essen und Trinken. Jede Frage hat vier Antworten und 15 Sekunden.",
+    "Eine richtige Antwort bringt 100, 150 oder 200 Punkte, je nachdem, ob die Frage leicht, mittel oder schwer ist: die Hälfte fürs Richtigliegen und die andere Hälfte, die mit den Sekunden schrumpft. Eine falsche Antwort oder keine bringt nichts. Jedes Spiel hat drei leichte, vier mittlere und drei schwere Fragen, die leichtesten zuerst.",
+    "Spiel allein für deine beste Punktzahl oder tritt in einem Raum mit denselben zehn Fragen gegen Freunde an. Die Fragen wurden für kefche auf Englisch und Bulgarisch geschrieben, in beiden gleich, und jede wurde mit einer Enzyklopädie abgeglichen."
   ],
   "howToPlay": [
-    "Choose a topic: Mixed for questions from every category, or one category.",
-    "After a 3-2-1 countdown, the first question appears with four answers and a 15-second bar.",
-    "Tap or click an answer, or press 1 to 4. The faster a right answer, the more points.",
-    "The right answer shows for a moment, then the next question comes. After ten, see your score and every answer."
+    "Wähle ein Thema: Gemischt für Fragen aus allen Kategorien oder eine einzelne Kategorie.",
+    "Nach einem Countdown von 3-2-1 erscheint die erste Frage mit vier Antworten und einem Balken von 15 Sekunden.",
+    "Tippe oder klicke auf eine Antwort oder drücke 1 bis 4. Je schneller eine richtige Antwort, desto mehr Punkte.",
+    "Die richtige Antwort wird kurz angezeigt, dann kommt die nächste Frage. Nach zehn siehst du deine Punktzahl und jede Antwort."
   ],
   "controls": [
-    "Phones and tablets: tap an answer.",
-    "Mouse: click an answer.",
-    "Keyboard: press 1, 2, 3 or 4, or Tab to an answer and press Enter or Space."
+    "Smartphone und Tablet: Tippe auf eine Antwort.",
+    "Maus: Klicke auf eine Antwort.",
+    "Tastatur: Drücke 1, 2, 3 oder 4, oder geh mit Tab zu einer Antwort und drücke Enter oder Leertaste."
   ],
   "tips": [
-    "Read all four answers before you choose: half the points are for being right.",
-    "If you don't know, rule out the answers you're sure are wrong.",
-    "Pausing gives up the question on screen, so finish it first.",
-    "Play a single topic to learn it: the end of each game shows every right answer."
+    "Lies alle vier Antworten, bevor du wählst: Die Hälfte der Punkte gibt es fürs Richtigliegen.",
+    "Weißt du es nicht, schließ die Antworten aus, von denen du sicher bist, dass sie falsch sind.",
+    "Eine Pause gibt die Frage auf dem Bildschirm auf, also beantworte sie vorher.",
+    "Spiel ein einzelnes Thema, um es zu lernen: Am Ende jedes Spiels siehst du jede richtige Antwort."
   ],
   "faq": [
     {
-      "question": "Is Trivia free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Quiz kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Where do the questions come from?",
-      "answer": "They're written for kefche, in English and Bulgarian, and each answer was checked against an encyclopedia."
+      "question": "Woher kommen die Fragen?",
+      "answer": "Sie wurden für kefche geschrieben, auf Englisch und Bulgarisch, und jede Antwort wurde mit einer Enzyklopädie abgeglichen."
     },
     {
-      "question": "How are points worked out?",
-      "answer": "An easy question is worth up to 100 points, a medium one 150 and a hard one 200. Half comes for a right answer, and the other half shrinks over the 15 seconds."
+      "question": "Wie werden die Punkte berechnet?",
+      "answer": "Eine leichte Frage ist bis zu 100 Punkte wert, eine mittlere 150 und eine schwere 200. Die Hälfte gibt es für eine richtige Antwort, die andere Hälfte schrumpft über die 15 Sekunden."
     },
     {
-      "question": "Can I play with friends?",
-      "answer": "Yes. Create a room and race on the same ten questions; the most points win."
+      "question": "Kann ich mit Freunden spielen?",
+      "answer": "Ja. Erstelle einen Raum und tretet mit denselben zehn Fragen gegeneinander an; die meisten Punkte gewinnen."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their questions."
+      "question": "In welchen Sprachen kann ich spielen?",
+      "answer": "Vorerst auf Englisch und Bulgarisch. Weitere Sprachen kommen mit ihren Fragen."
     }
   ],
   "ui": {

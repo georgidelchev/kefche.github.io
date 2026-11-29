@@ -3,46 +3,46 @@
   "tagline": "Schieb jede Kiste aufs Ziel, ohne dich festzufahren.",
   "description": "Spiele Kistenschieber kostenlos: Kisten in einem engen Lager aufs Ziel schieben, 60 Level und neue dazu, jedes nachweislich lösbar.",
   "about": [
-    "Box Pusher is a warehouse puzzle. You walk the floor and push crates, one at a time, onto the marked goals. You can push but never pull, so a crate shoved into a corner stays there: think before you push.",
-    "Every level here is made for kefche by working backwards from the solved warehouse, which proves it can be solved and finds the fewest pushes it needs. There are 20 fixed levels at each of three difficulties, from a few pushes to more than forty, and a fresh level whenever you want one.",
-    "Play the levels in order and try to beat your fewest moves, or race friends online on the same fresh level."
+    "Kistenschieber ist ein Lagerhaus-Rätsel. Du läufst durch die Halle und schiebst Kisten, eine nach der anderen, auf die markierten Ziele. Du kannst schieben, aber nie ziehen, und eine Kiste, die du in eine Ecke schiebst, bleibt dort: Denk nach, bevor du schiebst.",
+    "Jedes Level hier ist für kefche entstanden, indem rückwärts vom gelösten Lager aus gerechnet wurde. Das beweist, dass es lösbar ist, und findet die wenigsten Schübe, die es braucht. Es gibt je 20 feste Level in drei Schwierigkeiten, von wenigen Schüben bis über vierzig, und ein frisches Level, wann immer du willst.",
+    "Spiel die Level der Reihe nach und versuch, deine wenigsten Züge zu unterbieten, oder tritt online im selben frischen Level gegen Freunde an."
   ],
   "howToPlay": [
-    "Choose a fixed level, or a new level at a difficulty. The clock starts with the level.",
-    "Walk into a crate to push it one cell. You can't push two crates at once or pull one back.",
-    "A crate turns green with a tick when it's on a goal.",
-    "Undo takes back your last step, and Restart puts the level back as it began.",
-    "The level is solved when every goal has a crate."
+    "Wähle ein festes Level oder ein neues Level in einer Schwierigkeit. Die Uhr startet mit dem Level.",
+    "Lauf gegen eine Kiste, um sie ein Feld weit zu schieben. Du kannst nicht zwei Kisten auf einmal schieben und keine zurückziehen.",
+    "Steht eine Kiste auf einem Ziel, wird sie grün mit einem Häkchen.",
+    "„Rückgängig“ nimmt deinen letzten Schritt zurück, „Neu starten“ setzt das Level auf den Anfang.",
+    "Das Level ist gelöst, wenn auf jedem Ziel eine Kiste steht."
   ],
   "controls": [
-    "Phones and tablets: swipe on the board or use the arrow pad to step. Tap a cell to walk there, or a crate next to you to push it.",
-    "Mouse: click a cell to walk there, or a crate next to you to push it.",
-    "Keyboard: arrow keys or WASD move, Z or Backspace undoes, R restarts.",
-    "Pause or start again from the bar above the game."
+    "Smartphone und Tablet: Wische auf dem Feld oder nutze das Pfeilkreuz, um einen Schritt zu gehen. Tippe auf ein Feld, um dorthin zu laufen, oder auf eine Kiste neben dir, um sie zu schieben.",
+    "Maus: Klicke auf ein Feld, um dorthin zu laufen, oder auf eine Kiste neben dir, um sie zu schieben.",
+    "Tastatur: Pfeiltasten oder WASD bewegen, Z oder Rücktaste macht rückgängig, R startet neu.",
+    "Pausieren oder neu starten kannst du über die Leiste über dem Spiel."
   ],
   "tips": [
-    "Never push a crate into a corner that isn't a goal: it can't come out.",
-    "A crate against a wall can only slide along it. If that wall has no goal, the crate is stuck there.",
-    "Two crates side by side against a wall can't be separated.",
-    "Plan the last crates first: work out which crate goes on which goal before you start.",
-    "Undo is free. Use it as soon as a push looks wrong."
+    "Schieb nie eine Kiste in eine Ecke, die kein Ziel ist: Dort kommt sie nicht mehr heraus.",
+    "Eine Kiste an einer Wand kann nur an ihr entlanggleiten. Hat diese Wand kein Ziel, steckt die Kiste dort fest.",
+    "Zwei Kisten nebeneinander an einer Wand lassen sich nicht mehr trennen.",
+    "Plane die letzten Kisten zuerst: Überleg dir vor dem Start, welche Kiste auf welches Ziel kommt.",
+    "Rückgängig kostet nichts. Nutze es, sobald ein Schub falsch aussieht."
   ],
   "faq": [
     {
-      "question": "Is Box Pusher free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Kistenschieber kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Can every level be solved?",
-      "answer": "Yes. Each level is made by working backwards from the solved warehouse, so it always has a solution."
+      "question": "Ist jedes Level lösbar?",
+      "answer": "Ja. Jedes Level entsteht, indem rückwärts vom gelösten Lager aus gerechnet wird, deshalb hat es immer eine Lösung."
     },
     {
-      "question": "What's the difference between fixed and new levels?",
-      "answer": "The 60 fixed levels are the same for everyone and remember your fewest moves. A new level is made fresh each time, and its best times count on the leaderboards."
+      "question": "Was ist der Unterschied zwischen festen und neuen Leveln?",
+      "answer": "Die 60 festen Level sind für alle gleich und merken sich deine wenigsten Züge. Ein neues Level entsteht jedes Mal frisch, und seine Bestzeiten zählen in den Bestenlisten."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same fresh level at the same moment, and the first to put every crate on a goal wins."
+      "question": "Wie funktionieren Rennen?",
+      "answer": "Alle im Raum bekommen im selben Moment dasselbe frische Level, und wer zuerst jede Kiste auf ein Ziel bringt, gewinnt."
     }
   ],
   "ui": {

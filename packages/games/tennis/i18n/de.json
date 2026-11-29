@@ -3,45 +3,45 @@
   "tagline": "Wische deine Schläge am Gegner vorbei, tief in die Ecken oder kurz übers Netz.",
   "description": "Spiele Tennis kostenlos im Browser: Wische, wohin der Ball soll, gegen einen Bot, zu zweit auf einem Tablet oder online. 15, 30, 40, Einstand: drei Spiele gewinnen.",
   "about": [
-    "Tennis on kefche is seen from above, the court standing up with you at the bottom. Your player runs to the ball by themselves; what you choose is the shot. Swipe towards where you want the ball to go before it reaches you: the direction is where it lands, and the length of the swipe how deep and how hard. A ring on the court shows where you're aiming.",
-    "Points are counted as in tennis: 15, 30, 40 and game, with deuce and advantage when it's level at 40. The first to win three games takes the match, or two or four if you choose. The serve changes ends with every game, and may land anywhere in the other half of the court.",
-    "A hard shot near the lines is how you win points, and how you lose them: the harder you hit, and the more your player has to stretch or hit on the run, the more the ball strays, and a ball that lands outside the lines is out. Play against a bot of three strengths, two on one tablet, or online."
+    "Tennis siehst du bei kefche von oben, der Platz steht aufrecht, und du bist unten. Dein Spieler läuft von selbst zum Ball; was du wählst, ist der Schlag. Wische, bevor der Ball bei dir ist, in die Richtung, in die er fliegen soll: Die Richtung bestimmt, wo er landet, die Länge des Wischens, wie tief und wie hart. Ein Ring auf dem Platz zeigt, wohin du zielst.",
+    "Gezählt wird wie im Tennis: 15, 30, 40 und Spiel, mit Einstand und Vorteil, wenn es bei 40 gleich steht. Wer zuerst drei Spiele gewinnt, holt das Match, oder zwei oder vier, wenn du das wählst. Der Aufschlag wechselt mit jedem Spiel die Seite und darf überall in der anderen Platzhälfte landen.",
+    "Ein harter Schlag nahe der Linien gewinnt Punkte und verliert sie auch: Je härter du schlägst und je mehr sich dein Spieler strecken oder im Laufen schlagen muss, desto mehr streut der Ball, und ein Ball außerhalb der Linien ist aus. Spiel gegen einen Bot in drei Stärken, zu zweit an einem Tablet oder online."
   ],
   "howToPlay": [
-    "Your player runs to the ball by themselves. Before it reaches them, swipe towards where you want it to go.",
-    "A longer swipe hits deeper and harder; a short one drops the ball just over the net.",
-    "Without a swipe, your player sends it back down the middle.",
-    "Win a point when the ball bounces twice on your rival's side, or when your rival hits it out or into the net.",
-    "Points go 15, 30, 40 and game; at 40 all it's deuce, and you need two points in a row. The first to three games wins."
+    "Dein Spieler läuft von selbst zum Ball. Wische, bevor er ihn erreicht, in die Richtung, in die der Ball fliegen soll.",
+    "Ein längeres Wischen schlägt tiefer und härter; ein kurzes lässt den Ball knapp hinter das Netz fallen.",
+    "Ohne Wischen spielt dein Spieler ihn durch die Mitte zurück.",
+    "Du gewinnst einen Punkt, wenn der Ball auf der Seite deines Gegners zweimal aufspringt oder er ihn ins Aus oder ins Netz schlägt.",
+    "Gezählt wird 15, 30, 40 und Spiel; bei 40 beide heißt es Einstand, und du brauchst zwei Punkte in Folge. Wer zuerst drei Spiele hat, gewinnt."
   ],
   "controls": [
-    "Phones and tablets: swipe on the court. Two on one device: each swipes in the half by them.",
-    "Mouse: hold the button down, drag the way you want the ball to go, and let go.",
-    "Keyboard: the arrows aim (towards your rival for deep, back for short, left and right for the sides), Space or Enter down the middle. Two on one device: WASD and Space for the bottom player, the arrows and Enter for the top."
+    "Smartphone und Tablet: Wische auf dem Platz. Zu zweit an einem Gerät: Jeder wischt in der Hälfte vor sich.",
+    "Maus: Halte die Taste gedrückt, zieh in die Richtung, in die der Ball soll, und lass los.",
+    "Tastatur: Die Pfeiltasten zielen (zum Gegner hin für tief, zurück für kurz, links und rechts für die Seiten), Leertaste oder Enter durch die Mitte. Zu zweit an einem Gerät: WASD und Leertaste für den unteren Spieler, die Pfeiltasten und Enter für den oberen."
   ],
   "tips": [
-    "Aim away from your rival: a ball to the side they've just left is hard to reach.",
-    "A short ball after a deep one catches a rival standing far back.",
-    "Swipe early: your player hits the shot you chose last, as soon as the ball is in reach.",
-    "When your player has to run for the ball, play safe: a shot on the run strays more.",
-    "Leave yourself room inside the lines: the hardest shots stray furthest."
+    "Ziel weg von deinem Gegner: Ein Ball auf die Seite, die er gerade verlassen hat, ist schwer zu erreichen.",
+    "Ein kurzer Ball nach einem tiefen erwischt einen Gegner, der weit hinten steht.",
+    "Wisch früh: Dein Spieler schlägt den zuletzt gewählten Schlag, sobald der Ball in Reichweite ist.",
+    "Muss dein Spieler zum Ball laufen, spiel sicher: Ein Schlag im Laufen streut mehr.",
+    "Lass dir Platz innerhalb der Linien: Die härtesten Schläge streuen am weitesten."
   ],
   "faq": [
     {
-      "question": "Is Tennis free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Tennis kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Why doesn't my player move where I swipe?",
-      "answer": "Your player runs to the ball by themselves. A swipe chooses where the ball goes when they hit it, not where they run."
+      "question": "Warum läuft mein Spieler nicht dorthin, wo ich wische?",
+      "answer": "Dein Spieler läuft von selbst zum Ball. Ein Wischen wählt, wohin der Ball beim Schlag fliegt, nicht, wohin er läuft."
     },
     {
-      "question": "Can two people play on one device?",
-      "answer": "Yes. Choose Play on this device and lay a tablet flat between you: each player swipes in the half by them (or uses WASD or the arrows on a keyboard)."
+      "question": "Können zwei Personen an einem Gerät spielen?",
+      "answer": "Ja. Wähle „Auf diesem Gerät spielen“ und leg ein Tablet flach zwischen euch: Jeder wischt in der Hälfte vor sich (oder nutzt WASD oder die Pfeiltasten auf einer Tastatur)."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against a bot or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Kann ich pausieren?",
+      "answer": "Gegen einen Bot oder an einem Gerät ja, mit der Pausetaste des Spiels. Online läuft das Spiel weiter."
     }
   ],
   "ui": {

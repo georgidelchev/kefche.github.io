@@ -3,45 +3,45 @@
   "tagline": "Halte den Ball im Spiel, lenke ihn mit dem Schläger und zerbrich jeden Stein.",
   "description": "Spiele Steinbrecher kostenlos: zerbrich Steine mit Ball und Schläger, fang Extras und schaffe die Level, allein oder mit Freunden oder einem Bot als Partner.",
   "about": [
-    "Brick Breaker is the classic wall of bricks and a ball. Keep the ball in play with your paddle and send it up into the bricks: where it meets the paddle steers it, straight up from the middle, off to the side from the edges. Break every brick to clear a level; the next one has a new shape, more rows, stronger bricks and a slightly faster ball.",
-    "Plain bricks break at one hit, strong ones (with a frame) at two, and steel ones never break, but a level is clear without them. A broken brick sometimes drops a power-up: catch it with your paddle for a wider paddle, three balls, a slower ball, or a life. You share three lives; lose the last ball and you lose one.",
-    "Play alone or two together, each with a paddle in their half of the bottom: with a bot partner, a friend on the same device, or online. Clear three levels to win, or five or eight if you choose."
+    "Steinbrecher ist die klassische Mauer aus Steinen und ein Ball. Halt den Ball mit deinem Schläger im Spiel und schick ihn hinauf in die Steine: Wo er den Schläger trifft, bestimmt seine Richtung, gerade nach oben aus der Mitte, schräg zur Seite von den Kanten. Zerschlag jeden Stein, um ein Level zu schaffen; das nächste hat eine neue Form, mehr Reihen, stärkere Steine und einen etwas schnelleren Ball.",
+    "Normale Steine brechen beim ersten Treffer, starke (mit Rahmen) beim zweiten, und Stahlsteine brechen nie, aber ein Level ist auch ohne sie geschafft. Ein zerschlagener Stein lässt manchmal ein Extra fallen: Fang es mit deinem Schläger für einen breiteren Schläger, drei Bälle, einen langsameren Ball oder ein Leben. Ihr teilt euch drei Leben; verlierst du den letzten Ball, ist eins weg.",
+    "Spiel allein oder zu zweit miteinander, jeder mit einem Schläger in seiner Hälfte unten: mit einem Bot als Partner, mit einem Freund am selben Gerät oder online. Schaff drei Level, um zu gewinnen, oder fünf oder acht, wenn du das wählst."
   ],
   "howToPlay": [
-    "Move your paddle with your finger, the mouse or the keys. A touch, a click, Space, Enter or Up sends the ball.",
-    "Meet the ball with the middle of the paddle to send it straight up, or nearer an edge to angle it.",
-    "Break every brick to clear a level. Strong bricks take two hits; steel ones never break, and you don't need to.",
-    "Catch the falling power-ups: arrows widen your paddle, three dots split the ball in three, bars slow it, and a heart is a life.",
-    "Clear the last level to win; lose all your lives and the game is over."
+    "Bewege deinen Schläger mit dem Finger, der Maus oder den Tasten. Berühren, Klicken, Leertaste, Enter oder Pfeil nach oben schickt den Ball los.",
+    "Triff den Ball mit der Mitte des Schlägers, um ihn gerade hochzuschicken, oder näher am Rand, um ihn schräg zu lenken.",
+    "Zerschlag jeden Stein, um ein Level zu schaffen. Starke Steine brauchen zwei Treffer; Stahlsteine brechen nie, und das musst du auch nicht.",
+    "Fang die fallenden Extras: Pfeile verbreitern deinen Schläger, drei Punkte teilen den Ball in drei, Balken bremsen ihn, und ein Herz ist ein Leben.",
+    "Schaff das letzte Level, um zu gewinnen; verlierst du alle Leben, ist das Spiel vorbei."
   ],
   "controls": [
-    "Phones and tablets: touch and slide; the paddle follows your finger. Two on one device: each has the half of the screen on their side.",
-    "Mouse: hold the button and move; a click sends the ball.",
-    "Keyboard: A and D or the arrows to move, Space, Enter or Up to send the ball. Two on one device: WASD and Space for the left paddle, the arrows and Enter for the right."
+    "Smartphone und Tablet: Berühren und wischen; der Schläger folgt deinem Finger. Zu zweit an einem Gerät: Jeder hat die Bildschirmhälfte auf seiner Seite.",
+    "Maus: Taste halten und bewegen; ein Klick schickt den Ball los.",
+    "Tastatur: A und D oder die Pfeiltasten zum Bewegen, Leertaste, Enter oder Pfeil nach oben schickt den Ball los. Zu zweit an einem Gerät: WASD und Leertaste für den linken Schläger, die Pfeiltasten und Enter für den rechten."
   ],
   "tips": [
-    "Aim for the gaps: a ball that gets above the bricks breaks many at once.",
-    "Use the edges of the paddle to reach the last few bricks.",
-    "Catch three balls and a wide paddle together for a quick clear.",
-    "With a partner, keep to your half; the ball comes to both of you.",
-    "A slow ball is the moment to aim carefully."
+    "Ziel auf die Lücken: Ein Ball, der über die Steine gelangt, zerschlägt viele auf einmal.",
+    "Nutze die Kanten des Schlägers, um die letzten Steine zu erreichen.",
+    "Drei Bälle und ein breiter Schläger zusammen räumen schnell ab.",
+    "Bleib mit einem Partner in deiner Hälfte; der Ball kommt zu euch beiden.",
+    "Ein langsamer Ball ist der Moment, um genau zu zielen."
   ],
   "faq": [
     {
-      "question": "Is Brick Breaker free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Steinbrecher kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Can two people play?",
-      "answer": "Yes, together: each has a paddle in their half of the bottom and you share the lives. On one device, choose Play on this device; online, open a room. A bot can be your partner too."
+      "question": "Können zwei Personen spielen?",
+      "answer": "Ja, miteinander: Jeder hat einen Schläger in seiner Hälfte unten, und ihr teilt euch die Leben. An einem Gerät wähle „Auf diesem Gerät spielen“, online öffne einen Raum. Auch ein Bot kann dein Partner sein."
     },
     {
-      "question": "Why won't a brick break?",
-      "answer": "Grey steel bricks never break. You don't need to break them: a level is clear when every other brick is gone."
+      "question": "Warum bricht ein Stein nicht?",
+      "answer": "Graue Stahlsteine brechen nie. Du musst sie nicht zerschlagen: Ein Level ist geschafft, wenn alle anderen Steine weg sind."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "Kann ich pausieren?",
+      "answer": "Allein oder an einem Gerät ja, mit der Pausetaste des Spiels. Online läuft das Spiel weiter."
     }
   ],
   "ui": {

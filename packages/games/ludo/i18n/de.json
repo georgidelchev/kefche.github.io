@@ -3,49 +3,49 @@
   "tagline": "Würfle, bring deine Figuren raus, schick andere heim und lauf zur Mitte.",
   "description": "Spiele Ludo kostenlos im Browser für 2 bis 4 Spieler, mit vier oder zwei Figuren und fairen Würfeln vom Server online. Gegen Bots, an einem Gerät oder online.",
   "about": [
-    "Ludo is the family race game played around the world, from the old Indian game of Pachisi. Two to four players each bring their tokens out of their yard, once around the cross-shaped board, up their own home column and into the middle.",
-    "The die decides how far you go. A 6 brings a token out of the yard and gives you another roll, but a third 6 in a row ends your turn. Land on a lone token of another colour and it goes back to its yard, unless it stands on a start square or a star, which are safe. Two of one colour together can't be hit.",
-    "You need the exact number to reach home. The first player with every token home wins. Play with four tokens each, or two for a quicker game. Online, the die is rolled on our server, so nobody can know the next roll."
+    "Ludo ist das Familien-Wettlaufspiel, das überall auf der Welt gespielt wird und vom alten indischen Spiel Pachisi abstammt. Zwei bis vier Spieler bringen ihre Figuren aus ihrem Haus, einmal um das kreuzförmige Brett, ihre eigene Zielspalte hinauf und in die Mitte.",
+    "Der Würfel bestimmt, wie weit du ziehst. Eine 6 bringt eine Figur aus dem Haus und schenkt dir einen weiteren Wurf, aber eine dritte 6 in Folge beendet deinen Zug. Landest du auf einer einzelnen Figur einer anderen Farbe, muss sie zurück ins Haus, außer sie steht auf einem Startfeld oder einem Stern, die sicher sind. Zwei Figuren einer Farbe zusammen können nicht geschlagen werden.",
+    "Ins Ziel kommst du nur mit der genauen Zahl. Wer zuerst alle Figuren im Ziel hat, gewinnt. Spiel mit vier Figuren pro Person oder mit zwei für ein schnelleres Spiel. Online wird auf unserem Server gewürfelt, sodass niemand den nächsten Wurf kennen kann."
   ],
   "howToPlay": [
-    "Choose four tokens or two, then Play vs bots, Play on this device, or create a room.",
-    "The die is rolled for you at the start of each turn.",
-    "Tap one of your ringed tokens to move it by the roll. You need a 6 to bring a token out of the yard.",
-    "If no token can move, the turn passes on by itself.",
-    "Landing on a lone token of another colour sends it back to its yard, except on start squares and stars.",
-    "Go once around the board and up your home column; the last steps need the exact number."
+    "Wähle vier oder zwei Figuren, dann „Gegen Bots spielen“, „Auf diesem Gerät spielen“ oder erstelle einen Raum.",
+    "Zu Beginn jedes Zugs wird für dich gewürfelt.",
+    "Tippe auf eine deiner umrandeten Figuren, um sie um den Wurf zu ziehen. Um eine Figur aus dem Haus zu bringen, brauchst du eine 6.",
+    "Kann keine Figur ziehen, geht der Zug von selbst weiter.",
+    "Landest du auf einer einzelnen Figur einer anderen Farbe, muss sie zurück ins Haus, außer auf Startfeldern und Sternen.",
+    "Lauf einmal ums Brett und deine Zielspalte hinauf; die letzten Schritte brauchen die genaue Zahl."
   ],
   "controls": [
-    "Phones and tablets: tap a ringed token to move it.",
-    "Mouse: click a ringed token.",
-    "Keyboard: Tab moves between the tokens that can move; Enter or Space moves one."
+    "Smartphone und Tablet: Tippe auf eine umrandete Figur, um sie zu ziehen.",
+    "Maus: Klicke auf eine umrandete Figur.",
+    "Tastatur: Mit Tab wechselst du zwischen den Figuren, die ziehen können; Enter oder Leertaste zieht eine."
   ],
   "tips": [
-    "Bring a second token out early: two tokens in play give you a choice on every roll.",
-    "A token just in front of an opponent is in danger; a token on a star or a start square is safe.",
-    "Two of your tokens on one square form a block that can't be hit.",
-    "Hit when you can, above all a token that has gone a long way."
+    "Bring früh eine zweite Figur heraus: Mit zwei Figuren im Spiel hast du bei jedem Wurf eine Wahl.",
+    "Eine Figur direkt vor einem Gegner ist in Gefahr; eine Figur auf einem Stern oder Startfeld ist sicher.",
+    "Zwei deiner Figuren auf einem Feld bilden eine Sperre, die nicht geschlagen werden kann.",
+    "Schlag, wenn du kannst, vor allem eine Figur, die schon weit gekommen ist."
   ],
   "faq": [
     {
-      "question": "Is Ludo free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ist Ludo kostenlos?",
+      "answer": "Ja. kefche ist kostenlos und werbefrei, und du brauchst kein Konto zum Spielen."
     },
     {
-      "question": "Is the die fair?",
-      "answer": "Yes. Online it's rolled on our server, and the seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "Ist der Würfel fair?",
+      "answer": "Ja. Online wird auf unserem Server gewürfelt, und der Startwert der Würfe wird am Ende offengelegt, passend zum Fingerabdruck, der zu Beginn angezeigt wird."
     },
     {
-      "question": "Why can't I move?",
-      "answer": "A token in the yard needs a 6 to come out, and a token near home needs the exact number. When no token can move, the turn passes on."
+      "question": "Warum kann ich nicht ziehen?",
+      "answer": "Eine Figur im Haus braucht eine 6, um herauszukommen, und eine Figur kurz vor dem Ziel die genaue Zahl. Kann keine Figur ziehen, geht der Zug weiter."
     },
     {
-      "question": "Which squares are safe?",
-      "answer": "Every start square (in a player's colour) and the squares with a star. A token there can't be hit."
+      "question": "Welche Felder sind sicher?",
+      "answer": "Jedes Startfeld (in der Farbe eines Spielers) und die Felder mit einem Stern. Eine Figur dort kann nicht geschlagen werden."
     },
     {
-      "question": "Can I play with fewer tokens?",
-      "answer": "Yes. Choose two tokens each for a quicker game."
+      "question": "Kann ich mit weniger Figuren spielen?",
+      "answer": "Ja. Wähle zwei Figuren pro Person für ein schnelleres Spiel."
     }
   ],
   "ui": {
