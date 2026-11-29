@@ -14,7 +14,7 @@
   "won": "Gewonnen!",
   "gameOver": "Spiel vorbei",
   "score": "Punkte {score}",
-  "breadcrumb": "Brotkrumen-Navigation",
+  "breadcrumb": "Brotkrümelnavigation",
   "time": "Zeit {time}",
   "playAgain": "Nochmal spielen",
   "seeGame": "Spiel ansehen",
@@ -202,7 +202,7 @@
     "layout": "Tastaturbelegung",
     "phonetic": "Phonetisch",
     "bds": "BDS",
-    "loading": "Die Wörter werden vorbereitet …",
+    "loading": "Die Wörter werden vorbereitet…",
     "loadFailed": "Das Wörterbuch wurde nicht geladen. Prüfe die Verbindung und versuch es noch einmal."
   }
 }

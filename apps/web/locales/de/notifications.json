@@ -1,7 +1,7 @@
 {
   "title": "Benachrichtigungen",
   "description": "Freundschaftsanfragen, Einladungen, Erfolge und andere Neuigkeiten für dich.",
-  "loading": "Deine Benachrichtigungen werden geladen …",
+  "loading": "Deine Benachrichtigungen werden geladen…",
   "failed": "Deine Benachrichtigungen konnten nicht geladen werden.",
   "retry": "Erneut versuchen",
   "empty": "Noch keine Benachrichtigungen",
@@ -16,7 +16,7 @@
     "message": "{name} hat dir eine Nachricht geschickt.",
     "achievement": "Erfolg freigeschaltet: {name} ({tier}).",
     "rating": "Deine Wertung in {game} ({pool}) hat {rating} erreicht.",
-    "daily": "Tägliche Herausforderung vom {date} ({game}): Du bist Platz {rank} von {total}."
+    "daily": "Tägliche Herausforderung vom {date} ({game}): Du bist auf Platz {rank} von {total} gelandet."
   },
   "moderation": {
     "warn": "Die Moderatoren haben dir eine Verwarnung geschickt.",
@@ -27,7 +27,7 @@
     "ban": "Dein Konto ist gesperrt.",
     "reason": "Grund: {reason}.",
     "reset": {
-      "nickname": "Ein Moderator hat deinen Nickname zurückgesetzt. Du kannst in den Einstellungen einen neuen wählen.",
+      "nickname": "Ein Moderator hat deinen Spitznamen zurückgesetzt. Du kannst in den Einstellungen einen neuen wählen.",
       "avatar": "Ein Moderator hat deinen Avatar entfernt.",
       "bio": "Ein Moderator hat deine Bio gelöscht."
     }
@@ -38,7 +38,7 @@
     "hate": "Hass",
     "sexual": "sexuelle Inhalte",
     "selfHarm": "Selbstverletzung",
-    "cheating": "Betrug",
+    "cheating": "Schummeln",
     "other": "Sonstiges"
   }
 }

@@ -34,7 +34,7 @@
     "heading": "Avatar-Rahmen",
     "intro": "Rahmen sind Belohnungen fürs Spielen an aufeinanderfolgenden Tagen und für Gold-Erfolge.",
     "none": "Kein Rahmen",
-    "streak": "Tage in Folge: {current} (bisher am meisten: {best})",
+    "streak": "Tage in Folge: {current} (Rekord: {best})",
     "locked": "Gesperrt",
     "names": {
       "streak3": "3 Tage in Folge",
@@ -63,7 +63,7 @@
     "motionSystem": "Wie auf dem Gerät",
     "motionReduce": "Reduziert",
     "motionFull": "Voll",
-    "gamesHint": "Ton-, Vibrations- und Animationseinstellungen gelten für Spiele, die bald kommen."
+    "gamesHint": "Ton-, Vibrations- und Animationseinstellungen gelten für alle Spiele."
   },
   "privacy": {
     "messages": "Wer mir schreiben darf",

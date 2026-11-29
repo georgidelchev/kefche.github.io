@@ -7,11 +7,11 @@
     "blocked": "Blockiert"
   },
   "add": {
-    "label": "Freund per Nickname hinzufügen",
+    "label": "Freund per Spitzname hinzufügen",
     "submit": "Anfrage senden",
     "requested": "Freundschaftsanfrage an {name} gesendet.",
     "friends": "Du und {name} seid jetzt befreundet.",
-    "notFound": "Es gibt keinen Spieler mit diesem Nickname."
+    "notFound": "Es gibt keinen Spieler mit diesem Spitznamen."
   },
   "list": {
     "since": "Befreundet seit {date}",
@@ -21,7 +21,7 @@
   },
   "empty": {
     "friends": "Noch keine Freunde",
-    "friendsHint": "Füge Freunde hier per Nickname hinzu oder über ihr Profil.",
+    "friendsHint": "Füge Freunde hier per Spitzname hinzu oder über ihr Profil.",
     "requests": "Keine Freundschaftsanfragen",
     "blocked": "Du hast niemanden blockiert"
   },
@@ -66,7 +66,7 @@
   },
   "presence": {
     "online": "Online",
-    "lobby": "In einer Lobby: {game}",
+    "lobby": "In einem Raum: {game}",
     "playing": "Spielt {game}",
     "away": "Abwesend"
   },

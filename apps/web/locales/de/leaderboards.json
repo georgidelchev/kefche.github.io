@@ -16,7 +16,7 @@
   "weekEnds": "Eine neue Woche beginnt {date}.",
   "device": "Die Ergebnisse auf dieser Bestenliste werden auf dem Gerät jedes Spielers gemessen, ein schnellerer Bildschirm oder ein schnelleres Handy hilft also ein wenig.",
   "you": "Du",
-  "yourPlace": "Dein Platz: #{rank} von {total}",
+  "yourPlace": "Dein Platz: {rank} von {total}",
   "empty": "Auf dieser Bestenliste steht noch niemand.",
   "hidden": "Du bist in den Bestenlisten verborgen. Das kannst du in den Einstellungen ändern.",
   "loading": "Bestenliste wird geladen…",

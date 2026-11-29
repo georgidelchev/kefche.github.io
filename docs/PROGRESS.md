@@ -4281,14 +4281,19 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
   - **Glossaries:** `docs/i18n/<locale>.md` for the ten languages besides English. Each has the form of address the site already uses (checked across the locale files: _du_, _tú_, _vous_, _você_, _вы_, _ти_, _आप_, 你 and です/ます), punctuation, loanwords, the limits, and 43 key terms as each locale now says them, with their keys. CLAUDE.md and ADDING_A_LANGUAGE point to them.
   - **Noticed:** Russian has two strings that address the player as _ты_ (step 7).
 - [x] **Step 2, dropped:** I planned it against a 3 MB limit on Workers Free. Cloudflare's limits page today (read 2026-11-29) gives a Worker 64 MiB uncompressed on both plans, with no compressed limit, and 1 s to start. The arena bundle is 1.6 MiB uncompressed. The lists stay in the bundle as ADR-0050 has them, and step 12 measures the bundle and a table's start again with every new list.
-- [ ] **Step 3, German** (in two commits):
+- [x] **Step 3, German** (in two commits):
   - [x] **The game pages:** the long sections of all 101 games (about, how to play, controls, tips, FAQ; about 47,000 German words), written in German rather than translated word for word, with the boards' own German labels quoted exactly (each checked against the game's `ui` strings) and the site's terms from the glossary. German has no text left in English (`--same=de`: 0).
     - **Adapted for German readers:** tips that only work in English now use German (Hangman's common letters E, N, I, S, R, A, T; Anagrams' and Letter Grid's endings and pieces such as -EN, -ER, SCH, CH, EI). Familiar German names are mentioned where they are generic: Stadt, Land, Fluss for Categories, Mau-Mau for Crazy Colors, Sternhalma for Chinese Checkers.
     - **Trademarks removed** (SPEC §19): Memory Match was called "Memory" in German and French and "Мемори" in Russian, which is a trademark. It is now "Gedächtnisspiel", "Jeu de mémoire" and "Игра на память", with their descriptions; the push wording was regenerated. A draft line naming Ludo's best-known German trademark was taken out before it was committed.
     - **Fixed in every language:** three FAQ answers were out of date. Dots and Boxes and Four in a Row said online games "are coming" (they've had rooms and quick match since Phase 5), and Memory Match said taking turns online "is coming later" (that's Memory Pairs, Phase 12). English and Bulgarian were corrected, and so were the English copies in the other nine locales, so the check still counts them as untranslated.
     - **A board term:** Belote's four of a kind was "Viererpasch", a dice word; it's "Carré" now.
     - **Left as written for later steps:** the pack games' FAQs still say they're played in English and Bulgarian; each pack step (13 to 26) updates that answer in every language when the game gains one.
-  - [ ] **The interface:** the 16 namespaces and the games' short texts read through, and the allowlist reviewed.
+  - [x] **The interface:** all 16 namespaces read through beside the English (the staff pages more quickly), and every game's German name checked for trademarks.
+    - **Grammar:** "Du schaust diese Partie zu" (dieser), "Du bist Platz 2 von 5" (auf Platz), and a broken clause in the privacy notice's activity paragraph.
+    - **One term each:** "Spitzname" everywhere (the Friends page, a moderation notice and the staff pages said "Nickname"), "Raum" for a room ("Lobby" in a presence line, the privacy notice and the staff pages), "Bestenliste" for a leaderboard on the staff pages too, and "Schummeln" for cheating in notices, as on the report form.
+    - **Smaller things:** "Brotkrümelnavigation", the record in the play-streak line ("Rekord"), "pushen" in the guidelines, one wording for "last updated", and no space before "…" (8 strings).
+    - **In every language:** the settings said sound and animation settings apply to "games, which arrive soon" (true in Phase 2). Now they apply to all games, in all 11 locales.
+    - **The allowlist:** German keeps 112 entries that are rightly English (names such as Backgammon or Sudoku, words German uses: Avatar, Chat, Level, Bot, Blitz). Two went stale with the fixes and were removed. The glossaries were regenerated from the corrected strings.
 
 ## Known issues
 
