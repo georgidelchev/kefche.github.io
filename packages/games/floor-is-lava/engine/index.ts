@@ -281,9 +281,15 @@ export const engine: MatchEngine<World, Input, undefined, Snapshot> = {
  * A bot (SPEC §9.5): it keeps moving (a tile it stands on cracks), always
  * towards the best solid tile near it: one with solid tiles around it, far
  * from the edge of the holes, not too near a rival. Over a gap, or about to
- * be, it jumps. Weaker bots look less far and think less often.
+ * be, it jumps. Weaker bots look less far, think less often, and slip: now
+ * and then they take a tile that isn't the best, or jump a moment late.
  */
-const player = (thinkEvery: number, reach: number, care: number): MatchBot<World, Input> => ({
+const player = (
+  thinkEvery: number,
+  reach: number,
+  care: number,
+  slip: number,
+): MatchBot<World, Input> => ({
   thinkEvery,
   steer(world, seat, { rng }) {
     const me = world.players[seat];
@@ -340,6 +346,7 @@ const player = (thinkEvery: number, reach: number, care: number): MatchBot<World
     });
     let best = -1;
     let bestScore = -Infinity;
+    const reachable: number[] = [];
     for (let r = Math.max(0, hr - reach); r <= Math.min(ROWS - 1, hr + reach); r++) {
       for (let c = Math.max(0, hc - reach); c <= Math.min(COLS - 1, hc + reach); c++) {
         const k = r * COLS + c;
@@ -347,6 +354,7 @@ const player = (thinkEvery: number, reach: number, care: number): MatchBot<World
         if (k === here || state !== 0) continue;
         const gap = holes((c + 0.5) * TILE, (r + 0.5) * TILE);
         if (gap > 0 && (!canJump || gap > TILE)) continue;
+        reachable.push(k);
         let around = 0;
         for (let dr = -1; dr <= 1; dr++) {
           for (let dc = -1; dc <= 1; dc++) {
@@ -376,6 +384,9 @@ const player = (thinkEvery: number, reach: number, care: number): MatchBot<World
         }
       }
     }
+    if (slip > 0 && reachable.length > 0 && rng.next() < slip) {
+      best = reachable[Math.floor(rng.next() * reachable.length)] ?? best;
+    }
     if (best < 0) {
       // Nothing good in reach: anywhere still standing, near and with the least gap on the way.
       let near = Infinity;
@@ -404,14 +415,14 @@ const player = (thinkEvery: number, reach: number, care: number): MatchBot<World
       if (state < 0 || (state > 0 && state < (at / RUN) * TICKS_PER_SECOND + 8)) gapSoon = true;
     }
     const underfoot = world.tiles[here] ?? -1;
-    const gap = gapSoon || (underfoot > 0 && underfoot < 6);
+    const gap = (gapSoon || (underfoot > 0 && underfoot < 6)) && !(slip > 0 && rng.next() < slip);
     const jump = gap && me.air === 0 && me.wait === 0 ? (me.pressed + 1) & 255 : me.pressed;
     return { target, dx: 0, dy: 0, jump };
   },
 });
 
 export const bots: MatchBots<World, Input> = {
-  easy: player(9, 1, 0.6),
-  medium: player(6, 2, 1),
-  hard: player(3, 3, 1.4),
+  easy: player(9, 1, 0.6, 0.35),
+  medium: player(6, 2, 1, 0.2),
+  hard: player(3, 4, 1.4, 0),
 };

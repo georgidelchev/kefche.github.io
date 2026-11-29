@@ -24263,7 +24263,7 @@ var engine40 = {
     }
   }
 };
-var player7 = (thinkEvery, reach3, care) => ({
+var player7 = (thinkEvery, reach3, care, slip) => ({
   thinkEvery,
   steer(world, seat, { rng }) {
     const me = world.players[seat];
@@ -24316,6 +24316,7 @@ var player7 = (thinkEvery, reach3, care) => ({
     });
     let best = -1;
     let bestScore = -Infinity;
+    const reachable = [];
     for (let r = Math.max(0, hr - reach3); r <= Math.min(ROWS4 - 1, hr + reach3); r++) {
       for (let c = Math.max(0, hc - reach3); c <= Math.min(COLS4 - 1, hc + reach3); c++) {
         const k = r * COLS4 + c;
@@ -24323,6 +24324,7 @@ var player7 = (thinkEvery, reach3, care) => ({
         if (k === here || state !== 0) continue;
         const gap2 = holes((c + 0.5) * TILE, (r + 0.5) * TILE);
         if (gap2 > 0 && (!canJump || gap2 > TILE)) continue;
+        reachable.push(k);
         let around2 = 0;
         for (let dr = -1; dr <= 1; dr++) {
           for (let dc = -1; dc <= 1; dc++) {
@@ -24350,6 +24352,9 @@ var player7 = (thinkEvery, reach3, care) => ({
         }
       }
     }
+    if (slip > 0 && reachable.length > 0 && rng.next() < slip) {
+      best = reachable[Math.floor(rng.next() * reachable.length)] ?? best;
+    }
     if (best < 0) {
       let near = Infinity;
       world.tiles.forEach((t2, k) => {
@@ -24375,15 +24380,15 @@ var player7 = (thinkEvery, reach3, care) => ({
       if (state < 0 || state > 0 && state < at3 / RUN2 * TICKS_PER_SECOND13 + 8) gapSoon = true;
     }
     const underfoot = world.tiles[here] ?? -1;
-    const gap = gapSoon || underfoot > 0 && underfoot < 6;
+    const gap = (gapSoon || underfoot > 0 && underfoot < 6) && !(slip > 0 && rng.next() < slip);
     const jump = gap && me.air === 0 && me.wait === 0 ? me.pressed + 1 & 255 : me.pressed;
     return { target: target2, dx: 0, dy: 0, jump };
   }
 });
 var bots9 = {
-  easy: player7(9, 1, 0.6),
-  medium: player7(6, 2, 1),
-  hard: player7(3, 3, 1.4)
+  easy: player7(9, 1, 0.6, 0.35),
+  medium: player7(6, 2, 1, 0.2),
+  hard: player7(3, 4, 1.4, 0)
 };
 
 // packages/games/floor-is-lava/manifest.ts
