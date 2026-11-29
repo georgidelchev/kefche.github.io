@@ -65,6 +65,8 @@
     "onboarding": "Finish setting up your account to play online.",
     "onboardingLink": "Finish setup",
     "backToGame": "Back to the game",
+    "matchUnreachable": "The match server can't be reached right now. Try again, or play against bots on this device.",
+    "playBots": "Play against bots",
     "suspendedUntil": "You're suspended from online play until {until}."
   },
   "browser": {

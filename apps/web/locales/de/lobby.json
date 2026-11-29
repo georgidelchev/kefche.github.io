@@ -65,6 +65,8 @@
     "onboarding": "Richte dein Konto fertig ein, um online zu spielen.",
     "onboardingLink": "Einrichtung abschließen",
     "backToGame": "Zurück zum Spiel",
+    "matchUnreachable": "Der Spielserver ist gerade nicht erreichbar. Versuche es noch einmal oder spiele auf diesem Gerät gegen Bots.",
+    "playBots": "Gegen Bots spielen",
     "suspendedUntil": "Du bist bis {until} vom Online-Spiel ausgeschlossen."
   },
   "browser": {

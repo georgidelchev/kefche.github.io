@@ -98,6 +98,8 @@ export interface RoomStrings {
   onboarding: string;
   onboardingLink: string;
   backToGame: string;
+  matchUnreachable: string;
+  playBots: string;
   /** "You can't play online until {until}." (`errors.suspended`: without an end). */
   suspendedUntil: string;
   errors: Record<RoomErrorCode, string>;
@@ -410,6 +412,8 @@ export function roomStrings(t: AppT): RoomStrings {
     onboarding: t("lobby:room.onboarding"),
     onboardingLink: t("lobby:room.onboardingLink"),
     backToGame: t("lobby:room.backToGame"),
+    matchUnreachable: t("lobby:room.matchUnreachable"),
+    playBots: t("lobby:room.playBots"),
     suspendedUntil: t("lobby:room.suspendedUntil", { until: "{until}" }),
     errors: {
       room_not_found: t("lobby:errors.room_not_found"),

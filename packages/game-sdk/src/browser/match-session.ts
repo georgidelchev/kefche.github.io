@@ -91,6 +91,12 @@ const BEHIND_MS = 100;
 /** Online, an input goes at most this often (the latest one): ten a second, as the cost allows. */
 const INPUT_MS = 100;
 const PING_MS = 20_000;
+/**
+ * Online, after this long without reaching the server (past the free plan's
+ * daily limit, or no network), the session stops trying and reports
+ * "unreachable": the page then offers to try again or play bots here.
+ */
+const GIVE_UP_MS = 15_000;
 
 export function createMatchSession<World, Input, Config, Snapshot>(
   context: GameContext,
@@ -239,6 +245,8 @@ function onlineSession<World, Input, Config, Snapshot>(
   let ping: ReturnType<typeof setInterval> | null = null;
   let retry: ReturnType<typeof setTimeout> | null = null;
   let attempts = 0;
+  // Since when the server has been out of reach (null while connected).
+  let downSince: number | null = performance.now();
 
   const send = (text: MatchClientText) => {
     if (socket?.readyState === WebSocket.OPEN) socket.send(JSON.stringify(text));
@@ -282,6 +290,7 @@ function onlineSession<World, Input, Config, Snapshot>(
       if (!text) return;
       if (text.t === "welcome") {
         attempts = 0;
+        downSince = null;
         mySeat = text.seat;
         started = true;
         lastSent = "";
@@ -302,6 +311,13 @@ function onlineSession<World, Input, Config, Snapshot>(
       if (ping) clearInterval(ping);
       ping = null;
       if (closed || ended) return;
+      const now = performance.now();
+      downSince ??= now;
+      if (now - downSince >= GIVE_UP_MS) {
+        closed = true;
+        context.report({ type: "unreachable" });
+        return;
+      }
       // Back in a moment: the match goes on without us meanwhile.
       attempts++;
       retry = setTimeout(() => void connect(), Math.min(5000, 500 * attempts));

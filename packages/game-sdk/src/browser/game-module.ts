@@ -170,6 +170,8 @@ export interface TurnReport {
 export type GameEvent =
   | { type: "start" }
   | { type: "score"; score: number }
+  /** Online: the server couldn't be reached for a while, and the game has stopped trying. */
+  | { type: "unreachable" }
   | TurnReport
   | {
       type: "finish";

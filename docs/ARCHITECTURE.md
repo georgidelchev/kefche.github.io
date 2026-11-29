@@ -354,7 +354,7 @@ Measured in step 35 on the local arena Worker with two accounts in Chrome, the t
 | At most: a 3-minute duel, both always moving     | 3,600                 | 182      | **22.5 GB-s**               |
 
 - **Workers Free** (100,000 requests and 13,000 GB-s a day): about 550 of the longest, busiest duels a day, both limits running out together; typical matches are well under that (about 2,200 three-lap kart races by duration). Matches share the day with arenas, tables and race relays.
-- **Past the limit** the arena Worker refuses connections until 00:00 UTC, and a room's match keeps trying to connect; nothing offers bots on the device instead yet (PROGRESS, Known issues).
+- **Past the limit** the arena Worker refuses connections until 00:00 UTC. A room's match that can't reach it for 15 s stops trying (the game reports `unreachable`) and offers Try again, or leaving the room for the game's page to play bots on the device.
 - **Feel** (step 35, Chrome, 1280 px): with eight in a battle, about 1 ms of main-thread work a frame (3 to 5 ms with the CPU 4× slower), no long tasks; Tower Defense, which re-renders its grid of buttons with each snapshot, 2 ms (9 ms at 4×); the arenas 1.4 to 1.6 ms (6 to 7 ms at 4×). From a key to the tank moving on screen: 17 to 51 ms, 41 to 53 ms at 4× slower.
 
 ## Internationalization

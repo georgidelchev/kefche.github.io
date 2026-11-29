@@ -65,6 +65,8 @@
     "onboarding": "Terminez la configuration de votre compte pour jouer en ligne.",
     "onboardingLink": "Terminer la configuration",
     "backToGame": "Retour au jeu",
+    "matchUnreachable": "Le serveur de parties est injoignable pour le moment. Réessayez, ou jouez contre des bots sur cet appareil.",
+    "playBots": "Jouer contre des bots",
     "suspendedUntil": "Vous ne pouvez pas jouer en ligne jusqu’au {until}."
   },
   "browser": {

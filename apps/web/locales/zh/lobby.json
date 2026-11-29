@@ -65,6 +65,8 @@
     "onboarding": "完成账户设置后即可在线玩。",
     "onboardingLink": "完成设置",
     "backToGame": "返回游戏",
+    "matchUnreachable": "暂时无法连接对局服务器。请重试，或在本设备上与机器人对战。",
+    "playBots": "与机器人对战",
     "suspendedUntil": "你已被禁止在线游戏，直到 {until}。"
   },
   "browser": {

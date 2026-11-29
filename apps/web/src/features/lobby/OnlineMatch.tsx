@@ -125,6 +125,8 @@ export function OnlineMatch({
   const [report, setReport] = useState<TurnReport | null>(null);
   // A real-time match reports no turns: it says when it has started instead.
   const [started, setStarted] = useState(false);
+  // A real-time match whose server couldn't be reached (past the free plan's daily limit).
+  const [unreachable, setUnreachable] = useState(false);
   const [result, setResult] = useState<GameResult | null>(null);
   const [muted, setMuted] = useState(isMuted);
   const [busy, setBusy] = useState(false);
@@ -292,6 +294,7 @@ export function OnlineMatch({
           report: (event) => {
             if (event.type === "turn") setReport(event);
             else if (event.type === "start") setStarted(true);
+            else if (event.type === "unreachable") setUnreachable(true);
             else if (event.type === "finish") finished(event.result);
           },
         });
@@ -380,7 +383,7 @@ export function OnlineMatch({
             </p>
           </Overlay>
         )}
-        {count === 0 && !report && !started && !failed && (
+        {count === 0 && !report && !started && !failed && !unreachable && (
           <p
             role="status"
             className="absolute inset-0 flex items-center justify-center gap-3 text-lg"
@@ -404,6 +407,25 @@ export function OnlineMatch({
               }}
             >
               {player.retry}
+            </Button>
+          </Overlay>
+        )}
+        {unreachable && !result && (
+          <Overlay>
+            <p role="alert" className="text-lg">
+              {s.matchUnreachable}
+            </p>
+            <Button
+              onClick={() => {
+                setUnreachable(false);
+                setAttempt(attempt + 1);
+              }}
+            >
+              {player.retry}
+            </Button>
+            {/* Leaving goes back to the game's page, which offers bots on this device. */}
+            <Button variant="ghost" onClick={onLeave}>
+              {s.playBots}
             </Button>
           </Overlay>
         )}

@@ -65,6 +65,8 @@
     "onboarding": "オンラインで遊ぶには、アカウントの設定を完了してください。",
     "onboardingLink": "設定を完了する",
     "backToGame": "ゲームに戻る",
+    "matchUnreachable": "現在、対戦サーバーに接続できません。もう一度試すか、この端末でボットと対戦してください。",
+    "playBots": "ボットと対戦",
     "suspendedUntil": "{until}までオンライン対戦はできません。"
   },
   "browser": {
