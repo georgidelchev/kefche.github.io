@@ -1,58 +1,58 @@
 {
-  "name": "Sauteur Céleste",
-  "tagline": "Rebondissez de plateforme en plateforme. Jusqu'où monterez-vous ?",
-  "description": "Jouez gratuitement à Sauteur Céleste : rebondissez le long d'une tour infinie de plateformes, en inclinant, touchant ou au clavier, seul ou en course.",
+  "name": "Sauteur céleste",
+  "tagline": "Rebondissez de plateforme en plateforme. Jusqu'où monterez-vous ?",
+  "description": "Jouez gratuitement à Sauteur céleste : rebondissez le long d'une tour infinie de plateformes, en inclinant, touchant ou au clavier, seul ou en course.",
   "about": [
-    "Sky Jumper is an endless climb. Your little jumper bounces by itself every time it lands on a platform; all you do is steer it left and right so that each bounce lands on the next platform up. Miss, and you fall. Drop below the bottom of the screen and the climb is over.",
-    "The tower changes as you rise. Plain platforms stay put, ones with arrows slide from side to side, cracked ones hold you for a single bounce and then fall apart, and springs launch you far higher than a normal bounce. Higher up, platforms get narrower and further apart, and more of them move or crumble.",
-    "The sides of the tower wrap around: leave on the left and you come back on the right, which is often the quickest way to the next platform. Climb alone to beat your best height, or race up to seven friends online on the very same tower. When everyone has fallen, or the time runs out, the highest climber wins."
+    "Sauteur céleste est une ascension sans fin. Votre petit sauteur rebondit tout seul chaque fois qu'il atterrit sur une plateforme ; vous n'avez qu'à le diriger à gauche et à droite pour que chaque rebond le pose sur la plateforme suivante, plus haut. Ratez-la et vous tombez. Passez sous le bas de l'écran et l'ascension est terminée.",
+    "La tour change à mesure que vous montez. Les plateformes simples restent en place, celles qui ont des flèches glissent d'un côté à l'autre, les fissurées ne tiennent qu'un rebond avant de s'effondrer, et les ressorts vous propulsent bien plus haut qu'un rebond normal. Plus haut, les plateformes sont plus étroites et plus espacées, et plus nombreuses à bouger ou à s'effriter.",
+    "Les côtés de la tour communiquent : sortez par la gauche et vous revenez par la droite, ce qui est souvent le chemin le plus court vers la plateforme suivante. Grimpez seul pour battre votre record de hauteur, ou faites la course en ligne contre sept amis au plus sur exactement la même tour. Quand tout le monde est tombé, ou que le temps est écoulé, celui qui est monté le plus haut gagne."
   ],
   "howToPlay": [
-    "The jumper bounces by itself whenever it lands on a platform.",
-    "Steer left and right so that each bounce lands on a higher platform.",
-    "Alone, your first touch or key press starts the climb. In a race, everyone sets off together.",
-    "Falling below the bottom of the screen ends your climb. Your score is the height you reached.",
-    "Leave one side of the tower and you come back on the other."
+    "Le sauteur rebondit tout seul chaque fois qu'il atterrit sur une plateforme.",
+    "Dirigez-le à gauche et à droite pour que chaque rebond le pose sur une plateforme plus haute.",
+    "En solo, votre premier toucher ou appui sur une touche lance l'ascension. En course, tout le monde part ensemble.",
+    "Passer sous le bas de l'écran termine votre ascension. Votre score est la hauteur atteinte.",
+    "Sortez d'un côté de la tour et vous revenez par l'autre."
   ],
   "controls": [
-    "Phones and tablets: hold the left or right half of the game to steer that way. Or press Tilt to steer and tilt the device.",
-    "Mouse: hold the button down on the left or right half of the game.",
-    "Keyboard: hold the Left and Right arrows, or A and D. Space starts a climb."
+    "Téléphones et tablettes : maintenez la moitié gauche ou droite du jeu pour aller de ce côté. Ou appuyez sur Incliner pour diriger et inclinez l'appareil.",
+    "Souris : maintenez le bouton enfoncé sur la moitié gauche ou droite du jeu.",
+    "Clavier : maintenez les flèches gauche et droite, ou A et D. Espace lance une ascension."
   ],
   "tips": [
-    "Steer early: the jumper takes a moment to pick up speed sideways.",
-    "Look for the platform you'll land on while you're still rising, not when you're already falling.",
-    "Springs are worth a detour: one of them is worth several normal bounces.",
-    "A cracked platform only holds once, so don't plan to come back to it.",
-    "Going off the side is often shorter than crossing the whole screen."
+    "Dirigez tôt : le sauteur met un instant à prendre de la vitesse sur le côté.",
+    "Repérez la plateforme où vous allez atterrir pendant que vous montez encore, pas quand vous tombez déjà.",
+    "Les ressorts valent un détour : un seul vaut plusieurs rebonds normaux.",
+    "Une plateforme fissurée ne tient qu'une fois : ne comptez pas y revenir.",
+    "Sortir par le côté est souvent plus court que traverser tout l'écran."
   ],
   "faq": [
     {
-      "question": "Is Sky Jumper free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Sauteur céleste est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Why doesn't tilting work?",
-      "answer": "Press Tilt to steer first. Some phones ask your permission to use motion; if you say no, or your device has no tilt sensor, steer by holding the sides of the game instead."
+      "question": "Pourquoi l'inclinaison ne marche-t-elle pas ?",
+      "answer": "Appuyez d'abord sur Incliner pour diriger. Certains téléphones demandent votre autorisation pour utiliser le mouvement ; si vous refusez, ou si votre appareil n'a pas de capteur d'inclinaison, dirigez plutôt en maintenant les côtés du jeu."
     },
     {
-      "question": "Is every race the same tower?",
-      "answer": "Every racer in one race climbs exactly the same platforms. A new race, or a new climb alone, builds a new tower."
+      "question": "Chaque course a-t-elle la même tour ?",
+      "answer": "Tous les participants d'une même course grimpent exactement les mêmes plateformes. Une nouvelle course, ou une nouvelle ascension en solo, construit une nouvelle tour."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the climb waits. In a race the clock keeps running for everyone."
+      "question": "Puis-je mettre en pause ?",
+      "answer": "En solo, oui : utilisez le bouton pause du lecteur, ou changez d'onglet et l'ascension attend. En course, le chrono continue pour tout le monde."
     }
   ],
   "ui": {
     "height": "Hauteur",
     "bestLabel": "Record",
     "startHint": "Touchez, cliquez ou appuyez sur une flèche pour commencer",
-    "boardLabel": "Sauteur Céleste. Hauteur {score}.",
+    "boardLabel": "Sauteur céleste. Hauteur {score}.",
     "fell": "Tombé. Hauteur {score}.",
     "tilt": "Incliner pour diriger",
-    "tiltDenied": "Le mouvement n'est pas autorisé : maintenez les côtés du jeu pour diriger.",
-    "tiltMissing": "Aucun capteur d'inclinaison : maintenez les côtés du jeu pour diriger."
+    "tiltDenied": "Le mouvement n'est pas autorisé : maintenez les côtés du jeu pour diriger.",
+    "tiltMissing": "Aucun capteur d'inclinaison : maintenez les côtés du jeu pour diriger."
   },
   "achievements": {
     "sky-high": {

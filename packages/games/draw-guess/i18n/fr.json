@@ -1,83 +1,83 @@
 {
-  "name": "Dessine et devine",
+  "name": "Dessinez et devinez",
   "tagline": "Dessinez un mot secret pendant que vos amis se pressent de le deviner.",
-  "description": "Jouez gratuitement à Dessine et devine en ligne : dessinez à tour de rôle un mot secret pendant que 3 à 10 amis le devinent, en anglais et en bulgare.",
+  "description": "Jouez gratuitement à Dessinez et devinez en ligne : dessinez à tour de rôle un mot secret pendant que 3 à 10 amis le devinent, en anglais et en bulgare.",
   "about": [
-    "Dessine et devine est le jeu d'ambiance des croquis rapides et des réponses folles. À chaque tour, un joueur dessine un mot secret et tous les autres tentent de le deviner pendant que le dessin apparaît sur leur écran.",
-    "Celui qui dessine choisit un mot parmi trois et le dessine au doigt, à la souris ou au stylet : dix couleurs, trois épaisseurs, annuler et effacer. Ni lettres ni chiffres dans le dessin, c'est promis. Les autres tapent leurs propositions ; une proposition à une lettre près reçoit un indice privé.",
-    "Devinez en premier pour gagner le plus : 10, puis 8, 7, 6 et 5 pour tous les suivants. Le dessinateur gagne 4 points par joueur qui trouve, alors un dessin clair paie. Chacun dessine une fois par manche, pour une à trois manches, et le plus de points l'emporte. On y joue en ligne de 3 à 10 amis, en anglais ou en bulgare. Le dessin parvient aux joueurs à mesure qu'il se fait et n'est jamais conservé."
+    "Dessinez et devinez est le jeu d'ambiance des croquis rapides et des propositions folles. À chaque tour, un joueur dessine un mot secret, et tous les autres essaient de le deviner au plus vite à partir du dessin qui apparaît sur leur écran.",
+    "Le dessinateur choisit un mot parmi trois, puis le dessine au doigt, à la souris ou au stylet : dix couleurs, trois tailles de pinceau, annuler et effacer. Pas de lettres ni de chiffres dans le dessin, c'est une question d'honneur. Les autres tapent leurs propositions ; une proposition à une lettre près reçoit en privé l'indication qu'elle est proche.",
+    "Trouver en premier rapporte le plus : 10, puis 8, 7, 6, et 5 pour tous les suivants. Le dessinateur marque 4 par joueur qui trouve, un dessin clair paie donc. Chacun dessine une fois par manche, d'une à trois manches, et le plus de points l'emporte. Dessinez et devinez se joue en ligne avec 3 à 10 amis, en anglais ou en bulgare. Le dessin est transmis aux joueurs au fur et à mesure et n'est jamais enregistré."
   ],
   "howToPlay": [
-    "Créez un salon de 3 à 10 joueurs et choisissez la langue des mots et le nombre de manches.",
+    "Créez un salon avec 3 à 10 joueurs et choisissez la langue des mots et le nombre de manches.",
     "À votre tour, choisissez un mot parmi trois et dessinez-le avant la fin du temps.",
-    "Les autres tapent des propositions. Une proposition proche reçoit un indice que vous seul voyez.",
-    "Le premier qui trouve gagne 10, puis 8, 7, 6 et 5 pour tous les suivants. Le dessinateur gagne 4 par joueur qui trouve.",
-    "Le tour s'arrête quand tous ont trouvé ou quand le temps est écoulé. Après toutes les manches, le plus de points l'emporte."
+    "Les autres tapent leurs propositions. Une proposition proche reçoit une indication que vous seul voyez.",
+    "Le premier à trouver marque 10, puis 8, 7, 6, et 5 pour tous les suivants. Le dessinateur marque 4 par joueur qui trouve.",
+    "Le tour se termine quand tout le monde a trouvé ou que le temps est écoulé. Quand chaque joueur a dessiné à chaque manche, le plus de points l'emporte."
   ],
   "controls": [
-    "Dessinez au doigt, à la souris ou au stylet sur le papier blanc. Dessiner demande un pointeur ; deviner se fait avec n'importe quel clavier.",
-    "Choisissez une couleur et une épaisseur ; Annuler retire le dernier trait et Effacer vide le papier.",
-    "Tapez une proposition et appuyez sur Entrée ou Deviner. En bulgare, un clavier sans cyrillique écrit phonétiquement."
+    "Dessinez au doigt, à la souris ou au stylet sur le papier blanc. Dessiner demande un pointeur ; deviner fonctionne avec n'importe quel clavier.",
+    "Choisissez une couleur et une taille de pinceau ; Annuler reprend le dernier trait et Effacer vide le papier.",
+    "Tapez une proposition et appuyez sur Entrée ou Deviner. En bulgare, un clavier sans cyrillique tape de façon phonétique."
   ],
   "tips": [
-    "Dessinez d'abord la grande forme, puis les détails : les autres devinent dès les premiers traits.",
-    "Utilisez la couleur : un cercle jaune avec des rayons dit soleil plus vite qu'un noir.",
-    "Proposez souvent : une mauvaise réponse ne coûte rien, et vous en avez douze par tour.",
-    "Regardez les tirets : ils disent combien de lettres a le mot.",
-    "Un indice « proche » veut dire qu'une lettre diffère : essayez une autre forme du mot."
+    "Dessinez d'abord la grande forme, puis les détails : les autres devinent dès les premiers traits.",
+    "Utilisez la couleur : un cercle jaune entouré de traits dit soleil plus vite qu'un noir.",
+    "Proposez souvent : les mauvaises réponses ne coûtent rien, et vous en avez douze par tour.",
+    "Regardez les blancs : ils indiquent combien de lettres a le mot.",
+    "Une indication « proche » signifie qu'une lettre est fausse : essayez le pluriel ou une autre orthographe."
   ],
   "faq": [
     {
-      "question": "Dessine et devine est-il gratuit ?",
-      "answer": "Oui. kefche est gratuit, sans publicité, et aucun compte n'est nécessaire pour jouer en invité dans le salon d'un ami."
+      "question": "Dessinez et devinez est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer en invité dans le salon d'un ami."
     },
     {
-      "question": "Combien de joueurs faut-il ?",
-      "answer": "De trois à dix, en ligne. Pas de bots : dessiner et deviner un dessin, c'est pour les humains."
+      "question": "Combien de joueurs faut-il ?",
+      "answer": "Trois à dix, en ligne. Il n'y a pas de bots : dessiner et deviner un dessin, c'est une affaire de personnes."
     },
     {
-      "question": "Mon dessin est-il enregistré ?",
-      "answer": "Non. Vos traits parviennent aux autres pendant que vous dessinez et ne sont conservés nulle part ; seuls les mots et les propositions comptent pour le résultat."
+      "question": "Mon dessin est-il enregistré ?",
+      "answer": "Non. Vos traits sont envoyés aux autres joueurs pendant que vous dessinez et ne sont stockés nulle part ; seuls les mots et les propositions comptent pour le résultat."
     },
     {
-      "question": "Puis-je jouer sur téléphone ?",
-      "answer": "Oui. Dessinez au doigt et tapez avec le clavier du téléphone."
+      "question": "Puis-je jouer sur un téléphone ?",
+      "answer": "Oui. Dessinez au doigt et tapez vos propositions avec le clavier du téléphone."
     },
     {
-      "question": "Dans quelles langues puis-je jouer ?",
-      "answer": "Pour l'instant en anglais et en bulgare, chacune avec ses mots. D'autres langues arrivent."
+      "question": "Dans quelles langues puis-je jouer ?",
+      "answer": "En anglais et en bulgare pour l'instant, chacune avec ses propres mots. D'autres langues arrivent."
     }
   ],
   "ui": {
     "scores": "Joueurs et points",
-    "points": "Points : {n}",
+    "points": "Points : {n}",
     "drawingTag": "dessine",
     "guessedTag": "✓ trouvé",
     "turnOf": "Tour {n} sur {total}",
-    "wordWas": "Le mot était {word}. Trouvé par : {n}",
-    "chooseWord": "Choisissez un mot à dessiner :",
+    "wordWas": "Le mot était {word}. Trouvé par : {n}",
+    "chooseWord": "Choisissez un mot à dessiner :",
     "choosing": "{name} choisit un mot…",
     "wordsTitle": "Mots dessinés",
-    "historyLine": "{name} a dessiné {word} (trouvé par : {n})",
-    "yourWord": "Dessinez : {word}",
-    "youGotIt": "Trouvé : {word}. Attendez les autres.",
-    "guessThis": "{name} dessine. Devinez le mot (lettres : {n})",
+    "historyLine": "{name} a dessiné {word} (trouvé par : {n})",
+    "yourWord": "Dessinez : {word}",
+    "youGotIt": "Trouvé : {word}. Attendez les autres.",
+    "guessThis": "{name} dessine. Devinez le mot (lettres : {n})",
     "giveUp": "Abandonner ce mot",
-    "giveUpSure": "Abandonner ? Touchez encore",
+    "giveUpSure": "Abandonner ? Touchez encore",
     "guessLabel": "Votre proposition",
     "guessSend": "Deviner",
-    "closeHint": "{guess}, c'est proche !",
+    "closeHint": "{guess}, c'est proche !",
     "noGuessesLeft": "Plus de propositions pour ce tour.",
-    "guessesLeft": "Propositions restantes : {n}",
+    "guessesLeft": "Propositions restantes : {n}",
     "you": "Vous",
-    "feedRight": "{name} a trouvé le mot !",
-    "feedRightWord": "{name} a trouvé : {guess}",
-    "feedClose": "{name} : {guess} (proche)",
-    "feedHidden": "{name} : ***",
-    "feedWrong": "{name} : {guess}",
+    "feedRight": "{name} a trouvé le mot !",
+    "feedRightWord": "{name} a trouvé : {guess}",
+    "feedClose": "{name} : {guess} (proche)",
+    "feedHidden": "{name} : ***",
+    "feedWrong": "{name} : {guess}",
     "feedTitle": "Propositions, les plus récentes d'abord",
     "canvasDrawing": "Votre dessin",
-    "canvasLabel": "Le dessin (traits : {n})",
+    "canvasLabel": "Le dessin (traits : {n})",
     "colours": "Couleur",
     "colourBlack": "Noir",
     "colourGrey": "Gris",

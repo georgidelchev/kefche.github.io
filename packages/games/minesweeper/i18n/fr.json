@@ -1,55 +1,55 @@
 {
   "name": "Démineur",
   "tagline": "Déminez le champ sans toucher de mine, indice après indice.",
-  "description": "Jouez au Démineur gratuitement : premier clic sûr, drapeaux par appui long, trois niveaux. Battez votre record ou défiez vos amis en ligne.",
+  "description": "Jouez au Démineur gratuitement : premier clic sûr, drapeaux par appui long, trois niveaux. Battez votre record ou défiez vos amis en ligne.",
   "about": [
-    "Minesweeper is a logic puzzle on a grid of hidden cells, some of which hide mines. Reveal a cell without a mine and it shows how many of its eight neighbours do. Use those numbers to work out where the mines are, and reveal every safe cell to win. Reveal a mine and the game is over.",
-    "Three levels are on offer: Beginner, 9 × 9 with 10 mines; Intermediate, 16 × 16 with 40; and Expert, 16 × 30 with 99, set upright to fit a phone. The mines are laid only after your first reveal, never on it or next to it, and the field is checked so that it can almost always be cleared by logic alone, without guessing.",
-    "Play alone to beat your best time on each level, or race friends online. In a race everyone starts on the same marked cell, so everyone gets the same field."
+    "Le démineur est un casse-tête de logique sur une grille de cases cachées, dont certaines cachent des mines. Révélez une case sans mine et elle indique combien de ses huit voisines en cachent une. Servez-vous de ces nombres pour trouver où sont les mines, et révélez toutes les cases sûres pour gagner. Révélez une mine et la partie est perdue.",
+    "Trois niveaux sont proposés : Débutant, 9 × 9 avec 10 mines ; Intermédiaire, 16 × 16 avec 40 ; et Expert, 16 × 30 avec 99, posé à la verticale pour tenir sur un téléphone. Les mines ne sont placées qu'après votre première case révélée, jamais dessus ni à côté, et le champ est vérifié pour pouvoir presque toujours être déminé par la seule logique, sans deviner.",
+    "Jouez seul pour battre votre meilleur temps à chaque niveau, ou faites la course en ligne contre vos amis. En course, tout le monde commence sur la même case marquée, donc tout le monde reçoit le même champ."
   ],
   "howToPlay": [
-    "Choose a level. The clock starts with the field.",
-    "Reveal a cell. A number tells you how many mines touch it; a blank opens its neighbours for you.",
-    "Mark a cell you know hides a mine with a flag.",
-    "When a number already has all its mines flagged, tap it to reveal its other neighbours at once (chording).",
-    "Reveal every cell without a mine to win. Revealing a mine ends the game."
+    "Choisissez un niveau. Le chrono démarre avec le champ.",
+    "Révélez une case. Un nombre indique combien de mines la touchent ; une case vide ouvre ses voisines pour vous.",
+    "Marquez d'un drapeau une case dont vous savez qu'elle cache une mine.",
+    "Quand toutes les mines d'un nombre ont leur drapeau, touchez-le pour révéler d'un coup ses autres voisines.",
+    "Révélez toutes les cases sans mine pour gagner. Révéler une mine termine la partie."
   ],
   "controls": [
-    "Phones and tablets: tap to reveal; press and hold to place or remove a flag, or turn on Flag mode so taps flag.",
-    "Mouse: click to reveal, right-click to flag, click a number to chord.",
-    "Keyboard: move with the arrow keys, press Enter or Space to reveal (or chord a number), and F to flag.",
-    "Pause or start a new field from the bar above the game."
+    "Téléphones et tablettes : touchez pour révéler ; appuyez longuement pour poser ou retirer un drapeau, ou activez le Mode drapeau pour que les touchers posent des drapeaux.",
+    "Souris : clic pour révéler, clic droit pour un drapeau, clic sur un nombre pour révéler ses voisines.",
+    "Clavier : déplacez-vous avec les flèches, appuyez sur Entrée ou Espace pour révéler (ou ouvrir autour d'un nombre), et F pour un drapeau.",
+    "Mettez en pause ou lancez un nouveau champ depuis la barre au-dessus du jeu."
   ],
   "tips": [
-    "A 1 with only one hidden neighbour means that neighbour is a mine.",
-    "A number whose mines are all found makes every other neighbour safe.",
-    "Look for patterns along a wall of numbers: 1-2-1 and 1-2-2-1 show exactly where the mines are.",
-    "Flag only what you need. Chording with correct flags is the fastest way to clear ground.",
-    "On Expert, open the easy areas first; the numbers there often solve the hard spots."
+    "Un 1 qui n'a qu'une seule voisine cachée signifie que cette voisine est une mine.",
+    "Un nombre dont toutes les mines sont trouvées rend sûres toutes ses autres voisines.",
+    "Cherchez des motifs le long d'un mur de nombres : 1-2-1 et 1-2-2-1 montrent exactement où sont les mines.",
+    "Ne posez que les drapeaux utiles. Ouvrir autour des nombres avec des drapeaux justes est le moyen le plus rapide d'avancer.",
+    "En Expert, ouvrez d'abord les zones faciles ; leurs nombres résolvent souvent les endroits difficiles."
   ],
   "faq": [
     {
-      "question": "Is Minesweeper free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le démineur est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Can my first click hit a mine?",
-      "answer": "No. Mines are laid after your first reveal and never on that cell or its neighbours."
+      "question": "Mon premier clic peut-il tomber sur une mine ?",
+      "answer": "Non. Les mines sont placées après votre première case révélée, et jamais sur cette case ni sur ses voisines."
     },
     {
-      "question": "Will I ever have to guess?",
-      "answer": "Rarely. Each field is checked to be clearable by logic from the start; if the check can't find one in time, the field may need a guess."
+      "question": "Devrai-je parfois deviner ?",
+      "answer": "Rarement. Chaque champ est vérifié pour pouvoir être déminé par la logique dès le départ ; si la vérification n'en trouve pas un à temps, le champ peut demander de deviner."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone starts on the same marked cell, so everyone gets the same field, and the first to clear it wins."
+      "question": "Comment fonctionnent les courses ?",
+      "answer": "Tout le monde commence sur la même case marquée, donc tout le monde reçoit le même champ, et le premier à le déminer gagne."
     }
   ],
   "ui": {
-    "best": "Record : {time}",
+    "best": "Record : {time}",
     "time": "Temps",
     "moves": "Coups",
-    "newBest": "Nouveau record !",
+    "newBest": "Nouveau record !",
     "changeSize": "Changer de taille",
     "boardLabel": "Champ de mines",
     "chooseLevel": "Choisissez un niveau",
@@ -68,9 +68,9 @@
     "cellNumber": "{cell}, {count}",
     "cellMine": "{cell}, mine",
     "startHint": "La première case ouverte est toujours sûre. La case marquée ouvre une clairière.",
-    "startRace": "Commencez sur la case marquée : tout le monde a le même champ.",
-    "cleared": "Champ déminé !",
-    "exploded": "Boum ! Vous avez touché une mine.",
+    "startRace": "Commencez sur la case marquée : tout le monde a le même champ.",
+    "cleared": "Champ déminé !",
+    "exploded": "Boum ! Vous avez touché une mine.",
     "changeLevel": "Changer de niveau"
   },
   "achievements": {

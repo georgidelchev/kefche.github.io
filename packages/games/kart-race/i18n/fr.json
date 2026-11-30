@@ -1,61 +1,61 @@
 {
-  "name": "Course de Karts",
-  "tagline": "Trois tours, huit karts, des boîtes d'objets sur la piste : le premier à la ligne gagne.",
-  "description": "Joue gratuitement : des karts vus de dessus, trois circuits, des objets équitables, de 1 à 8 joueurs contre des bots, sur un appareil ou en ligne.",
+  "name": "Course de karts",
+  "tagline": "Trois tours, huit karts, des boîtes d'objets sur la piste : le premier à la ligne gagne.",
+  "description": "Jouez gratuitement : des karts vus de dessus, trois circuits, des objets équitables, de 1 à 8 joueurs contre des bots, sur un appareil ou en ligne.",
   "about": [
-    "Kart Race is a track seen from above with up to eight karts on it. A kart drives itself forward and turns, only so fast, towards where you point; off the road the grass slows it right down. Three laps, and the first across the line wins.",
-    "Boxes on the road give an item: a boost, a patch of oil to drop behind you, or a spark to fire ahead. Oil and sparks spin a kart round for a second. Every kart has the same chances from a box, whatever its place, so no item is there to help whoever is last or first.",
-    "One to eight play, against bots, two on one device, or online, on three tracks: Ring Road, The Hook and Switchbacks. The grid order is drawn by chance. The race ends when everyone is home, or 15 seconds after the winner."
+    "La course de karts se joue sur un circuit vu de dessus, avec jusqu'à huit karts. Un kart avance tout seul et tourne, à vitesse limitée, vers l'endroit que vous pointez ; hors de la route, l'herbe le ralentit fortement. Trois tours, et le premier à franchir la ligne gagne.",
+    "Les boîtes sur la route donnent un objet : un turbo, une flaque d'huile à lâcher derrière vous, ou une étincelle à tirer devant. L'huile et les étincelles font tourner un kart sur lui-même pendant une seconde. Chaque kart a les mêmes chances dans une boîte, quelle que soit sa place : aucun objet n'est là pour aider le dernier ou le premier.",
+    "De un à huit joueurs, contre des bots, à deux sur un appareil ou en ligne, sur trois circuits : Périphérique, Le Crochet et Lacets. L'ordre sur la grille est tiré au sort. La course se termine quand tout le monde est arrivé, ou 15 secondes après le vainqueur."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to go; let go and the kart drives straight on. The arrows or WASD steer too.",
-    "Drive over a box to get an item; a quick tap uses it, and so do a second finger, Space and Enter.",
-    "A boost speeds you up for a moment, oil drops behind you, and a spark flies straight ahead.",
-    "Keep to the road: the grass is slow.",
-    "A lap counts only all the way round. After three laps the first across the line wins."
+    "Maintenez le doigt (ou la souris) là où vous voulez aller ; relâchez et le kart file tout droit. Les flèches ou WASD dirigent aussi.",
+    "Roulez sur une boîte pour obtenir un objet ; un toucher rapide l'utilise, tout comme un deuxième doigt, Espace et Entrée.",
+    "Le turbo vous accélère un instant, l'huile tombe derrière vous et l'étincelle file tout droit devant.",
+    "Restez sur la route : l'herbe est lente.",
+    "Un tour ne compte que s'il est complet. Après trois tours, le premier à franchir la ligne gagne."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to go; tap to use your item (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to go, click to use your item.",
-    "Keyboard: the arrows or WASD to steer, Space or Enter to use your item. Two on one device: WASD and Space for one kart, the arrows and Enter for the other."
+    "Téléphones et tablettes : maintenez le doigt là où vous voulez aller ; touchez pour utiliser votre objet (ou utilisez un deuxième doigt). À deux sur un appareil : chacun utilise la moitié de l'écran de son côté.",
+    "Souris : maintenez le bouton là où vous voulez aller, cliquez pour utiliser votre objet.",
+    "Clavier : les flèches ou WASD pour diriger, Espace ou Entrée pour utiliser votre objet. À deux sur un appareil : WASD et Espace pour un kart, les flèches et Entrée pour l'autre."
   ],
   "tips": [
-    "Point a little ahead of the bend, not at it: the kart needs room to turn.",
-    "Take bends on the inside and you go round in less road.",
-    "Save a boost for a straight; in a bend it can push you onto the grass.",
-    "Drop oil just before a bend, where the kart behind can't go round it.",
-    "Fire a spark only with a kart straight ahead: it flies in a line."
+    "Visez un peu au-delà du virage, pas le virage lui-même : le kart a besoin de place pour tourner.",
+    "Prenez les virages à la corde et vous ferez moins de chemin.",
+    "Gardez un turbo pour une ligne droite ; dans un virage, il peut vous envoyer dans l'herbe.",
+    "Lâchez l'huile juste avant un virage, là où le kart derrière ne peut pas l'éviter.",
+    "Ne tirez une étincelle que s'il y a un kart droit devant : elle file en ligne droite."
   ],
   "faq": [
     {
-      "question": "Is Kart Race free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "La course de karts est-elle gratuite ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Do the items help whoever is behind?",
-      "answer": "No. Every kart has the same chances from a box whatever its place, so the race is won on the road."
+      "question": "Les objets aident-ils ceux qui sont derrière ?",
+      "answer": "Non. Chaque kart a les mêmes chances dans une boîte quelle que soit sa place : la course se gagne sur la route."
     },
     {
-      "question": "Can I cut across the grass?",
-      "answer": "You can drive on it, but it's slow, and a lap counts only once you've been all the way round the track."
+      "question": "Puis-je couper par l'herbe ?",
+      "answer": "Vous pouvez y rouler, mais c'est lent, et un tour ne compte qu'une fois le circuit entièrement parcouru."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the race goes on."
+      "question": "Puis-je mettre en pause ?",
+      "answer": "Contre des bots ou sur un seul appareil, oui, avec le bouton pause du lecteur. En ligne, la course continue."
     }
   ],
   "ui": {
-    "trackLabel": "Course de Karts. Tour {lap} sur {laps}, place {place} sur {count}. Objet : {item}.",
+    "trackLabel": "Course de karts. Tour {lap} sur {laps}, place {place} sur {count}. Objet : {item}.",
     "lapShown": "Tour {lap}/{laps}",
     "placeShown": "Place {place}/{count}",
     "itemNone": "Pas d'objet",
     "itemBoost": "Turbo",
     "itemOil": "Huile",
     "itemSpark": "Étincelle",
-    "goSaid": "Partez !",
+    "goSaid": "Partez !",
     "lapSaid": "Tour {lap} sur {laps}.",
     "homeSaid": "{name} a terminé à la place {place}.",
-    "controlsHint": "Maintiens là où tu veux aller ; touche (ou Espace) pour ton objet. Touches : flèches ou WASD.",
+    "controlsHint": "Maintenez là où vous voulez aller ; touchez (ou Espace) pour votre objet. Touches : flèches ou WASD.",
     "trackOption": "Circuit",
     "trackRing": "Périphérique",
     "trackHook": "Le Crochet",
@@ -64,11 +64,11 @@
   "achievements": {
     "champion": {
       "name": "Drapeau à Damier",
-      "description": "Gagne {count, plural, one {# course de karts} other {# courses de karts}}"
+      "description": "Gagnez {count, plural, one {# course de karts} other {# courses de karts}}"
     },
     "regular": {
       "name": "Habitué",
-      "description": "Joue {count, plural, one {# course de karts} other {# courses de karts}}"
+      "description": "Jouez {count, plural, one {# course de karts} other {# courses de karts}}"
     }
   },
   "leaderboards": {}

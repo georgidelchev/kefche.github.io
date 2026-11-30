@@ -1,47 +1,47 @@
 {
-  "name": "Blocs qui Tombent",
+  "name": "Blocs qui tombent",
   "tagline": "Tournez et placez les pièces qui tombent. Une rangée pleine disparaît.",
-  "description": "Jouez gratuitement à Blocs qui Tombent : tournez et placez les pièces pour effacer des rangées, avec réserve et pièce fantôme, seul ou en course.",
+  "description": "Jouez gratuitement à Blocs qui tombent : tournez et placez les pièces pour effacer des rangées, avec réserve et pièce fantôme, seul ou en course.",
   "about": [
-    "Falling Blocks is a puzzle against gravity. Pieces made of four squares drop one at a time into a well ten squares wide. Move them left and right, turn them, and fit them into the stack below: fill a whole row and it clears, and everything above drops down. Let the stack reach the top of the well and the game is over.",
-    "The longer you last, the faster the pieces fall: every ten rows cleared is a new level. Clearing several rows with one piece is worth far more than clearing them one by one, and four at once is the best of all. A faint outline shows where the piece will land, the next five pieces wait on the right, and you can put one piece aside in the hold box to swap in later.",
-    "Play alone to beat your best, or race up to seven friends online on the very same pieces. With garbage lines turned on in the room, clearing two or more rows at once pushes rows of grey squares up under another racer's stack. Clear rows quickly to cancel what's coming your way. The highest score when the time runs out, or the last one standing, wins."
+    "Blocs qui tombent est un casse-tête contre la gravité. Des pièces de quatre carrés tombent une à une dans un puits de dix carrés de large. Déplacez-les à gauche et à droite, faites-les tourner et emboîtez-les dans la pile du dessous : remplissez une rangée entière et elle disparaît, et tout ce qui est au-dessus descend. Si la pile atteint le haut du puits, la partie est finie.",
+    "Plus vous tenez, plus les pièces tombent vite : toutes les dix rangées effacées, un nouveau niveau commence. Effacer plusieurs rangées avec une seule pièce rapporte bien plus que de les effacer une à une, et quatre d'un coup, c'est le mieux. Un contour léger montre où la pièce va tomber, les cinq pièces suivantes attendent à droite, et vous pouvez mettre une pièce de côté dans la réserve pour l'utiliser plus tard.",
+    "Jouez seul pour battre votre record, ou affrontez jusqu'à sept amis en ligne avec exactement les mêmes pièces. Avec les rangées pénalité activées dans le salon, effacer deux rangées ou plus d'un coup fait monter des rangées de carrés gris sous la pile d'un autre joueur. Effacez vite pour annuler ce qui arrive vers vous. Le meilleur score à la fin du temps, ou le dernier encore en jeu, l'emporte."
   ],
   "howToPlay": [
-    "Move the falling piece left and right and turn it to fit the stack.",
-    "Fill a row from side to side and it clears. Several rows at once score far more.",
-    "Drop a piece straight down at once, or speed it up while you hold Down.",
-    "Put a piece aside with Hold and bring it back later: once per piece.",
-    "The game ends when the stack reaches the top. Every ten rows the pieces fall faster."
+    "Déplacez la pièce qui tombe à gauche et à droite et faites-la tourner pour qu'elle s'emboîte dans la pile.",
+    "Remplissez une rangée d'un bord à l'autre et elle disparaît. Plusieurs rangées d'un coup rapportent bien plus.",
+    "Lâchez une pièce tout en bas d'un coup, ou accélérez-la en maintenant Bas.",
+    "Mettez une pièce de côté avec Réserver et reprenez-la plus tard : une fois par pièce.",
+    "La partie se termine quand la pile atteint le haut. Toutes les dix rangées, les pièces tombent plus vite."
   ],
   "controls": [
-    "Phones and tablets: the buttons under the well move, turn, drop and hold. Hold Left, Right or Down to keep going.",
-    "Mouse: the same buttons, pressed and held.",
-    "Keyboard: Left and Right (or A and D) move, Up, W or X turns clockwise, Z or Q turns the other way, Down or S drops faster, Space drops at once, C holds."
+    "Téléphones et tablettes : les boutons sous le puits déplacent, tournent, lâchent et réservent. Maintenez Gauche, Droite ou Bas pour continuer.",
+    "Souris : les mêmes boutons, appuyés et maintenus.",
+    "Clavier : Gauche et Droite (ou A et D) déplacent, Haut, W ou X tournent à droite, Z ou Q tournent à gauche, Bas ou S accélèrent la chute, Espace lâche d'un coup, C réserve."
   ],
   "tips": [
-    "Keep the stack flat and leave one column open at the side for the long bar: four rows at once is worth the most.",
-    "Use the outline: it shows exactly where the piece will land before you drop it.",
-    "Hold the long bar for when your column is ready.",
-    "A gap covered by a piece is hard to clear. Plan two pieces ahead with the queue on the right.",
-    "In a race with garbage, clearing rows also cancels garbage on its way to you."
+    "Gardez la pile plate et laissez une colonne libre sur le côté pour la longue barre : quatre rangées d'un coup, c'est ce qui rapporte le plus.",
+    "Servez-vous du contour : il montre exactement où la pièce va tomber avant que vous la lâchiez.",
+    "Gardez la longue barre en réserve pour le moment où votre colonne est prête.",
+    "Un trou recouvert par une pièce est difficile à effacer. Prévoyez deux pièces d'avance avec la file de droite.",
+    "Dans une course avec pénalités, effacer des rangées annule aussi les pénalités qui arrivent vers vous."
   ],
   "faq": [
     {
-      "question": "Is Falling Blocks free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Blocs qui tombent est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "What are garbage lines?",
-      "answer": "In a race in a room with garbage turned on, clearing two rows at once sends one grey row to another racer, three send two, and four send four. Grey rows rise under their stack with one gap each."
+      "question": "Que sont les rangées pénalité ?",
+      "answer": "Dans une course dans un salon où elles sont activées, effacer deux rangées d'un coup envoie une rangée grise à un autre joueur, trois en envoient deux et quatre en envoient quatre. Les rangées grises montent sous sa pile, chacune avec un trou."
     },
     {
-      "question": "Does everyone in a race get the same pieces?",
-      "answer": "Yes. Every racer in one race gets exactly the same pieces in the same order."
+      "question": "Tout le monde reçoit-il les mêmes pièces dans une course ?",
+      "answer": "Oui. Tous les participants d'une course reçoivent exactement les mêmes pièces dans le même ordre."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the game waits. In a race the clock keeps running for everyone."
+      "question": "Puis-je mettre en pause ?",
+      "answer": "Seul, oui : utilisez le bouton pause du jeu, ou changez d'onglet et la partie attend. En course, le chrono continue pour tout le monde."
     }
   ],
   "ui": {
@@ -51,7 +51,7 @@
     "bestLabel": "Record",
     "holdLabel": "Réserve",
     "nextLabel": "Suivantes",
-    "boardLabel": "Blocs qui Tombent. Score {score}, rangées {lines}.",
+    "boardLabel": "Blocs qui tombent. Score {score}, rangées {lines}.",
     "left": "Aller à gauche",
     "right": "Aller à droite",
     "down": "Descendre plus vite",
@@ -59,7 +59,7 @@
     "turnLeft": "Tourner à gauche",
     "turnRight": "Tourner à droite",
     "hold": "Réserver",
-    "cleared": "Rangées effacées : {rows}.",
+    "cleared": "Rangées effacées : {rows}.",
     "over": "Partie terminée. Score {score}, rangées {lines}.",
     "garbageOption": "Rangées pénalité",
     "garbageOff": "Non",

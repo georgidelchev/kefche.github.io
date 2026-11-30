@@ -1,54 +1,54 @@
 {
-  "name": "Le Sol Est de la Lave",
-  "tagline": "Bougez sans arrêt : chaque dalle où vous restez s'effondre dans la lave.",
-  "description": "Jouez gratuitement : un sol de dalles qui s'effondrent dans la lave, de 2 à 8 joueurs ; bougez, sautez les trous et restez le dernier debout.",
+  "name": "Le sol est de la lave",
+  "tagline": "Bougez sans arrêt : chaque dalle où vous restez s'effondre dans la lave.",
+  "description": "Jouez gratuitement : un sol de dalles qui s'effondrent dans la lave, de 2 à 8 joueurs ; bougez, sautez les trous et restez le dernier debout.",
   "about": [
-    "Floor Is Lava is a floor of stone tiles over glowing lava. Every tile wears as you stand on it: stay too long and it cracks, and a moment later it drops into the lava. Run across it quickly and it holds. As time goes on, tiles start cracking by themselves too, so the floor keeps shrinking.",
-    "If there's nothing under you, you fall. A jump carries you over a gap (one tile wide or so), but you can't jump again straight away. Players bump into each other, so mind the edges when others are near.",
-    "Two to eight play, each for themselves, against bots, two on one device, or online. The last one standing wins; if more than one is still standing after two and a half minutes, they share first place."
+    "Le sol est de la lave est un sol de dalles de pierre au-dessus d'une lave rougeoyante. Chaque dalle s'use quand vous restez dessus : attendez trop et elle se fissure, puis tombe dans la lave un instant après. Traversez-la vite et elle tient. Avec le temps, les dalles se fissurent aussi toutes seules, le sol ne cesse donc de rétrécir.",
+    "S'il n'y a rien sous vos pieds, vous tombez. Un saut vous fait franchir un trou (d'environ une dalle), mais vous ne pouvez pas ressauter tout de suite. Les joueurs se bousculent, alors attention aux bords quand d'autres sont près de vous.",
+    "Deux à huit joueurs, chacun pour soi, contre des bots, à deux sur un appareil ou en ligne. Le dernier debout gagne ; s'il en reste plusieurs au bout de deux minutes et demie, ils partagent la première place."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to run; the arrows or WASD run too.",
-    "Keep moving: a tile you stand on too long cracks and falls.",
-    "A quick tap, a second finger, Space or Enter jumps, over a gap about a tile wide. Then you wait a moment before the next jump.",
-    "Nothing under you and not in the air: you fall into the lava.",
-    "Be the last one standing."
+    "Maintenez un doigt (ou la souris) là où vous voulez courir ; les flèches ou WASD fonctionnent aussi.",
+    "Ne vous arrêtez pas : une dalle sur laquelle vous restez trop longtemps se fissure et tombe.",
+    "Un toucher rapide, un deuxième doigt, Espace ou Entrée fait sauter, par-dessus un trou d'environ une dalle. Ensuite, il faut attendre un instant avant le saut suivant.",
+    "Rien sous vos pieds et pas en l'air : vous tombez dans la lave.",
+    "Soyez le dernier debout."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to run; tap to jump (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to run, click to jump.",
-    "Keyboard: the arrows or WASD to run, Space or Enter to jump. Two on one device: WASD and Space for one player, the arrows and Enter for the other."
+    "Téléphones et tablettes : maintenez là où vous voulez courir ; touchez pour sauter (ou utilisez un deuxième doigt). À deux sur un appareil : chacun utilise la moitié de l'écran de son côté.",
+    "Souris : maintenez le bouton là où vous voulez courir, cliquez pour sauter.",
+    "Clavier : les flèches ou WASD pour courir, Espace ou Entrée pour sauter. À deux sur un appareil : WASD et Espace pour un joueur, les flèches et Entrée pour l'autre."
   ],
   "tips": [
-    "Stay where the floor is widest, away from the holes.",
-    "Don't trap yourself on an island: keep a way out.",
-    "Save your jump for when you need it.",
-    "A crowded tile wears fast: give the others room, or bump them off.",
-    "Late on, tiles crack by themselves: watch for the red ones."
+    "Restez là où le sol est le plus large, loin des trous.",
+    "Ne vous enfermez pas sur une île : gardez une sortie.",
+    "Gardez votre saut pour quand vous en avez besoin.",
+    "Une dalle bondée s'use vite : laissez de la place aux autres, ou poussez-les dehors.",
+    "Vers la fin, les dalles se fissurent toutes seules : surveillez les rouges."
   ],
   "faq": [
     {
-      "question": "Is Floor Is Lava free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le sol est de la lave est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Why did a tile fall when I wasn't on it?",
-      "answer": "After the first fifteen seconds, tiles start cracking by themselves, more and more often. A cracking tile shrinks and shows cracks before it falls."
+      "question": "Pourquoi une dalle est-elle tombée alors que je n'étais pas dessus ?",
+      "answer": "Après les quinze premières secondes, les dalles commencent à se fissurer toutes seules, de plus en plus souvent. Une dalle qui se fissure rétrécit et montre des fissures avant de tomber."
     },
     {
-      "question": "How far can I jump?",
-      "answer": "About one tile: a jump lasts half a second and carries you a little faster. Then you wait two seconds before the next."
+      "question": "Jusqu'où puis-je sauter ?",
+      "answer": "Environ une dalle : un saut dure une demi-seconde et vous porte un peu plus vite. Ensuite, il faut attendre deux secondes avant le suivant."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Puis-je mettre en pause ?",
+      "answer": "Contre des bots ou sur un appareil, oui, avec le bouton pause du jeu. En ligne, la partie continue."
     }
   ],
   "ui": {
-    "floorLabel": "Le Sol Est de la Lave. Reste {time}. Encore debout : {count}.",
-    "standingShown": "Debout : {count}",
-    "fallSaid": "Tombé : {name}.",
-    "controlsHint": "Maintenez où courir ; touchez (ou Espace) pour sauter. Touches : flèches ou WASD."
+    "floorLabel": "Le sol est de la lave. Reste {time}. Encore debout : {count}.",
+    "standingShown": "Debout : {count}",
+    "fallSaid": "Tombé : {name}.",
+    "controlsHint": "Maintenez où courir ; touchez (ou Espace) pour sauter. Touches : flèches ou WASD."
   },
   "achievements": {
     "champion": {

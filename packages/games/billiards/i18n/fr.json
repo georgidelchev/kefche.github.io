@@ -1,47 +1,47 @@
 {
   "name": "Billard",
-  "tagline": "Billard à huit : rentrez votre groupe, puis la noire.",
-  "description": "Jouez au billard gratuitement : billard américain à la huit avec une vraie physique, effets coulé et rétro, contre des bots de trois niveaux, à deux ou en ligne.",
+  "tagline": "Billard à huit : rentrez votre groupe, puis la noire.",
+  "description": "Jouez au billard gratuitement : billard américain à la huit avec une vraie physique, effets coulé et rétro, contre des bots de trois niveaux, à deux ou en ligne.",
   "about": [
-    "Billiards is eight-ball pool on a full table in your browser. Aim the cue ball, choose the power and the spin, and shoot. Every ball on the table rolls, collides and bounces off the cushions as real ones do, so a good shot plans where the cue ball stops as well as which ball drops.",
-    "Break the rack, then claim a group: the first ball you pot after the break makes solids (1 to 7) or stripes (9 to 15) yours. Pot every ball of your group and then the black 8 to win. Keep shooting as long as you pot your own balls. Pot the cue ball, miss everything, or hit the other group first, and your opponent gets the cue ball in hand to place anywhere.",
-    "Play against bots of three strengths, pass one device between two, or play a friend online. Alone, practise clearing the whole table with the 8 last in as few shots as you can."
+    "Ici, le billard est du billard américain à la 8 sur une table complète dans votre navigateur. Visez avec la bille blanche, choisissez la force et l'effet, et jouez. Chaque bille roule, s'entrechoque et rebondit sur les bandes comme une vraie, si bien qu'un bon coup prévoit où la blanche s'arrête autant que la bille qui tombe.",
+    "Cassez le triangle, puis prenez un groupe : la première bille que vous empochez après la casse vous attribue les pleines (1 à 7) ou les rayées (9 à 15). Empochez toutes les billes de votre groupe puis la 8 noire pour gagner. Vous continuez à jouer tant que vous empochez vos billes. Si vous empochez la blanche, ne touchez rien ou touchez d'abord l'autre groupe, votre adversaire a la bille en main et la place où il veut.",
+    "Jouez contre des bots de trois niveaux, passez un appareil entre deux joueurs ou affrontez un ami en ligne. Seul, entraînez-vous à vider toute la table, la 8 en dernier, en le moins de coups possible."
   ],
   "howToPlay": [
-    "Aim by pointing at the table (or dragging on a touch screen). The dotted line shows where the cue ball meets the first ball and where that ball goes.",
-    "Set the power and the spin, then press Shoot. Follow makes the cue ball run on after a hit, draw brings it back.",
-    "After the break, your first potted ball decides your group: solids or stripes.",
-    "Pot all of your group, then the 8. Potting the 8 early, or with a foul, loses.",
-    "A foul gives the other player the cue ball in hand: tap the table to place it."
+    "Visez en pointant la table (ou en faisant glisser sur un écran tactile). La ligne en pointillé montre où la blanche touche la première bille et où va celle-ci.",
+    "Réglez la force et l'effet, puis appuyez sur Jouer. L'effet coulé fait continuer la blanche après le choc, l'effet rétro la fait revenir.",
+    "Après la casse, votre première bille empochée décide de votre groupe : pleines ou rayées.",
+    "Empochez tout votre groupe, puis la 8. Empocher la 8 trop tôt, ou sur une faute, fait perdre.",
+    "Une faute donne à l'autre joueur la bille en main : touchez la table pour la placer."
   ],
   "controls": [
-    "Phones and tablets: drag on the table to aim; tap to place the cue ball when it's in hand. Use the sliders for power and spin.",
-    "Mouse: point to aim, click to place the cue ball in hand.",
-    "Keyboard: Tab to the Direction, Power and Spin sliders and use the arrow keys, then Tab to Shoot and press Enter or Space."
+    "Téléphones et tablettes : faites glisser sur la table pour viser ; touchez pour placer la blanche quand vous l'avez en main. Utilisez les curseurs pour la force et l'effet.",
+    "Souris : pointez pour viser, cliquez pour placer la blanche en main.",
+    "Clavier : Tab jusqu'aux curseurs Direction, Force et Effet et utilisez les flèches, puis Tab jusqu'à Jouer et appuyez sur Entrée ou Espace."
   ],
   "tips": [
-    "Aim at the ghost ball: the cue ball has to touch the object ball on the side away from the pocket.",
-    "Thin cuts need more power and send the cue ball off fast; play them gently near a pocket.",
-    "Use draw to stop the cue ball from following an object ball into the pocket.",
-    "With the cue ball in hand, place it for an easy straight shot rather than a hard long one.",
-    "Leave the 8 near a pocket for when your group is cleared."
+    "Visez la bille fantôme : la blanche doit toucher la bille visée du côté opposé à la poche.",
+    "Les coupes fines demandent plus de force et envoient la blanche vite ; jouez-les en douceur près d'une poche.",
+    "Utilisez le rétro pour que la blanche ne suive pas une bille dans la poche.",
+    "Avec la bille en main, placez-la pour un coup droit et facile plutôt qu'un long coup difficile.",
+    "Laissez la 8 près d'une poche pour le moment où votre groupe sera vidé."
   ],
   "faq": [
     {
-      "question": "Is Billiards free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le billard est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "What happens if the 8 goes down on the break?",
-      "answer": "It goes back on its spot and play goes on. Potting it any other time before your group is cleared loses the game."
+      "question": "Que se passe-t-il si la 8 tombe à la casse ?",
+      "answer": "Elle revient sur sa mouche et le jeu continue. L'empocher à tout autre moment avant d'avoir vidé votre groupe fait perdre la partie."
     },
     {
-      "question": "What is a foul?",
-      "answer": "Potting the cue ball, hitting no ball at all, or hitting the other player's group (or the 8 too early) first. After a foul, the other player places the cue ball anywhere."
+      "question": "Qu'est-ce qu'une faute ?",
+      "answer": "Empocher la blanche, ne toucher aucune bille, ou toucher d'abord le groupe de l'autre joueur (ou la 8 trop tôt). Après une faute, l'autre joueur place la blanche où il veut."
     },
     {
-      "question": "Can I practise alone?",
-      "answer": "Yes. Choose one player and clear the table, with the 8 last. Your score is the number of shots you took."
+      "question": "Puis-je m'entraîner seul ?",
+      "answer": "Oui. Choisissez un joueur et videz la table, la 8 en dernier. Votre score est le nombre de coups joués."
     }
   ],
   "ui": {
@@ -50,8 +50,8 @@
     "open": "table ouverte",
     "practice": "entraînement",
     "toShoot": "À {name} de jouer",
-    "inHand": "{name} : bille en main. Touchez la table pour la placer.",
-    "tableLabel": "La table de billard. Billes restantes : {left}.",
+    "inHand": "{name} : bille en main. Touchez la table pour la placer.",
+    "tableLabel": "La table de billard. Billes restantes : {left}.",
     "direction": "Direction",
     "power": "Force",
     "spin": "Effet",
@@ -61,14 +61,14 @@
     "shoot": "Jouer",
     "undo": "Annuler",
     "cantPlace": "La bille blanche ne peut pas aller là.",
-    "potted": "{name} : {balls} rentrée(s).",
-    "nothing": "{name} : rien de rentré.",
-    "foulScratch": "Faute : la blanche est tombée.",
-    "foulMissed": "Faute : aucune bille touchée.",
-    "foulWrong": "Faute : mauvaise bille touchée en premier.",
+    "potted": "{name} : {balls} rentrée(s).",
+    "nothing": "{name} : rien de rentré.",
+    "foulScratch": "Faute : la blanche est tombée.",
+    "foulMissed": "Faute : aucune bille touchée.",
+    "foulWrong": "Faute : mauvaise bille touchée en premier.",
     "yourTurn": "À {name} de jouer.",
-    "wins": "Vainqueur : {name} !",
-    "clearedIn": "Table nettoyée en {shots} coups !",
+    "wins": "Vainqueur : {name} !",
+    "clearedIn": "Table nettoyée en {shots} coups !",
     "gameOver": "Partie terminée"
   },
   "achievements": {

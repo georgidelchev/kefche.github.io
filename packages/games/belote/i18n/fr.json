@@ -1,52 +1,52 @@
 {
   "name": "Belote",
-  "tagline": "La belote bulgare en équipes : annoncez, déclarez, jouez jusqu'à 151.",
-  "description": "Jouez à la belote bulgare gratuitement : enchérissez, contrez, annoncez tierces et belote et jouez jusqu'à 151 avec un partenaire. Contre des bots ou en ligne.",
+  "tagline": "La belote bulgare en équipes : annoncez, déclarez, jouez jusqu'à 151.",
+  "description": "Jouez à la belote bulgare gratuitement : enchérissez, contrez, annoncez tierces et belote et jouez jusqu'à 151 avec un partenaire. Contre des bots ou en ligne.",
   "about": [
-    "Belote is the most popular card game in Bulgaria, and this is the Bulgarian version, sometimes called bridge-belote. Four players play in two teams of two, partners sitting opposite each other, with a deck of 32 cards from seven to ace. Play goes counter-clockwise, to the right.",
-    "Each player is dealt five cards, and then the bidding begins. You can pass or call a contract higher than the last one: clubs, diamonds, hearts and spades make that suit trumps, No Trumps has no trumps and counts double, and All Trumps makes every suit a trump suit. The other team may double, and the bidders may redouble. When three players pass after a call, everyone gets three more cards and play begins.",
-    "You must follow suit; in a suit contract you must trump when you can't follow (and over-trump if you can) unless your partner is already winning. Points come from the cards taken, the last trick, declarations (sequences of three or more, four of a kind) and belote, the king and queen of trumps. The bidders must score more than their opponents, or everything goes to the opponents: they are inside. The first team to 151 game points wins. Play against bots, with friends on one device, or online, where the cards are dealt on our server."
+    "La belote est le jeu de cartes le plus populaire de Bulgarie, et voici la variante bulgare, parfois appelée bridge-belote. Quatre joueurs jouent en deux équipes de deux, les partenaires face à face, avec un jeu de 32 cartes du sept à l'as. On joue dans le sens inverse des aiguilles d'une montre, vers la droite.",
+    "Chaque joueur reçoit cinq cartes, puis les enchères commencent. Vous pouvez passer ou annoncer un contrat plus haut que le précédent : trèfle, carreau, cœur et pique font de cette couleur l'atout, Sans atout n'a pas d'atout et compte double, et Tout atout fait de chaque couleur un atout. L'autre équipe peut contrer, et les preneurs surcontrer. Quand trois joueurs passent après une annonce, chacun reçoit trois cartes de plus et le jeu commence.",
+    "Il faut fournir la couleur ; dans un contrat à la couleur, il faut couper si l'on ne peut pas fournir (et surcouper si l'on peut), sauf si le partenaire est déjà maître. Les points viennent des cartes ramassées, du dernier pli, des annonces (suites de trois cartes ou plus, carrés) et de la belote, le roi et la dame d'atout. Les preneurs doivent marquer plus que leurs adversaires, sinon tout va aux adversaires : ils sont dedans. La première équipe à 151 points de partie gagne. Jouez contre des bots, entre amis sur un appareil ou en ligne, où les cartes sont distribuées sur notre serveur."
   ],
   "howToPlay": [
-    "Play vs bots or Play on this device. You and the player opposite are a team; play goes counter-clockwise.",
-    "With five cards each, bid: pass, or call a higher contract (clubs, diamonds, hearts, spades, No Trumps, All Trumps). Opponents may double; the bidders may redouble.",
-    "After three passes, everyone gets three more cards. Declarations are made automatically: tierce 20, quarte 50, quinte 100, four jacks 200, four nines 150, four aces, kings, queens or tens 100. Only the team with the best sequence scores its sequences.",
-    "Follow suit. In a suit contract, if you can't, trump (and over-trump if you can), unless your partner is winning. On a trump lead, and in All Trumps, play higher if you can.",
-    "Trumps: J 20, 9 14, A 11, 10 10, K 4, Q 3. Other suits: A 11, 10 10, K 4, Q 3, J 2. The last trick is 10, belote 20, all eight tricks 90 more. No Trumps counts double.",
-    "The bidders must score more than the opponents, or all points go to the opponents. The first team to 151 wins."
+    "Jouer contre des bots ou Jouer sur cet appareil. Vous et le joueur en face formez une équipe ; on joue dans le sens inverse des aiguilles d'une montre.",
+    "Avec cinq cartes chacun, faites vos enchères : passez ou annoncez un contrat plus haut (trèfle, carreau, cœur, pique, Sans atout, Tout atout). Les adversaires peuvent contrer, les preneurs surcontrer.",
+    "Après trois passes, chacun reçoit trois cartes de plus. Les annonces se font automatiquement : tierce 20, cinquante 50, cent 100, quatre valets 200, quatre neuf 150, quatre as, rois, dames ou dix 100. Seule l'équipe qui a la meilleure suite marque ses suites.",
+    "Fournissez la couleur. Dans un contrat à la couleur, si vous ne pouvez pas, coupez (et surcoupez si vous le pouvez), sauf si votre partenaire est maître. À l'atout, et en Tout atout, montez si vous le pouvez.",
+    "Atout : V 20, 9 14, A 11, 10 10, R 4, D 3. Autres couleurs : A 11, 10 10, R 4, D 3, V 2. Le dernier pli vaut 10, la belote 20, les huit plis 90 de plus. Sans atout compte double.",
+    "Les preneurs doivent marquer plus que les adversaires, sinon tous les points vont aux adversaires. La première équipe à 151 gagne."
   ],
   "controls": [
-    "Phones and tablets: tap a call to bid. Tap a card to lift it and tap it again to play, or drag it up.",
-    "Mouse: click a call or a card.",
-    "Keyboard: Tab to the calls and press Enter. Move through your hand with the arrow keys and press Enter to play.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Téléphones et tablettes : touchez une enchère pour la faire. Touchez une carte pour la soulever et touchez-la à nouveau pour la jouer, ou faites-la glisser vers le haut.",
+    "Souris : cliquez sur une enchère ou une carte.",
+    "Clavier : Tab jusqu'aux enchères et Entrée. Parcourez votre main avec les flèches et appuyez sur Entrée pour jouer.",
+    "Sur un appareil, l'écran cache votre main entre les tours : passez l'appareil, et le joueur suivant touche l'écran pour voir la sienne."
   ],
   "tips": [
-    "The jack and nine are the strongest trumps: with both, a suit contract is usually safe.",
-    "No Trumps wants aces and guarded tens; All Trumps wants jacks and nines.",
-    "Give points to your partner when they're winning the trick: a ten or an ace is worth 10 or 11.",
-    "Double only when you're sure: a doubled contract that's made scores double for the bidders."
+    "Le valet et le neuf sont les atouts les plus forts : avec les deux, un contrat à la couleur est souvent sûr.",
+    "Sans atout veut des as et des dix gardés ; Tout atout veut des valets et des neuf.",
+    "Chargez votre partenaire quand il est maître du pli : un dix ou un as vaut 10 ou 11.",
+    "Ne contrez que si vous êtes sûr : un contrat contré et réussi compte double pour les preneurs."
   ],
   "faq": [
     {
-      "question": "Is Belote free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "La belote est-elle gratuite ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Which rules does this Belote use?",
-      "answer": "Bulgarian rules: 32 cards, teams of two, play counter-clockwise, contracts from clubs to All Trumps with double and redouble, declarations and belote, and a game to 151."
+      "question": "Quelles règles cette belote utilise-t-elle ?",
+      "answer": "Les règles bulgares : 32 cartes, équipes de deux, jeu dans le sens inverse des aiguilles d'une montre, contrats de trèfle à Tout atout avec contre et surcontre, annonces et belote, et une partie en 151."
     },
     {
-      "question": "What does it mean to be inside?",
-      "answer": "The bidding team scored no more than the opponents. Then all the points of the deal go to the opponents."
+      "question": "Que veut dire être dedans ?",
+      "answer": "L'équipe preneuse n'a pas marqué plus que les adversaires. Tous les points de la donne vont alors aux adversaires."
     },
     {
-      "question": "Do I have to announce declarations?",
-      "answer": "No. kefche announces tierces, quartes, quintes, carrés and belote for you, as play starts and when you play the king or queen of trumps."
+      "question": "Dois-je faire mes annonces moi-même ?",
+      "answer": "Non. kefche annonce pour vous tierces, cinquantes, cents, carrés et belote, au début du jeu et quand vous jouez le roi ou la dame d'atout."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand. Calls and declarations are public, as at a real table."
+      "question": "Les autres joueurs peuvent-ils voir mes cartes en ligne ?",
+      "answer": "Non. En ligne, les cartes sont distribuées sur notre serveur, qui n'envoie à chaque joueur que sa propre main. Les enchères et les annonces sont publiques, comme à une vraie table."
     }
   ],
   "ui": {
@@ -56,7 +56,7 @@
     "yourCall": "Votre enchère",
     "calls": "Enchères",
     "declarations": "Annonces",
-    "team": "{names} : {score}",
+    "team": "{names} : {score}",
     "to": "Partie en {target}",
     "contract": "{contract}, pris par {name}",
     "pass": "Passe",
@@ -73,9 +73,9 @@
     "quinte": "Cent",
     "carre": "Carré",
     "belote": "Belote",
-    "playedBy": "{name} : {card}",
-    "lastDeal": "Dernière donne : {a} et {b}",
-    "lastInside": "Dernière donne, dedans : {a} et {b}"
+    "playedBy": "{name} : {card}",
+    "lastDeal": "Dernière donne : {a} et {b}",
+    "lastInside": "Dernière donne, dedans : {a} et {b}"
   },
   "achievements": {
     "winner": {

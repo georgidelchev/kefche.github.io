@@ -1,51 +1,51 @@
 {
-  "name": "Défense de Tours Coop",
+  "name": "Défense de tours coop",
   "tagline": "Bâtissez ensemble des tours au bord du chemin et arrêtez chaque vague.",
-  "description": "Joue gratuitement : de 1 à 4 joueurs bâtissent des tours sur une même carte contre des vagues qui grandissent avec l'équipe, avec des bots, sur un appareil ou en ligne.",
+  "description": "Jouez gratuitement : de 1 à 4 joueurs bâtissent des tours sur une même carte contre des vagues qui grandissent avec l'équipe, avec des bots, sur un appareil ou en ligne.",
   "about": [
-    "Tower Defense Co-op is one map held together. Creeps walk a path from one edge to another in waves, and every one that gets through costs the team lives. Clear every wave and you all win; lose all twenty lives and you all lose.",
-    "Each player has their own coins and builds their own towers on the grass beside the path: an arrow tower, quick and aimed at one creep at a time; a cannon, slow but hitting a group; and a frost tower, which slows every creep round it. Towers go up two levels, and you can sell your own. Every creep stopped pays every player, so nobody needs to fight over the kills.",
-    "One to four play, with bots as teammates, two on one device, or online, on two maps (Meadow and Canyon), for 6 waves or 10. Waves grow with the players: more people bring more coins, and the creeps get tougher to match."
+    "Défense de tours coop, c'est une carte qu'on défend ensemble. Les ennemis suivent un chemin d'un bord à l'autre par vagues, et chacun qui passe coûte des vies à l'équipe. Venez à bout de toutes les vagues et vous gagnez tous ; perdez les vingt vies et vous perdez tous.",
+    "Chaque joueur a ses propres pièces et construit ses propres tours sur l'herbe le long du chemin : une tour à flèches, rapide et visant un ennemi à la fois ; un canon, lent mais qui touche un groupe ; et une tour de givre, qui ralentit tous les ennemis autour d'elle. Les tours montent de deux niveaux, et vous pouvez vendre les vôtres. Chaque ennemi arrêté rapporte à tous les joueurs, donc personne n'a besoin de se disputer les éliminations.",
+    "De un à quatre joueurs, avec des bots comme coéquipiers, à deux sur un appareil ou en ligne, sur deux cartes (Prairie et Canyon), pour 6 ou 10 vagues. Les vagues grandissent avec les joueurs : plus de monde apporte plus de pièces, et les ennemis deviennent plus coriaces en conséquence."
   ],
   "howToPlay": [
-    "Tap a square of grass to choose it, then build an arrow tower, a cannon or a frost tower there, if you have the coins.",
-    "Choose one of your towers to upgrade it or sell it.",
-    "Creeps walk the path in waves; each one that gets through costs lives, and the team has 20.",
-    "Every creep stopped pays everyone, and each wave cleared pays a bonus.",
-    "Clear every wave to win together."
+    "Touchez une case d'herbe pour la choisir, puis construisez-y une tour à flèches, un canon ou une tour de givre, si vous avez les pièces.",
+    "Choisissez une de vos tours pour l'améliorer ou la vendre.",
+    "Les ennemis suivent le chemin par vagues ; chacun qui passe coûte des vies, et l'équipe en a 20.",
+    "Chaque ennemi arrêté rapporte à tout le monde, et chaque vague terminée rapporte un bonus.",
+    "Venez à bout de toutes les vagues pour gagner ensemble."
   ],
   "controls": [
-    "Phones and tablets: tap a square, then the buttons below the map. Two on one device: switch who is building with the names above the buttons.",
-    "Mouse: click a square, then the buttons.",
-    "Keyboard: focus the map and choose a square with the arrows; 1, 2 and 3 build, U upgrades, S sells."
+    "Téléphones et tablettes : touchez une case, puis les boutons sous la carte. À deux sur un appareil : changez de constructeur avec les noms au-dessus des boutons.",
+    "Souris : cliquez sur une case, puis sur les boutons.",
+    "Clavier : sélectionnez la carte et choisissez une case avec les flèches ; 1, 2 et 3 construisent, U améliore, S vend."
   ],
   "tips": [
-    "Build where the path bends: a tower there reaches it twice.",
-    "Arrow towers are cheap and quick; start with a few.",
-    "A frost tower before your cannons keeps creeps in their blast.",
-    "Spread out with your teammates so every stretch of the path is covered.",
-    "Upgrading a well-placed tower often beats building a new one."
+    "Construisez là où le chemin tourne : une tour à cet endroit l'atteint deux fois.",
+    "Les tours à flèches sont bon marché et rapides ; commencez par quelques-unes.",
+    "Une tour de givre avant vos canons garde les ennemis dans leur souffle.",
+    "Répartissez-vous avec vos coéquipiers pour couvrir chaque portion du chemin.",
+    "Améliorer une tour bien placée vaut souvent mieux qu'en construire une nouvelle."
   ],
   "faq": [
     {
-      "question": "Is Tower Defense Co-op free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Défense de tours coop est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Do we share coins?",
-      "answer": "No, each player has their own, but every creep stopped pays everyone the same, so it doesn't matter whose tower stopped it."
+      "question": "Partageons-nous les pièces ?",
+      "answer": "Non, chaque joueur a les siennes, mais chaque ennemi arrêté rapporte la même chose à tout le monde, donc peu importe quelle tour l'a arrêté."
     },
     {
-      "question": "Does it get harder with more players?",
-      "answer": "Yes. Each extra player brings more coins, so the waves have more creeps and tougher ones to match."
+      "question": "Est-ce plus difficile à plusieurs ?",
+      "answer": "Oui. Chaque joueur en plus apporte plus de pièces, donc les vagues comptent plus d'ennemis, et des ennemis plus coriaces en conséquence."
     },
     {
-      "question": "Can I pause?",
-      "answer": "With bots or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "Puis-je mettre en pause ?",
+      "answer": "Avec des bots ou sur un seul appareil, oui, avec le bouton pause du lecteur. En ligne, la partie continue."
     }
   ],
   "ui": {
-    "mapLabel": "Carte de Défense de Tours. Vague {wave} sur {waves}, {lives} vies, {coins} pièces. Les flèches choisissent une case ; 1, 2 et 3 construisent, U améliore, S vend.",
+    "mapLabel": "Carte de Défense de Tours. Vague {wave} sur {waves}, {lives} vies, {coins} pièces. Les flèches choisissent une case ; 1, 2 et 3 construisent, U améliore, S vend.",
     "waveShown": "Vague {wave}/{waves}",
     "nextShown": "Vague suivante dans {seconds} s",
     "livesShown": "Vies {lives}",
@@ -57,15 +57,15 @@
     "upgradeButton": "Améliorer · {cost}",
     "sellButton": "Vendre · +{coins}",
     "topLevel": "Niveau maximum",
-    "cellNone": "Choisis une case sur la carte.",
-    "cellEmpty": "Herbe : construis une tour ici.",
-    "cellPath": "Le chemin : les ennemis passent ici.",
-    "cellTower": "Tour : {tower}, niveau {level}, de {owner}.",
-    "cellLabel": "Case {col}, {row} : {what}",
+    "cellNone": "Choisissez une case sur la carte.",
+    "cellEmpty": "Herbe : construisez une tour ici.",
+    "cellPath": "Le chemin : les ennemis passent ici.",
+    "cellTower": "Tour : {tower}, niveau {level}, de {owner}.",
+    "cellLabel": "Case {col}, {row} : {what}",
     "whoBuilds": "Qui construit",
     "waveSaid": "Vague {wave} sur {waves}.",
-    "leakSaid": "Un ennemi est passé : {lives} vies restantes.",
-    "controlsHint": "Touche une case pour y construire. Touches : flèches pour choisir, 1 2 3 construisent, U améliore, S vend.",
+    "leakSaid": "Un ennemi est passé : {lives} vies restantes.",
+    "controlsHint": "Touchez une case pour y construire. Touches : flèches pour choisir, 1 2 3 construisent, U améliore, S vend.",
     "mapOption": "Carte",
     "mapMeadow": "Prairie",
     "mapCanyon": "Canyon",
@@ -76,11 +76,11 @@
   "achievements": {
     "champion": {
       "name": "Tenir la ligne",
-      "description": "Gagne {count, plural, one {# partie de Défense de Tours} other {# parties de Défense de Tours}}"
+      "description": "Gagnez {count, plural, one {# partie de Défense de Tours} other {# parties de Défense de Tours}}"
     },
     "regular": {
       "name": "Habitué",
-      "description": "Joue {count, plural, one {# partie de Défense de Tours} other {# parties de Défense de Tours}}"
+      "description": "Jouez {count, plural, one {# partie de Défense de Tours} other {# parties de Défense de Tours}}"
     }
   },
   "leaderboards": {}

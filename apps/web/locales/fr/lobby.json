@@ -1,7 +1,7 @@
 {
   "guest": {
     "title": "Choisissez un pseudo",
-    "intro": "Les autres joueurs du salon le verront. Vous jouez en tant qu'invité ; créez un compte quand vous voulez pour garder votre progression.",
+    "intro": "Les autres joueurs du salon le verront. Vous jouez en tant qu'invité ; créez un compte quand vous voulez pour garder votre progression.",
     "nickname": "Pseudo",
     "submit": "Continuer"
   },
@@ -27,7 +27,7 @@
     "showQr": "Afficher le QR code",
     "hideQr": "Masquer le QR code",
     "qrLabel": "QR code du lien d'invitation",
-    "shareText": "Joue à {game} avec moi sur kefche",
+    "shareText": "Rejoins ma partie de {game} sur kefche",
     "seats": "Places",
     "seatEmpty": "En attente d'un joueur",
     "seatBot": "Bot",
@@ -36,7 +36,7 @@
     "ready": "Prêt",
     "notReady": "Pas prêt",
     "away": "Absent",
-    "watching": "Spectateurs : {count}",
+    "watching": "Spectateurs : {count}",
     "setReady": "Je suis prêt",
     "unsetReady": "Pas encore prêt",
     "start": "Commencer",
@@ -50,7 +50,7 @@
     "allowSpectators": "Autoriser les spectateurs",
     "lock": "Verrouiller le salon",
     "unlock": "Déverrouiller le salon",
-    "locked": "Verrouillé : personne de nouveau ne peut entrer",
+    "locked": "Verrouillé : personne de nouveau ne peut entrer",
     "makeBot": "Mettre un bot",
     "openSeat": "Libérer la place",
     "kick": "Retirer {name}",
@@ -67,7 +67,7 @@
     "backToGame": "Retour au jeu",
     "matchUnreachable": "Le serveur de parties est injoignable pour le moment. Réessayez, ou jouez contre des bots sur cet appareil.",
     "playBots": "Jouer contre des bots",
-    "suspendedUntil": "Vous ne pouvez pas jouer en ligne jusqu’au {until}."
+    "suspendedUntil": "Vous ne pouvez pas jouer en ligne jusqu'au {until}."
   },
   "browser": {
     "title": "Salons publics",
@@ -79,13 +79,13 @@
     "loading": "Chargement des salons…",
     "failed": "Impossible de charger les salons. Nouvel essai…",
     "empty": "Aucun salon public pour le moment.",
-    "emptyCreate": "Créez-en un ; les autres joueurs le trouveront ici.",
+    "emptyCreate": "Créez-en un ; les autres joueurs le trouveront ici.",
     "pickTitle": "Choisissez un jeu",
     "pickHint": "Votre salon apparaîtra ici pour que d'autres joueurs le rejoignent.",
     "waiting": "En attente de joueurs",
     "playing": "En cours",
-    "host": "Hôte : {name}",
-    "seats": "Places : {taken}/{total}",
+    "host": "Hôte : {name}",
+    "seats": "Places : {taken}/{total}",
     "watch": "Regarder",
     "browse": "Voir les salons publics"
   },
@@ -99,13 +99,13 @@
     "solved": "Résolu",
     "gameOver": "Partie terminée",
     "waitingOthers": "Vous avez fini. En attente des autres…",
-    "timeUp": "Temps écoulé !",
-    "allFinished": "Tout le monde a fini !",
+    "timeUp": "Temps écoulé !",
+    "allFinished": "Tout le monde a fini !",
     "checking": "Vérification des résultats…",
     "notChecked": "Vérification impossible",
     "yourPlace": "Vous terminez {place}ᵉ sur {count}",
-    "youWon": "Vous avez gagné !",
-    "tiedFirst": "Ex æquo à la première place !"
+    "youWon": "Vous avez gagné !",
+    "tiedFirst": "Ex æquo à la première place !"
   },
   "rated": {
     "badge": "Classée · {pool}",
@@ -119,9 +119,9 @@
       "board9": "9 × 9"
     },
     "checking": "Calcul du résultat…",
-    "change": "Votre classement : {before} → {after} ({change})",
-    "review": "Cette partie est en cours de vérification ; elle ne compte pas pour l’instant.",
-    "failed": "Le résultat n’a pas encore pu être enregistré. Il le sera sous peu.",
+    "change": "Votre classement : {before} → {after} ({change})",
+    "review": "Cette partie est en cours de vérification ; elle ne compte pas pour l'instant.",
+    "failed": "Le résultat n'a pas encore pu être enregistré. Il le sera sous peu.",
     "title": "Parties classées",
     "intro": "Affrontez quelqu'un proche de votre classement. Chaque partie fait évoluer votre classement dans sa catégorie.",
     "mode": "Type de partie",
@@ -131,9 +131,9 @@
     "accountsOnly": "Les parties classées sont réservées aux comptes, pour que votre classement vous appartienne. Connectez-vous ou créez un compte pour jouer.",
     "signIn": "Se connecter",
     "searching": "Recherche d'un adversaire…",
-    "searchingNow": "En recherche : {count}",
-    "wait": "Attente estimée : environ {time}",
-    "waitUnknown": "Attente estimée : pas encore connue",
+    "searchingNow": "En recherche : {count}",
+    "wait": "Attente estimée : environ {time}",
+    "waitUnknown": "Attente estimée : pas encore connue",
     "range": "Adversaires classés {low}–{high}",
     "cancel": "Annuler",
     "newOpponent": "Nouvel adversaire",
@@ -144,15 +144,15 @@
     "title": "Chat",
     "label": "Message",
     "send": "Envoyer",
-    "empty": "Pas encore de messages. Dites bonjour !",
+    "empty": "Pas encore de messages. Dites bonjour !",
     "hint": "Restez courtois. Les messages sont supprimés à la fermeture du salon.",
     "tooFast": "Vous envoyez des messages trop vite. Attendez quelques secondes.",
     "tooLong": "Un message peut faire jusqu'à 300 caractères.",
-    "mutedUntil": "Vous ne pouvez pas écrire dans le chat jusqu’au {until}.",
+    "mutedUntil": "Vous ne pouvez pas écrire dans le chat jusqu'au {until}.",
     "muted": "Vous ne pouvez pas écrire dans le chat.",
     "show": "Afficher le chat",
     "hide": "Masquer le chat",
-    "unread": "Nouveaux messages : {count}"
+    "unread": "Nouveaux messages : {count}"
   },
   "errors": {
     "room_not_found": "Aucun salon n'a ce code.",
@@ -182,9 +182,9 @@
     "sentTo": "Invitation envoyée à {name}.",
     "loading": "Chargement de vos amis…",
     "failed": "Impossible de charger vos amis.",
-    "empty": "Aucun ami à inviter pour l’instant. Ajoutez des amis depuis leur profil ou la page Amis.",
+    "empty": "Aucun ami à inviter pour l'instant. Ajoutez des amis depuis leur profil ou la page Amis.",
     "errors": {
-      "unavailable": "Ce joueur n’accepte pas vos invitations.",
+      "unavailable": "Ce joueur n'accepte pas vos invitations.",
       "already_here": "Déjà dans ce salon.",
       "room_locked": "Déverrouillez le salon pour inviter des amis."
     }

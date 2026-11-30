@@ -1,59 +1,59 @@
 {
   "name": "Chaîne de mots",
   "tagline": "Chaque mot commence par la dernière lettre du précédent.",
-  "description": "Joue gratuitement à Chaîne de mots : enchaîne les mots par leur dernière lettre entre amis sur un appareil, en ligne ou contre des bots.",
+  "description": "Jouez gratuitement à Chaîne de mots : enchaînez les mots par leur dernière lettre entre amis sur un appareil, en ligne ou contre des bots.",
   "about": [
-    "Word Chain is the word game of linking words: each word must start with the last letter of the word before. Say \"apple\" and the next player needs a word starting with E, such as \"eagle\", and the next one with E again.",
-    "Every word must be a real word from the dictionary, three letters or more, and not said already this game. Stuck? Pass, and lose one of your three lives. Lose all three and you're out; the last player in wins.",
-    "Play with two to eight players: friends on one device or online, or bots at three levels. Word Chain is played in English and Bulgarian. A game ends after 80 words at most, and then the most lives left wins, then the most words said."
+    "Chaîne de mots est le jeu où l'on enchaîne les mots : chaque mot doit commencer par la dernière lettre du précédent. Dites « table » et le joueur suivant a besoin d'un mot qui commence par E, comme « ensemble », et le suivant encore par E.",
+    "Chaque mot doit être un vrai mot du dictionnaire, d'au moins trois lettres, et pas déjà dit dans la partie. Bloqué ? Passez, et perdez une de vos trois vies. Perdez les trois et vous êtes éliminé ; le dernier joueur en lice gagne.",
+    "Jouez de deux à huit joueurs : entre amis sur un appareil ou en ligne, ou contre des bots de trois niveaux. Chaîne de mots se joue en anglais et en bulgare. Une partie se termine après 80 mots au plus ; le plus de vies restantes l'emporte alors, puis le plus de mots dits."
   ],
   "howToPlay": [
-    "Choose the language of the words. The first letter is drawn at random.",
-    "On your turn, type a word that starts with the letter shown. It's checked as you type.",
-    "Press Enter or Play word. The word's last letter is the next player's first.",
-    "No word? Pass, and lose a life. With a clock on, running out of time passes for you.",
-    "Lose all three lives and you're out. The last player in wins; after 80 words, the most lives left wins."
+    "Choisissez la langue des mots. La première lettre est tirée au hasard.",
+    "À votre tour, tapez un mot qui commence par la lettre affichée. Il est vérifié pendant la saisie.",
+    "Appuyez sur Entrée ou Jouer le mot. La dernière lettre du mot est la première du joueur suivant.",
+    "Pas de mot ? Passez, et perdez une vie. Avec un chrono, le temps écoulé passe pour vous.",
+    "Perdez vos trois vies et vous êtes éliminé. Le dernier joueur en lice gagne ; après 80 mots, le plus de vies restantes l'emporte."
   ],
   "controls": [
-    "Type a word with your keyboard or your phone's, and press Enter.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Play word plays it; Pass gives up your turn for a life."
+    "Tapez un mot avec votre clavier ou celui de votre téléphone, et appuyez sur Entrée.",
+    "En bulgare, un clavier sans cyrillique tape de façon phonétique (A donne А).",
+    "Jouer le mot le joue ; Passer abandonne votre tour contre une vie."
   ],
   "tips": [
-    "Hand on hard letters: words ending in X, Z, J or Q leave the next player few choices.",
-    "Long words aren't worth more, so a short, sure word is fine.",
-    "Keep a few words ready for the common letters, like S, T and E.",
-    "Words already said can't be used again, so the easy ones run out as the game goes on.",
-    "In Bulgarian, a word ending in Ь or Ъ hands on the letter before it."
+    "Laissez des lettres difficiles : les mots qui finissent par X, Z, J ou Q laissent peu de choix au joueur suivant.",
+    "Les mots longs ne valent pas plus : un mot court et sûr suffit.",
+    "Gardez quelques mots en réserve pour les lettres courantes, comme S, T et E.",
+    "Les mots déjà dits ne peuvent pas resservir : les faciles s'épuisent au fil de la partie.",
+    "En bulgare, un mot qui finit par Ь ou Ъ transmet la lettre qui les précède."
   ],
   "faq": [
     {
-      "question": "Is Word Chain free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Chaîne de mots est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Which words count?",
-      "answer": "Real words from the game's dictionary in that language, three letters or more, not offensive, and not said already this game. Plurals and other forms count."
+      "question": "Quels mots comptent ?",
+      "answer": "Les vrais mots du dictionnaire du jeu dans cette langue, d'au moins trois lettres, non injurieux et pas déjà dits dans la partie. Les pluriels et autres formes comptent."
     },
     {
-      "question": "What happens when I pass?",
-      "answer": "You lose one of your three lives, and the next player gets the same letter."
+      "question": "Que se passe-t-il quand je passe ?",
+      "answer": "Vous perdez une de vos trois vies, et le joueur suivant reçoit la même lettre."
     },
     {
-      "question": "Can I play alone?",
-      "answer": "Yes, against one to seven bots: easy, medium or hard."
+      "question": "Puis-je jouer seul ?",
+      "answer": "Oui, contre un à sept bots : facile, moyen ou difficile."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "question": "Dans quelles langues puis-je jouer ?",
+      "answer": "En anglais et en bulgare pour l'instant. D'autres langues arrivent avec leurs dictionnaires."
     }
   ],
   "ui": {
     "players": "Joueurs et vies",
-    "livesLeft": "Vies restantes : {n}",
+    "livesLeft": "Vies restantes : {n}",
     "startsWith": "Le mot suivant commence par",
-    "yourWord": "Ton mot",
-    "yourTurn": "À toi : un mot commençant par {letter}",
+    "yourWord": "Votre mot",
+    "yourTurn": "À vous : un mot commençant par {letter}",
     "verdictOk": "Bon mot.",
     "verdictShort": "Au moins 3 lettres.",
     "verdictLetter": "Il doit commencer par {letter}.",
@@ -61,9 +61,9 @@
     "verdictUnknown": "Ce mot n'est pas dans le dictionnaire.",
     "pass": "Passer (perdre une vie)",
     "playWord": "Jouer le mot",
-    "thinking": "Réfléchit : {name}",
+    "thinking": "Réfléchit : {name}",
     "chain": "Mots joués, le plus récent d'abord",
-    "wordsSaid": "Mots dans la chaîne : {n}",
+    "wordsSaid": "Mots dans la chaîne : {n}",
     "packOption": "Mots en",
     "packEn": "anglais",
     "packBg": "bulgare"
@@ -71,11 +71,11 @@
   "achievements": {
     "winner": {
       "name": "Dernier debout",
-      "description": "Gagne {count, plural, one {# partie} other {# parties}}"
+      "description": "Gagnez {count, plural, one {# partie} other {# parties}}"
     },
     "veteran": {
       "name": "Maillon après maillon",
-      "description": "Joue {count, plural, one {# partie} other {# parties}}"
+      "description": "Jouez {count, plural, one {# partie} other {# parties}}"
     }
   },
   "leaderboards": {}

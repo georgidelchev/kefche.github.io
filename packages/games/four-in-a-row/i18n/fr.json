@@ -1,55 +1,55 @@
 {
-  "name": "Quatre à la suite",
+  "name": "Quatre en ligne",
   "tagline": "Lâchez vos jetons et alignez-en quatre avant les autres.",
-  "description": "Jouez à Quatre à la suite gratuitement dans le navigateur : lâchez des jetons, alignez-en quatre, contre un bot ou entre amis sur un appareil. De 2 à 4 joueurs.",
+  "description": "Jouez à Quatre en ligne gratuitement dans le navigateur : lâchez des jetons, alignez-en quatre, contre un bot ou entre amis sur un appareil. De 2 à 4 joueurs.",
   "about": [
-    "Four in a Row is a classic strategy game played on an upright grid. Players take turns dropping a disc into one of the columns, and the disc falls to the lowest free cell. The first player to line up four of their own discs in a row, across, up and down or diagonally, wins the game. If the grid fills up first, the game is a draw.",
-    "The rules take a minute to learn, but the game rewards planning. Because discs stack from the bottom, every move also decides which cells your opponent can reach next. Strong players build two threats at once, so the other side can only block one of them, and they avoid filling the cell right below their opponent's winning spot.",
-    "Here you can play against a bot on easy, medium or hard, or pass one device around for up to four players. With three players the grid grows to 9 × 7, and with four to 10 × 8, so there is room for everyone while the goal stays four in a row. Every disc carries its player's shape as well as a colour, so the board is easy to read for everyone."
+    "Quatre en ligne est un jeu de stratégie classique sur une grille verticale. Les joueurs lâchent à tour de rôle un jeton dans l'une des colonnes, et le jeton tombe dans la case libre la plus basse. Le premier à aligner quatre de ses jetons, à l'horizontale, à la verticale ou en diagonale, gagne. Si la grille se remplit avant, la partie est nulle.",
+    "Les règles s'apprennent en une minute, mais le jeu récompense l'anticipation. Comme les jetons s'empilent par le bas, chaque coup décide aussi des cases que l'adversaire pourra atteindre ensuite. Les bons joueurs créent deux menaces à la fois, pour que l'autre ne puisse en bloquer qu'une, et évitent de remplir la case juste sous le point gagnant de l'adversaire.",
+    "Ici, vous pouvez jouer contre un bot en facile, moyen ou difficile, ou faire tourner un appareil entre quatre joueurs au plus. À trois joueurs, la grille passe à 9 × 7, et à quatre à 10 × 8, pour laisser de la place à tous, l'objectif restant quatre en ligne. Chaque jeton porte la forme de son joueur en plus d'une couleur, pour que le plateau soit lisible par tous."
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device, pick the number of players and, for each bot, how strong it plays.",
-    "On your turn, choose a column. Your disc drops to the lowest free cell in that column.",
-    "Line up four of your discs in a row, across, up and down, or diagonally, to win.",
-    "If every cell is filled and nobody has four in a row, the game is a draw.",
-    "With a timer on, a player who runs out of time gets a random move in a free column."
+    "Choisissez Jouer contre des bots ou Jouer sur cet appareil, le nombre de joueurs et, pour chaque bot, sa force.",
+    "À votre tour, choisissez une colonne. Votre jeton tombe dans la case libre la plus basse de cette colonne.",
+    "Alignez quatre de vos jetons, à l'horizontale, à la verticale ou en diagonale, pour gagner.",
+    "Si toutes les cases sont remplies et que personne n'a aligné quatre jetons, la partie est nulle.",
+    "Avec un temps par coup, un joueur à court de temps joue un coup au hasard dans une colonne libre."
   ],
   "controls": [
-    "Phones and tablets: tap a column to drop your disc there.",
-    "Mouse: click a column; the faded disc shows where yours will land.",
-    "Keyboard: move between columns with the left and right arrows and press Enter or Space to drop, or press a column's number (1–9, and 0 for the tenth).",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Téléphones et tablettes : touchez une colonne pour y lâcher votre jeton.",
+    "Souris : cliquez sur une colonne ; le jeton transparent montre où le vôtre va tomber.",
+    "Clavier : passez d'une colonne à l'autre avec les flèches gauche et droite et appuyez sur Entrée ou Espace pour lâcher, ou appuyez sur le numéro d'une colonne (1–9, et 0 pour la dixième).",
+    "Contre des bots, Annuler reprend votre dernier coup et la réponse du bot."
   ],
   "tips": [
-    "Start in the middle. The centre column is part of more lines of four than any other.",
-    "Before every move, check whether your opponent could win on their next turn, and block it.",
-    "Look one cell higher too: don't drop a disc right below a cell your opponent needs.",
-    "Build two threats at the same time. Your opponent can block only one.",
-    "With three or four players, watch everyone. The player after you can often block the player before you, but not always."
+    "Commencez au centre. La colonne du milieu fait partie de plus de lignes de quatre que toutes les autres.",
+    "Avant chaque coup, vérifiez si l'adversaire pourrait gagner au coup suivant, et bloquez-le.",
+    "Regardez aussi une case plus haut : ne lâchez pas un jeton juste sous une case dont l'adversaire a besoin.",
+    "Créez deux menaces en même temps. L'adversaire ne peut en bloquer qu'une.",
+    "À trois ou quatre, surveillez tout le monde. Le joueur qui vous suit peut souvent bloquer celui qui vous précède, mais pas toujours."
   ],
   "faq": [
     {
-      "question": "Is Four in a Row free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Quatre en ligne est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "How many players can play?",
-      "answer": "Two to four. Play against bots, share one phone, tablet or computer with friends, or play online in a room or a quick match."
+      "question": "Combien de joueurs peuvent jouer ?",
+      "answer": "De deux à quatre. Jouez contre des bots, partagez un téléphone, une tablette ou un ordinateur entre amis, ou jouez en ligne dans un salon ou une partie rapide."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy plays loosely and is good for learning. Medium looks a few moves ahead. Hard searches as deep as it can in about a second and rarely misses a threat."
+      "question": "Quelle est la force des bots ?",
+      "answer": "Facile joue librement et convient pour apprendre. Moyen regarde quelques coups à l'avance. Difficile cherche aussi loin que possible en une seconde environ et rate rarement une menace."
     },
     {
-      "question": "Why is the board bigger with more players?",
-      "answer": "With three or four players there are more discs on the board, so the grid grows to 9 × 7 or 10 × 8. You still need four in a row to win."
+      "question": "Pourquoi le plateau est-il plus grand avec plus de joueurs ?",
+      "answer": "À trois ou quatre, il y a plus de jetons sur le plateau, la grille passe donc à 9 × 7 ou 10 × 8. Il faut toujours quatre en ligne pour gagner."
     }
   ],
   "ui": {
-    "boardLabel": "Plateau de Quatre à la suite",
+    "boardLabel": "Plateau de Quatre en ligne",
     "columnLabel": "Colonne {column}, {free} libres",
     "columnFull": "Colonne {column}, pleine",
-    "dropped": "{name} : colonne {column}",
+    "dropped": "{name} : colonne {column}",
     "undo": "Annuler"
   },
   "achievements": {
@@ -59,7 +59,7 @@
     },
     "streak": {
       "name": "En série",
-      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d’affilée"
+      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d'affilée"
     }
   },
   "leaderboards": {}

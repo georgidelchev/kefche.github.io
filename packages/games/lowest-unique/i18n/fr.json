@@ -1,60 +1,60 @@
 {
   "name": "Le plus petit nombre unique",
-  "tagline": "Choisissez le plus petit nombre que personne d'autre ne choisit : un jeu rapide.",
-  "description": "Jouez au Plus petit nombre unique gratuitement : de 2 à 10 choisissent en secret, le plus petit nombre unique gagne la manche. Contre des bots, à plusieurs ou en ligne.",
+  "tagline": "Choisissez le plus petit nombre que personne d'autre ne choisit : un jeu rapide.",
+  "description": "Jouez au Plus petit nombre unique gratuitement : de 2 à 10 choisissent en secret, le plus petit nombre unique gagne la manche. Contre des bots, à plusieurs ou en ligne.",
   "about": [
-    "Lowest Unique Number is a quick party game of second-guessing for 2 to 10 players. Each round, everyone picks a number from 1 to 10 at the same time, in secret.",
-    "The lowest number that nobody else picked wins the round. Pick 1 and you win, unless someone else picked 1 too; then both of you are out of that round, and maybe a lone 3 wins. If every number was picked more than once, nobody scores.",
-    "Play 5 or 10 rounds; the most rounds won wins the game, and a tie is shared. Online, every pick is held on our server until all are in, so nobody can wait and see."
+    "Le plus petit nombre unique est un jeu d'ambiance rapide où il faut deviner ce que pensent les autres, pour 2 à 10 joueurs. À chaque manche, tout le monde choisit en secret et en même temps un nombre de 1 à 10.",
+    "Le plus petit nombre que personne d'autre n'a choisi remporte la manche. Choisissez 1 et vous gagnez, sauf si quelqu'un d'autre a aussi choisi 1 ; vous êtes alors tous les deux hors jeu pour cette manche, et un 3 isolé l'emporte peut-être. Si chaque nombre a été choisi plus d'une fois, personne ne marque.",
+    "Jouez 5 ou 10 manches ; le plus de manches gagnées remporte la partie, et une égalité est partagée. En ligne, chaque choix est gardé sur notre serveur jusqu'à ce que tous soient arrivés, donc personne ne peut attendre pour voir."
   ],
   "howToPlay": [
-    "Choose 5 or 10 rounds, then Play vs bots, Play on this device, or create a room.",
-    "Each round, tap a number from 1 to 10. Your pick stays hidden until everyone has picked.",
-    "Then all the numbers are shown: the lowest one that only one player picked wins the round.",
-    "After the last round, the most rounds won wins."
+    "Choisissez 5 ou 10 manches, puis Jouer contre des bots, Jouer sur cet appareil, ou créez un salon.",
+    "À chaque manche, touchez un nombre de 1 à 10. Votre choix reste caché jusqu'à ce que tout le monde ait choisi.",
+    "Ensuite, tous les nombres sont révélés : le plus petit choisi par un seul joueur remporte la manche.",
+    "Après la dernière manche, le plus de manches gagnées l'emporte."
   ],
   "controls": [
-    "Phones and tablets: tap a number.",
-    "Mouse: click a number.",
-    "Keyboard: Tab to a number; Enter or Space picks it."
+    "Téléphones et tablettes : touchez un nombre.",
+    "Souris : cliquez sur un nombre.",
+    "Clavier : Tab jusqu'à un nombre ; Entrée ou Espace le choisit."
   ],
   "tips": [
-    "1 is tempting, so it's often taken twice.",
-    "With more players, aim a little higher: the low numbers fill up.",
-    "Watch the history: people repeat what worked for them.",
-    "Don't always pick the same way, or you'll be read."
+    "Le 1 est tentant, il est donc souvent pris deux fois.",
+    "Avec plus de joueurs, visez un peu plus haut : les petits nombres se remplissent.",
+    "Regardez l'historique : les gens répètent ce qui leur a réussi.",
+    "Ne choisissez pas toujours de la même façon, sinon on vous devinera."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le jeu est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Can others see my number first?",
-      "answer": "No. Online, every pick is held on our server until everyone has picked, then all are shown at once."
+      "question": "Les autres peuvent-ils voir mon nombre avant ?",
+      "answer": "Non. En ligne, chaque choix est gardé sur notre serveur jusqu'à ce que tout le monde ait choisi, puis tous sont révélés d'un coup."
     },
     {
-      "question": "What if nobody has a unique number?",
-      "answer": "Then nobody scores that round."
+      "question": "Et si personne n'a de nombre unique ?",
+      "answer": "Alors personne ne marque cette manche."
     },
     {
-      "question": "How do the bots play?",
-      "answer": "Easy ones pick nearly at random; medium ones favour low numbers; hard ones learn how each player picks and play the odds."
+      "question": "Comment jouent les bots ?",
+      "answer": "Les faciles choisissent presque au hasard ; les moyens préfèrent les petits nombres ; les difficiles apprennent comment chaque joueur choisit et jouent les probabilités."
     }
   ],
   "ui": {
     "rounds5": "5",
     "rounds10": "10",
     "scores": "Manches gagnées",
-    "scoreLine": "{name} : {points}",
+    "scoreLine": "{name} : {points}",
     "pickTitle": "Choisissez un nombre",
     "roundN": "Manche {n} sur {total}",
-    "noWinner": "Dernière manche : aucun nombre unique.",
-    "lastWinner": "Dernière manche gagnée avec {number} : {name}",
-    "stillChoosing": "Choisissent encore : {names}",
+    "noWinner": "Dernière manche : aucun nombre unique.",
+    "lastWinner": "Dernière manche gagnée avec {number} : {name}",
+    "stillChoosing": "Choisissent encore : {names}",
     "rounds": "Manches",
     "roundShort": "n° {n}",
-    "pickOf": "{name} : {number}",
+    "pickOf": "{name} : {number}",
     "nobody": "Personne",
     "someIn": "Des nombres sont choisis.",
     "roundsOption": "Manches"

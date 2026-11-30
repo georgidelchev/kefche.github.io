@@ -1,48 +1,48 @@
 {
   "name": "Pipopipette",
   "tagline": "Tracez des traits entre les points et fermez le plus de cases.",
-  "description": "Jouez à la Pipopipette gratuitement dans le navigateur : tracez des traits, fermez des cases et rejouez. Contre des bots ou entre amis sur un appareil, de 2 à 5 joueurs.",
+  "description": "Jouez à la Pipopipette gratuitement dans le navigateur : tracez des traits, fermez des cases et rejouez. Contre des bots ou entre amis sur un appareil, de 2 à 5 joueurs.",
   "about": [
-    "Dots and Boxes is a pencil-and-paper classic. The board is a grid of dots. Players take turns drawing one line between two neighbouring dots, across or down. Whoever draws the fourth side of a box claims it, marks it with their colour, and must draw another line straight away. When every line is drawn, the player with the most boxes wins.",
-    "Early on, the game seems calm: everyone draws lines that don't give anything away. Then the safe lines run out, and every new line hands boxes to someone. From that moment the game is about chains, rows of boxes that fall one after another once the first is opened. Good players count chains long before then, and sometimes give away two boxes on purpose to win the rest.",
-    "Here you can play against bots on three levels, or pass one device around for up to five players. The grid grows with the number of players: 4 × 4 boxes for two, 5 × 5 for three, 6 × 5 for four and 6 × 6 for five. Every player's boxes show their shape as well as a colour."
+    "La pipopipette est un classique du papier et crayon. Le plateau est une grille de points. Chacun son tour, les joueurs tracent un trait entre deux points voisins, horizontal ou vertical. Celui qui trace le quatrième côté d'une case la gagne, la marque de sa couleur et doit aussitôt tracer un autre trait. Quand tous les traits sont tracés, celui qui a le plus de cases gagne.",
+    "Au début, le jeu paraît calme : chacun trace des traits qui ne donnent rien. Puis les traits sans risque s'épuisent, et chaque nouveau trait offre des cases à quelqu'un. Dès lors, tout se joue sur les chaînes, des rangées de cases qui tombent l'une après l'autre dès que la première est ouverte. Les bons joueurs comptent les chaînes bien avant, et offrent parfois deux cases exprès pour gagner le reste.",
+    "Ici, vous pouvez jouer contre des bots de trois niveaux, ou faire tourner un appareil entre cinq joueurs au plus. La grille grandit avec le nombre de joueurs : 4 × 4 cases à deux, 5 × 5 à trois, 6 × 5 à quatre et 6 × 6 à cinq. Les cases de chaque joueur portent sa forme en plus d'une couleur."
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device, and the number of players.",
-    "On your turn, draw one line between two neighbouring dots, across or down.",
-    "If your line closes a box, the box is yours and you draw again. One line can close two boxes at once.",
-    "If your line closes no box, the next player goes.",
-    "When every line is drawn, the most boxes wins. Players tied for the most share the win."
+    "Choisissez Jouer contre des bots ou Jouer sur cet appareil, et le nombre de joueurs.",
+    "À votre tour, tracez un trait entre deux points voisins, horizontal ou vertical.",
+    "Si votre trait ferme une case, elle est à vous et vous rejouez. Un trait peut fermer deux cases à la fois.",
+    "Si votre trait ne ferme aucune case, c'est au joueur suivant.",
+    "Quand tous les traits sont tracés, le plus de cases l'emporte. Les joueurs à égalité en tête partagent la victoire."
   ],
   "controls": [
-    "Phones and tablets: tap a line between two dots.",
-    "Mouse: click a line; it lights up in your colour first.",
-    "Keyboard: move between lines with the arrow keys and press Enter or Space to draw.",
-    "Against bots, Undo takes back your last line and the bots' replies."
+    "Téléphones et tablettes : touchez un trait entre deux points.",
+    "Souris : cliquez sur un trait ; il s'allume d'abord à votre couleur.",
+    "Clavier : déplacez-vous entre les traits avec les flèches et appuyez sur Entrée ou Espace pour tracer.",
+    "Contre des bots, Annuler reprend votre dernier trait et les réponses des bots."
   ],
   "tips": [
-    "Avoid drawing the third side of a box. The next player will close it and go again.",
-    "Count the safe lines left. Whoever draws the last safe line forces the next player to open a chain.",
-    "When you have to give something away, open the shortest chain.",
-    "When you take a long chain, consider leaving the last two boxes: the other player takes them and must open the next chain for you.",
-    "With more players, watch who goes after you: they get whatever you leave open."
+    "Évitez de tracer le troisième côté d'une case. Le joueur suivant la fermera et rejouera.",
+    "Comptez les traits sans risque restants. Celui qui trace le dernier oblige le suivant à ouvrir une chaîne.",
+    "Quand vous devez offrir quelque chose, ouvrez la chaîne la plus courte.",
+    "Quand vous prenez une longue chaîne, pensez à laisser les deux dernières cases : l'autre les prend et doit vous ouvrir la chaîne suivante.",
+    "À plusieurs, surveillez qui joue après vous : il récupère tout ce que vous laissez ouvert."
   ],
   "faq": [
     {
-      "question": "Is Dots and Boxes free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "La pipopipette est-elle gratuite ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "How many players can play?",
-      "answer": "Two to five. Play against bots, share one phone, tablet or computer, or play online in a room or a quick match."
+      "question": "Combien de joueurs peuvent jouer ?",
+      "answer": "De deux à cinq. Jouez contre des bots, partagez un téléphone, une tablette ou un ordinateur, ou jouez en ligne dans un salon ou une partie rapide."
     },
     {
-      "question": "Why did I get another turn?",
-      "answer": "Closing a box always earns another line. If that line closes a box too, you keep going."
+      "question": "Pourquoi ai-je rejoué ?",
+      "answer": "Fermer une case donne toujours un trait de plus. Si ce trait ferme aussi une case, vous continuez."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy often gives boxes away. Medium never draws a third side while it can avoid it. Hard also plays the endgame, counting chains and giving away two boxes on purpose to keep control."
+      "question": "Quelle est la force des bots ?",
+      "answer": "Facile offre souvent des cases. Moyen ne trace jamais un troisième côté s'il peut l'éviter. Difficile joue aussi la fin de partie, compte les chaînes et offre deux cases exprès pour garder la main."
     }
   ],
   "ui": {
@@ -50,8 +50,8 @@
     "line": "Trait {from}–{to}",
     "lineDrawn": "Trait {from}–{to}, tracé par {name}",
     "drew": "{name} trace {from}–{to}.",
-    "closed": "{name} trace {from}–{to} et ferme des cases : {count}. {name} rejoue.",
-    "score": "{name} : {count}",
+    "closed": "{name} trace {from}–{to} et ferme des cases : {count}. {name} rejoue.",
+    "score": "{name} : {count}",
     "undo": "Annuler"
   },
   "achievements": {
@@ -61,7 +61,7 @@
     },
     "streak": {
       "name": "En série",
-      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d’affilée"
+      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d'affilée"
     }
   },
   "leaderboards": {}

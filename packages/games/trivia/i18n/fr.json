@@ -1,49 +1,49 @@
 {
   "name": "Quiz",
   "tagline": "Dix questions, quatre réponses et des points pour la vitesse.",
-  "description": "Jouez gratuitement au Quiz : dix questions de géographie, d'histoire, de science, de sport et plus, avec des points pour la vitesse. Seul ou contre vos amis.",
+  "description": "Jouez gratuitement au Quiz : dix questions de géographie, d'histoire, de science, de sport et plus, avec des points pour la vitesse. Seul ou contre vos amis.",
   "about": [
-    "Trivia is a quick quiz of ten questions, from geography, history, science, nature, sport, art and books, music, and food and drink. Every question has four answers and 15 seconds.",
-    "A right answer scores 100, 150 or 200 points, for an easy, medium or hard question: half for being right, and half that shrinks as the seconds pass. A wrong answer, or none, scores nothing. Each game has three easy questions, four medium and three hard, easiest first.",
-    "Play alone for your best score, or race friends in a room on the same ten questions. The questions are written for kefche in English and Bulgarian, the same in both, and each was checked against an encyclopedia."
+    "Le quiz est une partie rapide de dix questions, en géographie, histoire, sciences, nature, sport, art et livres, musique, et cuisine et boissons. Chaque question a quatre réponses et 15 secondes.",
+    "Une bonne réponse rapporte 100, 150 ou 200 points, pour une question facile, moyenne ou difficile : la moitié pour avoir juste, et une moitié qui diminue à mesure que les secondes passent. Une mauvaise réponse, ou aucune, ne rapporte rien. Chaque partie a trois questions faciles, quatre moyennes et trois difficiles, les plus faciles d'abord.",
+    "Jouez seul pour votre meilleur score, ou faites la course contre vos amis dans un salon sur les mêmes dix questions. Les questions sont écrites pour kefche en anglais et en bulgare, identiques dans les deux langues, et chacune a été vérifiée dans une encyclopédie."
   ],
   "howToPlay": [
-    "Choose a topic: Mixed for questions from every category, or one category.",
-    "After a 3-2-1 countdown, the first question appears with four answers and a 15-second bar.",
-    "Tap or click an answer, or press 1 to 4. The faster a right answer, the more points.",
-    "The right answer shows for a moment, then the next question comes. After ten, see your score and every answer."
+    "Choisissez un thème : Mélangé pour des questions de toutes les catégories, ou une seule catégorie.",
+    "Après un compte à rebours 3-2-1, la première question apparaît avec quatre réponses et une barre de 15 secondes.",
+    "Touchez ou cliquez sur une réponse, ou appuyez sur 1 à 4. Plus une bonne réponse est rapide, plus elle rapporte.",
+    "La bonne réponse s'affiche un instant, puis la question suivante arrive. Après dix, voyez votre score et toutes les réponses."
   ],
   "controls": [
-    "Phones and tablets: tap an answer.",
-    "Mouse: click an answer.",
-    "Keyboard: press 1, 2, 3 or 4, or Tab to an answer and press Enter or Space."
+    "Téléphones et tablettes : touchez une réponse.",
+    "Souris : cliquez sur une réponse.",
+    "Clavier : appuyez sur 1, 2, 3 ou 4, ou Tab jusqu'à une réponse et Entrée ou Espace."
   ],
   "tips": [
-    "Read all four answers before you choose: half the points are for being right.",
-    "If you don't know, rule out the answers you're sure are wrong.",
-    "Pausing gives up the question on screen, so finish it first.",
-    "Play a single topic to learn it: the end of each game shows every right answer."
+    "Lisez les quatre réponses avant de choisir : la moitié des points récompense la bonne réponse.",
+    "Si vous ne savez pas, éliminez les réponses dont vous êtes sûr qu'elles sont fausses.",
+    "Mettre en pause abandonne la question à l'écran : terminez-la d'abord.",
+    "Jouez un seul thème pour l'apprendre : la fin de chaque partie montre toutes les bonnes réponses."
   ],
   "faq": [
     {
-      "question": "Is Trivia free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le quiz est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Where do the questions come from?",
-      "answer": "They're written for kefche, in English and Bulgarian, and each answer was checked against an encyclopedia."
+      "question": "D'où viennent les questions ?",
+      "answer": "Elles sont écrites pour kefche, en anglais et en bulgare, et chaque réponse a été vérifiée dans une encyclopédie."
     },
     {
-      "question": "How are points worked out?",
-      "answer": "An easy question is worth up to 100 points, a medium one 150 and a hard one 200. Half comes for a right answer, and the other half shrinks over the 15 seconds."
+      "question": "Comment les points sont-ils calculés ?",
+      "answer": "Une question facile vaut jusqu'à 100 points, une moyenne 150 et une difficile 200. La moitié récompense la bonne réponse, et l'autre moitié diminue au fil des 15 secondes."
     },
     {
-      "question": "Can I play with friends?",
-      "answer": "Yes. Create a room and race on the same ten questions; the most points win."
+      "question": "Puis-je jouer avec des amis ?",
+      "answer": "Oui. Créez un salon et faites la course sur les mêmes dix questions ; le plus de points l'emporte."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their questions."
+      "question": "Dans quelles langues puis-je jouer ?",
+      "answer": "En anglais et en bulgare pour l'instant. D'autres langues arrivent avec leurs questions."
     }
   ],
   "ui": {
@@ -63,21 +63,21 @@
     "topicMixedDetail": "Des questions de toutes les catégories",
     "topicOneDetail": "Dix questions sur ce thème",
     "chooseTopic": "Choisissez un thème",
-    "best": "Record : {n} points",
+    "best": "Record : {n} points",
     "question": "Question",
     "questionOf": "{n} sur {total}",
     "points": "Points",
     "pointsTotal": "{n} points",
     "resultNote": "{n} sur {total} justes",
-    "newBest": "Nouveau record sur cet appareil !",
-    "reviewRight": "Juste : {answer} (+{points})",
-    "reviewWrong": "{answer} (votre réponse : {yours})",
+    "newBest": "Nouveau record sur cet appareil !",
+    "reviewRight": "Juste : {answer} (+{points})",
+    "reviewWrong": "{answer} (votre réponse : {yours})",
     "reviewTimeout": "{answer} (pas de réponse)",
     "again": "Rejouer",
     "menu": "Thèmes",
     "timeLeft": "Temps restant",
     "answers": "Réponses",
-    "rightPoints": "Juste ! +{points}",
+    "rightPoints": "Juste ! +{points}",
     "timeUp": "Temps écoulé",
     "wrongAnswer": "Pas celle-ci",
     "quit": "Quitter"
@@ -85,11 +85,11 @@
   "achievements": {
     "played": {
       "name": "Quizzeur",
-      "description": "Joue {count, plural, one {# partie} other {# parties}}"
+      "description": "Jouez {count, plural, one {# partie} other {# parties}}"
     },
     "brainbox": {
       "name": "Grosse tête",
-      "description": "Marque {count} points en une partie"
+      "description": "Marquez {count} points en une partie"
     }
   },
   "leaderboards": {

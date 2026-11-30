@@ -1,63 +1,63 @@
 {
-  "name": "Arène Explosive",
+  "name": "Arène explosive",
   "tagline": "Posez des bombes, cassez des caisses, prenez des bonus et restez le dernier debout.",
-  "description": "Jouez gratuitement : posez des bombes sur une grille de murs et de caisses, prenez des bonus et restez le dernier debout, contre des bots, un ami ou en ligne.",
+  "description": "Jouez gratuitement : posez des bombes sur une grille de murs et de caisses, prenez des bonus et restez le dernier debout, contre des bots, un ami ou en ligne.",
   "about": [
-    "Blast Arena is a grid of solid walls and wooden crates with a player in each corner. Drop a bomb and step away: a moment later it bursts in a cross, as far as its fire reaches, stopped by walls. The fire breaks the first crate in each direction, sets off any other bomb it reaches, and puts out any player standing in it.",
-    "Broken crates sometimes leave a power-up: one more bomb at a time, a longer fire, or faster feet. Walk over it to take it; fire burns it away.",
-    "Two to four play, each for themselves, against bots, two on one device, or online. The last one standing wins; if more than one is still standing after three minutes, they share first place."
+    "Arène explosive est une grille de murs solides et de caisses en bois avec un joueur dans chaque coin. Posez une bombe et écartez-vous : un instant plus tard, elle explose en croix, aussi loin que porte son feu, arrêté par les murs. Le feu brise la première caisse dans chaque direction, fait exploser toute autre bombe qu'il atteint et élimine tout joueur qui s'y trouve.",
+    "Les caisses brisées laissent parfois un bonus : une bombe de plus à la fois, un feu plus long ou des pieds plus rapides. Passez dessus pour le prendre ; le feu le détruit.",
+    "Deux à quatre joueurs, chacun pour soi, contre des bots, à deux sur un appareil ou en ligne. Le dernier debout gagne ; s'il en reste plusieurs au bout de trois minutes, ils partagent la première place."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to go and your player walks there along the grid; the arrows or WASD walk too.",
-    "A quick tap, a second finger, Space or Enter drops a bomb where you stand.",
-    "Get out of its cross before it bursts: the fire reaches as far as its power, and walls stop it.",
-    "Break crates for power-ups: an extra bomb, a longer fire, faster feet.",
-    "Anyone caught in the fire is out. Be the last one standing."
+    "Maintenez un doigt (ou la souris) là où vous voulez aller et votre joueur s'y rend le long de la grille ; les flèches ou WASD fonctionnent aussi.",
+    "Un toucher rapide, un deuxième doigt, Espace ou Entrée pose une bombe là où vous êtes.",
+    "Sortez de sa croix avant qu'elle explose : le feu va aussi loin que sa puissance, et les murs l'arrêtent.",
+    "Brisez des caisses pour des bonus : une bombe en plus, un feu plus long, des pieds plus rapides.",
+    "Quiconque est pris dans le feu est éliminé. Soyez le dernier debout."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to go; tap to drop a bomb (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to go, click to drop a bomb.",
-    "Keyboard: the arrows or WASD to walk, Space or Enter to drop a bomb. Two on one device: WASD and Space for one player, the arrows and Enter for the other."
+    "Téléphones et tablettes : maintenez là où vous voulez aller ; touchez pour poser une bombe (ou utilisez un deuxième doigt). À deux sur un appareil : chacun utilise la moitié de l'écran de son côté.",
+    "Souris : maintenez le bouton là où vous voulez aller, cliquez pour poser une bombe.",
+    "Clavier : les flèches ou WASD pour marcher, Espace ou Entrée pour poser une bombe. À deux sur un appareil : WASD et Espace pour un joueur, les flèches et Entrée pour l'autre."
   ],
   "tips": [
-    "Always know where you'll run before you drop a bomb.",
-    "A bomb blocks the way: use it to trap a rival in a corridor.",
-    "One bomb can set off another: watch for chains.",
-    "Longer fire is great until it reaches you in a narrow corridor.",
-    "Grab the power-ups early, while the crates are still between you."
+    "Sachez toujours où vous allez fuir avant de poser une bombe.",
+    "Une bombe bloque le passage : servez-vous-en pour enfermer un rival dans un couloir.",
+    "Une bombe peut en faire exploser une autre : attention aux réactions en chaîne.",
+    "Un feu plus long, c'est formidable, jusqu'à ce qu'il vous rattrape dans un couloir étroit.",
+    "Prenez les bonus tôt, tant que des caisses vous séparent encore."
   ],
   "faq": [
     {
-      "question": "Is Blast Arena free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Arène explosive est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Can my own bomb get me?",
-      "answer": "Yes: fire puts out whoever stands in it, the bomb's owner too. Step out of the cross in time."
+      "question": "Ma propre bombe peut-elle m'éliminer ?",
+      "answer": "Oui : le feu élimine quiconque s'y trouve, y compris celui qui a posé la bombe. Sortez de la croix à temps."
     },
     {
-      "question": "What if two players are left when the time runs out?",
-      "answer": "After three minutes, everyone still standing shares first place."
+      "question": "Et s'il reste deux joueurs à la fin du temps ?",
+      "answer": "Au bout de trois minutes, tous ceux qui sont encore debout partagent la première place."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Puis-je mettre en pause ?",
+      "answer": "Contre des bots ou sur un appareil, oui, avec le bouton pause du jeu. En ligne, la partie continue."
     }
   ],
   "ui": {
-    "boardLabel": "Arène Explosive. Reste {time}. Vos bombes : {bombs}, feu : {fire}.",
+    "boardLabel": "Arène explosive. Reste {time}. Vos bombes : {bombs}, feu : {fire}.",
     "powersShown": "Bombes {bombs} · Feu {fire} · Vitesse {speed}",
-    "outSaid": "Éliminé : {name}.",
-    "controlsHint": "Maintenez où aller ; touchez (ou Espace) pour une bombe. Touches : flèches ou WASD."
+    "outSaid": "Éliminé : {name}.",
+    "controlsHint": "Maintenez où aller ; touchez (ou Espace) pour une bombe. Touches : flèches ou WASD."
   },
   "achievements": {
     "champion": {
       "name": "Dernier debout",
-      "description": "Gagnez {count, plural, one {# match} other {# matchs}} d'Arène Explosive"
+      "description": "Gagnez {count, plural, one {# match} other {# matchs}} d'Arène explosive"
     },
     "regular": {
       "name": "Habitué",
-      "description": "Jouez {count, plural, one {# match} other {# matchs}} d'Arène Explosive"
+      "description": "Jouez {count, plural, one {# match} other {# matchs}} d'Arène explosive"
     }
   },
   "leaderboards": {}

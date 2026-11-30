@@ -1,46 +1,46 @@
 {
   "name": "Tirs au but",
-  "tagline": "Choisissez votre coin, devinez le plongeon : cinq tirs chacun, puis mort subite.",
-  "description": "Jouez aux tirs au but gratuitement : tirez vers l'un de six endroits ou plongez pour arrêter, en même temps et en secret. Contre un bot, à deux ou en ligne.",
+  "tagline": "Choisissez votre coin, devinez le plongeon : cinq tirs chacun, puis mort subite.",
+  "description": "Jouez aux tirs au but gratuitement : tirez vers l'un de six endroits ou plongez pour arrêter, en même temps et en secret. Contre un bot, à deux ou en ligne.",
   "about": [
-    "Penalty Shootout is a duel of guessing for two: against a friend, a bot, or online. You take turns to shoot and to keep goal, five kicks each, and then sudden death.",
-    "The shooter picks one of six spots, left, centre or right, low or high, while the keeper picks a dive: left, stay in the centre, or right. Both choose at once, in secret. A shot into the keeper's column is saved, except a high corner, which is out of reach; but a high corner goes over the bar one time in three, and a high centre one time in six.",
-    "The shootout ends as soon as one side can't catch up. Online, both choices are held on our server until both are in, and so are the rolls for the bar, so nobody can know them in advance."
+    "Les tirs au but sont un duel de devinettes pour deux : contre un ami, un bot ou en ligne. Vous tirez et gardez le but à tour de rôle, cinq tirs chacun, puis c'est la mort subite.",
+    "Le tireur choisit l'un des six coins, à gauche, au centre ou à droite, en bas ou en haut, pendant que le gardien choisit un plongeon : à gauche, rester au centre, ou à droite. Les deux choisissent en même temps, en secret. Un tir dans la colonne du gardien est arrêté, sauf en lucarne, hors de portée ; mais une lucarne passe au-dessus de la barre une fois sur trois, et un tir en haut au centre une fois sur six.",
+    "La séance s'arrête dès qu'un camp ne peut plus revenir. En ligne, les deux choix sont gardés sur notre serveur jusqu'à ce que tous deux soient arrivés, tout comme les tirages pour la barre, donc personne ne peut les connaître à l'avance."
   ],
   "howToPlay": [
-    "Choose Play vs bots, Play on this device, or create a room.",
-    "When you shoot, tap one of the six spots in the goal.",
-    "When you're in goal, tap Dive left, Stay centre or Dive right.",
-    "Low shots are sure to be on target but can be saved; high corners can't be saved but can miss.",
-    "Five kicks each; if it's level, kicks go in pairs until one scores and the other doesn't."
+    "Choisissez Jouer contre des bots, Jouer sur cet appareil, ou créez un salon.",
+    "Quand vous tirez, touchez l'un des six coins du but.",
+    "Quand vous êtes dans les buts, touchez Plonger à gauche, Rester au centre ou Plonger à droite.",
+    "Les tirs bas sont toujours cadrés mais peuvent être arrêtés ; les lucarnes ne peuvent pas être arrêtées mais peuvent manquer le cadre.",
+    "Cinq tirs chacun ; en cas d'égalité, les tirs vont par paires jusqu'à ce que l'un marque et pas l'autre."
   ],
   "controls": [
-    "Phones and tablets: tap a spot or a dive.",
-    "Mouse: click a spot or a dive.",
-    "Keyboard: Tab to a spot or a dive; Enter or Space chooses it."
+    "Téléphones et tablettes : touchez un coin ou un plongeon.",
+    "Souris : cliquez sur un coin ou un plongeon.",
+    "Clavier : Tab jusqu'à un coin ou un plongeon ; Entrée ou Espace le choisit."
   ],
   "tips": [
-    "Mix your shots: a keeper who reads you saves everything low.",
-    "A high corner is never saved, but misses a third of the time: save it for when it counts.",
-    "In goal, watch where the shooter has aimed so far; people have favourite sides.",
-    "Left and right are as the shooter sees the goal."
+    "Variez vos tirs : un gardien qui vous lit arrête tout ce qui est bas.",
+    "Une lucarne n'est jamais arrêtée, mais manque une fois sur trois : gardez-la pour le moment décisif.",
+    "Dans les buts, observez où le tireur a visé jusqu'ici ; chacun a son côté préféré.",
+    "La gauche et la droite sont celles du but vu par le tireur."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le jeu est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Can my opponent see my choice first?",
-      "answer": "No. Online, both choices are held on our server until both are in, then shown at once."
+      "question": "Mon adversaire peut-il voir mon choix avant ?",
+      "answer": "Non. En ligne, les deux choix sont gardés sur notre serveur jusqu'à ce que tous deux soient arrivés, puis révélés en même temps."
     },
     {
-      "question": "Why did my shot go over the bar?",
-      "answer": "A high shot is a risk: a high corner goes over one time in three, a high centre one time in six. In return, a high corner can't be saved."
+      "question": "Pourquoi mon tir est-il passé au-dessus ?",
+      "answer": "Un tir haut est un risque : une lucarne passe au-dessus une fois sur trois, un tir en haut au centre une fois sur six. En échange, une lucarne ne peut pas être arrêtée."
     },
     {
-      "question": "How does sudden death work?",
-      "answer": "After five kicks each, if it's level, both take one more kick; if one scores and the other doesn't, it's over."
+      "question": "Comment fonctionne la mort subite ?",
+      "answer": "Après cinq tirs chacun, en cas d'égalité, chacun tire encore une fois ; si l'un marque et pas l'autre, c'est terminé."
     }
   ],
   "ui": {
@@ -53,18 +53,18 @@
     "dive0": "Plonger à gauche",
     "dive1": "Rester au centre",
     "dive2": "Plonger à droite",
-    "goal": "But !",
-    "saved": "Arrêt !",
-    "over": "Au-dessus !",
-    "lastKick": "Dernier tir, {name} : {spot}, {result}",
-    "scoreOf": "{name} : {goals} buts sur {kicks} tirs",
+    "goal": "But !",
+    "saved": "Arrêt !",
+    "over": "Au-dessus !",
+    "lastKick": "Dernier tir, {name} : {spot}, {result}",
+    "scoreOf": "{name} : {goals} buts sur {kicks} tirs",
     "scoreboard": "Score",
     "suddenDeath": "Mort subite",
-    "roles": "Tireur : {shooter} · Dans les buts : {keeper}",
+    "roles": "Tireur : {shooter} · Dans les buts : {keeper}",
     "aim": "Choisissez votre coin",
     "goalLabel": "Le but",
     "diveLabel": "Votre plongeon",
-    "waitingFor": "En attente de : {name}"
+    "waitingFor": "En attente de : {name}"
   },
   "achievements": {
     "winner": {

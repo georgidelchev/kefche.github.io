@@ -1,48 +1,48 @@
 {
   "name": "Gomoku",
   "tagline": "Alignez cinq pierres avant votre adversaire.",
-  "description": "Jouez au gomoku gratuitement : cinq en ligne sur un plateau de 15 × 15, avec l'option exactement cinq. Contre un bot, à deux ou en ligne.",
+  "description": "Jouez au gomoku gratuitement : cinq en ligne sur un plateau de 15 × 15, avec l'option exactement cinq. Contre un bot, à deux ou en ligne.",
   "about": [
-    "Gomoku, also called five in a row, is a strategy game for two players on a 15 × 15 grid. Black and White take turns placing a stone on an empty point, and the first to make an unbroken line of five stones, across, down or diagonally, wins. Stones are never moved or removed.",
-    "The rules take a minute to learn, but good play means thinking several moves ahead. A line of four with both ends open can't be stopped, and an open three soon becomes one, so much of the game is making threats your opponent must answer while building a second threat they can't. The first player has an advantage, which is why experienced players care so much about the opening.",
-    "By default five or more in a row wins. With the exactly-five option, a line of six or more doesn't count. Here you can play against a bot on three levels, with a friend on one device, or online, with an optional timer or a chess-style clock."
+    "Le gomoku, aussi appelé cinq en ligne, est un jeu de stratégie pour deux sur une grille de 15 × 15. Noir et Blanc posent à tour de rôle une pierre sur un point libre, et le premier à former une ligne continue de cinq pierres, horizontale, verticale ou diagonale, gagne. Les pierres ne sont jamais déplacées ni retirées.",
+    "Les règles s'apprennent en une minute, mais bien jouer demande de penser plusieurs coups à l'avance. Une ligne de quatre ouverte aux deux bouts ne peut plus être arrêtée, et un trois ouvert en devient vite une, si bien qu'une grande partie du jeu consiste à créer des menaces auxquelles l'adversaire doit répondre tout en préparant une deuxième qu'il ne pourra pas arrêter. Le premier joueur a l'avantage, c'est pourquoi les joueurs expérimentés soignent tant l'ouverture.",
+    "Par défaut, cinq pierres ou plus en ligne gagnent. Avec l'option exactement cinq, une ligne de six ou plus ne compte pas. Ici, vous pouvez jouer contre un bot de trois niveaux, avec un ami sur un appareil ou en ligne, avec un temps par coup ou une pendule comme aux échecs en option."
   ],
   "howToPlay": [
-    "Choose the rule, then Play vs bots or Play on this device. Black moves first.",
-    "On your turn, place one stone on any empty point.",
-    "The first player with five stones in an unbroken line, across, down or diagonally, wins.",
-    "With the exactly-five option, a line of six or more doesn't win.",
-    "If the board fills up with no line of five, the game is a draw."
+    "Choisissez la règle, puis Jouer contre des bots ou Jouer sur cet appareil. Noir commence.",
+    "À votre tour, posez une pierre sur n'importe quel point libre.",
+    "Le premier joueur avec cinq pierres en ligne continue, horizontale, verticale ou diagonale, gagne.",
+    "Avec l'option exactement cinq, une ligne de six ou plus ne gagne pas.",
+    "Si le plateau se remplit sans ligne de cinq, la partie est nulle."
   ],
   "controls": [
-    "Phones and tablets: tap a point to see where your stone would go, then tap it again to place it.",
-    "Mouse: click a point to place a stone there.",
-    "Keyboard: move around the board with the arrow keys and press Enter or Space to place a stone.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Téléphones et tablettes : touchez un point pour voir où irait votre pierre, puis touchez-le encore pour la poser.",
+    "Souris : cliquez sur un point pour y poser une pierre.",
+    "Clavier : déplacez-vous sur le plateau avec les flèches et appuyez sur Entrée ou Espace pour poser une pierre.",
+    "Contre des bots, Annuler reprend votre dernier coup et la réponse du bot."
   ],
   "tips": [
-    "Block an open three at once: with both ends free it becomes an open four, which wins.",
-    "Make two threats with one stone, such as two open threes, and your opponent can only stop one.",
-    "Play near the centre early on. Stones there can join lines in every direction.",
-    "When you attack, make each move a threat. Your opponent has to answer, so they never get to build their own line.",
-    "Look along all four directions through every new stone, yours and your opponent's."
+    "Bloquez aussitôt un trois ouvert : avec ses deux bouts libres, il devient un quatre ouvert, qui gagne.",
+    "Créez deux menaces avec une seule pierre, comme deux trois ouverts, et l'adversaire ne pourra en arrêter qu'une.",
+    "Jouez près du centre au début. Les pierres qui s'y trouvent peuvent former des lignes dans toutes les directions.",
+    "Quand vous attaquez, faites de chaque coup une menace. L'adversaire doit répondre et n'a jamais le temps de construire sa propre ligne.",
+    "Regardez dans les quatre directions autour de chaque nouvelle pierre, la vôtre comme celle de l'adversaire."
   ],
   "faq": [
     {
-      "question": "Is Gomoku free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le gomoku est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Does a line of six count?",
-      "answer": "By default, yes: five or more in a row wins. Choose the exactly-five rule before you start if you want only five to count."
+      "question": "Une ligne de six compte-t-elle ?",
+      "answer": "Par défaut, oui : cinq ou plus en ligne gagnent. Choisissez la règle exactement cinq avant de commencer si vous voulez que seules les lignes de cinq comptent."
     },
     {
-      "question": "Why do I need two taps on my phone?",
-      "answer": "The board's points are close together on a small screen, so the first tap shows where your stone would go and the second places it. With a mouse or the keyboard, one action is enough."
+      "question": "Pourquoi faut-il toucher deux fois sur mon téléphone ?",
+      "answer": "Sur un petit écran, les points du plateau sont très proches : le premier toucher montre où irait votre pierre et le second la pose. Avec une souris ou le clavier, une seule action suffit."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Every bot takes a win and blocks yours when it sees one. Easy picks loosely among good points, medium plays the strongest point, and hard also weighs your best reply."
+      "question": "Quelle est la force des bots ?",
+      "answer": "Chaque bot saisit une victoire et bloque la vôtre quand il la voit. Facile choisit librement parmi les bons points, Moyen joue le point le plus fort, et Difficile tient aussi compte de votre meilleure réponse."
     }
   ],
   "ui": {
@@ -68,7 +68,7 @@
     },
     "streak": {
       "name": "En série",
-      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d’affilée"
+      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d'affilée"
     }
   },
   "leaderboards": {}

@@ -1,47 +1,47 @@
 {
-  "name": "Descente à Ski",
+  "name": "Descente à ski",
   "tagline": "Passez les portes et battez le chrono jusqu'en bas.",
-  "description": "Jouez gratuitement à Descente à Ski : passez 30 portes de slalom en inclinant, touchant ou au clavier, seul contre le chrono ou en course contre des fantômes.",
+  "description": "Jouez gratuitement à Descente à ski : passez 30 portes de slalom en inclinant, touchant ou au clavier, seul contre le chrono ou en course contre des fantômes.",
   "about": [
-    "Downhill Ski is a slalom against the clock. Your skier heads down a course of 30 gates, each a pair of flags, and you steer left and right to pass between every one of them on the way to the finish line. The faster you reach the bottom, the better.",
-    "Speed comes from the slope. Pointing your skis straight downhill builds it fast; turning across the hill carves it away. The art is a smooth line: turn early, cut close to each gate, and point back downhill as soon as you can. Miss a gate and your skier stops for two seconds before setting off again, and clipping the fences at the sides slows you right down.",
-    "Ski alone to lower your best time, or race up to seven friends online. In a race everyone skis the very same gates at the same moment, and the other racers appear as see-through ghost skiers, so you can see who's ahead. The fastest to the finish wins."
+    "Descente à ski est un slalom contre la montre. Vous dévalez un parcours de 30 portes, chacune une paire de piquets, et vous tournez à gauche et à droite pour passer entre chacune d'elles jusqu'à l'arrivée. Plus vite vous êtes en bas, mieux c'est.",
+    "La vitesse vient de la pente. Pointer les skis droit dans la pente la fait monter vite ; tourner en travers la fait fondre. Tout l'art est dans une trajectoire fluide : tournez tôt, frôlez chaque porte et remettez-vous dans la pente dès que possible. Ratez une porte et vous restez arrêté deux secondes avant de repartir, et toucher les filets sur les côtés vous ralentit fortement.",
+    "Skiez seul pour améliorer votre meilleur temps, ou affrontez jusqu'à sept amis en ligne. En course, tout le monde descend exactement les mêmes portes au même moment, et les autres apparaissent comme des skieurs fantômes transparents, pour voir qui mène. Le plus rapide à l'arrivée gagne."
   ],
   "howToPlay": [
-    "Steer left and right to pass between the two flags of every gate.",
-    "Alone, your first touch or key press starts the run. In a race, everyone sets off together.",
-    "Skiing straight down builds speed; turning across the hill slows you.",
-    "Miss a gate and your skier stops for two seconds. The fences at the sides slow you down.",
-    "Cross the finish line below the 30th gate. The fastest time wins."
+    "Tournez à gauche et à droite pour passer entre les deux piquets de chaque porte.",
+    "Seul, votre premier toucher ou votre première touche lance la descente. En course, tout le monde part ensemble.",
+    "Skier droit dans la pente donne de la vitesse ; tourner en travers vous ralentit.",
+    "Ratez une porte et vous restez arrêté deux secondes. Les filets sur les côtés vous ralentissent.",
+    "Franchissez la ligne d'arrivée sous la 30e porte. Le meilleur temps gagne."
   ],
   "controls": [
-    "Phones and tablets: hold the left or right half of the game to turn that way. Or press Tilt to steer and tilt the device.",
-    "Mouse: hold the button down on the left or right half of the game.",
-    "Keyboard: hold the Left and Right arrows, or A and D. Space starts a run."
+    "Téléphones et tablettes : maintenez la moitié gauche ou droite du jeu pour tourner de ce côté. Ou appuyez sur Incliner pour diriger et inclinez l'appareil.",
+    "Souris : maintenez le bouton enfoncé sur la moitié gauche ou droite du jeu.",
+    "Clavier : maintenez les flèches Gauche et Droite, ou A et D. Espace lance une descente."
   ],
   "tips": [
-    "Start each turn before you reach the gate, not when you're beside it.",
-    "Short taps keep your line tight; long turns across the hill cost speed.",
-    "Look at the gate after next: the best line through one sets up the next.",
-    "A missed gate costs about three seconds in all, more than a slow, careful turn.",
-    "In a race, ignore the ghosts. They can't touch you."
+    "Commencez chaque virage avant d'arriver à la porte, pas quand vous êtes à sa hauteur.",
+    "De petits appuis gardent votre trajectoire serrée ; les longs virages en travers coûtent de la vitesse.",
+    "Regardez la porte d'après : la meilleure trajectoire dans l'une prépare la suivante.",
+    "Une porte ratée coûte environ trois secondes au total, plus qu'un virage lent et prudent.",
+    "En course, ignorez les fantômes. Ils ne peuvent pas vous toucher."
   ],
   "faq": [
     {
-      "question": "Is Downhill Ski free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Descente à ski est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Why doesn't tilting work?",
-      "answer": "Press Tilt to steer first. Some phones ask your permission to use motion; if you say no, or your device has no tilt sensor, steer by holding the sides of the game instead."
+      "question": "Pourquoi l'inclinaison ne marche-t-elle pas ?",
+      "answer": "Appuyez d'abord sur Incliner pour diriger. Certains téléphones demandent l'autorisation d'utiliser le mouvement ; si vous refusez, ou si votre appareil n'a pas de capteur d'inclinaison, dirigez en maintenant les côtés du jeu."
     },
     {
-      "question": "Is every race the same course?",
-      "answer": "Every racer in one race skis exactly the same gates. A new race, or a new run alone, sets a new course."
+      "question": "Chaque course a-t-elle le même parcours ?",
+      "answer": "Tous les participants d'une course descendent exactement les mêmes portes. Une nouvelle course, ou une nouvelle descente en solo, trace un nouveau parcours."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the run waits. In a race the clock keeps running for everyone."
+      "question": "Puis-je mettre en pause ?",
+      "answer": "Seul, oui : utilisez le bouton pause du jeu, ou changez d'onglet et la descente attend. En course, le chrono continue pour tout le monde."
     }
   ],
   "ui": {
@@ -50,12 +50,12 @@
     "gatesCount": "{passed}/{total}",
     "bestLabel": "Record",
     "startHint": "Touchez, cliquez ou appuyez sur une flèche pour commencer",
-    "boardLabel": "Descente à Ski. Portes passées : {passed}.",
+    "boardLabel": "Descente à ski. Portes passées : {passed}.",
     "missedGate": "Porte manquée.",
-    "finished": "Arrivée en {time} secondes. Portes manquées : {missed}.",
+    "finished": "Arrivée en {time} secondes. Portes manquées : {missed}.",
     "tilt": "Incliner pour diriger",
-    "tiltDenied": "Le mouvement n'est pas autorisé : maintenez les côtés du jeu pour diriger.",
-    "tiltMissing": "Aucun capteur d'inclinaison : maintenez les côtés du jeu pour diriger."
+    "tiltDenied": "Le mouvement n'est pas autorisé : maintenez les côtés du jeu pour diriger.",
+    "tiltMissing": "Aucun capteur d'inclinaison : maintenez les côtés du jeu pour diriger."
   },
   "achievements": {
     "fast-run": {

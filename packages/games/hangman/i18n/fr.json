@@ -1,57 +1,57 @@
 {
-  "name": "Le Pendu",
-  "tagline": "Devine le mot lettre par lettre avant que la potence soit dessinée.",
-  "description": "Joue gratuitement au Pendu : devine des mots de paquets à thème seul, entre amis sur un appareil ou en ligne, ou proposez-vous des mots.",
+  "name": "Le pendu",
+  "tagline": "Devinez le mot lettre par lettre avant que la potence soit dessinée.",
+  "description": "Jouez gratuitement au pendu : devinez des mots de paquets à thème seul, entre amis sur un appareil ou en ligne, ou proposez-vous des mots.",
   "about": [
-    "Hangman is the classic word-guessing game. A word is hidden behind blank tiles; guess it one letter at a time. Every right letter appears in its places, every wrong one adds a part to the gallows, and six wrong letters lose the word.",
-    "Play alone against the gallows with words from eight themes, such as animals, food or music, and the theme shown as a clue. Or play with friends on one device or online: take turns guessing, score a point for every time your letter appears, and three more for revealing the last letter.",
-    "In versus mode, each player sets a word for the others to guess. Set words must be real words from the dictionary, four to twelve letters long, and the setter scores for every wrong guess and three more if the word survives. Hangman is played in English and Bulgarian."
+    "Le pendu est le jeu classique où l'on devine un mot. Un mot est caché derrière des cases vides ; devinez-le lettre par lettre. Chaque bonne lettre apparaît à ses places, chaque erreur ajoute un élément à la potence, et six lettres fausses font perdre le mot.",
+    "Jouez seul contre la potence avec des mots de huit thèmes, comme les animaux, la nourriture ou la musique, le thème servant d'indice. Ou jouez entre amis sur un appareil ou en ligne : devinez à tour de rôle, marquez un point chaque fois que votre lettre apparaît, et trois de plus pour découvrir la dernière lettre.",
+    "En mode duel, chaque joueur propose un mot que les autres doivent deviner. Les mots proposés doivent être de vrais mots du dictionnaire, de quatre à douze lettres, et celui qui propose marque pour chaque erreur et trois de plus si le mot résiste. Le pendu se joue en anglais et en bulgare."
   ],
   "howToPlay": [
-    "Choose the language of the words, how many words, and whether to use the themed packs or set words for each other.",
-    "On your turn, pick a letter. If it's in the word, it shows in every place it appears and you guess again.",
-    "If it isn't, a part is added to the gallows and the turn passes on. Six wrong letters and the word is lost.",
-    "With others, a right letter scores a point for each time it appears, and revealing the last letter scores three more.",
-    "In versus, the setter scores a point for each wrong letter and three if the word survives. The most points win."
+    "Choisissez la langue des mots, le nombre de mots, et s'il faut utiliser les paquets à thème ou se proposer des mots entre joueurs.",
+    "À votre tour, choisissez une lettre. Si elle est dans le mot, elle apparaît à chacune de ses places et vous rejouez.",
+    "Sinon, un élément s'ajoute à la potence et le tour passe. Avec six lettres fausses, le mot est perdu.",
+    "À plusieurs, une bonne lettre rapporte un point par apparition, et découvrir la dernière lettre en rapporte trois de plus.",
+    "En duel, celui qui a proposé le mot marque un point par lettre fausse et trois si le mot résiste. Le plus de points l'emporte."
   ],
   "controls": [
-    "Phones and tablets: tap the letters on the on-screen keyboard.",
-    "Keyboard: type a letter. In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Bulgarian has two on-screen layouts, phonetic and БДС; the choice is kept on this device.",
-    "To set a word in versus, type it in the box and press Enter."
+    "Téléphones et tablettes : touchez les lettres du clavier à l'écran.",
+    "Clavier : tapez une lettre. En bulgare, un clavier sans cyrillique tape de façon phonétique (A donne А).",
+    "Le bulgare a deux dispositions à l'écran, phonétique et БДС ; le choix est conservé sur cet appareil.",
+    "Pour proposer un mot en duel, tapez-le dans le champ et appuyez sur Entrée."
   ],
   "tips": [
-    "Start with common letters: in English E, A, I, O, S, R and T.",
-    "Use the theme: a five-letter animal narrows things down fast.",
-    "Look at the shape: a word ending in a double letter or with one vowel left often has only a few answers.",
-    "In versus, set words with rare letters (J, Q, X, Z) and few vowels.",
-    "Short words are harder than long ones: there are fewer letters to find and many possible answers."
+    "Commencez par les lettres fréquentes : en français, E, A, S, I, N, T et R.",
+    "Servez-vous du thème : un animal de cinq lettres réduit vite les possibilités.",
+    "Regardez la forme : un mot qui finit par une lettre double ou à qui il ne manque qu'une voyelle a souvent peu de réponses.",
+    "En duel, proposez des mots avec des lettres rares (J, K, W, X, Z) et peu de voyelles.",
+    "Les mots courts sont plus durs que les longs : il y a moins de lettres à trouver et beaucoup de réponses possibles."
   ],
   "faq": [
     {
-      "question": "Is Hangman free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le pendu est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "How many wrong guesses do I get?",
-      "answer": "Six. Each wrong letter adds a part to the gallows: head, body, two arms and two legs."
+      "question": "Combien d'erreurs ai-je ?",
+      "answer": "Six. Chaque lettre fausse ajoute un élément à la potence : la tête, le corps, deux bras et deux jambes."
     },
     {
-      "question": "Can I set any word in versus?",
-      "answer": "It has to be a real word from the game's dictionary in that language, four to twelve letters, and not an offensive word."
+      "question": "Puis-je proposer n'importe quel mot en duel ?",
+      "answer": "Ce doit être un vrai mot du dictionnaire du jeu dans cette langue, de quatre à douze lettres, et pas un mot injurieux."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their word packs."
+      "question": "Dans quelles langues puis-je jouer ?",
+      "answer": "En anglais et en bulgare pour l'instant. D'autres langues arrivent avec leurs paquets de mots."
     },
     {
-      "question": "How do I win alone?",
-      "answer": "Solve more than half of the words in the game."
+      "question": "Comment gagner seul ?",
+      "answer": "Trouvez plus de la moitié des mots de la partie."
     }
   ],
   "ui": {
     "scores": "Points",
-    "scoreLine": "{name} : {points}",
+    "scoreLine": "{name} : {points}",
     "roundOf": "Mot {n} sur {total}",
     "themeAnimals": "Animaux",
     "themeFood": "Nourriture",
@@ -61,25 +61,25 @@
     "themeJobs": "Métiers",
     "themeTravel": "Voyage",
     "themeMusic": "Musique",
-    "missesLeft": "Erreurs restantes : {n}",
-    "wordLabel": "Le mot : {shown} lettres sur {total} visibles",
-    "choosing": "Choisit un mot : {name}",
-    "setPrompt": "À toi de proposer un mot aux autres.",
-    "setLabel": "Ton mot",
+    "missesLeft": "Erreurs restantes : {n}",
+    "wordLabel": "Le mot : {shown} lettres sur {total} visibles",
+    "choosing": "Choisit un mot : {name}",
+    "setPrompt": "À vous de proposer un mot aux autres.",
+    "setLabel": "Votre mot",
     "loadingWords": "Chargement du dictionnaire…",
     "setRules": "Un vrai mot, de 4 à 12 lettres.",
     "notAWord": "Ce mot n'est pas dans le dictionnaire.",
     "looksGood": "Bon mot.",
     "setWord": "Proposer le mot",
-    "yourGuess": "À toi : choisis une lettre",
-    "guessing": "Devine : {name}",
+    "yourGuess": "À vous : choisissez une lettre",
+    "guessing": "Devine : {name}",
     "keyRight": "{letter}, dans le mot",
     "keyWrong": "{letter}, pas dans le mot",
     "rounds": "Mots joués",
     "roundLost": "perdu",
     "roundSolvedSolo": "trouvé",
-    "roundSolved": "trouvé par : {name}",
-    "soloEnd": "Tu as trouvé {n} mots sur {total}.",
+    "roundSolved": "trouvé par : {name}",
+    "soloEnd": "Vous avez trouvé {n} mots sur {total}.",
     "packOption": "Mots en",
     "packEn": "anglais",
     "packBg": "bulgare",
@@ -93,11 +93,11 @@
   "achievements": {
     "winner": {
       "name": "Orfèvre des mots",
-      "description": "Gagne {count, plural, one {# partie} other {# parties}}"
+      "description": "Gagnez {count, plural, one {# partie} other {# parties}}"
     },
     "veteran": {
       "name": "Habitué",
-      "description": "Joue {count, plural, one {# partie} other {# parties}}"
+      "description": "Jouez {count, plural, one {# partie} other {# parties}}"
     }
   },
   "leaderboards": {}

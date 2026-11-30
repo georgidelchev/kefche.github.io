@@ -1,46 +1,46 @@
 {
   "name": "Sudoku",
   "tagline": "Remplissez la grille pour que chaque ligne, colonne et carré ait les chiffres de 1 à 9.",
-  "description": "Jouez au sudoku gratuitement dans votre navigateur : des grilles neuves de facile à expert, avec notes, indices et annulation.",
+  "description": "Jouez au sudoku gratuitement dans votre navigateur : des grilles neuves de facile à expert, avec notes, indices et annulation.",
   "about": [
-    "Sudoku is a logic puzzle played on a 9 × 9 grid divided into nine 3 × 3 boxes. Some cells start with a digit. Your job is to fill every empty cell so that each row, each column and each box contains the digits 1 to 9 exactly once. There is no arithmetic: the numbers are just symbols, and every step comes from working out where a digit can and cannot go.",
-    "Every puzzle here is created fresh when you start, and each one has exactly one solution, so you never need to guess. The four levels are graded by the techniques a person needs. Easy and medium puzzles fall to singles, the only place left for a digit. Hard puzzles need pointing pairs and naked pairs, and expert puzzles call for advanced patterns such as the X-wing.",
-    "The game runs in your browser, with nothing to install and no account. Your unfinished puzzle and your best time for each level stay on this device, so you can close the page and continue later."
+    "Le sudoku est un casse-tête de logique sur une grille de 9 × 9 divisée en neuf carrés de 3 × 3. Certaines cases commencent avec un chiffre. Votre mission : remplir chaque case vide pour que chaque ligne, chaque colonne et chaque carré contienne les chiffres de 1 à 9 exactement une fois. Aucun calcul : les chiffres ne sont que des symboles, et chaque étape vient du raisonnement sur où un chiffre peut ou ne peut pas aller.",
+    "Chaque grille est créée au moment où vous commencez, et chacune a exactement une solution : vous n'avez jamais besoin de deviner. Les quatre niveaux sont classés selon les techniques nécessaires. Les grilles faciles et moyennes se résolvent avec les singletons, la seule place restante pour un chiffre. Les difficiles demandent des paires pointantes et des paires nues, et les grilles expert font appel à des motifs avancés comme le X-wing.",
+    "Le jeu tourne dans votre navigateur, sans rien à installer et sans compte. Votre grille en cours et votre meilleur temps pour chaque niveau restent sur cet appareil : vous pouvez fermer la page et continuer plus tard."
   ],
   "howToPlay": [
-    "Choose a difficulty, or continue the puzzle you left.",
-    "Tap a cell to select it, then tap a number to place it. Tap the same number again to remove it.",
-    "Each row, each column and each 3 × 3 box must end up with the digits 1 to 9, each exactly once.",
-    "Turn on Notes to pencil in the digits a cell could still take. Placing a digit removes it from the notes in the same row, column and box.",
-    "The puzzle is solved when every cell is filled in correctly. Your time is shown at the end."
+    "Choisissez une difficulté, ou reprenez la grille laissée en cours.",
+    "Touchez une case pour la sélectionner, puis touchez un chiffre pour le placer. Touchez à nouveau le même chiffre pour l'enlever.",
+    "Chaque ligne, chaque colonne et chaque carré de 3 × 3 doit finir avec les chiffres de 1 à 9, chacun exactement une fois.",
+    "Activez Notes pour noter au crayon les chiffres qu'une case peut encore recevoir. Placer un chiffre le retire des notes de la même ligne, de la même colonne et du même carré.",
+    "La grille est résolue quand toutes les cases sont remplies correctement. Votre temps s'affiche à la fin."
   ],
   "controls": [
-    "Phones and tablets: tap a cell, then a number on the pad below the grid. The small number under each digit shows how many are left to place.",
-    "Keyboard: the arrow keys move, 1 to 9 place a digit, Shift with a digit adds a note, and Backspace or Delete clears a cell.",
-    "Shortcuts: N switches notes on and off, H gives a hint, and Ctrl+Z or U undoes the last change."
+    "Téléphones et tablettes : touchez une case, puis un chiffre sur le pavé sous la grille. Le petit nombre sous chaque chiffre indique combien il en reste à placer.",
+    "Clavier : les flèches déplacent, 1 à 9 placent un chiffre, Maj avec un chiffre ajoute une note, et Retour arrière ou Suppr efface une case.",
+    "Raccourcis : N active ou désactive les notes, H donne un indice, et Ctrl+Z ou U annule la dernière modification."
   ],
   "tips": [
-    "Start with the digit that already appears most often, and look for the one box, row or column where it still fits.",
-    "When a cell has only one possible digit left, fill it in. When a digit has only one possible cell left in a row, column or box, it goes there.",
-    "Use notes on the harder levels. When two cells in a row, column or box can only hold the same two digits, those digits can't go anywhere else in that row, column or box.",
-    "Turn off Highlight mistakes for a real challenge. With it on, a wrong digit shows in red right away."
+    "Commencez par le chiffre déjà le plus présent, et cherchez le seul carré, la seule ligne ou la seule colonne où il rentre encore.",
+    "Quand une case n'a plus qu'un chiffre possible, remplissez-la. Quand un chiffre n'a plus qu'une case possible dans une ligne, une colonne ou un carré, il va là.",
+    "Utilisez les notes aux niveaux difficiles. Quand deux cases d'une ligne, d'une colonne ou d'un carré ne peuvent contenir que les deux mêmes chiffres, ces chiffres ne peuvent aller nulle part ailleurs dans cette ligne, cette colonne ou ce carré.",
+    "Désactivez Signaler les erreurs pour un vrai défi. Activé, un chiffre faux s'affiche aussitôt en rouge."
   ],
   "faq": [
     {
-      "question": "Does every puzzle have exactly one solution?",
-      "answer": "Yes. Each puzzle is checked when it is created, and only puzzles with exactly one solution are used."
+      "question": "Chaque grille a-t-elle exactement une solution ?",
+      "answer": "Oui. Chaque grille est vérifiée à sa création, et seules les grilles à solution unique sont utilisées."
     },
     {
-      "question": "What does a hint do?",
-      "answer": "It fills in the selected cell if it is empty or wrong. If that cell is already right, it fills a cell you could work out next from the current grid."
+      "question": "À quoi sert un indice ?",
+      "answer": "Il remplit la case sélectionnée si elle est vide ou fausse. Si cette case est déjà juste, il remplit une case que vous pourriez trouver ensuite à partir de la grille actuelle."
     },
     {
-      "question": "Will I lose my puzzle if I close the page?",
-      "answer": "No. Your current puzzle and time are saved on this device. Press Play again and choose Continue."
+      "question": "Vais-je perdre ma grille si je ferme la page ?",
+      "answer": "Non. Votre grille en cours et votre temps sont enregistrés sur cet appareil. Appuyez à nouveau sur Jouer et choisissez Continuer."
     },
     {
-      "question": "Is Sudoku free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le sudoku est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     }
   ],
   "ui": {
@@ -54,7 +54,7 @@
     "continue": "Continuer",
     "continueDetail": "{difficulty} · {time}",
     "generating": "Création de votre grille…",
-    "generateFailed": "La grille n’a pas pu être créée. Choisissez une difficulté pour réessayer.",
+    "generateFailed": "La grille n'a pas pu être créée. Choisissez une difficulté pour réessayer.",
     "time": "Temps",
     "mistakes": "Erreurs",
     "highlightMistakes": "Signaler les erreurs",
@@ -63,10 +63,10 @@
     "notes": "Notes",
     "hint": "Indice",
     "boardLabel": "Grille de sudoku",
-    "cellGiven": "Ligne {row}, colonne {col} : {value}, donné",
-    "cellValue": "Ligne {row}, colonne {col} : {value}",
-    "cellNotes": "Ligne {row}, colonne {col} : vide, notes {notes}",
-    "cellEmpty": "Ligne {row}, colonne {col} : vide",
+    "cellGiven": "Ligne {row}, colonne {col} : {value}, donné",
+    "cellValue": "Ligne {row}, colonne {col} : {value}",
+    "cellNotes": "Ligne {row}, colonne {col} : vide, notes {notes}",
+    "cellEmpty": "Ligne {row}, colonne {col} : vide",
     "digitLabel": "{digit}, encore {count}"
   },
   "achievements": {

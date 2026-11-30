@@ -1,80 +1,80 @@
 {
-  "name": "Entraîneur de Visée",
-  "tagline": "Touche les cibles qui rétrécissent avant qu'elles disparaissent.",
-  "description": "Joue gratuitement à Entraîneur de Visée : touche vingt cibles qui rétrécissent, le plus vite possible. Points, précision et record, ou en ligne.",
+  "name": "Entraîneur de visée",
+  "tagline": "Touchez les cibles qui rétrécissent avant qu'elles disparaissent.",
+  "description": "Jouez gratuitement à Entraîneur de visée : touchez vingt cibles qui rétrécissent, le plus vite possible. Points, précision et record, ou en ligne.",
   "about": [
-    "Aim Trainer tests how quickly and precisely you can hit a target. Twenty targets appear one at a time at different places on the board, and each one shrinks from full size to nothing in a second and a half. Tap or click it before it disappears.",
-    "The sooner you hit a target, the more it's worth: up to 100 points for a target hit at full size, fewer as it shrinks. Missing the target doesn't end it, but every click that misses lowers your accuracy, which you see at the end along with your average time to hit.",
-    "It's good practice for anything that needs a quick, steady hand, and a fair test: every hit is judged by where you clicked and how big the target was at that moment, the same way on your screen and on the server. Race friends online and everyone gets the same targets in the same places."
+    "Entraîneur de visée mesure la vitesse et la précision avec lesquelles vous touchez une cible. Vingt cibles apparaissent une à une à différents endroits de l'écran, et chacune rétrécit de sa taille complète jusqu'à disparaître en une seconde et demie. Touchez-la ou cliquez dessus avant qu'elle ne s'efface.",
+    "Plus vous touchez une cible tôt, plus elle rapporte : jusqu'à 100 points pour une cible touchée en taille complète, moins à mesure qu'elle rétrécit. Un clic manqué ne fait pas disparaître la cible, mais chaque clic à côté baisse votre précision, affichée à la fin avec votre temps moyen pour toucher.",
+    "C'est un bon entraînement pour tout ce qui demande une main rapide et sûre, et un test équitable : chaque touche est jugée selon l'endroit où vous avez cliqué et la taille de la cible à cet instant, de la même façon sur votre écran et sur le serveur. En ligne, tous vos amis reçoivent les mêmes cibles aux mêmes endroits."
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first target appears.",
-    "Tap or click the target. It shrinks away to nothing in a second and a half.",
-    "A hit is worth up to 100 points: the bigger the target still was, the more.",
-    "Clicks that miss lower your accuracy. A target you don't hit in time is lost.",
-    "After twenty targets you see your points, hits, accuracy and average time."
+    "Appuyez sur Commencer. Après un compte à rebours de 3, 2, 1, la première cible apparaît.",
+    "Touchez la cible ou cliquez dessus. Elle rétrécit jusqu'à disparaître en une seconde et demie.",
+    "Une touche rapporte jusqu'à 100 points : plus la cible était encore grande, plus elle rapporte.",
+    "Les clics à côté baissent votre précision. Une cible que vous ne touchez pas à temps est perdue.",
+    "Après vingt cibles, vous voyez vos points, vos touches, votre précision et votre temps moyen."
   ],
   "controls": [
-    "Phones and tablets: tap the targets. The board doesn't scroll or zoom while you play.",
-    "Mouse or trackpad: click the targets.",
-    "Aiming needs a pointer, so there's no keyboard way to play.",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "Téléphones et tablettes : touchez les cibles. L'écran ne défile pas et ne zoome pas pendant la partie.",
+    "Souris ou pavé tactile : cliquez sur les cibles.",
+    "Viser demande un pointeur : il n'y a donc pas de jeu au clavier.",
+    "Mettez en pause ou recommencez depuis la barre au-dessus du jeu. Une pause recommence la série."
   ],
   "tips": [
-    "Hit early: a target is worth the most the moment it appears.",
-    "Don't chase a tiny target into its last instant if you're unsure: missing costs accuracy.",
-    "Keep your eyes on the board, not on your finger or cursor.",
-    "On a computer, a mouse is usually quicker and steadier than a trackpad.",
-    "Targets never appear right on top of the last one, so be ready to move."
+    "Touchez tôt : une cible vaut le plus au moment où elle apparaît.",
+    "Ne poursuivez pas une cible minuscule jusqu'au dernier instant si vous n'êtes pas sûr : un clic à côté coûte de la précision.",
+    "Regardez l'écran, pas votre doigt ni le curseur.",
+    "Sur ordinateur, une souris est généralement plus rapide et plus stable qu'un pavé tactile.",
+    "Les cibles n'apparaissent jamais pile sur la précédente : soyez prêt à bouger."
   ],
   "faq": [
     {
-      "question": "Is Aim Trainer free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Entraîneur de visée est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Hitting every target at about half size scores around 1,000 points. Above 1,300 means you're consistently quick."
+      "question": "Qu'est-ce qu'un bon score ?",
+      "answer": "Toucher chaque cible à environ la moitié de sa taille donne autour de 1 000 points. Au-delà de 1 300, vous êtes rapide de façon régulière."
     },
     {
-      "question": "Why didn't a very fast hit count?",
-      "answer": "A hit within a tenth of a second of the target appearing counts as a miss, because nobody can see, aim and click that fast."
+      "question": "Pourquoi une touche très rapide n'a-t-elle pas compté ?",
+      "answer": "Une touche dans le dixième de seconde qui suit l'apparition de la cible compte comme manquée, car personne ne peut voir, viser et cliquer aussi vite."
     },
     {
-      "question": "Can I play with the keyboard?",
-      "answer": "No. Aim Trainer measures aiming, which needs a pointer: a finger, mouse, trackpad or pen."
+      "question": "Puis-je jouer au clavier ?",
+      "answer": "Non. Entraîneur de visée mesure la visée, qui demande un pointeur : un doigt, une souris, un pavé tactile ou un stylet."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same twenty targets in the same places. The most points wins."
+      "question": "Comment fonctionnent les courses ?",
+      "answer": "Tout le monde dans le salon reçoit les mêmes vingt cibles aux mêmes endroits. Le plus de points l'emporte."
     }
   ],
   "ui": {
-    "chooseTitle": "Entraîneur de Visée",
+    "chooseTitle": "Entraîneur de visée",
     "start": "Commencer",
     "startDetail": "Vingt cibles",
-    "best": "Record : {points} points",
+    "best": "Record : {points} points",
     "target": "Cible",
     "of": "{n} / {total}",
     "points": "Points",
     "accuracy": "Précision",
     "percent": "{n} %",
-    "boardLabel": "Cibles : touche ou clique chacune avant qu'elle disparaisse",
+    "boardLabel": "Cibles : touchez ou cliquez sur chacune avant qu'elle disparaisse",
     "quit": "Quitter",
-    "pointsTotal": "Points : {n}",
-    "hitOf": "Cibles touchées : {n} / {total}",
-    "accuracyIs": "Précision : {n} %",
-    "averageHit": "Temps moyen pour toucher : {ms} ms",
-    "newBest": "Nouveau record !"
+    "pointsTotal": "Points : {n}",
+    "hitOf": "Cibles touchées : {n} / {total}",
+    "accuracyIs": "Précision : {n} %",
+    "averageHit": "Temps moyen pour toucher : {ms} ms",
+    "newBest": "Nouveau record !"
   },
   "achievements": {
     "played": {
       "name": "Dans le mille",
-      "description": "Joue {count, plural, one {# partie} other {# parties}}"
+      "description": "Jouez {count, plural, one {# partie} other {# parties}}"
     },
     "sharpshooter": {
       "name": "Tireur d'élite",
-      "description": "Marque {count} points en une partie"
+      "description": "Marquez {count} points en une partie"
     }
   },
   "leaderboards": {

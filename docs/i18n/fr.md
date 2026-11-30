@@ -5,7 +5,7 @@ How kefche writes French, for translators and reviewers (Phase 15). New strings 
 ## Style
 
 - **Address:** formal _vous_; imperatives in the _vous_ form (_Choisissez_, _Touchez_).
-- **Punctuation:** a non-breaking space before ; : ! ? and inside « » (U+00A0 or U+202F).
+- **Punctuation:** a non-breaking space (U+00A0) before ; : ! ? and inside « »; straight apostrophes ('), never ’.
 - **Capitals:** only the first word of a title or button.
 - **Loanwords:** _chat_, _bot_, _emoji_, _avatar_ are fine; _partie_, _salon_, _niveau_, _classement_, _e-mail_ (or _adresse e-mail_).
 - **Placeholders:** `{name}`-style placeholders and ICU plurals stay as they are; only the words around them change. Game texts take placeholders but no ICU plurals.
@@ -42,7 +42,7 @@ How kefche writes French, for translators and reviewers (Phase 15). New strings 
 | Race                | Course                    | `admin:integrity.modes.race`      |
 | Solo                | En solo                   | `admin:integrity.modes.solo`      |
 | Daily challenge     | Défi du jour              | `admin:audit.targets.daily`       |
-| Play streak: {days} | Jours d’affilée : {days}  | `games:results.streak`            |
+| Play streak: {days} | Jours d'affilée : {days}  | `games:results.streak`            |
 | Level               | Niveau                    | `admin:players.level`             |
 | XP                  | XP                        | `admin:integrity.xpBoard`         |
 | Achievements        | Succès                    | `admin:content.achievementsTitle` |

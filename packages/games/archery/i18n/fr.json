@@ -1,59 +1,59 @@
 {
   "name": "Tir à l'arc",
   "tagline": "Bandez, restez stable, tenez compte du vent et décochez.",
-  "description": "Tir à l'arc gratuit dans le navigateur : 1 à 4 archers tirent des volées de trois flèches sur une cible, avec du vent et un tir à doser. Bots, amis, en ligne.",
+  "description": "Tir à l'arc gratuit dans le navigateur : 1 à 4 archers tirent des volées de trois flèches sur une cible, avec du vent et un tir à doser. Bots, amis, en ligne.",
   "about": [
-    "Archery here is target archery: a round face of ten rings, worth 10 in the gold middle down to 1 at the white edge. Each archer shoots an end of three arrows, then the next archer steps up. After six ends (or three, or ten) the highest total wins, and if two archers are level, the one with more arrows in the inner ten, the X, takes it.",
-    "Every end brings a new crosswind, the same for everyone, shown above the target. A strong wind carries an arrow most of three rings sideways, so good archers aim off into it. Drawing the bow takes a moment, and the aim is steadiest just after full draw. Hold too long and your arm starts to shake, and at last the arrow goes on its own.",
-    "Play alone to set your best total, against bots on three levels, with friends on one device, or online with up to four archers. A match of six ends takes a few minutes."
+    "Ici, le tir à l'arc est du tir sur cible : un blason rond de dix zones, qui valent 10 au centre doré et 1 au bord blanc. Chaque archer tire une volée de trois flèches, puis l'archer suivant prend place. Après six volées (ou trois, ou dix), le total le plus élevé l'emporte, et si deux archers sont à égalité, celui qui a le plus de flèches dans le dix intérieur, le X, gagne.",
+    "Chaque volée apporte un nouveau vent latéral, le même pour tous, affiché au-dessus de la cible. Un vent fort pousse une flèche de presque trois zones sur le côté, alors les bons archers visent contre le vent. Bander l'arc prend un instant, et la visée est la plus stable juste après la pleine allonge. Si vous tenez trop longtemps, votre bras commence à trembler, et la flèche finit par partir toute seule.",
+    "Jouez seul pour établir votre meilleur total, contre des bots de trois niveaux, entre amis sur un appareil ou en ligne avec jusqu'à quatre archers. Un match de six volées dure quelques minutes."
   ],
   "howToPlay": [
-    "Choose how many ends to shoot (3, 6 or 10), then the archers, and start.",
-    "On your turn you shoot three arrows. Aim, then draw: press and hold. The aim settles at full draw.",
-    "Let go to loose. Hold too long and the aim starts to shake; after a few more seconds the arrow looses by itself.",
-    "The wind for this end is shown above the target and pushes every arrow sideways: aim into it.",
-    "Rings score from 10 in the middle to 1 at the edge; off the face scores nothing.",
-    "After the last end, the highest total wins. Arrows in the inner ten (X) break a tie."
+    "Choisissez le nombre de volées (3, 6 ou 10), puis les archers, et commencez.",
+    "À votre tour, vous tirez trois flèches. Visez, puis bandez : appuyez et maintenez. La visée se stabilise à pleine allonge.",
+    "Relâchez pour décocher. Si vous tenez trop longtemps, la visée se met à trembler ; quelques secondes plus tard, la flèche part toute seule.",
+    "Le vent de cette volée s'affiche au-dessus de la cible et pousse chaque flèche de côté : visez contre lui.",
+    "Les zones valent de 10 au centre à 1 au bord ; hors du blason, c'est zéro.",
+    "Après la dernière volée, le total le plus élevé gagne. Les flèches dans le dix intérieur (X) départagent une égalité."
   ],
   "controls": [
-    "Phones and tablets: press on the target and drag to aim (the aim sits above your finger, so you can see it). Lift your finger to loose.",
-    "Mouse: the aim follows the pointer. Press and hold to draw, release to loose.",
-    "Keyboard: move the aim with the arrow keys (hold Shift for bigger steps). Hold Space or Enter to draw and let go to loose.",
-    "Draw draws on one press and looses on the next, if holding is hard. Against bots, Undo takes back your last arrow and the bots' replies."
+    "Téléphones et tablettes : appuyez sur la cible et faites glisser pour viser (le viseur se place au-dessus de votre doigt pour rester visible). Levez le doigt pour décocher.",
+    "Souris : le viseur suit le pointeur. Appuyez et maintenez pour bander, relâchez pour décocher.",
+    "Clavier : déplacez le viseur avec les flèches (avec Maj, par grands pas). Maintenez Espace ou Entrée pour bander et relâchez pour décocher.",
+    "Bander bande au premier appui et décoche au suivant, si maintenir est difficile. Contre des bots, Annuler reprend votre dernière flèche et les réponses des bots."
   ],
   "tips": [
-    "Loose soon after the draw meter turns green: that's when the aim moves least.",
-    "Each metre a second of wind moves an arrow about 2.6 cm. At 6 m/s that's two and a half rings, so aim well into the wind.",
-    "Watch the sway for a moment and loose as it passes through the middle.",
-    "If the meter turns orange, you've held too long: loose now, before the shaking grows.",
-    "A steady 9 is worth more than chasing a 10 and landing a 6."
+    "Décochez peu après que la jauge de tension devient verte : c'est là que la visée bouge le moins.",
+    "Chaque mètre par seconde de vent déplace une flèche d'environ 2,6 cm. À 6 m/s, cela fait deux zones et demie : visez nettement contre le vent.",
+    "Observez l'oscillation un instant et décochez quand elle passe par le centre.",
+    "Si la jauge devient orange, vous avez tenu trop longtemps : décochez maintenant, avant que le tremblement augmente.",
+    "Un 9 sûr vaut mieux que de viser un 10 et de planter un 6."
   ],
   "faq": [
     {
-      "question": "Is this archery game free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ce jeu de tir à l'arc est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Why did my arrow land to the side of where I aimed?",
-      "answer": "The wind. Each end has its own wind, shown above the target, which pushes every arrow the same way. Arrows also land a little apart even with the same aim, as real ones do."
+      "question": "Pourquoi ma flèche est-elle partie sur le côté ?",
+      "answer": "À cause du vent. Chaque volée a son propre vent, affiché au-dessus de la cible, qui pousse toutes les flèches du même côté. Et même avec la même visée, les flèches se dispersent un peu, comme les vraies."
     },
     {
-      "question": "Why does my aim shake more the longer I hold?",
-      "answer": "Holding a drawn bow is tiring. The aim is steadiest just after full draw, then the shaking grows, and after nine seconds the arrow looses on its own."
+      "question": "Pourquoi ma visée tremble-t-elle plus je tiens ?",
+      "answer": "Tenir un arc bandé est fatigant. La visée est la plus stable juste après la pleine allonge, puis le tremblement augmente, et au bout de neuf secondes la flèche part toute seule."
     },
     {
-      "question": "What is an X?",
-      "answer": "An arrow in the inner half of the 10 ring. It scores 10 like the rest of the ring, but if two archers finish level, more Xs wins."
+      "question": "Qu'est-ce qu'un X ?",
+      "answer": "Une flèche dans la moitié intérieure de la zone du 10. Elle vaut 10 comme le reste de la zone, mais si deux archers finissent à égalité, le plus de X l'emporte."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy averages between 5 and 6 points an arrow and allows for little of the wind, medium about 7.5, and hard nearly 9, allowing for all of it."
+      "question": "Quelle est la force des bots ?",
+      "answer": "Facile fait en moyenne entre 5 et 6 points par flèche et tient peu compte du vent, Moyen environ 7,5 et Difficile près de 9, en tenant compte de tout le vent."
     }
   ],
   "ui": {
     "targetLabel": "Cible",
     "keysHint": "Les flèches visent, Maj va plus loin, maintenez Espace pour bander et relâchez pour décocher.",
-    "aiming": "Visée : le {score}.",
+    "aiming": "Visée : le {score}.",
     "aimOff": "Visée hors de la cible.",
     "draw": "Bander",
     "loose": "Décocher",
@@ -64,7 +64,7 @@
     "windLeft": "Vent {speed} m/s vers la gauche",
     "xLabel": "X",
     "missLabel": "M",
-    "said": "{name} : {arrow}. Total {total}.",
+    "said": "{name} : {arrow}. Total {total}.",
     "endsOption": "Volées",
     "ends6": "6 volées",
     "ends3": "3 volées",

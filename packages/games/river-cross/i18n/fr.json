@@ -1,56 +1,56 @@
 {
-  "name": "Traverse la Rivière",
-  "tagline": "Sautez entre les voitures et chevauchez les troncs jusqu'aux anses d'en face.",
-  "description": "Jouez gratuitement : traversez une route animée puis la rivière sur des troncs à la dérive jusqu'aux anses de l'autre rive, seul ou avec des amis ou des bots.",
+  "name": "Traversez la rivière",
+  "tagline": "Sautez entre les voitures et chevauchez les troncs jusqu'aux abris d'en face.",
+  "description": "Jouez gratuitement : traversez une route animée puis la rivière sur des troncs à la dérive jusqu'aux abris de l'autre rive, seul ou avec des amis ou des bots.",
   "about": [
-    "River Cross is a road and a river between you and home. Hop lane by lane across the traffic, rest on the bank in the middle, then cross the river on the drifting logs: stand on a log and it carries you along; fall in the water, get caught by a car, or ride a log off the edge, and it costs a life.",
-    "On the far bank are five bays. Land in an empty one to fill it and start again from the near bank; landing anywhere else on that bank costs a life too. Fill all five to clear the level: the next one moves faster, with shorter logs and more cars. Clear three levels to win, or five or eight if you choose.",
-    "Play alone or with up to three more, sharing the lives (three, plus one for each extra player): with bots, two on one device, or online. Every bay anyone fills counts for all of you."
+    "Traversez la rivière : une route et une rivière vous séparent de chez vous. Sautez voie par voie à travers la circulation, reposez-vous sur la berge du milieu, puis traversez la rivière sur les troncs qui dérivent : un tronc vous emporte quand vous êtes dessus ; tomber à l'eau, se faire attraper par une voiture ou sortir du bord sur un tronc coûte une vie.",
+    "Sur la rive d'en face, il y a cinq abris. Atterrissez dans un abri vide pour le remplir et repartez de la rive de départ ; atterrir ailleurs sur cette rive coûte aussi une vie. Remplissez les cinq pour réussir le niveau : le suivant va plus vite, avec des troncs plus courts et plus de voitures. Réussissez trois niveaux pour gagner, ou cinq ou huit si vous le choisissez.",
+    "Jouez seul ou jusqu'à trois de plus, en partageant les vies (trois, plus une par joueur en plus) : avec des bots, à deux sur un appareil ou en ligne. Chaque abri rempli par quelqu'un compte pour tout le monde."
   ],
   "howToPlay": [
-    "Tap to hop forward; swipe to hop left, right or back. Each press of an arrow key is a hop.",
-    "On the road, hop between the cars. In the river, hop from log to log: the water costs a life.",
-    "A log carries you along; don't ride it off the edge.",
-    "Land in an empty bay on the far bank to fill it, then start again from the near bank.",
-    "Fill all five bays to clear the level. Clear the last level to win."
+    "Touchez pour sauter en avant ; balayez pour sauter à gauche, à droite ou en arrière. Chaque appui sur une flèche est un saut.",
+    "Sur la route, sautez entre les voitures. Sur la rivière, sautez de tronc en tronc : l'eau coûte une vie.",
+    "Un tronc vous emporte ; ne sortez pas du bord avec lui.",
+    "Atterrissez dans un abri vide sur la rive d'en face pour le remplir, puis repartez de la rive de départ.",
+    "Remplissez les cinq abris pour réussir le niveau. Réussissez le dernier niveau pour gagner."
   ],
   "controls": [
-    "Phones and tablets: tap to hop forward, swipe to hop any way. Two on one device: each taps and swipes in the half of the screen on their side.",
-    "Mouse: click to hop forward, drag and let go to hop that way.",
-    "Keyboard: the arrows or WASD, a hop for each press. Two on one device: WASD for one hopper, the arrows for the other."
+    "Téléphones et tablettes : touchez pour sauter en avant, balayez pour sauter dans n'importe quelle direction. À deux sur un appareil : chacun touche et balaie dans la moitié de l'écran de son côté.",
+    "Souris : cliquez pour sauter en avant, faites glisser et relâchez pour sauter dans cette direction.",
+    "Clavier : les flèches ou WASD, un saut par appui. À deux sur un appareil : WASD pour l'un, les flèches pour l'autre."
   ],
   "tips": [
-    "Wait for a gap, then hop: one lane at a time.",
-    "On the river, watch where the log is taking you, not just where you are.",
-    "If a log is carrying you away from the bay you want, hop down to a log going the other way.",
-    "Rest on the middle bank before the river.",
-    "Together, aim for different bays."
+    "Attendez un trou, puis sautez : une voie à la fois.",
+    "Sur la rivière, regardez où le tronc vous emmène, pas seulement où vous êtes.",
+    "Si un tronc vous éloigne de l'abri voulu, sautez sur un tronc qui va dans l'autre sens.",
+    "Reposez-vous sur la berge du milieu avant la rivière.",
+    "À plusieurs, visez des abris différents."
   ],
   "faq": [
     {
-      "question": "Is River Cross free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Traversez la rivière est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Why did I lose a life on the far bank?",
-      "answer": "Only the five bays are safe there, and only while empty. Landing beside them, or in a bay already filled, costs a life."
+      "question": "Pourquoi ai-je perdu une vie sur la rive d'en face ?",
+      "answer": "Seuls les cinq abris y sont sûrs, et seulement tant qu'ils sont vides. Atterrir à côté, ou dans un abri déjà rempli, coûte une vie."
     },
     {
-      "question": "Can friends play?",
-      "answer": "Yes, up to four together, sharing the lives and filling the bays for all. On one device two can play; online, open a room. Bots can join too."
+      "question": "Des amis peuvent-ils jouer ?",
+      "answer": "Oui, jusqu'à quatre ensemble, en partageant les vies et en remplissant les abris pour tous. Sur un appareil, on peut jouer à deux ; en ligne, ouvrez un salon. Des bots peuvent aussi se joindre à vous."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "Puis-je mettre en pause ?",
+      "answer": "Seul ou sur un seul appareil, oui, avec le bouton pause du lecteur. En ligne, la partie continue."
     }
   ],
   "ui": {
-    "riverLabel": "Traverse la Rivière. Niveau {level} sur {levels}, vies : {lives}, score {score}.",
+    "riverLabel": "Traversez la rivière. Niveau {level} sur {levels}, vies : {lives}, score {score}.",
     "levelShown": "Niveau {level} sur {levels}",
-    "livesShown": "Vies : {lives}",
+    "livesShown": "Vies : {lives}",
     "levelSaid": "Niveau {level} sur {levels}.",
-    "livesSaid": "Une vie perdue. Vies : {lives}.",
-    "controlsHint": "Touchez pour sauter en avant, glissez pour sauter dans tous les sens. Touches : flèches ou WASD.",
+    "livesSaid": "Une vie perdue. Vies : {lives}.",
+    "controlsHint": "Touchez pour sauter en avant, glissez pour sauter dans tous les sens. Touches : flèches ou WASD.",
     "levelsOption": "Niveaux",
     "levels3": "3 niveaux",
     "levels5": "5 niveaux",
@@ -63,7 +63,7 @@
     },
     "regular": {
       "name": "Habitué",
-      "description": "Jouez {count, plural, one {# partie} other {# parties}} de Traverse la Rivière"
+      "description": "Jouez {count, plural, one {# partie} other {# parties}} de Traversez la rivière"
     }
   },
   "leaderboards": {}

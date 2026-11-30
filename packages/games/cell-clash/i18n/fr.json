@@ -1,77 +1,77 @@
 {
-  "name": "Choc des Cellules",
-  "tagline": "Absorbe des étincelles, grandis, avale les plus petites cellules ou divise-toi.",
-  "description": "Joue gratuitement : guide une cellule dans une arène lumineuse, grandis, avale les joueurs plus petits et divise-toi pour les attraper. En ligne ou en solo.",
+  "name": "Choc des cellules",
+  "tagline": "Absorbez des étincelles, grandissez, avalez les petites cellules ou divisez-vous.",
+  "description": "Jouez gratuitement : guidez une cellule dans une arène lumineuse, grandissez, avalez les joueurs plus petits et divisez-vous pour les attraper. En ligne ou en solo.",
   "about": [
-    "Cell Clash is an arena game for everyone at once. You steer a cell round a round arena scattered with glowing specks. Every speck you soak up makes it bigger, and the biggest players rise to the top of the live board. Other players' cells share the arena with yours, and bots join in, so there's always someone to chase or run from.",
-    "A cell swallows any other player's cell clearly smaller than it is, by covering it. Big cells are strong but slow, small ones quick but at risk. Split, and your cell becomes two halves, one shooting ahead: the way to catch a quick smaller cell, but each half is easier prey until they merge again a few seconds later.",
-    "Each life is a game. When your last cell is swallowed, you see how big you grew, how many players you swallowed and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "Choc des cellules est un jeu d'arène pour tout le monde à la fois. Vous guidez une cellule dans une arène ronde parsemée d'étincelles lumineuses. Chaque étincelle absorbée la fait grossir, et les plus gros joueurs montent en tête du classement en direct. Les cellules des autres joueurs partagent l'arène avec la vôtre, et des bots s'y joignent, il y a donc toujours quelqu'un à chasser ou à fuir.",
+    "Une cellule avale toute cellule d'un autre joueur nettement plus petite en la recouvrant. Les grosses cellules sont fortes mais lentes, les petites rapides mais vulnérables. Divisez-vous, et votre cellule devient deux moitiés dont l'une file en avant : de quoi attraper une petite cellule rapide, mais chaque moitié est une proie plus facile jusqu'à ce qu'elles fusionnent quelques secondes plus tard.",
+    "Chaque vie est une partie. Quand votre dernière cellule est avalée, vous voyez combien vous avez grossi, combien de joueurs vous avez avalés et combien de temps vous avez tenu, et vous revenez aussitôt. Jouez en ligne dans une arène avec d'autres personnes, ou dans une arène solo avec des bots sur cet appareil. Pas besoin de compte : les invités choisissent un nom et jouent tout de suite."
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer your cell to the specks to grow.",
-    "Cover a cell clearly smaller than yours to swallow it; keep away from bigger ones.",
-    "Split to shoot half of each of your cells ahead, to catch prey; the halves merge back after a few seconds.",
-    "Big cells slowly shrink, so keep eating.",
-    "When your last cell is swallowed, press Play again for a new life."
+    "Choisissez l'arène en ligne ou l'arène solo.",
+    "Guidez votre cellule vers les étincelles pour grossir.",
+    "Recouvrez une cellule nettement plus petite que la vôtre pour l'avaler ; tenez-vous à l'écart des plus grosses.",
+    "Divisez-vous pour projeter en avant la moitié de chacune de vos cellules et attraper une proie ; les moitiés fusionnent après quelques secondes.",
+    "Les grosses cellules rétrécissent lentement, alors continuez à manger.",
+    "Quand votre dernière cellule est avalée, appuyez sur Rejouer pour une nouvelle vie."
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and tap the split button. The gear button lets you move the split button or switch to left-handed mode.",
-    "Mouse: the cell heads toward the pointer; click to split.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and Space to split.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so your cell keeps moving."
+    "Téléphones et tablettes : faites glisser n'importe où pour diriger, et touchez le bouton Diviser. Le bouton engrenage permet de déplacer le bouton de division ou de passer en mode gaucher.",
+    "Souris : la cellule se dirige vers le pointeur ; cliquez pour vous diviser.",
+    "Clavier : flèches ou W, A, S, D pour diriger, et Espace pour vous diviser.",
+    "Échap ouvre le menu pause. En ligne, l'arène ne s'arrête pas : votre cellule continue de bouger."
   ],
   "tips": [
-    "Early on, keep away from bigger cells and soak up the scattered specks.",
-    "A cell needs to be a quarter bigger than another to swallow it: the minimap and the board help you judge.",
-    "Split only when the halves are still bigger than your prey, and when nothing big is near.",
-    "The edge of the arena doesn't hurt, but it can trap you: keep room to run.",
-    "Smaller cells are quicker: if something big is chasing you, turn often."
+    "Au début, tenez-vous loin des grosses cellules et absorbez les étincelles éparses.",
+    "Une cellule doit être plus grosse d'un quart qu'une autre pour l'avaler : la minicarte et le classement vous aident à juger.",
+    "Ne vous divisez que si les moitiés restent plus grosses que votre proie, et quand rien de gros n'est proche.",
+    "Le bord de l'arène ne fait pas mal, mais il peut vous coincer : gardez de la place pour fuir.",
+    "Les petites cellules sont plus rapides : si quelque chose de gros vous poursuit, changez souvent de direction."
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the biggest-cell board."
+      "question": "Faut-il un compte pour jouer en ligne ?",
+      "answer": "Non. Les invités choisissent un nom et jouent tout de suite. Avec un compte, vos vies en ligne comptent aussi pour vos statistiques, votre XP et le classement de la plus grosse cellule."
     },
     {
-      "question": "Who are the other cells?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "Qui sont les autres cellules ?",
+      "answer": "Des personnes qui jouent en ligne, et des bots qui animent chaque arène. Les bots sont signalés dans le top 10."
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The biggest mass you reach in one life in the online arena. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "Qu'est-ce qui compte pour le classement ?",
+      "answer": "La plus grande masse atteinte en une vie dans l'arène en ligne. Les vies en solo comptent pour vos statistiques et votre XP, mais pas pour le classement."
     },
     {
-      "question": "Why do other cells sometimes seem a little behind?",
-      "answer": "Online, cells are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps your cell in play for five seconds."
+      "question": "Pourquoi les autres cellules semblent-elles parfois un peu en retard ?",
+      "answer": "En ligne, les cellules sont dessinées une fraction de seconde dans le passé, pour que leur mouvement reste fluide. Si votre connexion tombe, le jeu se reconnecte tout seul et garde votre cellule en jeu cinq secondes."
     },
     {
-      "question": "Is Cell Clash free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "Choc des cellules est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit et sans publicité."
     }
   ],
   "ui": {
     "mass": "Masse",
     "place": "N° {place} sur {count}",
     "ping": "{ms} ms",
-    "map": "Carte de l’arène",
+    "map": "Carte de l'arène",
     "controls": "Commandes",
     "board": "Top 10",
     "you": "Vous",
     "bot": "bot",
     "feedKnockout": "{by} a avalé {victim}",
     "feedOut": "{victim} est éliminé",
-    "feedYouTook": "Tu as avalé {victim}",
-    "feedTookYou": "{by} t'a avalé",
-    "feedYouOut": "Tu es éliminé",
-    "connecting": "Entrée dans l’arène…",
+    "feedYouTook": "Vous avez avalé {victim}",
+    "feedTookYou": "{by} vous a avalé",
+    "feedYouOut": "Vous êtes éliminé",
+    "connecting": "Entrée dans l'arène…",
     "reconnecting": "Connexion perdue. Reconnexion…",
-    "touchHint": "Tactile : glisse n'importe où pour diriger, touche le bouton pour te diviser.",
-    "keyboardHint": "Souris et clavier : dirige avec le pointeur ou les flèches, clique ou appuie sur Espace pour te diviser.",
+    "touchHint": "Tactile : glissez n'importe où pour diriger, touchez le bouton pour vous diviser.",
+    "keyboardHint": "Souris et clavier : dirigez avec le pointeur ou les flèches, cliquez ou appuyez sur Espace pour vous diviser.",
     "leftHanded": "Gaucher",
     "leftHandedHint": "Le bouton de division à gauche, la direction avec le pouce droit.",
     "moveButton": "Déplacer le bouton de division",
-    "moveHint": "Fais glisser le bouton de division où tu veux.",
+    "moveHint": "Faites glisser le bouton de division où vous voulez.",
     "resetButton": "Réinitialiser",
     "done": "Terminé",
     "close": "Fermer",
@@ -82,19 +82,19 @@
     "playAgain": "Rejouer",
     "xpEarned": "+{xp} XP",
     "split": "Diviser",
-    "modeTitle": "Où voulez-vous jouer ?",
+    "modeTitle": "Où voulez-vous jouer ?",
     "online": "Arène en ligne",
-    "onlineHint": "Jouez contre des personnes, des bots complètent l’arène.",
+    "onlineHint": "Jouez contre des personnes, des bots complètent l'arène.",
     "solo": "Arène en solo",
     "soloHint": "Vous et des bots, sur cet appareil.",
-    "unavailable": "L’arène en ligne est injoignable pour le moment.",
+    "unavailable": "L'arène en ligne est injoignable pour le moment.",
     "suspendedOnline": "Votre compte ne peut pas jouer en ligne pour le moment.",
-    "outdated": "Cette page n’est plus à jour. Rechargez-la pour jouer en ligne.",
+    "outdated": "Cette page n'est plus à jour. Rechargez-la pour jouer en ligne.",
     "needsName": "Terminez la configuration de votre compte, avec un pseudo, pour jouer en ligne.",
     "replaced": "Vous jouez dans cette arène dans un autre onglet.",
     "tryAgain": "Réessayer",
     "playSolo": "Jouer en solo",
-    "soloTitle": "Envie d’entrer dans l’arène ?",
+    "soloTitle": "Envie d'entrer dans l'arène ?",
     "skinTitle": "Apparence",
     "unlockLevel": "Débloquée au niveau {level}",
     "unlockMass": "Débloqué à la masse {mass}",
@@ -115,7 +115,7 @@
   "achievements": {
     "big-cell": {
       "name": "Grosse cellule",
-      "description": "Atteins une masse de {count, number} en une vie"
+      "description": "Atteignez une masse de {count, number} en une vie"
     },
     "regular": {
       "name": "Habitué",

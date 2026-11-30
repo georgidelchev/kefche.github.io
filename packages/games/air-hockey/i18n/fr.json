@@ -1,51 +1,51 @@
 {
-  "name": "Air Hockey",
+  "name": "Air hockey",
   "tagline": "Frappez le palet, jouez les bandes et gardez votre but.",
-  "description": "Jouez gratuitement au air hockey : envoyez le palet dans le but adverse contre un bot, à deux sur une tablette ou en ligne. Le premier à cinq gagne.",
+  "description": "Jouez gratuitement au air hockey : envoyez le palet dans le but adverse contre un bot, à deux sur une tablette ou en ligne. Le premier à cinq gagne.",
   "about": [
-    "Air Hockey is a fast game on a slippery rink. Each player has a mallet and a goal at their end of the rink; the puck glides between them, bouncing off the boards. Drive your mallet into the puck to send it at your rival's goal, and get back to guard your own. Get the puck into your rival's goal to score; the first to five wins, or seven or ten if you choose.",
-    "The puck really glides and bounces: the harder you strike it, the faster it goes, and a shot off the side boards can come at the goal from an angle the defender doesn't expect. You keep to your own half. If the puck sits in one half for eight seconds, it goes over to the other player, so nobody can just hold it.",
-    "Play against a bot of three strengths, lay a tablet flat between two people with a half each, or play online. Online, the match runs on the server so both players see the same puck, and your own mallet answers your finger at once."
+    "Air hockey est un jeu rapide sur une piste glissante. Chaque joueur a un poussoir et un but à son bout de la piste ; le palet glisse entre eux et rebondit sur les bandes. Lancez votre poussoir dans le palet pour l'envoyer vers le but adverse, puis revenez garder le vôtre. Chaque palet dans le but adverse est un but ; le premier à cinq gagne, ou à sept ou dix si vous le choisissez.",
+    "Le palet glisse et rebondit pour de vrai : plus vous le frappez fort, plus il va vite, et un tir par la bande peut arriver sur le but sous un angle que le défenseur n'attend pas. Chacun reste dans sa moitié. Si le palet reste huit secondes dans une moitié, il passe à l'autre joueur, pour que personne ne puisse le garder.",
+    "Jouez contre un bot de trois niveaux, posez une tablette à plat entre deux personnes, chacune avec sa moitié, ou jouez en ligne. En ligne, le match se joue sur le serveur pour que les deux voient le même palet, et votre poussoir répond à votre doigt instantanément."
   ],
   "howToPlay": [
-    "Move your mallet with your finger, the mouse held down, or the keys. You keep to your half of the rink.",
-    "Strike the puck into your rival's goal at the far end to score.",
-    "Guard your own goal: stay between the puck and the goal mouth.",
-    "A puck left in one half for eight seconds goes over to the other player.",
-    "The first to five goals wins (or seven or ten, as chosen)."
+    "Déplacez votre poussoir avec le doigt, avec le bouton de la souris enfoncé ou avec les touches. Vous restez dans votre moitié de la piste.",
+    "Frappez le palet vers le but adverse, à l'autre bout, pour marquer.",
+    "Gardez votre but : restez entre le palet et l'entrée du but.",
+    "Un palet qui reste huit secondes dans une moitié passe à l'autre joueur.",
+    "Le premier à cinq buts gagne (ou sept ou dix, selon le choix)."
   ],
   "controls": [
-    "Phones and tablets: touch the rink and drag; your mallet follows your finger. Two on one device: each has the half by their goal.",
-    "Mouse: hold the button down on the rink and move.",
-    "Keyboard: W, A, S and D, or the arrows. Two on one device: WASD for the bottom mallet, the arrows for the top."
+    "Téléphones et tablettes : touchez la piste et faites glisser ; votre poussoir suit votre doigt. À deux sur un appareil : chacun a la moitié près de son but.",
+    "Souris : maintenez le bouton enfoncé sur la piste et déplacez.",
+    "Clavier : W, A, S et D, ou les flèches. À deux sur un appareil : WASD pour le poussoir du bas, les flèches pour celui du haut."
   ],
   "tips": [
-    "Strike through the puck, not at it: the faster your mallet is moving, the harder the shot.",
-    "Aim off a side board: a banked shot comes at the goal from an angle.",
-    "After a shot, get back in front of your goal.",
-    "Meet a fast puck square on, between it and your goal.",
-    "Don't trap the puck in a corner: you can't strike it from there."
+    "Frappez à travers le palet, pas seulement dessus : plus votre poussoir va vite, plus le tir est puissant.",
+    "Visez une bande : un tir en rebond arrive sur le but en biais.",
+    "Après un tir, revenez devant votre but.",
+    "Recevez un palet rapide de face, entre lui et votre but.",
+    "Ne coincez pas le palet dans un coin : vous ne pouvez pas le frapper de là."
   ],
   "faq": [
     {
-      "question": "Is Air Hockey free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Air hockey est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Can two people play on one device?",
-      "answer": "Yes. Choose Play on this device and lay a tablet flat between you: each player takes the half by their own goal (or WASD and the arrows on a keyboard)."
+      "question": "Peut-on jouer à deux sur un appareil ?",
+      "answer": "Oui. Choisissez Jouer sur cet appareil et posez une tablette à plat entre vous : chaque joueur prend la moitié près de son but (ou WASD et les flèches sur un clavier)."
     },
     {
-      "question": "Why did the puck change sides by itself?",
-      "answer": "A puck kept in one half for eight seconds goes over to the other player, as at a real table, so nobody can hold it forever."
+      "question": "Pourquoi le palet a-t-il changé de côté tout seul ?",
+      "answer": "Un palet gardé huit secondes dans une moitié passe à l'autre joueur, comme sur une vraie table, pour que personne ne puisse le garder indéfiniment."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against a bot or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Puis-je mettre en pause ?",
+      "answer": "Contre un bot ou sur un appareil, oui, avec le bouton pause du jeu. En ligne, le match continue."
     }
   ],
   "ui": {
-    "rinkLabel": "Air Hockey. {a} {sa}, {b} {sb}.",
+    "rinkLabel": "Air hockey. {a} {sa}, {b} {sb}.",
     "scoreSaid": "But. {a} {sa}, {b} {sb}.",
     "controlsHint": "Déplacez avec le bouton de la souris enfoncé, WASD ou les flèches.",
     "pointsOption": "Buts pour gagner",

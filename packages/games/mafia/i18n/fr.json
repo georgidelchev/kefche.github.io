@@ -1,47 +1,47 @@
 {
   "name": "Mafia",
-  "tagline": "Démasquez la Mafia avant qu'elle ne vous trouve : rôles secrets, nuits et votes.",
-  "description": "Jouez à Mafia gratuitement de 5 à 12 joueurs : rôles secrets, Médecin et Détective, actions de nuit et votes de jour, avec un narrateur. Bots ou en ligne.",
+  "tagline": "Démasquez la Mafia avant qu'elle ne vous trouve : rôles secrets, nuits et votes.",
+  "description": "Jouez à Mafia gratuitement de 5 à 12 joueurs : rôles secrets, Médecin et Détective, actions de nuit et votes de jour, avec un narrateur. Bots ou en ligne.",
   "about": [
-    "Mafia is the classic party game of hidden roles for 5 to 12 players. Most players are the town: Villagers, a Doctor and a Detective. A few are the Mafia, who know each other and want the town gone.",
-    "At night the Mafia choose someone to eliminate, the Doctor protects someone, and the Detective checks whether someone is Mafia. In the morning the narrator tells what happened. By day everyone talks, in the room's chat or aloud on one device, then votes in secret for who to eliminate, or for no one.",
-    "The town wins when the last Mafia is out; the Mafia win when they're as many as everyone else. A player's role is shown when they're eliminated. Online, roles and night choices are kept on our server, so nobody can peek."
+    "Mafia est le jeu d'ambiance classique à rôles cachés pour 5 à 12 joueurs. La plupart des joueurs forment le village : des villageois, un médecin et un détective. Quelques-uns sont la Mafia, qui se connaissent entre eux et veulent faire disparaître le village.",
+    "La nuit, la Mafia choisit quelqu'un à éliminer, le médecin protège quelqu'un et le détective vérifie si quelqu'un fait partie de la Mafia. Le matin, le narrateur raconte ce qui s'est passé. Le jour, tout le monde discute, dans le chat du salon ou à voix haute sur un appareil, puis vote en secret pour éliminer quelqu'un, ou personne.",
+    "Le village gagne quand le dernier mafieux est éliminé ; la Mafia gagne quand elle est aussi nombreuse que tous les autres. Le rôle d'un joueur est révélé quand il est éliminé. En ligne, les rôles et les choix de la nuit sont gardés sur notre serveur, donc personne ne peut tricher en regardant."
   ],
   "howToPlay": [
-    "Choose Play vs bots, Play on this device, or create a room, with 5 to 12 players.",
-    "Look at your role card. On one device, pass it around so each person sees only their own.",
-    "At night, do what your role does: eliminate, protect, check, or sleep.",
-    "In the morning, hear what happened. Then talk: who's lying?",
-    "When you're ready, press Ready to vote, then vote for someone, or for no one.",
-    "Keep going until the town or the Mafia wins."
+    "Choisissez Jouer contre des bots, Jouer sur cet appareil, ou créez un salon, de 5 à 12 joueurs.",
+    "Regardez votre carte de rôle. Sur un seul appareil, faites-le passer pour que chacun ne voie que la sienne.",
+    "La nuit, faites ce que fait votre rôle : éliminer, protéger, vérifier ou dormir.",
+    "Le matin, écoutez ce qui s'est passé. Puis discutez : qui ment ?",
+    "Quand vous êtes prêt, appuyez sur Prêt à voter, puis votez pour quelqu'un, ou pour personne.",
+    "Continuez jusqu'à ce que le village ou la Mafia gagne."
   ],
   "controls": [
-    "Phones and tablets: tap the buttons.",
-    "Mouse: click the buttons.",
-    "Keyboard: Tab between the buttons; Enter or Space presses one."
+    "Téléphones et tablettes : touchez les boutons.",
+    "Souris : cliquez sur les boutons.",
+    "Clavier : Tab passe d'un bouton à l'autre ; Entrée ou Espace en active un."
   ],
   "tips": [
-    "Watch the votes: who voted to eliminate players who turned out innocent?",
-    "As the Detective, use what you find, but you can't say how you know without giving yourself away.",
-    "As the Mafia, vote like the town would, and agree on your target at night.",
-    "Voting for no one gives the Mafia another free night."
+    "Surveillez les votes : qui a voté pour éliminer des joueurs qui se sont révélés innocents ?",
+    "En détective, servez-vous de ce que vous découvrez, mais vous ne pouvez pas dire comment vous le savez sans vous trahir.",
+    "Dans la Mafia, votez comme le ferait le village, et mettez-vous d'accord sur votre cible la nuit.",
+    "Voter pour personne offre à la Mafia une nuit de plus."
   ],
   "faq": [
     {
-      "question": "Is Mafia free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Mafia est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "How many Mafia are there?",
-      "answer": "One for every four players: one with 5 to 7, two with 8 to 11, three with 12."
+      "question": "Combien y a-t-il de mafieux ?",
+      "answer": "Un pour quatre joueurs : un de 5 à 7, deux de 8 à 11, trois à 12."
     },
     {
-      "question": "Do bots talk?",
-      "answer": "No. Bots act and vote from what's been revealed, and never talk. Mafia is best with people."
+      "question": "Les bots parlent-ils ?",
+      "answer": "Non. Les bots agissent et votent selon ce qui a été révélé, et ne parlent jamais. Mafia se joue mieux entre humains."
     },
     {
-      "question": "Can anyone see the roles online?",
-      "answer": "No. Roles and night choices are kept on our server; your browser learns only your own role, and the roles of players who are out."
+      "question": "Quelqu'un peut-il voir les rôles en ligne ?",
+      "answer": "Non. Les rôles et les choix de la nuit sont gardés sur notre serveur ; votre navigateur ne connaît que votre propre rôle, et ceux des joueurs éliminés."
     }
   ],
   "ui": {
@@ -53,24 +53,24 @@
     "hintMafia": "Chaque nuit, choisissez qui éliminer. Le jour, ne vous faites pas prendre.",
     "hintDoctor": "Chaque nuit, protégez quelqu'un de la Mafia, vous aussi.",
     "hintDetective": "Chaque nuit, vérifiez si quelqu'un est de la Mafia. Vous seul le saurez.",
-    "hintVillager": "Dormez la nuit ; le jour, trouvez la Mafia.",
-    "nightMafia": "Qui éliminez-vous ?",
-    "nightDoctor": "Qui protégez-vous ?",
-    "nightDetective": "Qui vérifiez-vous ?",
+    "hintVillager": "Dormez la nuit ; le jour, trouvez la Mafia.",
+    "nightMafia": "Qui éliminez-vous ?",
+    "nightDoctor": "Qui protégez-vous ?",
+    "nightDetective": "Qui vérifiez-vous ?",
     "nightVillager": "Fermez les yeux",
     "sleep": "Dormir",
     "partnerChose": "Votre complice l'a choisi.",
-    "talkChat": "Discutez dans le chat du salon : qui est de la Mafia ?",
-    "talkAloud": "Discutez à voix haute : qui est de la Mafia ?",
-    "talkBots": "Les bots ne parlent pas : l'histoire ci-dessous est votre preuve.",
+    "talkChat": "Discutez dans le chat du salon : qui est de la Mafia ?",
+    "talkAloud": "Discutez à voix haute : qui est de la Mafia ?",
+    "talkBots": "Les bots ne parlent pas : l'histoire ci-dessous est votre preuve.",
     "ready": "Prêt à voter",
-    "readyCount": "Prêts à voter : {n} sur {total}",
-    "votePrompt": "Qui éliminez-vous par le vote ?",
+    "readyCount": "Prêts à voter : {n} sur {total}",
+    "votePrompt": "Qui éliminez-vous par le vote ?",
     "nobody": "Personne",
     "waiting": "En attente des autres.",
-    "storyKilled": "Nuit {day} · Éliminé : {name}, {role}.",
+    "storyKilled": "Nuit {day} · Éliminé : {name}, {role}.",
     "storySaved": "Nuit {day} · Personne n'a été éliminé.",
-    "storyExecuted": "Jour {day} · Éliminé par le vote : {name}, {role}.",
+    "storyExecuted": "Jour {day} · Éliminé par le vote : {name}, {role}.",
     "storySpared": "Jour {day} · Personne n'a été éliminé par le vote.",
     "townWins": "Le village gagne",
     "mafiaWins": "La Mafia gagne",
@@ -78,11 +78,11 @@
     "phaseNight": "Nuit {day}",
     "phaseDay": "Jour {day}",
     "yourRole": "Votre rôle",
-    "youAre": "Votre rôle : {role}",
-    "partners": "Mafia avec vous : {names}",
+    "youAre": "Votre rôle : {role}",
+    "partners": "Mafia avec vous : {names}",
     "checksTitle": "Ce que vous avez découvert",
-    "checkMafia": "{name} : Mafia",
-    "checkClear": "{name} : pas Mafia",
+    "checkMafia": "{name} : Mafia",
+    "checkClear": "{name} : pas Mafia",
     "youAreOut": "Vous êtes éliminé. Regardez la fin.",
     "players": "Joueurs",
     "out": "Éliminé",

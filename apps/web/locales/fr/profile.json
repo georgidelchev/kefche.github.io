@@ -7,8 +7,8 @@
   "opening": "Ouverture de votre profil…",
   "unavailable": "Impossible de charger ce profil pour le moment. Réessayez dans un instant.",
   "ratings": "Classements",
-  "ratingGames": "Parties : {count}",
-  "provisional": "Provisoire : moins de 10 parties classées",
+  "ratingGames": "Parties : {count}",
+  "provisional": "Provisoire : moins de 10 parties classées",
   "recentGames": "Parties récentes",
   "noGames": "Pas encore de partie.",
   "stats": {
@@ -37,11 +37,11 @@
   "achievements": {
     "heading": "Succès",
     "showcase": "Vitrine",
-    "unlocked": "Débloqués : {count, number}",
+    "unlocked": "Débloqués : {count, number}",
     "pin": "Mettre en vitrine",
     "unpin": "Retirer de la vitrine",
-    "full": "La vitrine en contient 3. Retirez-en un d’abord.",
-    "failed": "Impossible d’enregistrer votre vitrine. Veuillez réessayer.",
+    "full": "La vitrine en contient 3. Retirez-en un d'abord.",
+    "failed": "Impossible d'enregistrer votre vitrine. Veuillez réessayer.",
     "regular": {
       "name": "Habitué",
       "description": "Terminez {count, plural, one {# partie} other {# parties}}"
@@ -70,10 +70,10 @@
   },
   "game": {
     "title": "{a} contre {b}",
-    "description": "Une partie terminée de {game} sur kefche : les joueurs, le résultat et les coups.",
+    "description": "Une partie terminée de {game} sur kefche : les joueurs, le résultat et les coups.",
     "played": "Jouée le {date}",
     "player": "Joueur {n}",
-    "rating": "Classement : {before} → {after} ({change})",
+    "rating": "Classement : {before} → {after} ({change})",
     "moves": "Coups (PGN)",
     "copy": "Copier le PGN",
     "copied": "Copié",

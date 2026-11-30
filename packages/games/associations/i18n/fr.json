@@ -1,46 +1,46 @@
 {
   "name": "Associations",
   "tagline": "Écrivez le mot que tous les autres écriront, et marquez à chaque accord.",
-  "description": "Jouez à Associations gratuitement : de 2 à 8 voient un mot et écrivent ce que les autres écriront, un point par accord. Contre des bots, à plusieurs ou en ligne.",
+  "description": "Jouez à Associations gratuitement : de 2 à 8 voient un mot et écrivent ce que les autres écriront, un point par accord. Contre des bots, à plusieurs ou en ligne.",
   "about": [
-    "Associations is a quick party game of thinking alike, for 2 to 8 players. Each round shows a word, like Beach or Winter, and everyone writes the first word they think the others will write.",
-    "You score a point for every other player who wrote the same word as you: sand and sand match, and so do Ice cream and ice-cream, since case, spaces and accents don't count. Nobody wins by being clever; you win by being in tune.",
-    "Play 5 or 8 rounds; the most points win, and a tie is shared. Online, every answer is held on our server until everyone has written, so nobody can copy."
+    "Associations est un jeu d'ambiance rapide où il faut penser comme les autres, pour 2 à 8 joueurs. Chaque manche affiche un mot, comme Plage ou Hiver, et chacun écrit le premier mot qu'il pense que les autres écriront.",
+    "Vous marquez un point pour chaque autre joueur qui a écrit le même mot que vous : sable et sable se rejoignent, et Glace et glace aussi, car la casse, les espaces et les accents ne comptent pas. Personne ne gagne en étant malin ; on gagne en étant sur la même longueur d'onde.",
+    "Jouez 5 ou 8 manches ; le plus de points l'emporte, et une égalité est partagée. En ligne, chaque réponse est gardée sur notre serveur jusqu'à ce que tout le monde ait écrit, donc personne ne peut copier."
   ],
   "howToPlay": [
-    "Choose the language of the words and 5 or 8 rounds, then Play vs bots, Play on this device, or create a room.",
-    "Read the word, then write the one you think everyone else will write, and press Send.",
-    "Your word stays hidden until everyone has written; then all are shown.",
-    "You get a point for each other player who wrote the same word.",
-    "After the last round, the most points win."
+    "Choisissez la langue des mots et 5 ou 8 manches, puis Jouer contre des bots, Jouer sur cet appareil ou créez un salon.",
+    "Lisez le mot, écrivez celui que tous les autres écriront selon vous, et appuyez sur Envoyer.",
+    "Votre mot reste caché jusqu'à ce que tout le monde ait écrit ; ensuite, tous sont affichés.",
+    "Vous marquez un point pour chaque autre joueur qui a écrit le même mot.",
+    "Après la dernière manche, le plus de points l'emporte."
   ],
   "controls": [
-    "Phones and tablets: tap the field, type your word, then Send.",
-    "Mouse and keyboard: type your word and press Enter.",
-    "Letters, digits, spaces, apostrophes and hyphens, up to 24."
+    "Téléphones et tablettes : touchez le champ, tapez votre mot, puis Envoyer.",
+    "Souris et clavier : tapez votre mot et appuyez sur Entrée.",
+    "Lettres, chiffres, espaces, apostrophes et traits d'union, jusqu'à 24."
   ],
   "tips": [
-    "Go for the obvious: the most common word is usually the best.",
-    "Watch what the others wrote before: some players think alike.",
-    "One word is safer than two.",
-    "Bots know the most common associations; hard ones go straight for them."
+    "Visez l'évidence : le mot le plus courant est généralement le meilleur.",
+    "Regardez ce que les autres ont écrit avant : certains pensent pareil.",
+    "Un mot est plus sûr que deux.",
+    "Les bots connaissent les associations les plus courantes ; les difficiles y vont directement."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Est-ce gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Do spelling and capitals matter?",
-      "answer": "Capitals, spaces, hyphens and accents on Latin letters don't. Spelling does: write the word as the others would."
+      "question": "L'orthographe et les majuscules comptent-elles ?",
+      "answer": "Les majuscules, les espaces, les traits d'union et les accents des lettres latines non. L'orthographe, si : écrivez le mot comme les autres l'écriraient."
     },
     {
-      "question": "Which languages are there?",
-      "answer": "English and Bulgarian words for now; more languages are coming."
+      "question": "Quelles langues sont disponibles ?",
+      "answer": "Des mots en anglais et en bulgare pour l'instant ; d'autres langues arrivent."
     },
     {
-      "question": "Can others see my word first?",
-      "answer": "No. Online, every answer is held on our server until everyone has written."
+      "question": "Les autres peuvent-ils voir mon mot avant ?",
+      "answer": "Non. En ligne, chaque réponse est gardée sur notre serveur jusqu'à ce que tout le monde ait écrit."
     }
   ],
   "ui": {
@@ -48,17 +48,17 @@
     "packBg": "Български",
     "rounds5": "5",
     "rounds8": "8",
-    "scoreLine": "{name} : {points}",
-    "answerLine": "{name} : {word} (+{points})",
+    "scoreLine": "{name} : {points}",
+    "answerLine": "{name} : {word} (+{points})",
     "scores": "Points",
     "roundN": "Manche {n} sur {total}",
     "hint": "Écrivez le mot que les autres écriront, selon vous.",
     "yourAnswer": "Votre mot",
     "send": "Envoyer",
-    "invalid": "Lettres, chiffres, espaces, apostrophes ou traits d'union : jusqu'à 24.",
-    "yourWord": "Vous avez écrit : {word}",
+    "invalid": "Lettres, chiffres, espaces, apostrophes ou traits d'union : jusqu'à 24.",
+    "yourWord": "Vous avez écrit : {word}",
     "noAnswer": "pas de réponse",
-    "writtenCount": "Ont écrit : {n} sur {total}",
+    "writtenCount": "Ont écrit : {n} sur {total}",
     "rounds": "Manches",
     "packOption": "Mots",
     "roundsOption": "Manches"

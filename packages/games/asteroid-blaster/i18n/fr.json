@@ -1,57 +1,57 @@
 {
-  "name": "Tempête d'Astéroïdes",
+  "name": "Tempête d'astéroïdes",
   "tagline": "Faufilez-vous parmi des rochers qui se brisent pendant que votre vaisseau les pulvérise.",
-  "description": "Jouez gratuitement : faufilez-vous parmi des rochers qui se brisent sous les tirs, seul, avec des amis ou des bots, ou contre eux aux points.",
+  "description": "Jouez gratuitement : faufilez-vous parmi des rochers qui se brisent sous les tirs, seul, avec des amis ou des bots, ou contre eux aux points.",
   "about": [
-    "Asteroid Blaster is a field of drifting rocks that wraps round at the edges: fly off one side and you come back on the other. Your ship fires by itself at the nearest rock in range, aiming where the rock will be, so all you do is steer: close enough to hit, far enough to stay clear. A big rock splits into two middling ones, those into two small ones, and the small ones break up.",
-    "Clear every rock to finish a wave; the next has one more rock, a little faster. A rock that hits your ship costs a life (and the ship is safe for a moment while it blinks); a cleared wave brings a life back.",
-    "Play alone or with up to three more, with bots, two on one device, or online. Together, you share the lives and clear the waves (three, or five or eight) as one. Against each other, rocks score for whoever breaks them (small ones most), each ship has its own lives, and the most points at the end wins."
+    "Tempête d'astéroïdes est un champ de rochers à la dérive dont les bords se rejoignent : sortez d'un côté et vous revenez de l'autre. Votre vaisseau tire tout seul sur le rocher le plus proche à sa portée, en visant là où il sera, vous n'avez donc qu'à piloter : assez près pour toucher, assez loin pour rester à l'abri. Un gros rocher se brise en deux moyens, ceux-ci en deux petits, et les petits se désagrègent.",
+    "Détruisez tous les rochers pour terminer une vague ; la suivante a un rocher de plus et va un peu plus vite. Un rocher qui percute votre vaisseau coûte une vie (et le vaisseau reste à l'abri un instant pendant qu'il clignote) ; chaque vague terminée rend une vie.",
+    "Jouez seul ou avec jusqu'à trois autres, avec des bots, à deux sur un appareil ou en ligne. Ensemble, vous partagez les vies et terminez les vagues (trois, cinq ou huit) comme une seule équipe. Les uns contre les autres, chaque rocher rapporte à celui qui le brise (les petits le plus), chaque vaisseau a ses propres vies et le plus de points à la fin l'emporte."
   ],
   "howToPlay": [
-    "Move your ship with your finger, the mouse or the keys; it fires by itself at the nearest rock in range.",
-    "Shot rocks split in two, smaller and faster, until the smallest break up.",
-    "Don't let a rock hit you: each hit costs a life. The edges wrap round.",
-    "Clear every rock to finish the wave; a cleared wave brings a life back.",
-    "Together, clear the last wave to win. Against each other, the most points wins."
+    "Déplacez votre vaisseau avec le doigt, la souris ou les touches ; il tire tout seul sur le rocher le plus proche à sa portée.",
+    "Les rochers touchés se brisent en deux, plus petits et plus rapides, jusqu'à ce que les plus petits se désagrègent.",
+    "Ne vous laissez pas percuter : chaque impact coûte une vie. Les bords se rejoignent.",
+    "Détruisez tous les rochers pour terminer la vague ; chaque vague terminée rend une vie.",
+    "Ensemble, terminez la dernière vague pour gagner. Les uns contre les autres, le plus de points l'emporte."
   ],
   "controls": [
-    "Phones and tablets: touch and slide; your ship flies to your finger. Two on one device: each points in the half of the screen on their side.",
-    "Mouse: hold the button where you want your ship.",
-    "Keyboard: WASD or the arrows. Two on one device: WASD for one ship, the arrows for the other."
+    "Téléphones et tablettes : touchez et faites glisser ; votre vaisseau vole vers votre doigt. À deux sur un appareil : chacun vise dans la moitié de l'écran de son côté.",
+    "Souris : maintenez le bouton là où vous voulez votre vaisseau.",
+    "Clavier : WASD ou les flèches. À deux sur un appareil : WASD pour un vaisseau, les flèches pour l'autre."
   ],
   "tips": [
-    "Stay at the edge of your range: close enough to shoot, far enough to dodge.",
-    "Split the big rocks one at a time, or the field fills with small ones.",
-    "Move across a rock's path, not along it.",
-    "Remember the edges wrap: a rock leaving the bottom comes back at the top.",
-    "Against each other, small rocks are worth the most."
+    "Restez à la limite de votre portée : assez près pour tirer, assez loin pour esquiver.",
+    "Brisez les gros rochers un par un, sinon le champ se remplit de petits.",
+    "Déplacez-vous en travers de la trajectoire d'un rocher, pas le long de celle-ci.",
+    "N'oubliez pas que les bords se rejoignent : un rocher qui sort en bas revient en haut.",
+    "Les uns contre les autres, les petits rochers valent le plus."
   ],
   "faq": [
     {
-      "question": "Is Asteroid Blaster free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Tempête d'astéroïdes est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "How do I shoot?",
-      "answer": "Your ship fires by itself at the nearest rock in range, leading it. You steer, and choose which rocks to get near."
+      "question": "Comment tirer ?",
+      "answer": "Votre vaisseau tire tout seul sur le rocher le plus proche à sa portée, en anticipant sa trajectoire. Vous pilotez et choisissez de quels rochers vous approcher."
     },
     {
-      "question": "What's the difference between together and against each other?",
-      "answer": "Together, everyone shares the lives and wins or loses as one. Against each other, each ship has its own lives and points, and the most points wins."
+      "question": "Quelle différence entre ensemble et les uns contre les autres ?",
+      "answer": "Ensemble, tout le monde partage les vies et gagne ou perd en équipe. Les uns contre les autres, chaque vaisseau a ses propres vies et ses points, et le plus de points l'emporte."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "Puis-je mettre en pause ?",
+      "answer": "Seul ou sur un appareil, oui, avec le bouton pause du jeu. En ligne, la partie continue."
     }
   ],
   "ui": {
-    "fieldLabel": "Tempête d'Astéroïdes. Vague {wave} sur {waves}, vies : {lives}.",
-    "fieldVersusLabel": "Tempête d'Astéroïdes. Vague {wave} sur {waves}. Points : {scores}.",
+    "fieldLabel": "Tempête d'astéroïdes. Vague {wave} sur {waves}, vies : {lives}.",
+    "fieldVersusLabel": "Tempête d'astéroïdes. Vague {wave} sur {waves}. Points : {scores}.",
     "waveShown": "Vague {wave} sur {waves}",
-    "livesShown": "Vies : {lives}",
+    "livesShown": "Vies : {lives}",
     "waveSaid": "Vague {wave} sur {waves}.",
-    "livesSaid": "Touché. Vies : {lives}.",
-    "controlsHint": "Glissez pour piloter votre vaisseau ; il tire tout seul. Touches : WASD ou flèches.",
+    "livesSaid": "Touché. Vies : {lives}.",
+    "controlsHint": "Glissez pour piloter votre vaisseau ; il tire tout seul. Touches : WASD ou flèches.",
     "modeOption": "Partie",
     "modeTogether": "Ensemble",
     "modeVersus": "Les uns contre les autres",
@@ -63,11 +63,11 @@
   "achievements": {
     "champion": {
       "name": "Briseur de rocs",
-      "description": "Gagnez {count, plural, one {# partie} other {# parties}} de Tempête d'Astéroïdes"
+      "description": "Gagnez {count, plural, one {# partie} other {# parties}} de Tempête d'astéroïdes"
     },
     "regular": {
       "name": "Habitué",
-      "description": "Jouez {count, plural, one {# partie} other {# parties}} de Tempête d'Astéroïdes"
+      "description": "Jouez {count, plural, one {# partie} other {# parties}} de Tempête d'astéroïdes"
     }
   },
   "leaderboards": {}

@@ -1,48 +1,48 @@
 {
   "name": "Conquête de formes",
   "tagline": "Prenez des formes dans une rangée commune et conquérez le plateau coin à coin.",
-  "description": "Jouez à Conquête de formes : de 2 à 4 joueurs posent des formes d'une rangée commune, qui ne se touchent que par les coins. Avec des bots ou en ligne.",
+  "description": "Jouez à Conquête de formes : de 2 à 4 joueurs posent des formes d'une rangée commune, qui ne se touchent que par les coins. Avec des bots ou en ligne.",
   "about": [
-    "Shape Claim is a territory game for two to four players, made for kefche. Everyone builds outwards from their own corner of a square board with pieces of one to five squares, and whoever covers the most squares at the end wins.",
-    "Two rules make it tense. First, your pieces may touch each other only at the corners, never along an edge, so you grow in diagonal chains that are easy to cut. Second, there are no personal sets: everyone takes from the same row of four pieces, refilled from a bag after each turn, so taking the big piece you need can also be about keeping it from someone else.",
-    "The board is 14 × 14 for two players, 17 × 17 for three and 20 × 20 for four. If none of the pieces on offer fit, you pass and the row changes. Here you can play against bots on three levels, with friends on one device, or online."
+    "Conquête de formes est un jeu de territoire pour deux à quatre joueurs, créé pour kefche. Chacun s'étend depuis son propre coin d'un plateau carré avec des pièces d'une à cinq cases, et celui qui couvre le plus de cases à la fin gagne.",
+    "Deux règles rendent le jeu tendu. D'abord, vos pièces ne peuvent se toucher que par les coins, jamais par un côté : vous grandissez en chaînes diagonales faciles à couper. Ensuite, il n'y a pas de jeu personnel : tout le monde pioche dans la même rangée de quatre pièces, complétée depuis un sac après chaque tour, si bien que prendre la grande pièce dont vous avez besoin peut aussi servir à en priver quelqu'un.",
+    "Le plateau fait 14 × 14 à deux joueurs, 17 × 17 à trois et 20 × 20 à quatre. Si aucune pièce proposée ne rentre, vous passez et la rangée change. Ici, vous pouvez jouer contre des bots de trois niveaux, entre amis sur un appareil ou en ligne."
   ],
   "howToPlay": [
-    "Choose the number of players and who sits where, then start. Turns go round in order.",
-    "On your turn, take any piece from the row of four. Turn or flip it as you like.",
-    "Your first piece must cover your starting corner, which is tinted in your colour.",
-    "Every later piece must touch one of your pieces at a corner and must not touch any of yours along an edge. It may touch other players' pieces any way.",
-    "If no piece in the row fits, pass: the oldest piece is set aside and a new one drawn. When the pieces run out, or everyone passes with the bag empty, the most squares covered wins."
+    "Choisissez le nombre de joueurs et qui joue où, puis commencez. Les tours passent dans l'ordre.",
+    "À votre tour, prenez n'importe quelle pièce de la rangée de quatre. Tournez-la ou retournez-la à votre guise.",
+    "Votre première pièce doit couvrir votre coin de départ, teinté de votre couleur.",
+    "Chaque pièce suivante doit toucher une de vos pièces par un coin, sans toucher aucune des vôtres par un côté. Elle peut toucher les pièces des autres joueurs n'importe comment.",
+    "Si aucune pièce de la rangée ne rentre, passez : la pièce la plus ancienne est mise de côté et une nouvelle est tirée. Quand les pièces sont épuisées, ou que tout le monde passe avec le sac vide, le plus de cases couvertes l'emporte."
   ],
   "controls": [
-    "Pick a piece from the row under the board. Turn and Flip change how it lies.",
-    "Phones and tablets: tap the board to preview the piece there (green where it fits, red where it doesn't), and tap again to place it.",
-    "Mouse: point at the board to preview the piece and click to place it.",
-    "Keyboard: arrow keys move over the board, Enter places, R turns, F flips, and 1 to 4 pick from the row."
+    "Choisissez une pièce dans la rangée sous le plateau. Tourner et Retourner changent son orientation.",
+    "Téléphones et tablettes : touchez le plateau pour prévisualiser la pièce à cet endroit (en vert si elle rentre, en rouge sinon), et touchez encore pour la poser.",
+    "Souris : pointez le plateau pour prévisualiser la pièce et cliquez pour la poser.",
+    "Clavier : les flèches parcourent le plateau, Entrée pose, R tourne, F retourne, et 1 à 4 choisissent dans la rangée."
   ],
   "tips": [
-    "Race towards the middle early: open space there gives you the most corners to grow from.",
-    "Place big pieces while there's room. Late in the game only small ones still fit.",
-    "Every piece of yours should leave new free corners for your next one.",
-    "Block an opponent's free corners with your own pieces: their colour can't use a corner you've covered.",
-    "Watch the row. Sometimes the best move is taking the piece another player is waiting for."
+    "Foncez tôt vers le centre : l'espace libre y offre le plus de coins depuis lesquels grandir.",
+    "Posez les grandes pièces tant qu'il y a de la place. En fin de partie, seules les petites rentrent encore.",
+    "Chacune de vos pièces devrait laisser de nouveaux coins libres pour la suivante.",
+    "Bloquez les coins libres d'un adversaire avec vos pièces : sa couleur ne peut pas utiliser un coin que vous avez couvert.",
+    "Surveillez la rangée. Parfois, le meilleur coup est de prendre la pièce qu'un autre joueur attend."
   ],
   "faq": [
     {
-      "question": "Is Shape Claim free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Conquête de formes est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Can my pieces touch other players' pieces?",
-      "answer": "Yes, any way you like. Only your own pieces must meet at corners and never along an edge."
+      "question": "Mes pièces peuvent-elles toucher celles des autres joueurs ?",
+      "answer": "Oui, comme vous voulez. Seules vos propres pièces doivent se toucher par les coins et jamais par un côté."
     },
     {
-      "question": "What happens when nothing fits?",
-      "answer": "You pass. The oldest piece in the row is set aside and a new one comes from the bag, so the next player may find something that fits."
+      "question": "Que se passe-t-il quand rien ne rentre ?",
+      "answer": "Vous passez. La pièce la plus ancienne de la rangée est mise de côté et une nouvelle sort du sac, si bien que le joueur suivant trouvera peut-être une pièce qui rentre."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy places a large piece wherever it can. Medium also keeps room to grow. Hard adds blocking the other players' room."
+      "question": "Quelle est la force des bots ?",
+      "answer": "Facile pose une grande pièce là où il peut. Moyen garde aussi de la place pour grandir. Difficile cherche en plus à bloquer l'espace des autres joueurs."
     }
   ],
   "ui": {
@@ -51,7 +51,7 @@
     "cellEmpty": "{cell}, vide",
     "cellOwned": "{cell}, {name}",
     "placed": "{name} pose une pièce de {count} cases.",
-    "passed": "Aucune pièce ne rentrait : le tour passe et la rangée change.",
+    "passed": "Aucune pièce ne rentrait : le tour passe et la rangée change.",
     "previewFits": "La pièce rentre ici.",
     "previewNo": "La pièce ne rentre pas ici.",
     "rowLabel": "Pièces proposées",
@@ -69,7 +69,7 @@
     },
     "streak": {
       "name": "En série",
-      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d’affilée"
+      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d'affilée"
     }
   },
   "leaderboards": {}

@@ -1,57 +1,57 @@
 {
-  "name": "Combat Aérien",
-  "tagline": "Virez, poursuivez, tirez en rafales ; abattez le plus d'avions en deux minutes.",
-  "description": "Jouez gratuitement : des avions vus de dessus dans un ciel sans bord, des rafales, de 2 à 8 joueurs, chacun pour soi ou en deux équipes.",
+  "name": "Combat aérien",
+  "tagline": "Virez, poursuivez, tirez en rafales ; abattez le plus d'avions en deux minutes.",
+  "description": "Jouez gratuitement : des avions vus de dessus dans un ciel sans bord, des rafales, de 2 à 8 joueurs, chacun pour soi ou en deux équipes.",
   "about": [
-    "Dogfight is a sky seen from above with up to eight planes in it. A plane never stops: it flies on at one speed and turns, only so fast, towards where you point. Its guns fire ahead in bursts of three, and four hits bring a plane down.",
-    "Two seconds after going down a plane is back, at the spot farthest from its rivals, and can't be hit for a moment unless it fires first. The sky wraps round: fly off one edge and you come in at the other, and so do bullets.",
-    "Two to eight play, each for themselves or in two teams (seats one, three, five and seven against two, four, six and eight), against bots, two on one device, or online. After two minutes whoever shot down the most planes wins; in teams, the team's planes count together."
+    "Combat aérien est un ciel vu de dessus avec jusqu'à huit avions. Un avion ne s'arrête jamais : il vole à vitesse constante et vire, pas plus vite qu'il ne peut, vers l'endroit que vous indiquez. Ses mitrailleuses tirent vers l'avant par rafales de trois, et quatre touches abattent un avion.",
+    "Deux secondes après sa chute, un avion revient, à l'endroit le plus éloigné de ses rivaux, et ne peut pas être touché pendant un instant, sauf s'il tire le premier. Le ciel n'a pas de bord : sortez d'un côté et vous revenez de l'autre, et les balles aussi.",
+    "Deux à huit joueurs, chacun pour soi ou en deux équipes (les places un, trois, cinq et sept contre deux, quatre, six et huit), contre des bots, à deux sur un appareil ou en ligne. Au bout de deux minutes, celui qui a abattu le plus d'avions gagne ; en équipes, les avions abattus par toute l'équipe comptent ensemble."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to head; let go and the plane flies straight on. The arrows or WASD steer too.",
-    "A quick tap fires a burst ahead; so do a second finger, Space and Enter.",
-    "Four hits bring a plane down; it's back two seconds later.",
-    "Get behind a rival, where it can't fire back, and line up your shot.",
-    "After two minutes the most planes shot down wins."
+    "Maintenez un doigt (ou la souris) vers l'endroit où vous voulez aller ; relâchez et l'avion continue tout droit. Les flèches ou WASD pilotent aussi.",
+    "Un toucher rapide tire une rafale vers l'avant ; un deuxième doigt, Espace et Entrée aussi.",
+    "Quatre touches abattent un avion ; il revient deux secondes plus tard.",
+    "Placez-vous derrière un rival, là où il ne peut pas riposter, et alignez votre tir.",
+    "Au bout de deux minutes, le plus d'avions abattus l'emporte."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to head; tap to fire a burst (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to head, click to fire.",
-    "Keyboard: the arrows or WASD to steer, Space or Enter to fire. Two on one device: WASD and Space for one plane, the arrows and Enter for the other."
+    "Téléphones et tablettes : maintenez vers l'endroit où vous voulez aller ; touchez pour tirer une rafale (ou utilisez un deuxième doigt). À deux sur un appareil : chacun utilise la moitié de l'écran de son côté.",
+    "Souris : maintenez le bouton vers l'endroit où vous voulez aller, cliquez pour tirer.",
+    "Clavier : les flèches ou WASD pour piloter, Espace ou Entrée pour tirer. À deux sur un appareil : WASD et Espace pour un avion, les flèches et Entrée pour l'autre."
   ],
   "tips": [
-    "Bullets take a moment to arrive: aim where the rival is going, not where it is.",
-    "A rival on your tail can fire and you can't: turn hard, or fly off an edge.",
-    "Head-on passes trade hits; coming from the side or behind is safer.",
-    "Coming back you're safe until you fire, so pick your moment.",
-    "In teams, two planes on one rival win the fight."
+    "Les balles mettent un instant à arriver : visez là où va le rival, pas là où il est.",
+    "Un rival dans votre dos peut tirer et pas vous : virez serré ou sortez par un bord.",
+    "Les passes de face échangent des touches ; arriver de côté ou par-derrière est plus sûr.",
+    "À votre retour, vous êtes à l'abri tant que vous ne tirez pas : choisissez votre moment.",
+    "En équipes, deux avions sur un rival gagnent le combat."
   ],
   "faq": [
     {
-      "question": "Is Dogfight free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Combat aérien est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Can planes crash into each other?",
-      "answer": "No. They fly at different heights and pass each other; only bullets bring a plane down."
+      "question": "Les avions peuvent-ils se percuter ?",
+      "answer": "Non. Ils volent à des altitudes différentes et se croisent ; seules les balles abattent un avion."
     },
     {
-      "question": "How do teams work?",
-      "answer": "Choose teams before the start: seats one, three, five and seven play against two, four, six and eight. Your team's bullets pass you by, and the planes each team shoots down count together."
+      "question": "Comment fonctionnent les équipes ?",
+      "answer": "Choisissez les équipes avant le départ : les places un, trois, cinq et sept jouent contre deux, quatre, six et huit. Les balles de votre équipe vous évitent, et les avions abattus par chaque équipe comptent ensemble."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Puis-je mettre en pause ?",
+      "answer": "Contre des bots ou sur un appareil, oui, avec le bouton pause du jeu. En ligne, le match continue."
     }
   ],
   "ui": {
-    "skyLabel": "Combat Aérien. Reste {time}. Votre avion tient encore {hp} coups. Abattus : {count}.",
+    "skyLabel": "Combat aérien. Reste {time}. Votre avion tient encore {hp} coups. Abattus : {count}.",
     "healthShown": "Avion {hp}/{max}",
-    "killsShown": "Abattus : {count}",
+    "killsShown": "Abattus : {count}",
     "teamsShown": "Nous {mine} – {theirs} Eux",
     "downBy": "{other} a abattu {name}.",
     "downSaid": "{name} est tombé.",
-    "controlsHint": "Maintenez où voler ; touchez (ou Espace) pour tirer. Touches : flèches ou WASD.",
+    "controlsHint": "Maintenez où voler ; touchez (ou Espace) pour tirer. Touches : flèches ou WASD.",
     "modeOption": "Partie",
     "modeFree": "Chacun pour soi",
     "modeTeams": "Deux équipes"

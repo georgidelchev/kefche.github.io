@@ -1,48 +1,48 @@
 {
   "name": "Reversi",
   "tagline": "Encadrez les pions adverses et retournez-les de votre côté.",
-  "description": "Jouez au Reversi gratuitement dans le navigateur : retournez les pions adverses, prenez les coins et finissez avec le plus. Contre un bot ou à deux sur un appareil.",
+  "description": "Jouez au Reversi gratuitement dans le navigateur : retournez les pions adverses, prenez les coins et finissez avec le plus. Contre un bot ou à deux sur un appareil.",
   "about": [
-    "Reversi is a strategy game for two players on an 8 × 8 board. Each player has discs of one colour, and the game starts with two discs each in the centre. On your turn you place a disc so that one or more straight lines of your opponent's discs sit between it and another of your discs. Every disc in those lines flips over to your side.",
-    "The board changes hands quickly, which is what makes the game interesting. A move that flips many discs can still be a bad one, because it hands your opponent new places to play. Experienced players care more about which squares they hold than how many: the corners can never be flipped back, while the squares right next to an empty corner often give it away.",
-    "If you have no legal move, you pass, and the game tells you so. When neither player can move, usually with a full board, the game ends and whoever has more discs wins. Here you can play against a bot on three levels, or with a friend on one device, with move hints you can turn on and off and an optional timer or chess-style clock."
+    "Le Reversi est un jeu de stratégie pour deux sur un plateau de 8 × 8. Chaque joueur a des pions d'une couleur, et la partie commence avec deux pions chacun au centre. À votre tour, vous posez un pion de sorte qu'une ou plusieurs lignes droites de pions adverses se retrouvent entre lui et un autre de vos pions. Tous les pions de ces lignes se retournent de votre côté.",
+    "Le plateau change vite de mains, et c'est ce qui rend le jeu passionnant. Un coup qui retourne beaucoup de pions peut quand même être mauvais, car il offre à l'adversaire de nouvelles cases où jouer. Les joueurs expérimentés s'intéressent plus aux cases qu'ils tiennent qu'au nombre de pions : les coins ne peuvent jamais être repris, alors que les cases juste à côté d'un coin vide le livrent souvent.",
+    "Si vous n'avez aucun coup possible, vous passez, et le jeu vous le signale. Quand aucun joueur ne peut jouer, généralement plateau plein, la partie se termine et celui qui a le plus de pions gagne. Ici, vous pouvez jouer contre un bot de trois niveaux, ou avec un ami sur un appareil, avec des indications de coups à activer ou non et un temps par coup ou une pendule comme aux échecs en option."
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device. The first player moves first.",
-    "Place a disc on an empty square so that it traps at least one straight line of the other player's discs between it and one of yours: across, up and down, or diagonally.",
-    "All the trapped discs flip to your side. One move can flip several lines at once.",
-    "If you can't make a legal move, your turn passes automatically.",
-    "When neither player can move, the game ends. The player with more discs wins; equal counts are a draw."
+    "Choisissez Jouer contre des bots ou Jouer sur cet appareil. Le premier joueur commence.",
+    "Posez un pion sur une case vide de sorte qu'il enferme au moins une ligne droite de pions adverses entre lui et l'un des vôtres : horizontalement, verticalement ou en diagonale.",
+    "Tous les pions enfermés se retournent de votre côté. Un seul coup peut retourner plusieurs lignes à la fois.",
+    "Si vous ne pouvez pas jouer, votre tour passe automatiquement.",
+    "Quand aucun joueur ne peut jouer, la partie se termine. Le joueur avec le plus de pions gagne ; à nombre égal, c'est un match nul."
   ],
   "controls": [
-    "Phones and tablets: tap a square. With hints on, dots mark every square where you can play.",
-    "Mouse: click a square.",
-    "Keyboard: move around the board with the arrow keys and press Enter or Space to play.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Téléphones et tablettes : touchez une case. Avec les indications, des points marquent chaque case où vous pouvez jouer.",
+    "Souris : cliquez sur une case.",
+    "Clavier : déplacez-vous sur le plateau avec les flèches et appuyez sur Entrée ou Espace pour jouer.",
+    "Contre des bots, Annuler reprend votre dernier coup et la réponse du bot."
   ],
   "tips": [
-    "Take the corners. A disc in a corner can never be flipped.",
-    "Stay away from the squares next to an empty corner, especially the diagonal one. They often give your opponent the corner.",
-    "Don't chase big flips early. Fewer discs and more choices of where to play is usually better in the opening and middle game.",
-    "Try to leave your opponent with few moves. A player with only bad moves left has to make one.",
-    "Edges are strong once you control them, but a lone disc on an edge can be trapped."
+    "Prenez les coins. Un pion dans un coin ne peut jamais être retourné.",
+    "Évitez les cases voisines d'un coin vide, surtout celle en diagonale. Elles offrent souvent le coin à l'adversaire.",
+    "Ne cherchez pas les gros retournements trop tôt. Moins de pions et plus de choix de coups valent généralement mieux en ouverture et en milieu de partie.",
+    "Essayez de laisser peu de coups à l'adversaire. Un joueur qui n'a plus que de mauvais coups doit en jouer un.",
+    "Les bords sont solides une fois contrôlés, mais un pion isolé sur un bord peut être enfermé."
   ],
   "faq": [
     {
-      "question": "Is Reversi free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le Reversi est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "What happens if I can't move?",
-      "answer": "Your turn passes automatically and the game says so. If neither player can move, the game ends."
+      "question": "Que se passe-t-il si je ne peux pas jouer ?",
+      "answer": "Votre tour passe automatiquement et le jeu vous le signale. Si aucun joueur ne peut jouer, la partie se termine."
     },
     {
-      "question": "Is Reversi the same as Othello?",
-      "answer": "They're the same kind of game. Reversi is the traditional name; this version starts with the usual four discs in the centre."
+      "question": "Le Reversi est-il la même chose qu'Othello ?",
+      "answer": "C'est le même genre de jeu. Reversi est le nom traditionnel ; cette version commence avec les quatre pions habituels au centre."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy grabs corners and big flips but often plays carelessly. Medium values the right squares. Hard also counts how many moves each side has, and near the end it works out the game exactly."
+      "question": "Quelle est la force des bots ?",
+      "answer": "Facile prend les coins et les gros retournements, mais joue souvent sans attention. Moyen privilégie les bonnes cases. Difficile compte aussi le nombre de coups de chaque camp, et vers la fin il calcule la partie exactement."
     }
   ],
   "ui": {
@@ -62,7 +62,7 @@
     },
     "streak": {
       "name": "En série",
-      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d’affilée"
+      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d'affilée"
     }
   },
   "leaderboards": {}

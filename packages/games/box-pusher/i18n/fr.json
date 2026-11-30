@@ -1,55 +1,55 @@
 {
-  "name": "Pousse Caisses",
+  "name": "Pousse-caisses",
   "tagline": "Poussez chaque caisse sur sa place sans rester coincé.",
-  "description": "Jouez à Pousse Caisses gratuitement : poussez les caisses à leur place dans un entrepôt étroit, 60 niveaux et d'autres, tous solubles.",
+  "description": "Jouez à Pousse-caisses gratuitement : poussez les caisses à leur place dans un entrepôt étroit, 60 niveaux et d'autres, tous solubles.",
   "about": [
-    "Box Pusher is a warehouse puzzle. You walk the floor and push crates, one at a time, onto the marked goals. You can push but never pull, so a crate shoved into a corner stays there: think before you push.",
-    "Every level here is made for kefche by working backwards from the solved warehouse, which proves it can be solved and finds the fewest pushes it needs. There are 20 fixed levels at each of three difficulties, from a few pushes to more than forty, and a fresh level whenever you want one.",
-    "Play the levels in order and try to beat your fewest moves, or race friends online on the same fresh level."
+    "Pousse-caisses est un casse-tête d'entrepôt. Vous parcourez le sol et poussez des caisses, une à une, jusqu'aux cases cibles. Vous pouvez pousser mais jamais tirer : une caisse poussée dans un coin y reste. Réfléchissez avant de pousser.",
+    "Chaque niveau a été créé pour kefche en partant de l'entrepôt résolu et en remontant à l'envers, ce qui prouve qu'il a une solution et trouve le plus petit nombre de poussées nécessaire. Il y a 20 niveaux fixes dans chacune des trois difficultés, de quelques poussées à plus de quarante, et un nouveau niveau dès que vous en voulez un.",
+    "Jouez les niveaux dans l'ordre et essayez de battre votre record de coups, ou affrontez vos amis en ligne sur le même nouveau niveau."
   ],
   "howToPlay": [
-    "Choose a fixed level, or a new level at a difficulty. The clock starts with the level.",
-    "Walk into a crate to push it one cell. You can't push two crates at once or pull one back.",
-    "A crate turns green with a tick when it's on a goal.",
-    "Undo takes back your last step, and Restart puts the level back as it began.",
-    "The level is solved when every goal has a crate."
+    "Choisissez un niveau fixe, ou un nouveau niveau dans une difficulté. Le chrono démarre avec le niveau.",
+    "Avancez contre une caisse pour la pousser d'une case. Vous ne pouvez pas pousser deux caisses à la fois ni en tirer une.",
+    "Une caisse devient verte avec une coche quand elle est sur une cible.",
+    "Annuler reprend votre dernier pas, et Recommencer remet le niveau dans son état de départ.",
+    "Le niveau est résolu quand chaque cible porte une caisse."
   ],
   "controls": [
-    "Phones and tablets: swipe on the board or use the arrow pad to step. Tap a cell to walk there, or a crate next to you to push it.",
-    "Mouse: click a cell to walk there, or a crate next to you to push it.",
-    "Keyboard: arrow keys or WASD move, Z or Backspace undoes, R restarts.",
-    "Pause or start again from the bar above the game."
+    "Téléphones et tablettes : glissez sur la grille ou utilisez la croix directionnelle pour avancer. Touchez une case pour y aller, ou une caisse voisine pour la pousser.",
+    "Souris : cliquez sur une case pour y aller, ou sur une caisse voisine pour la pousser.",
+    "Clavier : les flèches ou WASD déplacent, Z ou Retour arrière annule, R recommence.",
+    "Mettez en pause ou recommencez depuis la barre au-dessus du jeu."
   ],
   "tips": [
-    "Never push a crate into a corner that isn't a goal: it can't come out.",
-    "A crate against a wall can only slide along it. If that wall has no goal, the crate is stuck there.",
-    "Two crates side by side against a wall can't be separated.",
-    "Plan the last crates first: work out which crate goes on which goal before you start.",
-    "Undo is free. Use it as soon as a push looks wrong."
+    "Ne poussez jamais une caisse dans un coin qui n'est pas une cible : elle ne pourra plus en sortir.",
+    "Une caisse contre un mur ne peut que glisser le long de celui-ci. Si ce mur n'a pas de cible, la caisse y est bloquée.",
+    "Deux caisses côte à côte contre un mur ne peuvent plus être séparées.",
+    "Planifiez d'abord les dernières caisses : décidez quelle caisse va sur quelle cible avant de commencer.",
+    "Annuler ne coûte rien. Servez-vous-en dès qu'une poussée semble mauvaise."
   ],
   "faq": [
     {
-      "question": "Is Box Pusher free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Pousse-caisses est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Can every level be solved?",
-      "answer": "Yes. Each level is made by working backwards from the solved warehouse, so it always has a solution."
+      "question": "Tous les niveaux ont-ils une solution ?",
+      "answer": "Oui. Chaque niveau est créé en remontant à l'envers depuis l'entrepôt résolu, il a donc toujours une solution."
     },
     {
-      "question": "What's the difference between fixed and new levels?",
-      "answer": "The 60 fixed levels are the same for everyone and remember your fewest moves. A new level is made fresh each time, and its best times count on the leaderboards."
+      "question": "Quelle différence entre niveaux fixes et nouveaux ?",
+      "answer": "Les 60 niveaux fixes sont les mêmes pour tous et retiennent votre record de coups. Un nouveau niveau est créé à chaque fois, et ses meilleurs temps comptent dans les classements."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same fresh level at the same moment, and the first to put every crate on a goal wins."
+      "question": "Comment fonctionnent les courses ?",
+      "answer": "Tout le monde dans le salon reçoit le même nouveau niveau au même moment, et le premier à mettre chaque caisse sur une cible gagne."
     }
   ],
   "ui": {
-    "best": "Record : {time}",
+    "best": "Record : {time}",
     "time": "Temps",
     "moves": "Coups",
-    "newBest": "Nouveau record !",
+    "newBest": "Nouveau record !",
     "changeSize": "Changer de taille",
     "boardLabel": "Entrepôt",
     "freshTitle": "Nouveau niveau",
@@ -68,10 +68,10 @@
     "pushes": "Poussées",
     "onGoals": "En place",
     "onGoalsCount": "{placed} sur {total}",
-    "onGoalsStatus": "Caisses en place : {placed} sur {total}",
+    "onGoalsStatus": "Caisses en place : {placed} sur {total}",
     "keysHelp": "Flèches ou WASD pour bouger. Z annule, R recommence.",
-    "solvedIn": "Résolu en {moves} coups et {pushes} poussées !",
-    "newBestMoves": "Votre record de coups !",
+    "solvedIn": "Résolu en {moves} coups et {pushes} poussées !",
+    "newBestMoves": "Votre record de coups !",
     "padLabel": "Déplacer",
     "up": "Haut",
     "down": "Bas",

@@ -1,60 +1,60 @@
 {
   "name": "Ruée des vers",
   "tagline": "Mangez des orbes lumineux, grandissez et coupez la route aux autres vers.",
-  "description": "Jouez gratuitement à Ruée des vers : guidez un ver dans une arène lumineuse, mangez des orbes pour grandir et coupez la route à vos rivaux. En ligne ou contre des bots.",
+  "description": "Jouez gratuitement à Ruée des vers : guidez un ver dans une arène lumineuse, mangez des orbes pour grandir et coupez la route à vos rivaux. En ligne ou contre des bots.",
   "about": [
-    "Worm Rush is an arena game for everyone at once. You steer a worm through a round arena full of glowing orbs. Every orb you eat makes the worm longer, and the longest worms rise to the top of the live board. Other players' worms share the arena with yours, and bots join in, so there is always someone to race.",
-    "The worms never stop moving. When a worm's head touches another worm's body, it's out, and its whole body turns into orbs for everyone else to eat. That is the heart of the game: a long worm is strong, but it is also a big meal. Slip in front of a rival, curl around a smaller worm, or keep a careful distance and grow slowly.",
-    "Each life is a game. When you're knocked out, you see how long you grew, how many worms you took out and how long you lasted, and you're back in the arena in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "Ruée des vers est un jeu d'arène pour tout le monde à la fois. Vous dirigez un ver dans une arène ronde pleine d'orbes lumineux. Chaque orbe mangé allonge le ver, et les vers les plus longs montent en tête du classement en direct. Les vers des autres joueurs partagent l'arène avec le vôtre, et des bots s'y joignent, donc il y a toujours quelqu'un à affronter.",
+    "Les vers ne s'arrêtent jamais. Quand la tête d'un ver touche le corps d'un autre, il est éliminé, et tout son corps se transforme en orbes que les autres peuvent manger. C'est le cœur du jeu : un long ver est fort, mais c'est aussi un gros repas. Glissez-vous devant un rival, enroulez-vous autour d'un ver plus petit, ou gardez prudemment vos distances et grandissez lentement.",
+    "Chaque vie est une partie. Quand vous êtes éliminé, vous voyez la longueur atteinte, le nombre de vers éliminés et combien de temps vous avez tenu, et vous revenez dans l'arène en un instant. Jouez en ligne dans une arène avec d'autres personnes, ou dans une arène en solo avec des bots sur cet appareil. Pas besoin de compte : les invités choisissent un nom et jouent tout de suite."
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer your worm toward the orbs. Bigger orbs are worth more.",
-    "Boost to move almost twice as fast. Boosting costs length, which you leave behind as small orbs.",
-    "If your head touches another worm's body or the edge of the arena, you're out. Two heads that meet both go out.",
-    "Take out other worms by making them run into you: cross in front of them, or circle around them.",
-    "When you're out, press Play again for a new life."
+    "Choisissez l'arène en ligne ou l'arène en solo.",
+    "Dirigez votre ver vers les orbes. Les gros orbes valent plus.",
+    "Accélérez pour aller presque deux fois plus vite. Accélérer coûte de la longueur, que vous laissez derrière vous sous forme de petits orbes.",
+    "Si votre tête touche le corps d'un autre ver ou le bord de l'arène, vous êtes éliminé. Deux têtes qui se rencontrent sont éliminées toutes les deux.",
+    "Éliminez les autres vers en les faisant foncer sur vous : coupez-leur la route, ou encerclez-les.",
+    "Quand vous êtes éliminé, appuyez sur Rejouer pour une nouvelle vie."
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and hold the boost button. The gear button lets you move the boost button or switch to left-handed mode.",
-    "Mouse: the worm heads toward the pointer; hold the mouse button to boost.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to boost.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so your worm keeps moving."
+    "Téléphones et tablettes : faites glisser n'importe où pour diriger, et maintenez le bouton d'accélération. Le bouton en forme de roue dentée permet de déplacer le bouton d'accélération ou de passer en mode gaucher.",
+    "Souris : le ver se dirige vers le pointeur ; maintenez le bouton de la souris pour accélérer.",
+    "Clavier : les flèches ou W, A, S, D pour diriger, et maintenez Espace pour accélérer.",
+    "Échap ouvre le menu de pause. En ligne, l'arène ne s'arrête pas, donc votre ver continue d'avancer."
   ],
   "tips": [
-    "Early on, keep away from big worms and eat the scattered orbs. Remember that longer worms turn wider.",
-    "Watch the heads, not the bodies: you only go out when your head touches something, so keep the space in front of you clear.",
-    "Boost in short bursts to cut in front of a rival, then let it run into you.",
-    "When a big worm goes out, a trail of large orbs appears where it was. Get there fast, and watch for others doing the same.",
-    "The edge ends a worm too: the minimap shows where you are, and the red ring marks the end of the arena."
+    "Au début, tenez-vous loin des gros vers et mangez les orbes éparpillés. N'oubliez pas que les vers longs tournent plus large.",
+    "Regardez les têtes, pas les corps : vous n'êtes éliminé que quand votre tête touche quelque chose, alors gardez l'espace devant vous dégagé.",
+    "Accélérez par courtes pointes pour couper la route d'un rival, puis laissez-le foncer sur vous.",
+    "Quand un gros ver est éliminé, une traînée de gros orbes apparaît à sa place. Allez-y vite, et méfiez-vous des autres qui font pareil.",
+    "Le bord élimine aussi : la minicarte montre où vous êtes, et l'anneau rouge marque la limite de l'arène."
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the longest-worm board."
+      "question": "Ai-je besoin d'un compte pour jouer en ligne ?",
+      "answer": "Non. Les invités choisissent un nom et jouent tout de suite. Avec un compte, vos vies en ligne comptent aussi pour vos statistiques, votre XP et le classement du ver le plus long."
     },
     {
-      "question": "Who are the other worms?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "Qui sont les autres vers ?",
+      "answer": "Des personnes qui jouent en ligne, et des bots qui animent chaque arène. Les bots sont signalés dans le top 10."
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The longest length you reach in one life in the online arena. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "Qu'est-ce qui compte pour le classement ?",
+      "answer": "La plus grande longueur atteinte dans une même vie dans l'arène en ligne. Les vies en solo comptent pour vos statistiques et votre XP, mais pas pour le classement."
     },
     {
-      "question": "Why do other worms sometimes seem a little behind?",
-      "answer": "Online, other worms are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps your worm in play for five seconds."
+      "question": "Pourquoi les autres vers semblent-ils parfois un peu en retard ?",
+      "answer": "En ligne, les autres vers sont affichés une fraction de seconde dans le passé, pour que leurs mouvements restent fluides. Si votre connexion tombe, le jeu se reconnecte tout seul et garde votre ver en jeu pendant cinq secondes."
     },
     {
-      "question": "Is Worm Rush free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "Ruée des vers est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit et sans publicité."
     }
   ],
   "ui": {
     "length": "Longueur",
     "place": "N° {place} sur {count}",
     "ping": "{ms} ms",
-    "map": "Carte de l’arène",
+    "map": "Carte de l'arène",
     "controls": "Commandes",
     "board": "Top 10",
     "you": "Vous",
@@ -64,14 +64,14 @@
     "feedYouTook": "Vous avez éliminé {victim}",
     "feedTookYou": "{by} vous a éliminé",
     "feedYouEdge": "Vous avez touché le bord",
-    "connecting": "Entrée dans l’arène…",
+    "connecting": "Entrée dans l'arène…",
     "reconnecting": "Connexion perdue. Reconnexion…",
-    "touchHint": "Tactile : faites glisser n’importe où pour diriger, maintenez le bouton pour accélérer.",
-    "keyboardHint": "Souris et clavier : dirigez avec le pointeur ou les flèches, maintenez le bouton de la souris ou Espace pour accélérer.",
+    "touchHint": "Tactile : faites glisser n'importe où pour diriger, maintenez le bouton pour accélérer.",
+    "keyboardHint": "Souris et clavier : dirigez avec le pointeur ou les flèches, maintenez le bouton de la souris ou Espace pour accélérer.",
     "leftHanded": "Gaucher",
-    "leftHandedHint": "Le bouton d’accélération à gauche, la direction avec le pouce droit.",
-    "moveButton": "Déplacer le bouton d’accélération",
-    "moveHint": "Faites glisser le bouton d’accélération où vous voulez.",
+    "leftHandedHint": "Le bouton d'accélération à gauche, la direction avec le pouce droit.",
+    "moveButton": "Déplacer le bouton d'accélération",
+    "moveHint": "Faites glisser le bouton d'accélération où vous voulez.",
     "resetButton": "Réinitialiser",
     "done": "Terminé",
     "close": "Fermer",
@@ -82,19 +82,19 @@
     "playAgain": "Rejouer",
     "xpEarned": "+{xp} XP",
     "boost": "Accélérer",
-    "modeTitle": "Où voulez-vous jouer ?",
+    "modeTitle": "Où voulez-vous jouer ?",
     "online": "Arène en ligne",
-    "onlineHint": "Jouez contre des personnes, des bots complètent l’arène.",
+    "onlineHint": "Jouez contre des personnes, des bots complètent l'arène.",
     "solo": "Arène en solo",
     "soloHint": "Vous et des bots, sur cet appareil.",
-    "unavailable": "L’arène en ligne est injoignable pour le moment.",
+    "unavailable": "L'arène en ligne est injoignable pour le moment.",
     "suspendedOnline": "Votre compte ne peut pas jouer en ligne pour le moment.",
-    "outdated": "Cette page n’est plus à jour. Rechargez-la pour jouer en ligne.",
+    "outdated": "Cette page n'est plus à jour. Rechargez-la pour jouer en ligne.",
     "needsName": "Terminez la configuration de votre compte, avec un pseudo, pour jouer en ligne.",
     "replaced": "Vous jouez dans cette arène dans un autre onglet.",
     "tryAgain": "Réessayer",
     "playSolo": "Jouer en solo",
-    "soloTitle": "Envie d’entrer dans l’arène ?",
+    "soloTitle": "Envie d'entrer dans l'arène ?",
     "skinTitle": "Apparence",
     "unlockLevel": "Débloquée au niveau {level}",
     "unlockLength": "Débloquée à la longueur {length}",

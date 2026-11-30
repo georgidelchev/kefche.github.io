@@ -1,63 +1,63 @@
 {
   "name": "Frappe rapide",
-  "tagline": "Tape le passage mot à mot : combien de mots par minute ?",
-  "description": "Joue gratuitement à Frappe rapide : un test de frappe sur des textes classiques et originaux, seul ou en course entre amis.",
+  "tagline": "Tapez le passage mot à mot : combien de mots par minute ?",
+  "description": "Jouez gratuitement à Frappe rapide : un test de frappe sur des textes classiques et originaux, seul ou en course entre amis.",
   "about": [
-    "Speed Typing is a typing test and a race: type a passage exactly, word by word, as fast as you can. Your speed is measured in words per minute, counting a word as five characters with spaces, and your accuracy shows how many of your key presses were right.",
-    "The passages come from public-domain classics, such as Jane Austen, Charles Dickens, Lewis Carroll and H. G. Wells, and from short texts written for kefche about everyday things. Choose a short text, a sentence or two, or a whole passage. Speed Typing is played in English and Bulgarian, with Bulgarian classics by Botev, Vazov, Yavorov and Aleko Konstantinov.",
-    "Practise alone and beat your best on this device, or race up to seven friends in a private or public room on the same text. Leaderboards keep the best speeds for each language and length. Speeds are measured on each player's own device."
+    "Frappe rapide est un test de dactylographie et une course : tapez un passage exactement, mot par mot, aussi vite que possible. Votre vitesse se mesure en mots par minute, un mot comptant pour cinq caractères espaces comprises, et votre précision indique la part de vos frappes qui étaient justes.",
+    "Les passages viennent de classiques du domaine public, comme Jane Austen, Charles Dickens, Lewis Carroll et H. G. Wells, et de courts textes écrits pour kefche sur des choses de tous les jours. Choisissez un texte court, une phrase ou deux, ou un passage entier. Frappe rapide se joue en anglais et en bulgare, avec des classiques bulgares de Botev, Vazov, Yavorov et Aleko Konstantinov.",
+    "Entraînez-vous seul et battez votre record sur cet appareil, ou faites la course contre sept amis au plus dans un salon privé ou public, sur le même texte. Les classements gardent les meilleures vitesses pour chaque langue et chaque longueur. Les vitesses sont mesurées sur l'appareil de chaque joueur."
   ],
   "howToPlay": [
-    "Choose a short text or a long one. The text appears with a box to type in below it.",
-    "The clock starts with your first key. Type each word exactly, with its capitals and punctuation, and press Space to go on.",
-    "Each letter shows as you type it: right, wrong, or still to come. A wrong word can't be finished until you fix it.",
-    "The last word needs no space. Your speed is the whole text's characters over your time, and your accuracy counts every wrong key.",
-    "In a race, everyone types the same text, and the fastest speed wins."
+    "Choisissez un texte court ou long. Le texte apparaît avec une zone de saisie en dessous.",
+    "Le chrono démarre à votre première touche. Tapez chaque mot exactement, avec ses majuscules et sa ponctuation, et appuyez sur Espace pour continuer.",
+    "Chaque lettre s'affiche à mesure que vous la tapez : juste, fausse, ou encore à venir. Un mot faux ne peut pas être terminé tant que vous ne l'avez pas corrigé.",
+    "Le dernier mot n'a pas besoin d'espace. Votre vitesse correspond aux caractères de tout le texte divisés par votre temps, et votre précision compte chaque touche fausse.",
+    "En course, tout le monde tape le même texte, et la vitesse la plus élevée gagne."
   ],
   "controls": [
-    "Use a real keyboard for your best speed; a phone's keyboard works too.",
-    "Backspace takes a letter back. Pasting doesn't work.",
-    "Curly quotes and long dashes from a phone keyboard count as the plain ones.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А)."
+    "Utilisez un vrai clavier pour votre meilleure vitesse ; le clavier d'un téléphone fonctionne aussi.",
+    "Retour arrière efface une lettre. Le collage ne fonctionne pas.",
+    "Les guillemets typographiques et les tirets longs d'un clavier de téléphone comptent comme les signes simples.",
+    "En bulgare, un clavier sans cyrillique tape de façon phonétique (A donne А)."
   ],
   "tips": [
-    "Look at the text, not at your hands, and keep your fingers on the middle row.",
-    "Accuracy first: fixing a mistake costs more time than typing steadily.",
-    "Read a word or two ahead while you type the current one.",
-    "Keep a steady rhythm rather than bursts of speed.",
-    "Short texts suit warming up; long ones show your real speed."
+    "Regardez le texte, pas vos mains, et gardez les doigts sur la rangée du milieu.",
+    "La précision d'abord : corriger une erreur coûte plus de temps que taper régulièrement.",
+    "Lisez un mot ou deux à l'avance pendant que vous tapez le mot en cours.",
+    "Gardez un rythme régulier plutôt que des pointes de vitesse.",
+    "Les textes courts servent à s'échauffer ; les longs montrent votre vraie vitesse."
   ],
   "faq": [
     {
-      "question": "Is Speed Typing free?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Frappe rapide est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "How is my speed counted?",
-      "answer": "In words per minute: every five characters you typed, spaces included, count as one word, over the time from your first key to the last word."
+      "question": "Comment ma vitesse est-elle calculée ?",
+      "answer": "En mots par minute : chaque groupe de cinq caractères tapés, espaces comprises, compte pour un mot, sur le temps écoulé entre votre première touche et le dernier mot."
     },
     {
-      "question": "Where do the texts come from?",
-      "answer": "From public-domain classics, with their author and work shown, and from texts written for kefche."
+      "question": "D'où viennent les textes ?",
+      "answer": "De classiques du domaine public, avec leur auteur et leur œuvre indiqués, et de textes écrits pour kefche."
     },
     {
-      "question": "Can I race my friends?",
-      "answer": "Yes. Make a room, invite up to seven friends, and you all type the same text at the same time."
+      "question": "Puis-je faire la course contre mes amis ?",
+      "answer": "Oui. Créez un salon, invitez jusqu'à sept amis, et vous tapez tous le même texte en même temps."
     },
     {
-      "question": "Why are speeds marked as measured on the device?",
-      "answer": "Each player's own browser times their typing, so a speed depends a little on the device. Speeds no human could type don't count."
+      "question": "Pourquoi les vitesses sont-elles indiquées comme mesurées sur l'appareil ?",
+      "answer": "Le navigateur de chaque joueur chronomètre sa propre frappe, donc une vitesse dépend un peu de l'appareil. Les vitesses qu'aucun humain ne pourrait atteindre ne comptent pas."
     }
   ],
   "ui": {
-    "chooseLength": "Choisis la longueur",
+    "chooseLength": "Choisissez la longueur",
     "lengthOption": "Texte",
     "lengthShort": "Court",
     "lengthLong": "Long",
     "shortDetail": "Une ou deux phrases, environ 20 mots",
     "longDetail": "Un passage entier, de 30 à 70 mots",
-    "best": "Record : {n} mots/min",
-    "loadFailed": "Le texte ne s'est pas chargé. Réessaie.",
+    "best": "Record : {n} mots/min",
+    "loadFailed": "Le texte ne s'est pas chargé. Réessayez.",
     "loading": "Préparation du texte…",
     "wpm": "Mots/min",
     "accuracy": "Précision",
@@ -65,15 +65,15 @@
     "words": "Mots",
     "wordsOf": "{n} sur {total}",
     "textLabel": "Le texte à taper",
-    "typeHere": "Tape le texte ici",
-    "startTyping": "Commence à taper : le chrono part à la première touche",
+    "typeHere": "Tapez le texte ici",
+    "startTyping": "Commencez à taper : le chrono part à la première touche",
     "from": "Extrait de {source}",
     "original": "Écrit pour kefche",
     "wpmTotal": "{n} mots par minute",
-    "accuracyTotal": "Précision : {n} %",
-    "timeTotal": "Temps : {s} s",
-    "newBest": "Nouveau record !",
-    "unfinished": "Pas terminé : la vitesse ne compte que pour le texte entier.",
+    "accuracyTotal": "Précision : {n} %",
+    "timeTotal": "Temps : {s} s",
+    "newBest": "Nouveau record !",
+    "unfinished": "Pas terminé : la vitesse ne compte que pour le texte entier.",
     "packOption": "Textes en",
     "packEn": "anglais",
     "packBg": "bulgare"
@@ -81,11 +81,11 @@
   "achievements": {
     "played": {
       "name": "Échauffé",
-      "description": "Tape {count, plural, one {# texte} other {# textes}}"
+      "description": "Tapez {count, plural, one {# texte} other {# textes}}"
     },
     "swift": {
       "name": "Doigts agiles",
-      "description": "Tape à {count} mots par minute"
+      "description": "Tapez à {count} mots par minute"
     }
   },
   "leaderboards": {

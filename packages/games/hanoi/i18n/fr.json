@@ -1,60 +1,60 @@
 {
   "name": "Tours de Hanoï",
   "tagline": "Déplacez toute la tour sur la tige de droite, disque par disque.",
-  "description": "Jouez aux tours de Hanoï : déplacez 3 à 8 disques sur la tige de droite, jamais un grand sur un petit. Battez votre record ou défiez vos amis.",
+  "description": "Jouez aux tours de Hanoï : déplacez 3 à 8 disques sur la tige de droite, jamais un grand sur un petit. Battez votre record ou défiez vos amis.",
   "about": [
-    "The Tower of Hanoi is a classic puzzle from 1883. A tower of discs, each smaller than the one below, sits on the left of three pegs. Move the whole tower to the right peg. You may move only one disc at a time, always the top disc of a peg, and you may never put a disc on top of a smaller one.",
-    "The puzzle has a famous answer: a tower of n discs takes at least 2ⁿ − 1 moves, so three discs take seven moves, eight discs take 255. The game shows the fewest possible next to your own count, so you can see how close you came.",
-    "Choose from 3 to 8 discs. Play alone to beat your best time, or race friends online: everyone starts at the same moment, and the first to finish wins."
+    "Les tours de Hanoï sont un casse-tête classique de 1883. Une tour de disques, chacun plus petit que celui du dessous, est posée sur la tige de gauche parmi trois. Déplacez toute la tour sur la tige de droite. Vous ne pouvez déplacer qu'un disque à la fois, toujours celui du dessus d'une tige, et jamais le poser sur un disque plus petit.",
+    "Le casse-tête a une réponse célèbre : une tour de n disques demande au moins 2ⁿ − 1 coups, soit sept coups pour trois disques et 255 pour huit. Le jeu affiche ce minimum à côté de votre propre compte, pour que vous voyiez à quel point vous en étiez proche.",
+    "Choisissez de 3 à 8 disques. Jouez seul pour battre votre meilleur temps, ou faites la course en ligne contre vos amis : tout le monde commence au même moment, et le premier à finir gagne."
   ],
   "howToPlay": [
-    "Choose how many discs to play with. The clock starts with the puzzle.",
-    "Tap a peg to lift its top disc, then tap another peg to put it down there.",
-    "You can't put a disc on a smaller one; the game won't let you.",
-    "Tap the same peg again to put a lifted disc back.",
-    "Move the whole tower to the right peg to finish. Your time and moves are shown, with the fewest moves possible."
+    "Choisissez le nombre de disques. Le chrono démarre avec le casse-tête.",
+    "Touchez une tige pour soulever son disque du dessus, puis touchez une autre tige pour l'y poser.",
+    "Vous ne pouvez pas poser un disque sur un plus petit ; le jeu ne vous laissera pas faire.",
+    "Touchez à nouveau la même tige pour reposer un disque soulevé.",
+    "Déplacez toute la tour sur la tige de droite pour terminer. Votre temps et vos coups s'affichent, avec le nombre minimal de coups."
   ],
   "controls": [
-    "Phones and tablets: tap a peg to lift, then another to drop.",
-    "Mouse: click a peg to lift, then another to drop.",
-    "Keyboard: move between pegs with the arrow keys and press Enter or Space to lift or drop.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Téléphones et tablettes : touchez une tige pour soulever, puis une autre pour poser.",
+    "Souris : cliquez sur une tige pour soulever, puis sur une autre pour poser.",
+    "Clavier : passez d'une tige à l'autre avec les flèches et appuyez sur Entrée ou Espace pour soulever ou poser.",
+    "Mettez en pause ou lancez un nouveau casse-tête depuis la barre au-dessus du jeu."
   ],
   "tips": [
-    "The smallest disc moves every other turn, always in the same direction around the pegs.",
-    "With an odd number of discs, move the smallest disc to the right peg first; with an even number, to the middle one.",
-    "Between moves of the smallest disc there is only ever one legal move. Make it.",
-    "Think of a tower of n discs as a tower of n − 1 moved aside, the biggest disc moved, then the smaller tower moved back on top.",
-    "Speed comes from rhythm: once you see the pattern, you hardly need to think."
+    "Le plus petit disque bouge un coup sur deux, toujours dans le même sens autour des tiges.",
+    "Avec un nombre impair de disques, déplacez d'abord le plus petit sur la tige de droite ; avec un nombre pair, sur celle du milieu.",
+    "Entre deux déplacements du plus petit disque, il n'y a jamais qu'un seul coup possible. Jouez-le.",
+    "Voyez une tour de n disques comme une tour de n − 1 mise de côté, le plus grand disque déplacé, puis la petite tour reposée dessus.",
+    "La vitesse vient du rythme : une fois le schéma compris, vous n'avez presque plus besoin de réfléchir."
   ],
   "faq": [
     {
-      "question": "Is the Tower of Hanoi free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Les tours de Hanoï sont-elles gratuites ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "What is the fewest number of moves?",
-      "answer": "2ⁿ − 1 for n discs: 7 for three, 15 for four, up to 255 for eight."
+      "question": "Quel est le nombre minimal de coups ?",
+      "answer": "2ⁿ − 1 pour n disques : 7 pour trois, 15 pour quatre, jusqu'à 255 pour huit."
     },
     {
-      "question": "Can I put a disc on the middle peg?",
-      "answer": "Yes. Any peg is fine, as long as the disc below is bigger."
+      "question": "Puis-je poser un disque sur la tige du milieu ?",
+      "answer": "Oui. N'importe quelle tige convient, tant que le disque du dessous est plus grand."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room starts the same tower at the same moment, and the first to finish wins."
+      "question": "Comment fonctionnent les courses ?",
+      "answer": "Tout le monde dans le salon commence la même tour au même moment, et le premier à finir gagne."
     }
   ],
   "ui": {
-    "best": "Record : {time}",
+    "best": "Record : {time}",
     "time": "Temps",
     "moves": "Coups",
-    "newBest": "Nouveau record !",
+    "newBest": "Nouveau record !",
     "changeSize": "Changer de taille",
     "boardLabel": "Tiges",
     "chooseDiscs": "Choisissez le nombre de disques",
     "discsLabel": "{count} disques",
-    "minimum": "Coups minimum : {moves}",
+    "minimum": "Coups minimum : {moves}",
     "fewestLabel": "Minimum",
     "pegLeft": "Tige de gauche",
     "pegMiddle": "Tige du milieu",
@@ -63,7 +63,7 @@
     "pegDiscs": "{peg}, {count} disques, au-dessus le {top}",
     "lifted": "disque soulevé",
     "canDrop": "vous pouvez le poser ici",
-    "solved": "Fini en {moves} coups (minimum possible : {fewest}).",
+    "solved": "Fini en {moves} coups (minimum possible : {fewest}).",
     "changeDiscs": "Changer de disques",
     "discs": "Disques",
     "discs3": "3",

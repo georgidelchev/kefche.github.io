@@ -1,55 +1,55 @@
 {
-  "name": "Bataille de Chars",
-  "tagline": "Roulez, visez et faites ricocher vos obus sur les murs ; le dernier char gagne.",
-  "description": "Jouez gratuitement : des chars vus de dessus dans une arène fermée, des obus qui ricochent, de 2 à 8 joueurs, chacun pour soi ou en deux équipes.",
+  "name": "Bataille de chars",
+  "tagline": "Roulez, visez et faites ricocher vos obus sur les murs ; le dernier char gagne.",
+  "description": "Jouez gratuitement : des chars vus de dessus dans une arène fermée, des obus qui ricochent, de 2 à 8 joueurs, chacun pour soi ou en deux équipes.",
   "about": [
-    "Tank Battle is a walled arena with blocks to hide behind and up to eight tanks. Drive where you point and fire: shells bounce off walls twice before they burst, so a shot can come round a corner, and so can one back at you. Three hits and a tank is out.",
-    "After a hit a tank blinks for a moment and can't be hit again until it stops. A tank can have three shells in the air at once, with a short wait between shots. Shells from your own team pass your teammates by; your own shell can catch you once it has bounced.",
-    "Two to eight play, each for themselves or in two teams (seats one, three, five and seven against two, four, six and eight), against bots, two on one device, or online. The last tank or team standing wins; after three minutes, those still in share first place."
+    "Bataille de chars se joue dans une arène fermée, avec des blocs derrière lesquels se cacher et jusqu'à huit chars. Roulez là où vous pointez et tirez : les obus rebondissent deux fois sur les murs avant d'exploser, donc un tir peut contourner un angle, et un tir contre vous aussi. Trois impacts et un char est éliminé.",
+    "Après un impact, un char clignote un instant et ne peut plus être touché tant qu'il clignote. Un char peut avoir trois obus en l'air à la fois, avec une courte attente entre deux tirs. Les obus de votre équipe épargnent vos coéquipiers ; votre propre obus peut vous toucher une fois qu'il a rebondi.",
+    "De deux à huit joueurs, chacun pour soi ou en deux équipes (places un, trois, cinq et sept contre deux, quatre, six et huit), contre des bots, à deux sur un appareil ou en ligne. Le dernier char ou la dernière équipe en jeu gagne ; après trois minutes, ceux qui restent se partagent la première place."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to drive; the arrows or WASD drive too.",
-    "A quick tap fires towards where you tapped. A second finger, Space or Enter fires the way your tank faces.",
-    "Shells bounce off walls twice: bank them round corners.",
-    "Three hits and a tank is out; after a hit it blinks and can't be hit for a moment.",
-    "Be the last tank (or team) standing."
+    "Maintenez le doigt (ou la souris) là où vous voulez rouler ; les flèches ou WASD dirigent aussi.",
+    "Un toucher rapide tire vers l'endroit touché. Un deuxième doigt, Espace ou Entrée tire dans la direction de votre char.",
+    "Les obus rebondissent deux fois sur les murs : faites-les contourner les angles par la bande.",
+    "Trois impacts et un char est éliminé ; après un impact, il clignote et ne peut pas être touché un instant.",
+    "Soyez le dernier char (ou la dernière équipe) en jeu."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to drive; tap to fire there (or a second finger to fire ahead). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to drive, click to fire towards the click.",
-    "Keyboard: the arrows or WASD to drive, Space or Enter to fire ahead. Two on one device: WASD and Space for one tank, the arrows and Enter for the other."
+    "Téléphones et tablettes : maintenez le doigt là où vous voulez rouler ; touchez pour y tirer (ou un deuxième doigt pour tirer devant). À deux sur un appareil : chacun utilise la moitié de l'écran de son côté.",
+    "Souris : maintenez le bouton là où vous voulez rouler, cliquez pour tirer vers le clic.",
+    "Clavier : les flèches ou WASD pour rouler, Espace ou Entrée pour tirer devant. À deux sur un appareil : WASD et Espace pour un char, les flèches et Entrée pour l'autre."
   ],
   "tips": [
-    "Keep a block between you and the others while you line up a shot.",
-    "A bank shot off a wall reaches a tank hiding behind a block.",
-    "Keep moving across a shell's path, not along it.",
-    "Watch your own shells: after a bounce they can hit you.",
-    "In teams, stay near your teammates and pick off one tank together."
+    "Gardez un bloc entre vous et les autres pendant que vous préparez un tir.",
+    "Un tir par la bande sur un mur atteint un char caché derrière un bloc.",
+    "Déplacez-vous en travers de la trajectoire d'un obus, pas le long.",
+    "Surveillez vos propres obus : après un rebond, ils peuvent vous toucher.",
+    "En équipe, restez près de vos coéquipiers et éliminez un char ensemble."
   ],
   "faq": [
     {
-      "question": "Is Tank Battle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Bataille de chars est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Can my own shell hit me?",
-      "answer": "Yes, once it has bounced off a wall. A shell leaving your barrel can't."
+      "question": "Mon propre obus peut-il me toucher ?",
+      "answer": "Oui, une fois qu'il a rebondi sur un mur. Un obus qui sort de votre canon ne le peut pas."
     },
     {
-      "question": "How do teams work?",
-      "answer": "Choose teams before the start: seats one, three, five and seven play against two, four, six and eight. Your team's shells pass you by, and the last team with a tank left wins."
+      "question": "Comment fonctionnent les équipes ?",
+      "answer": "Choisissez les équipes avant le départ : les places un, trois, cinq et sept jouent contre deux, quatre, six et huit. Les obus de votre équipe vous épargnent, et la dernière équipe à qui il reste un char gagne."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Puis-je mettre en pause ?",
+      "answer": "Contre des bots ou sur un seul appareil, oui, avec le bouton pause du lecteur. En ligne, le match continue."
     }
   ],
   "ui": {
-    "arenaLabel": "Bataille de Chars. Reste {time}. Votre blindage : {hp}. Chars en jeu : {count}.",
+    "arenaLabel": "Bataille de chars. Reste {time}. Votre blindage : {hp}. Chars en jeu : {count}.",
     "armourShown": "Blindage {hp}/{max}",
-    "inShown": "Chars : {count}",
-    "outSaid": "Éliminé : {name}.",
-    "controlsHint": "Maintenez où rouler ; touchez pour tirer là (Espace tire devant). Touches : flèches ou WASD.",
+    "inShown": "Chars : {count}",
+    "outSaid": "Éliminé : {name}.",
+    "controlsHint": "Maintenez où rouler ; touchez pour tirer là (Espace tire devant). Touches : flèches ou WASD.",
     "modeOption": "Partie",
     "modeFree": "Chacun pour soi",
     "modeTeams": "Deux équipes"
@@ -57,11 +57,11 @@
   "achievements": {
     "champion": {
       "name": "Dernier char",
-      "description": "Gagnez {count, plural, one {# bataille} other {# batailles}} de Bataille de Chars"
+      "description": "Gagnez {count, plural, one {# bataille} other {# batailles}} de Bataille de chars"
     },
     "regular": {
       "name": "Habitué",
-      "description": "Jouez {count, plural, one {# bataille} other {# batailles}} de Bataille de Chars"
+      "description": "Jouez {count, plural, one {# bataille} other {# batailles}} de Bataille de chars"
     }
   },
   "leaderboards": {}

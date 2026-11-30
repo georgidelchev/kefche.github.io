@@ -1,52 +1,52 @@
 {
   "name": "Gin Rami",
   "tagline": "Formez des combinaisons, réduisez vos points morts et frappez, ou gin.",
-  "description": "Jouez au Gin Rami gratuitement : formez des combinaisons, réduisez vos points morts, frappez ou faites gin, gare au contre. Contre un bot, à deux ou en ligne.",
+  "description": "Jouez au Gin Rami gratuitement : formez des combinaisons, réduisez vos points morts, frappez ou faites gin, gare au contre. Contre un bot, à deux ou en ligne.",
   "about": [
-    "Gin Rummy is a two-player card game about building melds: three or four cards of the same rank, or three or more cards in a row of the same suit. Each player gets ten cards. On your turn you draw one card, from the face-down stock or from the top of the face-up discard pile, and then discard one.",
-    "Cards that aren't part of a meld are your deadwood: an ace counts 1, face cards 10, and the others their number. Once your deadwood is 10 or less, you may knock: you discard and lay your hand down. Your opponent then lays off cards that fit your melds, and the deadwood is compared. If your opponent has as little deadwood as you, or less, it's an undercut and they score instead.",
-    "Knocking with no deadwood at all is gin, worth a 25-point bonus. If only two cards are left in the stock and nobody has knocked, the hand is a draw. The first player to 100 points (or 50) wins. Play against a bot, with a friend on one device, or online, where the cards are dealt on our server."
+    "Le gin rami est un jeu de cartes à deux qui consiste à former des combinaisons : trois ou quatre cartes de même valeur, ou trois cartes ou plus qui se suivent dans la même couleur. Chaque joueur reçoit dix cartes. À votre tour, vous piochez une carte, dans le talon face cachée ou en haut de la défausse face visible, puis vous en défaussez une.",
+    "Les cartes qui ne font partie d'aucune combinaison sont vos points morts : un as compte 1, les figures 10 et les autres leur valeur. Dès que vos points morts sont à 10 ou moins, vous pouvez frapper : vous défaussez et étalez votre main. L'adversaire pose alors les cartes qui complètent vos combinaisons, et on compare les points morts. Si l'adversaire a autant de points morts que vous, ou moins, c'est un contre et c'est lui qui marque.",
+    "Frapper sans aucun point mort, c'est gin, avec un bonus de 25 points. S'il ne reste que deux cartes au talon et que personne n'a frappé, la donne est nulle. Le premier à 100 points (ou 50) gagne. Jouez contre un bot, avec un ami sur un appareil ou en ligne, où les cartes sont distribuées sur notre serveur."
   ],
   "howToPlay": [
-    "Choose a game to 100 or 50, then Play vs bots or Play on this device. Each player gets ten cards; one card starts the discard pile.",
-    "On your turn, draw the top card of the stock or of the discard pile, then discard a card (not the one you just took from the pile).",
-    "Make melds: three or four of a kind, or three or more in a row of one suit (ace low). Everything else is deadwood: ace 1, face cards 10, others their number.",
-    "With 10 or less deadwood, turn on Knock and discard: your hand is laid down. Your opponent lays off what fits on your melds.",
-    "The knocker scores the difference in deadwood. If the opponent has the same or less, it's an undercut: they score the difference plus 25. Gin (no deadwood) scores 25 plus the opponent's deadwood.",
-    "With two cards left in the stock and no knock, the hand is a draw. The first to the target wins."
+    "Choisissez une partie en 100 ou en 50, puis Jouer contre des bots ou Jouer sur cet appareil. Chaque joueur reçoit dix cartes ; une carte commence la défausse.",
+    "À votre tour, piochez la carte du dessus du talon ou de la défausse, puis défaussez une carte (pas celle que vous venez de prendre dans la défausse).",
+    "Formez des combinaisons : trois ou quatre cartes de même valeur, ou trois ou plus qui se suivent dans une couleur (l'as est bas). Le reste, ce sont les points morts : as 1, figures 10, les autres leur valeur.",
+    "Avec 10 points morts ou moins, activez Frapper et défaussez : votre main est étalée. L'adversaire pose ce qui complète vos combinaisons.",
+    "Celui qui frappe marque la différence de points morts. Si l'adversaire en a autant ou moins, c'est un contre : il marque la différence plus 25. Gin (aucun point mort) rapporte 25 plus les points morts de l'adversaire.",
+    "Avec deux cartes au talon et sans frappe, la donne est nulle. Le premier à atteindre l'objectif gagne."
   ],
   "controls": [
-    "Phones and tablets: tap the stock or the discard pile to draw, then tap a card to lift it and again to discard it, or drag it up.",
-    "Mouse: click the stock or the discard to draw, and a card to discard.",
-    "Keyboard: Tab to the stock or discard and press Enter; move through your hand with the arrow keys and press Enter to discard.",
-    "Your hand is always sorted into your best melds, then your deadwood, with its total shown."
+    "Téléphones et tablettes : touchez le talon ou la défausse pour piocher, puis touchez une carte pour la soulever et touchez-la à nouveau pour la défausser, ou faites-la glisser vers le haut.",
+    "Souris : cliquez sur le talon ou la défausse pour piocher, et sur une carte pour la défausser.",
+    "Clavier : Tab jusqu'au talon ou à la défausse et Entrée ; parcourez votre main avec les flèches et appuyez sur Entrée pour défausser.",
+    "Votre main est toujours rangée en vos meilleures combinaisons, puis vos points morts, avec leur total affiché."
   ],
   "tips": [
-    "Take from the discard pile only when the card helps a meld: it tells your opponent what you're collecting.",
-    "Throw away high deadwood early: face cards cost 10 each if your opponent knocks.",
-    "Watch what your opponent picks up, and don't discard cards next to it.",
-    "Knock early when you can: waiting for gin is worth it only when you're very close."
+    "Ne prenez dans la défausse que si la carte aide une combinaison : cela révèle à l'adversaire ce que vous collectionnez.",
+    "Défaussez tôt les gros points morts : les figures coûtent 10 chacune si l'adversaire frappe.",
+    "Surveillez ce que ramasse l'adversaire, et ne défaussez pas de cartes voisines.",
+    "Frappez tôt quand vous le pouvez : attendre le gin ne vaut le coup que si vous en êtes tout près."
   ],
   "faq": [
     {
-      "question": "Is Gin Rummy free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le gin rami est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "What is deadwood?",
-      "answer": "The cards in your hand that aren't part of a meld. Aces count 1, face cards 10, and the rest their number."
+      "question": "Que sont les points morts ?",
+      "answer": "Les cartes de votre main qui ne font partie d'aucune combinaison. Les as comptent 1, les figures 10 et les autres leur valeur."
     },
     {
-      "question": "What is an undercut?",
-      "answer": "When the player who didn't knock has as little deadwood as the knocker, or less. They score the difference plus 25."
+      "question": "Qu'est-ce qu'un contre ?",
+      "answer": "Quand le joueur qui n'a pas frappé a autant de points morts que celui qui a frappé, ou moins. Il marque la différence plus 25."
     },
     {
-      "question": "Do I have to find my melds myself?",
-      "answer": "No. kefche always sorts your hand into the melds with the least deadwood, and lays off cards for the defender."
+      "question": "Dois-je trouver mes combinaisons moi-même ?",
+      "answer": "Non. kefche range toujours votre main dans les combinaisons qui laissent le moins de points morts, et pose les cartes à la place du défenseur."
     },
     {
-      "question": "Can the other player see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and the discard pile."
+      "question": "L'autre joueur peut-il voir mes cartes en ligne ?",
+      "answer": "Non. En ligne, les cartes sont distribuées sur notre serveur, qui n'envoie à chaque joueur que sa propre main et la défausse."
     }
   ],
   "ui": {
@@ -57,15 +57,15 @@
     "score": "{score} pts",
     "drawStock": "Piocher dans le talon ({count} restantes)",
     "takeDiscard": "Prendre {card} dans la défausse",
-    "deadwood": "Points morts : {points}",
+    "deadwood": "Points morts : {points}",
     "to": "Partie en {target}",
     "drawPrompt": "Piochez une carte",
     "discardPrompt": "Défaussez une carte",
-    "gin": "{name} : gin ! +{points}",
-    "undercut": "Contre ! {name} +{points}",
-    "knocked": "Frappe : {name} +{points}",
-    "handOf": "Main : {name}",
-    "drawnHand": "Plus que deux cartes au talon : donne nulle",
+    "gin": "{name} : gin ! +{points}",
+    "undercut": "Contre ! {name} +{points}",
+    "knocked": "Frappe : {name} +{points}",
+    "handOf": "Main : {name}",
+    "drawnHand": "Plus que deux cartes au talon : donne nulle",
     "knock": "Frapper ({limit} ou moins)",
     "target": "Partie en"
   },

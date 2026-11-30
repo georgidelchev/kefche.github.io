@@ -1,48 +1,48 @@
 {
   "name": "Morpion ultime",
-  "tagline": "Un morpion dans un morpion : chaque coup décide où joue votre adversaire.",
-  "description": "Jouez au morpion ultime gratuitement : neuf petites grilles, une grande partie. Le morpion classique aussi. Contre un bot, à deux ou en ligne.",
+  "tagline": "Un morpion dans un morpion : chaque coup décide où joue votre adversaire.",
+  "description": "Jouez au morpion ultime gratuitement : neuf petites grilles, une grande partie. Le morpion classique aussi. Contre un bot, à deux ou en ligne.",
   "about": [
-    "Ultimate Tic-Tac-Toe takes the game everyone knows and makes it a real strategy game. The board is nine small tic-tac-toe boards arranged in a big 3 × 3 grid. Win a small board by getting three in a row on it, and win the game by winning three small boards in a row.",
-    "The twist is where you're allowed to play. The cell you choose inside a small board sends your opponent to the small board in the same position on the big grid. Play in the top-right cell, and your opponent must play in the top-right board. So every move is two decisions: what it does on its own board, and where it sends the other player. If you're sent to a board that's already won or full, you may play in any open board.",
-    "If you just want a quick game, classic tic-tac-toe is here too, on a single 3 × 3 board. Play against a bot on three levels, with a friend on one device, or online."
+    "Le morpion ultime prend le jeu que tout le monde connaît et en fait un vrai jeu de stratégie. Le plateau est formé de neuf petites grilles de morpion disposées en une grande grille de 3 × 3. Gagnez une petite grille en y alignant trois symboles, et gagnez la partie en alignant trois petites grilles gagnées.",
+    "L'astuce, c'est l'endroit où vous avez le droit de jouer. La case que vous choisissez dans une petite grille envoie l'adversaire dans la petite grille à la même position sur la grande. Jouez dans la case en haut à droite, et l'adversaire doit jouer dans la grille en haut à droite. Chaque coup est donc deux décisions : ce qu'il fait sur sa grille, et où il envoie l'autre joueur. Si vous êtes envoyé dans une grille déjà gagnée ou pleine, vous pouvez jouer dans n'importe quelle grille ouverte.",
+    "Si vous voulez juste une partie rapide, le morpion classique est là aussi, sur une seule grille de 3 × 3. Jouez contre un bot de trois niveaux, avec un ami sur un appareil ou en ligne."
   ],
   "howToPlay": [
-    "Choose Ultimate or Classic, then Play vs bots or Play on this device. The first player starts and may play anywhere.",
-    "Place your mark in an empty cell of the highlighted board or boards.",
-    "Where you play inside a small board decides which small board your opponent plays in next.",
-    "Three in a row on a small board wins it. A board that fills up with no line counts for nobody. If you're sent to a won or full board, play in any open one.",
-    "Win three small boards in a row, across, down or diagonally, to win the game. If no line of boards is possible, it's a draw. In Classic, three in a row on the one board wins."
+    "Choisissez Ultime ou Classique, puis Jouer contre des bots ou Jouer sur cet appareil. Le premier joueur commence et peut jouer n'importe où.",
+    "Placez votre symbole dans une case vide de la ou des grilles en surbrillance.",
+    "L'endroit où vous jouez dans une petite grille décide de la petite grille où l'adversaire jouera ensuite.",
+    "Trois alignés sur une petite grille la gagnent. Une grille remplie sans ligne ne compte pour personne. Si vous êtes envoyé dans une grille gagnée ou pleine, jouez dans n'importe quelle grille ouverte.",
+    "Gagnez trois petites grilles alignées, horizontalement, verticalement ou en diagonale, pour gagner la partie. Si aucune ligne de grilles n'est plus possible, c'est un match nul. En Classique, trois alignés sur l'unique grille gagnent."
   ],
   "controls": [
-    "Phones and tablets: tap a cell in a highlighted board.",
-    "Mouse: click a cell in a highlighted board.",
-    "Keyboard: move across the whole grid with the arrow keys and press Enter or Space to play.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Téléphones et tablettes : touchez une case d'une grille en surbrillance.",
+    "Souris : cliquez sur une case d'une grille en surbrillance.",
+    "Clavier : parcourez toute la grille avec les flèches et appuyez sur Entrée ou Espace pour jouer.",
+    "Contre des bots, Annuler reprend votre dernier coup et la réponse du bot."
   ],
   "tips": [
-    "Before you play a cell, look at the board it sends your opponent to. A good move on one board can hand them an easy win on another.",
-    "Sending your opponent to a board that's already won lets them play anywhere, which is usually a gift.",
-    "The centre board matters most, as it's part of four lines of boards.",
-    "Sometimes it's worth giving up a small board to keep your opponent away from the one you need.",
-    "In Classic, the first player can't be beaten by perfect play, but never wins against it either: take the centre or a corner."
+    "Avant de jouer une case, regardez la grille où elle envoie l'adversaire. Un bon coup sur une grille peut lui offrir une victoire facile sur une autre.",
+    "Envoyer l'adversaire dans une grille déjà gagnée lui permet de jouer n'importe où, ce qui est généralement un cadeau.",
+    "La grille centrale compte le plus, car elle fait partie de quatre lignes de grilles.",
+    "Il vaut parfois la peine de céder une petite grille pour éloigner l'adversaire de celle dont vous avez besoin.",
+    "En Classique, le premier joueur ne peut pas être battu par un jeu parfait, mais ne le bat jamais non plus : prenez le centre ou un coin."
   ],
   "faq": [
     {
-      "question": "Is Ultimate Tic-Tac-Toe free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le morpion ultime est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Where can I play?",
-      "answer": "In the board the highlighting shows: the one matching the cell your opponent last played. If that board is won or full, any open board is highlighted."
+      "question": "Où puis-je jouer ?",
+      "answer": "Dans la grille en surbrillance : celle qui correspond à la case où l'adversaire a joué en dernier. Si cette grille est gagnée ou pleine, toutes les grilles ouvertes sont en surbrillance."
     },
     {
-      "question": "What happens to a full board with no winner?",
-      "answer": "It counts for nobody. If no line of three won boards is still possible, the game is a draw."
+      "question": "Que devient une grille pleine sans gagnant ?",
+      "answer": "Elle ne compte pour personne. Si aucune ligne de trois grilles gagnées n'est encore possible, la partie est nulle."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "In Ultimate they play out many random games to choose a move; easy also plays at random now and then. In Classic, hard never loses."
+      "question": "Quelle est la force des bots ?",
+      "answer": "En Ultime, ils jouent de nombreuses parties au hasard pour choisir un coup ; Facile joue aussi au hasard de temps en temps. En Classique, Difficile ne perd jamais."
     }
   ],
   "ui": {
@@ -68,7 +68,7 @@
     },
     "streak": {
       "name": "En série",
-      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d’affilée"
+      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d'affilée"
     }
   },
   "leaderboards": {}

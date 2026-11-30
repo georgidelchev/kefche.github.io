@@ -1,77 +1,77 @@
 {
-  "name": "Frénésie de Tapes",
-  "tagline": "Combien de tapes en cinq secondes ?",
-  "description": "Joue gratuitement à Frénésie de Tapes : tape le plus vite possible pendant cinq secondes. À deux doigts, pour ton record ou en course en ligne.",
+  "name": "Frénésie de tapotements",
+  "tagline": "Combien de tapotements en cinq secondes ?",
+  "description": "Jouez gratuitement à Frénésie de tapotements : tapotez le plus vite possible pendant cinq secondes. À deux doigts, pour votre record ou en course en ligne.",
   "about": [
-    "Tap Frenzy is five seconds of pure speed. Your first tap starts the clock, and every tap after it adds one to your count until the time runs out. That's the whole game: how many times can you tap in five seconds?",
-    "It's harder to keep up than it sounds. Most people manage six or seven taps a second at the start and slow down as their hand tires, so the trick is a relaxed, steady rhythm. On a phone you can use two fingers, alternating, which is usually faster than one.",
-    "The game is fair about speed: taps closer together than a twentieth of a second don't count, and tapping so perfectly evenly that only a machine could do it voids the run. Your best is kept on this device, and you can race friends online to see whose fingers are quickest."
+    "Frénésie de tapotements, c'est cinq secondes de vitesse pure. Votre premier tapotement lance le chrono, et chaque tapotement suivant ajoute un à votre compte jusqu'à la fin du temps. C'est tout le jeu : combien de fois pouvez-vous tapoter en cinq secondes ?",
+    "Tenir le rythme est plus dur qu'il n'y paraît. La plupart des gens font six ou sept tapotements par seconde au début et ralentissent quand la main se fatigue : l'astuce est un rythme détendu et régulier. Sur un téléphone, vous pouvez utiliser deux doigts en alternance, ce qui est généralement plus rapide qu'un seul.",
+    "Le jeu est équitable sur la vitesse : les tapotements séparés de moins d'un vingtième de seconde ne comptent pas, et tapoter de façon si parfaitement régulière que seule une machine le pourrait annule la partie. Votre record est gardé sur cet appareil, et vous pouvez faire la course en ligne contre vos amis pour voir qui a les doigts les plus rapides."
   ],
   "howToPlay": [
-    "Press Start, then tap the big pad. Your first tap starts five seconds.",
-    "Keep tapping as fast as you can until the bar runs out.",
-    "Every tap counts one, unless it comes less than a twentieth of a second after the last.",
-    "When time is up you see your taps and your taps per second."
+    "Appuyez sur Commencer, puis tapotez le grand pavé. Votre premier tapotement lance cinq secondes.",
+    "Continuez à tapoter aussi vite que possible jusqu'à ce que la barre soit vide.",
+    "Chaque tapotement compte pour un, sauf s'il arrive moins d'un vingtième de seconde après le précédent.",
+    "Quand le temps est écoulé, vous voyez vos tapotements et vos tapotements par seconde."
   ],
   "controls": [
-    "Phones and tablets: tap the pad. Two fingers, one after the other, both count.",
-    "Mouse: click the pad. Each press counts as it goes down.",
-    "Keyboard: press Space or Enter again and again (holding a key down doesn't repeat).",
-    "Pause or start again from the bar above the game. Pausing calls off the run in play."
+    "Téléphones et tablettes : tapotez le pavé. Deux doigts, l'un après l'autre, comptent tous les deux.",
+    "Souris : cliquez sur le pavé. Chaque appui compte dès qu'il descend.",
+    "Clavier : appuyez encore et encore sur Espace ou Entrée (maintenir une touche ne répète pas).",
+    "Mettez en pause ou recommencez depuis la barre au-dessus du jeu. La pause annule la partie en cours."
   ],
   "tips": [
-    "Use two fingers and alternate them: it's faster than one finger.",
-    "Stay relaxed. A tense hand tires before the five seconds are up.",
-    "Tap close to the screen with small movements rather than lifting your finger high.",
-    "Rest your phone on a table so it doesn't move as you tap.",
-    "Your first tap starts the clock, so get comfortable before you begin."
+    "Utilisez deux doigts en alternance : c'est plus rapide qu'un seul.",
+    "Restez détendu. Une main crispée se fatigue avant la fin des cinq secondes.",
+    "Tapotez près de l'écran avec de petits mouvements plutôt qu'en levant le doigt haut.",
+    "Posez votre téléphone sur une table pour qu'il ne bouge pas pendant que vous tapotez.",
+    "Votre premier tapotement lance le chrono : installez-vous bien avant de commencer."
   ],
   "faq": [
     {
-      "question": "Is Tap Frenzy free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Frénésie de tapotements est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 30 to 40 taps in five seconds is typical. Over 50 is very fast, usually with two fingers."
+      "question": "Qu'est-ce qu'un bon score ?",
+      "answer": "Entre 30 et 40 tapotements en cinq secondes, c'est habituel. Plus de 50, c'est très rapide, en général avec deux doigts."
     },
     {
-      "question": "Why didn't some taps count?",
-      "answer": "Taps less than a twentieth of a second after the one before don't count, because no finger moves that fast: they're usually a bounce or a double touch."
+      "question": "Pourquoi certains tapotements n'ont-ils pas compté ?",
+      "answer": "Les tapotements qui arrivent moins d'un vingtième de seconde après le précédent ne comptent pas, car aucun doigt ne va aussi vite : c'est généralement un rebond ou un double contact."
     },
     {
-      "question": "Why was my run not counted?",
-      "answer": "If twenty or more taps are spaced so evenly that they vary by less than three thousandths of a second, the game treats it as an autoclicker. No person taps that steadily."
+      "question": "Pourquoi ma partie n'a-t-elle pas été comptée ?",
+      "answer": "Si vingt tapotements ou plus sont espacés si régulièrement qu'ils varient de moins de trois millièmes de seconde, le jeu considère qu'il s'agit d'un clic automatique. Personne ne tapote aussi régulièrement."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room has five seconds from their own first tap. The most taps wins."
+      "question": "Comment fonctionnent les courses ?",
+      "answer": "Chacun dans le salon a cinq secondes à partir de son propre premier tapotement. Le plus de tapotements l'emporte."
     }
   ],
   "ui": {
-    "chooseTitle": "Frénésie de Tapes",
+    "chooseTitle": "Frénésie de tapotements",
     "start": "Commencer",
     "startDetail": "Cinq secondes",
-    "best": "Record : {taps} tapes",
-    "taps": "Tapes",
+    "best": "Record : {taps} tapes",
+    "taps": "Tapotements",
     "timeLeft": "Temps restant",
     "seconds": "{s} s",
-    "tapToStart": "Tape pour commencer",
-    "keepTapping": "Continue !",
+    "tapToStart": "Tapotez pour commencer",
+    "keepTapping": "Continuez !",
     "quit": "Quitter",
-    "tapsTotal": "Tapes : {n}",
+    "tapsTotal": "Tapotements : {n}",
     "perSecond": "{rate} tapes par seconde",
-    "newBest": "Nouveau record !",
-    "machine": "Ces tapes étaient trop régulières pour venir d'une personne : cet essai ne compte pas."
+    "newBest": "Nouveau record !",
+    "machine": "Ces tapes étaient trop régulières pour venir d'une personne : cet essai ne compte pas."
   },
   "achievements": {
     "played": {
       "name": "Échauffé",
-      "description": "Joue {count, plural, one {# partie} other {# parties}}"
+      "description": "Jouez {count, plural, one {# partie} other {# parties}}"
     },
     "fast-fingers": {
       "name": "Doigts de fée",
-      "description": "Tape {count} fois en cinq secondes"
+      "description": "Tapotez {count} fois en cinq secondes"
     }
   },
   "leaderboards": {

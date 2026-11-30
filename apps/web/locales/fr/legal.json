@@ -3,30 +3,30 @@
     "link": "Confidentialité",
     "title": "Avis de confidentialité",
     "description": "Ce que kefche conserve sur vous, où c'est stocké et comment le télécharger ou le supprimer.",
-    "updated": "Dernière mise à jour : {date}",
+    "updated": "Dernière mise à jour : {date}",
     "intro": "kefche est un site de jeux gratuit et sans publicité. Ce court avis explique ce que nous conservons sur vous et pourquoi. Une politique de confidentialité complète le remplacera à mesure que le site grandit.",
     "stored": {
       "title": "Ce que nous conservons",
-      "account": "Si vous créez un compte : votre adresse e-mail, votre mot de passe (conservé uniquement sous forme de hachage sécurisé par notre hébergeur de base de données), votre pseudo et votre avatar, ainsi que le pays et la bio que vous choisissez d'ajouter. Nous conservons aussi votre année de naissance, uniquement pour vérifier que vous avez au moins 13 ans.",
-      "guest": "Si vous jouez en ligne sans compte : un identifiant d'invité aléatoire et le pseudo que vous choisissez.",
+      "account": "Si vous créez un compte : votre adresse e-mail, votre mot de passe (conservé uniquement sous forme de hachage sécurisé par notre hébergeur de base de données), votre pseudo et votre avatar, ainsi que le pays et la bio que vous choisissez d'ajouter. Nous conservons aussi votre année de naissance, uniquement pour vérifier que vous avez au moins 13 ans.",
+      "guest": "Si vous jouez en ligne sans compte : un identifiant d'invité aléatoire et le pseudo que vous choisissez.",
       "settings": "Vos réglages, comme la langue, le thème, le son et les choix de confidentialité.",
-      "rooms": "Les salons en ligne que vous rejoignez : votre place, les coups de chaque partie et votre dernière connexion. Les données d'un salon sont supprimées dès que son dernier joueur le quitte.",
-      "rated": "Parties classées (avec un compte uniquement) : pendant la partie, chaque coup avec l’heure à laquelle notre serveur l’a reçu, pour que le serveur établisse lui-même le résultat. Ensuite, la partie terminée (les joueurs, le résultat et les coups) et votre classement, visibles par tous. Supprimer votre compte supprime vos classements, et votre nom disparaît des parties jouées.",
-      "games": "Vos jeux (avec un compte uniquement) : chaque partie que vous terminez et son résultat, visibles par tous sur votre profil avec vos statistiques par jeu (parties jouées, victoires, meilleurs scores et temps). Pour vérifier les résultats, notre serveur conserve 90 jours les coups des parties jouées sur votre appareil et de vos courses, et dans un salon en ligne, 2 jours le résultat que vous avez vu, pour le comparer à celui des autres joueurs. Vos parties rapportent de l’XP et des succès, et votre niveau et vos succès apparaissent sur votre profil ; l’XP gagnée chaque jour est conservée 35 jours, pour les limites quotidiennes et le classement hebdomadaire d’XP. Votre pseudo, vos meilleurs résultats, vos classements Elo et votre XP apparaissent dans les classements, sauf si vous le désactivez dans les paramètres. Vos jours de jeu d’affilée ne sont visibles que par vous ; le cadre que vous choisissez s’affiche avec votre avatar. En tant qu’invité, vos parties restent sur votre appareil.",
+      "rooms": "Les salons en ligne que vous rejoignez : votre place, les coups de chaque partie et votre dernière connexion. Les données d'un salon sont supprimées dès que son dernier joueur le quitte.",
+      "rated": "Parties classées (avec un compte uniquement) : pendant la partie, chaque coup avec l'heure à laquelle notre serveur l'a reçu, pour que le serveur établisse lui-même le résultat. Ensuite, la partie terminée (les joueurs, le résultat et les coups) et votre classement, visibles par tous. Supprimer votre compte supprime vos classements, et votre nom disparaît des parties jouées.",
+      "games": "Vos jeux (avec un compte uniquement) : chaque partie que vous terminez et son résultat, visibles par tous sur votre profil avec vos statistiques par jeu (parties jouées, victoires, meilleurs scores et temps). Pour vérifier les résultats, notre serveur conserve 90 jours les coups des parties jouées sur votre appareil et de vos courses, et dans un salon en ligne, 2 jours le résultat que vous avez vu, pour le comparer à celui des autres joueurs. Vos parties rapportent de l'XP et des succès, et votre niveau et vos succès apparaissent sur votre profil ; l'XP gagnée chaque jour est conservée 35 jours, pour les limites quotidiennes et le classement hebdomadaire d'XP. Votre pseudo, vos meilleurs résultats, vos classements Elo et votre XP apparaissent dans les classements, sauf si vous le désactivez dans les paramètres. Vos jours de jeu d'affilée ne sont visibles que par vous ; le cadre que vous choisissez s'affiche avec votre avatar. En tant qu'invité, vos parties restent sur votre appareil.",
       "chat": "Les messages du chat des salons, supprimés en même temps que leur salon.",
-      "globalChat": "Chat global (comptes uniquement) : les messages que vous envoyez, que tout compte présent dans ce salon peut lire. Chaque salon garde ses 1 000 derniers messages ; le texte d’un message supprimé est effacé aussitôt.",
-      "messages": "Messages privés (comptes uniquement) : les messages que vous envoyez et recevez, que seuls vous et l’autre joueur pouvez lire. Ils sont supprimés au bout d’un an ; le texte d’un message supprimé est effacé aussitôt. Qui peut vous écrire est votre choix dans les paramètres : tout le monde (par défaut), vos amis seulement ou personne.",
-      "gifs": "GIF (quand ils sont activés) : vos recherches de GIF passent par notre serveur pour aller chez GIPHY, qui ne sait donc pas qui a cherché. Les GIF se chargent depuis les serveurs de GIPHY, qui voient votre adresse IP, comme le décrit la politique de confidentialité de GIPHY. Un message ne garde que l’identifiant du GIF.",
-      "friends": "Amis (comptes uniquement) : vos amis et demandes d’ami, que seuls vous et eux voyez, et les joueurs que vous bloquez, que vous seul voyez. Ils sont supprimés avec votre compte.",
-      "invites": "Invitations (comptes uniquement) : une invitation à un salon est conservée comme avis pour le joueur invité, et supprimée à la fermeture du salon. Qui peut vous inviter est votre choix dans les paramètres : tout le monde (par défaut), vos amis seulement ou personne.",
-      "notifications": "Notifications (comptes uniquement) : demandes d’ami, invitations, succès, paliers de classement, résultats du défi du jour et avis concernant votre compte, que vous seul pouvez voir. Elles sont supprimées après 90 jours. Lesquelles vous recevez est votre choix dans les paramètres.",
-      "push": "Notifications push (comptes, sur les appareils où vous les activez) : pour chaque appareil, l’adresse que le service push de son navigateur nous a donnée et les clés qui chiffrent les messages qui lui sont destinés. Elles sont supprimées quand vous désactivez le push sur l’appareil ou vous y déconnectez, et quand le service push indique que l’appareil n’existe plus.",
-      "email": "Notifications par e-mail (comptes avec une adresse confirmée) : les notifications que vous avez choisi de recevoir par e-mail et les avis concernant votre compte attendent dans une file 7 jours au plus. La file indique de quelle notification parle chaque e-mail, jamais votre adresse.",
-      "presence": "Statut en ligne (comptes uniquement) : si vous êtes en ligne, dans un salon ou une partie (et à quel jeu) ou absent, tel que vos onglets ouverts l’indiquent. Le signal de chaque onglet est supprimé 2 minutes après le dernier, donc rien n’est conservé une fois que vous partez. Qui le voit est votre choix dans les paramètres : tout le monde, vos amis seulement (par défaut) ou personne.",
-      "activity": "Activité : les jours où vous utilisez le site connecté ou en invité, conservés 35 jours pour compter combien de joueurs sont actifs chaque jour, semaine et mois. Ensuite, il ne reste que des totaux quotidiens, sans rien qui les relie à vous.",
-      "moderation": "Modération : les avertissements, mises en sourdine, suspensions ou bannissements que vous recevez sont conservés avec leur motif et leur fin tant que votre compte existe, et nous vous envoyons un avis pour chacun (les avis sont supprimés après 90 jours).",
-      "reports": "Signalements : quand vous signalez quelque chose, nous gardons votre signalement (le motif et les précisions ajoutées) avec une copie de ce que vous avez signalé, pour qu’un modérateur puisse l’examiner même s’il change. Seuls les modérateurs voient qui a signalé ; le joueur n’en est pas informé. Un signalement est supprimé 90 jours après qu’un modérateur l’a traité ; si votre compte est supprimé, vos signalements restent sans votre nom.",
-      "security": "Données de sécurité : des limites sur la fréquence d'une action et un journal des changements importants du compte. Quand votre adresse IP est nécessaire, nous n'en gardons qu'un hachage salé, jamais l'adresse elle-même."
+      "globalChat": "Chat global (comptes uniquement) : les messages que vous envoyez, que tout compte présent dans ce salon peut lire. Chaque salon garde ses 1 000 derniers messages ; le texte d'un message supprimé est effacé aussitôt.",
+      "messages": "Messages privés (comptes uniquement) : les messages que vous envoyez et recevez, que seuls vous et l'autre joueur pouvez lire. Ils sont supprimés au bout d'un an ; le texte d'un message supprimé est effacé aussitôt. Qui peut vous écrire est votre choix dans les paramètres : tout le monde (par défaut), vos amis seulement ou personne.",
+      "gifs": "GIF (quand ils sont activés) : vos recherches de GIF passent par notre serveur pour aller chez GIPHY, qui ne sait donc pas qui a cherché. Les GIF se chargent depuis les serveurs de GIPHY, qui voient votre adresse IP, comme le décrit la politique de confidentialité de GIPHY. Un message ne garde que l'identifiant du GIF.",
+      "friends": "Amis (comptes uniquement) : vos amis et demandes d'ami, que seuls vous et eux voyez, et les joueurs que vous bloquez, que vous seul voyez. Ils sont supprimés avec votre compte.",
+      "invites": "Invitations (comptes uniquement) : une invitation à un salon est conservée comme avis pour le joueur invité, et supprimée à la fermeture du salon. Qui peut vous inviter est votre choix dans les paramètres : tout le monde (par défaut), vos amis seulement ou personne.",
+      "notifications": "Notifications (comptes uniquement) : demandes d'ami, invitations, succès, paliers de classement, résultats du défi du jour et avis concernant votre compte, que vous seul pouvez voir. Elles sont supprimées après 90 jours. Lesquelles vous recevez est votre choix dans les paramètres.",
+      "push": "Notifications push (comptes, sur les appareils où vous les activez) : pour chaque appareil, l'adresse que le service push de son navigateur nous a donnée et les clés qui chiffrent les messages qui lui sont destinés. Elles sont supprimées quand vous désactivez le push sur l'appareil ou vous y déconnectez, et quand le service push indique que l'appareil n'existe plus.",
+      "email": "Notifications par e-mail (comptes avec une adresse confirmée) : les notifications que vous avez choisi de recevoir par e-mail et les avis concernant votre compte attendent dans une file 7 jours au plus. La file indique de quelle notification parle chaque e-mail, jamais votre adresse.",
+      "presence": "Statut en ligne (comptes uniquement) : si vous êtes en ligne, dans un salon ou une partie (et à quel jeu) ou absent, tel que vos onglets ouverts l'indiquent. Le signal de chaque onglet est supprimé 2 minutes après le dernier, donc rien n'est conservé une fois que vous partez. Qui le voit est votre choix dans les paramètres : tout le monde, vos amis seulement (par défaut) ou personne.",
+      "activity": "Activité : les jours où vous utilisez le site connecté ou en invité, conservés 35 jours pour compter combien de joueurs sont actifs chaque jour, semaine et mois. Ensuite, il ne reste que des totaux quotidiens, sans rien qui les relie à vous.",
+      "moderation": "Modération : les avertissements, mises en sourdine, suspensions ou bannissements que vous recevez sont conservés avec leur motif et leur fin tant que votre compte existe, et nous vous envoyons un avis pour chacun (les avis sont supprimés après 90 jours).",
+      "reports": "Signalements : quand vous signalez quelque chose, nous gardons votre signalement (le motif et les précisions ajoutées) avec une copie de ce que vous avez signalé, pour qu'un modérateur puisse l'examiner même s'il change. Seuls les modérateurs voient qui a signalé ; le joueur n'en est pas informé. Un signalement est supprimé 90 jours après qu'un modérateur l'a traité ; si votre compte est supprimé, vos signalements restent sans votre nom.",
+      "security": "Données de sécurité : des limites sur la fréquence d'une action et un journal des changements importants du compte. Quand votre adresse IP est nécessaire, nous n'en gardons qu'un hachage salé, jamais l'adresse elle-même."
     },
     "device": {
       "title": "Sur votre appareil",
@@ -42,44 +42,44 @@
     },
     "choices": {
       "title": "Vos choix",
-      "export": "Téléchargez une copie de vos données ou supprimez votre compte dans les Réglages. La suppression a lieu après 7 jours, pour vous laisser changer d'avis ; votre compte et vos fichiers sont alors effacés.",
+      "export": "Téléchargez une copie de vos données ou supprimez votre compte dans les paramètres. La suppression a lieu après 7 jours, pour vous laisser changer d'avis ; votre compte et vos fichiers sont alors effacés.",
       "guests": "Les identifiants d'invité inutilisés pendant 30 jours sont supprimés automatiquement.",
       "age": "Vous devez avoir au moins 13 ans pour créer un compte."
     },
     "contact": {
       "title": "Questions",
-      "issues": "Pour l'instant, les questions sur la confidentialité se posent sur le suivi des tickets du projet sur GitHub. Il est public : n'y publiez pas d'informations personnelles. Pour consulter ou supprimer vos propres données, utilisez les Réglages.",
+      "issues": "Pour l'instant, les questions sur la confidentialité se posent sur le suivi des tickets du projet sur GitHub. Il est public : n'y publiez pas d'informations personnelles. Pour consulter ou supprimer vos propres données, utilisez les paramètres.",
       "issuesLink": "Ouvrir le suivi des tickets"
     },
-    "signUpNote": "Comment nous traitons vos données :"
+    "signUpNote": "Comment nous traitons vos données :"
   },
   "guidelines": {
     "title": "Règles de la communauté",
-    "description": "Comment nous jouons ensemble sur kefche : ce qui est bienvenu dans les chats, les pseudos et les avatars, comment fonctionnent les signalements et ce que font les modérateurs.",
-    "updated": "Dernière mise à jour : {date}",
-    "intro": "kefche s’adresse aux joueurs de 13 ans et plus, de nombreux pays. Ces règles le gardent convivial. Elles s’appliquent partout où vous écrivez ou montrez quelque chose : le chat global, les messages, le chat du salon et de la partie, votre pseudo, votre bio et votre avatar.",
-    "signUpNote": "Comment nous jouons ensemble :",
+    "description": "Comment nous jouons ensemble sur kefche : ce qui est bienvenu dans les chats, les pseudos et les avatars, comment fonctionnent les signalements et ce que font les modérateurs.",
+    "updated": "Dernière mise à jour : {date}",
+    "intro": "kefche s'adresse aux joueurs de 13 ans et plus, de nombreux pays. Ces règles le gardent convivial. Elles s'appliquent partout où vous écrivez ou montrez quelque chose : le chat global, les messages, le chat du salon et de la partie, votre pseudo, votre bio et votre avatar.",
+    "signUpNote": "Comment nous jouons ensemble :",
     "kind": {
       "title": "Soyez bienveillant",
       "respect": "Respectez les autres joueurs, que vous gagniez ou perdiez. Une belle partie vaut mieux que la vantardise.",
-      "harassment": "Pas de harcèlement ni d’intimidation : n’insultez, ne menacez, ne traquez personne et ne vous liguez contre personne.",
-      "hate": "Pas de haine : rien qui attaque des personnes pour ce qu’elles sont, comme leur origine, leur nationalité, leur religion, leur genre, leur sexualité ou leur handicap."
+      "harassment": "Pas de harcèlement ni d'intimidation : n'insultez, ne menacez, ne traquez personne et ne vous liguez contre personne.",
+      "hate": "Pas de haine : rien qui attaque des personnes pour ce qu'elles sont, comme leur origine, leur nationalité, leur religion, leur genre, leur sexualité ou leur handicap."
     },
     "safe": {
       "title": "Restez prudent",
       "sexual": "Pas de contenu sexuel, ni de contenu violent ou choquant. Beaucoup de joueurs sont jeunes.",
-      "selfHarm": "N’encouragez pas l’automutilation. Si quelqu’un semble en danger, signalez-le. Si vous traversez une période difficile, parlez-en à une personne de confiance ou à une ligne d’écoute près de chez vous.",
-      "private": "Gardez les informations personnelles privées, les vôtres comme celles des autres : pas d’adresses, de numéros de téléphone, de mots de passe ni de photos d’autres personnes."
+      "selfHarm": "N'encouragez pas l'automutilation. Si quelqu'un semble en danger, signalez-le. Si vous traversez une période difficile, parlez-en à une personne de confiance ou à une ligne d'écoute près de chez vous.",
+      "private": "Gardez les informations personnelles privées, les vôtres comme celles des autres : pas d'adresses, de numéros de téléphone, de mots de passe ni de photos d'autres personnes."
     },
     "fair": {
       "title": "Jouez franc-jeu",
-      "cheating": "Pas de triche : ni moteur ni aide extérieure dans les parties classées, pas de défaite volontaire pour faire monter quelqu’un, et pas d’exploitation de bugs (signalez-les-nous plutôt).",
-      "accounts": "Terminez vos parties : traîner ou partir pour éviter une défaite gâche le jeu de l’autre joueur."
+      "cheating": "Pas de triche : ni moteur ni aide extérieure dans les parties classées, pas de défaite volontaire pour faire monter quelqu'un, et pas d'exploitation de bugs (signalez-les-nous plutôt).",
+      "accounts": "Terminez vos parties : traîner ou partir pour éviter une défaite gâche le jeu de l'autre joueur."
     },
     "spam": {
       "title": "Pas de spam",
-      "ads": "Pas de publicité, d’arnaques, de chaînes ni d’inondation du chat. Les liens sont les bienvenus quand ils servent la conversation.",
-      "impersonation": "Ne vous faites pas passer pour quelqu’un d’autre, y compris l’équipe."
+      "ads": "Pas de publicité, d'arnaques, de chaînes ni d'inondation du chat. Les liens sont les bienvenus quand ils servent la conversation.",
+      "impersonation": "Ne vous faites pas passer pour quelqu'un d'autre, y compris l'équipe."
     },
     "names": {
       "title": "Pseudos, bios et avatars",
@@ -87,19 +87,19 @@
     },
     "report": {
       "title": "Signaler et bloquer",
-      "how": "Signalez un message avec le drapeau à côté, et un joueur ou son avatar depuis son profil. Choisissez le motif qui convient le mieux. Le joueur ne sait pas qui l’a signalé.",
-      "hidden": "Ce que trois joueurs signalent est masqué jusqu’à ce qu’un modérateur l’examine.",
-      "block": "Bloquer quelqu’un vous sépare partout : chats, messages, invitations, demandes d’ami et salons.",
-      "honest": "Signalez honnêtement : signaler quelqu’un pour se venger est aussi contraire aux règles."
+      "how": "Signalez un message avec le drapeau à côté, et un joueur ou son avatar depuis son profil. Choisissez le motif qui convient le mieux. Le joueur ne sait pas qui l'a signalé.",
+      "hidden": "Ce que trois joueurs signalent est masqué jusqu'à ce qu'un modérateur l'examine.",
+      "block": "Bloquer quelqu'un vous sépare partout : chats, messages, invitations, demandes d'ami et salons.",
+      "honest": "Signalez honnêtement : signaler quelqu'un pour se venger est aussi contraire aux règles."
     },
     "moderators": {
       "title": "Ce que font les modérateurs",
       "actions": "Les modérateurs suppriment des messages et donnent un avertissement, une mise en sourdine du chat, une suspension du jeu en ligne ou un bannissement, selon la gravité et les antécédents.",
-      "notice": "Vous recevez un avis avec le motif et, s’il y en a une, la date de fin."
+      "notice": "Vous recevez un avis avec le motif et, s'il y en a une, la date de fin."
     },
     "appeal": {
       "title": "Si vous pensez que nous nous sommes trompés",
-      "body": "Dites-nous quelle décision et pourquoi, et un modérateur la réexaminera. Notre contact est public pour l’instant : n’y mettez pas d’informations privées.",
+      "body": "Dites-nous quelle décision et pourquoi, et un modérateur la réexaminera. Notre contact est public pour l'instant : n'y mettez pas d'informations privées.",
       "link": "Comment nous contacter"
     }
   }

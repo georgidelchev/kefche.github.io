@@ -1,48 +1,48 @@
 {
   "name": "Jeu du moulin",
   "tagline": "Alignez trois pions pour en prendre un à votre adversaire.",
-  "description": "Jouez au jeu du moulin gratuitement : posez, déplacez et faites voler vos pions pour former des moulins. Contre un bot, à deux ou en ligne.",
+  "description": "Jouez au jeu du moulin gratuitement : posez, déplacez et faites voler vos pions pour former des moulins. Contre un bot, à deux ou en ligne.",
   "about": [
-    "Nine Men's Morris is a strategy game for two players that goes back to the Roman Empire. The board is three squares, one inside the other, joined at the middle of each side, for 24 points in all. Each player has nine pieces, and the aim is to line up three of them along a line of the board, a mill.",
-    "Every mill you close lets you remove one of your opponent's pieces. The game has three phases: first you take turns placing your nine pieces on empty points; then you move them, one step along a line at a time; and when a player is down to three pieces, they may fly a piece to any empty point. That last phase is an option you can turn off.",
-    "You win when your opponent has only two pieces left, or can't make a move. Here you can play against a bot on three levels, with a friend on one device, or online, with an optional timer or a chess-style clock."
+    "Le jeu du moulin est un jeu de stratégie pour deux qui remonte à l'Empire romain. Le plateau est formé de trois carrés emboîtés, reliés au milieu de chaque côté, soit 24 points en tout. Chaque joueur a neuf pions, et le but est d'en aligner trois sur une ligne du plateau : un moulin.",
+    "Chaque moulin formé vous permet de retirer un pion de l'adversaire. La partie a trois phases : d'abord, vous posez à tour de rôle vos neuf pions sur des points libres ; puis vous les déplacez, d'un pas le long d'une ligne à la fois ; et quand un joueur n'a plus que trois pions, il peut faire voler un pion vers n'importe quel point libre. Cette dernière phase est une option que vous pouvez désactiver.",
+    "Vous gagnez quand l'adversaire n'a plus que deux pions, ou ne peut plus jouer. Ici, vous pouvez jouer contre un bot de trois niveaux, avec un ami sur un appareil ou en ligne, avec un temps par coup ou une pendule comme aux échecs en option."
   ],
   "howToPlay": [
-    "Choose whether flying is on, then Play vs bots or Play on this device. The first player starts.",
-    "Placing: take turns putting a piece on any empty point until both players have placed all nine.",
-    "Moving: on your turn, move one of your pieces along a line to the next empty point.",
-    "When you line up three of your pieces, remove one of your opponent's. Pieces in a mill are safe unless every piece they have is in one.",
-    "With flying on, a player with three pieces may move one to any empty point. A player with two pieces, or with no legal move, loses. The game is drawn if the same position appears three times, or after 50 moves without a capture."
+    "Choisissez si le vol est actif, puis Jouer contre des bots ou Jouer sur cet appareil. Le premier joueur commence.",
+    "Pose : posez à tour de rôle un pion sur n'importe quel point libre, jusqu'à ce que les deux joueurs aient posé leurs neuf pions.",
+    "Déplacement : à votre tour, déplacez un de vos pions le long d'une ligne jusqu'au point libre voisin.",
+    "Quand vous alignez trois de vos pions, retirez-en un à l'adversaire. Les pions d'un moulin sont protégés, sauf si tous ses pions sont dans des moulins.",
+    "Avec le vol, un joueur qui a trois pions peut en déplacer un vers n'importe quel point libre. Un joueur avec deux pions, ou sans coup possible, perd. La partie est nulle si la même position apparaît trois fois, ou après 50 coups sans prise."
   ],
   "controls": [
-    "Phones and tablets: tap an empty point to place a piece. Later, tap one of your pieces, then the point it should move to.",
-    "When a move closes a mill, the pieces you may take are outlined in red: tap one to remove it.",
-    "Keyboard: move between points with the arrow keys and press Enter or Space to choose.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Téléphones et tablettes : touchez un point libre pour poser un pion. Ensuite, touchez un de vos pions, puis le point où il doit aller.",
+    "Quand un coup forme un moulin, les pions que vous pouvez prendre sont entourés de rouge : touchez-en un pour le retirer.",
+    "Clavier : passez d'un point à l'autre avec les flèches et appuyez sur Entrée ou Espace pour choisir.",
+    "Contre des bots, Annuler le coup reprend votre dernier coup et la réponse du bot."
   ],
   "tips": [
-    "Don't rush to make mills while placing. Points where several lines meet, like the middle of each side, give you more choices later.",
-    "A double mill, where moving one piece back and forth opens and closes a mill every turn, usually wins the game.",
-    "Keep your pieces mobile. A player whose pieces are all blocked loses.",
-    "Watch for two of your opponent's pieces on a line with an empty third point, and block it.",
-    "When your opponent is down to three pieces and flying, they can close a mill anywhere: block every line they're one piece away from."
+    "Ne vous précipitez pas pour former des moulins pendant la pose. Les points où se croisent plusieurs lignes, comme le milieu de chaque côté, vous laissent plus de choix ensuite.",
+    "Un double moulin, où faire aller et venir un seul pion ouvre et ferme un moulin à chaque tour, gagne généralement la partie.",
+    "Gardez vos pions mobiles. Un joueur dont tous les pions sont bloqués perd.",
+    "Repérez deux pions adverses sur une ligne avec un troisième point libre, et bloquez-le.",
+    "Quand l'adversaire n'a plus que trois pions et peut voler, il peut former un moulin n'importe où : bloquez chaque ligne où il ne lui manque qu'un pion."
   ],
   "faq": [
     {
-      "question": "Is Nine Men's Morris free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le jeu du moulin est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Can I remove a piece that's in a mill?",
-      "answer": "Only if all of your opponent's pieces are in mills. Otherwise you must take one that isn't."
+      "question": "Puis-je retirer un pion qui fait partie d'un moulin ?",
+      "answer": "Seulement si tous les pions de l'adversaire sont dans des moulins. Sinon, vous devez en prendre un qui n'y est pas."
     },
     {
-      "question": "What is flying?",
-      "answer": "When a player has only three pieces left, they may move a piece to any empty point instead of along a line. You can turn this rule off before you start."
+      "question": "Qu'est-ce que le vol ?",
+      "answer": "Quand il ne reste que trois pions à un joueur, il peut déplacer un pion vers n'importe quel point libre au lieu de suivre une ligne. Vous pouvez désactiver cette règle avant de commencer."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy takes mills when it sees them but often plays carelessly. Medium looks a few moves ahead. Hard looks as far ahead as its time allows and also values mobility and blocking."
+      "question": "Quelle est la force des bots ?",
+      "answer": "Facile forme des moulins quand il les voit, mais joue souvent sans attention. Moyen voit quelques coups à l'avance. Difficile voit aussi loin que son temps le permet et tient compte aussi de la mobilité et des blocages."
     }
   ],
   "ui": {
@@ -58,7 +58,7 @@
     "removed": "{name} forme un moulin et prend le pion en {point}.",
     "promptPlace": "Posez un pion.",
     "promptMove": "Déplacez un pion.",
-    "promptRemove": "Moulin ! Prenez un pion de {name}.",
+    "promptRemove": "Moulin ! Prenez un pion de {name}.",
     "onBoard": "Sur le plateau",
     "inHand": "À poser",
     "cancel": "Annuler",
@@ -74,7 +74,7 @@
     },
     "streak": {
       "name": "En série",
-      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d’affilée"
+      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d'affilée"
     }
   },
   "leaderboards": {}

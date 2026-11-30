@@ -1,51 +1,51 @@
 {
   "name": "Solitaire Spider",
-  "tagline": "Deux jeux, dix colonnes : formez huit suites du roi à l'as.",
+  "tagline": "Deux jeux, dix colonnes : formez huit suites du roi à l'as.",
   "description": "Jouez au Solitaire Spider gratuitement avec 1, 2 ou 4 couleurs, annulation et cartes compactes pour mobile. Seul contre la montre ou en course en ligne.",
   "about": [
-    "Spider is the solitaire played with two decks: 104 cards in ten columns. The first four columns get six cards and the rest five, only the top card face up, and the other 50 cards wait in the stock. The goal is to build eight complete runs, king down to ace in one suit, which then leave the table.",
-    "You can put any card on a card one rank higher, whatever its suit. But only a run that's all one suit, in order, can be moved together, so mixing suits gets in your way later. Any card or run can go into an empty column. When you're stuck, deal from the stock: one new card on every column, as long as none of them is empty.",
-    "With one suit, Spider is a relaxed game you'll usually win. With two suits it takes thought, and with four it's one of the hardest solitaires there is. Undo takes back your last move. Play alone against the clock, or race friends online on the same deal."
+    "Le Spider est le solitaire qui se joue avec deux jeux : 104 cartes en dix colonnes. Les quatre premières colonnes reçoivent six cartes et les autres cinq, seule celle du dessus face visible, et les 50 autres cartes attendent dans la pioche. Le but est de former huit suites complètes, du roi à l'as dans une même couleur, qui quittent alors la table.",
+    "Vous pouvez poser n'importe quelle carte sur une carte d'un rang plus haut, quelle que soit sa couleur. Mais seule une suite d'une seule couleur, dans l'ordre, peut être déplacée d'un bloc, si bien que mélanger les couleurs vous gênera plus tard. N'importe quelle carte ou suite peut aller dans une colonne vide. Quand vous êtes bloqué, distribuez depuis la pioche : une nouvelle carte sur chaque colonne, à condition qu'aucune ne soit vide.",
+    "Avec une couleur, le Spider est un jeu détendu que vous gagnerez le plus souvent. Avec deux couleurs, il demande de la réflexion, et avec quatre, c'est l'un des solitaires les plus difficiles qui soient. Annuler reprend votre dernier coup. Jouez seul contre la montre, ou faites la course en ligne contre vos amis sur la même donne."
   ],
   "howToPlay": [
-    "Choose 1, 2 or 4 suits.",
-    "Put a card on one a rank higher, of any suit. Move several cards together only when they're one suit in order.",
-    "Any card or run can go into an empty column.",
-    "Tap the stock to deal one card onto each column (no column may be empty).",
-    "A run from king to ace in one suit leaves the table. Clear eight runs to win."
+    "Choisissez 1, 2 ou 4 couleurs.",
+    "Posez une carte sur une carte d'un rang plus haut, de n'importe quelle couleur. Ne déplacez plusieurs cartes ensemble que si elles sont d'une seule couleur et dans l'ordre.",
+    "N'importe quelle carte ou suite peut aller dans une colonne vide.",
+    "Touchez la pioche pour distribuer une carte sur chaque colonne (aucune colonne ne doit être vide).",
+    "Une suite du roi à l'as dans une même couleur quitte la table. Formez huit suites pour gagner."
   ],
   "controls": [
-    "Phones and tablets: tap a card to pick up the run from it, then tap the column it goes on. Tap a picked card again to send it to the best column.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the cards and the stock; Enter picks up and puts down.",
-    "Undo takes back a move (not in races). New game goes back to the choices."
+    "Téléphones et tablettes : touchez une carte pour prendre la suite à partir d'elle, puis touchez la colonne où elle va. Touchez à nouveau une carte prise pour l'envoyer vers la meilleure colonne.",
+    "Souris : pareil, avec des clics.",
+    "Clavier : Tab passe d'une carte à l'autre et à la pioche ; Entrée prend et pose.",
+    "Annuler reprend un coup (pas en course). Nouvelle partie revient aux choix."
   ],
   "tips": [
-    "Build in one suit whenever you can: a mixed run can't be moved as a whole.",
-    "An empty column is your most valuable space: use it to rearrange, not to park a single card.",
-    "Turn up face-down cards early, before the stock runs out.",
-    "Deal only when you've done what you can: every deal covers all ten columns."
+    "Construisez dans une seule couleur dès que possible : une suite mélangée ne peut pas être déplacée d'un bloc.",
+    "Une colonne vide est votre espace le plus précieux : servez-vous-en pour réorganiser, pas pour y garer une carte seule.",
+    "Retournez tôt les cartes cachées, avant que la pioche soit épuisée.",
+    "Ne distribuez que quand vous avez fait tout ce que vous pouviez : chaque distribution recouvre les dix colonnes."
   ],
   "faq": [
     {
-      "question": "Is Spider free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le Spider est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "How many suits should I choose?",
-      "answer": "One suit for a relaxed game, two for a challenge, four for one of the hardest solitaires there is."
+      "question": "Combien de couleurs choisir ?",
+      "answer": "Une couleur pour une partie détendue, deux pour un défi, quatre pour l'un des solitaires les plus difficiles qui soient."
     },
     {
-      "question": "Why can't I deal?",
-      "answer": "Every column needs at least one card before you deal from the stock."
+      "question": "Pourquoi ne puis-je pas distribuer ?",
+      "answer": "Chaque colonne doit avoir au moins une carte avant de distribuer depuis la pioche."
     },
     {
-      "question": "Why is there no undo in races?",
-      "answer": "Undo could show a face-down card and hide it again, which wouldn't be fair when racing on the same deal."
+      "question": "Pourquoi n'y a-t-il pas d'annulation en course ?",
+      "answer": "Annuler pourrait révéler une carte cachée puis la recacher, ce qui ne serait pas équitable quand on fait la course sur la même donne."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same deal and the same suits; the fastest to clear the table takes first place."
+      "question": "Comment fonctionnent les courses ?",
+      "answer": "Tout le monde dans le salon reçoit la même donne et les mêmes couleurs ; le plus rapide à vider la table prend la première place."
     }
   ],
   "ui": {
@@ -54,15 +54,15 @@
     "suits2": "2 couleurs",
     "suits4": "4 couleurs",
     "suitsOption": "Couleurs",
-    "best": "Record : {time}",
+    "best": "Record : {time}",
     "time": "Temps",
     "moves": "Coups",
-    "runs": "Suites : {done} sur 8",
-    "deal": "Talon : {count} donnes restantes, touchez pour distribuer",
+    "runs": "Suites : {done} sur 8",
+    "deal": "Talon : {count} donnes restantes, touchez pour distribuer",
     "column": "Colonne {n}",
     "emptyColumn": "Colonne vide {n}",
-    "won": "Réussi en {moves} coups !",
-    "newBest": "Nouveau record !",
+    "won": "Réussi en {moves} coups !",
+    "newBest": "Nouveau record !",
     "undo": "Annuler",
     "newGame": "Nouvelle partie"
   },

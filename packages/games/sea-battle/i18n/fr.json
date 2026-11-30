@@ -1,51 +1,51 @@
 {
   "name": "Bataille navale",
   "tagline": "Cachez votre flotte, puis trouvez et coulez l'autre, case par case.",
-  "description": "Jouez à la Bataille navale gratuitement : cachez cinq navires sur une grille de 10 × 10 et coulez l'autre flotte en premier. Contre des bots, à deux ou en ligne.",
+  "description": "Jouez à la Bataille navale gratuitement : cachez cinq navires sur une grille de 10 × 10 et coulez l'autre flotte en premier. Contre des bots, à deux ou en ligne.",
   "about": [
-    "Sea Battle is the pencil-and-paper game of hidden ships, played on squared paper in classrooms everywhere. Each player hides a fleet on a 10 × 10 grid and takes turns firing at the other's waters, one square at a time.",
-    "Your fleet has five ships, of 5, 4, 3, 3 and 2 squares, each in a straight line across or down; ships can't overlap. A shot is a miss, a hit, or, when the last square of a ship is hit, a sinking, and the whole ship is shown.",
-    "Sink all five ships before the other player sinks yours. Play taking turns, or let a hit fire again. Online, both fleets are kept on our server, so nobody can peek at the other's grid."
+    "La bataille navale est le jeu papier-crayon des navires cachés, joué sur du papier quadrillé dans les salles de classe du monde entier. Chaque joueur cache une flotte sur une grille de 10 × 10 et tire à tour de rôle dans les eaux de l'autre, une case à la fois.",
+    "Votre flotte compte cinq navires, de 5, 4, 3, 3 et 2 cases, chacun en ligne droite, horizontale ou verticale ; les navires ne peuvent pas se chevaucher. Un tir est manqué, touché, ou, quand la dernière case d'un navire est touchée, coulé, et le navire entier apparaît.",
+    "Coulez les cinq navires avant que l'autre joueur ne coule les vôtres. Jouez chacun votre tour, ou laissez un touché rejouer. En ligne, les deux flottes sont gardées sur notre serveur, donc personne ne peut regarder la grille de l'autre."
   ],
   "howToPlay": [
-    "Choose taking turns or shooting again after a hit, then Play vs bots, Play on this device, or create a room.",
-    "Place your fleet: pick a ship, then tap the square where it starts. Rotate turns it across or down.",
-    "Drag a placed ship to move it, or press Random to place the rest. Press Ready when all five are in.",
-    "Then fire: tap a square of the other player's waters. A dot is a miss, a cross a hit.",
-    "A sunk ship is shown whole. Your own waters, below, show where the other player has fired.",
-    "On one device, pass it on when asked, so nobody sees the other fleet."
+    "Choisissez chacun son tour ou rejouer après un touché, puis Jouer contre des bots, Jouer sur cet appareil, ou créez un salon.",
+    "Placez votre flotte : choisissez un navire, puis touchez la case où il commence. Tourner le met à l'horizontale ou à la verticale.",
+    "Faites glisser un navire placé pour le déplacer, ou appuyez sur Au hasard pour placer le reste. Appuyez sur Prêt quand les cinq sont placés.",
+    "Ensuite, tirez : touchez une case dans les eaux de l'autre joueur. Un point est un tir manqué, une croix un touché.",
+    "Un navire coulé apparaît en entier. Vos propres eaux, en dessous, montrent où l'autre joueur a tiré.",
+    "Sur un seul appareil, passez-le quand on vous le demande, pour que personne ne voie l'autre flotte."
   ],
   "controls": [
-    "Phones and tablets: tap to place and fire; drag a placed ship to move it.",
-    "Mouse: click to place and fire; drag a placed ship to move it.",
-    "Keyboard: Tab to a grid, the arrow keys to move between squares, Enter to place or fire."
+    "Téléphones et tablettes : touchez pour placer et tirer ; faites glisser un navire placé pour le déplacer.",
+    "Souris : cliquez pour placer et tirer ; faites glisser un navire placé pour le déplacer.",
+    "Clavier : Tab jusqu'à une grille, les flèches pour passer d'une case à l'autre, Entrée pour placer ou tirer."
   ],
   "tips": [
-    "Every ship covers a square of each colour on a checkerboard: hunt on one colour first.",
-    "After a hit, try the four squares around it; after two in a line, keep going along it.",
-    "Don't line your ships up along the edges: that's where many players look first.",
-    "Ships far apart are harder to find than a cluster."
+    "Chaque navire couvre une case de chaque couleur d'un damier : cherchez d'abord sur une seule couleur.",
+    "Après un touché, essayez les quatre cases autour ; après deux alignés, continuez dans cette ligne.",
+    "N'alignez pas vos navires le long des bords : c'est là que beaucoup de joueurs cherchent en premier.",
+    "Des navires éloignés les uns des autres sont plus durs à trouver qu'un groupe."
   ],
   "faq": [
     {
-      "question": "Is Sea Battle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "La bataille navale est-elle gratuite ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Can ships touch?",
-      "answer": "Yes, they may touch, but not overlap. Each ship lies in a straight line across or down."
+      "question": "Les navires peuvent-ils se toucher ?",
+      "answer": "Oui, ils peuvent se toucher, mais pas se chevaucher. Chaque navire est en ligne droite, horizontale ou verticale."
     },
     {
-      "question": "Can the other player see my fleet?",
-      "answer": "No. Online, both fleets are kept on our server; your browser only learns where your own shots landed."
+      "question": "L'autre joueur peut-il voir ma flotte ?",
+      "answer": "Non. En ligne, les deux flottes sont gardées sur notre serveur ; votre navigateur ne connaît que l'emplacement de vos propres tirs."
     },
     {
-      "question": "What does \"shoot again\" do?",
-      "answer": "With it on, a hit fires again at once, as in many schoolyard rules. With it off, players simply take turns."
+      "question": "À quoi sert « Rejouer » ?",
+      "answer": "Avec cette option, un touché permet de tirer à nouveau aussitôt, comme dans beaucoup de règles de cour de récréation. Sans elle, les joueurs jouent simplement chacun leur tour."
     },
     {
-      "question": "Can I play on one phone with a friend?",
-      "answer": "Yes. Play on this device asks you to pass the phone between turns, so neither of you sees the other's ships."
+      "question": "Puis-je jouer sur un seul téléphone avec un ami ?",
+      "answer": "Oui. Jouer sur cet appareil vous demande de passer le téléphone entre les tours, pour qu'aucun de vous ne voie les navires de l'autre."
     }
   ],
   "ui": {
@@ -60,25 +60,25 @@
     "cellMiss": "manqué",
     "cellHit": "touché",
     "cellSunk": "coulé",
-    "fleetOf": "Flotte : {name}",
+    "fleetOf": "Flotte : {name}",
     "shipSunk": "{ship}, coulé",
     "placeTitle": "Placez votre flotte",
     "placeHint": "Choisissez un navire, puis touchez sa première case. Faites glisser un navire placé pour le déplacer.",
     "dock": "Navires",
     "shipSize": "{ship} ({size})",
     "yourWaters": "Vos eaux",
-    "rotate": "Pivoter : {dir}",
+    "rotate": "Pivoter : {dir}",
     "across": "horizontal",
     "down": "vertical",
     "random": "Au hasard",
     "ready": "Prêt",
-    "stillPlacing": "Place encore : {name}",
-    "toFire": "Tire : {name}",
-    "lastShot": "{name} → {cell} : {result}",
+    "stillPlacing": "Place encore : {name}",
+    "toFire": "Tire : {name}",
+    "lastShot": "{name} → {cell} : {result}",
     "resultSunk": "{ship} coulé",
     "resultHit": "touché",
     "resultMiss": "manqué",
-    "theirWaters": "Eaux : {name}",
+    "theirWaters": "Eaux : {name}",
     "againOption": "Après un touché",
     "againOff": "Chacun son tour",
     "againOn": "Rejouer"

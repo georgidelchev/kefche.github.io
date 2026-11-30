@@ -1,52 +1,52 @@
 {
   "name": "Backgammon",
   "tagline": "Ramenez vos 15 dames, frappez les blots et sortez le premier.",
-  "description": "Jouez au Backgammon gratuitement : partie simple ou match, videau, dés équitables tirés par le serveur en ligne. Contre des bots, à deux ou en ligne.",
+  "description": "Jouez au Backgammon gratuitement : partie simple ou match, videau, dés équitables tirés par le serveur en ligne. Contre des bots, à deux ou en ligne.",
   "about": [
-    "Backgammon is one of the oldest board games in the world: a race of 15 checkers each around a board of 24 points, with dice deciding how far you go. You move toward your home board and then bear your checkers off; the first to bear them all off wins.",
-    "Each turn you roll two dice and move one checker by each number, or one checker by both; a double is played four times. You can land on any point that isn't held by two or more of your opponent's checkers. Landing on a single opposing checker hits it: it goes to the bar and has to come back in from the start. Once all your checkers are home, you start bearing off.",
-    "Win before your opponent has borne off any checker and it's a gammon, worth two; if they still have one on the bar or in your home board, it's a backgammon, worth three. Play a single game or a match to 3 or 5 points, with the doubling cube if you like (points only, never stakes). Online, the dice are rolled on our server, so nobody can know the next roll."
+    "Le backgammon est l'un des plus anciens jeux de plateau du monde : une course de 15 pions par joueur autour d'un plateau de 24 flèches, où les dés décident de votre avancée. Vous amenez vos pions dans votre jan intérieur, puis vous les sortez du plateau ; le premier à les sortir tous gagne.",
+    "À chaque tour, vous lancez deux dés et avancez un pion de chaque nombre, ou un seul pion de la somme ; un double se joue quatre fois. Vous pouvez vous poser sur toute flèche qui n'est pas occupée par deux pions adverses ou plus. Tomber sur un pion adverse isolé le frappe : il va sur la barre et doit rentrer depuis le départ. Une fois tous vos pions chez vous, vous commencez à les sortir.",
+    "Gagner avant que l'adversaire ait sorti un seul pion, c'est un gammon, qui vaut deux ; s'il lui reste encore un pion sur la barre ou dans votre jan intérieur, c'est un backgammon, qui vaut trois. Jouez une partie simple ou un match en 3 ou 5 points, avec le videau si vous voulez (pour des points seulement, jamais pour des mises). En ligne, les dés sont lancés sur notre serveur, personne ne peut donc connaître le prochain jet."
   ],
   "howToPlay": [
-    "Choose a single game or a match, and whether to use the doubling cube. Then Play vs bots or Play on this device.",
-    "The opening roll is one die each; the higher plays both. After that the dice are rolled for you each turn.",
-    "Tap a point with one of your checkers, then a highlighted point to move there. A checker on the bar must come in first.",
-    "You must use both dice if you can, and the larger one if only one can be played. Doubles are played four times.",
-    "When all your checkers are in your home board, tap the tray on the right to bear them off.",
-    "With the cube on, you may double before rolling; your opponent takes (and owns the cube) or drops and loses the game."
+    "Choisissez une partie simple ou un match, et s'il faut utiliser le videau. Puis Jouer contre des bots ou Jouer sur cet appareil.",
+    "Le jet d'ouverture est un dé chacun ; le plus haut joue les deux. Ensuite, les dés sont lancés pour vous à chaque tour.",
+    "Touchez une flèche portant un de vos pions, puis une flèche en surbrillance pour l'y déplacer. Un pion sur la barre doit rentrer d'abord.",
+    "Vous devez utiliser les deux dés si possible, et le plus grand si un seul peut être joué. Les doubles se jouent quatre fois.",
+    "Quand tous vos pions sont dans votre jan intérieur, touchez le plateau de droite pour les sortir.",
+    "Avec le videau, vous pouvez doubler avant de lancer ; l'adversaire accepte (et prend le videau) ou abandonne et perd la partie."
   ],
   "controls": [
-    "Phones and tablets: tap a point with your checker, then where it goes. The tray on the right bears off.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the points you can play from and to; Enter picks and places.",
-    "Roll, Double, Take and Drop are buttons below the board."
+    "Téléphones et tablettes : touchez une flèche portant votre pion, puis sa destination. Le plateau de droite sert à sortir les pions.",
+    "Souris : la même chose, avec des clics.",
+    "Clavier : Tab passe d'une flèche jouable à l'autre ; Entrée prend et pose.",
+    "Lancer, Doubler, Accepter et Abandonner sont des boutons sous le plateau."
   ],
   "tips": [
-    "Make points, two or more checkers together: they're safe, and they block your opponent.",
-    "Avoid leaving single checkers where your opponent can hit them with a likely roll.",
-    "Building a row of points in front of an opposing checker, a prime, can trap it for many turns.",
-    "Keep count of the pips: when you're well ahead in the race, stop fighting and run home."
+    "Faites des points, deux pions ou plus ensemble : ils sont à l'abri et bloquent l'adversaire.",
+    "Évitez de laisser des pions isolés là où l'adversaire peut les frapper avec un jet probable.",
+    "Une rangée de points devant un pion adverse, un prime, peut le bloquer pendant de nombreux tours.",
+    "Comptez vos points de course : quand vous êtes nettement en avance, arrêtez de vous battre et rentrez."
   ],
   "faq": [
     {
-      "question": "Is Backgammon free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le backgammon est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Are the dice fair?",
-      "answer": "Yes. Online they're rolled on our server, and the seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "Les dés sont-ils équitables ?",
+      "answer": "Oui. En ligne, ils sont lancés sur notre serveur, et la graine des jets est révélée à la fin, conforme à l'empreinte affichée au début."
     },
     {
-      "question": "What is a gammon?",
-      "answer": "Winning before your opponent has borne off a single checker: worth two points. If they also still have a checker on the bar or in your home board, it's a backgammon, worth three."
+      "question": "Qu'est-ce qu'un gammon ?",
+      "answer": "Gagner avant que l'adversaire ait sorti un seul pion : cela vaut deux points. S'il lui reste aussi un pion sur la barre ou dans votre jan intérieur, c'est un backgammon, qui vaut trois."
     },
     {
-      "question": "How does the doubling cube work?",
-      "answer": "Before rolling, offer to double the value of the game. Your opponent takes and owns the cube, or drops and loses at the current value. It's for points only: kefche has no stakes."
+      "question": "Comment fonctionne le videau ?",
+      "answer": "Avant de lancer, proposez de doubler la valeur de la partie. L'adversaire accepte et prend le videau, ou abandonne et perd à la valeur actuelle. C'est uniquement pour des points : kefche n'a pas de mises."
     },
     {
-      "question": "Why must I use both dice?",
-      "answer": "That's the rule: if both numbers can be played, you must play both; if only one can, play the larger one when possible."
+      "question": "Pourquoi dois-je utiliser les deux dés ?",
+      "answer": "C'est la règle : si les deux nombres peuvent être joués, vous devez jouer les deux ; si un seul peut l'être, jouez le plus grand quand c'est possible."
     }
   ],
   "ui": {
@@ -56,22 +56,22 @@
     "board": "Plateau de backgammon",
     "point": "Flèche {n}",
     "empty": "vide",
-    "checkers": "Dames : {count}, {name}",
+    "checkers": "Dames : {count}, {name}",
     "canMoveHere": "Vous pouvez jouer ici.",
     "canMoveFrom": "Vous pouvez jouer d'ici.",
-    "pips": "{name} : {pips} points",
+    "pips": "{name} : {pips} points",
     "match": "Match {a}–{b}, en {target}",
-    "cube": "Videau : {value}",
-    "bar": "{name} : {count} sur la barre",
-    "off": "Sorties : {a} et {b}",
+    "cube": "Videau : {value}",
+    "bar": "{name} : {count} sur la barre",
+    "off": "Sorties : {a} et {b}",
     "roll": "Lancer",
     "double": "Doubler à {value}",
     "take": "Accepter",
     "drop": "Abandonner",
-    "gameSingle": "Partie : {name}, {points}",
-    "gameGammon": "Gammon : {name}, {points}",
-    "gameBackgammon": "Backgammon : {name}, {points}",
-    "gameDrop": "Double refusé. Partie : {name}, {points}",
+    "gameSingle": "Partie : {name}, {points}",
+    "gameGammon": "Gammon : {name}, {points}",
+    "gameBackgammon": "Backgammon : {name}, {points}",
+    "gameDrop": "Double refusé. Partie : {name}, {points}",
     "matchOption": "Match",
     "cubeOption": "Videau",
     "cubeOff": "Non",

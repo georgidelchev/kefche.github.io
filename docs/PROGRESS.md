@@ -4309,6 +4309,17 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
     - **A room that's locked:** it read "Cerrar la sala", like a room that has closed; now "Bloquear la entrada" and "Permitir la entrada".
     - **Smaller things:** "Espectadores" instead of "Mirando", "Aparece en las salas públicas", and no "#" in "Tu puesto".
     - **The allowlist:** Spanish keeps 75 entries that are rightly English (names such as Gomoku or Sudoku, words Spanish uses: Chat, Bot, Blitz, Avatar).
+- [x] **Step 5, French:**
+  - **The game pages:** the long sections of all 101 games in French (_vous_, about 55,000 words), with each board's French labels quoted exactly. French has no text left in English. Tips made French where they depended on English (Hangman's common letters E, A, S, I, N, T, R; Word Chain's example words), and familiar generic names mentioned: petit bac for Categories, huit américain for Crazy Colors, petits chevaux for Ludo, Pipopipette for Dots and Boxes.
+  - **_Vous_ everywhere** (the glossary): the site mixed _tu_ and _vous_, often in one screen.
+    - **Taglines, descriptions and labels:** about 55 imperatives ("Joue", "Choisis", "Touche"), a dozen board labels ("Cibles : touche ou clique…"), achievements ("Gagne" became "Gagnez"; Nim's "Gagne" stays, a third person), and three elided forms ("t'a").
+    - **The staff pages too:** "Attends", "Réessaie", "Retire d'abord", "réinitialise-le".
+    - **Left in _tu_ on purpose:** the room's share text ("Rejoins ma partie de {game}…"), which a player sends to a friend.
+  - **Game names:** about 33 used English-style Title Case; French capitalises only the first word now. Names in the imperative take _vous_ like the rest: "Éteignez tout", "Reliez les tuyaux", "Traversez la rivière", "Dessinez et devinez". Also "Air hockey", "Quatre en ligne", "Frénésie de tapotements" and "Le pendu". Descriptions and board labels follow; the push wording was regenerated.
+  - **The interface** read through:
+    - **One term each:** "mise en sourdine" for a mute (the chat said "Rendre muet"), "paramètres" for the settings page (the privacy notice said "Réglages"), and one ordinal style ("2ᵉ").
+    - **Typography:** a non-breaking space before ; : ! ? and inside « » in every French string (about 2,400; there were ordinary spaces, which break a line before the mark), and straight apostrophes throughout (199 curly ones). Both are in the glossary now.
+    - **The allowlist:** French keeps 132 entries that are rightly the same as English (names such as Gomoku or Sudoku, words French uses: Chat, Bot, Blitz, Avatar, Notifications). Two went stale with "Air hockey".
 
 ## Known issues
 

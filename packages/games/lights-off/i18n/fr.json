@@ -1,55 +1,55 @@
 {
-  "name": "Éteins tout",
+  "name": "Éteignez tout",
   "tagline": "Chaque appui inverse une lumière et ses voisines. Éteignez-les toutes.",
-  "description": "Jouez à Éteins tout gratuitement : chaque appui inverse une lumière et ses voisines. Plongez la grille dans le noir, seul ou en course en ligne.",
+  "description": "Jouez à Éteignez tout gratuitement : chaque appui inverse une lumière et ses voisines. Plongez la grille dans le noir, seul ou en course en ligne.",
   "about": [
-    "Lights Off is a small grid of lights with one simple rule: pressing a light switches it, and also switches the lights directly above, below, left and right of it. Some lights start on. Your job is to turn every one of them off.",
-    "It sounds easy until you try. Every press changes up to five lights, so fixing one corner tends to undo another. There's a pattern to it, though: the order of presses doesn't matter, and pressing the same light twice does nothing at all, so every solution is really just a set of lights to press once.",
-    "Each puzzle is made by pressing random lights on a dark board, so there is always a way back. When you finish, the game tells you the fewest presses that would have done it. Play 4 × 4 up to 7 × 7, alone or racing friends online."
+    "Éteignez tout est une petite grille de lumières avec une seule règle : appuyer sur une lumière la bascule, ainsi que les lumières juste au-dessus, en dessous, à gauche et à droite. Certaines lumières sont allumées au départ. Votre mission : les éteindre toutes.",
+    "Ça a l'air facile jusqu'à ce qu'on essaie. Chaque appui change jusqu'à cinq lumières, et réparer un coin en défait souvent un autre. Il y a pourtant une logique : l'ordre des appuis n'a pas d'importance, et appuyer deux fois sur la même lumière ne change rien, donc chaque solution n'est qu'un ensemble de lumières sur lesquelles appuyer une fois.",
+    "Chaque grille est créée en appuyant sur des lumières au hasard sur un plateau éteint, il y a donc toujours un chemin de retour. À la fin, le jeu vous indique le nombre minimal d'appuis qu'il aurait fallu. Jouez de 4 × 4 à 7 × 7, seul ou en course en ligne contre vos amis."
   ],
   "howToPlay": [
-    "Choose a size to start. The clock starts with the puzzle.",
-    "Tap a light to press it. It switches on or off, and so do its neighbours above, below, left and right.",
-    "Lights on the edge have fewer neighbours, and corner lights fewer still.",
-    "Turn every light off to finish.",
-    "Your time and presses are shown at the end, along with the fewest presses possible."
+    "Choisissez une taille pour commencer. Le chrono démarre avec la grille.",
+    "Touchez une lumière pour appuyer dessus. Elle s'allume ou s'éteint, tout comme ses voisines du dessus, du dessous, de gauche et de droite.",
+    "Les lumières du bord ont moins de voisines, et celles des coins encore moins.",
+    "Éteignez toutes les lumières pour terminer.",
+    "Votre temps et vos appuis s'affichent à la fin, avec le nombre minimal d'appuis possible."
   ],
   "controls": [
-    "Phones and tablets: tap a light.",
-    "Mouse: click a light.",
-    "Keyboard: move with the arrow keys and press Enter or Space to press a light.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Téléphones et tablettes : touchez une lumière.",
+    "Souris : cliquez sur une lumière.",
+    "Clavier : déplacez-vous avec les flèches et appuyez sur Entrée ou Espace pour appuyer sur une lumière.",
+    "Mettez en pause ou lancez une nouvelle grille depuis la barre au-dessus du jeu."
   ],
   "tips": [
-    "Work row by row: for each light still on, press the one directly below it. At the end, only the bottom row is left.",
-    "The bottom row's pattern tells you which lights in the top row to press first; then sweep down again.",
-    "Pressing a light twice undoes it, so never press the same light twice in a row.",
-    "The order doesn't matter: you can press the lights of a solution in any order.",
-    "On larger grids, the row-by-row method is reliable even when you can't see the shortcut."
+    "Travaillez ligne par ligne : pour chaque lumière encore allumée, appuyez sur celle juste en dessous. À la fin, il ne reste que la dernière ligne.",
+    "Le motif de la dernière ligne vous indique sur quelles lumières de la première ligne appuyer d'abord ; puis redescendez.",
+    "Appuyer deux fois sur une lumière l'annule : n'appuyez donc jamais deux fois de suite sur la même.",
+    "L'ordre n'a pas d'importance : vous pouvez appuyer sur les lumières d'une solution dans n'importe quel ordre.",
+    "Sur les grandes grilles, la méthode ligne par ligne est fiable même quand vous ne voyez pas le raccourci."
   ],
   "faq": [
     {
-      "question": "Is Lights Off free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Éteignez tout est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Can every puzzle be solved?",
-      "answer": "Yes. Each puzzle is made by pressing random lights on a dark board, so pressing the same lights again would always clear it."
+      "question": "Chaque grille a-t-elle une solution ?",
+      "answer": "Oui. Chaque grille est créée en appuyant sur des lumières au hasard sur un plateau éteint : appuyer à nouveau sur les mêmes lumières la viderait toujours."
     },
     {
-      "question": "What is the 'fewest presses' at the end?",
-      "answer": "The smallest number of presses that solves that starting position, worked out by the game. Matching it is a good challenge."
+      "question": "Qu'est-ce que le « minimum d'appuis » à la fin ?",
+      "answer": "Le plus petit nombre d'appuis qui résout cette position de départ, calculé par le jeu. L'égaler est un beau défi."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same lights at the same moment, and the first to turn them all off wins."
+      "question": "Comment fonctionnent les courses ?",
+      "answer": "Tout le monde dans le salon reçoit les mêmes lumières au même moment, et le premier à toutes les éteindre gagne."
     }
   ],
   "ui": {
-    "best": "Record : {time}",
+    "best": "Record : {time}",
     "time": "Temps",
     "moves": "Coups",
-    "newBest": "Nouveau record !",
+    "newBest": "Nouveau record !",
     "changeSize": "Changer de taille",
     "boardLabel": "Lumières",
     "chooseSize": "Choisissez une taille",
@@ -58,7 +58,7 @@
     "lit": "Allumées",
     "lightOn": "rangée {row}, lumière {col}, allumée",
     "lightOff": "rangée {row}, lumière {col}, éteinte",
-    "solved": "Tout éteint en {presses} appuis. Minimum possible : {fewest}.",
+    "solved": "Tout éteint en {presses} appuis. Minimum possible : {fewest}.",
     "size": "Taille",
     "size4": "4 × 4",
     "size5": "5 × 5",

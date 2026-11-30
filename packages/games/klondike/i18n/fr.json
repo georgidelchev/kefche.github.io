@@ -1,51 +1,51 @@
 {
   "name": "Solitaire Klondike",
-  "tagline": "Le solitaire classique : montez les quatre couleurs de l'as au roi.",
-  "description": "Jouez au Solitaire Klondike gratuitement : tirer 1 ou 3, donnes gagnables, annuler et finir tout seul. Seul contre la montre ou en course en ligne.",
+  "tagline": "Le solitaire classique : montez les quatre couleurs de l'as au roi.",
+  "description": "Jouez au Solitaire Klondike gratuitement : tirer 1 ou 3, donnes gagnables, annuler et finir tout seul. Seul contre la montre ou en course en ligne.",
   "about": [
-    "Klondike is the solitaire most people simply call solitaire: one deck, seven columns and four foundations. The columns start with one to seven cards, only the top one face up, and the rest of the deck is the stock. The goal is to move all 52 cards onto the foundations, one per suit, from ace to king.",
-    "In the columns, cards are built down in alternating colours: a red six on a black seven, a black five on that. You can move any face-up run together, and only a king, or a run starting with one, can fill an empty column. When you can't move, turn cards from the stock one at a time or three at a time; with three, only the top card of the waste can be played. When the stock runs out, turn the waste over and go again.",
-    "Not every deal of Klondike can be won, so here you can choose winnable deals: each one has been won by our solver before it reached you. Undo takes back your last move, and Finish plays every card up once they're all face up. Play alone against the clock, or race friends online on the same deal."
+    "Le Klondike est le solitaire que la plupart des gens appellent simplement « solitaire » : un jeu de cartes, sept colonnes et quatre fondations. Les colonnes commencent avec une à sept cartes, seule celle du dessus face visible, et le reste du jeu forme la pioche. Le but est de placer les 52 cartes sur les fondations, une par couleur, de l'as au roi.",
+    "Dans les colonnes, les cartes se rangent en ordre décroissant et en alternant les couleurs : un six rouge sur un sept noir, un cinq noir dessus. Vous pouvez déplacer d'un bloc toute suite de cartes visibles, et seul un roi, ou une suite qui commence par un roi, peut occuper une colonne vide. Quand vous êtes bloqué, retournez les cartes de la pioche une par une ou trois par trois ; par trois, seule la carte du dessus de la défausse peut être jouée. Quand la pioche est vide, retournez la défausse et recommencez.",
+    "Toutes les donnes du Klondike ne sont pas gagnables, alors vous pouvez choisir des donnes gagnables : chacune a été gagnée par notre solveur avant de vous parvenir. Annuler reprend votre dernier coup, et Terminer monte toutes les cartes une fois qu'elles sont toutes visibles. Jouez seul contre la montre, ou faites la course en ligne contre vos amis sur la même donne."
   ],
   "howToPlay": [
-    "Choose draw 1 or draw 3, and winnable deals or any deal.",
-    "Build the columns down in alternating colours. Move any face-up run; only a king goes into an empty column.",
-    "Build the four foundations up by suit, from ace to king.",
-    "Tap the stock to turn cards onto the waste (one or three at a time); when it's empty, tap it to turn the waste over.",
-    "Win by moving all 52 cards to the foundations. Finish does the rest once every card is face up."
+    "Choisissez tirer 1 ou tirer 3, et des donnes gagnables ou au hasard.",
+    "Rangez les colonnes en ordre décroissant en alternant les couleurs. Déplacez toute suite visible ; seul un roi va dans une colonne vide.",
+    "Montez les quatre fondations par couleur, de l'as au roi.",
+    "Touchez la pioche pour retourner des cartes sur la défausse (une ou trois à la fois) ; quand elle est vide, touchez-la pour retourner la défausse.",
+    "Gagnez en plaçant les 52 cartes sur les fondations. Terminer fait le reste dès que toutes les cartes sont visibles."
   ],
   "controls": [
-    "Phones and tablets: tap a card to pick it up with the cards on it, then tap where it goes. Tap a picked card again to send it to the best place.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the piles and cards; Enter picks up and puts down.",
-    "Undo takes back a move (not in races). New game goes back to the choices."
+    "Téléphones et tablettes : touchez une carte pour la prendre avec celles qui sont dessus, puis touchez sa destination. Touchez à nouveau une carte prise pour l'envoyer à la meilleure place.",
+    "Souris : pareil, avec des clics.",
+    "Clavier : Tab passe d'une pile et d'une carte à l'autre ; Entrée prend et pose.",
+    "Annuler reprend un coup (pas en course). Nouvelle partie revient aux choix."
   ],
   "tips": [
-    "Turn up face-down cards first: moves that free one are usually the best.",
-    "Don't empty a column unless you have a king ready to fill it.",
-    "Don't rush cards to the foundations: a low card in a column can still hold a run.",
-    "With draw 3, think about which card the next turn of the waste will bring up."
+    "Retournez d'abord les cartes cachées : les coups qui en libèrent une sont souvent les meilleurs.",
+    "Ne videz pas une colonne si vous n'avez pas un roi prêt à l'occuper.",
+    "Ne vous précipitez pas pour monter les cartes : une petite carte dans une colonne peut encore porter une suite.",
+    "En tirer 3, pensez à la carte que le prochain tirage fera apparaître."
   ],
   "faq": [
     {
-      "question": "Is Klondike free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le Klondike est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Can every deal be won?",
-      "answer": "No: some Klondike deals can't be won. Choose winnable deals, and every deal you get has been won by our solver."
+      "question": "Toutes les donnes sont-elles gagnables ?",
+      "answer": "Non : certaines donnes du Klondike ne peuvent pas être gagnées. Choisissez les donnes gagnables, et chaque donne que vous recevez aura été gagnée par notre solveur."
     },
     {
-      "question": "What's the difference between draw 1 and draw 3?",
-      "answer": "With draw 3, three cards are turned at a time and only the top one can be played, which makes the game much harder."
+      "question": "Quelle différence entre tirer 1 et tirer 3 ?",
+      "answer": "En tirer 3, trois cartes sont retournées à la fois et seule celle du dessus peut être jouée, ce qui rend le jeu bien plus difficile."
     },
     {
-      "question": "Why is there no undo in races?",
-      "answer": "Undo could show a face-down card and hide it again, which wouldn't be fair when racing on the same deal."
+      "question": "Pourquoi n'y a-t-il pas d'annulation en course ?",
+      "answer": "Annuler pourrait révéler une carte cachée puis la recacher, ce qui ne serait pas équitable quand on fait la course sur la même donne."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same deal and the same rules; the fastest to win takes first place."
+      "question": "Comment fonctionnent les courses ?",
+      "answer": "Tout le monde dans le salon reçoit la même donne et les mêmes règles ; le plus rapide à gagner prend la première place."
     }
   ],
   "ui": {
@@ -54,17 +54,17 @@
     "choose": "Choisissez une partie",
     "winnable": "Donnes gagnables",
     "anyDeal": "Donne au hasard",
-    "best": "Record : {time}",
+    "best": "Record : {time}",
     "time": "Temps",
     "moves": "Coups",
-    "drawLabel": "Talon : {count} cartes, touchez pour retourner",
+    "drawLabel": "Talon : {count} cartes, touchez pour retourner",
     "recycle": "Retourner la défausse",
     "foundationEmpty": "Fondation vide",
-    "foundation": "Fondation : {card}",
+    "foundation": "Fondation : {card}",
     "column": "Colonne {n}",
     "emptyColumn": "Colonne vide {n}",
-    "won": "Réussi en {moves} coups !",
-    "newBest": "Nouveau record !",
+    "won": "Réussi en {moves} coups !",
+    "newBest": "Nouveau record !",
     "undo": "Annuler",
     "finish": "Terminer",
     "newGame": "Nouvelle partie",

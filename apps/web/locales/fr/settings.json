@@ -10,7 +10,7 @@
     "data": "Vos données"
   },
   "saved": "Enregistré.",
-  "saveFailed": "Impossible d’enregistrer. Vérifiez votre connexion et réessayez.",
+  "saveFailed": "Impossible d'enregistrer. Vérifiez votre connexion et réessayez.",
   "profile": {
     "avatar": "Avatar",
     "initials": "Initiales",
@@ -31,24 +31,24 @@
     "view": "Voir votre profil public"
   },
   "frames": {
-    "heading": "Cadre de l’avatar",
-    "intro": "Les cadres récompensent les jours de jeu d’affilée et les succès d’or.",
+    "heading": "Cadre de l'avatar",
+    "intro": "Les cadres récompensent les jours de jeu d'affilée et les succès d'or.",
     "none": "Aucun cadre",
-    "streak": "Jours d’affilée : {current} (record : {best})",
+    "streak": "Jours d'affilée : {current} (record : {best})",
     "locked": "Verrouillé",
     "names": {
-      "streak3": "3 jours d’affilée",
-      "streak7": "7 jours d’affilée",
-      "streak30": "30 jours d’affilée",
-      "streak100": "100 jours d’affilée",
-      "gold": "Médaillé d’or"
+      "streak3": "3 jours d'affilée",
+      "streak7": "7 jours d'affilée",
+      "streak30": "30 jours d'affilée",
+      "streak100": "100 jours d'affilée",
+      "gold": "Médaillé d'or"
     },
     "hints": {
-      "streak3": "Jouez 3 jours d’affilée",
-      "streak7": "Jouez 7 jours d’affilée",
-      "streak30": "Jouez 30 jours d’affilée",
-      "streak100": "Jouez 100 jours d’affilée",
-      "gold": "Obtenez un succès d’or"
+      "streak3": "Jouez 3 jours d'affilée",
+      "streak7": "Jouez 7 jours d'affilée",
+      "streak30": "Jouez 30 jours d'affilée",
+      "streak100": "Jouez 100 jours d'affilée",
+      "gold": "Obtenez un succès d'or"
     }
   },
   "preferences": {
@@ -60,25 +60,25 @@
     "haptics": "Vibration",
     "hapticsHint": "Sur les téléphones compatibles.",
     "motion": "Animations",
-    "motionSystem": "Comme l’appareil",
+    "motionSystem": "Comme l'appareil",
     "motionReduce": "Réduites",
     "motionFull": "Complètes",
-    "gamesHint": "Les réglages de son, de vibration et d’animation s’appliquent à tous les jeux."
+    "gamesHint": "Les réglages de son, de vibration et d'animation s'appliquent à tous les jeux."
   },
   "privacy": {
-    "messages": "Qui peut m’écrire",
-    "invites": "Qui peut m’inviter à jouer",
+    "messages": "Qui peut m'écrire",
+    "invites": "Qui peut m'inviter à jouer",
     "everyone": "Tout le monde",
     "friends": "Mes amis uniquement",
     "nobody": "Personne",
     "showOnlineTo": "Qui peut voir quand je suis en ligne",
-    "showInLeaderboards": "M’afficher dans les classements"
+    "showInLeaderboards": "M'afficher dans les classements"
   },
   "notifications": {
     "hint": "Choisissez de quoi vous êtes averti et comment. Les avis concernant votre compte arrivent toujours.",
     "type": "Notification",
     "types": {
-      "friend_request": "Demandes d’ami",
+      "friend_request": "Demandes d'ami",
       "friend_accepted": "Demandes acceptées",
       "invite": "Invitations à jouer",
       "message": "Messages",
@@ -95,23 +95,23 @@
     },
     "push": {
       "title": "Push sur cet appareil",
-      "hint": "Les notifications push arrivent sur cet appareil quand vous n’êtes pas sur kefche. Activez-les séparément sur chaque appareil.",
+      "hint": "Les notifications push arrivent sur cet appareil quand vous n'êtes pas sur kefche. Activez-les séparément sur chaque appareil.",
       "on": "Le push est activé sur cet appareil.",
       "off": "Le push est désactivé sur cet appareil.",
       "turnOn": "Activer le push",
       "turnOff": "Désactiver le push",
       "unsupported": "Ce navigateur ne peut pas recevoir de notifications push.",
-      "install": "Sur iPhone et iPad, ajoutez kefche à l’écran d’accueil, ouvrez-le depuis là, puis activez le push.",
+      "install": "Sur iPhone et iPad, ajoutez kefche à l'écran d'accueil, ouvrez-le depuis là, puis activez le push.",
       "denied": "Les notifications sont bloquées pour ce site. Autorisez-les dans les réglages de votre navigateur, puis revenez ici.",
       "failed": "Impossible de modifier le push sur cet appareil. Réessayez."
     },
-    "emailHint": "Les e-mails sont envoyés à l’adresse de votre compte. Les e-mails importants concernant votre compte arrivent toujours."
+    "emailHint": "Les e-mails sont envoyés à l'adresse de votre compte. Les e-mails importants concernant votre compte arrivent toujours."
   },
   "account": {
     "email": "E-mail",
     "newEmail": "Nouvel e-mail",
-    "changeEmail": "Changer d’e-mail",
-    "emailSent": "Nous avons envoyé un lien de confirmation à {email}. Votre e-mail changera quand vous l’ouvrirez.",
+    "changeEmail": "Changer d'e-mail",
+    "emailSent": "Nous avons envoyé un lien de confirmation à {email}. Votre e-mail changera quand vous l'ouvrirez.",
     "changePassword": "Changer le mot de passe",
     "passwordChanged": "Votre mot de passe a été modifié.",
     "reauth": "Pour votre sécurité, déconnectez-vous, reconnectez-vous, puis changez votre mot de passe.",
@@ -128,7 +128,7 @@
     "downloadHint": "Un fichier JSON avec tout ce que nous conservons sur vous.",
     "downloadFailed": "Impossible de préparer vos données. Réessayez dans quelques minutes.",
     "delete": "Supprimer mon compte",
-    "deleteWarning": "Votre compte, votre profil, votre avatar et vos réglages seront supprimés 7 jours après votre confirmation. Pour annuler, connectez-vous pendant ces 7 jours. Ensuite, c’est définitif.",
+    "deleteWarning": "Votre compte, votre profil, votre avatar et vos réglages seront supprimés 7 jours après votre confirmation. Pour annuler, connectez-vous pendant ces 7 jours. Ensuite, c'est définitif.",
     "deleteConfirm": "Je comprends",
     "keep": "Garder mon compte",
     "pending": "Votre compte sera supprimé le {date}.",

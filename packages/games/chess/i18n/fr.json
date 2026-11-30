@@ -1,48 +1,48 @@
 {
   "name": "Échecs",
-  "tagline": "Le grand classique de la stratégie : mettez le roi mat avant que le vôtre tombe.",
-  "description": "Jouez aux échecs gratuitement dans votre navigateur : contre les bots Stockfish, à deux sur un appareil ou en ligne, avec pendules, parties classées et analyse.",
+  "tagline": "Le grand classique de la stratégie : mettez le roi mat avant que le vôtre tombe.",
+  "description": "Jouez aux échecs gratuitement dans votre navigateur : contre les bots Stockfish, à deux sur un appareil ou en ligne, avec pendules, parties classées et analyse.",
   "about": [
-    "Chess is a strategy game for two players on an 8 × 8 board. Each side starts with sixteen pieces: a king, a queen, two rooks, two bishops, two knights and eight pawns. White moves first, and the players take turns moving one piece at a time. The goal is to checkmate the other king: to attack it so that it has no way to escape.",
-    "Every piece moves in its own way, and the game grows out of how they work together. Pawns march forward and can become a queen on the far side of the board. Kings can castle with a rook to reach safety, and a pawn that has just moved two squares can be captured in passing. A game can also end in a draw: by stalemate, by agreement, by repeating the same position three times, by fifty moves without a capture or a pawn move, or when neither side has enough pieces left to checkmate.",
-    "Here you can play against Stockfish, one of the strongest chess engines, on easy, medium or hard, or choose its level yourself. You can also play with a friend on one device, or online in a private room, a public lobby or a quick match, with the usual bullet, blitz, rapid and classical clocks. Signed-in players can play rated games, and every finished game can be stepped through move by move, with Stockfish's evaluation beside it."
+    "Les échecs sont un jeu de stratégie pour deux sur un échiquier de 8 × 8. Chaque camp commence avec seize pièces : un roi, une dame, deux tours, deux fous, deux cavaliers et huit pions. Les blancs jouent en premier, et les joueurs déplacent une pièce chacun leur tour. Le but est de mettre le roi adverse échec et mat : l'attaquer sans qu'il puisse s'échapper.",
+    "Chaque pièce se déplace à sa façon, et le jeu naît de leur collaboration. Les pions avancent et peuvent devenir dame de l'autre côté de l'échiquier. Le roi peut roquer avec une tour pour se mettre à l'abri, et un pion qui vient d'avancer de deux cases peut être pris en passant. Une partie peut aussi finir nulle : par pat, d'un commun accord, par triple répétition de la même position, après cinquante coups sans prise ni coup de pion, ou quand aucun camp n'a assez de matériel pour mater.",
+    "Ici, vous pouvez jouer contre Stockfish, l'un des moteurs d'échecs les plus forts, en facile, moyen ou difficile, ou choisir vous-même son niveau. Vous pouvez aussi jouer avec un ami sur un appareil, ou en ligne dans un salon privé, un salon public ou une partie rapide, avec les cadences habituelles bullet, blitz, rapide et classique. Les joueurs connectés peuvent jouer des parties classées, et chaque partie terminée peut être revue coup par coup, avec l'évaluation de Stockfish à côté."
   ],
   "howToPlay": [
-    "Choose how to play: against a bot, on this device with a friend, or online. White moves first.",
-    "Tap or drag a piece to see where it can go, then tap or drop it on a highlighted square.",
-    "Kings move one square in any direction, queens any distance in a straight line or diagonal, rooks along lines, bishops along diagonals, and knights in an L shape, jumping over other pieces.",
-    "Pawns move one square forward, or two from their starting square, and capture one square diagonally forward. A pawn that reaches the last row becomes a queen, rook, bishop or knight of your choice.",
-    "Put the other king in check so that no move can save it, and you win. You can also win when your opponent resigns or runs out of time."
+    "Choisissez comment jouer : contre un bot, sur cet appareil avec un ami ou en ligne. Les blancs commencent.",
+    "Touchez ou faites glisser une pièce pour voir où elle peut aller, puis touchez ou déposez-la sur une case en surbrillance.",
+    "Le roi se déplace d'une case dans toutes les directions, la dame de n'importe quelle distance en ligne droite ou en diagonale, la tour en ligne, le fou en diagonale, et le cavalier en L, en sautant par-dessus les autres pièces.",
+    "Les pions avancent d'une case, ou de deux depuis leur case de départ, et prennent d'une case en diagonale vers l'avant. Un pion qui atteint la dernière rangée devient dame, tour, fou ou cavalier, au choix.",
+    "Mettez le roi adverse en échec de façon qu'aucun coup ne puisse le sauver, et vous gagnez. Vous gagnez aussi si l'adversaire abandonne ou dépasse son temps."
   ],
   "controls": [
-    "Phones and tablets: tap a piece and then a square, or drag the piece there.",
-    "Mouse: click or drag. Dots mark every square the chosen piece can move to.",
-    "Keyboard: move around the board with the arrow keys, press Enter or Space to pick up a piece, and again to put it down.",
-    "Resign, offer a draw and, in casual games, ask to take back a move with the buttons beside the board."
+    "Téléphones et tablettes : touchez une pièce puis une case, ou faites glisser la pièce jusqu'à elle.",
+    "Souris : cliquez ou faites glisser. Des points marquent chaque case accessible à la pièce choisie.",
+    "Clavier : déplacez-vous sur l'échiquier avec les flèches, appuyez sur Entrée ou Espace pour prendre une pièce, et à nouveau pour la poser.",
+    "Abandonnez, proposez la nulle et, dans les parties non classées, demandez à reprendre un coup avec les boutons à côté de l'échiquier."
   ],
   "tips": [
-    "Control the centre early: pawns and pieces on the middle squares reach the most of the board.",
-    "Bring out your knights and bishops before moving the same piece twice, and castle to keep your king safe.",
-    "Before every move, check what your opponent is threatening: captures, checks and attacks on undefended pieces.",
-    "Count the material when you trade: a pawn is worth about 1, a knight or bishop 3, a rook 5 and a queen 9.",
-    "In the endgame, the king becomes a strong piece. Bring it towards the centre and help your pawns forward."
+    "Contrôlez le centre tôt : les pions et les pièces au centre couvrent le plus de cases.",
+    "Sortez vos cavaliers et vos fous avant de jouer deux fois la même pièce, et roquez pour mettre votre roi à l'abri.",
+    "Avant chaque coup, regardez ce que menace l'adversaire : prises, échecs et attaques sur des pièces non défendues.",
+    "Comptez le matériel lors des échanges : un pion vaut environ 1, un cavalier ou un fou 3, une tour 5 et la dame 9.",
+    "En finale, le roi devient une pièce forte. Amenez-le vers le centre et aidez vos pions à avancer."
   ],
   "faq": [
     {
-      "question": "Is chess free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play. Rated games need a free account."
+      "question": "Les échecs sont-ils gratuits ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer. Les parties classées demandent un compte gratuit."
     },
     {
-      "question": "What is a rated game?",
-      "answer": "A rated game changes your rating, a number that shows how strong you play. Ratings use the Glicko-2 system and are kept separately for bullet, blitz, rapid and classical."
+      "question": "Qu'est-ce qu'une partie classée ?",
+      "answer": "Une partie classée modifie votre classement, un nombre qui montre votre force de jeu. Les classements utilisent le système Glicko-2 et sont tenus séparément pour le bullet, le blitz, le rapide et le classique."
     },
     {
-      "question": "What happens if I run out of time?",
-      "answer": "You lose the game, unless your opponent has only their king left, or a king and a single knight or bishop. They can't checkmate with that, so the game is a draw."
+      "question": "Que se passe-t-il si je dépasse mon temps ?",
+      "answer": "Vous perdez la partie, sauf si l'adversaire n'a plus que son roi, ou un roi et un seul cavalier ou fou. Il ne peut pas mater avec cela, la partie est donc nulle."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "The bots are Stockfish, set to play weaker on easy and medium. Hard is a tough opponent for most club players, and you can also pick any of its 21 levels yourself."
+      "question": "Quelle est la force des bots ?",
+      "answer": "Les bots sont Stockfish, réglé pour jouer plus faiblement en facile et moyen. Difficile est un adversaire coriace pour la plupart des joueurs de club, et vous pouvez aussi choisir vous-même l'un de ses 21 niveaux."
     }
   ],
   "ui": {
@@ -64,20 +64,20 @@
     "squareMove": "{square}, vide, jouer ici",
     "squareCapture": "{square}, {piece}, prendre",
     "endCheckmate": "Échec et mat. {name} gagne.",
-    "endStalemate": "Pat : partie nulle.",
-    "endInsufficient": "Nulle : aucun camp ne peut mater.",
-    "endThreefold": "Nulle : la même position trois fois.",
-    "endFiftyMoves": "Nulle : cinquante coups sans prise ni coup de pion.",
+    "endStalemate": "Pat : partie nulle.",
+    "endInsufficient": "Nulle : aucun camp ne peut mater.",
+    "endThreefold": "Nulle : la même position trois fois.",
+    "endFiftyMoves": "Nulle : cinquante coups sans prise ni coup de pion.",
     "endResign": "{name} a abandonné.",
     "endAgreement": "Nulle par accord mutuel.",
-    "check": "Échec !",
-    "played": "{name} : {move}.",
+    "check": "Échec !",
+    "played": "{name} : {move}.",
     "taken": "Pièces gagnées par {name}",
     "lead": "+{points}",
     "promoteTo": "Promouvoir en",
     "cancel": "Annuler",
     "moves": "Coups",
-    "premoveSet": "Prémouvement : {from} vers {to}. Touchez l’échiquier pour l’annuler.",
+    "premoveSet": "Prémouvement : {from} vers {to}. Touchez l'échiquier pour l'annuler.",
     "drawOffered": "{name} propose la nulle.",
     "accept": "Accepter",
     "decline": "Refuser",
@@ -87,7 +87,7 @@
     "offerDraw": "Proposer la nulle",
     "takeback": "Demander à reprendre",
     "undo": "Annuler le coup",
-    "flip": "Retourner l’échiquier",
+    "flip": "Retourner l'échiquier",
     "theme": "Échiquier",
     "themeSand": "Sable",
     "themeSea": "Mer",
@@ -97,7 +97,7 @@
     "seat0": "Blancs",
     "seat1": "Noirs",
     "endTimeout": "{name} a dépassé le temps.",
-    "endTimeoutDraw": "Nulle : le temps est écoulé, mais l'autre camp ne peut pas mater.",
+    "endTimeoutDraw": "Nulle : le temps est écoulé, mais l'autre camp ne peut pas mater.",
     "copyPgn": "Copier le PGN",
     "copied": "Copié",
     "downloadPgn": "Télécharger le PGN",
@@ -107,9 +107,9 @@
     "navLast": "Aller à la fin",
     "engine": "Analyse du moteur",
     "engineLoading": "Chargement de Stockfish…",
-    "evaluation": "Évaluation : {score}",
+    "evaluation": "Évaluation : {score}",
     "depth": "Profondeur {depth}",
-    "bestLine": "Meilleure ligne : {line}",
+    "bestLine": "Meilleure ligne : {line}",
     "mateWhite": "Les Blancs matent en {moves}",
     "mateBlack": "Les Noirs matent en {moves}",
     "creditAnalysis": "L'analyse vient de Stockfish 19, un logiciel libre sous GPL-3.0."
@@ -121,7 +121,7 @@
     },
     "streak": {
       "name": "En série",
-      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d’affilée"
+      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d'affilée"
     },
     "rated": {
       "name": "Joueur classé",

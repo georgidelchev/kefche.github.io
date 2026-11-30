@@ -1,66 +1,66 @@
 {
   "name": "Partager ou voler",
-  "tagline": "Partager la cagnotte ou tout prendre ? Parlez, puis choisissez en secret.",
-  "description": "Jouez à Partager ou voler gratuitement : de 2 à 10 en paires discutent, puis partagent ou volent en secret, pour des points. Contre des bots, à plusieurs ou en ligne.",
+  "tagline": "Partager la cagnotte ou tout prendre ? Parlez, puis choisissez en secret.",
+  "description": "Jouez à Partager ou voler gratuitement : de 2 à 10 en paires discutent, puis partagent ou volent en secret, pour des points. Contre des bots, à plusieurs ou en ligne.",
   "about": [
-    "Split or Steal is a party game of trust for 2 to 10 players, for points only. Each round the players are paired, and each pair has a pot: 10 points in the first round, 20 in the second, and so on.",
-    "Talk it over with your partner, then both choose at once, in secret. If you both split, you share the pot. If one of you steals, the stealer takes it all and the other gets nothing. If you both steal, nobody gets anything.",
-    "Pairs change every round, so everyone remembers what you did. After 3 or 5 rounds, the most points win. Online, you talk in the room's chat, and every choice is held on our server until your partner has chosen too."
+    "Partager ou voler est un jeu d'ambiance sur la confiance, pour 2 à 10 joueurs, avec des points seulement. À chaque manche, les joueurs sont mis par paires, et chaque paire a une cagnotte : 10 points à la première manche, 20 à la deuxième, et ainsi de suite.",
+    "Discutez-en avec votre partenaire, puis choisissez tous les deux en même temps, en secret. Si vous partagez tous les deux, vous vous partagez la cagnotte. Si l'un de vous vole, le voleur prend tout et l'autre n'a rien. Si vous volez tous les deux, personne n'a rien.",
+    "Les paires changent à chaque manche, donc tout le monde se souvient de ce que vous avez fait. Après 3 ou 5 manches, le plus de points l'emporte. En ligne, vous discutez dans le chat du salon, et chaque choix est gardé sur notre serveur jusqu'à ce que votre partenaire ait choisi aussi."
   ],
   "howToPlay": [
-    "Choose 3 or 5 rounds, then Play vs bots, Play on this device, or create a room.",
-    "See who your partner is this round, and how big the pot is.",
-    "Talk it over: in the room's chat online, or aloud on one device. Promise whatever you like.",
-    "Tap Split or Steal. Your choice stays hidden until your partner has chosen.",
-    "Both split: half each. One steals: the stealer takes it all. Both steal: nothing for anyone.",
-    "With an odd number of players, one sits out each round. The most points after the last round win."
+    "Choisissez 3 ou 5 manches, puis Jouer contre des bots, Jouer sur cet appareil, ou créez un salon.",
+    "Voyez qui est votre partenaire pour cette manche, et la taille de la cagnotte.",
+    "Discutez : dans le chat du salon en ligne, ou à voix haute sur un appareil. Promettez ce que vous voulez.",
+    "Touchez Partager ou Voler. Votre choix reste caché jusqu'à ce que votre partenaire ait choisi.",
+    "Tous deux partagent : moitié chacun. L'un vole : le voleur prend tout. Tous deux volent : rien pour personne.",
+    "Avec un nombre impair de joueurs, l'un est au repos à chaque manche. Le plus de points après la dernière manche l'emporte."
   ],
   "controls": [
-    "Phones and tablets: tap Split or Steal.",
-    "Mouse: click Split or Steal.",
-    "Keyboard: Tab to a choice; Enter or Space chooses it."
+    "Téléphones et tablettes : touchez Partager ou Voler.",
+    "Souris : cliquez sur Partager ou Voler.",
+    "Clavier : Tab jusqu'à un choix ; Entrée ou Espace le valide."
   ],
   "tips": [
-    "A reputation for splitting gets others to split with you, until the last round.",
-    "The pot grows each round: the last one is where temptation is strongest.",
-    "Watch the history: it shows who keeps their word.",
-    "Bots don't talk, but they remember who stole."
+    "Une réputation de partageur pousse les autres à partager avec vous, jusqu'à la dernière manche.",
+    "La cagnotte grandit à chaque manche : c'est à la dernière que la tentation est la plus forte.",
+    "Regardez l'historique : il montre qui tient parole.",
+    "Les bots ne parlent pas, mais ils se souviennent de qui a volé."
   ],
   "faq": [
     {
-      "question": "Is anything real at stake?",
-      "answer": "No. It's for points only; kefche has no stakes, money or prizes."
+      "question": "Y a-t-il un vrai enjeu ?",
+      "answer": "Non. On joue seulement pour des points ; kefche n'a ni mises, ni argent, ni lots."
     },
     {
-      "question": "Can my partner see my choice first?",
-      "answer": "No. Online, each choice is held on our server until both of you have chosen, then both are shown at once."
+      "question": "Mon partenaire peut-il voir mon choix avant ?",
+      "answer": "Non. En ligne, chaque choix est gardé sur notre serveur jusqu'à ce que vous ayez choisi tous les deux, puis les deux sont révélés en même temps."
     },
     {
-      "question": "How do we talk?",
-      "answer": "Online, in the room's chat; on one device, out loud. The time for each choice leaves room for it."
+      "question": "Comment discute-t-on ?",
+      "answer": "En ligne, dans le chat du salon ; sur un appareil, à voix haute. Le temps laissé pour chaque choix le permet."
     },
     {
-      "question": "What if we both steal?",
-      "answer": "Nobody gets the pot. That's the risk of trying to take it all."
+      "question": "Et si nous volons tous les deux ?",
+      "answer": "Personne n'a la cagnotte. C'est le risque quand on essaie de tout prendre."
     }
   ],
   "ui": {
     "rounds3": "3",
     "rounds5": "5",
-    "pairResult": "{a} : {x} (+{wa}) · {b} : {y} (+{wb})",
-    "scoreLine": "{name} : {points}",
+    "pairResult": "{a} : {x} (+{wa}) · {b} : {y} (+{wb})",
+    "scoreLine": "{name} : {points}",
     "roundShort": "n° {n}",
-    "talkBots": "Les bots ne parlent pas : leurs manches passées disent ce qu'ils feront.",
+    "talkBots": "Les bots ne parlent pas : leurs manches passées disent ce qu'ils feront.",
     "split": "Partager",
     "steal": "Voler",
     "sittingOut": "Vous êtes au repos cette manche.",
     "yourPair": "Votre paire",
-    "withPartner": "Partenaire : {name}",
-    "pot": "Cagnotte : {n}",
+    "withPartner": "Partenaire : {name}",
+    "pot": "Cagnotte : {n}",
     "talkAloud": "Discutez à voix haute, puis choisissez.",
     "talkChat": "Discutez dans le chat du salon, puis choisissez.",
     "yourChoice": "Votre choix",
-    "waitingFor": "En attente de : {name}",
+    "waitingFor": "En attente de : {name}",
     "scores": "Points",
     "roundN": "Manche {n} sur {total}",
     "rounds": "Manches",

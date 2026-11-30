@@ -1,52 +1,52 @@
 {
   "name": "Santase",
-  "tagline": "Le soixante-six bulgare : mariages, fermeture et course à 66.",
-  "description": "Jouez au Santase, le soixante-six bulgare, gratuitement : mariages, échange du neuf, fermeture de la pioche et course à 66. Contre un bot, à deux ou en ligne.",
+  "tagline": "Le soixante-six bulgare : mariages, fermeture et course à 66.",
+  "description": "Jouez au Santase, le soixante-six bulgare, gratuitement : mariages, échange du neuf, fermeture de la pioche et course à 66. Contre un bot, à deux ou en ligne.",
   "about": [
-    "Santase is the Bulgarian Sixty-Six, a quick card game for two. It uses 24 cards: the nine, jack, queen, king, ten and ace of each suit. Each player gets six cards, and the next card is turned face up to show trumps, lying under the stock.",
-    "While the stock lasts, you may play any card: the higher card of the suit led, or a trump, takes the trick, and then each player draws a card, the winner first. Once the stock is gone, or closed, the rules get strict: you must follow suit and beat the card if you can, or trump if you can't follow.",
-    "Cards are worth points: ace 11, ten 10, king 4, queen 3, jack 2, nine nothing. A king and queen of the same suit make a marriage, worth 20, or 40 in trumps. The first to reach 66 points wins the deal: one game point, two if the other has less than 33, three if they haven't taken a trick. The first player to 11 game points wins the game. Play against a bot, with a friend on one device, or online."
+    "Le santase est le soixante-six bulgare, un jeu de cartes rapide à deux. Il se joue avec 24 cartes : le neuf, le valet, la dame, le roi, le dix et l'as de chaque couleur. Chaque joueur reçoit six cartes, et la carte suivante est retournée face visible pour indiquer l'atout, sous la pioche.",
+    "Tant qu'il reste une pioche, vous pouvez jouer n'importe quelle carte : la plus haute de la couleur demandée, ou un atout, remporte le pli, puis chaque joueur pioche une carte, le gagnant en premier. Une fois la pioche épuisée, ou fermée, les règles deviennent strictes : vous devez fournir la couleur et monter si vous le pouvez, ou couper si vous ne pouvez pas fournir.",
+    "Les cartes valent des points : as 11, dix 10, roi 4, dame 3, valet 2, neuf rien. Un roi et une dame de même couleur forment un mariage, qui vaut 20, ou 40 en atout. Le premier à atteindre 66 points gagne la donne : un point de partie, deux si l'autre a moins de 33, trois s'il n'a fait aucun pli. Le premier à 11 points de partie gagne. Jouez contre un bot, avec un ami sur un appareil ou en ligne."
   ],
   "howToPlay": [
-    "Play vs bots or Play on this device. Each player gets six cards; the face-up card under the stock shows trumps.",
-    "While the stock lasts, play any card. The higher card of the suit led, or a trump, wins; then the winner draws first.",
-    "Lead a king or a queen while holding its partner to announce a marriage: 20, or 40 in trumps. It counts once you've taken a trick.",
-    "When you lead, you may swap the nine of trumps for the face-up trump card, or close the stock: from then on, nobody draws and the strict rules apply.",
-    "Once the stock is gone or closed, follow suit and beat the card if you can, or trump if you can't follow.",
-    "Reach 66 to win the deal: 1 game point, 2 if the other has under 33, 3 if they took no trick. If you close and fall short, the other gets 2. First to 11 wins."
+    "Jouer contre des bots ou Jouer sur cet appareil. Chaque joueur reçoit six cartes ; la carte visible sous la pioche indique l'atout.",
+    "Tant qu'il reste une pioche, jouez n'importe quelle carte. La plus haute de la couleur demandée, ou un atout, gagne ; puis le gagnant pioche en premier.",
+    "Entamez avec un roi ou une dame en ayant son partenaire en main pour annoncer un mariage : 20, ou 40 en atout. Il compte dès que vous avez fait un pli.",
+    "Quand vous entamez, vous pouvez échanger le neuf d'atout contre la carte d'atout visible, ou fermer la pioche : dès lors, personne ne pioche et les règles strictes s'appliquent.",
+    "Une fois la pioche épuisée ou fermée, fournissez la couleur et montez si vous le pouvez, ou coupez si vous ne pouvez pas fournir.",
+    "Atteignez 66 pour gagner la donne : 1 point de partie, 2 si l'autre a moins de 33, 3 s'il n'a fait aucun pli. Si vous fermez sans y arriver, l'autre marque 2. Le premier à 11 gagne."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Swap the nine and Close are buttons below your hand.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter. Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Téléphones et tablettes : touchez une carte pour la soulever et touchez-la à nouveau pour la jouer, ou faites-la glisser vers le haut. Échanger le neuf et Fermer sont des boutons sous votre main.",
+    "Souris : cliquez sur une carte pour la jouer.",
+    "Clavier : parcourez votre main avec les flèches et appuyez sur Entrée. Tab atteint les boutons.",
+    "Sur un seul appareil, l'écran cache votre main entre les tours : passez l'appareil, et le joueur suivant touche l'écran pour voir la sienne."
   ],
   "tips": [
-    "Keep your marriages: leading one is worth 20 or 40 at once.",
-    "While the stock is open, don't waste trumps on cheap tricks: take aces and tens with them.",
-    "Count your points. When you're close to 66 and strong in trumps, closing the stock can win the deal before the other catches up.",
-    "Swap the nine for the trump card when you can: you get a better trump for nothing."
+    "Gardez vos mariages : en entamer un rapporte 20 ou 40 d'un coup.",
+    "Tant que la pioche est ouverte, ne gaspillez pas vos atouts sur des plis sans valeur : prenez-en les as et les dix.",
+    "Comptez vos points. Quand vous êtes près de 66 et fort en atout, fermer la pioche peut gagner la donne avant que l'autre ne revienne.",
+    "Échangez le neuf contre la carte d'atout quand vous le pouvez : vous obtenez un meilleur atout gratuitement."
   ],
   "faq": [
     {
-      "question": "Is Santase free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le santase est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "What is a marriage?",
-      "answer": "The king and queen of one suit. Lead one of them while holding the other to announce it: 20 points, or 40 in trumps."
+      "question": "Qu'est-ce qu'un mariage ?",
+      "answer": "Le roi et la dame d'une même couleur. Entamez avec l'un en ayant l'autre en main pour l'annoncer : 20 points, ou 40 en atout."
     },
     {
-      "question": "What does closing do?",
-      "answer": "It stops the drawing: the strict rules apply at once, and you must reach 66 with the cards left, or the other player gets 2 game points."
+      "question": "À quoi sert fermer ?",
+      "answer": "Cela arrête la pioche : les règles strictes s'appliquent aussitôt, et vous devez atteindre 66 avec les cartes restantes, sinon l'autre joueur marque 2 points de partie."
     },
     {
-      "question": "Do I have to say when I reach 66?",
-      "answer": "No. kefche ends the deal as soon as you have 66 points."
+      "question": "Dois-je annoncer quand j'atteins 66 ?",
+      "answer": "Non. kefche termine la donne dès que vous avez 66 points."
     },
     {
-      "question": "Can the other player see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and the trump card."
+      "question": "L'autre joueur peut-il voir mes cartes en ligne ?",
+      "answer": "Non. En ligne, les cartes sont distribuées sur notre serveur, qui n'envoie à chaque joueur que sa propre main et la carte d'atout."
     }
   ],
   "ui": {
@@ -54,16 +54,16 @@
     "trick": "Pli",
     "yourHand": "Votre main",
     "points": "{points} pts · {score} sur 11",
-    "stock": "Pioche : {count} cartes",
-    "trumpCard": "Carte d'atout : {card}",
-    "trumps": "Atout : {suit}",
+    "stock": "Pioche : {count} cartes",
+    "trumpCard": "Carte d'atout : {card}",
+    "trumps": "Atout : {suit}",
     "closedBy": "Fermée par {name}",
-    "marriage": "{name} : mariage à {suit}",
+    "marriage": "{name} : mariage à {suit}",
     "to": "Partie en {target}",
-    "lastDeal": "Dernière donne : {name}, {points}",
+    "lastDeal": "Dernière donne : {name}, {points}",
     "exchange": "Échanger le neuf",
     "close": "Fermer",
-    "playedBy": "{name} : {card}"
+    "playedBy": "{name} : {card}"
   },
   "achievements": {
     "winner": {

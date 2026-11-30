@@ -1,55 +1,55 @@
 {
   "name": "Taquin",
   "tagline": "Faites glisser les carreaux pour les remettre dans l'ordre.",
-  "description": "Jouez au taquin gratuitement : remettez les carreaux numérotés dans l'ordre en 3 × 3, 4 × 4 ou 5 × 5. Battez votre record ou défiez vos amis.",
+  "description": "Jouez au taquin gratuitement : remettez les carreaux numérotés dans l'ordre en 3 × 3, 4 × 4 ou 5 × 5. Battez votre record ou défiez vos amis.",
   "about": [
-    "The 15 Puzzle is the classic sliding puzzle: fifteen numbered tiles in a 4 × 4 frame, with one empty space. Slide tiles into the gap until they read 1 to 15 in order, row by row, with the gap in the bottom-right corner. It became a craze in the 1880s and has been on desks and in pockets ever since.",
-    "Here you can also play the quicker 3 × 3 version, with eight tiles, or the much harder 5 × 5, with twenty-four. Every shuffle is made by sliding tiles at random from the solved position, so every puzzle can be solved. The clock and the move counter run from your first slide.",
-    "Play alone to beat your best time for each size, or race friends online: everyone gets the same shuffle, and the first to finish wins."
+    "Le taquin est le casse-tête de glissement classique : quinze carreaux numérotés dans un cadre de 4 × 4, avec une case vide. Faites glisser les carreaux dans la case vide jusqu'à ce qu'ils soient rangés de 1 à 15, rangée par rangée, la case vide en bas à droite. Il a fait fureur dans les années 1880 et n'a plus quitté les bureaux ni les poches depuis.",
+    "Ici, vous pouvez aussi jouer la version rapide en 3 × 3, avec huit carreaux, ou la version bien plus difficile en 5 × 5, avec vingt-quatre. Chaque mélange est obtenu en faisant glisser des carreaux au hasard depuis la position résolue, donc tous les taquins ont une solution. Le chrono et le compteur de coups démarrent à votre premier glissement.",
+    "Jouez seul pour battre votre meilleur temps dans chaque taille, ou affrontez vos amis en ligne : tout le monde reçoit le même mélange, et le premier à finir gagne."
   ],
   "howToPlay": [
-    "Choose a size to start. The clock starts with the puzzle.",
-    "Tap a tile next to the gap to slide it in. Tap a tile further along the same row or column to slide the whole line at once.",
-    "Tiles already in their final place are highlighted.",
-    "Put the tiles in order from 1, left to right and top to bottom, with the gap last.",
-    "Your time and moves are shown when you finish, and your best time for each size is kept."
+    "Choisissez une taille pour commencer. Le chrono démarre avec le taquin.",
+    "Touchez un carreau voisin de la case vide pour l'y faire glisser. Touchez un carreau plus loin dans la même rangée ou colonne pour faire glisser toute la ligne d'un coup.",
+    "Les carreaux déjà à leur place finale sont mis en évidence.",
+    "Rangez les carreaux à partir de 1, de gauche à droite et de haut en bas, la case vide en dernier.",
+    "À la fin, votre temps et vos coups s'affichent, et votre meilleur temps dans chaque taille est conservé."
   ],
   "controls": [
-    "Phones and tablets: tap a tile in the gap's row or column.",
-    "Mouse: click a tile in the gap's row or column.",
-    "Keyboard: move between tiles with the arrow keys and press Enter or Space to slide the focused one.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Téléphones et tablettes : touchez un carreau de la rangée ou de la colonne de la case vide.",
+    "Souris : cliquez sur un carreau de la rangée ou de la colonne de la case vide.",
+    "Clavier : déplacez-vous entre les carreaux avec les flèches et appuyez sur Entrée ou Espace pour faire glisser celui qui est sélectionné.",
+    "Mettez en pause ou commencez un nouveau taquin depuis la barre au-dessus du jeu."
   ],
   "tips": [
-    "Solve the top row first, then the left column. What's left is a smaller puzzle of the same kind.",
-    "Place the last two tiles of a row together: bring them into position as a pair rather than one by one.",
-    "Don't undo finished rows. You can almost always work in the rest of the frame.",
-    "On 5 × 5, the same plan works: two rows and two columns, and you're left with a 3 × 3.",
-    "Speed comes from planning a few slides ahead, not from tapping fast."
+    "Résolvez d'abord la rangée du haut, puis la colonne de gauche. Ce qui reste est un taquin plus petit du même genre.",
+    "Placez ensemble les deux derniers carreaux d'une rangée : amenez-les en place en paire plutôt qu'un par un.",
+    "Ne défaites pas les rangées terminées. On peut presque toujours travailler dans le reste du cadre.",
+    "En 5 × 5, le même plan marche : deux rangées et deux colonnes, et il vous reste un 3 × 3.",
+    "La vitesse vient de quelques glissements prévus d'avance, pas de touchers rapides."
   ],
   "faq": [
     {
-      "question": "Is the 15 Puzzle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le taquin est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Can every puzzle be solved?",
-      "answer": "Yes. Each start is made by sliding tiles at random from the finished picture, so a way back always exists."
+      "question": "Tous les taquins ont-ils une solution ?",
+      "answer": "Oui. Chaque départ est obtenu en faisant glisser des carreaux au hasard depuis l'image terminée, il existe donc toujours un chemin de retour."
     },
     {
-      "question": "Can I slide more than one tile?",
-      "answer": "Yes. Tap any tile in the gap's row or column, and every tile between it and the gap moves with it."
+      "question": "Puis-je faire glisser plusieurs carreaux ?",
+      "answer": "Oui. Touchez n'importe quel carreau de la rangée ou de la colonne de la case vide, et tous les carreaux entre lui et la case vide se déplacent avec lui."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same shuffle at the same moment, and the first to finish wins."
+      "question": "Comment fonctionnent les courses ?",
+      "answer": "Tout le monde dans le salon reçoit le même mélange au même moment, et le premier à finir gagne."
     }
   ],
   "ui": {
-    "best": "Record : {time}",
+    "best": "Record : {time}",
     "time": "Temps",
     "moves": "Coups",
-    "newBest": "Nouveau record !",
+    "newBest": "Nouveau record !",
     "changeSize": "Changer de taille",
     "boardLabel": "Taquin",
     "chooseSize": "Choisissez une taille",

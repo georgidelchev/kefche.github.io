@@ -1,55 +1,55 @@
 {
   "name": "Nim",
   "tagline": "Retirez des allumettes d'un tas à la fois et prenez la dernière.",
-  "description": "Jouez au Nim gratuitement : de 2 à 5 joueurs retirent des allumettes des tas, avec l'option misère. Contre des bots, à plusieurs ou en ligne.",
+  "description": "Jouez au Nim gratuitement : de 2 à 5 joueurs retirent des allumettes des tas, avec l'option misère. Contre des bots, à plusieurs ou en ligne.",
   "about": [
-    "Nim is one of the oldest strategy games: a few piles of sticks, and players taking turns to remove as many sticks as they like from one pile. In the usual game, whoever takes the last stick wins. It was the first game ever completely solved by mathematics, in 1901, which makes it a favourite puzzle for anyone who likes to find the trick.",
-    "You can start from the classic piles of 1, 3, 5 and 7 sticks, or from a random set of three to five piles. In misère Nim the rule is turned round: whoever is left with the last stick loses. With two players there is a perfect strategy to find; with three or more, alliances and timing come into it, since you can't control everyone else's moves.",
-    "Games take a minute or two, so it's easy to play several in a row. Here two to five players can play, against bots on three levels, with friends on one device, or online."
+    "Le Nim est l'un des plus anciens jeux de stratégie : quelques tas d'allumettes, et des joueurs qui retirent à tour de rôle autant d'allumettes qu'ils veulent d'un seul tas. Dans le jeu habituel, celui qui prend la dernière allumette gagne. C'est le premier jeu entièrement résolu par les mathématiques, en 1901, ce qui en fait un casse-tête favori de tous ceux qui aiment trouver l'astuce.",
+    "Vous pouvez partir des tas classiques de 1, 3, 5 et 7 allumettes, ou de trois à cinq tas tirés au hasard. Dans le Nim misère, la règle s'inverse : celui qui prend la dernière allumette perd. À deux, il existe une stratégie parfaite à trouver ; à trois ou plus, les alliances et le bon moment entrent en jeu, puisque vous ne contrôlez pas les coups des autres.",
+    "Une partie dure une minute ou deux, il est donc facile d'en enchaîner plusieurs. Ici, de deux à cinq joueurs peuvent jouer, contre des bots de trois niveaux, entre amis sur un appareil ou en ligne."
   ],
   "howToPlay": [
-    "Choose the piles and whether the last stick wins or loses, then pick the players and start.",
-    "On your turn, take one or more sticks from a single pile. You can take a whole pile.",
-    "Turns go round the players in order.",
-    "Normal play: the player who takes the last stick wins.",
-    "Misère: the player who takes the last stick loses, and everyone else wins."
+    "Choisissez les tas et si la dernière allumette gagne ou perd, puis les joueurs, et lancez la partie.",
+    "À votre tour, prenez une ou plusieurs allumettes d'un seul tas. Vous pouvez prendre un tas entier.",
+    "Les tours passent d'un joueur à l'autre dans l'ordre.",
+    "Jeu normal : le joueur qui prend la dernière allumette gagne.",
+    "Misère : le joueur qui prend la dernière allumette perd, et tous les autres gagnent."
   ],
   "controls": [
-    "Phones and tablets: tap a stick to take it and every stick after it in that row.",
-    "Mouse: point at a stick to see which sticks you'd take, then click.",
-    "Keyboard: move between sticks with the arrow keys; the sticks you'd take light up. Press Enter or Space to take them.",
-    "Against bots, Undo takes back your last move and the bots' replies."
+    "Téléphones et tablettes : touchez une allumette pour la prendre, ainsi que toutes celles qui la suivent sur la rangée.",
+    "Souris : pointez une allumette pour voir celles que vous prendriez, puis cliquez.",
+    "Clavier : passez d'une allumette à l'autre avec les flèches ; celles que vous prendriez s'allument. Appuyez sur Entrée ou Espace pour les prendre.",
+    "Contre des bots, Annuler reprend votre dernier coup et les réponses des bots."
   ],
   "tips": [
-    "Write each pile size in binary and add the columns without carrying (the nim-sum). Leave your opponent a nim-sum of zero and you can't lose a two-player game.",
-    "From the classic 1, 3, 5, 7, the nim-sum is already zero: the first player is the one under pressure.",
-    "In misère, play exactly as in normal Nim until only piles of one are left (or one bigger pile), then leave an odd number of single sticks.",
-    "With three or more players, perfect play isn't possible alone. Watch who would win if nobody stops them.",
-    "Two equal piles are a mirror: whatever your opponent takes from one, take the same from the other."
+    "Écrivez la taille de chaque tas en binaire et additionnez les colonnes sans retenue (la somme de Nim). Laissez à l'adversaire une somme de Nim nulle et vous ne pouvez pas perdre à deux.",
+    "Avec les tas classiques 1, 3, 5, 7, la somme de Nim est déjà nulle : c'est le premier joueur qui est sous pression.",
+    "En misère, jouez exactement comme au Nim normal jusqu'à ce qu'il ne reste que des tas d'une allumette (ou un seul tas plus gros), puis laissez un nombre impair d'allumettes seules.",
+    "À trois ou plus, le jeu parfait n'est pas possible seul. Surveillez qui gagnerait si personne ne l'arrêtait.",
+    "Deux tas égaux forment un miroir : tout ce que l'adversaire prend dans l'un, prenez-le dans l'autre."
   ],
   "faq": [
     {
-      "question": "Is Nim free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le Nim est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "What is misère?",
-      "answer": "A version where taking the last stick loses instead of wins. It changes the endgame, not the rest of the strategy."
+      "question": "Qu'est-ce que la misère ?",
+      "answer": "Une variante où prendre la dernière allumette fait perdre au lieu de gagner. Elle change la fin de partie, pas le reste de la stratégie."
     },
     {
-      "question": "Is there a way to always win?",
-      "answer": "With two players, yes, if the position allows it: leave your opponent piles whose nim-sum is zero. The hard bot plays this way."
+      "question": "Y a-t-il un moyen de toujours gagner ?",
+      "answer": "À deux, oui, si la position le permet : laissez à l'adversaire des tas dont la somme de Nim est nulle. Le bot difficile joue ainsi."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy plays at random but takes an obvious win. With two players, medium usually plays perfectly and hard always does. With more players, they search the possible moves."
+      "question": "Quelle est la force des bots ?",
+      "answer": "Facile joue au hasard mais saisit une victoire évidente. À deux, Moyen joue presque toujours parfaitement et Difficile toujours. À plusieurs, ils explorent les coups possibles."
     }
   ],
   "ui": {
     "boardLabel": "Tas de Nim",
     "pileLabel": "Tas {pile}, {count} allumettes",
-    "stickLabel": "Tas {pile} : prendre {count}",
-    "took": "{name} prend {count} au tas {pile} ; il en reste {left}.",
+    "stickLabel": "Tas {pile} : prendre {count}",
+    "took": "{name} prend {count} au tas {pile} ; il en reste {left}.",
     "ruleNormal": "Qui prend la dernière allumette gagne.",
     "ruleMisere": "Qui prend la dernière allumette perd.",
     "undo": "Annuler",
@@ -67,7 +67,7 @@
     },
     "streak": {
       "name": "En série",
-      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d’affilée"
+      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d'affilée"
     }
   },
   "leaderboards": {}

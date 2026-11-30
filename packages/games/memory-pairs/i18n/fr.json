@@ -1,46 +1,46 @@
 {
   "name": "Paires",
-  "tagline": "Retournez les cartes à tour de rôle : une paire, et vous rejouez.",
-  "description": "Jouez à Paires gratuitement : le jeu des paires pour 2 à 6, à tour de rôle avec des amis, des bots ou en ligne, avec 12, 20 ou 30 cartes.",
+  "tagline": "Retournez les cartes à tour de rôle : une paire, et vous rejouez.",
+  "description": "Jouez à Paires gratuitement : le jeu des paires pour 2 à 6, à tour de rôle avec des amis, des bots ou en ligne, avec 12, 20 ou 30 cartes.",
   "about": [
-    "Memory Pairs is the card game of pairs, played taking turns: Memory Match's cards for 2 to 6 players, with friends, bots, or online. The cards lie face down in pairs; turn two over, and if they match, they're yours and you go again.",
-    "A miss shows both cards for a moment and passes the turn, so everyone gets a look: the game is remembering where each symbol was. When the table is clear, the most pairs win; a tie is shared.",
-    "Choose 12, 20 or 30 cards. Online, the layout is kept on our server and each card is turned as it's chosen, so nobody can peek at the face-down cards. For a race against the clock, play Memory Match."
+    "Paires est le jeu de cartes des paires, joué chacun son tour : les cartes du jeu de mémoire pour 2 à 6 joueurs, entre amis, contre des bots ou en ligne. Les cartes sont posées face cachée par paires ; retournez-en deux, et si elles vont ensemble, elles sont à vous et vous rejouez.",
+    "Un échec montre les deux cartes un instant et passe la main, si bien que tout le monde les voit : le jeu consiste à se souvenir où se trouvait chaque symbole. Quand la table est vide, le plus de paires l'emporte ; une égalité est partagée.",
+    "Choisissez 12, 20 ou 30 cartes. En ligne, la disposition est gardée sur notre serveur et chaque carte n'est retournée qu'au moment où elle est choisie, donc personne ne peut regarder les cartes cachées. Pour une course contre la montre, jouez au jeu de mémoire."
   ],
   "howToPlay": [
-    "Choose 12, 20 or 30 cards, then Play vs bots, Play on this device, or create a room.",
-    "On your turn, tap a face-down card, then a second one.",
-    "A pair stays face up and scores, and you go again.",
-    "A miss shows both cards for a moment, then turns them back; the next player goes.",
-    "When every pair is found, the most pairs win."
+    "Choisissez 12, 20 ou 30 cartes, puis Jouer contre des bots, Jouer sur cet appareil, ou créez un salon.",
+    "À votre tour, touchez une carte cachée, puis une seconde.",
+    "Une paire reste face visible et rapporte un point, et vous rejouez.",
+    "Un échec montre les deux cartes un instant, puis les retourne ; c'est au joueur suivant.",
+    "Quand toutes les paires sont trouvées, le plus de paires l'emporte."
   ],
   "controls": [
-    "Phones and tablets: tap a card to turn it.",
-    "Mouse: click a card.",
-    "Keyboard: Tab or the arrow keys move between cards; Enter or Space turns one."
+    "Téléphones et tablettes : touchez une carte pour la retourner.",
+    "Souris : cliquez sur une carte.",
+    "Clavier : Tab ou les flèches passent d'une carte à l'autre ; Entrée ou Espace en retourne une."
   ],
   "tips": [
-    "Watch the other players' turns: every card they turn is a free look for you.",
-    "Turn a card you've never seen first; if it matches one you remember, you know where to go.",
-    "Late in the game, a known pair is worth more than a guess.",
-    "Bots forget too: easy ones a lot, hard ones hardly at all."
+    "Regardez les tours des autres joueurs : chaque carte qu'ils retournent est un coup d'œil gratuit pour vous.",
+    "Retournez d'abord une carte jamais vue ; si elle va avec une carte dont vous vous souvenez, vous savez où aller.",
+    "En fin de partie, une paire connue vaut mieux qu'un essai au hasard.",
+    "Les bots oublient aussi : les faciles beaucoup, les difficiles presque pas."
   ],
   "faq": [
     {
-      "question": "Is Memory Pairs free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Paires est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "How is it different from Memory Match?",
-      "answer": "Memory Match is a race against the clock, alone or against others on the same layout. Memory Pairs is taking turns at one table, and the most pairs win."
+      "question": "Quelle différence avec le jeu de mémoire ?",
+      "answer": "Le jeu de mémoire est une course contre la montre, seul ou contre d'autres sur la même disposition. Paires se joue chacun son tour à une même table, et le plus de paires l'emporte."
     },
     {
-      "question": "Can anyone see the face-down cards online?",
-      "answer": "No. The layout is kept on our server, and each card is turned only when it's chosen. The seed is revealed at the end, matching the fingerprint shown at the start."
+      "question": "Quelqu'un peut-il voir les cartes cachées en ligne ?",
+      "answer": "Non. La disposition est gardée sur notre serveur, et chaque carte n'est retournée qu'au moment où elle est choisie. La graine est révélée à la fin et correspond à l'empreinte affichée au début."
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "Everyone with the most pairs shares the win."
+      "question": "Que se passe-t-il en cas d'égalité ?",
+      "answer": "Tous ceux qui ont le plus de paires se partagent la victoire."
     }
   ],
   "ui": {
@@ -52,7 +52,7 @@
     "cards20": "20",
     "cards30": "30",
     "scores": "Paires trouvées",
-    "seatScore": "{name}, paires : {pairs}",
+    "seatScore": "{name}, paires : {pairs}",
     "pairsOf": "{pairs} sur {total}",
     "symbol0": "étoile",
     "symbol1": "lune",
@@ -69,8 +69,8 @@
     "symbol12": "ancre",
     "symbol13": "nuage",
     "symbol14": "champignon",
-    "toFlip": "Retourne : {name}",
-    "missed": "Pas de paire : {name}"
+    "toFlip": "Retourne : {name}",
+    "missed": "Pas de paire : {name}"
   },
   "achievements": {
     "winner": {

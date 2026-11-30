@@ -1,64 +1,64 @@
 {
-  "name": "Autos Tamponneuses",
+  "name": "Autos tamponneuses",
   "tagline": "Poussez les autres voitures hors d'une piste qui rétrécit, et restez dessus.",
-  "description": "Jouez gratuitement : de 2 à 8 voitures sur une piste ronde qui rétrécit ; accélérez, poussez les autres dans le vide et restez le dernier.",
+  "description": "Jouez gratuitement : de 2 à 8 voitures sur une piste ronde qui rétrécit ; accélérez, poussez les autres dans le vide et restez le dernier.",
   "about": [
-    "Bumper Cars is a round platform and up to eight cars. Drive into the others to shove them towards the edge; a car whose middle goes over the edge drops off and is out. Cars really bounce off each other, so a hit from the side or behind sends a car flying, and a head-on bump stops you both.",
-    "A boost gives your car a sudden push the way you're steering: the hardest shove there is, but it takes a few seconds to come back. After thirty seconds the platform starts to shrink, slowly, until there's barely room for two.",
-    "Two to eight play, each for themselves, against bots, two on one device, or online. The last car on wins; if more than one is still on after two and a half minutes, they share first place."
+    "Autos tamponneuses, c'est une plateforme ronde et jusqu'à huit voitures. Foncez dans les autres pour les pousser vers le bord ; une voiture dont le centre passe le bord tombe et est éliminée. Les voitures rebondissent vraiment entre elles : un coup sur le côté ou par l'arrière envoie une voiture valser, et un choc de face vous arrête tous les deux.",
+    "Le turbo donne à votre voiture une poussée soudaine dans la direction où vous tournez : la poussée la plus forte qui soit, mais il met quelques secondes à revenir. Au bout de trente secondes, la plateforme commence à rétrécir, lentement, jusqu'à ce qu'il y ait à peine de la place pour deux.",
+    "Deux à huit joueurs, chacun pour soi, contre des bots, à deux sur un appareil ou en ligne. La dernière voiture sur la plateforme gagne ; s'il en reste plusieurs au bout de deux minutes et demie, elles partagent la première place."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to drive; the arrows or WASD drive too.",
-    "Bump the other cars towards the edge: a car over the edge is out.",
-    "A quick tap, a second finger, Space or Enter boosts: a hard push the way you're heading. It comes back after a couple of seconds.",
-    "After thirty seconds the platform shrinks.",
-    "Be the last car on."
+    "Maintenez un doigt (ou la souris) là où vous voulez rouler ; les flèches ou WASD fonctionnent aussi.",
+    "Poussez les autres voitures vers le bord : une voiture qui passe le bord est éliminée.",
+    "Un toucher rapide, un deuxième doigt, Espace ou Entrée déclenche le turbo : une forte poussée dans votre direction. Il revient après quelques secondes.",
+    "Au bout de trente secondes, la plateforme rétrécit.",
+    "Soyez la dernière voiture sur la plateforme."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to drive; tap to boost (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to drive, click to boost.",
-    "Keyboard: the arrows or WASD to drive, Space or Enter to boost. Two on one device: WASD and Space for one car, the arrows and Enter for the other."
+    "Téléphones et tablettes : maintenez là où vous voulez rouler ; touchez pour le turbo (ou utilisez un deuxième doigt). À deux sur un appareil : chacun utilise la moitié de l'écran de son côté.",
+    "Souris : maintenez le bouton là où vous voulez rouler, cliquez pour le turbo.",
+    "Clavier : les flèches ou WASD pour rouler, Espace ou Entrée pour le turbo. À deux sur un appareil : WASD et Espace pour une voiture, les flèches et Entrée pour l'autre."
   ],
   "tips": [
-    "Hit from the middle's side: the shove sends them outwards.",
-    "Keep away from the edge, and slow down before you get there.",
-    "Save the boost for a car near the edge.",
-    "A head-on bump stops both cars: hit from the side instead.",
-    "When the platform is small, stay in the middle and let the others come."
+    "Frappez depuis le côté du centre : la poussée les envoie vers l'extérieur.",
+    "Restez loin du bord, et ralentissez avant d'y arriver.",
+    "Gardez le turbo pour une voiture près du bord.",
+    "Un choc de face arrête les deux voitures : frappez plutôt sur le côté.",
+    "Quand la plateforme est petite, restez au centre et laissez venir les autres."
   ],
   "faq": [
     {
-      "question": "Is Bumper Cars free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Autos tamponneuses est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "When is a car out?",
-      "answer": "When its middle goes over the edge of the platform."
+      "question": "Quand une voiture est-elle éliminée ?",
+      "answer": "Quand son centre passe le bord de la plateforme."
     },
     {
-      "question": "What if several cars are left when the time runs out?",
-      "answer": "After two and a half minutes, every car still on shares first place."
+      "question": "Et s'il reste plusieurs voitures à la fin du temps ?",
+      "answer": "Au bout de deux minutes et demie, toutes les voitures encore sur la plateforme partagent la première place."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Puis-je mettre en pause ?",
+      "answer": "Contre des bots ou sur un appareil, oui, avec le bouton pause du jeu. En ligne, la partie continue."
     }
   ],
   "ui": {
-    "rinkLabel": "Autos Tamponneuses. Reste {time}. Encore en piste : {count}.",
-    "onShown": "En piste : {count}",
+    "rinkLabel": "Autos tamponneuses. Reste {time}. Encore en piste : {count}.",
+    "onShown": "En piste : {count}",
     "boostShown": "Turbo",
-    "outSaid": "Tombé : {name}.",
-    "controlsHint": "Maintenez où conduire ; touchez (ou Espace) pour le turbo. Touches : flèches ou WASD."
+    "outSaid": "Tombé : {name}.",
+    "controlsHint": "Maintenez où conduire ; touchez (ou Espace) pour le turbo. Touches : flèches ou WASD."
   },
   "achievements": {
     "champion": {
       "name": "Dernière voiture",
-      "description": "Gagnez {count, plural, one {# manche} other {# manches}} d'Autos Tamponneuses"
+      "description": "Gagnez {count, plural, one {# manche} other {# manches}} d'Autos tamponneuses"
     },
     "regular": {
       "name": "Habitué",
-      "description": "Jouez {count, plural, one {# manche} other {# manches}} d'Autos Tamponneuses"
+      "description": "Jouez {count, plural, one {# manche} other {# manches}} d'Autos tamponneuses"
     }
   },
   "leaderboards": {}

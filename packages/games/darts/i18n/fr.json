@@ -1,66 +1,66 @@
 {
   "name": "Fléchettes",
   "tagline": "Visez, gardez la main sûre et finissez sur un double.",
-  "description": "Jouez aux fléchettes gratuitement : 501, 301 ou Tour de l'horloge, de 1 à 4 joueurs. Visez, choisissez l'instant et finissez sur un double. Bots, amis ou en ligne.",
+  "description": "Jouez aux fléchettes gratuitement : 501, 301 ou Tour de l'horloge, de 1 à 4 joueurs. Visez, choisissez l'instant et finissez sur un double. Bots, amis ou en ligne.",
   "about": [
-    "Darts is the pub game played the world over: three darts a visit, a round board split into twenty numbers, and a lot of arithmetic at the end. The thin outer ring doubles a number and the inner ring trebles it, so treble 20, worth 60, is the best single dart on the board. The bull at the centre is worth 50, and the green ring around it 25.",
-    "In 501 everyone starts on 501 points and counts down. The last dart must land on a double (or the bull) and take you to exactly zero. Score more than you have left, leave yourself on 1, or reach zero without a double, and that's a bust: the whole visit is cancelled. 301 is the same game, shorter. Around the Clock is gentler: hit 1, then 2, then 3, all the way to 20, and finish on the bull.",
-    "Your aim sways a little, as a real hand does, so the moment you let go matters as much as where you point. You can play alone to practise, against bots on three levels, with friends on one device, or online with up to four players. A match lasts a few minutes."
+    "Les fléchettes sont le jeu de bar pratiqué dans le monde entier : trois fléchettes par volée, une cible ronde divisée en vingt numéros, et beaucoup de calcul à la fin. Le fin anneau extérieur double un numéro et l'anneau intérieur le triple, si bien que le triple 20, qui vaut 60, est la meilleure fléchette de la cible. Le bull au centre vaut 50, et l'anneau vert autour, 25.",
+    "Au 501, chacun part de 501 points et compte à rebours. La dernière fléchette doit tomber dans un double (ou le bull) et vous amener exactement à zéro. Marquez plus qu'il ne vous reste, restez à 1 ou arrivez à zéro sans double, et c'est dépassé : toute la volée est annulée. Le 301 est le même jeu, en plus court. Le Tour de l'horloge est plus doux : touchez le 1, puis le 2, puis le 3, jusqu'au 20, et finissez sur le bull.",
+    "Votre visée oscille un peu, comme une vraie main, alors le moment où vous lâchez compte autant que l'endroit visé. Vous pouvez jouer seul pour vous entraîner, contre des bots de trois niveaux, entre amis sur un appareil ou en ligne avec jusqu'à quatre joueurs. Une partie dure quelques minutes."
   ],
   "howToPlay": [
-    "Choose 501, 301 or Around the Clock, then pick the players and start.",
-    "On your visit you throw three darts. Aim at the board, wait for the sway to bring the aim where you want it, and throw.",
-    "A dart in the outer ring counts double, in the inner ring treble. The bull is 50 and the ring around it 25.",
-    "501 and 301: take your score down to exactly zero, with the last dart in a double or the bull. Going below zero, to 1, or to zero without a double is a bust, and your score goes back to where the visit started.",
-    "Around the Clock: hit each number from 1 to 20 in order (any ring counts), then the bull.",
-    "The first player to finish wins. If nobody has finished after 30 visits each, whoever got furthest wins."
+    "Choisissez 501, 301 ou Tour de l'horloge, puis les joueurs, et commencez.",
+    "À votre volée, vous lancez trois fléchettes. Visez la cible, attendez que l'oscillation amène le viseur où vous voulez, et lancez.",
+    "Une fléchette dans l'anneau extérieur compte double, dans l'anneau intérieur triple. Le bull vaut 50 et l'anneau autour 25.",
+    "501 et 301 : ramenez votre score exactement à zéro, la dernière fléchette dans un double ou le bull. Passer sous zéro, rester à 1 ou atteindre zéro sans double, c'est dépassé, et votre score revient à celui du début de la volée.",
+    "Tour de l'horloge : touchez chaque numéro de 1 à 20 dans l'ordre (n'importe quel anneau compte), puis le bull.",
+    "Le premier à finir gagne. Si personne n'a fini après 30 volées chacun, celui qui est allé le plus loin gagne."
   ],
   "controls": [
-    "Phones and tablets: press on the board and drag to aim (the aim sits just above your finger, so you can see it), then lift your finger to throw.",
-    "Mouse: the aim follows the pointer; click to throw.",
-    "Keyboard: move the aim with the arrow keys (hold Shift for bigger steps) and press Space or Enter to throw. \"Aim at\" jumps to any number, double, treble or the bull.",
-    "Throw also throws, from wherever the aim is. Against bots, Undo takes back your last dart and the bots' replies."
+    "Téléphones et tablettes : appuyez sur la cible et faites glisser pour viser (le viseur se place juste au-dessus de votre doigt pour rester visible), puis levez le doigt pour lancer.",
+    "Souris : le viseur suit le pointeur ; cliquez pour lancer.",
+    "Clavier : déplacez le viseur avec les flèches (avec Maj, par grands pas) et appuyez sur Espace ou Entrée pour lancer. « Viser » saute à n'importe quel numéro, double, triple ou au bull.",
+    "Lancer lance aussi, depuis la position du viseur. Contre des bots, Annuler reprend votre dernière fléchette et les réponses des bots."
   ],
   "tips": [
-    "Watch the sway for a moment before throwing: it moves in a steady rhythm, and you can learn when it passes through your target.",
-    "Treble 20 scores the most, but when you keep missing into the 1 and the 5, treble 19 is a safer place to score.",
-    "Plan your finish: from 40 you need one dart (double 20), and a miss into single 20 leaves double 10. Even numbers below 40 are good to leave.",
-    "With an odd number left, hit a single first to make it even. From 41, single 1 leaves double 20.",
-    "In Around the Clock, aim for the wide single areas between the rings: any part of the number counts."
+    "Observez l'oscillation un instant avant de lancer : elle suit un rythme régulier, et vous pouvez apprendre quand elle passe sur votre cible.",
+    "Le triple 20 rapporte le plus, mais si vous manquez sans cesse vers le 1 et le 5, le triple 19 est un endroit plus sûr pour marquer.",
+    "Préparez votre finish : à 40, il vous faut une fléchette (double 20), et un raté dans le 20 simple laisse double 10. Les nombres pairs sous 40 sont de bons restes.",
+    "Avec un nombre impair restant, touchez d'abord un simple pour le rendre pair. À 41, le 1 simple laisse double 20.",
+    "Au Tour de l'horloge, visez les larges zones simples entre les anneaux : n'importe quelle partie du numéro compte."
   ],
   "faq": [
     {
-      "question": "Is this darts game free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ce jeu de fléchettes est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Why did my score go back after a visit?",
-      "answer": "That was a bust: the dart took you below zero, left you on 1, or reached zero without landing on a double. In 501 and 301 the whole visit then counts for nothing."
+      "question": "Pourquoi mon score est-il revenu en arrière après une volée ?",
+      "answer": "C'était un dépassement : la fléchette vous a fait passer sous zéro, vous a laissé à 1 ou vous a amené à zéro sans tomber dans un double. Au 501 et au 301, toute la volée ne compte alors pas."
     },
     {
-      "question": "Why didn't my dart land exactly where I aimed?",
-      "answer": "Two reasons: the aim sways, so it may have moved just as you threw, and every dart lands a few millimetres from the aim, as real darts do."
+      "question": "Pourquoi ma fléchette n'est-elle pas tombée exactement là où je visais ?",
+      "answer": "Pour deux raisons : la visée oscille, elle a donc pu bouger au moment du lancer, et chaque fléchette tombe à quelques millimètres du viseur, comme les vraies."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy scores about 35 points a visit, medium about 45 and hard about 75, and they plan their finishes the way players do."
+      "question": "Quelle est la force des bots ?",
+      "answer": "Facile marque environ 35 points par volée, Moyen environ 45 et Difficile environ 75, et ils préparent leurs finishes comme le font les joueurs."
     },
     {
-      "question": "Can I play alone?",
-      "answer": "Yes: choose one player to practise 501, 301 or Around the Clock. Your result is how many darts you needed."
+      "question": "Puis-je jouer seul ?",
+      "answer": "Oui : choisissez un joueur pour vous entraîner au 501, au 301 ou au Tour de l'horloge. Votre résultat est le nombre de fléchettes nécessaires."
     }
   ],
   "ui": {
     "boardLabel": "Cible de fléchettes",
     "keysHint": "Les flèches visent, Maj va plus loin, Espace lance.",
-    "aiming": "Visée : {hit}.",
+    "aiming": "Visée : {hit}.",
     "aimAt": "Viser",
     "throw": "Lancer",
     "undo": "Annuler",
     "left": "Reste {count}",
-    "next": "Suivant : {target}",
+    "next": "Suivant : {target}",
     "done": "Terminé",
-    "visit": "Volée : {score}",
+    "visit": "Volée : {score}",
     "bust": "Dépassé",
     "hitSingle": "{n}",
     "hitDouble": "Double {n}",
@@ -70,10 +70,10 @@
     "hitMiss": "Raté",
     "shortDouble": "D{n}",
     "shortTriple": "T{n}",
-    "saidScore": "{name} : {hit}. Reste {left}.",
-    "saidClock": "{name} : {hit}. Suivant : {target}.",
-    "saidBust": "{name} : {hit}. Dépassé, retour à {left}.",
-    "saidCheckout": "Terminé, {name} : {hit} !",
+    "saidScore": "{name} : {hit}. Reste {left}.",
+    "saidClock": "{name} : {hit}. Suivant : {target}.",
+    "saidBust": "{name} : {hit}. Dépassé, retour à {left}.",
+    "saidCheckout": "Terminé, {name} : {hit} !",
     "variant": "Jeu",
     "v501": "501",
     "v301": "301",

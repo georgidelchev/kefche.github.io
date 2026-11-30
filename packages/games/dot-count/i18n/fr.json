@@ -1,83 +1,83 @@
 {
-  "name": "Compte les Points",
-  "tagline": "Un éclair de points : combien y en avait-il ?",
-  "description": "Joue gratuitement à Compte les Points : des points apparaissent un instant, puis tu dis combien. Dix manches pour compter et estimer, ou en ligne.",
+  "name": "Compte les points",
+  "tagline": "Un éclair de points : combien y en avait-il ?",
+  "description": "Jouez gratuitement à Compte les points : des points apparaissent un instant, puis vous dites combien. Dix manches pour compter et estimer, ou en ligne.",
   "about": [
-    "Dot Count flashes a field of dots for just over a second, then hides it and asks: how many were there? The first rounds have few enough dots to count if you're quick. By the end there are up to forty, far too many to count, and you have to trust your sense of quantity.",
-    "Every round is scored by how close you got. An exact answer earns 100 points; a near miss still earns most of them, and the points fall away the further off you are. Ten rounds make a game, so the best possible score is 1,000.",
-    "Estimating at a glance is a real skill that gets better with practice: you learn to see small groups, like five or six, as a single shape and add them up. Race friends online and you'll all see the same dots in the same places."
+    "Compte les points affiche un champ de points pendant un peu plus d'une seconde, le cache, puis demande : combien y en avait-il ? Les premières manches ont assez peu de points pour les compter si vous êtes rapide. À la fin, il y en a jusqu'à quarante, bien trop pour compter, et il faut se fier à votre sens des quantités.",
+    "Chaque manche est notée selon votre écart. Une réponse exacte rapporte 100 points ; être tout près en rapporte encore la plupart, et les points baissent à mesure que vous vous éloignez. Dix manches font une partie, le meilleur score possible est donc 1 000.",
+    "Estimer d'un coup d'œil est une vraie compétence qui progresse avec la pratique : vous apprenez à voir de petits groupes, de cinq ou six, comme une seule forme et à les additionner. Affrontez vos amis en ligne et vous verrez tous les mêmes points aux mêmes endroits."
   ],
   "howToPlay": [
-    "Press Start. Each round, dots appear for 1.2 seconds and then disappear.",
-    "Type how many you think there were and press OK.",
-    "The dots come back with the real count and your points.",
-    "An exact answer scores 100. Close answers score less, the further off the fewer.",
-    "After ten rounds you see your total out of 1,000."
+    "Appuyez sur Commencer. À chaque manche, des points apparaissent pendant 1,2 seconde puis disparaissent.",
+    "Tapez combien il y en avait selon vous et appuyez sur OK.",
+    "Les points reviennent avec le vrai nombre et vos points.",
+    "Une réponse exacte vaut 100. Les réponses proches valent moins, d'autant moins qu'elles sont loin.",
+    "Après dix manches, vous voyez votre total sur 1 000."
   ],
   "controls": [
-    "Phones and tablets: tap the number keys under the field, then OK.",
-    "Mouse: click the number keys, then OK.",
-    "Keyboard: type the digits, Backspace to correct, Enter to answer.",
-    "Pause or start again from the bar above the game. Pausing during a showing shows the dots again on return."
+    "Téléphones et tablettes : touchez les touches numériques sous le champ, puis OK.",
+    "Souris : cliquez sur les touches numériques, puis sur OK.",
+    "Clavier : tapez les chiffres, Retour arrière pour corriger, Entrée pour répondre.",
+    "Mettez en pause ou recommencez depuis la barre au-dessus du jeu. Une pause pendant l'affichage montre à nouveau les points au retour."
   ],
   "tips": [
-    "Don't count one by one: look for small groups of three, four or five and add them up.",
-    "Split the field into quarters in your mind and estimate each.",
-    "On the big rounds, a quick estimate beats a count you can't finish.",
-    "Being a little off still scores well, so always answer something.",
-    "Take a breath before each round: the dots show only once."
+    "Ne comptez pas un par un : cherchez de petits groupes de trois, quatre ou cinq et additionnez-les.",
+    "Divisez mentalement le champ en quarts et estimez chacun.",
+    "Dans les grandes manches, une estimation rapide vaut mieux qu'un comptage que vous ne finirez pas.",
+    "Être un peu à côté rapporte encore bien, alors répondez toujours quelque chose.",
+    "Respirez avant chaque manche : les points ne s'affichent qu'une fois."
   ],
   "faq": [
     {
-      "question": "Is Dot Count free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Compte les points est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 600 is typical. Over 800 means your estimates are sharp; 900 and up is excellent."
+      "question": "Qu'est-ce qu'un bon score ?",
+      "answer": "Environ 600, c'est courant. Plus de 800, vos estimations sont fines ; à partir de 900, c'est excellent."
     },
     {
-      "question": "How are points worked out?",
-      "answer": "An exact answer is 100. Otherwise you get up to 90, falling the further you are from the real count, to nothing at half the count away."
+      "question": "Comment les points sont-ils calculés ?",
+      "answer": "Une réponse exacte vaut 100. Sinon, vous obtenez jusqu'à 90, d'autant moins que vous êtes loin du vrai nombre, jusqu'à zéro pour un écart de la moitié du nombre."
     },
     {
-      "question": "Can I see the dots again?",
-      "answer": "Only after you answer, when they come back with the real count. Each round shows them once."
+      "question": "Puis-je revoir les points ?",
+      "answer": "Seulement après avoir répondu, quand ils reviennent avec le vrai nombre. Chaque manche les montre une fois."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room sees the same ten fields of dots. The most points wins."
+      "question": "Comment fonctionnent les courses ?",
+      "answer": "Tout le monde dans le salon voit les mêmes dix champs de points. Le plus de points l'emporte."
     }
   ],
   "ui": {
-    "chooseTitle": "Compte les Points",
+    "chooseTitle": "Compte les points",
     "start": "Commencer",
     "startDetail": "Dix manches",
-    "best": "Record : {n} points",
+    "best": "Record : {n} points",
     "round": "Manche",
     "of": "{n} / {total}",
     "points": "Points",
-    "dotsShowing": "Points affichés : compte-les",
-    "reveal": "Il y en avait {n}. Tu as dit {guess} : {points} points.",
+    "dotsShowing": "Points affichés : comptez-les",
+    "reveal": "Il y en avait {n}. Vous avez dit {guess} : {points} points.",
     "fieldLabel": "Champ de points",
-    "getReady": "Prépare-toi",
-    "final": "Fin : {n} points sur 1000.",
-    "howMany": "Combien de points y avait-il ?",
-    "yourAnswer": "Ta réponse",
+    "getReady": "Préparez-vous",
+    "final": "Fin : {n} points sur 1000.",
+    "howMany": "Combien de points y avait-il ?",
+    "yourAnswer": "Votre réponse",
     "keypad": "Touches numériques",
     "backspace": "Effacer un chiffre",
     "ok": "OK",
-    "newBest": "Nouveau record !",
+    "newBest": "Nouveau record !",
     "quit": "Quitter"
   },
   "achievements": {
     "played": {
       "name": "Tête à chiffres",
-      "description": "Joue {count, plural, one {# partie} other {# parties}}"
+      "description": "Jouez {count, plural, one {# partie} other {# parties}}"
     },
     "sharp-eye": {
       "name": "Coup d'œil",
-      "description": "Marque {count} points en une partie"
+      "description": "Marquez {count} points en une partie"
     }
   },
   "leaderboards": {

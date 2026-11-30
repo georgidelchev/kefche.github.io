@@ -3,49 +3,49 @@
   "tagline": "Lancez le dé, sortez vos pions, renvoyez les autres et filez au centre.",
   "description": "Jouez au Ludo gratuitement dans votre navigateur, de 2 à 4, avec quatre ou deux pions et un dé équitable tiré par le serveur. Contre des bots, à plusieurs ou en ligne.",
   "about": [
-    "Ludo is the family race game played around the world, from the old Indian game of Pachisi. Two to four players each bring their tokens out of their yard, once around the cross-shaped board, up their own home column and into the middle.",
-    "The die decides how far you go. A 6 brings a token out of the yard and gives you another roll, but a third 6 in a row ends your turn. Land on a lone token of another colour and it goes back to its yard, unless it stands on a start square or a star, which are safe. Two of one colour together can't be hit.",
-    "You need the exact number to reach home. The first player with every token home wins. Play with four tokens each, or two for a quicker game. Online, the die is rolled on our server, so nobody can know the next roll."
+    "Le Ludo est le jeu de course familial joué dans le monde entier, issu du vieux jeu indien du pachisi et cousin des petits chevaux. De deux à quatre joueurs sortent leurs pions de leur écurie, font un tour du plateau en forme de croix, remontent leur propre colonne d'arrivée et rejoignent le centre.",
+    "Le dé décide de la distance. Un 6 sort un pion de l'écurie et vous donne un nouveau lancer, mais un troisième 6 d'affilée met fin à votre tour. Arrivez sur un pion isolé d'une autre couleur et il retourne à son écurie, sauf s'il se trouve sur une case de départ ou une étoile, qui sont protégées. Deux pions d'une même couleur ensemble ne peuvent pas être pris.",
+    "Il faut le nombre exact pour arriver. Le premier joueur qui a ramené tous ses pions gagne. Jouez avec quatre pions chacun, ou deux pour une partie plus rapide. En ligne, le dé est lancé sur notre serveur, donc personne ne peut connaître le prochain lancer."
   ],
   "howToPlay": [
-    "Choose four tokens or two, then Play vs bots, Play on this device, or create a room.",
-    "The die is rolled for you at the start of each turn.",
-    "Tap one of your ringed tokens to move it by the roll. You need a 6 to bring a token out of the yard.",
-    "If no token can move, the turn passes on by itself.",
-    "Landing on a lone token of another colour sends it back to its yard, except on start squares and stars.",
-    "Go once around the board and up your home column; the last steps need the exact number."
+    "Choisissez quatre pions ou deux, puis Jouer contre des bots, Jouer sur cet appareil, ou créez un salon.",
+    "Le dé est lancé pour vous au début de chaque tour.",
+    "Touchez un de vos pions entourés pour l'avancer du résultat. Il faut un 6 pour sortir un pion de l'écurie.",
+    "Si aucun pion ne peut avancer, le tour passe tout seul.",
+    "Arriver sur un pion isolé d'une autre couleur le renvoie à son écurie, sauf sur les cases de départ et les étoiles.",
+    "Faites un tour du plateau puis remontez votre colonne d'arrivée ; les derniers pas demandent le nombre exact."
   ],
   "controls": [
-    "Phones and tablets: tap a ringed token to move it.",
-    "Mouse: click a ringed token.",
-    "Keyboard: Tab moves between the tokens that can move; Enter or Space moves one."
+    "Téléphones et tablettes : touchez un pion entouré pour l'avancer.",
+    "Souris : cliquez sur un pion entouré.",
+    "Clavier : Tab passe d'un pion jouable à l'autre ; Entrée ou Espace en avance un."
   ],
   "tips": [
-    "Bring a second token out early: two tokens in play give you a choice on every roll.",
-    "A token just in front of an opponent is in danger; a token on a star or a start square is safe.",
-    "Two of your tokens on one square form a block that can't be hit.",
-    "Hit when you can, above all a token that has gone a long way."
+    "Sortez tôt un deuxième pion : avec deux pions en jeu, vous avez le choix à chaque lancer.",
+    "Un pion juste devant un adversaire est en danger ; un pion sur une étoile ou une case de départ est protégé.",
+    "Deux de vos pions sur une même case forment un blocage qui ne peut pas être pris.",
+    "Prenez quand vous le pouvez, surtout un pion qui a déjà fait beaucoup de chemin."
   ],
   "faq": [
     {
-      "question": "Is Ludo free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le Ludo est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Is the die fair?",
-      "answer": "Yes. Online it's rolled on our server, and the seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "Le dé est-il équitable ?",
+      "answer": "Oui. En ligne, il est lancé sur notre serveur, et la graine des lancers est révélée à la fin et correspond à l'empreinte affichée au début."
     },
     {
-      "question": "Why can't I move?",
-      "answer": "A token in the yard needs a 6 to come out, and a token near home needs the exact number. When no token can move, the turn passes on."
+      "question": "Pourquoi ne puis-je pas avancer ?",
+      "answer": "Un pion dans l'écurie a besoin d'un 6 pour sortir, et un pion près de l'arrivée a besoin du nombre exact. Quand aucun pion ne peut avancer, le tour passe."
     },
     {
-      "question": "Which squares are safe?",
-      "answer": "Every start square (in a player's colour) and the squares with a star. A token there can't be hit."
+      "question": "Quelles cases sont protégées ?",
+      "answer": "Chaque case de départ (à la couleur d'un joueur) et les cases marquées d'une étoile. Un pion qui s'y trouve ne peut pas être pris."
     },
     {
-      "question": "Can I play with fewer tokens?",
-      "answer": "Yes. Choose two tokens each for a quicker game."
+      "question": "Puis-je jouer avec moins de pions ?",
+      "answer": "Oui. Choisissez deux pions chacun pour une partie plus rapide."
     }
   ],
   "ui": {
@@ -60,8 +60,8 @@
     "inColumn": "colonne d'arrivée, case {n}",
     "onTrack": "case {n} du parcours",
     "canMove": "Peut avancer.",
-    "rolled": "Dé : {value}, {name}",
-    "passed": "Aucun coup : {name}",
+    "rolled": "Dé : {value}, {name}",
+    "passed": "Aucun coup : {name}",
     "tokensOption": "Pions",
     "tokens4": "4 chacun",
     "tokens2": "2 chacun"

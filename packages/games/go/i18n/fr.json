@@ -1,48 +1,48 @@
 {
   "name": "Go",
   "tagline": "Entourez plus de plateau que votre adversaire, pierre après pierre.",
-  "description": "Jouez au go gratuitement dans le navigateur : 9 × 9 ou 13 × 13, décompte japonais et komi. Contre un bot, à deux ou en ligne.",
+  "description": "Jouez au go gratuitement dans le navigateur : 9 × 9 ou 13 × 13, décompte japonais et komi. Contre un bot, à deux ou en ligne.",
   "about": [
-    "Go is a strategy game for two players that has been played for thousands of years. Black and White take turns placing stones on the intersections of a grid, and stones never move once placed. The aim is to surround more of the board than your opponent: empty points you enclose become your territory, and stones that are completely surrounded are captured.",
-    "The rules are few, but the game is deep. A group of stones stays on the board while it has at least one empty point next to it, called a liberty. Fill a group's last liberty and it's captured. You may not play a stone that would have no liberties unless it captures something, and the ko rule stops both players from taking back the same single stone forever.",
-    "The game ends when both players pass. The board then shows the count: each side's territory and the stones that can't escape capture. You can mark groups dead or alive before accepting. Here you play on 9 × 9, the size most games online use, or on the larger 13 × 13 board, against a bot on three levels, with a friend on one device, or online."
+    "Le go est un jeu de stratégie pour deux joué depuis des milliers d'années. Noir et Blanc posent à tour de rôle des pierres sur les intersections d'une grille, et les pierres ne bougent plus une fois posées. Le but est d'entourer plus de plateau que l'adversaire : les points vides que vous encerclez deviennent votre territoire, et les pierres complètement entourées sont capturées.",
+    "Les règles sont peu nombreuses, mais le jeu est profond. Un groupe de pierres reste sur le plateau tant qu'il a au moins un point vide à côté de lui, appelé liberté. Occupez la dernière liberté d'un groupe et il est capturé. Vous ne pouvez pas jouer une pierre qui n'aurait aucune liberté, sauf si elle capture quelque chose, et la règle du ko empêche les deux joueurs de reprendre la même pierre sans fin.",
+    "La partie se termine quand les deux joueurs passent. Le plateau affiche alors le décompte : le territoire de chaque camp et les pierres qui ne peuvent pas échapper à la capture. Vous pouvez marquer des groupes morts ou vivants avant d'accepter. Ici, vous jouez sur 9 × 9, la taille de la plupart des parties en ligne, ou sur le plateau plus grand de 13 × 13, contre un bot de trois niveaux, avec un ami sur un appareil ou en ligne."
   ],
   "howToPlay": [
-    "Choose the board size, then Play vs bots or Play on this device. Black moves first.",
-    "On your turn, place a stone on any empty intersection, or pass.",
-    "A stone or a group of connected stones is captured when the other player fills every empty point next to it. Captured stones are prisoners.",
-    "You can't play a stone that would have no liberties, unless it captures. When one stone has just captured a single stone, the other player can't take it back at once (ko): play elsewhere first.",
-    "When both players pass, the count starts. Mark any group that can't live as dead, then accept. Each side scores its territory and prisoners, White adds 6.5 points of komi, and the higher score wins."
+    "Choisissez la taille du plateau, puis Jouer contre des bots ou Jouer sur cet appareil. Noir commence.",
+    "À votre tour, posez une pierre sur n'importe quelle intersection libre, ou passez.",
+    "Une pierre ou un groupe de pierres reliées est capturé quand l'autre joueur occupe chaque point vide à côté. Les pierres capturées sont des prisonniers.",
+    "Vous ne pouvez pas jouer une pierre qui n'aurait aucune liberté, sauf si elle capture. Quand une pierre vient de capturer une seule pierre, l'autre joueur ne peut pas la reprendre aussitôt (ko) : jouez d'abord ailleurs.",
+    "Quand les deux joueurs passent, le décompte commence. Marquez comme mort tout groupe qui ne peut pas vivre, puis acceptez. Chaque camp compte son territoire et ses prisonniers, Blanc ajoute 6,5 points de komi, et le plus haut score gagne."
   ],
   "controls": [
-    "Phones and tablets: tap an intersection to play there. Use Pass when you have nothing useful left to play.",
-    "During the count, tap a group to mark it dead or alive, then Accept count or Resume play.",
-    "Keyboard: move around the board with the arrow keys, and press Enter or Space to play or to mark a group.",
-    "Against bots, Undo takes back your last move and the bot's reply. Resign asks you to tap again to be sure."
+    "Téléphones et tablettes : touchez une intersection pour y jouer. Utilisez Passer quand il ne reste rien d'utile à jouer.",
+    "Pendant le décompte, touchez un groupe pour le marquer mort ou vivant, puis Accepter le décompte ou Reprendre la partie.",
+    "Clavier : déplacez-vous sur le plateau avec les flèches et appuyez sur Entrée ou Espace pour jouer ou marquer un groupe.",
+    "Contre des bots, Annuler reprend votre dernier coup et la réponse du bot. Abandonner vous demande de toucher à nouveau pour confirmer."
   ],
   "tips": [
-    "Start in the corners, then the sides, then the centre: territory is easiest to enclose near the edge.",
-    "Keep your stones connected, or close enough to connect. Separate weak groups are easy to attack.",
-    "A group needs two separate eyes, two enclosed empty points, to live for good.",
-    "Count your opponent's liberties before you attack. The group with more liberties usually wins a fight.",
-    "Don't pass too early: check that every border between your territory and your opponent's is closed."
+    "Commencez par les coins, puis les bords, puis le centre : c'est près du bord que le territoire s'encercle le plus facilement.",
+    "Gardez vos pierres reliées, ou assez proches pour se relier. Les groupes faibles et séparés sont faciles à attaquer.",
+    "Un groupe a besoin de deux yeux séparés, deux points vides enclos, pour vivre définitivement.",
+    "Comptez les libertés de l'adversaire avant d'attaquer. Le groupe qui a le plus de libertés gagne généralement le combat.",
+    "Ne passez pas trop tôt : vérifiez que chaque frontière entre votre territoire et celui de l'adversaire est fermée."
   ],
   "faq": [
     {
-      "question": "Is Go free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le go est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "How is the score counted?",
-      "answer": "With Japanese counting: each side scores the empty points it surrounds plus the stones it captured, including the other side's dead stones at the end. White gets 6.5 points of komi for moving second, so there are no draws."
+      "question": "Comment le score est-il compté ?",
+      "answer": "Selon le décompte japonais : chaque camp compte les points vides qu'il entoure plus les pierres qu'il a capturées, y compris les pierres mortes de l'autre camp à la fin. Blanc reçoit 6,5 points de komi pour jouer en second, il n'y a donc pas d'égalité."
     },
     {
-      "question": "What if we disagree about which stones are dead?",
-      "answer": "During the count, either player can mark a group dead or alive; the other then reviews it. If you can't agree, Resume play and settle it on the board."
+      "question": "Et si nous ne sommes pas d'accord sur les pierres mortes ?",
+      "answer": "Pendant le décompte, chaque joueur peut marquer un groupe mort ou vivant ; l'autre le vérifie ensuite. Si vous n'êtes pas d'accord, reprenez la partie et réglez-le sur le plateau."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "They use Monte Carlo search, playing out many random games to choose a move. On 9 × 9 the hard bot is a fair test for a beginner; on 13 × 13 it's weaker."
+      "question": "Quelle est la force des bots ?",
+      "answer": "Ils utilisent la recherche de Monte-Carlo, en jouant de nombreuses parties au hasard pour choisir un coup. Sur 9 × 9, le bot difficile est un bon test pour un débutant ; sur 13 × 13, il est plus faible."
     }
   ],
   "ui": {
@@ -65,14 +65,14 @@
     "played": "{name} joue en {point}.",
     "capturedStones": "{name} joue en {point} et prend {count}.",
     "passed": "{name} passe.",
-    "passedTwice": "Les deux joueurs ont passé : le décompte.",
+    "passedTwice": "Les deux joueurs ont passé : le décompte.",
     "scoringTitle": "Le décompte",
     "scoringHelp": "Touchez un groupe pour le marquer mort ou vivant, puis acceptez le décompte.",
     "accept": "Accepter le décompte",
     "resume": "Reprendre la partie",
     "waiting": "En attente de {name}.",
-    "scoreLine": "{name} : {total} ({territory} de territoire + {prisoners} prisonniers)",
-    "scoreLineKomi": "{name} : {total} ({territory} de territoire + {prisoners} prisonniers + {komi} de komi)",
+    "scoreLine": "{name} : {total} ({territory} de territoire + {prisoners} prisonniers)",
+    "scoreLineKomi": "{name} : {total} ({territory} de territoire + {prisoners} prisonniers + {komi} de komi)",
     "resigned": "{name} abandonne.",
     "size": "Goban",
     "size9": "9 × 9",
@@ -85,7 +85,7 @@
     },
     "streak": {
       "name": "En série",
-      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d’affilée"
+      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d'affilée"
     },
     "rated": {
       "name": "Joueur classé",

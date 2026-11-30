@@ -1,61 +1,61 @@
 {
   "name": "Bataille",
-  "tagline": "Retournez, comparez, la plus forte carte l'emporte. Égalité : bataille !",
-  "description": "Jouez à la Bataille gratuitement : retournez les cartes, gagnez les manches et livrez bataille en cas d’égalité. Contre un bot, à deux ou en ligne.",
+  "tagline": "Retournez, comparez, la plus forte carte l'emporte. Égalité : bataille !",
+  "description": "Jouez à la Bataille gratuitement : retournez les cartes, gagnez les manches et livrez bataille en cas d'égalité. Contre un bot, à deux ou en ligne.",
   "about": [
-    "War is the card game many people learn first, and it needs no strategy at all: the deck decides. Two players split a shuffled deck of 52 cards face down. In each battle both flip their top card, and the higher card wins both. Aces are high, then kings, queens and jacks, down to the twos.",
-    "When the two cards are the same rank, it's war. Each player lays up to three cards face down, then flips another one, and the higher of those takes everything on the table. A war can follow a war, so a single battle can swing a dozen cards. Won cards go to the bottom of the winner's pile, and the game goes on until one player has every card.",
-    "A full game of War can take a very long time, so here you choose how long it lasts: 100 battles, 300, or to the end (stopping at 1000 battles). When the battles run out, the bigger pile wins. Play against a bot, with a friend on one device, or online, where the shuffles happen on our server so nobody can know the order of the cards. Turn on Play by itself and just watch the battles."
+    "La bataille est le jeu de cartes que beaucoup apprennent en premier, et il ne demande aucune stratégie : c'est le paquet qui décide. Deux joueurs se partagent un paquet mélangé de 52 cartes, face cachée. À chaque manche, les deux retournent leur carte du dessus, et la plus haute remporte les deux. L'as est le plus fort, puis le roi, la dame et le valet, jusqu'au deux.",
+    "Quand les deux cartes sont de même valeur, c'est la bataille. Chaque joueur pose jusqu'à trois cartes face cachée, puis en retourne une autre, et la plus haute des deux remporte tout ce qui est sur la table. Une bataille peut en suivre une autre, si bien qu'une seule manche peut faire passer une douzaine de cartes. Les cartes gagnées vont sous le tas du gagnant, et la partie continue jusqu'à ce qu'un joueur ait toutes les cartes.",
+    "Une partie complète de bataille peut durer très longtemps, alors ici vous choisissez sa durée : 100 manches, 300, ou jusqu'au bout (arrêt à 1000 manches). Quand les manches sont écoulées, le plus gros tas gagne. Jouez contre un bot, avec un ami sur un appareil ou en ligne, où le mélange se fait sur notre serveur pour que personne ne puisse connaître l'ordre des cartes. Activez Jouer tout seul et regardez simplement les manches."
   ],
   "howToPlay": [
-    "Choose how many battles to play, then Play vs bots or Play on this device. Each player gets 26 cards face down.",
-    "Both players flip their top card. The higher rank takes both cards; aces are high.",
-    "On a tie it's war: each player lays up to three cards face down and flips one more. The higher card takes everything.",
-    "Won cards go to the bottom of the winner's pile.",
-    "A player who runs out of cards loses. When the battles you chose are over, the player with more cards wins; equal piles are a draw."
+    "Choisissez le nombre de manches, puis Jouer contre des bots ou Jouer sur cet appareil. Chaque joueur reçoit 26 cartes face cachée.",
+    "Les deux joueurs retournent leur carte du dessus. La plus haute valeur remporte les deux cartes ; l'as est le plus fort.",
+    "En cas d'égalité, c'est la bataille : chaque joueur pose jusqu'à trois cartes face cachée et en retourne une de plus. La plus haute carte remporte tout.",
+    "Les cartes gagnées vont sous le tas du gagnant.",
+    "Un joueur qui n'a plus de cartes perd. Quand les manches choisies sont terminées, le joueur qui a le plus de cartes gagne ; des tas égaux font match nul."
   ],
   "controls": [
-    "Phones and tablets: tap Flip when it's your turn.",
-    "Mouse: click Flip.",
-    "Keyboard: move to Flip with Tab and press Enter or Space.",
-    "Play by itself flips for you as soon as it's your turn."
+    "Téléphones et tablettes : touchez Retourner quand c'est votre tour.",
+    "Souris : cliquez sur Retourner.",
+    "Clavier : allez sur Retourner avec Tab et appuyez sur Entrée ou Espace.",
+    "Jouer tout seul retourne pour vous dès que c'est votre tour."
   ],
   "tips": [
-    "There's nothing to decide in War, so sit back: Play by itself turns a game into a show.",
-    "Aces only lose to wars. The more aces in your pile, the better your chances.",
-    "Short games of 100 battles end with a count of the piles, so a lucky war near the end can decide them.",
-    "Play online with a friend: the cards are shuffled on the server, so neither of you can know what's coming."
+    "Il n'y a rien à décider à la bataille, alors installez-vous : Jouer tout seul transforme la partie en spectacle.",
+    "Les as ne perdent que dans les batailles. Plus vous avez d'as dans votre tas, meilleures sont vos chances.",
+    "Les parties courtes de 100 manches se terminent par un décompte des tas : une bataille chanceuse vers la fin peut les décider.",
+    "Jouez en ligne avec un ami : les cartes sont mélangées sur le serveur, donc aucun de vous ne peut savoir ce qui arrive."
   ],
   "faq": [
     {
-      "question": "Is War free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "La bataille est-elle gratuite ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "It's war: each player lays up to three cards face down and flips another one. The higher card takes all of them. If that's a tie too, the war goes on."
+      "question": "Que se passe-t-il en cas d'égalité ?",
+      "answer": "C'est la bataille : chaque joueur pose jusqu'à trois cartes face cachée et en retourne une autre. La plus haute carte remporte le tout. En cas de nouvelle égalité, la bataille continue."
     },
     {
-      "question": "What if I run out of cards in a war?",
-      "answer": "You keep your last card to flip. If you have no card to flip, you lose the game."
+      "question": "Et si je n'ai plus de cartes pendant une bataille ?",
+      "answer": "Vous gardez votre dernière carte pour la retourner. Si vous n'avez plus de carte à retourner, vous perdez la partie."
     },
     {
-      "question": "Why does the game stop before someone has every card?",
-      "answer": "A full game of War can last for hours. You choose 100 or 300 battles, or to the end, which stops at 1000 battles. Then the bigger pile wins."
+      "question": "Pourquoi la partie s'arrête-t-elle avant qu'un joueur ait toutes les cartes ?",
+      "answer": "Une partie complète de bataille peut durer des heures. Vous choisissez 100 ou 300 manches, ou jusqu'au bout, qui s'arrête à 1000 manches. Ensuite, le plus gros tas gagne."
     },
     {
-      "question": "Can anyone cheat online?",
-      "answer": "No. Online, the deck is shuffled on our server, which shows each player only what's face up. When the game ends, the server reveals the seed of the shuffle, which matches the fingerprint it published at the start."
+      "question": "Peut-on tricher en ligne ?",
+      "answer": "Non. En ligne, le paquet est mélangé sur notre serveur, qui ne montre à chaque joueur que ce qui est face visible. À la fin de la partie, le serveur révèle la graine du mélange, qui correspond à l'empreinte publiée au début."
     }
   ],
   "ui": {
     "flip": "Retourner",
-    "flipFor": "Retourner : {name}",
+    "flipFor": "Retourner : {name}",
     "auto": "Jouer tout seul",
-    "cards": "Cartes : {count}",
-    "faceDown": "Face cachée : {count}",
-    "war": "Bataille !",
-    "takes": "Prend {count} cartes : {name}",
+    "cards": "Cartes : {count}",
+    "faceDown": "Face cachée : {count}",
+    "war": "Bataille !",
+    "takes": "Prend {count} cartes : {name}",
     "battleOf": "Manche {n} sur {total}",
     "battleCount": "Manche {n}",
     "battles": "Durée",

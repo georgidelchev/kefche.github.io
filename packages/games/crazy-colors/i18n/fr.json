@@ -1,58 +1,58 @@
 {
   "name": "Crazy Colors",
   "tagline": "Suivez la couleur ou le symbole, et videz votre main le premier.",
-  "description": "Jouez à Crazy Colors gratuitement : suivez couleurs et symboles, jouez les jokers et finissez le premier. Contre des bots, à plusieurs ou en ligne.",
+  "description": "Jouez à Crazy Colors gratuitement : suivez couleurs et symboles, jouez les jokers et finissez le premier. Contre des bots, à plusieurs ou en ligne.",
   "about": [
-    "Crazy Colors is kefche's own take on a family of card games played all over the world, the one Crazy Eights belongs to. Everyone starts with seven cards, and the goal is simple: be the first to get rid of all of them. On your turn you play a card that matches the top card of the pile, by colour or by symbol.",
-    "The deck is ours: four colours, each with its own shape, so the cards read just as well for colour-blind players. Each colour has numbers from 1 to 9 and three action cards. Skip passes over the next player, Turn reverses the order of play, and +2 makes the next player draw two cards and miss their turn. Wild cards go on anything and let you name the next colour.",
-    "When you can't play, or would rather not, draw a card: if it fits you may play it at once, or keep it. Play with 2 to 8 players, against bots on three levels, with friends passing one device, or online, where hands are dealt on our server so no one can see yours. Choose 7 cards for a full game or 5 for a quick one."
+    "Crazy Colors est la version de kefche d'une famille de jeux de cartes jouée dans le monde entier, celle à laquelle appartient le huit américain. Chacun commence avec sept cartes, et le but est simple : être le premier à toutes les poser. À votre tour, vous jouez une carte qui correspond à celle du dessus de la pile, par la couleur ou par le symbole.",
+    "Le jeu de cartes est le nôtre : quatre couleurs, chacune avec sa propre forme, pour que les cartes se lisent aussi bien par les joueurs daltoniens. Chaque couleur a des nombres de 1 à 9 et trois cartes action. Passe saute le joueur suivant, Sens inverse inverse l'ordre de jeu et +2 fait piocher deux cartes au joueur suivant, qui passe son tour. Les jokers se posent sur tout et vous laissent choisir la couleur suivante.",
+    "Quand vous ne pouvez pas jouer, ou préférez ne pas le faire, piochez une carte : si elle convient, vous pouvez la jouer aussitôt ou la garder. Jouez de 2 à 8, contre des bots de trois niveaux, entre amis en se passant un appareil ou en ligne, où les mains sont distribuées sur notre serveur pour que personne ne voie la vôtre. Choisissez 7 cartes pour une partie complète ou 5 pour une partie rapide."
   ],
   "howToPlay": [
-    "Choose 7 or 5 cards a hand, then Play vs bots or Play on this device. One card is turned up to start the pile.",
-    "On your turn, play a card of the same colour or the same symbol as the top card. A Wild goes on anything: then choose the next colour.",
-    "Skip passes over the next player. Turn reverses the order of play (with two players, you go again). +2 makes the next player draw two cards and miss their turn.",
-    "If you can't or don't want to play, tap the pile to draw a card. If it fits, you may play it; otherwise keep it, and your turn ends.",
-    "The first player to play their last card wins."
+    "Choisissez 7 ou 5 cartes par main, puis Jouer contre des bots ou Jouer sur cet appareil. Une carte est retournée pour commencer la pile.",
+    "À votre tour, jouez une carte de la même couleur ou du même symbole que celle du dessus. Un joker se pose sur tout : choisissez ensuite la couleur suivante.",
+    "Passe saute le joueur suivant. Sens inverse inverse l'ordre de jeu (à deux, vous rejouez). +2 fait piocher deux cartes au joueur suivant, qui passe son tour.",
+    "Si vous ne pouvez pas ou ne voulez pas jouer, touchez la pioche pour piocher une carte. Si elle convient, vous pouvez la jouer ; sinon gardez-la, et votre tour se termine.",
+    "Le premier à poser sa dernière carte gagne."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Tap the face-down pile to draw.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter to play. Tab reaches the pile and the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Téléphones et tablettes : touchez une carte pour la soulever et touchez-la à nouveau pour la jouer, ou faites-la glisser vers le haut. Touchez la pioche face cachée pour piocher.",
+    "Souris : cliquez sur une carte pour la jouer.",
+    "Clavier : parcourez votre main avec les flèches et appuyez sur Entrée pour jouer. Tab atteint la pioche et les boutons.",
+    "Sur un appareil, l'écran cache votre main entre les tours : passez l'appareil, et le joueur suivant touche l'écran pour voir la sienne."
   ],
   "tips": [
-    "Keep your Wilds for when nothing else fits: they always do.",
-    "When you name a colour, choose the one you hold most of.",
-    "Save Skip and +2 for a player who is close to going out.",
-    "Watch how many cards the others hold: a player with one card left is about to win."
+    "Gardez vos jokers pour quand rien d'autre ne convient : eux conviennent toujours.",
+    "Quand vous choisissez une couleur, prenez celle dont vous avez le plus.",
+    "Gardez Passe et +2 pour un joueur sur le point de finir.",
+    "Surveillez combien de cartes ont les autres : un joueur à une carte est sur le point de gagner."
   ],
   "faq": [
     {
-      "question": "Is Crazy Colors free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Crazy Colors est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Is this Crazy Eights?",
-      "answer": "It belongs to the same family: match the colour or the symbol, and Wild cards change the colour. The deck, the names and the cards are kefche's own."
+      "question": "Est-ce le huit américain ?",
+      "answer": "C'est la même famille : on joue sur la couleur ou le symbole, et les jokers changent la couleur. Le jeu de cartes, les noms et les cartes sont propres à kefche."
     },
     {
-      "question": "Can I draw a card even if I could play?",
-      "answer": "Yes. Drawing is always allowed. If the card you draw fits, you may play it straight away, or keep it."
+      "question": "Puis-je piocher même si je peux jouer ?",
+      "answer": "Oui. Piocher est toujours permis. Si la carte piochée convient, vous pouvez la jouer aussitôt ou la garder."
     },
     {
-      "question": "What happens when the draw pile runs out?",
-      "answer": "The played cards, except the top one, are shuffled to make a new draw pile."
+      "question": "Que se passe-t-il quand la pioche est vide ?",
+      "answer": "Les cartes jouées, sauf celle du dessus, sont mélangées pour former une nouvelle pioche."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and how many cards the others hold."
+      "question": "Les autres joueurs peuvent-ils voir mes cartes en ligne ?",
+      "answer": "Non. En ligne, les cartes sont distribuées sur notre serveur, qui n'envoie à chaque joueur que sa propre main et le nombre de cartes des autres."
     }
   ],
   "ui": {
     "players": "Joueurs",
     "yourHand": "Votre main",
     "draw": "Piocher une carte",
-    "top": "Carte du dessus : {card}",
+    "top": "Carte du dessus : {card}",
     "cardName": "{symbol} {colour}",
     "colour0": "orange",
     "colour1": "bleu",
@@ -65,12 +65,12 @@
     "chooseColour": "Choisissez une couleur",
     "pass": "Passer",
     "keep": "Garder",
-    "drewFits": "Elle convient : jouez-la ou gardez-la",
-    "played": "Jouée {card} : {name}.",
-    "named": "Couleur suivante : {colour}.",
-    "skipped": "Passe son tour : {name}.",
-    "drew": "Carte piochée : {name}.",
-    "kept": "Gardée : {name}.",
+    "drewFits": "Elle convient : jouez-la ou gardez-la",
+    "played": "Jouée {card} : {name}.",
+    "named": "Couleur suivante : {colour}.",
+    "skipped": "Passe son tour : {name}.",
+    "drew": "Carte piochée : {name}.",
+    "kept": "Gardée : {name}.",
     "hand": "Cartes en main",
     "hand7": "7",
     "hand5": "5"

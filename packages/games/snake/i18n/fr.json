@@ -1,46 +1,46 @@
 {
   "name": "Snake",
   "tagline": "Mangez, grandissez et ne vous mordez pas la queue.",
-  "description": "Jouez à Snake gratuitement dans votre navigateur : guidez le serpent vers la nourriture et grandissez. Trois vitesses, avec ou sans murs.",
+  "description": "Jouez à Snake gratuitement dans votre navigateur : guidez le serpent vers la nourriture et grandissez. Trois vitesses, avec ou sans murs.",
   "about": [
-    "Snake is one of the oldest arcade ideas there is. You steer a snake around a grid toward a piece of food. Each piece you eat makes the snake one segment longer and adds to your score, and a new piece appears somewhere else. The longer the snake gets, the less room you have, and the game ends when the snake runs into its own body.",
-    "This version has three speeds. Slow is relaxed and good for learning, normal is the classic pace, and fast is for quick reflexes. Faster speeds earn more points per piece of food, and the snake speeds up a little more with every piece it eats. You can also choose the edges: with walls the game ends if you hit the border, and with wrap-around the snake comes out on the opposite side.",
-    "The game runs in your browser, with nothing to install and no account, and your best score for each speed and edge setting is kept on this device."
+    "Snake est l'une des plus vieilles idées de l'arcade. Vous dirigez un serpent sur une grille vers un morceau de nourriture. Chaque morceau mangé allonge le serpent d'un anneau et augmente votre score, et un nouveau morceau apparaît ailleurs. Plus le serpent s'allonge, moins vous avez de place, et la partie se termine quand le serpent se heurte à son propre corps.",
+    "Cette version a trois vitesses. Lente est détendue et idéale pour apprendre, normale est le rythme classique, et rapide est pour les bons réflexes. Les vitesses élevées rapportent plus de points par morceau, et le serpent accélère un peu à chaque morceau mangé. Vous pouvez aussi choisir les bords : avec les murs, la partie se termine si vous touchez le bord, et avec les bords traversables, le serpent ressort du côté opposé.",
+    "Le jeu tourne dans votre navigateur, sans rien à installer et sans compte, et votre record pour chaque vitesse et chaque réglage des bords est gardé sur cet appareil."
   ],
   "howToPlay": [
-    "Choose a speed and whether the edges are walls or wrap around, then press Start.",
-    "The snake waits until you give it a direction. Swipe, tap an arrow or press an arrow key to set off.",
-    "Steer toward the food. Each piece makes the snake longer and adds points: 1 at slow speed, 2 at normal and 3 at fast.",
-    "The snake can't turn back on itself. It can turn left or right, and quick turns are remembered in order.",
-    "The game ends when the snake hits its own body, or a wall when walls are on."
+    "Choisissez une vitesse et si les bords sont des murs ou traversables, puis appuyez sur Commencer.",
+    "Le serpent attend que vous lui donniez une direction. Balayez, touchez une flèche ou appuyez sur une touche fléchée pour partir.",
+    "Dirigez-vous vers la nourriture. Chaque morceau allonge le serpent et rapporte des points : 1 en vitesse lente, 2 en normale et 3 en rapide.",
+    "Le serpent ne peut pas faire demi-tour sur lui-même. Il peut tourner à gauche ou à droite, et les virages rapides sont retenus dans l'ordre.",
+    "La partie se termine quand le serpent touche son propre corps, ou un mur quand les murs sont activés."
   ],
   "controls": [
-    "Phones and tablets: swipe on the board, or use the arrow buttons below it.",
-    "Keyboard: arrow keys or W, A, S, D.",
-    "Escape pauses the game."
+    "Téléphones et tablettes : balayez le plateau, ou utilisez les boutons fléchés en dessous.",
+    "Clavier : les flèches ou W, A, S, D.",
+    "Échap met le jeu en pause."
   ],
   "tips": [
-    "Stay near the edges early on and keep the middle of the board open for later.",
-    "When the snake gets long, move in wide loops so the tail always has room to clear the way.",
-    "Plan two turns ahead at fast speed: you can press both turns quickly, and the snake takes them in order.",
-    "Try wrap-around to learn the game. The edges can't end your run there, so only your own tail can."
+    "Restez près des bords au début et gardez le centre du plateau libre pour plus tard.",
+    "Quand le serpent est long, faites de larges boucles pour que la queue ait toujours la place de libérer le chemin.",
+    "En vitesse rapide, prévoyez deux virages à l'avance : vous pouvez enchaîner les deux appuis, et le serpent les prend dans l'ordre.",
+    "Essayez les bords traversables pour apprendre le jeu. Les bords ne peuvent pas y mettre fin à votre partie, seule votre propre queue le peut."
   ],
   "faq": [
     {
-      "question": "Why didn't the snake turn when I pressed the opposite direction?",
-      "answer": "Turning straight back would run into its own body, so the game ignores it. Turn left or right first, then turn again."
+      "question": "Pourquoi le serpent n'a-t-il pas tourné quand j'ai appuyé sur la direction opposée ?",
+      "answer": "Faire demi-tour d'un coup le ferait rentrer dans son propre corps, donc le jeu l'ignore. Tournez d'abord à gauche ou à droite, puis tournez encore."
     },
     {
-      "question": "Does the snake speed up?",
-      "answer": "Yes. Each piece of food makes it a little faster, up to a limit, so long games get harder."
+      "question": "Le serpent accélère-t-il ?",
+      "answer": "Oui. Chaque morceau de nourriture le rend un peu plus rapide, jusqu'à une limite, donc les longues parties deviennent plus difficiles."
     },
     {
-      "question": "Is my best score saved?",
-      "answer": "Yes, on this device, separately for each speed and edge setting."
+      "question": "Mon record est-il enregistré ?",
+      "answer": "Oui, sur cet appareil, séparément pour chaque vitesse et chaque réglage des bords."
     },
     {
-      "question": "Is Snake free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Snake est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     }
   ],
   "ui": {

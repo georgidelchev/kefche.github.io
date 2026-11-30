@@ -1,69 +1,69 @@
 {
-  "name": "Mots Mêlés",
-  "tagline": "Trouve les mots cachés, dans tous les sens.",
-  "description": "Joue gratuitement aux Mots Mêlés : trouve les mots d'un thème cachés dans une grille, dans huit directions. Trois tailles, en anglais ou bulgare.",
+  "name": "Mots mêlés",
+  "tagline": "Trouvez les mots cachés, dans tous les sens.",
+  "description": "Jouez gratuitement aux Mots mêlés : trouvez les mots d'un thème cachés dans une grille, dans huit directions. Trois tailles, en anglais ou bulgare.",
   "about": [
-    "Word Search hides a theme's words in a grid of letters. They run in straight lines in any of eight directions: left to right, right to left, up, down and along the diagonals. The words are listed under the grid; find each one and mark it.",
-    "Choose a small grid with six words for a quick break, or a big one with ten words hidden among a hundred and forty-four letters. The empty squares are filled with letters chosen the way they appear in real words, so the grid is full of false starts and near misses.",
-    "Each grid is made fresh from one of eight themes, such as animals, food, travel or music, in English or Bulgarian. Your best time for each size is kept on this device, and you can race friends online on the very same grid."
+    "Les mots mêlés cachent les mots d'un thème dans une grille de lettres. Ils sont en ligne droite, dans l'une des huit directions : de gauche à droite, de droite à gauche, vers le haut, vers le bas et en diagonale. Les mots sont listés sous la grille ; trouvez chacun et marquez-le.",
+    "Choisissez une petite grille de six mots pour une pause rapide, ou une grande avec dix mots cachés parmi cent quarante-quatre lettres. Les cases vides sont remplies de lettres choisies selon leur fréquence dans les vrais mots : la grille regorge de fausses pistes et de mots presque trouvés.",
+    "Chaque grille est créée à partir de l'un des huit thèmes, comme les animaux, la nourriture, le voyage ou la musique, en anglais ou en bulgare. Votre meilleur temps pour chaque taille est gardé sur cet appareil, et vous pouvez faire la course en ligne contre vos amis sur exactement la même grille."
   ],
   "howToPlay": [
-    "Choose a size. The grid and its list of words appear, and the clock starts.",
-    "Find a word in the grid: it runs in a straight line, in any direction.",
-    "Mark it by dragging from its first letter to its last, or by tapping both ends.",
-    "Found words stay highlighted and are crossed off the list.",
-    "Find every word to finish. Your time is shown at the end."
+    "Choisissez une taille. La grille et sa liste de mots apparaissent, et le chrono démarre.",
+    "Trouvez un mot dans la grille : il est en ligne droite, dans n'importe quelle direction.",
+    "Marquez-le en faisant glisser de sa première lettre à sa dernière, ou en touchant ses deux extrémités.",
+    "Les mots trouvés restent surlignés et sont barrés dans la liste.",
+    "Trouvez tous les mots pour terminer. Votre temps s'affiche à la fin."
   ],
   "controls": [
-    "Phones and tablets: drag across a word, or tap its first letter and then its last.",
-    "Mouse: drag across a word, or click both ends.",
-    "Keyboard: move with the arrow keys, press Enter or Space on the first letter and again on the last.",
-    "Tap the first letter again to change your mind."
+    "Téléphones et tablettes : faites glisser le long d'un mot, ou touchez sa première lettre puis sa dernière.",
+    "Souris : faites glisser le long d'un mot, ou cliquez sur ses deux extrémités.",
+    "Clavier : déplacez-vous avec les flèches, appuyez sur Entrée ou Espace sur la première lettre puis sur la dernière.",
+    "Touchez à nouveau la première lettre pour changer d'avis."
   ],
   "tips": [
-    "Look for the rarest letter of a word first: a single K or Z is easier to spot than an E.",
-    "Long words are easier to find; save the short ones for last.",
-    "Scan the grid in strips, one row at a time, then column by column.",
-    "Remember words can run backwards and up.",
-    "On a phone, a quick drag is faster than tapping both ends."
+    "Cherchez d'abord la lettre la plus rare d'un mot : un K ou un Z isolé se repère plus facilement qu'un E.",
+    "Les mots longs sont plus faciles à trouver ; gardez les courts pour la fin.",
+    "Parcourez la grille par bandes, une ligne à la fois, puis colonne par colonne.",
+    "N'oubliez pas que les mots peuvent aller à l'envers et vers le haut.",
+    "Sur un téléphone, un glissement rapide va plus vite que toucher les deux extrémités."
   ],
   "faq": [
     {
-      "question": "Is Word Search free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Les mots mêlés sont-ils gratuits ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Can words go backwards?",
-      "answer": "Yes. Words can run in any of eight directions, including right to left, upwards and diagonally."
+      "question": "Les mots peuvent-ils être à l'envers ?",
+      "answer": "Oui. Les mots peuvent aller dans l'une des huit directions, y compris de droite à gauche, vers le haut et en diagonale."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their word packs."
+      "question": "Dans quelles langues puis-je jouer ?",
+      "answer": "En anglais et en bulgare pour l'instant. D'autres langues arrivent avec leurs paquets de mots."
     },
     {
-      "question": "What if a word appears twice?",
-      "answer": "Either place counts. The filler letters sometimes spell a word again by chance."
+      "question": "Et si un mot apparaît deux fois ?",
+      "answer": "Les deux emplacements comptent. Les lettres de remplissage forment parfois un mot une seconde fois par hasard."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid at the same moment. The first to find every word wins."
+      "question": "Comment fonctionnent les courses ?",
+      "answer": "Tout le monde dans le salon reçoit la même grille au même moment. Le premier à trouver tous les mots gagne."
     }
   ],
   "ui": {
-    "chooseSize": "Choisis une taille",
+    "chooseSize": "Choisissez une taille",
     "sizeLabel": "{size} × {size}",
-    "wordsCount": "Mots : {n}",
-    "best": "Record : {time}",
+    "wordsCount": "Mots : {n}",
+    "best": "Record : {time}",
     "found": "Trouvés",
     "of": "{n} / {total}",
     "time": "Temps",
-    "gridLabel": "Grille de lettres : marque chaque mot par sa première et sa dernière lettre",
+    "gridLabel": "Grille de lettres : marquez chaque mot par sa première et sa dernière lettre",
     "cellStart": "{letter}, première lettre choisie",
     "cellFound": "{letter}, dans un mot trouvé",
     "wordsLabel": "Mots à trouver",
     "foundWord": "(trouvé)",
     "solved": "Tous trouvés en {time}.",
-    "newBest": "Nouveau meilleur temps !",
+    "newBest": "Nouveau meilleur temps !",
     "changeSize": "Changer de taille",
     "packOption": "Mots en",
     "packEn": "anglais",
@@ -84,11 +84,11 @@
   "achievements": {
     "finder": {
       "name": "Dénicheur",
-      "description": "Résous {count, plural, one {# grille} other {# grilles}}"
+      "description": "Résolvez {count, plural, one {# grille} other {# grilles}}"
     },
     "speed": {
       "name": "Œil vif",
-      "description": "Résous une grille en {time} ou moins"
+      "description": "Résolvez une grille en {time} ou moins"
     }
   },
   "leaderboards": {

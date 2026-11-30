@@ -1,48 +1,48 @@
 {
   "name": "Dames",
   "tagline": "Sautez les pions adverses, faites des dames et videz le plateau.",
-  "description": "Jouez aux Dames gratuitement dans le navigateur : russes 8 × 8 ou internationales 10 × 10, prise obligatoire. Contre un bot, à deux ou en ligne.",
+  "description": "Jouez aux Dames gratuitement dans le navigateur : russes 8 × 8 ou internationales 10 × 10, prise obligatoire. Contre un bot, à deux ou en ligne.",
   "about": [
-    "Checkers is one of the oldest board games in the world: two players, a chequered board, and pieces that move diagonally on the dark squares. Each side tries to capture all of the other's pieces, or to leave them with no move at all. The rules fit on a page, but the game rewards planning many moves ahead.",
-    "You can play two of the best-known variants. Russian checkers is played on an 8 × 8 board with 12 pieces each, and suits a phone screen well. International checkers uses a 10 × 10 board with 20 pieces each, and adds one strict rule: when you capture, you must take the most pieces possible. In both, men capture backwards as well as forwards, kings fly along whole diagonals, and capturing is never optional.",
-    "A man that reaches the far side of the board is crowned and becomes a king. In Russian checkers this can even happen in the middle of a capture, and the new king carries on capturing straight away. Here you can play against a bot on three levels, with a friend on one device, or online, with an optional timer or a chess-style clock."
+    "Les dames sont l'un des plus anciens jeux de plateau au monde : deux joueurs, un damier et des pions qui se déplacent en diagonale sur les cases foncées. Chaque camp cherche à prendre tous les pions de l'autre, ou à le laisser sans coup possible. Les règles tiennent sur une page, mais le jeu récompense ceux qui prévoient de nombreux coups à l'avance.",
+    "Vous pouvez jouer deux des variantes les plus connues. Les dames russes se jouent sur un damier de 8 × 8 avec 12 pions par camp, et conviennent bien à un écran de téléphone. Les dames internationales utilisent un damier de 10 × 10 avec 20 pions par camp, et ajoutent une règle stricte : en prenant, il faut prendre le plus de pièces possible. Dans les deux, les pions prennent en arrière comme en avant, les dames parcourent des diagonales entières et la prise n'est jamais facultative.",
+    "Un pion qui atteint l'autre bord du damier est promu dame. Aux dames russes, cela peut même arriver au milieu d'une rafle, et la nouvelle dame continue aussitôt à prendre. Ici, vous pouvez jouer contre un bot de trois niveaux, entre amis sur un appareil ou en ligne, avec un temps par coup ou une pendule comme aux échecs en option."
   ],
   "howToPlay": [
-    "Choose the variant, then Play vs bots or Play on this device. Light pieces move first.",
-    "Men move one square diagonally forward onto an empty dark square.",
-    "To capture, jump diagonally over an opponent's piece onto the empty square behind it. If you can jump again from there, you must, so one move can take several pieces. Captures are mandatory, and in International checkers you must choose the capture that takes the most.",
-    "A man that ends its move on the far row becomes a king. Kings move and capture any distance along a diagonal.",
-    "You win when your opponent has no pieces left or can't move. The game is drawn if the same position appears three times, or after 25 moves each with only kings moving and nothing captured."
+    "Choisissez la variante, puis Jouer contre des bots ou Jouer sur cet appareil. Les pions clairs commencent.",
+    "Les pions avancent d'une case en diagonale vers une case foncée libre.",
+    "Pour prendre, sautez en diagonale par-dessus un pion adverse jusqu'à la case libre derrière. Si vous pouvez sauter à nouveau depuis là, vous devez le faire, si bien qu'un coup peut prendre plusieurs pièces. La prise est obligatoire, et aux dames internationales il faut choisir la prise qui prend le plus.",
+    "Un pion qui termine son coup sur la dernière rangée devient dame. Les dames se déplacent et prennent à n'importe quelle distance en diagonale.",
+    "Vous gagnez quand l'adversaire n'a plus de pièces ou ne peut plus jouer. La partie est nulle si la même position revient trois fois, ou après 25 coups chacun où seules les dames ont bougé sans prise."
   ],
   "controls": [
-    "Phones and tablets: tap a piece, then tap where it should go. Pieces that can move are outlined.",
-    "For a capture of several pieces, tap each landing square in turn; the move plays as soon as it's complete.",
-    "Keyboard: move around the dark squares with the arrow keys, and press Enter or Space to pick a piece and its destination.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Téléphones et tablettes : touchez une pièce, puis sa destination. Les pièces qui peuvent jouer sont entourées.",
+    "Pour une rafle de plusieurs pièces, touchez chaque case d'arrivée tour à tour ; le coup est joué dès qu'il est complet.",
+    "Clavier : déplacez-vous sur les cases foncées avec les flèches, et appuyez sur Entrée ou Espace pour choisir une pièce et sa destination.",
+    "Contre des bots, Annuler reprend votre dernier coup et la réponse du bot."
   ],
   "tips": [
-    "Keep your back row covered for as long as you can: it stops your opponent's men from being crowned.",
-    "Control the centre. Pieces there have more moves and support each other.",
-    "Because captures are mandatory, you can force your opponent to jump into a position where you take back more.",
-    "Move in groups. A lone man on the side of the board is easy to trap.",
-    "A king is worth about three men in these variants, so a race to be crowned is often worth a sacrifice."
+    "Gardez votre dernière rangée occupée le plus longtemps possible : elle empêche les pions adverses d'aller à dame.",
+    "Contrôlez le centre. Les pions qui s'y trouvent ont plus de coups et se protègent mutuellement.",
+    "Comme la prise est obligatoire, vous pouvez forcer l'adversaire à sauter dans une position où vous reprenez davantage.",
+    "Avancez en groupe. Un pion isolé sur le bord est facile à piéger.",
+    "Dans ces variantes, une dame vaut environ trois pions : une course à la dame vaut souvent un sacrifice."
   ],
   "faq": [
     {
-      "question": "Is Checkers free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Les dames sont-elles gratuites ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Which variant should I choose?",
-      "answer": "Russian checkers on 8 × 8 is quicker and fits a small screen. International checkers on 10 × 10 is longer and more strategic, and you must always take the most pieces you can."
+      "question": "Quelle variante choisir ?",
+      "answer": "Les dames russes en 8 × 8 sont plus rapides et tiennent sur un petit écran. Les dames internationales en 10 × 10 sont plus longues et plus stratégiques, et il faut toujours prendre le maximum de pièces."
     },
     {
-      "question": "Do I have to capture?",
-      "answer": "Yes. If a capture is possible, you must make one, and keep jumping while you can. The game only lets you pick pieces that can capture."
+      "question": "Dois-je prendre ?",
+      "answer": "Oui. Si une prise est possible, vous devez la faire, et continuer à sauter tant que vous le pouvez. Le jeu ne vous laisse choisir que les pièces qui peuvent prendre."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy often plays carelessly. Medium looks a few moves ahead and counts pieces. Hard looks as far ahead as its time allows and also weighs kings, the centre and the back row."
+      "question": "Quelle est la force des bots ?",
+      "answer": "Facile joue souvent sans réfléchir. Moyen regarde quelques coups à l'avance et compte les pièces. Difficile regarde aussi loin que son temps le permet et tient compte des dames, du centre et de la dernière rangée."
     }
   ],
   "ui": {
@@ -68,7 +68,7 @@
     },
     "streak": {
       "name": "En série",
-      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d’affilée"
+      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d'affilée"
     },
     "rated": {
       "name": "Joueur classé",

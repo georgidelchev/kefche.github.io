@@ -1,69 +1,69 @@
 {
   "name": "Durak",
   "tagline": "Repoussez chaque attaque et ne restez pas le dernier avec des cartes.",
-  "description": "Jouez au Durak gratuitement : attaquez, défendez et relancez, avec transfert en option, et ne soyez pas l'idiot. Contre des bots, à plusieurs ou en ligne.",
+  "description": "Jouez au Durak gratuitement : attaquez, défendez et relancez, avec transfert en option, et ne soyez pas l'idiot. Contre des bots, à plusieurs ou en ligne.",
   "about": [
-    "Durak, \"the fool\", is the card game everybody plays in Russia, Bulgaria and much of Eastern Europe. You don't try to win; you try not to lose. Play uses 36 cards, six to ace. Each player gets six cards, and the next card is turned up to show trumps, lying under the deck.",
-    "The attacker plays a card; the defender must beat it with a higher card of the same suit or any trump, or pick up everything on the table. Once a card is beaten, the attackers may throw in more cards of ranks already on the table, and the defender has to beat those too. If the defender beats everything, the cards are discarded and the defender attacks next; if they take, the next player attacks. After each bout everyone draws back up to six.",
-    "When the deck runs out, players who play their last card are out, safe. The last player left holding cards is the durak. This is Podkidnoy, the throw-in version, for 2 to 6 players, with transfers as an option: before beating anything, the defender may add a card of the same rank to pass the attack on. Play against bots, with friends on one device, or online."
+    "Le durak, « l'idiot », est le jeu de cartes auquel tout le monde joue en Russie, en Bulgarie et dans une grande partie de l'Europe de l'Est. On ne cherche pas à gagner ; on cherche à ne pas perdre. Il se joue avec 36 cartes, du six à l'as. Chaque joueur reçoit six cartes, et la suivante est retournée pour indiquer l'atout, sous le talon.",
+    "L'attaquant joue une carte ; le défenseur doit la battre avec une carte plus forte de la même couleur ou n'importe quel atout, ou ramasser tout ce qui est sur la table. Une fois une carte battue, les attaquants peuvent ajouter des cartes de valeurs déjà sur la table, et le défenseur doit les battre aussi. S'il bat tout, les cartes sont défaussées et le défenseur attaque ensuite ; s'il ramasse, c'est le joueur suivant qui attaque. Après chaque assaut, chacun complète sa main à six.",
+    "Quand le talon est épuisé, les joueurs qui posent leur dernière carte sortent, sauvés. Le dernier à garder des cartes en main est le durak. Voici le podkidnoï, la version où l'on ajoute des cartes, pour 2 à 6 joueurs, avec les transferts en option : avant de battre quoi que ce soit, le défenseur peut ajouter une carte de même valeur pour passer l'attaque. Jouez contre des bots, entre amis sur un appareil ou en ligne."
   ],
   "howToPlay": [
-    "Choose whether transfers are allowed, then Play vs bots or Play on this device. The player with the lowest trump attacks first.",
-    "The attacker plays a card. The defender beats it with a higher card of the same suit or a trump (a trump only by a higher trump), or takes everything.",
-    "Once a card is beaten, the attackers may throw in cards of ranks already on the table, up to six (five in the first bout) and never more than the defender holds. Tap Done when you don't want to add more.",
-    "If the defender beats everything, the cards go away and the defender attacks next. If they take, the attackers may add more for them to pick up, and the next player attacks.",
-    "With transfers on, a defender who hasn't beaten anything may add a card of the same rank to pass the attack to the next player.",
-    "Everyone draws back to six after each bout. When the deck is gone, a player without cards is out. The last one holding cards is the durak."
+    "Choisissez si les transferts sont permis, puis Jouer contre des bots ou Jouer sur cet appareil. Le joueur avec l'atout le plus faible attaque en premier.",
+    "L'attaquant joue une carte. Le défenseur la bat avec une carte plus forte de la même couleur ou un atout (un atout seulement avec un atout plus fort), ou ramasse tout.",
+    "Une fois une carte battue, les attaquants peuvent ajouter des cartes de valeurs déjà sur la table, jusqu'à six (cinq au premier assaut) et jamais plus que le défenseur n'en tient. Touchez Fini quand vous ne voulez plus rien ajouter.",
+    "Si le défenseur bat tout, les cartes sont retirées et il attaque ensuite. S'il ramasse, les attaquants peuvent lui en ajouter encore à ramasser, et le joueur suivant attaque.",
+    "Avec les transferts, un défenseur qui n'a encore rien battu peut ajouter une carte de même valeur pour passer l'attaque au joueur suivant.",
+    "Chacun complète sa main à six après chaque assaut. Quand le talon est épuisé, un joueur sans cartes sort. Le dernier à garder des cartes est le durak."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Take, Done and Transfer are buttons below your hand.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter; Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Téléphones et tablettes : touchez une carte pour la soulever et touchez-la à nouveau pour la jouer, ou faites-la glisser vers le haut. Ramasser, Fini et Transférer sont des boutons sous votre main.",
+    "Souris : cliquez sur une carte pour la jouer.",
+    "Clavier : parcourez votre main avec les flèches et appuyez sur Entrée ; Tab atteint les boutons.",
+    "Sur un appareil, l'écran cache votre main entre les tours : passez l'appareil, et le joueur suivant touche l'écran pour voir la sienne."
   ],
   "tips": [
-    "Attack with low cards and keep your trumps for defending.",
-    "Taking early isn't a disaster while the deck is long: spending a high trump on a seven usually is.",
-    "Throw in cards the defender is likely missing: if they took hearts before, they may be short of something else.",
-    "Remember which trumps have gone: the endgame is decided by them."
+    "Attaquez avec des cartes faibles et gardez vos atouts pour défendre.",
+    "Ramasser tôt n'est pas un drame tant que le talon est épais ; gaspiller un gros atout sur un sept l'est souvent.",
+    "Ajoutez des cartes qui manquent probablement au défenseur : s'il a ramassé du cœur, il lui manque peut-être autre chose.",
+    "Retenez quels atouts sont sortis : ce sont eux qui décident de la fin."
   ],
   "faq": [
     {
-      "question": "Is Durak free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le durak est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Who wins in Durak?",
-      "answer": "Everyone except the durak, the last player left with cards. There's no single winner, only one loser."
+      "question": "Qui gagne au durak ?",
+      "answer": "Tout le monde sauf le durak, le dernier joueur à garder des cartes. Il n'y a pas un gagnant, seulement un perdant."
     },
     {
-      "question": "How many cards can be thrown in?",
-      "answer": "Up to six in a bout (five in the very first), and never more than the defender holds when the bout starts."
+      "question": "Combien de cartes peut-on ajouter ?",
+      "answer": "Jusqu'à six par assaut (cinq au tout premier), et jamais plus que le défenseur n'en tient au début de l'assaut."
     },
     {
-      "question": "What is a transfer?",
-      "answer": "With transfers on, a defender who hasn't beaten anything yet may add a card of the same rank, and the next player becomes the defender."
+      "question": "Qu'est-ce qu'un transfert ?",
+      "answer": "Avec les transferts activés, un défenseur qui n'a encore rien battu peut ajouter une carte de même valeur, et le joueur suivant devient le défenseur."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and the trump card."
+      "question": "Les autres joueurs peuvent-ils voir mes cartes en ligne ?",
+      "answer": "Non. En ligne, les cartes sont distribuées sur notre serveur, qui n'envoie à chaque joueur que sa propre main et la carte d'atout."
     }
   ],
   "ui": {
     "players": "Joueurs",
     "yourHand": "Votre main",
     "table": "Table",
-    "deck": "Pioche : {count} cartes",
-    "trumpCard": "Carte d'atout : {card}",
-    "trumps": "Atout : {suit}",
+    "deck": "Pioche : {count} cartes",
+    "trumpCard": "Carte d'atout : {card}",
+    "trumps": "Atout : {suit}",
     "beatenBy": "battue par {card}",
-    "bout": "Attaque : {attacker} · Défense : {defender}",
+    "bout": "Attaque : {attacker} · Défense : {defender}",
     "promptAttack": "Attaquez avec une carte",
     "promptDefend": "Battez la carte ouverte ou ramassez",
     "promptThrow": "Ajoutez une carte ou Fini",
-    "promptPile": "Ramasse : {name}. Ajoutez des cartes ou Fini",
-    "took": "Cartes ramassées : {name}",
-    "beaten": "Toutes repoussées : {name}",
+    "promptPile": "Ramasse : {name}. Ajoutez des cartes ou Fini",
+    "took": "Cartes ramassées : {name}",
+    "beaten": "Toutes repoussées : {name}",
     "take": "Ramasser",
     "transfer": "Transférer",
     "done": "Fini",

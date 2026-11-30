@@ -1,54 +1,54 @@
 {
   "name": "Mini-foot",
   "tagline": "Dribblez, touchez pour tirer et battez le gardien sur un petit terrain fermé.",
-  "description": "Jouez au mini-foot gratuitement : un contre un ou deux contre deux, contre des bots, à deux sur une tablette ou en ligne. Le plus de buts en 3 minutes gagne.",
+  "description": "Jouez au mini-foot gratuitement : un contre un ou deux contre deux, contre des bots, à deux sur une tablette ou en ligne. Le plus de buts en 3 minutes gagne.",
   "about": [
-    "Mini Soccer is played on a small pitch seen from above, with boards all round and a goal at each end. Your player runs where you point, pushes the ball along when they run into it, and kicks it where you tap. A kicked ball flies for a moment, over a player standing right beside it, and then rolls and bounces off the boards.",
-    "Score in the far goal. A match lasts three minutes, or two or five if you choose, and the side with more goals when the time is up wins; level is a draw. After a goal everyone goes back to their places and the ball to the centre spot. A ball that gets stuck, pinned against a board or between players, goes back to the centre spot after five seconds.",
-    "Play one against one or two against two (seats one and three against two and four; three players make two against one), against bots of three strengths, with a friend on one tablet, or online with people and bots on either side."
+    "Le mini-foot se joue sur un petit terrain vu de dessus, entouré de bandes, avec un but à chaque bout. Votre joueur court là où vous pointez, pousse le ballon quand il le touche en courant, et frappe là où vous touchez. Un ballon frappé vole un instant, par-dessus un joueur juste à côté, puis roule et rebondit sur les bandes.",
+    "Marquez dans le but d'en face. Un match dure trois minutes, ou deux ou cinq si vous le choisissez, et l'équipe qui a le plus de buts à la fin gagne ; l'égalité donne un match nul. Après un but, tout le monde reprend sa place et le ballon revient au point central. Un ballon bloqué, coincé contre une bande ou entre des joueurs, revient au point central après cinq secondes.",
+    "Jouez en un contre un ou en deux contre deux (places un et trois contre deux et quatre ; à trois joueurs, deux contre un), contre des bots de trois niveaux, avec un ami sur une tablette, ou en ligne avec des humains et des bots de chaque côté."
   ],
   "howToPlay": [
-    "Hold your finger where you want your player to run. Run into the ball to push it along.",
-    "Tap near the ball to kick it towards where you tapped.",
-    "Score in the goal at the far end; defend the one behind you.",
-    "A kicked ball flies over a player right beside it, then rolls and bounces off the boards.",
-    "A match lasts three minutes; the side with more goals wins."
+    "Maintenez le doigt là où vous voulez que votre joueur coure. Courez dans le ballon pour le pousser.",
+    "Touchez près du ballon pour le frapper vers l'endroit touché.",
+    "Marquez dans le but du fond ; défendez celui qui est derrière vous.",
+    "Un ballon frappé passe par-dessus un joueur juste à côté, puis roule et rebondit sur les bandes.",
+    "Un match dure trois minutes ; l'équipe avec le plus de buts gagne."
   ],
   "controls": [
-    "Phones and tablets: hold to run, tap to kick towards the tap. A second finger kicks the way you're running. Two on one device: each has the half by their goal.",
-    "Mouse: hold the button to run, click to kick towards the click.",
-    "Keyboard: WASD or the arrows to run, Space or Enter to kick the way you're running. Two on one device: WASD and Space for the bottom player, the arrows and Enter for the top."
+    "Téléphones et tablettes : maintenez pour courir, touchez pour frapper vers le point touché. Un deuxième doigt frappe dans la direction de votre course. À deux sur un appareil : chacun a la moitié de son côté du terrain.",
+    "Souris : maintenez le bouton pour courir, cliquez pour frapper vers le clic.",
+    "Clavier : WASD ou les flèches pour courir, Espace ou Entrée pour frapper dans la direction de votre course. À deux sur un appareil : WASD et Espace pour le joueur du bas, les flèches et Entrée pour celui du haut."
   ],
   "tips": [
-    "Get goal side of the ball before you go for it.",
-    "Aim for a corner of the goal, away from the defender.",
-    "A kick right past a defender beside the ball goes over them.",
-    "Don't all chase the ball: in two against two, one of you stays back.",
-    "Near your own goal, clear the ball towards a side board."
+    "Placez-vous entre le ballon et votre but avant d'aller le chercher.",
+    "Visez un coin du but, loin du défenseur.",
+    "Une frappe qui passe juste à côté d'un défenseur près du ballon passe par-dessus lui.",
+    "Ne courez pas tous après le ballon : en deux contre deux, l'un de vous reste derrière.",
+    "Près de votre but, dégagez le ballon vers une bande latérale."
   ],
   "faq": [
     {
-      "question": "Is Mini Soccer free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le mini-foot est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Why did the ball jump to the middle?",
-      "answer": "A ball that hardly moves for five seconds, pinned against a board, between players or in a goal mouth, goes back to the centre spot, so play never gets stuck."
+      "question": "Pourquoi le ballon est-il revenu au milieu ?",
+      "answer": "Un ballon qui bouge à peine pendant cinq secondes, coincé contre une bande, entre des joueurs ou devant un but, revient au point central, pour que le jeu ne reste jamais bloqué."
     },
     {
-      "question": "Can four people play?",
-      "answer": "Online, yes: two against two, seats one and three against two and four, with bots in any empty seats. On one device two people play, one on each side; make the other seats bots."
+      "question": "Peut-on jouer à quatre ?",
+      "answer": "En ligne, oui : deux contre deux, places un et trois contre deux et quatre, avec des bots aux places libres. Sur un appareil, deux personnes jouent, une de chaque côté ; mettez des bots aux autres places."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Puis-je mettre en pause ?",
+      "answer": "Contre des bots ou sur un seul appareil, oui, avec le bouton pause du lecteur. En ligne, le match continue."
     }
   ],
   "ui": {
     "pitchLabel": "Mini-foot. {a} {sa}, {b} {sb}.",
     "goalSaid": "But pour {name}. {a} {sa}, {b} {sb}.",
     "pair": "{a} et {b}",
-    "controlsHint": "Maintenez pour courir, touchez pour tirer vers ce point. Touches : WASD ou flèches, Espace ou Entrée pour tirer.",
+    "controlsHint": "Maintenez pour courir, touchez pour tirer vers ce point. Touches : WASD ou flèches, Espace ou Entrée pour tirer.",
     "lengthOption": "Durée du match",
     "minutes3": "3 minutes",
     "minutes2": "2 minutes",

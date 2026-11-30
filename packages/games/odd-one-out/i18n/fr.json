@@ -1,78 +1,78 @@
 {
-  "name": "L'Intrus",
-  "tagline": "Un anneau regarde ailleurs. Le trouveras-tu ?",
-  "description": "Joue gratuitement à L'Intrus : trouve l'anneau tourné autrement dans des grilles qui grandissent. Quarante-cinq secondes, seul ou en ligne.",
+  "name": "L'intrus",
+  "tagline": "Un anneau regarde ailleurs. Le trouverez-vous ?",
+  "description": "Jouez gratuitement à L'intrus : trouvez l'anneau tourné autrement dans des grilles qui grandissent. Quarante-cinq secondes, seul ou en ligne.",
   "about": [
-    "Odd One Out fills a grid with rings, each with a small gap. Every ring's gap faces the same way, except one. Find the odd ring and tap it, and the next grid appears: a little bigger, and with an odd ring that's harder to tell apart.",
-    "The first grids are easy, a three-by-three square with one ring turned right around. By the later levels there are sixty-four rings and the odd one is turned only a few degrees. You have forty-five seconds to clear as many grids as you can, and a wrong tap costs two of them.",
-    "The rings are the shape eye doctors use, and they differ only in which way they face, never in colour, so the game is the same for everyone. Race friends online and you'll all get the same grids in the same order."
+    "L'intrus remplit une grille d'anneaux, chacun avec une petite ouverture. Toutes les ouvertures sont tournées du même côté, sauf une. Trouvez l'anneau différent et touchez-le, et la grille suivante apparaît : un peu plus grande, avec un intrus plus difficile à distinguer.",
+    "Les premières grilles sont faciles : un carré de trois sur trois avec un anneau complètement retourné. Aux niveaux suivants, il y a soixante-quatre anneaux et l'intrus n'est tourné que de quelques degrés. Vous avez quarante-cinq secondes pour réussir autant de grilles que possible, et une erreur en coûte deux.",
+    "Les anneaux ont la forme qu'utilisent les ophtalmologistes, et ne diffèrent que par leur orientation, jamais par la couleur : le jeu est donc le même pour tout le monde. Faites la course en ligne contre vos amis et vous recevrez tous les mêmes grilles dans le même ordre."
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first grid of rings appears and the clock starts.",
-    "Find the ring whose gap faces a different way from all the others, and tap it.",
-    "Each grid you clear brings a bigger one, with an odd ring that's closer to the rest.",
-    "A wrong tap flashes and takes two seconds off your time.",
-    "When the forty-five seconds are up, your score is the number of grids you cleared."
+    "Appuyez sur Commencer. Après un compte à rebours 3, 2, 1, la première grille d'anneaux apparaît et le chrono démarre.",
+    "Trouvez l'anneau dont l'ouverture est tournée autrement que toutes les autres, et touchez-le.",
+    "Chaque grille réussie en amène une plus grande, avec un intrus plus proche des autres.",
+    "Une erreur clignote et retire deux secondes à votre temps.",
+    "Quand les quarante-cinq secondes sont écoulées, votre score est le nombre de grilles réussies."
   ],
   "controls": [
-    "Phones and tablets: tap the odd ring.",
-    "Mouse: click the odd ring.",
-    "Keyboard: move with the arrow keys and press Enter or Space on a ring.",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "Téléphones et tablettes : touchez l'intrus.",
+    "Souris : cliquez sur l'intrus.",
+    "Clavier : déplacez-vous avec les flèches et appuyez sur Entrée ou Espace sur un anneau.",
+    "Mettez en pause ou recommencez depuis la barre au-dessus du jeu. La pause relance la partie depuis le début."
   ],
   "tips": [
-    "Don't look at each ring in turn: relax your eyes and let the odd one stand out.",
-    "Look at the gaps, not the rings: a gap in the wrong place is what catches the eye.",
-    "If you can't spot it in a couple of seconds, scan row by row.",
-    "Guessing costs two seconds, which is usually more than a careful look.",
-    "On big grids, a larger screen or sitting a little further back helps."
+    "Ne regardez pas chaque anneau à tour de rôle : détendez les yeux et laissez l'intrus ressortir.",
+    "Regardez les ouvertures, pas les anneaux : c'est une ouverture mal placée qui attire l'œil.",
+    "Si vous ne le repérez pas en deux secondes, parcourez la grille rangée par rangée.",
+    "Deviner coûte deux secondes, souvent plus qu'un regard attentif.",
+    "Sur les grandes grilles, un écran plus grand ou un peu de recul aide."
   ],
   "faq": [
     {
-      "question": "Is Odd One Out free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "L'intrus est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around ten grids is typical. Clearing eighteen or more in forty-five seconds is very sharp."
+      "question": "Qu'est-ce qu'un bon score ?",
+      "answer": "Une dizaine de grilles, c'est habituel. En réussir dix-huit ou plus en quarante-cinq secondes, c'est très affûté."
     },
     {
-      "question": "Why rings with gaps?",
-      "answer": "They're the shape used in eye tests: only the direction of the gap differs, so the game depends on looking, not on telling colours apart."
+      "question": "Pourquoi des anneaux ouverts ?",
+      "answer": "C'est la forme utilisée dans les tests de vue : seule l'orientation de l'ouverture change, donc le jeu dépend du regard, pas de la distinction des couleurs."
     },
     {
-      "question": "What happens if I tap the wrong ring?",
-      "answer": "It flashes red and two seconds come off your time. The grid stays until you find the right one."
+      "question": "Que se passe-t-il si je touche le mauvais anneau ?",
+      "answer": "Il clignote en rouge et deux secondes sont retirées à votre temps. La grille reste jusqu'à ce que vous trouviez le bon."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grids in the same order. The most grids cleared wins."
+      "question": "Comment fonctionnent les courses ?",
+      "answer": "Tout le monde dans le salon reçoit les mêmes grilles dans le même ordre. Le plus de grilles réussies l'emporte."
     }
   ],
   "ui": {
-    "chooseTitle": "L'Intrus",
+    "chooseTitle": "L'intrus",
     "start": "Commencer",
     "startDetail": "Quarante-cinq secondes",
-    "best": "Record : {n} grilles",
+    "best": "Record : {n} grilles",
     "level": "Grille",
     "timeLeft": "Temps restant",
     "seconds": "{s} s",
-    "gridLabel": "Grille de {n} anneaux : trouve celui tourné autrement",
+    "gridLabel": "Grille de {n} anneaux : trouvez celui tourné autrement",
     "ringLabel": "Rangée {row}, anneau {col}",
-    "wrongTap": "Mauvais anneau : moins {s} s",
-    "levelsTotal": "Grilles réussies : {n}",
-    "mistakesTotal": "Mauvaises touches : {n}",
-    "newBest": "Nouveau record !",
+    "wrongTap": "Mauvais anneau : moins {s} s",
+    "levelsTotal": "Grilles réussies : {n}",
+    "mistakesTotal": "Mauvaises touches : {n}",
+    "newBest": "Nouveau record !",
     "quit": "Quitter"
   },
   "achievements": {
     "played": {
       "name": "Deuxième regard",
-      "description": "Joue {count, plural, one {# partie} other {# parties}}"
+      "description": "Jouez {count, plural, one {# partie} other {# parties}}"
     },
     "spotter": {
       "name": "Œil de faucon",
-      "description": "Réussis {count} grilles en une partie"
+      "description": "Réussissez {count} grilles en une partie"
     }
   },
   "leaderboards": {

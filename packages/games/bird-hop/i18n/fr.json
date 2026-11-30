@@ -1,55 +1,55 @@
 {
-  "name": "Oiseau Sauteur",
-  "tagline": "Touchez pour sauter entre les trous. Jusqu'où volerez-vous ?",
-  "description": "Jouez gratuitement à Oiseau Sauteur : touchez pour faire sauter le petit oiseau entre les trous le plus longtemps possible, seul ou en course avec des fantômes.",
+  "name": "Oiseau sauteur",
+  "tagline": "Touchez pour sauter entre les trous. Jusqu'où volerez-vous ?",
+  "description": "Jouez gratuitement à Oiseau sauteur : touchez pour faire sauter le petit oiseau entre les trous le plus longtemps possible, seul ou en course avec des fantômes.",
   "about": [
-    "Bird Hop is a one-button flight. A small round bird flies steadily forward, gravity pulls it down, and every tap gives it a quick hop upwards. Columns stand in the way, each with a gap, and every gap you fly through scores a point. Touch a column or the ground and the flight is over.",
-    "The gaps start wide and slowly close up as you go, and each one sits at a different height, so the rhythm keeps changing. The trick is small, well-timed hops rather than many: the bird rises quickly and falls faster the longer it drops.",
-    "Fly alone to beat your best, or race up to seven friends online. In a race everyone flies the very same gaps at the same moment, and the other racers appear as see-through ghost birds beside yours, so you can see who's ahead. When everyone has crashed, or the time runs out, the most gaps wins."
+    "Oiseau sauteur est un vol à un seul bouton. Un petit oiseau rond vole vers l'avant sans s'arrêter, la gravité le tire vers le bas et chaque toucher lui donne un petit bond vers le haut. Des colonnes barrent le chemin, chacune avec une ouverture, et chaque ouverture franchie rapporte un point. Touchez une colonne ou le sol et le vol est terminé.",
+    "Les ouvertures sont larges au début et se resserrent peu à peu, et chacune est à une hauteur différente, si bien que le rythme change sans cesse. L'astuce : peu de petits bonds bien placés plutôt que beaucoup. L'oiseau monte vite et tombe de plus en plus vite.",
+    "Volez seul pour battre votre record, ou affrontez jusqu'à sept amis en ligne. En course, tout le monde franchit exactement les mêmes ouvertures au même moment, et les autres apparaissent comme des oiseaux fantômes transparents à côté du vôtre, pour voir qui mène. Quand tout le monde s'est écrasé, ou que le temps est écoulé, le plus d'ouvertures l'emporte."
   ],
   "howToPlay": [
-    "Tap the screen, click, or press Space or the Up arrow to hop.",
-    "Alone, your first hop starts the flight. In a race, everyone sets off together.",
-    "Fly through the gaps in the columns: each one scores a point.",
-    "Hitting a column or the ground ends your flight. The sky stops you but doesn't end it.",
-    "In a race, the most gaps wins. Ghost birds show where the other racers are."
+    "Touchez l'écran, cliquez, ou appuyez sur Espace ou la flèche Haut pour bondir.",
+    "Seul, votre premier bond lance le vol. En course, tout le monde part ensemble.",
+    "Passez par les ouvertures des colonnes : chacune rapporte un point.",
+    "Toucher une colonne ou le sol met fin au vol. Le ciel vous bloque mais n'y met pas fin.",
+    "En course, le plus d'ouvertures l'emporte. Les oiseaux fantômes montrent où sont les autres."
   ],
   "controls": [
-    "Phones and tablets: tap anywhere on the game to hop.",
-    "Mouse: click on the game to hop.",
-    "Keyboard: Space, the Up arrow or W hops."
+    "Téléphones et tablettes : touchez n'importe où dans le jeu pour bondir.",
+    "Souris : cliquez dans le jeu pour bondir.",
+    "Clavier : Espace, la flèche Haut ou W pour bondir."
   ],
   "tips": [
-    "Hop a little before you need to: the bird rises for a moment after each hop, then falls faster and faster.",
-    "Aim to pass each gap low and rising rather than high and falling.",
-    "Don't tap too fast: two quick hops shoot the bird into the column above.",
-    "The gaps narrow over the first 30 or so; after that they stay the same size.",
-    "In a race, ignore the ghosts when a gap is close. They can't touch you."
+    "Bondissez un peu avant d'en avoir besoin : l'oiseau monte un instant après chaque bond, puis tombe de plus en plus vite.",
+    "Essayez de franchir chaque ouverture bas et en montant plutôt que haut et en tombant.",
+    "Ne touchez pas trop vite : deux bonds rapprochés envoient l'oiseau dans la colonne du haut.",
+    "Les ouvertures se resserrent pendant la trentaine de premières ; ensuite, elles gardent la même taille.",
+    "En course, ignorez les fantômes quand une ouverture approche. Ils ne peuvent pas vous toucher."
   ],
   "faq": [
     {
-      "question": "Is Bird Hop free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Oiseau sauteur est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Do the ghost birds get in my way?",
-      "answer": "No. They only show where the other racers are; nothing touches you but the columns and the ground."
+      "question": "Les oiseaux fantômes me gênent-ils ?",
+      "answer": "Non. Ils montrent seulement où sont les autres ; seuls les colonnes et le sol peuvent vous toucher."
     },
     {
-      "question": "Is every race the same course?",
-      "answer": "Every racer in one race flies exactly the same gaps. A new race, or a new flight alone, brings new ones."
+      "question": "Chaque course a-t-elle le même parcours ?",
+      "answer": "Tous les participants d'une course franchissent exactement les mêmes ouvertures. Une nouvelle course, ou un nouveau vol en solo, en apporte de nouvelles."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the flight waits. In a race the clock keeps running for everyone."
+      "question": "Puis-je mettre en pause ?",
+      "answer": "Seul, oui : utilisez le bouton pause du jeu, ou changez d'onglet et le vol attend. En course, le chrono continue pour tout le monde."
     }
   ],
   "ui": {
     "score": "Score",
     "bestLabel": "Record",
     "startHint": "Touchez, cliquez ou appuyez sur Espace pour commencer",
-    "boardLabel": "Oiseau Sauteur. Score : {score}.",
-    "crashed": "Écrasé. Score : {score}."
+    "boardLabel": "Oiseau sauteur. Score : {score}.",
+    "crashed": "Écrasé. Score : {score}."
   },
   "achievements": {
     "high-flyer": {

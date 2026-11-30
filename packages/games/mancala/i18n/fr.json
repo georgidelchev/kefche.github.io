@@ -1,48 +1,48 @@
 {
   "name": "Mancala",
   "tagline": "Semez les graines autour du plateau et remplissez votre grenier.",
-  "description": "Jouez au mancala gratuitement avec les règles du Kalah : semez, rejouez et capturez. Contre un bot, à deux sur un appareil ou en ligne.",
+  "description": "Jouez au mancala gratuitement avec les règles du Kalah : semez, rejouez et capturez. Contre un bot, à deux sur un appareil ou en ligne.",
   "about": [
-    "Mancala is one of the oldest families of board games, played across Africa and Asia for centuries. This version uses Kalah rules, the most common in Europe and America. The board has two rows of six pits, one row for each player, and a large store at each end. Every pit starts with the same number of seeds.",
-    "On your turn you scoop up all the seeds from one of your pits and sow them one at a time into the following holes, counter-clockwise, including your own store but skipping your opponent's. If your last seed lands in your store, you play again. If it lands in an empty pit on your side, you capture it along with every seed in the pit opposite.",
-    "When one player's pits are all empty, the game ends, and the other player adds the seeds left on their side to their store. Whoever has more seeds in their store wins. Here you can choose 3 to 6 seeds a pit, and play against a bot on three levels, with a friend on one device, or online."
+    "Le mancala est l'une des plus anciennes familles de jeux de plateau, jouée en Afrique et en Asie depuis des siècles. Cette version utilise les règles du kalah, les plus répandues en Europe et en Amérique. Le plateau a deux rangées de six trous, une par joueur, et un grand grenier à chaque bout. Chaque trou commence avec le même nombre de graines.",
+    "À votre tour, vous ramassez toutes les graines d'un de vos trous et les semez une à une dans les cases suivantes, dans le sens inverse des aiguilles d'une montre, y compris votre grenier mais en sautant celui de l'adversaire. Si votre dernière graine tombe dans votre grenier, vous rejouez. Si elle tombe dans un trou vide de votre côté, vous la capturez avec toutes les graines du trou d'en face.",
+    "Quand tous les trous d'un joueur sont vides, la partie se termine, et l'autre joueur ajoute à son grenier les graines restées de son côté. Celui qui a le plus de graines dans son grenier gagne. Ici, vous pouvez choisir de 3 à 6 graines par trou, et jouer contre un bot de trois niveaux, avec un ami sur un appareil ou en ligne."
   ],
   "howToPlay": [
-    "Choose how many seeds go in each pit, then Play vs bots or Play on this device. The first player starts.",
-    "Tap one of your pits that has seeds. They are sown one by one counter-clockwise, into your store but never your opponent's.",
-    "If the last seed lands in your store, take another turn.",
-    "If the last seed lands in an empty pit on your side and the pit opposite has seeds, you capture both into your store.",
-    "When either side is empty, the remaining seeds go to the player whose side they're on. The player with more seeds in their store wins; equal stores are a draw."
+    "Choisissez combien de graines mettre dans chaque trou, puis Jouer contre des bots ou Jouer sur cet appareil. Le premier joueur commence.",
+    "Touchez un de vos trous qui contient des graines. Elles sont semées une à une dans le sens inverse des aiguilles d'une montre, dans votre grenier mais jamais dans celui de l'adversaire.",
+    "Si la dernière graine tombe dans votre grenier, rejouez.",
+    "Si la dernière graine tombe dans un trou vide de votre côté et que le trou d'en face contient des graines, vous capturez les deux dans votre grenier.",
+    "Quand un côté est vide, les graines restantes vont au joueur du côté où elles se trouvent. Le joueur avec le plus de graines dans son grenier gagne ; des greniers égaux font match nul."
   ],
   "controls": [
-    "Phones and tablets: tap one of your pits to sow it. Your pits are along the bottom; your store is on the right.",
-    "Mouse: click one of your pits.",
-    "Keyboard: move between your pits with the arrow keys and press Enter or Space to sow.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Téléphones et tablettes : touchez un de vos trous pour le semer. Vos trous sont en bas ; votre grenier est à droite.",
+    "Souris : cliquez sur un de vos trous.",
+    "Clavier : passez d'un trou à l'autre avec les flèches et appuyez sur Entrée ou Espace pour semer.",
+    "Contre des bots, Annuler reprend votre dernier coup et la réponse du bot."
   ],
   "tips": [
-    "Count before you sow: a pit whose seeds end exactly in your store gives you another turn.",
-    "Chain extra turns. Sowing a pit close to your store first often sets up another one.",
-    "Keep an empty pit on your side opposite a full one of your opponent's: it's a capture waiting to happen.",
-    "Watch your opponent's empty pits. Leaving seeds opposite them invites a capture.",
-    "Near the end, keeping seeds on your side can be worth more than sowing them across."
+    "Comptez avant de semer : un trou dont les graines finissent pile dans votre grenier vous donne un tour de plus.",
+    "Enchaînez les tours en plus. Semer d'abord un trou proche de votre grenier en prépare souvent un autre.",
+    "Gardez de votre côté un trou vide face à un trou plein de l'adversaire : c'est une capture qui n'attend que vous.",
+    "Surveillez les trous vides de l'adversaire. Laisser des graines en face invite à la capture.",
+    "Vers la fin, garder des graines de votre côté peut valoir plus que de les semer chez l'adversaire."
   ],
   "faq": [
     {
-      "question": "Is Mancala free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le mancala est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Which rules does this Mancala use?",
-      "answer": "Kalah rules: six pits a side, extra turns for a last seed in your store, and captures from an empty pit of your own when the pit opposite has seeds."
+      "question": "Quelles règles ce mancala utilise-t-il ?",
+      "answer": "Les règles du kalah : six trous par côté, un tour de plus quand la dernière graine tombe dans votre grenier, et une capture depuis un de vos trous vides quand celui d'en face contient des graines."
     },
     {
-      "question": "Do I sow into my opponent's store?",
-      "answer": "No. Seeds go into your own store as they pass it, but your opponent's store is skipped."
+      "question": "Est-ce que je sème dans le grenier de l'adversaire ?",
+      "answer": "Non. Les graines entrent dans votre propre grenier quand elles passent devant, mais celui de l'adversaire est sauté."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy likes extra turns and captures but often plays carelessly. Medium looks a few moves ahead. Hard looks as far ahead as its time allows, extra turns included."
+      "question": "Quelle est la force des bots ?",
+      "answer": "Facile aime les tours en plus et les captures, mais joue souvent sans attention. Moyen voit quelques coups à l'avance. Difficile voit aussi loin que son temps le permet, tours en plus compris."
     }
   ],
   "ui": {
@@ -52,7 +52,7 @@
     "sowed": "{name} sème le trou {number}.",
     "captured": "{name} capture {count} graines.",
     "again": "{name} rejoue.",
-    "yourAgain": "Votre dernière graine est tombée dans votre grenier : rejouez.",
+    "yourAgain": "Votre dernière graine est tombée dans votre grenier : rejouez.",
     "undo": "Annuler",
     "seeds": "Graines par trou",
     "seeds3": "3",
@@ -67,7 +67,7 @@
     },
     "streak": {
       "name": "En série",
-      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d’affilée"
+      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d'affilée"
     }
   },
   "leaderboards": {}

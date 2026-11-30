@@ -1,50 +1,50 @@
 {
   "name": "Catégories",
   "tagline": "Une lettre, six catégories, et tout le monde répond en même temps.",
-  "description": "Jouez gratuitement à Catégories : un pays, une ville, un animal et plus pour une lettre au hasard, contre des bots, sur un appareil ou en ligne.",
+  "description": "Jouez gratuitement à Catégories : un pays, une ville, un animal et plus pour une lettre au hasard, contre des bots, sur un appareil ou en ligne.",
   "about": [
-    "Categories is the classic pencil-and-paper word game for 2 to 10 players. Each round a letter is drawn, and everyone at once names a country, a city, an animal and more that start with it.",
-    "Each game uses six of eight categories: country, city, animal, plant, food, first name, job and thing at home. An answer nobody else gave scores 10; one that others gave too scores 5 each. An empty answer, or one with the wrong first letter, scores nothing.",
-    "Answers the game knows count straight away. Any other answer goes to a vote: everyone else says whether it fits, and it counts unless most of them vote it out. Play against bots, with friends on one device, or online, where every sheet is held on our server until all are in."
+    "Catégories est le classique jeu de papier et crayon pour 2 à 10 joueurs que beaucoup connaissent sous le nom de petit bac. À chaque manche, une lettre est tirée, et tout le monde cite en même temps un pays, une ville, un animal et plus encore qui commencent par elle.",
+    "Chaque partie utilise six des huit catégories : pays, ville, animal, plante, plat, prénom, métier et objet de la maison. Une réponse que personne d'autre n'a donnée vaut 10 ; une réponse donnée par d'autres aussi vaut 5 à chacun. Une réponse vide, ou avec la mauvaise initiale, ne rapporte rien.",
+    "Les réponses que le jeu connaît comptent tout de suite. Toute autre réponse est soumise au vote : tous les autres disent si elle convient, et elle compte sauf si la majorité la rejette. Jouez contre des bots, entre amis sur un appareil ou en ligne, où chaque feuille est gardée sur notre serveur jusqu'à ce que toutes soient rendues."
   ],
   "howToPlay": [
-    "Choose the language of the answers and 3 or 5 rounds, then play against bots, on this device or in a room.",
-    "A letter is drawn. Type an answer for each category that starts with it, then press Done. Enter moves to the next field.",
-    "When everyone is done, all the answers are shown. Vote on the ones the game doesn't know: Counts or Doesn't count.",
-    "Unique answers score 10, shared ones 5. After the last round, the most points win.",
-    "With a clock on, your answers are sent as they are when time runs out."
+    "Choisissez la langue des réponses et 3 ou 5 manches, puis jouez contre des bots, sur cet appareil ou dans un salon.",
+    "Une lettre est tirée. Tapez pour chaque catégorie une réponse qui commence par elle, puis appuyez sur Terminé. Entrée passe au champ suivant.",
+    "Quand tout le monde a fini, toutes les réponses s'affichent. Votez sur celles que le jeu ne connaît pas : Compte ou Ne compte pas.",
+    "Les réponses uniques valent 10, les réponses partagées 5. Après la dernière manche, le plus de points l'emporte.",
+    "Avec un chrono, vos réponses sont envoyées telles quelles quand le temps est écoulé."
   ],
   "controls": [
-    "Type with your keyboard or your phone's; Enter moves to the next field.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Tap or click Counts or Doesn't count to vote, then Done voting."
+    "Tapez avec votre clavier ou celui de votre téléphone ; Entrée passe au champ suivant.",
+    "En bulgare, un clavier sans cyrillique tape de façon phonétique (A donne А).",
+    "Touchez ou cliquez sur Compte ou Ne compte pas pour voter, puis sur Vote terminé."
   ],
   "tips": [
-    "Fill every field, even with a plain answer: 5 points beat none.",
-    "An unusual answer is worth double, if nobody else thinks of it.",
-    "Spelling matters: answers are compared letter by letter, so a typo isn't shared, but it may be voted out.",
-    "Keep an eye on the clock: what you've typed is sent when it runs out."
+    "Remplissez chaque champ, même avec une réponse simple : 5 points valent mieux que rien.",
+    "Une réponse inhabituelle vaut le double, si personne d'autre n'y pense.",
+    "L'orthographe compte : les réponses sont comparées lettre à lettre, une faute de frappe n'est donc pas partagée, mais elle peut être rejetée au vote.",
+    "Surveillez le chrono : ce que vous avez tapé est envoyé à la fin."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Est-ce gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Who decides if an answer counts?",
-      "answer": "Answers in the game's own lists count at once. Any other goes to a vote of the other players; it counts unless most of them vote it out, so a tie lets it in."
+      "question": "Qui décide si une réponse compte ?",
+      "answer": "Les réponses des listes du jeu comptent tout de suite. Toute autre réponse est soumise au vote des autres joueurs ; elle compte sauf si la majorité la rejette, une égalité la laisse donc passer."
     },
     {
-      "question": "Can others see my answers before I'm done?",
-      "answer": "No. Answers stay hidden until everyone has sent theirs; online, they're held on our server."
+      "question": "Les autres voient-ils mes réponses avant que j'aie fini ?",
+      "answer": "Non. Les réponses restent cachées jusqu'à ce que tout le monde ait envoyé les siennes ; en ligne, elles sont gardées sur notre serveur."
     },
     {
-      "question": "How do the bots play?",
-      "answer": "They answer from the game's lists: easy ones leave many fields empty, hard ones fill nearly all with less obvious answers. Easy bots let every answer in; the others vote by how likely an answer looks."
+      "question": "Comment jouent les bots ?",
+      "answer": "Ils répondent à partir des listes du jeu : les faciles laissent beaucoup de champs vides, les difficiles remplissent presque tout avec des réponses moins évidentes. Les bots faciles acceptent toutes les réponses ; les autres votent selon la vraisemblance d'une réponse."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their answer lists."
+      "question": "Dans quelles langues puis-je jouer ?",
+      "answer": "En anglais et en bulgare pour l'instant. D'autres langues arrivent avec leurs listes de réponses."
     }
   ],
   "ui": {
@@ -52,7 +52,7 @@
     "rounds5": "5",
     "markKnown": "✓",
     "markPoints": "+{n}",
-    "scoreLine": "{name} : {points}",
+    "scoreLine": "{name} : {points}",
     "packOption": "Langue",
     "packEn": "anglais",
     "packBg": "bulgare",
@@ -72,20 +72,20 @@
     "answerHint": "Chaque réponse commence par {letter}. Laissez un champ vide si rien ne vous vient.",
     "wrongLetter": "Ne commence pas par {letter}",
     "send": "Terminé",
-    "stillAnswering": "Répondent encore : {names}",
-    "stillVoting": "Votent encore : {names}",
+    "stillAnswering": "Répondent encore : {names}",
+    "stillVoting": "Votent encore : {names}",
     "voteTitle": "Votez sur ces réponses",
-    "voteHelp": "Chaque réponse va-t-elle dans sa catégorie ? Elle compte, sauf si la majorité vote contre.",
+    "voteHelp": "Chaque réponse va-t-elle dans sa catégorie ? Elle compte, sauf si la majorité vote contre.",
     "voteIn": "Compte",
     "voteOut": "Ne compte pas",
     "voteOn": "{answer}, de {name}",
-    "yours": "La vôtre : les autres décident",
+    "yours": "La vôtre : les autres décident",
     "sendVotes": "Vote terminé",
-    "thisRound": "Cette manche : {letter}",
-    "lastRound": "Dernière manche : {letter}",
-    "roundLetter": "Manche {n} : {letter}",
+    "thisRound": "Cette manche : {letter}",
+    "lastRound": "Dernière manche : {letter}",
+    "roundLetter": "Manche {n} : {letter}",
     "earlier": "Manches précédentes",
-    "tally": "{answer} : {yes} pour, {no} contre",
+    "tally": "{answer} : {yes} pour, {no} contre",
     "markEmpty": "pas de réponse",
     "markLetter": "mauvaise lettre",
     "markBlocked": "non autorisé",

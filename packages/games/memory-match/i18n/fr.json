@@ -1,55 +1,55 @@
 {
   "name": "Jeu de mémoire",
   "tagline": "Retournez deux cartes à la fois et trouvez toutes les paires.",
-  "description": "Jouez au jeu de mémoire gratuitement : trouvez les paires parmi 12, 20 ou 30 cartes, seul contre la montre, en course en ligne ou entre amis.",
+  "description": "Jouez au jeu de mémoire gratuitement : trouvez les paires parmi 12, 20 ou 30 cartes, seul contre la montre, en course en ligne ou entre amis.",
   "about": [
-    "Memory Match is the classic game of pairs. The cards lie face down, and every symbol is on exactly two of them. Turn two over: if they match, they stay up; if not, they turn back, and you try to remember where they were.",
-    "Play alone to clear the table in the fewest flips and the least time, or race friends online on the same layout. To play together on one device, pick 2 to 4 players and take turns, or play against bots that remember more of what they've seen at each difficulty.",
-    "There are 12, 20 or 30 cards, with 15 symbols drawn for kefche, each a different shape in a different colour."
+    "Le jeu de mémoire est le jeu classique des paires. Les cartes sont posées face cachée, et chaque symbole figure sur exactement deux d'entre elles. Retournez-en deux : si elles vont ensemble, elles restent visibles ; sinon, elles se retournent, et vous essayez de vous souvenir de leur place.",
+    "Jouez seul pour vider la table en un minimum de retournements et de temps, ou faites la course en ligne contre vos amis sur la même disposition. Pour jouer ensemble sur un appareil, choisissez de 2 à 4 joueurs et jouez chacun votre tour, ou affrontez des bots qui retiennent davantage ce qu'ils ont vu selon la difficulté.",
+    "Il y a 12, 20 ou 30 cartes, avec 15 symboles dessinés pour kefche, chacun d'une forme et d'une couleur différentes."
   ],
   "howToPlay": [
-    "Choose how many cards. Alone, the clock starts with the first layout.",
-    "Turn a card over, then another.",
-    "A matching pair stays face up. Two cards that don't match show for a moment and turn back.",
-    "Playing together, a player who finds a pair goes again; a miss passes the turn. The most pairs wins.",
-    "Alone, the game ends when every pair is found."
+    "Choisissez le nombre de cartes. En solo, le chrono démarre avec la première disposition.",
+    "Retournez une carte, puis une autre.",
+    "Une paire assortie reste face visible. Deux cartes qui ne vont pas ensemble restent visibles un instant puis se retournent.",
+    "À plusieurs, un joueur qui trouve une paire rejoue ; un échec passe la main. Le plus de paires l'emporte.",
+    "En solo, la partie se termine quand toutes les paires sont trouvées."
   ],
   "controls": [
-    "Phones and tablets: tap a card to turn it.",
-    "Mouse: click a card.",
-    "Keyboard: move between cards with the arrow keys, and press Enter or Space to turn one.",
-    "Pause or start again from the bar above the game."
+    "Téléphones et tablettes : touchez une carte pour la retourner.",
+    "Souris : cliquez sur une carte.",
+    "Clavier : passez d'une carte à l'autre avec les flèches et appuyez sur Entrée ou Espace pour en retourner une.",
+    "Mettez en pause ou recommencez depuis la barre au-dessus du jeu."
   ],
   "tips": [
-    "Turn the first card of each go somewhere new, and the second where you think its pair is.",
-    "Work along the rows: a fixed order makes places easier to remember.",
-    "Say the symbols to yourself as they turn: words stick better than pictures.",
-    "Against others, watch their flips too: every card they show is one you know.",
-    "Late in the game few cards are left, so a careful second flip is often a sure pair."
+    "Retournez la première carte de chaque essai à un nouvel endroit, et la seconde là où vous pensez trouver sa paire.",
+    "Avancez rangée par rangée : un ordre fixe aide à retenir les places.",
+    "Nommez les symboles à mesure qu'ils apparaissent : les mots se retiennent mieux que les images.",
+    "Contre d'autres joueurs, regardez aussi leurs retournements : chaque carte qu'ils montrent est une carte que vous connaissez.",
+    "En fin de partie, il reste peu de cartes, et un second retournement réfléchi donne souvent une paire sûre."
   ],
   "faq": [
     {
-      "question": "Is Memory Match free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le jeu de mémoire est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Can I play with friends?",
-      "answer": "Yes. Play together on one device with 2 to 4 players, or race friends online on the same layout. To take turns online, play Memory Pairs."
+      "question": "Puis-je jouer avec des amis ?",
+      "answer": "Oui. Jouez ensemble sur un appareil de 2 à 4 joueurs, ou faites la course en ligne contre vos amis sur la même disposition. Pour jouer chacun votre tour en ligne, jouez aux Paires."
     },
     {
-      "question": "How good are the bots?",
-      "answer": "Easy bots forget most of what they see, medium bots remember more, and hard bots remember nearly every card."
+      "question": "Quel est le niveau des bots ?",
+      "answer": "Les bots faciles oublient la plupart de ce qu'ils voient, les moyens en retiennent davantage, et les difficiles se souviennent de presque toutes les cartes."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same layout at the same moment, and the first to find every pair wins."
+      "question": "Comment fonctionnent les courses ?",
+      "answer": "Tout le monde dans le salon reçoit la même disposition au même moment, et le premier à trouver toutes les paires gagne."
     }
   ],
   "ui": {
-    "best": "Record : {time}",
+    "best": "Record : {time}",
     "time": "Temps",
     "moves": "Coups",
-    "newBest": "Nouveau record !",
+    "newBest": "Nouveau record !",
     "changeSize": "Changer de taille",
     "boardLabel": "Cartes",
     "aloneTitle": "Jouer seul",
@@ -68,16 +68,16 @@
     "botName": "Bot {number}",
     "playerName": "Joueur {number}",
     "scores": "Paires trouvées",
-    "seatScore": "{name}, paires : {pairs}",
-    "tie": "Égalité !",
-    "wins": "{name} gagne !",
+    "seatScore": "{name}, paires : {pairs}",
+    "tie": "Égalité !",
+    "wins": "{name} gagne !",
     "turn": "Au tour de {name}",
     "again": "Rejouer",
     "menu": "Menu",
     "flips": "Retournements",
     "pairs": "Paires",
     "pairsOf": "{pairs} sur {total}",
-    "clearedIn": "Toutes les paires trouvées ! Retournements : {flips}.",
+    "clearedIn": "Toutes les paires trouvées ! Retournements : {flips}.",
     "cards12": "12",
     "cards20": "20",
     "cards30": "30",

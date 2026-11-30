@@ -1,52 +1,52 @@
 {
   "name": "Dame de pique",
   "tagline": "Évitez les cœurs et la dame de pique, ou tentez la lune.",
-  "description": "Jouez à la Dame de pique gratuitement : passez trois cartes, évitez cœurs et dame de pique ou tentez la lune. Contre des bots, à plusieurs ou en ligne.",
+  "description": "Jouez à la Dame de pique gratuitement : passez trois cartes, évitez cœurs et dame de pique ou tentez la lune. Contre des bots, à plusieurs ou en ligne.",
   "about": [
-    "Hearts is a classic card game for four players in which you want to take as few points as possible. Each player gets 13 cards. Before each hand, everyone passes three cards: to the left, then to the right, then across the table, and every fourth hand nobody passes.",
-    "The player holding the two of clubs leads the first trick. Everyone must follow suit if they can; otherwise they may play any card. The highest card of the suit led wins the trick and leads the next. Every heart you take is worth one point and the queen of spades is worth thirteen. Hearts can't be led until someone has played one, and nobody may throw points on the very first trick.",
-    "If you take every heart and the queen of spades, you shoot the moon: you score nothing and everyone else gets 26. The game ends when someone reaches 100 points (or 50 for a quicker game), and the lowest score wins. Play against bots on three levels, with friends on one device, or online, where the cards are dealt on our server so nobody can see anyone else's hand."
+    "La dame de pique est un jeu de cartes classique à quatre où il faut ramasser le moins de points possible. Chaque joueur reçoit 13 cartes. Avant chaque donne, tout le monde passe trois cartes : à gauche, puis à droite, puis en face, et une donne sur quatre, personne ne passe.",
+    "Le joueur qui a le deux de trèfle entame le premier pli. Chacun doit fournir la couleur demandée s'il le peut ; sinon, il joue n'importe quelle carte. La plus haute carte de la couleur demandée remporte le pli et entame le suivant. Chaque cœur ramassé vaut un point et la dame de pique en vaut treize. On ne peut pas entamer à cœur avant qu'un cœur ait été joué, et personne ne peut jeter de points au tout premier pli.",
+    "Si vous ramassez tous les cœurs et la dame de pique, vous faites le grand chelem : vous ne marquez rien et tous les autres prennent 26. La partie se termine quand quelqu'un atteint 100 points (ou 50 pour une partie plus courte), et le score le plus bas gagne. Jouez contre des bots de trois niveaux, entre amis sur un appareil ou en ligne, où les cartes sont distribuées sur notre serveur pour que personne ne voie la main des autres."
   ],
   "howToPlay": [
-    "Choose a game to 100 or 50, then Play vs bots or Play on this device.",
-    "Choose three cards to pass, then tap Pass. The direction changes every hand: left, right, across, then no pass.",
-    "The two of clubs leads the first trick. Follow suit if you can; if you can't, play any card.",
-    "The highest card of the suit led takes the trick. Each heart is 1 point and the queen of spades is 13.",
-    "Hearts can't be led until one has been played, and no points may be played on the first trick if you have another choice.",
-    "Take all 26 points to shoot the moon: everyone else scores 26 instead. When someone reaches the target, the lowest score wins."
+    "Choisissez une partie en 100 ou en 50, puis Jouer contre des bots ou Jouer sur cet appareil.",
+    "Choisissez trois cartes à passer, puis touchez Passer. Le sens change à chaque donne : à gauche, à droite, en face, puis pas de passe.",
+    "Le deux de trèfle entame le premier pli. Fournissez la couleur si vous le pouvez ; sinon, jouez n'importe quelle carte.",
+    "La plus haute carte de la couleur demandée remporte le pli. Chaque cœur vaut 1 point et la dame de pique 13.",
+    "On ne peut pas entamer à cœur avant qu'un cœur ait été joué, et aucun point ne peut être joué au premier pli si vous avez un autre choix.",
+    "Ramassez les 26 points pour faire le grand chelem : tous les autres marquent 26 à votre place. Quand quelqu'un atteint l'objectif, le score le plus bas gagne."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. When passing, tap three cards, then Pass.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter. Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Téléphones et tablettes : touchez une carte pour la soulever et touchez-la à nouveau pour la jouer, ou faites-la glisser vers le haut. Pour passer, touchez trois cartes, puis Passer.",
+    "Souris : cliquez sur une carte pour la jouer.",
+    "Clavier : parcourez votre main avec les flèches et appuyez sur Entrée. Tab atteint les boutons.",
+    "Sur un seul appareil, l'écran cache votre main entre les tours : passez l'appareil, et le joueur suivant touche l'écran pour voir la sienne."
   ],
   "tips": [
-    "Pass the queen of spades, or the ace and king of spades that might be forced to take her.",
-    "Empty a short suit when passing: being void lets you throw away hearts and the queen later.",
-    "Play your highest card under the one winning the trick to get rid of it safely.",
-    "Watch for a player taking every heart: one point given to someone else stops a moon."
+    "Passez la dame de pique, ou l'as et le roi de pique qui risquent d'être forcés de la prendre.",
+    "Videz une couleur courte en passant : sans cette couleur, vous pourrez plus tard vous défausser de cœurs et de la dame.",
+    "Jouez votre plus haute carte sous celle qui remporte le pli pour vous en débarrasser sans risque.",
+    "Surveillez un joueur qui ramasse tous les cœurs : un seul point donné à quelqu'un d'autre empêche le grand chelem."
   ],
   "faq": [
     {
-      "question": "Is Hearts free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "La dame de pique est-elle gratuite ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "What is shooting the moon?",
-      "answer": "Taking every heart and the queen of spades in one hand. Instead of 26 points for you, everyone else gets 26."
+      "question": "Qu'est-ce que le grand chelem ?",
+      "answer": "Ramasser tous les cœurs et la dame de pique dans une même donne. Au lieu de 26 points pour vous, tous les autres prennent 26."
     },
     {
-      "question": "Why can't I lead a heart?",
-      "answer": "Hearts can't be led until a heart has been played on an earlier trick, unless you hold nothing but hearts."
+      "question": "Pourquoi ne puis-je pas entamer à cœur ?",
+      "answer": "On ne peut pas entamer à cœur tant qu'un cœur n'a pas été joué lors d'un pli précédent, sauf si vous n'avez plus que des cœurs."
     },
     {
-      "question": "Who wins?",
-      "answer": "When anyone reaches the target score (100, or 50), the game ends and the player with the lowest score wins."
+      "question": "Qui gagne ?",
+      "answer": "Quand quelqu'un atteint le score visé (100, ou 50), la partie se termine et le joueur au score le plus bas gagne."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand, and the cards passed to you only to you."
+      "question": "Les autres joueurs peuvent-ils voir mes cartes en ligne ?",
+      "answer": "Non. En ligne, les cartes sont distribuées sur notre serveur, qui n'envoie à chaque joueur que sa propre main, et les cartes qu'on vous passe à vous seul."
     }
   ],
   "ui": {
@@ -54,12 +54,12 @@
     "trick": "Pli",
     "yourHand": "Votre main",
     "points": "{total} pts (+{hand})",
-    "took": "Pli : {name}.",
-    "playedBy": "{name} : {card}",
+    "took": "Pli : {name}.",
+    "playedBy": "{name} : {card}",
     "broken": "Les cœurs sont ouverts",
     "to": "Partie en {target}",
-    "received": "Vous avez reçu : {cards}",
-    "lastHand": "Dernière donne : {points}",
+    "received": "Vous avez reçu : {cards}",
+    "lastHand": "Dernière donne : {points}",
     "passLeft": "Passez trois cartes à {name}, à votre gauche",
     "passRight": "Passez trois cartes à {name}, à votre droite",
     "passAcross": "Passez trois cartes à {name}, en face",

@@ -1,60 +1,60 @@
 {
   "name": "Tennis",
-  "tagline": "Glissez vos coups loin de l'adversaire : au fond des coins ou court au-dessus du filet.",
-  "description": "Jouez au tennis gratuitement : glissez vers où vous voulez la balle contre un bot, à deux sur une tablette ou en ligne. 15, 30, 40, égalité : trois jeux pour gagner.",
+  "tagline": "Glissez vos coups loin de l'adversaire : au fond des coins ou court au-dessus du filet.",
+  "description": "Jouez au tennis gratuitement : glissez vers où vous voulez la balle contre un bot, à deux sur une tablette ou en ligne. 15, 30, 40, égalité : trois jeux pour gagner.",
   "about": [
-    "Tennis on kefche is seen from above, the court standing up with you at the bottom. Your player runs to the ball by themselves; what you choose is the shot. Swipe towards where you want the ball to go before it reaches you: the direction is where it lands, and the length of the swipe how deep and how hard. A ring on the court shows where you're aiming.",
-    "Points are counted as in tennis: 15, 30, 40 and game, with deuce and advantage when it's level at 40. The first to win three games takes the match, or two or four if you choose. The serve changes ends with every game, and may land anywhere in the other half of the court.",
-    "A hard shot near the lines is how you win points, and how you lose them: the harder you hit, and the more your player has to stretch or hit on the run, the more the ball strays, and a ball that lands outside the lines is out. Play against a bot of three strengths, two on one tablet, or online."
+    "Le tennis de kefche se joue vu de dessus, le court à la verticale, vous en bas. Votre joueur court tout seul vers la balle ; c'est le coup que vous choisissez. Balayez vers l'endroit où vous voulez envoyer la balle avant qu'elle vous arrive : la direction indique où elle tombe, et la longueur du geste sa profondeur et sa force. Un cercle sur le court montre où vous visez.",
+    "Les points se comptent comme au tennis : 15, 30, 40 et jeu, avec égalité et avantage à 40 partout. Le premier à gagner trois jeux remporte le match, ou deux ou quatre si vous le choisissez. Le service change de côté à chaque jeu, et peut tomber n'importe où dans l'autre moitié du court.",
+    "Un coup puissant près des lignes, c'est ainsi qu'on gagne des points, et qu'on en perd : plus vous frappez fort, et plus votre joueur doit s'étirer ou frapper en courant, plus la balle dévie, et une balle qui tombe hors des lignes est faute. Jouez contre un bot de trois niveaux, à deux sur une tablette ou en ligne."
   ],
   "howToPlay": [
-    "Your player runs to the ball by themselves. Before it reaches them, swipe towards where you want it to go.",
-    "A longer swipe hits deeper and harder; a short one drops the ball just over the net.",
-    "Without a swipe, your player sends it back down the middle.",
-    "Win a point when the ball bounces twice on your rival's side, or when your rival hits it out or into the net.",
-    "Points go 15, 30, 40 and game; at 40 all it's deuce, and you need two points in a row. The first to three games wins."
+    "Votre joueur court tout seul vers la balle. Avant qu'elle lui arrive, balayez vers l'endroit où vous voulez l'envoyer.",
+    "Un geste plus long frappe plus profond et plus fort ; un geste court dépose la balle juste derrière le filet.",
+    "Sans geste, votre joueur la renvoie au milieu.",
+    "Vous gagnez le point quand la balle rebondit deux fois chez l'adversaire, ou quand il la met dehors ou dans le filet.",
+    "Les points vont 15, 30, 40 et jeu ; à 40 partout, c'est égalité, et il faut deux points de suite. Le premier à trois jeux gagne."
   ],
   "controls": [
-    "Phones and tablets: swipe on the court. Two on one device: each swipes in the half by them.",
-    "Mouse: hold the button down, drag the way you want the ball to go, and let go.",
-    "Keyboard: the arrows aim (towards your rival for deep, back for short, left and right for the sides), Space or Enter down the middle. Two on one device: WASD and Space for the bottom player, the arrows and Enter for the top."
+    "Téléphones et tablettes : balayez sur le court. À deux sur un appareil : chacun balaie dans la moitié de son côté.",
+    "Souris : maintenez le bouton enfoncé, faites glisser dans la direction voulue pour la balle, et relâchez.",
+    "Clavier : les flèches visent (vers l'adversaire pour un coup profond, en arrière pour un coup court, à gauche et à droite pour les côtés), Espace ou Entrée au milieu. À deux sur un appareil : WASD et Espace pour le joueur du bas, les flèches et Entrée pour celui du haut."
   ],
   "tips": [
-    "Aim away from your rival: a ball to the side they've just left is hard to reach.",
-    "A short ball after a deep one catches a rival standing far back.",
-    "Swipe early: your player hits the shot you chose last, as soon as the ball is in reach.",
-    "When your player has to run for the ball, play safe: a shot on the run strays more.",
-    "Leave yourself room inside the lines: the hardest shots stray furthest."
+    "Visez loin de l'adversaire : une balle du côté qu'il vient de quitter est difficile à atteindre.",
+    "Une balle courte après une balle profonde surprend un adversaire resté loin derrière.",
+    "Balayez tôt : votre joueur frappe le dernier coup choisi dès que la balle est à sa portée.",
+    "Quand votre joueur doit courir pour la balle, jouez la sécurité : un coup en course dévie davantage.",
+    "Gardez de la marge à l'intérieur des lignes : les coups les plus puissants dévient le plus."
   ],
   "faq": [
     {
-      "question": "Is Tennis free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le tennis est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Why doesn't my player move where I swipe?",
-      "answer": "Your player runs to the ball by themselves. A swipe chooses where the ball goes when they hit it, not where they run."
+      "question": "Pourquoi mon joueur ne va-t-il pas là où je balaie ?",
+      "answer": "Votre joueur court tout seul vers la balle. Un geste choisit où va la balle quand il la frappe, pas où il court."
     },
     {
-      "question": "Can two people play on one device?",
-      "answer": "Yes. Choose Play on this device and lay a tablet flat between you: each player swipes in the half by them (or uses WASD or the arrows on a keyboard)."
+      "question": "Peut-on jouer à deux sur un appareil ?",
+      "answer": "Oui. Choisissez Jouer sur cet appareil et posez une tablette à plat entre vous : chaque joueur balaie dans la moitié de son côté (ou utilise WASD ou les flèches sur un clavier)."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against a bot or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Puis-je mettre en pause ?",
+      "answer": "Contre un bot ou sur un seul appareil, oui, avec le bouton pause du lecteur. En ligne, le match continue."
     }
   ],
   "ui": {
-    "courtLabel": "Tennis. Jeux : {a} {sa}, {b} {sb}. {points}",
+    "courtLabel": "Tennis. Jeux : {a} {sa}, {b} {sb}. {points}",
     "pointWon": "Point pour {name}. {points}",
     "pointOut": "Faute. Point pour {name}. {points}",
     "pointNet": "Filet. Point pour {name}. {points}",
-    "gameSaid": "Jeu pour {name}. Jeux : {a} {sa}, {b} {sb}.",
+    "gameSaid": "Jeu pour {name}. Jeux : {a} {sa}, {b} {sb}.",
     "deuce": "Égalité",
     "advantage": "Avantage {name}",
     "callOut": "Faute",
     "callNet": "Filet",
-    "controlsHint": "Glissez vers où vous voulez la balle avant qu'elle n'arrive : plus long, plus profond. Touches : flèches, Espace au centre.",
+    "controlsHint": "Glissez vers où vous voulez la balle avant qu'elle n'arrive : plus long, plus profond. Touches : flèches, Espace au centre.",
     "gamesOption": "Jeux pour gagner",
     "games2": "2 jeux",
     "games3": "3 jeux",

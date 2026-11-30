@@ -1,7 +1,7 @@
 {
   "play": "Jouer",
   "loading": "Chargement du jeu…",
-  "loadFailed": "Le jeu ne s’est pas chargé. Vérifiez votre connexion et réessayez.",
+  "loadFailed": "Le jeu ne s'est pas chargé. Vérifiez votre connexion et réessayez.",
   "retry": "Réessayer",
   "arenaCancel": "Annuler",
   "pause": "Pause",
@@ -11,29 +11,29 @@
   "exit": "Quitter le jeu",
   "mute": "Couper le son",
   "unmute": "Activer le son",
-  "won": "Gagné !",
+  "won": "Gagné !",
   "gameOver": "Partie terminée",
   "score": "Score {score}",
-  "breadcrumb": "Fil d’Ariane",
+  "breadcrumb": "Fil d'Ariane",
   "time": "Temps {time}",
   "playAgain": "Rejouer",
   "seeGame": "Voir la partie",
   "showResults": "Voir les résultats",
   "results": {
-    "best": "Record : {value}",
-    "newBest": "Nouveau record !",
+    "best": "Record : {value}",
+    "newBest": "Nouveau record !",
     "xp": "+{xp} XP",
     "level": "Niveau {level}",
-    "levelUp": "Niveau supérieur ! Vous êtes maintenant niveau {level}.",
+    "levelUp": "Niveau supérieur ! Vous êtes maintenant niveau {level}.",
     "xpToNext": "{into} sur {span} XP avant le niveau {next}",
-    "place": "{board} : #{all} depuis toujours, #{week} cette semaine",
-    "dailyPlace": "Défi du jour : #{rank}",
-    "streak": "Jours d’affilée : {days}",
-    "newFrame": "Nouveau cadre d’avatar : {frame}",
+    "place": "{board} : #{all} depuis toujours, #{week} cette semaine",
+    "dailyPlace": "Défi du jour : #{rank}",
+    "streak": "Jours d'affilée : {days}",
+    "newFrame": "Nouveau cadre d'avatar : {frame}",
     "achievements": "Succès débloqués",
     "unlocked": "Succès débloqué",
     "saving": "Enregistrement de votre résultat…",
-    "guest": "Connectez-vous pour gagner de l’XP et des succès.",
+    "guest": "Connectez-vous pour gagner de l'XP et des succès.",
     "signIn": "Se connecter",
     "share": "Partager",
     "copied": "Lien copié",
@@ -42,7 +42,7 @@
   "daily": {
     "title": "Défi du jour",
     "intro": "Un jeu par jour, le même pour tout le monde. Votre meilleur résultat du jour compte, et votre première partie du jour rapporte 50 XP.",
-    "today": "Aujourd’hui : {game}",
+    "today": "Aujourd'hui : {game}",
     "play": "Jouer le défi du jour",
     "next": "Nouveau défi dans {countdown}, à {time}.",
     "unavailable": "Impossible de charger le défi du jour."
@@ -65,14 +65,14 @@
     "categories": "Catégories",
     "all": "Tous les jeux",
     "results": "{count, plural, =0 {Aucun jeu trouvé} one {# jeu} other {# jeux}}",
-    "noMatch": "Aucun jeu ne correspond à « {query} »",
-    "noMatchHint": "Vérifiez l’orthographe ou essayez un mot plus court.",
+    "noMatch": "Aucun jeu ne correspond à « {query} »",
+    "noMatchHint": "Vérifiez l'orthographe ou essayez un mot plus court.",
     "clear": "Effacer la recherche"
   },
   "categories": {
     "board": {
       "name": "Classiques de plateau",
-      "description": "Des jeux de plateau intemporels, d’adresse et de hasard, gratuits dans votre navigateur."
+      "description": "Des jeux de plateau intemporels, d'adresse et de hasard, gratuits dans votre navigateur."
     },
     "cards": {
       "name": "Jeux de cartes",
@@ -84,14 +84,14 @@
     },
     "arcade": {
       "name": "Arcade",
-      "description": "Des jeux d’action rapides, aux commandes simples, avec des records à battre, gratuits dans votre navigateur."
+      "description": "Des jeux d'action rapides, aux commandes simples, avec des records à battre, gratuits dans votre navigateur."
     },
     "arenas": {
       "name": "Arènes en ligne",
-      "description": "Des jeux d’arène en temps réel où de nombreux joueurs partagent une carte, gratuits dans votre navigateur."
+      "description": "Des jeux d'arène en temps réel où de nombreux joueurs partagent une carte, gratuits dans votre navigateur."
     },
     "party": {
-      "name": "Jeux d’ambiance",
+      "name": "Jeux d'ambiance",
       "description": "Des jeux entre amis, dans la même pièce ou en ligne, gratuits dans votre navigateur."
     },
     "word": {
@@ -140,18 +140,18 @@
     "begin": "Commencer",
     "changeSetup": "Modifier les réglages",
     "botBadge": "Bot, {difficulty}",
-    "toMove": "Au tour de : {name}",
+    "toMove": "Au tour de : {name}",
     "thinking": "{name} réfléchit",
-    "clockLabel": "{name} : encore {time}",
-    "wins": "{name} gagne !",
-    "winners": "{names} gagnent !",
-    "youWin": "Vous avez gagné !",
+    "clockLabel": "{name} : encore {time}",
+    "wins": "{name} gagne !",
+    "winners": "{names} gagnent !",
+    "youWin": "Vous avez gagné !",
     "youLose": "Vous avez perdu",
     "draw": "Match nul",
     "outOfTime": "{name} n'a plus de temps",
     "handoffTitle": "Passez l'appareil à {name}",
-    "handoffBody": "Les autres, ne regardez pas : la suite est pour {name} seulement.",
-    "handoffReady": "Je suis {name}, montre-moi"
+    "handoffBody": "Les autres, ne regardez pas : la suite est pour {name} seulement.",
+    "handoffReady": "Je suis {name}, montrez-moi"
   },
   "bots": {
     "mila": "Mila",
@@ -203,6 +203,6 @@
     "phonetic": "Phonétique",
     "bds": "BDS",
     "loading": "Préparation des mots…",
-    "loadFailed": "Le dictionnaire ne s'est pas chargé. Vérifie ta connexion et réessaie."
+    "loadFailed": "Le dictionnaire ne s'est pas chargé. Vérifiez votre connexion et réessayez."
   }
 }

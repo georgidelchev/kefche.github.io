@@ -1,51 +1,51 @@
 {
   "name": "Conquête",
   "tagline": "Prenez des territoires aux dés, tenez des régions entières et conquérez la carte.",
-  "description": "Jouez à Conquête gratuitement : une carte originale de 30 territoires pour 2 à 6, renforts, batailles aux dés et dés équitables du serveur en ligne. Bots aussi.",
+  "description": "Jouez à Conquête gratuitement : une carte originale de 30 territoires pour 2 à 6, renforts, batailles aux dés et dés équitables du serveur en ligne. Bots aussi.",
   "about": [
-    "Conquest is kefche's own game of territory for 2 to 6 players, on an original map of thirty territories in six regions, joined by land borders and two sea lanes. The territories are dealt out at the start, and each player's armies spread over theirs.",
-    "Each turn has three parts. Reinforce: you get armies for the territories you hold, more for every whole region, and a little supply if you took a territory last turn. Attack: from one of your territories into a neighbouring enemy one; you roll up to three dice and the defender up to two, the highest are compared in pairs and ties go to the defender. Take a territory and move armies in. Fortify: once, move armies between two neighbouring territories of yours.",
-    "Hold most of the map (or all of it, if you choose) to win; a player with no territories is out. After 40 rounds, whoever holds the most territories wins. Online, the dice are rolled on our server, so nobody can know the next roll."
+    "Conquête est le jeu de territoires de kefche pour 2 à 6 joueurs, sur une carte originale de trente territoires répartis en six régions, reliés par des frontières terrestres et deux routes maritimes. Les territoires sont distribués au départ, et les armées de chaque joueur se répartissent sur les siens.",
+    "Chaque tour a trois parties. Renforcer : vous recevez des armées pour les territoires que vous tenez, davantage pour chaque région entière, et un petit ravitaillement si vous avez pris un territoire au tour précédent. Attaquer : depuis un de vos territoires vers un territoire ennemi voisin ; vous lancez jusqu'à trois dés et le défenseur jusqu'à deux, les plus hauts sont comparés deux à deux et les égalités vont au défenseur. Prenez un territoire et faites-y entrer des armées. Fortifier : une fois, déplacez des armées entre deux de vos territoires voisins.",
+    "Tenez la majeure partie de la carte (ou toute, si vous le choisissez) pour gagner ; un joueur sans territoire est éliminé. Après 40 manches, celui qui tient le plus de territoires gagne. En ligne, les dés sont lancés sur notre serveur, personne ne peut donc connaître le prochain jet."
   ],
   "howToPlay": [
-    "Choose the goal, most of the map or all of it, then Play vs bots, Play on this device, or create a room.",
-    "Reinforce: tap one of your territories to place an army there; Place puts more on it at once.",
-    "Attack: tap one of your territories with two or more armies, then a ringed neighbouring enemy. Each tap rolls the dice once.",
-    "When you take a territory, choose how many armies move in. Attack again, or end attacks.",
-    "Fortify: tap one of your territories, then a neighbouring one of yours, and how many to move. Or end your turn.",
-    "A whole region adds its bonus to your armies each turn: the bonus is shown by its name."
+    "Choisissez l'objectif, la majeure partie de la carte ou toute, puis Jouer contre des bots, Jouer sur cet appareil ou créez un salon.",
+    "Renforcer : touchez un de vos territoires pour y placer une armée ; le bouton Placer en met plusieurs d'un coup.",
+    "Attaquer : touchez un de vos territoires avec deux armées ou plus, puis un voisin ennemi entouré. Chaque toucher lance les dés une fois.",
+    "Quand vous prenez un territoire, choisissez combien d'armées y entrent. Attaquez encore, ou finissez les attaques.",
+    "Fortifier : touchez un de vos territoires, puis un de vos voisins, et le nombre d'armées à déplacer. Ou finissez votre tour.",
+    "Une région entière ajoute son bonus à vos armées à chaque tour : le bonus est indiqué à côté de son nom."
   ],
   "controls": [
-    "Phones and tablets: tap territories, then the buttons below the map.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the territories you can use; Enter or Space taps one."
+    "Téléphones et tablettes : touchez les territoires, puis les boutons sous la carte.",
+    "Souris : la même chose, avec des clics.",
+    "Clavier : Tab parcourt les territoires utilisables ; Entrée ou Espace en touche un."
   ],
   "tips": [
-    "Go for one region at a time: its bonus every turn adds up fast.",
-    "Attack with a clear edge: three dice against one or two win most often.",
-    "Keep your borders strong and your interior thin; fortify towards the front.",
-    "Break up an opponent's whole region before its bonus snowballs."
+    "Visez une région à la fois : son bonus à chaque tour s'accumule vite.",
+    "Attaquez avec un net avantage : trois dés contre un ou deux gagnent le plus souvent.",
+    "Gardez vos frontières fortes et votre intérieur léger ; fortifiez vers le front.",
+    "Brisez la région entière d'un adversaire avant que son bonus ne fasse boule de neige."
   ],
   "faq": [
     {
-      "question": "Is Conquest free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Conquête est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Are the dice fair?",
-      "answer": "Yes. Online they're rolled on our server, and the seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "Les dés sont-ils équitables ?",
+      "answer": "Oui. En ligne, ils sont lancés sur notre serveur, et la graine des jets est révélée à la fin, conforme à l'empreinte affichée au début."
     },
     {
-      "question": "How many dice are rolled?",
-      "answer": "The attacker rolls one die for each army that can attack, up to three; the defender one for each army, up to two. The highest are compared in pairs; ties go to the defender."
+      "question": "Combien de dés sont lancés ?",
+      "answer": "L'attaquant lance un dé par armée qui peut attaquer, jusqu'à trois ; le défenseur un par armée, jusqu'à deux. Les plus hauts sont comparés deux à deux ; les égalités vont au défenseur."
     },
     {
-      "question": "How long does a game take?",
-      "answer": "Usually 15 to 45 minutes. A game ends when someone holds the goal, or after 40 rounds, when whoever holds the most territories wins."
+      "question": "Combien de temps dure une partie ?",
+      "answer": "Généralement 15 à 45 minutes. Une partie se termine quand quelqu'un atteint l'objectif, ou après 40 manches, quand celui qui tient le plus de territoires gagne."
     },
     {
-      "question": "Is this map from another game?",
-      "answer": "No. Conquest's map, regions and rules are kefche's own, in the tradition of map-and-dice war games."
+      "question": "Cette carte vient-elle d'un autre jeu ?",
+      "answer": "Non. La carte, les régions et les règles de Conquête sont propres à kefche, dans la tradition des jeux de guerre avec carte et dés."
     }
   ],
   "ui": {
@@ -57,12 +57,12 @@
     "region5": "Côte du Soleil",
     "territory": "{region} {n}",
     "board": "Carte",
-    "territoryLabel": "{territory} : {name}, armées : {armies}.",
+    "territoryLabel": "{territory} : {name}, armées : {armies}.",
     "selected": "Sélectionné.",
     "canAttack": "Peut être attaqué.",
     "canFortify": "Peut recevoir des armées.",
-    "turnOf": "Au tour de : {name}",
-    "phaseReinforce": "Armées à placer : {n}",
+    "turnOf": "Au tour de : {name}",
+    "phaseReinforce": "Armées à placer : {n}",
     "phaseAttack": "Attaquez, ou finissez les attaques",
     "phaseOccupy": "Déplacez des armées vers {territory}",
     "phaseFortify": "Fortifiez une fois, ou finissez votre tour",
@@ -70,21 +70,21 @@
     "hintAttack": "Touchez un de vos territoires, puis un voisin entouré pour attaquer.",
     "hintFortify": "Touchez un de vos territoires, puis un des vôtres voisin.",
     "round": "Manche {n} sur {total}",
-    "goal": "Objectif : {n} territoires",
+    "goal": "Objectif : {n} territoires",
     "players": "Joueurs",
     "out": "Éliminé",
-    "stats": "Territoires : {territories} · Armées : {armies}",
+    "stats": "Territoires : {territories} · Armées : {armies}",
     "regionBonus": "{region} +{bonus}",
-    "lastRoll": "Dernier lancer : {from} → {to}",
-    "lost": "Pertes : attaquant {attacker}, défenseur {defender}.",
-    "taken": "Pris !",
+    "lastRoll": "Dernier lancer : {from} → {to}",
+    "lost": "Pertes : attaquant {attacker}, défenseur {defender}.",
+    "taken": "Pris !",
     "placeN": "Placer {n}",
     "moveN": "Déplacer {n}",
     "endAttacks": "Fin des attaques",
     "endTurn": "Fin du tour",
     "regions": "Régions",
-    "regionLine": "{region} : +{bonus}",
-    "heldBy": "Tenue par : {name}",
+    "regionLine": "{region} : +{bonus}",
+    "heldBy": "Tenue par : {name}",
     "goalOption": "Objectif",
     "goalMost": "La plus grande partie",
     "goalAll": "Toute la carte"

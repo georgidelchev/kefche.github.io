@@ -1,56 +1,56 @@
 {
-  "name": "Sprint de Calcul",
-  "tagline": "Soixante secondes de calcul mental. Combien de bonnes réponses ?",
-  "description": "Joue gratuitement à Sprint de Calcul : une minute de calcul mental en facile, moyen ou difficile. Bats ton record à chaque niveau ou joue en ligne.",
+  "name": "Sprint de calcul",
+  "tagline": "Soixante secondes de calcul mental. Combien de bonnes réponses ?",
+  "description": "Jouez gratuitement à Sprint de calcul : une minute de calcul mental en facile, moyen ou difficile. Battez votre record à chaque niveau ou jouez en ligne.",
   "about": [
-    "Math Sprint is sixty seconds of mental arithmetic. A problem appears, you type the answer, and the next one comes straight away. Every right answer is a point; a wrong one scores nothing and shows you the right answer, so you can keep going without losing your rhythm.",
-    "There are three levels. Easy is adding and taking away up to twenty, good for warming up or for younger players. Medium goes up to a hundred and adds the times tables to twelve. Hard mixes two-digit multiplication, exact division and three-digit sums. Each level has its own best score and leaderboard.",
-    "No answer is ever negative or a fraction, so you only ever type a whole number. Race friends online on the same level and you'll all get the very same problems at the same moment."
+    "Le sprint de calcul, c'est soixante secondes de calcul mental. Un calcul apparaît, vous tapez la réponse, et le suivant arrive aussitôt. Chaque bonne réponse vaut un point ; une erreur ne rapporte rien et vous montre la bonne réponse, pour que vous gardiez le rythme.",
+    "Il y a trois niveaux. Facile, ce sont des additions et des soustractions jusqu'à vingt, idéal pour s'échauffer ou pour les plus jeunes. Moyen va jusqu'à cent et ajoute les tables de multiplication jusqu'à douze. Difficile mélange multiplications à deux chiffres, divisions exactes et additions à trois chiffres. Chaque niveau a son propre record et son classement.",
+    "Aucune réponse n'est négative ni fractionnaire : vous ne tapez jamais qu'un nombre entier. Faites la course en ligne contre vos amis au même niveau et vous recevrez tous exactement les mêmes calculs au même moment."
   ],
   "howToPlay": [
-    "Choose a level. After a 3, 2, 1 countdown the first problem appears and the minute starts.",
-    "Type the answer and press OK (or Enter).",
-    "The next problem shows at once, with a note saying whether the last one was right.",
-    "A right answer is a point. A wrong one scores nothing; just carry on.",
-    "When the minute is up you see your right and wrong answers."
+    "Choisissez un niveau. Après un compte à rebours 3, 2, 1, le premier calcul apparaît et la minute commence.",
+    "Tapez la réponse et appuyez sur OK (ou Entrée).",
+    "Le calcul suivant s'affiche aussitôt, avec une note qui indique si le précédent était juste.",
+    "Une bonne réponse vaut un point. Une erreur ne rapporte rien ; continuez simplement.",
+    "Quand la minute est écoulée, vous voyez vos bonnes et mauvaises réponses."
   ],
   "controls": [
-    "Phones and tablets: tap the number keys, then OK.",
-    "Mouse: click the number keys, then OK.",
-    "Keyboard: type the digits, Backspace to correct, Enter to answer.",
-    "Pause or start again from the bar above the game. Pausing starts the minute over."
+    "Téléphones et tablettes : touchez les touches numériques, puis OK.",
+    "Souris : cliquez sur les touches numériques, puis OK.",
+    "Clavier : tapez les chiffres, Retour arrière pour corriger, Entrée pour répondre.",
+    "Mettez en pause ou recommencez depuis la barre au-dessus du jeu. La pause relance la minute depuis le début."
   ],
   "tips": [
-    "Break big sums into parts: 47 + 38 is 47 + 30 + 8.",
-    "For times tables, know the squares (7 × 7, 8 × 8) and work from them.",
-    "Division is multiplication backwards: 96 ÷ 8 asks what times 8 makes 96.",
-    "Don't stop after a wrong answer: there's no penalty, only a lost point.",
-    "On a computer, typing with the number keys is much faster than clicking."
+    "Décomposez les grandes additions : 47 + 38, c'est 47 + 30 + 8.",
+    "Pour les tables, connaissez les carrés (7 × 7, 8 × 8) et partez de là.",
+    "La division, c'est la multiplication à l'envers : 96 ÷ 8 demande combien de fois 8 font 96.",
+    "Ne vous arrêtez pas après une erreur : il n'y a pas de pénalité, juste un point perdu.",
+    "Sur ordinateur, taper avec les touches numériques est bien plus rapide que cliquer."
   ],
   "faq": [
     {
-      "question": "Is Math Sprint free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le sprint de calcul est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "What is a good score?",
-      "answer": "On easy, 30 or more in a minute is quick. On medium, 25; on hard, 15 is a strong score."
+      "question": "Qu'est-ce qu'un bon score ?",
+      "answer": "En facile, 30 ou plus en une minute, c'est rapide. En moyen, 25 ; en difficile, 15 est un très bon score."
     },
     {
-      "question": "Are there negative numbers or fractions?",
-      "answer": "No. Every answer is a whole number of zero or more, and divisions always come out exactly."
+      "question": "Y a-t-il des nombres négatifs ou des fractions ?",
+      "answer": "Non. Chaque réponse est un nombre entier positif ou nul, et les divisions tombent toujours juste."
     },
     {
-      "question": "Is there a penalty for a wrong answer?",
-      "answer": "No penalty: a wrong answer just doesn't score, and you see the right answer under the next problem."
+      "question": "Y a-t-il une pénalité pour une erreur ?",
+      "answer": "Aucune pénalité : une erreur ne rapporte simplement rien, et vous voyez la bonne réponse sous le calcul suivant."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room plays the same level and gets the same problems. The most right answers in the minute wins."
+      "question": "Comment fonctionnent les courses ?",
+      "answer": "Tout le monde dans le salon joue au même niveau et reçoit les mêmes calculs. Le plus de bonnes réponses en une minute l'emporte."
     }
   ],
   "ui": {
-    "chooseLevel": "Choisis un niveau",
+    "chooseLevel": "Choisissez un niveau",
     "level": "Niveau",
     "levelEasy": "Facile",
     "levelEasyDetail": "Additions et soustractions jusqu'à 20",
@@ -58,29 +58,29 @@
     "levelMediumDetail": "Jusqu'à 100, et les tables",
     "levelHard": "Difficile",
     "levelHardDetail": "Multiplications, divisions et grandes sommes",
-    "best": "Record : {n} justes",
+    "best": "Record : {n} justes",
     "right": "Justes",
     "timeLeft": "Temps restant",
     "seconds": "{s} s",
-    "yourAnswer": "Ta réponse",
-    "wasRight": "{problem} = {answer} : juste !",
+    "yourAnswer": "Votre réponse",
+    "wasRight": "{problem} = {answer} : juste !",
     "wasWrong": "{problem} = {answer}",
     "keypad": "Touches numériques",
     "backspace": "Effacer un chiffre",
     "ok": "OK",
-    "rightTotal": "Justes : {n}",
-    "wrongTotal": "Fausses : {n}",
-    "newBest": "Nouveau record !",
+    "rightTotal": "Justes : {n}",
+    "wrongTotal": "Fausses : {n}",
+    "newBest": "Nouveau record !",
     "quit": "Quitter"
   },
   "achievements": {
     "played": {
       "name": "As du calcul",
-      "description": "Joue {count, plural, one {# partie} other {# parties}}"
+      "description": "Jouez {count, plural, one {# partie} other {# parties}}"
     },
     "quick-maths": {
       "name": "Calcul éclair",
-      "description": "Réponds juste {count} fois en une partie"
+      "description": "Répondez juste {count} fois en une partie"
     }
   },
   "leaderboards": {

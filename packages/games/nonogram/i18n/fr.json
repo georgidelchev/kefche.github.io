@@ -1,67 +1,67 @@
 {
   "name": "Nonogramme",
   "tagline": "Remplissez la grille d'après les indices et révélez une image cachée.",
-  "description": "Jouez au nonogramme gratuitement : remplissez les cases d'après les indices pour révéler une image, de 5 × 5 à 15 × 15, toutes logiques.",
+  "description": "Jouez au nonogramme gratuitement : remplissez les cases d'après les indices pour révéler une image, de 5 × 5 à 15 × 15, toutes logiques.",
   "about": [
-    "A nonogram is a picture puzzle solved by logic. Each row and each column has a clue: the lengths of the runs of filled cells in that line, in order. A clue of 3 1 means a run of three filled cells, then at least one empty cell, then a single filled cell. Work out which cells are filled, and a picture appears.",
-    "Every puzzle here is generated for you and checked so that it has exactly one answer, reachable by logic alone, one line at a time. You never need to guess. The sizes go from a quick 5 × 5 to a long 15 × 15.",
-    "Mark cells you know are empty with a cross; crosses are only notes and don't count. Play alone to beat your best time, or race friends online on the same puzzle."
+    "Un nonogramme est une image à reconstituer par la logique. Chaque ligne et chaque colonne a un indice : la longueur des suites de cases remplies sur cette ligne, dans l'ordre. Un indice 3 1 signifie une suite de trois cases remplies, puis au moins une case vide, puis une seule case remplie. Trouvez quelles cases sont remplies, et une image apparaît.",
+    "Chaque grille est générée pour vous et vérifiée pour n'avoir qu'une seule solution, accessible par la seule logique, une ligne à la fois. Vous n'avez jamais besoin de deviner. Les tailles vont d'un rapide 5 × 5 à un long 15 × 15.",
+    "Marquez d'une croix les cases que vous savez vides ; les croix ne sont que des notes et ne comptent pas. Jouez seul pour battre votre meilleur temps, ou faites la course en ligne contre vos amis sur la même grille."
   ],
   "howToPlay": [
-    "Choose a size. The clock starts with the puzzle.",
-    "Read the clues: the numbers beside each row and above each column are the runs of filled cells in that line, in order, separated by at least one empty cell.",
-    "Fill the cells that must be filled. Switch to Cross to mark cells that must be empty.",
-    "A clue dims when its line matches it.",
-    "The puzzle is solved when the filled cells match the picture exactly."
+    "Choisissez une taille. Le chrono démarre avec la grille.",
+    "Lisez les indices : les nombres à côté de chaque ligne et au-dessus de chaque colonne sont les suites de cases remplies de cette ligne, dans l'ordre, séparées par au moins une case vide.",
+    "Remplissez les cases qui doivent l'être. Passez en Croix pour marquer les cases qui doivent rester vides.",
+    "Un indice s'estompe quand sa ligne lui correspond.",
+    "La grille est résolue quand les cases remplies correspondent exactement à l'image."
   ],
   "controls": [
-    "Phones and tablets: tap a cell to fill it, or switch to Cross first; tap again to clear.",
-    "Mouse: click to fill, or switch to Cross.",
-    "Keyboard: move with the arrow keys, press Enter or Space to fill, and X to cross.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Téléphones et tablettes : touchez une case pour la remplir, ou passez d'abord en Croix ; touchez à nouveau pour effacer.",
+    "Souris : cliquez pour remplir, ou passez en Croix.",
+    "Clavier : déplacez-vous avec les flèches, appuyez sur Entrée ou Espace pour remplir, et X pour une croix.",
+    "Mettez en pause ou lancez une nouvelle grille depuis la barre au-dessus du jeu."
   ],
   "tips": [
-    "Start with big runs: in a line of 10, a run of 7 must cover the middle four cells wherever it sits.",
-    "A clue of 0 means the whole line is empty: cross it out.",
-    "When the runs plus their gaps fill a line exactly, the whole line is known.",
-    "Cross cells you've ruled out. Crosses at the edges often fix where a run can start.",
-    "Switch between rows and columns: each new cell gives the crossing line more to work with."
+    "Commencez par les grandes suites : sur une ligne de 10, une suite de 7 couvre forcément les quatre cases du milieu, où qu'elle soit.",
+    "Un indice 0 signifie que toute la ligne est vide : barrez-la de croix.",
+    "Quand les suites et leurs intervalles remplissent exactement une ligne, toute la ligne est connue.",
+    "Mettez une croix dans les cases exclues. Les croix au bord fixent souvent où une suite peut commencer.",
+    "Alternez lignes et colonnes : chaque nouvelle case donne plus d'informations à la ligne qui la croise."
   ],
   "faq": [
     {
-      "question": "Is Nonogram free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le nonogramme est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Do I ever have to guess?",
-      "answer": "No. Every puzzle is checked to be solvable one line at a time, by logic alone."
+      "question": "Dois-je parfois deviner ?",
+      "answer": "Non. Chaque grille est vérifiée pour pouvoir être résolue une ligne à la fois, par la seule logique."
     },
     {
-      "question": "Do crosses count?",
-      "answer": "No. Crosses are notes for cells you know are empty. Only the filled cells have to match the picture."
+      "question": "Les croix comptent-elles ?",
+      "answer": "Non. Les croix sont des notes pour les cases que vous savez vides. Seules les cases remplies doivent correspondre à l'image."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same puzzle at the same moment, and the first to finish the picture wins."
+      "question": "Comment fonctionnent les courses ?",
+      "answer": "Tout le monde dans le salon reçoit la même grille au même moment, et le premier à terminer l'image gagne."
     }
   ],
   "ui": {
-    "best": "Record : {time}",
+    "best": "Record : {time}",
     "time": "Temps",
     "moves": "Coups",
-    "newBest": "Nouveau record !",
+    "newBest": "Nouveau record !",
     "changeSize": "Changer de taille",
     "boardLabel": "Nonogramme",
     "chooseSize": "Choisissez une taille",
     "sizeLabel": "{size} × {size}",
     "fill": "Remplir",
     "cross": "Croix",
-    "colClue": "Colonne {col} : {clue}",
-    "rowClue": "Rangée {row} : {clue}",
+    "colClue": "Colonne {col} : {clue}",
+    "rowClue": "Rangée {row} : {clue}",
     "cellEmpty": "rangée {row}, colonne {col}, vide",
     "cellFilled": "rangée {row}, colonne {col}, remplie",
     "cellCrossed": "rangée {row}, colonne {col}, croix",
-    "solved": "Image terminée !",
+    "solved": "Image terminée !",
     "size5": "5 × 5",
     "size10": "10 × 10",
     "size15": "15 × 15",

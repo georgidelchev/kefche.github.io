@@ -1,48 +1,48 @@
 {
   "name": "Hex",
   "tagline": "Reliez vos deux bords du plateau avant que l'adversaire relie les siens.",
-  "description": "Jouez à Hex gratuitement : reliez vos bords sur un plateau de 11 × 11 hexagones, avec la règle d'échange en option. Contre un bot ou en ligne.",
+  "description": "Jouez à Hex gratuitement : reliez vos bords sur un plateau de 11 × 11 hexagones, avec la règle d'échange en option. Contre un bot ou en ligne.",
   "about": [
-    "Hex is a connection game for two players, invented in the 1940s and loved by mathematicians. The board is a rhombus of hexagons, 11 on each side. Each player owns two opposite edges: the first player joins top and bottom, the second left and right. Players take turns placing a stone on any empty cell, and the first to link their two edges with an unbroken chain wins.",
-    "Hex can never end in a draw: when the board is full, exactly one player has a chain. Stones never move and nothing is ever captured, so every move counts. Because blocking your opponent and building your own path are the same thing, the game is simple to learn but rich to play.",
-    "Moving first is a real advantage, so serious players use the swap rule: after the first stone, the second player may take it over instead of playing. Turn it on and the first player has to open with a fair move. Here you can play against a bot on three levels, with a friend on one device, or online."
+    "Le Hex est un jeu de connexion pour deux, inventé dans les années 1940 et apprécié des mathématiciens. Le plateau est un losange d'hexagones, 11 de chaque côté. Chaque joueur possède deux bords opposés : le premier relie le haut et le bas, le second la gauche et la droite. Chacun pose à son tour une pierre sur une case vide, et le premier à relier ses deux bords par une chaîne continue gagne.",
+    "Une partie de Hex ne peut jamais finir à égalité : quand le plateau est plein, un seul joueur exactement a une chaîne. Les pierres ne bougent jamais et rien n'est capturé, donc chaque coup compte. Comme bloquer l'adversaire et construire son propre chemin reviennent au même, le jeu est simple à apprendre mais riche à jouer.",
+    "Jouer en premier est un vrai avantage, c'est pourquoi les joueurs sérieux utilisent la règle d'échange : après la première pierre, le second joueur peut la reprendre à son compte au lieu de jouer. Activez-la et le premier joueur doit ouvrir par un coup équitable. Ici, vous pouvez jouer contre un bot de trois niveaux, avec un ami sur un appareil ou en ligne."
   ],
   "howToPlay": [
-    "Choose whether the swap rule is on, then Play vs bots or Play on this device. The first player starts.",
-    "On your turn, place a stone on any empty cell.",
-    "The first player connects the top and bottom edges; the second player connects the left and right edges. The coloured borders show whose edges are whose.",
-    "With the swap rule, the second player may answer the first stone with Swap: the stone is mirrored across the board and becomes theirs, and the first player moves again.",
-    "The first to join their two edges with an unbroken chain of their stones wins. A draw is impossible."
+    "Choisissez si la règle d'échange est active, puis Jouer contre des bots ou Jouer sur cet appareil. Le premier joueur commence.",
+    "À votre tour, posez une pierre sur n'importe quelle case vide.",
+    "Le premier joueur relie le haut et le bas ; le second relie la gauche et la droite. Les bords colorés montrent à qui appartient chaque bord.",
+    "Avec la règle d'échange, le second joueur peut répondre à la première pierre par Échanger : la pierre est reflétée sur le plateau et devient la sienne, et le premier joueur rejoue.",
+    "Le premier à relier ses deux bords par une chaîne continue de ses pierres gagne. L'égalité est impossible."
   ],
   "controls": [
-    "Phones and tablets: tap a cell to see where your stone would go, then tap it again to place it.",
-    "Mouse: click a cell to place a stone there.",
-    "Keyboard: move with the arrow keys and press Enter or Space to place a stone.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Téléphones et tablettes : touchez une case pour voir où irait votre pierre, puis touchez-la encore pour la poser.",
+    "Souris : cliquez sur une case pour y poser une pierre.",
+    "Clavier : déplacez-vous avec les flèches et appuyez sur Entrée ou Espace pour poser une pierre.",
+    "Contre des bots, Annuler reprend votre dernier coup et la réponse du bot."
   ],
   "tips": [
-    "Two of your stones with two empty cells between them form a bridge: if your opponent takes one cell, take the other and they stay connected.",
-    "Play towards the centre early. A central stone can reach either of your edges.",
-    "Block from a distance. A stone placed right next to your opponent's is easy to go around.",
-    "Every stone both builds your chain and blocks theirs, so look for cells that do both.",
-    "With the swap rule on, open away from the centre: a strong first stone will simply be taken."
+    "Deux de vos pierres séparées par deux cases vides forment un pont : si l'adversaire prend une case, prenez l'autre et elles restent reliées.",
+    "Jouez vers le centre au début. Une pierre centrale peut rejoindre l'un ou l'autre de vos bords.",
+    "Bloquez à distance. Une pierre posée juste à côté de celle de l'adversaire se contourne facilement.",
+    "Chaque pierre construit votre chaîne et bloque la sienne : cherchez les cases qui font les deux.",
+    "Avec la règle d'échange, ouvrez loin du centre : une première pierre trop forte sera simplement reprise."
   ],
   "faq": [
     {
-      "question": "Is Hex free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le Hex est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Can Hex end in a draw?",
-      "answer": "No. On a full board exactly one player has a connecting chain, so every game has a winner."
+      "question": "Une partie de Hex peut-elle finir à égalité ?",
+      "answer": "Non. Sur un plateau plein, un seul joueur exactement a une chaîne qui relie ses bords, donc chaque partie a un gagnant."
     },
     {
-      "question": "What does Swap do?",
-      "answer": "With the swap rule on, the second player's first move may be Swap: the first stone, mirrored across the long diagonal, becomes theirs. It keeps the first player from taking the best cell for free."
+      "question": "À quoi sert Échanger ?",
+      "answer": "Avec la règle d'échange, le premier coup du second joueur peut être Échanger : la première pierre, reflétée selon la grande diagonale, devient la sienne. Cela empêche le premier joueur de prendre gratuitement la meilleure case."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "They play thousands of random games from the position and choose the cell that wins most. Easy also plays a random cell now and then; medium and hard think for longer."
+      "question": "Quelle est la force des bots ?",
+      "answer": "Ils jouent des milliers de parties au hasard depuis la position et choisissent la case qui gagne le plus souvent. Facile joue aussi une case au hasard de temps en temps ; Moyen et Difficile réfléchissent plus longtemps."
     }
   ],
   "ui": {
@@ -50,8 +50,8 @@
     "cellEmpty": "{cell}, vide",
     "cellStone": "{cell}, {name}",
     "inChain": "dans la chaîne gagnante",
-    "goalTopBottom": "{name} : de haut en bas",
-    "goalLeftRight": "{name} : de gauche à droite",
+    "goalTopBottom": "{name} : de haut en bas",
+    "goalLeftRight": "{name} : de gauche à droite",
     "placed": "{name} joue en {cell}.",
     "connected": "{name} relie ses bords et gagne.",
     "swapped": "{name} échange et prend la première pierre.",
@@ -69,7 +69,7 @@
     },
     "streak": {
       "name": "En série",
-      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d’affilée"
+      "description": "Gagnez {count, plural, one {# partie} other {# parties}} d'affilée"
     }
   },
   "leaderboards": {}

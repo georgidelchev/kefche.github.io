@@ -1,77 +1,77 @@
 {
-  "name": "Peintre de Terrain",
-  "tagline": "Trace une boucle depuis ton terrain et ferme-la pour gagner tout l'intérieur.",
-  "description": "Joue gratuitement : quitte ton terrain, trace une boucle et ferme-la pour gagner la terre à l'intérieur, et coupe tes rivaux en croisant leur trace. En ligne ou solo.",
+  "name": "Peintre de terrain",
+  "tagline": "Tracez une boucle depuis votre terrain et fermez-la pour gagner tout l'intérieur.",
+  "description": "Jouez gratuitement : quittez votre terrain, tracez une boucle et fermez-la pour gagner l'intérieur, coupez vos rivaux en croisant leur trace. En ligne ou solo.",
   "about": [
-    "Turf Painter is an arena game for everyone at once, on a square of ground seen from above. You start with a small patch of your own. Leave it and you paint a trail behind you; come back onto your ground and the trail, and everything it closes in, becomes yours. The players with the most land rise to the top of the live board.",
-    "Out on the open ground you're at risk: anyone who runs into your trail before you're home cuts you off, and your land is lost. The same goes for you: cross a rival's trail and they're out. Your own trail stops you too, and so does the edge. Hold the sprint button to move faster for a moment, to get home or to catch someone.",
-    "Each life is a game. When you're cut off, you see how much land you held, how many players you cut off and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "Peintre de terrain est un jeu d'arène pour tout le monde à la fois, sur un carré de terrain vu de dessus. Vous commencez avec une petite parcelle à vous. Quittez-la et vous laissez une traînée de peinture derrière vous ; revenez sur votre terrain et la traînée, ainsi que tout ce qu'elle entoure, devient à vous. Les joueurs qui ont le plus de terrain montent en tête du classement en direct.",
+    "En terrain découvert, vous êtes en danger : quiconque touche votre traînée avant que vous soyez rentré vous coupe, et votre terrain est perdu. C'est pareil pour vous : traversez la traînée d'un rival et il est éliminé. Votre propre traînée vous arrête aussi, tout comme le bord. Maintenez le bouton de sprint pour aller plus vite un instant, pour rentrer ou pour rattraper quelqu'un.",
+    "Chaque vie est une partie. Quand vous êtes coupé, vous voyez combien de terrain vous teniez, combien de joueurs vous avez coupés et combien de temps vous avez tenu, et vous revenez en un instant. Jouez en ligne dans une arène avec d'autres personnes, ou dans une arène en solo avec des bots sur cet appareil. Pas besoin de compte : les invités choisissent un nom et jouent tout de suite."
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer off your ground to paint a trail, and come back to it to claim the trail and everything it closes in.",
-    "Cross a rival's trail to cut them off; if anyone crosses yours before you're home, you're out.",
-    "Don't run into your own trail or the edge.",
-    "Hold sprint to move faster for a moment; it charges back up.",
-    "When you're out, press Play again for a new life."
+    "Choisissez l'arène en ligne ou l'arène en solo.",
+    "Sortez de votre terrain pour peindre une traînée, et revenez-y pour gagner la traînée et tout ce qu'elle entoure.",
+    "Traversez la traînée d'un rival pour le couper ; si quelqu'un traverse la vôtre avant que vous soyez rentré, vous êtes éliminé.",
+    "Ne heurtez ni votre propre traînée ni le bord.",
+    "Maintenez sprint pour aller plus vite un instant ; il se recharge.",
+    "Quand vous êtes éliminé, appuyez sur Rejouer pour une nouvelle vie."
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and hold the sprint button. The gear button lets you move the sprint button or switch to left-handed mode.",
-    "Mouse: steer toward the pointer; hold the mouse button to sprint.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to sprint.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so you keep moving."
+    "Téléphones et tablettes : faites glisser n'importe où pour diriger, et maintenez le bouton de sprint. Le bouton en forme de roue dentée permet de déplacer le bouton de sprint ou de passer en mode gaucher.",
+    "Souris : dirigez vers le pointeur ; maintenez le bouton de la souris pour sprinter.",
+    "Clavier : les flèches ou W, A, S, D pour diriger, et maintenez Espace pour sprinter.",
+    "Échap ouvre le menu de pause. En ligne, l'arène ne s'arrête pas, donc vous continuez à avancer."
   ],
   "tips": [
-    "Small loops are safe; big ones claim more but leave you open longer.",
-    "Paint along the edge of your ground, so home is never far.",
-    "Watch the heads near your trail: if one gets close, go home now.",
-    "Sprint to close a loop before a rival reaches your trail, or to catch theirs.",
-    "Claiming a rival's land shrinks them, too: paint into their ground."
+    "Les petites boucles sont sûres ; les grandes gagnent plus mais vous exposent plus longtemps.",
+    "Peignez le long du bord de votre terrain, pour ne jamais être loin de chez vous.",
+    "Surveillez les têtes près de votre traînée : si l'une s'approche, rentrez tout de suite.",
+    "Sprintez pour fermer une boucle avant qu'un rival atteigne votre traînée, ou pour attraper la sienne.",
+    "Prendre le terrain d'un rival le réduit aussi : peignez dans son terrain."
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the most-land board."
+      "question": "Ai-je besoin d'un compte pour jouer en ligne ?",
+      "answer": "Non. Les invités choisissent un nom et jouent tout de suite. Avec un compte, vos vies en ligne comptent aussi pour vos statistiques, votre XP et le classement du plus de terrain."
     },
     {
-      "question": "Who are the other players?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "Qui sont les autres joueurs ?",
+      "answer": "Des personnes qui jouent en ligne, et des bots qui animent chaque arène. Les bots sont signalés dans le top 10."
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The most land you hold at once in one life in the online arena, in squares. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "Qu'est-ce qui compte pour le classement ?",
+      "answer": "Le plus de terrain que vous tenez à un moment dans une même vie dans l'arène en ligne, en cases. Les vies en solo comptent pour vos statistiques et votre XP, mais pas pour le classement."
     },
     {
-      "question": "Why do other players sometimes seem a little behind?",
-      "answer": "Online, others are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps you in play for five seconds."
+      "question": "Pourquoi les autres joueurs semblent-ils parfois un peu en retard ?",
+      "answer": "En ligne, les autres sont affichés une fraction de seconde dans le passé, pour que leurs mouvements restent fluides. Si votre connexion tombe, le jeu se reconnecte tout seul et vous garde en jeu pendant cinq secondes."
     },
     {
-      "question": "Is Turf Painter free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "Peintre de terrain est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit et sans publicité."
     }
   ],
   "ui": {
     "mass": "Terrain",
     "place": "N° {place} sur {count}",
     "ping": "{ms} ms",
-    "map": "Carte de l’arène",
+    "map": "Carte de l'arène",
     "controls": "Commandes",
     "board": "Top 10",
     "you": "Vous",
     "bot": "bot",
     "feedKnockout": "{by} a coupé {victim}",
     "feedOut": "{victim} est éliminé",
-    "feedYouTook": "Tu as coupé {victim}",
-    "feedTookYou": "{by} t'a coupé",
-    "feedYouOut": "Tu es éliminé",
-    "connecting": "Entrée dans l’arène…",
+    "feedYouTook": "Vous avez coupé {victim}",
+    "feedTookYou": "{by} vous a coupé",
+    "feedYouOut": "Vous êtes éliminé",
+    "connecting": "Entrée dans l'arène…",
     "reconnecting": "Connexion perdue. Reconnexion…",
-    "touchHint": "Tactile : glisse n'importe où pour diriger, maintiens le bouton pour sprinter.",
-    "keyboardHint": "Souris et clavier : dirige avec le pointeur ou les flèches, maintiens le bouton de la souris ou Espace pour sprinter.",
+    "touchHint": "Tactile : glissez n'importe où pour diriger, maintenez le bouton pour sprinter.",
+    "keyboardHint": "Souris et clavier : dirigez avec le pointeur ou les flèches, maintenez le bouton de la souris ou Espace pour sprinter.",
     "leftHanded": "Gaucher",
     "leftHandedHint": "Le bouton de sprint à gauche, la direction avec le pouce droit.",
     "moveButton": "Déplacer le bouton de sprint",
-    "moveHint": "Fais glisser le bouton de sprint où tu veux.",
+    "moveHint": "Faites glisser le bouton de sprint où vous voulez.",
     "resetButton": "Réinitialiser",
     "done": "Terminé",
     "close": "Fermer",
@@ -83,19 +83,19 @@
     "xpEarned": "+{xp} XP",
     "sprint": "Sprint",
     "sprintShown": "Sprint {charge}",
-    "modeTitle": "Où voulez-vous jouer ?",
+    "modeTitle": "Où voulez-vous jouer ?",
     "online": "Arène en ligne",
-    "onlineHint": "Jouez contre des personnes, des bots complètent l’arène.",
+    "onlineHint": "Jouez contre des personnes, des bots complètent l'arène.",
     "solo": "Arène en solo",
     "soloHint": "Vous et des bots, sur cet appareil.",
-    "unavailable": "L’arène en ligne est injoignable pour le moment.",
+    "unavailable": "L'arène en ligne est injoignable pour le moment.",
     "suspendedOnline": "Votre compte ne peut pas jouer en ligne pour le moment.",
-    "outdated": "Cette page n’est plus à jour. Rechargez-la pour jouer en ligne.",
+    "outdated": "Cette page n'est plus à jour. Rechargez-la pour jouer en ligne.",
     "needsName": "Terminez la configuration de votre compte, avec un pseudo, pour jouer en ligne.",
     "replaced": "Vous jouez dans cette arène dans un autre onglet.",
     "tryAgain": "Réessayer",
     "playSolo": "Jouer en solo",
-    "soloTitle": "Envie d’entrer dans l’arène ?",
+    "soloTitle": "Envie d'entrer dans l'arène ?",
     "skinTitle": "Apparence",
     "unlockLevel": "Débloquée au niveau {level}",
     "unlockMass": "Débloqué à {mass} cases de terrain",
@@ -116,7 +116,7 @@
   "achievements": {
     "big-turf": {
       "name": "Propriétaire",
-      "description": "Possède {count, number} cases de terrain en une vie"
+      "description": "Possédez {count, number} cases de terrain en une vie"
     },
     "regular": {
       "name": "Habitué",

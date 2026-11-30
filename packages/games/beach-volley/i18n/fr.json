@@ -1,47 +1,47 @@
 {
   "name": "Beach-volley",
-  "tagline": "Courez, sautez et passez le ballon au-dessus du filet : un contre un ou deux contre deux.",
-  "description": "Jouez au beach-volley gratuitement : un contre un ou deux contre deux, contre des bots, à deux sur un appareil ou en ligne. Le premier à sept gagne.",
+  "tagline": "Courez, sautez et passez le ballon au-dessus du filet : un contre un ou deux contre deux.",
+  "description": "Jouez au beach-volley gratuitement : un contre un ou deux contre deux, contre des bots, à deux sur un appareil ou en ligne. Le premier à sept gagne.",
   "about": [
-    "Beach Volleyball on kefche is seen from the side: a net in the middle of the sand, a light ball, and round players who run and jump to knock it over. Where the ball meets your player sends it off: straight up if it lands on top of them, further and flatter the further it meets them from the top. Run or jump into it and it goes harder.",
-    "Every rally wins a point. You win it when the ball lands on the sand on the other side, or when the other side touches it more than three times in a row before sending it back. The side that wins a point serves the next one: the ball drops onto their server's head. The first to seven points wins, two clear, or five or eleven if you choose.",
-    "Play one against one or two against two (seats one and three against two and four; three players make two against one), against bots of three strengths, with a friend on one device, or online with people and bots on either side."
+    "Sur kefche, le beach-volley se joue vu de côté : un filet au milieu du sable, un ballon léger et des joueurs ronds qui courent et sautent pour le renvoyer. L'endroit où le ballon touche votre joueur décide où il part : tout droit vers le haut s'il tombe sur sa tête, plus loin et plus à plat plus il le touche loin du sommet. Courez ou sautez dedans et il part plus fort.",
+    "Chaque échange rapporte un point. Vous le gagnez quand le ballon tombe dans le sable de l'autre côté, ou quand l'autre côté le touche plus de trois fois de suite avant de le renvoyer. Le côté qui gagne un point sert le suivant : le ballon tombe sur la tête de son serveur. Le premier à sept points avec deux d'écart gagne, ou à cinq ou onze si vous le choisissez.",
+    "Jouez en un contre un ou en deux contre deux (les places un et trois contre deux et quatre ; à trois, deux contre un), contre des bots de trois niveaux, avec un ami sur un appareil ou en ligne avec des personnes et des bots des deux côtés."
   ],
   "howToPlay": [
-    "Run along the sand to where the ball will come down, and let it bounce off your player.",
-    "Stand behind the ball to send it forward over the net: the further behind, the flatter and further it goes.",
-    "Jump into a ball near the net to send it over hard.",
-    "Your side may touch the ball three times in a row before it must go over; a fourth touch loses the point.",
-    "A ball landing on your side's sand is a point to the other side. The first to seven points wins, two clear."
+    "Courez sur le sable jusqu'à l'endroit où le ballon va tomber, et laissez-le rebondir sur votre joueur.",
+    "Placez-vous derrière le ballon pour l'envoyer vers l'avant par-dessus le filet : plus vous êtes derrière, plus il part loin et à plat.",
+    "Sautez sur un ballon près du filet pour le renvoyer fort.",
+    "Votre côté peut toucher le ballon trois fois de suite avant de devoir le renvoyer ; une quatrième touche perd le point.",
+    "Un ballon qui tombe dans le sable de votre côté donne le point à l'autre. Le premier à sept points avec deux d'écart gagne."
   ],
   "controls": [
-    "Phones and tablets: hold your finger on the beach where you want your player to stand; slide it up above the top of the net to jump. Two on one device: each has the half on their side.",
-    "Mouse: hold the button down where you want to stand, and move it above the net to jump.",
-    "Keyboard: A and D or the arrows to run, W, the Up arrow or Space to jump. Two on one device: WASD and Space for the left side, the arrows and Enter for the right."
+    "Téléphones et tablettes : gardez le doigt sur la plage à l'endroit où votre joueur doit se placer ; montez-le au-dessus du haut du filet pour sauter. À deux sur un appareil : chacun a la moitié de son côté.",
+    "Souris : maintenez le bouton là où vous voulez être, et montez-le au-dessus du filet pour sauter.",
+    "Clavier : A et D ou les flèches pour courir, W, la flèche Haut ou Espace pour sauter. À deux sur un appareil : WASD et Espace pour le côté gauche, les flèches et Entrée pour le droit."
   ],
   "tips": [
-    "Get under the ball early and a little behind it.",
-    "Far from the net, stand further behind the ball, so it carries over.",
-    "Aim for where the other side isn't: a ball in the corner is hard to reach.",
-    "Near the net, a jump turns a gentle ball into a hard one.",
-    "On the third touch, make sure it goes over."
+    "Placez-vous tôt sous le ballon, un peu en arrière.",
+    "Loin du filet, placez-vous plus en arrière du ballon pour qu'il passe.",
+    "Visez là où l'autre côté n'est pas : un ballon dans le coin est difficile à atteindre.",
+    "Près du filet, un saut transforme un ballon doux en ballon fort.",
+    "À la troisième touche, assurez-vous qu'il passe."
   ],
   "faq": [
     {
-      "question": "Is Beach Volleyball free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Beach-volley est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "How do I choose where the ball goes?",
-      "answer": "By where it meets your player: on top it goes straight up; the further it meets them from the top, towards the net side, the flatter and further it goes. Running or jumping into it hits harder."
+      "question": "Comment choisir où va le ballon ?",
+      "answer": "Par l'endroit où il touche votre joueur : sur le dessus, il part tout droit vers le haut ; plus il le touche loin du sommet, côté filet, plus il part à plat et loin. Courir ou sauter dedans frappe plus fort."
     },
     {
-      "question": "Can four people play?",
-      "answer": "Online, yes: two against two, seats one and three against two and four, with bots in any empty seats. On one device two people play, one on each side; make the other seats bots."
+      "question": "Peut-on jouer à quatre ?",
+      "answer": "En ligne, oui : deux contre deux, les places un et trois contre deux et quatre, avec des bots aux places vides. Sur un appareil, deux personnes jouent, une de chaque côté ; mettez des bots aux autres places."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Puis-je mettre en pause ?",
+      "answer": "Contre des bots ou sur un appareil, oui, avec le bouton pause du jeu. En ligne, le match continue."
     }
   ],
   "ui": {
@@ -50,7 +50,7 @@
     "touchesSaid": "Quatre touches. Point pour {name}. {a} {sa}, {b} {sb}.",
     "callTouches": "Quatre touches",
     "pair": "{a} et {b}",
-    "controlsHint": "Maintenez là où vous voulez être ; au-dessus du filet, vous sautez. Touches : A et D ou flèches, W, Haut ou Espace pour sauter.",
+    "controlsHint": "Maintenez là où vous voulez être ; au-dessus du filet, vous sautez. Touches : A et D ou flèches, W, Haut ou Espace pour sauter.",
     "pointsOption": "Points pour gagner",
     "points5": "5 points",
     "points7": "7 points",

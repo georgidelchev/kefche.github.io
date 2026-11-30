@@ -1,46 +1,46 @@
 {
   "name": "Tournoi de pierre-feuille-ciseaux",
   "tagline": "Un tournoi à élimination de pierre-feuille-ciseaux, en deux manches gagnantes.",
-  "description": "Jouez un tournoi de pierre-feuille-ciseaux gratuitement : tableau de 2 à 16, deux manches gagnantes, coups cachés. Contre des bots, à plusieurs ou en ligne.",
+  "description": "Jouez un tournoi de pierre-feuille-ciseaux gratuitement : tableau de 2 à 16, deux manches gagnantes, coups cachés. Contre des bots, à plusieurs ou en ligne.",
   "about": [
-    "Rock Paper Scissors Tournament is the hand game everybody knows, played as a knockout bracket for 2 to 16 players, with friends, bots, or online. Rock blunts scissors, scissors cut paper, and paper wraps rock.",
-    "Each match is best of three (or five): both players throw at once, in secret, and the same throw is thrown again. Win the match and you meet another winner in the next round; the last one standing is champion. With an odd number of players, some start with a bye.",
-    "It looks like pure luck, but people fall into patterns: a favourite throw, or the same move after a win. Online, each throw is held on our server until both are in, so nobody can wait to see yours."
+    "Le tournoi de pierre-feuille-ciseaux, c'est le jeu de mains que tout le monde connaît, joué en tableau à élimination directe pour 2 à 16 joueurs, entre amis, contre des bots ou en ligne. La pierre émousse les ciseaux, les ciseaux coupent la feuille, et la feuille enveloppe la pierre.",
+    "Chaque match se joue en deux manches gagnantes (ou trois) : les deux joueurs jouent en même temps, en secret, et un coup identique est rejoué. Gagnez le match et vous affrontez un autre vainqueur au tour suivant ; le dernier en lice est champion. Avec un nombre impair de joueurs, certains sont exemptés du premier tour.",
+    "Ça a l'air de pur hasard, mais on tombe dans des habitudes : un coup préféré, ou le même coup après une victoire. En ligne, chaque coup est gardé sur notre serveur jusqu'à ce que les deux soient arrivés, donc personne ne peut attendre de voir le vôtre."
   ],
   "howToPlay": [
-    "Choose best of three or five, then Play vs bots, Play on this device, or create a room.",
-    "When your match is on, tap Rock, Paper or Scissors.",
-    "Your throw stays hidden until your opponent throws; then both are shown and the score changes.",
-    "The same throw is thrown again. First to two wins (three, in best of five) goes through.",
-    "Follow the bracket below: the last one standing is champion."
+    "Choisissez deux ou trois manches gagnantes, puis Jouer contre des bots, Jouer sur cet appareil, ou créez un salon.",
+    "Quand c'est votre match, touchez Pierre, Feuille ou Ciseaux.",
+    "Votre coup reste caché jusqu'à ce que l'adversaire joue ; ensuite les deux sont révélés et le score change.",
+    "Un coup identique est rejoué. Le premier à deux victoires (trois, en trois manches gagnantes) se qualifie.",
+    "Suivez le tableau en dessous : le dernier en lice est champion."
   ],
   "controls": [
-    "Phones and tablets: tap a throw.",
-    "Mouse: click a throw.",
-    "Keyboard: Tab to a throw; Enter or Space throws it."
+    "Téléphones et tablettes : touchez un coup.",
+    "Souris : cliquez sur un coup.",
+    "Clavier : Tab jusqu'à un coup ; Entrée ou Espace le joue."
   ],
   "tips": [
-    "Mix it up: any pattern you fall into can be read.",
-    "Many players repeat a throw that just won, and switch after a loss.",
-    "Watch the other matches: everyone's throws are shown in the bracket's history.",
-    "Against bots, easy ones throw at random; hard ones look for your habits."
+    "Variez : toute habitude peut être lue.",
+    "Beaucoup de joueurs rejouent un coup qui vient de gagner, et changent après une défaite.",
+    "Regardez les autres matchs : les coups de chacun apparaissent dans l'historique du tableau.",
+    "Contre des bots, les faciles jouent au hasard ; les difficiles cherchent vos habitudes."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Le jeu est-il gratuit ?",
+      "answer": "Oui. kefche est gratuit, sans publicité, et vous n'avez pas besoin de compte pour jouer."
     },
     {
-      "question": "Can my opponent see my throw first?",
-      "answer": "No. Online, each throw is held on our server until both players have thrown, then both are shown at once."
+      "question": "Mon adversaire peut-il voir mon coup avant ?",
+      "answer": "Non. En ligne, chaque coup est gardé sur notre serveur jusqu'à ce que les deux joueurs aient joué, puis les deux sont révélés en même temps."
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "The same throw is thrown again, and doesn't count. A match still level after 15 throws goes to whoever has won more, then to the one drawn first."
+      "question": "Que se passe-t-il en cas d'égalité ?",
+      "answer": "Le coup est rejoué et ne compte pas. Un match encore à égalité après 15 coups revient à celui qui a gagné le plus, puis à celui tiré au sort en premier."
     },
     {
-      "question": "How many can play?",
-      "answer": "From 2 to 16. With a number that isn't 2, 4, 8 or 16, the first players drawn get a bye into the second round."
+      "question": "Combien de joueurs peuvent participer ?",
+      "answer": "De 2 à 16. Avec un nombre autre que 2, 4, 8 ou 16, les premiers joueurs tirés au sort sont exemptés du premier tour."
     }
   ],
   "ui": {
@@ -50,12 +50,12 @@
     "yourMatch": "Votre match",
     "vs": "{a} contre {b}",
     "score": "{a}–{b}",
-    "throwPair": "{a} : {x} · {b} : {y}",
+    "throwPair": "{a} : {x} · {b} : {y}",
     "throwLabel": "Votre coup",
-    "waitingFor": "En attente de : {name}",
-    "waitingRound": "Qualifié ! En attente de la fin du tour.",
+    "waitingFor": "En attente de : {name}",
+    "waitingRound": "Qualifié ! En attente de la fin du tour.",
     "out": "Éliminé du tournoi.",
-    "bye": "{name} : exempt",
+    "bye": "{name} : exempt",
     "thrownOne": "Un coup est joué.",
     "bracket": "Tableau",
     "final": "Finale",
