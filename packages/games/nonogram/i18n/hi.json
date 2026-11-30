@@ -1,48 +1,48 @@
 {
   "name": "नोनोग्राम",
   "tagline": "अंकों के सुरागों से ग्रिड भरें और छिपी तस्वीर खोलें।",
-  "description": "ब्राउज़र में नोनोग्राम मुफ़्त खेलें: पंक्ति और स्तंभ के सुरागों से खाने भरें, 5 × 5 से 15 × 15 तक, सब तर्क से हल होने वाले।",
+  "description": "ब्राउज़र में नोनोग्राम मुफ़्त खेलें: पंक्ति और कॉलम के सुरागों से खाने भरें, 5 × 5 से 15 × 15 तक, सब तर्क से हल होने वाले।",
   "about": [
-    "A nonogram is a picture puzzle solved by logic. Each row and each column has a clue: the lengths of the runs of filled cells in that line, in order. A clue of 3 1 means a run of three filled cells, then at least one empty cell, then a single filled cell. Work out which cells are filled, and a picture appears.",
-    "Every puzzle here is generated for you and checked so that it has exactly one answer, reachable by logic alone, one line at a time. You never need to guess. The sizes go from a quick 5 × 5 to a long 15 × 15.",
-    "Mark cells you know are empty with a cross; crosses are only notes and don't count. Play alone to beat your best time, or race friends online on the same puzzle."
+    "नोनोग्राम तर्क से हल होने वाली तस्वीर पहेली है। हर पंक्ति और हर कॉलम का एक संकेत होता है: उस लाइन में भरे खानों के सिलसिलों की लंबाइयाँ, क्रम से। 3 1 संकेत का मतलब है तीन भरे खानों का सिलसिला, फिर कम से कम एक ख़ाली खाना, फिर एक अकेला भरा खाना। पता लगाएँ कि कौन-से खाने भरे हैं, और एक तस्वीर उभर आती है।",
+    "यहाँ की हर पहेली आपके लिए बनाई जाती है और जाँची जाती है कि उसका ठीक एक जवाब हो, जिस तक सिर्फ़ तर्क से, एक-एक लाइन करके, पहुँचा जा सके। आपको कभी अंदाज़ा नहीं लगाना पड़ता। आकार जल्दी वाले 5 × 5 से लंबे 15 × 15 तक हैं।",
+    "जिन खानों के ख़ाली होने का आपको पता है, उन पर क्रॉस लगाएँ; क्रॉस सिर्फ़ नोट हैं और गिने नहीं जाते। अपना सबसे अच्छा समय तोड़ने के लिए अकेले खेलें, या ऑनलाइन दोस्तों से उसी पहेली पर रेस लगाएँ।"
   ],
   "howToPlay": [
-    "Choose a size. The clock starts with the puzzle.",
-    "Read the clues: the numbers beside each row and above each column are the runs of filled cells in that line, in order, separated by at least one empty cell.",
-    "Fill the cells that must be filled. Switch to Cross to mark cells that must be empty.",
-    "A clue dims when its line matches it.",
-    "The puzzle is solved when the filled cells match the picture exactly."
+    "आकार चुनें। घड़ी पहेली के साथ शुरू होती है।",
+    "संकेत पढ़ें: हर पंक्ति के बगल में और हर कॉलम के ऊपर के अंक उस लाइन में भरे खानों के सिलसिले हैं, क्रम से, कम से कम एक ख़ाली खाने से अलग।",
+    "जिन खानों का भरा होना तय है, उन्हें भरें। जिन खानों का ख़ाली होना तय है, उन्हें चिह्नित करने के लिए “क्रॉस” पर जाएँ।",
+    "जब कोई लाइन अपने संकेत से मेल खाए, तो संकेत हल्का हो जाता है।",
+    "जब भरे खाने तस्वीर से ठीक मेल खाएँ, तो पहेली हल हो जाती है।"
   ],
   "controls": [
-    "Phones and tablets: tap a cell to fill it, or switch to Cross first; tap again to clear.",
-    "Mouse: click to fill, or switch to Cross.",
-    "Keyboard: move with the arrow keys, press Enter or Space to fill, and X to cross.",
-    "Pause or start a new puzzle from the bar above the game."
+    "फ़ोन और टैबलेट: खाना भरने के लिए उसे टैप करें, या पहले “क्रॉस” पर जाएँ; साफ़ करने के लिए फिर टैप करें।",
+    "माउस: भरने के लिए क्लिक करें, या “क्रॉस” पर जाएँ।",
+    "कीबोर्ड: तीर कुंजियों से चलें, भरने के लिए Enter या Space दबाएँ, और क्रॉस के लिए X।",
+    "खेल के ऊपर की पट्टी से रोकें या नई पहेली शुरू करें।"
   ],
   "tips": [
-    "Start with big runs: in a line of 10, a run of 7 must cover the middle four cells wherever it sits.",
-    "A clue of 0 means the whole line is empty: cross it out.",
-    "When the runs plus their gaps fill a line exactly, the whole line is known.",
-    "Cross cells you've ruled out. Crosses at the edges often fix where a run can start.",
-    "Switch between rows and columns: each new cell gives the crossing line more to work with."
+    "बड़े सिलसिलों से शुरू करें: 10 की लाइन में 7 का सिलसिला, जहाँ भी हो, बीच के चार खानों को ढकेगा ही।",
+    "0 संकेत का मतलब है पूरी लाइन ख़ाली: उस पर क्रॉस लगा दें।",
+    "जब सिलसिले और उनके बीच की जगहें किसी लाइन को ठीक भर दें, तो पूरी लाइन पता चल जाती है।",
+    "जिन खानों को आप हटा चुके हैं, उन पर क्रॉस लगाएँ। किनारों के क्रॉस अक्सर तय कर देते हैं कि कोई सिलसिला कहाँ से शुरू हो सकता है।",
+    "पंक्तियों और कॉलमों के बीच बदलते रहें: हर नया खाना उसे काटने वाली लाइन को काम करने के लिए और देता है।"
   ],
   "faq": [
     {
-      "question": "Is Nonogram free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या नोनोग्राम मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Do I ever have to guess?",
-      "answer": "No. Every puzzle is checked to be solvable one line at a time, by logic alone."
+      "question": "क्या कभी अंदाज़ा लगाना पड़ता है?",
+      "answer": "नहीं। हर पहेली जाँची जाती है कि वह एक-एक लाइन करके, सिर्फ़ तर्क से हल हो सके।"
     },
     {
-      "question": "Do crosses count?",
-      "answer": "No. Crosses are notes for cells you know are empty. Only the filled cells have to match the picture."
+      "question": "क्या क्रॉस गिने जाते हैं?",
+      "answer": "नहीं। क्रॉस उन खानों के लिए नोट हैं जिनके ख़ाली होने का आपको पता है। सिर्फ़ भरे खानों को तस्वीर से मेल खाना होता है।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same puzzle at the same moment, and the first to finish the picture wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सबको एक ही पल में वही पहेली मिलती है, और तस्वीर सबसे पहले पूरी करने वाला जीतता है।"
     }
   ],
   "ui": {
@@ -56,11 +56,11 @@
     "sizeLabel": "{size} × {size}",
     "fill": "भरें",
     "cross": "क्रॉस",
-    "colClue": "स्तंभ {col}: {clue}",
+    "colClue": "कॉलम {col}: {clue}",
     "rowClue": "पंक्ति {row}: {clue}",
-    "cellEmpty": "पंक्ति {row}, स्तंभ {col}, खाली",
-    "cellFilled": "पंक्ति {row}, स्तंभ {col}, भरा",
-    "cellCrossed": "पंक्ति {row}, स्तंभ {col}, क्रॉस",
+    "cellEmpty": "पंक्ति {row}, कॉलम {col}, ख़ाली",
+    "cellFilled": "पंक्ति {row}, कॉलम {col}, भरा",
+    "cellCrossed": "पंक्ति {row}, कॉलम {col}, क्रॉस",
     "solved": "तस्वीर पूरी!",
     "size5": "5 × 5",
     "size10": "10 × 10",

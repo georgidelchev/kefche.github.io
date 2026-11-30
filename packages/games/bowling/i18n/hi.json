@@ -1,47 +1,47 @@
 {
   "name": "बॉलिंग",
   "tagline": "निशाना लगाएँ, घुमाव दें, और सब गिरा दें।",
-  "description": "ब्राउज़र में मुफ़्त बॉलिंग खेलें: असली पिन एक्शन, घुमाव और स्पेयर के साथ दस फ़्रेम, अकेले बॉट्स के विरुद्ध, एक डिवाइस पर या छह तक ऑनलाइन।",
+  "description": "ब्राउज़र में मुफ़्त बॉलिंग खेलें: असली पिन एक्शन, घुमाव और स्पेयर के साथ दस फ़्रेम, अकेले बॉट्स के ख़िलाफ़, एक डिवाइस पर या छह तक ऑनलाइन।",
   "about": [
-    "Bowling is ten-pin bowling on a lane in your browser. Choose where the ball starts at the foul line, the line it takes, how much it hooks and how fast it goes, then throw and watch it roll into the pins. The pins really scatter: they knock each other down, bounce off the side boards and drop into the pit, so the same pocket hit can leave a different pin.",
-    "A game is ten frames, two throws each. Knock all ten down with your first throw for a strike, or with both throws for a spare, and the next throws add to that frame's score. In the tenth frame a strike or spare earns the extra throws to finish it. A perfect game, twelve strikes in a row, is 300.",
-    "Bowl alone against bots of three strengths, pass one device round for up to six, or play online with friends. A short game of five frames is there when time is short."
+    "बॉलिंग आपके ब्राउज़र में एक लेन पर दस-पिन बॉलिंग है। चुनें कि फ़ाउल लाइन पर गेंद कहाँ से शुरू हो, किस रेखा पर जाए, कितना घूमे और कितनी तेज़ चले, फिर फेंकें और उसे पिनों में लुढ़कते देखें। पिनें सचमुच बिखरती हैं: एक-दूसरे को गिराती हैं, किनारों से टकराकर लौटती हैं और गड्ढे में गिरती हैं, इसलिए एक ही जगह लगी गेंद भी अलग पिन छोड़ सकती है।",
+    "एक खेल दस फ़्रेम का होता है, हर फ़्रेम में दो फेंक। पहली फेंक में दसों गिरा दें तो स्ट्राइक, दोनों फेंकों में तो स्पेयर, और अगली फेंकें उस फ़्रेम के स्कोर में जुड़ती हैं। दसवें फ़्रेम में स्ट्राइक या स्पेयर से उसे पूरा करने के लिए अतिरिक्त फेंकें मिलती हैं। सही खेल, लगातार बारह स्ट्राइक, 300 का होता है।",
+    "तीन ताक़तों वाले बॉट्स के ख़िलाफ़ अकेले खेलें, छह लोगों तक के बीच एक डिवाइस घुमाएँ, या ऑनलाइन दोस्तों के साथ खेलें। समय कम हो तो पाँच फ़्रेम का छोटा खेल भी है।"
   ],
   "howToPlay": [
-    "Set where the ball starts across the lane, its aim, its hook and its speed.",
-    "Press Throw. The ball rolls down the lane, hooking near the end if you gave it hook.",
-    "Two throws a frame: all ten with the first is a strike, with both a spare.",
-    "A strike scores 10 plus your next two throws; a spare 10 plus your next one.",
-    "After ten frames, the highest total wins."
+    "तय करें कि लेन पर गेंद कहाँ से शुरू हो, उसका निशाना, उसका घुमाव और उसकी गति।",
+    "“फेंकें” दबाएँ। गेंद लेन पर लुढ़कती है, और अगर आपने घुमाव दिया हो तो आख़िर के पास मुड़ती है।",
+    "हर फ़्रेम में दो फेंक: पहली में दसों गिरें तो स्ट्राइक, दोनों में तो स्पेयर।",
+    "स्ट्राइक के 10 और आपकी अगली दो फेंकें; स्पेयर के 10 और अगली एक।",
+    "दस फ़्रेम के बाद सबसे बड़ा कुल जीतता है।"
   ],
   "controls": [
-    "Phones and tablets: drag on the lane. Press near the foul line to move the ball, then drag up the lane to aim. Use the sliders for hook and speed.",
-    "Mouse: the same, or use the sliders.",
-    "Keyboard: Tab to a slider and use the arrow keys, then Tab to Throw and press Enter or Space."
+    "फ़ोन और टैबलेट: लेन पर खींचें। गेंद खिसकाने के लिए फ़ाउल लाइन के पास दबाएँ, फिर निशाने के लिए लेन पर ऊपर खींचें। घुमाव और गति के लिए स्लाइडर इस्तेमाल करें।",
+    "माउस: यही, या स्लाइडर इस्तेमाल करें।",
+    "कीबोर्ड: Tab से किसी स्लाइडर तक जाएँ और तीर कुंजियाँ इस्तेमाल करें, फिर Tab से “फेंकें” तक जाकर Enter या Space दबाएँ।"
   ],
   "tips": [
-    "The pocket is just beside the head pin, between pins 1 and 3 (or 1 and 2). A ball straight into the head pin often leaves pins standing at the back.",
-    "A little hook makes the ball arrive at an angle, which scatters the pins better.",
-    "Use the arrows painted on the lane to line up: they are easier to aim at than the pins.",
-    "For a spare, aim at the pins left rather than the pocket, and go straight with no hook.",
-    "Faster isn't always better: a slower ball hooks more."
+    "पॉकेट हेड पिन के ठीक बगल में है, पिन 1 और 3 (या 1 और 2) के बीच। सीधे हेड पिन पर लगी गेंद अक्सर पीछे पिनें खड़ी छोड़ देती है।",
+    "थोड़ा घुमाव गेंद को तिरछे कोण से पहुँचाता है, जिससे पिनें बेहतर बिखरती हैं।",
+    "लाइन बनाने के लिए लेन पर बने तीर के निशान इस्तेमाल करें: उन पर निशाना लगाना पिनों से आसान है।",
+    "स्पेयर के लिए पॉकेट के बजाय बची पिनों पर निशाना लगाएँ, और बिना घुमाव सीधी फेंकें।",
+    "तेज़ हमेशा बेहतर नहीं: धीमी गेंद ज़्यादा घूमती है।"
   ],
   "faq": [
     {
-      "question": "Is Bowling free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या बॉलिंग मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Why didn't the same throw give the same result?",
-      "answer": "Every throw leaves the hand a tiny bit differently, as a real one does, and pins scatter differently from a slightly different hit."
+      "question": "एक जैसी फेंक से एक जैसा नतीजा क्यों नहीं आया?",
+      "answer": "हर फेंक हाथ से थोड़ी-सी अलग निकलती है, असली फेंक की तरह, और थोड़ी अलग टक्कर से पिनें अलग तरह बिखरती हैं।"
     },
     {
-      "question": "How does scoring work?",
-      "answer": "Each frame scores the pins you knock down. A strike adds your next two throws to its frame, a spare your next one, so strikes in a row add up fast. The best possible game is 300."
+      "question": "स्कोर कैसे गिना जाता है?",
+      "answer": "हर फ़्रेम में गिराई गई पिनें गिनी जाती हैं। स्ट्राइक अपने फ़्रेम में आपकी अगली दो फेंकें जोड़ता है, स्पेयर अगली एक, इसलिए लगातार स्ट्राइक तेज़ी से जुड़ते हैं। सबसे अच्छा संभव खेल 300 का है।"
     },
     {
-      "question": "Can I play with friends?",
-      "answer": "Yes: pass one device round for up to six bowlers, or make a room and invite friends online."
+      "question": "क्या दोस्तों के साथ खेल सकते हैं?",
+      "answer": "हाँ: छह खिलाड़ियों तक के बीच एक डिवाइस घुमाएँ, या रूम बनाकर दोस्तों को ऑनलाइन बुलाएँ।"
     }
   ],
   "ui": {

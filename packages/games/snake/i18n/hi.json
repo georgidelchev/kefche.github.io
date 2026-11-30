@@ -3,44 +3,44 @@
   "tagline": "खाएँ, लंबे हों और अपनी ही पूँछ न काटें।",
   "description": "अपने ब्राउज़र में मुफ़्त स्नेक खेलें: साँप को खाने तक ले जाएँ और जितना हो सके लंबा बनाएँ। तीन रफ़्तार, दीवारें या आर-पार।",
   "about": [
-    "Snake is one of the oldest arcade ideas there is. You steer a snake around a grid toward a piece of food. Each piece you eat makes the snake one segment longer and adds to your score, and a new piece appears somewhere else. The longer the snake gets, the less room you have, and the game ends when the snake runs into its own body.",
-    "This version has three speeds. Slow is relaxed and good for learning, normal is the classic pace, and fast is for quick reflexes. Faster speeds earn more points per piece of food, and the snake speeds up a little more with every piece it eats. You can also choose the edges: with walls the game ends if you hit the border, and with wrap-around the snake comes out on the opposite side.",
-    "The game runs in your browser, with nothing to install and no account, and your best score for each speed and edge setting is kept on this device."
+    "साँप सबसे पुराने आर्केड विचारों में से एक है। आप एक साँप को ग्रिड पर खाने के एक टुकड़े की ओर ले जाते हैं। खाया गया हर टुकड़ा साँप को एक हिस्सा लंबा करता है और आपके स्कोर में जुड़ता है, और नया टुकड़ा कहीं और आ जाता है। साँप जितना लंबा होता है, जगह उतनी कम बचती है, और जब साँप अपने ही शरीर से टकराता है तो खेल ख़त्म हो जाता है।",
+    "इस रूप में तीन रफ़्तारें हैं। धीमी आरामदेह है और सीखने के लिए अच्छी, सामान्य पुरानी जानी-पहचानी चाल है, और तेज़ फुर्तीली प्रतिक्रिया के लिए। तेज़ रफ़्तारों पर खाने के हर टुकड़े के ज़्यादा अंक मिलते हैं, और खाए गए हर टुकड़े के साथ साँप थोड़ा और तेज़ होता है। आप किनारे भी चुन सकते हैं: दीवारों के साथ किनारे से टकराने पर खेल ख़त्म होता है, और आर-पार के साथ साँप दूसरी ओर से निकल आता है।",
+    "खेल आपके ब्राउज़र में चलता है, कुछ इंस्टॉल नहीं करना और खाते की ज़रूरत नहीं, और हर रफ़्तार और किनारे की सेटिंग का आपका सर्वश्रेष्ठ स्कोर इसी डिवाइस पर रखा जाता है।"
   ],
   "howToPlay": [
-    "Choose a speed and whether the edges are walls or wrap around, then press Start.",
-    "The snake waits until you give it a direction. Swipe, tap an arrow or press an arrow key to set off.",
-    "Steer toward the food. Each piece makes the snake longer and adds points: 1 at slow speed, 2 at normal and 3 at fast.",
-    "The snake can't turn back on itself. It can turn left or right, and quick turns are remembered in order.",
-    "The game ends when the snake hits its own body, or a wall when walls are on."
+    "रफ़्तार चुनें और यह कि किनारे दीवारें हैं या आर-पार, फिर “शुरू करें” दबाएँ।",
+    "साँप तब तक इंतज़ार करता है जब तक आप उसे दिशा न दें। चल पड़ने के लिए स्वाइप करें, कोई तीर टैप करें या तीर कुंजी दबाएँ।",
+    "खाने की ओर ले जाएँ। हर टुकड़ा साँप को लंबा करता है और अंक जोड़ता है: धीमी रफ़्तार पर 1, सामान्य पर 2 और तेज़ पर 3।",
+    "साँप अपने ऊपर वापस नहीं मुड़ सकता। वह बाएँ या दाएँ मुड़ सकता है, और जल्दी-जल्दी दिए मोड़ क्रम से याद रखे जाते हैं।",
+    "खेल तब ख़त्म होता है जब साँप अपने शरीर से टकराए, या दीवारें चालू हों तो किसी दीवार से।"
   ],
   "controls": [
-    "Phones and tablets: swipe on the board, or use the arrow buttons below it.",
-    "Keyboard: arrow keys or W, A, S, D.",
-    "Escape pauses the game."
+    "फ़ोन और टैबलेट: बोर्ड पर स्वाइप करें, या उसके नीचे के तीर वाले बटन इस्तेमाल करें।",
+    "कीबोर्ड: तीर कुंजियाँ या W, A, S, D।",
+    "Escape खेल रोकता है।"
   ],
   "tips": [
-    "Stay near the edges early on and keep the middle of the board open for later.",
-    "When the snake gets long, move in wide loops so the tail always has room to clear the way.",
-    "Plan two turns ahead at fast speed: you can press both turns quickly, and the snake takes them in order.",
-    "Try wrap-around to learn the game. The edges can't end your run there, so only your own tail can."
+    "शुरू में किनारों के पास रहें और बोर्ड का बीच बाद के लिए खुला रखें।",
+    "साँप लंबा हो जाए तो चौड़े घेरों में चलें, ताकि पूँछ को रास्ता साफ़ करने की हमेशा जगह मिले।",
+    "तेज़ रफ़्तार पर दो मोड़ आगे की योजना बनाएँ: आप दोनों मोड़ जल्दी दबा सकते हैं, और साँप उन्हें क्रम से लेता है।",
+    "खेल सीखने के लिए आर-पार आज़माएँ। वहाँ किनारे आपका खेल ख़त्म नहीं कर सकते, सिर्फ़ आपकी अपनी पूँछ कर सकती है।"
   ],
   "faq": [
     {
-      "question": "Why didn't the snake turn when I pressed the opposite direction?",
-      "answer": "Turning straight back would run into its own body, so the game ignores it. Turn left or right first, then turn again."
+      "question": "उलटी दिशा दबाने पर साँप क्यों नहीं मुड़ा?",
+      "answer": "सीधे पीछे मुड़ने से वह अपने ही शरीर से टकरा जाता, इसलिए खेल उसे अनदेखा करता है। पहले बाएँ या दाएँ मुड़ें, फिर दोबारा मुड़ें।"
     },
     {
-      "question": "Does the snake speed up?",
-      "answer": "Yes. Each piece of food makes it a little faster, up to a limit, so long games get harder."
+      "question": "क्या साँप तेज़ होता जाता है?",
+      "answer": "हाँ। खाने का हर टुकड़ा उसे थोड़ा तेज़ करता है, एक सीमा तक, इसलिए लंबे खेल कठिन होते जाते हैं।"
     },
     {
-      "question": "Is my best score saved?",
-      "answer": "Yes, on this device, separately for each speed and edge setting."
+      "question": "क्या मेरा सर्वश्रेष्ठ स्कोर सहेजा जाता है?",
+      "answer": "हाँ, इसी डिवाइस पर, हर रफ़्तार और किनारे की सेटिंग के लिए अलग-अलग।"
     },
     {
-      "question": "Is Snake free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या साँप मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     }
   ],
   "ui": {

@@ -4,9 +4,13 @@ How kefche writes Hindi, for translators and reviewers (Phase 15). New strings f
 
 ## Style
 
-- **Address:** _आप_; imperatives in the _आप_ form (_चुनें_, _टैप करें_).
-- **Script:** Devanagari, with the gaming words Hindi players use written in Devanagari (_गेम_, _बॉट_, _लेवल_, _चैट_) rather than in Latin letters; full stop ।.
+- **Address:** _आप_; imperatives in the _-एँ_ form (_चुनें_, _टैप करें_), not _-इए_ (_चुनिए_) and never _तुम_ (_चुनो_). Only a player's own message to a friend, the room's share text, stays informal.
+- **Gender:** questions a player asks avoid _सकता हूँ_/_सकती हूँ_ (_क्या अकेले खेल सकते हैं?_); another player or a bot takes the respectful plural (_{name} सोच रहे हैं_, _{name} जीते!_).
+- **Script:** Devanagari, with the gaming words Hindi players use written in Devanagari (_गेम_, _बॉट_, _लेवल_, _चैट_) rather than in Latin letters; full stop ।; button names in prose in “…”.
+- **Spelling:** with the nukta (_ख़त्म_, _ख़ाली_, _बाक़ी_, _ज़्यादा_, _ग़लत_, _नक़्शा_, _लायक़_, _क़दम_); _उलटा_, _बल्गेरियाई_, _मेनू_.
 - **Register:** everyday Hindi, not highly Sanskritised.
+- **Game names:** a noun where Hindi has a natural one (_गोदाम पहेली_, _बत्ती गुल_, _जोड़ी मिलान_), so a name never addresses the player.
+- **Terms:** _निकनेम_ (not _उपनाम_, which also means surname), _खाता_ (not _अकाउंट_), _रूम_ (not _कमरा_), _मेहमान_, _विरोधी_, _न्योता_, _दौर_ (a round; golf keeps _राउंड_), _सिलसिला_ (a streak), _कॉलम_, _वापस लें_ (undo).
 - **Placeholders:** `{name}`-style placeholders and ICU plurals stay as they are; only the words around them change. Game texts take placeholders but no ICU plurals.
 - **Limits:** a game's description ≤ 170 characters, its tagline ≤ 90, an achievement's description ≤ 120.
 - **Game names:** a game's name is translated for meaning, never a trademark (SPEC §19).

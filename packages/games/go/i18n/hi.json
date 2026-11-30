@@ -3,51 +3,51 @@
   "tagline": "एक-एक पत्थर रखकर विरोधी से ज़्यादा बोर्ड घेरें।",
   "description": "ब्राउज़र में गो मुफ़्त खेलें: 9 × 9 या 13 × 13, जापानी गिनती और कोमी के साथ। बॉट, दोस्त या ऑनलाइन।",
   "about": [
-    "Go is a strategy game for two players that has been played for thousands of years. Black and White take turns placing stones on the intersections of a grid, and stones never move once placed. The aim is to surround more of the board than your opponent: empty points you enclose become your territory, and stones that are completely surrounded are captured.",
-    "The rules are few, but the game is deep. A group of stones stays on the board while it has at least one empty point next to it, called a liberty. Fill a group's last liberty and it's captured. You may not play a stone that would have no liberties unless it captures something, and the ko rule stops both players from taking back the same single stone forever.",
-    "The game ends when both players pass. The board then shows the count: each side's territory and the stones that can't escape capture. You can mark groups dead or alive before accepting. Here you play on 9 × 9, the size most games online use, or on the larger 13 × 13 board, against a bot on three levels, with a friend on one device, or online."
+    "गो दो खिलाड़ियों का रणनीति खेल है जो हज़ारों साल से खेला जा रहा है। काला और सफ़ेद बारी-बारी से ग्रिड के चौराहों पर पत्थर रखते हैं, और रखे जाने के बाद पत्थर कभी नहीं हिलते। लक्ष्य विरोधी से ज़्यादा बोर्ड घेरना है: आपके घेरे ख़ाली बिंदु आपका इलाक़ा बनते हैं, और पूरी तरह घिरे पत्थर पकड़ लिए जाते हैं।",
+    "नियम थोड़े हैं, पर खेल गहरा है। पत्थरों का समूह तब तक बोर्ड पर रहता है जब तक उसके पास कम से कम एक ख़ाली बिंदु हो, जिसे साँस (लिबर्टी) कहते हैं। किसी समूह की आख़िरी साँस भर दें तो वह पकड़ लिया जाता है। आप ऐसा पत्थर नहीं रख सकते जिसकी कोई साँस न हो, जब तक वह कुछ पकड़ न ले, और को का नियम दोनों खिलाड़ियों को एक ही अकेले पत्थर को हमेशा के लिए बार-बार लेने से रोकता है।",
+    "खेल तब ख़त्म होता है जब दोनों खिलाड़ी पास करें। तब बोर्ड गिनती दिखाता है: हर पक्ष का इलाक़ा और वे पत्थर जो पकड़े जाने से नहीं बच सकते। मानने से पहले आप समूहों को मरा या ज़िंदा चिह्नित कर सकते हैं। यहाँ आप 9 × 9 पर खेलते हैं, जो ज़्यादातर ऑनलाइन खेलों का आकार है, या बड़े 13 × 13 बोर्ड पर, तीन लेवलों वाले बॉट के ख़िलाफ़, एक डिवाइस पर दोस्त के साथ, या ऑनलाइन।"
   ],
   "howToPlay": [
-    "Choose the board size, then Play vs bots or Play on this device. Black moves first.",
-    "On your turn, place a stone on any empty intersection, or pass.",
-    "A stone or a group of connected stones is captured when the other player fills every empty point next to it. Captured stones are prisoners.",
-    "You can't play a stone that would have no liberties, unless it captures. When one stone has just captured a single stone, the other player can't take it back at once (ko): play elsewhere first.",
-    "When both players pass, the count starts. Mark any group that can't live as dead, then accept. Each side scores its territory and prisoners, White adds 6.5 points of komi, and the higher score wins."
+    "बोर्ड का आकार चुनें, फिर “बॉट्स के ख़िलाफ़ खेलें” या “इसी डिवाइस पर खेलें”। काला पहले चलता है।",
+    "अपनी बारी पर किसी भी ख़ाली चौराहे पर पत्थर रखें, या पास करें।",
+    "कोई पत्थर या जुड़े पत्थरों का समूह तब पकड़ा जाता है जब दूसरा खिलाड़ी उसके बगल का हर ख़ाली बिंदु भर दे। पकड़े गए पत्थर क़ैदी हैं।",
+    "आप ऐसा पत्थर नहीं रख सकते जिसकी कोई साँस न हो, जब तक वह पकड़े नहीं। जब एक पत्थर ने अभी-अभी एक अकेला पत्थर पकड़ा हो, तो दूसरा खिलाड़ी उसे तुरंत वापस नहीं ले सकता (को): पहले कहीं और खेलें।",
+    "दोनों खिलाड़ियों के पास करने पर गिनती शुरू होती है। जो समूह जी नहीं सकता, उसे मरा चिह्नित करें, फिर मानें। हर पक्ष को अपना इलाक़ा और क़ैदी मिलते हैं, सफ़ेद 6.5 अंक कोमी जोड़ता है, और ज़्यादा अंक वाला जीतता है।"
   ],
   "controls": [
-    "Phones and tablets: tap an intersection to play there. Use Pass when you have nothing useful left to play.",
-    "During the count, tap a group to mark it dead or alive, then Accept count or Resume play.",
-    "Keyboard: move around the board with the arrow keys, and press Enter or Space to play or to mark a group.",
-    "Against bots, Undo takes back your last move and the bot's reply. Resign asks you to tap again to be sure."
+    "फ़ोन और टैबलेट: खेलने के लिए किसी चौराहे को टैप करें। जब खेलने लायक़़ कुछ न बचे, तो “पास” इस्तेमाल करें।",
+    "गिनती के दौरान किसी समूह को मरा या ज़िंदा चिह्नित करने के लिए टैप करें, फिर “गिनती मानें” या “खेल जारी रखें”।",
+    "कीबोर्ड: तीर कुंजियों से बोर्ड पर चलें, और खेलने या समूह चिह्नित करने के लिए Enter या Space दबाएँ।",
+    "बॉट्स के ख़िलाफ़ “वापस लें” आपकी आख़िरी चाल और बॉट का जवाब वापस लेता है। “हार मानें” पक्का करने के लिए फिर से टैप करने को कहता है।"
   ],
   "tips": [
-    "Start in the corners, then the sides, then the centre: territory is easiest to enclose near the edge.",
-    "Keep your stones connected, or close enough to connect. Separate weak groups are easy to attack.",
-    "A group needs two separate eyes, two enclosed empty points, to live for good.",
-    "Count your opponent's liberties before you attack. The group with more liberties usually wins a fight.",
-    "Don't pass too early: check that every border between your territory and your opponent's is closed."
+    "कोनों से शुरू करें, फिर किनारे, फिर बीच: किनारे के पास इलाक़ा घेरना सबसे आसान है।",
+    "अपने पत्थर जुड़े रखें, या जुड़ने लायक़़ पास। अलग-थलग कमज़ोर समूहों पर हमला आसान है।",
+    "हमेशा के लिए जीने के लिए समूह को दो अलग आँखें, यानी दो घिरे ख़ाली बिंदु, चाहिए।",
+    "हमले से पहले विरोधी की साँसें गिनें। ज़्यादा साँसों वाला समूह आम तौर पर लड़ाई जीतता है।",
+    "बहुत जल्दी पास न करें: जाँच लें कि आपके और विरोधी के इलाक़े के बीच हर सीमा बंद है।"
   ],
   "faq": [
     {
-      "question": "Is Go free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या गो मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "How is the score counted?",
-      "answer": "With Japanese counting: each side scores the empty points it surrounds plus the stones it captured, including the other side's dead stones at the end. White gets 6.5 points of komi for moving second, so there are no draws."
+      "question": "स्कोर कैसे गिना जाता है?",
+      "answer": "जापानी गिनती से: हर पक्ष को अपने घेरे ख़ाली बिंदु और अपने पकड़े पत्थर मिलते हैं, जिनमें आख़िर में दूसरे पक्ष के मरे पत्थर भी शामिल हैं। दूसरे नंबर पर चलने के लिए सफ़ेद को 6.5 अंक कोमी मिलती है, इसलिए ड्रॉ नहीं होते।"
     },
     {
-      "question": "What if we disagree about which stones are dead?",
-      "answer": "During the count, either player can mark a group dead or alive; the other then reviews it. If you can't agree, Resume play and settle it on the board."
+      "question": "अगर हम इस पर सहमत न हों कि कौन-से पत्थर मरे हैं?",
+      "answer": "गिनती के दौरान कोई भी खिलाड़ी किसी समूह को मरा या ज़िंदा चिह्नित कर सकता है; फिर दूसरा उसे देखता है। सहमति न बने, तो “खेल जारी रखें” और बोर्ड पर फ़ैसला करें।"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "They use Monte Carlo search, playing out many random games to choose a move. On 9 × 9 the hard bot is a fair test for a beginner; on 13 × 13 it's weaker."
+      "question": "बॉट्स कितने मज़बूत हैं?",
+      "answer": "वे मोंटे कार्लो खोज इस्तेमाल करते हैं, चाल चुनने के लिए कई बेतरतीब खेल खेलकर देखते हैं। 9 × 9 पर कठिन बॉट किसी नए खिलाड़ी के लिए अच्छी परख है; 13 × 13 पर वह कमज़ोर है।"
     }
   ],
   "ui": {
     "boardLabel": "गो बोर्ड",
-    "pointEmpty": "{point}, खाली",
+    "pointEmpty": "{point}, ख़ाली",
     "pointBlack": "{point}, काला पत्थर",
     "pointWhite": "{point}, सफ़ेद पत्थर",
     "dead": "मरा हुआ",

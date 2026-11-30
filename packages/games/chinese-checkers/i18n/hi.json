@@ -3,52 +3,52 @@
   "tagline": "अपनी गोटियाँ छलाँग लगाकर तारे के सामने वाले कोने में पहुँचाएँ।",
   "description": "ब्राउज़र में चाइनीज़ चेकर्स मुफ़्त खेलें: 2 से 6 खिलाड़ी लगातार छलाँगों से तारा पार करते हैं। बॉट, दोस्तों या ऑनलाइन।",
   "about": [
-    "Chinese Checkers is a race across a six-pointed star. Each player starts with ten pieces in one point of the star, and the first to move all of them into the point directly opposite wins. Despite its name, the game was invented in Germany in the 1890s; the star-shaped board and the name came later.",
-    "Pieces move one hole at a time, or jump. A jump goes over a single neighbouring piece, yours or anyone's, into the empty hole straight behind it, and you can keep jumping from hole to hole as long as there are pieces to jump. Long chains of jumps are the heart of the game: a good ladder can carry a piece right across the board in one turn.",
-    "Two to six people can play. With two, three, four or six players everyone starts opposite someone or an empty point; with five, one point stays empty. Here you can fill any seat with a bot on three levels, play with friends on one device, or play online."
+    "चाइनीज़ चेकर्स छह कोनों वाले तारे के आर-पार की दौड़ है। हर खिलाड़ी तारे के एक कोने में दस गोटियों से शुरू करता है, और जो सबसे पहले अपनी सारी गोटियाँ ठीक सामने वाले कोने में पहुँचा दे, वह जीतता है। नाम के बावजूद, यह खेल 1890 के दशक में जर्मनी में बना था; तारे के आकार का बोर्ड और नाम बाद में आए।",
+    "गोटियाँ एक बार में एक छेद चलती हैं, या छलाँग लगाती हैं। छलाँग पास की किसी एक गोटी के ऊपर से, आपकी हो या किसी की भी, उसके ठीक पीछे के ख़ाली छेद में जाती है, और जब तक छलाँग लगाने को गोटियाँ हों, आप छेद-दर-छेद छलाँग लगाते रह सकते हैं। छलाँगों की लंबी कड़ियाँ इस खेल की जान हैं: एक अच्छी सीढ़ी किसी गोटी को एक ही बारी में पूरे बोर्ड के पार ले जा सकती है।",
+    "दो से छह लोग खेल सकते हैं। दो, तीन, चार या छह खिलाड़ियों में हर कोई किसी के या किसी ख़ाली कोने के सामने शुरू करता है; पाँच में एक कोना ख़ाली रहता है। यहाँ आप किसी भी सीट पर तीन लेवलों वाला बॉट रख सकते हैं, एक डिवाइस पर दोस्तों के साथ खेल सकते हैं, या ऑनलाइन।"
   ],
   "howToPlay": [
-    "Choose the number of players and who sits where, then start. Turns go round in order.",
-    "On your turn, move one piece: a step into a neighbouring empty hole, or a jump over one neighbouring piece into the empty hole behind it.",
-    "After a jump you may jump again from where you landed, as many times as you can, and stop wherever you like.",
-    "A move can't end in a point of the star that is neither your own nor your goal, though you may jump through one.",
-    "The first player to fill the point opposite their start wins. If a rival's piece is left in your goal, the point counts as filled once the rest of it is yours. If nobody has finished after 100 turns each, the most pieces home wins."
+    "खिलाड़ियों की संख्या और कौन कहाँ बैठेगा, चुनें, फिर शुरू करें। बारियाँ क्रम से घूमती हैं।",
+    "अपनी बारी पर एक गोटी चलें: पास के ख़ाली छेद में एक क़दम, या पास की एक गोटी के ऊपर से उसके पीछे के ख़ाली छेद में छलाँग।",
+    "छलाँग के बाद आप जहाँ उतरे वहाँ से फिर छलाँग लगा सकते हैं, जितनी बार हो सके, और जहाँ चाहें रुक सकते हैं।",
+    "कोई चाल तारे के ऐसे कोने में ख़त्म नहीं हो सकती जो न आपका अपना हो न आपकी मंज़िल, हालाँकि उसमें से छलाँग लगाकर गुज़र सकते हैं।",
+    "अपनी शुरुआत के सामने वाला कोना सबसे पहले भरने वाला खिलाड़ी जीतता है। अगर आपकी मंज़िल में किसी विरोधी की गोटी रह जाए, तो बाक़ी हिस्सा आपका होते ही कोना भरा गिना जाता है। अगर हर किसी की 100 बारियों के बाद भी कोई पूरा न कर पाए, तो सबसे ज़्यादा गोटियाँ घर पहुँचाने वाला जीतता है।"
   ],
   "controls": [
-    "Phones and tablets: tap one of your pieces, then one of the outlined holes it can reach.",
-    "Mouse: click a piece, then a hole it can reach.",
-    "Keyboard: move between holes with the arrow keys and press Enter or Space to pick a piece and where it goes.",
-    "Against bots, Undo takes back your last move and the bots' replies."
+    "फ़ोन और टैबलेट: अपनी कोई गोटी टैप करें, फिर रेखा से घिरे उन छेदों में से कोई जहाँ वह पहुँच सकती है।",
+    "माउस: किसी गोटी पर क्लिक करें, फिर उस छेद पर जहाँ वह पहुँच सकती है।",
+    "कीबोर्ड: तीर कुंजियों से छेदों के बीच चलें और गोटी और उसकी जगह चुनने के लिए Enter या Space दबाएँ।",
+    "बॉट्स के ख़िलाफ़ “वापस लें” आपकी आख़िरी चाल और बॉट्स के जवाब वापस लेता है।"
   ],
   "tips": [
-    "Build ladders: pieces spaced one hole apart make chains you can jump along for many holes at once.",
-    "Don't leave pieces behind. The game is only won when every piece is home, and a lone straggler takes many turns.",
-    "Use your opponents' pieces as stepping stones; jumps over anyone's pieces count.",
-    "Avoid giving others an easy ladder. A piece left in the middle can carry a rival across.",
-    "Near the end, fill your goal from the far tip first, so later pieces have room to land."
+    "सीढ़ियाँ बनाएँ: एक-एक छेद छोड़कर रखी गोटियाँ ऐसी कड़ियाँ बनाती हैं जिन पर एक साथ कई छेद छलाँग लगाई जा सके।",
+    "गोटियाँ पीछे न छोड़ें। खेल तभी जीता जाता है जब हर गोटी घर पहुँचे, और एक अकेली पिछड़ी गोटी कई बारियाँ ले लेती है।",
+    "विरोधियों की गोटियों को सीढ़ी के पत्थरों की तरह इस्तेमाल करें; किसी की भी गोटी के ऊपर से छलाँग चलती है।",
+    "दूसरों को आसान सीढ़ी देने से बचें। बीच में छोड़ी गई गोटी किसी विरोधी को पार पहुँचा सकती है।",
+    "आख़िर के पास अपनी मंज़िल को पहले दूर वाली नोक से भरें, ताकि बाद की गोटियों को उतरने की जगह मिले।"
   ],
   "faq": [
     {
-      "question": "Is Chinese Checkers free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या चाइनीज़ चेकर्स मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can I jump over other players' pieces?",
-      "answer": "Yes. A jump can go over any single piece, yours or anyone's, and nothing is ever captured."
+      "question": "क्या दूसरे खिलाड़ियों की गोटियों के ऊपर से छलाँग लगा सकते हैं?",
+      "answer": "हाँ। छलाँग किसी भी एक गोटी के ऊपर से लग सकती है, आपकी हो या किसी की भी, और कभी कुछ नहीं मारा जाता।"
     },
     {
-      "question": "What if someone's piece blocks my goal?",
-      "answer": "Once every hole in your goal is taken and the rest are yours, the point counts as filled and you win."
+      "question": "अगर किसी की गोटी मेरी मंज़िल रोक ले तो?",
+      "answer": "जब आपकी मंज़िल का हर छेद भर जाए और बाक़ी गोटियाँ आपकी हों, तो कोना भरा गिना जाता है और आप जीतते हैं।"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "They move pieces towards the far tip of their goal. Easy often wanders, medium always takes the longest move forward, and hard also plans its next move and brings its stragglers along."
+      "question": "बॉट्स कितने मज़बूत हैं?",
+      "answer": "वे गोटियों को अपनी मंज़िल की दूर वाली नोक की ओर ले जाते हैं। आसान बॉट अक्सर भटकता है, मध्यम हमेशा सबसे लंबी आगे की चाल चलता है, और कठिन अपनी अगली चाल की योजना भी बनाता है और पिछड़ी गोटियों को साथ लाता है।"
     }
   ],
   "ui": {
     "boardLabel": "चाइनीज़ चेकर्स बोर्ड",
     "holeName": "पंक्ति {row}, स्थान {col}",
-    "holeEmpty": "{hole}, खाली",
+    "holeEmpty": "{hole}, ख़ाली",
     "holePiece": "{hole}, {name}",
     "selected": "चुनी गई",
     "target": "यहाँ चलें",

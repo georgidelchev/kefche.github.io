@@ -3,50 +3,50 @@
   "tagline": "सेट बनाएँ, बचे पत्ते घटाएँ और नॉक करें, या जिन।",
   "description": "ब्राउज़र में जिन रमी मुफ़्त खेलें: सेट बनाएँ, बचे पत्ते घटाएँ, नॉक करें या जिन करें और अंडरकट से बचें। बॉट के साथ, एक डिवाइस पर या ऑनलाइन।",
   "about": [
-    "Gin Rummy is a two-player card game about building melds: three or four cards of the same rank, or three or more cards in a row of the same suit. Each player gets ten cards. On your turn you draw one card, from the face-down stock or from the top of the face-up discard pile, and then discard one.",
-    "Cards that aren't part of a meld are your deadwood: an ace counts 1, face cards 10, and the others their number. Once your deadwood is 10 or less, you may knock: you discard and lay your hand down. Your opponent then lays off cards that fit your melds, and the deadwood is compared. If your opponent has as little deadwood as you, or less, it's an undercut and they score instead.",
-    "Knocking with no deadwood at all is gin, worth a 25-point bonus. If only two cards are left in the stock and nobody has knocked, the hand is a draw. The first player to 100 points (or 50) wins. Play against a bot, with a friend on one device, or online, where the cards are dealt on our server."
+    "जिन रमी दो खिलाड़ियों का ताश का खेल है जिसमें सेट बनाने होते हैं: एक ही मूल्य के तीन या चार पत्ते, या एक ही रंग के क्रम से तीन या ज़्यादा पत्ते। हर खिलाड़ी को दस पत्ते मिलते हैं। अपनी बारी पर आप एक पत्ता उठाते हैं, उलटी रखी गड्डी से या खुले फेंके गए ढेर के ऊपर से, और फिर एक पत्ता फेंकते हैं।",
+    "जो पत्ते किसी सेट का हिस्सा नहीं, वे आपके बचे पत्ते हैं: इक्का 1 गिना जाता है, तस्वीर वाले पत्ते 10, और बाक़ी अपने अंक के बराबर। जब आपके बचे पत्ते 10 या कम हों, तो आप नॉक कर सकते हैं: आप एक पत्ता फेंककर अपने पत्ते खोल देते हैं। फिर विरोधी अपने वे पत्ते जोड़ देता है जो आपके सेटों में बैठते हैं, और बचे पत्तों की तुलना होती है। अगर विरोधी के बचे पत्ते आपके जितने या कम हों, तो यह अंडरकट है और अंक उसे मिलते हैं।",
+    "बिना किसी बचे पत्ते के नॉक करना जिन है, जिसके 25 अंक बोनस। अगर गड्डी में सिर्फ़ दो पत्ते बचें और किसी ने नॉक न किया हो, तो हाथ ड्रॉ है। 100 अंक (या 50) पहले पाने वाला खिलाड़ी जीतता है। बॉट के ख़िलाफ़, एक डिवाइस पर दोस्त के साथ, या ऑनलाइन खेलें, जहाँ पत्ते हमारे सर्वर पर बाँटे जाते हैं।"
   ],
   "howToPlay": [
-    "Choose a game to 100 or 50, then Play vs bots or Play on this device. Each player gets ten cards; one card starts the discard pile.",
-    "On your turn, draw the top card of the stock or of the discard pile, then discard a card (not the one you just took from the pile).",
-    "Make melds: three or four of a kind, or three or more in a row of one suit (ace low). Everything else is deadwood: ace 1, face cards 10, others their number.",
-    "With 10 or less deadwood, turn on Knock and discard: your hand is laid down. Your opponent lays off what fits on your melds.",
-    "The knocker scores the difference in deadwood. If the opponent has the same or less, it's an undercut: they score the difference plus 25. Gin (no deadwood) scores 25 plus the opponent's deadwood.",
-    "With two cards left in the stock and no knock, the hand is a draw. The first to the target wins."
+    "100 या 50 तक का खेल चुनें, फिर “बॉट्स के ख़िलाफ़ खेलें” या “इसी डिवाइस पर खेलें”। हर खिलाड़ी को दस पत्ते मिलते हैं; एक पत्ता फेंके पत्तों का ढेर शुरू करता है।",
+    "अपनी बारी पर गड्डी या फेंके पत्तों के ढेर का ऊपर वाला पत्ता उठाएँ, फिर एक पत्ता फेंकें (वह नहीं जो अभी ढेर से उठाया)।",
+    "सेट बनाएँ: एक जैसे तीन या चार, या एक रंग के क्रम से तीन या ज़्यादा (इक्का सबसे छोटा)। बाक़ी सब बचे पत्ते हैं: इक्का 1, तस्वीर वाले 10, बाक़ी अपना अंक।",
+    "10 या कम बचे पत्तों पर “नॉक” चालू करें और एक पत्ता फेंकें: आपके पत्ते खुल जाते हैं। विरोधी अपने वे पत्ते जोड़ देता है जो आपके सेटों में बैठते हैं।",
+    "नॉक करने वाले को बचे पत्तों का अंतर मिलता है। अगर विरोधी के उतने या कम हों, तो अंडरकट: उसे अंतर और 25 मिलते हैं। जिन (बिना बचे पत्ते) से 25 और विरोधी के बचे पत्ते मिलते हैं।",
+    "गड्डी में दो पत्ते बचें और नॉक न हो, तो हाथ ड्रॉ है। लक्ष्य तक सबसे पहले पहुँचने वाला जीतता है।"
   ],
   "controls": [
-    "Phones and tablets: tap the stock or the discard pile to draw, then tap a card to lift it and again to discard it, or drag it up.",
-    "Mouse: click the stock or the discard to draw, and a card to discard.",
-    "Keyboard: Tab to the stock or discard and press Enter; move through your hand with the arrow keys and press Enter to discard.",
-    "Your hand is always sorted into your best melds, then your deadwood, with its total shown."
+    "फ़ोन और टैबलेट: उठाने के लिए गड्डी या फेंके पत्तों का ढेर टैप करें, फिर पत्ता उठाने के लिए उसे टैप करें और फेंकने के लिए फिर से, या ऊपर खींचें।",
+    "माउस: उठाने के लिए गड्डी या फेंके पत्तों पर क्लिक करें, और फेंकने के लिए किसी पत्ते पर।",
+    "कीबोर्ड: Tab से गड्डी या फेंके पत्तों तक जाएँ और Enter दबाएँ; तीर कुंजियों से अपने पत्तों में चलें और फेंकने के लिए Enter दबाएँ।",
+    "आपके पत्ते हमेशा आपके सबसे अच्छे सेटों और फिर बचे पत्तों में सजे रहते हैं, उनके कुल के साथ।"
   ],
   "tips": [
-    "Take from the discard pile only when the card helps a meld: it tells your opponent what you're collecting.",
-    "Throw away high deadwood early: face cards cost 10 each if your opponent knocks.",
-    "Watch what your opponent picks up, and don't discard cards next to it.",
-    "Knock early when you can: waiting for gin is worth it only when you're very close."
+    "फेंके पत्तों से तभी उठाएँ जब पत्ता किसी सेट में मदद करे: इससे विरोधी को पता चलता है कि आप क्या जमा कर रहे हैं।",
+    "बड़े बचे पत्ते जल्दी फेंकें: विरोधी नॉक करे तो हर तस्वीर वाला पत्ता 10 का पड़ता है।",
+    "देखें कि विरोधी क्या उठाता है, और उसके आसपास वाले पत्ते न फेंकें।",
+    "हो सके तो जल्दी नॉक करें: जिन का इंतज़ार तभी फ़ायदेमंद है जब आप बहुत क़रीब हों।"
   ],
   "faq": [
     {
-      "question": "Is Gin Rummy free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या जिन रमी मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "What is deadwood?",
-      "answer": "The cards in your hand that aren't part of a meld. Aces count 1, face cards 10, and the rest their number."
+      "question": "बचे पत्ते क्या हैं?",
+      "answer": "आपके हाथ के वे पत्ते जो किसी सेट का हिस्सा नहीं। इक्का 1 गिना जाता है, तस्वीर वाले पत्ते 10, और बाक़ी अपने अंक के बराबर।"
     },
     {
-      "question": "What is an undercut?",
-      "answer": "When the player who didn't knock has as little deadwood as the knocker, or less. They score the difference plus 25."
+      "question": "अंडरकट क्या है?",
+      "answer": "जब नॉक न करने वाले खिलाड़ी के बचे पत्ते नॉक करने वाले जितने या कम हों। उसे अंतर और 25 अंक मिलते हैं।"
     },
     {
-      "question": "Do I have to find my melds myself?",
-      "answer": "No. kefche always sorts your hand into the melds with the least deadwood, and lays off cards for the defender."
+      "question": "क्या सेट ख़ुद ढूँढने पड़ते हैं?",
+      "answer": "नहीं। kefche आपके पत्तों को हमेशा सबसे कम बचे पत्तों वाले सेटों में सजाता है, और बचाव करने वाले के पत्ते भी जोड़ देता है।"
     },
     {
-      "question": "Can the other player see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and the discard pile."
+      "question": "क्या ऑनलाइन दूसरा खिलाड़ी मेरे पत्ते देख सकता है?",
+      "answer": "नहीं। ऑनलाइन पत्ते हमारे सर्वर पर बाँटे जाते हैं, जो हर खिलाड़ी को सिर्फ़ उसके अपने पत्ते और फेंके पत्तों का ढेर भेजता है।"
     }
   ],
   "ui": {

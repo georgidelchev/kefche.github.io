@@ -1,51 +1,51 @@
 {
   "name": "विजय",
-  "tagline": "पासों से इलाके जीतें, पूरे क्षेत्र अपने पास रखें और नक्शा जीतें।",
-  "description": "विजय मुफ़्त खेलें: 2 से 6 खिलाड़ियों के लिए 30 इलाकों का मौलिक नक्शा, कुमक, पासों की लड़ाई और ऑनलाइन सर्वर के निष्पक्ष पासे। बॉट्स भी।",
+  "tagline": "पासों से इलाके जीतें, पूरे क्षेत्र अपने पास रखें और नक़्शा जीतें।",
+  "description": "विजय मुफ़्त खेलें: 2 से 6 खिलाड़ियों के लिए 30 इलाकों का मौलिक नक़्शा, कुमक, पासों की लड़ाई और ऑनलाइन सर्वर के निष्पक्ष पासे। बॉट्स भी।",
   "about": [
-    "Conquest is kefche's own game of territory for 2 to 6 players, on an original map of thirty territories in six regions, joined by land borders and two sea lanes. The territories are dealt out at the start, and each player's armies spread over theirs.",
-    "Each turn has three parts. Reinforce: you get armies for the territories you hold, more for every whole region, and a little supply if you took a territory last turn. Attack: from one of your territories into a neighbouring enemy one; you roll up to three dice and the defender up to two, the highest are compared in pairs and ties go to the defender. Take a territory and move armies in. Fortify: once, move armies between two neighbouring territories of yours.",
-    "Hold most of the map (or all of it, if you choose) to win; a player with no territories is out. After 40 rounds, whoever holds the most territories wins. Online, the dice are rolled on our server, so nobody can know the next roll."
+    "विजय kefche का अपना इलाक़ों का खेल है, 2 से 6 खिलाड़ियों के लिए, तीस इलाक़ों और छह क्षेत्रों वाले एक मौलिक नक़्शे पर, जो ज़मीनी सीमाओं और दो समुद्री रास्तों से जुड़े हैं। शुरुआत में इलाक़े बाँटे जाते हैं, और हर खिलाड़ी की सेनाएँ उसके इलाक़ों में फैल जाती हैं।",
+    "हर बारी के तीन हिस्से हैं। मज़बूती: आपको अपने इलाक़ों के लिए सेनाएँ मिलती हैं, हर पूरे क्षेत्र के लिए और ज़्यादा, और अगर पिछली बारी में कोई इलाक़ा जीता हो तो थोड़ी रसद। हमला: अपने किसी इलाक़े से पड़ोस के दुश्मन इलाक़े पर; आप तीन तक पासे फेंकते हैं और बचाव करने वाला दो तक, सबसे बड़े अंकों की जोड़ियों में तुलना होती है और बराबरी बचाव करने वाले की होती है। इलाक़ा जीतें और उसमें सेनाएँ भेजें। किलेबंदी: एक बार, अपने दो पड़ोसी इलाक़ों के बीच सेनाएँ ले जाएँ।",
+    "जीतने के लिए ज़्यादातर नक़्शा (या आपकी पसंद से पूरा नक़्शा) अपने पास रखें; जिस खिलाड़ी के पास कोई इलाक़ा न बचे, वह बाहर है। 40 दौर के बाद, जिसके पास सबसे ज़्यादा इलाक़े हों, वह जीतता है। ऑनलाइन पासे हमारे सर्वर पर फेंके जाते हैं, इसलिए कोई अगला पासा नहीं जान सकता।"
   ],
   "howToPlay": [
-    "Choose the goal, most of the map or all of it, then Play vs bots, Play on this device, or create a room.",
-    "Reinforce: tap one of your territories to place an army there; Place puts more on it at once.",
-    "Attack: tap one of your territories with two or more armies, then a ringed neighbouring enemy. Each tap rolls the dice once.",
-    "When you take a territory, choose how many armies move in. Attack again, or end attacks.",
-    "Fortify: tap one of your territories, then a neighbouring one of yours, and how many to move. Or end your turn.",
-    "A whole region adds its bonus to your armies each turn: the bonus is shown by its name."
+    "लक्ष्य चुनें, ज़्यादातर नक़्शा या पूरा, फिर “बॉट्स के ख़िलाफ़ खेलें”, “इसी डिवाइस पर खेलें”, या रूम बनाएँ।",
+    "मज़बूती: अपने किसी इलाक़े पर एक सेना रखने के लिए उसे टैप करें; “रखें” एक साथ ज़्यादा सेनाएँ रखता है।",
+    "हमला: अपने किसी ऐसे इलाक़े को टैप करें जिसमें दो या ज़्यादा सेनाएँ हों, फिर घेरे वाले किसी पड़ोसी दुश्मन इलाक़े को। हर टैप एक बार पासे फेंकता है।",
+    "इलाक़ा जीतने पर चुनें कि कितनी सेनाएँ अंदर जाएँ। फिर हमला करें, या हमले ख़त्म करें।",
+    "किलेबंदी: अपने किसी इलाक़े को टैप करें, फिर अपने किसी पड़ोसी इलाक़े को, और चुनें कि कितनी सेनाएँ भेजनी हैं। या अपनी बारी ख़त्म करें।",
+    "पूरा क्षेत्र हर बारी आपकी सेनाओं में अपना बोनस जोड़ता है: बोनस उसके नाम के पास दिखता है।"
   ],
   "controls": [
-    "Phones and tablets: tap territories, then the buttons below the map.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the territories you can use; Enter or Space taps one."
+    "फ़ोन और टैबलेट: इलाक़े टैप करें, फिर नक़्शे के नीचे के बटन।",
+    "माउस: यही, क्लिक से।",
+    "कीबोर्ड: Tab उन इलाक़ों के बीच चलता है जिनका आप इस्तेमाल कर सकते हैं; Enter या Space उसे टैप करता है।"
   ],
   "tips": [
-    "Go for one region at a time: its bonus every turn adds up fast.",
-    "Attack with a clear edge: three dice against one or two win most often.",
-    "Keep your borders strong and your interior thin; fortify towards the front.",
-    "Break up an opponent's whole region before its bonus snowballs."
+    "एक बार में एक क्षेत्र पर ध्यान दें: उसका हर बारी का बोनस तेज़ी से जुड़ता है।",
+    "साफ़ बढ़त के साथ हमला करें: एक या दो के ख़िलाफ़ तीन पासे ज़्यादातर जीतते हैं।",
+    "अपनी सीमाएँ मज़बूत और अंदरूनी हिस्सा हल्का रखें; मोर्चे की ओर किलेबंदी करें।",
+    "किसी विरोधी के पूरे क्षेत्र को उसका बोनस बढ़ने से पहले तोड़ दें।"
   ],
   "faq": [
     {
-      "question": "Is Conquest free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या विजय मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Are the dice fair?",
-      "answer": "Yes. Online they're rolled on our server, and the seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "क्या पासे निष्पक्ष हैं?",
+      "answer": "हाँ। ऑनलाइन वे हमारे सर्वर पर फेंके जाते हैं, और फेंकों का बीज आख़िर में बताया जाता है, जो शुरुआत में दिखाए गए फ़िंगरप्रिंट से मेल खाता है।"
     },
     {
-      "question": "How many dice are rolled?",
-      "answer": "The attacker rolls one die for each army that can attack, up to three; the defender one for each army, up to two. The highest are compared in pairs; ties go to the defender."
+      "question": "कितने पासे फेंके जाते हैं?",
+      "answer": "हमला करने वाला हमला कर सकने वाली हर सेना के लिए एक पासा फेंकता है, तीन तक; बचाव करने वाला हर सेना के लिए एक, दो तक। सबसे बड़े अंकों की जोड़ियों में तुलना होती है; बराबरी बचाव करने वाले की होती है।"
     },
     {
-      "question": "How long does a game take?",
-      "answer": "Usually 15 to 45 minutes. A game ends when someone holds the goal, or after 40 rounds, when whoever holds the most territories wins."
+      "question": "एक खेल कितनी देर चलता है?",
+      "answer": "आम तौर पर 15 से 45 मिनट। खेल तब ख़त्म होता है जब किसी के पास लक्ष्य हो, या 40 दौर के बाद, जब सबसे ज़्यादा इलाक़ों वाला जीतता है।"
     },
     {
-      "question": "Is this map from another game?",
-      "answer": "No. Conquest's map, regions and rules are kefche's own, in the tradition of map-and-dice war games."
+      "question": "क्या यह नक़्शा किसी और खेल का है?",
+      "answer": "नहीं। विजय का नक़्शा, क्षेत्र और नियम kefche के अपने हैं, नक़्शे और पासों वाले युद्ध-खेलों की परंपरा में।"
     }
   ],
   "ui": {
@@ -56,16 +56,16 @@
     "region4": "लाल रेत",
     "region5": "सूर्य तट",
     "territory": "{region} {n}",
-    "board": "नक्शा",
+    "board": "नक़्शा",
     "territoryLabel": "{territory}: {name}, सेनाएँ: {armies}।",
     "selected": "चुना गया।",
     "canAttack": "हमला किया जा सकता है।",
     "canFortify": "सेनाएँ ले सकता है।",
     "turnOf": "बारी: {name}",
     "phaseReinforce": "रखने को सेनाएँ: {n}",
-    "phaseAttack": "हमला करें, या हमले खत्म करें",
+    "phaseAttack": "हमला करें, या हमले ख़त्म करें",
     "phaseOccupy": "{territory} में सेनाएँ भेजें",
-    "phaseFortify": "एक बार मज़बूत करें, या बारी खत्म करें",
+    "phaseFortify": "एक बार मज़बूत करें, या बारी ख़त्म करें",
     "hintReinforce": "सेना रखने के लिए अपने किसी इलाके को छुएँ।",
     "hintAttack": "अपना कोई इलाका छुएँ, फिर हमले के लिए घेरे वाला पड़ोसी।",
     "hintFortify": "अपना कोई इलाका छुएँ, फिर अपना पड़ोसी इलाका।",
@@ -76,18 +76,18 @@
     "stats": "इलाके: {territories} · सेनाएँ: {armies}",
     "regionBonus": "{region} +{bonus}",
     "lastRoll": "पिछला पासा: {from} → {to}",
-    "lost": "नुकसान: हमलावर {attacker}, रक्षक {defender}।",
+    "lost": "नुक़सान: हमलावर {attacker}, रक्षक {defender}।",
     "taken": "जीत लिया!",
     "placeN": "{n} रखें",
     "moveN": "{n} भेजें",
-    "endAttacks": "हमले खत्म",
-    "endTurn": "बारी खत्म",
+    "endAttacks": "हमले ख़त्म",
+    "endTurn": "बारी ख़त्म",
     "regions": "क्षेत्र",
     "regionLine": "{region}: +{bonus}",
     "heldBy": "कब्ज़ा: {name}",
     "goalOption": "लक्ष्य",
-    "goalMost": "ज़्यादातर नक्शा",
-    "goalAll": "पूरा नक्शा"
+    "goalMost": "ज़्यादातर नक़्शा",
+    "goalAll": "पूरा नक़्शा"
   },
   "achievements": {
     "winner": {

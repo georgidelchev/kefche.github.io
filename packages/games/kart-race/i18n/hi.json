@@ -3,45 +3,45 @@
   "tagline": "तीन चक्कर, आठ कार्ट, ट्रैक पर आइटम बॉक्स: जो पहले लाइन पार करे, वह जीते।",
   "description": "कार्ट रेस मुफ़्त खेलें: ऊपर से दिखते कार्ट, तीन ट्रैक, सड़क पर बॉक्स से निष्पक्ष आइटम, बॉट्स के ख़िलाफ़ 1 से 8 खिलाड़ी, एक डिवाइस पर या ऑनलाइन।",
   "about": [
-    "Kart Race is a track seen from above with up to eight karts on it. A kart drives itself forward and turns, only so fast, towards where you point; off the road the grass slows it right down. Three laps, and the first across the line wins.",
-    "Boxes on the road give an item: a boost, a patch of oil to drop behind you, or a spark to fire ahead. Oil and sparks spin a kart round for a second. Every kart has the same chances from a box, whatever its place, so no item is there to help whoever is last or first.",
-    "One to eight play, against bots, two on one device, or online, on three tracks: Ring Road, The Hook and Switchbacks. The grid order is drawn by chance. The race ends when everyone is home, or 15 seconds after the winner."
+    "कार्ट रेस ऊपर से दिखता ट्रैक है जिस पर आठ कार्ट तक होते हैं। कार्ट अपने आप आगे चलता है और आप जिधर इशारा करें, उधर एक सीमित तेज़ी से मुड़ता है; सड़क से बाहर घास उसे बहुत धीमा कर देती है। तीन चक्कर, और जो पहले लाइन पार करे, वह जीतता है।",
+    "सड़क पर रखे बक्से एक आइटम देते हैं: बूस्ट, पीछे गिराने के लिए तेल का धब्बा, या आगे दागने के लिए चिंगारी। तेल और चिंगारी कार्ट को एक सेकंड के लिए घुमा देते हैं। बक्से से हर कार्ट के मौक़े बराबर हैं, उसकी जगह चाहे जो हो, इसलिए कोई आइटम आख़िरी या पहले वाले की मदद के लिए नहीं है।",
+    "एक से आठ खिलाड़ी, बॉट्स के ख़िलाफ़, एक डिवाइस पर दो लोग, या ऑनलाइन, तीन ट्रैकों पर: रिंग रोड, हुक और घुमावदार रास्ता। शुरुआती क्रम संयोग से तय होता है। रेस तब ख़त्म होती है जब सब पहुँच जाएँ, या विजेता के 15 सेकंड बाद।"
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to go; let go and the kart drives straight on. The arrows or WASD steer too.",
-    "Drive over a box to get an item; a quick tap uses it, and so do a second finger, Space and Enter.",
-    "A boost speeds you up for a moment, oil drops behind you, and a spark flies straight ahead.",
-    "Keep to the road: the grass is slow.",
-    "A lap counts only all the way round. After three laps the first across the line wins."
+    "जिधर जाना हो वहाँ उँगली (या माउस) रखें; छोड़ दें तो कार्ट सीधा चलता रहता है। तीर या WASD से भी मुड़ता है।",
+    "आइटम के लिए किसी बक्से पर से गुज़रें; तेज़ टैप उसे इस्तेमाल करता है, और दूसरी उँगली, Space और Enter भी।",
+    "बूस्ट आपको एक पल के लिए तेज़ करता है, तेल आपके पीछे गिरता है, और चिंगारी सीधे आगे उड़ती है।",
+    "सड़क पर रहें: घास धीमी है।",
+    "चक्कर तभी गिना जाता है जब पूरा घूमा जाए। तीन चक्कर के बाद जो पहले लाइन पार करे, वह जीतता है।"
   ],
   "controls": [
-    "Phones and tablets: hold where you want to go; tap to use your item (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to go, click to use your item.",
-    "Keyboard: the arrows or WASD to steer, Space or Enter to use your item. Two on one device: WASD and Space for one kart, the arrows and Enter for the other."
+    "फ़ोन और टैबलेट: जिधर जाना हो वहाँ दबाए रखें; आइटम इस्तेमाल करने के लिए टैप करें (या दूसरी उँगली इस्तेमाल करें)। एक डिवाइस पर दो लोग: हर कोई स्क्रीन के अपनी ओर वाले आधे हिस्से का इस्तेमाल करता है।",
+    "माउस: जिधर जाना हो वहाँ बटन दबाए रखें, आइटम इस्तेमाल करने के लिए क्लिक करें।",
+    "कीबोर्ड: मोड़ने के लिए तीर या WASD, आइटम के लिए Space या Enter। एक डिवाइस पर दो लोग: एक कार्ट के लिए WASD और Space, दूसरे के लिए तीर और Enter।"
   ],
   "tips": [
-    "Point a little ahead of the bend, not at it: the kart needs room to turn.",
-    "Take bends on the inside and you go round in less road.",
-    "Save a boost for a straight; in a bend it can push you onto the grass.",
-    "Drop oil just before a bend, where the kart behind can't go round it.",
-    "Fire a spark only with a kart straight ahead: it flies in a line."
+    "मोड़ से थोड़ा आगे इशारा करें, मोड़ पर नहीं: कार्ट को मुड़ने के लिए जगह चाहिए।",
+    "मोड़ अंदर की ओर से लें, तो कम सड़क में घूम जाते हैं।",
+    "बूस्ट सीधे रास्ते के लिए बचाएँ; मोड़ में वह आपको घास पर धकेल सकता है।",
+    "तेल मोड़ से ठीक पहले गिराएँ, जहाँ पीछे वाला कार्ट उसके चारों ओर से न निकल सके।",
+    "चिंगारी तभी दागें जब कोई कार्ट ठीक सामने हो: वह सीधी लाइन में उड़ती है।"
   ],
   "faq": [
     {
-      "question": "Is Kart Race free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या कार्ट रेस मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Do the items help whoever is behind?",
-      "answer": "No. Every kart has the same chances from a box whatever its place, so the race is won on the road."
+      "question": "क्या आइटम पीछे वाले की मदद करते हैं?",
+      "answer": "नहीं। बक्से से हर कार्ट के मौक़े बराबर हैं, उसकी जगह चाहे जो हो, इसलिए रेस सड़क पर जीती जाती है।"
     },
     {
-      "question": "Can I cut across the grass?",
-      "answer": "You can drive on it, but it's slow, and a lap counts only once you've been all the way round the track."
+      "question": "क्या घास के आर-पार से शॉर्टकट ले सकते हैं?",
+      "answer": "आप उस पर चला सकते हैं, पर वह धीमी है, और चक्कर तभी गिना जाता है जब आप पूरे ट्रैक का चक्कर लगा लें।"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the race goes on."
+      "question": "क्या खेल रोका जा सकता है?",
+      "answer": "बॉट्स के ख़िलाफ़ या एक डिवाइस पर, हाँ, प्लेयर के रोकने वाले बटन से। ऑनलाइन रेस चलती रहती है।"
     }
   ],
   "ui": {
@@ -52,7 +52,7 @@
     "itemBoost": "बूस्ट",
     "itemOil": "तेल",
     "itemSpark": "चिंगारी",
-    "goSaid": "चलो!",
+    "goSaid": "शुरू!",
     "lapSaid": "चक्कर {lap} में से {laps}।",
     "homeSaid": "{name} स्थान {place} पर पहुँचे।",
     "controlsHint": "जहाँ जाना है वहाँ दबाए रखें; आइटम के लिए टैप करें (या स्पेस)। कुंजियाँ: तीर या WASD।",

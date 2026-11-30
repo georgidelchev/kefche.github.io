@@ -3,49 +3,49 @@
   "tagline": "दो गड्डियाँ, दस कॉलम: बादशाह से इक्के तक आठ क्रम बनाएँ।",
   "description": "ब्राउज़र में स्पाइडर सॉलिटेयर मुफ़्त खेलें, 1, 2 या 4 रंगों के साथ, अनडू और फ़ोन के लिए छोटे पत्ते। अकेले घड़ी से या दोस्तों से ऑनलाइन दौड़।",
   "about": [
-    "Spider is the solitaire played with two decks: 104 cards in ten columns. The first four columns get six cards and the rest five, only the top card face up, and the other 50 cards wait in the stock. The goal is to build eight complete runs, king down to ace in one suit, which then leave the table.",
-    "You can put any card on a card one rank higher, whatever its suit. But only a run that's all one suit, in order, can be moved together, so mixing suits gets in your way later. Any card or run can go into an empty column. When you're stuck, deal from the stock: one new card on every column, as long as none of them is empty.",
-    "With one suit, Spider is a relaxed game you'll usually win. With two suits it takes thought, and with four it's one of the hardest solitaires there is. Undo takes back your last move. Play alone against the clock, or race friends online on the same deal."
+    "स्पाइडर दो गड्डियों से खेला जाने वाला सॉलिटेयर है: दस कॉलमों में 104 पत्ते। पहले चार कॉलमों को छह पत्ते मिलते हैं और बाक़ियों को पाँच, सिर्फ़ ऊपर वाला खुला, और बाक़ी 50 पत्ते स्टॉक में इंतज़ार करते हैं। लक्ष्य आठ पूरे क्रम बनाना है, एक ही रंग में बादशाह से इक्के तक, जो फिर टेबल से हट जाते हैं।",
+    "आप कोई भी पत्ता एक दर्जा ऊँचे पत्ते पर रख सकते हैं, रंग चाहे जो हो। पर एक साथ सिर्फ़ वही क्रम हिल सकता है जो पूरा एक रंग का और क्रम में हो, इसलिए रंग मिलाना बाद में आपका रास्ता रोकता है। कोई भी पत्ता या क्रम ख़ाली कॉलम में जा सकता है। अटक जाएँ, तो स्टॉक से बाँटें: हर कॉलम पर एक नया पत्ता, बशर्ते उनमें से कोई ख़ाली न हो।",
+    "एक रंग के साथ स्पाइडर आरामदेह खेल है जिसे आप आम तौर पर जीत जाते हैं। दो रंगों में सोचना पड़ता है, और चार के साथ यह सबसे कठिन सॉलिटेयर में से एक है। “वापस लें” आपकी आख़िरी चाल वापस लेता है। घड़ी के ख़िलाफ़ अकेले खेलें, या ऑनलाइन दोस्तों से उसी बँटवारे पर रेस लगाएँ।"
   ],
   "howToPlay": [
-    "Choose 1, 2 or 4 suits.",
-    "Put a card on one a rank higher, of any suit. Move several cards together only when they're one suit in order.",
-    "Any card or run can go into an empty column.",
-    "Tap the stock to deal one card onto each column (no column may be empty).",
-    "A run from king to ace in one suit leaves the table. Clear eight runs to win."
+    "1, 2 या 4 रंग चुनें।",
+    "किसी पत्ते को एक दर्जा ऊँचे पत्ते पर रखें, किसी भी रंग का। कई पत्ते एक साथ तभी हिलाएँ जब वे एक रंग के और क्रम में हों।",
+    "कोई भी पत्ता या क्रम ख़ाली कॉलम में जा सकता है।",
+    "हर कॉलम पर एक पत्ता बाँटने के लिए स्टॉक टैप करें (कोई कॉलम ख़ाली नहीं होना चाहिए)।",
+    "एक रंग में बादशाह से इक्के तक का क्रम टेबल से हट जाता है। जीतने के लिए आठ क्रम हटाएँ।"
   ],
   "controls": [
-    "Phones and tablets: tap a card to pick up the run from it, then tap the column it goes on. Tap a picked card again to send it to the best column.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the cards and the stock; Enter picks up and puts down.",
-    "Undo takes back a move (not in races). New game goes back to the choices."
+    "फ़ोन और टैबलेट: किसी पत्ते से क्रम उठाने के लिए उसे टैप करें, फिर वह कॉलम टैप करें जिस पर उसे जाना है। उठाए पत्ते को सबसे अच्छे कॉलम पर भेजने के लिए उसे फिर टैप करें।",
+    "माउस: यही, क्लिक से।",
+    "कीबोर्ड: Tab पत्तों और स्टॉक के बीच चलता है; Enter उठाता और रखता है।",
+    "“वापस लें” एक चाल वापस लेता है (रेस में नहीं)। “नया खेल” विकल्पों पर लौटाता है।"
   ],
   "tips": [
-    "Build in one suit whenever you can: a mixed run can't be moved as a whole.",
-    "An empty column is your most valuable space: use it to rearrange, not to park a single card.",
-    "Turn up face-down cards early, before the stock runs out.",
-    "Deal only when you've done what you can: every deal covers all ten columns."
+    "जब भी हो सके, एक रंग में जमाएँ: मिले-जुले क्रम को पूरा एक साथ नहीं हिलाया जा सकता।",
+    "ख़ाली कॉलम आपकी सबसे क़ीमती जगह है: उसे एक पत्ता टिकाने के लिए नहीं, फिर से सजाने के लिए इस्तेमाल करें।",
+    "स्टॉक ख़त्म होने से पहले, जल्दी उलटे पत्ते खोलें।",
+    "तभी बाँटें जब जो हो सकता था वह कर चुके हों: हर बँटवारा सारे दस कॉलम ढक देता है।"
   ],
   "faq": [
     {
-      "question": "Is Spider free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या स्पाइडर मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "How many suits should I choose?",
-      "answer": "One suit for a relaxed game, two for a challenge, four for one of the hardest solitaires there is."
+      "question": "कितने रंग चुनें?",
+      "answer": "आरामदेह खेल के लिए एक रंग, चुनौती के लिए दो, और सबसे कठिन सॉलिटेयर में से एक के लिए चार।"
     },
     {
-      "question": "Why can't I deal?",
-      "answer": "Every column needs at least one card before you deal from the stock."
+      "question": "बाँट क्यों नहीं पा रहे?",
+      "answer": "स्टॉक से बाँटने से पहले हर कॉलम में कम से कम एक पत्ता होना चाहिए।"
     },
     {
-      "question": "Why is there no undo in races?",
-      "answer": "Undo could show a face-down card and hide it again, which wouldn't be fair when racing on the same deal."
+      "question": "रेस में वापस लेना क्यों नहीं है?",
+      "answer": "वापस लेने से कोई उलटा पत्ता दिखकर फिर छिप सकता है, जो एक ही बँटवारे पर रेस में निष्पक्ष नहीं होगा।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same deal and the same suits; the fastest to clear the table takes first place."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सबको वही बँटवारा और वही रंग मिलते हैं; टेबल सबसे जल्दी साफ़ करने वाला पहला स्थान लेता है।"
     }
   ],
   "ui": {
@@ -60,10 +60,10 @@
     "runs": "क्रम: 8 में से {done}",
     "deal": "ढेर: {count} बँटवारे बचे, बाँटने के लिए टैप करें",
     "column": "कॉलम {n}",
-    "emptyColumn": "खाली कॉलम {n}",
+    "emptyColumn": "ख़ाली कॉलम {n}",
     "won": "{moves} चालों में पूरा!",
-    "newBest": "नया सर्वश्रेष्ठ समय!",
-    "undo": "पूर्ववत",
+    "newBest": "नया सबसे अच्छा समय!",
+    "undo": "वापस लें",
     "newGame": "नया खेल"
   },
   "achievements": {

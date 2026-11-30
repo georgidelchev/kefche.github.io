@@ -1,60 +1,60 @@
 {
-  "name": "सेल क्लैश",
+  "name": "कोशिकाओं की जंग",
   "tagline": "चिंगारियाँ सोखें, बड़े बनें और छोटी कोशिकाएँ निगलें, या उन्हें पकड़ने के लिए बँट जाएँ।",
-  "description": "सेल क्लैश मुफ़्त खेलें: चमकते मैदान में कोशिका चलाएँ, चिंगारियों से बढ़ें, छोटे खिलाड़ियों को निगलें और पकड़ने के लिए बँटें। ऑनलाइन या अकेले।",
+  "description": "कोशिकाओं की जंग मुफ़्त खेलें: चमकते मैदान में कोशिका चलाएँ, चिंगारियों से बढ़ें, छोटे खिलाड़ियों को निगलें और पकड़ने के लिए बँटें। ऑनलाइन या अकेले।",
   "about": [
-    "Cell Clash is an arena game for everyone at once. You steer a cell round a round arena scattered with glowing specks. Every speck you soak up makes it bigger, and the biggest players rise to the top of the live board. Other players' cells share the arena with yours, and bots join in, so there's always someone to chase or run from.",
-    "A cell swallows any other player's cell clearly smaller than it is, by covering it. Big cells are strong but slow, small ones quick but at risk. Split, and your cell becomes two halves, one shooting ahead: the way to catch a quick smaller cell, but each half is easier prey until they merge again a few seconds later.",
-    "Each life is a game. When your last cell is swallowed, you see how big you grew, how many players you swallowed and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "कोशिकाओं की जंग एक अखाड़ा खेल है जिसमें सब एक साथ खेलते हैं। आप एक कोशिका को चमकते कणों से भरे गोल अखाड़े में घुमाते हैं। सोखा गया हर कण उसे बड़ा करता है, और सबसे बड़े खिलाड़ी लाइव बोर्ड पर सबसे ऊपर पहुँचते हैं। दूसरे खिलाड़ियों की कोशिकाएँ आपके साथ अखाड़े में होती हैं, और बॉट्स भी शामिल होते हैं, इसलिए पीछा करने या भागने के लिए हमेशा कोई होता है।",
+    "कोई कोशिका अपने से साफ़ तौर पर छोटी किसी भी दूसरी कोशिका को उसे ढककर निगल लेती है। बड़ी कोशिकाएँ ताक़तवर पर धीमी होती हैं, छोटी तेज़ पर ख़तरे में। बँटें, तो आपकी कोशिका दो आधी बन जाती है, एक आगे की ओर छूटती हुई: किसी तेज़ छोटी कोशिका को पकड़ने का यही तरीक़ा है, पर हर आधी कुछ सेकंड बाद फिर से जुड़ने तक आसान शिकार होती है।",
+    "हर ज़िंदगी एक खेल है। आपकी आख़िरी कोशिका निगल ली जाए, तो आपको दिखता है कि आप कितने बड़े हुए, कितने खिलाड़ी निगले और कितनी देर टिके, और एक पल में आप लौट आते हैं। ऑनलाइन दूसरे लोगों के साथ अखाड़े में खेलें, या इसी डिवाइस पर बॉट्स के साथ अकेले के अखाड़े में। खाते की ज़रूरत नहीं: मेहमान एक नाम चुनकर तुरंत खेलते हैं।"
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer your cell to the specks to grow.",
-    "Cover a cell clearly smaller than yours to swallow it; keep away from bigger ones.",
-    "Split to shoot half of each of your cells ahead, to catch prey; the halves merge back after a few seconds.",
-    "Big cells slowly shrink, so keep eating.",
-    "When your last cell is swallowed, press Play again for a new life."
+    "ऑनलाइन अखाड़ा या अकेले का अखाड़ा चुनें।",
+    "बढ़ने के लिए अपनी कोशिका को कणों की ओर ले जाएँ।",
+    "अपने से साफ़ तौर पर छोटी कोशिका को ढककर निगलें; बड़ी कोशिकाओं से दूर रहें।",
+    "शिकार पकड़ने के लिए बँटें, जिससे आपकी हर कोशिका का आधा हिस्सा आगे छूटता है; कुछ सेकंड बाद आधे हिस्से फिर जुड़ जाते हैं।",
+    "बड़ी कोशिकाएँ धीरे-धीरे सिकुड़ती हैं, इसलिए खाते रहें।",
+    "आपकी आख़िरी कोशिका निगल ली जाए, तो नई ज़िंदगी के लिए “फिर से खेलें” दबाएँ।"
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and tap the split button. The gear button lets you move the split button or switch to left-handed mode.",
-    "Mouse: the cell heads toward the pointer; click to split.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and Space to split.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so your cell keeps moving."
+    "फ़ोन और टैबलेट: दिशा देने के लिए कहीं भी खींचें, और बँटने का बटन टैप करें। गियर बटन से आप बँटने का बटन हटा सकते हैं या बाएँ हाथ वाले मोड पर जा सकते हैं।",
+    "माउस: कोशिका पॉइंटर की ओर जाती है; बँटने के लिए क्लिक करें।",
+    "कीबोर्ड: दिशा के लिए तीर कुंजियाँ या W, A, S, D, और बँटने के लिए Space।",
+    "Escape रोकने वाला मेनू खोलता है। ऑनलाइन अखाड़ा रुकता नहीं, इसलिए आपकी कोशिका चलती रहती है।"
   ],
   "tips": [
-    "Early on, keep away from bigger cells and soak up the scattered specks.",
-    "A cell needs to be a quarter bigger than another to swallow it: the minimap and the board help you judge.",
-    "Split only when the halves are still bigger than your prey, and when nothing big is near.",
-    "The edge of the arena doesn't hurt, but it can trap you: keep room to run.",
-    "Smaller cells are quicker: if something big is chasing you, turn often."
+    "शुरू में बड़ी कोशिकाओं से दूर रहें और बिखरे कण सोखें।",
+    "किसी कोशिका को निगलने के लिए उससे एक-चौथाई बड़ा होना ज़रूरी है: छोटा नक़्शा और बोर्ड अंदाज़ा लगाने में मदद करते हैं।",
+    "तभी बँटें जब आधे हिस्से भी आपके शिकार से बड़े हों, और आसपास कोई बड़ी कोशिका न हो।",
+    "अखाड़े का किनारा नुक़सान नहीं करता, पर आपको फँसा सकता है: भागने की जगह रखें।",
+    "छोटी कोशिकाएँ तेज़ होती हैं: कोई बड़ी कोशिका पीछा कर रही हो, तो बार-बार मुड़ें।"
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the biggest-cell board."
+      "question": "क्या ऑनलाइन खेलने के लिए खाता चाहिए?",
+      "answer": "नहीं। मेहमान एक नाम चुनकर तुरंत खेलते हैं। खाते के साथ आपकी ऑनलाइन ज़िंदगियाँ आपके आँकड़ों, XP और सबसे बड़ी कोशिका वाले बोर्ड में भी गिनी जाती हैं।"
     },
     {
-      "question": "Who are the other cells?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "दूसरी कोशिकाएँ कौन हैं?",
+      "answer": "ऑनलाइन खेल रहे लोग, और बॉट्स जो हर अखाड़े को भरा रखते हैं। टॉप 10 में बॉट्स पर निशान होता है।"
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The biggest mass you reach in one life in the online arena. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "लीडरबोर्ड पर क्या गिना जाता है?",
+      "answer": "ऑनलाइन अखाड़े में एक ज़िंदगी में पहुँचा आपका सबसे बड़ा द्रव्यमान। अकेले की ज़िंदगियाँ आपके आँकड़ों और XP में गिनी जाती हैं, पर लीडरबोर्ड में नहीं।"
     },
     {
-      "question": "Why do other cells sometimes seem a little behind?",
-      "answer": "Online, cells are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps your cell in play for five seconds."
+      "question": "दूसरी कोशिकाएँ कभी-कभी थोड़ी पीछे क्यों लगती हैं?",
+      "answer": "ऑनलाइन कोशिकाएँ एक सेकंड के छोटे-से हिस्से पहले की जगह पर दिखाई जाती हैं, ताकि उनकी चाल सहज रहे। आपका कनेक्शन टूटे तो खेल अपने आप फिर जुड़ जाता है और आपकी कोशिका को पाँच सेकंड तक खेल में रखता है।"
     },
     {
-      "question": "Is Cell Clash free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "क्या कोशिकाओं की जंग मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन।"
     }
   ],
   "ui": {
     "mass": "द्रव्यमान",
     "place": "{count} में से {place}वाँ",
     "ping": "{ms} मि.से.",
-    "map": "अखाड़े का नक्शा",
+    "map": "अखाड़े का नक़्शा",
     "controls": "नियंत्रण",
     "board": "टॉप 10",
     "you": "आप",
@@ -90,13 +90,13 @@
     "unavailable": "ऑनलाइन अखाड़ा अभी उपलब्ध नहीं है।",
     "suspendedOnline": "आपका खाता अभी ऑनलाइन नहीं खेल सकता।",
     "outdated": "यह पेज पुराना है। ऑनलाइन खेलने के लिए इसे फिर से लोड करें।",
-    "needsName": "ऑनलाइन खेलने के लिए अपना खाता उपनाम के साथ पूरा करें।",
+    "needsName": "ऑनलाइन खेलने के लिए अपना खाता निकनेम के साथ पूरा करें।",
     "replaced": "आप यह अखाड़ा किसी दूसरे टैब में खेल रहे हैं।",
     "tryAgain": "फिर से कोशिश करें",
     "playSolo": "अकेले खेलें",
     "soloTitle": "अखाड़े के लिए तैयार?",
     "skinTitle": "स्किन",
-    "unlockLevel": "स्तर {level} पर खुलेगा",
+    "unlockLevel": "लेवल {level} पर खुलेगा",
     "unlockMass": "द्रव्यमान {mass} पर खुलता है",
     "unlockLives": "{count} जीवन खेलने के बाद खुलेगा",
     "skinEmber": "अंगारा",

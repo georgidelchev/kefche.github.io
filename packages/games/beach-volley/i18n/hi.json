@@ -1,47 +1,47 @@
 {
   "name": "बीच वॉलीबॉल",
-  "tagline": "दौड़ें, कूदें और गेंद को नेट के पार भेजें: एक के विरुद्ध एक या दो के विरुद्ध दो।",
-  "description": "ब्राउज़र में मुफ़्त बीच वॉलीबॉल खेलें: एक बनाम एक या दो बनाम दो, बॉट्स के विरुद्ध, एक डिवाइस पर दोस्त के साथ या ऑनलाइन। सात तक पहले पहुँचने वाला जीतता है।",
+  "tagline": "दौड़ें, कूदें और गेंद को नेट के पार भेजें: एक के ख़िलाफ़ एक या दो के ख़िलाफ़ दो।",
+  "description": "ब्राउज़र में मुफ़्त बीच वॉलीबॉल खेलें: एक बनाम एक या दो बनाम दो, बॉट्स के ख़िलाफ़, एक डिवाइस पर दोस्त के साथ या ऑनलाइन। सात तक पहले पहुँचने वाला जीतता है।",
   "about": [
-    "Beach Volleyball on kefche is seen from the side: a net in the middle of the sand, a light ball, and round players who run and jump to knock it over. Where the ball meets your player sends it off: straight up if it lands on top of them, further and flatter the further it meets them from the top. Run or jump into it and it goes harder.",
-    "Every rally wins a point. You win it when the ball lands on the sand on the other side, or when the other side touches it more than three times in a row before sending it back. The side that wins a point serves the next one: the ball drops onto their server's head. The first to seven points wins, two clear, or five or eleven if you choose.",
-    "Play one against one or two against two (seats one and three against two and four; three players make two against one), against bots of three strengths, with a friend on one device, or online with people and bots on either side."
+    "kefche पर बीच वॉलीबॉल बगल से दिखता है: रेत के बीच में एक नेट, एक हल्की गेंद, और गोल-मटोल खिलाड़ी जो उसे पार भेजने के लिए दौड़ते और कूदते हैं। गेंद आपके खिलाड़ी से जहाँ टकराती है, वही उसकी दिशा तय करता है: सिर के ठीक ऊपर लगे तो सीधी ऊपर, और ऊपर से जितनी दूर लगे, उतनी दूर और सपाट। दौड़ते या कूदते हुए टकराएँ तो और ज़ोर से जाती है।",
+    "हर रैली से एक अंक मिलता है। आप उसे तब जीतते हैं जब गेंद दूसरी ओर की रेत पर गिरे, या दूसरी ओर वाले उसे वापस भेजने से पहले लगातार तीन से ज़्यादा बार छू लें। अंक जीतने वाली ओर अगली सर्विस करती है: गेंद उनके सर्वर के सिर पर गिरती है। सात अंक पहले पाने वाला जीतता है, दो के अंतर से, या आपकी पसंद से पाँच या ग्यारह।",
+    "एक के ख़िलाफ़ एक या दो के ख़िलाफ़ दो खेलें (सीट एक और तीन बनाम दो और चार; तीन खिलाड़ी हों तो दो बनाम एक), तीन ताक़तों वाले बॉट्स के ख़िलाफ़, एक डिवाइस पर दोस्त के साथ, या ऑनलाइन, जहाँ दोनों ओर लोग और बॉट्स हो सकते हैं।"
   ],
   "howToPlay": [
-    "Run along the sand to where the ball will come down, and let it bounce off your player.",
-    "Stand behind the ball to send it forward over the net: the further behind, the flatter and further it goes.",
-    "Jump into a ball near the net to send it over hard.",
-    "Your side may touch the ball three times in a row before it must go over; a fourth touch loses the point.",
-    "A ball landing on your side's sand is a point to the other side. The first to seven points wins, two clear."
+    "रेत पर दौड़कर वहाँ पहुँचें जहाँ गेंद गिरेगी, और उसे अपने खिलाड़ी से उछलने दें।",
+    "गेंद को नेट के ऊपर से आगे भेजने के लिए उसके पीछे खड़े हों: जितना पीछे, उतनी सपाट और दूर जाती है।",
+    "नेट के पास गेंद पर कूदें ताकि वह ज़ोर से पार जाए।",
+    "आपकी ओर गेंद को पार भेजने से पहले लगातार तीन बार छू सकती है; चौथी बार छूने पर अंक हाथ से जाता है।",
+    "आपकी ओर की रेत पर गिरी गेंद दूसरी ओर का अंक है। सात अंक पहले पाने वाला जीतता है, दो के अंतर से।"
   ],
   "controls": [
-    "Phones and tablets: hold your finger on the beach where you want your player to stand; slide it up above the top of the net to jump. Two on one device: each has the half on their side.",
-    "Mouse: hold the button down where you want to stand, and move it above the net to jump.",
-    "Keyboard: A and D or the arrows to run, W, the Up arrow or Space to jump. Two on one device: WASD and Space for the left side, the arrows and Enter for the right."
+    "फ़ोन और टैबलेट: तट पर जहाँ अपने खिलाड़ी को खड़ा करना हो, वहाँ उँगली रखें; कूदने के लिए उसे नेट के ऊपर तक सरकाएँ। एक डिवाइस पर दो लोग: हर किसी का अपनी ओर वाला आधा हिस्सा।",
+    "माउस: जहाँ खड़ा होना हो वहाँ बटन दबाए रखें, और कूदने के लिए उसे नेट के ऊपर ले जाएँ।",
+    "कीबोर्ड: दौड़ने के लिए A और D या तीर कुंजियाँ, कूदने के लिए W, ऊपर का तीर या Space। एक डिवाइस पर दो लोग: बाईं ओर के लिए WASD और Space, दाईं ओर के लिए तीर और Enter।"
   ],
   "tips": [
-    "Get under the ball early and a little behind it.",
-    "Far from the net, stand further behind the ball, so it carries over.",
-    "Aim for where the other side isn't: a ball in the corner is hard to reach.",
-    "Near the net, a jump turns a gentle ball into a hard one.",
-    "On the third touch, make sure it goes over."
+    "गेंद के नीचे जल्दी पहुँचें, उससे थोड़ा पीछे।",
+    "नेट से दूर हों तो गेंद से और पीछे खड़े हों, ताकि वह पार पहुँचे।",
+    "वहाँ निशाना लगाएँ जहाँ दूसरी ओर का कोई न हो: कोने की गेंद तक पहुँचना मुश्किल है।",
+    "नेट के पास कूदने से हल्की गेंद ज़ोरदार बन जाती है।",
+    "तीसरी बार छूते समय पक्का करें कि गेंद पार जाए।"
   ],
   "faq": [
     {
-      "question": "Is Beach Volleyball free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या बीच वॉलीबॉल मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "How do I choose where the ball goes?",
-      "answer": "By where it meets your player: on top it goes straight up; the further it meets them from the top, towards the net side, the flatter and further it goes. Running or jumping into it hits harder."
+      "question": "गेंद कहाँ जाए, यह कैसे चुनें?",
+      "answer": "इससे कि वह आपके खिलाड़ी से कहाँ टकराती है: सिर के ऊपर लगे तो सीधी ऊपर; ऊपर से जितनी दूर, नेट की ओर, लगे, उतनी सपाट और दूर। दौड़ते या कूदते हुए टकराने से ज़ोर से लगती है।"
     },
     {
-      "question": "Can four people play?",
-      "answer": "Online, yes: two against two, seats one and three against two and four, with bots in any empty seats. On one device two people play, one on each side; make the other seats bots."
+      "question": "क्या चार लोग खेल सकते हैं?",
+      "answer": "ऑनलाइन, हाँ: दो के ख़िलाफ़ दो, सीट एक और तीन बनाम दो और चार, ख़ाली सीटों पर बॉट्स। एक डिवाइस पर दो लोग खेलते हैं, हर ओर एक; बाक़ी सीटों पर बॉट रखें।"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "क्या खेल रोका जा सकता है?",
+      "answer": "बॉट्स के ख़िलाफ़ या एक डिवाइस पर, हाँ, प्लेयर के रोकने वाले बटन से। ऑनलाइन मैच चलता रहता है।"
     }
   ],
   "ui": {

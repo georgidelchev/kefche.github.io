@@ -3,48 +3,48 @@
   "tagline": "एक अक्षर, छह श्रेणियाँ, और सब एक साथ जवाब देते हैं।",
   "description": "श्रेणियाँ मुफ़्त खेलें: किसी अक्षर से देश, शहर, जानवर और बहुत कुछ बताएँ, बॉट्स के ख़िलाफ़, एक डिवाइस पर या ऑनलाइन, अंग्रेज़ी और बल्गेरियाई में।",
   "about": [
-    "Categories is the classic pencil-and-paper word game for 2 to 10 players. Each round a letter is drawn, and everyone at once names a country, a city, an animal and more that start with it.",
-    "Each game uses six of eight categories: country, city, animal, plant, food, first name, job and thing at home. An answer nobody else gave scores 10; one that others gave too scores 5 each. An empty answer, or one with the wrong first letter, scores nothing.",
-    "Answers the game knows count straight away. Any other answer goes to a vote: everyone else says whether it fits, and it counts unless most of them vote it out. Play against bots, with friends on one device, or online, where every sheet is held on our server until all are in."
+    "श्रेणियाँ काग़ज़-पेंसिल वाला पुराना शब्द-खेल है, 2 से 10 खिलाड़ियों के लिए। हर दौर में एक अक्षर निकाला जाता है, और सब एक साथ उससे शुरू होने वाला एक देश, एक शहर, एक जानवर और भी बहुत कुछ बताते हैं।",
+    "हर खेल आठ में से छह श्रेणियाँ इस्तेमाल करता है: देश, शहर, जानवर, पौधा, खाना, नाम, पेशा और घर की चीज़। ऐसा जवाब जो किसी और ने न दिया हो, उसके 10 अंक; जो दूसरों ने भी दिया, उसके हर एक को 5। ख़ाली जवाब, या ग़लत पहले अक्षर वाला जवाब, कुछ नहीं पाता।",
+    "जो जवाब खेल जानता है, वे तुरंत गिने जाते हैं। कोई और जवाब वोट के लिए जाता है: बाक़ी सब बताते हैं कि वह ठीक बैठता है या नहीं, और वह गिना जाता है जब तक उनमें से ज़्यादातर उसे ख़ारिज न करें। बॉट्स के ख़िलाफ़, एक डिवाइस पर दोस्तों के साथ, या ऑनलाइन खेलें, जहाँ हर शीट तब तक हमारे सर्वर पर रखी रहती है जब तक सबकी न आ जाएँ।"
   ],
   "howToPlay": [
-    "Choose the language of the answers and 3 or 5 rounds, then play against bots, on this device or in a room.",
-    "A letter is drawn. Type an answer for each category that starts with it, then press Done. Enter moves to the next field.",
-    "When everyone is done, all the answers are shown. Vote on the ones the game doesn't know: Counts or Doesn't count.",
-    "Unique answers score 10, shared ones 5. After the last round, the most points win.",
-    "With a clock on, your answers are sent as they are when time runs out."
+    "जवाबों की भाषा और 3 या 5 दौर चुनें, फिर बॉट्स के ख़िलाफ़, इसी डिवाइस पर या किसी रूम में खेलें।",
+    "एक अक्षर निकलता है। हर श्रेणी के लिए उससे शुरू होने वाला जवाब टाइप करें, फिर “हो गया” दबाएँ। Enter अगले खाने पर ले जाता है।",
+    "जब सब कर चुके हों, सारे जवाब दिखाए जाते हैं। जिन्हें खेल नहीं जानता, उन पर वोट करें: “गिना जाए” या “न गिना जाए”।",
+    "अनोखे जवाबों के 10 अंक, साझा जवाबों के 5। आख़िरी दौर के बाद सबसे ज़्यादा अंक वाला जीतता है।",
+    "घड़ी चालू हो तो समय ख़त्म होने पर आपके जवाब जैसे हैं वैसे भेज दिए जाते हैं।"
   ],
   "controls": [
-    "Type with your keyboard or your phone's; Enter moves to the next field.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Tap or click Counts or Doesn't count to vote, then Done voting."
+    "अपने कीबोर्ड या फ़ोन के कीबोर्ड से टाइप करें; Enter अगले खाने पर ले जाता है।",
+    "बल्गेरियाई में, सिरिलिक के बिना कीबोर्ड ध्वनि के हिसाब से टाइप करता है (A से А बनता है)।",
+    "वोट के लिए “गिना जाए” या “न गिना जाए” टैप या क्लिक करें, फिर “वोटिंग पूरी”।"
   ],
   "tips": [
-    "Fill every field, even with a plain answer: 5 points beat none.",
-    "An unusual answer is worth double, if nobody else thinks of it.",
-    "Spelling matters: answers are compared letter by letter, so a typo isn't shared, but it may be voted out.",
-    "Keep an eye on the clock: what you've typed is sent when it runs out."
+    "हर खाना भरें, सादे जवाब से भी: 5 अंक शून्य से बेहतर हैं।",
+    "अनोखे जवाब के दोगुने अंक हैं, अगर वह किसी और को न सूझे।",
+    "वर्तनी मायने रखती है: जवाब अक्षर-दर-अक्षर मिलाए जाते हैं, इसलिए टाइपो वाला जवाब साझा नहीं गिना जाता, और ख़ारिज भी हो सकता है।",
+    "घड़ी पर नज़र रखें: समय ख़त्म होते ही आपका टाइप किया हुआ भेज दिया जाता है।"
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या यह मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Who decides if an answer counts?",
-      "answer": "Answers in the game's own lists count at once. Any other goes to a vote of the other players; it counts unless most of them vote it out, so a tie lets it in."
+      "question": "कौन तय करता है कि जवाब गिना जाए?",
+      "answer": "खेल की अपनी सूचियों वाले जवाब तुरंत गिने जाते हैं। कोई और जवाब बाक़ी खिलाड़ियों के वोट के लिए जाता है; वह गिना जाता है जब तक उनमें से ज़्यादातर उसे ख़ारिज न करें, इसलिए बराबरी में वह गिना जाता है।"
     },
     {
-      "question": "Can others see my answers before I'm done?",
-      "answer": "No. Answers stay hidden until everyone has sent theirs; online, they're held on our server."
+      "question": "क्या दूसरे मेरे जवाब मेरे पूरा करने से पहले देख सकते हैं?",
+      "answer": "नहीं। सबके भेजने तक जवाब छिपे रहते हैं; ऑनलाइन वे हमारे सर्वर पर रखे रहते हैं।"
     },
     {
-      "question": "How do the bots play?",
-      "answer": "They answer from the game's lists: easy ones leave many fields empty, hard ones fill nearly all with less obvious answers. Easy bots let every answer in; the others vote by how likely an answer looks."
+      "question": "बॉट्स कैसे खेलते हैं?",
+      "answer": "वे खेल की सूचियों से जवाब देते हैं: आसान बॉट कई खाने ख़ाली छोड़ते हैं, कठिन बॉट लगभग सब कम आम जवाबों से भरते हैं। आसान बॉट हर जवाब को गिनने देते हैं; बाक़ी इस हिसाब से वोट करते हैं कि जवाब कितना सही लगता है।"
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their answer lists."
+      "question": "किन भाषाओं में खेल सकते हैं?",
+      "answer": "अभी अंग्रेज़ी और बल्गेरियाई में। और भाषाएँ अपनी जवाब-सूचियों के साथ आएँगी।"
     }
   ],
   "ui": {
@@ -69,7 +69,7 @@
     "catJob": "पेशा",
     "catThing": "घर की चीज़",
     "sheet": "आपके जवाब",
-    "answerHint": "हर जवाब {letter} से शुरू होता है। कुछ न सूझे तो फ़ील्ड खाली छोड़ दें।",
+    "answerHint": "हर जवाब {letter} से शुरू होता है। कुछ न सूझे तो फ़ील्ड ख़ाली छोड़ दें।",
     "wrongLetter": "{letter} से शुरू नहीं होता",
     "send": "हो गया",
     "stillAnswering": "अभी जवाब दे रहे हैं: {names}",

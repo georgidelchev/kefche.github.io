@@ -1,57 +1,57 @@
 {
   "name": "गणित स्प्रिंट",
   "tagline": "साठ सेकंड का मानसिक गणित। कितने सही कर पाएँगे?",
-  "description": "गणित स्प्रिंट मुफ़्त खेलें: आसान, मध्यम या कठिन स्तर पर एक मिनट का मानसिक गणित। हर स्तर पर अपना रिकॉर्ड तोड़ें या ऑनलाइन रेस करें।",
+  "description": "गणित स्प्रिंट मुफ़्त खेलें: आसान, मध्यम या कठिन लेवल पर एक मिनट का मानसिक गणित। हर लेवल पर अपना रिकॉर्ड तोड़ें या ऑनलाइन रेस करें।",
   "about": [
-    "Math Sprint is sixty seconds of mental arithmetic. A problem appears, you type the answer, and the next one comes straight away. Every right answer is a point; a wrong one scores nothing and shows you the right answer, so you can keep going without losing your rhythm.",
-    "There are three levels. Easy is adding and taking away up to twenty, good for warming up or for younger players. Medium goes up to a hundred and adds the times tables to twelve. Hard mixes two-digit multiplication, exact division and three-digit sums. Each level has its own best score and leaderboard.",
-    "No answer is ever negative or a fraction, so you only ever type a whole number. Race friends online on the same level and you'll all get the very same problems at the same moment."
+    "गणित स्प्रिंट साठ सेकंड का मानसिक गणित है। एक सवाल आता है, आप उत्तर टाइप करते हैं, और अगला तुरंत आ जाता है। हर सही उत्तर एक अंक है; ग़लत उत्तर कुछ नहीं देता और आपको सही उत्तर दिखा देता है, ताकि आप लय खोए बिना आगे बढ़ते रहें।",
+    "तीन लेवल हैं। आसान बीस तक जोड़ और घटाव है, तैयारी या छोटे खिलाड़ियों के लिए अच्छा। मध्यम सौ तक जाता है और बारह तक के पहाड़े जोड़ता है। कठिन दो अंकों का गुणा, पूरे-पूरे भाग और तीन अंकों के जोड़ मिलाता है। हर लेवल का अपना सर्वश्रेष्ठ स्कोर और लीडरबोर्ड है।",
+    "कोई उत्तर कभी ऋणात्मक या भिन्न नहीं होता, इसलिए आप हमेशा पूर्ण संख्या ही टाइप करते हैं। ऑनलाइन दोस्तों से एक ही लेवल पर रेस लगाएँ, तो सबको एक ही पल में बिलकुल वही सवाल मिलेंगे।"
   ],
   "howToPlay": [
-    "Choose a level. After a 3, 2, 1 countdown the first problem appears and the minute starts.",
-    "Type the answer and press OK (or Enter).",
-    "The next problem shows at once, with a note saying whether the last one was right.",
-    "A right answer is a point. A wrong one scores nothing; just carry on.",
-    "When the minute is up you see your right and wrong answers."
+    "लेवल चुनें। 3, 2, 1 की उलटी गिनती के बाद पहला सवाल आता है और मिनट शुरू होता है।",
+    "उत्तर टाइप करें और “ठीक” (या Enter) दबाएँ।",
+    "अगला सवाल तुरंत दिखता है, एक नोट के साथ कि पिछला सही था या नहीं।",
+    "सही उत्तर एक अंक है। ग़लत उत्तर कुछ नहीं देता; बस आगे बढ़ते रहें।",
+    "मिनट पूरा होने पर आपको अपने सही और ग़लत उत्तर दिखते हैं।"
   ],
   "controls": [
-    "Phones and tablets: tap the number keys, then OK.",
-    "Mouse: click the number keys, then OK.",
-    "Keyboard: type the digits, Backspace to correct, Enter to answer.",
-    "Pause or start again from the bar above the game. Pausing starts the minute over."
+    "फ़ोन और टैबलेट: अंक बटन टैप करें, फिर “ठीक”।",
+    "माउस: अंक बटनों पर क्लिक करें, फिर “ठीक”।",
+    "कीबोर्ड: अंक टाइप करें, सुधारने के लिए Backspace, जवाब के लिए Enter।",
+    "खेल के ऊपर की पट्टी से रोकें या फिर से शुरू करें। रोकने पर मिनट नए सिरे से शुरू होता है।"
   ],
   "tips": [
-    "Break big sums into parts: 47 + 38 is 47 + 30 + 8.",
-    "For times tables, know the squares (7 × 7, 8 × 8) and work from them.",
-    "Division is multiplication backwards: 96 ÷ 8 asks what times 8 makes 96.",
-    "Don't stop after a wrong answer: there's no penalty, only a lost point.",
-    "On a computer, typing with the number keys is much faster than clicking."
+    "बड़े जोड़ों को हिस्सों में तोड़ें: 47 + 38 यानी 47 + 30 + 8।",
+    "पहाड़ों के लिए वर्ग याद रखें (7 × 7, 8 × 8) और उनसे आगे निकालें।",
+    "भाग उलटा गुणा है: 96 ÷ 8 पूछता है कि 8 को किससे गुणा करने पर 96 बनता है।",
+    "ग़लत उत्तर के बाद रुकें नहीं: कोई सज़ा नहीं, बस एक अंक गया।",
+    "कंप्यूटर पर अंक कुंजियों से टाइप करना क्लिक करने से कहीं तेज़ है।"
   ],
   "faq": [
     {
-      "question": "Is Math Sprint free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या गणित स्प्रिंट मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "What is a good score?",
-      "answer": "On easy, 30 or more in a minute is quick. On medium, 25; on hard, 15 is a strong score."
+      "question": "अच्छा स्कोर कितना होता है?",
+      "answer": "आसान पर एक मिनट में 30 या ज़्यादा तेज़ है। मध्यम पर 25; कठिन पर 15 मज़बूत स्कोर है।"
     },
     {
-      "question": "Are there negative numbers or fractions?",
-      "answer": "No. Every answer is a whole number of zero or more, and divisions always come out exactly."
+      "question": "क्या ऋणात्मक संख्याएँ या भिन्न हैं?",
+      "answer": "नहीं। हर उत्तर शून्य या उससे बड़ी पूर्ण संख्या है, और भाग हमेशा पूरा-पूरा होता है।"
     },
     {
-      "question": "Is there a penalty for a wrong answer?",
-      "answer": "No penalty: a wrong answer just doesn't score, and you see the right answer under the next problem."
+      "question": "क्या ग़लत उत्तर की सज़ा है?",
+      "answer": "कोई सज़ा नहीं: ग़लत उत्तर बस अंक नहीं देता, और सही उत्तर आपको अगले सवाल के नीचे दिखता है।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room plays the same level and gets the same problems. The most right answers in the minute wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सब एक ही लेवल खेलते हैं और सबको वही सवाल मिलते हैं। मिनट में सबसे ज़्यादा सही उत्तर वाला जीतता है।"
     }
   ],
   "ui": {
-    "chooseLevel": "स्तर चुनें",
-    "level": "स्तर",
+    "chooseLevel": "लेवल चुनें",
+    "level": "लेवल",
     "levelEasy": "आसान",
     "levelEasyDetail": "20 तक जोड़ और घटाव",
     "levelMedium": "मध्यम",
@@ -69,7 +69,7 @@
     "backspace": "अंक मिटाएँ",
     "ok": "ठीक",
     "rightTotal": "सही: {n}",
-    "wrongTotal": "गलत: {n}",
+    "wrongTotal": "ग़लत: {n}",
     "newBest": "नया रिकॉर्ड!",
     "quit": "छोड़ें"
   },

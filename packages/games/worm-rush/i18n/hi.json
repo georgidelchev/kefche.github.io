@@ -3,58 +3,58 @@
   "tagline": "चमकते गोले खाएँ, लंबे हों और दूसरे कीड़ों का रास्ता काटें।",
   "description": "कीड़ों की दौड़ अपने ब्राउज़र में मुफ़्त खेलें: चमकते अखाड़े में कीड़ा चलाएँ, बढ़ने के लिए गोले खाएँ और प्रतिद्वंद्वियों का रास्ता काटें। ऑनलाइन या बॉट के ख़िलाफ़ अकेले।",
   "about": [
-    "Worm Rush is an arena game for everyone at once. You steer a worm through a round arena full of glowing orbs. Every orb you eat makes the worm longer, and the longest worms rise to the top of the live board. Other players' worms share the arena with yours, and bots join in, so there is always someone to race.",
-    "The worms never stop moving. When a worm's head touches another worm's body, it's out, and its whole body turns into orbs for everyone else to eat. That is the heart of the game: a long worm is strong, but it is also a big meal. Slip in front of a rival, curl around a smaller worm, or keep a careful distance and grow slowly.",
-    "Each life is a game. When you're knocked out, you see how long you grew, how many worms you took out and how long you lasted, and you're back in the arena in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "कीड़ों की दौड़ एक अखाड़ा खेल है जिसमें सब एक साथ खेलते हैं। आप चमकते गोलों से भरे गोल अखाड़े में एक कीड़े को घुमाते हैं। खाया गया हर गोला कीड़े को लंबा करता है, और सबसे लंबे कीड़े लाइव बोर्ड पर सबसे ऊपर पहुँचते हैं। दूसरे खिलाड़ियों के कीड़े आपके साथ अखाड़े में होते हैं, और बॉट्स भी शामिल होते हैं, इसलिए रेस लगाने को हमेशा कोई होता है।",
+    "कीड़े कभी रुकते नहीं। जब किसी कीड़े का सिर किसी दूसरे कीड़े के शरीर को छूता है, तो वह बाहर हो जाता है, और उसका पूरा शरीर बाक़ी सबके खाने के लिए गोलों में बदल जाता है। यही खेल की जान है: लंबा कीड़ा मज़बूत है, पर एक बड़ी दावत भी। किसी विरोधी के आगे से निकल जाएँ, किसी छोटे कीड़े को घेर लें, या सावधानी से दूरी रखकर धीरे-धीरे बढ़ें।",
+    "हर ज़िंदगी एक खेल है। बाहर होने पर आपको दिखता है कि आप कितने लंबे हुए, कितने कीड़े बाहर किए और कितनी देर टिके, और एक पल में आप अखाड़े में लौट आते हैं। ऑनलाइन दूसरे लोगों के साथ अखाड़े में खेलें, या इसी डिवाइस पर बॉट्स के साथ अकेले के अखाड़े में। खाते की ज़रूरत नहीं: मेहमान एक नाम चुनकर तुरंत खेलते हैं।"
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer your worm toward the orbs. Bigger orbs are worth more.",
-    "Boost to move almost twice as fast. Boosting costs length, which you leave behind as small orbs.",
-    "If your head touches another worm's body or the edge of the arena, you're out. Two heads that meet both go out.",
-    "Take out other worms by making them run into you: cross in front of them, or circle around them.",
-    "When you're out, press Play again for a new life."
+    "ऑनलाइन अखाड़ा या अकेले का अखाड़ा चुनें।",
+    "अपने कीड़े को गोलों की ओर ले जाएँ। बड़े गोले ज़्यादा क़ीमती हैं।",
+    "लगभग दोगुनी रफ़्तार के लिए तेज़ी इस्तेमाल करें। तेज़ी लंबाई खाती है, जिसे आप पीछे छोटे गोलों के रूप में छोड़ते जाते हैं।",
+    "अगर आपका सिर किसी दूसरे कीड़े के शरीर या अखाड़े के किनारे को छुए, तो आप बाहर। आपस में मिलने वाले दो सिर दोनों बाहर होते हैं।",
+    "दूसरे कीड़ों को ख़ुद से टकराने पर मजबूर करके बाहर करें: उनके आगे से निकलें, या उन्हें घेर लें।",
+    "बाहर होने पर नई ज़िंदगी के लिए “फिर से खेलें” दबाएँ।"
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and hold the boost button. The gear button lets you move the boost button or switch to left-handed mode.",
-    "Mouse: the worm heads toward the pointer; hold the mouse button to boost.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to boost.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so your worm keeps moving."
+    "फ़ोन और टैबलेट: दिशा देने के लिए कहीं भी खींचें, और तेज़ी का बटन दबाए रखें। गियर बटन से आप तेज़ी का बटन खिसका सकते हैं या बाएँ हाथ वाले मोड पर जा सकते हैं।",
+    "माउस: कीड़ा पॉइंटर की ओर जाता है; तेज़ी के लिए माउस का बटन दबाए रखें।",
+    "कीबोर्ड: दिशा के लिए तीर कुंजियाँ या W, A, S, D, और तेज़ी के लिए Space दबाए रखें।",
+    "Escape रोकने वाला मेनू खोलता है। ऑनलाइन अखाड़ा रुकता नहीं, इसलिए आपका कीड़ा चलता रहता है।"
   ],
   "tips": [
-    "Early on, keep away from big worms and eat the scattered orbs. Remember that longer worms turn wider.",
-    "Watch the heads, not the bodies: you only go out when your head touches something, so keep the space in front of you clear.",
-    "Boost in short bursts to cut in front of a rival, then let it run into you.",
-    "When a big worm goes out, a trail of large orbs appears where it was. Get there fast, and watch for others doing the same.",
-    "The edge ends a worm too: the minimap shows where you are, and the red ring marks the end of the arena."
+    "शुरू में बड़े कीड़ों से दूर रहें और बिखरे गोले खाएँ। याद रखें कि लंबे कीड़े चौड़ा मुड़ते हैं।",
+    "शरीरों को नहीं, सिरों को देखें: आप सिर्फ़ तब बाहर होते हैं जब आपका सिर कुछ छुए, इसलिए अपने आगे की जगह ख़ाली रखें।",
+    "किसी विरोधी के आगे घुसने के लिए छोटे-छोटे झटकों में तेज़ी लें, फिर उसे ख़ुद से टकराने दें।",
+    "जब कोई बड़ा कीड़ा बाहर होता है, तो जहाँ वह था वहाँ बड़े गोलों की एक लकीर बनती है। जल्दी वहाँ पहुँचें, और दूसरों पर नज़र रखें जो यही कर रहे हों।",
+    "किनारा भी कीड़े को ख़त्म करता है: छोटा नक़्शा दिखाता है कि आप कहाँ हैं, और लाल घेरा अखाड़े का अंत चिह्नित करता है।"
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the longest-worm board."
+      "question": "क्या ऑनलाइन खेलने के लिए खाता चाहिए?",
+      "answer": "नहीं। मेहमान एक नाम चुनकर तुरंत खेलते हैं। खाते के साथ आपकी ऑनलाइन ज़िंदगियाँ आपके आँकड़ों, XP और सबसे लंबे कीड़े वाले बोर्ड में भी गिनी जाती हैं।"
     },
     {
-      "question": "Who are the other worms?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "दूसरे कीड़े कौन हैं?",
+      "answer": "ऑनलाइन खेल रहे लोग, और बॉट्स जो हर अखाड़े को भरा रखते हैं। टॉप 10 में बॉट्स पर निशान होता है।"
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The longest length you reach in one life in the online arena. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "लीडरबोर्ड पर क्या गिना जाता है?",
+      "answer": "ऑनलाइन अखाड़े में एक ज़िंदगी में पहुँची आपकी सबसे लंबी लंबाई। अकेले की ज़िंदगियाँ आपके आँकड़ों और XP में गिनी जाती हैं, पर लीडरबोर्ड में नहीं।"
     },
     {
-      "question": "Why do other worms sometimes seem a little behind?",
-      "answer": "Online, other worms are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps your worm in play for five seconds."
+      "question": "दूसरे कीड़े कभी-कभी थोड़े पीछे क्यों लगते हैं?",
+      "answer": "ऑनलाइन दूसरे कीड़े एक सेकंड के छोटे-से हिस्से पहले की जगह पर दिखाए जाते हैं, ताकि उनकी चाल सहज रहे। आपका कनेक्शन टूटे तो खेल अपने आप फिर जुड़ जाता है और आपके कीड़े को पाँच सेकंड तक खेल में रखता है।"
     },
     {
-      "question": "Is Worm Rush free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "क्या कीड़ों की दौड़ मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन।"
     }
   ],
   "ui": {
     "length": "लंबाई",
     "place": "{count} में से {place}वाँ",
     "ping": "{ms} मि.से.",
-    "map": "अखाड़े का नक्शा",
+    "map": "अखाड़े का नक़्शा",
     "controls": "नियंत्रण",
     "board": "टॉप 10",
     "you": "आप",
@@ -90,13 +90,13 @@
     "unavailable": "ऑनलाइन अखाड़ा अभी उपलब्ध नहीं है।",
     "suspendedOnline": "आपका खाता अभी ऑनलाइन नहीं खेल सकता।",
     "outdated": "यह पेज पुराना है। ऑनलाइन खेलने के लिए इसे फिर से लोड करें।",
-    "needsName": "ऑनलाइन खेलने के लिए अपना खाता उपनाम के साथ पूरा करें।",
+    "needsName": "ऑनलाइन खेलने के लिए अपना खाता निकनेम के साथ पूरा करें।",
     "replaced": "आप यह अखाड़ा किसी दूसरे टैब में खेल रहे हैं।",
     "tryAgain": "फिर से कोशिश करें",
     "playSolo": "अकेले खेलें",
     "soloTitle": "अखाड़े के लिए तैयार?",
     "skinTitle": "स्किन",
-    "unlockLevel": "स्तर {level} पर खुलेगा",
+    "unlockLevel": "लेवल {level} पर खुलेगा",
     "unlockLength": "{length} की लंबाई पर खुलेगा",
     "unlockLives": "{count} जीवन खेलने के बाद खुलेगा",
     "skinEmber": "अंगारा",

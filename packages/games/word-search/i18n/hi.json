@@ -3,50 +3,50 @@
   "tagline": "छिपे शब्द खोजें, किसी भी दिशा में।",
   "description": "शब्द खोज मुफ़्त खेलें: अक्षरों की ग्रिड में आठ दिशाओं में छिपे एक थीम के शब्द खोजें। तीन आकार, अंग्रेज़ी या बल्गेरियाई में, या ऑनलाइन रेस करें।",
   "about": [
-    "Word Search hides a theme's words in a grid of letters. They run in straight lines in any of eight directions: left to right, right to left, up, down and along the diagonals. The words are listed under the grid; find each one and mark it.",
-    "Choose a small grid with six words for a quick break, or a big one with ten words hidden among a hundred and forty-four letters. The empty squares are filled with letters chosen the way they appear in real words, so the grid is full of false starts and near misses.",
-    "Each grid is made fresh from one of eight themes, such as animals, food, travel or music, in English or Bulgarian. Your best time for each size is kept on this device, and you can race friends online on the very same grid."
+    "शब्द खोज किसी थीम के शब्दों को अक्षरों की ग्रिड में छिपा देती है। वे आठ में से किसी भी दिशा में सीधी लाइन में चलते हैं: बाएँ से दाएँ, दाएँ से बाएँ, ऊपर, नीचे और तिरछे। शब्द ग्रिड के नीचे सूची में हैं; हर एक को खोजें और चिह्नित करें।",
+    "जल्दी के ब्रेक के लिए छह शब्दों वाली छोटी ग्रिड चुनें, या एक सौ चवालीस अक्षरों में छिपे दस शब्दों वाली बड़ी ग्रिड। ख़ाली खाने ऐसे अक्षरों से भरे जाते हैं जो असली शब्दों में आने के ढंग से चुने गए हैं, इसलिए ग्रिड झूठी शुरुआतों और बाल-बाल चूकों से भरी होती है।",
+    "हर ग्रिड जानवर, खाना, यात्रा या संगीत जैसी आठ थीमों में से किसी एक से नए सिरे से बनती है, अंग्रेज़ी या बल्गेरियाई में। हर आकार का आपका सबसे अच्छा समय इसी डिवाइस पर रखा जाता है, और आप ऑनलाइन दोस्तों से बिलकुल उसी ग्रिड पर रेस लगा सकते हैं।"
   ],
   "howToPlay": [
-    "Choose a size. The grid and its list of words appear, and the clock starts.",
-    "Find a word in the grid: it runs in a straight line, in any direction.",
-    "Mark it by dragging from its first letter to its last, or by tapping both ends.",
-    "Found words stay highlighted and are crossed off the list.",
-    "Find every word to finish. Your time is shown at the end."
+    "आकार चुनें। ग्रिड और उसके शब्दों की सूची आती है, और घड़ी शुरू होती है।",
+    "ग्रिड में कोई शब्द खोजें: वह सीधी लाइन में, किसी भी दिशा में चलता है।",
+    "उसके पहले अक्षर से आख़िरी तक खींचकर, या दोनों सिरों को टैप करके उसे चिह्नित करें।",
+    "मिले शब्द चमकते रहते हैं और सूची में काट दिए जाते हैं।",
+    "पूरा करने के लिए हर शब्द खोजें। आख़िर में आपका समय दिखता है।"
   ],
   "controls": [
-    "Phones and tablets: drag across a word, or tap its first letter and then its last.",
-    "Mouse: drag across a word, or click both ends.",
-    "Keyboard: move with the arrow keys, press Enter or Space on the first letter and again on the last.",
-    "Tap the first letter again to change your mind."
+    "फ़ोन और टैबलेट: किसी शब्द पर से खींचें, या उसका पहला अक्षर और फिर आख़िरी टैप करें।",
+    "माउस: किसी शब्द पर से खींचें, या दोनों सिरों पर क्लिक करें।",
+    "कीबोर्ड: तीर कुंजियों से चलें, पहले अक्षर पर Enter या Space दबाएँ और आख़िरी पर फिर से।",
+    "मन बदलने के लिए पहला अक्षर फिर टैप करें।"
   ],
   "tips": [
-    "Look for the rarest letter of a word first: a single K or Z is easier to spot than an E.",
-    "Long words are easier to find; save the short ones for last.",
-    "Scan the grid in strips, one row at a time, then column by column.",
-    "Remember words can run backwards and up.",
-    "On a phone, a quick drag is faster than tapping both ends."
+    "पहले शब्द का सबसे दुर्लभ अक्षर खोजें: अकेला K या Z, E से ज़्यादा आसानी से दिखता है।",
+    "लंबे शब्द खोजना आसान है; छोटे आख़िर के लिए बचाएँ।",
+    "ग्रिड को पट्टियों में देखें, एक बार में एक पंक्ति, फिर कॉलम-दर-कॉलम।",
+    "याद रखें कि शब्द उलटे और ऊपर की ओर भी चल सकते हैं।",
+    "फ़ोन पर तेज़ी से खींचना दोनों सिरे टैप करने से जल्दी होता है।"
   ],
   "faq": [
     {
-      "question": "Is Word Search free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या शब्द खोज मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can words go backwards?",
-      "answer": "Yes. Words can run in any of eight directions, including right to left, upwards and diagonally."
+      "question": "क्या शब्द उलटे जा सकते हैं?",
+      "answer": "हाँ। शब्द आठ में से किसी भी दिशा में चल सकते हैं, दाएँ से बाएँ, ऊपर की ओर और तिरछे समेत।"
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their word packs."
+      "question": "किन भाषाओं में खेल सकते हैं?",
+      "answer": "अभी अंग्रेज़ी और बल्गेरियाई में। और भाषाएँ अपने शब्द-पैकों के साथ आएँगी।"
     },
     {
-      "question": "What if a word appears twice?",
-      "answer": "Either place counts. The filler letters sometimes spell a word again by chance."
+      "question": "अगर कोई शब्द दो बार आए तो?",
+      "answer": "कोई भी जगह गिनी जाती है। भराव वाले अक्षर कभी-कभी संयोग से कोई शब्द फिर बना देते हैं।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid at the same moment. The first to find every word wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सबको एक ही पल में वही ग्रिड मिलती है। हर शब्द सबसे पहले खोजने वाला जीतता है।"
     }
   ],
   "ui": {
@@ -57,13 +57,13 @@
     "found": "मिले",
     "of": "{n} / {total}",
     "time": "समय",
-    "gridLabel": "अक्षरों की ग्रिड: हर शब्द को उसके पहले और आखिरी अक्षर से चिह्नित करें",
+    "gridLabel": "अक्षरों की ग्रिड: हर शब्द को उसके पहले और आख़िरी अक्षर से चिह्नित करें",
     "cellStart": "{letter}, पहला अक्षर चुना",
     "cellFound": "{letter}, मिले हुए शब्द में",
     "wordsLabel": "खोजने वाले शब्द",
     "foundWord": "(मिला)",
     "solved": "सब {time} में मिल गए।",
-    "newBest": "नया सर्वश्रेष्ठ समय!",
+    "newBest": "नया सबसे अच्छा समय!",
     "changeSize": "आकार बदलें",
     "packOption": "शब्दों की भाषा",
     "packEn": "अंग्रेज़ी",

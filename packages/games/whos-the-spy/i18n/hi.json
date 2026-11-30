@@ -1,47 +1,47 @@
 {
   "name": "जासूस कौन है",
-  "tagline": "जासूस को छोड़कर सब जगह जानते हैं। पूछिए, झाँसा दीजिए, वोट कीजिए।",
+  "tagline": "जासूस को छोड़कर सब जगह जानते हैं। पूछें, झाँसा दें, वोट करें।",
   "description": "जासूस कौन है मुफ़्त खेलें: 3 से 10 खिलाड़ी एक गुप्त जगह जानते हैं, एक को छोड़कर। सवाल, झाँसा और वोट। एक डिवाइस पर या ऑनलाइन।",
   "about": [
-    "Who's the Spy is a party game of questions and bluffing for 3 to 10 players. Everyone is told the same secret location, a beach, a hospital, a submarine, except one player: the spy, who isn't.",
-    "Take turns asking each other questions about the place, in the room's chat or out loud on one device. Answer so the others know you belong, but don't make it easy: the spy is listening, trying to blend in and to work out where you all are. At any moment the spy may stop and name the location; right, the spy wins.",
-    "When everyone is ready, vote in secret for who you think the spy is. Catch them and they still get one guess at the place; vote out anyone else, or tie, and the spy wins. Online, the roles and votes are kept on our server, so nobody can peek."
+    "जासूस कौन है सवालों और झाँसे का पार्टी खेल है, 3 से 10 खिलाड़ियों के लिए। सबको एक ही गुप्त जगह बताई जाती है, समुद्र-तट, अस्पताल, पनडुब्बी, सिवाय एक खिलाड़ी के: जासूस, जिसे नहीं बताई जाती।",
+    "बारी-बारी से एक-दूसरे से उस जगह के बारे में सवाल पूछें, रूम की चैट में या एक डिवाइस पर ज़ोर से। ऐसे जवाब दें कि दूसरे समझ जाएँ आप उन्हीं में से हैं, पर इसे आसान न बनाएँ: जासूस सुन रहा है, घुलने-मिलने और यह पता लगाने की कोशिश में कि आप सब कहाँ हैं। जासूस किसी भी पल रुककर जगह का नाम बता सकता है; सही हुआ, तो जासूस जीतता है।",
+    "जब सब तैयार हों, गुप्त रूप से उसे वोट दें जिसे आप जासूस समझते हैं। उसे पकड़ लें, तो भी उसे जगह का एक अंदाज़ा मिलता है; किसी और को बाहर करें, या वोट बराबर रहें, तो जासूस जीतता है। ऑनलाइन भूमिकाएँ और वोट हमारे सर्वर पर रखे जाते हैं, ताकि कोई झाँक न सके।"
   ],
   "howToPlay": [
-    "Choose the language of the locations, then Play on this device or create a room. You need at least three people.",
-    "Look at your card: it shows the location, or tells you you're the spy. On one device, pass it around so each person sees their own.",
-    "Ask each other questions in turn, and answer them. Vague enough to fool the spy, clear enough to show you know.",
-    "The spy can name the location at any time: pick it in the list and confirm.",
-    "When you're ready, press Ready to vote. Once everyone is, vote for the spy.",
-    "Caught, the spy gets one last guess at the location."
+    "जगहों की भाषा चुनें, फिर “इसी डिवाइस पर खेलें” या रूम बनाएँ। कम से कम तीन लोग चाहिए।",
+    "अपना कार्ड देखें: वह जगह दिखाता है, या बताता है कि आप जासूस हैं। एक डिवाइस पर उसे घुमाएँ ताकि हर कोई अपना कार्ड देखे।",
+    "बारी-बारी से एक-दूसरे से सवाल पूछें, और जवाब दें। इतने गोल-मोल कि जासूस धोखा खा जाए, इतने साफ़ कि पता चले आप जानते हैं।",
+    "जासूस किसी भी समय जगह का नाम बता सकता है: सूची में उसे चुनें और पक्का करें।",
+    "तैयार हों तो “वोट के लिए तैयार” दबाएँ। सबके तैयार होते ही जासूस के लिए वोट दें।",
+    "पकड़े जाने पर जासूस को जगह का एक आख़िरी अंदाज़ा मिलता है।"
   ],
   "controls": [
-    "Phones and tablets: tap the buttons.",
-    "Mouse: click the buttons.",
-    "Keyboard: Tab between the buttons; Enter or Space presses one."
+    "फ़ोन और टैबलेट: बटन टैप करें।",
+    "माउस: बटनों पर क्लिक करें।",
+    "कीबोर्ड: Tab से बटनों के बीच चलें; Enter या Space बटन दबाता है।"
   ],
   "tips": [
-    "Ask questions only someone at the location could answer, but don't name it.",
-    "As the spy, give answers that fit many places, and listen for clues.",
-    "A player whose answers are oddly general may be the spy, or just careful.",
-    "The full list of possible locations is on the screen for everyone."
+    "ऐसे सवाल पूछें जिनका जवाब सिर्फ़ उस जगह पर मौजूद कोई दे सके, पर उसका नाम न लें।",
+    "जासूस के रूप में ऐसे जवाब दें जो कई जगहों पर ठीक बैठें, और सुराग़ों पर कान लगाएँ।",
+    "जिस खिलाड़ी के जवाब अजीब तरह से गोल-मोल हों, वह जासूस हो सकता है, या बस सावधान।",
+    "संभावित जगहों की पूरी सूची सबकी स्क्रीन पर है।"
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या यह मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Why can't I play against bots?",
-      "answer": "Who's the Spy is all about talking and reading people, which bots can't do well. Play with friends on one device, or in a room online."
+      "question": "बॉट्स के ख़िलाफ़ क्यों नहीं खेल सकते?",
+      "answer": "जासूस कौन है पूरी तरह बातचीत और लोगों को पढ़ने का खेल है, जो बॉट्स अच्छे से नहीं कर पाते। एक डिवाइस पर दोस्तों के साथ, या ऑनलाइन किसी रूम में खेलें।"
     },
     {
-      "question": "Which languages are there?",
-      "answer": "English and Bulgarian locations for now; more languages are coming."
+      "question": "कौन-सी भाषाएँ हैं?",
+      "answer": "अभी अंग्रेज़ी और बल्गेरियाई जगहें; और भाषाएँ आ रही हैं।"
     },
     {
-      "question": "Can anyone see the roles online?",
-      "answer": "No. The location and the spy are kept on our server; your browser learns only your own role."
+      "question": "क्या ऑनलाइन कोई भूमिकाएँ देख सकता है?",
+      "answer": "नहीं। जगह और जासूस हमारे सर्वर पर रखे जाते हैं; आपके ब्राउज़र को सिर्फ़ आपकी अपनी भूमिका पता चलती है।"
     }
   ],
   "ui": {
@@ -52,13 +52,13 @@
     "roleSpyHint": "सुनें, घुल-मिल जाएँ और पता लगाएँ कि सब कहाँ हैं।",
     "roleLocation": "जगह: {place}",
     "roleLocationHint": "जगह बताए बिना जासूस को खोजें।",
-    "talkChat": "कमरे की चैट में एक-दूसरे से सवाल पूछें।",
+    "talkChat": "रूम की चैट में एक-दूसरे से सवाल पूछें।",
     "talkAloud": "बारी-बारी से ज़ोर से सवाल पूछें।",
     "ready": "वोट के लिए तैयार",
     "readyCount": "वोट के लिए तैयार: {n} / {total}",
     "votePrompt": "जासूस कौन है?",
     "votesIn": "वोट: {n} / {total}",
-    "caught": "पकड़ा गया: {name}। जासूस का आख़िरी मौका जगह का नाम बताना है।",
+    "caught": "पकड़ा गया: {name}। जासूस का आख़िरी मौक़ा जगह का नाम बताना है।",
     "locations": "संभावित जगहें",
     "nameIt": "जगह का नाम बताएँ",
     "confirmGuess": "अनुमान: {place}",

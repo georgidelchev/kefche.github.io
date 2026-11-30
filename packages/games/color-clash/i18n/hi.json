@@ -3,50 +3,50 @@
   "tagline": "शब्द नहीं, स्याही का रंग चुनें। जितना लगता है उससे कठिन।",
   "description": "रंगों की टक्कर मुफ़्त खेलें: 30 सेकंड का स्ट्रूप टेस्ट। शब्द नहीं, स्याही का रंग चुनें, अकेले या दोस्तों के साथ ऑनलाइन रेस में।",
   "about": [
-    "Color Clash is the Stroop test as a game. A colour's name appears, printed in a colour of ink, and your job is to pick the ink, not the word. When the word says RED and it's printed in blue, the right answer is blue. It sounds simple, but reading is so automatic that the word keeps pulling you the wrong way.",
-    "You have thirty seconds. Every right pick scores a point and every wrong one takes a point away, so guessing doesn't pay. A quarter of the time the word and the ink agree, just to keep you honest. Your score is the points you end with.",
-    "The four inks were chosen so that people with every common kind of colour blindness can still tell them apart, and the buttons always show each colour as a swatch with its name, in the same order. Play alone to train your focus, or race friends online through the same words."
+    "रंगों की टक्कर खेल के रूप में स्ट्रूप टेस्ट है। किसी रंग का नाम आता है, किसी रंग की स्याही में छपा हुआ, और आपको स्याही चुननी है, शब्द नहीं। जब शब्द लाल कहे और नीली स्याही में छपा हो, तो सही जवाब नीला है। सुनने में आसान है, पर पढ़ना इतना अपने आप होता है कि शब्द आपको बार-बार ग़लत ओर खींचता है।",
+    "आपके पास तीस सेकंड हैं। हर सही चुनाव एक अंक देता है और हर ग़लत चुनाव एक अंक घटाता है, इसलिए तुक्का काम नहीं आता। एक-चौथाई बार शब्द और स्याही एक ही होते हैं, बस आपको ईमानदार रखने के लिए। आपका स्कोर आख़िर में बचे अंक हैं।",
+    "चारों स्याहियाँ ऐसी चुनी गई हैं कि हर आम तरह की रंग-अंधता वाले लोग भी उन्हें अलग पहचान सकें, और बटन हर रंग को हमेशा उसके नाम के साथ एक नमूने के रूप में, एक ही क्रम में दिखाते हैं। ध्यान साधने के लिए अकेले खेलें, या ऑनलाइन दोस्तों से उन्हीं शब्दों पर रेस लगाएँ।"
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first word appears.",
-    "Look at the colour of the ink the word is printed in.",
-    "Press the button with that colour. Ignore what the word says.",
-    "A right pick scores a point; a wrong one takes a point away.",
-    "After thirty seconds you see your points, right and wrong picks, and accuracy."
+    "“शुरू करें” दबाएँ। 3, 2, 1 की उलटी गिनती के बाद पहला शब्द आता है।",
+    "देखें कि शब्द किस रंग की स्याही में छपा है।",
+    "उस रंग वाला बटन दबाएँ। शब्द क्या कहता है, उसे अनदेखा करें।",
+    "सही चुनाव एक अंक देता है; ग़लत एक अंक घटाता है।",
+    "तीस सेकंड बाद आपको अपने अंक, सही और ग़लत चुनाव, और सटीकता दिखती है।"
   ],
   "controls": [
-    "Phones and tablets: tap the colour buttons under the word.",
-    "Mouse: click the colour buttons.",
-    "Keyboard: 1, 2, 3 and 4 pick the buttons in order (red, blue, green, yellow).",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "फ़ोन और टैबलेट: शब्द के नीचे के रंग वाले बटन टैप करें।",
+    "माउस: रंग वाले बटनों पर क्लिक करें।",
+    "कीबोर्ड: 1, 2, 3 और 4 बटनों को क्रम से चुनते हैं (लाल, नीला, हरा, पीला)।",
+    "खेल के ऊपर की पट्टी से रोकें या फिर से शुरू करें। रोकने पर दौर नए सिरे से शुरू होता है।"
   ],
   "tips": [
-    "Blur the word slightly in your mind and look at the colour as a patch, not as letters.",
-    "Learn the button order once; then your fingers can go there without looking.",
-    "Don't rush: a wrong pick costs as much as a right one earns.",
-    "On a keyboard, rest four fingers on 1 to 4.",
-    "When word and ink agree, it's not a trick: just answer."
+    "मन में शब्द को थोड़ा धुँधला कर दें और रंग को अक्षरों की तरह नहीं, एक धब्बे की तरह देखें।",
+    "बटनों का क्रम एक बार याद कर लें; फिर उँगलियाँ बिना देखे वहाँ पहुँच जाती हैं।",
+    "हड़बड़ी न करें: ग़लत चुनाव उतना ही घटाता है जितना सही चुनाव जोड़ता है।",
+    "कीबोर्ड पर चार उँगलियाँ 1 से 4 पर रखें।",
+    "जब शब्द और स्याही एक हों, तो यह चाल नहीं है: बस जवाब दें।"
   ],
   "faq": [
     {
-      "question": "Is Color Clash free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या रंगों की टक्कर मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 20 points in thirty seconds is typical. Over 35 means you're reading the ink, not the word."
+      "question": "अच्छा स्कोर कितना होता है?",
+      "answer": "तीस सेकंड में लगभग 20 अंक आम हैं। 35 से ज़्यादा का मतलब है कि आप शब्द नहीं, स्याही पढ़ रहे हैं।"
     },
     {
-      "question": "Can I play if I'm colour-blind?",
-      "answer": "The four inks are from a colour-blind-safe palette and were checked to stay apart for the common kinds of colour blindness. Each button also shows its colour's name."
+      "question": "क्या रंग-अंधता होने पर भी खेल सकते हैं?",
+      "answer": "चारों स्याहियाँ रंग-अंधता के लिए सुरक्षित रंगों से हैं और जाँची गई हैं कि आम तरह की रंग-अंधता में भी अलग दिखें। हर बटन पर उसके रंग का नाम भी लिखा है।"
     },
     {
-      "question": "Why didn't a very fast pick count?",
-      "answer": "A pick within a tenth of a second of the word appearing doesn't count, because no one can read the colour and answer that fast."
+      "question": "बहुत तेज़ चुनाव क्यों नहीं गिना गया?",
+      "answer": "शब्द आने के एक सेकंड के दसवें हिस्से के भीतर का चुनाव नहीं गिना जाता, क्योंकि कोई भी इतनी जल्दी रंग पढ़कर जवाब नहीं दे सकता।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same words in the same inks. The most points after thirty seconds wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सबको उन्हीं स्याहियों में वही शब्द मिलते हैं। तीस सेकंड बाद सबसे ज़्यादा अंक वाला जीतता है।"
     }
   ],
   "ui": {
@@ -64,9 +64,9 @@
     "wordIn": "{word}, स्याही: {ink}",
     "pickLabel": "स्याही का रंग चुनें",
     "right": "सही",
-    "wrong": "गलत",
+    "wrong": "ग़लत",
     "pointsTotal": "अंक: {n}",
-    "rightWrong": "सही: {right} · गलत: {wrong}",
+    "rightWrong": "सही: {right} · ग़लत: {wrong}",
     "accuracy": "सटीकता: {n}%",
     "newBest": "नया रिकॉर्ड!"
   },

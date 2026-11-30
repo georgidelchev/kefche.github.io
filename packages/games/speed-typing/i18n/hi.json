@@ -3,50 +3,50 @@
   "tagline": "अंश को शब्द-दर-शब्द टाइप करें: एक मिनट में कितने शब्द?",
   "description": "तेज़ टाइपिंग मुफ़्त खेलें: क्लासिक और मौलिक पाठों पर टाइपिंग टेस्ट, अकेले या दोस्तों के साथ दौड़ में।",
   "about": [
-    "Speed Typing is a typing test and a race: type a passage exactly, word by word, as fast as you can. Your speed is measured in words per minute, counting a word as five characters with spaces, and your accuracy shows how many of your key presses were right.",
-    "The passages come from public-domain classics, such as Jane Austen, Charles Dickens, Lewis Carroll and H. G. Wells, and from short texts written for kefche about everyday things. Choose a short text, a sentence or two, or a whole passage. Speed Typing is played in English and Bulgarian, with Bulgarian classics by Botev, Vazov, Yavorov and Aleko Konstantinov.",
-    "Practise alone and beat your best on this device, or race up to seven friends in a private or public room on the same text. Leaderboards keep the best speeds for each language and length. Speeds are measured on each player's own device."
+    "तेज़ टाइपिंग एक टाइपिंग टेस्ट भी है और रेस भी: एक अंश को बिलकुल ठीक-ठीक, शब्द-दर-शब्द, जितनी जल्दी हो सके टाइप करें। आपकी रफ़्तार शब्द प्रति मिनट में मापी जाती है, स्पेस समेत पाँच अक्षरों को एक शब्द गिनकर, और आपकी सटीकता दिखाती है कि आपके कितने कुंजी दबाव सही थे।",
+    "अंश सार्वजनिक क्षेत्र की क्लासिक रचनाओं से आते हैं, जैसे जेन ऑस्टेन, चार्ल्स डिकेंस, लुईस कैरल और एच. जी. वेल्स, और kefche के लिए रोज़मर्रा की चीज़ों पर लिखे छोटे पाठों से। छोटा पाठ चुनें, एक-दो वाक्य, या पूरा अंश। तेज़ टाइपिंग अंग्रेज़ी और बल्गेरियाई में खेली जाती है, बोतेव, वाज़ोव, यावोरोव और अलेको कोन्स्तांतिनोव की बल्गेरियाई क्लासिक रचनाओं के साथ।",
+    "अकेले अभ्यास करें और इसी डिवाइस पर अपना सर्वश्रेष्ठ तोड़ें, या किसी निजी या सार्वजनिक रूम में सात दोस्तों तक से उसी पाठ पर रेस लगाएँ। लीडरबोर्ड हर भाषा और लंबाई की सबसे अच्छी रफ़्तारें रखते हैं। रफ़्तारें हर खिलाड़ी के अपने डिवाइस पर मापी जाती हैं।"
   ],
   "howToPlay": [
-    "Choose a short text or a long one. The text appears with a box to type in below it.",
-    "The clock starts with your first key. Type each word exactly, with its capitals and punctuation, and press Space to go on.",
-    "Each letter shows as you type it: right, wrong, or still to come. A wrong word can't be finished until you fix it.",
-    "The last word needs no space. Your speed is the whole text's characters over your time, and your accuracy counts every wrong key.",
-    "In a race, everyone types the same text, and the fastest speed wins."
+    "छोटा या लंबा पाठ चुनें। पाठ आता है और उसके नीचे टाइप करने का बॉक्स।",
+    "घड़ी आपकी पहली कुंजी से शुरू होती है। हर शब्द ठीक-ठीक टाइप करें, उसके बड़े अक्षरों और विराम-चिह्नों के साथ, और आगे बढ़ने के लिए Space दबाएँ।",
+    "टाइप करते ही हर अक्षर दिखता है: सही, ग़लत, या अभी आना बाक़ी। ग़लत शब्द तब तक पूरा नहीं हो सकता जब तक आप उसे ठीक न करें।",
+    "आख़िरी शब्द के बाद स्पेस की ज़रूरत नहीं। आपकी रफ़्तार पूरे पाठ के अक्षरों को आपके समय से भाग देकर निकलती है, और आपकी सटीकता हर ग़लत कुंजी गिनती है।",
+    "रेस में सब एक ही पाठ टाइप करते हैं, और सबसे तेज़ रफ़्तार जीतती है।"
   ],
   "controls": [
-    "Use a real keyboard for your best speed; a phone's keyboard works too.",
-    "Backspace takes a letter back. Pasting doesn't work.",
-    "Curly quotes and long dashes from a phone keyboard count as the plain ones.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А)."
+    "सबसे अच्छी रफ़्तार के लिए असली कीबोर्ड इस्तेमाल करें; फ़ोन का कीबोर्ड भी काम करता है।",
+    "Backspace एक अक्षर वापस लेता है। पेस्ट करना काम नहीं करता।",
+    "फ़ोन कीबोर्ड के घुमावदार उद्धरण-चिह्न और लंबे डैश सादे वालों की तरह गिने जाते हैं।",
+    "बल्गेरियाई में, सिरिलिक के बिना कीबोर्ड ध्वनि के हिसाब से टाइप करता है (A से А बनता है)।"
   ],
   "tips": [
-    "Look at the text, not at your hands, and keep your fingers on the middle row.",
-    "Accuracy first: fixing a mistake costs more time than typing steadily.",
-    "Read a word or two ahead while you type the current one.",
-    "Keep a steady rhythm rather than bursts of speed.",
-    "Short texts suit warming up; long ones show your real speed."
+    "हाथों को नहीं, पाठ को देखें, और उँगलियाँ बीच वाली पंक्ति पर रखें।",
+    "पहले सटीकता: ग़लती ठीक करना स्थिर टाइपिंग से ज़्यादा समय लेता है।",
+    "मौजूदा शब्द टाइप करते समय एक-दो शब्द आगे पढ़ें।",
+    "रफ़्तार के झटकों के बजाय स्थिर लय रखें।",
+    "छोटे पाठ तैयारी के लिए ठीक हैं; लंबे आपकी असली रफ़्तार दिखाते हैं।"
   ],
   "faq": [
     {
-      "question": "Is Speed Typing free?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या तेज़ टाइपिंग मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "How is my speed counted?",
-      "answer": "In words per minute: every five characters you typed, spaces included, count as one word, over the time from your first key to the last word."
+      "question": "मेरी रफ़्तार कैसे गिनी जाती है?",
+      "answer": "शब्द प्रति मिनट में: आपके टाइप किए हर पाँच अक्षर, स्पेस समेत, एक शब्द गिने जाते हैं, आपकी पहली कुंजी से आख़िरी शब्द तक के समय पर।"
     },
     {
-      "question": "Where do the texts come from?",
-      "answer": "From public-domain classics, with their author and work shown, and from texts written for kefche."
+      "question": "पाठ कहाँ से आते हैं?",
+      "answer": "सार्वजनिक क्षेत्र की क्लासिक रचनाओं से, लेखक और रचना के नाम के साथ, और kefche के लिए लिखे पाठों से।"
     },
     {
-      "question": "Can I race my friends?",
-      "answer": "Yes. Make a room, invite up to seven friends, and you all type the same text at the same time."
+      "question": "क्या दोस्तों से रेस लगा सकते हैं?",
+      "answer": "हाँ। रूम बनाएँ, सात दोस्तों तक को बुलाएँ, और आप सब एक ही समय पर एक ही पाठ टाइप करते हैं।"
     },
     {
-      "question": "Why are speeds marked as measured on the device?",
-      "answer": "Each player's own browser times their typing, so a speed depends a little on the device. Speeds no human could type don't count."
+      "question": "रफ़्तारों पर डिवाइस पर मापी गई क्यों लिखा है?",
+      "answer": "हर खिलाड़ी का अपना ब्राउज़र उसकी टाइपिंग का समय मापता है, इसलिए रफ़्तार थोड़ी डिवाइस पर निर्भर करती है। जो रफ़्तार कोई इंसान टाइप न कर सके, वह नहीं गिनी जाती।"
     }
   ],
   "ui": {
@@ -72,7 +72,7 @@
     "wpmTotal": "{n} शब्द प्रति मिनट",
     "accuracyTotal": "सटीकता: {n}%",
     "timeTotal": "समय: {s} से.",
-    "newBest": "नया सर्वश्रेष्ठ!",
+    "newBest": "नया रिकॉर्ड!",
     "unfinished": "पूरा नहीं हुआ: गति सिर्फ़ पूरे पाठ पर गिनी जाती है।",
     "packOption": "पाठ की भाषा",
     "packEn": "अंग्रेज़ी",

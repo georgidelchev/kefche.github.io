@@ -1,45 +1,45 @@
 {
   "name": "सबसे छोटी अनोखी संख्या",
   "tagline": "वह सबसे छोटी संख्या चुनें जो कोई और न चुने: अंदाज़े का तेज़ खेल।",
-  "description": "सबसे छोटी अनोखी संख्या मुफ़्त खेलें: 2 से 10 खिलाड़ी गुप्त रूप से चुनते हैं, सबसे छोटी अनोखी संख्या दौर जीतती है। बॉट्स के विरुद्ध, एक डिवाइस पर या ऑनलाइन।",
+  "description": "सबसे छोटी अनोखी संख्या मुफ़्त खेलें: 2 से 10 खिलाड़ी गुप्त रूप से चुनते हैं, सबसे छोटी अनोखी संख्या दौर जीतती है। बॉट्स के ख़िलाफ़, एक डिवाइस पर या ऑनलाइन।",
   "about": [
-    "Lowest Unique Number is a quick party game of second-guessing for 2 to 10 players. Each round, everyone picks a number from 1 to 10 at the same time, in secret.",
-    "The lowest number that nobody else picked wins the round. Pick 1 and you win, unless someone else picked 1 too; then both of you are out of that round, and maybe a lone 3 wins. If every number was picked more than once, nobody scores.",
-    "Play 5 or 10 rounds; the most rounds won wins the game, and a tie is shared. Online, every pick is held on our server until all are in, so nobody can wait and see."
+    "सबसे छोटी अनोखी संख्या दूसरों के मन का अंदाज़ा लगाने का तेज़ पार्टी खेल है, 2 से 10 खिलाड़ियों के लिए। हर दौर में सब एक ही समय पर, चुपचाप, 1 से 10 तक की एक संख्या चुनते हैं।",
+    "सबसे छोटी वह संख्या जो किसी और ने न चुनी हो, दौर जीतती है। 1 चुनें और आप जीतते हैं, जब तक किसी और ने भी 1 न चुना हो; तब आप दोनों उस दौर से बाहर, और शायद कोई अकेला 3 जीत जाए। अगर हर संख्या एक से ज़्यादा बार चुनी गई, तो किसी को अंक नहीं मिलता।",
+    "5 या 10 दौर खेलें; सबसे ज़्यादा दौर जीतने वाला खेल जीतता है, और बराबरी में जीत बँट जाती है। ऑनलाइन हर चुनाव तब तक हमारे सर्वर पर रखा रहता है जब तक सबके न आ जाएँ, ताकि कोई रुककर देख न सके।"
   ],
   "howToPlay": [
-    "Choose 5 or 10 rounds, then Play vs bots, Play on this device, or create a room.",
-    "Each round, tap a number from 1 to 10. Your pick stays hidden until everyone has picked.",
-    "Then all the numbers are shown: the lowest one that only one player picked wins the round.",
-    "After the last round, the most rounds won wins."
+    "5 या 10 दौर चुनें, फिर “बॉट्स के ख़िलाफ़ खेलें”, “इसी डिवाइस पर खेलें”, या रूम बनाएँ।",
+    "हर दौर में 1 से 10 तक की कोई संख्या टैप करें। सबके चुनने तक आपका चुनाव छिपा रहता है।",
+    "फिर सारी संख्याएँ दिखाई जाती हैं: सबसे छोटी वह संख्या जो सिर्फ़ एक खिलाड़ी ने चुनी, दौर जीतती है।",
+    "आख़िरी दौर के बाद सबसे ज़्यादा दौर जीतने वाला जीतता है।"
   ],
   "controls": [
-    "Phones and tablets: tap a number.",
-    "Mouse: click a number.",
-    "Keyboard: Tab to a number; Enter or Space picks it."
+    "फ़ोन और टैबलेट: कोई संख्या टैप करें।",
+    "माउस: किसी संख्या पर क्लिक करें।",
+    "कीबोर्ड: Tab से किसी संख्या तक जाएँ; Enter या Space उसे चुनता है।"
   ],
   "tips": [
-    "1 is tempting, so it's often taken twice.",
-    "With more players, aim a little higher: the low numbers fill up.",
-    "Watch the history: people repeat what worked for them.",
-    "Don't always pick the same way, or you'll be read."
+    "1 लुभाता है, इसलिए अक्सर दो लोग उसे ले लेते हैं।",
+    "ज़्यादा खिलाड़ी हों, तो थोड़ा ऊपर निशाना लगाएँ: छोटी संख्याएँ भर जाती हैं।",
+    "पिछले दौर देखें: लोग वही दोहराते हैं जो उनके लिए काम किया।",
+    "हमेशा एक ही ढंग से न चुनें, वरना आपको पढ़ लिया जाएगा।"
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या यह मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can others see my number first?",
-      "answer": "No. Online, every pick is held on our server until everyone has picked, then all are shown at once."
+      "question": "क्या दूसरे मेरी संख्या पहले देख सकते हैं?",
+      "answer": "नहीं। ऑनलाइन हर चुनाव तब तक हमारे सर्वर पर रखा रहता है जब तक सब न चुन लें, फिर सब एक साथ दिखाए जाते हैं।"
     },
     {
-      "question": "What if nobody has a unique number?",
-      "answer": "Then nobody scores that round."
+      "question": "अगर किसी की संख्या अनोखी न हो तो?",
+      "answer": "तब उस दौर में किसी को अंक नहीं मिलता।"
     },
     {
-      "question": "How do the bots play?",
-      "answer": "Easy ones pick nearly at random; medium ones favour low numbers; hard ones learn how each player picks and play the odds."
+      "question": "बॉट्स कैसे खेलते हैं?",
+      "answer": "आसान बॉट लगभग बेतरतीब चुनते हैं; मध्यम छोटी संख्याओं को तरजीह देते हैं; कठिन सीखते हैं कि हर खिलाड़ी कैसे चुनता है और संभावनाओं के हिसाब से खेलते हैं।"
     }
   ],
   "ui": {

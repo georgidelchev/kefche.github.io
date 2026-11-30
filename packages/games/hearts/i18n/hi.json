@@ -3,50 +3,50 @@
   "tagline": "पान और हुकुम की बेगम से बचें, या चाँद पर निशाना लगाएँ।",
   "description": "ब्राउज़र में हार्ट्स मुफ़्त खेलें: तीन पत्ते आगे दें, पान और हुकुम की बेगम से बचें या चाँद पर निशाना लगाएँ। बॉट्स, एक डिवाइस या ऑनलाइन।",
   "about": [
-    "Hearts is a classic card game for four players in which you want to take as few points as possible. Each player gets 13 cards. Before each hand, everyone passes three cards: to the left, then to the right, then across the table, and every fourth hand nobody passes.",
-    "The player holding the two of clubs leads the first trick. Everyone must follow suit if they can; otherwise they may play any card. The highest card of the suit led wins the trick and leads the next. Every heart you take is worth one point and the queen of spades is worth thirteen. Hearts can't be led until someone has played one, and nobody may throw points on the very first trick.",
-    "If you take every heart and the queen of spades, you shoot the moon: you score nothing and everyone else gets 26. The game ends when someone reaches 100 points (or 50 for a quicker game), and the lowest score wins. Play against bots on three levels, with friends on one device, or online, where the cards are dealt on our server so nobody can see anyone else's hand."
+    "हार्ट्स चार खिलाड़ियों का पुराना ताश का खेल है जिसमें आपको जितने हो सकें उतने कम अंक लेने होते हैं। हर खिलाड़ी को 13 पत्ते मिलते हैं। हर दौर से पहले सब तीन पत्ते देते हैं: बाईं ओर, फिर दाईं ओर, फिर टेबल के सामने, और हर चौथे दौर में कोई पत्ते नहीं देता।",
+    "जिसके पास चिड़ी की दुक्की हो, वह पहला हाथ शुरू करता है। हो सके तो सबको वही रंग चलना होता है; वरना कोई भी पत्ता चल सकते हैं। चले गए रंग का सबसे ऊँचा पत्ता हाथ जीतता है और अगला हाथ शुरू करता है। आपका लिया हर पान एक अंक का है और हुकुम की बेगम तेरह की। जब तक कोई पान न चले, पान से शुरुआत नहीं हो सकती, और सबसे पहले हाथ में कोई अंक नहीं फेंक सकता।",
+    "अगर आप सारे पान और हुकुम की बेगम ले लें, तो आप चाँद पर निशाना लगाते हैं: आपको कुछ नहीं मिलता और बाक़ी सबको 26। खेल तब ख़त्म होता है जब कोई 100 अंक (या जल्दी वाले खेल में 50) तक पहुँचे, और सबसे कम अंक वाला जीतता है। तीन लेवलों वाले बॉट्स के ख़िलाफ़, एक डिवाइस पर दोस्तों के साथ, या ऑनलाइन खेलें, जहाँ पत्ते हमारे सर्वर पर बाँटे जाते हैं ताकि कोई किसी और के पत्ते न देख सके।"
   ],
   "howToPlay": [
-    "Choose a game to 100 or 50, then Play vs bots or Play on this device.",
-    "Choose three cards to pass, then tap Pass. The direction changes every hand: left, right, across, then no pass.",
-    "The two of clubs leads the first trick. Follow suit if you can; if you can't, play any card.",
-    "The highest card of the suit led takes the trick. Each heart is 1 point and the queen of spades is 13.",
-    "Hearts can't be led until one has been played, and no points may be played on the first trick if you have another choice.",
-    "Take all 26 points to shoot the moon: everyone else scores 26 instead. When someone reaches the target, the lowest score wins."
+    "100 या 50 तक का खेल चुनें, फिर “बॉट्स के ख़िलाफ़ खेलें” या “इसी डिवाइस पर खेलें”।",
+    "देने के लिए तीन पत्ते चुनें, फिर “पास” टैप करें। दिशा हर दौर बदलती है: बाएँ, दाएँ, सामने, फिर कोई नहीं।",
+    "चिड़ी की दुक्की पहला हाथ शुरू करती है। हो सके तो वही रंग चलें; न हो, तो कोई भी पत्ता।",
+    "चले गए रंग का सबसे ऊँचा पत्ता हाथ ले जाता है। हर पान 1 अंक का है और हुकुम की बेगम 13 की।",
+    "जब तक कोई पान न चला हो, पान से शुरुआत नहीं हो सकती, और अगर दूसरा विकल्प हो तो पहले हाथ में कोई अंक नहीं फेंके जा सकते।",
+    "चाँद पर निशाना लगाने के लिए सारे 26 अंक लें: तब बाक़ी सबको 26 मिलते हैं। जब कोई लक्ष्य तक पहुँचे, तो सबसे कम अंक वाला जीतता है।"
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. When passing, tap three cards, then Pass.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter. Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "फ़ोन और टैबलेट: पत्ता उठाने के लिए उसे टैप करें और खेलने के लिए फिर टैप करें, या ऊपर खींचें। पत्ते देते समय तीन पत्ते टैप करें, फिर “पास”।",
+    "माउस: पत्ता खेलने के लिए उस पर क्लिक करें।",
+    "कीबोर्ड: तीर कुंजियों से अपने पत्तों में चलें और Enter दबाएँ। Tab बटनों तक पहुँचाता है।",
+    "एक डिवाइस पर बारियों के बीच स्क्रीन आपके पत्ते ढक लेती है: डिवाइस आगे दें, और अगला खिलाड़ी अपने पत्ते देखने के लिए टैप करता है।"
   ],
   "tips": [
-    "Pass the queen of spades, or the ace and king of spades that might be forced to take her.",
-    "Empty a short suit when passing: being void lets you throw away hearts and the queen later.",
-    "Play your highest card under the one winning the trick to get rid of it safely.",
-    "Watch for a player taking every heart: one point given to someone else stops a moon."
+    "हुकुम की बेगम आगे दे दें, या हुकुम का इक्का और बादशाह, जिन्हें उसे लेने पर मजबूर होना पड़ सकता है।",
+    "पत्ते देते समय कोई छोटा रंग ख़ाली कर दें: किसी रंग के बिना रहकर आप बाद में पान और बेगम फेंक सकते हैं।",
+    "हाथ जीत रहे पत्ते से नीचे का अपना सबसे ऊँचा पत्ता चलें, ताकि वह सुरक्षित निकल जाए।",
+    "सारे पान ले रहे खिलाड़ी पर नज़र रखें: किसी और को दिया गया एक अंक चाँद रोक देता है।"
   ],
   "faq": [
     {
-      "question": "Is Hearts free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या हार्ट्स मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "What is shooting the moon?",
-      "answer": "Taking every heart and the queen of spades in one hand. Instead of 26 points for you, everyone else gets 26."
+      "question": "चाँद पर निशाना लगाना क्या है?",
+      "answer": "एक दौर में सारे पान और हुकुम की बेगम ले लेना। आपको 26 अंक मिलने के बजाय बाक़ी सबको 26 मिलते हैं।"
     },
     {
-      "question": "Why can't I lead a heart?",
-      "answer": "Hearts can't be led until a heart has been played on an earlier trick, unless you hold nothing but hearts."
+      "question": "पान से शुरुआत क्यों नहीं हो सकती?",
+      "answer": "जब तक किसी पिछले हाथ में पान न चला हो, पान से शुरुआत नहीं हो सकती, जब तक आपके पास सिर्फ़ पान ही न हों।"
     },
     {
-      "question": "Who wins?",
-      "answer": "When anyone reaches the target score (100, or 50), the game ends and the player with the lowest score wins."
+      "question": "कौन जीतता है?",
+      "answer": "जब कोई भी लक्ष्य स्कोर (100, या 50) तक पहुँचे, खेल ख़त्म होता है और सबसे कम अंक वाला खिलाड़ी जीतता है।"
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand, and the cards passed to you only to you."
+      "question": "क्या ऑनलाइन दूसरे खिलाड़ी मेरे पत्ते देख सकते हैं?",
+      "answer": "नहीं। ऑनलाइन पत्ते हमारे सर्वर पर बाँटे जाते हैं, जो हर खिलाड़ी को सिर्फ़ उसके अपने पत्ते भेजता है, और आपको दिए गए पत्ते सिर्फ़ आपको।"
     }
   ],
   "ui": {
@@ -65,7 +65,7 @@
     "passAcross": "सामने {name} को तीन पत्ते दें",
     "passNone": "इस दौर में पत्ते नहीं दिए जाते",
     "passThree": "दें ({count}/3)",
-    "waiting": "बाकी खिलाड़ियों का इंतज़ार",
+    "waiting": "बाक़ी खिलाड़ियों का इंतज़ार",
     "target": "खेल कितने तक",
     "target100": "100",
     "target50": "50"

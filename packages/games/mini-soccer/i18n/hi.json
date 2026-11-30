@@ -1,47 +1,47 @@
 {
   "name": "मिनी सॉकर",
   "tagline": "ड्रिबल करें, टैप से शॉट मारें और छोटे घिरे मैदान में गोलकीपर को छकाएँ।",
-  "description": "मुफ़्त मिनी सॉकर खेलें: घिरे मैदान पर एक बनाम एक या दो बनाम दो, बॉट्स के विरुद्ध, टैबलेट पर दोस्त के साथ या ऑनलाइन। तीन मिनट में ज़्यादा गोल करने वाला जीतता है।",
+  "description": "मुफ़्त मिनी सॉकर खेलें: घिरे मैदान पर एक बनाम एक या दो बनाम दो, बॉट्स के ख़िलाफ़, टैबलेट पर दोस्त के साथ या ऑनलाइन। तीन मिनट में ज़्यादा गोल करने वाला जीतता है।",
   "about": [
-    "Mini Soccer is played on a small pitch seen from above, with boards all round and a goal at each end. Your player runs where you point, pushes the ball along when they run into it, and kicks it where you tap. A kicked ball flies for a moment, over a player standing right beside it, and then rolls and bounces off the boards.",
-    "Score in the far goal. A match lasts three minutes, or two or five if you choose, and the side with more goals when the time is up wins; level is a draw. After a goal everyone goes back to their places and the ball to the centre spot. A ball that gets stuck, pinned against a board or between players, goes back to the centre spot after five seconds.",
-    "Play one against one or two against two (seats one and three against two and four; three players make two against one), against bots of three strengths, with a friend on one tablet, or online with people and bots on either side."
+    "मिनी सॉकर ऊपर से दिखने वाले छोटे मैदान पर खेला जाता है, चारों ओर दीवारें और हर छोर पर एक गोल। आपका खिलाड़ी वहाँ दौड़ता है जहाँ आप इशारा करें, गेंद से टकराने पर उसे आगे धकेलता है, और जहाँ आप टैप करें वहाँ किक मारता है। किक की गई गेंद एक पल उड़ती है, ठीक बगल में खड़े खिलाड़ी के ऊपर से, और फिर लुढ़कती है और दीवारों से टकराकर लौटती है।",
+    "दूर वाले गोल में गोल करें। मैच तीन मिनट चलता है, या आपकी पसंद से दो या पाँच, और समय ख़त्म होने पर ज़्यादा गोल वाला पक्ष जीतता है; बराबरी ड्रॉ है। गोल के बाद सब अपनी जगहों पर लौट जाते हैं और गेंद बीच के निशान पर। जो गेंद फँस जाए, किसी दीवार से सटी या खिलाड़ियों के बीच, वह पाँच सेकंड बाद बीच के निशान पर लौट जाती है।",
+    "एक के ख़िलाफ़ एक या दो के ख़िलाफ़ दो खेलें (सीट एक और तीन बनाम दो और चार; तीन खिलाड़ी हों तो दो बनाम एक), तीन ताक़तों वाले बॉट्स के ख़िलाफ़, एक टैबलेट पर दोस्त के साथ, या ऑनलाइन, जहाँ दोनों ओर लोग और बॉट्स हो सकते हैं।"
   ],
   "howToPlay": [
-    "Hold your finger where you want your player to run. Run into the ball to push it along.",
-    "Tap near the ball to kick it towards where you tapped.",
-    "Score in the goal at the far end; defend the one behind you.",
-    "A kicked ball flies over a player right beside it, then rolls and bounces off the boards.",
-    "A match lasts three minutes; the side with more goals wins."
+    "जहाँ खिलाड़ी को दौड़ाना हो, वहाँ उँगली रखे रहें। गेंद को आगे धकेलने के लिए उससे टकराएँ।",
+    "गेंद के पास टैप करें ताकि वह टैप की ओर किक हो।",
+    "दूर वाले छोर के गोल में गोल करें; अपने पीछे वाले गोल को बचाएँ।",
+    "किक की गई गेंद ठीक बगल वाले खिलाड़ी के ऊपर से उड़ती है, फिर लुढ़कती है और दीवारों से टकराकर लौटती है।",
+    "मैच तीन मिनट चलता है; ज़्यादा गोल वाला पक्ष जीतता है।"
   ],
   "controls": [
-    "Phones and tablets: hold to run, tap to kick towards the tap. A second finger kicks the way you're running. Two on one device: each has the half by their goal.",
-    "Mouse: hold the button to run, click to kick towards the click.",
-    "Keyboard: WASD or the arrows to run, Space or Enter to kick the way you're running. Two on one device: WASD and Space for the bottom player, the arrows and Enter for the top."
+    "फ़ोन और टैबलेट: दौड़ने के लिए दबाए रखें, टैप की ओर किक के लिए टैप करें। दूसरी उँगली उस दिशा में किक करती है जिधर आप दौड़ रहे हैं। एक डिवाइस पर दो लोग: हर किसी का आधा हिस्सा उसके गोल वाला है।",
+    "माउस: दौड़ने के लिए बटन दबाए रखें, क्लिक की ओर किक के लिए क्लिक करें।",
+    "कीबोर्ड: दौड़ने के लिए WASD या तीर, जिधर दौड़ रहे हैं उधर किक के लिए Space या Enter। एक डिवाइस पर दो लोग: नीचे वाले खिलाड़ी के लिए WASD और Space, ऊपर वाले के लिए तीर और Enter।"
   ],
   "tips": [
-    "Get goal side of the ball before you go for it.",
-    "Aim for a corner of the goal, away from the defender.",
-    "A kick right past a defender beside the ball goes over them.",
-    "Don't all chase the ball: in two against two, one of you stays back.",
-    "Near your own goal, clear the ball towards a side board."
+    "गेंद की ओर जाने से पहले उसके और अपने गोल के बीच पहुँचें।",
+    "गोल के किसी कोने पर निशाना लगाएँ, रक्षक से दूर।",
+    "गेंद के बगल में खड़े रक्षक के ठीक पास से किक उसके ऊपर से जाती है।",
+    "सब गेंद के पीछे न भागें: दो के ख़िलाफ़ दो में, आप में से एक पीछे रहे।",
+    "अपने गोल के पास गेंद को किसी साइड की दीवार की ओर हटा दें।"
   ],
   "faq": [
     {
-      "question": "Is Mini Soccer free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या मिनी सॉकर मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Why did the ball jump to the middle?",
-      "answer": "A ball that hardly moves for five seconds, pinned against a board, between players or in a goal mouth, goes back to the centre spot, so play never gets stuck."
+      "question": "गेंद बीच में क्यों कूद गई?",
+      "answer": "जो गेंद पाँच सेकंड तक मुश्किल से हिले, किसी दीवार से सटी, खिलाड़ियों के बीच या गोल के मुँह पर, वह बीच के निशान पर लौट जाती है, ताकि खेल कभी अटके नहीं।"
     },
     {
-      "question": "Can four people play?",
-      "answer": "Online, yes: two against two, seats one and three against two and four, with bots in any empty seats. On one device two people play, one on each side; make the other seats bots."
+      "question": "क्या चार लोग खेल सकते हैं?",
+      "answer": "ऑनलाइन, हाँ: दो के ख़िलाफ़ दो, सीट एक और तीन बनाम दो और चार, ख़ाली सीटों पर बॉट्स। एक डिवाइस पर दो लोग खेलते हैं, हर ओर एक; बाक़ी सीटों पर बॉट रखें।"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "क्या खेल रोका जा सकता है?",
+      "answer": "बॉट्स के ख़िलाफ़ या एक डिवाइस पर, हाँ, प्लेयर के रोकने वाले बटन से। ऑनलाइन मैच चलता रहता है।"
     }
   ],
   "ui": {

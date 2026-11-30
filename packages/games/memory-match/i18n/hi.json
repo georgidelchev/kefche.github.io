@@ -1,48 +1,48 @@
 {
-  "name": "जोड़ी मिलाओ",
+  "name": "जोड़ी मिलान",
   "tagline": "एक बार में दो कार्ड पलटें और हर जोड़ी खोजें।",
-  "description": "ब्राउज़र में जोड़ी मिलाओ मुफ़्त खेलें: 12, 20 या 30 कार्डों में जोड़े खोजें, अकेले समय के ख़िलाफ़, ऑनलाइन दौड़ में या दोस्तों और बॉट के साथ।",
+  "description": "ब्राउज़र में जोड़ी मिलान मुफ़्त खेलें: 12, 20 या 30 कार्डों में जोड़े खोजें, अकेले समय के ख़िलाफ़, ऑनलाइन दौड़ में या दोस्तों और बॉट के साथ।",
   "about": [
-    "Memory Match is the classic game of pairs. The cards lie face down, and every symbol is on exactly two of them. Turn two over: if they match, they stay up; if not, they turn back, and you try to remember where they were.",
-    "Play alone to clear the table in the fewest flips and the least time, or race friends online on the same layout. To play together on one device, pick 2 to 4 players and take turns, or play against bots that remember more of what they've seen at each difficulty.",
-    "There are 12, 20 or 30 cards, with 15 symbols drawn for kefche, each a different shape in a different colour."
+    "जोड़ी मिलान जोड़ियों वाला पुराना खेल है। कार्ड उलटे रखे होते हैं, और हर चिह्न ठीक दो कार्डों पर होता है। दो कार्ड पलटें: अगर वे मेल खाएँ, तो खुले रहते हैं; नहीं तो वापस पलट जाते हैं, और आपको याद रखना होता है कि वे कहाँ थे।",
+    "सबसे कम पलटों और सबसे कम समय में टेबल साफ़ करने के लिए अकेले खेलें, या ऑनलाइन दोस्तों से एक ही बिछावट पर रेस लगाएँ। एक डिवाइस पर साथ खेलने के लिए 2 से 4 खिलाड़ी चुनें और बारी-बारी से खेलें, या ऐसे बॉट्स के ख़िलाफ़ खेलें जो हर कठिनाई पर देखी चीज़ों का ज़्यादा हिस्सा याद रखते हैं।",
+    "12, 20 या 30 कार्ड होते हैं, kefche के लिए बनाए 15 चिह्नों के साथ, हर एक अलग आकार और अलग रंग का।"
   ],
   "howToPlay": [
-    "Choose how many cards. Alone, the clock starts with the first layout.",
-    "Turn a card over, then another.",
-    "A matching pair stays face up. Two cards that don't match show for a moment and turn back.",
-    "Playing together, a player who finds a pair goes again; a miss passes the turn. The most pairs wins.",
-    "Alone, the game ends when every pair is found."
+    "चुनें कि कितने कार्ड। अकेले, घड़ी पहली बिछावट के साथ शुरू होती है।",
+    "एक कार्ड पलटें, फिर दूसरा।",
+    "मेल खाती जोड़ी खुली रहती है। मेल न खाने वाले दो कार्ड एक पल दिखते हैं और वापस पलट जाते हैं।",
+    "साथ खेलते समय, जोड़ी ढूँढने वाला खिलाड़ी फिर खेलता है; चूकने पर बारी आगे जाती है। सबसे ज़्यादा जोड़ियों वाला जीतता है।",
+    "अकेले, हर जोड़ी मिल जाने पर खेल ख़त्म होता है।"
   ],
   "controls": [
-    "Phones and tablets: tap a card to turn it.",
-    "Mouse: click a card.",
-    "Keyboard: move between cards with the arrow keys, and press Enter or Space to turn one.",
-    "Pause or start again from the bar above the game."
+    "फ़ोन और टैबलेट: कार्ड पलटने के लिए उसे टैप करें।",
+    "माउस: किसी कार्ड पर क्लिक करें।",
+    "कीबोर्ड: तीर कुंजियों से कार्डों के बीच चलें, और कार्ड पलटने के लिए Enter या Space दबाएँ।",
+    "खेल के ऊपर की पट्टी से रोकें या फिर से शुरू करें।"
   ],
   "tips": [
-    "Turn the first card of each go somewhere new, and the second where you think its pair is.",
-    "Work along the rows: a fixed order makes places easier to remember.",
-    "Say the symbols to yourself as they turn: words stick better than pictures.",
-    "Against others, watch their flips too: every card they show is one you know.",
-    "Late in the game few cards are left, so a careful second flip is often a sure pair."
+    "हर बार पहला कार्ड किसी नई जगह पलटें, और दूसरा वहाँ जहाँ आपको लगता है उसकी जोड़ी है।",
+    "पंक्तियों के साथ चलें: तय क्रम से जगहें याद रखना आसान होता है।",
+    "पलटते समय चिह्नों के नाम मन में बोलें: शब्द तस्वीरों से बेहतर याद रहते हैं।",
+    "दूसरों के ख़िलाफ़ उनके पलटे कार्ड भी देखें: वे जो भी कार्ड दिखाते हैं, वह आपको पता चल जाता है।",
+    "खेल के आख़िर में कम कार्ड बचते हैं, इसलिए सोच-समझकर किया गया दूसरा पलट अक्सर पक्की जोड़ी होता है।"
   ],
   "faq": [
     {
-      "question": "Is Memory Match free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या जोड़ी मिलान मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can I play with friends?",
-      "answer": "Yes. Play together on one device with 2 to 4 players, or race friends online on the same layout. To take turns online, play Memory Pairs."
+      "question": "क्या दोस्तों के साथ खेल सकते हैं?",
+      "answer": "हाँ। एक डिवाइस पर 2 से 4 खिलाड़ियों के साथ साथ में खेलें, या ऑनलाइन दोस्तों से एक ही बिछावट पर रेस लगाएँ। ऑनलाइन बारी-बारी से खेलने के लिए पत्तों की जोड़ियाँ खेलें।"
     },
     {
-      "question": "How good are the bots?",
-      "answer": "Easy bots forget most of what they see, medium bots remember more, and hard bots remember nearly every card."
+      "question": "बॉट्स कितने अच्छे हैं?",
+      "answer": "आसान बॉट जो देखते हैं उसका ज़्यादातर भूल जाते हैं, मध्यम ज़्यादा याद रखते हैं, और कठिन लगभग हर कार्ड याद रखते हैं।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same layout at the same moment, and the first to find every pair wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सबको एक ही पल में वही बिछावट मिलती है, और हर जोड़ी सबसे पहले ढूँढने वाला जीतता है।"
     }
   ],
   "ui": {
@@ -64,7 +64,7 @@
     "hard": "कठिन बॉट",
     "start": "शुरू करें",
     "cardUp": "कार्ड {number}, {symbol}",
-    "cardDown": "कार्ड {number}, उल्टा",
+    "cardDown": "कार्ड {number}, उलटा",
     "botName": "बॉट {number}",
     "playerName": "खिलाड़ी {number}",
     "scores": "मिले जोड़े",

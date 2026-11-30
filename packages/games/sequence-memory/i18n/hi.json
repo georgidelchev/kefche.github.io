@@ -3,60 +3,60 @@
   "tagline": "देखें, सुनें, दोहराएँ। आप कितना लंबा क्रम याद रख सकते हैं?",
   "description": "क्रम याददाश्त मुफ़्त खेलें: चार पैड पर रोशनी और आवाज़ों का बढ़ता क्रम दोहराएँ। अपना रिकॉर्ड तोड़ें या दोस्तों से ऑनलाइन रेस करें।",
   "about": [
-    "Sequence Memory is a game of watching, listening and remembering. Four pads sit in a square, each with its own colour, shape and sound. The game lights one pad; you press it. Then it lights two in a row, and you press both, in the same order. Each time you get it right, the sequence grows by one more step.",
-    "It gets hard quickly: most people manage seven or eight steps, and the sequences play a little faster as they grow. One wrong pad ends the game, and the game shows you which pad it should have been. Your score is the longest sequence you repeated.",
-    "You can follow the sequence by sight, by sound or both, since every pad has a different note and a different shape as well as a colour. Race friends online and everyone gets the very same sequence: who remembers the most?"
+    "क्रम याददाश्त देखने, सुनने और याद रखने का खेल है। चार पैड एक वर्ग में रखे हैं, हर एक का अपना रंग, आकार और आवाज़। खेल एक पैड जलाता है; आप उसे दबाते हैं। फिर वह दो पैड एक के बाद एक जलाता है, और आप दोनों को उसी क्रम में दबाते हैं। हर बार सही होने पर क्रम एक क़दम और बढ़ जाता है।",
+    "यह जल्दी कठिन हो जाता है: ज़्यादातर लोग सात या आठ क़दम तक पहुँचते हैं, और क्रम बढ़ने के साथ थोड़ा तेज़ बजता है। एक ग़लत पैड खेल ख़त्म कर देता है, और खेल आपको दिखाता है कि कौन-सा पैड होना चाहिए था। आपका स्कोर आपका दोहराया सबसे लंबा क्रम है।",
+    "आप क्रम को देखकर, सुनकर या दोनों से याद रख सकते हैं, क्योंकि हर पैड का रंग के साथ अलग सुर और अलग आकार भी है। ऑनलाइन दोस्तों से रेस लगाएँ, तो सबको बिलकुल वही क्रम मिलता है: सबसे ज़्यादा कौन याद रखता है?"
   ],
   "howToPlay": [
-    "Press Start. Watch the pads: the game lights them one at a time, each with its sound.",
-    "When it says it's your turn, press the pads in the same order.",
-    "Get it right and the sequence plays again with one more step at the end.",
-    "One wrong pad ends the game. Your score is the longest sequence you repeated."
+    "“शुरू करें” दबाएँ। पैड देखें: खेल उन्हें एक-एक करके, हर एक की आवाज़ के साथ, जलाता है।",
+    "जब वह कहे कि आपकी बारी है, तो पैड उसी क्रम में दबाएँ।",
+    "सही हो, तो क्रम आख़िर में एक और क़दम के साथ फिर बजता है।",
+    "एक ग़लत पैड खेल ख़त्म कर देता है। आपका स्कोर आपका दोहराया सबसे लंबा क्रम है।"
   ],
   "controls": [
-    "Phones and tablets: tap the pads.",
-    "Mouse: click the pads.",
-    "Keyboard: 1, 2, 3 and 4 press the pads, numbered in their corners.",
-    "Pause or start again from the bar above the game. Pausing replays the sequence when you return."
+    "फ़ोन और टैबलेट: पैड टैप करें।",
+    "माउस: पैडों पर क्लिक करें।",
+    "कीबोर्ड: 1, 2, 3 और 4 पैड दबाते हैं, जिनके कोनों में अंक लिखे हैं।",
+    "खेल के ऊपर की पट्टी से रोकें या फिर से शुरू करें। रोकने के बाद लौटने पर क्रम फिर से बजता है।"
   ],
   "tips": [
-    "Say the sequence to yourself as it plays: “circle, square, square, diamond.”",
-    "Group the steps in threes or fours, like a phone number.",
-    "Listen as well as look: each pad's sound is different, and tunes are easy to remember.",
-    "The sequence only ever adds one step at the end, so you just need to remember the newest one.",
-    "Take your time on your turn: there's no clock while you press."
+    "बजते समय क्रम मन में बोलें: “वृत्त, वर्ग, वर्ग, समचतुर्भुज।”",
+    "क़दमों को फ़ोन नंबर की तरह तीन या चार के समूहों में बाँटें।",
+    "देखने के साथ सुनें भी: हर पैड की आवाज़ अलग है, और धुनें याद रखना आसान है।",
+    "क्रम में हमेशा आख़िर में बस एक क़दम जुड़ता है, इसलिए आपको सिर्फ़ सबसे नया याद रखना है।",
+    "अपनी बारी पर आराम से खेलें: दबाते समय कोई घड़ी नहीं।"
   ],
   "faq": [
     {
-      "question": "Is Sequence Memory free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या क्रम याददाश्त मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "What is a good score?",
-      "answer": "Seven or eight is typical. Twelve and up is a strong memory; past twenty is rare."
+      "question": "अच्छा स्कोर कितना होता है?",
+      "answer": "सात या आठ आम है। बारह और ऊपर मज़बूत याददाश्त है; बीस से आगे कम ही होता है।"
     },
     {
-      "question": "Is there a time limit on my turn?",
-      "answer": "No. Take as long as you need to press each pad. Only the playback gets faster as the sequence grows."
+      "question": "क्या मेरी बारी की कोई समय सीमा है?",
+      "answer": "नहीं। हर पैड दबाने में जितना चाहें उतना समय लें। सिर्फ़ क्रम का बजना उसके बढ़ने के साथ तेज़ होता है।"
     },
     {
-      "question": "Can I play without colour or sound?",
-      "answer": "Yes: every pad has a different shape and position as well as a colour and a sound, so any one of them is enough to follow."
+      "question": "क्या रंग या आवाज़ के बिना खेल सकते हैं?",
+      "answer": "हाँ: हर पैड का रंग और आवाज़ के साथ अलग आकार और जगह भी है, इसलिए इनमें से कोई एक भी साथ चलने के लिए काफ़ी है।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same sequence. The longest one repeated wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सबको वही क्रम मिलता है। सबसे लंबा क्रम दोहराने वाला जीतता है।"
     }
   ],
   "ui": {
     "chooseTitle": "क्रम याददाश्त",
     "start": "शुरू करें",
     "startDetail": "चार पैड",
-    "best": "सर्वश्रेष्ठ: {n} कदम",
+    "best": "सर्वश्रेष्ठ: {n} क़दम",
     "length": "क्रम",
     "bestRun": "दोहराए",
-    "over": "खेल खत्म: आपने {n} कदम दोहराए। जलता हुआ पैड अगला था।",
-    "yourTurn": "आपकी बारी: {n} बाकी",
+    "over": "खेल ख़त्म: आपने {n} क़दम दोहराए। जलता हुआ पैड अगला था।",
+    "yourTurn": "आपकी बारी: {n} बाक़ी",
     "watch": "देखें और सुनें…",
     "padsLabel": "पैड",
     "pad1": "लाल वृत्त",
@@ -73,7 +73,7 @@
     },
     "memory": {
       "name": "हाथी जैसी याददाश्त",
-      "description": "{count} कदमों का क्रम दोहराएँ"
+      "description": "{count} क़दमों का क्रम दोहराएँ"
     }
   },
   "leaderboards": {

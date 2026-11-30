@@ -3,50 +3,50 @@
   "tagline": "नीचे भागती पंक्तियों में सिर्फ़ काली टाइलें टैप करें।",
   "description": "काली कुंजियाँ मुफ़्त खेलें: हर पंक्ति की काली टाइल उसके फिसलने से पहले टैप करें, और तेज़ होती रफ़्तार में। रिकॉर्ड तोड़ें या ऑनलाइन रेस करें।",
   "about": [
-    "Black Keys is a race against a scrolling board. Rows of four tiles slide down the screen, and each row has exactly one black tile. Tap the black tile in every row, in order, before it slides off the bottom. Tap a white tile, or let a black one get away, and the game is over.",
-    "It starts gently, at two and a half rows a second, and never stops speeding up. After half a minute the rows are coming twice as fast, and your eyes have to read the next few rows ahead while your fingers keep up with the one at the bottom. Your score is the number of black tiles you tapped.",
-    "Every tap is checked against where the rows were at that moment, the same way on your screen and on the server, so scores are fair. Play on a phone with two thumbs, or on a keyboard with D, F, J and K, and race friends online through the very same rows."
+    "काली कुंजियाँ सरकते बोर्ड से एक दौड़ है। चार टाइलों की पंक्तियाँ स्क्रीन पर नीचे सरकती हैं, और हर पंक्ति में ठीक एक काली टाइल होती है। हर पंक्ति की काली टाइल, क्रम से, नीचे से निकल जाने से पहले टैप करें। सफ़ेद टाइल टैप की, या कोई काली छूट गई, तो खेल ख़त्म।",
+    "शुरुआत धीमी होती है, ढाई पंक्ति प्रति सेकंड, और रफ़्तार बढ़ना कभी नहीं रुकता। आधे मिनट बाद पंक्तियाँ दोगुनी तेज़ी से आती हैं, और आपकी आँखों को आगे की कुछ पंक्तियाँ पढ़नी होती हैं जबकि उँगलियाँ नीचे वाली के साथ चलती रहें। आपका स्कोर आपकी टैप की गई काली टाइलों की गिनती है।",
+    "हर टैप को उसी पल पंक्तियों की जगह से जाँचा जाता है, आपकी स्क्रीन पर भी और सर्वर पर भी, इसलिए स्कोर निष्पक्ष होते हैं। फ़ोन पर दो अँगूठों से खेलें, या कीबोर्ड पर D, F, J और K से, और ऑनलाइन दोस्तों से बिलकुल उन्हीं पंक्तियों पर रेस लगाएँ।"
   ],
   "howToPlay": [
-    "Press Start. Tap the black tile marked Start on the bottom row: the board begins to scroll.",
-    "Keep tapping the black tile in each row, from the bottom up, as the rows slide down.",
-    "Tapping a white tile ends the game, and so does tapping a row out of order.",
-    "If a black tile slides off the bottom before you tap it, the game ends too.",
-    "The board speeds up all the time. Your score is the black tiles you tapped."
+    "“शुरू करें” दबाएँ। सबसे नीचे की पंक्ति में “शुरू” लिखी काली टाइल टैप करें: बोर्ड सरकने लगता है।",
+    "पंक्तियाँ नीचे सरकती रहें, और आप हर पंक्ति की काली टाइल टैप करते रहें, नीचे से ऊपर।",
+    "सफ़ेद टाइल टैप करने से खेल ख़त्म होता है, और क्रम तोड़कर कोई पंक्ति टैप करने से भी।",
+    "अगर कोई काली टाइल टैप होने से पहले नीचे से निकल जाए, तो भी खेल ख़त्म।",
+    "बोर्ड लगातार तेज़ होता है। आपका स्कोर आपकी टैप की गई काली टाइलें हैं।"
   ],
   "controls": [
-    "Phones and tablets: tap the black tiles. Two thumbs, one for each side, work best.",
-    "Mouse: click the black tiles.",
-    "Keyboard: D, F, J and K (or 1, 2, 3 and 4) tap the bottom row's first to fourth column.",
-    "Pause or start again from the bar above the game. Pausing starts the game over."
+    "फ़ोन और टैबलेट: काली टाइलें टैप करें। दो अँगूठे, हर तरफ़ एक, सबसे अच्छा काम करते हैं।",
+    "माउस: काली टाइलों पर क्लिक करें।",
+    "कीबोर्ड: D, F, J और K (या 1, 2, 3 और 4) सबसे नीचे की पंक्ति के पहले से चौथे कॉलम को टैप करते हैं।",
+    "खेल के ऊपर की पट्टी से रोकें या फिर से शुरू करें। रोकने पर खेल नए सिरे से शुरू होता है।"
   ],
   "tips": [
-    "Look one or two rows ahead, not at the tile you're tapping.",
-    "Use both hands: left side with one thumb, right side with the other.",
-    "Keep a steady rhythm rather than rushing: a white tile costs everything.",
-    "On a keyboard, rest your fingers on D, F, J and K like home keys.",
-    "The speed only ever goes up, so every early tile is a chance to settle in."
+    "एक या दो पंक्ति आगे देखें, उस टाइल को नहीं जिसे आप टैप कर रहे हैं।",
+    "दोनों हाथ इस्तेमाल करें: बाईं तरफ़ एक अँगूठे से, दाईं तरफ़ दूसरे से।",
+    "हड़बड़ी के बजाय स्थिर लय रखें: एक सफ़ेद टाइल सब कुछ ले डूबती है।",
+    "कीबोर्ड पर उँगलियाँ D, F, J और K पर ऐसे रखें जैसे टाइपिंग में होम कुंजियों पर।",
+    "रफ़्तार बस बढ़ती ही है, इसलिए शुरुआती हर टाइल जमने का मौक़ा है।"
   ],
   "faq": [
     {
-      "question": "Is Black Keys free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या काली कुंजियाँ मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "What is a good score?",
-      "answer": "Reaching 50 tiles takes concentration; past 100 the rows come very fast. Over 200 is excellent."
+      "question": "अच्छा स्कोर कितना होता है?",
+      "answer": "50 टाइलों तक पहुँचने में ध्यान लगता है; 100 के बाद पंक्तियाँ बहुत तेज़ आती हैं। 200 से ऊपर बेहतरीन है।"
     },
     {
-      "question": "Does it ever end?",
-      "answer": "Only when you tap a white tile or miss a black one. The rows keep coming, faster and faster."
+      "question": "क्या यह कभी ख़त्म होता है?",
+      "answer": "सिर्फ़ तब जब आप सफ़ेद टाइल टैप करें या कोई काली छोड़ दें। पंक्तियाँ आती रहती हैं, तेज़ और तेज़।"
     },
     {
-      "question": "Why didn't a tap register?",
-      "answer": "Taps on rows you've already played do nothing, and taps less than a twentieth of a second apart don't count."
+      "question": "कोई टैप क्यों नहीं गिना गया?",
+      "answer": "पहले खेली जा चुकी पंक्तियों पर टैप कुछ नहीं करते, और एक सेकंड के बीसवें हिस्से से कम अंतर वाले टैप नहीं गिने जाते।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same rows, scrolling at the same speeds, from their own first tap. The most tiles wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सबको वही पंक्तियाँ मिलती हैं, उसी रफ़्तार से सरकती हुई, हर किसी के अपने पहले टैप से। सबसे ज़्यादा टाइलों वाला जीतता है।"
     }
   ],
   "ui": {

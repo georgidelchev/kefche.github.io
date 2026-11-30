@@ -3,51 +3,51 @@
   "tagline": "पाँच तक खिलाड़ी पहले अपनी लाइन बनाने की होड़ करते हैं।",
   "description": "ब्राउज़र में पाँच रंग मुफ़्त खेलें: दो खिलाड़ियों के लिए पाँच एक लाइन में, तीन या ज़्यादा के लिए चार। बॉट, दोस्तों या ऑनलाइन।",
   "about": [
-    "Five Colors is a line game for two to five players. Everyone has stones of their own colour and shape, and takes turns placing one on an empty point of a large grid. The first to make an unbroken line, across, down or diagonally, wins.",
-    "Two players need five in a row on a 15 × 15 board, as in Gomoku. From three players on, four in a row is enough, because with more than one opponent to block it, a line is much harder to keep open; with four or five players the board grows to 17 × 17. Blocking matters as much as building: if you don't stop a rival's line, the next player might not either.",
-    "You can fill any seat with a bot on one of three levels, play with friends on one device, or play online. A per-move timer keeps games moving when there are several players."
+    "पाँच रंग दो से पाँच खिलाड़ियों के लिए लाइन बनाने का खेल है। हर किसी के पास अपने रंग और आकार के पत्थर होते हैं, और सब बारी-बारी से एक बड़ी ग्रिड के किसी ख़ाली बिंदु पर एक पत्थर रखते हैं। जो सबसे पहले बिना टूटी लाइन बनाए, आड़ी, खड़ी या तिरछी, वह जीतता है।",
+    "दो खिलाड़ियों को 15 × 15 बोर्ड पर लगातार पाँच चाहिए, जैसे गोमोकू में। तीन खिलाड़ियों से आगे लगातार चार काफ़ी हैं, क्योंकि रोकने वाले एक से ज़्यादा विरोधी हों तो लाइन खुली रखना बहुत मुश्किल होता है; चार या पाँच खिलाड़ियों में बोर्ड 17 × 17 हो जाता है। रोकना बनाने जितना ही अहम है: अगर आप किसी विरोधी की लाइन न रोकें, तो हो सकता है अगला खिलाड़ी भी न रोके।",
+    "आप किसी भी सीट पर तीन में से किसी लेवल का बॉट रख सकते हैं, एक डिवाइस पर दोस्तों के साथ खेल सकते हैं, या ऑनलाइन। कई खिलाड़ी हों तो हर चाल का टाइमर खेल को चलाए रखता है।"
   ],
   "howToPlay": [
-    "Choose the number of players and who sits where, then start. The first seat moves first and turns go round in order.",
-    "On your turn, place one stone on any empty point.",
-    "With two players, five stones in an unbroken line win. With three or more players, four in a line win.",
-    "Lines count across, down and diagonally.",
-    "If the board fills up with no winning line, the game is a draw for everyone."
+    "खिलाड़ियों की संख्या और कौन कहाँ बैठेगा, चुनें, फिर शुरू करें। पहली सीट पहले चलती है और बारियाँ क्रम से घूमती हैं।",
+    "अपनी बारी पर किसी भी ख़ाली बिंदु पर एक पत्थर रखें।",
+    "दो खिलाड़ियों में बिना टूटी लाइन में पाँच पत्थर जीतते हैं। तीन या ज़्यादा खिलाड़ियों में लाइन में चार जीतते हैं।",
+    "लाइनें आड़ी, खड़ी और तिरछी गिनी जाती हैं।",
+    "अगर बोर्ड बिना किसी जीतने वाली लाइन के भर जाए, तो खेल सबके लिए ड्रॉ है।"
   ],
   "controls": [
-    "Phones and tablets: tap a point to see where your stone would go, then tap it again to place it.",
-    "Mouse: click a point to place a stone there.",
-    "Keyboard: move around the board with the arrow keys and press Enter or Space to place a stone.",
-    "Against bots, Undo takes back your last move and the bots' replies."
+    "फ़ोन और टैबलेट: किसी बिंदु को टैप करके देखें कि आपका पत्थर कहाँ जाएगा, फिर उसे रखने के लिए फिर से टैप करें।",
+    "माउस: पत्थर रखने के लिए किसी बिंदु पर क्लिक करें।",
+    "कीबोर्ड: तीर कुंजियों से बोर्ड पर चलें और पत्थर रखने के लिए Enter या Space दबाएँ।",
+    "बॉट्स के ख़िलाफ़ “वापस लें” आपकी आख़िरी चाल और बॉट्स के जवाब वापस लेता है।"
   ],
   "tips": [
-    "Watch every player, not just the one after you. A line can grow while two others play.",
-    "Block an open line one short of winning at once; you can't count on someone else to do it.",
-    "Build where your stones help two lines at once, so one block can't stop both.",
-    "With three or more players, threes are already dangerous: four wins.",
-    "Stay near the action. Stones far from the others rarely become part of a line."
+    "हर खिलाड़ी पर नज़र रखें, सिर्फ़ अपने बाद वाले पर नहीं। दो और खिलाड़ियों के खेलने तक कोई लाइन बढ़ सकती है।",
+    "जीत से एक कम वाली खुली लाइन तुरंत रोकें; आप किसी और के रोकने के भरोसे नहीं रह सकते।",
+    "वहाँ बनाएँ जहाँ आपके पत्थर एक साथ दो लाइनों में मदद करें, ताकि एक रोक दोनों को न रोक सके।",
+    "तीन या ज़्यादा खिलाड़ियों में तीन भी ख़तरनाक हैं: चार जीत है।",
+    "जहाँ खेल चल रहा है, वहीं रहें। दूसरों से दूर के पत्थर शायद ही किसी लाइन का हिस्सा बनते हैं।"
   ],
   "faq": [
     {
-      "question": "Is Five Colors free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या पाँच रंग मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "How long a line do I need?",
-      "answer": "Five in a row with two players, and four in a row with three or more, since there's more than one opponent to block you."
+      "question": "कितनी लंबी लाइन चाहिए?",
+      "answer": "दो खिलाड़ियों में लगातार पाँच, और तीन या ज़्यादा में लगातार चार, क्योंकि आपको रोकने वाला एक से ज़्यादा विरोधी होता है।"
     },
     {
-      "question": "Can bots fill the empty seats?",
-      "answer": "Yes. Any seat can be a bot on easy, medium or hard, alone or mixed with people on one device."
+      "question": "क्या ख़ाली सीटों पर बॉट्स आ सकते हैं?",
+      "answer": "हाँ। कोई भी सीट आसान, मध्यम या कठिन बॉट की हो सकती है, अकेले या एक डिवाइस पर लोगों के साथ मिलाकर।"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Every bot takes a win and blocks one it sees. Easy picks loosely among good points, medium plays the strongest point, and hard also weighs the next player's best reply."
+      "question": "बॉट्स कितने मज़बूत हैं?",
+      "answer": "हर बॉट जीत ले लेता है और दिखने वाली जीत रोकता है। आसान बॉट अच्छे बिंदुओं में से ढीले ढंग से चुनता है, मध्यम सबसे मज़बूत बिंदु खेलता है, और कठिन अगले खिलाड़ी का सबसे अच्छा जवाब भी तौलता है।"
     }
   ],
   "ui": {
     "boardLabel": "पाँच रंग बोर्ड",
-    "pointEmpty": "{point}, खाली",
+    "pointEmpty": "{point}, ख़ाली",
     "pointStone": "{point}, {name}",
     "inLine": "जीतने वाली लाइन में",
     "black": "काला",

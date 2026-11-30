@@ -1,51 +1,51 @@
 {
   "name": "झूठा पासा",
   "tagline": "हर कप के नीचे के पासों पर बोली लगाएँ, और सही समय पर झाँसा पकड़ें।",
-  "description": "ब्राउज़र में झूठा पासा मुफ़्त खेलें, 2 से 6 खिलाड़ी: छिपे पासों पर झाँसा, सिर्फ़ अंकों के लिए, वाइल्ड एक्के और सटीक दावे के साथ। बॉट्स के विरुद्ध, एक डिवाइस पर या ऑनलाइन।",
+  "description": "ब्राउज़र में झूठा पासा मुफ़्त खेलें, 2 से 6 खिलाड़ी: छिपे पासों पर झाँसा, सिर्फ़ अंकों के लिए, वाइल्ड एक्के और सटीक दावे के साथ। बॉट्स के ख़िलाफ़, एक डिवाइस पर या ऑनलाइन।",
   "about": [
-    "Liar's Dice is the bluffing game played with cups and dice from South America to the rest of the world. Each player has five dice hidden under a cup, and bids on what's on the whole table.",
-    "A bid is a number of dice and a face: \"five 4s\" means at least five dice on the table show a 4. Each bid must be higher than the last: more dice, or as many of a higher face. Instead of bidding, call the last bid a lie: every cup is lifted, and whoever was wrong loses a die. With wild ones, a 1 counts toward every other face.",
-    "With exact calls on, you may instead say the bid is exactly right: if it is, you get a die back; if not, you lose one. The loser starts the next round. The last player with dice wins. Points only, never stakes. Online, the dice are rolled on our server, so nobody sees another cup."
+    "झूठा पासा कप और पासों से खेला जाने वाला झाँसे का खेल है, जो दक्षिण अमेरिका से बाक़ी दुनिया तक पहुँचा। हर खिलाड़ी के पास एक कप के नीचे छिपे पाँच पासे होते हैं, और वह इस पर बोली लगाता है कि पूरी टेबल पर क्या है।",
+    "बोली पासों की एक संख्या और एक अंक होती है: “पाँच 4” का मतलब है कि टेबल पर कम से कम पाँच पासों पर 4 है। हर बोली पिछली से ऊँची होनी चाहिए: ज़्यादा पासे, या उतने ही पासे किसी बड़े अंक के। बोली लगाने के बजाय पिछली बोली को झूठ कहें: हर कप उठाया जाता है, और जो ग़लत था वह एक पासा खोता है। एक्के वाइल्ड हों, तो 1 हर दूसरे अंक में गिना जाता है।",
+    "सटीक दावे चालू हों, तो आप यह भी कह सकते हैं कि बोली बिलकुल सही है: अगर है, तो आपको एक पासा वापस मिलता है; अगर नहीं, तो आप एक खोते हैं। हारने वाला अगला दौर शुरू करता है। आख़िर तक पासे रखने वाला खिलाड़ी जीतता है। सिर्फ़ अंक, कभी कोई दाँव नहीं। ऑनलाइन पासे हमारे सर्वर पर फेंके जाते हैं, इसलिए कोई दूसरा कप नहीं देख सकता।"
   ],
   "howToPlay": [
-    "Choose wild ones and exact calls, then Play vs bots, Play on this device, or create a room.",
-    "Look at your own dice. Everyone else's are hidden; you only see how many they hold.",
-    "On your turn, pick how many and which face, and bid. Your bid must beat the last one.",
-    "Or call Liar! if you think the last bid is false. The cups are lifted and the dice counted.",
-    "Whoever was wrong loses a die. With no dice left, you're out.",
-    "On one device, pass it on when asked, so nobody sees another player's cup."
+    "वाइल्ड एक्के और सटीक दावे चुनें, फिर “बॉट्स के ख़िलाफ़ खेलें”, “इसी डिवाइस पर खेलें”, या रूम बनाएँ।",
+    "अपने पासे देखें। बाक़ी सबके छिपे हैं; आपको बस इतना दिखता है कि उनके पास कितने हैं।",
+    "अपनी बारी पर कितने और कौन-सा अंक चुनें, और बोली लगाएँ। आपकी बोली पिछली से ऊपर होनी चाहिए।",
+    "या अगर आपको लगे कि पिछली बोली ग़लत है, तो “झूठ!” कहें। कप उठाए जाते हैं और पासे गिने जाते हैं।",
+    "जो ग़लत था, वह एक पासा खोता है। कोई पासा न बचे, तो आप बाहर।",
+    "एक डिवाइस पर, कहे जाने पर उसे आगे दें, ताकि कोई दूसरे खिलाड़ी का कप न देखे।"
   ],
   "controls": [
-    "Phones and tablets: tap − and + for how many, a die for the face, then Bid, Liar! or Exact!",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the controls; Enter or Space presses one."
+    "फ़ोन और टैबलेट: कितने के लिए − और + टैप करें, अंक के लिए एक पासा, फिर बोली, “झूठ!” या “सटीक!”।",
+    "माउस: यही, क्लिक से।",
+    "कीबोर्ड: Tab नियंत्रणों के बीच चलता है; Enter या Space उसे दबाता है।"
   ],
   "tips": [
-    "Count what you hold: on average a sixth of the dice show each face, or a third with wild ones.",
-    "A player who bids a face probably holds some of it.",
-    "Raise on a face you hold, so a call against you is more likely to fail.",
-    "Bluff now and then, or your bids tell everyone what's in your cup."
+    "जो आपके पास है उसे गिनें: औसतन हर अंक छठे हिस्से पासों पर दिखता है, या वाइल्ड एक्कों के साथ तिहाई पर।",
+    "जो खिलाड़ी किसी अंक पर बोली लगाता है, उसके पास शायद उसमें से कुछ हैं।",
+    "उस अंक पर बोली बढ़ाएँ जो आपके पास है, ताकि आपके ख़िलाफ़ “झूठ” कहना ज़्यादा संभावना से नाकाम हो।",
+    "कभी-कभी झाँसा दें, वरना आपकी बोलियाँ सबको बता देंगी कि आपके कप में क्या है।"
   ],
   "faq": [
     {
-      "question": "Is Liar's Dice free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play. It's for points only, never stakes."
+      "question": "क्या झूठा पासा मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं। यह सिर्फ़ अंकों के लिए है, कभी कोई दाँव नहीं।"
     },
     {
-      "question": "Can anyone see my dice?",
-      "answer": "No. Online, the dice are rolled and kept on our server, and only you are sent yours. The seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "क्या कोई मेरे पासे देख सकता है?",
+      "answer": "नहीं। ऑनलाइन पासे हमारे सर्वर पर फेंके और रखे जाते हैं, और आपके पासे सिर्फ़ आपको भेजे जाते हैं। फेंकों का बीज आख़िर में बताया जाता है, जो शुरुआत में दिखाए गए फ़िंगरप्रिंट से मेल खाता है।"
     },
     {
-      "question": "What are wild ones?",
-      "answer": "With wild ones, every 1 counts toward a bid on any other face. A bid on 1s counts only 1s."
+      "question": "वाइल्ड एक्के क्या हैं?",
+      "answer": "वाइल्ड एक्कों के साथ हर 1 किसी भी दूसरे अंक की बोली में गिना जाता है। 1 की बोली में सिर्फ़ 1 गिने जाते हैं।"
     },
     {
-      "question": "What is an exact call?",
-      "answer": "Saying the last bid is exactly right. If it is, you get a die back (up to five); if not, you lose a die."
+      "question": "सटीक दावा क्या है?",
+      "answer": "यह कहना कि पिछली बोली बिलकुल सही है। अगर है, तो आपको एक पासा वापस मिलता है (पाँच तक); अगर नहीं, तो आप एक पासा खोते हैं।"
     },
     {
-      "question": "Who starts the next round?",
-      "answer": "The player who lost a die, or the next player if they're out."
+      "question": "अगला दौर कौन शुरू करता है?",
+      "answer": "जिस खिलाड़ी ने पासा खोया, या अगर वह बाहर हो तो अगला खिलाड़ी।"
     }
   ],
   "ui": {

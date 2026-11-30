@@ -1,46 +1,46 @@
 {
   "name": "सुडोकू",
-  "tagline": "ग्रिड भरें ताकि हर पंक्ति, स्तंभ और बॉक्स में 1 से 9 तक के अंक हों।",
+  "tagline": "ग्रिड भरें ताकि हर पंक्ति, कॉलम और बॉक्स में 1 से 9 तक के अंक हों।",
   "description": "अपने ब्राउज़र में मुफ़्त सुडोकू खेलें: आसान से विशेषज्ञ तक नई पहेलियाँ, नोट्स, संकेत और पूर्ववत के साथ। फ़ोन, टैबलेट और कंप्यूटर पर।",
   "about": [
-    "Sudoku is a logic puzzle played on a 9 × 9 grid divided into nine 3 × 3 boxes. Some cells start with a digit. Your job is to fill every empty cell so that each row, each column and each box contains the digits 1 to 9 exactly once. There is no arithmetic: the numbers are just symbols, and every step comes from working out where a digit can and cannot go.",
-    "Every puzzle here is created fresh when you start, and each one has exactly one solution, so you never need to guess. The four levels are graded by the techniques a person needs. Easy and medium puzzles fall to singles, the only place left for a digit. Hard puzzles need pointing pairs and naked pairs, and expert puzzles call for advanced patterns such as the X-wing.",
-    "The game runs in your browser, with nothing to install and no account. Your unfinished puzzle and your best time for each level stay on this device, so you can close the page and continue later."
+    "सुडोकू 9 × 9 ग्रिड पर खेली जाने वाली तर्क पहेली है, जो नौ 3 × 3 बॉक्सों में बँटी है। कुछ खाने एक अंक के साथ शुरू होते हैं। आपको हर ख़ाली खाना ऐसे भरना है कि हर पंक्ति, हर कॉलम और हर बॉक्स में 1 से 9 तक के अंक ठीक एक-एक बार हों। कोई हिसाब नहीं: अंक बस चिह्न हैं, और हर क़दम यह समझने से आता है कि कोई अंक कहाँ जा सकता है और कहाँ नहीं।",
+    "यहाँ की हर पहेली आपके शुरू करते ही नए सिरे से बनती है, और हर एक का ठीक एक हल होता है, इसलिए आपको कभी अंदाज़ा नहीं लगाना पड़ता। चारों लेवल उन तकनीकों के हिसाब से तय हैं जिनकी किसी इंसान को ज़रूरत होती है। आसान और मध्यम पहेलियाँ सिंगल्स से हल होती हैं, यानी किसी अंक के लिए बची इकलौती जगह। कठिन पहेलियों को पॉइंटिंग पेयर और नेकेड पेयर चाहिए, और विशेषज्ञ पहेलियाँ X-विंग जैसे उन्नत पैटर्न माँगती हैं।",
+    "खेल आपके ब्राउज़र में चलता है, कुछ इंस्टॉल नहीं करना और खाते की ज़रूरत नहीं। आपकी अधूरी पहेली और हर लेवल का आपका सबसे अच्छा समय इसी डिवाइस पर रहते हैं, ताकि आप पेज बंद करके बाद में जारी रख सकें।"
   ],
   "howToPlay": [
-    "Choose a difficulty, or continue the puzzle you left.",
-    "Tap a cell to select it, then tap a number to place it. Tap the same number again to remove it.",
-    "Each row, each column and each 3 × 3 box must end up with the digits 1 to 9, each exactly once.",
-    "Turn on Notes to pencil in the digits a cell could still take. Placing a digit removes it from the notes in the same row, column and box.",
-    "The puzzle is solved when every cell is filled in correctly. Your time is shown at the end."
+    "कठिनाई चुनें, या छोड़ी हुई पहेली जारी रखें।",
+    "कोई खाना चुनने के लिए उसे टैप करें, फिर रखने के लिए कोई अंक टैप करें। हटाने के लिए वही अंक फिर टैप करें।",
+    "हर पंक्ति, हर कॉलम और हर 3 × 3 बॉक्स में आख़िर में 1 से 9 तक के अंक होने चाहिए, हर एक ठीक एक बार।",
+    "किसी खाने में अब भी आ सकने वाले अंक लिखने के लिए “नोट्स” चालू करें। कोई अंक रखने पर वह उसी पंक्ति, कॉलम और बॉक्स के नोट्स से हट जाता है।",
+    "जब हर खाना सही भर जाए, तो पहेली हल हो जाती है। आख़िर में आपका समय दिखता है।"
   ],
   "controls": [
-    "Phones and tablets: tap a cell, then a number on the pad below the grid. The small number under each digit shows how many are left to place.",
-    "Keyboard: the arrow keys move, 1 to 9 place a digit, Shift with a digit adds a note, and Backspace or Delete clears a cell.",
-    "Shortcuts: N switches notes on and off, H gives a hint, and Ctrl+Z or U undoes the last change."
+    "फ़ोन और टैबलेट: कोई खाना टैप करें, फिर ग्रिड के नीचे के पैड पर कोई अंक। हर अंक के नीचे की छोटी संख्या बताती है कि उसके कितने रखने बाक़ी हैं।",
+    "कीबोर्ड: तीर कुंजियाँ चलाती हैं, 1 से 9 अंक रखते हैं, Shift के साथ अंक नोट जोड़ता है, और Backspace या Delete खाना साफ़ करता है।",
+    "शॉर्टकट: N नोट्स चालू-बंद करता है, H संकेत देता है, और Ctrl+Z या U आख़िरी बदलाव वापस लेता है।"
   ],
   "tips": [
-    "Start with the digit that already appears most often, and look for the one box, row or column where it still fits.",
-    "When a cell has only one possible digit left, fill it in. When a digit has only one possible cell left in a row, column or box, it goes there.",
-    "Use notes on the harder levels. When two cells in a row, column or box can only hold the same two digits, those digits can't go anywhere else in that row, column or box.",
-    "Turn off Highlight mistakes for a real challenge. With it on, a wrong digit shows in red right away."
+    "उस अंक से शुरू करें जो पहले से सबसे ज़्यादा बार आया है, और वह इकलौता बॉक्स, पंक्ति या कॉलम खोजें जहाँ वह अब भी फ़िट होता है।",
+    "जब किसी खाने के लिए सिर्फ़ एक संभव अंक बचे, तो उसे भर दें। जब किसी पंक्ति, कॉलम या बॉक्स में किसी अंक के लिए सिर्फ़ एक संभव खाना बचे, तो वह वहीं जाएगा।",
+    "कठिन लेवलों पर नोट्स इस्तेमाल करें। जब किसी पंक्ति, कॉलम या बॉक्स के दो खानों में सिर्फ़ वही दो अंक आ सकें, तो वे अंक उस पंक्ति, कॉलम या बॉक्स में कहीं और नहीं जा सकते।",
+    "असली चुनौती के लिए “ग़लतियाँ दिखाएँ” बंद करें। चालू होने पर ग़लत अंक तुरंत लाल दिखता है।"
   ],
   "faq": [
     {
-      "question": "Does every puzzle have exactly one solution?",
-      "answer": "Yes. Each puzzle is checked when it is created, and only puzzles with exactly one solution are used."
+      "question": "क्या हर पहेली का ठीक एक हल होता है?",
+      "answer": "हाँ। हर पहेली बनते समय जाँची जाती है, और सिर्फ़ ठीक एक हल वाली पहेलियाँ इस्तेमाल होती हैं।"
     },
     {
-      "question": "What does a hint do?",
-      "answer": "It fills in the selected cell if it is empty or wrong. If that cell is already right, it fills a cell you could work out next from the current grid."
+      "question": "संकेत क्या करता है?",
+      "answer": "अगर चुना हुआ खाना ख़ाली या ग़लत हो, तो वह उसे भर देता है। अगर वह खाना पहले से सही हो, तो वह ऐसा खाना भरता है जिसे आप मौजूदा ग्रिड से आगे निकाल सकते थे।"
     },
     {
-      "question": "Will I lose my puzzle if I close the page?",
-      "answer": "No. Your current puzzle and time are saved on this device. Press Play again and choose Continue."
+      "question": "पेज बंद करने पर क्या मेरी पहेली खो जाएगी?",
+      "answer": "नहीं। आपकी मौजूदा पहेली और समय इसी डिवाइस पर सहेजे जाते हैं। फिर से खेलें दबाएँ और “जारी रखें” चुनें।"
     },
     {
-      "question": "Is Sudoku free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या सुडोकू मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     }
   ],
   "ui": {
@@ -56,18 +56,18 @@
     "generating": "आपकी पहेली बन रही है…",
     "generateFailed": "पहेली नहीं बन सकी। फिर से कोशिश करने के लिए कठिनाई चुनें।",
     "time": "समय",
-    "mistakes": "गलतियाँ",
-    "highlightMistakes": "गलतियाँ दिखाएँ",
-    "undo": "पूर्ववत करें",
+    "mistakes": "ग़लतियाँ",
+    "highlightMistakes": "ग़लतियाँ दिखाएँ",
+    "undo": "वापस लें",
     "erase": "मिटाएँ",
     "notes": "नोट्स",
     "hint": "संकेत",
     "boardLabel": "सुडोकू ग्रिड",
-    "cellGiven": "पंक्ति {row}, स्तंभ {col}: {value}, दिया गया",
-    "cellValue": "पंक्ति {row}, स्तंभ {col}: {value}",
-    "cellNotes": "पंक्ति {row}, स्तंभ {col}: खाली, नोट्स {notes}",
-    "cellEmpty": "पंक्ति {row}, स्तंभ {col}: खाली",
-    "digitLabel": "{digit}, {count} बाकी"
+    "cellGiven": "पंक्ति {row}, कॉलम {col}: {value}, दिया गया",
+    "cellValue": "पंक्ति {row}, कॉलम {col}: {value}",
+    "cellNotes": "पंक्ति {row}, कॉलम {col}: ख़ाली, नोट्स {notes}",
+    "cellEmpty": "पंक्ति {row}, कॉलम {col}: ख़ाली",
+    "digitLabel": "{digit}, {count} बाक़ी"
   },
   "achievements": {
     "solver": {

@@ -3,50 +3,50 @@
   "tagline": "हर हमला रोकें, और आख़िर में पत्ते लिए न रह जाएँ।",
   "description": "ब्राउज़र में दुराक मुफ़्त खेलें: हमला करें, बचाव करें और पत्ते जोड़ें, चाहें तो हमला आगे बढ़ाएँ, और मूर्ख न बनें। बॉट्स, एक डिवाइस या ऑनलाइन।",
   "about": [
-    "Durak, \"the fool\", is the card game everybody plays in Russia, Bulgaria and much of Eastern Europe. You don't try to win; you try not to lose. Play uses 36 cards, six to ace. Each player gets six cards, and the next card is turned up to show trumps, lying under the deck.",
-    "The attacker plays a card; the defender must beat it with a higher card of the same suit or any trump, or pick up everything on the table. Once a card is beaten, the attackers may throw in more cards of ranks already on the table, and the defender has to beat those too. If the defender beats everything, the cards are discarded and the defender attacks next; if they take, the next player attacks. After each bout everyone draws back up to six.",
-    "When the deck runs out, players who play their last card are out, safe. The last player left holding cards is the durak. This is Podkidnoy, the throw-in version, for 2 to 6 players, with transfers as an option: before beating anything, the defender may add a card of the same rank to pass the attack on. Play against bots, with friends on one device, or online."
+    "दुराक, यानी “मूर्ख”, वह ताश का खेल है जो रूस, बुल्गारिया और पूर्वी यूरोप के बड़े हिस्से में हर कोई खेलता है। आप जीतने की नहीं, न हारने की कोशिश करते हैं। खेल में छक्के से इक्के तक 36 पत्ते होते हैं। हर खिलाड़ी को छह पत्ते मिलते हैं, और अगला पत्ता तुरुप दिखाने के लिए खोलकर गड्डी के नीचे रखा जाता है।",
+    "हमला करने वाला एक पत्ता चलता है; बचाव करने वाले को उसे उसी रंग के ऊँचे पत्ते या किसी तुरुप से काटना होता है, या मेज़ पर पड़ा सब कुछ उठाना होता है। पत्ता कटने के बाद हमलावर मेज़ पर पहले से मौजूद मूल्यों के और पत्ते जोड़ सकते हैं, और बचाव करने वाले को वे भी काटने होते हैं। अगर बचाव करने वाला सब काट दे, तो पत्ते हटा दिए जाते हैं और अगला हमला वही करता है; अगर वह उठा ले, तो अगला खिलाड़ी हमला करता है। हर दौर के बाद सब फिर छह पत्ते तक उठाते हैं।",
+    "गड्डी ख़त्म होने पर जो खिलाड़ी अपना आख़िरी पत्ता खेल दें, वे बाहर और सुरक्षित हैं। आख़िर में जिसके हाथ में पत्ते रह जाएँ, वह दुराक है। यह पोदकिदनोय है, पत्ते जोड़ने वाला रूप, 2 से 6 खिलाड़ियों के लिए, और आगे बढ़ाने का विकल्प भी: कुछ भी काटने से पहले बचाव करने वाला उसी मूल्य का पत्ता जोड़कर हमला आगे बढ़ा सकता है। बॉट्स के ख़िलाफ़, एक डिवाइस पर दोस्तों के साथ, या ऑनलाइन खेलें।"
   ],
   "howToPlay": [
-    "Choose whether transfers are allowed, then Play vs bots or Play on this device. The player with the lowest trump attacks first.",
-    "The attacker plays a card. The defender beats it with a higher card of the same suit or a trump (a trump only by a higher trump), or takes everything.",
-    "Once a card is beaten, the attackers may throw in cards of ranks already on the table, up to six (five in the first bout) and never more than the defender holds. Tap Done when you don't want to add more.",
-    "If the defender beats everything, the cards go away and the defender attacks next. If they take, the attackers may add more for them to pick up, and the next player attacks.",
-    "With transfers on, a defender who hasn't beaten anything may add a card of the same rank to pass the attack to the next player.",
-    "Everyone draws back to six after each bout. When the deck is gone, a player without cards is out. The last one holding cards is the durak."
+    "चुनें कि आगे बढ़ाने की अनुमति है या नहीं, फिर “बॉट्स के ख़िलाफ़ खेलें” या “इसी डिवाइस पर खेलें”। सबसे छोटे तुरुप वाला खिलाड़ी पहले हमला करता है।",
+    "हमला करने वाला एक पत्ता चलता है। बचाव करने वाला उसे उसी रंग के ऊँचे पत्ते या तुरुप से काटता है (तुरुप को सिर्फ़ ऊँचा तुरुप काटता है), या सब उठा लेता है।",
+    "पत्ता कटने के बाद हमलावर मेज़ पर पहले से मौजूद मूल्यों के पत्ते जोड़ सकते हैं, छह तक (पहले दौर में पाँच) और कभी बचाव करने वाले के पत्तों से ज़्यादा नहीं। और न जोड़ना हो तो “हो गया” टैप करें।",
+    "अगर बचाव करने वाला सब काट दे, तो पत्ते हट जाते हैं और अगला हमला वही करता है। अगर वह उठाए, तो हमलावर उसके उठाने के लिए और पत्ते जोड़ सकते हैं, और अगला खिलाड़ी हमला करता है।",
+    "आगे बढ़ाना चालू हो, तो जिस बचाव करने वाले ने अभी कुछ नहीं काटा, वह उसी मूल्य का पत्ता जोड़कर हमला अगले खिलाड़ी को दे सकता है।",
+    "हर दौर के बाद सब फिर छह पत्ते तक उठाते हैं। गड्डी ख़त्म होने पर बिना पत्तों वाला खिलाड़ी बाहर है। आख़िर तक पत्ते रखने वाला दुराक है।"
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Take, Done and Transfer are buttons below your hand.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter; Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "फ़ोन और टैबलेट: पत्ता उठाने के लिए उसे टैप करें और खेलने के लिए फिर टैप करें, या ऊपर खींचें। “उठाएँ”, “हो गया” और “आगे बढ़ाएँ” आपके पत्तों के नीचे के बटन हैं।",
+    "माउस: पत्ता खेलने के लिए उस पर क्लिक करें।",
+    "कीबोर्ड: तीर कुंजियों से अपने पत्तों में चलें और Enter दबाएँ; Tab बटनों तक पहुँचाता है।",
+    "एक डिवाइस पर बारियों के बीच स्क्रीन आपके पत्ते ढक लेती है: डिवाइस आगे दें, और अगला खिलाड़ी अपने पत्ते देखने के लिए टैप करता है।"
   ],
   "tips": [
-    "Attack with low cards and keep your trumps for defending.",
-    "Taking early isn't a disaster while the deck is long: spending a high trump on a seven usually is.",
-    "Throw in cards the defender is likely missing: if they took hearts before, they may be short of something else.",
-    "Remember which trumps have gone: the endgame is decided by them."
+    "छोटे पत्तों से हमला करें और अपने तुरुप बचाव के लिए रखें।",
+    "गड्डी लंबी हो तो जल्दी उठा लेना आफ़त नहीं: सत्ते पर ऊँचा तुरुप ख़र्च करना आम तौर पर है।",
+    "ऐसे पत्ते जोड़ें जो बचाव करने वाले के पास शायद न हों: अगर उसने पहले पान उठाए थे, तो किसी और रंग की कमी हो सकती है।",
+    "याद रखें कौन-से तुरुप जा चुके हैं: अंत का खेल उन्हीं से तय होता है।"
   ],
   "faq": [
     {
-      "question": "Is Durak free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या दुराक मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Who wins in Durak?",
-      "answer": "Everyone except the durak, the last player left with cards. There's no single winner, only one loser."
+      "question": "दुराक में कौन जीतता है?",
+      "answer": "दुराक को छोड़कर सब, यानी उस आख़िरी खिलाड़ी को छोड़कर जिसके पास पत्ते बचे हों। कोई एक विजेता नहीं, सिर्फ़ एक हारने वाला।"
     },
     {
-      "question": "How many cards can be thrown in?",
-      "answer": "Up to six in a bout (five in the very first), and never more than the defender holds when the bout starts."
+      "question": "कितने पत्ते जोड़े जा सकते हैं?",
+      "answer": "एक दौर में छह तक (सबसे पहले दौर में पाँच), और कभी उससे ज़्यादा नहीं जितने बचाव करने वाले के पास दौर शुरू होते समय हों।"
     },
     {
-      "question": "What is a transfer?",
-      "answer": "With transfers on, a defender who hasn't beaten anything yet may add a card of the same rank, and the next player becomes the defender."
+      "question": "आगे बढ़ाना क्या है?",
+      "answer": "आगे बढ़ाना चालू हो, तो जिस बचाव करने वाले ने अभी तक कुछ नहीं काटा, वह उसी मूल्य का पत्ता जोड़ सकता है, और अगला खिलाड़ी बचाव करने वाला बन जाता है।"
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and the trump card."
+      "question": "क्या ऑनलाइन दूसरे खिलाड़ी मेरे पत्ते देख सकते हैं?",
+      "answer": "नहीं। ऑनलाइन पत्ते हमारे सर्वर पर बाँटे जाते हैं, जो हर खिलाड़ी को सिर्फ़ उसके अपने पत्ते और तुरुप का पत्ता भेजता है।"
     }
   ],
   "ui": {

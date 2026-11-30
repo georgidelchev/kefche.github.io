@@ -3,45 +3,45 @@
   "tagline": "मुड़ें, पीछा करें, बौछार में गोलियाँ दागें; दो मिनट में सबसे ज़्यादा विमान गिराएँ।",
   "description": "मुफ़्त हवाई लड़ाई खेलें: बिना किनारे वाले आसमान में ऊपर से दिखते विमान, गोलियों की बौछार, 2 से 8 खिलाड़ी, अकेले-अकेले या दो टीमों में।",
   "about": [
-    "Dogfight is a sky seen from above with up to eight planes in it. A plane never stops: it flies on at one speed and turns, only so fast, towards where you point. Its guns fire ahead in bursts of three, and four hits bring a plane down.",
-    "Two seconds after going down a plane is back, at the spot farthest from its rivals, and can't be hit for a moment unless it fires first. The sky wraps round: fly off one edge and you come in at the other, and so do bullets.",
-    "Two to eight play, each for themselves or in two teams (seats one, three, five and seven against two, four, six and eight), against bots, two on one device, or online. After two minutes whoever shot down the most planes wins; in teams, the team's planes count together."
+    "हवाई लड़ाई ऊपर से दिखता आसमान है जिसमें आठ विमान तक होते हैं। विमान कभी नहीं रुकता: वह एक ही रफ़्तार से उड़ता रहता है और आप जिधर इशारा करें, उधर एक सीमित तेज़ी से मुड़ता है। उसकी बंदूकें आगे की ओर तीन-तीन गोलियों की बौछार में चलती हैं, और चार गोलियाँ विमान को गिरा देती हैं।",
+    "गिरने के दो सेकंड बाद विमान लौट आता है, विरोधियों से सबसे दूर वाली जगह पर, और एक पल तक उसे गोली नहीं लगती, जब तक वह ख़ुद पहले गोली न चलाए। आसमान के किनारे जुड़े हैं: एक किनारे से बाहर उड़ें तो दूसरे से अंदर आते हैं, और गोलियाँ भी।",
+    "दो से आठ खिलाड़ी, हर कोई अपने लिए या दो टीमों में (सीट एक, तीन, पाँच और सात बनाम दो, चार, छह और आठ), बॉट्स के ख़िलाफ़, एक डिवाइस पर दो लोग, या ऑनलाइन। दो मिनट बाद जिसने सबसे ज़्यादा विमान गिराए, वह जीतता है; टीमों में, टीम के विमानों की गिनती साथ जुड़ती है।"
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to head; let go and the plane flies straight on. The arrows or WASD steer too.",
-    "A quick tap fires a burst ahead; so do a second finger, Space and Enter.",
-    "Four hits bring a plane down; it's back two seconds later.",
-    "Get behind a rival, where it can't fire back, and line up your shot.",
-    "After two minutes the most planes shot down wins."
+    "जिधर जाना हो वहाँ उँगली (या माउस) रखें; छोड़ दें तो विमान सीधा उड़ता रहता है। तीर या WASD से भी दिशा मिलती है।",
+    "तेज़ टैप आगे की ओर बौछार चलाता है; दूसरी उँगली, Space और Enter भी।",
+    "चार गोलियाँ विमान को गिरा देती हैं; वह दो सेकंड बाद लौट आता है।",
+    "किसी विरोधी के पीछे पहुँचें, जहाँ वह जवाबी गोली नहीं चला सकता, और अपना शॉट साधें।",
+    "दो मिनट बाद सबसे ज़्यादा विमान गिराने वाला जीतता है।"
   ],
   "controls": [
-    "Phones and tablets: hold where you want to head; tap to fire a burst (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to head, click to fire.",
-    "Keyboard: the arrows or WASD to steer, Space or Enter to fire. Two on one device: WASD and Space for one plane, the arrows and Enter for the other."
+    "फ़ोन और टैबलेट: जिधर जाना हो वहाँ दबाए रखें; बौछार के लिए टैप करें (या दूसरी उँगली इस्तेमाल करें)। एक डिवाइस पर दो लोग: हर कोई स्क्रीन के अपनी ओर वाले आधे हिस्से का इस्तेमाल करता है।",
+    "माउस: जिधर जाना हो वहाँ बटन दबाए रखें, गोली के लिए क्लिक करें।",
+    "कीबोर्ड: दिशा के लिए तीर या WASD, गोली के लिए Space या Enter। एक डिवाइस पर दो लोग: एक विमान के लिए WASD और Space, दूसरे के लिए तीर और Enter।"
   ],
   "tips": [
-    "Bullets take a moment to arrive: aim where the rival is going, not where it is.",
-    "A rival on your tail can fire and you can't: turn hard, or fly off an edge.",
-    "Head-on passes trade hits; coming from the side or behind is safer.",
-    "Coming back you're safe until you fire, so pick your moment.",
-    "In teams, two planes on one rival win the fight."
+    "गोलियों को पहुँचने में एक पल लगता है: वहाँ निशाना लगाएँ जहाँ विरोधी जा रहा है, वहाँ नहीं जहाँ वह है।",
+    "आपके पीछे लगा विरोधी गोली चला सकता है और आप नहीं: तेज़ी से मुड़ें, या किसी किनारे से बाहर उड़ जाएँ।",
+    "आमने-सामने की भिड़ंत में दोनों को गोलियाँ लगती हैं; बगल या पीछे से आना ज़्यादा सुरक्षित है।",
+    "लौटते समय आप गोली चलाने तक सुरक्षित हैं, इसलिए अपना पल चुनें।",
+    "टीमों में, एक विरोधी पर दो विमान लड़ाई जीत लेते हैं।"
   ],
   "faq": [
     {
-      "question": "Is Dogfight free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या हवाई लड़ाई मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can planes crash into each other?",
-      "answer": "No. They fly at different heights and pass each other; only bullets bring a plane down."
+      "question": "क्या विमान आपस में टकरा सकते हैं?",
+      "answer": "नहीं। वे अलग-अलग ऊँचाइयों पर उड़ते हैं और एक-दूसरे के पास से निकल जाते हैं; सिर्फ़ गोलियाँ विमान को गिराती हैं।"
     },
     {
-      "question": "How do teams work?",
-      "answer": "Choose teams before the start: seats one, three, five and seven play against two, four, six and eight. Your team's bullets pass you by, and the planes each team shoots down count together."
+      "question": "टीमें कैसे काम करती हैं?",
+      "answer": "शुरू होने से पहले टीमें चुनें: सीट एक, तीन, पाँच और सात, दो, चार, छह और आठ के ख़िलाफ़ खेलती हैं। आपकी टीम की गोलियाँ आपको नहीं लगतीं, और हर टीम के गिराए विमान साथ गिने जाते हैं।"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "क्या खेल रोका जा सकता है?",
+      "answer": "बॉट्स के ख़िलाफ़ या एक डिवाइस पर, हाँ, प्लेयर के रोकने वाले बटन से। ऑनलाइन मैच चलता रहता है।"
     }
   ],
   "ui": {

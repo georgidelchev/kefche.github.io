@@ -3,46 +3,46 @@
   "tagline": "बोर्ड पर बीज बोएँ और अपने भंडार में ज़्यादा इकट्ठा करें।",
   "description": "ब्राउज़र में कलाह नियमों से मनकला मुफ़्त खेलें: बीज बोएँ, अतिरिक्त बारी पाएँ और पकड़ें। बॉट, दोस्त या ऑनलाइन।",
   "about": [
-    "Mancala is one of the oldest families of board games, played across Africa and Asia for centuries. This version uses Kalah rules, the most common in Europe and America. The board has two rows of six pits, one row for each player, and a large store at each end. Every pit starts with the same number of seeds.",
-    "On your turn you scoop up all the seeds from one of your pits and sow them one at a time into the following holes, counter-clockwise, including your own store but skipping your opponent's. If your last seed lands in your store, you play again. If it lands in an empty pit on your side, you capture it along with every seed in the pit opposite.",
-    "When one player's pits are all empty, the game ends, and the other player adds the seeds left on their side to their store. Whoever has more seeds in their store wins. Here you can choose 3 to 6 seeds a pit, and play against a bot on three levels, with a friend on one device, or online."
+    "मनकला बोर्ड गेम के सबसे पुराने परिवारों में से एक है, जो सदियों से अफ़्रीका और एशिया भर में खेला जाता है। यह रूप कलाह नियम इस्तेमाल करता है, जो यूरोप और अमेरिका में सबसे आम हैं। बोर्ड में छह गड्ढों की दो पंक्तियाँ होती हैं, हर खिलाड़ी की एक, और हर छोर पर एक बड़ा भंडार। हर गड्ढा बीजों की एक ही संख्या से शुरू होता है।",
+    "अपनी बारी पर आप अपने किसी गड्ढे के सारे बीज उठाते हैं और उन्हें एक-एक करके अगले खानों में बोते हैं, घड़ी की उलटी दिशा में, अपने भंडार में भी पर विरोधी का भंडार छोड़कर। अगर आपका आख़िरी बीज आपके भंडार में गिरे, तो आप फिर खेलते हैं। अगर वह आपकी ओर के किसी ख़ाली गड्ढे में गिरे, तो आप उसे सामने वाले गड्ढे के हर बीज के साथ पकड़ लेते हैं।",
+    "जब किसी खिलाड़ी के सारे गड्ढे ख़ाली हो जाएँ, खेल ख़त्म होता है, और दूसरा खिलाड़ी अपनी ओर बचे बीज अपने भंडार में जोड़ लेता है। जिसके भंडार में ज़्यादा बीज हों, वह जीतता है। यहाँ आप हर गड्ढे में 3 से 6 बीज चुन सकते हैं, और तीन लेवलों वाले बॉट के ख़िलाफ़, एक डिवाइस पर दोस्त के साथ, या ऑनलाइन खेल सकते हैं।"
   ],
   "howToPlay": [
-    "Choose how many seeds go in each pit, then Play vs bots or Play on this device. The first player starts.",
-    "Tap one of your pits that has seeds. They are sown one by one counter-clockwise, into your store but never your opponent's.",
-    "If the last seed lands in your store, take another turn.",
-    "If the last seed lands in an empty pit on your side and the pit opposite has seeds, you capture both into your store.",
-    "When either side is empty, the remaining seeds go to the player whose side they're on. The player with more seeds in their store wins; equal stores are a draw."
+    "चुनें कि हर गड्ढे में कितने बीज जाएँ, फिर “बॉट्स के ख़िलाफ़ खेलें” या “इसी डिवाइस पर खेलें”। पहला खिलाड़ी शुरू करता है।",
+    "अपना कोई बीजों वाला गड्ढा टैप करें। बीज एक-एक करके घड़ी की उलटी दिशा में बोए जाते हैं, आपके भंडार में पर विरोधी के भंडार में कभी नहीं।",
+    "अगर आख़िरी बीज आपके भंडार में गिरे, तो एक और बारी लें।",
+    "अगर आख़िरी बीज आपकी ओर के ख़ाली गड्ढे में गिरे और सामने वाले गड्ढे में बीज हों, तो आप दोनों को अपने भंडार में पकड़ लेते हैं।",
+    "जब कोई भी ओर ख़ाली हो जाए, बचे बीज उस खिलाड़ी को जाते हैं जिसकी ओर वे हैं। जिसके भंडार में ज़्यादा बीज हों, वह जीतता है; बराबर भंडार ड्रॉ है।"
   ],
   "controls": [
-    "Phones and tablets: tap one of your pits to sow it. Your pits are along the bottom; your store is on the right.",
-    "Mouse: click one of your pits.",
-    "Keyboard: move between your pits with the arrow keys and press Enter or Space to sow.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "फ़ोन और टैबलेट: बोने के लिए अपना कोई गड्ढा टैप करें। आपके गड्ढे नीचे की पंक्ति में हैं; आपका भंडार दाईं ओर है।",
+    "माउस: अपने किसी गड्ढे पर क्लिक करें।",
+    "कीबोर्ड: तीर कुंजियों से अपने गड्ढों के बीच चलें और बोने के लिए Enter या Space दबाएँ।",
+    "बॉट्स के ख़िलाफ़ “वापस लें” आपकी आख़िरी चाल और बॉट का जवाब वापस लेता है।"
   ],
   "tips": [
-    "Count before you sow: a pit whose seeds end exactly in your store gives you another turn.",
-    "Chain extra turns. Sowing a pit close to your store first often sets up another one.",
-    "Keep an empty pit on your side opposite a full one of your opponent's: it's a capture waiting to happen.",
-    "Watch your opponent's empty pits. Leaving seeds opposite them invites a capture.",
-    "Near the end, keeping seeds on your side can be worth more than sowing them across."
+    "बोने से पहले गिनें: जिस गड्ढे के बीज ठीक आपके भंडार में ख़त्म हों, वह आपको एक और बारी देता है।",
+    "अतिरिक्त बारियों की कड़ी बनाएँ। अपने भंडार के पास वाला गड्ढा पहले बोना अक्सर एक और बारी तैयार करता है।",
+    "अपनी ओर विरोधी के भरे गड्ढे के सामने एक ख़ाली गड्ढा रखें: वह होने को तैयार एक पकड़ है।",
+    "विरोधी के ख़ाली गड्ढों पर नज़र रखें। उनके सामने बीज छोड़ना पकड़ को बुलावा है।",
+    "आख़िर के पास, बीज अपनी ओर रखना उन्हें पार बोने से ज़्यादा फ़ायदेमंद हो सकता है।"
   ],
   "faq": [
     {
-      "question": "Is Mancala free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या मनकला मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Which rules does this Mancala use?",
-      "answer": "Kalah rules: six pits a side, extra turns for a last seed in your store, and captures from an empty pit of your own when the pit opposite has seeds."
+      "question": "यह मनकला कौन-से नियम मानता है?",
+      "answer": "कलाह नियम: हर ओर छह गड्ढे, आख़िरी बीज भंडार में गिरने पर अतिरिक्त बारी, और अपने ख़ाली गड्ढे से पकड़ जब सामने वाले गड्ढे में बीज हों।"
     },
     {
-      "question": "Do I sow into my opponent's store?",
-      "answer": "No. Seeds go into your own store as they pass it, but your opponent's store is skipped."
+      "question": "क्या विरोधी के भंडार में भी बोते हैं?",
+      "answer": "नहीं। बीज गुज़रते हुए आपके अपने भंडार में जाते हैं, पर विरोधी का भंडार छोड़ दिया जाता है।"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy likes extra turns and captures but often plays carelessly. Medium looks a few moves ahead. Hard looks as far ahead as its time allows, extra turns included."
+      "question": "बॉट्स कितने मज़बूत हैं?",
+      "answer": "आसान बॉट को अतिरिक्त बारियाँ और पकड़ पसंद हैं, पर वह अक्सर लापरवाही से खेलता है। मध्यम कुछ चाल आगे देखता है। कठिन उतना आगे देखता है जितना उसका समय इजाज़त दे, अतिरिक्त बारियों समेत।"
     }
   ],
   "ui": {

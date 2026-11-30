@@ -1,48 +1,48 @@
 {
-  "name": "बक्सा धकेलो",
+  "name": "गोदाम पहेली",
   "tagline": "हर बक्से को लक्ष्य पर धकेलें, बिना फँसे।",
-  "description": "ब्राउज़र में बक्सा धकेलो मुफ़्त खेलें: तंग गोदाम में बक्सों को लक्ष्य पर पहुँचाएँ, 60 स्तर और नए भी, हर स्तर हल होने वाला।",
+  "description": "ब्राउज़र में गोदाम पहेली मुफ़्त खेलें: तंग गोदाम में बक्सों को लक्ष्य पर पहुँचाएँ, 60 लेवल और नए भी, हर लेवल हल होने वाला।",
   "about": [
-    "Box Pusher is a warehouse puzzle. You walk the floor and push crates, one at a time, onto the marked goals. You can push but never pull, so a crate shoved into a corner stays there: think before you push.",
-    "Every level here is made for kefche by working backwards from the solved warehouse, which proves it can be solved and finds the fewest pushes it needs. There are 20 fixed levels at each of three difficulties, from a few pushes to more than forty, and a fresh level whenever you want one.",
-    "Play the levels in order and try to beat your fewest moves, or race friends online on the same fresh level."
+    "गोदाम पहेली एक गोदाम की पहेली है। आप फ़र्श पर चलते हैं और बक्सों को, एक-एक करके, निशान लगी जगहों पर धकेलते हैं। आप धकेल सकते हैं पर कभी खींच नहीं सकते, इसलिए कोने में धकेला गया बक्सा वहीं रह जाता है: धकेलने से पहले सोचें।",
+    "यहाँ का हर लेवल kefche के लिए हल हो चुके गोदाम से उलटा चलकर बनाया गया है, जिससे साबित होता है कि वह हल हो सकता है और पता चलता है कि उसे कम से कम कितने धक्के चाहिए। तीन कठिनाइयों में से हर एक में 20 तय लेवल हैं, कुछ धक्कों से लेकर चालीस से ज़्यादा तक, और जब चाहें एक नया लेवल।",
+    "लेवल क्रम से खेलें और अपनी सबसे कम चालों का रिकॉर्ड तोड़ने की कोशिश करें, या ऑनलाइन दोस्तों से एक ही नए लेवल पर रेस लगाएँ।"
   ],
   "howToPlay": [
-    "Choose a fixed level, or a new level at a difficulty. The clock starts with the level.",
-    "Walk into a crate to push it one cell. You can't push two crates at once or pull one back.",
-    "A crate turns green with a tick when it's on a goal.",
-    "Undo takes back your last step, and Restart puts the level back as it began.",
-    "The level is solved when every goal has a crate."
+    "कोई तय लेवल चुनें, या किसी कठिनाई पर नया लेवल। घड़ी लेवल के साथ शुरू होती है।",
+    "बक्से को एक खाना धकेलने के लिए उसकी ओर चलें। आप एक साथ दो बक्से नहीं धकेल सकते, न किसी को वापस खींच सकते हैं।",
+    "जगह पर पहुँचा बक्सा सही के निशान के साथ हरा हो जाता है।",
+    "“वापस लें” आपका आख़िरी क़दम वापस लेता है, और “फिर से शुरू” लेवल को शुरुआत जैसा कर देता है।",
+    "जब हर जगह पर एक बक्सा हो, तो लेवल हल हो जाता है।"
   ],
   "controls": [
-    "Phones and tablets: swipe on the board or use the arrow pad to step. Tap a cell to walk there, or a crate next to you to push it.",
-    "Mouse: click a cell to walk there, or a crate next to you to push it.",
-    "Keyboard: arrow keys or WASD move, Z or Backspace undoes, R restarts.",
-    "Pause or start again from the bar above the game."
+    "फ़ोन और टैबलेट: क़दम के लिए बोर्ड पर स्वाइप करें या तीर वाला पैड इस्तेमाल करें। किसी खाने तक चलने के लिए उसे टैप करें, या धकेलने के लिए अपने बगल वाले बक्से को।",
+    "माउस: किसी खाने तक चलने के लिए उस पर क्लिक करें, या धकेलने के लिए अपने बगल वाले बक्से पर।",
+    "कीबोर्ड: तीर कुंजियाँ या WASD से चलें, Z या Backspace से वापस लें, R से फिर से शुरू।",
+    "खेल के ऊपर की पट्टी से रोकें या फिर से शुरू करें।"
   ],
   "tips": [
-    "Never push a crate into a corner that isn't a goal: it can't come out.",
-    "A crate against a wall can only slide along it. If that wall has no goal, the crate is stuck there.",
-    "Two crates side by side against a wall can't be separated.",
-    "Plan the last crates first: work out which crate goes on which goal before you start.",
-    "Undo is free. Use it as soon as a push looks wrong."
+    "बक्से को ऐसे कोने में कभी न धकेलें जो जगह न हो: वह बाहर नहीं आ सकता।",
+    "दीवार से सटा बक्सा बस उसके साथ-साथ खिसक सकता है। अगर उस दीवार पर कोई जगह न हो, तो बक्सा वहीं फँसा रहेगा।",
+    "दीवार से सटे अगल-बगल के दो बक्से अलग नहीं किए जा सकते।",
+    "आख़िरी बक्सों की योजना पहले बनाएँ: शुरू करने से पहले तय करें कि कौन-सा बक्सा किस जगह जाएगा।",
+    "वापस लेना मुफ़्त है। कोई धक्का ग़लत लगे, तो तुरंत इस्तेमाल करें।"
   ],
   "faq": [
     {
-      "question": "Is Box Pusher free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या गोदाम पहेली मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can every level be solved?",
-      "answer": "Yes. Each level is made by working backwards from the solved warehouse, so it always has a solution."
+      "question": "क्या हर लेवल हल हो सकता है?",
+      "answer": "हाँ। हर लेवल हल हो चुके गोदाम से उलटा चलकर बनाया जाता है, इसलिए उसका हल हमेशा होता है।"
     },
     {
-      "question": "What's the difference between fixed and new levels?",
-      "answer": "The 60 fixed levels are the same for everyone and remember your fewest moves. A new level is made fresh each time, and its best times count on the leaderboards."
+      "question": "तय और नए लेवलों में क्या फ़र्क़ है?",
+      "answer": "60 तय लेवल सबके लिए एक जैसे हैं और आपकी सबसे कम चालें याद रखते हैं। नया लेवल हर बार नए सिरे से बनता है, और उसके सबसे अच्छे समय लीडरबोर्ड पर गिने जाते हैं।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same fresh level at the same moment, and the first to put every crate on a goal wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सबको एक ही पल में वही नया लेवल मिलता है, और हर बक्सा अपनी जगह पर सबसे पहले पहुँचाने वाला जीतता है।"
     }
   ],
   "ui": {
@@ -52,19 +52,19 @@
     "newBest": "नया सबसे अच्छा समय!",
     "changeSize": "आकार बदलें",
     "boardLabel": "गोदाम",
-    "freshTitle": "नया स्तर",
-    "levelsTitle": "स्तर",
+    "freshTitle": "नया लेवल",
+    "levelsTitle": "लेवल",
     "easy": "आसान",
     "medium": "मध्यम",
     "hard": "कठिन",
     "difficulty": "कठिनाई",
-    "level": "स्तर",
-    "freshLevel": "नया स्तर",
-    "fixedLevel": "तय स्तर",
-    "levelLabel": "स्तर {level}",
-    "levelSolved": "स्तर {level}, {moves} चालों में हल",
-    "levelName": "{difficulty} · स्तर {level}",
-    "freshName": "{difficulty} · नया स्तर",
+    "level": "लेवल",
+    "freshLevel": "नया लेवल",
+    "fixedLevel": "तय लेवल",
+    "levelLabel": "लेवल {level}",
+    "levelSolved": "लेवल {level}, {moves} चालों में हल",
+    "levelName": "{difficulty} · लेवल {level}",
+    "freshName": "{difficulty} · नया लेवल",
     "pushes": "धक्के",
     "onGoals": "जगह पर",
     "onGoalsCount": "{total} में से {placed}",
@@ -77,9 +77,9 @@
     "down": "नीचे",
     "left": "बाएँ",
     "right": "दाएँ",
-    "undo": "पीछे लें",
+    "undo": "वापस लें",
     "restart": "फिर से शुरू",
-    "chooseLevel": "स्तर चुनें"
+    "chooseLevel": "लेवल चुनें"
   },
   "achievements": {
     "solver": {
@@ -92,8 +92,8 @@
     }
   },
   "leaderboards": {
-    "best-time-easy": "सर्वश्रेष्ठ समय · आसान · नया स्तर",
-    "best-time-medium": "सर्वश्रेष्ठ समय · मध्यम · नया स्तर",
-    "best-time-hard": "सर्वश्रेष्ठ समय · कठिन · नया स्तर"
+    "best-time-easy": "सर्वश्रेष्ठ समय · आसान · नया लेवल",
+    "best-time-medium": "सर्वश्रेष्ठ समय · मध्यम · नया लेवल",
+    "best-time-hard": "सर्वश्रेष्ठ समय · कठिन · नया लेवल"
   }
 }

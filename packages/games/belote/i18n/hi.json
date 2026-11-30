@@ -3,50 +3,50 @@
   "tagline": "दो टीमों के लिए बल्गेरियाई बेलोट: बोली, घोषणा और 151 तक खेल।",
   "description": "ब्राउज़र में बल्गेरियाई बेलोट मुफ़्त खेलें: बोली लगाएँ, डबल करें, अनुक्रम और बेलोट घोषित करें और साथी के साथ 151 तक खेलें। बॉट्स, एक डिवाइस या ऑनलाइन।",
   "about": [
-    "Belote is the most popular card game in Bulgaria, and this is the Bulgarian version, sometimes called bridge-belote. Four players play in two teams of two, partners sitting opposite each other, with a deck of 32 cards from seven to ace. Play goes counter-clockwise, to the right.",
-    "Each player is dealt five cards, and then the bidding begins. You can pass or call a contract higher than the last one: clubs, diamonds, hearts and spades make that suit trumps, No Trumps has no trumps and counts double, and All Trumps makes every suit a trump suit. The other team may double, and the bidders may redouble. When three players pass after a call, everyone gets three more cards and play begins.",
-    "You must follow suit; in a suit contract you must trump when you can't follow (and over-trump if you can) unless your partner is already winning. Points come from the cards taken, the last trick, declarations (sequences of three or more, four of a kind) and belote, the king and queen of trumps. The bidders must score more than their opponents, or everything goes to the opponents: they are inside. The first team to 151 game points wins. Play against bots, with friends on one device, or online, where the cards are dealt on our server."
+    "बेलोट बुल्गारिया का सबसे लोकप्रिय ताश का खेल है, और यह उसका बल्गेरियाई रूप है, जिसे कभी-कभी ब्रिज-बेलोट भी कहते हैं। चार खिलाड़ी दो-दो की दो टीमों में खेलते हैं, साथी आमने-सामने बैठते हैं, और सात से इक्के तक 32 पत्तों की गड्डी होती है। खेल घड़ी की उलटी दिशा में, यानी दाईं ओर, चलता है।",
+    "हर खिलाड़ी को पाँच पत्ते बाँटे जाते हैं, और फिर बोली शुरू होती है। आप पास कर सकते हैं या पिछली से ऊँची बोली लगा सकते हैं: चिड़ी, ईंट, पान और हुकुम उस रंग को तुरुप बनाते हैं, “बिना तुरुप” में कोई तुरुप नहीं होता और अंक दोगुने गिने जाते हैं, और “सब तुरुप” हर रंग को तुरुप बना देता है। दूसरी टीम डबल कर सकती है, और बोली लगाने वाले रीडबल। किसी बोली के बाद तीन खिलाड़ी पास करें, तो सबको तीन पत्ते और मिलते हैं और खेल शुरू होता है।",
+    "रंग मिलाना ज़रूरी है; रंग वाली बोली में, रंग न हो तो तुरुप लगाना ज़रूरी है (और हो सके तो ऊँचा तुरुप), जब तक आपका साथी पहले से न जीत रहा हो। अंक जीते गए पत्तों, आख़िरी हाथ, घोषणाओं (तीन या ज़्यादा का क्रम, एक जैसे चार पत्ते) और बेलोट, यानी तुरुप के बादशाह और बेगम, से मिलते हैं। बोली लगाने वालों को विरोधियों से ज़्यादा अंक लाने होते हैं, वरना सब कुछ विरोधियों को जाता है: वे “अंदर” हो जाते हैं। 151 खेल-अंक पहले पाने वाली टीम जीतती है। बॉट्स के ख़िलाफ़, एक डिवाइस पर दोस्तों के साथ, या ऑनलाइन खेलें, जहाँ पत्ते हमारे सर्वर पर बाँटे जाते हैं।"
   ],
   "howToPlay": [
-    "Play vs bots or Play on this device. You and the player opposite are a team; play goes counter-clockwise.",
-    "With five cards each, bid: pass, or call a higher contract (clubs, diamonds, hearts, spades, No Trumps, All Trumps). Opponents may double; the bidders may redouble.",
-    "After three passes, everyone gets three more cards. Declarations are made automatically: tierce 20, quarte 50, quinte 100, four jacks 200, four nines 150, four aces, kings, queens or tens 100. Only the team with the best sequence scores its sequences.",
-    "Follow suit. In a suit contract, if you can't, trump (and over-trump if you can), unless your partner is winning. On a trump lead, and in All Trumps, play higher if you can.",
-    "Trumps: J 20, 9 14, A 11, 10 10, K 4, Q 3. Other suits: A 11, 10 10, K 4, Q 3, J 2. The last trick is 10, belote 20, all eight tricks 90 more. No Trumps counts double.",
-    "The bidders must score more than the opponents, or all points go to the opponents. The first team to 151 wins."
+    "“बॉट्स के ख़िलाफ़ खेलें” या “इसी डिवाइस पर खेलें”। आप और सामने वाला खिलाड़ी एक टीम हैं; खेल घड़ी की उलटी दिशा में चलता है।",
+    "हर किसी के पाँच पत्तों के साथ बोली लगाएँ: पास, या ऊँची बोली (चिड़ी, ईंट, पान, हुकुम, बिना तुरुप, सब तुरुप)। विरोधी डबल कर सकते हैं; बोली लगाने वाले रीडबल।",
+    "तीन पास के बाद सबको तीन पत्ते और मिलते हैं। घोषणाएँ अपने आप होती हैं: तीन का क्रम 20, चार का क्रम 50, पाँच का क्रम 100, चार गुलाम 200, चार नहले 150, चार इक्के, बादशाह, बेगम या दहले 100। सिर्फ़ सबसे अच्छे क्रम वाली टीम को अपने क्रमों के अंक मिलते हैं।",
+    "रंग मिलाएँ। रंग वाली बोली में, रंग न हो तो तुरुप लगाएँ (और हो सके तो ऊँचा तुरुप), जब तक आपका साथी न जीत रहा हो। तुरुप से शुरुआत होने पर, और “सब तुरुप” में, हो सके तो ऊँचा पत्ता खेलें।",
+    "तुरुप: J 20, 9 14, A 11, 10 10, K 4, Q 3। बाक़ी रंग: A 11, 10 10, K 4, Q 3, J 2। आख़िरी हाथ 10, बेलोट 20, आठों हाथ 90 और। “बिना तुरुप” दोगुना गिना जाता है।",
+    "बोली लगाने वालों को विरोधियों से ज़्यादा अंक लाने होते हैं, वरना सारे अंक विरोधियों को जाते हैं। 151 पहले पाने वाली टीम जीतती है।"
   ],
   "controls": [
-    "Phones and tablets: tap a call to bid. Tap a card to lift it and tap it again to play, or drag it up.",
-    "Mouse: click a call or a card.",
-    "Keyboard: Tab to the calls and press Enter. Move through your hand with the arrow keys and press Enter to play.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "फ़ोन और टैबलेट: बोली लगाने के लिए बोली टैप करें। पत्ता उठाने के लिए उसे टैप करें और खेलने के लिए फिर टैप करें, या ऊपर खींचें।",
+    "माउस: बोली या पत्ते पर क्लिक करें।",
+    "कीबोर्ड: Tab से बोलियों तक जाएँ और Enter दबाएँ। तीर कुंजियों से अपने पत्तों में चलें और खेलने के लिए Enter दबाएँ।",
+    "एक डिवाइस पर बारियों के बीच स्क्रीन आपके पत्ते ढक लेती है: डिवाइस आगे दें, और अगला खिलाड़ी अपने पत्ते देखने के लिए टैप करता है।"
   ],
   "tips": [
-    "The jack and nine are the strongest trumps: with both, a suit contract is usually safe.",
-    "No Trumps wants aces and guarded tens; All Trumps wants jacks and nines.",
-    "Give points to your partner when they're winning the trick: a ten or an ace is worth 10 or 11.",
-    "Double only when you're sure: a doubled contract that's made scores double for the bidders."
+    "गुलाम और नहला सबसे ताक़तवर तुरुप हैं: दोनों हों तो रंग वाली बोली आम तौर पर सुरक्षित है।",
+    "“बिना तुरुप” के लिए इक्के और सुरक्षित दहले चाहिए; “सब तुरुप” के लिए गुलाम और नहले।",
+    "जब साथी हाथ जीत रहा हो तो उसे अंक दें: दहला या इक्का 10 या 11 का होता है।",
+    "डबल तभी करें जब पक्का हो: डबल की गई बोली पूरी हो जाए तो बोली लगाने वालों को दोगुने अंक मिलते हैं।"
   ],
   "faq": [
     {
-      "question": "Is Belote free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या बेलोट मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Which rules does this Belote use?",
-      "answer": "Bulgarian rules: 32 cards, teams of two, play counter-clockwise, contracts from clubs to All Trumps with double and redouble, declarations and belote, and a game to 151."
+      "question": "यह बेलोट कौन-से नियम मानता है?",
+      "answer": "बल्गेरियाई नियम: 32 पत्ते, दो-दो की टीमें, घड़ी की उलटी दिशा में खेल, चिड़ी से “सब तुरुप” तक की बोलियाँ डबल और रीडबल के साथ, घोषणाएँ और बेलोट, और 151 तक का खेल।"
     },
     {
-      "question": "What does it mean to be inside?",
-      "answer": "The bidding team scored no more than the opponents. Then all the points of the deal go to the opponents."
+      "question": "“अंदर” होने का क्या मतलब है?",
+      "answer": "बोली लगाने वाली टीम विरोधियों से ज़्यादा अंक नहीं ला पाई। तब उस बँटाई के सारे अंक विरोधियों को जाते हैं।"
     },
     {
-      "question": "Do I have to announce declarations?",
-      "answer": "No. kefche announces tierces, quartes, quintes, carrés and belote for you, as play starts and when you play the king or queen of trumps."
+      "question": "क्या घोषणाएँ ख़ुद बतानी पड़ती हैं?",
+      "answer": "नहीं। kefche आपके लिए क्रम, चौकड़ी और बेलोट की घोषणा करता है, खेल शुरू होते समय और जब आप तुरुप का बादशाह या बेगम खेलते हैं।"
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand. Calls and declarations are public, as at a real table."
+      "question": "क्या ऑनलाइन दूसरे खिलाड़ी मेरे पत्ते देख सकते हैं?",
+      "answer": "नहीं। ऑनलाइन पत्ते हमारे सर्वर पर बाँटे जाते हैं, जो हर खिलाड़ी को सिर्फ़ उसके अपने पत्ते भेजता है। बोलियाँ और घोषणाएँ सबके सामने होती हैं, जैसे असली टेबल पर।"
     }
   ],
   "ui": {

@@ -1,51 +1,51 @@
 {
   "name": "समुद्री युद्ध",
   "tagline": "अपना बेड़ा छिपाएँ, फिर दूसरे का बेड़ा खोजकर डुबोएँ, एक-एक खाना।",
-  "description": "ब्राउज़र में समुद्री युद्ध मुफ़्त खेलें: 10 × 10 ग्रिड में पाँच जहाज़ छिपाएँ और पहले दूसरे का बेड़ा डुबोएँ। बॉट्स के विरुद्ध, एक डिवाइस पर या ऑनलाइन।",
+  "description": "ब्राउज़र में समुद्री युद्ध मुफ़्त खेलें: 10 × 10 ग्रिड में पाँच जहाज़ छिपाएँ और पहले दूसरे का बेड़ा डुबोएँ। बॉट्स के ख़िलाफ़, एक डिवाइस पर या ऑनलाइन।",
   "about": [
-    "Sea Battle is the pencil-and-paper game of hidden ships, played on squared paper in classrooms everywhere. Each player hides a fleet on a 10 × 10 grid and takes turns firing at the other's waters, one square at a time.",
-    "Your fleet has five ships, of 5, 4, 3, 3 and 2 squares, each in a straight line across or down; ships can't overlap. A shot is a miss, a hit, or, when the last square of a ship is hit, a sinking, and the whole ship is shown.",
-    "Sink all five ships before the other player sinks yours. Play taking turns, or let a hit fire again. Online, both fleets are kept on our server, so nobody can peek at the other's grid."
+    "समुद्री युद्ध छिपे जहाज़ों का काग़ज़-पेंसिल वाला खेल है, जो हर जगह कक्षाओं में चौख़ाने वाले काग़ज़ पर खेला जाता है। हर खिलाड़ी 10 × 10 ग्रिड पर एक बेड़ा छिपाता है और बारी-बारी से दूसरे के पानी में गोला दागता है, एक बार में एक खाना।",
+    "आपके बेड़े में पाँच जहाज़ हैं, 5, 4, 3, 3 और 2 खानों के, हर एक आड़ी या खड़ी सीधी लाइन में; जहाज़ एक-दूसरे पर नहीं चढ़ सकते। गोला या तो चूकता है, या लगता है, या, जब किसी जहाज़ का आख़िरी खाना लगे, उसे डुबो देता है, और पूरा जहाज़ दिख जाता है।",
+    "दूसरे खिलाड़ी के आपके जहाज़ डुबोने से पहले उसके पाँचों जहाज़ डुबो दें। बारी-बारी से खेलें, या निशाना लगने पर फिर से चलाने दें। ऑनलाइन दोनों बेड़े हमारे सर्वर पर रखे जाते हैं, ताकि कोई दूसरे की ग्रिड में झाँक न सके।"
   ],
   "howToPlay": [
-    "Choose taking turns or shooting again after a hit, then Play vs bots, Play on this device, or create a room.",
-    "Place your fleet: pick a ship, then tap the square where it starts. Rotate turns it across or down.",
-    "Drag a placed ship to move it, or press Random to place the rest. Press Ready when all five are in.",
-    "Then fire: tap a square of the other player's waters. A dot is a miss, a cross a hit.",
-    "A sunk ship is shown whole. Your own waters, below, show where the other player has fired.",
-    "On one device, pass it on when asked, so nobody sees the other fleet."
+    "बारी-बारी या निशाना लगने पर फिर से चलाना चुनें, फिर “बॉट्स के ख़िलाफ़ खेलें”, “इसी डिवाइस पर खेलें”, या रूम बनाएँ।",
+    "अपना बेड़ा रखें: कोई जहाज़ चुनें, फिर वह खाना टैप करें जहाँ से वह शुरू हो। “घुमाएँ” उसे आड़ा या खड़ा करता है।",
+    "रखे गए जहाज़ को हटाने के लिए उसे खींचें, या बाक़ी रखने के लिए “अपने-आप” दबाएँ। पाँचों रखे जाने पर “तैयार” दबाएँ।",
+    "फिर गोला दागें: दूसरे खिलाड़ी के पानी का कोई खाना टैप करें। बिंदु चूक है, क्रॉस निशाना।",
+    "डूबा जहाज़ पूरा दिखता है। नीचे आपका अपना पानी दिखाता है कि दूसरे खिलाड़ी ने कहाँ गोले दागे।",
+    "एक डिवाइस पर, कहे जाने पर उसे आगे दें, ताकि कोई दूसरा बेड़ा न देखे।"
   ],
   "controls": [
-    "Phones and tablets: tap to place and fire; drag a placed ship to move it.",
-    "Mouse: click to place and fire; drag a placed ship to move it.",
-    "Keyboard: Tab to a grid, the arrow keys to move between squares, Enter to place or fire."
+    "फ़ोन और टैबलेट: रखने और गोला दागने के लिए टैप करें; रखे जहाज़ को हटाने के लिए खींचें।",
+    "माउस: रखने और गोला दागने के लिए क्लिक करें; रखे जहाज़ को हटाने के लिए खींचें।",
+    "कीबोर्ड: Tab से किसी ग्रिड तक जाएँ, खानों के बीच चलने के लिए तीर कुंजियाँ, रखने या दागने के लिए Enter।"
   ],
   "tips": [
-    "Every ship covers a square of each colour on a checkerboard: hunt on one colour first.",
-    "After a hit, try the four squares around it; after two in a line, keep going along it.",
-    "Don't line your ships up along the edges: that's where many players look first.",
-    "Ships far apart are harder to find than a cluster."
+    "शतरंज के बोर्ड जैसे रंगों में, हर जहाज़ हर रंग के कम से कम एक खाने को ढकता है: पहले एक रंग पर खोजें।",
+    "निशाना लगने के बाद उसके चारों ओर के चार खाने आज़माएँ; एक लाइन में दो लगें, तो उसी लाइन में आगे बढ़ें।",
+    "अपने जहाज़ किनारों के साथ न सजाएँ: कई खिलाड़ी पहले वहीं देखते हैं।",
+    "दूर-दूर रखे जहाज़ एक झुंड से ज़्यादा मुश्किल से मिलते हैं।"
   ],
   "faq": [
     {
-      "question": "Is Sea Battle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या समुद्री युद्ध मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can ships touch?",
-      "answer": "Yes, they may touch, but not overlap. Each ship lies in a straight line across or down."
+      "question": "क्या जहाज़ एक-दूसरे को छू सकते हैं?",
+      "answer": "हाँ, छू सकते हैं, पर एक-दूसरे पर नहीं चढ़ सकते। हर जहाज़ आड़ी या खड़ी सीधी लाइन में होता है।"
     },
     {
-      "question": "Can the other player see my fleet?",
-      "answer": "No. Online, both fleets are kept on our server; your browser only learns where your own shots landed."
+      "question": "क्या दूसरा खिलाड़ी मेरा बेड़ा देख सकता है?",
+      "answer": "नहीं। ऑनलाइन दोनों बेड़े हमारे सर्वर पर रखे जाते हैं; आपके ब्राउज़र को बस यह पता चलता है कि आपके अपने गोले कहाँ गिरे।"
     },
     {
-      "question": "What does \"shoot again\" do?",
-      "answer": "With it on, a hit fires again at once, as in many schoolyard rules. With it off, players simply take turns."
+      "question": "“फिर से चलाएँ” क्या करता है?",
+      "answer": "चालू हो, तो निशाना लगने पर तुरंत फिर से गोला दागा जाता है, जैसा स्कूल के कई नियमों में होता है। बंद हो, तो खिलाड़ी बस बारी-बारी से खेलते हैं।"
     },
     {
-      "question": "Can I play on one phone with a friend?",
-      "answer": "Yes. Play on this device asks you to pass the phone between turns, so neither of you sees the other's ships."
+      "question": "क्या एक फ़ोन पर दोस्त के साथ खेल सकते हैं?",
+      "answer": "हाँ। “इसी डिवाइस पर खेलें” बारियों के बीच फ़ोन आगे देने को कहता है, ताकि आप दोनों में से कोई दूसरे के जहाज़ न देखे।"
     }
   ],
   "ui": {

@@ -1,47 +1,47 @@
 {
   "name": "बिलियर्ड्स",
   "tagline": "एट-बॉल: अपना समूह डालें, फिर काली गेंद।",
-  "description": "ब्राउज़र में मुफ़्त बिलियर्ड्स खेलें: असली गेंद भौतिकी, फ़ॉलो और ड्रॉ के साथ एट-बॉल पूल, तीन स्तरों के बॉट्स के विरुद्ध, एक डिवाइस पर या ऑनलाइन।",
+  "description": "ब्राउज़र में मुफ़्त बिलियर्ड्स खेलें: असली गेंद भौतिकी, फ़ॉलो और ड्रॉ के साथ एट-बॉल पूल, तीन लेवलों के बॉट्स के ख़िलाफ़, एक डिवाइस पर या ऑनलाइन।",
   "about": [
-    "Billiards is eight-ball pool on a full table in your browser. Aim the cue ball, choose the power and the spin, and shoot. Every ball on the table rolls, collides and bounces off the cushions as real ones do, so a good shot plans where the cue ball stops as well as which ball drops.",
-    "Break the rack, then claim a group: the first ball you pot after the break makes solids (1 to 7) or stripes (9 to 15) yours. Pot every ball of your group and then the black 8 to win. Keep shooting as long as you pot your own balls. Pot the cue ball, miss everything, or hit the other group first, and your opponent gets the cue ball in hand to place anywhere.",
-    "Play against bots of three strengths, pass one device between two, or play a friend online. Alone, practise clearing the whole table with the 8 last in as few shots as you can."
+    "बिलियर्ड्स आपके ब्राउज़र में पूरी टेबल पर एट-बॉल पूल है। क्यू बॉल का निशाना लगाएँ, ताक़त और स्पिन चुनें, और शॉट मारें। टेबल की हर गेंद असली गेंदों की तरह लुढ़कती, टकराती और कुशनों से लौटती है, इसलिए अच्छा शॉट सिर्फ़ यह नहीं सोचता कि कौन-सी गेंद गिरेगी, बल्कि यह भी कि क्यू बॉल कहाँ रुकेगी।",
+    "रैक तोड़ें, फिर एक समूह अपनाएँ: ब्रेक के बाद आप जो पहली गेंद डालते हैं, वह सॉलिड (1 से 7) या धारीदार (9 से 15) को आपका बनाती है। अपने समूह की हर गेंद और फिर काली 8 डालकर जीतें। जब तक अपनी गेंदें डालते रहें, शॉट मारते रहें। क्यू बॉल गिरा दें, कुछ भी न लगे, या पहले दूसरे समूह की गेंद लगे, तो विरोधी को क्यू बॉल हाथ में मिलती है, जिसे वह कहीं भी रख सकता है।",
+    "तीन ताक़तों वाले बॉट्स के ख़िलाफ़ खेलें, दो लोग एक डिवाइस बारी-बारी से इस्तेमाल करें, या ऑनलाइन किसी दोस्त से खेलें। अकेले, पूरी टेबल को कम से कम शॉट में साफ़ करने का अभ्यास करें, 8 को आख़िर में डालते हुए।"
   ],
   "howToPlay": [
-    "Aim by pointing at the table (or dragging on a touch screen). The dotted line shows where the cue ball meets the first ball and where that ball goes.",
-    "Set the power and the spin, then press Shoot. Follow makes the cue ball run on after a hit, draw brings it back.",
-    "After the break, your first potted ball decides your group: solids or stripes.",
-    "Pot all of your group, then the 8. Potting the 8 early, or with a foul, loses.",
-    "A foul gives the other player the cue ball in hand: tap the table to place it."
+    "टेबल पर इशारा करके (या टच स्क्रीन पर खींचकर) निशाना लगाएँ। बिंदुओं वाली रेखा दिखाती है कि क्यू बॉल पहली गेंद से कहाँ मिलती है और वह गेंद कहाँ जाती है।",
+    "ताक़त और स्पिन तय करें, फिर “शॉट मारें” दबाएँ। फ़ॉलो से क्यू बॉल टक्कर के बाद आगे बढ़ती रहती है, ड्रॉ से वापस लौटती है।",
+    "ब्रेक के बाद आपकी पहली डाली गई गेंद आपका समूह तय करती है: सॉलिड या धारीदार।",
+    "अपने समूह की सारी गेंदें डालें, फिर 8। 8 को पहले, या फ़ाउल के साथ, डालने पर हार होती है।",
+    "फ़ाउल होने पर दूसरे खिलाड़ी को क्यू बॉल हाथ में मिलती है: उसे रखने के लिए टेबल टैप करें।"
   ],
   "controls": [
-    "Phones and tablets: drag on the table to aim; tap to place the cue ball when it's in hand. Use the sliders for power and spin.",
-    "Mouse: point to aim, click to place the cue ball in hand.",
-    "Keyboard: Tab to the Direction, Power and Spin sliders and use the arrow keys, then Tab to Shoot and press Enter or Space."
+    "फ़ोन और टैबलेट: निशाना लगाने के लिए टेबल पर खींचें; क्यू बॉल हाथ में हो तो उसे रखने के लिए टैप करें। ताक़त और स्पिन के लिए स्लाइडर इस्तेमाल करें।",
+    "माउस: निशाने के लिए इशारा करें, हाथ में मिली क्यू बॉल रखने के लिए क्लिक करें।",
+    "कीबोर्ड: Tab से दिशा, ताक़त और स्पिन के स्लाइडरों तक जाएँ और तीर कुंजियाँ इस्तेमाल करें, फिर Tab से “शॉट मारें” तक जाकर Enter या Space दबाएँ।"
   ],
   "tips": [
-    "Aim at the ghost ball: the cue ball has to touch the object ball on the side away from the pocket.",
-    "Thin cuts need more power and send the cue ball off fast; play them gently near a pocket.",
-    "Use draw to stop the cue ball from following an object ball into the pocket.",
-    "With the cue ball in hand, place it for an easy straight shot rather than a hard long one.",
-    "Leave the 8 near a pocket for when your group is cleared."
+    "भूत गेंद पर निशाना लगाएँ: क्यू बॉल को निशाने वाली गेंद को पॉकेट से दूर वाली तरफ़ छूना होता है।",
+    "पतले कट के लिए ज़्यादा ताक़त चाहिए और वे क्यू बॉल को तेज़ी से भेजते हैं; पॉकेट के पास उन्हें हल्के से खेलें।",
+    "ड्रॉ इस्तेमाल करें ताकि क्यू बॉल निशाने वाली गेंद के पीछे-पीछे पॉकेट में न चली जाए।",
+    "क्यू बॉल हाथ में हो तो उसे कठिन लंबे शॉट के बजाय आसान सीधे शॉट के लिए रखें।",
+    "8 को किसी पॉकेट के पास छोड़ें, उस वक़्त के लिए जब आपका समूह साफ़ हो जाए।"
   ],
   "faq": [
     {
-      "question": "Is Billiards free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या बिलियर्ड्स मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "What happens if the 8 goes down on the break?",
-      "answer": "It goes back on its spot and play goes on. Potting it any other time before your group is cleared loses the game."
+      "question": "ब्रेक पर 8 गिर जाए तो क्या होता है?",
+      "answer": "वह अपनी जगह लौट आती है और खेल चलता रहता है। अपना समूह साफ़ करने से पहले किसी और समय उसे डालने पर आप खेल हार जाते हैं।"
     },
     {
-      "question": "What is a foul?",
-      "answer": "Potting the cue ball, hitting no ball at all, or hitting the other player's group (or the 8 too early) first. After a foul, the other player places the cue ball anywhere."
+      "question": "फ़ाउल क्या है?",
+      "answer": "क्यू बॉल गिरा देना, कोई गेंद न लगना, या पहले दूसरे खिलाड़ी के समूह की गेंद (या बहुत जल्दी 8) लगना। फ़ाउल के बाद दूसरा खिलाड़ी क्यू बॉल कहीं भी रखता है।"
     },
     {
-      "question": "Can I practise alone?",
-      "answer": "Yes. Choose one player and clear the table, with the 8 last. Your score is the number of shots you took."
+      "question": "क्या अकेले अभ्यास कर सकते हैं?",
+      "answer": "हाँ। एक खिलाड़ी चुनें और टेबल साफ़ करें, 8 आख़िर में। आपका स्कोर आपके लिए गए शॉट्स की गिनती है।"
     }
   ],
   "ui": {

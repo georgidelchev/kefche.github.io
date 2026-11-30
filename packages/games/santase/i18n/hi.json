@@ -3,50 +3,50 @@
   "tagline": "बल्गेरियाई छियासठ: जोड़ियाँ, बंद करना और 66 तक दौड़।",
   "description": "ब्राउज़र में सांतासे, बल्गेरियाई छियासठ, मुफ़्त खेलें: जोड़ियाँ, नहले की अदला-बदली, ढेर बंद करना और 66 तक दौड़। बॉट के साथ, एक डिवाइस पर या ऑनलाइन।",
   "about": [
-    "Santase is the Bulgarian Sixty-Six, a quick card game for two. It uses 24 cards: the nine, jack, queen, king, ten and ace of each suit. Each player gets six cards, and the next card is turned face up to show trumps, lying under the stock.",
-    "While the stock lasts, you may play any card: the higher card of the suit led, or a trump, takes the trick, and then each player draws a card, the winner first. Once the stock is gone, or closed, the rules get strict: you must follow suit and beat the card if you can, or trump if you can't follow.",
-    "Cards are worth points: ace 11, ten 10, king 4, queen 3, jack 2, nine nothing. A king and queen of the same suit make a marriage, worth 20, or 40 in trumps. The first to reach 66 points wins the deal: one game point, two if the other has less than 33, three if they haven't taken a trick. The first player to 11 game points wins the game. Play against a bot, with a friend on one device, or online."
+    "सांतासे बल्गेरियाई छियासठ है, दो लोगों के लिए ताश का एक तेज़ खेल। इसमें 24 पत्ते होते हैं: हर रंग का नहला, गुलाम, बेगम, बादशाह, दहला और इक्का। हर खिलाड़ी को छह पत्ते मिलते हैं, और अगला पत्ता तुरुप दिखाने के लिए खोलकर गड्डी के नीचे रखा जाता है।",
+    "जब तक गड्डी है, आप कोई भी पत्ता चल सकते हैं: चले गए रंग का बड़ा पत्ता, या तुरुप, हाथ ले जाता है, और फिर हर खिलाड़ी एक पत्ता उठाता है, जीतने वाला पहले। गड्डी ख़त्म या बंद होते ही नियम सख़्त हो जाते हैं: रंग मिलाना और हो सके तो पत्ता काटना ज़रूरी है, या रंग न हो तो तुरुप लगाना।",
+    "पत्तों के अंक होते हैं: इक्का 11, दहला 10, बादशाह 4, बेगम 3, गुलाम 2, नहला कुछ नहीं। एक ही रंग के बादशाह और बेगम जोड़ी बनाते हैं, जिसके 20 अंक, या तुरुप में 40। जो सबसे पहले 66 अंक तक पहुँचे, वह बँटाई जीतता है: एक खेल-अंक, दो अगर दूसरे के 33 से कम हों, तीन अगर उसने एक भी हाथ न लिया हो। 11 खेल-अंक पहले पाने वाला खिलाड़ी खेल जीतता है। बॉट के ख़िलाफ़, एक डिवाइस पर दोस्त के साथ, या ऑनलाइन खेलें।"
   ],
   "howToPlay": [
-    "Play vs bots or Play on this device. Each player gets six cards; the face-up card under the stock shows trumps.",
-    "While the stock lasts, play any card. The higher card of the suit led, or a trump, wins; then the winner draws first.",
-    "Lead a king or a queen while holding its partner to announce a marriage: 20, or 40 in trumps. It counts once you've taken a trick.",
-    "When you lead, you may swap the nine of trumps for the face-up trump card, or close the stock: from then on, nobody draws and the strict rules apply.",
-    "Once the stock is gone or closed, follow suit and beat the card if you can, or trump if you can't follow.",
-    "Reach 66 to win the deal: 1 game point, 2 if the other has under 33, 3 if they took no trick. If you close and fall short, the other gets 2. First to 11 wins."
+    "“बॉट्स के ख़िलाफ़ खेलें” या “इसी डिवाइस पर खेलें”। हर खिलाड़ी को छह पत्ते मिलते हैं; गड्डी के नीचे खुला पत्ता तुरुप दिखाता है।",
+    "जब तक गड्डी है, कोई भी पत्ता चलें। चले गए रंग का बड़ा पत्ता, या तुरुप, जीतता है; फिर जीतने वाला पहले उठाता है।",
+    "जोड़ी का ऐलान करने के लिए बादशाह या बेगम से शुरुआत करें जबकि उसका साथी आपके पास हो: 20, या तुरुप में 40। यह तब गिनी जाती है जब आप कोई हाथ ले चुके हों।",
+    "जब आप शुरुआत करें, तो तुरुप का नहला खुले तुरुप पत्ते से बदल सकते हैं, या गड्डी बंद कर सकते हैं: उसके बाद कोई नहीं उठाता और सख़्त नियम लागू होते हैं।",
+    "गड्डी ख़त्म या बंद होने के बाद रंग मिलाएँ और हो सके तो पत्ता काटें, या रंग न हो तो तुरुप लगाएँ।",
+    "बँटाई जीतने के लिए 66 तक पहुँचें: 1 खेल-अंक, 2 अगर दूसरे के 33 से कम हों, 3 अगर उसने कोई हाथ न लिया हो। अगर आप बंद करें और कम रह जाएँ, तो दूसरे को 2 मिलते हैं। 11 पहले पाने वाला जीतता है।"
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Swap the nine and Close are buttons below your hand.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter. Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "फ़ोन और टैबलेट: पत्ता उठाने के लिए उसे टैप करें और खेलने के लिए फिर टैप करें, या ऊपर खींचें। “नहला बदलें” और “बंद करें” आपके पत्तों के नीचे के बटन हैं।",
+    "माउस: पत्ता खेलने के लिए उस पर क्लिक करें।",
+    "कीबोर्ड: तीर कुंजियों से अपने पत्तों में चलें और Enter दबाएँ। Tab बटनों तक पहुँचाता है।",
+    "एक डिवाइस पर बारियों के बीच स्क्रीन आपके पत्ते ढक लेती है: डिवाइस आगे दें, और अगला खिलाड़ी अपने पत्ते देखने के लिए टैप करता है।"
   ],
   "tips": [
-    "Keep your marriages: leading one is worth 20 or 40 at once.",
-    "While the stock is open, don't waste trumps on cheap tricks: take aces and tens with them.",
-    "Count your points. When you're close to 66 and strong in trumps, closing the stock can win the deal before the other catches up.",
-    "Swap the nine for the trump card when you can: you get a better trump for nothing."
+    "अपनी जोड़ियाँ बचाकर रखें: एक से शुरुआत करते ही 20 या 40 मिलते हैं।",
+    "गड्डी खुली हो तो सस्ते हाथों पर तुरुप बर्बाद न करें: उनसे इक्के और दहले लें।",
+    "अपने अंक गिनते रहें। जब आप 66 के क़रीब हों और तुरुप में मज़बूत, तो गड्डी बंद करना दूसरे के पकड़ने से पहले बँटाई जिता सकता है।",
+    "जब हो सके, नहले को तुरुप पत्ते से बदलें: आपको मुफ़्त में बेहतर तुरुप मिलता है।"
   ],
   "faq": [
     {
-      "question": "Is Santase free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या सांतासे मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "What is a marriage?",
-      "answer": "The king and queen of one suit. Lead one of them while holding the other to announce it: 20 points, or 40 in trumps."
+      "question": "जोड़ी क्या है?",
+      "answer": "एक रंग के बादशाह और बेगम। ऐलान करने के लिए उनमें से एक से शुरुआत करें जबकि दूसरा आपके पास हो: 20 अंक, या तुरुप में 40।"
     },
     {
-      "question": "What does closing do?",
-      "answer": "It stops the drawing: the strict rules apply at once, and you must reach 66 with the cards left, or the other player gets 2 game points."
+      "question": "बंद करने से क्या होता है?",
+      "answer": "उठाना रुक जाता है: सख़्त नियम तुरंत लागू होते हैं, और आपको बचे पत्तों से 66 तक पहुँचना होता है, वरना दूसरे खिलाड़ी को 2 खेल-अंक मिलते हैं।"
     },
     {
-      "question": "Do I have to say when I reach 66?",
-      "answer": "No. kefche ends the deal as soon as you have 66 points."
+      "question": "क्या 66 तक पहुँचने पर बताना पड़ता है?",
+      "answer": "नहीं। जैसे ही आपके 66 अंक होते हैं, kefche बँटाई ख़त्म कर देता है।"
     },
     {
-      "question": "Can the other player see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and the trump card."
+      "question": "क्या ऑनलाइन दूसरा खिलाड़ी मेरे पत्ते देख सकता है?",
+      "answer": "नहीं। ऑनलाइन पत्ते हमारे सर्वर पर बाँटे जाते हैं, जो हर खिलाड़ी को सिर्फ़ उसके अपने पत्ते और तुरुप का पत्ता भेजता है।"
     }
   ],
   "ui": {

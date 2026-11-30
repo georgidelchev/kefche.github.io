@@ -1,48 +1,48 @@
 {
-  "name": "बत्ती बुझाओ",
+  "name": "बत्ती गुल",
   "tagline": "हर दबाव एक बत्ती और उसके पड़ोसियों को पलटता है। सब बुझा दें।",
-  "description": "ब्राउज़र में बत्ती बुझाओ मुफ़्त खेलें: हर दबाव एक बत्ती और पड़ोसियों को पलटता है। पूरी ग्रिड अंधेरी करें, अकेले या ऑनलाइन।",
+  "description": "ब्राउज़र में बत्ती गुल मुफ़्त खेलें: हर दबाव एक बत्ती और पड़ोसियों को पलटता है। पूरी ग्रिड अंधेरी करें, अकेले या ऑनलाइन।",
   "about": [
-    "Lights Off is a small grid of lights with one simple rule: pressing a light switches it, and also switches the lights directly above, below, left and right of it. Some lights start on. Your job is to turn every one of them off.",
-    "It sounds easy until you try. Every press changes up to five lights, so fixing one corner tends to undo another. There's a pattern to it, though: the order of presses doesn't matter, and pressing the same light twice does nothing at all, so every solution is really just a set of lights to press once.",
-    "Each puzzle is made by pressing random lights on a dark board, so there is always a way back. When you finish, the game tells you the fewest presses that would have done it. Play 4 × 4 up to 7 × 7, alone or racing friends online."
+    "बत्ती गुल बत्तियों की एक छोटी ग्रिड है जिसका एक सीधा नियम है: किसी बत्ती को दबाने से वह पलटती है, और उसके ठीक ऊपर, नीचे, बाएँ और दाएँ की बत्तियाँ भी। कुछ बत्तियाँ जलती हुई शुरू होती हैं। आपको उनमें से हर एक बुझानी है।",
+    "आज़माने तक आसान लगता है। हर दबाव पाँच तक बत्तियाँ बदलता है, इसलिए एक कोना ठीक करना अक्सर दूसरा बिगाड़ देता है। फिर भी इसमें एक पैटर्न है: दबाने का क्रम मायने नहीं रखता, और एक ही बत्ती दो बार दबाने से कुछ नहीं होता, इसलिए हर हल असल में बस एक-एक बार दबाई जाने वाली बत्तियों का एक सेट है।",
+    "हर पहेली अँधेरे बोर्ड पर बेतरतीब बत्तियाँ दबाकर बनाई जाती है, इसलिए वापसी का रास्ता हमेशा होता है। पूरा होने पर खेल बताता है कि कम से कम कितने दबाव में यह हो सकता था। 4 × 4 से 7 × 7 तक खेलें, अकेले या ऑनलाइन दोस्तों से रेस लगाते हुए।"
   ],
   "howToPlay": [
-    "Choose a size to start. The clock starts with the puzzle.",
-    "Tap a light to press it. It switches on or off, and so do its neighbours above, below, left and right.",
-    "Lights on the edge have fewer neighbours, and corner lights fewer still.",
-    "Turn every light off to finish.",
-    "Your time and presses are shown at the end, along with the fewest presses possible."
+    "शुरू करने के लिए आकार चुनें। घड़ी पहेली के साथ शुरू होती है।",
+    "किसी बत्ती को दबाने के लिए टैप करें। वह जलती या बुझती है, और उसके ऊपर, नीचे, बाएँ और दाएँ के पड़ोसी भी।",
+    "किनारे की बत्तियों के पड़ोसी कम होते हैं, और कोने वाली के और भी कम।",
+    "पूरा करने के लिए हर बत्ती बुझा दें।",
+    "आख़िर में आपका समय और दबाव दिखते हैं, साथ में कम से कम संभव दबाव।"
   ],
   "controls": [
-    "Phones and tablets: tap a light.",
-    "Mouse: click a light.",
-    "Keyboard: move with the arrow keys and press Enter or Space to press a light.",
-    "Pause or start a new puzzle from the bar above the game."
+    "फ़ोन और टैबलेट: किसी बत्ती को टैप करें।",
+    "माउस: किसी बत्ती पर क्लिक करें।",
+    "कीबोर्ड: तीर कुंजियों से चलें और बत्ती दबाने के लिए Enter या Space दबाएँ।",
+    "खेल के ऊपर की पट्टी से रोकें या नई पहेली शुरू करें।"
   ],
   "tips": [
-    "Work row by row: for each light still on, press the one directly below it. At the end, only the bottom row is left.",
-    "The bottom row's pattern tells you which lights in the top row to press first; then sweep down again.",
-    "Pressing a light twice undoes it, so never press the same light twice in a row.",
-    "The order doesn't matter: you can press the lights of a solution in any order.",
-    "On larger grids, the row-by-row method is reliable even when you can't see the shortcut."
+    "पंक्ति-दर-पंक्ति चलें: अब भी जल रही हर बत्ती के ठीक नीचे वाली बत्ती दबाएँ। आख़िर में सिर्फ़ नीचे की पंक्ति बचती है।",
+    "नीचे की पंक्ति का पैटर्न बताता है कि ऊपर की पंक्ति की कौन-सी बत्तियाँ पहले दबानी हैं; फिर से नीचे तक चलें।",
+    "बत्ती दो बार दबाने से वह पहले जैसी हो जाती है, इसलिए एक ही बत्ती लगातार दो बार कभी न दबाएँ।",
+    "क्रम मायने नहीं रखता: हल की बत्तियाँ किसी भी क्रम में दबा सकते हैं।",
+    "बड़ी ग्रिडों पर पंक्ति-दर-पंक्ति तरीक़ा भरोसेमंद है, तब भी जब छोटा रास्ता न दिखे।"
   ],
   "faq": [
     {
-      "question": "Is Lights Off free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या बत्ती गुल मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can every puzzle be solved?",
-      "answer": "Yes. Each puzzle is made by pressing random lights on a dark board, so pressing the same lights again would always clear it."
+      "question": "क्या हर पहेली हल हो सकती है?",
+      "answer": "हाँ। हर पहेली अँधेरे बोर्ड पर बेतरतीब बत्तियाँ दबाकर बनाई जाती है, इसलिए वही बत्तियाँ फिर दबाने से वह हमेशा साफ़ हो जाएगी।"
     },
     {
-      "question": "What is the 'fewest presses' at the end?",
-      "answer": "The smallest number of presses that solves that starting position, worked out by the game. Matching it is a good challenge."
+      "question": "आख़िर में दिखने वाले “कम से कम दबाव” क्या हैं?",
+      "answer": "उस शुरुआती स्थिति को हल करने वाले दबावों की सबसे छोटी संख्या, जो खेल ख़ुद निकालता है। उसकी बराबरी करना अच्छी चुनौती है।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same lights at the same moment, and the first to turn them all off wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सबको एक ही पल में वही बत्तियाँ मिलती हैं, और सबसे पहले सब बुझाने वाला जीतता है।"
     }
   ],
   "ui": {

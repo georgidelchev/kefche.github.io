@@ -3,55 +3,55 @@
   "tagline": "हर दिन एक छोटी 5 × 5 क्रॉसवर्ड पहेली।",
   "description": "मिनी क्रॉसवर्ड मुफ़्त खेलें: रोज़ की आम शब्दों वाली 5 × 5 पहेली, बनाए रखने के लिए सिलसिला, और जब चाहें अभ्यास।",
   "about": [
-    "Mini Crossword is a small daily crossword: a 5 × 5 grid with about ten clues, across and down, that you can solve over a cup of coffee. Every answer is an everyday word, and every clue was written for kefche.",
-    "Everyone gets the same puzzle each day in their language, and a new one comes at midnight UTC. Solve it day after day to build your streak; your games, wins and times are kept for you. When you're done, share your time with friends without giving away a single answer.",
-    "Want more? Practice gives you another puzzle whenever you like, and you can race friends in a room on the same grid. Stuck? Check your letters, reveal a square, or reveal the lot. Mini Crossword is played in English and Bulgarian."
+    "मिनी क्रॉसवर्ड एक छोटी रोज़ की क्रॉसवर्ड पहेली है: लगभग दस संकेतों वाली 5 × 5 ग्रिड, बाएँ से दाएँ और ऊपर से नीचे, जिसे आप एक कप चाय के साथ हल कर सकते हैं। हर उत्तर रोज़मर्रा का शब्द है, और हर संकेत kefche के लिए लिखा गया है।",
+    "हर दिन सबको अपनी भाषा में एक ही पहेली मिलती है, और नई पहेली UTC आधी रात को आती है। अपना सिलसिला बनाने के लिए इसे रोज़ हल करें; आपके खेल, जीतें और समय आपके लिए रखे जाते हैं। पूरा होने पर अपना समय दोस्तों से साझा करें, एक भी उत्तर बताए बिना।",
+    "और चाहिए? अभ्यास जब चाहें एक और पहेली देता है, और आप एक रूम में उसी ग्रिड पर दोस्तों से रेस लगा सकते हैं। अटक गए? अपने अक्षर जाँचें, एक खाना खोलें, या सब खोल दें। मिनी क्रॉसवर्ड अंग्रेज़ी और बल्गेरियाई में खेला जाता है।"
   ],
   "howToPlay": [
-    "Choose today's puzzle or practice.",
-    "Pick a square: the clue for its word shows above the grid, and the word is highlighted. Pick the same square again to switch between across and down.",
-    "Type the letters. Each one moves you on to the next empty square of the word, and at the end of a word on to the next clue.",
-    "Check marks wrong letters with a slash; Reveal shows the chosen square's letter, with a corner mark. Reveal all gives up and shows the answers.",
-    "The puzzle is solved when every square holds its letter. Today's puzzle counts once a day towards your streak."
+    "आज की पहेली या अभ्यास चुनें।",
+    "कोई खाना चुनें: उसके शब्द का संकेत ग्रिड के ऊपर दिखता है, और शब्द चमकता है। बाएँ से दाएँ और ऊपर से नीचे के बीच बदलने के लिए वही खाना फिर चुनें।",
+    "अक्षर टाइप करें। हर अक्षर आपको शब्द के अगले ख़ाली खाने पर ले जाता है, और शब्द के अंत में अगले संकेत पर।",
+    "“जाँचें” ग़लत अक्षरों पर तिरछी रेखा लगाता है; “खोलें” चुने हुए खाने का अक्षर कोने के निशान के साथ दिखाता है। “सब खोलें” हार मानकर उत्तर दिखा देता है।",
+    "जब हर खाने में उसका अक्षर हो, तो पहेली हल हो जाती है। आज की पहेली दिन में एक बार आपके सिलसिले में गिनी जाती है।"
   ],
   "controls": [
-    "Phones and tablets: tap a square, then the letters on the keyboard below. Tap the square again to switch direction.",
-    "Keyboard: type the letters, Backspace to delete, the arrow keys to move, Enter for the next clue.",
-    "Mouse: click a square or a clue in the lists.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А), and the on-screen keyboard can switch between the phonetic and БДС layouts."
+    "फ़ोन और टैबलेट: कोई खाना टैप करें, फिर नीचे के कीबोर्ड पर अक्षर। दिशा बदलने के लिए खाना फिर टैप करें।",
+    "कीबोर्ड: अक्षर टाइप करें, मिटाने के लिए Backspace, चलने के लिए तीर कुंजियाँ, अगले संकेत के लिए Enter।",
+    "माउस: किसी खाने पर या सूचियों में किसी संकेत पर क्लिक करें।",
+    "बल्गेरियाई में, सिरिलिक के बिना कीबोर्ड ध्वनि के हिसाब से टाइप करता है (A से А बनता है), और स्क्रीन वाला कीबोर्ड ध्वन्यात्मक और БДС लेआउट के बीच बदल सकता है।"
   ],
   "tips": [
-    "Start with the clues you're sure of: every letter you place helps the words that cross it.",
-    "Short words fill fastest. A three-letter answer often unlocks two longer ones.",
-    "Read a clue's tense and number: a clue in the past wants an answer in the past.",
-    "A blank in a clue (___) is a word that fills it.",
-    "Practice puzzles are a good warm-up that won't touch your streak."
+    "उन संकेतों से शुरू करें जिनके बारे में आप पक्के हैं: रखा गया हर अक्षर उसे काटने वाले शब्दों में मदद करता है।",
+    "छोटे शब्द सबसे जल्दी भरते हैं। तीन अक्षरों का उत्तर अक्सर दो लंबे उत्तर खोल देता है।",
+    "संकेत का काल और वचन पढ़ें: भूतकाल वाला संकेत भूतकाल वाला उत्तर चाहता है।",
+    "संकेत में ख़ाली जगह (___) वह शब्द है जो उसे भरता है।",
+    "अभ्यास वाली पहेलियाँ अच्छी तैयारी हैं जो आपके सिलसिले को नहीं छूतीं।"
   ],
   "faq": [
     {
-      "question": "Is Mini Crossword free?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या मिनी क्रॉसवर्ड मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "When does the puzzle change?",
-      "answer": "At midnight UTC, the same moment for everyone. The menu shows how long until the next one."
+      "question": "पहेली कब बदलती है?",
+      "answer": "UTC आधी रात को, सबके लिए एक ही पल में। मेनू दिखाता है कि अगली पहेली में कितना समय बाक़ी है।"
     },
     {
-      "question": "How is my streak kept?",
-      "answer": "With an account, on your profile, so it follows you to any device. As a guest, on this device. A streak counts the days in a row you solved the puzzle; revealing it all ends the streak."
+      "question": "मेरा सिलसिला कैसे रखा जाता है?",
+      "answer": "खाते के साथ, आपकी प्रोफ़ाइल पर, इसलिए वह किसी भी डिवाइस पर आपके साथ रहता है। मेहमान के रूप में, इसी डिवाइस पर। सिलसिला उन लगातार दिनों को गिनता है जब आपने पहेली हल की; सब खोल देने से सिलसिला टूट जाता है।"
     },
     {
-      "question": "Can I leave and come back?",
-      "answer": "Yes. Today's puzzle is kept on this device as you go, with your time so far, so it carries on where you left it."
+      "question": "क्या बीच में छोड़कर बाद में लौट सकते हैं?",
+      "answer": "हाँ। आज की पहेली खेलते-खेलते इसी डिवाइस पर रखी जाती है, अब तक के आपके समय के साथ, इसलिए वह वहीं से जारी रहती है जहाँ आपने छोड़ी थी।"
     },
     {
-      "question": "Does using help count against me?",
-      "answer": "Checks and revealed squares still count as solved, and the end screen says how much help you used. Only Reveal all counts as a loss."
+      "question": "क्या मदद लेना मेरे ख़िलाफ़ गिना जाता है?",
+      "answer": "जाँच और खोले गए खानों के बाद भी पहेली हल गिनी जाती है, और आख़िरी स्क्रीन बताती है कि आपने कितनी मदद ली। सिर्फ़ “सब खोलें” हार गिना जाता है।"
     }
   ],
   "ui": {
     "chooseGame": "खेल चुनें",
-    "loadFailed": "पहेली लोड नहीं हुई। फिर कोशिश करें।",
+    "loadFailed": "पहेली लोड नहीं हुई। फिर से कोशिश करें।",
     "loading": "पहेली तैयार हो रही है…",
     "loadingToday": "आज की पहेली आ रही है…",
     "noPuzzleToday": "आज कोई पहेली नहीं है। अभ्यास आज़माएँ।",
@@ -70,20 +70,20 @@
     "downN": "{n} ऊपर से नीचे",
     "prevClue": "पिछला संकेत",
     "nextClue": "अगला संकेत",
-    "cell": "पंक्ति {row}, स्तंभ {col}: {letter}",
-    "cellEmpty": "पंक्ति {row}, स्तंभ {col}, खाली",
-    "cellWrong": "गलत",
+    "cell": "पंक्ति {row}, कॉलम {col}: {letter}",
+    "cellEmpty": "पंक्ति {row}, कॉलम {col}, ख़ाली",
+    "cellWrong": "ग़लत",
     "cellRevealed": "खोला गया",
     "check": "जाँचें",
-    "checkAllRight": "अब तक कोई गलत अक्षर नहीं",
-    "checkWrong": "गलत अक्षर: {n}",
+    "checkAllRight": "अब तक कोई ग़लत अक्षर नहीं",
+    "checkWrong": "ग़लत अक्षर: {n}",
     "revealSquare": "खोलें",
     "revealAll": "सब खोलें",
     "revealAllSure": "पक्का? सब खोलें",
     "revealedNote": "उत्तर खोल दिए गए हैं",
     "solvedIn": "{time} में हल!",
     "helpUsed": "मदद: {checks} जाँच, {reveals} खाने खोले",
-    "share": "साझा करें",
+    "share": "शेयर करें",
     "shared": "कॉपी हुआ: आपका समय, बिना उत्तर।",
     "shareDaily": "kefche मिनी क्रॉसवर्ड {day}: {result}",
     "sharePractice": "kefche मिनी क्रॉसवर्ड, अभ्यास: {result}",
@@ -105,7 +105,7 @@
     "spreadRow": "{label}: {n}",
     "packOption": "पहेलियाँ इस भाषा में",
     "packEn": "अंग्रेज़ी",
-    "packBg": "बुल्गारियाई"
+    "packBg": "बल्गेरियाई"
   },
   "achievements": {
     "played": {

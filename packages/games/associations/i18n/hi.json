@@ -1,46 +1,46 @@
 {
   "name": "जुड़ते शब्द",
-  "tagline": "वह शब्द लिखें जो बाकी सब लिखेंगे, और हर मेल पर अंक पाएँ।",
-  "description": "जुड़ते शब्द मुफ़्त खेलें: 2 से 8 खिलाड़ी एक शब्द देखकर वह लिखते हैं जो बाकी लिखेंगे, हर मेल पर अंक। बॉट्स के विरुद्ध, एक डिवाइस पर या ऑनलाइन।",
+  "tagline": "वह शब्द लिखें जो बाक़ी सब लिखेंगे, और हर मेल पर अंक पाएँ।",
+  "description": "जुड़ते शब्द मुफ़्त खेलें: 2 से 8 खिलाड़ी एक शब्द देखकर वह लिखते हैं जो बाक़ी लिखेंगे, हर मेल पर अंक। बॉट्स के ख़िलाफ़, एक डिवाइस पर या ऑनलाइन।",
   "about": [
-    "Associations is a quick party game of thinking alike, for 2 to 8 players. Each round shows a word, like Beach or Winter, and everyone writes the first word they think the others will write.",
-    "You score a point for every other player who wrote the same word as you: sand and sand match, and so do Ice cream and ice-cream, since case, spaces and accents don't count. Nobody wins by being clever; you win by being in tune.",
-    "Play 5 or 8 rounds; the most points win, and a tie is shared. Online, every answer is held on our server until everyone has written, so nobody can copy."
+    "जुड़ते शब्द एक जैसा सोचने का तेज़ पार्टी खेल है, 2 से 8 खिलाड़ियों के लिए। हर दौर में एक शब्द आता है, जैसे समुद्र-तट या सर्दी, और हर कोई वह पहला शब्द लिखता है जो उसे लगता है कि बाक़ी लोग लिखेंगे।",
+    "हर उस दूसरे खिलाड़ी के लिए आपको एक अंक मिलता है जिसने आपके जैसा ही शब्द लिखा: रेत और रेत मेल खाते हैं, और Ice cream और ice-cream भी, क्योंकि बड़े-छोटे अक्षर, स्पेस और मात्रा-चिह्न नहीं गिने जाते। चतुराई से कोई नहीं जीतता; जीतता वह है जो सबके सुर में सुर मिलाए।",
+    "5 या 8 दौर खेलें; सबसे ज़्यादा अंक वाला जीतता है, और बराबरी में जीत बँट जाती है। ऑनलाइन हर जवाब तब तक हमारे सर्वर पर रखा रहता है जब तक सब लिख न लें, ताकि कोई नक़ल न कर सके।"
   ],
   "howToPlay": [
-    "Choose the language of the words and 5 or 8 rounds, then Play vs bots, Play on this device, or create a room.",
-    "Read the word, then write the one you think everyone else will write, and press Send.",
-    "Your word stays hidden until everyone has written; then all are shown.",
-    "You get a point for each other player who wrote the same word.",
-    "After the last round, the most points win."
+    "शब्दों की भाषा और 5 या 8 दौर चुनें, फिर “बॉट्स के ख़िलाफ़ खेलें”, “इसी डिवाइस पर खेलें”, या रूम बनाएँ।",
+    "शब्द पढ़ें, फिर वह शब्द लिखें जो आपको लगता है बाक़ी सब लिखेंगे, और “भेजें” दबाएँ।",
+    "सबके लिखने तक आपका शब्द छिपा रहता है; फिर सबके शब्द दिखाए जाते हैं।",
+    "हर उस दूसरे खिलाड़ी के लिए एक अंक मिलता है जिसने वही शब्द लिखा।",
+    "आख़िरी दौर के बाद सबसे ज़्यादा अंक वाला जीतता है।"
   ],
   "controls": [
-    "Phones and tablets: tap the field, type your word, then Send.",
-    "Mouse and keyboard: type your word and press Enter.",
-    "Letters, digits, spaces, apostrophes and hyphens, up to 24."
+    "फ़ोन और टैबलेट: लिखने की जगह टैप करें, अपना शब्द टाइप करें, फिर “भेजें”।",
+    "माउस और कीबोर्ड: अपना शब्द टाइप करें और Enter दबाएँ।",
+    "अक्षर, अंक, स्पेस, एपॉस्ट्रॉफ़ी और हाइफ़न, 24 तक।"
   ],
   "tips": [
-    "Go for the obvious: the most common word is usually the best.",
-    "Watch what the others wrote before: some players think alike.",
-    "One word is safer than two.",
-    "Bots know the most common associations; hard ones go straight for them."
+    "सबसे सीधा शब्द चुनें: सबसे आम शब्द आम तौर पर सबसे अच्छा होता है।",
+    "देखें कि दूसरों ने पहले क्या लिखा था: कुछ खिलाड़ी एक जैसा सोचते हैं।",
+    "दो शब्दों से एक शब्द ज़्यादा सुरक्षित है।",
+    "बॉट्स सबसे आम जुड़ाव जानते हैं; कठिन बॉट सीधे उन्हीं को चुनते हैं।"
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या यह मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Do spelling and capitals matter?",
-      "answer": "Capitals, spaces, hyphens and accents on Latin letters don't. Spelling does: write the word as the others would."
+      "question": "क्या वर्तनी और बड़े अक्षर मायने रखते हैं?",
+      "answer": "बड़े अक्षर, स्पेस, हाइफ़न और लैटिन अक्षरों के चिह्न नहीं। वर्तनी रखती है: शब्द वैसे लिखें जैसे दूसरे लिखेंगे।"
     },
     {
-      "question": "Which languages are there?",
-      "answer": "English and Bulgarian words for now; more languages are coming."
+      "question": "कौन-सी भाषाएँ हैं?",
+      "answer": "अभी अंग्रेज़ी और बल्गेरियाई शब्द; और भाषाएँ आ रही हैं।"
     },
     {
-      "question": "Can others see my word first?",
-      "answer": "No. Online, every answer is held on our server until everyone has written."
+      "question": "क्या दूसरे मेरा शब्द पहले देख सकते हैं?",
+      "answer": "नहीं। ऑनलाइन हर जवाब तब तक हमारे सर्वर पर रखा रहता है जब तक सब लिख न लें।"
     }
   ],
   "ui": {
@@ -52,7 +52,7 @@
     "answerLine": "{name}: {word} (+{points})",
     "scores": "अंक",
     "roundN": "दौर {n} / {total}",
-    "hint": "वह शब्द लिखें जो आपके हिसाब से बाकी लिखेंगे।",
+    "hint": "वह शब्द लिखें जो आपके हिसाब से बाक़ी लिखेंगे।",
     "yourAnswer": "आपका शब्द",
     "send": "भेजें",
     "invalid": "अक्षर, अंक, स्पेस, एपॉस्ट्रॉफ़ी या हाइफ़न: 24 तक।",

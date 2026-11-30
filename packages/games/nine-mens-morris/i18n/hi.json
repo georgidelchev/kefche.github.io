@@ -3,51 +3,51 @@
   "tagline": "तीन गोटियाँ एक लाइन में लगाकर विरोधी की एक गोटी हटाएँ।",
   "description": "ब्राउज़र में नाइन मेन्स मॉरिस मुफ़्त खेलें: गोटियाँ रखें, चलें और उड़ाएँ, मिल बनाएँ। बॉट, दोस्त या ऑनलाइन।",
   "about": [
-    "Nine Men's Morris is a strategy game for two players that goes back to the Roman Empire. The board is three squares, one inside the other, joined at the middle of each side, for 24 points in all. Each player has nine pieces, and the aim is to line up three of them along a line of the board, a mill.",
-    "Every mill you close lets you remove one of your opponent's pieces. The game has three phases: first you take turns placing your nine pieces on empty points; then you move them, one step along a line at a time; and when a player is down to three pieces, they may fly a piece to any empty point. That last phase is an option you can turn off.",
-    "You win when your opponent has only two pieces left, or can't make a move. Here you can play against a bot on three levels, with a friend on one device, or online, with an optional timer or a chess-style clock."
+    "नाइन मेन्स मॉरिस दो खिलाड़ियों का रणनीति खेल है जो रोमन साम्राज्य के ज़माने तक जाता है। बोर्ड तीन वर्ग हैं, एक के अंदर दूसरा, हर भुजा के बीच में जुड़े, कुल 24 बिंदु। हर खिलाड़ी के पास नौ गोटियाँ होती हैं, और लक्ष्य उनमें से तीन को बोर्ड की किसी लाइन पर एक कतार में लगाना है, जिसे मिल कहते हैं।",
+    "आपकी बनाई हर मिल आपको विरोधी की एक गोटी हटाने देती है। खेल के तीन चरण हैं: पहले आप बारी-बारी से अपनी नौ गोटियाँ ख़ाली बिंदुओं पर रखते हैं; फिर उन्हें चलाते हैं, एक बार में लाइन पर एक क़दम; और जब किसी खिलाड़ी के पास तीन गोटियाँ बचें, तो वह किसी गोटी को किसी भी ख़ाली बिंदु पर उड़ा सकता है। यह आख़िरी चरण एक विकल्प है जिसे आप बंद कर सकते हैं।",
+    "जब विरोधी के पास सिर्फ़ दो गोटियाँ बचें, या वह कोई चाल न चल सके, तो आप जीतते हैं। यहाँ आप तीन लेवलों वाले बॉट के ख़िलाफ़, एक डिवाइस पर दोस्त के साथ, या ऑनलाइन खेल सकते हैं, चाहें तो टाइमर या शतरंज जैसी घड़ी के साथ।"
   ],
   "howToPlay": [
-    "Choose whether flying is on, then Play vs bots or Play on this device. The first player starts.",
-    "Placing: take turns putting a piece on any empty point until both players have placed all nine.",
-    "Moving: on your turn, move one of your pieces along a line to the next empty point.",
-    "When you line up three of your pieces, remove one of your opponent's. Pieces in a mill are safe unless every piece they have is in one.",
-    "With flying on, a player with three pieces may move one to any empty point. A player with two pieces, or with no legal move, loses. The game is drawn if the same position appears three times, or after 50 moves without a capture."
+    "चुनें कि उड़ान चालू है या नहीं, फिर “बॉट्स के ख़िलाफ़ खेलें” या “इसी डिवाइस पर खेलें”। पहला खिलाड़ी शुरू करता है।",
+    "रखना: बारी-बारी से किसी भी ख़ाली बिंदु पर गोटी रखें, जब तक दोनों खिलाड़ी अपनी सारी नौ गोटियाँ न रख दें।",
+    "चलाना: अपनी बारी पर अपनी कोई गोटी लाइन के साथ अगले ख़ाली बिंदु तक चलाएँ।",
+    "जब आप अपनी तीन गोटियाँ एक कतार में लगाएँ, तो विरोधी की एक गोटी हटाएँ। मिल में खड़ी गोटियाँ सुरक्षित हैं, जब तक उसकी हर गोटी किसी मिल में न हो।",
+    "उड़ान चालू हो, तो तीन गोटियों वाला खिलाड़ी कोई गोटी किसी भी ख़ाली बिंदु पर ले जा सकता है। दो गोटियों वाला, या बिना किसी सही चाल वाला खिलाड़ी हारता है। अगर एक ही स्थिति तीन बार आए, या बिना कुछ मारे 50 चालें हो जाएँ, तो खेल ड्रॉ है।"
   ],
   "controls": [
-    "Phones and tablets: tap an empty point to place a piece. Later, tap one of your pieces, then the point it should move to.",
-    "When a move closes a mill, the pieces you may take are outlined in red: tap one to remove it.",
-    "Keyboard: move between points with the arrow keys and press Enter or Space to choose.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "फ़ोन और टैबलेट: गोटी रखने के लिए किसी ख़ाली बिंदु को टैप करें। बाद में अपनी कोई गोटी टैप करें, फिर वह बिंदु जहाँ उसे जाना है।",
+    "जब कोई चाल मिल बनाए, तो जो गोटियाँ आप ले सकते हैं उनके चारों ओर लाल रेखा होती है: हटाने के लिए एक टैप करें।",
+    "कीबोर्ड: तीर कुंजियों से बिंदुओं के बीच चलें और चुनने के लिए Enter या Space दबाएँ।",
+    "बॉट्स के ख़िलाफ़ “वापस लें” आपकी आख़िरी चाल और बॉट का जवाब वापस लेता है।"
   ],
   "tips": [
-    "Don't rush to make mills while placing. Points where several lines meet, like the middle of each side, give you more choices later.",
-    "A double mill, where moving one piece back and forth opens and closes a mill every turn, usually wins the game.",
-    "Keep your pieces mobile. A player whose pieces are all blocked loses.",
-    "Watch for two of your opponent's pieces on a line with an empty third point, and block it.",
-    "When your opponent is down to three pieces and flying, they can close a mill anywhere: block every line they're one piece away from."
+    "गोटियाँ रखते समय मिल बनाने की जल्दी न करें। जहाँ कई लाइनें मिलती हैं, जैसे हर भुजा का बीच, वे बिंदु बाद में ज़्यादा विकल्प देते हैं।",
+    "दोहरी मिल, जिसमें एक गोटी को आगे-पीछे करने से हर बारी एक मिल खुलती और बंद होती है, आम तौर पर खेल जिता देती है।",
+    "अपनी गोटियाँ चलने लायक़़ रखें। जिस खिलाड़ी की सारी गोटियाँ रुकी हों, वह हारता है।",
+    "देखें कि कहीं किसी लाइन पर विरोधी की दो गोटियाँ हों और तीसरा बिंदु ख़ाली, और उसे रोकें।",
+    "जब विरोधी तीन गोटियों पर हो और उड़ रहा हो, तो वह कहीं भी मिल बना सकता है: हर उस लाइन को रोकें जिससे वह एक गोटी दूर है।"
   ],
   "faq": [
     {
-      "question": "Is Nine Men's Morris free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या नाइन मेन्स मॉरिस मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can I remove a piece that's in a mill?",
-      "answer": "Only if all of your opponent's pieces are in mills. Otherwise you must take one that isn't."
+      "question": "क्या मिल में खड़ी गोटी हटा सकते हैं?",
+      "answer": "सिर्फ़ तब जब विरोधी की सारी गोटियाँ मिलों में हों। वरना आपको ऐसी गोटी लेनी होगी जो मिल में न हो।"
     },
     {
-      "question": "What is flying?",
-      "answer": "When a player has only three pieces left, they may move a piece to any empty point instead of along a line. You can turn this rule off before you start."
+      "question": "उड़ान क्या है?",
+      "answer": "जब किसी खिलाड़ी के पास सिर्फ़ तीन गोटियाँ बचें, तो वह कोई गोटी लाइन के साथ चलाने के बजाय किसी भी ख़ाली बिंदु पर ले जा सकता है। शुरू करने से पहले आप यह नियम बंद कर सकते हैं।"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy takes mills when it sees them but often plays carelessly. Medium looks a few moves ahead. Hard looks as far ahead as its time allows and also values mobility and blocking."
+      "question": "बॉट्स कितने मज़बूत हैं?",
+      "answer": "आसान बॉट दिखने पर मिल बनाता है पर अक्सर लापरवाही से खेलता है। मध्यम कुछ चाल आगे देखता है। कठिन उतना आगे देखता है जितना उसका समय इजाज़त दे, और गोटियों के चलने लायक़़ होने और रोकने को भी अहमियत देता है।"
     }
   ],
   "ui": {
     "boardLabel": "नाइन मेन्स मॉरिस बोर्ड",
-    "pointEmpty": "{point}, खाली",
+    "pointEmpty": "{point}, ख़ाली",
     "pointPiece": "{point}, {name}",
     "selected": "चुनी गई",
     "target": "यहाँ चलें",
@@ -60,7 +60,7 @@
     "promptMove": "एक गोटी चलें।",
     "promptRemove": "मिल! {name} की एक गोटी हटाएँ।",
     "onBoard": "बोर्ड पर",
-    "inHand": "रखनी बाकी",
+    "inHand": "रखनी बाक़ी",
     "cancel": "रद्द करें",
     "undo": "वापस लें",
     "flying": "उड़ान",

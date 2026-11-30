@@ -3,46 +3,46 @@
   "tagline": "बिंदुओं के बीच रेखाएँ खींचें और सबसे ज़्यादा बॉक्स बंद करें।",
   "description": "ब्राउज़र में डॉट्स और बॉक्स मुफ़्त खेलें: रेखाएँ खींचें, बॉक्स बंद करें और फिर से चाल चलें। बॉट्स या दोस्तों के साथ एक ही डिवाइस पर, 2 से 5 खिलाड़ी।",
   "about": [
-    "Dots and Boxes is a pencil-and-paper classic. The board is a grid of dots. Players take turns drawing one line between two neighbouring dots, across or down. Whoever draws the fourth side of a box claims it, marks it with their colour, and must draw another line straight away. When every line is drawn, the player with the most boxes wins.",
-    "Early on, the game seems calm: everyone draws lines that don't give anything away. Then the safe lines run out, and every new line hands boxes to someone. From that moment the game is about chains, rows of boxes that fall one after another once the first is opened. Good players count chains long before then, and sometimes give away two boxes on purpose to win the rest.",
-    "Here you can play against bots on three levels, or pass one device around for up to five players. The grid grows with the number of players: 4 × 4 boxes for two, 5 × 5 for three, 6 × 5 for four and 6 × 6 for five. Every player's boxes show their shape as well as a colour."
+    "डॉट्स और बॉक्स काग़ज़-पेंसिल वाला पुराना खेल है। बोर्ड बिंदुओं की एक ग्रिड है। खिलाड़ी बारी-बारी से दो पास-पास के बिंदुओं के बीच एक रेखा खींचते हैं, आड़ी या खड़ी। जो किसी बॉक्स की चौथी भुजा खींचता है, वह उसे अपना बना लेता है, अपने रंग से निशान लगाता है, और उसे तुरंत एक और रेखा खींचनी होती है। जब हर रेखा खिंच जाए, तो सबसे ज़्यादा बॉक्स वाला खिलाड़ी जीतता है।",
+    "शुरू में खेल शांत लगता है: सब ऐसी रेखाएँ खींचते हैं जो कुछ नहीं देतीं। फिर सुरक्षित रेखाएँ ख़त्म हो जाती हैं, और हर नई रेखा किसी को बॉक्स थमा देती है। उस पल से खेल कड़ियों का है, बॉक्सों की वे पंक्तियाँ जो पहला खुलते ही एक के बाद एक गिरती हैं। अच्छे खिलाड़ी बहुत पहले से कड़ियाँ गिनते हैं, और कभी-कभी बाक़ी जीतने के लिए जान-बूझकर दो बॉक्स दे देते हैं।",
+    "यहाँ आप तीन लेवलों वाले बॉट्स के ख़िलाफ़ खेल सकते हैं, या पाँच खिलाड़ियों तक के बीच एक डिवाइस घुमा सकते हैं। ग्रिड खिलाड़ियों की संख्या के साथ बढ़ती है: दो के लिए 4 × 4 बॉक्स, तीन के लिए 5 × 5, चार के लिए 6 × 5 और पाँच के लिए 6 × 6। हर खिलाड़ी के बॉक्स पर रंग के साथ उसका आकार भी दिखता है।"
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device, and the number of players.",
-    "On your turn, draw one line between two neighbouring dots, across or down.",
-    "If your line closes a box, the box is yours and you draw again. One line can close two boxes at once.",
-    "If your line closes no box, the next player goes.",
-    "When every line is drawn, the most boxes wins. Players tied for the most share the win."
+    "“बॉट्स के ख़िलाफ़ खेलें” या “इसी डिवाइस पर खेलें” चुनें, और खिलाड़ियों की संख्या।",
+    "अपनी बारी पर दो पास-पास के बिंदुओं के बीच एक रेखा खींचें, आड़ी या खड़ी।",
+    "अगर आपकी रेखा कोई बॉक्स बंद करे, तो बॉक्स आपका और आप फिर रेखा खींचते हैं। एक रेखा एक साथ दो बॉक्स बंद कर सकती है।",
+    "अगर आपकी रेखा कोई बॉक्स बंद न करे, तो अगले खिलाड़ी की बारी।",
+    "जब हर रेखा खिंच जाए, तो सबसे ज़्यादा बॉक्स वाला जीतता है। सबसे ज़्यादा पर बराबर खिलाड़ी जीत बाँटते हैं।"
   ],
   "controls": [
-    "Phones and tablets: tap a line between two dots.",
-    "Mouse: click a line; it lights up in your colour first.",
-    "Keyboard: move between lines with the arrow keys and press Enter or Space to draw.",
-    "Against bots, Undo takes back your last line and the bots' replies."
+    "फ़ोन और टैबलेट: दो बिंदुओं के बीच की रेखा टैप करें।",
+    "माउस: किसी रेखा पर क्लिक करें; वह पहले आपके रंग में चमकती है।",
+    "कीबोर्ड: तीर कुंजियों से रेखाओं के बीच चलें और खींचने के लिए Enter या Space दबाएँ।",
+    "बॉट्स के ख़िलाफ़ “वापस लें” आपकी आख़िरी रेखा और बॉट्स के जवाब वापस लेता है।"
   ],
   "tips": [
-    "Avoid drawing the third side of a box. The next player will close it and go again.",
-    "Count the safe lines left. Whoever draws the last safe line forces the next player to open a chain.",
-    "When you have to give something away, open the shortest chain.",
-    "When you take a long chain, consider leaving the last two boxes: the other player takes them and must open the next chain for you.",
-    "With more players, watch who goes after you: they get whatever you leave open."
+    "किसी बॉक्स की तीसरी भुजा खींचने से बचें। अगला खिलाड़ी उसे बंद करके फिर खेलेगा।",
+    "बची सुरक्षित रेखाएँ गिनें। आख़िरी सुरक्षित रेखा खींचने वाला अगले खिलाड़ी को कड़ी खोलने पर मजबूर करता है।",
+    "जब कुछ देना ही पड़े, तो सबसे छोटी कड़ी खोलें।",
+    "लंबी कड़ी लेते समय आख़िरी दो बॉक्स छोड़ने के बारे में सोचें: दूसरा खिलाड़ी उन्हें लेगा और आपके लिए अगली कड़ी खोलनी होगी।",
+    "ज़्यादा खिलाड़ियों में देखें कि आपके बाद कौन है: जो आप खुला छोड़ेंगे, वह उसे मिलेगा।"
   ],
   "faq": [
     {
-      "question": "Is Dots and Boxes free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या डॉट्स और बॉक्स मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "How many players can play?",
-      "answer": "Two to five. Play against bots, share one phone, tablet or computer, or play online in a room or a quick match."
+      "question": "कितने खिलाड़ी खेल सकते हैं?",
+      "answer": "दो से पाँच। बॉट्स के ख़िलाफ़ खेलें, एक फ़ोन, टैबलेट या कंप्यूटर साझा करें, या ऑनलाइन किसी रूम या क्विक मैच में खेलें।"
     },
     {
-      "question": "Why did I get another turn?",
-      "answer": "Closing a box always earns another line. If that line closes a box too, you keep going."
+      "question": "मुझे एक और बारी क्यों मिली?",
+      "answer": "बॉक्स बंद करने पर हमेशा एक और रेखा मिलती है। अगर वह रेखा भी कोई बॉक्स बंद करे, तो आप खेलते रहते हैं।"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy often gives boxes away. Medium never draws a third side while it can avoid it. Hard also plays the endgame, counting chains and giving away two boxes on purpose to keep control."
+      "question": "बॉट्स कितने मज़बूत हैं?",
+      "answer": "आसान बॉट अक्सर बॉक्स दे देता है। मध्यम जब तक बच सके, कभी तीसरी भुजा नहीं खींचता। कठिन अंत का खेल भी खेलता है, कड़ियाँ गिनता है और नियंत्रण बनाए रखने के लिए जान-बूझकर दो बॉक्स दे देता है।"
     }
   ],
   "ui": {

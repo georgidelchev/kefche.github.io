@@ -4339,6 +4339,16 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
   - **Checked across every Arabic string:** no Latin comma, semicolon or question mark next to Arabic text, and no straight quotes around it.
   - **One term:** «التحدي اليومي» for the daily challenge (the games page and the leaderboard said «تحدي اليوم»).
   - **Names:** already translated for meaning and free of trademarks; the imperative ones (ارسم وخمّن، صِل الأنابيب، أطفئ الأضواء) are the usual neutral form in Arabic, so they stay.
+- [x] **Step 9, Hindi:**
+  - **The game pages:** the long sections of 99 games in everyday Hindi (_आप_, about 54,000 words), with each board's labels quoted exactly; Draw & Guess and Word Builder already had theirs and were kept, brought into line with the rest. Hindi has no text left in English. Ludo mentions Pachisi, which it comes from, and card games use the Hindi suit and rank names their boards already had (चिड़ी, ईंट, पान, हुकुम; गुलाम, बेगम, बादशाह).
+  - **Address:**
+    - **No _तुम_ left:** seven game names and three buttons were _तुम_ imperatives. Names are nouns now, a more natural Hindi title: «गोदाम पहेली» (Box Pusher), «बत्ती गुल» (Lights Off), «जोड़ी मिलान», «पत्तों की जोड़ियाँ», «पाइपों का जाल», «रेखाचित्र पहेली» (Draw & Guess), «बँटवारा या चोरी». The buttons are «बाँटें», «चुराएँ», and «रोक» for Crazy Colors' Skip card. Also «दिखाओ» on the hand-over screen and Kart Race's «चलो!». Descriptions, labels and achievements follow, and the push wording was regenerated.
+    - **One imperative form:** about 30 places used the more ceremonious _-इए_ (_बनाइए_, _कीजिए_); everything uses _-एँ_ (_बनाएँ_, _करें_) now, as the glossary asks.
+    - **Gender:** questions a player asks no longer say _सकता हूँ_ (masculine), and a bot "is thinking" or "wins" in the respectful plural, since several bots have women's names. Three bot names that read as Hindi verbs («मिला», «आना», «लिया») are «मीला», «अना», «लेआ».
+    - **Left informal on purpose:** the room's share text («…मेरे साथ {game} खेलो»), which a player sends to a friend.
+  - **One term each:** «लेवल» (60 places said «स्तर»), «निकनेम» («उपनाम» also means surname), «खाता» (12 said «अकाउंट»), «रूम» («कमरा» in a few), «न्योता» («आमंत्रण»), «मेहमान» («अतिथि»), «विरोधी» («प्रतिद्वंद्वी»), «ख़िलाफ़» («विरुद्ध»), «दौर» for a round (Mini Golf keeps «राउंड»), «सिलसिला» for a streak, «कॉलम» («स्तंभ»), «दैनिक चुनौती» for the daily challenge. Buttons that said the same thing in different words now match: Undo is «वापस लें» (it was four ways), New best «नया रिकॉर्ड!», Share «शेयर करें», Try again «फिर से कोशिश करें», Quit «छोड़ें».
+  - **Spelling:** one form for words written with and without the nukta (_ख़त्म_, _ख़ाली_, _बाक़ी_, _ग़लत_, _आख़िरी_, _नक़्शा_, _लायक़_, _क़दम_, _क़िस्मत_), and _उलटा_, _बल्गेरियाई_, _मेनू_. Smaller fixes: Ludo's yard was labelled "outside the home", a race result said «1वें» (now «#1»), and Lights Off's name «बत्ती गुल» is the Hindi idiom for lights out.
+  - **The glossary** now covers the imperative form, gender, spelling, names and terms. The allowlist keeps its five entries (XP, ms and darts' D/T/M).
 
 ## Known issues
 

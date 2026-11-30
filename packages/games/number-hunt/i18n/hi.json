@@ -3,49 +3,49 @@
   "tagline": "मिली-जुली ग्रिड में 1 से 25 तक जितनी जल्दी हो सके खोजें।",
   "description": "संख्या खोज मुफ़्त खेलें: मिली-जुली ग्रिड में 1 से 25 तक की संख्याएँ क्रम से टैप करें। अपनी नज़र तेज़ करें या दोस्तों से ऑनलाइन रेस करें।",
   "about": [
-    "Number Hunt hides the numbers 1 to 25 in a shuffled five-by-five grid. Find them in order and tap each one: 1, then 2, then 3, all the way to 25. The clock runs from the moment the grid appears until you tap the last number.",
-    "It's a classic exercise for attention and quick eyes, known as a Schulte table. At first you search the whole grid for every number; with practice you start to take in the grid at a glance and your times drop fast. A wrong tap adds a second to your time, so accuracy matters as much as speed.",
-    "Found numbers fade so you can see your progress, and your best time is kept on this device. Race friends online and everyone gets the same grid at the same moment, so the quickest eyes win."
+    "संख्या खोज 1 से 25 तक की संख्याओं को पाँच-गुणा-पाँच की मिली-जुली ग्रिड में छिपा देती है। उन्हें क्रम से खोजें और हर एक को टैप करें: 1, फिर 2, फिर 3, 25 तक। घड़ी ग्रिड दिखने के पल से तब तक चलती है जब तक आप आख़िरी संख्या टैप न कर दें।",
+    "यह ध्यान और तेज़ नज़र का एक पुराना अभ्यास है, जिसे शुल्टे टेबल कहते हैं। शुरू में आप हर संख्या के लिए पूरी ग्रिड छानते हैं; अभ्यास से आप एक नज़र में ग्रिड समझने लगते हैं और आपके समय तेज़ी से घटते हैं। ग़लत टैप आपके समय में एक सेकंड जोड़ता है, इसलिए सटीकता उतनी ही मायने रखती है जितनी रफ़्तार।",
+    "मिली संख्याएँ हल्की हो जाती हैं ताकि आपको अपनी प्रगति दिखे, और आपका सबसे अच्छा समय इसी डिवाइस पर रखा जाता है। ऑनलाइन दोस्तों से रेस लगाएँ, तो सबको एक ही पल में वही ग्रिड मिलती है, इसलिए सबसे तेज़ नज़र जीतती है।"
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the grid of numbers appears and the clock starts.",
-    "Tap 1, then 2, then 3, and so on up to 25.",
-    "Numbers you've found fade. A wrong tap flashes red and adds one second.",
-    "Your time ends when you tap 25. Lower is better."
+    "“शुरू करें” दबाएँ। 3, 2, 1 की उलटी गिनती के बाद संख्याओं की ग्रिड आती है और घड़ी शुरू होती है।",
+    "1 टैप करें, फिर 2, फिर 3, और इसी तरह 25 तक।",
+    "मिली संख्याएँ हल्की हो जाती हैं। ग़लत टैप लाल चमकता है और एक सेकंड जोड़ता है।",
+    "25 टैप करते ही आपका समय रुकता है। कम बेहतर है।"
   ],
   "controls": [
-    "Phones and tablets: tap the numbers.",
-    "Mouse: click the numbers.",
-    "Keyboard: move with the arrow keys and press Enter or Space on a number.",
-    "Pause or start again from the bar above the game. Pausing starts the grid over."
+    "फ़ोन और टैबलेट: संख्याएँ टैप करें।",
+    "माउस: संख्याओं पर क्लिक करें।",
+    "कीबोर्ड: तीर कुंजियों से चलें और किसी संख्या पर Enter या Space दबाएँ।",
+    "खेल के ऊपर की पट्टी से रोकें या फिर से शुरू करें। रोकने पर ग्रिड नए सिरे से शुरू होती है।"
   ],
   "tips": [
-    "Keep your eyes near the centre of the grid and use the edges of your vision to spot the next number.",
-    "While tapping one number, already look for the next.",
-    "Don't guess: a wrong tap costs a whole second.",
-    "Play a few rounds in a row; times usually drop quickly at first.",
-    "On a keyboard, it's often faster to tap than to move, so a touch screen or mouse helps."
+    "नज़र ग्रिड के बीच के पास रखें और अगली संख्या पहचानने के लिए नज़र के किनारों का इस्तेमाल करें।",
+    "एक संख्या टैप करते समय ही अगली खोजने लगें।",
+    "अंदाज़ा न लगाएँ: ग़लत टैप पूरा एक सेकंड लेता है।",
+    "लगातार कुछ दौर खेलें; शुरू में समय आम तौर पर तेज़ी से घटते हैं।",
+    "कीबोर्ड पर चलने से टैप करना अक्सर तेज़ होता है, इसलिए टच स्क्रीन या माउस मदद करते हैं।"
   ],
   "faq": [
     {
-      "question": "Is Number Hunt free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या संख्या खोज मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "What is a good time?",
-      "answer": "Around 25 to 35 seconds is typical at first. Under 15 seconds is very quick."
+      "question": "अच्छा समय कितना होता है?",
+      "answer": "शुरू में लगभग 25 से 35 सेकंड आम है। 15 सेकंड से कम बहुत तेज़ है।"
     },
     {
-      "question": "What happens if I tap the wrong number?",
-      "answer": "It flashes red and adds one second to your time. You keep looking for the same number."
+      "question": "ग़लत संख्या टैप हो जाए तो क्या होता है?",
+      "answer": "वह लाल चमकती है और आपके समय में एक सेकंड जुड़ता है। आप उसी संख्या को खोजते रहते हैं।"
     },
     {
-      "question": "Is this a Schulte table?",
-      "answer": "Yes: finding numbers in order on a shuffled grid is the Schulte table, a traditional attention exercise."
+      "question": "क्या यह शुल्टे टेबल है?",
+      "answer": "हाँ: मिली-जुली ग्रिड में क्रम से संख्याएँ खोजना ही शुल्टे टेबल है, ध्यान का एक पारंपरिक अभ्यास।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid, starting together. The lowest time wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सबको वही ग्रिड मिलती है, सब एक साथ शुरू करते हैं। सबसे कम समय जीतता है।"
     }
   ],
   "ui": {
@@ -56,13 +56,13 @@
     "find": "खोजें",
     "time": "समय",
     "secondsShort": "{s} से",
-    "mistakes": "गलतियाँ",
+    "mistakes": "ग़लतियाँ",
     "gridLabel": "संख्या ग्रिड: {n} खोजें",
     "foundCell": "{n}, मिल गया",
-    "wrongTap": "गलत संख्या: {s} से जुड़े",
+    "wrongTap": "ग़लत संख्या: {s} से जुड़े",
     "quit": "छोड़ें",
-    "timeAndPenalty": "समय {time} से, गलतियाँ: {n}",
-    "newBest": "नया सर्वश्रेष्ठ समय!"
+    "timeAndPenalty": "समय {time} से, ग़लतियाँ: {n}",
+    "newBest": "नया सबसे अच्छा समय!"
   },
   "achievements": {
     "played": {

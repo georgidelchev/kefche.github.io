@@ -3,45 +3,45 @@
   "tagline": "फेंकने के लिए स्वाइप करें। एक मिनट में कितनी बास्केट?",
   "description": "ब्राउज़र में मुफ़्त बास्केटबॉल शॉट्स खेलें: 60 सेकंड तक स्वाइप करके हूप पर शॉट मारें, पाँच जगहों से और लगातार, अकेले या दोस्तों से दौड़ में।",
   "about": [
-    "Basketball Shots is a minute at the hoop. Swipe to throw: the direction of your swipe sets the angle and its length the power, and the first moments of the ball's flight are drawn while you aim. The ball flies, spins and bounces for real, off the rim, the backboard and the floor, so a shot that's a little short can still roll in.",
-    "Every basket moves you to the next of five spots, from close under the hoop out to the long one, where a basket is worth three. Make three in a row and you're on a streak: every basket is worth a point more until you miss. A new ball is ready almost at once, so the quicker you find your rhythm, the more you score.",
-    "Shoot alone to beat your best, or race up to three friends online: everyone shoots for the same minute, and the highest score wins."
+    "बास्केटबॉल शॉट्स घेरे के पास एक मिनट है। फेंकने के लिए स्वाइप करें: स्वाइप की दिशा कोण तय करती है और उसकी लंबाई ताक़त, और निशाना लगाते समय गेंद की उड़ान के शुरुआती पल दिखते हैं। गेंद सचमुच उड़ती, घूमती और उछलती है, रिंग, बैकबोर्ड और फ़र्श से टकराकर, इसलिए थोड़ा छोटा रह गया शॉट भी लुढ़ककर अंदर जा सकता है।",
+    "हर बास्केट आपको पाँच जगहों में से अगली पर ले जाती है, घेरे के ठीक नीचे से लेकर सबसे दूर वाली तक, जहाँ बास्केट के तीन अंक हैं। लगातार तीन डालें तो सिलसिला शुरू: चूकने तक हर बास्केट एक अंक ज़्यादा की होती है। नई गेंद लगभग तुरंत तैयार होती है, इसलिए जितनी जल्दी आपकी लय बनेगी, उतने ज़्यादा अंक।",
+    "अपना सर्वश्रेष्ठ तोड़ने के लिए अकेले फेंकें, या ऑनलाइन तीन दोस्तों तक से रेस लगाएँ: सब एक ही मिनट के लिए फेंकते हैं, और सबसे ज़्यादा अंक वाला जीतता है।"
   ],
   "howToPlay": [
-    "Swipe up and towards the hoop: the swipe's direction is the angle, and a longer swipe throws harder.",
-    "The dotted arc shows how the ball will leave your hands.",
-    "A basket is worth 2 points, or 3 from the far spot. Each basket moves you to the next spot.",
-    "Three baskets in a row start a streak: each basket is worth one point more until a miss.",
-    "You have 60 seconds. Balls still in the air when the time runs out count if they go in."
+    "ऊपर और घेरे की ओर स्वाइप करें: स्वाइप की दिशा कोण है, और लंबा स्वाइप ज़ोर से फेंकता है।",
+    "बिंदुओं वाला चाप दिखाता है कि गेंद आपके हाथों से कैसे निकलेगी।",
+    "एक बास्केट के 2 अंक, या सबसे दूर वाली जगह से 3। हर बास्केट आपको अगली जगह पर ले जाती है।",
+    "लगातार तीन बास्केट से सिलसिला शुरू होता है: चूकने तक हर बास्केट एक अंक ज़्यादा की।",
+    "आपके पास 60 सेकंड हैं। समय ख़त्म होते समय हवा में मौजूद गेंदें अंदर जाएँ तो गिनी जाती हैं।"
   ],
   "controls": [
-    "Phones and tablets: swipe anywhere on the court.",
-    "Mouse: press, drag and let go.",
-    "Keyboard: Left and Right raise and lower the angle, Up and Down set the power (hold Shift for bigger steps), Space or Enter shoots."
+    "फ़ोन और टैबलेट: कोर्ट पर कहीं भी स्वाइप करें।",
+    "माउस: दबाएँ, खींचें और छोड़ दें।",
+    "कीबोर्ड: बाएँ और दाएँ कोण बढ़ाते-घटाते हैं, ऊपर और नीचे ताक़त तय करते हैं (बड़े क़दमों के लिए Shift दबाए रखें), Space या Enter से शॉट।"
   ],
   "tips": [
-    "Aim high: a ball that drops steeply into the hoop clears the rim more easily than a flat one.",
-    "Each spot needs a little more power than the one before. Find a swipe that works, then repeat it.",
-    "Don't wait to see whether a shot goes in: the next ball is ready almost at once.",
-    "The backboard is your friend from close in: a ball off the board drops into the net.",
-    "A streak is worth protecting near the end: three points a basket add up fast."
+    "ऊँचा निशाना लगाएँ: घेरे में खड़ी गिरती गेंद सपाट गेंद से आसानी से रिंग पार करती है।",
+    "हर जगह को पिछली से थोड़ी ज़्यादा ताक़त चाहिए। जो स्वाइप काम करे, उसे दोहराएँ।",
+    "शॉट अंदर गया या नहीं, यह देखने के लिए न रुकें: अगली गेंद लगभग तुरंत तैयार होती है।",
+    "पास से बैकबोर्ड आपका दोस्त है: बोर्ड से लौटी गेंद जाल में गिरती है।",
+    "आख़िर के पास सिलसिला बचाने लायक़़ है: हर बास्केट के तीन अंक जल्दी जुड़ते हैं।"
   ],
   "faq": [
     {
-      "question": "Is Basketball Shots free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या बास्केटबॉल शॉट्स मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Why did my shot bounce out?",
-      "answer": "The ball bounces off the rim and the board as a real one would. A flatter shot is more likely to catch the front of the rim; try a higher arc."
+      "question": "मेरा शॉट उछलकर बाहर क्यों चला गया?",
+      "answer": "गेंद रिंग और बोर्ड से असली गेंद की तरह उछलती है। सपाट शॉट के रिंग के अगले हिस्से से टकराने की संभावना ज़्यादा है; ऊँचा चाप आज़माएँ।"
     },
     {
-      "question": "When does the clock start?",
-      "answer": "Alone, with your first shot. In a race, everyone starts together."
+      "question": "घड़ी कब शुरू होती है?",
+      "answer": "अकेले, आपके पहले शॉट से। रेस में सब एक साथ शुरू करते हैं।"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the game waits. In a race the clock keeps running for everyone."
+      "question": "क्या खेल रोका जा सकता है?",
+      "answer": "अकेले, हाँ: प्लेयर का रोकने वाला बटन इस्तेमाल करें, या टैब बदलें और खेल इंतज़ार करेगा। रेस में घड़ी सबके लिए चलती रहती है।"
     }
   ],
   "ui": {
@@ -59,7 +59,7 @@
   "achievements": {
     "sharpshooter": {
       "name": "निशानेबाज़",
-      "description": "एक राउंड में {count, plural, one {# अंक} other {# अंक}} पाएँ"
+      "description": "एक दौर में {count, plural, one {# अंक} other {# अंक}} पाएँ"
     },
     "regular-shooter": {
       "name": "नियमित शूटर",

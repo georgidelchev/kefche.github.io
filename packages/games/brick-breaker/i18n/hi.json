@@ -1,65 +1,65 @@
 {
   "name": "ब्रिक ब्रेकर",
-  "tagline": "गेंद को खेल में रखें, पैडल से दिशा दें और हर ईंट तोड़ें, स्तर दर स्तर।",
-  "description": "मुफ़्त ब्रिक ब्रेकर खेलें: गेंद और पैडल से ईंटें तोड़ें, पावर-अप पकड़ें और स्तर पार करें, अकेले या दोस्त या बॉट के साथ।",
+  "tagline": "गेंद को खेल में रखें, पैडल से दिशा दें और हर ईंट तोड़ें, लेवल दर लेवल।",
+  "description": "मुफ़्त ब्रिक ब्रेकर खेलें: गेंद और पैडल से ईंटें तोड़ें, पावर-अप पकड़ें और लेवल पार करें, अकेले या दोस्त या बॉट के साथ।",
   "about": [
-    "Brick Breaker is the classic wall of bricks and a ball. Keep the ball in play with your paddle and send it up into the bricks: where it meets the paddle steers it, straight up from the middle, off to the side from the edges. Break every brick to clear a level; the next one has a new shape, more rows, stronger bricks and a slightly faster ball.",
-    "Plain bricks break at one hit, strong ones (with a frame) at two, and steel ones never break, but a level is clear without them. A broken brick sometimes drops a power-up: catch it with your paddle for a wider paddle, three balls, a slower ball, or a life. You share three lives; lose the last ball and you lose one.",
-    "Play alone or two together, each with a paddle in their half of the bottom: with a bot partner, a friend on the same device, or online. Clear three levels to win, or five or eight if you choose."
+    "ब्रिक ब्रेकर ईंटों की वही पुरानी दीवार और एक गेंद है। गेंद को अपने पैडल से खेल में रखें और ऊपर ईंटों की ओर भेजें: पैडल पर वह जहाँ लगती है, वही उसकी दिशा तय करता है, बीच से सीधे ऊपर, किनारों से तिरछी। लेवल पूरा करने के लिए हर ईंट तोड़ें; अगले में नया आकार, ज़्यादा पंक्तियाँ, मज़बूत ईंटें और थोड़ी तेज़ गेंद होती है।",
+    "सादी ईंटें एक वार में टूटती हैं, मज़बूत (फ़्रेम वाली) दो में, और स्टील वाली कभी नहीं टूटतीं, पर उनके बिना भी लेवल पूरा हो जाता है। टूटी ईंट कभी-कभी पावर-अप गिराती है: उसे अपने पैडल से पकड़ें, चौड़े पैडल, तीन गेंदों, धीमी गेंद या एक जान के लिए। आप तीन जानें बाँटते हैं; आख़िरी गेंद गई तो एक जान गई।",
+    "अकेले या दो लोग साथ खेलें, हर किसी का नीचे के अपने आधे हिस्से में एक पैडल: बॉट साथी के साथ, उसी डिवाइस पर दोस्त के साथ, या ऑनलाइन। जीतने के लिए तीन लेवल पूरे करें, या आपकी पसंद से पाँच या आठ।"
   ],
   "howToPlay": [
-    "Move your paddle with your finger, the mouse or the keys. A touch, a click, Space, Enter or Up sends the ball.",
-    "Meet the ball with the middle of the paddle to send it straight up, or nearer an edge to angle it.",
-    "Break every brick to clear a level. Strong bricks take two hits; steel ones never break, and you don't need to.",
-    "Catch the falling power-ups: arrows widen your paddle, three dots split the ball in three, bars slow it, and a heart is a life.",
-    "Clear the last level to win; lose all your lives and the game is over."
+    "अपना पैडल उँगली, माउस या कुंजियों से चलाएँ। टच, क्लिक, Space, Enter या ऊपर का तीर गेंद भेजता है।",
+    "गेंद को सीधे ऊपर भेजने के लिए पैडल के बीच से मिलें, या तिरछा करने के लिए किनारे के पास से।",
+    "लेवल पूरा करने के लिए हर ईंट तोड़ें। मज़बूत ईंटों को दो वार चाहिए; स्टील वाली कभी नहीं टूटतीं, और तोड़नी भी नहीं पड़तीं।",
+    "गिरते पावर-अप पकड़ें: तीर आपका पैडल चौड़ा करते हैं, तीन बिंदु गेंद को तीन में बाँटते हैं, पट्टियाँ उसे धीमा करती हैं, और दिल एक जान है।",
+    "जीतने के लिए आख़िरी लेवल पूरा करें; सारी जानें गईं तो खेल ख़त्म।"
   ],
   "controls": [
-    "Phones and tablets: touch and slide; the paddle follows your finger. Two on one device: each has the half of the screen on their side.",
-    "Mouse: hold the button and move; a click sends the ball.",
-    "Keyboard: A and D or the arrows to move, Space, Enter or Up to send the ball. Two on one device: WASD and Space for the left paddle, the arrows and Enter for the right."
+    "फ़ोन और टैबलेट: छूकर सरकाएँ; पैडल आपकी उँगली के पीछे चलता है। एक डिवाइस पर दो लोग: हर किसी का स्क्रीन के अपनी ओर वाला आधा हिस्सा।",
+    "माउस: बटन दबाए रखकर चलाएँ; क्लिक गेंद भेजता है।",
+    "कीबोर्ड: चलने के लिए A और D या तीर, गेंद भेजने के लिए Space, Enter या ऊपर का तीर। एक डिवाइस पर दो लोग: बाएँ पैडल के लिए WASD और Space, दाएँ के लिए तीर और Enter।"
   ],
   "tips": [
-    "Aim for the gaps: a ball that gets above the bricks breaks many at once.",
-    "Use the edges of the paddle to reach the last few bricks.",
-    "Catch three balls and a wide paddle together for a quick clear.",
-    "With a partner, keep to your half; the ball comes to both of you.",
-    "A slow ball is the moment to aim carefully."
+    "ख़ाली जगहों पर निशाना लगाएँ: ईंटों के ऊपर पहुँची गेंद एक साथ कई तोड़ती है।",
+    "आख़िरी कुछ ईंटों तक पहुँचने के लिए पैडल के किनारे इस्तेमाल करें।",
+    "जल्दी सफ़ाई के लिए तीन गेंदें और चौड़ा पैडल एक साथ पकड़ें।",
+    "साथी के साथ अपने आधे हिस्से में रहें; गेंद आप दोनों के पास आती है।",
+    "धीमी गेंद ध्यान से निशाना लगाने का मौक़ा है।"
   ],
   "faq": [
     {
-      "question": "Is Brick Breaker free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या ब्रिक ब्रेकर मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can two people play?",
-      "answer": "Yes, together: each has a paddle in their half of the bottom and you share the lives. On one device, choose Play on this device; online, open a room. A bot can be your partner too."
+      "question": "क्या दो लोग खेल सकते हैं?",
+      "answer": "हाँ, साथ में: हर किसी का नीचे के अपने आधे हिस्से में एक पैडल होता है और आप जानें बाँटते हैं। एक डिवाइस पर “इसी डिवाइस पर खेलें” चुनें; ऑनलाइन रूम खोलें। बॉट भी आपका साथी बन सकता है।"
     },
     {
-      "question": "Why won't a brick break?",
-      "answer": "Grey steel bricks never break. You don't need to break them: a level is clear when every other brick is gone."
+      "question": "कोई ईंट टूट क्यों नहीं रही?",
+      "answer": "स्लेटी स्टील की ईंटें कभी नहीं टूटतीं। उन्हें तोड़ना ज़रूरी नहीं: बाक़ी हर ईंट हटते ही लेवल पूरा हो जाता है।"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "क्या खेल रोका जा सकता है?",
+      "answer": "अकेले या एक डिवाइस पर, हाँ, प्लेयर के रोकने वाले बटन से। ऑनलाइन खेल चलता रहता है।"
     }
   ],
   "ui": {
-    "wallLabel": "ब्रिक ब्रेकर। स्तर {level}/{levels}, जीवन: {lives}, अंक {score}।",
-    "levelShown": "स्तर {level}/{levels}",
+    "wallLabel": "ब्रिक ब्रेकर। लेवल {level}/{levels}, जीवन: {lives}, अंक {score}।",
+    "levelShown": "लेवल {level}/{levels}",
     "livesShown": "जीवन: {lives}",
-    "levelSaid": "स्तर {level}/{levels}।",
+    "levelSaid": "लेवल {level}/{levels}।",
     "livesSaid": "गेंद गई। जीवन: {lives}।",
     "controlsHint": "पैडल चलाने के लिए स्लाइड करें; गेंद भेजने के लिए छुएँ या क्लिक करें। कुंजियाँ: A और D या तीर, स्पेस।",
-    "levelsOption": "स्तर",
-    "levels3": "3 स्तर",
-    "levels5": "5 स्तर",
-    "levels8": "8 स्तर"
+    "levelsOption": "लेवल",
+    "levels3": "3 लेवल",
+    "levels5": "5 लेवल",
+    "levels8": "8 लेवल"
   },
   "achievements": {
     "breaker": {
       "name": "दीवार तोड़",
-      "description": "सभी स्तर {count, plural, one {# बार} other {# बार}} पार करें"
+      "description": "सभी लेवल {count, plural, one {# बार} other {# बार}} पार करें"
     },
     "regular": {
       "name": "नियमित खिलाड़ी",

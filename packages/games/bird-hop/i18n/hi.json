@@ -1,47 +1,47 @@
 {
   "name": "कूदती चिड़िया",
-  "tagline": "खाली जगहों से कूदने के लिए टैप करें। आप कितनी दूर उड़ेंगे?",
-  "description": "ब्राउज़र में मुफ़्त कूदती चिड़िया खेलें: नन्ही चिड़िया को जितनी देर हो सके खाली जगहों से कुदाने के लिए टैप करें, अकेले या भूत-चिड़ियों के साथ दौड़ में।",
+  "tagline": "ख़ाली जगहों से कूदने के लिए टैप करें। आप कितनी दूर उड़ेंगे?",
+  "description": "ब्राउज़र में मुफ़्त कूदती चिड़िया खेलें: नन्ही चिड़िया को जितनी देर हो सके ख़ाली जगहों से कुदाने के लिए टैप करें, अकेले या भूत-चिड़ियों के साथ दौड़ में।",
   "about": [
-    "Bird Hop is a one-button flight. A small round bird flies steadily forward, gravity pulls it down, and every tap gives it a quick hop upwards. Columns stand in the way, each with a gap, and every gap you fly through scores a point. Touch a column or the ground and the flight is over.",
-    "The gaps start wide and slowly close up as you go, and each one sits at a different height, so the rhythm keeps changing. The trick is small, well-timed hops rather than many: the bird rises quickly and falls faster the longer it drops.",
-    "Fly alone to beat your best, or race up to seven friends online. In a race everyone flies the very same gaps at the same moment, and the other racers appear as see-through ghost birds beside yours, so you can see who's ahead. When everyone has crashed, or the time runs out, the most gaps wins."
+    "कूदती चिड़िया एक बटन वाली उड़ान है। एक छोटी गोल चिड़िया लगातार आगे उड़ती है, गुरुत्व उसे नीचे खींचता है, और हर टैप उसे ऊपर की ओर एक तेज़ छलाँग देता है। रास्ते में खंभे खड़े हैं, हर एक में एक ख़ाली जगह, और हर ख़ाली जगह से उड़कर निकलने पर एक अंक मिलता है। किसी खंभे या ज़मीन को छू लिया, तो उड़ान ख़त्म।",
+    "ख़ाली जगहें चौड़ी शुरू होती हैं और आगे बढ़ते-बढ़ते धीरे-धीरे सिकुड़ती हैं, और हर एक अलग ऊँचाई पर होती है, इसलिए लय बदलती रहती है। तरकीब बहुत सारी नहीं, बल्कि छोटी और सही समय पर ली गई छलाँगें हैं: चिड़िया तेज़ी से उठती है और जितनी देर गिरती है, उतनी तेज़ गिरती है।",
+    "अपना सर्वश्रेष्ठ तोड़ने के लिए अकेले उड़ें, या ऑनलाइन सात दोस्तों तक से रेस लगाएँ। रेस में सब एक ही पल में बिलकुल वही ख़ाली जगहें पार करते हैं, और बाक़ी रेसर आपकी चिड़िया के पास पारदर्शी भूत-चिड़ियों के रूप में दिखते हैं, ताकि आप देख सकें कि कौन आगे है। जब सब टकरा चुके हों, या समय ख़त्म हो जाए, तो सबसे ज़्यादा ख़ाली जगहें पार करने वाला जीतता है।"
   ],
   "howToPlay": [
-    "Tap the screen, click, or press Space or the Up arrow to hop.",
-    "Alone, your first hop starts the flight. In a race, everyone sets off together.",
-    "Fly through the gaps in the columns: each one scores a point.",
-    "Hitting a column or the ground ends your flight. The sky stops you but doesn't end it.",
-    "In a race, the most gaps wins. Ghost birds show where the other racers are."
+    "छलाँग के लिए स्क्रीन टैप करें, क्लिक करें, या Space या ऊपर का तीर दबाएँ।",
+    "अकेले, आपकी पहली छलाँग उड़ान शुरू करती है। रेस में सब एक साथ निकलते हैं।",
+    "खंभों की ख़ाली जगहों से उड़कर निकलें: हर एक का एक अंक।",
+    "खंभे या ज़मीन से टकराने पर उड़ान ख़त्म होती है। आसमान आपको रोकता है, पर उड़ान ख़त्म नहीं करता।",
+    "रेस में सबसे ज़्यादा ख़ाली जगहें पार करने वाला जीतता है। भूत-चिड़ियाँ दिखाती हैं कि बाक़ी रेसर कहाँ हैं।"
   ],
   "controls": [
-    "Phones and tablets: tap anywhere on the game to hop.",
-    "Mouse: click on the game to hop.",
-    "Keyboard: Space, the Up arrow or W hops."
+    "फ़ोन और टैबलेट: छलाँग के लिए खेल पर कहीं भी टैप करें।",
+    "माउस: छलाँग के लिए खेल पर क्लिक करें।",
+    "कीबोर्ड: Space, ऊपर का तीर या W से छलाँग।"
   ],
   "tips": [
-    "Hop a little before you need to: the bird rises for a moment after each hop, then falls faster and faster.",
-    "Aim to pass each gap low and rising rather than high and falling.",
-    "Don't tap too fast: two quick hops shoot the bird into the column above.",
-    "The gaps narrow over the first 30 or so; after that they stay the same size.",
-    "In a race, ignore the ghosts when a gap is close. They can't touch you."
+    "ज़रूरत से थोड़ा पहले छलाँग लगाएँ: हर छलाँग के बाद चिड़िया एक पल उठती है, फिर तेज़ और तेज़ गिरती है।",
+    "हर ख़ाली जगह को ऊपर से गिरते हुए नहीं, नीचे से उठते हुए पार करने की कोशिश करें।",
+    "बहुत तेज़ टैप न करें: दो जल्दी-जल्दी छलाँगें चिड़िया को ऊपर वाले खंभे में भेज देती हैं।",
+    "पहली लगभग 30 ख़ाली जगहों तक वे सँकरी होती जाती हैं; उसके बाद एक ही आकार की रहती हैं।",
+    "रेस में, ख़ाली जगह पास हो तो भूतों को अनदेखा करें। वे आपको छू नहीं सकते।"
   ],
   "faq": [
     {
-      "question": "Is Bird Hop free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या कूदती चिड़िया मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Do the ghost birds get in my way?",
-      "answer": "No. They only show where the other racers are; nothing touches you but the columns and the ground."
+      "question": "क्या भूत-चिड़ियाँ मेरे रास्ते में आती हैं?",
+      "answer": "नहीं। वे बस दिखाती हैं कि बाक़ी रेसर कहाँ हैं; खंभों और ज़मीन के अलावा आपको कुछ नहीं छूता।"
     },
     {
-      "question": "Is every race the same course?",
-      "answer": "Every racer in one race flies exactly the same gaps. A new race, or a new flight alone, brings new ones."
+      "question": "क्या हर रेस का रास्ता एक जैसा होता है?",
+      "answer": "एक रेस के सारे रेसर बिलकुल वही ख़ाली जगहें पार करते हैं। नई रेस, या अकेले नई उड़ान, नई जगहें लाती है।"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the flight waits. In a race the clock keeps running for everyone."
+      "question": "क्या खेल रोका जा सकता है?",
+      "answer": "अकेले, हाँ: प्लेयर का रोकने वाला बटन इस्तेमाल करें, या टैब बदलें और उड़ान इंतज़ार करेगी। रेस में घड़ी सबके लिए चलती रहती है।"
     }
   ],
   "ui": {
@@ -54,7 +54,7 @@
   "achievements": {
     "high-flyer": {
       "name": "ऊँची उड़ान",
-      "description": "एक उड़ान में {count, plural, one {# खाली जगह} other {# खाली जगहों}} से निकलें"
+      "description": "एक उड़ान में {count, plural, one {# ख़ाली जगह} other {# ख़ाली जगहों}} से निकलें"
     },
     "frequent-flyer": {
       "name": "नियमित यात्री",
@@ -62,6 +62,6 @@
     }
   },
   "leaderboards": {
-    "best-score": "सबसे ज़्यादा खाली जगहें"
+    "best-score": "सबसे ज़्यादा ख़ाली जगहें"
   }
 }

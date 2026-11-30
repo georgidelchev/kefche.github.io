@@ -3,49 +3,49 @@
   "tagline": "पत्ता पलटें, तुलना करें और बड़ा पत्ता जीते। बराबरी पर युद्ध!",
   "description": "अपने ब्राउज़र में युद्ध मुफ़्त खेलें: पत्ते पलटें, लड़ाइयाँ जीतें और बराबरी पर युद्ध करें। बॉट के ख़िलाफ़, एक डिवाइस पर दोस्त के साथ या ऑनलाइन।",
   "about": [
-    "War is the card game many people learn first, and it needs no strategy at all: the deck decides. Two players split a shuffled deck of 52 cards face down. In each battle both flip their top card, and the higher card wins both. Aces are high, then kings, queens and jacks, down to the twos.",
-    "When the two cards are the same rank, it's war. Each player lays up to three cards face down, then flips another one, and the higher of those takes everything on the table. A war can follow a war, so a single battle can swing a dozen cards. Won cards go to the bottom of the winner's pile, and the game goes on until one player has every card.",
-    "A full game of War can take a very long time, so here you choose how long it lasts: 100 battles, 300, or to the end (stopping at 1000 battles). When the battles run out, the bigger pile wins. Play against a bot, with a friend on one device, or online, where the shuffles happen on our server so nobody can know the order of the cards. Turn on Play by itself and just watch the battles."
+    "युद्ध वह ताश का खेल है जिसे बहुत से लोग सबसे पहले सीखते हैं, और इसमें किसी रणनीति की ज़रूरत नहीं: गड्डी तय करती है। दो खिलाड़ी 52 पत्तों की फेंटी गड्डी उलटी बाँट लेते हैं। हर लड़ाई में दोनों अपना ऊपर वाला पत्ता पलटते हैं, और बड़ा पत्ता दोनों जीत लेता है। इक्का सबसे बड़ा, फिर बादशाह, बेगम और गुलाम, दुक्की तक।",
+    "जब दोनों पत्ते एक ही दर्जे के हों, तो युद्ध होता है। हर खिलाड़ी तीन तक पत्ते उलटे रखता है, फिर एक और पलटता है, और उनमें से बड़ा पत्ता मेज़ पर पड़ा सब ले जाता है। युद्ध के बाद युद्ध हो सकता है, इसलिए एक ही लड़ाई दर्जन भर पत्ते इधर-उधर कर सकती है। जीते पत्ते जीतने वाले के ढेर के नीचे जाते हैं, और खेल तब तक चलता है जब तक एक खिलाड़ी के पास हर पत्ता न आ जाए।",
+    "युद्ध का पूरा खेल बहुत लंबा चल सकता है, इसलिए यहाँ आप चुनते हैं कि वह कितना चले: 100 लड़ाइयाँ, 300, या अंत तक (1000 लड़ाइयों पर रुककर)। लड़ाइयाँ ख़त्म होने पर बड़ा ढेर जीतता है। बॉट के ख़िलाफ़, एक डिवाइस पर दोस्त के साथ, या ऑनलाइन खेलें, जहाँ पत्ते हमारे सर्वर पर फेंटे जाते हैं ताकि कोई पत्तों का क्रम न जान सके। “अपने आप खेलें” चालू करें और बस लड़ाइयाँ देखें।"
   ],
   "howToPlay": [
-    "Choose how many battles to play, then Play vs bots or Play on this device. Each player gets 26 cards face down.",
-    "Both players flip their top card. The higher rank takes both cards; aces are high.",
-    "On a tie it's war: each player lays up to three cards face down and flips one more. The higher card takes everything.",
-    "Won cards go to the bottom of the winner's pile.",
-    "A player who runs out of cards loses. When the battles you chose are over, the player with more cards wins; equal piles are a draw."
+    "चुनें कि कितनी लड़ाइयाँ खेलनी हैं, फिर “बॉट्स के ख़िलाफ़ खेलें” या “इसी डिवाइस पर खेलें”। हर खिलाड़ी को 26 पत्ते उलटे मिलते हैं।",
+    "दोनों खिलाड़ी अपना ऊपर वाला पत्ता पलटते हैं। बड़ा दर्जा दोनों पत्ते ले जाता है; इक्का सबसे बड़ा है।",
+    "बराबरी पर युद्ध है: हर खिलाड़ी तीन तक पत्ते उलटे रखता है और एक और पलटता है। बड़ा पत्ता सब ले जाता है।",
+    "जीते पत्ते जीतने वाले के ढेर के नीचे जाते हैं।",
+    "जिस खिलाड़ी के पत्ते ख़त्म हो जाएँ, वह हारता है। चुनी हुई लड़ाइयाँ पूरी होने पर ज़्यादा पत्तों वाला जीतता है; बराबर ढेर ड्रॉ है।"
   ],
   "controls": [
-    "Phones and tablets: tap Flip when it's your turn.",
-    "Mouse: click Flip.",
-    "Keyboard: move to Flip with Tab and press Enter or Space.",
-    "Play by itself flips for you as soon as it's your turn."
+    "फ़ोन और टैबलेट: अपनी बारी पर “पलटें” टैप करें।",
+    "माउस: “पलटें” पर क्लिक करें।",
+    "कीबोर्ड: Tab से “पलटें” तक जाएँ और Enter या Space दबाएँ।",
+    "“अपने आप खेलें” आपकी बारी आते ही आपके लिए पत्ता पलट देता है।"
   ],
   "tips": [
-    "There's nothing to decide in War, so sit back: Play by itself turns a game into a show.",
-    "Aces only lose to wars. The more aces in your pile, the better your chances.",
-    "Short games of 100 battles end with a count of the piles, so a lucky war near the end can decide them.",
-    "Play online with a friend: the cards are shuffled on the server, so neither of you can know what's coming."
+    "युद्ध में तय करने को कुछ नहीं, इसलिए आराम से बैठें: “अपने आप खेलें” खेल को तमाशा बना देता है।",
+    "इक्के सिर्फ़ युद्धों में हारते हैं। आपके ढेर में जितने ज़्यादा इक्के, उतने अच्छे मौक़े।",
+    "100 लड़ाइयों के छोटे खेल ढेरों की गिनती से ख़त्म होते हैं, इसलिए आख़िर के पास क़िस्मत वाला एक युद्ध फ़ैसला कर सकता है।",
+    "ऑनलाइन किसी दोस्त के साथ खेलें: पत्ते सर्वर पर फेंटे जाते हैं, इसलिए आप में से कोई नहीं जान सकता कि आगे क्या आएगा।"
   ],
   "faq": [
     {
-      "question": "Is War free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या युद्ध मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "It's war: each player lays up to three cards face down and flips another one. The higher card takes all of them. If that's a tie too, the war goes on."
+      "question": "बराबरी पर क्या होता है?",
+      "answer": "युद्ध होता है: हर खिलाड़ी तीन तक पत्ते उलटे रखता है और एक और पलटता है। बड़ा पत्ता सब ले जाता है। अगर वह भी बराबर हो, तो युद्ध जारी रहता है।"
     },
     {
-      "question": "What if I run out of cards in a war?",
-      "answer": "You keep your last card to flip. If you have no card to flip, you lose the game."
+      "question": "युद्ध के बीच मेरे पत्ते ख़त्म हो जाएँ तो?",
+      "answer": "आप अपना आख़िरी पत्ता पलटने के लिए रखते हैं। अगर पलटने को कोई पत्ता न हो, तो आप खेल हार जाते हैं।"
     },
     {
-      "question": "Why does the game stop before someone has every card?",
-      "answer": "A full game of War can last for hours. You choose 100 or 300 battles, or to the end, which stops at 1000 battles. Then the bigger pile wins."
+      "question": "किसी के पास हर पत्ता आने से पहले खेल क्यों रुक जाता है?",
+      "answer": "युद्ध का पूरा खेल घंटों चल सकता है। आप 100 या 300 लड़ाइयाँ चुनते हैं, या अंत तक, जो 1000 लड़ाइयों पर रुकता है। फिर बड़ा ढेर जीतता है।"
     },
     {
-      "question": "Can anyone cheat online?",
-      "answer": "No. Online, the deck is shuffled on our server, which shows each player only what's face up. When the game ends, the server reveals the seed of the shuffle, which matches the fingerprint it published at the start."
+      "question": "क्या ऑनलाइन कोई धोखा दे सकता है?",
+      "answer": "नहीं। ऑनलाइन गड्डी हमारे सर्वर पर फेंटी जाती है, जो हर खिलाड़ी को सिर्फ़ खुला हुआ दिखाता है। खेल ख़त्म होने पर सर्वर फेंटने का बीज बताता है, जो शुरुआत में प्रकाशित फ़िंगरप्रिंट से मेल खाता है।"
     }
   ],
   "ui": {

@@ -3,45 +3,45 @@
   "tagline": "सिकुड़ते मंच से दूसरी गाड़ियों को धकेलें और ख़ुद टिके रहें।",
   "description": "मुफ़्त बम्पर कार खेलें: सिकुड़ते गोल मंच पर 2 से 8 गाड़ियाँ; बूस्ट करें, दूसरों को किनारे से धकेलें और आख़िर तक टिके रहें।",
   "about": [
-    "Bumper Cars is a round platform and up to eight cars. Drive into the others to shove them towards the edge; a car whose middle goes over the edge drops off and is out. Cars really bounce off each other, so a hit from the side or behind sends a car flying, and a head-on bump stops you both.",
-    "A boost gives your car a sudden push the way you're steering: the hardest shove there is, but it takes a few seconds to come back. After thirty seconds the platform starts to shrink, slowly, until there's barely room for two.",
-    "Two to eight play, each for themselves, against bots, two on one device, or online. The last car on wins; if more than one is still on after two and a half minutes, they share first place."
+    "बम्पर कार एक गोल मंच और आठ गाड़ियों तक का खेल है। दूसरों से टकराकर उन्हें किनारे की ओर धकेलें; जिस गाड़ी का बीच का हिस्सा किनारे से बाहर चला जाए, वह गिरकर बाहर हो जाती है। गाड़ियाँ सचमुच एक-दूसरे से टकराकर उछलती हैं, इसलिए बगल या पीछे से लगी टक्कर गाड़ी को उड़ा देती है, और आमने-सामने की टक्कर दोनों को रोक देती है।",
+    "बूस्ट आपकी गाड़ी को उस दिशा में अचानक धक्का देता है जिधर आप मोड़ रहे हैं: सबसे ज़ोरदार धक्का, पर वह लौटने में कुछ सेकंड लेता है। तीस सेकंड बाद मंच धीरे-धीरे सिकुड़ने लगता है, जब तक मुश्किल से दो के लिए जगह न बचे।",
+    "दो से आठ खिलाड़ी, हर कोई अपने लिए, बॉट्स के ख़िलाफ़, एक डिवाइस पर दो लोग, या ऑनलाइन। मंच पर आख़िरी बची गाड़ी जीतती है; अगर ढाई मिनट बाद एक से ज़्यादा बची हों, तो वे पहला स्थान बाँटती हैं।"
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to drive; the arrows or WASD drive too.",
-    "Bump the other cars towards the edge: a car over the edge is out.",
-    "A quick tap, a second finger, Space or Enter boosts: a hard push the way you're heading. It comes back after a couple of seconds.",
-    "After thirty seconds the platform shrinks.",
-    "Be the last car on."
+    "जहाँ गाड़ी ले जानी हो वहाँ उँगली (या माउस) रखें; तीर या WASD से भी चलती है।",
+    "दूसरी गाड़ियों को किनारे की ओर टक्कर मारें: किनारे से बाहर गई गाड़ी बाहर।",
+    "तेज़ टैप, दूसरी उँगली, Space या Enter से बूस्ट: जिधर जा रहे हैं उधर ज़ोरदार धक्का। वह कुछ सेकंड बाद लौट आता है।",
+    "तीस सेकंड बाद मंच सिकुड़ता है।",
+    "मंच पर आख़िरी गाड़ी बनें।"
   ],
   "controls": [
-    "Phones and tablets: hold where you want to drive; tap to boost (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to drive, click to boost.",
-    "Keyboard: the arrows or WASD to drive, Space or Enter to boost. Two on one device: WASD and Space for one car, the arrows and Enter for the other."
+    "फ़ोन और टैबलेट: जहाँ गाड़ी ले जानी हो वहाँ दबाए रखें; बूस्ट के लिए टैप करें (या दूसरी उँगली इस्तेमाल करें)। एक डिवाइस पर दो लोग: हर कोई स्क्रीन के अपनी ओर वाले आधे हिस्से का इस्तेमाल करता है।",
+    "माउस: जहाँ गाड़ी ले जानी हो वहाँ बटन दबाए रखें, बूस्ट के लिए क्लिक करें।",
+    "कीबोर्ड: चलाने के लिए तीर या WASD, बूस्ट के लिए Space या Enter। एक डिवाइस पर दो लोग: एक गाड़ी के लिए WASD और Space, दूसरी के लिए तीर और Enter।"
   ],
   "tips": [
-    "Hit from the middle's side: the shove sends them outwards.",
-    "Keep away from the edge, and slow down before you get there.",
-    "Save the boost for a car near the edge.",
-    "A head-on bump stops both cars: hit from the side instead.",
-    "When the platform is small, stay in the middle and let the others come."
+    "मंच के बीच वाली तरफ़ से मारें: धक्का उन्हें बाहर की ओर भेजता है।",
+    "किनारे से दूर रहें, और वहाँ पहुँचने से पहले धीमे हो जाएँ।",
+    "बूस्ट किनारे के पास वाली गाड़ी के लिए बचाकर रखें।",
+    "आमने-सामने की टक्कर दोनों गाड़ियों को रोक देती है: बगल से मारें।",
+    "मंच छोटा हो जाए तो बीच में रहें और दूसरों को आने दें।"
   ],
   "faq": [
     {
-      "question": "Is Bumper Cars free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या बम्पर कार मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "When is a car out?",
-      "answer": "When its middle goes over the edge of the platform."
+      "question": "गाड़ी कब बाहर होती है?",
+      "answer": "जब उसका बीच का हिस्सा मंच के किनारे से बाहर चला जाए।"
     },
     {
-      "question": "What if several cars are left when the time runs out?",
-      "answer": "After two and a half minutes, every car still on shares first place."
+      "question": "समय ख़त्म होने पर कई गाड़ियाँ बची हों तो?",
+      "answer": "ढाई मिनट बाद मंच पर बची हर गाड़ी पहला स्थान बाँटती है।"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "क्या खेल रोका जा सकता है?",
+      "answer": "बॉट्स के ख़िलाफ़ या एक डिवाइस पर, हाँ, प्लेयर के रोकने वाले बटन से। ऑनलाइन मैच चलता रहता है।"
     }
   ],
   "ui": {

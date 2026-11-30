@@ -3,49 +3,49 @@
   "tagline": "हर शब्द पिछले शब्द के आख़िरी अक्षर से शुरू होता है।",
   "description": "शब्द शृंखला मुफ़्त खेलें: दोस्तों के साथ एक डिवाइस पर, ऑनलाइन या बॉट्स के ख़िलाफ़ आख़िरी अक्षर से शब्द जोड़ें।",
   "about": [
-    "Word Chain is the word game of linking words: each word must start with the last letter of the word before. Say \"apple\" and the next player needs a word starting with E, such as \"eagle\", and the next one with E again.",
-    "Every word must be a real word from the dictionary, three letters or more, and not said already this game. Stuck? Pass, and lose one of your three lives. Lose all three and you're out; the last player in wins.",
-    "Play with two to eight players: friends on one device or online, or bots at three levels. Word Chain is played in English and Bulgarian. A game ends after 80 words at most, and then the most lives left wins, then the most words said."
+    "शब्द शृंखला शब्दों को जोड़ने का खेल है: हर शब्द पिछले शब्द के आख़िरी अक्षर से शुरू होना चाहिए। अंग्रेज़ी में “apple” कहें, तो अगले खिलाड़ी को E से शुरू होने वाला शब्द चाहिए, जैसे “eagle”, और उसके बाद वाले को फिर E से।",
+    "हर शब्द शब्दकोश का असली शब्द होना चाहिए, तीन या ज़्यादा अक्षरों का, और इस खेल में पहले न कहा गया हो। अटक गए? पास करें, और अपनी तीन जानों में से एक खोएँ। तीनों गईं तो आप बाहर; आख़िर तक टिका खिलाड़ी जीतता है।",
+    "दो से आठ खिलाड़ियों के साथ खेलें: एक डिवाइस पर या ऑनलाइन दोस्त, या तीन लेवलों वाले बॉट्स। शब्द शृंखला अंग्रेज़ी और बल्गेरियाई में खेली जाती है। एक खेल ज़्यादा से ज़्यादा 80 शब्दों के बाद ख़त्म होता है, और तब सबसे ज़्यादा बची जानों वाला जीतता है, फिर सबसे ज़्यादा शब्द कहने वाला।"
   ],
   "howToPlay": [
-    "Choose the language of the words. The first letter is drawn at random.",
-    "On your turn, type a word that starts with the letter shown. It's checked as you type.",
-    "Press Enter or Play word. The word's last letter is the next player's first.",
-    "No word? Pass, and lose a life. With a clock on, running out of time passes for you.",
-    "Lose all three lives and you're out. The last player in wins; after 80 words, the most lives left wins."
+    "शब्दों की भाषा चुनें। पहला अक्षर बेतरतीब निकाला जाता है।",
+    "अपनी बारी पर दिखाए गए अक्षर से शुरू होने वाला शब्द टाइप करें। टाइप करते ही वह जाँचा जाता है।",
+    "Enter या “शब्द खेलें” दबाएँ। शब्द का आख़िरी अक्षर अगले खिलाड़ी का पहला अक्षर है।",
+    "कोई शब्द नहीं? पास करें, और एक जान खोएँ। घड़ी चालू हो, तो समय ख़त्म होने पर आपकी ओर से पास हो जाता है।",
+    "तीनों जानें गईं तो आप बाहर। आख़िर तक टिका खिलाड़ी जीतता है; 80 शब्दों के बाद सबसे ज़्यादा बची जानों वाला जीतता है।"
   ],
   "controls": [
-    "Type a word with your keyboard or your phone's, and press Enter.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Play word plays it; Pass gives up your turn for a life."
+    "अपने कीबोर्ड या फ़ोन के कीबोर्ड से शब्द टाइप करें, और Enter दबाएँ।",
+    "बल्गेरियाई में, सिरिलिक के बिना कीबोर्ड ध्वनि के हिसाब से टाइप करता है (A से А बनता है)।",
+    "“शब्द खेलें” उसे खेलता है; “पास” एक जान के बदले आपकी बारी छोड़ देता है।"
   ],
   "tips": [
-    "Hand on hard letters: words ending in X, Z, J or Q leave the next player few choices.",
-    "Long words aren't worth more, so a short, sure word is fine.",
-    "Keep a few words ready for the common letters, like S, T and E.",
-    "Words already said can't be used again, so the easy ones run out as the game goes on.",
-    "In Bulgarian, a word ending in Ь or Ъ hands on the letter before it."
+    "कठिन अक्षर आगे बढ़ाएँ: X, Z, J या Q पर ख़त्म होने वाले शब्द अगले खिलाड़ी के पास कम विकल्प छोड़ते हैं।",
+    "लंबे शब्दों के ज़्यादा अंक नहीं, इसलिए छोटा, पक्का शब्द ठीक है।",
+    "S, T और E जैसे आम अक्षरों के लिए कुछ शब्द तैयार रखें।",
+    "कहे जा चुके शब्द फिर इस्तेमाल नहीं हो सकते, इसलिए खेल आगे बढ़ने के साथ आसान शब्द ख़त्म होते जाते हैं।",
+    "बल्गेरियाई में Ь या Ъ पर ख़त्म होने वाला शब्द उससे पहले वाला अक्षर आगे बढ़ाता है।"
   ],
   "faq": [
     {
-      "question": "Is Word Chain free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या शब्द शृंखला मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Which words count?",
-      "answer": "Real words from the game's dictionary in that language, three letters or more, not offensive, and not said already this game. Plurals and other forms count."
+      "question": "कौन-से शब्द गिने जाते हैं?",
+      "answer": "उस भाषा में खेल के शब्दकोश के असली शब्द, तीन या ज़्यादा अक्षरों के, अपमानजनक नहीं, और इस खेल में पहले न कहे गए। बहुवचन और दूसरे रूप गिने जाते हैं।"
     },
     {
-      "question": "What happens when I pass?",
-      "answer": "You lose one of your three lives, and the next player gets the same letter."
+      "question": "पास करने पर क्या होता है?",
+      "answer": "आप अपनी तीन जानों में से एक खोते हैं, और अगले खिलाड़ी को वही अक्षर मिलता है।"
     },
     {
-      "question": "Can I play alone?",
-      "answer": "Yes, against one to seven bots: easy, medium or hard."
+      "question": "क्या अकेले खेल सकते हैं?",
+      "answer": "हाँ, एक से सात बॉट्स के ख़िलाफ़: आसान, मध्यम या कठिन।"
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "question": "किन भाषाओं में खेल सकते हैं?",
+      "answer": "अभी अंग्रेज़ी और बल्गेरियाई में। और भाषाएँ अपने शब्दकोशों के साथ आएँगी।"
     }
   ],
   "ui": {

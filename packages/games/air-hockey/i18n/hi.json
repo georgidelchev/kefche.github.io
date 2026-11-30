@@ -1,47 +1,47 @@
 {
   "name": "एयर हॉकी",
   "tagline": "पक को मारें, किनारों से टकराएँ और अपना गोल बचाएँ।",
-  "description": "ब्राउज़र में मुफ़्त एयर हॉकी खेलें: बॉट के विरुद्ध, एक टैबलेट पर दोस्त के साथ या ऑनलाइन पक को प्रतिद्वंद्वी के गोल में डालें। पाँच तक पहले पहुँचने वाला जीतता है।",
+  "description": "ब्राउज़र में मुफ़्त एयर हॉकी खेलें: बॉट के ख़िलाफ़, एक टैबलेट पर दोस्त के साथ या ऑनलाइन पक को विरोधी के गोल में डालें। पाँच तक पहले पहुँचने वाला जीतता है।",
   "about": [
-    "Air Hockey is a fast game on a slippery rink. Each player has a mallet and a goal at their end of the rink; the puck glides between them, bouncing off the boards. Drive your mallet into the puck to send it at your rival's goal, and get back to guard your own. Get the puck into your rival's goal to score; the first to five wins, or seven or ten if you choose.",
-    "The puck really glides and bounces: the harder you strike it, the faster it goes, and a shot off the side boards can come at the goal from an angle the defender doesn't expect. You keep to your own half. If the puck sits in one half for eight seconds, it goes over to the other player, so nobody can just hold it.",
-    "Play against a bot of three strengths, lay a tablet flat between two people with a half each, or play online. Online, the match runs on the server so both players see the same puck, and your own mallet answers your finger at once."
+    "एयर हॉकी फिसलन भरे रिंक पर एक तेज़ खेल है। हर खिलाड़ी के पास एक मैलेट और रिंक के अपने छोर पर एक गोल होता है; पक उनके बीच फिसलता है और किनारों से टकराकर लौटता है। अपना मैलेट पक पर मारकर उसे विरोधी के गोल की ओर भेजें, और अपना गोल बचाने के लिए लौट आएँ। पक को विरोधी के गोल में डालें तो अंक मिलता है; पाँच गोल पहले करने वाला जीतता है, या आपकी पसंद से सात या दस।",
+    "पक सचमुच फिसलता और उछलता है: जितनी ज़ोर से मारेंगे, वह उतना तेज़ जाएगा, और साइड की दीवार से लगाया गया शॉट गोल पर ऐसे कोण से आ सकता है जिसकी रक्षक को उम्मीद न हो। आप अपने आधे हिस्से में रहते हैं। अगर पक आठ सेकंड तक एक ही आधे में पड़ा रहे, तो वह दूसरे खिलाड़ी के पास चला जाता है, ताकि कोई उसे बस पकड़कर न बैठा रहे।",
+    "तीन ताक़तों वाले बॉट के ख़िलाफ़ खेलें, दो लोगों के बीच टैबलेट सपाट रखकर आधा-आधा बाँट लें, या ऑनलाइन खेलें। ऑनलाइन मैच सर्वर पर चलता है, ताकि दोनों खिलाड़ियों को एक ही पक दिखे, और आपका अपना मैलेट तुरंत आपकी उँगली का साथ देता है।"
   ],
   "howToPlay": [
-    "Move your mallet with your finger, the mouse held down, or the keys. You keep to your half of the rink.",
-    "Strike the puck into your rival's goal at the far end to score.",
-    "Guard your own goal: stay between the puck and the goal mouth.",
-    "A puck left in one half for eight seconds goes over to the other player.",
-    "The first to five goals wins (or seven or ten, as chosen)."
+    "अपना मैलेट उँगली से, माउस का बटन दबाए रखकर, या कुंजियों से चलाएँ। आप रिंक के अपने आधे हिस्से में रहते हैं।",
+    "अंक पाने के लिए पक को दूर छोर पर विरोधी के गोल में मारें।",
+    "अपना गोल बचाएँ: पक और गोल के मुँह के बीच बने रहें।",
+    "एक आधे में आठ सेकंड तक छोड़ा गया पक दूसरे खिलाड़ी के पास चला जाता है।",
+    "पाँच गोल पहले करने वाला जीतता है (या चुने हुए सात या दस)।"
   ],
   "controls": [
-    "Phones and tablets: touch the rink and drag; your mallet follows your finger. Two on one device: each has the half by their goal.",
-    "Mouse: hold the button down on the rink and move.",
-    "Keyboard: W, A, S and D, or the arrows. Two on one device: WASD for the bottom mallet, the arrows for the top."
+    "फ़ोन और टैबलेट: रिंक को छूकर खींचें; आपका मैलेट आपकी उँगली के पीछे चलता है। एक डिवाइस पर दो लोग: हर किसी का आधा हिस्सा उसके गोल वाला है।",
+    "माउस: रिंक पर बटन दबाए रखें और चलाएँ।",
+    "कीबोर्ड: W, A, S और D, या तीर कुंजियाँ। एक डिवाइस पर दो लोग: नीचे वाले मैलेट के लिए WASD, ऊपर वाले के लिए तीर।"
   ],
   "tips": [
-    "Strike through the puck, not at it: the faster your mallet is moving, the harder the shot.",
-    "Aim off a side board: a banked shot comes at the goal from an angle.",
-    "After a shot, get back in front of your goal.",
-    "Meet a fast puck square on, between it and your goal.",
-    "Don't trap the puck in a corner: you can't strike it from there."
+    "पक के आर-पार मारें, सिर्फ़ उस तक नहीं: आपका मैलेट जितना तेज़ चल रहा हो, शॉट उतना ज़ोरदार होगा।",
+    "साइड की दीवार पर निशाना लगाएँ: दीवार से लौटा शॉट गोल पर तिरछे कोण से आता है।",
+    "शॉट के बाद अपने गोल के सामने लौट आएँ।",
+    "तेज़ पक का सीधा सामना करें, उसके और अपने गोल के बीच रहकर।",
+    "पक को कोने में न फँसाएँ: वहाँ से आप उसे मार नहीं सकते।"
   ],
   "faq": [
     {
-      "question": "Is Air Hockey free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या एयर हॉकी मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can two people play on one device?",
-      "answer": "Yes. Choose Play on this device and lay a tablet flat between you: each player takes the half by their own goal (or WASD and the arrows on a keyboard)."
+      "question": "क्या दो लोग एक डिवाइस पर खेल सकते हैं?",
+      "answer": "हाँ। “इसी डिवाइस पर खेलें” चुनें और टैबलेट को अपने बीच सपाट रखें: हर खिलाड़ी अपने गोल वाला आधा हिस्सा लेता है (या कीबोर्ड पर WASD और तीर)।"
     },
     {
-      "question": "Why did the puck change sides by itself?",
-      "answer": "A puck kept in one half for eight seconds goes over to the other player, as at a real table, so nobody can hold it forever."
+      "question": "पक अपने आप दूसरी ओर क्यों चला गया?",
+      "answer": "एक आधे में आठ सेकंड तक रखा गया पक दूसरे खिलाड़ी के पास चला जाता है, असली टेबल की तरह, ताकि कोई उसे हमेशा पकड़े न रहे।"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against a bot or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "क्या खेल रोका जा सकता है?",
+      "answer": "बॉट के ख़िलाफ़ या एक डिवाइस पर, हाँ, प्लेयर के रोकने वाले बटन से। ऑनलाइन मैच चलता रहता है।"
     }
   ],
   "ui": {

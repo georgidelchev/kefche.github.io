@@ -1,47 +1,47 @@
 {
   "name": "ढलान स्की",
   "tagline": "गेटों से गुज़रें और ढलान पर घड़ी को हराएँ।",
-  "description": "ब्राउज़र में मुफ़्त ढलान स्की खेलें: झुकाकर, छूकर या कुंजियों से 30 स्लैलम गेटों से गुज़रें, अकेले घड़ी के विरुद्ध या भूत स्कीयरों के साथ दौड़ में।",
+  "description": "ब्राउज़र में मुफ़्त ढलान स्की खेलें: झुकाकर, छूकर या कुंजियों से 30 स्लैलम गेटों से गुज़रें, अकेले घड़ी के ख़िलाफ़ या भूत स्कीयरों के साथ दौड़ में।",
   "about": [
-    "Downhill Ski is a slalom against the clock. Your skier heads down a course of 30 gates, each a pair of flags, and you steer left and right to pass between every one of them on the way to the finish line. The faster you reach the bottom, the better.",
-    "Speed comes from the slope. Pointing your skis straight downhill builds it fast; turning across the hill carves it away. The art is a smooth line: turn early, cut close to each gate, and point back downhill as soon as you can. Miss a gate and your skier stops for two seconds before setting off again, and clipping the fences at the sides slows you right down.",
-    "Ski alone to lower your best time, or race up to seven friends online. In a race everyone skis the very same gates at the same moment, and the other racers appear as see-through ghost skiers, so you can see who's ahead. The fastest to the finish wins."
+    "ढलान स्की घड़ी के ख़िलाफ़ स्लैलम है। आपका स्कीयर 30 गेटों वाले रास्ते पर नीचे जाता है, हर गेट झंडियों का एक जोड़ा, और फ़िनिश लाइन तक पहुँचते हुए हर गेट के बीच से निकलने के लिए आप बाएँ-दाएँ मोड़ते हैं। जितनी जल्दी नीचे पहुँचें, उतना अच्छा।",
+    "रफ़्तार ढलान से आती है। स्की को सीधे नीचे की ओर रखने से वह तेज़ी से बढ़ती है; ढलान के आर-पार मुड़ने से घटती है। कला एक सधी हुई लाइन में है: जल्दी मुड़ें, हर गेट के पास से कटें, और जितनी जल्दी हो सके फिर नीचे की ओर हो जाएँ। गेट छूटा तो आपका स्कीयर फिर चलने से पहले दो सेकंड रुकता है, और किनारों की बाड़ से टकराने पर रफ़्तार बहुत घट जाती है।",
+    "अपना सबसे अच्छा समय घटाने के लिए अकेले स्की करें, या ऑनलाइन सात दोस्तों तक से रेस लगाएँ। रेस में सब एक ही पल में बिलकुल वही गेट पार करते हैं, और बाक़ी रेसर पारदर्शी भूत-स्कीयरों के रूप में दिखते हैं, ताकि आप देख सकें कि कौन आगे है। फ़िनिश तक सबसे जल्दी पहुँचने वाला जीतता है।"
   ],
   "howToPlay": [
-    "Steer left and right to pass between the two flags of every gate.",
-    "Alone, your first touch or key press starts the run. In a race, everyone sets off together.",
-    "Skiing straight down builds speed; turning across the hill slows you.",
-    "Miss a gate and your skier stops for two seconds. The fences at the sides slow you down.",
-    "Cross the finish line below the 30th gate. The fastest time wins."
+    "हर गेट की दो झंडियों के बीच से निकलने के लिए बाएँ और दाएँ मोड़ें।",
+    "अकेले, आपका पहला टच या कुंजी दबाना दौड़ शुरू करता है। रेस में सब एक साथ निकलते हैं।",
+    "सीधे नीचे स्की करने से रफ़्तार बढ़ती है; ढलान के आर-पार मुड़ने से धीमी होती है।",
+    "गेट छूटा तो आपका स्कीयर दो सेकंड रुकता है। किनारों की बाड़ आपको धीमा करती है।",
+    "30वें गेट के नीचे फ़िनिश लाइन पार करें। सबसे कम समय जीतता है।"
   ],
   "controls": [
-    "Phones and tablets: hold the left or right half of the game to turn that way. Or press Tilt to steer and tilt the device.",
-    "Mouse: hold the button down on the left or right half of the game.",
-    "Keyboard: hold the Left and Right arrows, or A and D. Space starts a run."
+    "फ़ोन और टैबलेट: जिस ओर मुड़ना हो, खेल का वह बायाँ या दायाँ आधा हिस्सा दबाए रखें। या “झुकाकर चलाएँ” दबाएँ और डिवाइस झुकाएँ।",
+    "माउस: खेल के बाएँ या दाएँ आधे हिस्से पर बटन दबाए रखें।",
+    "कीबोर्ड: बायाँ और दायाँ तीर, या A और D, दबाए रखें। Space दौड़ शुरू करता है।"
   ],
   "tips": [
-    "Start each turn before you reach the gate, not when you're beside it.",
-    "Short taps keep your line tight; long turns across the hill cost speed.",
-    "Look at the gate after next: the best line through one sets up the next.",
-    "A missed gate costs about three seconds in all, more than a slow, careful turn.",
-    "In a race, ignore the ghosts. They can't touch you."
+    "हर मोड़ गेट तक पहुँचने से पहले शुरू करें, उसके बगल में आने पर नहीं।",
+    "छोटे टैप आपकी लाइन कसी रखते हैं; ढलान के आर-पार लंबे मोड़ रफ़्तार खाते हैं।",
+    "अगले के बाद वाले गेट को देखें: एक गेट से सबसे अच्छी लाइन अगले को तैयार करती है।",
+    "छूटा गेट कुल मिलाकर लगभग तीन सेकंड लेता है, धीमे, सावधान मोड़ से ज़्यादा।",
+    "रेस में भूतों को अनदेखा करें। वे आपको छू नहीं सकते।"
   ],
   "faq": [
     {
-      "question": "Is Downhill Ski free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या ढलान स्की मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Why doesn't tilting work?",
-      "answer": "Press Tilt to steer first. Some phones ask your permission to use motion; if you say no, or your device has no tilt sensor, steer by holding the sides of the game instead."
+      "question": "झुकाना काम क्यों नहीं कर रहा?",
+      "answer": "पहले “झुकाकर चलाएँ” दबाएँ। कुछ फ़ोन मोशन इस्तेमाल करने की अनुमति माँगते हैं; अगर आप मना करें, या आपके डिवाइस में झुकाव सेंसर न हो, तो खेल के किनारे दबाए रखकर मोड़ें।"
     },
     {
-      "question": "Is every race the same course?",
-      "answer": "Every racer in one race skis exactly the same gates. A new race, or a new run alone, sets a new course."
+      "question": "क्या हर रेस का रास्ता एक जैसा होता है?",
+      "answer": "एक रेस के सारे रेसर बिलकुल वही गेट पार करते हैं। नई रेस, या अकेले नई दौड़, नया रास्ता बनाती है।"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the run waits. In a race the clock keeps running for everyone."
+      "question": "क्या खेल रोका जा सकता है?",
+      "answer": "अकेले, हाँ: प्लेयर का रोकने वाला बटन इस्तेमाल करें, या टैब बदलें और दौड़ इंतज़ार करेगी। रेस में घड़ी सबके लिए चलती रहती है।"
     }
   ],
   "ui": {

@@ -3,51 +3,51 @@
   "tagline": "विरोधी से पहले पाँच पत्थर एक लाइन में लगाएँ।",
   "description": "ब्राउज़र में गोमोकू मुफ़्त खेलें: 15 × 15 बोर्ड पर पाँच एक लाइन में, ठीक पाँच के विकल्प के साथ। बॉट, दोस्त या ऑनलाइन।",
   "about": [
-    "Gomoku, also called five in a row, is a strategy game for two players on a 15 × 15 grid. Black and White take turns placing a stone on an empty point, and the first to make an unbroken line of five stones, across, down or diagonally, wins. Stones are never moved or removed.",
-    "The rules take a minute to learn, but good play means thinking several moves ahead. A line of four with both ends open can't be stopped, and an open three soon becomes one, so much of the game is making threats your opponent must answer while building a second threat they can't. The first player has an advantage, which is why experienced players care so much about the opening.",
-    "By default five or more in a row wins. With the exactly-five option, a line of six or more doesn't count. Here you can play against a bot on three levels, with a friend on one device, or online, with an optional timer or a chess-style clock."
+    "गोमोकू, जिसे पाँच की कतार भी कहते हैं, 15 × 15 ग्रिड पर दो खिलाड़ियों का रणनीति खेल है। काला और सफ़ेद बारी-बारी से किसी ख़ाली बिंदु पर पत्थर रखते हैं, और जो सबसे पहले पाँच पत्थरों की बिना टूटी लाइन बनाए, आड़ी, खड़ी या तिरछी, वह जीतता है। पत्थर कभी हिलाए या हटाए नहीं जाते।",
+    "नियम सीखने में एक मिनट लगता है, पर अच्छा खेल कई चाल आगे सोचना है। दोनों सिरों से खुली चार की लाइन रोकी नहीं जा सकती, और खुला तीन जल्द ही वही बन जाता है, इसलिए खेल का बड़ा हिस्सा ऐसे ख़तरे बनाना है जिनका विरोधी को जवाब देना पड़े, जबकि आप दूसरा ख़तरा बनाएँ जिसे वह न रोक सके। पहले खिलाड़ी को बढ़त होती है, इसीलिए अनुभवी खिलाड़ी शुरुआत पर इतना ध्यान देते हैं।",
+    "डिफ़ॉल्ट रूप से लगातार पाँच या ज़्यादा जीतते हैं। “ठीक पाँच” विकल्प के साथ छह या ज़्यादा की लाइन नहीं गिनी जाती। यहाँ आप तीन लेवलों वाले बॉट के ख़िलाफ़, एक डिवाइस पर दोस्त के साथ, या ऑनलाइन खेल सकते हैं, चाहें तो टाइमर या शतरंज जैसी घड़ी के साथ।"
   ],
   "howToPlay": [
-    "Choose the rule, then Play vs bots or Play on this device. Black moves first.",
-    "On your turn, place one stone on any empty point.",
-    "The first player with five stones in an unbroken line, across, down or diagonally, wins.",
-    "With the exactly-five option, a line of six or more doesn't win.",
-    "If the board fills up with no line of five, the game is a draw."
+    "नियम चुनें, फिर “बॉट्स के ख़िलाफ़ खेलें” या “इसी डिवाइस पर खेलें”। काला पहले चलता है।",
+    "अपनी बारी पर किसी भी ख़ाली बिंदु पर एक पत्थर रखें।",
+    "जो खिलाड़ी सबसे पहले बिना टूटी लाइन में पाँच पत्थर लगाए, आड़ी, खड़ी या तिरछी, वह जीतता है।",
+    "“ठीक पाँच” विकल्प के साथ छह या ज़्यादा की लाइन नहीं जीतती।",
+    "अगर बोर्ड बिना पाँच की लाइन के भर जाए, तो खेल ड्रॉ है।"
   ],
   "controls": [
-    "Phones and tablets: tap a point to see where your stone would go, then tap it again to place it.",
-    "Mouse: click a point to place a stone there.",
-    "Keyboard: move around the board with the arrow keys and press Enter or Space to place a stone.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "फ़ोन और टैबलेट: किसी बिंदु को टैप करके देखें कि आपका पत्थर कहाँ जाएगा, फिर उसे रखने के लिए फिर से टैप करें।",
+    "माउस: पत्थर रखने के लिए किसी बिंदु पर क्लिक करें।",
+    "कीबोर्ड: तीर कुंजियों से बोर्ड पर चलें और पत्थर रखने के लिए Enter या Space दबाएँ।",
+    "बॉट्स के ख़िलाफ़ “वापस लें” आपकी आख़िरी चाल और बॉट का जवाब वापस लेता है।"
   ],
   "tips": [
-    "Block an open three at once: with both ends free it becomes an open four, which wins.",
-    "Make two threats with one stone, such as two open threes, and your opponent can only stop one.",
-    "Play near the centre early on. Stones there can join lines in every direction.",
-    "When you attack, make each move a threat. Your opponent has to answer, so they never get to build their own line.",
-    "Look along all four directions through every new stone, yours and your opponent's."
+    "खुला तीन तुरंत रोकें: दोनों सिरे खुले हों तो वह खुला चार बन जाता है, जो जीत है।",
+    "एक पत्थर से दो ख़तरे बनाएँ, जैसे दो खुले तीन, और विरोधी सिर्फ़ एक रोक पाएगा।",
+    "शुरू में बीच के पास खेलें। वहाँ के पत्थर हर दिशा में लाइनों से जुड़ सकते हैं।",
+    "हमला करते समय हर चाल को ख़तरा बनाएँ। विरोधी को जवाब देना पड़ता है, इसलिए उसे अपनी लाइन बनाने का मौक़ा ही नहीं मिलता।",
+    "हर नए पत्थर से चारों दिशाओं में देखें, अपने भी और विरोधी के भी।"
   ],
   "faq": [
     {
-      "question": "Is Gomoku free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या गोमोकू मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Does a line of six count?",
-      "answer": "By default, yes: five or more in a row wins. Choose the exactly-five rule before you start if you want only five to count."
+      "question": "क्या छह की लाइन गिनी जाती है?",
+      "answer": "डिफ़ॉल्ट रूप से, हाँ: लगातार पाँच या ज़्यादा जीतते हैं। अगर आप चाहते हैं कि सिर्फ़ पाँच गिने जाएँ, तो शुरू करने से पहले “ठीक पाँच” नियम चुनें।"
     },
     {
-      "question": "Why do I need two taps on my phone?",
-      "answer": "The board's points are close together on a small screen, so the first tap shows where your stone would go and the second places it. With a mouse or the keyboard, one action is enough."
+      "question": "फ़ोन पर दो टैप क्यों चाहिए?",
+      "answer": "छोटी स्क्रीन पर बोर्ड के बिंदु पास-पास होते हैं, इसलिए पहला टैप दिखाता है कि आपका पत्थर कहाँ जाएगा और दूसरा उसे रखता है। माउस या कीबोर्ड से एक ही बार काफ़ी है।"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Every bot takes a win and blocks yours when it sees one. Easy picks loosely among good points, medium plays the strongest point, and hard also weighs your best reply."
+      "question": "बॉट्स कितने मज़बूत हैं?",
+      "answer": "हर बॉट जीत ले लेता है और दिखने पर आपकी जीत रोकता है। आसान बॉट अच्छे बिंदुओं में से ढीले ढंग से चुनता है, मध्यम सबसे मज़बूत बिंदु खेलता है, और कठिन आपका सबसे अच्छा जवाब भी तौलता है।"
     }
   ],
   "ui": {
     "boardLabel": "गोमोकू बोर्ड",
-    "pointEmpty": "{point}, खाली",
+    "pointEmpty": "{point}, ख़ाली",
     "pointStone": "{point}, {name}",
     "inLine": "जीतने वाली लाइन में",
     "black": "काला",

@@ -3,57 +3,57 @@
   "tagline": "साझा पंक्ति से आकार लें और कोने से कोना मिलाकर बोर्ड पर क़ब्ज़ा करें।",
   "description": "ब्राउज़र में आकार क़ब्ज़ा मुफ़्त खेलें: 2 से 4 खिलाड़ी साझा पंक्ति से आकार रखते हैं, सिर्फ़ कोनों से छूते हुए। बॉट या ऑनलाइन।",
   "about": [
-    "Shape Claim is a territory game for two to four players, made for kefche. Everyone builds outwards from their own corner of a square board with pieces of one to five squares, and whoever covers the most squares at the end wins.",
-    "Two rules make it tense. First, your pieces may touch each other only at the corners, never along an edge, so you grow in diagonal chains that are easy to cut. Second, there are no personal sets: everyone takes from the same row of four pieces, refilled from a bag after each turn, so taking the big piece you need can also be about keeping it from someone else.",
-    "The board is 14 × 14 for two players, 17 × 17 for three and 20 × 20 for four. If none of the pieces on offer fit, you pass and the row changes. Here you can play against bots on three levels, with friends on one device, or online."
+    "आकार क़ब्ज़ा दो से चार खिलाड़ियों का इलाक़े वाला खेल है, kefche के लिए बनाया गया। हर कोई वर्गाकार बोर्ड के अपने कोने से एक से पाँच खानों वाले टुकड़ों के साथ बाहर की ओर बढ़ता है, और आख़िर में जो सबसे ज़्यादा खाने ढके, वह जीतता है।",
+    "दो नियम इसे रोमांचक बनाते हैं। पहला, आपके टुकड़े एक-दूसरे को सिर्फ़ कोनों से छू सकते हैं, कभी किनारे से नहीं, इसलिए आप तिरछी कड़ियों में बढ़ते हैं जिन्हें काटना आसान है। दूसरा, किसी के अपने सेट नहीं: सब चार टुकड़ों की उसी पंक्ति से लेते हैं, जो हर बारी के बाद एक थैले से भरती है, इसलिए आपको चाहिए वाला बड़ा टुकड़ा लेना उसे किसी और से दूर रखना भी हो सकता है।",
+    "बोर्ड दो खिलाड़ियों के लिए 14 × 14, तीन के लिए 17 × 17 और चार के लिए 20 × 20 है। अगर उपलब्ध कोई टुकड़ा फ़िट न हो, तो आप पास करते हैं और पंक्ति बदल जाती है। यहाँ आप तीन लेवलों वाले बॉट्स के ख़िलाफ़, एक डिवाइस पर दोस्तों के साथ, या ऑनलाइन खेल सकते हैं।"
   ],
   "howToPlay": [
-    "Choose the number of players and who sits where, then start. Turns go round in order.",
-    "On your turn, take any piece from the row of four. Turn or flip it as you like.",
-    "Your first piece must cover your starting corner, which is tinted in your colour.",
-    "Every later piece must touch one of your pieces at a corner and must not touch any of yours along an edge. It may touch other players' pieces any way.",
-    "If no piece in the row fits, pass: the oldest piece is set aside and a new one drawn. When the pieces run out, or everyone passes with the bag empty, the most squares covered wins."
+    "खिलाड़ियों की संख्या और कौन कहाँ बैठेगा, चुनें, फिर शुरू करें। बारियाँ क्रम से घूमती हैं।",
+    "अपनी बारी पर चार की पंक्ति से कोई भी टुकड़ा लें। उसे जैसे चाहें घुमाएँ या पलटें।",
+    "आपका पहला टुकड़ा आपके शुरुआती कोने को ढकना चाहिए, जो आपके रंग में रँगा है।",
+    "बाद का हर टुकड़ा आपके किसी टुकड़े को कोने से छूना चाहिए और आपके किसी भी टुकड़े को किनारे से नहीं छूना चाहिए। दूसरे खिलाड़ियों के टुकड़ों को वह किसी भी तरह छू सकता है।",
+    "अगर पंक्ति का कोई टुकड़ा फ़िट न हो, तो पास करें: सबसे पुराना टुकड़ा अलग रखा जाता है और नया निकाला जाता है। जब टुकड़े ख़त्म हों, या थैला ख़ाली होने पर सब पास करें, तो सबसे ज़्यादा खाने ढकने वाला जीतता है।"
   ],
   "controls": [
-    "Pick a piece from the row under the board. Turn and Flip change how it lies.",
-    "Phones and tablets: tap the board to preview the piece there (green where it fits, red where it doesn't), and tap again to place it.",
-    "Mouse: point at the board to preview the piece and click to place it.",
-    "Keyboard: arrow keys move over the board, Enter places, R turns, F flips, and 1 to 4 pick from the row."
+    "बोर्ड के नीचे की पंक्ति से कोई टुकड़ा चुनें। “घुमाएँ” और “पलटें” बदलते हैं कि वह कैसे रखा है।",
+    "फ़ोन और टैबलेट: टुकड़े को वहाँ देखने के लिए बोर्ड टैप करें (जहाँ फ़िट हो वहाँ हरा, जहाँ न हो वहाँ लाल), और रखने के लिए फिर टैप करें।",
+    "माउस: टुकड़ा देखने के लिए बोर्ड पर इशारा करें और रखने के लिए क्लिक करें।",
+    "कीबोर्ड: तीर कुंजियाँ बोर्ड पर चलाती हैं, Enter रखता है, R घुमाता है, F पलटता है, और 1 से 4 पंक्ति से चुनते हैं।"
   ],
   "tips": [
-    "Race towards the middle early: open space there gives you the most corners to grow from.",
-    "Place big pieces while there's room. Late in the game only small ones still fit.",
-    "Every piece of yours should leave new free corners for your next one.",
-    "Block an opponent's free corners with your own pieces: their colour can't use a corner you've covered.",
-    "Watch the row. Sometimes the best move is taking the piece another player is waiting for."
+    "शुरू में बीच की ओर दौड़ें: वहाँ की खुली जगह बढ़ने के लिए सबसे ज़्यादा कोने देती है।",
+    "जगह रहते बड़े टुकड़े रखें। खेल के आख़िर में सिर्फ़ छोटे ही फ़िट होते हैं।",
+    "आपका हर टुकड़ा अगले के लिए नए ख़ाली कोने छोड़े।",
+    "विरोधी के ख़ाली कोने अपने टुकड़ों से रोकें: आपके ढके कोने को उसका रंग इस्तेमाल नहीं कर सकता।",
+    "पंक्ति पर नज़र रखें। कभी-कभी सबसे अच्छी चाल वह टुकड़ा लेना है जिसका कोई और इंतज़ार कर रहा है।"
   ],
   "faq": [
     {
-      "question": "Is Shape Claim free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या आकार क़ब्ज़ा मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can my pieces touch other players' pieces?",
-      "answer": "Yes, any way you like. Only your own pieces must meet at corners and never along an edge."
+      "question": "क्या मेरे टुकड़े दूसरे खिलाड़ियों के टुकड़ों को छू सकते हैं?",
+      "answer": "हाँ, जैसे चाहें। सिर्फ़ आपके अपने टुकड़ों को कोनों पर मिलना होता है और कभी किनारे से नहीं।"
     },
     {
-      "question": "What happens when nothing fits?",
-      "answer": "You pass. The oldest piece in the row is set aside and a new one comes from the bag, so the next player may find something that fits."
+      "question": "जब कुछ फ़िट न हो तो क्या होता है?",
+      "answer": "आप पास करते हैं। पंक्ति का सबसे पुराना टुकड़ा अलग रखा जाता है और थैले से नया आता है, ताकि अगले खिलाड़ी को कुछ फ़िट होने लायक़़ मिल सके।"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy places a large piece wherever it can. Medium also keeps room to grow. Hard adds blocking the other players' room."
+      "question": "बॉट्स कितने मज़बूत हैं?",
+      "answer": "आसान बॉट जहाँ हो सके बड़ा टुकड़ा रख देता है। मध्यम बढ़ने की जगह भी बचाता है। कठिन दूसरे खिलाड़ियों की जगह रोकना भी जोड़ता है।"
     }
   ],
   "ui": {
     "boardLabel": "आकार क़ब्ज़ा बोर्ड",
-    "cellName": "पंक्ति {row}, स्तंभ {col}",
-    "cellEmpty": "{cell}, खाली",
+    "cellName": "पंक्ति {row}, कॉलम {col}",
+    "cellEmpty": "{cell}, ख़ाली",
     "cellOwned": "{cell}, {name}",
     "placed": "{name} ने {count} खानों का टुकड़ा रखा।",
-    "passed": "कोई टुकड़ा फिट नहीं हुआ: बारी आगे बढ़ी और पंक्ति बदली।",
-    "previewFits": "टुकड़ा यहाँ फिट होता है।",
-    "previewNo": "टुकड़ा यहाँ फिट नहीं होता।",
+    "passed": "कोई टुकड़ा फ़िट नहीं हुआ: बारी आगे बढ़ी और पंक्ति बदली।",
+    "previewFits": "टुकड़ा यहाँ फ़िट होता है।",
+    "previewNo": "टुकड़ा यहाँ फ़िट नहीं होता।",
     "rowLabel": "उपलब्ध टुकड़े",
     "pieceLabel": "टुकड़ा {number}, {count} खाने",
     "rotate": "घुमाएँ",

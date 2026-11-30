@@ -3,45 +3,45 @@
   "tagline": "चलते रहें: जिस टाइल पर आप रुकते हैं वह लावा में ढह जाती है।",
   "description": "मुफ़्त फ़र्श लावा है खेलें: लावा में ढहती टाइलों का फ़र्श, 2 से 8 खिलाड़ी; चलते रहें, गड्ढे कूदें और आख़िरी बचे रहें।",
   "about": [
-    "Floor Is Lava is a floor of stone tiles over glowing lava. Every tile wears as you stand on it: stay too long and it cracks, and a moment later it drops into the lava. Run across it quickly and it holds. As time goes on, tiles start cracking by themselves too, so the floor keeps shrinking.",
-    "If there's nothing under you, you fall. A jump carries you over a gap (one tile wide or so), but you can't jump again straight away. Players bump into each other, so mind the edges when others are near.",
-    "Two to eight play, each for themselves, against bots, two on one device, or online. The last one standing wins; if more than one is still standing after two and a half minutes, they share first place."
+    "फ़र्श लावा है चमकते लावा के ऊपर पत्थर की टाइलों का फ़र्श है। आप जिस टाइल पर खड़े हों, वह घिसती जाती है: बहुत देर रुकें तो वह चटकती है, और एक पल बाद लावा में गिर जाती है। उस पर से जल्दी दौड़ जाएँ तो टिकी रहती है। समय के साथ टाइलें अपने आप भी चटकने लगती हैं, इसलिए फ़र्श सिकुड़ता जाता है।",
+    "अगर आपके नीचे कुछ न हो, तो आप गिर जाते हैं। छलाँग आपको एक ख़ाली जगह के पार ले जाती है (लगभग एक टाइल चौड़ी), पर आप तुरंत फिर छलाँग नहीं लगा सकते। खिलाड़ी एक-दूसरे से टकराते हैं, इसलिए दूसरे पास हों तो किनारों का ध्यान रखें।",
+    "दो से आठ खिलाड़ी, हर कोई अपने लिए, बॉट्स के ख़िलाफ़, एक डिवाइस पर दो लोग, या ऑनलाइन। आख़िर तक टिका रहने वाला जीतता है; अगर ढाई मिनट बाद एक से ज़्यादा खिलाड़ी बचे हों, तो वे पहला स्थान बाँटते हैं।"
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to run; the arrows or WASD run too.",
-    "Keep moving: a tile you stand on too long cracks and falls.",
-    "A quick tap, a second finger, Space or Enter jumps, over a gap about a tile wide. Then you wait a moment before the next jump.",
-    "Nothing under you and not in the air: you fall into the lava.",
-    "Be the last one standing."
+    "जहाँ दौड़ना हो वहाँ उँगली (या माउस) रखें; तीर या WASD से भी दौड़ते हैं।",
+    "चलते रहें: जिस टाइल पर आप बहुत देर खड़े रहें, वह चटककर गिर जाती है।",
+    "तेज़ टैप, दूसरी उँगली, Space या Enter से छलाँग, लगभग एक टाइल चौड़ी ख़ाली जगह के पार। फिर अगली छलाँग से पहले एक पल इंतज़ार।",
+    "नीचे कुछ नहीं और हवा में भी नहीं: आप लावा में गिर जाते हैं।",
+    "आख़िर तक टिके रहें।"
   ],
   "controls": [
-    "Phones and tablets: hold where you want to run; tap to jump (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to run, click to jump.",
-    "Keyboard: the arrows or WASD to run, Space or Enter to jump. Two on one device: WASD and Space for one player, the arrows and Enter for the other."
+    "फ़ोन और टैबलेट: जहाँ दौड़ना हो वहाँ दबाए रखें; छलाँग के लिए टैप करें (या दूसरी उँगली इस्तेमाल करें)। एक डिवाइस पर दो लोग: हर कोई स्क्रीन के अपनी ओर वाले आधे हिस्से का इस्तेमाल करता है।",
+    "माउस: जहाँ दौड़ना हो वहाँ बटन दबाए रखें, छलाँग के लिए क्लिक करें।",
+    "कीबोर्ड: दौड़ने के लिए तीर या WASD, छलाँग के लिए Space या Enter। एक डिवाइस पर दो लोग: एक खिलाड़ी के लिए WASD और Space, दूसरे के लिए तीर और Enter।"
   ],
   "tips": [
-    "Stay where the floor is widest, away from the holes.",
-    "Don't trap yourself on an island: keep a way out.",
-    "Save your jump for when you need it.",
-    "A crowded tile wears fast: give the others room, or bump them off.",
-    "Late on, tiles crack by themselves: watch for the red ones."
+    "वहाँ रहें जहाँ फ़र्श सबसे चौड़ा हो, गड्ढों से दूर।",
+    "ख़ुद को किसी टापू पर न फँसाएँ: निकलने का रास्ता रखें।",
+    "अपनी छलाँग ज़रूरत के वक़्त के लिए बचाएँ।",
+    "भीड़ वाली टाइल जल्दी घिसती है: दूसरों को जगह दें, या टक्कर मारकर गिरा दें।",
+    "आख़िर में टाइलें अपने आप चटकती हैं: लाल वालों पर नज़र रखें।"
   ],
   "faq": [
     {
-      "question": "Is Floor Is Lava free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या फ़र्श लावा है मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Why did a tile fall when I wasn't on it?",
-      "answer": "After the first fifteen seconds, tiles start cracking by themselves, more and more often. A cracking tile shrinks and shows cracks before it falls."
+      "question": "मैं टाइल पर नहीं था, फिर भी वह क्यों गिरी?",
+      "answer": "पहले पंद्रह सेकंड के बाद टाइलें अपने आप चटकने लगती हैं, और यह बढ़ता जाता है। चटकती टाइल गिरने से पहले सिकुड़ती है और उसमें दरारें दिखती हैं।"
     },
     {
-      "question": "How far can I jump?",
-      "answer": "About one tile: a jump lasts half a second and carries you a little faster. Then you wait two seconds before the next."
+      "question": "कितनी दूर छलाँग लगा सकते हैं?",
+      "answer": "लगभग एक टाइल: छलाँग आधा सेकंड चलती है और आपको थोड़ा तेज़ ले जाती है। फिर अगली से पहले दो सेकंड इंतज़ार।"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "क्या खेल रोका जा सकता है?",
+      "answer": "बॉट्स के ख़िलाफ़ या एक डिवाइस पर, हाँ, प्लेयर के रोकने वाले बटन से। ऑनलाइन मैच चलता रहता है।"
     }
   ],
   "ui": {

@@ -3,45 +3,45 @@
   "tagline": "चलाएँ, निशाना लगाएँ और गोले दीवारों से टकराकर भेजें; आख़िरी टैंक जीतता है।",
   "description": "मुफ़्त टैंक युद्ध खेलें: दीवारों वाले अखाड़े में ऊपर से दिखते टैंक, दीवारों से उछलते गोले, 2 से 8 खिलाड़ी, अकेले-अकेले या दो टीमों में।",
   "about": [
-    "Tank Battle is a walled arena with blocks to hide behind and up to eight tanks. Drive where you point and fire: shells bounce off walls twice before they burst, so a shot can come round a corner, and so can one back at you. Three hits and a tank is out.",
-    "After a hit a tank blinks for a moment and can't be hit again until it stops. A tank can have three shells in the air at once, with a short wait between shots. Shells from your own team pass your teammates by; your own shell can catch you once it has bounced.",
-    "Two to eight play, each for themselves or in two teams (seats one, three, five and seven against two, four, six and eight), against bots, two on one device, or online. The last tank or team standing wins; after three minutes, those still in share first place."
+    "टैंक युद्ध दीवारों से घिरा एक अखाड़ा है, जिसमें छिपने के लिए ब्लॉक और आठ टैंक तक होते हैं। जहाँ इशारा करें वहाँ चलाएँ और गोला दागें: फटने से पहले गोले दीवारों से दो बार टकराकर लौटते हैं, इसलिए शॉट कोने के पार से आ सकता है, और आप पर लौटकर भी। तीन वार और टैंक बाहर।",
+    "वार के बाद टैंक एक पल झपकता है और रुकने तक उसे फिर वार नहीं लग सकता। एक टैंक के एक साथ तीन गोले हवा में हो सकते हैं, शॉट्स के बीच थोड़े इंतज़ार के साथ। आपकी अपनी टीम के गोले आपके साथियों को नहीं लगते; आपका अपना गोला टकराकर लौटने के बाद आपको लग सकता है।",
+    "दो से आठ खिलाड़ी, हर कोई अपने लिए या दो टीमों में (सीट एक, तीन, पाँच और सात बनाम दो, चार, छह और आठ), बॉट्स के ख़िलाफ़, एक डिवाइस पर दो लोग, या ऑनलाइन। आख़िर तक टिका टैंक या टीम जीतती है; तीन मिनट बाद जो भी बचे हैं, वे पहला स्थान बाँटते हैं।"
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to drive; the arrows or WASD drive too.",
-    "A quick tap fires towards where you tapped. A second finger, Space or Enter fires the way your tank faces.",
-    "Shells bounce off walls twice: bank them round corners.",
-    "Three hits and a tank is out; after a hit it blinks and can't be hit for a moment.",
-    "Be the last tank (or team) standing."
+    "जहाँ चलाना हो वहाँ उँगली (या माउस) रखें; तीर या WASD से भी चलता है।",
+    "तेज़ टैप वहाँ गोला दागता है जहाँ आपने टैप किया। दूसरी उँगली, Space या Enter उस ओर दागते हैं जिधर आपका टैंक मुँह किए है।",
+    "गोले दीवारों से दो बार टकराकर लौटते हैं: उन्हें कोनों के पार टकराकर भेजें।",
+    "तीन वार और टैंक बाहर; वार के बाद वह झपकता है और एक पल उसे वार नहीं लग सकता।",
+    "आख़िर तक टिका टैंक (या टीम) बनें।"
   ],
   "controls": [
-    "Phones and tablets: hold where you want to drive; tap to fire there (or a second finger to fire ahead). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to drive, click to fire towards the click.",
-    "Keyboard: the arrows or WASD to drive, Space or Enter to fire ahead. Two on one device: WASD and Space for one tank, the arrows and Enter for the other."
+    "फ़ोन और टैबलेट: जहाँ चलाना हो वहाँ दबाए रखें; वहाँ गोला दागने के लिए टैप करें (या आगे दागने के लिए दूसरी उँगली)। एक डिवाइस पर दो लोग: हर कोई स्क्रीन के अपनी ओर वाले आधे हिस्से का इस्तेमाल करता है।",
+    "माउस: जहाँ चलाना हो वहाँ बटन दबाए रखें, क्लिक की ओर गोला दागने के लिए क्लिक करें।",
+    "कीबोर्ड: चलाने के लिए तीर या WASD, आगे दागने के लिए Space या Enter। एक डिवाइस पर दो लोग: एक टैंक के लिए WASD और Space, दूसरे के लिए तीर और Enter।"
   ],
   "tips": [
-    "Keep a block between you and the others while you line up a shot.",
-    "A bank shot off a wall reaches a tank hiding behind a block.",
-    "Keep moving across a shell's path, not along it.",
-    "Watch your own shells: after a bounce they can hit you.",
-    "In teams, stay near your teammates and pick off one tank together."
+    "शॉट साधते समय अपने और दूसरों के बीच एक ब्लॉक रखें।",
+    "दीवार से टकराकर लौटा शॉट ब्लॉक के पीछे छिपे टैंक तक पहुँचता है।",
+    "गोले के रास्ते के आर-पार चलते रहें, उसके साथ-साथ नहीं।",
+    "अपने गोलों पर नज़र रखें: टकराकर लौटने के बाद वे आपको लग सकते हैं।",
+    "टीमों में अपने साथियों के पास रहें और मिलकर एक टैंक को निशाना बनाएँ।"
   ],
   "faq": [
     {
-      "question": "Is Tank Battle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या टैंक युद्ध मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can my own shell hit me?",
-      "answer": "Yes, once it has bounced off a wall. A shell leaving your barrel can't."
+      "question": "क्या मेरा अपना गोला मुझे लग सकता है?",
+      "answer": "हाँ, किसी दीवार से टकराकर लौटने के बाद। नली से निकलता गोला नहीं लग सकता।"
     },
     {
-      "question": "How do teams work?",
-      "answer": "Choose teams before the start: seats one, three, five and seven play against two, four, six and eight. Your team's shells pass you by, and the last team with a tank left wins."
+      "question": "टीमें कैसे काम करती हैं?",
+      "answer": "शुरू होने से पहले टीमें चुनें: सीट एक, तीन, पाँच और सात, दो, चार, छह और आठ के ख़िलाफ़ खेलती हैं। आपकी टीम के गोले आपको नहीं लगते, और जिस टीम का आख़िरी टैंक बचे, वह जीतती है।"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "क्या खेल रोका जा सकता है?",
+      "answer": "बॉट्स के ख़िलाफ़ या एक डिवाइस पर, हाँ, प्लेयर के रोकने वाले बटन से। ऑनलाइन मैच चलता रहता है।"
     }
   ],
   "ui": {

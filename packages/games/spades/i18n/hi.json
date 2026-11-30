@@ -3,50 +3,50 @@
   "tagline": "साथी के साथ हाथों की बोली लगाएँ, हुकुम हमेशा तुरुप है।",
   "description": "ब्राउज़र में स्पेड्स मुफ़्त खेलें: साथी के साथ बोली लगाएँ, कॉन्ट्रैक्ट पूरा करें, बैग से बचें या नील बोलें। बॉट्स, एक डिवाइस या ऑनलाइन।",
   "about": [
-    "Spades is a partnership trick-taking game for four players: you and the player opposite you are a team. Each player gets 13 cards, and spades are always trumps. Before playing, everyone bids how many tricks they expect to take, and the team's two bids add up to its contract.",
-    "The player to the dealer's left leads the first trick. You must follow the suit led if you can; if you can't, you may play any card, and a spade beats every other suit. Spades can't be led until one has been played on an earlier trick, unless you hold nothing but spades.",
-    "A team that makes its contract scores 10 points for each trick bid and 1 point for each extra trick, called a bag. Ten bags cost 100 points, so bidding too low is risky too. A team that falls short loses 10 points for each trick bid. A player can also bid nil, promising to take no tricks at all: it scores 100 points, or loses 100. The first team to 500 (or 300) wins. Play against bots, with friends on one device, or online, where the cards are dealt on our server."
+    "स्पेड्स चार खिलाड़ियों का साझेदारी वाला हाथ जीतने का खेल है: आप और आपके सामने वाला खिलाड़ी एक टीम हैं। हर खिलाड़ी को 13 पत्ते मिलते हैं, और हुकुम हमेशा तुरुप होता है। खेलने से पहले हर कोई बोली लगाता है कि वह कितने हाथ लेने की उम्मीद करता है, और टीम की दोनों बोलियाँ मिलकर उसका अनुबंध बनती हैं।",
+    "बाँटने वाले के बाईं ओर वाला खिलाड़ी पहला हाथ शुरू करता है। हो सके तो चले गए रंग का पत्ता चलना ज़रूरी है; न हो, तो कोई भी पत्ता चल सकते हैं, और हुकुम हर दूसरे रंग को काटता है। जब तक किसी पिछले हाथ में हुकुम न चला हो, हुकुम से शुरुआत नहीं हो सकती, जब तक आपके पास सिर्फ़ हुकुम ही न हों।",
+    "अपना अनुबंध पूरा करने वाली टीम को बोली के हर हाथ के 10 अंक और हर अतिरिक्त हाथ, जिसे बैग कहते हैं, का 1 अंक मिलता है। दस बैग 100 अंक घटाते हैं, इसलिए बहुत कम बोली लगाना भी जोखिम है। जो टीम कम रह जाए, वह बोली के हर हाथ के 10 अंक खोती है। कोई खिलाड़ी नील भी बोल सकता है, यानी एक भी हाथ न लेने का वादा: इसके 100 अंक मिलते हैं, या 100 घटते हैं। 500 (या 300) तक पहले पहुँचने वाली टीम जीतती है। बॉट्स के ख़िलाफ़, एक डिवाइस पर दोस्तों के साथ, या ऑनलाइन खेलें, जहाँ पत्ते हमारे सर्वर पर बाँटे जाते हैं।"
   ],
   "howToPlay": [
-    "Choose a game to 500 or 300, then Play vs bots or Play on this device. You and the player opposite are a team.",
-    "Bid the number of tricks you expect to take, from 1 to 13, or Nil to take none.",
-    "The player left of the dealer leads. Follow suit if you can; otherwise play any card. A spade beats any other suit.",
-    "Spades can't be led until a spade has been played, unless you hold only spades.",
-    "Making the team's bid scores 10 a trick bid plus 1 a bag; falling short loses 10 a trick bid. Nil scores 100, or loses 100. Every 10 bags cost 100.",
-    "The first team to reach the target wins; a team down to −200 loses."
+    "500 या 300 तक का खेल चुनें, फिर “बॉट्स के ख़िलाफ़ खेलें” या “इसी डिवाइस पर खेलें”। आप और सामने वाला खिलाड़ी एक टीम हैं।",
+    "जितने हाथ लेने की उम्मीद है, उसकी बोली लगाएँ, 1 से 13 तक, या कोई न लेने के लिए नील।",
+    "बाँटने वाले के बाईं ओर वाला खिलाड़ी शुरू करता है। हो सके तो वही रंग चलें; वरना कोई भी पत्ता। हुकुम हर दूसरे रंग को काटता है।",
+    "जब तक हुकुम न चला हो, हुकुम से शुरुआत नहीं हो सकती, जब तक आपके पास सिर्फ़ हुकुम न हों।",
+    "टीम की बोली पूरी करने पर बोली के हर हाथ के 10 और हर बैग का 1 मिलता है; कम रहने पर बोली के हर हाथ के 10 घटते हैं। नील के 100 मिलते हैं, या 100 घटते हैं। हर 10 बैग 100 घटाते हैं।",
+    "लक्ष्य तक पहले पहुँचने वाली टीम जीतती है; −200 तक गिरी टीम हारती है।"
   ],
   "controls": [
-    "Phones and tablets: tap a number to bid. Tap a card to lift it and tap it again to play, or drag it up.",
-    "Mouse: click a number to bid and a card to play it.",
-    "Keyboard: Tab to the bids and press Enter. Move through your hand with the arrow keys and press Enter to play.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "फ़ोन और टैबलेट: बोली के लिए कोई संख्या टैप करें। पत्ता उठाने के लिए उसे टैप करें और खेलने के लिए फिर टैप करें, या ऊपर खींचें।",
+    "माउस: बोली के लिए किसी संख्या पर और खेलने के लिए किसी पत्ते पर क्लिक करें।",
+    "कीबोर्ड: Tab से बोलियों तक जाएँ और Enter दबाएँ। तीर कुंजियों से अपने पत्तों में चलें और खेलने के लिए Enter दबाएँ।",
+    "एक डिवाइस पर बारियों के बीच स्क्रीन आपके पत्ते ढक लेती है: डिवाइस आगे दें, और अगला खिलाड़ी अपने पत्ते देखने के लिए टैप करता है।"
   ],
   "tips": [
-    "Count your sure tricks: aces, kings with a guard, and long spades. Bid what you're confident of.",
-    "Bags add up: once your team has made its bid, try not to take extra tricks.",
-    "When your partner bids nil, help: win the tricks they might otherwise be forced to take.",
-    "A short side suit is valuable when you hold spades: you can trump that suit early."
+    "अपने पक्के हाथ गिनें: इक्के, साथ वाले पत्तों से सुरक्षित बादशाह, और लंबे हुकुम। उतनी बोली लगाएँ जितने का आपको भरोसा है।",
+    "बैग जुड़ते जाते हैं: टीम की बोली पूरी हो जाए, तो अतिरिक्त हाथ न लेने की कोशिश करें।",
+    "जब साथी नील बोले, तो मदद करें: वे हाथ जीतें जो उसे शायद मजबूरी में लेने पड़ें।",
+    "हुकुम हों तो किसी और रंग के कम पत्ते क़ीमती हैं: आप उस रंग को जल्दी काट सकते हैं।"
   ],
   "faq": [
     {
-      "question": "Is Spades free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या स्पेड्स मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "What is a bag?",
-      "answer": "A trick taken above the team's bid. Each one scores a point, but every 10 bags cost the team 100 points."
+      "question": "बैग क्या है?",
+      "answer": "टीम की बोली से ऊपर लिया गया हाथ। हर एक का एक अंक मिलता है, पर हर 10 बैग टीम के 100 अंक घटाते हैं।"
     },
     {
-      "question": "How does nil work?",
-      "answer": "A player who bids nil promises to take no tricks: 100 points if they succeed, minus 100 if they don't. Their partner's bid is scored on its own."
+      "question": "नील कैसे काम करता है?",
+      "answer": "नील बोलने वाला खिलाड़ी एक भी हाथ न लेने का वादा करता है: सफल होने पर 100 अंक, न होने पर 100 घटते हैं। उसके साथी की बोली अलग से गिनी जाती है।"
     },
     {
-      "question": "Is blind nil included?",
-      "answer": "Not yet. Nil is bid after looking at your cards."
+      "question": "क्या ब्लाइंड नील है?",
+      "answer": "अभी नहीं। नील अपने पत्ते देखने के बाद बोला जाता है।"
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand. Bids are public, as at a real table."
+      "question": "क्या ऑनलाइन दूसरे खिलाड़ी मेरे पत्ते देख सकते हैं?",
+      "answer": "नहीं। ऑनलाइन पत्ते हमारे सर्वर पर बाँटे जाते हैं, जो हर खिलाड़ी को सिर्फ़ उसके अपने पत्ते भेजता है। बोलियाँ सबके सामने होती हैं, जैसे असली टेबल पर।"
     }
   ],
   "ui": {

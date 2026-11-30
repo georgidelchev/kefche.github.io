@@ -1,47 +1,47 @@
 {
-  "name": "बाँटो या चुराओ",
+  "name": "बँटवारा या चोरी",
   "tagline": "इनाम बाँटें या सब ले लें? बात करें, फिर गुप्त रूप से चुनें। सिर्फ़ अंक।",
-  "description": "बाँटो या चुराओ मुफ़्त खेलें: 2 से 10 खिलाड़ी जोड़ियों में बात करते हैं, फिर गुप्त रूप से बाँटते या चुराते हैं, सिर्फ़ अंकों के लिए। बॉट्स, एक डिवाइस या ऑनलाइन।",
+  "description": "बँटवारा या चोरी मुफ़्त खेलें: 2 से 10 खिलाड़ी जोड़ियों में बात करते हैं, फिर गुप्त रूप से बाँटते या चुराते हैं, सिर्फ़ अंकों के लिए। बॉट्स, एक डिवाइस या ऑनलाइन।",
   "about": [
-    "Split or Steal is a party game of trust for 2 to 10 players, for points only. Each round the players are paired, and each pair has a pot: 10 points in the first round, 20 in the second, and so on.",
-    "Talk it over with your partner, then both choose at once, in secret. If you both split, you share the pot. If one of you steals, the stealer takes it all and the other gets nothing. If you both steal, nobody gets anything.",
-    "Pairs change every round, so everyone remembers what you did. After 3 or 5 rounds, the most points win. Online, you talk in the room's chat, and every choice is held on our server until your partner has chosen too."
+    "बँटवारा या चोरी भरोसे का पार्टी खेल है, 2 से 10 खिलाड़ियों के लिए, सिर्फ़ अंकों के लिए। हर दौर में खिलाड़ियों की जोड़ियाँ बनती हैं, और हर जोड़ी का एक इनाम होता है: पहले दौर में 10 अंक, दूसरे में 20, और इसी तरह आगे।",
+    "अपने साथी से बात करें, फिर दोनों एक साथ, चुपचाप चुनें। अगर दोनों बाँटें, तो इनाम आधा-आधा। अगर एक चुराए, तो चुराने वाला सब ले जाता है और दूसरे को कुछ नहीं मिलता। अगर दोनों चुराएँ, तो किसी को कुछ नहीं।",
+    "जोड़ियाँ हर दौर बदलती हैं, इसलिए सबको याद रहता है कि आपने क्या किया। 3 या 5 दौर के बाद सबसे ज़्यादा अंक वाला जीतता है। ऑनलाइन आप रूम की चैट में बात करते हैं, और हर चुनाव तब तक हमारे सर्वर पर रखा रहता है जब तक आपका साथी भी न चुन ले।"
   ],
   "howToPlay": [
-    "Choose 3 or 5 rounds, then Play vs bots, Play on this device, or create a room.",
-    "See who your partner is this round, and how big the pot is.",
-    "Talk it over: in the room's chat online, or aloud on one device. Promise whatever you like.",
-    "Tap Split or Steal. Your choice stays hidden until your partner has chosen.",
-    "Both split: half each. One steals: the stealer takes it all. Both steal: nothing for anyone.",
-    "With an odd number of players, one sits out each round. The most points after the last round win."
+    "3 या 5 दौर चुनें, फिर “बॉट्स के ख़िलाफ़ खेलें”, “इसी डिवाइस पर खेलें”, या रूम बनाएँ।",
+    "देखें कि इस दौर में आपका साथी कौन है, और इनाम कितना बड़ा है।",
+    "बात करें: ऑनलाइन रूम की चैट में, या एक डिवाइस पर ज़ोर से। जो चाहें वादा करें।",
+    "“बाँटें” या “चुराएँ” टैप करें। आपके साथी के चुनने तक आपका चुनाव छिपा रहता है।",
+    "दोनों ने बाँटा: आधा-आधा। एक ने चुराया: चुराने वाला सब ले जाता है। दोनों ने चुराया: किसी को कुछ नहीं।",
+    "खिलाड़ियों की संख्या विषम हो, तो हर दौर में एक बाहर बैठता है। आख़िरी दौर के बाद सबसे ज़्यादा अंक वाला जीतता है।"
   ],
   "controls": [
-    "Phones and tablets: tap Split or Steal.",
-    "Mouse: click Split or Steal.",
-    "Keyboard: Tab to a choice; Enter or Space chooses it."
+    "फ़ोन और टैबलेट: “बाँटें” या “चुराएँ” टैप करें।",
+    "माउस: “बाँटें” या “चुराएँ” पर क्लिक करें।",
+    "कीबोर्ड: Tab से किसी चुनाव तक जाएँ; Enter या Space उसे चुनता है।"
   ],
   "tips": [
-    "A reputation for splitting gets others to split with you, until the last round.",
-    "The pot grows each round: the last one is where temptation is strongest.",
-    "Watch the history: it shows who keeps their word.",
-    "Bots don't talk, but they remember who stole."
+    "बाँटने वाले की छवि दूसरों को आपके साथ बाँटने पर राज़ी करती है, आख़िरी दौर तक।",
+    "इनाम हर दौर बढ़ता है: आख़िरी दौर में लालच सबसे ज़्यादा होता है।",
+    "पिछले दौर देखें: वे बताते हैं कि कौन अपनी बात पर टिकता है।",
+    "बॉट्स बात नहीं करते, पर याद रखते हैं कि किसने चुराया।"
   ],
   "faq": [
     {
-      "question": "Is anything real at stake?",
-      "answer": "No. It's for points only; kefche has no stakes, money or prizes."
+      "question": "क्या कुछ असली दाँव पर है?",
+      "answer": "नहीं। यह सिर्फ़ अंकों के लिए है; kefche में कोई दाँव, पैसा या इनाम नहीं।"
     },
     {
-      "question": "Can my partner see my choice first?",
-      "answer": "No. Online, each choice is held on our server until both of you have chosen, then both are shown at once."
+      "question": "क्या मेरा साथी मेरा चुनाव पहले देख सकता है?",
+      "answer": "नहीं। ऑनलाइन हर चुनाव तब तक हमारे सर्वर पर रखा रहता है जब तक आप दोनों न चुन लें, फिर दोनों एक साथ दिखाए जाते हैं।"
     },
     {
-      "question": "How do we talk?",
-      "answer": "Online, in the room's chat; on one device, out loud. The time for each choice leaves room for it."
+      "question": "हम बात कैसे करें?",
+      "answer": "ऑनलाइन, रूम की चैट में; एक डिवाइस पर, ज़ोर से। हर चुनाव का समय इसके लिए जगह छोड़ता है।"
     },
     {
-      "question": "What if we both steal?",
-      "answer": "Nobody gets the pot. That's the risk of trying to take it all."
+      "question": "अगर हम दोनों चुराएँ तो?",
+      "answer": "इनाम किसी को नहीं मिलता। सब ले जाने की कोशिश का यही जोखिम है।"
     }
   ],
   "ui": {
@@ -51,14 +51,14 @@
     "scoreLine": "{name}: {points}",
     "roundShort": "#{n}",
     "talkBots": "बॉट बात नहीं करते: उनके पिछले दौर बताते हैं कि वे क्या करेंगे।",
-    "split": "बाँटो",
-    "steal": "चुराओ",
+    "split": "बाँटें",
+    "steal": "चुराएँ",
     "sittingOut": "इस दौर में आप बाहर बैठे हैं।",
     "yourPair": "आपकी जोड़ी",
     "withPartner": "साथी: {name}",
     "pot": "इनाम: {n}",
     "talkAloud": "ज़ोर से बात करें, फिर चुनें।",
-    "talkChat": "कमरे की चैट में बात करें, फिर चुनें।",
+    "talkChat": "रूम की चैट में बात करें, फिर चुनें।",
     "yourChoice": "आपका चुनाव",
     "waitingFor": "इंतज़ार: {name}",
     "scores": "अंक",

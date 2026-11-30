@@ -3,51 +3,51 @@
   "tagline": "गिरते टुकड़ों को घुमाएँ और फ़िट करें। भरी पंक्ति हट जाती है।",
   "description": "ब्राउज़र में मुफ़्त गिरते ब्लॉक खेलें: पंक्तियाँ साफ़ करने के लिए टुकड़ों को घुमाएँ और फ़िट करें, होल्ड और परछाईं के साथ, अकेले या दौड़ में।",
   "about": [
-    "Falling Blocks is a puzzle against gravity. Pieces made of four squares drop one at a time into a well ten squares wide. Move them left and right, turn them, and fit them into the stack below: fill a whole row and it clears, and everything above drops down. Let the stack reach the top of the well and the game is over.",
-    "The longer you last, the faster the pieces fall: every ten rows cleared is a new level. Clearing several rows with one piece is worth far more than clearing them one by one, and four at once is the best of all. A faint outline shows where the piece will land, the next five pieces wait on the right, and you can put one piece aside in the hold box to swap in later.",
-    "Play alone to beat your best, or race up to seven friends online on the very same pieces. With garbage lines turned on in the room, clearing two or more rows at once pushes rows of grey squares up under another racer's stack. Clear rows quickly to cancel what's coming your way. The highest score when the time runs out, or the last one standing, wins."
+    "गिरते ब्लॉक गुरुत्व के ख़िलाफ़ एक पहेली है। चार वर्गों से बने टुकड़े एक-एक करके दस वर्ग चौड़े कुएँ में गिरते हैं। उन्हें बाएँ-दाएँ खिसकाएँ, घुमाएँ, और नीचे के ढेर में फ़िट करें: पूरी पंक्ति भर दें तो वह हट जाती है, और ऊपर का सब नीचे आ जाता है। ढेर कुएँ के ऊपर तक पहुँचा, तो खेल ख़त्म।",
+    "जितनी देर टिकेंगे, टुकड़े उतने तेज़ गिरेंगे: हर दस पंक्तियाँ हटाने पर नया लेवल। एक टुकड़े से कई पंक्तियाँ हटाना उन्हें एक-एक करके हटाने से कहीं ज़्यादा क़ीमती है, और एक साथ चार सबसे अच्छा। एक हल्की रूपरेखा दिखाती है कि टुकड़ा कहाँ गिरेगा, अगले पाँच टुकड़े दाईं ओर इंतज़ार करते हैं, और आप एक टुकड़ा बाद में बदलने के लिए “रखें” वाले ख़ाने में अलग रख सकते हैं।",
+    "अपना सर्वश्रेष्ठ तोड़ने के लिए अकेले खेलें, या ऑनलाइन सात दोस्तों तक से बिलकुल उन्हीं टुकड़ों पर रेस लगाएँ। रूम में दंड पंक्तियाँ चालू हों, तो एक साथ दो या ज़्यादा पंक्तियाँ हटाने पर किसी दूसरे रेसर के ढेर के नीचे स्लेटी वर्गों की पंक्तियाँ ऊपर धकेली जाती हैं। जो आपकी ओर आ रहा है, उसे रद्द करने के लिए जल्दी पंक्तियाँ हटाएँ। समय ख़त्म होने पर सबसे ज़्यादा अंक वाला, या आख़िर तक टिका खिलाड़ी, जीतता है।"
   ],
   "howToPlay": [
-    "Move the falling piece left and right and turn it to fit the stack.",
-    "Fill a row from side to side and it clears. Several rows at once score far more.",
-    "Drop a piece straight down at once, or speed it up while you hold Down.",
-    "Put a piece aside with Hold and bring it back later: once per piece.",
-    "The game ends when the stack reaches the top. Every ten rows the pieces fall faster."
+    "गिरते टुकड़े को बाएँ-दाएँ खिसकाएँ और ढेर में फ़िट करने के लिए घुमाएँ।",
+    "एक पंक्ति किनारे से किनारे तक भरें और वह हट जाती है। एक साथ कई पंक्तियों के कहीं ज़्यादा अंक हैं।",
+    "टुकड़ा तुरंत सीधा नीचे गिराएँ, या नीचे दबाए रखकर उसे तेज़ करें।",
+    "“रखें” से एक टुकड़ा अलग रखें और बाद में वापस लाएँ: हर टुकड़े में एक बार।",
+    "ढेर ऊपर तक पहुँचने पर खेल ख़त्म होता है। हर दस पंक्तियों पर टुकड़े तेज़ गिरते हैं।"
   ],
   "controls": [
-    "Phones and tablets: the buttons under the well move, turn, drop and hold. Hold Left, Right or Down to keep going.",
-    "Mouse: the same buttons, pressed and held.",
-    "Keyboard: Left and Right (or A and D) move, Up, W or X turns clockwise, Z or Q turns the other way, Down or S drops faster, Space drops at once, C holds."
+    "फ़ोन और टैबलेट: कुएँ के नीचे के बटन खिसकाते, घुमाते, गिराते और अलग रखते हैं। लगातार चलाने के लिए बायाँ, दायाँ या नीचे दबाए रखें।",
+    "माउस: वही बटन, दबाकर और दबाए रखकर।",
+    "कीबोर्ड: बायाँ और दायाँ (या A और D) खिसकाते हैं, ऊपर, W या X दक्षिणावर्त घुमाते हैं, Z या Q दूसरी ओर, नीचे या S तेज़ी से नीचे लाते हैं, Space तुरंत गिराता है, C अलग रखता है।"
   ],
   "tips": [
-    "Keep the stack flat and leave one column open at the side for the long bar: four rows at once is worth the most.",
-    "Use the outline: it shows exactly where the piece will land before you drop it.",
-    "Hold the long bar for when your column is ready.",
-    "A gap covered by a piece is hard to clear. Plan two pieces ahead with the queue on the right.",
-    "In a race with garbage, clearing rows also cancels garbage on its way to you."
+    "ढेर समतल रखें और लंबी पट्टी के लिए किनारे पर एक कॉलम ख़ाली छोड़ें: एक साथ चार पंक्तियाँ सबसे क़ीमती हैं।",
+    "रूपरेखा इस्तेमाल करें: वह गिराने से पहले ठीक दिखाती है कि टुकड़ा कहाँ गिरेगा।",
+    "लंबी पट्टी तब के लिए अलग रखें जब आपका कॉलम तैयार हो।",
+    "टुकड़े से ढकी ख़ाली जगह हटाना मुश्किल है। दाईं ओर की क़तार देखकर दो टुकड़े आगे की योजना बनाएँ।",
+    "दंड पंक्तियों वाली रेस में, पंक्तियाँ हटाना आपकी ओर आती दंड पंक्तियाँ भी रद्द करता है।"
   ],
   "faq": [
     {
-      "question": "Is Falling Blocks free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या गिरते ब्लॉक मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "What are garbage lines?",
-      "answer": "In a race in a room with garbage turned on, clearing two rows at once sends one grey row to another racer, three send two, and four send four. Grey rows rise under their stack with one gap each."
+      "question": "दंड पंक्तियाँ क्या हैं?",
+      "answer": "दंड पंक्तियाँ चालू वाले रूम की रेस में, एक साथ दो पंक्तियाँ हटाने पर दूसरे रेसर को एक स्लेटी पंक्ति जाती है, तीन पर दो, और चार पर चार। स्लेटी पंक्तियाँ उनके ढेर के नीचे से उठती हैं, हर एक में एक ख़ाली जगह के साथ।"
     },
     {
-      "question": "Does everyone in a race get the same pieces?",
-      "answer": "Yes. Every racer in one race gets exactly the same pieces in the same order."
+      "question": "क्या रेस में सबको एक जैसे टुकड़े मिलते हैं?",
+      "answer": "हाँ। एक रेस के हर रेसर को एक ही क्रम में बिलकुल वही टुकड़े मिलते हैं।"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the game waits. In a race the clock keeps running for everyone."
+      "question": "क्या खेल रोका जा सकता है?",
+      "answer": "अकेले, हाँ: प्लेयर का रोकने वाला बटन इस्तेमाल करें, या टैब बदलें और खेल इंतज़ार करेगा। रेस में घड़ी सबके लिए चलती रहती है।"
     }
   ],
   "ui": {
     "score": "अंक",
     "lines": "पंक्तियाँ",
-    "level": "स्तर",
+    "level": "लेवल",
     "bestLabel": "सर्वश्रेष्ठ",
     "holdLabel": "रखा",
     "nextLabel": "अगले",

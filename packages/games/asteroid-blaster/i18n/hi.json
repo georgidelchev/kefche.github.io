@@ -1,47 +1,47 @@
 {
   "name": "क्षुद्रग्रह ब्लास्टर",
   "tagline": "टूटती चट्टानों के बीच राह बनाएँ, जबकि आपका जहाज़ उन्हें धूल कर दे।",
-  "description": "मुफ़्त क्षुद्रग्रह ब्लास्टर खेलें: गोली लगने पर टूटने वाली चट्टानों से बचें, अकेले, दोस्तों या बॉट्स के साथ, या अंकों के लिए उनके विरुद्ध।",
+  "description": "मुफ़्त क्षुद्रग्रह ब्लास्टर खेलें: गोली लगने पर टूटने वाली चट्टानों से बचें, अकेले, दोस्तों या बॉट्स के साथ, या अंकों के लिए उनके ख़िलाफ़।",
   "about": [
-    "Asteroid Blaster is a field of drifting rocks that wraps round at the edges: fly off one side and you come back on the other. Your ship fires by itself at the nearest rock in range, aiming where the rock will be, so all you do is steer: close enough to hit, far enough to stay clear. A big rock splits into two middling ones, those into two small ones, and the small ones break up.",
-    "Clear every rock to finish a wave; the next has one more rock, a little faster. A rock that hits your ship costs a life (and the ship is safe for a moment while it blinks); a cleared wave brings a life back.",
-    "Play alone or with up to three more, with bots, two on one device, or online. Together, you share the lives and clear the waves (three, or five or eight) as one. Against each other, rocks score for whoever breaks them (small ones most), each ship has its own lives, and the most points at the end wins."
+    "क्षुद्रग्रह ब्लास्टर तैरती चट्टानों का एक मैदान है जिसके किनारे आपस में जुड़े हैं: एक ओर से बाहर उड़ें तो दूसरी ओर से लौट आते हैं। आपका जहाज़ अपने आप दायरे में सबसे पास वाली चट्टान पर गोली चलाता है, वहाँ निशाना लगाकर जहाँ चट्टान पहुँचेगी, इसलिए आपको बस दिशा देनी है: मारने लायक़़ पास, बचने लायक़़ दूर। बड़ी चट्टान दो मँझोली में टूटती है, वे दो छोटी में, और छोटी चट्टानें बिखर जाती हैं।",
+    "लहर ख़त्म करने के लिए हर चट्टान साफ़ करें; अगली लहर में एक चट्टान ज़्यादा होती है, थोड़ी और तेज़। जहाज़ से टकराई चट्टान एक जान लेती है (और जहाज़ झपकते समय एक पल सुरक्षित रहता है); साफ़ की गई लहर एक जान लौटाती है।",
+    "अकेले या तीन और लोगों तक के साथ खेलें, बॉट्स के साथ, एक डिवाइस पर दो लोग, या ऑनलाइन। साथ में, आप जानें बाँटते हैं और लहरें (तीन, या पाँच या आठ) मिलकर साफ़ करते हैं। एक-दूसरे के ख़िलाफ़, चट्टान तोड़ने वाले को अंक मिलते हैं (छोटी के सबसे ज़्यादा), हर जहाज़ की अपनी जानें होती हैं, और आख़िर में सबसे ज़्यादा अंक वाला जीतता है।"
   ],
   "howToPlay": [
-    "Move your ship with your finger, the mouse or the keys; it fires by itself at the nearest rock in range.",
-    "Shot rocks split in two, smaller and faster, until the smallest break up.",
-    "Don't let a rock hit you: each hit costs a life. The edges wrap round.",
-    "Clear every rock to finish the wave; a cleared wave brings a life back.",
-    "Together, clear the last wave to win. Against each other, the most points wins."
+    "अपना जहाज़ उँगली, माउस या कुंजियों से चलाएँ; वह अपने आप दायरे में सबसे पास वाली चट्टान पर गोली चलाता है।",
+    "गोली लगी चट्टानें दो में टूटती हैं, छोटी और तेज़, जब तक सबसे छोटी बिखर न जाएँ।",
+    "किसी चट्टान को ख़ुद से टकराने न दें: हर टक्कर एक जान लेती है। किनारे आपस में जुड़े हैं।",
+    "लहर ख़त्म करने के लिए हर चट्टान साफ़ करें; साफ़ की गई लहर एक जान लौटाती है।",
+    "साथ में, आख़िरी लहर साफ़ करके जीतें। एक-दूसरे के ख़िलाफ़, सबसे ज़्यादा अंक वाला जीतता है।"
   ],
   "controls": [
-    "Phones and tablets: touch and slide; your ship flies to your finger. Two on one device: each points in the half of the screen on their side.",
-    "Mouse: hold the button where you want your ship.",
-    "Keyboard: WASD or the arrows. Two on one device: WASD for one ship, the arrows for the other."
+    "फ़ोन और टैबलेट: छूकर सरकाएँ; आपका जहाज़ आपकी उँगली की ओर उड़ता है। एक डिवाइस पर दो लोग: हर कोई स्क्रीन के अपनी ओर वाले आधे हिस्से में इशारा करता है।",
+    "माउस: जहाँ जहाज़ चाहिए, वहाँ बटन दबाए रखें।",
+    "कीबोर्ड: WASD या तीर कुंजियाँ। एक डिवाइस पर दो लोग: एक जहाज़ के लिए WASD, दूसरे के लिए तीर।"
   ],
   "tips": [
-    "Stay at the edge of your range: close enough to shoot, far enough to dodge.",
-    "Split the big rocks one at a time, or the field fills with small ones.",
-    "Move across a rock's path, not along it.",
-    "Remember the edges wrap: a rock leaving the bottom comes back at the top.",
-    "Against each other, small rocks are worth the most."
+    "अपने दायरे के किनारे पर रहें: गोली चलाने लायक़़ पास, बचने लायक़़ दूर।",
+    "बड़ी चट्टानें एक-एक करके तोड़ें, वरना मैदान छोटी चट्टानों से भर जाएगा।",
+    "चट्टान के रास्ते के आर-पार चलें, उसके साथ-साथ नहीं।",
+    "याद रखें कि किनारे जुड़े हैं: नीचे से निकलती चट्टान ऊपर से लौटती है।",
+    "एक-दूसरे के ख़िलाफ़, छोटी चट्टानों के सबसे ज़्यादा अंक हैं।"
   ],
   "faq": [
     {
-      "question": "Is Asteroid Blaster free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या क्षुद्रग्रह ब्लास्टर मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "How do I shoot?",
-      "answer": "Your ship fires by itself at the nearest rock in range, leading it. You steer, and choose which rocks to get near."
+      "question": "गोली कैसे चलाएँ?",
+      "answer": "आपका जहाज़ अपने आप दायरे में सबसे पास वाली चट्टान पर, उसकी चाल भाँपकर, गोली चलाता है। आप दिशा देते हैं और चुनते हैं कि किन चट्टानों के पास जाना है।"
     },
     {
-      "question": "What's the difference between together and against each other?",
-      "answer": "Together, everyone shares the lives and wins or loses as one. Against each other, each ship has its own lives and points, and the most points wins."
+      "question": "साथ में और एक-दूसरे के ख़िलाफ़ में क्या फ़र्क़ है?",
+      "answer": "साथ में, सब जानें बाँटते हैं और एक साथ जीतते या हारते हैं। एक-दूसरे के ख़िलाफ़, हर जहाज़ की अपनी जानें और अंक होते हैं, और सबसे ज़्यादा अंक वाला जीतता है।"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "क्या खेल रोका जा सकता है?",
+      "answer": "अकेले या एक डिवाइस पर, हाँ, प्लेयर के रोकने वाले बटन से। ऑनलाइन खेल चलता रहता है।"
     }
   ],
   "ui": {
@@ -54,7 +54,7 @@
     "controlsHint": "जहाज़ उड़ाने के लिए स्लाइड करें; वह अपने आप फ़ायर करता है। कुंजियाँ: WASD या तीर।",
     "modeOption": "खेल",
     "modeTogether": "साथ में",
-    "modeVersus": "एक-दूसरे के विरुद्ध",
+    "modeVersus": "एक-दूसरे के ख़िलाफ़",
     "wavesOption": "लहरें",
     "waves3": "3 लहरें",
     "waves5": "5 लहरें",

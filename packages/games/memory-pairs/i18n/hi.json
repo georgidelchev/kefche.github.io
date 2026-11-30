@@ -1,53 +1,53 @@
 {
-  "name": "जोड़ियाँ ढूँढो",
+  "name": "पत्तों की जोड़ियाँ",
   "tagline": "बारी-बारी से पत्ते पलटें: जोड़ी मिली तो फिर से बारी।",
-  "description": "जोड़ियाँ ढूँढो मुफ़्त खेलें: 2 से 6 खिलाड़ियों का पत्तों की जोड़ियों का खेल, दोस्तों, बॉट्स या ऑनलाइन के साथ बारी-बारी से, 12, 20 या 30 पत्तों से।",
+  "description": "पत्तों की जोड़ियाँ मुफ़्त खेलें: 2 से 6 खिलाड़ियों का याददाश्त का खेल, दोस्तों, बॉट्स या ऑनलाइन के साथ बारी-बारी से, 12, 20 या 30 पत्तों से।",
   "about": [
-    "Memory Pairs is the card game of pairs, played taking turns: Memory Match's cards for 2 to 6 players, with friends, bots, or online. The cards lie face down in pairs; turn two over, and if they match, they're yours and you go again.",
-    "A miss shows both cards for a moment and passes the turn, so everyone gets a look: the game is remembering where each symbol was. When the table is clear, the most pairs win; a tie is shared.",
-    "Choose 12, 20 or 30 cards. Online, the layout is kept on our server and each card is turned as it's chosen, so nobody can peek at the face-down cards. For a race against the clock, play Memory Match."
+    "पत्तों की जोड़ियाँ बारी-बारी से खेला जाने वाला जोड़ियों का खेल है: जोड़ी मिलान के पत्ते, 2 से 6 खिलाड़ियों के लिए, दोस्तों, बॉट्स के साथ, या ऑनलाइन। पत्ते जोड़ियों में उलटे रखे होते हैं; दो पलटें, और अगर वे मेल खाएँ, तो वे आपके हैं और आप फिर खेलते हैं।",
+    "चूकने पर दोनों पत्ते एक पल दिखते हैं और बारी आगे जाती है, इसलिए सबको एक झलक मिलती है: खेल यह याद रखने का है कि हर चिह्न कहाँ था। टेबल साफ़ होने पर सबसे ज़्यादा जोड़ियों वाला जीतता है; बराबरी में जीत बँट जाती है।",
+    "12, 20 या 30 पत्ते चुनें। ऑनलाइन बिछावट हमारे सर्वर पर रखी जाती है और हर पत्ता चुने जाने पर ही पलटा जाता है, ताकि कोई उलटे पत्तों में झाँक न सके। घड़ी के ख़िलाफ़ रेस के लिए जोड़ी मिलान खेलें।"
   ],
   "howToPlay": [
-    "Choose 12, 20 or 30 cards, then Play vs bots, Play on this device, or create a room.",
-    "On your turn, tap a face-down card, then a second one.",
-    "A pair stays face up and scores, and you go again.",
-    "A miss shows both cards for a moment, then turns them back; the next player goes.",
-    "When every pair is found, the most pairs win."
+    "12, 20 या 30 पत्ते चुनें, फिर “बॉट्स के ख़िलाफ़ खेलें”, “इसी डिवाइस पर खेलें”, या रूम बनाएँ।",
+    "अपनी बारी पर एक उलटा पत्ता टैप करें, फिर दूसरा।",
+    "जोड़ी खुली रहती है और अंक देती है, और आप फिर खेलते हैं।",
+    "चूकने पर दोनों पत्ते एक पल दिखते हैं, फिर वापस पलट जाते हैं; अगला खिलाड़ी खेलता है।",
+    "हर जोड़ी मिल जाने पर सबसे ज़्यादा जोड़ियों वाला जीतता है।"
   ],
   "controls": [
-    "Phones and tablets: tap a card to turn it.",
-    "Mouse: click a card.",
-    "Keyboard: Tab or the arrow keys move between cards; Enter or Space turns one."
+    "फ़ोन और टैबलेट: पत्ता पलटने के लिए उसे टैप करें।",
+    "माउस: किसी पत्ते पर क्लिक करें।",
+    "कीबोर्ड: Tab या तीर कुंजियाँ पत्तों के बीच चलती हैं; Enter या Space पत्ता पलटता है।"
   ],
   "tips": [
-    "Watch the other players' turns: every card they turn is a free look for you.",
-    "Turn a card you've never seen first; if it matches one you remember, you know where to go.",
-    "Late in the game, a known pair is worth more than a guess.",
-    "Bots forget too: easy ones a lot, hard ones hardly at all."
+    "दूसरे खिलाड़ियों की बारियाँ देखें: वे जो भी पत्ता पलटें, वह आपके लिए मुफ़्त झलक है।",
+    "पहले कोई ऐसा पत्ता पलटें जो आपने कभी न देखा हो; अगर वह याद वाले किसी पत्ते से मेल खाए, तो आपको पता है कहाँ जाना है।",
+    "खेल के आख़िर में, जानी-पहचानी जोड़ी अंदाज़े से ज़्यादा क़ीमती है।",
+    "बॉट्स भी भूलते हैं: आसान बहुत, कठिन मुश्किल से।"
   ],
   "faq": [
     {
-      "question": "Is Memory Pairs free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या पत्तों की जोड़ियाँ मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "How is it different from Memory Match?",
-      "answer": "Memory Match is a race against the clock, alone or against others on the same layout. Memory Pairs is taking turns at one table, and the most pairs win."
+      "question": "यह जोड़ी मिलान से कैसे अलग है?",
+      "answer": "जोड़ी मिलान घड़ी के ख़िलाफ़ रेस है, अकेले या उसी बिछावट पर दूसरों के ख़िलाफ़। पत्तों की जोड़ियाँ एक टेबल पर बारी-बारी से खेलना है, और सबसे ज़्यादा जोड़ियों वाला जीतता है।"
     },
     {
-      "question": "Can anyone see the face-down cards online?",
-      "answer": "No. The layout is kept on our server, and each card is turned only when it's chosen. The seed is revealed at the end, matching the fingerprint shown at the start."
+      "question": "क्या ऑनलाइन कोई उलटे पत्ते देख सकता है?",
+      "answer": "नहीं। बिछावट हमारे सर्वर पर रखी जाती है, और हर पत्ता तभी पलटा जाता है जब उसे चुना जाए। बीज आख़िर में बताया जाता है, जो शुरुआत में दिखाए गए फ़िंगरप्रिंट से मेल खाता है।"
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "Everyone with the most pairs shares the win."
+      "question": "बराबरी पर क्या होता है?",
+      "answer": "सबसे ज़्यादा जोड़ियों वाले सभी खिलाड़ी जीत बाँटते हैं।"
     }
   ],
   "ui": {
-    "boardLabel": "कार्ड",
-    "cardUp": "कार्ड {number}, {symbol}",
-    "cardDown": "कार्ड {number}, उल्टा",
-    "cards": "कार्ड",
+    "boardLabel": "पत्ते",
+    "cardUp": "पत्ता {number}, {symbol}",
+    "cardDown": "पत्ता {number}, उलटा",
+    "cards": "पत्ते",
     "cards12": "12",
     "cards20": "20",
     "cards30": "30",

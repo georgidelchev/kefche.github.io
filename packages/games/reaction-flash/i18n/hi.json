@@ -1,60 +1,60 @@
 {
   "name": "रिएक्शन फ़्लैश",
   "tagline": "हरे का इंतज़ार करें, फिर दबाएँ। आपकी प्रतिक्रिया कितनी तेज़ है?",
-  "description": "रिएक्शन फ़्लैश मुफ़्त खेलें: पैड हरा होते ही दबाएँ। पाँच राउंड, मिलीसेकंड में आपका औसत, अकेले या दोस्तों के साथ ऑनलाइन रेस में।",
+  "description": "रिएक्शन फ़्लैश मुफ़्त खेलें: पैड हरा होते ही दबाएँ। पाँच दौर, मिलीसेकंड में आपका औसत, अकेले या दोस्तों के साथ ऑनलाइन रेस में।",
   "about": [
-    "Reaction Flash measures one thing: how quickly you respond to what you see. The pad in front of you stays dark for a moment, then flashes bright green. Press it the instant it changes. Five rounds, and your score is your average reaction time in milliseconds, so lower is better.",
-    "The wait before the green is different every round, between one and a half and four seconds, so you can't count your way to a good time. Press too early and it's a false start: that round is played again, and three false starts end the game. Anything faster than a tenth of a second counts as a guess, because nobody sees and reacts that quickly.",
-    "Most people react in about a quarter of a second. Race friends online and you'll all get the same waits at the same moment, so the fastest eyes and fingers win. Your time is measured on your own device, from the frame that shows the green to the moment your press arrives."
+    "रिएक्शन फ़्लैश एक ही चीज़ मापता है: आप जो देखते हैं उस पर कितनी जल्दी प्रतिक्रिया देते हैं। आपके सामने का पैड एक पल अँधेरा रहता है, फिर चमकदार हरा हो जाता है। जिस पल वह बदले, उसे दबाएँ। पाँच दौर, और आपका स्कोर मिलीसेकंड में आपका औसत प्रतिक्रिया समय है, इसलिए कम बेहतर है।",
+    "हरे से पहले का इंतज़ार हर दौर अलग होता है, डेढ़ से चार सेकंड के बीच, इसलिए आप गिनकर अच्छा समय नहीं ला सकते। बहुत जल्दी दबाया तो फ़ॉल्स स्टार्ट: वह दौर फिर खेला जाता है, और तीन फ़ॉल्स स्टार्ट खेल ख़त्म कर देते हैं। एक सेकंड के दसवें हिस्से से तेज़ कुछ भी अंदाज़ा गिना जाता है, क्योंकि कोई इतनी जल्दी देखकर प्रतिक्रिया नहीं दे सकता।",
+    "ज़्यादातर लोग लगभग सेकंड के चौथाई हिस्से में प्रतिक्रिया देते हैं। ऑनलाइन दोस्तों से रेस लगाएँ, तो सबको एक ही पल में वही इंतज़ार मिलेंगे, इसलिए सबसे तेज़ आँखें और उँगलियाँ जीतती हैं। आपका समय आपके अपने डिवाइस पर मापा जाता है, हरा दिखाने वाले फ़्रेम से आपके दबाव के पहुँचने तक।"
   ],
   "howToPlay": [
-    "Press Start. A short break, then the pad goes dark: wait.",
-    "When the pad turns bright green, press it as fast as you can.",
-    "Your reaction time shows, then the next round begins.",
-    "Pressing before the green is a false start: the round is played again. Three false starts end the game.",
-    "After five rounds you get your average, your fastest round and all five times."
+    "“शुरू करें” दबाएँ। थोड़ा विराम, फिर पैड अँधेरा होता है: इंतज़ार करें।",
+    "जब पैड चमकदार हरा हो, तो उसे जितनी जल्दी हो सके दबाएँ।",
+    "आपका प्रतिक्रिया समय दिखता है, फिर अगला दौर शुरू होता है।",
+    "हरे से पहले दबाना फ़ॉल्स स्टार्ट है: दौर फिर खेला जाता है। तीन फ़ॉल्स स्टार्ट खेल ख़त्म कर देते हैं।",
+    "पाँच दौर के बाद आपको अपना औसत, सबसे तेज़ दौर और पाँचों समय मिलते हैं।"
   ],
   "controls": [
-    "Phones and tablets: tap anywhere on the pad. It reacts the moment your finger touches, not when you lift it.",
-    "Mouse: press the button down on the pad.",
-    "Keyboard: Space or Enter, with the pad focused (it is when a game starts).",
-    "Pause or start again from the bar above the game. Pausing calls off the round in play."
+    "फ़ोन और टैबलेट: पैड पर कहीं भी टैप करें। वह उँगली छूते ही प्रतिक्रिया देता है, उठाने पर नहीं।",
+    "माउस: पैड पर बटन दबाएँ।",
+    "कीबोर्ड: पैड चुना हो तो Space या Enter (खेल शुरू होते ही वह चुना होता है)।",
+    "खेल के ऊपर की पट्टी से रोकें या फिर से शुरू करें। रोकने पर चल रहा दौर रद्द हो जाता है।"
   ],
   "tips": [
-    "Watch the middle of the pad and keep your finger resting just above it.",
-    "Don't try to guess the timing: the wait is random every round, and early presses cost you a round.",
-    "Play in a quiet moment: you react faster when you're not distracted.",
-    "A screen that refreshes faster can save you a few milliseconds.",
-    "Your best average is kept on this device, so you can see yourself improve."
+    "पैड के बीच पर नज़र रखें और उँगली उसके ठीक ऊपर टिकाए रखें।",
+    "समय का अंदाज़ा लगाने की कोशिश न करें: इंतज़ार हर दौर बेतरतीब है, और जल्दी दबाना एक दौर गँवाता है।",
+    "शांत पल में खेलें: ध्यान न भटके तो आप तेज़ प्रतिक्रिया देते हैं।",
+    "तेज़ रिफ़्रेश होने वाली स्क्रीन कुछ मिलीसेकंड बचा सकती है।",
+    "आपका सबसे अच्छा औसत इसी डिवाइस पर रखा जाता है, ताकि आप अपना सुधार देख सकें।"
   ],
   "faq": [
     {
-      "question": "Is Reaction Flash free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या रिएक्शन फ़्लैश मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "What is a good reaction time?",
-      "answer": "Most people average between 200 and 300 milliseconds. Under 200 is very quick."
+      "question": "अच्छा प्रतिक्रिया समय कितना होता है?",
+      "answer": "ज़्यादातर लोगों का औसत 200 से 300 मिलीसेकंड के बीच होता है। 200 से कम बहुत तेज़ है।"
     },
     {
-      "question": "Why was my press a false start when the pad was already green?",
-      "answer": "A press within a tenth of a second of the green counts as a false start, because no one can see the change and react that fast: it must have been a guess."
+      "question": "पैड हरा हो चुका था, फिर भी मेरा दबाव फ़ॉल्स स्टार्ट क्यों गिना गया?",
+      "answer": "हरे के एक सेकंड के दसवें हिस्से के भीतर का दबाव फ़ॉल्स स्टार्ट गिना जाता है, क्योंकि कोई भी बदलाव देखकर इतनी जल्दी प्रतिक्रिया नहीं दे सकता: वह अंदाज़ा ही रहा होगा।"
     },
     {
-      "question": "Are the times accurate?",
-      "answer": "Each time runs from the screen frame that shows the green to the moment your touch, click or key arrives, as your device measures it. Different screens and phones add a little delay, so the leaderboard notes that times are measured on each player's device."
+      "question": "क्या समय सटीक हैं?",
+      "answer": "हर समय हरा दिखाने वाले स्क्रीन फ़्रेम से आपके टच, क्लिक या कुंजी के पहुँचने तक चलता है, जैसा आपका डिवाइस मापता है। अलग-अलग स्क्रीन और फ़ोन थोड़ी देरी जोड़ते हैं, इसलिए लीडरबोर्ड बताता है कि समय हर खिलाड़ी के डिवाइस पर मापे गए हैं।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room plays the same five rounds with the same waits, starting together. The lowest average wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सब उन्हीं इंतज़ारों के साथ वही पाँच दौर खेलते हैं, एक साथ शुरू करके। सबसे कम औसत जीतता है।"
     }
   ],
   "ui": {
     "chooseTitle": "रिएक्शन फ़्लैश",
     "start": "शुरू करें",
-    "startDetail": "पाँच राउंड",
+    "startDetail": "पाँच दौर",
     "best": "सर्वश्रेष्ठ: {ms} ms",
-    "round": "राउंड",
+    "round": "दौर",
     "roundOf": "{n} / {total}",
     "average": "औसत",
     "falseStarts": "फ़ॉल्स स्टार्ट",
@@ -63,11 +63,11 @@
     "wait": "हरे का इंतज़ार करें…",
     "getReady": "तैयार हो जाएँ",
     "tooSoon": "बहुत जल्दी!",
-    "tooSoonHint": "यह राउंड दोबारा खेला जाएगा।",
+    "tooSoonHint": "यह दौर दोबारा खेला जाएगा।",
     "quit": "छोड़ें",
-    "averageOf": "{n} राउंड का औसत",
+    "averageOf": "{n} दौर का औसत",
     "fastest": "सबसे तेज़: {ms} ms",
-    "newBest": "नया सर्वश्रेष्ठ औसत!",
+    "newBest": "नया सबसे अच्छा औसत!",
     "disqualified": "फ़ॉल्स स्टार्ट: {n}। इस बार कोई स्कोर नहीं। हरे का इंतज़ार करें!"
   },
   "achievements": {
@@ -77,7 +77,7 @@
     },
     "quick": {
       "name": "बिजली",
-      "description": "पाँच राउंड में औसत {count} ms या कम"
+      "description": "पाँच दौर में औसत {count} ms या कम"
     }
   },
   "leaderboards": {

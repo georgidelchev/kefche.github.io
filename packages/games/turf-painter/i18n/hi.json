@@ -1,60 +1,60 @@
 {
   "name": "टर्फ़ पेंटर",
-  "tagline": "अपनी ज़मीन से लूप बनाइए और उसे बंद करके अंदर का सब ले लीजिए।",
+  "tagline": "अपनी ज़मीन से लूप बनाएँ और उसे बंद करके अंदर का सब ले लें।",
   "description": "टर्फ़ पेंटर मुफ़्त खेलें: अपनी ज़मीन से निकलें, लूप बनाएँ और बंद करके अंदर की ज़मीन लें, और विरोधियों की लकीर काटें। ऑनलाइन या अकेले।",
   "about": [
-    "Turf Painter is an arena game for everyone at once, on a square of ground seen from above. You start with a small patch of your own. Leave it and you paint a trail behind you; come back onto your ground and the trail, and everything it closes in, becomes yours. The players with the most land rise to the top of the live board.",
-    "Out on the open ground you're at risk: anyone who runs into your trail before you're home cuts you off, and your land is lost. The same goes for you: cross a rival's trail and they're out. Your own trail stops you too, and so does the edge. Hold the sprint button to move faster for a moment, to get home or to catch someone.",
-    "Each life is a game. When you're cut off, you see how much land you held, how many players you cut off and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "टर्फ़ पेंटर एक अखाड़ा खेल है जिसमें सब एक साथ खेलते हैं, ऊपर से दिखती ज़मीन के एक वर्ग पर। आप अपने एक छोटे टुकड़े से शुरू करते हैं। उससे बाहर निकलें तो पीछे एक लकीर रँगते जाते हैं; अपनी ज़मीन पर लौटें तो लकीर, और जो कुछ वह घेरती है, सब आपका हो जाता है। सबसे ज़्यादा ज़मीन वाले खिलाड़ी लाइव बोर्ड पर सबसे ऊपर पहुँचते हैं।",
+    "खुली ज़मीन पर आप ख़तरे में हैं: आपके घर लौटने से पहले जो भी आपकी लकीर से टकराए, वह आपको काट देता है, और आपकी ज़मीन चली जाती है। आपके लिए भी यही: किसी विरोधी की लकीर पार करें और वह बाहर। आपकी अपनी लकीर भी आपको रोकती है, और किनारा भी। घर पहुँचने या किसी को पकड़ने के लिए एक पल तेज़ चलने को तेज़ दौड़ का बटन दबाए रखें।",
+    "हर ज़िंदगी एक खेल है। कटने पर आपको दिखता है कि आपके पास कितनी ज़मीन थी, आपने कितने खिलाड़ी काटे और कितनी देर टिके, और एक पल में आप लौट आते हैं। ऑनलाइन दूसरे लोगों के साथ अखाड़े में खेलें, या इसी डिवाइस पर बॉट्स के साथ अकेले के अखाड़े में। खाते की ज़रूरत नहीं: मेहमान एक नाम चुनकर तुरंत खेलते हैं।"
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer off your ground to paint a trail, and come back to it to claim the trail and everything it closes in.",
-    "Cross a rival's trail to cut them off; if anyone crosses yours before you're home, you're out.",
-    "Don't run into your own trail or the edge.",
-    "Hold sprint to move faster for a moment; it charges back up.",
-    "When you're out, press Play again for a new life."
+    "ऑनलाइन अखाड़ा या अकेले का अखाड़ा चुनें।",
+    "लकीर रँगने के लिए अपनी ज़मीन से बाहर निकलें, और लकीर और उसके घेरे का सब कुछ लेने के लिए उस पर लौटें।",
+    "किसी विरोधी को काटने के लिए उसकी लकीर पार करें; अगर आपके घर पहुँचने से पहले कोई आपकी लकीर पार करे, तो आप बाहर।",
+    "अपनी ही लकीर या किनारे से न टकराएँ।",
+    "एक पल तेज़ चलने के लिए तेज़ दौड़ दबाए रखें; वह फिर से भर जाती है।",
+    "बाहर होने पर नई ज़िंदगी के लिए “फिर से खेलें” दबाएँ।"
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and hold the sprint button. The gear button lets you move the sprint button or switch to left-handed mode.",
-    "Mouse: steer toward the pointer; hold the mouse button to sprint.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to sprint.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so you keep moving."
+    "फ़ोन और टैबलेट: दिशा देने के लिए कहीं भी खींचें, और तेज़ दौड़ का बटन दबाए रखें। गियर बटन से आप तेज़ दौड़ का बटन हटा सकते हैं या बाएँ हाथ वाले मोड पर जा सकते हैं।",
+    "माउस: पॉइंटर की ओर दिशा दें; तेज़ दौड़ के लिए माउस का बटन दबाए रखें।",
+    "कीबोर्ड: दिशा के लिए तीर कुंजियाँ या W, A, S, D, और तेज़ दौड़ के लिए Space दबाए रखें।",
+    "Escape रोकने वाला मेनू खोलता है। ऑनलाइन अखाड़ा रुकता नहीं, इसलिए आप चलते रहते हैं।"
   ],
   "tips": [
-    "Small loops are safe; big ones claim more but leave you open longer.",
-    "Paint along the edge of your ground, so home is never far.",
-    "Watch the heads near your trail: if one gets close, go home now.",
-    "Sprint to close a loop before a rival reaches your trail, or to catch theirs.",
-    "Claiming a rival's land shrinks them, too: paint into their ground."
+    "छोटे घेरे सुरक्षित हैं; बड़े ज़्यादा ज़मीन लेते हैं पर आपको ज़्यादा देर खुला छोड़ते हैं।",
+    "अपनी ज़मीन के किनारे-किनारे रँगें, ताकि घर कभी दूर न हो।",
+    "अपनी लकीर के पास के सिरों पर नज़र रखें: कोई पास आए, तो अभी घर लौटें।",
+    "किसी विरोधी के आपकी लकीर तक पहुँचने से पहले घेरा बंद करने, या उसकी लकीर पकड़ने के लिए तेज़ दौड़ें।",
+    "विरोधी की ज़मीन लेना उसे भी छोटा करता है: उसकी ज़मीन में रँगें।"
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the most-land board."
+      "question": "क्या ऑनलाइन खेलने के लिए खाता चाहिए?",
+      "answer": "नहीं। मेहमान एक नाम चुनकर तुरंत खेलते हैं। खाते के साथ आपकी ऑनलाइन ज़िंदगियाँ आपके आँकड़ों, XP और सबसे ज़्यादा ज़मीन वाले बोर्ड में भी गिनी जाती हैं।"
     },
     {
-      "question": "Who are the other players?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "दूसरे खिलाड़ी कौन हैं?",
+      "answer": "ऑनलाइन खेल रहे लोग, और बॉट्स जो हर अखाड़े को भरा रखते हैं। टॉप 10 में बॉट्स पर निशान होता है।"
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The most land you hold at once in one life in the online arena, in squares. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "लीडरबोर्ड पर क्या गिना जाता है?",
+      "answer": "ऑनलाइन अखाड़े में एक ज़िंदगी में एक साथ आपके पास रही सबसे ज़्यादा ज़मीन, खानों में। अकेले की ज़िंदगियाँ आपके आँकड़ों और XP में गिनी जाती हैं, पर लीडरबोर्ड में नहीं।"
     },
     {
-      "question": "Why do other players sometimes seem a little behind?",
-      "answer": "Online, others are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps you in play for five seconds."
+      "question": "दूसरे खिलाड़ी कभी-कभी थोड़े पीछे क्यों लगते हैं?",
+      "answer": "ऑनलाइन दूसरे खिलाड़ी एक सेकंड के छोटे-से हिस्से पहले की जगह पर दिखाए जाते हैं, ताकि उनकी चाल सहज रहे। आपका कनेक्शन टूटे तो खेल अपने आप फिर जुड़ जाता है और आपको पाँच सेकंड तक खेल में रखता है।"
     },
     {
-      "question": "Is Turf Painter free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "क्या टर्फ़ पेंटर मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन।"
     }
   ],
   "ui": {
     "mass": "ज़मीन",
     "place": "{count} में से {place}वाँ",
     "ping": "{ms} मि.से.",
-    "map": "अखाड़े का नक्शा",
+    "map": "अखाड़े का नक़्शा",
     "controls": "नियंत्रण",
     "board": "टॉप 10",
     "you": "आप",
@@ -91,13 +91,13 @@
     "unavailable": "ऑनलाइन अखाड़ा अभी उपलब्ध नहीं है।",
     "suspendedOnline": "आपका खाता अभी ऑनलाइन नहीं खेल सकता।",
     "outdated": "यह पेज पुराना है। ऑनलाइन खेलने के लिए इसे फिर से लोड करें।",
-    "needsName": "ऑनलाइन खेलने के लिए अपना खाता उपनाम के साथ पूरा करें।",
+    "needsName": "ऑनलाइन खेलने के लिए अपना खाता निकनेम के साथ पूरा करें।",
     "replaced": "आप यह अखाड़ा किसी दूसरे टैब में खेल रहे हैं।",
     "tryAgain": "फिर से कोशिश करें",
     "playSolo": "अकेले खेलें",
     "soloTitle": "अखाड़े के लिए तैयार?",
     "skinTitle": "स्किन",
-    "unlockLevel": "स्तर {level} पर खुलेगा",
+    "unlockLevel": "लेवल {level} पर खुलेगा",
     "unlockMass": "{mass} खानों की ज़मीन पर खुलता है",
     "unlockLives": "{count} जीवन खेलने के बाद खुलेगा",
     "skinEmber": "अंगारा",

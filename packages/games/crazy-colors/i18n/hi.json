@@ -3,49 +3,49 @@
   "tagline": "रंग या चिह्न मिलाएँ और सबसे पहले अपने पत्ते ख़त्म करें।",
   "description": "ब्राउज़र में क्रेज़ी कलर्स मुफ़्त खेलें: रंग और चिह्न मिलाएँ, वाइल्ड खेलें और सबसे पहले पत्ते ख़त्म करें। बॉट्स, एक डिवाइस या ऑनलाइन।",
   "about": [
-    "Crazy Colors is kefche's own take on a family of card games played all over the world, the one Crazy Eights belongs to. Everyone starts with seven cards, and the goal is simple: be the first to get rid of all of them. On your turn you play a card that matches the top card of the pile, by colour or by symbol.",
-    "The deck is ours: four colours, each with its own shape, so the cards read just as well for colour-blind players. Each colour has numbers from 1 to 9 and three action cards. Skip passes over the next player, Turn reverses the order of play, and +2 makes the next player draw two cards and miss their turn. Wild cards go on anything and let you name the next colour.",
-    "When you can't play, or would rather not, draw a card: if it fits you may play it at once, or keep it. Play with 2 to 8 players, against bots on three levels, with friends passing one device, or online, where hands are dealt on our server so no one can see yours. Choose 7 cards for a full game or 5 for a quick one."
+    "क्रेज़ी कलर्स ताश के खेलों के एक ऐसे परिवार का kefche वाला रूप है जो पूरी दुनिया में खेला जाता है, वही जिसमें क्रेज़ी एट्स आता है। सब सात पत्तों से शुरू करते हैं, और लक्ष्य आसान है: सबसे पहले सारे पत्ते ख़त्म करें। अपनी बारी पर आप ऐसा पत्ता खेलते हैं जो ढेर के ऊपर वाले पत्ते से रंग या चिह्न में मेल खाए।",
+    "गड्डी हमारी अपनी है: चार रंग, हर एक का अपना आकार, ताकि रंग-अंधता वाले खिलाड़ियों के लिए भी पत्ते उतने ही साफ़ हों। हर रंग में 1 से 9 तक के अंक और तीन ख़ास पत्ते हैं। “रोक” अगले खिलाड़ी को छोड़ देता है, “उलटा” खेल का क्रम उलट देता है, और +2 अगले खिलाड़ी से दो पत्ते उठवाता है और उसकी बारी छुड़वाता है। वाइल्ड पत्ते किसी भी पत्ते पर चलते हैं और आपको अगला रंग बताने देते हैं।",
+    "जब आप खेल न सकें, या न खेलना चाहें, तो एक पत्ता उठाएँ: अगर वह मेल खाए तो आप उसे तुरंत खेल सकते हैं, या रख सकते हैं। 2 से 8 खिलाड़ियों के साथ खेलें, तीन लेवलों वाले बॉट्स के ख़िलाफ़, एक डिवाइस बारी-बारी से इस्तेमाल करते दोस्तों के साथ, या ऑनलाइन, जहाँ पत्ते हमारे सर्वर पर बाँटे जाते हैं ताकि कोई आपके पत्ते न देख सके। पूरे खेल के लिए 7 पत्ते चुनें या जल्दी वाले के लिए 5।"
   ],
   "howToPlay": [
-    "Choose 7 or 5 cards a hand, then Play vs bots or Play on this device. One card is turned up to start the pile.",
-    "On your turn, play a card of the same colour or the same symbol as the top card. A Wild goes on anything: then choose the next colour.",
-    "Skip passes over the next player. Turn reverses the order of play (with two players, you go again). +2 makes the next player draw two cards and miss their turn.",
-    "If you can't or don't want to play, tap the pile to draw a card. If it fits, you may play it; otherwise keep it, and your turn ends.",
-    "The first player to play their last card wins."
+    "हर हाथ के लिए 7 या 5 पत्ते चुनें, फिर “बॉट्स के ख़िलाफ़ खेलें” या “इसी डिवाइस पर खेलें”। ढेर शुरू करने के लिए एक पत्ता खोला जाता है।",
+    "अपनी बारी पर ऊपर वाले पत्ते के रंग या चिह्न वाला पत्ता खेलें। वाइल्ड किसी भी पत्ते पर चलता है: फिर अगला रंग चुनें।",
+    "“रोक” अगले खिलाड़ी को छोड़ देता है। “उलटा” खेल का क्रम उलट देता है (दो खिलाड़ियों में आपकी फिर बारी आती है)। +2 अगले खिलाड़ी से दो पत्ते उठवाता है और उसकी बारी छुड़वाता है।",
+    "अगर आप खेल न सकें या न चाहें, तो पत्ता उठाने के लिए ढेर टैप करें। अगर वह मेल खाए, तो खेल सकते हैं; वरना उसे रखें, और आपकी बारी ख़त्म।",
+    "अपना आख़िरी पत्ता सबसे पहले खेलने वाला खिलाड़ी जीतता है।"
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Tap the face-down pile to draw.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter to play. Tab reaches the pile and the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "फ़ोन और टैबलेट: पत्ता उठाने के लिए उसे टैप करें और खेलने के लिए फिर टैप करें, या ऊपर खींचें। पत्ता उठाने के लिए उलटा रखा ढेर टैप करें।",
+    "माउस: पत्ता खेलने के लिए उस पर क्लिक करें।",
+    "कीबोर्ड: तीर कुंजियों से अपने पत्तों में चलें और खेलने के लिए Enter दबाएँ। Tab ढेर और बटनों तक पहुँचाता है।",
+    "एक डिवाइस पर बारियों के बीच स्क्रीन आपके पत्ते ढक लेती है: डिवाइस आगे दें, और अगला खिलाड़ी अपने पत्ते देखने के लिए टैप करता है।"
   ],
   "tips": [
-    "Keep your Wilds for when nothing else fits: they always do.",
-    "When you name a colour, choose the one you hold most of.",
-    "Save Skip and +2 for a player who is close to going out.",
-    "Watch how many cards the others hold: a player with one card left is about to win."
+    "अपने वाइल्ड तब के लिए रखें जब कुछ और मेल न खाए: वे हमेशा खाते हैं।",
+    "रंग बताते समय वह चुनें जिसके पत्ते आपके पास सबसे ज़्यादा हों।",
+    "“रोक” और +2 उस खिलाड़ी के लिए बचाएँ जो ख़त्म करने के क़रीब हो।",
+    "देखते रहें कि दूसरों के पास कितने पत्ते हैं: जिसके पास एक पत्ता बचा है, वह जीतने वाला है।"
   ],
   "faq": [
     {
-      "question": "Is Crazy Colors free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या क्रेज़ी कलर्स मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Is this Crazy Eights?",
-      "answer": "It belongs to the same family: match the colour or the symbol, and Wild cards change the colour. The deck, the names and the cards are kefche's own."
+      "question": "क्या यह क्रेज़ी एट्स है?",
+      "answer": "यह उसी परिवार का है: रंग या चिह्न मिलाएँ, और वाइल्ड पत्ते रंग बदलते हैं। गड्डी, नाम और पत्ते kefche के अपने हैं।"
     },
     {
-      "question": "Can I draw a card even if I could play?",
-      "answer": "Yes. Drawing is always allowed. If the card you draw fits, you may play it straight away, or keep it."
+      "question": "क्या खेल सकने पर भी पत्ता उठा सकते हैं?",
+      "answer": "हाँ। पत्ता उठाने की हमेशा अनुमति है। अगर उठाया पत्ता मेल खाए, तो आप उसे तुरंत खेल सकते हैं, या रख सकते हैं।"
     },
     {
-      "question": "What happens when the draw pile runs out?",
-      "answer": "The played cards, except the top one, are shuffled to make a new draw pile."
+      "question": "उठाने वाला ढेर ख़त्म हो जाए तो क्या होता है?",
+      "answer": "खेले गए पत्ते, ऊपर वाले को छोड़कर, फेंटकर नया उठाने वाला ढेर बनाया जाता है।"
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and how many cards the others hold."
+      "question": "क्या ऑनलाइन दूसरे खिलाड़ी मेरे पत्ते देख सकते हैं?",
+      "answer": "नहीं। ऑनलाइन पत्ते हमारे सर्वर पर बाँटे जाते हैं, जो हर खिलाड़ी को सिर्फ़ उसके अपने पत्ते भेजता है और यह कि दूसरों के पास कितने पत्ते हैं।"
     }
   ],
   "ui": {
@@ -58,7 +58,7 @@
     "colour1": "नीला",
     "colour2": "हरा",
     "colour3": "पीला",
-    "skip": "छोड़ो",
+    "skip": "रोक",
     "turn": "उलटा",
     "plus2": "+2",
     "wild": "वाइल्ड",

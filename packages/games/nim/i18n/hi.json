@@ -3,46 +3,46 @@
   "tagline": "एक बार में एक ढेर से तीलियाँ लें और आख़िरी तीली लें।",
   "description": "ब्राउज़र में निम मुफ़्त खेलें: 2 से 5 खिलाड़ी ढेरों से तीलियाँ लेते हैं, मिज़ेर विकल्प के साथ। बॉट, दोस्तों या ऑनलाइन।",
   "about": [
-    "Nim is one of the oldest strategy games: a few piles of sticks, and players taking turns to remove as many sticks as they like from one pile. In the usual game, whoever takes the last stick wins. It was the first game ever completely solved by mathematics, in 1901, which makes it a favourite puzzle for anyone who likes to find the trick.",
-    "You can start from the classic piles of 1, 3, 5 and 7 sticks, or from a random set of three to five piles. In misère Nim the rule is turned round: whoever is left with the last stick loses. With two players there is a perfect strategy to find; with three or more, alliances and timing come into it, since you can't control everyone else's moves.",
-    "Games take a minute or two, so it's easy to play several in a row. Here two to five players can play, against bots on three levels, with friends on one device, or online."
+    "निम सबसे पुराने रणनीति खेलों में से एक है: तीलियों के कुछ ढेर, और खिलाड़ी बारी-बारी से किसी एक ढेर से जितनी चाहें तीलियाँ उठाते हैं। आम खेल में आख़िरी तीली उठाने वाला जीतता है। यह 1901 में गणित से पूरी तरह हल होने वाला पहला खेल था, इसलिए तरकीब खोजने के शौक़ीनों की यह पसंदीदा पहेली है।",
+    "आप 1, 3, 5 और 7 तीलियों वाले पुराने ढेरों से शुरू कर सकते हैं, या तीन से पाँच ढेरों के बेतरतीब सेट से। मिज़ेर निम में नियम उलट जाता है: जिसके हिस्से आख़िरी तीली आए, वह हारता है। दो खिलाड़ियों में खोजने के लिए एक पक्की रणनीति है; तीन या ज़्यादा में गठबंधन और सही समय भी मायने रखते हैं, क्योंकि आप बाक़ी सबकी चालें नियंत्रित नहीं कर सकते।",
+    "खेल एक-दो मिनट चलते हैं, इसलिए लगातार कई खेलना आसान है। यहाँ दो से पाँच खिलाड़ी खेल सकते हैं, तीन लेवलों वाले बॉट्स के ख़िलाफ़, एक डिवाइस पर दोस्तों के साथ, या ऑनलाइन।"
   ],
   "howToPlay": [
-    "Choose the piles and whether the last stick wins or loses, then pick the players and start.",
-    "On your turn, take one or more sticks from a single pile. You can take a whole pile.",
-    "Turns go round the players in order.",
-    "Normal play: the player who takes the last stick wins.",
-    "Misère: the player who takes the last stick loses, and everyone else wins."
+    "ढेर चुनें और यह कि आख़िरी तीली जीतती है या हारती है, फिर खिलाड़ी चुनें और शुरू करें।",
+    "अपनी बारी पर किसी एक ढेर से एक या ज़्यादा तीलियाँ उठाएँ। आप पूरा ढेर उठा सकते हैं।",
+    "बारियाँ खिलाड़ियों में क्रम से घूमती हैं।",
+    "सामान्य खेल: आख़िरी तीली उठाने वाला खिलाड़ी जीतता है।",
+    "मिज़ेर: आख़िरी तीली उठाने वाला खिलाड़ी हारता है, और बाक़ी सब जीतते हैं।"
   ],
   "controls": [
-    "Phones and tablets: tap a stick to take it and every stick after it in that row.",
-    "Mouse: point at a stick to see which sticks you'd take, then click.",
-    "Keyboard: move between sticks with the arrow keys; the sticks you'd take light up. Press Enter or Space to take them.",
-    "Against bots, Undo takes back your last move and the bots' replies."
+    "फ़ोन और टैबलेट: किसी तीली को टैप करें ताकि वह और उस पंक्ति में उसके बाद की हर तीली उठ जाए।",
+    "माउस: किसी तीली पर इशारा करके देखें कि कौन-सी तीलियाँ उठेंगी, फिर क्लिक करें।",
+    "कीबोर्ड: तीर कुंजियों से तीलियों के बीच चलें; जो तीलियाँ उठेंगी वे चमकती हैं। उन्हें उठाने के लिए Enter या Space दबाएँ।",
+    "बॉट्स के ख़िलाफ़ “वापस लें” आपकी आख़िरी चाल और बॉट्स के जवाब वापस लेता है।"
   ],
   "tips": [
-    "Write each pile size in binary and add the columns without carrying (the nim-sum). Leave your opponent a nim-sum of zero and you can't lose a two-player game.",
-    "From the classic 1, 3, 5, 7, the nim-sum is already zero: the first player is the one under pressure.",
-    "In misère, play exactly as in normal Nim until only piles of one are left (or one bigger pile), then leave an odd number of single sticks.",
-    "With three or more players, perfect play isn't possible alone. Watch who would win if nobody stops them.",
-    "Two equal piles are a mirror: whatever your opponent takes from one, take the same from the other."
+    "हर ढेर का आकार बाइनरी में लिखें और कॉलम बिना हासिल के जोड़ें (निम-योग)। विरोधी के लिए शून्य निम-योग छोड़ें, तो दो खिलाड़ियों का खेल आप हार नहीं सकते।",
+    "पुराने 1, 3, 5, 7 से निम-योग पहले से शून्य है: दबाव में पहला खिलाड़ी है।",
+    "मिज़ेर में बिलकुल सामान्य निम की तरह खेलें जब तक सिर्फ़ एक-एक तीली वाले ढेर (या एक बड़ा ढेर) न बचें, फिर अकेली तीलियों की विषम संख्या छोड़ें।",
+    "तीन या ज़्यादा खिलाड़ियों में अकेले पक्का खेल संभव नहीं। देखें कि अगर कोई न रोके तो कौन जीतेगा।",
+    "दो बराबर ढेर दर्पण हैं: विरोधी एक से जितना उठाए, आप दूसरे से उतना ही उठाएँ।"
   ],
   "faq": [
     {
-      "question": "Is Nim free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या निम मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "What is misère?",
-      "answer": "A version where taking the last stick loses instead of wins. It changes the endgame, not the rest of the strategy."
+      "question": "मिज़ेर क्या है?",
+      "answer": "एक रूप जिसमें आख़िरी तीली उठाना जीत के बजाय हार है। इससे अंत का खेल बदलता है, बाक़ी रणनीति नहीं।"
     },
     {
-      "question": "Is there a way to always win?",
-      "answer": "With two players, yes, if the position allows it: leave your opponent piles whose nim-sum is zero. The hard bot plays this way."
+      "question": "क्या हमेशा जीतने का कोई तरीक़ा है?",
+      "answer": "दो खिलाड़ियों में, हाँ, अगर स्थिति इजाज़त दे: विरोधी के लिए ऐसे ढेर छोड़ें जिनका निम-योग शून्य हो। कठिन बॉट इसी तरह खेलता है।"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy plays at random but takes an obvious win. With two players, medium usually plays perfectly and hard always does. With more players, they search the possible moves."
+      "question": "बॉट्स कितने मज़बूत हैं?",
+      "answer": "आसान बॉट बेतरतीब खेलता है पर साफ़ दिखती जीत ले लेता है। दो खिलाड़ियों में मध्यम आम तौर पर पक्का खेलता है और कठिन हमेशा। ज़्यादा खिलाड़ियों में वे संभावित चालें खोजते हैं।"
     }
   ],
   "ui": {

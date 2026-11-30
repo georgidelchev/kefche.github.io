@@ -3,50 +3,50 @@
   "tagline": "अपनी 15 गोटियाँ घर ले जाएँ, अकेली गोटियाँ मारें और पहले निकालें।",
   "description": "ब्राउज़र में बैकगैमन मुफ़्त खेलें: एक खेल या मैच, डबलिंग क्यूब, ऑनलाइन सर्वर के निष्पक्ष पासे। बॉट्स, एक डिवाइस या ऑनलाइन।",
   "about": [
-    "Backgammon is one of the oldest board games in the world: a race of 15 checkers each around a board of 24 points, with dice deciding how far you go. You move toward your home board and then bear your checkers off; the first to bear them all off wins.",
-    "Each turn you roll two dice and move one checker by each number, or one checker by both; a double is played four times. You can land on any point that isn't held by two or more of your opponent's checkers. Landing on a single opposing checker hits it: it goes to the bar and has to come back in from the start. Once all your checkers are home, you start bearing off.",
-    "Win before your opponent has borne off any checker and it's a gammon, worth two; if they still have one on the bar or in your home board, it's a backgammon, worth three. Play a single game or a match to 3 or 5 points, with the doubling cube if you like (points only, never stakes). Online, the dice are rolled on our server, so nobody can know the next roll."
+    "बैकगैमन दुनिया के सबसे पुराने बोर्ड गेम में से एक है: 24 खानों वाले बोर्ड पर हर खिलाड़ी की 15 गोटियों की दौड़, जिसमें पासे तय करते हैं कि आप कितना आगे जाएँगे। आप अपने घरेलू हिस्से की ओर बढ़ते हैं और फिर गोटियाँ बाहर निकालते हैं; सारी गोटियाँ पहले निकालने वाला जीतता है।",
+    "हर बारी में आप दो पासे फेंकते हैं और हर अंक से एक गोटी चलाते हैं, या दोनों अंकों से एक ही गोटी; जोड़ा (डबल) चार बार खेला जाता है। आप किसी भी ऐसे खाने पर उतर सकते हैं जिस पर विरोधी की दो या ज़्यादा गोटियाँ न हों। विरोधी की अकेली गोटी पर उतरने से वह मारी जाती है: वह बार पर जाती है और उसे शुरुआत से फिर अंदर आना पड़ता है। आपकी सारी गोटियाँ घर पहुँच जाएँ, तो आप उन्हें बाहर निकालना शुरू करते हैं।",
+    "विरोधी के एक भी गोटी निकालने से पहले जीतें तो यह गैमन है, जिसके दो अंक; अगर उसकी कोई गोटी अब भी बार पर या आपके घरेलू हिस्से में हो, तो यह बैकगैमन है, जिसके तीन। एक खेल खेलें या 3 या 5 अंकों तक का मैच, चाहें तो डबलिंग क्यूब के साथ (सिर्फ़ अंक, कभी कोई दाँव नहीं)। ऑनलाइन पासे हमारे सर्वर पर फेंके जाते हैं, इसलिए कोई अगला पासा नहीं जान सकता।"
   ],
   "howToPlay": [
-    "Choose a single game or a match, and whether to use the doubling cube. Then Play vs bots or Play on this device.",
-    "The opening roll is one die each; the higher plays both. After that the dice are rolled for you each turn.",
-    "Tap a point with one of your checkers, then a highlighted point to move there. A checker on the bar must come in first.",
-    "You must use both dice if you can, and the larger one if only one can be played. Doubles are played four times.",
-    "When all your checkers are in your home board, tap the tray on the right to bear them off.",
-    "With the cube on, you may double before rolling; your opponent takes (and owns the cube) or drops and loses the game."
+    "एक खेल या मैच चुनें, और यह कि डबलिंग क्यूब इस्तेमाल करना है या नहीं। फिर “बॉट्स के ख़िलाफ़ खेलें” या “इसी डिवाइस पर खेलें”।",
+    "शुरुआती फेंक में हर कोई एक पासा फेंकता है; बड़े अंक वाला दोनों से खेलता है। उसके बाद हर बारी में पासे आपके लिए फेंके जाते हैं।",
+    "अपनी गोटी वाले खाने को टैप करें, फिर वहाँ जाने के लिए किसी चमकते खाने को। बार पर रखी गोटी पहले अंदर आनी चाहिए।",
+    "हो सके तो दोनों पासे इस्तेमाल करने ज़रूरी हैं, और अगर सिर्फ़ एक चल सकता हो तो बड़ा। जोड़ा चार बार खेला जाता है।",
+    "जब आपकी सारी गोटियाँ घरेलू हिस्से में हों, तो उन्हें निकालने के लिए दाईं ओर की ट्रे टैप करें।",
+    "क्यूब चालू हो तो आप पासा फेंकने से पहले डबल कर सकते हैं; विरोधी स्वीकारता है (और क्यूब उसका हो जाता है) या छोड़कर खेल हार जाता है।"
   ],
   "controls": [
-    "Phones and tablets: tap a point with your checker, then where it goes. The tray on the right bears off.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the points you can play from and to; Enter picks and places.",
-    "Roll, Double, Take and Drop are buttons below the board."
+    "फ़ोन और टैबलेट: अपनी गोटी वाले खाने को टैप करें, फिर जहाँ उसे जाना है। दाईं ओर की ट्रे गोटियाँ बाहर निकालती है।",
+    "माउस: यही, क्लिक से।",
+    "कीबोर्ड: Tab उन खानों के बीच चलता है जहाँ से और जहाँ आप चल सकते हैं; Enter उठाता और रखता है।",
+    "“पासा फेंकें”, “डबल”, “स्वीकारें” और “छोड़ें” बोर्ड के नीचे के बटन हैं।"
   ],
   "tips": [
-    "Make points, two or more checkers together: they're safe, and they block your opponent.",
-    "Avoid leaving single checkers where your opponent can hit them with a likely roll.",
-    "Building a row of points in front of an opposing checker, a prime, can trap it for many turns.",
-    "Keep count of the pips: when you're well ahead in the race, stop fighting and run home."
+    "खाने बनाएँ, यानी दो या ज़्यादा गोटियाँ एक साथ: वे सुरक्षित रहती हैं और विरोधी का रास्ता रोकती हैं।",
+    "अकेली गोटियाँ ऐसी जगह न छोड़ें जहाँ विरोधी संभावित फेंक से उन्हें मार सके।",
+    "विरोधी की गोटी के आगे लगातार खानों की कतार, यानी प्राइम, उसे कई बारियों तक फँसा सकती है।",
+    "पिप गिनते रहें: जब आप दौड़ में अच्छे आगे हों, तो लड़ना छोड़ें और घर की ओर भागें।"
   ],
   "faq": [
     {
-      "question": "Is Backgammon free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या बैकगैमन मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Are the dice fair?",
-      "answer": "Yes. Online they're rolled on our server, and the seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "क्या पासे निष्पक्ष हैं?",
+      "answer": "हाँ। ऑनलाइन वे हमारे सर्वर पर फेंके जाते हैं, और फेंकों का बीज आख़िर में बताया जाता है, जो शुरुआत में दिखाए गए फ़िंगरप्रिंट से मेल खाता है।"
     },
     {
-      "question": "What is a gammon?",
-      "answer": "Winning before your opponent has borne off a single checker: worth two points. If they also still have a checker on the bar or in your home board, it's a backgammon, worth three."
+      "question": "गैमन क्या है?",
+      "answer": "विरोधी के एक भी गोटी निकालने से पहले जीतना: इसके दो अंक हैं। अगर उसकी कोई गोटी अब भी बार पर या आपके घरेलू हिस्से में हो, तो यह बैकगैमन है, जिसके तीन अंक।"
     },
     {
-      "question": "How does the doubling cube work?",
-      "answer": "Before rolling, offer to double the value of the game. Your opponent takes and owns the cube, or drops and loses at the current value. It's for points only: kefche has no stakes."
+      "question": "डबलिंग क्यूब कैसे काम करता है?",
+      "answer": "पासा फेंकने से पहले खेल का मान दोगुना करने का प्रस्ताव दें। विरोधी स्वीकारकर क्यूब अपने पास रखता है, या छोड़कर मौजूदा मान पर हार जाता है। यह सिर्फ़ अंकों के लिए है: kefche में कोई दाँव नहीं।"
     },
     {
-      "question": "Why must I use both dice?",
-      "answer": "That's the rule: if both numbers can be played, you must play both; if only one can, play the larger one when possible."
+      "question": "दोनों पासे इस्तेमाल करना क्यों ज़रूरी है?",
+      "answer": "यही नियम है: अगर दोनों अंक खेले जा सकते हों, तो दोनों खेलने होंगे; अगर सिर्फ़ एक, तो जहाँ हो सके बड़ा वाला।"
     }
   ],
   "ui": {
@@ -55,7 +55,7 @@
     "match5": "5 तक",
     "board": "बैकगैमन बोर्ड",
     "point": "खाना {n}",
-    "empty": "खाली",
+    "empty": "ख़ाली",
     "checkers": "गोटियाँ: {count}, {name}",
     "canMoveHere": "आप यहाँ चल सकते हैं।",
     "canMoveFrom": "आप यहाँ से चल सकते हैं।",

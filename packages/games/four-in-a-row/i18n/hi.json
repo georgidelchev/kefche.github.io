@@ -3,51 +3,51 @@
   "tagline": "अपनी गोटियाँ गिराएँ और सबसे पहले चार की कतार बनाएँ।",
   "description": "ब्राउज़र में चार की कतार मुफ़्त खेलें: गोटियाँ गिराएँ, चार की कतार बनाएँ और बॉट या दोस्तों को एक ही डिवाइस पर हराएँ। 2 से 4 खिलाड़ियों के लिए।",
   "about": [
-    "Four in a Row is a classic strategy game played on an upright grid. Players take turns dropping a disc into one of the columns, and the disc falls to the lowest free cell. The first player to line up four of their own discs in a row, across, up and down or diagonally, wins the game. If the grid fills up first, the game is a draw.",
-    "The rules take a minute to learn, but the game rewards planning. Because discs stack from the bottom, every move also decides which cells your opponent can reach next. Strong players build two threats at once, so the other side can only block one of them, and they avoid filling the cell right below their opponent's winning spot.",
-    "Here you can play against a bot on easy, medium or hard, or pass one device around for up to four players. With three players the grid grows to 9 × 7, and with four to 10 × 8, so there is room for everyone while the goal stays four in a row. Every disc carries its player's shape as well as a colour, so the board is easy to read for everyone."
+    "चार की कतार खड़ी ग्रिड पर खेला जाने वाला एक पुराना रणनीति खेल है। खिलाड़ी बारी-बारी से किसी कॉलम में एक गोटी गिराते हैं, और गोटी सबसे नीचे के ख़ाली खाने तक गिरती है। जो खिलाड़ी सबसे पहले अपनी चार गोटियाँ एक कतार में लगाए, आड़ी, खड़ी या तिरछी, वह खेल जीतता है। अगर पहले ग्रिड भर जाए, तो खेल ड्रॉ है।",
+    "नियम सीखने में एक मिनट लगता है, पर खेल योजना का इनाम देता है। क्योंकि गोटियाँ नीचे से जमती हैं, हर चाल यह भी तय करती है कि विरोधी आगे किन खानों तक पहुँच सकता है। मज़बूत खिलाड़ी एक साथ दो ख़तरे बनाते हैं, ताकि दूसरा पक्ष उनमें से एक ही रोक सके, और वे विरोधी की जीत वाली जगह के ठीक नीचे का खाना भरने से बचते हैं।",
+    "यहाँ आप आसान, मध्यम या कठिन बॉट के ख़िलाफ़ खेल सकते हैं, या चार खिलाड़ियों तक के बीच एक डिवाइस घुमा सकते हैं। तीन खिलाड़ियों में ग्रिड 9 × 7 हो जाती है, और चार में 10 × 8, ताकि सबके लिए जगह रहे जबकि लक्ष्य लगातार चार ही रहे। हर गोटी पर रंग के साथ उसके खिलाड़ी का आकार भी होता है, ताकि बोर्ड सबके लिए आसानी से पढ़ा जा सके।"
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device, pick the number of players and, for each bot, how strong it plays.",
-    "On your turn, choose a column. Your disc drops to the lowest free cell in that column.",
-    "Line up four of your discs in a row, across, up and down, or diagonally, to win.",
-    "If every cell is filled and nobody has four in a row, the game is a draw.",
-    "With a timer on, a player who runs out of time gets a random move in a free column."
+    "“बॉट्स के ख़िलाफ़ खेलें” या “इसी डिवाइस पर खेलें” चुनें, खिलाड़ियों की संख्या चुनें और हर बॉट के लिए यह कि वह कितना मज़बूत खेले।",
+    "अपनी बारी पर एक कॉलम चुनें। आपकी गोटी उस कॉलम के सबसे नीचे के ख़ाली खाने तक गिरती है।",
+    "जीतने के लिए अपनी चार गोटियाँ एक कतार में लगाएँ, आड़ी, खड़ी या तिरछी।",
+    "अगर हर खाना भर जाए और किसी की चार की कतार न बने, तो खेल ड्रॉ है।",
+    "टाइमर चालू हो, तो जिस खिलाड़ी का समय ख़त्म हो जाए, उसकी ओर से किसी ख़ाली कॉलम में बेतरतीब चाल चली जाती है।"
   ],
   "controls": [
-    "Phones and tablets: tap a column to drop your disc there.",
-    "Mouse: click a column; the faded disc shows where yours will land.",
-    "Keyboard: move between columns with the left and right arrows and press Enter or Space to drop, or press a column's number (1–9, and 0 for the tenth).",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "फ़ोन और टैबलेट: गोटी गिराने के लिए किसी कॉलम को टैप करें।",
+    "माउस: किसी कॉलम पर क्लिक करें; हल्की गोटी दिखाती है कि आपकी गोटी कहाँ गिरेगी।",
+    "कीबोर्ड: बाएँ और दाएँ तीर से कॉलमों के बीच चलें और गिराने के लिए Enter या Space दबाएँ, या कॉलम का अंक दबाएँ (1–9, और दसवें के लिए 0)।",
+    "बॉट्स के ख़िलाफ़ “वापस लें” आपकी आख़िरी चाल और बॉट का जवाब वापस लेता है।"
   ],
   "tips": [
-    "Start in the middle. The centre column is part of more lines of four than any other.",
-    "Before every move, check whether your opponent could win on their next turn, and block it.",
-    "Look one cell higher too: don't drop a disc right below a cell your opponent needs.",
-    "Build two threats at the same time. Your opponent can block only one.",
-    "With three or four players, watch everyone. The player after you can often block the player before you, but not always."
+    "बीच से शुरू करें। बीच वाला कॉलम किसी भी और कॉलम से ज़्यादा चार की कतारों का हिस्सा है।",
+    "हर चाल से पहले देखें कि क्या विरोधी अपनी अगली बारी में जीत सकता है, और उसे रोकें।",
+    "एक खाना ऊपर भी देखें: विरोधी को जिस खाने की ज़रूरत है, उसके ठीक नीचे गोटी न गिराएँ।",
+    "एक साथ दो ख़तरे बनाएँ। विरोधी सिर्फ़ एक रोक सकता है।",
+    "तीन या चार खिलाड़ियों में सब पर नज़र रखें। आपके बाद वाला खिलाड़ी अक्सर आपसे पहले वाले को रोक सकता है, पर हमेशा नहीं।"
   ],
   "faq": [
     {
-      "question": "Is Four in a Row free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या चार की कतार मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "How many players can play?",
-      "answer": "Two to four. Play against bots, share one phone, tablet or computer with friends, or play online in a room or a quick match."
+      "question": "कितने खिलाड़ी खेल सकते हैं?",
+      "answer": "दो से चार। बॉट्स के ख़िलाफ़ खेलें, दोस्तों के साथ एक फ़ोन, टैबलेट या कंप्यूटर साझा करें, या ऑनलाइन किसी रूम या क्विक मैच में खेलें।"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy plays loosely and is good for learning. Medium looks a few moves ahead. Hard searches as deep as it can in about a second and rarely misses a threat."
+      "question": "बॉट्स कितने मज़बूत हैं?",
+      "answer": "आसान बॉट ढीला खेलता है और सीखने के लिए अच्छा है। मध्यम कुछ चाल आगे देखता है। कठिन लगभग एक सेकंड में जितना गहरा हो सके खोजता है और शायद ही कोई ख़तरा चूकता है।"
     },
     {
-      "question": "Why is the board bigger with more players?",
-      "answer": "With three or four players there are more discs on the board, so the grid grows to 9 × 7 or 10 × 8. You still need four in a row to win."
+      "question": "ज़्यादा खिलाड़ियों में बोर्ड बड़ा क्यों होता है?",
+      "answer": "तीन या चार खिलाड़ियों में बोर्ड पर ज़्यादा गोटियाँ होती हैं, इसलिए ग्रिड 9 × 7 या 10 × 8 हो जाती है। जीतने के लिए अब भी लगातार चार चाहिए।"
     }
   ],
   "ui": {
     "boardLabel": "चार की कतार का बोर्ड",
-    "columnLabel": "कॉलम {column}, {free} खाली",
+    "columnLabel": "कॉलम {column}, {free} ख़ाली",
     "columnFull": "कॉलम {column}, भरा हुआ",
     "dropped": "{name}: कॉलम {column}",
     "undo": "वापस लें"

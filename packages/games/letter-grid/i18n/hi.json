@@ -1,52 +1,52 @@
 {
   "name": "अक्षर ग्रिड",
-  "tagline": "समय खत्म होने से पहले पास-पास के अक्षर जोड़कर शब्द बनाएँ।",
+  "tagline": "समय ख़त्म होने से पहले पास-पास के अक्षर जोड़कर शब्द बनाएँ।",
   "description": "अक्षर ग्रिड मुफ़्त खेलें: 4 × 4 या 5 × 5 ग्रिड में तीन मिनट में पास-पास के अक्षर जोड़कर शब्द खोजें। अंग्रेज़ी या बल्गेरियाई में।",
   "about": [
-    "Letter Grid gives you a square of letters and three minutes. Find words by joining letters that touch: across, up and down, or diagonally, using each square at most once in a word. Every word needs three letters or more and has to be in the game's dictionary.",
-    "Longer words are worth more: three or four letters score one point, five letters two, six letters three, seven letters five, and eight or more eleven. A 5 × 5 grid holds far more words than a 4 × 4, and every grid is checked before you see it to make sure there's plenty to find.",
-    "When the time is up you see your score and the words you could have found. Play in English or Bulgarian, keep your best for each size on this device, or race friends online on the very same grid."
+    "अक्षर ग्रिड आपको अक्षरों का एक वर्ग और तीन मिनट देता है। छूते हुए अक्षरों को जोड़कर शब्द खोजें: आड़े, ऊपर-नीचे, या तिरछे, एक शब्द में हर खाना ज़्यादा से ज़्यादा एक बार। हर शब्द तीन या ज़्यादा अक्षरों का होना चाहिए और खेल के शब्दकोश में होना चाहिए।",
+    "लंबे शब्दों के ज़्यादा अंक: तीन या चार अक्षरों का एक अंक, पाँच का दो, छह का तीन, सात का पाँच, और आठ या ज़्यादा का ग्यारह। 5 × 5 ग्रिड में 4 × 4 से कहीं ज़्यादा शब्द होते हैं, और हर ग्रिड आपको दिखाने से पहले जाँची जाती है ताकि खोजने को बहुत कुछ हो।",
+    "समय ख़त्म होने पर आपको अपना स्कोर और वे शब्द दिखते हैं जो आप ढूँढ सकते थे। अंग्रेज़ी या बल्गेरियाई में खेलें, हर आकार का अपना सर्वश्रेष्ठ इसी डिवाइस पर रखें, या ऑनलाइन दोस्तों से बिलकुल उसी ग्रिड पर रेस लगाएँ।"
   ],
   "howToPlay": [
-    "Choose a size. The grid appears and three minutes begin.",
-    "Build a word from touching letters: tap them one after another, drag through them, or type it.",
-    "Press Enter to send it. A word counts if it's in the dictionary, has three letters or more, and you haven't found it already.",
-    "Longer words score more, up to eleven points for eight letters or more.",
-    "When time runs out you see your points and words you missed."
+    "आकार चुनें। ग्रिड आती है और तीन मिनट शुरू हो जाते हैं।",
+    "छूते हुए अक्षरों से शब्द बनाएँ: उन्हें एक के बाद एक टैप करें, उन पर से उँगली खींचें, या टाइप करें।",
+    "भेजने के लिए Enter दबाएँ। शब्द तब गिना जाता है जब वह शब्दकोश में हो, तीन या ज़्यादा अक्षरों का हो, और आपको पहले न मिला हो।",
+    "लंबे शब्दों के ज़्यादा अंक, आठ या ज़्यादा अक्षरों के ग्यारह अंक तक।",
+    "समय ख़त्म होने पर आपको अपने अंक और छूटे हुए शब्द दिखते हैं।"
   ],
   "controls": [
-    "Phones and tablets: tap touching letters one after another, or drag through them; lifting your finger sends the word.",
-    "Mouse: click or drag through the letters.",
-    "Keyboard: type the word (its path lights up), Backspace to take a letter back, Enter to send it.",
-    "Tap the last letter again to send a tapped word. Pause from the bar above; paused time doesn't count."
+    "फ़ोन और टैबलेट: छूते हुए अक्षर एक के बाद एक टैप करें, या उन पर से उँगली खींचें; उँगली उठाने पर शब्द भेज दिया जाता है।",
+    "माउस: अक्षरों पर क्लिक करें या उन पर से खींचें।",
+    "कीबोर्ड: शब्द टाइप करें (उसका रास्ता चमकता है), एक अक्षर वापस लेने के लिए Backspace, भेजने के लिए Enter।",
+    "टैप करके बनाया शब्द भेजने के लिए आख़िरी अक्षर फिर टैप करें। ऊपर की पट्टी से रोकें; रुका हुआ समय नहीं गिना जाता।"
   ],
   "tips": [
-    "Look for common pieces first: TH, ING, ER and ED appear in many words.",
-    "Plurals count: if you find a word, try adding S.",
-    "Long words are worth much more, so look for them once the short ones dry up.",
-    "Work around the grid one letter at a time, seeing what words start there.",
-    "The 5 × 5 grid rewards patience: there are often more than two hundred words in it."
+    "पहले आम टुकड़े खोजें: अंग्रेज़ी में TH, ING, ER और ED कई शब्दों में आते हैं।",
+    "बहुवचन गिने जाते हैं: कोई शब्द मिले, तो उसके आगे S जोड़कर देखें।",
+    "लंबे शब्द कहीं ज़्यादा क़ीमती हैं, इसलिए छोटे शब्द ख़त्म होने लगें तो उन्हें खोजें।",
+    "ग्रिड में एक-एक अक्षर घूमें, देखते हुए कि वहाँ से कौन-से शब्द शुरू होते हैं।",
+    "5 × 5 ग्रिड धैर्य का इनाम देती है: उसमें अक्सर दो सौ से ज़्यादा शब्द होते हैं।"
   ],
   "faq": [
     {
-      "question": "Is Letter Grid free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या अक्षर ग्रिड मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can I use a letter twice in one word?",
-      "answer": "Only if it appears twice in the grid: each square can be used once in a word."
+      "question": "क्या एक शब्द में एक अक्षर दो बार इस्तेमाल कर सकते हैं?",
+      "answer": "सिर्फ़ तब जब वह ग्रिड में दो बार हो: हर खाना एक शब्द में एक बार इस्तेमाल हो सकता है।"
     },
     {
-      "question": "Do diagonal letters count as touching?",
-      "answer": "Yes. Every square touches up to eight others: across, up and down, and diagonally."
+      "question": "क्या तिरछे अक्षर छूते हुए गिने जाते हैं?",
+      "answer": "हाँ। हर खाना आठ दूसरे खानों तक को छूता है: आड़े, ऊपर-नीचे और तिरछे।"
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "question": "किन भाषाओं में खेल सकते हैं?",
+      "answer": "अभी अंग्रेज़ी और बल्गेरियाई में। और भाषाएँ अपने शब्दकोशों के साथ आएँगी।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid at the same moment. The most points after three minutes wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सबको एक ही पल में वही ग्रिड मिलती है। तीन मिनट बाद सबसे ज़्यादा अंक वाला जीतता है।"
     }
   ],
   "ui": {
@@ -54,7 +54,7 @@
     "sizeLabel": "{size} × {size}",
     "threeMinutes": "तीन मिनट",
     "best": "सर्वश्रेष्ठ: {n} अंक",
-    "loadFailed": "शब्दकोश लोड नहीं हुआ। कनेक्शन जाँचें और फिर कोशिश करें।",
+    "loadFailed": "शब्दकोश लोड नहीं हुआ। कनेक्शन जाँचें और फिर से कोशिश करें।",
     "loading": "शब्दकोश लोड हो रहा है…",
     "points": "अंक",
     "words": "शब्द",

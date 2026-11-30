@@ -1,71 +1,71 @@
 {
   "name": "क्लोंडाइक सॉलिटेयर",
   "tagline": "क्लासिक सॉलिटेयर: चारों रंग इक्के से बादशाह तक सजाएँ।",
-  "description": "ब्राउज़र में क्लोंडाइक सॉलिटेयर मुफ़्त खेलें: 1 या 3 पत्ते, जीतने लायक बँटवारे, अनडू और अपने आप पूरा। अकेले घड़ी से या दोस्तों से ऑनलाइन दौड़।",
+  "description": "ब्राउज़र में क्लोंडाइक सॉलिटेयर मुफ़्त खेलें: 1 या 3 पत्ते, जीतने लायक़ बँटवारे, अनडू और अपने आप पूरा। अकेले घड़ी से या दोस्तों से ऑनलाइन दौड़।",
   "about": [
-    "Klondike is the solitaire most people simply call solitaire: one deck, seven columns and four foundations. The columns start with one to seven cards, only the top one face up, and the rest of the deck is the stock. The goal is to move all 52 cards onto the foundations, one per suit, from ace to king.",
-    "In the columns, cards are built down in alternating colours: a red six on a black seven, a black five on that. You can move any face-up run together, and only a king, or a run starting with one, can fill an empty column. When you can't move, turn cards from the stock one at a time or three at a time; with three, only the top card of the waste can be played. When the stock runs out, turn the waste over and go again.",
-    "Not every deal of Klondike can be won, so here you can choose winnable deals: each one has been won by our solver before it reached you. Undo takes back your last move, and Finish plays every card up once they're all face up. Play alone against the clock, or race friends online on the same deal."
+    "क्लोंडाइक वह सॉलिटेयर है जिसे ज़्यादातर लोग बस सॉलिटेयर कहते हैं: एक गड्डी, सात कॉलम और चार नींवें। कॉलम एक से सात पत्तों से शुरू होते हैं, सिर्फ़ ऊपर वाला खुला, और बाक़ी गड्डी स्टॉक है। लक्ष्य सारे 52 पत्तों को नींवों पर ले जाना है, हर रंग की एक, इक्के से बादशाह तक।",
+    "कॉलमों में पत्ते बारी-बारी के रंगों में नीचे की ओर जमाए जाते हैं: काले सत्ते पर लाल छक्का, उस पर काला पंजा। आप खुले पत्तों का कोई भी क्रम एक साथ हिला सकते हैं, और ख़ाली कॉलम सिर्फ़ बादशाह, या बादशाह से शुरू होने वाला क्रम, भर सकता है। जब कोई चाल न बचे, तो स्टॉक से पत्ते एक-एक या तीन-तीन पलटें; तीन में, फेंके पत्तों का सिर्फ़ ऊपर वाला पत्ता खेला जा सकता है। स्टॉक ख़त्म होने पर फेंके पत्ते पलटें और फिर से चलें।",
+    "क्लोंडाइक का हर बँटवारा जीता नहीं जा सकता, इसलिए यहाँ आप जीतने लायक़़ बँटवारे चुन सकते हैं: हर एक को आप तक पहुँचने से पहले हमारा सॉल्वर जीत चुका है। “वापस लें” आपकी आख़िरी चाल वापस लेता है, और सारे पत्ते खुल जाने पर “पूरा करें” हर पत्ता ऊपर चढ़ा देता है। घड़ी के ख़िलाफ़ अकेले खेलें, या ऑनलाइन दोस्तों से उसी बँटवारे पर रेस लगाएँ।"
   ],
   "howToPlay": [
-    "Choose draw 1 or draw 3, and winnable deals or any deal.",
-    "Build the columns down in alternating colours. Move any face-up run; only a king goes into an empty column.",
-    "Build the four foundations up by suit, from ace to king.",
-    "Tap the stock to turn cards onto the waste (one or three at a time); when it's empty, tap it to turn the waste over.",
-    "Win by moving all 52 cards to the foundations. Finish does the rest once every card is face up."
+    "1 पत्ता या 3 पत्ते, और जीतने लायक़़ बँटवारे या कोई भी बँटवारा चुनें।",
+    "कॉलमों को बारी-बारी के रंगों में नीचे की ओर जमाएँ। खुले पत्तों का कोई भी क्रम हिलाएँ; ख़ाली कॉलम में सिर्फ़ बादशाह जाता है।",
+    "चारों नींवें रंग के हिसाब से ऊपर की ओर जमाएँ, इक्के से बादशाह तक।",
+    "फेंके पत्तों पर पत्ते पलटने के लिए स्टॉक टैप करें (एक या तीन एक साथ); ख़ाली होने पर फेंके पत्ते पलटने के लिए उसे टैप करें।",
+    "सारे 52 पत्ते नींवों पर ले जाकर जीतें। हर पत्ता खुल जाने पर “पूरा करें” बाक़ी काम कर देता है।"
   ],
   "controls": [
-    "Phones and tablets: tap a card to pick it up with the cards on it, then tap where it goes. Tap a picked card again to send it to the best place.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the piles and cards; Enter picks up and puts down.",
-    "Undo takes back a move (not in races). New game goes back to the choices."
+    "फ़ोन और टैबलेट: किसी पत्ते को उसके ऊपर के पत्तों के साथ उठाने के लिए टैप करें, फिर जहाँ जाना है वहाँ टैप करें। उठाए गए पत्ते को सबसे अच्छी जगह भेजने के लिए उसे फिर टैप करें।",
+    "माउस: यही, क्लिक से।",
+    "कीबोर्ड: Tab ढेरों और पत्तों के बीच चलता है; Enter उठाता और रखता है।",
+    "“वापस लें” एक चाल वापस लेता है (रेस में नहीं)। “नया खेल” विकल्पों पर लौटाता है।"
   ],
   "tips": [
-    "Turn up face-down cards first: moves that free one are usually the best.",
-    "Don't empty a column unless you have a king ready to fill it.",
-    "Don't rush cards to the foundations: a low card in a column can still hold a run.",
-    "With draw 3, think about which card the next turn of the waste will bring up."
+    "पहले उलटे पत्ते खोलें: जो चालें किसी पत्ते को आज़ाद करें, वे आम तौर पर सबसे अच्छी होती हैं।",
+    "कोई कॉलम तब तक ख़ाली न करें जब तक उसे भरने के लिए बादशाह तैयार न हो।",
+    "पत्तों को नींवों पर जल्दबाज़ी में न भेजें: कॉलम में छोटा पत्ता अब भी किसी क्रम को थाम सकता है।",
+    "3 पत्तों में सोचें कि फेंके पत्तों की अगली पलट कौन-सा पत्ता ऊपर लाएगी।"
   ],
   "faq": [
     {
-      "question": "Is Klondike free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या क्लोंडाइक मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can every deal be won?",
-      "answer": "No: some Klondike deals can't be won. Choose winnable deals, and every deal you get has been won by our solver."
+      "question": "क्या हर बँटवारा जीता जा सकता है?",
+      "answer": "नहीं: क्लोंडाइक के कुछ बँटवारे जीते नहीं जा सकते। जीतने लायक़़ बँटवारे चुनें, तो मिलने वाला हर बँटवारा हमारा सॉल्वर जीत चुका है।"
     },
     {
-      "question": "What's the difference between draw 1 and draw 3?",
-      "answer": "With draw 3, three cards are turned at a time and only the top one can be played, which makes the game much harder."
+      "question": "1 पत्ता और 3 पत्ते में क्या फ़र्क़ है?",
+      "answer": "3 पत्तों में एक बार में तीन पत्ते पलटे जाते हैं और सिर्फ़ ऊपर वाला खेला जा सकता है, जिससे खेल कहीं कठिन हो जाता है।"
     },
     {
-      "question": "Why is there no undo in races?",
-      "answer": "Undo could show a face-down card and hide it again, which wouldn't be fair when racing on the same deal."
+      "question": "रेस में वापस लेना क्यों नहीं है?",
+      "answer": "वापस लेने से कोई उलटा पत्ता दिखकर फिर छिप सकता है, जो एक ही बँटवारे पर रेस में निष्पक्ष नहीं होगा।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same deal and the same rules; the fastest to win takes first place."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सबको वही बँटवारा और वही नियम मिलते हैं; सबसे जल्दी जीतने वाला पहला स्थान लेता है।"
     }
   ],
   "ui": {
     "draw1": "1 पत्ता",
     "draw3": "3 पत्ते",
     "choose": "खेल चुनें",
-    "winnable": "जीतने लायक बँटवारे",
+    "winnable": "जीतने लायक़ बँटवारे",
     "anyDeal": "कोई भी बँटवारा",
     "best": "सर्वश्रेष्ठ: {time}",
     "time": "समय",
     "moves": "चालें",
     "drawLabel": "ढेर: {count} पत्ते, पलटने के लिए टैप करें",
     "recycle": "फेंके पत्ते पलटें",
-    "foundationEmpty": "खाली नींव",
+    "foundationEmpty": "ख़ाली नींव",
     "foundation": "नींव: {card}",
     "column": "कॉलम {n}",
-    "emptyColumn": "खाली कॉलम {n}",
+    "emptyColumn": "ख़ाली कॉलम {n}",
     "won": "{moves} चालों में पूरा!",
-    "newBest": "नया सर्वश्रेष्ठ समय!",
-    "undo": "पूर्ववत",
+    "newBest": "नया सबसे अच्छा समय!",
+    "undo": "वापस लें",
     "finish": "पूरा करें",
     "newGame": "नया खेल",
     "drawOption": "पत्ते पलटना",

@@ -3,50 +3,50 @@
   "tagline": "सात अक्षर, दो मिनट: कितने शब्द बना सकते हैं?",
   "description": "एनाग्राम मुफ़्त खेलें: दो मिनट में सात अक्षरों से जितने हो सकें शब्द बनाएँ, शब्दकोश से जाँचे हुए। अंग्रेज़ी या बल्गेरियाई में।",
   "about": [
-    "Anagrams gives you seven letters and two minutes. Make as many words as you can from them, three letters or longer, using each letter at most once in a word. Every set of letters hides at least one seven-letter word, and finding it is worth the most.",
-    "Longer words score more: a three-letter word is worth one point, four letters two, five letters four, six letters seven and the full seven twelve. Every word is checked against the game's dictionary as you send it, so you know straight away whether it counts.",
-    "When the time is up you see the seven-letter word and the common words you could have made. Play in English or Bulgarian, keep your best on this device, or race friends online with the very same letters."
+    "एनाग्राम आपको सात अक्षर और दो मिनट देता है। उनसे तीन या ज़्यादा अक्षरों के जितने हो सकें उतने शब्द बनाएँ, एक शब्द में हर अक्षर ज़्यादा से ज़्यादा एक बार। अक्षरों के हर सेट में कम से कम एक सात अक्षरों का शब्द छिपा होता है, और उसे खोजने के सबसे ज़्यादा अंक हैं।",
+    "लंबे शब्दों के ज़्यादा अंक: तीन अक्षरों के शब्द का एक अंक, चार का दो, पाँच का चार, छह का सात और पूरे सात का बारह। हर शब्द भेजते ही खेल के शब्दकोश से जाँचा जाता है, इसलिए आपको तुरंत पता चल जाता है कि वह गिना गया या नहीं।",
+    "समय ख़त्म होने पर आपको सात अक्षरों का शब्द और वे आम शब्द दिखते हैं जो आप बना सकते थे। अंग्रेज़ी या बल्गेरियाई में खेलें, अपना सर्वश्रेष्ठ इसी डिवाइस पर रखें, या ऑनलाइन दोस्तों से बिलकुल उन्हीं अक्षरों के साथ रेस लगाएँ।"
   ],
   "howToPlay": [
-    "Press Start. Seven letters appear and two minutes begin.",
-    "Tap letters (or type them) to build a word, then press Enter.",
-    "A word counts if it's in the dictionary, has three letters or more, and you haven't found it already.",
-    "Longer words score more; the seven-letter word scores 12.",
-    "When the time runs out, you see your points, the seven-letter word and words you missed."
+    "“शुरू करें” दबाएँ। सात अक्षर आते हैं और दो मिनट शुरू हो जाते हैं।",
+    "शब्द बनाने के लिए अक्षर टैप करें (या टाइप करें), फिर Enter दबाएँ।",
+    "शब्द तब गिना जाता है जब वह शब्दकोश में हो, तीन या ज़्यादा अक्षरों का हो, और आपको पहले न मिला हो।",
+    "लंबे शब्दों के ज़्यादा अंक; सात अक्षरों वाले शब्द के 12।",
+    "समय ख़त्म होने पर आपको अपने अंक, सात अक्षरों का शब्द और छूटे हुए शब्द दिखते हैं।"
   ],
   "controls": [
-    "Phones and tablets: tap the letter tiles, then Enter. ⌫ takes a letter back; Shuffle mixes the tiles.",
-    "Keyboard: type the letters, Backspace to take one back, Enter to send the word.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Pause from the bar above the game; paused time doesn't count."
+    "फ़ोन और टैबलेट: अक्षर टाइलें टैप करें, फिर Enter। ⌫ एक अक्षर वापस लेता है; “मिलाएँ” टाइलों को फेंटता है।",
+    "कीबोर्ड: अक्षर टाइप करें, एक अक्षर वापस लेने के लिए Backspace, शब्द भेजने के लिए Enter।",
+    "बल्गेरियाई में, सिरिलिक के बिना कीबोर्ड ध्वनि के हिसाब से टाइप करता है (A से А बनता है)।",
+    "खेल के ऊपर की पट्टी से रोकें; रुका हुआ समय नहीं गिना जाता।"
   ],
   "tips": [
-    "Shuffle the tiles when you're stuck: a new order shows new words.",
-    "Look for common endings: -ING, -ED, -ER and -S make many words.",
-    "Find the seven-letter word early: it's worth as much as a dozen short ones.",
-    "Short words add up: three-letter words are quick to spot.",
-    "Every word you find suggests others: swap one letter, or add one."
+    "अटक जाएँ तो टाइलें मिलाएँ: नया क्रम नए शब्द दिखाता है।",
+    "आम अंत खोजें: अंग्रेज़ी में -ING, -ED, -ER और -S से कई शब्द बनते हैं।",
+    "सात अक्षरों का शब्द जल्दी खोजें: वह दर्जन भर छोटे शब्दों जितना क़ीमती है।",
+    "छोटे शब्द मिलकर बहुत हो जाते हैं: तीन अक्षरों के शब्द जल्दी दिख जाते हैं।",
+    "हर मिला शब्द दूसरे शब्द सुझाता है: एक अक्षर बदलें, या एक जोड़ें।"
   ],
   "faq": [
     {
-      "question": "Is Anagrams free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या एनाग्राम मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Which words count?",
-      "answer": "Any word in the game's dictionary for that language, three letters or longer, made from the seven letters with each used at most once."
+      "question": "कौन-से शब्द गिने जाते हैं?",
+      "answer": "उस भाषा के खेल के शब्दकोश का कोई भी शब्द, तीन या ज़्यादा अक्षरों का, सात अक्षरों से बना और हर अक्षर ज़्यादा से ज़्यादा एक बार इस्तेमाल करके।"
     },
     {
-      "question": "Is there always a seven-letter word?",
-      "answer": "Yes. Every set of letters is made from a seven-letter word, and sometimes there's more than one."
+      "question": "क्या हमेशा सात अक्षरों का शब्द होता है?",
+      "answer": "हाँ। अक्षरों का हर सेट किसी सात अक्षरों वाले शब्द से बनता है, और कभी-कभी ऐसे एक से ज़्यादा शब्द होते हैं।"
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "question": "किन भाषाओं में खेल सकते हैं?",
+      "answer": "अभी अंग्रेज़ी और बल्गेरियाई में। और भाषाएँ अपने शब्दकोशों के साथ आएँगी।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same seven letters at the same moment. The most points after two minutes wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सबको एक ही पल में वही सात अक्षर मिलते हैं। दो मिनट बाद सबसे ज़्यादा अंक वाला जीतता है।"
     }
   ],
   "ui": {
@@ -54,7 +54,7 @@
     "start": "शुरू करें",
     "startDetail": "सात अक्षर, दो मिनट",
     "best": "सर्वश्रेष्ठ: {n} अंक",
-    "loadFailed": "शब्दकोश लोड नहीं हुआ। कनेक्शन जाँचें और फिर कोशिश करें।",
+    "loadFailed": "शब्दकोश लोड नहीं हुआ। कनेक्शन जाँचें और फिर से कोशिश करें।",
     "loading": "शब्दकोश लोड हो रहा है…",
     "points": "अंक",
     "words": "शब्द",

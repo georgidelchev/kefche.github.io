@@ -3,53 +3,53 @@
   "tagline": "टिक-टैक-टो के अंदर टिक-टैक-टो: हर चाल तय करती है कि विरोधी कहाँ खेलेगा।",
   "description": "ब्राउज़र में अल्टीमेट टिक-टैक-टो मुफ़्त खेलें: नौ छोटे बोर्ड, एक बड़ा खेल। क्लासिक भी। बॉट, दोस्त या ऑनलाइन।",
   "about": [
-    "Ultimate Tic-Tac-Toe takes the game everyone knows and makes it a real strategy game. The board is nine small tic-tac-toe boards arranged in a big 3 × 3 grid. Win a small board by getting three in a row on it, and win the game by winning three small boards in a row.",
-    "The twist is where you're allowed to play. The cell you choose inside a small board sends your opponent to the small board in the same position on the big grid. Play in the top-right cell, and your opponent must play in the top-right board. So every move is two decisions: what it does on its own board, and where it sends the other player. If you're sent to a board that's already won or full, you may play in any open board.",
-    "If you just want a quick game, classic tic-tac-toe is here too, on a single 3 × 3 board. Play against a bot on three levels, with a friend on one device, or online."
+    "अल्टीमेट टिक-टैक-टो सबके जाने-पहचाने खेल को एक असली रणनीति खेल बना देता है। बोर्ड एक बड़ी 3 × 3 ग्रिड में सजे नौ छोटे टिक-टैक-टो बोर्ड हैं। किसी छोटे बोर्ड पर तीन की कतार बनाकर उसे जीतें, और तीन छोटे बोर्ड एक कतार में जीतकर खेल जीतें।",
+    "ख़ास बात यह है कि आप कहाँ खेल सकते हैं। किसी छोटे बोर्ड के अंदर आप जो खाना चुनते हैं, वह विरोधी को बड़ी ग्रिड पर उसी जगह वाले छोटे बोर्ड में भेजता है। ऊपर दाएँ खाने में खेलें, और विरोधी को ऊपर दाएँ बोर्ड में खेलना होगा। इसलिए हर चाल दो फ़ैसले है: अपने बोर्ड पर वह क्या करती है, और दूसरे खिलाड़ी को कहाँ भेजती है। अगर आपको ऐसे बोर्ड में भेजा जाए जो पहले से जीता या भरा हो, तो आप किसी भी खुले बोर्ड में खेल सकते हैं।",
+    "अगर बस जल्दी का खेल चाहिए, तो पुराना टिक-टैक-टो भी यहाँ है, एक अकेले 3 × 3 बोर्ड पर। तीन लेवलों वाले बॉट के ख़िलाफ़, एक डिवाइस पर दोस्त के साथ, या ऑनलाइन खेलें।"
   ],
   "howToPlay": [
-    "Choose Ultimate or Classic, then Play vs bots or Play on this device. The first player starts and may play anywhere.",
-    "Place your mark in an empty cell of the highlighted board or boards.",
-    "Where you play inside a small board decides which small board your opponent plays in next.",
-    "Three in a row on a small board wins it. A board that fills up with no line counts for nobody. If you're sent to a won or full board, play in any open one.",
-    "Win three small boards in a row, across, down or diagonally, to win the game. If no line of boards is possible, it's a draw. In Classic, three in a row on the one board wins."
+    "अल्टीमेट या क्लासिक चुनें, फिर “बॉट्स के ख़िलाफ़ खेलें” या “इसी डिवाइस पर खेलें”। पहला खिलाड़ी शुरू करता है और कहीं भी खेल सकता है।",
+    "चमकते बोर्ड या बोर्डों के किसी ख़ाली खाने में अपना निशान लगाएँ।",
+    "छोटे बोर्ड के अंदर आप जहाँ खेलते हैं, वह तय करता है कि विरोधी अगली बार किस छोटे बोर्ड में खेलेगा।",
+    "छोटे बोर्ड पर तीन की कतार उसे जिता देती है। बिना लाइन के भरा बोर्ड किसी का नहीं गिना जाता। अगर आपको जीते या भरे बोर्ड में भेजा जाए, तो किसी भी खुले बोर्ड में खेलें।",
+    "खेल जीतने के लिए तीन छोटे बोर्ड एक कतार में जीतें, आड़ी, खड़ी या तिरछी। अगर बोर्डों की कोई लाइन संभव न रहे, तो ड्रॉ है। क्लासिक में अकेले बोर्ड पर तीन की कतार जीतती है।"
   ],
   "controls": [
-    "Phones and tablets: tap a cell in a highlighted board.",
-    "Mouse: click a cell in a highlighted board.",
-    "Keyboard: move across the whole grid with the arrow keys and press Enter or Space to play.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "फ़ोन और टैबलेट: किसी चमकते बोर्ड का कोई खाना टैप करें।",
+    "माउस: किसी चमकते बोर्ड के किसी खाने पर क्लिक करें।",
+    "कीबोर्ड: तीर कुंजियों से पूरी ग्रिड पर चलें और खेलने के लिए Enter या Space दबाएँ।",
+    "बॉट्स के ख़िलाफ़ “वापस लें” आपकी आख़िरी चाल और बॉट का जवाब वापस लेता है।"
   ],
   "tips": [
-    "Before you play a cell, look at the board it sends your opponent to. A good move on one board can hand them an easy win on another.",
-    "Sending your opponent to a board that's already won lets them play anywhere, which is usually a gift.",
-    "The centre board matters most, as it's part of four lines of boards.",
-    "Sometimes it's worth giving up a small board to keep your opponent away from the one you need.",
-    "In Classic, the first player can't be beaten by perfect play, but never wins against it either: take the centre or a corner."
+    "कोई खाना खेलने से पहले देखें कि वह विरोधी को किस बोर्ड में भेजता है। एक बोर्ड पर अच्छी चाल दूसरे पर उसे आसान जीत दे सकती है।",
+    "विरोधी को पहले से जीते बोर्ड में भेजना उसे कहीं भी खेलने देता है, जो आम तौर पर तोहफ़ा है।",
+    "बीच वाला बोर्ड सबसे अहम है, क्योंकि वह बोर्डों की चार लाइनों का हिस्सा है।",
+    "कभी-कभी कोई छोटा बोर्ड छोड़ देना फ़ायदेमंद है, ताकि विरोधी उस बोर्ड से दूर रहे जो आपको चाहिए।",
+    "क्लासिक में पक्के खेल के सामने पहला खिलाड़ी न हार सकता है, न कभी जीतता है: बीच या कोई कोना लें।"
   ],
   "faq": [
     {
-      "question": "Is Ultimate Tic-Tac-Toe free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या अल्टीमेट टिक-टैक-टो मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Where can I play?",
-      "answer": "In the board the highlighting shows: the one matching the cell your opponent last played. If that board is won or full, any open board is highlighted."
+      "question": "कहाँ खेल सकते हैं?",
+      "answer": "उस बोर्ड में जिसे चमक दिखाती है: वह जो विरोधी के पिछले खेले खाने से मेल खाता है। अगर वह बोर्ड जीता या भरा हो, तो हर खुला बोर्ड चमकता है।"
     },
     {
-      "question": "What happens to a full board with no winner?",
-      "answer": "It counts for nobody. If no line of three won boards is still possible, the game is a draw."
+      "question": "बिना विजेता वाले भरे बोर्ड का क्या होता है?",
+      "answer": "वह किसी का नहीं गिना जाता। अगर जीते बोर्डों की तीन की कोई लाइन संभव न रहे, तो खेल ड्रॉ है।"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "In Ultimate they play out many random games to choose a move; easy also plays at random now and then. In Classic, hard never loses."
+      "question": "बॉट्स कितने मज़बूत हैं?",
+      "answer": "अल्टीमेट में वे चाल चुनने के लिए कई बेतरतीब खेल खेलकर देखते हैं; आसान बॉट बीच-बीच में बेतरतीब चाल भी चलता है। क्लासिक में कठिन बॉट कभी नहीं हारता।"
     }
   ],
   "ui": {
     "boardLabel": "टिक-टैक-टो बोर्ड",
     "cellClassic": "खाना {cell}",
     "cellUltimate": "बोर्ड {board}, खाना {cell}",
-    "cellEmpty": "{cell}, खाली",
+    "cellEmpty": "{cell}, ख़ाली",
     "cellMark": "{cell}, {name}",
     "canPlay": "आप यहाँ खेल सकते हैं",
     "played": "{name} ने {cell} पर खेला।",

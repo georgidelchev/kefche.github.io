@@ -3,45 +3,45 @@
   "tagline": "माफ़िया को पकड़ें इससे पहले कि वह आपको: गुप्त भूमिकाएँ, रात की चालें, दिन में वोट।",
   "description": "माफ़िया मुफ़्त खेलें, 5 से 12 खिलाड़ी: गुप्त भूमिकाएँ, डॉक्टर और जासूस, रात की चालें और दिन में वोट, कथावाचक के साथ। बॉट्स या ऑनलाइन।",
   "about": [
-    "Mafia is the classic party game of hidden roles for 5 to 12 players. Most players are the town: Villagers, a Doctor and a Detective. A few are the Mafia, who know each other and want the town gone.",
-    "At night the Mafia choose someone to eliminate, the Doctor protects someone, and the Detective checks whether someone is Mafia. In the morning the narrator tells what happened. By day everyone talks, in the room's chat or aloud on one device, then votes in secret for who to eliminate, or for no one.",
-    "The town wins when the last Mafia is out; the Mafia win when they're as many as everyone else. A player's role is shown when they're eliminated. Online, roles and night choices are kept on our server, so nobody can peek."
+    "माफ़िया छिपी भूमिकाओं वाला पुराना पार्टी खेल है, 5 से 12 खिलाड़ियों के लिए। ज़्यादातर खिलाड़ी शहर हैं: नागरिक, एक डॉक्टर और एक जासूस। कुछ माफ़िया हैं, जो एक-दूसरे को जानते हैं और शहर को ख़त्म करना चाहते हैं।",
+    "रात में माफ़िया किसी को बाहर करने के लिए चुनते हैं, डॉक्टर किसी को बचाता है, और जासूस जाँचता है कि कोई माफ़िया है या नहीं। सुबह सूत्रधार बताता है कि क्या हुआ। दिन में सब बात करते हैं, रूम की चैट में या एक डिवाइस पर ज़ोर से, फिर गुप्त रूप से वोट देते हैं कि किसे बाहर करना है, या किसी को नहीं।",
+    "जब आख़िरी माफ़िया बाहर हो, तो शहर जीतता है; जब माफ़िया बाक़ी सबके बराबर हो जाएँ, तो माफ़िया जीतते हैं। किसी खिलाड़ी के बाहर होने पर उसकी भूमिका दिखाई जाती है। ऑनलाइन भूमिकाएँ और रात के चुनाव हमारे सर्वर पर रखे जाते हैं, ताकि कोई झाँक न सके।"
   ],
   "howToPlay": [
-    "Choose Play vs bots, Play on this device, or create a room, with 5 to 12 players.",
-    "Look at your role card. On one device, pass it around so each person sees only their own.",
-    "At night, do what your role does: eliminate, protect, check, or sleep.",
-    "In the morning, hear what happened. Then talk: who's lying?",
-    "When you're ready, press Ready to vote, then vote for someone, or for no one.",
-    "Keep going until the town or the Mafia wins."
+    "5 से 12 खिलाड़ियों के साथ “बॉट्स के ख़िलाफ़ खेलें”, “इसी डिवाइस पर खेलें”, या रूम बनाएँ।",
+    "अपनी भूमिका का कार्ड देखें। एक डिवाइस पर उसे घुमाएँ ताकि हर कोई सिर्फ़ अपनी भूमिका देखे।",
+    "रात में अपनी भूमिका का काम करें: बाहर करें, बचाएँ, जाँचें, या सोएँ।",
+    "सुबह सुनें कि क्या हुआ। फिर बात करें: कौन झूठ बोल रहा है?",
+    "तैयार हों तो “वोट के लिए तैयार” दबाएँ, फिर किसी को वोट दें, या किसी को नहीं।",
+    "तब तक खेलते रहें जब तक शहर या माफ़िया न जीत जाए।"
   ],
   "controls": [
-    "Phones and tablets: tap the buttons.",
-    "Mouse: click the buttons.",
-    "Keyboard: Tab between the buttons; Enter or Space presses one."
+    "फ़ोन और टैबलेट: बटन टैप करें।",
+    "माउस: बटनों पर क्लिक करें।",
+    "कीबोर्ड: Tab से बटनों के बीच चलें; Enter या Space बटन दबाता है।"
   ],
   "tips": [
-    "Watch the votes: who voted to eliminate players who turned out innocent?",
-    "As the Detective, use what you find, but you can't say how you know without giving yourself away.",
-    "As the Mafia, vote like the town would, and agree on your target at night.",
-    "Voting for no one gives the Mafia another free night."
+    "वोटों पर नज़र रखें: किसने उन खिलाड़ियों को बाहर करने का वोट दिया जो बेक़सूर निकले?",
+    "जासूस के रूप में जो पता चले उसका इस्तेमाल करें, पर ख़ुद को ज़ाहिर किए बिना आप यह नहीं बता सकते कि आपको कैसे पता है।",
+    "माफ़िया के रूप में वैसे वोट दें जैसे शहर देता, और रात में अपने निशाने पर सहमति बनाएँ।",
+    "किसी को वोट न देना माफ़िया को एक और मुफ़्त रात देता है।"
   ],
   "faq": [
     {
-      "question": "Is Mafia free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या माफ़िया मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "How many Mafia are there?",
-      "answer": "One for every four players: one with 5 to 7, two with 8 to 11, three with 12."
+      "question": "कितने माफ़िया होते हैं?",
+      "answer": "हर चार खिलाड़ियों पर एक: 5 से 7 में एक, 8 से 11 में दो, 12 में तीन।"
     },
     {
-      "question": "Do bots talk?",
-      "answer": "No. Bots act and vote from what's been revealed, and never talk. Mafia is best with people."
+      "question": "क्या बॉट्स बात करते हैं?",
+      "answer": "नहीं। बॉट्स जो सामने आ चुका है उसके हिसाब से काम करते और वोट देते हैं, और कभी बात नहीं करते। माफ़िया लोगों के साथ सबसे अच्छा है।"
     },
     {
-      "question": "Can anyone see the roles online?",
-      "answer": "No. Roles and night choices are kept on our server; your browser learns only your own role, and the roles of players who are out."
+      "question": "क्या ऑनलाइन कोई भूमिकाएँ देख सकता है?",
+      "answer": "नहीं। भूमिकाएँ और रात के चुनाव हमारे सर्वर पर रखे जाते हैं; आपके ब्राउज़र को सिर्फ़ आपकी अपनी भूमिका पता चलती है, और बाहर हो चुके खिलाड़ियों की भूमिकाएँ।"
     }
   ],
   "ui": {
@@ -51,7 +51,7 @@
     "roleDetective": "जासूस",
     "roleVillager": "नागरिक",
     "hintMafia": "हर रात किसी को बाहर करें। दिन में पकड़े न जाएँ।",
-    "hintDoctor": "हर रात किसी को माफ़िया से बचाएँ, खुद को भी।",
+    "hintDoctor": "हर रात किसी को माफ़िया से बचाएँ, ख़ुद को भी।",
     "hintDetective": "हर रात जाँचें कि कोई माफ़िया है या नहीं। जवाब सिर्फ़ आपको पता चलेगा।",
     "hintVillager": "रात में सोएँ; दिन में माफ़िया खोजें।",
     "nightMafia": "किसे बाहर करेंगे?",
@@ -60,14 +60,14 @@
     "nightVillager": "आँखें बंद करें",
     "sleep": "सोएँ",
     "partnerChose": "आपके साथी ने इन्हें चुना।",
-    "talkChat": "कमरे की चैट में बात करें: माफ़िया कौन है?",
+    "talkChat": "रूम की चैट में बात करें: माफ़िया कौन है?",
     "talkAloud": "ज़ोर से बात करें: माफ़िया कौन है?",
     "talkBots": "बॉट बात नहीं करते: नीचे की कहानी ही आपका सबूत है।",
     "ready": "वोट के लिए तैयार",
     "readyCount": "वोट के लिए तैयार: {n} / {total}",
     "votePrompt": "किसे बाहर करने को वोट देंगे?",
     "nobody": "किसी को नहीं",
-    "waiting": "बाकी का इंतज़ार।",
+    "waiting": "बाक़ी का इंतज़ार।",
     "storyKilled": "रात {day} · बाहर: {name}, {role}।",
     "storySaved": "रात {day} · कोई बाहर नहीं हुआ।",
     "storyExecuted": "दिन {day} · वोट से बाहर: {name}, {role}।",
@@ -83,7 +83,7 @@
     "checksTitle": "आपने क्या पाया",
     "checkMafia": "{name}: माफ़िया",
     "checkClear": "{name}: माफ़िया नहीं",
-    "youAreOut": "आप बाहर हैं। देखें कैसे खत्म होता है।",
+    "youAreOut": "आप बाहर हैं। देखें कैसे ख़त्म होता है।",
     "players": "खिलाड़ी",
     "out": "बाहर",
     "story": "अब तक की कहानी"

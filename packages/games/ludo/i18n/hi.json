@@ -1,51 +1,51 @@
 {
   "name": "लूडो",
   "tagline": "पासा फेंकें, अपनी गोटियाँ निकालें, दूसरों को घर भेजें और बीच तक दौड़ें।",
-  "description": "ब्राउज़र में लूडो मुफ़्त खेलें, 2 से 4 खिलाड़ी, चार या दो गोटियों के साथ और ऑनलाइन सर्वर का निष्पक्ष पासा। बॉट्स के विरुद्ध, एक डिवाइस पर या ऑनलाइन।",
+  "description": "ब्राउज़र में लूडो मुफ़्त खेलें, 2 से 4 खिलाड़ी, चार या दो गोटियों के साथ और ऑनलाइन सर्वर का निष्पक्ष पासा। बॉट्स के ख़िलाफ़, एक डिवाइस पर या ऑनलाइन।",
   "about": [
-    "Ludo is the family race game played around the world, from the old Indian game of Pachisi. Two to four players each bring their tokens out of their yard, once around the cross-shaped board, up their own home column and into the middle.",
-    "The die decides how far you go. A 6 brings a token out of the yard and gives you another roll, but a third 6 in a row ends your turn. Land on a lone token of another colour and it goes back to its yard, unless it stands on a start square or a star, which are safe. Two of one colour together can't be hit.",
-    "You need the exact number to reach home. The first player with every token home wins. Play with four tokens each, or two for a quicker game. Online, the die is rolled on our server, so nobody can know the next roll."
+    "लूडो परिवार का दौड़ वाला खेल है जो दुनिया भर में खेला जाता है, भारत के पुराने खेल पचीसी से निकला। दो से चार खिलाड़ी अपनी गोटियाँ अपने शुरुआती घर से निकालते हैं, क्रॉस के आकार वाले बोर्ड का एक चक्कर लगाते हैं, अपने रंग के घर वाले रास्ते से ऊपर जाते हैं और बीच तक पहुँचते हैं।",
+    "पासा तय करता है कि आप कितना आगे जाएँगे। 6 एक गोटी को शुरुआती घर से निकालता है और आपको एक और बार पासा फेंकने देता है, पर लगातार तीसरा 6 आपकी बारी ख़त्म कर देता है। दूसरे रंग की अकेली गोटी पर उतरें तो वह अपने शुरुआती घर लौट जाती है, जब तक वह किसी शुरुआती खाने या तारे पर न हो, जो सुरक्षित हैं। एक ही रंग की दो गोटियाँ साथ हों तो उन्हें मारा नहीं जा सकता।",
+    "बीच तक पहुँचने के लिए ठीक अंक चाहिए। जिस खिलाड़ी की हर गोटी सबसे पहले पहुँच जाए, वह जीतता है। हर खिलाड़ी की चार गोटियों से खेलें, या जल्दी वाले खेल के लिए दो से। ऑनलाइन पासा हमारे सर्वर पर फेंका जाता है, इसलिए कोई अगला पासा नहीं जान सकता।"
   ],
   "howToPlay": [
-    "Choose four tokens or two, then Play vs bots, Play on this device, or create a room.",
-    "The die is rolled for you at the start of each turn.",
-    "Tap one of your ringed tokens to move it by the roll. You need a 6 to bring a token out of the yard.",
-    "If no token can move, the turn passes on by itself.",
-    "Landing on a lone token of another colour sends it back to its yard, except on start squares and stars.",
-    "Go once around the board and up your home column; the last steps need the exact number."
+    "चार या दो गोटियाँ चुनें, फिर “बॉट्स के ख़िलाफ़ खेलें”, “इसी डिवाइस पर खेलें”, या रूम बनाएँ।",
+    "हर बारी की शुरुआत में पासा आपके लिए फेंका जाता है।",
+    "पासे के अंक जितना चलाने के लिए अपनी घेरे वाली किसी गोटी को टैप करें। गोटी को शुरुआती घर से निकालने के लिए 6 चाहिए।",
+    "अगर कोई गोटी नहीं चल सकती, तो बारी अपने आप आगे चली जाती है।",
+    "दूसरे रंग की अकेली गोटी पर उतरने से वह अपने शुरुआती घर लौट जाती है, सिवाय शुरुआती खानों और तारों के।",
+    "बोर्ड का एक चक्कर लगाएँ और अपने घर वाले रास्ते से ऊपर जाएँ; आख़िरी क़दमों के लिए ठीक अंक चाहिए।"
   ],
   "controls": [
-    "Phones and tablets: tap a ringed token to move it.",
-    "Mouse: click a ringed token.",
-    "Keyboard: Tab moves between the tokens that can move; Enter or Space moves one."
+    "फ़ोन और टैबलेट: चलाने के लिए घेरे वाली गोटी टैप करें।",
+    "माउस: घेरे वाली गोटी पर क्लिक करें।",
+    "कीबोर्ड: Tab चल सकने वाली गोटियों के बीच चलता है; Enter या Space एक को चलाता है।"
   ],
   "tips": [
-    "Bring a second token out early: two tokens in play give you a choice on every roll.",
-    "A token just in front of an opponent is in danger; a token on a star or a start square is safe.",
-    "Two of your tokens on one square form a block that can't be hit.",
-    "Hit when you can, above all a token that has gone a long way."
+    "दूसरी गोटी जल्दी निकालें: खेल में दो गोटियाँ हों तो हर पासे पर चुनने का मौक़ा मिलता है।",
+    "विरोधी के ठीक आगे खड़ी गोटी ख़तरे में है; तारे या शुरुआती खाने पर खड़ी गोटी सुरक्षित है।",
+    "एक खाने पर आपकी दो गोटियाँ ऐसा जोड़ा बनाती हैं जिसे मारा नहीं जा सकता।",
+    "जब हो सके मारें, ख़ासकर उस गोटी को जो बहुत आगे निकल चुकी हो।"
   ],
   "faq": [
     {
-      "question": "Is Ludo free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या लूडो मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Is the die fair?",
-      "answer": "Yes. Online it's rolled on our server, and the seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "क्या पासा निष्पक्ष है?",
+      "answer": "हाँ। ऑनलाइन वह हमारे सर्वर पर फेंका जाता है, और फेंकों का बीज आख़िर में बताया जाता है, जो शुरुआत में दिखाए गए फ़िंगरप्रिंट से मेल खाता है।"
     },
     {
-      "question": "Why can't I move?",
-      "answer": "A token in the yard needs a 6 to come out, and a token near home needs the exact number. When no token can move, the turn passes on."
+      "question": "मेरी गोटी चल क्यों नहीं रही?",
+      "answer": "शुरुआती घर की गोटी को बाहर आने के लिए 6 चाहिए, और बीच के पास की गोटी को ठीक अंक। जब कोई गोटी न चल सके, तो बारी आगे चली जाती है।"
     },
     {
-      "question": "Which squares are safe?",
-      "answer": "Every start square (in a player's colour) and the squares with a star. A token there can't be hit."
+      "question": "कौन-से खाने सुरक्षित हैं?",
+      "answer": "हर शुरुआती खाना (खिलाड़ी के रंग में) और तारे वाले खाने। वहाँ खड़ी गोटी को मारा नहीं जा सकता।"
     },
     {
-      "question": "Can I play with fewer tokens?",
-      "answer": "Yes. Choose two tokens each for a quicker game."
+      "question": "क्या कम गोटियों से खेल सकते हैं?",
+      "answer": "हाँ। जल्दी वाले खेल के लिए हर खिलाड़ी की दो गोटियाँ चुनें।"
     }
   ],
   "ui": {
@@ -55,9 +55,9 @@
     "colour2": "हरा",
     "colour3": "पीला",
     "token": "गोटी {n} ({colour}), {where}",
-    "inYard": "घर के बाहर वाले खाने में",
+    "inYard": "शुरुआती घर में",
     "atHome": "घर पहुँची",
-    "inColumn": "घर की पंक्ति, कदम {n}",
+    "inColumn": "घर की पंक्ति, क़दम {n}",
     "onTrack": "रास्ते का खाना {n}",
     "canMove": "चल सकती है।",
     "rolled": "पासा {value}: {name}",

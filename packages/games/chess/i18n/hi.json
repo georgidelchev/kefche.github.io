@@ -3,46 +3,46 @@
   "tagline": "क्लासिक रणनीति खेल: अपने राजा के गिरने से पहले दूसरे राजा को मात दें।",
   "description": "अपने ब्राउज़र में मुफ़्त शतरंज खेलें: Stockfish बॉट के ख़िलाफ़, एक डिवाइस पर दोस्त के साथ या ऑनलाइन, घड़ियों, रेटेड खेलों और विश्लेषण के साथ।",
   "about": [
-    "Chess is a strategy game for two players on an 8 × 8 board. Each side starts with sixteen pieces: a king, a queen, two rooks, two bishops, two knights and eight pawns. White moves first, and the players take turns moving one piece at a time. The goal is to checkmate the other king: to attack it so that it has no way to escape.",
-    "Every piece moves in its own way, and the game grows out of how they work together. Pawns march forward and can become a queen on the far side of the board. Kings can castle with a rook to reach safety, and a pawn that has just moved two squares can be captured in passing. A game can also end in a draw: by stalemate, by agreement, by repeating the same position three times, by fifty moves without a capture or a pawn move, or when neither side has enough pieces left to checkmate.",
-    "Here you can play against Stockfish, one of the strongest chess engines, on easy, medium or hard, or choose its level yourself. You can also play with a friend on one device, or online in a private room, a public lobby or a quick match, with the usual bullet, blitz, rapid and classical clocks. Signed-in players can play rated games, and every finished game can be stepped through move by move, with Stockfish's evaluation beside it."
+    "शतरंज 8 × 8 बिसात पर दो खिलाड़ियों का रणनीति खेल है। हर पक्ष सोलह मोहरों से शुरू करता है: एक राजा, एक वज़ीर, दो हाथी, दो ऊँट, दो घोड़े और आठ प्यादे। सफ़ेद पहले चलता है, और खिलाड़ी बारी-बारी से एक-एक मोहरा चलते हैं। लक्ष्य दूसरे राजा को मात देना है: उस पर ऐसा हमला करना कि उसके बचने का कोई रास्ता न हो।",
+    "हर मोहरा अपने ढंग से चलता है, और खेल इसी से बनता है कि वे मिलकर कैसे काम करते हैं। प्यादे आगे बढ़ते हैं और बिसात के दूसरे छोर पर वज़ीर बन सकते हैं। राजा सुरक्षित जगह पहुँचने के लिए हाथी के साथ कैसलिंग कर सकता है, और अभी-अभी दो खाने चला प्यादा आँ पासाँ मारा जा सकता है। खेल ड्रॉ पर भी ख़त्म हो सकता है: स्टेलमेट से, सहमति से, एक ही स्थिति तीन बार दोहराने से, बिना मारे या प्यादा चले पचास चालों से, या जब किसी भी पक्ष के पास मात देने लायक़़ मोहरे न बचें।",
+    "यहाँ आप Stockfish के ख़िलाफ़ खेल सकते हैं, जो सबसे मज़बूत शतरंज इंजनों में से एक है, आसान, मध्यम या कठिन पर, या उसका लेवल ख़ुद चुनकर। आप एक डिवाइस पर दोस्त के साथ भी खेल सकते हैं, या ऑनलाइन निजी रूम, सार्वजनिक लॉबी या क्विक मैच में, बुलेट, ब्लिट्ज़, रैपिड और क्लासिकल की आम घड़ियों के साथ। साइन इन किए खिलाड़ी रेटेड खेल खेल सकते हैं, और हर पूरा हुआ खेल चाल-दर-चाल देखा जा सकता है, साथ में Stockfish के आकलन के साथ।"
   ],
   "howToPlay": [
-    "Choose how to play: against a bot, on this device with a friend, or online. White moves first.",
-    "Tap or drag a piece to see where it can go, then tap or drop it on a highlighted square.",
-    "Kings move one square in any direction, queens any distance in a straight line or diagonal, rooks along lines, bishops along diagonals, and knights in an L shape, jumping over other pieces.",
-    "Pawns move one square forward, or two from their starting square, and capture one square diagonally forward. A pawn that reaches the last row becomes a queen, rook, bishop or knight of your choice.",
-    "Put the other king in check so that no move can save it, and you win. You can also win when your opponent resigns or runs out of time."
+    "चुनें कि कैसे खेलना है: बॉट के ख़िलाफ़, इसी डिवाइस पर दोस्त के साथ, या ऑनलाइन। सफ़ेद पहले चलता है।",
+    "कोई मोहरा टैप करें या खींचें ताकि दिखे वह कहाँ जा सकता है, फिर उसे किसी चमकते खाने पर टैप करें या छोड़ें।",
+    "राजा किसी भी दिशा में एक खाना चलता है, वज़ीर सीधी या तिरछी रेखा में कितनी भी दूर, हाथी सीधी रेखाओं में, ऊँट तिरछी रेखाओं में, और घोड़ा L के आकार में, दूसरे मोहरों के ऊपर से कूदकर।",
+    "प्यादे एक खाना आगे चलते हैं, या अपनी शुरुआती जगह से दो, और एक खाना तिरछे आगे मारते हैं। आख़िरी पंक्ति तक पहुँचा प्यादा आपकी पसंद का वज़ीर, हाथी, ऊँट या घोड़ा बन जाता है।",
+    "दूसरे राजा को ऐसी शह दें कि कोई चाल उसे बचा न सके, और आप जीत जाते हैं। विरोधी के हार मानने या उसका समय ख़त्म होने पर भी आप जीतते हैं।"
   ],
   "controls": [
-    "Phones and tablets: tap a piece and then a square, or drag the piece there.",
-    "Mouse: click or drag. Dots mark every square the chosen piece can move to.",
-    "Keyboard: move around the board with the arrow keys, press Enter or Space to pick up a piece, and again to put it down.",
-    "Resign, offer a draw and, in casual games, ask to take back a move with the buttons beside the board."
+    "फ़ोन और टैबलेट: मोहरा टैप करें और फिर खाना, या मोहरे को वहाँ खींचें।",
+    "माउस: क्लिक करें या खींचें। बिंदु हर उस खाने पर होते हैं जहाँ चुना हुआ मोहरा जा सकता है।",
+    "कीबोर्ड: तीर कुंजियों से बिसात पर चलें, मोहरा उठाने के लिए Enter या Space दबाएँ, और रखने के लिए फिर से।",
+    "बिसात के बगल के बटनों से हार मानें, ड्रॉ का प्रस्ताव दें और, बिना रेटिंग वाले खेलों में, चाल वापसी माँगें।"
   ],
   "tips": [
-    "Control the centre early: pawns and pieces on the middle squares reach the most of the board.",
-    "Bring out your knights and bishops before moving the same piece twice, and castle to keep your king safe.",
-    "Before every move, check what your opponent is threatening: captures, checks and attacks on undefended pieces.",
-    "Count the material when you trade: a pawn is worth about 1, a knight or bishop 3, a rook 5 and a queen 9.",
-    "In the endgame, the king becomes a strong piece. Bring it towards the centre and help your pawns forward."
+    "शुरू में ही बीच पर क़ब्ज़ा करें: बीच के खानों पर प्यादे और मोहरे बिसात के सबसे बड़े हिस्से तक पहुँचते हैं।",
+    "एक ही मोहरा दो बार चलाने से पहले अपने घोड़े और ऊँट बाहर निकालें, और राजा को सुरक्षित रखने के लिए कैसलिंग करें।",
+    "हर चाल से पहले देखें कि विरोधी क्या धमकी दे रहा है: मारना, शह, और बिना बचाव वाले मोहरों पर हमले।",
+    "अदला-बदली करते समय मोहरों का मूल्य गिनें: प्यादा लगभग 1, घोड़ा या ऊँट 3, हाथी 5 और वज़ीर 9।",
+    "अंत के खेल में राजा एक ताक़तवर मोहरा बन जाता है। उसे बीच की ओर लाएँ और अपने प्यादों को आगे बढ़ने में मदद करें।"
   ],
   "faq": [
     {
-      "question": "Is chess free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play. Rated games need a free account."
+      "question": "क्या शतरंज मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं। रेटेड खेलों के लिए मुफ़्त खाता चाहिए।"
     },
     {
-      "question": "What is a rated game?",
-      "answer": "A rated game changes your rating, a number that shows how strong you play. Ratings use the Glicko-2 system and are kept separately for bullet, blitz, rapid and classical."
+      "question": "रेटेड खेल क्या है?",
+      "answer": "रेटेड खेल आपकी रेटिंग बदलता है, एक संख्या जो दिखाती है कि आप कितना मज़बूत खेलते हैं। रेटिंग Glicko-2 प्रणाली से गिनी जाती है और बुलेट, ब्लिट्ज़, रैपिड और क्लासिकल के लिए अलग-अलग रखी जाती है।"
     },
     {
-      "question": "What happens if I run out of time?",
-      "answer": "You lose the game, unless your opponent has only their king left, or a king and a single knight or bishop. They can't checkmate with that, so the game is a draw."
+      "question": "मेरा समय ख़त्म हो जाए तो क्या होता है?",
+      "answer": "आप खेल हार जाते हैं, जब तक विरोधी के पास सिर्फ़ उसका राजा, या राजा और एक अकेला घोड़ा या ऊँट न बचा हो। उससे मात नहीं दी जा सकती, इसलिए खेल ड्रॉ होता है।"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "The bots are Stockfish, set to play weaker on easy and medium. Hard is a tough opponent for most club players, and you can also pick any of its 21 levels yourself."
+      "question": "बॉट्स कितने मज़बूत हैं?",
+      "answer": "बॉट्स Stockfish हैं, जो आसान और मध्यम पर कमज़ोर खेलने के लिए सेट हैं। कठिन ज़्यादातर क्लब खिलाड़ियों के लिए मुश्किल विरोधी है, और आप उसके 21 लेवलों में से कोई भी ख़ुद चुन सकते हैं।"
     }
   ],
   "ui": {
@@ -86,7 +86,7 @@
     "resignConfirm": "हाँ, हार मानें",
     "offerDraw": "ड्रॉ का प्रस्ताव दें",
     "takeback": "चाल वापसी माँगें",
-    "undo": "पूर्ववत करें",
+    "undo": "वापस लें",
     "flip": "बिसात पलटें",
     "theme": "बिसात",
     "themeSand": "रेत",

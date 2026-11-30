@@ -3,51 +3,51 @@
   "tagline": "विरोधी से पहले बोर्ड के अपने दोनों किनारे जोड़ें।",
   "description": "ब्राउज़र में हेक्स मुफ़्त खेलें: 11 × 11 षट्भुज बोर्ड पर अपने किनारे जोड़ें, अदला-बदली नियम वैकल्पिक। बॉट, दोस्त या ऑनलाइन।",
   "about": [
-    "Hex is a connection game for two players, invented in the 1940s and loved by mathematicians. The board is a rhombus of hexagons, 11 on each side. Each player owns two opposite edges: the first player joins top and bottom, the second left and right. Players take turns placing a stone on any empty cell, and the first to link their two edges with an unbroken chain wins.",
-    "Hex can never end in a draw: when the board is full, exactly one player has a chain. Stones never move and nothing is ever captured, so every move counts. Because blocking your opponent and building your own path are the same thing, the game is simple to learn but rich to play.",
-    "Moving first is a real advantage, so serious players use the swap rule: after the first stone, the second player may take it over instead of playing. Turn it on and the first player has to open with a fair move. Here you can play against a bot on three levels, with a friend on one device, or online."
+    "हेक्स दो खिलाड़ियों का जोड़ने वाला खेल है, जो 1940 के दशक में बना और गणितज्ञों को बहुत प्यारा है। बोर्ड षट्भुजों का एक समचतुर्भुज है, हर तरफ़ 11। हर खिलाड़ी के दो आमने-सामने के किनारे होते हैं: पहला खिलाड़ी ऊपर और नीचे को जोड़ता है, दूसरा बाएँ और दाएँ को। खिलाड़ी बारी-बारी से किसी भी ख़ाली खाने पर पत्थर रखते हैं, और जो सबसे पहले अपने दोनों किनारों को बिना टूटी कड़ी से जोड़े, वह जीतता है।",
+    "हेक्स कभी ड्रॉ पर ख़त्म नहीं हो सकता: बोर्ड भरने पर ठीक एक खिलाड़ी की कड़ी होती है। पत्थर कभी नहीं हिलते और कुछ भी पकड़ा नहीं जाता, इसलिए हर चाल मायने रखती है। क्योंकि विरोधी को रोकना और अपना रास्ता बनाना एक ही बात है, खेल सीखने में आसान पर खेलने में गहरा है।",
+    "पहले चलना असली बढ़त है, इसलिए गंभीर खिलाड़ी अदला-बदली नियम इस्तेमाल करते हैं: पहले पत्थर के बाद, दूसरा खिलाड़ी खेलने के बजाय उसे अपना बना सकता है। इसे चालू करें, तो पहले खिलाड़ी को एक संतुलित चाल से शुरुआत करनी होती है। यहाँ आप तीन लेवलों वाले बॉट के ख़िलाफ़, एक डिवाइस पर दोस्त के साथ, या ऑनलाइन खेल सकते हैं।"
   ],
   "howToPlay": [
-    "Choose whether the swap rule is on, then Play vs bots or Play on this device. The first player starts.",
-    "On your turn, place a stone on any empty cell.",
-    "The first player connects the top and bottom edges; the second player connects the left and right edges. The coloured borders show whose edges are whose.",
-    "With the swap rule, the second player may answer the first stone with Swap: the stone is mirrored across the board and becomes theirs, and the first player moves again.",
-    "The first to join their two edges with an unbroken chain of their stones wins. A draw is impossible."
+    "चुनें कि अदला-बदली नियम चालू है या नहीं, फिर “बॉट्स के ख़िलाफ़ खेलें” या “इसी डिवाइस पर खेलें”। पहला खिलाड़ी शुरू करता है।",
+    "अपनी बारी पर किसी भी ख़ाली खाने पर पत्थर रखें।",
+    "पहला खिलाड़ी ऊपर और नीचे के किनारे जोड़ता है; दूसरा खिलाड़ी बाएँ और दाएँ के। रंगीन किनारे दिखाते हैं कि कौन-से किनारे किसके हैं।",
+    "अदला-बदली नियम के साथ, दूसरा खिलाड़ी पहले पत्थर का जवाब “अदला-बदली” से दे सकता है: पत्थर बोर्ड के आर-पार दर्पण की तरह पलटकर उसका हो जाता है, और पहला खिलाड़ी फिर चलता है।",
+    "जो सबसे पहले अपने पत्थरों की बिना टूटी कड़ी से अपने दोनों किनारे जोड़े, वह जीतता है। ड्रॉ असंभव है।"
   ],
   "controls": [
-    "Phones and tablets: tap a cell to see where your stone would go, then tap it again to place it.",
-    "Mouse: click a cell to place a stone there.",
-    "Keyboard: move with the arrow keys and press Enter or Space to place a stone.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "फ़ोन और टैबलेट: किसी खाने को टैप करके देखें कि आपका पत्थर कहाँ जाएगा, फिर उसे रखने के लिए फिर से टैप करें।",
+    "माउस: पत्थर रखने के लिए किसी खाने पर क्लिक करें।",
+    "कीबोर्ड: तीर कुंजियों से चलें और पत्थर रखने के लिए Enter या Space दबाएँ।",
+    "बॉट्स के ख़िलाफ़ “वापस लें” आपकी आख़िरी चाल और बॉट का जवाब वापस लेता है।"
   ],
   "tips": [
-    "Two of your stones with two empty cells between them form a bridge: if your opponent takes one cell, take the other and they stay connected.",
-    "Play towards the centre early. A central stone can reach either of your edges.",
-    "Block from a distance. A stone placed right next to your opponent's is easy to go around.",
-    "Every stone both builds your chain and blocks theirs, so look for cells that do both.",
-    "With the swap rule on, open away from the centre: a strong first stone will simply be taken."
+    "आपके दो पत्थर, जिनके बीच दो ख़ाली खाने हों, एक पुल बनाते हैं: अगर विरोधी एक खाना ले, तो आप दूसरा लें और वे जुड़े रहते हैं।",
+    "शुरू में बीच की ओर खेलें। बीच का पत्थर आपके किसी भी किनारे तक पहुँच सकता है।",
+    "दूर से रोकें। विरोधी के पत्थर के ठीक बगल में रखे पत्थर के चारों ओर से निकलना आसान है।",
+    "हर पत्थर आपकी कड़ी बनाता भी है और उनकी रोकता भी, इसलिए ऐसे खाने खोजें जो दोनों करें।",
+    "अदला-बदली नियम चालू हो, तो बीच से दूर शुरुआत करें: मज़बूत पहला पत्थर बस ले लिया जाएगा।"
   ],
   "faq": [
     {
-      "question": "Is Hex free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या हेक्स मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can Hex end in a draw?",
-      "answer": "No. On a full board exactly one player has a connecting chain, so every game has a winner."
+      "question": "क्या हेक्स ड्रॉ पर ख़त्म हो सकता है?",
+      "answer": "नहीं। भरे बोर्ड पर ठीक एक खिलाड़ी की जोड़ने वाली कड़ी होती है, इसलिए हर खेल का एक विजेता होता है।"
     },
     {
-      "question": "What does Swap do?",
-      "answer": "With the swap rule on, the second player's first move may be Swap: the first stone, mirrored across the long diagonal, becomes theirs. It keeps the first player from taking the best cell for free."
+      "question": "अदला-बदली क्या करती है?",
+      "answer": "अदला-बदली नियम चालू हो, तो दूसरे खिलाड़ी की पहली चाल “अदला-बदली” हो सकती है: पहला पत्थर, लंबे विकर्ण के आर-पार दर्पण की तरह पलटकर, उसका हो जाता है। इससे पहला खिलाड़ी सबसे अच्छा खाना मुफ़्त में नहीं ले पाता।"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "They play thousands of random games from the position and choose the cell that wins most. Easy also plays a random cell now and then; medium and hard think for longer."
+      "question": "बॉट्स कितने मज़बूत हैं?",
+      "answer": "वे स्थिति से हज़ारों बेतरतीब खेल खेलते हैं और वह खाना चुनते हैं जो सबसे ज़्यादा जीतता है। आसान बॉट बीच-बीच में कोई बेतरतीब खाना भी खेलता है; मध्यम और कठिन ज़्यादा देर सोचते हैं।"
     }
   ],
   "ui": {
     "boardLabel": "हेक्स बोर्ड",
-    "cellEmpty": "{cell}, खाली",
+    "cellEmpty": "{cell}, ख़ाली",
     "cellStone": "{cell}, {name}",
     "inChain": "जीतने वाली कड़ी में",
     "goalTopBottom": "{name}: ऊपर से नीचे",

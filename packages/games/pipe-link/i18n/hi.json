@@ -1,48 +1,48 @@
 {
-  "name": "पाइप जोड़ो",
+  "name": "पाइपों का जाल",
   "tagline": "रंगीन बिंदुओं के हर जोड़े को जोड़ें और हर खाना भरें।",
-  "description": "ब्राउज़र में पाइप जोड़ो मुफ़्त खेलें: एक जैसे बिंदुओं को बिना काटे पाइपों से जोड़ें और पूरा ग्रिड भरें, 5 × 5 से 9 × 9 तक।",
+  "description": "ब्राउज़र में पाइपों का जाल मुफ़्त खेलें: एक जैसे बिंदुओं को बिना काटे पाइपों से जोड़ें और पूरा ग्रिड भरें, 5 × 5 से 9 × 9 तक।",
   "about": [
-    "Pipe Link is a path puzzle. The board holds pairs of numbered, coloured dots. Join each pair with a pipe that runs through neighbouring cells, up, down, left or right, so that every cell of the board ends up in some pipe. Pipes can't cross, branch or share a cell.",
-    "Every puzzle has exactly one solution: a solver checks each one before it reaches you. The sizes go from a quick 5 × 5 to a twisty 9 × 9.",
-    "Play alone to beat your best time, or race friends online on the same puzzle."
+    "पाइपों का जाल रास्ता बनाने वाली पहेली है। बोर्ड पर अंक वाले रंगीन बिंदुओं के जोड़े होते हैं। हर जोड़े को ऐसे पाइप से जोड़ें जो पड़ोसी खानों से होकर, ऊपर, नीचे, बाएँ या दाएँ, गुज़रे, ताकि बोर्ड का हर खाना किसी न किसी पाइप में आ जाए। पाइप न एक-दूसरे को काट सकते हैं, न शाखा बना सकते हैं, न कोई खाना साझा कर सकते हैं।",
+    "हर पहेली का ठीक एक हल है: आप तक पहुँचने से पहले एक सॉल्वर हर एक को जाँचता है। आकार जल्दी वाले 5 × 5 से घुमावदार 9 × 9 तक हैं।",
+    "अपना सबसे अच्छा समय तोड़ने के लिए अकेले खेलें, या ऑनलाइन दोस्तों से उसी पहेली पर रेस लगाएँ।"
   ],
   "howToPlay": [
-    "Choose a size. The clock starts with the puzzle.",
-    "Draw a pipe from a dot through neighbouring cells to the other dot with the same number and colour.",
-    "Drawing through another pipe cuts it where they meet; drawing back over your own pipe shortens it.",
-    "You can stop a pipe partway and carry on later from its open end.",
-    "The puzzle is solved when every pair is joined and no cell is left empty."
+    "आकार चुनें। घड़ी पहेली के साथ शुरू होती है।",
+    "किसी बिंदु से पड़ोसी खानों से होते हुए उसी अंक और रंग वाले दूसरे बिंदु तक पाइप खींचें।",
+    "किसी दूसरे पाइप के आर-पार खींचने से वह वहीं कट जाता है जहाँ दोनों मिलते हैं; अपने ही पाइप पर वापस खींचने से वह छोटा हो जाता है।",
+    "आप कोई पाइप बीच में रोककर बाद में उसके खुले सिरे से जारी रख सकते हैं।",
+    "जब हर जोड़ा जुड़ जाए और कोई खाना ख़ाली न बचे, तो पहेली हल हो जाती है।"
   ],
   "controls": [
-    "Phones and tablets: drag from a dot or a pipe's open end. Lift your finger to lay the pipe.",
-    "Mouse: press on a dot and drag.",
-    "Keyboard: move with the arrow keys, press Enter on a dot to start a pipe, extend it with the arrows, and press Enter to lay it. Escape cancels.",
-    "Pause or start a new puzzle from the bar above the game."
+    "फ़ोन और टैबलेट: किसी बिंदु या पाइप के खुले सिरे से खींचें। पाइप बिछाने के लिए उँगली उठाएँ।",
+    "माउस: किसी बिंदु पर दबाकर खींचें।",
+    "कीबोर्ड: तीर कुंजियों से चलें, पाइप शुरू करने के लिए किसी बिंदु पर Enter दबाएँ, तीर से उसे बढ़ाएँ, और बिछाने के लिए Enter दबाएँ। Escape रद्द करता है।",
+    "खेल के ऊपर की पट्टी से रोकें या नई पहेली शुरू करें।"
   ],
   "tips": [
-    "Start in the corners and along the edges: a dot there has few ways out.",
-    "Pairs that sit close together usually take the short way; long pipes fill the gaps.",
-    "If a cell can only be reached by one colour, that pipe must pass through it.",
-    "An empty pocket no pipe can reach means something earlier went wrong.",
-    "Pipes don't double back beside themselves: a U-turn alongside your own pipe leaves cells nobody else can fill."
+    "कोनों और किनारों से शुरू करें: वहाँ के बिंदु के पास निकलने के कम रास्ते होते हैं।",
+    "पास-पास के जोड़े आम तौर पर छोटा रास्ता लेते हैं; लंबे पाइप बची जगहें भरते हैं।",
+    "अगर कोई खाना सिर्फ़ एक रंग से पहुँचा जा सकता है, तो वह पाइप उसी से गुज़रेगा।",
+    "कोई ख़ाली कोना जहाँ कोई पाइप न पहुँच सके, बताता है कि पहले कहीं ग़लती हुई।",
+    "पाइप अपने ही बगल में वापस नहीं मुड़ते: अपने ही पाइप के साथ U-मोड़ ऐसे खाने छोड़ता है जिन्हें कोई और नहीं भर सकता।"
   ],
   "faq": [
     {
-      "question": "Is Pipe Link free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या पाइपों का जाल मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Does every puzzle have one answer?",
-      "answer": "Yes. Each puzzle is checked by a solver to have exactly one way to join every pair and fill the board."
+      "question": "क्या हर पहेली का एक ही जवाब है?",
+      "answer": "हाँ। हर पहेली एक सॉल्वर से जाँची जाती है कि हर जोड़े को जोड़ने और बोर्ड भरने का ठीक एक तरीक़ा हो।"
     },
     {
-      "question": "Do I have to fill every cell?",
-      "answer": "Yes. Joining all the pairs isn't enough: the puzzle is solved only when no cell is empty."
+      "question": "क्या हर खाना भरना ज़रूरी है?",
+      "answer": "हाँ। सारे जोड़े जोड़ना काफ़ी नहीं: पहेली तभी हल होती है जब कोई खाना ख़ाली न हो।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same puzzle at the same moment, and the first to join every pair and fill the board wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सबको एक ही पल में वही पहेली मिलती है, और हर जोड़ा जोड़कर बोर्ड सबसे पहले भरने वाला जीतता है।"
     }
   ],
   "ui": {
@@ -51,14 +51,14 @@
     "moves": "चालें",
     "newBest": "नया सबसे अच्छा समय!",
     "changeSize": "आकार बदलें",
-    "boardLabel": "पाइप जोड़ो का बोर्ड",
+    "boardLabel": "पाइपों का बोर्ड",
     "chooseSize": "आकार चुनें",
     "sizeLabel": "{size} × {size}",
     "joined": "जुड़े",
     "joinedCount": "{total} में से {joined}",
-    "cellName": "पंक्ति {row}, स्तंभ {col}",
+    "cellName": "पंक्ति {row}, कॉलम {col}",
     "cellDot": "{cell}, बिंदु {number}",
-    "cellEmpty": "{cell}, खाली",
+    "cellEmpty": "{cell}, ख़ाली",
     "cellPipe": "{cell}, पाइप {number}",
     "drawing": "पाइप {number} बन रहा है: तीर कुंजियों से बढ़ें, ख़त्म करने के लिए Enter।",
     "solved": "सब जुड़ गए!",

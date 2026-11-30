@@ -1,48 +1,48 @@
 {
   "name": "15 पहेली",
-  "tagline": "एक खाली जगह से टाइलें खिसकाकर उन्हें क्रम में लगाएँ।",
+  "tagline": "एक ख़ाली जगह से टाइलें खिसकाकर उन्हें क्रम में लगाएँ।",
   "description": "ब्राउज़र में 15 पहेली मुफ़्त खेलें: 3 × 3, 4 × 4 या 5 × 5 पर अंकों वाली टाइलें क्रम में लगाएँ। अपना समय सुधारें या ऑनलाइन दौड़ें।",
   "about": [
-    "The 15 Puzzle is the classic sliding puzzle: fifteen numbered tiles in a 4 × 4 frame, with one empty space. Slide tiles into the gap until they read 1 to 15 in order, row by row, with the gap in the bottom-right corner. It became a craze in the 1880s and has been on desks and in pockets ever since.",
-    "Here you can also play the quicker 3 × 3 version, with eight tiles, or the much harder 5 × 5, with twenty-four. Every shuffle is made by sliding tiles at random from the solved position, so every puzzle can be solved. The clock and the move counter run from your first slide.",
-    "Play alone to beat your best time for each size, or race friends online: everyone gets the same shuffle, and the first to finish wins."
+    "15 पहेली पुरानी खिसकाने वाली पहेली है: 4 × 4 फ़्रेम में पंद्रह अंक वाली टाइलें, एक ख़ाली जगह के साथ। टाइलों को ख़ाली जगह में खिसकाएँ जब तक वे पंक्ति-दर-पंक्ति 1 से 15 तक क्रम में न आ जाएँ, और ख़ाली जगह नीचे दाएँ कोने में। 1880 के दशक में इसका ज़बरदस्त चलन हुआ, और तब से यह मेज़ों पर और जेबों में रही है।",
+    "यहाँ आप आठ टाइलों वाला जल्दी का 3 × 3 रूप भी खेल सकते हैं, या चौबीस टाइलों वाला कहीं कठिन 5 × 5। हर फेंट हल स्थिति से टाइलें बेतरतीब खिसकाकर बनाई जाती है, इसलिए हर पहेली हल हो सकती है। घड़ी और चालों की गिनती आपकी पहली चाल से शुरू होती है।",
+    "हर आकार के लिए अपना सबसे अच्छा समय तोड़ने के लिए अकेले खेलें, या ऑनलाइन दोस्तों से रेस लगाएँ: सबको एक ही फेंट मिलती है, और सबसे पहले पूरा करने वाला जीतता है।"
   ],
   "howToPlay": [
-    "Choose a size to start. The clock starts with the puzzle.",
-    "Tap a tile next to the gap to slide it in. Tap a tile further along the same row or column to slide the whole line at once.",
-    "Tiles already in their final place are highlighted.",
-    "Put the tiles in order from 1, left to right and top to bottom, with the gap last.",
-    "Your time and moves are shown when you finish, and your best time for each size is kept."
+    "शुरू करने के लिए आकार चुनें। घड़ी पहेली के साथ शुरू होती है।",
+    "ख़ाली जगह के बगल की टाइल को खिसकाने के लिए टैप करें। उसी पंक्ति या कॉलम में आगे की कोई टाइल टैप करें तो पूरी लाइन एक साथ खिसकती है।",
+    "जो टाइलें पहले से अपनी आख़िरी जगह पर हैं, वे चमकती हैं।",
+    "टाइलों को 1 से क्रम में लगाएँ, बाएँ से दाएँ और ऊपर से नीचे, ख़ाली जगह आख़िर में।",
+    "पूरा होने पर आपका समय और चालें दिखती हैं, और हर आकार का आपका सबसे अच्छा समय रखा जाता है।"
   ],
   "controls": [
-    "Phones and tablets: tap a tile in the gap's row or column.",
-    "Mouse: click a tile in the gap's row or column.",
-    "Keyboard: move between tiles with the arrow keys and press Enter or Space to slide the focused one.",
-    "Pause or start a new puzzle from the bar above the game."
+    "फ़ोन और टैबलेट: ख़ाली जगह की पंक्ति या कॉलम की कोई टाइल टैप करें।",
+    "माउस: ख़ाली जगह की पंक्ति या कॉलम की किसी टाइल पर क्लिक करें।",
+    "कीबोर्ड: तीर कुंजियों से टाइलों के बीच चलें और चुनी हुई टाइल खिसकाने के लिए Enter या Space दबाएँ।",
+    "खेल के ऊपर की पट्टी से रोकें या नई पहेली शुरू करें।"
   ],
   "tips": [
-    "Solve the top row first, then the left column. What's left is a smaller puzzle of the same kind.",
-    "Place the last two tiles of a row together: bring them into position as a pair rather than one by one.",
-    "Don't undo finished rows. You can almost always work in the rest of the frame.",
-    "On 5 × 5, the same plan works: two rows and two columns, and you're left with a 3 × 3.",
-    "Speed comes from planning a few slides ahead, not from tapping fast."
+    "पहले ऊपर की पंक्ति हल करें, फिर बायाँ कॉलम। जो बचता है, वह उसी तरह की छोटी पहेली है।",
+    "किसी पंक्ति की आख़िरी दो टाइलें साथ लगाएँ: उन्हें एक-एक करके नहीं, जोड़ी के रूप में जगह पर लाएँ।",
+    "पूरी हो चुकी पंक्तियाँ न बिगाड़ें। आप लगभग हमेशा फ़्रेम के बाक़ी हिस्से में काम कर सकते हैं।",
+    "5 × 5 पर भी यही योजना चलती है: दो पंक्तियाँ और दो कॉलम, और आपके पास 3 × 3 बचता है।",
+    "रफ़्तार तेज़ टैप करने से नहीं, कुछ चाल आगे की योजना से आती है।"
   ],
   "faq": [
     {
-      "question": "Is the 15 Puzzle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या 15 पहेली मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can every puzzle be solved?",
-      "answer": "Yes. Each start is made by sliding tiles at random from the finished picture, so a way back always exists."
+      "question": "क्या हर पहेली हल हो सकती है?",
+      "answer": "हाँ। हर शुरुआत पूरी तस्वीर से टाइलें बेतरतीब खिसकाकर बनाई जाती है, इसलिए वापसी का रास्ता हमेशा होता है।"
     },
     {
-      "question": "Can I slide more than one tile?",
-      "answer": "Yes. Tap any tile in the gap's row or column, and every tile between it and the gap moves with it."
+      "question": "क्या एक से ज़्यादा टाइल खिसका सकते हैं?",
+      "answer": "हाँ। ख़ाली जगह की पंक्ति या कॉलम की कोई भी टाइल टैप करें, और उसके और ख़ाली जगह के बीच की हर टाइल साथ खिसकती है।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same shuffle at the same moment, and the first to finish wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सबको एक ही पल में एक ही फेंट मिलती है, और सबसे पहले पूरा करने वाला जीतता है।"
     }
   ],
   "ui": {
@@ -54,10 +54,10 @@
     "boardLabel": "15 पहेली",
     "chooseSize": "आकार चुनें",
     "sizeLabel": "{size} × {size}",
-    "cellName": "पंक्ति {row}, स्तंभ {col}",
+    "cellName": "पंक्ति {row}, कॉलम {col}",
     "tile": "{cell}, टाइल {number}",
     "tileMovable": "{cell}, टाइल {number}, खिसक सकती है",
-    "gap": "{cell}, खाली जगह",
+    "gap": "{cell}, ख़ाली जगह",
     "solved": "{moves} चालों में हल।",
     "size": "आकार",
     "size3": "3 × 3",

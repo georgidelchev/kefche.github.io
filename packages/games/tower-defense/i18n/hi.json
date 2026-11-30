@@ -1,51 +1,51 @@
 {
   "name": "टावर डिफ़ेंस को-ऑप",
-  "tagline": "रास्ते के किनारे मिलकर टावर बनाइए और हर लहर को पार होने से पहले रोकिए।",
+  "tagline": "रास्ते के किनारे मिलकर टावर बनाएँ और हर लहर को पार होने से पहले रोकें।",
   "description": "मुफ़्त खेलें: 1 से 4 खिलाड़ी एक ही नक़्शे पर टावर बनाते हैं, टीम के साथ बढ़ती लहरों के ख़िलाफ़, बॉट्स के साथ, एक डिवाइस पर या ऑनलाइन।",
   "about": [
-    "Tower Defense Co-op is one map held together. Creeps walk a path from one edge to another in waves, and every one that gets through costs the team lives. Clear every wave and you all win; lose all twenty lives and you all lose.",
-    "Each player has their own coins and builds their own towers on the grass beside the path: an arrow tower, quick and aimed at one creep at a time; a cannon, slow but hitting a group; and a frost tower, which slows every creep round it. Towers go up two levels, and you can sell your own. Every creep stopped pays every player, so nobody needs to fight over the kills.",
-    "One to four play, with bots as teammates, two on one device, or online, on two maps (Meadow and Canyon), for 6 waves or 10. Waves grow with the players: more people bring more coins, and the creeps get tougher to match."
+    "टावर डिफ़ेंस को-ऑप एक नक़्शा है जिसे सब मिलकर बचाते हैं। दुश्मन लहरों में एक किनारे से दूसरे तक एक रास्ते पर चलते हैं, और पार निकला हर दुश्मन टीम की जानें लेता है। हर लहर रोक लें तो सब जीतते हैं; सारी बीस जानें गईं तो सब हारते हैं।",
+    "हर खिलाड़ी के अपने सिक्के होते हैं और वह रास्ते के बगल की घास पर अपने टावर बनाता है: तीर टावर, तेज़ और एक बार में एक दुश्मन पर निशाना; तोप, धीमी पर एक झुंड पर वार करती; और बर्फ़ टावर, जो अपने आसपास के हर दुश्मन को धीमा करता है। टावर दो लेवल ऊपर जाते हैं, और आप अपने टावर बेच सकते हैं। रोका गया हर दुश्मन हर खिलाड़ी को पैसे देता है, इसलिए किसी को शिकार पर झगड़ने की ज़रूरत नहीं।",
+    "एक से चार खिलाड़ी, बॉट्स को साथी बनाकर, एक डिवाइस पर दो लोग, या ऑनलाइन, दो नक़्शों (घास का मैदान और घाटी) पर, 6 या 10 लहरों के लिए। लहरें खिलाड़ियों के साथ बढ़ती हैं: ज़्यादा लोग ज़्यादा सिक्के लाते हैं, और दुश्मन उसी हिसाब से मज़बूत होते हैं।"
   ],
   "howToPlay": [
-    "Tap a square of grass to choose it, then build an arrow tower, a cannon or a frost tower there, if you have the coins.",
-    "Choose one of your towers to upgrade it or sell it.",
-    "Creeps walk the path in waves; each one that gets through costs lives, and the team has 20.",
-    "Every creep stopped pays everyone, and each wave cleared pays a bonus.",
-    "Clear every wave to win together."
+    "घास का कोई खाना चुनने के लिए उसे टैप करें, फिर अगर सिक्के हों तो वहाँ तीर टावर, तोप या बर्फ़ टावर बनाएँ।",
+    "अपना कोई टावर अपग्रेड करने या बेचने के लिए उसे चुनें।",
+    "दुश्मन लहरों में रास्ते पर चलते हैं; पार निकला हर एक जानें लेता है, और टीम के पास 20 हैं।",
+    "रोका गया हर दुश्मन सबको पैसे देता है, और हर लहर रोकने पर बोनस मिलता है।",
+    "मिलकर जीतने के लिए हर लहर रोकें।"
   ],
   "controls": [
-    "Phones and tablets: tap a square, then the buttons below the map. Two on one device: switch who is building with the names above the buttons.",
-    "Mouse: click a square, then the buttons.",
-    "Keyboard: focus the map and choose a square with the arrows; 1, 2 and 3 build, U upgrades, S sells."
+    "फ़ोन और टैबलेट: कोई खाना टैप करें, फिर नक़्शे के नीचे के बटन। एक डिवाइस पर दो लोग: बटनों के ऊपर के नामों से बदलें कि कौन बना रहा है।",
+    "माउस: किसी खाने पर क्लिक करें, फिर बटनों पर।",
+    "कीबोर्ड: नक़्शे पर जाएँ और तीरों से खाना चुनें; 1, 2 और 3 बनाते हैं, U अपग्रेड करता है, S बेचता है।"
   ],
   "tips": [
-    "Build where the path bends: a tower there reaches it twice.",
-    "Arrow towers are cheap and quick; start with a few.",
-    "A frost tower before your cannons keeps creeps in their blast.",
-    "Spread out with your teammates so every stretch of the path is covered.",
-    "Upgrading a well-placed tower often beats building a new one."
+    "जहाँ रास्ता मुड़ता है वहाँ बनाएँ: वहाँ का टावर उस तक दो बार पहुँचता है।",
+    "तीर टावर सस्ते और तेज़ हैं; कुछ से शुरुआत करें।",
+    "तोपों से पहले बर्फ़ टावर दुश्मनों को उनके धमाके में रखता है।",
+    "अपने साथियों के साथ फैल जाएँ ताकि रास्ते का हर हिस्सा ढका रहे।",
+    "अच्छी जगह वाले टावर को अपग्रेड करना अक्सर नया बनाने से बेहतर है।"
   ],
   "faq": [
     {
-      "question": "Is Tower Defense Co-op free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या टावर डिफ़ेंस को-ऑप मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Do we share coins?",
-      "answer": "No, each player has their own, but every creep stopped pays everyone the same, so it doesn't matter whose tower stopped it."
+      "question": "क्या हम सिक्के बाँटते हैं?",
+      "answer": "नहीं, हर खिलाड़ी के अपने सिक्के हैं, पर रोका गया हर दुश्मन सबको बराबर देता है, इसलिए फ़र्क़ नहीं पड़ता कि किसके टावर ने उसे रोका।"
     },
     {
-      "question": "Does it get harder with more players?",
-      "answer": "Yes. Each extra player brings more coins, so the waves have more creeps and tougher ones to match."
+      "question": "क्या ज़्यादा खिलाड़ियों में यह कठिन होता है?",
+      "answer": "हाँ। हर अतिरिक्त खिलाड़ी ज़्यादा सिक्के लाता है, इसलिए लहरों में उसी हिसाब से ज़्यादा और मज़बूत दुश्मन होते हैं।"
     },
     {
-      "question": "Can I pause?",
-      "answer": "With bots or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "क्या खेल रोका जा सकता है?",
+      "answer": "बॉट्स के साथ या एक डिवाइस पर, हाँ, प्लेयर के रोकने वाले बटन से। ऑनलाइन खेल चलता रहता है।"
     }
   ],
   "ui": {
-    "mapLabel": "टावर डिफ़ेंस का नक़्शा। लहर {wave} में से {waves}, {lives} जानें बाकी, {coins} सिक्के। तीर खाना चुनते हैं; 1, 2 और 3 बनाते हैं, U अपग्रेड, S बेचें।",
+    "mapLabel": "टावर डिफ़ेंस का नक़्शा। लहर {wave} में से {waves}, {lives} जानें बाक़ी, {coins} सिक्के। तीर खाना चुनते हैं; 1, 2 और 3 बनाते हैं, U अपग्रेड, S बेचें।",
     "waveShown": "लहर {wave}/{waves}",
     "nextShown": "अगली लहर {seconds} से. में",
     "livesShown": "जानें {lives}",
@@ -56,15 +56,15 @@
     "buildButton": "{tower} · {cost}",
     "upgradeButton": "अपग्रेड · {cost}",
     "sellButton": "बेचें · +{coins}",
-    "topLevel": "सबसे ऊँचा स्तर",
+    "topLevel": "सबसे ऊँचा लेवल",
     "cellNone": "नक़्शे पर एक खाना चुनें।",
     "cellEmpty": "घास: यहाँ टावर बनाएँ।",
     "cellPath": "रास्ता: दुश्मन यहाँ से चलते हैं।",
-    "cellTower": "टावर: {tower}, स्तर {level}, {owner} का।",
+    "cellTower": "टावर: {tower}, लेवल {level}, {owner} का।",
     "cellLabel": "खाना {col}, {row}: {what}",
     "whoBuilds": "कौन बना रहा है",
     "waveSaid": "लहर {wave} में से {waves}।",
-    "leakSaid": "एक दुश्मन निकल गया: {lives} जानें बाकी।",
+    "leakSaid": "एक दुश्मन निकल गया: {lives} जानें बाक़ी।",
     "controlsHint": "बनाने के लिए खाने पर टैप करें। कुंजियाँ: तीर खाना चुनते हैं, 1 2 3 बनाते हैं, U अपग्रेड, S बेचें।",
     "mapOption": "नक़्शा",
     "mapMeadow": "घास का मैदान",

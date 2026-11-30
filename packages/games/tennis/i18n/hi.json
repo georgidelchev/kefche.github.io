@@ -1,47 +1,47 @@
 {
   "name": "टेनिस",
-  "tagline": "स्वाइप करके गेंद को प्रतिद्वंद्वी से दूर भेजें: कोनों में गहरी या नेट के पार छोटी।",
-  "description": "ब्राउज़र में मुफ़्त टेनिस खेलें: जहाँ गेंद चाहिए वहाँ स्वाइप करें, बॉट के विरुद्ध, एक टैबलेट पर दोस्त के साथ या ऑनलाइन। 15, 30, 40, ड्यूस: तीन गेम जीतने वाला जीतता है।",
+  "tagline": "स्वाइप करके गेंद को विरोधी से दूर भेजें: कोनों में गहरी या नेट के पार छोटी।",
+  "description": "ब्राउज़र में मुफ़्त टेनिस खेलें: जहाँ गेंद चाहिए वहाँ स्वाइप करें, बॉट के ख़िलाफ़, एक टैबलेट पर दोस्त के साथ या ऑनलाइन। 15, 30, 40, ड्यूस: तीन गेम जीतने वाला जीतता है।",
   "about": [
-    "Tennis on kefche is seen from above, the court standing up with you at the bottom. Your player runs to the ball by themselves; what you choose is the shot. Swipe towards where you want the ball to go before it reaches you: the direction is where it lands, and the length of the swipe how deep and how hard. A ring on the court shows where you're aiming.",
-    "Points are counted as in tennis: 15, 30, 40 and game, with deuce and advantage when it's level at 40. The first to win three games takes the match, or two or four if you choose. The serve changes ends with every game, and may land anywhere in the other half of the court.",
-    "A hard shot near the lines is how you win points, and how you lose them: the harder you hit, and the more your player has to stretch or hit on the run, the more the ball strays, and a ball that lands outside the lines is out. Play against a bot of three strengths, two on one tablet, or online."
+    "kefche पर टेनिस ऊपर से दिखता है, कोर्ट खड़ा है और आप नीचे। आपका खिलाड़ी गेंद तक अपने आप दौड़ता है; आप शॉट चुनते हैं। गेंद आप तक पहुँचने से पहले उस ओर स्वाइप करें जहाँ आप उसे भेजना चाहते हैं: दिशा तय करती है कि वह कहाँ गिरेगी, और स्वाइप की लंबाई कि कितनी गहरी और कितनी ज़ोर से। कोर्ट पर एक छल्ला दिखाता है कि आप कहाँ निशाना लगा रहे हैं।",
+    "अंक टेनिस की तरह गिने जाते हैं: 15, 30, 40 और गेम, और 40 पर बराबरी होने पर ड्यूस और एडवांटेज। जो पहले तीन गेम जीते, वह मैच ले जाता है, या आपकी पसंद से दो या चार। हर गेम के साथ सर्विस का छोर बदलता है, और सर्विस कोर्ट के दूसरे आधे हिस्से में कहीं भी गिर सकती है।",
+    "लाइनों के पास ज़ोरदार शॉट से अंक जीते जाते हैं, और गँवाए भी जाते हैं: जितनी ज़ोर से मारेंगे, और खिलाड़ी को जितना खिंचना या दौड़ते हुए मारना पड़े, गेंद उतना ज़्यादा भटकती है, और लाइनों के बाहर गिरी गेंद आउट है। तीन ताक़तों वाले बॉट के ख़िलाफ़, एक टैबलेट पर दो लोग, या ऑनलाइन खेलें।"
   ],
   "howToPlay": [
-    "Your player runs to the ball by themselves. Before it reaches them, swipe towards where you want it to go.",
-    "A longer swipe hits deeper and harder; a short one drops the ball just over the net.",
-    "Without a swipe, your player sends it back down the middle.",
-    "Win a point when the ball bounces twice on your rival's side, or when your rival hits it out or into the net.",
-    "Points go 15, 30, 40 and game; at 40 all it's deuce, and you need two points in a row. The first to three games wins."
+    "आपका खिलाड़ी गेंद तक अपने आप दौड़ता है। गेंद उस तक पहुँचने से पहले उस ओर स्वाइप करें जहाँ उसे भेजना है।",
+    "लंबा स्वाइप गहरा और ज़ोरदार मारता है; छोटा स्वाइप गेंद को नेट के ठीक पार गिराता है।",
+    "बिना स्वाइप के आपका खिलाड़ी उसे बीच से वापस भेजता है।",
+    "जब गेंद विरोधी की ओर दो बार टप्पा खाए, या विरोधी उसे बाहर या नेट में मारे, तो आप अंक जीतते हैं।",
+    "अंक 15, 30, 40 और गेम चलते हैं; 40 पर बराबरी ड्यूस है, और आपको लगातार दो अंक चाहिए। तीन गेम पहले जीतने वाला जीतता है।"
   ],
   "controls": [
-    "Phones and tablets: swipe on the court. Two on one device: each swipes in the half by them.",
-    "Mouse: hold the button down, drag the way you want the ball to go, and let go.",
-    "Keyboard: the arrows aim (towards your rival for deep, back for short, left and right for the sides), Space or Enter down the middle. Two on one device: WASD and Space for the bottom player, the arrows and Enter for the top."
+    "फ़ोन और टैबलेट: कोर्ट पर स्वाइप करें। एक डिवाइस पर दो लोग: हर कोई अपने पास वाले आधे हिस्से में स्वाइप करता है।",
+    "माउस: बटन दबाए रखें, जिधर गेंद भेजनी हो उधर खींचें, और छोड़ दें।",
+    "कीबोर्ड: तीर निशाना लगाते हैं (गहरे के लिए विरोधी की ओर, छोटे के लिए पीछे, किनारों के लिए बाएँ-दाएँ), बीच के लिए Space या Enter। एक डिवाइस पर दो लोग: नीचे वाले खिलाड़ी के लिए WASD और Space, ऊपर वाले के लिए तीर और Enter।"
   ],
   "tips": [
-    "Aim away from your rival: a ball to the side they've just left is hard to reach.",
-    "A short ball after a deep one catches a rival standing far back.",
-    "Swipe early: your player hits the shot you chose last, as soon as the ball is in reach.",
-    "When your player has to run for the ball, play safe: a shot on the run strays more.",
-    "Leave yourself room inside the lines: the hardest shots stray furthest."
+    "विरोधी से दूर निशाना लगाएँ: जिस ओर से वह अभी हटा हो, वहाँ की गेंद तक पहुँचना मुश्किल है।",
+    "गहरी गेंद के बाद छोटी गेंद दूर पीछे खड़े विरोधी को पकड़ लेती है।",
+    "जल्दी स्वाइप करें: गेंद पहुँच में आते ही आपका खिलाड़ी आपका आख़िरी चुना शॉट मारता है।",
+    "जब खिलाड़ी को गेंद के लिए दौड़ना पड़े, तो सुरक्षित खेलें: दौड़ते हुए मारा शॉट ज़्यादा भटकता है।",
+    "लाइनों के अंदर थोड़ी जगह छोड़ें: सबसे ज़ोरदार शॉट सबसे ज़्यादा भटकते हैं।"
   ],
   "faq": [
     {
-      "question": "Is Tennis free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या टेनिस मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Why doesn't my player move where I swipe?",
-      "answer": "Your player runs to the ball by themselves. A swipe chooses where the ball goes when they hit it, not where they run."
+      "question": "मेरा खिलाड़ी स्वाइप की ओर क्यों नहीं दौड़ता?",
+      "answer": "आपका खिलाड़ी गेंद तक अपने आप दौड़ता है। स्वाइप यह चुनता है कि मारने पर गेंद कहाँ जाएगी, न कि वह कहाँ दौड़ेगा।"
     },
     {
-      "question": "Can two people play on one device?",
-      "answer": "Yes. Choose Play on this device and lay a tablet flat between you: each player swipes in the half by them (or uses WASD or the arrows on a keyboard)."
+      "question": "क्या दो लोग एक डिवाइस पर खेल सकते हैं?",
+      "answer": "हाँ। “इसी डिवाइस पर खेलें” चुनें और टैबलेट को अपने बीच सपाट रखें: हर खिलाड़ी अपने पास वाले आधे हिस्से में स्वाइप करता है (या कीबोर्ड पर WASD या तीर इस्तेमाल करता है)।"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against a bot or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "क्या खेल रोका जा सकता है?",
+      "answer": "बॉट के ख़िलाफ़ या एक डिवाइस पर, हाँ, प्लेयर के रोकने वाले बटन से। ऑनलाइन मैच चलता रहता है।"
     }
   ],
   "ui": {

@@ -1,47 +1,47 @@
 {
   "name": "धमाका अखाड़ा",
   "tagline": "बम रखें, बक्से तोड़ें, पावर-अप लें और आख़िरी बचे खिलाड़ी बनें।",
-  "description": "मुफ़्त धमाका अखाड़ा खेलें: दीवारों और बक्सों के ग्रिड पर बम रखें, पावर-अप लें और आख़िरी बचे खिलाड़ी बनें, बॉट्स, दोस्त के विरुद्ध या ऑनलाइन।",
+  "description": "मुफ़्त धमाका अखाड़ा खेलें: दीवारों और बक्सों के ग्रिड पर बम रखें, पावर-अप लें और आख़िरी बचे खिलाड़ी बनें, बॉट्स, दोस्त के ख़िलाफ़ या ऑनलाइन।",
   "about": [
-    "Blast Arena is a grid of solid walls and wooden crates with a player in each corner. Drop a bomb and step away: a moment later it bursts in a cross, as far as its fire reaches, stopped by walls. The fire breaks the first crate in each direction, sets off any other bomb it reaches, and puts out any player standing in it.",
-    "Broken crates sometimes leave a power-up: one more bomb at a time, a longer fire, or faster feet. Walk over it to take it; fire burns it away.",
-    "Two to four play, each for themselves, against bots, two on one device, or online. The last one standing wins; if more than one is still standing after three minutes, they share first place."
+    "धमाका अखाड़ा ठोस दीवारों और लकड़ी के बक्सों का एक ग्रिड है, जिसके हर कोने में एक खिलाड़ी है। बम रखें और हट जाएँ: एक पल बाद वह क्रॉस के आकार में फटता है, उतनी दूर तक जितनी उसकी आग जाती है, और दीवारें उसे रोकती हैं। आग हर दिशा में पहला बक्सा तोड़ती है, जिस दूसरे बम तक पहुँचे उसे भी फोड़ देती है, और उसमें खड़े किसी भी खिलाड़ी को बाहर कर देती है।",
+    "टूटे बक्से कभी-कभी पावर-अप छोड़ते हैं: एक बार में एक और बम, लंबी आग, या तेज़ क़दम। लेने के लिए उस पर से चलें; आग उसे जला देती है।",
+    "दो से चार खिलाड़ी, हर कोई अपने लिए, बॉट्स के ख़िलाफ़, एक डिवाइस पर दो लोग, या ऑनलाइन। आख़िर तक टिका रहने वाला जीतता है; अगर तीन मिनट बाद एक से ज़्यादा खिलाड़ी बचे हों, तो वे पहला स्थान बाँटते हैं।"
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to go and your player walks there along the grid; the arrows or WASD walk too.",
-    "A quick tap, a second finger, Space or Enter drops a bomb where you stand.",
-    "Get out of its cross before it bursts: the fire reaches as far as its power, and walls stop it.",
-    "Break crates for power-ups: an extra bomb, a longer fire, faster feet.",
-    "Anyone caught in the fire is out. Be the last one standing."
+    "जहाँ जाना हो वहाँ उँगली (या माउस) रखें और आपका खिलाड़ी ग्रिड के साथ-साथ वहाँ चलता है; तीर या WASD से भी चलता है।",
+    "तेज़ टैप, दूसरी उँगली, Space या Enter आपकी जगह पर बम रखता है।",
+    "फटने से पहले उसके क्रॉस से बाहर निकलें: आग उसकी ताक़त जितनी दूर जाती है, और दीवारें उसे रोकती हैं।",
+    "पावर-अप के लिए बक्से तोड़ें: एक और बम, लंबी आग, तेज़ क़दम।",
+    "आग में फँसा हर कोई बाहर। आख़िर तक टिके रहें।"
   ],
   "controls": [
-    "Phones and tablets: hold where you want to go; tap to drop a bomb (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to go, click to drop a bomb.",
-    "Keyboard: the arrows or WASD to walk, Space or Enter to drop a bomb. Two on one device: WASD and Space for one player, the arrows and Enter for the other."
+    "फ़ोन और टैबलेट: जहाँ जाना हो वहाँ दबाए रखें; बम रखने के लिए टैप करें (या दूसरी उँगली इस्तेमाल करें)। एक डिवाइस पर दो लोग: हर कोई स्क्रीन के अपनी ओर वाले आधे हिस्से का इस्तेमाल करता है।",
+    "माउस: जहाँ जाना हो वहाँ बटन दबाए रखें, बम रखने के लिए क्लिक करें।",
+    "कीबोर्ड: चलने के लिए तीर या WASD, बम रखने के लिए Space या Enter। एक डिवाइस पर दो लोग: एक खिलाड़ी के लिए WASD और Space, दूसरे के लिए तीर और Enter।"
   ],
   "tips": [
-    "Always know where you'll run before you drop a bomb.",
-    "A bomb blocks the way: use it to trap a rival in a corridor.",
-    "One bomb can set off another: watch for chains.",
-    "Longer fire is great until it reaches you in a narrow corridor.",
-    "Grab the power-ups early, while the crates are still between you."
+    "बम रखने से पहले हमेशा जानें कि आप कहाँ भागेंगे।",
+    "बम रास्ता रोकता है: उससे किसी विरोधी को गलियारे में फँसाएँ।",
+    "एक बम दूसरे को फोड़ सकता है: शृंखलाओं पर नज़र रखें।",
+    "लंबी आग बढ़िया है, जब तक वह सँकरे गलियारे में आप तक न पहुँचे।",
+    "पावर-अप जल्दी लें, जब तक बक्से आपके बीच हैं।"
   ],
   "faq": [
     {
-      "question": "Is Blast Arena free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या धमाका अखाड़ा मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can my own bomb get me?",
-      "answer": "Yes: fire puts out whoever stands in it, the bomb's owner too. Step out of the cross in time."
+      "question": "क्या मेरा अपना बम मुझे बाहर कर सकता है?",
+      "answer": "हाँ: आग उसमें खड़े हर किसी को बाहर करती है, बम रखने वाले को भी। समय पर क्रॉस से निकल जाएँ।"
     },
     {
-      "question": "What if two players are left when the time runs out?",
-      "answer": "After three minutes, everyone still standing shares first place."
+      "question": "समय ख़त्म होने पर दो खिलाड़ी बचे हों तो?",
+      "answer": "तीन मिनट बाद जो भी टिके हैं, सब पहला स्थान बाँटते हैं।"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "क्या खेल रोका जा सकता है?",
+      "answer": "बॉट्स के ख़िलाफ़ या एक डिवाइस पर, हाँ, प्लेयर के रोकने वाले बटन से। ऑनलाइन मैच चलता रहता है।"
     }
   ],
   "ui": {

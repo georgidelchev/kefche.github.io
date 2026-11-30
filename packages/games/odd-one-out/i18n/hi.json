@@ -3,50 +3,50 @@
   "tagline": "एक छल्ला दूसरी ओर मुड़ा है। क्या आप उसे ढूँढ सकते हैं?",
   "description": "अलग वाला मुफ़्त खेलें: बढ़ती ग्रिड में अलग दिशा में मुड़ा छल्ला खोजें। पैंतालीस सेकंड, अकेले या दोस्तों के साथ ऑनलाइन रेस में।",
   "about": [
-    "Odd One Out fills a grid with rings, each with a small gap. Every ring's gap faces the same way, except one. Find the odd ring and tap it, and the next grid appears: a little bigger, and with an odd ring that's harder to tell apart.",
-    "The first grids are easy, a three-by-three square with one ring turned right around. By the later levels there are sixty-four rings and the odd one is turned only a few degrees. You have forty-five seconds to clear as many grids as you can, and a wrong tap costs two of them.",
-    "The rings are the shape eye doctors use, and they differ only in which way they face, never in colour, so the game is the same for everyone. Race friends online and you'll all get the same grids in the same order."
+    "अलग वाला एक ग्रिड को छल्लों से भर देता है, हर एक में एक छोटी-सी ख़ाली जगह। हर छल्ले की ख़ाली जगह एक ही ओर होती है, एक को छोड़कर। अलग छल्ला खोजकर टैप करें, और अगली ग्रिड आती है: थोड़ी बड़ी, और ऐसे अलग छल्ले के साथ जिसे पहचानना और मुश्किल हो।",
+    "पहली ग्रिडें आसान हैं, तीन-गुणा-तीन का वर्ग जिसमें एक छल्ला पूरा उलटा घूमा है। बाद के लेवलों तक चौंसठ छल्ले होते हैं और अलग वाला बस कुछ डिग्री घूमा होता है। जितनी ग्रिडें हो सकें, साफ़ करने के लिए आपके पास पैंतालीस सेकंड हैं, और ग़लत टैप उनमें से दो सेकंड ले लेता है।",
+    "छल्ले वही आकार हैं जो आँखों के डॉक्टर इस्तेमाल करते हैं, और वे सिर्फ़ इस बात में अलग हैं कि किस ओर मुड़े हैं, रंग में कभी नहीं, इसलिए खेल सबके लिए एक जैसा है। ऑनलाइन दोस्तों से रेस लगाएँ, तो सबको एक ही क्रम में वही ग्रिडें मिलेंगी।"
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first grid of rings appears and the clock starts.",
-    "Find the ring whose gap faces a different way from all the others, and tap it.",
-    "Each grid you clear brings a bigger one, with an odd ring that's closer to the rest.",
-    "A wrong tap flashes and takes two seconds off your time.",
-    "When the forty-five seconds are up, your score is the number of grids you cleared."
+    "“शुरू करें” दबाएँ। 3, 2, 1 की उलटी गिनती के बाद छल्लों की पहली ग्रिड आती है और घड़ी शुरू होती है।",
+    "वह छल्ला खोजें जिसकी ख़ाली जगह बाक़ी सबसे अलग ओर हो, और उसे टैप करें।",
+    "साफ़ की गई हर ग्रिड एक बड़ी ग्रिड लाती है, जिसका अलग छल्ला बाक़ियों के और क़रीब होता है।",
+    "ग़लत टैप चमकता है और आपके समय से दो सेकंड घटा देता है।",
+    "पैंतालीस सेकंड पूरे होने पर आपका स्कोर साफ़ की गई ग्रिडों की संख्या है।"
   ],
   "controls": [
-    "Phones and tablets: tap the odd ring.",
-    "Mouse: click the odd ring.",
-    "Keyboard: move with the arrow keys and press Enter or Space on a ring.",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "फ़ोन और टैबलेट: अलग छल्ले को टैप करें।",
+    "माउस: अलग छल्ले पर क्लिक करें।",
+    "कीबोर्ड: तीर कुंजियों से चलें और किसी छल्ले पर Enter या Space दबाएँ।",
+    "खेल के ऊपर की पट्टी से रोकें या फिर से शुरू करें। रोकने पर दौर नए सिरे से शुरू होता है।"
   ],
   "tips": [
-    "Don't look at each ring in turn: relax your eyes and let the odd one stand out.",
-    "Look at the gaps, not the rings: a gap in the wrong place is what catches the eye.",
-    "If you can't spot it in a couple of seconds, scan row by row.",
-    "Guessing costs two seconds, which is usually more than a careful look.",
-    "On big grids, a larger screen or sitting a little further back helps."
+    "हर छल्ले को बारी-बारी से न देखें: आँखें ढीली छोड़ें और अलग वाले को ख़ुद उभरने दें।",
+    "छल्लों को नहीं, ख़ाली जगहों को देखें: ग़लत जगह की ख़ाली जगह ही नज़र पकड़ती है।",
+    "अगर दो-एक सेकंड में न दिखे, तो पंक्ति-दर-पंक्ति देखें।",
+    "अंदाज़ा दो सेकंड लेता है, जो आम तौर पर ध्यान से देखने से ज़्यादा है।",
+    "बड़ी ग्रिडों पर बड़ी स्क्रीन या थोड़ा पीछे बैठना मदद करता है।"
   ],
   "faq": [
     {
-      "question": "Is Odd One Out free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या अलग वाला मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around ten grids is typical. Clearing eighteen or more in forty-five seconds is very sharp."
+      "question": "अच्छा स्कोर कितना होता है?",
+      "answer": "लगभग दस ग्रिडें आम हैं। पैंतालीस सेकंड में अठारह या ज़्यादा साफ़ करना बहुत पैनी नज़र है।"
     },
     {
-      "question": "Why rings with gaps?",
-      "answer": "They're the shape used in eye tests: only the direction of the gap differs, so the game depends on looking, not on telling colours apart."
+      "question": "ख़ाली जगह वाले छल्ले ही क्यों?",
+      "answer": "यह आँखों की जाँच में इस्तेमाल होने वाला आकार है: सिर्फ़ ख़ाली जगह की दिशा अलग होती है, इसलिए खेल देखने पर टिका है, रंग पहचानने पर नहीं।"
     },
     {
-      "question": "What happens if I tap the wrong ring?",
-      "answer": "It flashes red and two seconds come off your time. The grid stays until you find the right one."
+      "question": "ग़लत छल्ला टैप हो जाए तो क्या होता है?",
+      "answer": "वह लाल चमकता है और आपके समय से दो सेकंड घटते हैं। सही छल्ला मिलने तक ग्रिड वहीं रहती है।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grids in the same order. The most grids cleared wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सबको एक ही क्रम में वही ग्रिडें मिलती हैं। सबसे ज़्यादा ग्रिडें साफ़ करने वाला जीतता है।"
     }
   ],
   "ui": {
@@ -59,9 +59,9 @@
     "seconds": "{s} से",
     "gridLabel": "{n} छल्लों की ग्रिड: अलग मुड़ा छल्ला खोजें",
     "ringLabel": "पंक्ति {row}, छल्ला {col}",
-    "wrongTap": "गलत छल्ला: {s} से कम",
+    "wrongTap": "ग़लत छल्ला: {s} से कम",
     "levelsTotal": "पूरी हुई ग्रिड: {n}",
-    "mistakesTotal": "गलत टैप: {n}",
+    "mistakesTotal": "ग़लत टैप: {n}",
     "newBest": "नया रिकॉर्ड!",
     "quit": "छोड़ें"
   },

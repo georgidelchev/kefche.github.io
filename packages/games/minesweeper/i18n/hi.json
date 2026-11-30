@@ -1,48 +1,48 @@
 {
   "name": "माइनस्वीपर",
   "tagline": "सुरागों के सहारे, किसी माइन को छुए बिना मैदान साफ़ करें।",
-  "description": "ब्राउज़र में माइनस्वीपर मुफ़्त खेलें: सुरक्षित पहला क्लिक, लंबे दबाव से झंडा, तीन स्तर। अपना समय सुधारें या ऑनलाइन दौड़ें।",
+  "description": "ब्राउज़र में माइनस्वीपर मुफ़्त खेलें: सुरक्षित पहला क्लिक, लंबे दबाव से झंडा, तीन लेवल। अपना समय सुधारें या ऑनलाइन दौड़ें।",
   "about": [
-    "Minesweeper is a logic puzzle on a grid of hidden cells, some of which hide mines. Reveal a cell without a mine and it shows how many of its eight neighbours do. Use those numbers to work out where the mines are, and reveal every safe cell to win. Reveal a mine and the game is over.",
-    "Three levels are on offer: Beginner, 9 × 9 with 10 mines; Intermediate, 16 × 16 with 40; and Expert, 16 × 30 with 99, set upright to fit a phone. The mines are laid only after your first reveal, never on it or next to it, and the field is checked so that it can almost always be cleared by logic alone, without guessing.",
-    "Play alone to beat your best time on each level, or race friends online. In a race everyone starts on the same marked cell, so everyone gets the same field."
+    "माइनस्वीपर छिपे खानों की ग्रिड पर एक तर्क पहेली है, जिनमें से कुछ के नीचे माइन हैं। बिना माइन वाला खाना खोलें, तो वह दिखाता है कि उसके आठ पड़ोसियों में से कितनों में माइन है। इन अंकों से पता लगाएँ कि माइन कहाँ हैं, और जीतने के लिए हर सुरक्षित खाना खोलें। माइन खोली, तो खेल ख़त्म।",
+    "तीन लेवल हैं: शुरुआती, 10 माइनों के साथ 9 × 9; मध्यम, 40 के साथ 16 × 16; और विशेषज्ञ, 99 के साथ 16 × 30, फ़ोन में आने के लिए खड़ा रखा गया। माइनें आपके पहले खाना खोलने के बाद ही बिछाई जाती हैं, कभी उस खाने पर या उसके बगल में नहीं, और मैदान जाँचा जाता है ताकि वह लगभग हमेशा सिर्फ़ तर्क से, बिना अंदाज़े के, साफ़ हो सके।",
+    "हर लेवल पर अपना सबसे अच्छा समय तोड़ने के लिए अकेले खेलें, या ऑनलाइन दोस्तों से रेस लगाएँ। रेस में सब एक ही चिह्नित खाने से शुरू करते हैं, इसलिए सबको एक ही मैदान मिलता है।"
   ],
   "howToPlay": [
-    "Choose a level. The clock starts with the field.",
-    "Reveal a cell. A number tells you how many mines touch it; a blank opens its neighbours for you.",
-    "Mark a cell you know hides a mine with a flag.",
-    "When a number already has all its mines flagged, tap it to reveal its other neighbours at once (chording).",
-    "Reveal every cell without a mine to win. Revealing a mine ends the game."
+    "लेवल चुनें। घड़ी मैदान के साथ शुरू होती है।",
+    "कोई खाना खोलें। अंक बताता है कि कितनी माइनें उसे छूती हैं; ख़ाली खाना आपके लिए अपने पड़ोसी खोल देता है।",
+    "जिस खाने में माइन होने का आपको पता है, उस पर झंडा लगाएँ।",
+    "जब किसी अंक की सारी माइनों पर झंडे लग चुके हों, तो उसके बाक़ी पड़ोसी एक साथ खोलने के लिए उसे टैप करें (कॉर्डिंग)।",
+    "जीतने के लिए बिना माइन वाला हर खाना खोलें। माइन खोलने पर खेल ख़त्म होता है।"
   ],
   "controls": [
-    "Phones and tablets: tap to reveal; press and hold to place or remove a flag, or turn on Flag mode so taps flag.",
-    "Mouse: click to reveal, right-click to flag, click a number to chord.",
-    "Keyboard: move with the arrow keys, press Enter or Space to reveal (or chord a number), and F to flag.",
-    "Pause or start a new field from the bar above the game."
+    "फ़ोन और टैबलेट: खोलने के लिए टैप करें; झंडा लगाने या हटाने के लिए दबाए रखें, या “झंडा मोड” चालू करें ताकि टैप से झंडा लगे।",
+    "माउस: खोलने के लिए क्लिक करें, झंडे के लिए राइट-क्लिक, कॉर्डिंग के लिए किसी अंक पर क्लिक।",
+    "कीबोर्ड: तीर कुंजियों से चलें, खोलने (या किसी अंक पर कॉर्डिंग) के लिए Enter या Space दबाएँ, और झंडे के लिए F।",
+    "खेल के ऊपर की पट्टी से रोकें या नया मैदान शुरू करें।"
   ],
   "tips": [
-    "A 1 with only one hidden neighbour means that neighbour is a mine.",
-    "A number whose mines are all found makes every other neighbour safe.",
-    "Look for patterns along a wall of numbers: 1-2-1 and 1-2-2-1 show exactly where the mines are.",
-    "Flag only what you need. Chording with correct flags is the fastest way to clear ground.",
-    "On Expert, open the easy areas first; the numbers there often solve the hard spots."
+    "जिस 1 का सिर्फ़ एक छिपा पड़ोसी हो, वह पड़ोसी माइन है।",
+    "जिस अंक की सारी माइनें मिल चुकी हों, उसका हर दूसरा पड़ोसी सुरक्षित है।",
+    "अंकों की कतार के साथ पैटर्न देखें: 1-2-1 और 1-2-2-1 ठीक बताते हैं कि माइनें कहाँ हैं।",
+    "सिर्फ़ उतने झंडे लगाएँ जितने ज़रूरी हों। सही झंडों के साथ कॉर्डिंग ज़मीन साफ़ करने का सबसे तेज़ तरीक़ा है।",
+    "विशेषज्ञ पर पहले आसान हिस्से खोलें; वहाँ के अंक अक्सर मुश्किल जगहें हल कर देते हैं।"
   ],
   "faq": [
     {
-      "question": "Is Minesweeper free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या माइनस्वीपर मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can my first click hit a mine?",
-      "answer": "No. Mines are laid after your first reveal and never on that cell or its neighbours."
+      "question": "क्या पहला क्लिक माइन पर पड़ सकता है?",
+      "answer": "नहीं। माइनें आपके पहले खाना खोलने के बाद बिछाई जाती हैं और कभी उस खाने या उसके पड़ोसियों पर नहीं।"
     },
     {
-      "question": "Will I ever have to guess?",
-      "answer": "Rarely. Each field is checked to be clearable by logic from the start; if the check can't find one in time, the field may need a guess."
+      "question": "क्या कभी अंदाज़ा लगाना पड़ेगा?",
+      "answer": "कम ही। हर मैदान जाँचा जाता है कि वह शुरू से तर्क से साफ़ हो सके; अगर जाँच समय पर ऐसा मैदान न ढूँढ पाए, तो मैदान में अंदाज़ा लगाना पड़ सकता है।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone starts on the same marked cell, so everyone gets the same field, and the first to clear it wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "सब एक ही चिह्नित खाने से शुरू करते हैं, इसलिए सबको एक ही मैदान मिलता है, और उसे सबसे पहले साफ़ करने वाला जीतता है।"
     }
   ],
   "ui": {
@@ -52,26 +52,26 @@
     "newBest": "नया सबसे अच्छा समय!",
     "changeSize": "आकार बदलें",
     "boardLabel": "माइनफ़ील्ड",
-    "chooseLevel": "स्तर चुनें",
+    "chooseLevel": "लेवल चुनें",
     "beginner": "शुरुआती",
     "intermediate": "मध्यम",
     "expert": "विशेषज्ञ",
     "levelDetail": "{cols} × {rows}, {mines} माइन",
-    "level": "स्तर",
+    "level": "लेवल",
     "minesLeft": "माइन",
     "flagMode": "झंडा मोड",
-    "cellName": "पंक्ति {row}, स्तंभ {col}",
+    "cellName": "पंक्ति {row}, कॉलम {col}",
     "cellHidden": "{cell}, छिपा",
     "cellStart": "{cell}, छिपा, यहाँ से शुरू करें",
     "cellFlag": "{cell}, झंडा लगा",
-    "cellClear": "{cell}, खाली",
+    "cellClear": "{cell}, ख़ाली",
     "cellNumber": "{cell}, {count}",
     "cellMine": "{cell}, माइन",
     "startHint": "पहला खोलना हमेशा सुरक्षित है। चिह्नित खाना एक खुला इलाक़ा खोलता है।",
     "startRace": "चिह्नित खाने से शुरू करें: सबको एक ही मैदान मिलता है।",
     "cleared": "मैदान साफ़!",
     "exploded": "धमाका! आप माइन पर पड़ गए।",
-    "changeLevel": "स्तर बदलें"
+    "changeLevel": "लेवल बदलें"
   },
   "achievements": {
     "solver": {

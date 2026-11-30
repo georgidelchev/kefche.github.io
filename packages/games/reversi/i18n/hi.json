@@ -3,52 +3,52 @@
   "tagline": "विरोधी की गोटियों को अपनी गोटियों के बीच फँसाएँ और उन्हें पलट दें।",
   "description": "ब्राउज़र में रिवर्सी मुफ़्त खेलें: विरोधी की गोटियाँ पलटें, कोने लें और सबसे ज़्यादा गोटियों के साथ जीतें। बॉट या दोस्त के साथ एक ही डिवाइस पर।",
   "about": [
-    "Reversi is a strategy game for two players on an 8 × 8 board. Each player has discs of one colour, and the game starts with two discs each in the centre. On your turn you place a disc so that one or more straight lines of your opponent's discs sit between it and another of your discs. Every disc in those lines flips over to your side.",
-    "The board changes hands quickly, which is what makes the game interesting. A move that flips many discs can still be a bad one, because it hands your opponent new places to play. Experienced players care more about which squares they hold than how many: the corners can never be flipped back, while the squares right next to an empty corner often give it away.",
-    "If you have no legal move, you pass, and the game tells you so. When neither player can move, usually with a full board, the game ends and whoever has more discs wins. Here you can play against a bot on three levels, or with a friend on one device, with move hints you can turn on and off and an optional timer or chess-style clock."
+    "रिवर्सी 8 × 8 बोर्ड पर दो खिलाड़ियों का रणनीति खेल है। हर खिलाड़ी के पास एक रंग की गोटियाँ होती हैं, और खेल बीच में हर खिलाड़ी की दो-दो गोटियों से शुरू होता है। अपनी बारी पर आप ऐसी गोटी रखते हैं कि विरोधी की गोटियों की एक या ज़्यादा सीधी लाइनें उसके और आपकी किसी दूसरी गोटी के बीच आ जाएँ। उन लाइनों की हर गोटी पलटकर आपकी हो जाती है।",
+    "बोर्ड तेज़ी से हाथ बदलता है, और यही खेल को दिलचस्प बनाता है। बहुत सारी गोटियाँ पलटने वाली चाल भी बुरी हो सकती है, क्योंकि वह विरोधी को खेलने की नई जगहें दे देती है। अनुभवी खिलाड़ी इस पर ज़्यादा ध्यान देते हैं कि कौन-से खाने उनके पास हैं, न कि कितने: कोने कभी वापस नहीं पलटे जा सकते, जबकि किसी ख़ाली कोने के ठीक बगल के खाने अक्सर वह कोना दे देते हैं।",
+    "अगर आपके पास कोई सही चाल न हो, तो आप पास करते हैं, और खेल आपको बताता है। जब कोई भी खिलाड़ी न चल सके, आम तौर पर भरे बोर्ड के साथ, खेल ख़त्म होता है और जिसकी ज़्यादा गोटियाँ हों वह जीतता है। यहाँ आप तीन लेवलों वाले बॉट के ख़िलाफ़, या एक डिवाइस पर दोस्त के साथ खेल सकते हैं, चालों के संकेतों के साथ जिन्हें आप चालू-बंद कर सकते हैं, और चाहें तो टाइमर या शतरंज जैसी घड़ी के साथ।"
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device. The first player moves first.",
-    "Place a disc on an empty square so that it traps at least one straight line of the other player's discs between it and one of yours: across, up and down, or diagonally.",
-    "All the trapped discs flip to your side. One move can flip several lines at once.",
-    "If you can't make a legal move, your turn passes automatically.",
-    "When neither player can move, the game ends. The player with more discs wins; equal counts are a draw."
+    "“बॉट्स के ख़िलाफ़ खेलें” या “इसी डिवाइस पर खेलें” चुनें। पहला खिलाड़ी पहले चलता है।",
+    "किसी ख़ाली खाने पर ऐसी गोटी रखें कि वह दूसरे खिलाड़ी की गोटियों की कम से कम एक सीधी लाइन को अपने और आपकी किसी गोटी के बीच फँसा ले: आड़ी, खड़ी या तिरछी।",
+    "फँसी हुई सारी गोटियाँ पलटकर आपकी हो जाती हैं। एक चाल एक साथ कई लाइनें पलट सकती है।",
+    "अगर आप कोई सही चाल न चल सकें, तो आपकी बारी अपने आप आगे चली जाती है।",
+    "जब कोई भी खिलाड़ी न चल सके, खेल ख़त्म होता है। ज़्यादा गोटियों वाला खिलाड़ी जीतता है; बराबर गिनती ड्रॉ है।"
   ],
   "controls": [
-    "Phones and tablets: tap a square. With hints on, dots mark every square where you can play.",
-    "Mouse: click a square.",
-    "Keyboard: move around the board with the arrow keys and press Enter or Space to play.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "फ़ोन और टैबलेट: कोई खाना टैप करें। संकेत चालू हों, तो बिंदु हर उस खाने पर होते हैं जहाँ आप खेल सकते हैं।",
+    "माउस: किसी खाने पर क्लिक करें।",
+    "कीबोर्ड: तीर कुंजियों से बोर्ड पर चलें और खेलने के लिए Enter या Space दबाएँ।",
+    "बॉट्स के ख़िलाफ़ “वापस लें” आपकी आख़िरी चाल और बॉट का जवाब वापस लेता है।"
   ],
   "tips": [
-    "Take the corners. A disc in a corner can never be flipped.",
-    "Stay away from the squares next to an empty corner, especially the diagonal one. They often give your opponent the corner.",
-    "Don't chase big flips early. Fewer discs and more choices of where to play is usually better in the opening and middle game.",
-    "Try to leave your opponent with few moves. A player with only bad moves left has to make one.",
-    "Edges are strong once you control them, but a lone disc on an edge can be trapped."
+    "कोने लें। कोने की गोटी कभी पलटी नहीं जा सकती।",
+    "किसी ख़ाली कोने के बगल के खानों से दूर रहें, ख़ासकर तिरछे वाले से। वे अक्सर विरोधी को कोना दे देते हैं।",
+    "शुरू में बड़ी पलटों के पीछे न भागें। शुरुआत और बीच के खेल में कम गोटियाँ और खेलने की ज़्यादा जगहें आम तौर पर बेहतर हैं।",
+    "विरोधी के पास कम चालें छोड़ने की कोशिश करें। जिस खिलाड़ी के पास सिर्फ़ बुरी चालें बचें, उसे उनमें से एक चलनी पड़ती है।",
+    "किनारे अपने क़ब्ज़े में हों तो मज़बूत हैं, पर किनारे पर अकेली गोटी फँस सकती है।"
   ],
   "faq": [
     {
-      "question": "Is Reversi free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या रिवर्सी मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "What happens if I can't move?",
-      "answer": "Your turn passes automatically and the game says so. If neither player can move, the game ends."
+      "question": "अगर मैं न चल सकूँ तो क्या होता है?",
+      "answer": "आपकी बारी अपने आप आगे चली जाती है और खेल यह बताता है। अगर कोई भी खिलाड़ी न चल सके, तो खेल ख़त्म हो जाता है।"
     },
     {
-      "question": "Is Reversi the same as Othello?",
-      "answer": "They're the same kind of game. Reversi is the traditional name; this version starts with the usual four discs in the centre."
+      "question": "क्या रिवर्सी और ओथेलो एक ही हैं?",
+      "answer": "दोनों एक ही तरह के खेल हैं। रिवर्सी पारंपरिक नाम है; यह रूप बीच में आम चार गोटियों से शुरू होता है।"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy grabs corners and big flips but often plays carelessly. Medium values the right squares. Hard also counts how many moves each side has, and near the end it works out the game exactly."
+      "question": "बॉट्स कितने मज़बूत हैं?",
+      "answer": "आसान बॉट कोने और बड़ी पलटें झपटता है पर अक्सर लापरवाही से खेलता है। मध्यम सही खानों को अहमियत देता है। कठिन यह भी गिनता है कि हर पक्ष के पास कितनी चालें हैं, और आख़िर के पास खेल का ठीक-ठीक हिसाब लगा लेता है।"
     }
   ],
   "ui": {
     "boardLabel": "रिवर्सी बोर्ड",
-    "cellEmpty": "{cell}, खाली",
-    "cellMove": "{cell}, खाली, यहाँ चाल चल सकते हैं",
+    "cellEmpty": "{cell}, ख़ाली",
+    "cellMove": "{cell}, ख़ाली, यहाँ चाल चल सकते हैं",
     "cellDisc": "{cell}, {name}",
     "played": "{name} ने {cell} पर चाल चली और {count} पलटीं।",
     "passed": "{name} के पास कोई चाल नहीं, बारी छोड़ी।",

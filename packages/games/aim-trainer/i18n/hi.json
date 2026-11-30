@@ -1,56 +1,56 @@
 {
-  "name": "निशाना ट्रेनर",
+  "name": "निशाना अभ्यास",
   "tagline": "सिकुड़ते निशानों को गायब होने से पहले मारें।",
-  "description": "निशाना ट्रेनर मुफ़्त खेलें: बीस सिकुड़ते निशानों को जितनी जल्दी हो सके मारें। अंक, सटीकता और आपका रिकॉर्ड, या दोस्तों से ऑनलाइन रेस।",
+  "description": "निशाना अभ्यास मुफ़्त खेलें: बीस सिकुड़ते निशानों को जितनी जल्दी हो सके मारें। अंक, सटीकता और आपका रिकॉर्ड, या दोस्तों से ऑनलाइन रेस।",
   "about": [
-    "Aim Trainer tests how quickly and precisely you can hit a target. Twenty targets appear one at a time at different places on the board, and each one shrinks from full size to nothing in a second and a half. Tap or click it before it disappears.",
-    "The sooner you hit a target, the more it's worth: up to 100 points for a target hit at full size, fewer as it shrinks. Missing the target doesn't end it, but every click that misses lowers your accuracy, which you see at the end along with your average time to hit.",
-    "It's good practice for anything that needs a quick, steady hand, and a fair test: every hit is judged by where you clicked and how big the target was at that moment, the same way on your screen and on the server. Race friends online and everyone gets the same targets in the same places."
+    "निशाना अभ्यास परखता है कि आप कितनी जल्दी और कितनी सटीकता से निशाना मार सकते हैं। बोर्ड पर अलग-अलग जगहों पर एक-एक करके बीस निशाने आते हैं, और हर निशाना डेढ़ सेकंड में पूरे आकार से सिकुड़कर ग़ायब हो जाता है। उसके ग़ायब होने से पहले उसे टैप या क्लिक करें।",
+    "निशाना जितनी जल्दी मारें, उतने ज़्यादा अंक: पूरे आकार में मारे गए निशाने के 100 अंक तक, और सिकुड़ने के साथ कम। चूकने से निशाना ख़त्म नहीं होता, पर हर चूका हुआ क्लिक आपकी सटीकता घटाता है, जो आपको आख़िर में मारने के औसत समय के साथ दिखती है।",
+    "यह हर उस काम का अच्छा अभ्यास है जिसमें तेज़ और स्थिर हाथ चाहिए, और एक निष्पक्ष परख भी: हर वार को इसी से आँका जाता है कि आपने कहाँ क्लिक किया और उस पल निशाना कितना बड़ा था, आपकी स्क्रीन पर भी और सर्वर पर भी। ऑनलाइन दोस्तों से रेस लगाएँ, तो सबको एक ही जगहों पर एक जैसे निशाने मिलते हैं।"
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first target appears.",
-    "Tap or click the target. It shrinks away to nothing in a second and a half.",
-    "A hit is worth up to 100 points: the bigger the target still was, the more.",
-    "Clicks that miss lower your accuracy. A target you don't hit in time is lost.",
-    "After twenty targets you see your points, hits, accuracy and average time."
+    "“शुरू करें” दबाएँ। 3, 2, 1 की उलटी गिनती के बाद पहला निशाना आता है।",
+    "निशाने को टैप या क्लिक करें। वह डेढ़ सेकंड में सिकुड़कर ग़ायब हो जाता है।",
+    "एक वार के 100 अंक तक मिलते हैं: निशाना जितना बड़ा था, उतने ज़्यादा।",
+    "चूके हुए क्लिक आपकी सटीकता घटाते हैं। समय पर न मारा गया निशाना हाथ से निकल जाता है।",
+    "बीस निशानों के बाद आपको अपने अंक, वार, सटीकता और औसत समय दिखते हैं।"
   ],
   "controls": [
-    "Phones and tablets: tap the targets. The board doesn't scroll or zoom while you play.",
-    "Mouse or trackpad: click the targets.",
-    "Aiming needs a pointer, so there's no keyboard way to play.",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "फ़ोन और टैबलेट: निशानों को टैप करें। खेलते समय बोर्ड न स्क्रॉल होता है न ज़ूम।",
+    "माउस या ट्रैकपैड: निशानों पर क्लिक करें।",
+    "निशाना लगाने के लिए पॉइंटर चाहिए, इसलिए कीबोर्ड से खेलने का कोई तरीक़ा नहीं।",
+    "खेल के ऊपर की पट्टी से रोकें या फिर से शुरू करें। रोकने पर दौर नए सिरे से शुरू होता है।"
   ],
   "tips": [
-    "Hit early: a target is worth the most the moment it appears.",
-    "Don't chase a tiny target into its last instant if you're unsure: missing costs accuracy.",
-    "Keep your eyes on the board, not on your finger or cursor.",
-    "On a computer, a mouse is usually quicker and steadier than a trackpad.",
-    "Targets never appear right on top of the last one, so be ready to move."
+    "जल्दी मारें: निशाना आते ही उसके सबसे ज़्यादा अंक होते हैं।",
+    "अगर पक्का न हो तो बहुत छोटे निशाने का आख़िरी पल तक पीछा न करें: चूकने से सटीकता घटती है।",
+    "नज़र बोर्ड पर रखें, अपनी उँगली या कर्सर पर नहीं।",
+    "कंप्यूटर पर माउस आम तौर पर ट्रैकपैड से तेज़ और स्थिर होता है।",
+    "निशाना कभी पिछले निशाने की ठीक जगह पर नहीं आता, इसलिए हिलने को तैयार रहें।"
   ],
   "faq": [
     {
-      "question": "Is Aim Trainer free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या निशाना अभ्यास मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "What is a good score?",
-      "answer": "Hitting every target at about half size scores around 1,000 points. Above 1,300 means you're consistently quick."
+      "question": "अच्छा स्कोर कितना होता है?",
+      "answer": "हर निशाने को आधे आकार के आसपास मारने से लगभग 1,000 अंक मिलते हैं। 1,300 से ऊपर का मतलब है कि आप लगातार तेज़ हैं।"
     },
     {
-      "question": "Why didn't a very fast hit count?",
-      "answer": "A hit within a tenth of a second of the target appearing counts as a miss, because nobody can see, aim and click that fast."
+      "question": "बहुत तेज़ वार क्यों नहीं गिना गया?",
+      "answer": "निशाना आने के एक सेकंड के दसवें हिस्से के भीतर का वार चूक गिना जाता है, क्योंकि कोई भी इतनी जल्दी देखकर, निशाना साधकर क्लिक नहीं कर सकता।"
     },
     {
-      "question": "Can I play with the keyboard?",
-      "answer": "No. Aim Trainer measures aiming, which needs a pointer: a finger, mouse, trackpad or pen."
+      "question": "क्या कीबोर्ड से खेल सकते हैं?",
+      "answer": "नहीं। निशाना अभ्यास निशाना साधने को मापता है, जिसके लिए पॉइंटर चाहिए: उँगली, माउस, ट्रैकपैड या पेन।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same twenty targets in the same places. The most points wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सबको एक ही जगहों पर वही बीस निशाने मिलते हैं। सबसे ज़्यादा अंक वाला जीतता है।"
     }
   ],
   "ui": {
-    "chooseTitle": "निशाना ट्रेनर",
+    "chooseTitle": "निशाना अभ्यास",
     "start": "शुरू करें",
     "startDetail": "बीस निशाने",
     "best": "सर्वश्रेष्ठ: {points} अंक",

@@ -3,63 +3,63 @@
   "tagline": "ट्रैफ़िक के बीच कूदें और लट्ठों पर सवार होकर उस पार के खाँचों तक पहुँचें।",
   "description": "मुफ़्त नदी पार खेलें: व्यस्त सड़क कूदकर पार करें और बहते लट्ठों पर नदी पार करके उस पार के खाँचों तक पहुँचें, अकेले या दोस्तों या बॉट्स के साथ।",
   "about": [
-    "River Cross is a road and a river between you and home. Hop lane by lane across the traffic, rest on the bank in the middle, then cross the river on the drifting logs: stand on a log and it carries you along; fall in the water, get caught by a car, or ride a log off the edge, and it costs a life.",
-    "On the far bank are five bays. Land in an empty one to fill it and start again from the near bank; landing anywhere else on that bank costs a life too. Fill all five to clear the level: the next one moves faster, with shorter logs and more cars. Clear three levels to win, or five or eight if you choose.",
-    "Play alone or with up to three more, sharing the lives (three, plus one for each extra player): with bots, two on one device, or online. Every bay anyone fills counts for all of you."
+    "नदी पार में आपके और घर के बीच एक सड़क और एक नदी है। ट्रैफ़िक के बीच लेन-दर-लेन कूदें, बीच के किनारे पर आराम करें, फिर बहते लट्ठों पर नदी पार करें: लट्ठे पर खड़े हों तो वह आपको साथ ले जाता है; पानी में गिरे, किसी गाड़ी से टकराए, या लट्ठे पर किनारे से बाहर चले गए, तो एक जान जाती है।",
+    "उस पार के किनारे पर पाँच खाँचे हैं। किसी ख़ाली खाँचे में उतरें तो वह भर जाता है और आप फिर पास वाले किनारे से शुरू करते हैं; उस किनारे पर कहीं और उतरने पर भी एक जान जाती है। लेवल पूरा करने के लिए पाँचों भरें: अगला तेज़ चलता है, छोटे लट्ठों और ज़्यादा गाड़ियों के साथ। जीतने के लिए तीन लेवल पूरे करें, या आपकी पसंद से पाँच या आठ।",
+    "अकेले या तीन और लोगों तक के साथ खेलें, जानें बाँटते हुए (तीन, और हर अतिरिक्त खिलाड़ी के लिए एक): बॉट्स के साथ, एक डिवाइस पर दो लोग, या ऑनलाइन। कोई भी जो खाँचा भरे, वह आप सबके लिए गिना जाता है।"
   ],
   "howToPlay": [
-    "Tap to hop forward; swipe to hop left, right or back. Each press of an arrow key is a hop.",
-    "On the road, hop between the cars. In the river, hop from log to log: the water costs a life.",
-    "A log carries you along; don't ride it off the edge.",
-    "Land in an empty bay on the far bank to fill it, then start again from the near bank.",
-    "Fill all five bays to clear the level. Clear the last level to win."
+    "आगे कूदने के लिए टैप करें; बाएँ, दाएँ या पीछे कूदने के लिए स्वाइप करें। तीर कुंजी का हर दबाव एक छलाँग है।",
+    "सड़क पर गाड़ियों के बीच कूदें। नदी में लट्ठे से लट्ठे पर कूदें: पानी एक जान लेता है।",
+    "लट्ठा आपको साथ ले जाता है; उस पर किनारे से बाहर न जाएँ।",
+    "उस पार के किनारे पर किसी ख़ाली खाँचे में उतरकर उसे भरें, फिर पास वाले किनारे से फिर शुरू करें।",
+    "लेवल पूरा करने के लिए पाँचों खाँचे भरें। जीतने के लिए आख़िरी लेवल पूरा करें।"
   ],
   "controls": [
-    "Phones and tablets: tap to hop forward, swipe to hop any way. Two on one device: each taps and swipes in the half of the screen on their side.",
-    "Mouse: click to hop forward, drag and let go to hop that way.",
-    "Keyboard: the arrows or WASD, a hop for each press. Two on one device: WASD for one hopper, the arrows for the other."
+    "फ़ोन और टैबलेट: आगे कूदने के लिए टैप करें, किसी भी ओर कूदने के लिए स्वाइप करें। एक डिवाइस पर दो लोग: हर कोई स्क्रीन के अपनी ओर वाले आधे हिस्से में टैप और स्वाइप करता है।",
+    "माउस: आगे कूदने के लिए क्लिक करें, उस ओर कूदने के लिए खींचकर छोड़ दें।",
+    "कीबोर्ड: तीर या WASD, हर दबाव पर एक छलाँग। एक डिवाइस पर दो लोग: एक के लिए WASD, दूसरे के लिए तीर।"
   ],
   "tips": [
-    "Wait for a gap, then hop: one lane at a time.",
-    "On the river, watch where the log is taking you, not just where you are.",
-    "If a log is carrying you away from the bay you want, hop down to a log going the other way.",
-    "Rest on the middle bank before the river.",
-    "Together, aim for different bays."
+    "ख़ाली जगह का इंतज़ार करें, फिर कूदें: एक बार में एक लेन।",
+    "नदी पर देखें कि लट्ठा आपको कहाँ ले जा रहा है, सिर्फ़ यह नहीं कि आप कहाँ हैं।",
+    "अगर लट्ठा आपको मनचाहे खाँचे से दूर ले जा रहा हो, तो उलटी दिशा में जाते लट्ठे पर नीचे कूद जाएँ।",
+    "नदी से पहले बीच के किनारे पर आराम करें।",
+    "साथ खेलते हुए अलग-अलग खाँचों का निशाना लें।"
   ],
   "faq": [
     {
-      "question": "Is River Cross free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या नदी पार मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Why did I lose a life on the far bank?",
-      "answer": "Only the five bays are safe there, and only while empty. Landing beside them, or in a bay already filled, costs a life."
+      "question": "उस पार के किनारे पर मेरी जान क्यों गई?",
+      "answer": "वहाँ सिर्फ़ पाँच खाँचे सुरक्षित हैं, और वह भी तभी तक जब तक ख़ाली हों। उनके बगल में, या पहले से भरे खाँचे में उतरने पर एक जान जाती है।"
     },
     {
-      "question": "Can friends play?",
-      "answer": "Yes, up to four together, sharing the lives and filling the bays for all. On one device two can play; online, open a room. Bots can join too."
+      "question": "क्या दोस्त खेल सकते हैं?",
+      "answer": "हाँ, चार तक एक साथ, जानें बाँटते हुए और सबके लिए खाँचे भरते हुए। एक डिवाइस पर दो लोग खेल सकते हैं; ऑनलाइन रूम खोलें। बॉट्स भी शामिल हो सकते हैं।"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "क्या खेल रोका जा सकता है?",
+      "answer": "अकेले या एक डिवाइस पर, हाँ, प्लेयर के रोकने वाले बटन से। ऑनलाइन खेल चलता रहता है।"
     }
   ],
   "ui": {
-    "riverLabel": "नदी पार। स्तर {level}/{levels}, जीवन: {lives}, अंक {score}।",
-    "levelShown": "स्तर {level}/{levels}",
+    "riverLabel": "नदी पार। लेवल {level}/{levels}, जीवन: {lives}, अंक {score}।",
+    "levelShown": "लेवल {level}/{levels}",
     "livesShown": "जीवन: {lives}",
-    "levelSaid": "स्तर {level}/{levels}।",
+    "levelSaid": "लेवल {level}/{levels}।",
     "livesSaid": "एक जीवन गया। जीवन: {lives}।",
     "controlsHint": "आगे कूदने के लिए टैप करें, किसी भी ओर कूदने के लिए स्वाइप करें। कुंजियाँ: तीर या WASD।",
-    "levelsOption": "स्तर",
-    "levels3": "3 स्तर",
-    "levels5": "5 स्तर",
-    "levels8": "8 स्तर"
+    "levelsOption": "लेवल",
+    "levels3": "3 लेवल",
+    "levels5": "5 लेवल",
+    "levels8": "8 लेवल"
   },
   "achievements": {
     "crosser": {
       "name": "सुरक्षित उस पार",
-      "description": "सभी स्तर {count, plural, one {# बार} other {# बार}} पार करें"
+      "description": "सभी लेवल {count, plural, one {# बार} other {# बार}} पार करें"
     },
     "regular": {
       "name": "नियमित खिलाड़ी",

@@ -3,46 +3,46 @@
   "tagline": "एक-एक डिस्क करके पूरी मीनार दाईं खूँटी पर ले जाएँ।",
   "description": "ब्राउज़र में हनोई की मीनार मुफ़्त खेलें: 3 से 8 डिस्क दाईं खूँटी पर ले जाएँ, बड़ी कभी छोटी पर नहीं। समय सुधारें या दौड़ें।",
   "about": [
-    "The Tower of Hanoi is a classic puzzle from 1883. A tower of discs, each smaller than the one below, sits on the left of three pegs. Move the whole tower to the right peg. You may move only one disc at a time, always the top disc of a peg, and you may never put a disc on top of a smaller one.",
-    "The puzzle has a famous answer: a tower of n discs takes at least 2ⁿ − 1 moves, so three discs take seven moves, eight discs take 255. The game shows the fewest possible next to your own count, so you can see how close you came.",
-    "Choose from 3 to 8 discs. Play alone to beat your best time, or race friends online: everyone starts at the same moment, and the first to finish wins."
+    "हनोई की मीनार 1883 की एक पुरानी पहेली है। डिस्कों की एक मीनार, हर डिस्क अपने नीचे वाली से छोटी, तीन खूँटियों में से बाईं पर रखी है। पूरी मीनार को दाईं खूँटी पर ले जाएँ। आप एक बार में एक ही डिस्क हिला सकते हैं, हमेशा किसी खूँटी की सबसे ऊपर वाली, और किसी डिस्क को कभी अपने से छोटी डिस्क पर नहीं रख सकते।",
+    "इस पहेली का एक मशहूर जवाब है: n डिस्कों की मीनार को कम से कम 2ⁿ − 1 चालें चाहिए, इसलिए तीन डिस्कों को सात चालें, आठ डिस्कों को 255। खेल आपकी अपनी गिनती के पास सबसे कम संभव चालें दिखाता है, ताकि आप देख सकें कि आप कितने क़रीब पहुँचे।",
+    "3 से 8 डिस्क चुनें। अपना सबसे अच्छा समय तोड़ने के लिए अकेले खेलें, या ऑनलाइन दोस्तों से रेस लगाएँ: सब एक ही पल में शुरू करते हैं, और सबसे पहले पूरा करने वाला जीतता है।"
   ],
   "howToPlay": [
-    "Choose how many discs to play with. The clock starts with the puzzle.",
-    "Tap a peg to lift its top disc, then tap another peg to put it down there.",
-    "You can't put a disc on a smaller one; the game won't let you.",
-    "Tap the same peg again to put a lifted disc back.",
-    "Move the whole tower to the right peg to finish. Your time and moves are shown, with the fewest moves possible."
+    "चुनें कि कितनी डिस्कों से खेलना है। घड़ी पहेली के साथ शुरू होती है।",
+    "किसी खूँटी की सबसे ऊपर वाली डिस्क उठाने के लिए उसे टैप करें, फिर उसे रखने के लिए दूसरी खूँटी टैप करें।",
+    "आप किसी डिस्क को छोटी डिस्क पर नहीं रख सकते; खेल ऐसा होने नहीं देगा।",
+    "उठाई गई डिस्क वापस रखने के लिए वही खूँटी फिर टैप करें।",
+    "पूरा करने के लिए पूरी मीनार दाईं खूँटी पर ले जाएँ। आपका समय और चालें दिखती हैं, सबसे कम संभव चालों के साथ।"
   ],
   "controls": [
-    "Phones and tablets: tap a peg to lift, then another to drop.",
-    "Mouse: click a peg to lift, then another to drop.",
-    "Keyboard: move between pegs with the arrow keys and press Enter or Space to lift or drop.",
-    "Pause or start a new puzzle from the bar above the game."
+    "फ़ोन और टैबलेट: उठाने के लिए एक खूँटी टैप करें, फिर रखने के लिए दूसरी।",
+    "माउस: उठाने के लिए एक खूँटी पर क्लिक करें, फिर रखने के लिए दूसरी पर।",
+    "कीबोर्ड: तीर कुंजियों से खूँटियों के बीच चलें और उठाने या रखने के लिए Enter या Space दबाएँ।",
+    "खेल के ऊपर की पट्टी से रोकें या नई पहेली शुरू करें।"
   ],
   "tips": [
-    "The smallest disc moves every other turn, always in the same direction around the pegs.",
-    "With an odd number of discs, move the smallest disc to the right peg first; with an even number, to the middle one.",
-    "Between moves of the smallest disc there is only ever one legal move. Make it.",
-    "Think of a tower of n discs as a tower of n − 1 moved aside, the biggest disc moved, then the smaller tower moved back on top.",
-    "Speed comes from rhythm: once you see the pattern, you hardly need to think."
+    "सबसे छोटी डिस्क हर दूसरी चाल में चलती है, खूँटियों के चारों ओर हमेशा एक ही दिशा में।",
+    "डिस्कें विषम संख्या में हों, तो सबसे छोटी डिस्क पहले दाईं खूँटी पर ले जाएँ; सम संख्या में, बीच वाली पर।",
+    "सबसे छोटी डिस्क की चालों के बीच हमेशा सिर्फ़ एक सही चाल होती है। वही चलें।",
+    "n डिस्कों की मीनार को ऐसे सोचें: n − 1 की मीनार एक ओर हटाई, सबसे बड़ी डिस्क हिलाई, फिर छोटी मीनार वापस उसके ऊपर।",
+    "रफ़्तार लय से आती है: एक बार पैटर्न दिख जाए, तो सोचने की ज़रूरत मुश्किल से पड़ती है।"
   ],
   "faq": [
     {
-      "question": "Is the Tower of Hanoi free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या हनोई की मीनार मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "What is the fewest number of moves?",
-      "answer": "2ⁿ − 1 for n discs: 7 for three, 15 for four, up to 255 for eight."
+      "question": "सबसे कम कितनी चालें चाहिए?",
+      "answer": "n डिस्कों के लिए 2ⁿ − 1: तीन के लिए 7, चार के लिए 15, आठ के लिए 255 तक।"
     },
     {
-      "question": "Can I put a disc on the middle peg?",
-      "answer": "Yes. Any peg is fine, as long as the disc below is bigger."
+      "question": "क्या डिस्क बीच वाली खूँटी पर रख सकते हैं?",
+      "answer": "हाँ। कोई भी खूँटी चलेगी, बस नीचे वाली डिस्क बड़ी हो।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room starts the same tower at the same moment, and the first to finish wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में सब एक ही पल में वही मीनार शुरू करते हैं, और सबसे पहले पूरा करने वाला जीतता है।"
     }
   ],
   "ui": {
@@ -59,7 +59,7 @@
     "pegLeft": "बाईं खूँटी",
     "pegMiddle": "बीच की खूँटी",
     "pegRight": "दाईं खूँटी",
-    "pegEmpty": "{peg}, खाली",
+    "pegEmpty": "{peg}, ख़ाली",
     "pegDiscs": "{peg}, {count} डिस्क, सबसे ऊपर {top}",
     "lifted": "डिस्क उठाई गई",
     "canDrop": "आप इसे यहाँ रख सकते हैं",

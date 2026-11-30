@@ -3,50 +3,50 @@
   "tagline": "फाँसी पूरी बनने से पहले अक्षर-अक्षर करके शब्द पहचानें।",
   "description": "हैंगमैन मुफ़्त खेलें: अकेले थीम वाले शब्द पहचानें, या दोस्तों के साथ एक डिवाइस पर या ऑनलाइन खेलें, या एक-दूसरे के लिए शब्द चुनें।",
   "about": [
-    "Hangman is the classic word-guessing game. A word is hidden behind blank tiles; guess it one letter at a time. Every right letter appears in its places, every wrong one adds a part to the gallows, and six wrong letters lose the word.",
-    "Play alone against the gallows with words from eight themes, such as animals, food or music, and the theme shown as a clue. Or play with friends on one device or online: take turns guessing, score a point for every time your letter appears, and three more for revealing the last letter.",
-    "In versus mode, each player sets a word for the others to guess. Set words must be real words from the dictionary, four to twelve letters long, and the setter scores for every wrong guess and three more if the word survives. Hangman is played in English and Bulgarian."
+    "हैंगमैन शब्द बूझने का पुराना खेल है। एक शब्द ख़ाली टाइलों के पीछे छिपा है; उसे एक-एक अक्षर करके बूझें। हर सही अक्षर अपनी जगहों पर दिख जाता है, हर ग़लत अक्षर फाँसी में एक हिस्सा जोड़ता है, और छह ग़लत अक्षरों पर शब्द हाथ से जाता है।",
+    "जानवर, खाना या संगीत जैसी आठ थीमों के शब्दों के साथ अकेले फाँसी के ख़िलाफ़ खेलें, थीम संकेत के रूप में दिखती है। या दोस्तों के साथ एक डिवाइस पर या ऑनलाइन खेलें: बारी-बारी से बूझें, आपका अक्षर जितनी बार आए उतने अंक पाएँ, और आख़िरी अक्षर खोलने पर तीन और।",
+    "आमने-सामने वाले मोड में हर खिलाड़ी दूसरों के बूझने के लिए एक शब्द चुनता है। चुने गए शब्द शब्दकोश के असली शब्द होने चाहिए, चार से बारह अक्षरों के, और चुनने वाले को हर ग़लत अंदाज़े पर अंक मिलता है और अगर शब्द बच जाए तो तीन और। हैंगमैन अंग्रेज़ी और बल्गेरियाई में खेला जाता है।"
   ],
   "howToPlay": [
-    "Choose the language of the words, how many words, and whether to use the themed packs or set words for each other.",
-    "On your turn, pick a letter. If it's in the word, it shows in every place it appears and you guess again.",
-    "If it isn't, a part is added to the gallows and the turn passes on. Six wrong letters and the word is lost.",
-    "With others, a right letter scores a point for each time it appears, and revealing the last letter scores three more.",
-    "In versus, the setter scores a point for each wrong letter and three if the word survives. The most points win."
+    "शब्दों की भाषा चुनें, कितने शब्द, और यह कि थीम वाले पैक इस्तेमाल करने हैं या एक-दूसरे के लिए शब्द चुनने हैं।",
+    "अपनी बारी पर एक अक्षर चुनें। अगर वह शब्द में है, तो जहाँ-जहाँ आता है वहाँ दिख जाता है और आप फिर बूझते हैं।",
+    "अगर नहीं है, तो फाँसी में एक हिस्सा जुड़ता है और बारी आगे जाती है। छह ग़लत अक्षर और शब्द हाथ से गया।",
+    "दूसरों के साथ, सही अक्षर जितनी बार आए उतने अंक देता है, और आख़िरी अक्षर खोलने पर तीन और।",
+    "आमने-सामने में, शब्द चुनने वाले को हर ग़लत अक्षर पर एक अंक और शब्द बचने पर तीन मिलते हैं। सबसे ज़्यादा अंक वाला जीतता है।"
   ],
   "controls": [
-    "Phones and tablets: tap the letters on the on-screen keyboard.",
-    "Keyboard: type a letter. In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Bulgarian has two on-screen layouts, phonetic and БДС; the choice is kept on this device.",
-    "To set a word in versus, type it in the box and press Enter."
+    "फ़ोन और टैबलेट: स्क्रीन वाले कीबोर्ड पर अक्षर टैप करें।",
+    "कीबोर्ड: एक अक्षर टाइप करें। बल्गेरियाई में, सिरिलिक के बिना कीबोर्ड ध्वनि के हिसाब से टाइप करता है (A से А बनता है)।",
+    "बल्गेरियाई के स्क्रीन वाले दो लेआउट हैं, ध्वन्यात्मक और БДС; आपकी पसंद इसी डिवाइस पर रखी जाती है।",
+    "आमने-सामने में शब्द चुनने के लिए उसे बॉक्स में टाइप करें और Enter दबाएँ।"
   ],
   "tips": [
-    "Start with common letters: in English E, A, I, O, S, R and T.",
-    "Use the theme: a five-letter animal narrows things down fast.",
-    "Look at the shape: a word ending in a double letter or with one vowel left often has only a few answers.",
-    "In versus, set words with rare letters (J, Q, X, Z) and few vowels.",
-    "Short words are harder than long ones: there are fewer letters to find and many possible answers."
+    "आम अक्षरों से शुरू करें: अंग्रेज़ी में E, A, I, O, S, R और T।",
+    "थीम का फ़ायदा उठाएँ: पाँच अक्षरों का जानवर विकल्प जल्दी कम कर देता है।",
+    "शब्द का आकार देखें: दोहरे अक्षर पर ख़त्म होने वाले या एक स्वर बचे शब्द के अक्सर कुछ ही जवाब होते हैं।",
+    "आमने-सामने में दुर्लभ अक्षरों (J, Q, X, Z) और कम स्वरों वाले शब्द चुनें।",
+    "छोटे शब्द लंबे शब्दों से कठिन होते हैं: खोजने को कम अक्षर होते हैं और संभावित जवाब बहुत।"
   ],
   "faq": [
     {
-      "question": "Is Hangman free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या हैंगमैन मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "How many wrong guesses do I get?",
-      "answer": "Six. Each wrong letter adds a part to the gallows: head, body, two arms and two legs."
+      "question": "कितने ग़लत अंदाज़े मिलते हैं?",
+      "answer": "छह। हर ग़लत अक्षर फाँसी में एक हिस्सा जोड़ता है: सिर, धड़, दो बाँहें और दो टाँगें।"
     },
     {
-      "question": "Can I set any word in versus?",
-      "answer": "It has to be a real word from the game's dictionary in that language, four to twelve letters, and not an offensive word."
+      "question": "क्या आमने-सामने में कोई भी शब्द चुन सकते हैं?",
+      "answer": "उसे उस भाषा में खेल के शब्दकोश का असली शब्द होना चाहिए, चार से बारह अक्षरों का, और अपमानजनक नहीं।"
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their word packs."
+      "question": "किन भाषाओं में खेल सकते हैं?",
+      "answer": "अभी अंग्रेज़ी और बल्गेरियाई में। और भाषाएँ अपने शब्द-पैकों के साथ आएँगी।"
     },
     {
-      "question": "How do I win alone?",
-      "answer": "Solve more than half of the words in the game."
+      "question": "अकेले कैसे जीतें?",
+      "answer": "खेल के आधे से ज़्यादा शब्द हल करें।"
     }
   ],
   "ui": {
@@ -61,7 +61,7 @@
     "themeJobs": "पेशे",
     "themeTravel": "यात्रा",
     "themeMusic": "संगीत",
-    "missesLeft": "बचे गलत अनुमान: {n}",
+    "missesLeft": "बचे ग़लत अनुमान: {n}",
     "wordLabel": "शब्द: {total} में से {shown} अक्षर दिख रहे हैं",
     "choosing": "शब्द चुन रहे हैं: {name}",
     "setPrompt": "दूसरों के लिए शब्द चुनने की आपकी बारी है।",

@@ -1,47 +1,47 @@
 {
   "name": "मिनी गोल्फ़",
   "tagline": "मोड़, बंपर, रैंप और पानी वाले अठारह होल।",
-  "description": "ब्राउज़र में मुफ़्त मिनी गोल्फ़ खेलें: रैंप, बंपर, रेत और पानी वाले 18 मौलिक होल, अकेले बॉट्स के विरुद्ध, एक डिवाइस पर या आठ तक ऑनलाइन।",
+  "description": "ब्राउज़र में मुफ़्त मिनी गोल्फ़ खेलें: रैंप, बंपर, रेत और पानी वाले 18 मौलिक होल, अकेले बॉट्स के ख़िलाफ़, एक डिवाइस पर या आठ तक ऑनलाइन।",
   "about": [
-    "Mini Golf is a round of putting on kefche's own course of 18 holes. Pull back and let go to putt: the further you pull, the harder the ball goes, and its line is drawn while you aim. The ball rolls, slows, bounces off the rails and posts, and drops in when it reaches the cup gently enough.",
-    "Every hole has its own trick. Round a corner, through a narrow gate, over a bridge with water on both sides, up a ramp that rolls a weak putt back, across a green that leans, or into a funnel that helps you in. Bumpers kick the ball away harder than it came, sand stops it short, and water sends it back to where you putted from, with a stroke added.",
-    "Play the full 18 or the front nine, alone against bots of three strengths, passing one device round, or online with up to eight. Take turns as on a real course, or all putt the same hole at once for a faster round. Fewest strokes wins."
+    "मिनी गोल्फ़ kefche के अपने 18 होल वाले कोर्स पर पटिंग का एक राउंड है। पट करने के लिए पीछे खींचें और छोड़ दें: जितना ज़्यादा खींचेंगे, गेंद उतनी ज़ोर से जाएगी, और निशाना लगाते समय उसकी लाइन दिखती है। गेंद लुढ़कती है, धीमी होती है, रेलिंगों और खंभों से टकराकर लौटती है, और कप तक काफ़ी धीरे पहुँचे तो अंदर गिर जाती है।",
+    "हर होल की अपनी तरकीब है। किसी कोने के चारों ओर, किसी सँकरे गेट से, दोनों ओर पानी वाले पुल के ऊपर से, ऐसे रैंप पर जो कमज़ोर पट को वापस लुढ़का दे, झुके हुए ग्रीन के आर-पार, या ऐसी कीप में जो अंदर जाने में मदद करे। बंपर गेंद को आने से ज़्यादा ज़ोर से दूर फेंकते हैं, रेत उसे पहले ही रोक देती है, और पानी उसे वहीं लौटा देता है जहाँ से आपने पट किया था, एक स्ट्रोक जोड़कर।",
+    "पूरे 18 खेलें या पहले नौ, तीन ताक़तों वाले बॉट्स के ख़िलाफ़ अकेले, एक डिवाइस घुमाते हुए, या ऑनलाइन आठ लोगों तक के साथ। असली कोर्स की तरह बारी-बारी से खेलें, या जल्दी के राउंड के लिए सब एक साथ एक ही होल पर पट करें। सबसे कम स्ट्रोक वाला जीतता है।"
   ],
   "howToPlay": [
-    "Pull back from anywhere on the green and let go: the ball goes the other way, harder the further you pull.",
-    "Or set the direction and power with the sliders and press Putt.",
-    "Hole out in as few strokes as you can. Each hole shows its par, the strokes a good round takes.",
-    "Water sends the ball back to where you putted from, with a stroke added. After six putts the ball is picked up and scores seven.",
-    "After the last hole, the fewest strokes wins."
+    "ग्रीन पर कहीं से भी पीछे खींचें और छोड़ दें: गेंद दूसरी ओर जाती है, जितना ज़्यादा खींचें उतनी ज़ोर से।",
+    "या स्लाइडरों से दिशा और ताक़त तय करें और “पट करें” दबाएँ।",
+    "जितने कम स्ट्रोक में हो सके, गेंद होल में डालें। हर होल अपना पार दिखाता है, यानी एक अच्छे राउंड में लगने वाले स्ट्रोक।",
+    "पानी गेंद को वहीं लौटा देता है जहाँ से आपने पट किया था, एक स्ट्रोक जोड़कर। छह पट के बाद गेंद उठा ली जाती है और सात गिने जाते हैं।",
+    "आख़िरी होल के बाद सबसे कम स्ट्रोक वाला जीतता है।"
   ],
   "controls": [
-    "Phones and tablets: press on the green, pull back and let go. Pull back to where you started to cancel.",
-    "Mouse: the same, pressing and dragging.",
-    "Keyboard: Tab to the Direction and Power sliders and use the arrow keys, then Tab to Putt and press Enter or Space."
+    "फ़ोन और टैबलेट: ग्रीन पर दबाएँ, पीछे खींचें और छोड़ दें। रद्द करने के लिए वहीं वापस खींचें जहाँ से शुरू किया था।",
+    "माउस: यही, दबाकर और खींचकर।",
+    "कीबोर्ड: Tab से दिशा और ताक़त के स्लाइडरों तक जाएँ और तीर कुंजियाँ इस्तेमाल करें, फिर Tab से “पट करें” तक जाकर Enter या Space दबाएँ।"
   ],
   "tips": [
-    "Aim to stop the ball just past the cup rather than short: a ball that doesn't reach it never goes in.",
-    "Use the rails: a ball bounces off at the angle it came in, so you can bank it round a corner.",
-    "On a slope, aim uphill of the cup and let the slope bring the ball down to it.",
-    "Over water, give the ball enough to clear it: the bridge is narrower than it looks.",
-    "A hard putt rolls over the cup without dropping. Gentle is good near the hole."
+    "गेंद को कप से थोड़ा पहले नहीं, थोड़ा आगे रोकने का लक्ष्य रखें: जो गेंद वहाँ तक पहुँचती ही नहीं, वह कभी अंदर नहीं जाती।",
+    "रेलिंगों का इस्तेमाल करें: गेंद जिस कोण से आती है उसी से लौटती है, इसलिए आप उसे टकराकर कोने के पार भेज सकते हैं।",
+    "ढलान पर कप से ऊपर की ओर निशाना लगाएँ और ढलान को गेंद नीचे कप तक लाने दें।",
+    "पानी के ऊपर गेंद को पार करने लायक़़ ताक़त दें: पुल जितना दिखता है उससे सँकरा है।",
+    "ज़ोरदार पट कप के ऊपर से बिना गिरे लुढ़क जाता है। होल के पास हल्का ही अच्छा है।"
   ],
   "faq": [
     {
-      "question": "Is Mini Golf free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या मिनी गोल्फ़ मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "Can the balls hit each other?",
-      "answer": "No. Each player's ball rolls on its own, so nobody can knock yours away, even when everyone putts at once."
+      "question": "क्या गेंदें आपस में टकरा सकती हैं?",
+      "answer": "नहीं। हर खिलाड़ी की गेंद अपने आप लुढ़कती है, इसलिए कोई आपकी गेंद को हटा नहीं सकता, तब भी जब सब एक साथ पट करें।"
     },
     {
-      "question": "What does putting together mean?",
-      "answer": "Everyone plays the same hole at the same time, each at their own pace, and the next hole starts when all are in. It makes a round with many players much quicker."
+      "question": "साथ में पट करने का क्या मतलब है?",
+      "answer": "सब एक ही समय पर एक ही होल खेलते हैं, हर कोई अपनी रफ़्तार से, और अगला होल तब शुरू होता है जब सबकी गेंद अंदर हो। इससे कई खिलाड़ियों वाला राउंड कहीं जल्दी होता है।"
     },
     {
-      "question": "Why didn't my ball drop?",
-      "answer": "A ball has to reach the cup gently to drop in. One that's going too fast rolls straight over unless it hits the cup dead centre."
+      "question": "मेरी गेंद अंदर क्यों नहीं गिरी?",
+      "answer": "अंदर गिरने के लिए गेंद को कप तक धीरे पहुँचना होता है। बहुत तेज़ गेंद सीधे ऊपर से लुढ़क जाती है, जब तक वह कप के ठीक बीच में न लगे।"
     }
   ],
   "ui": {

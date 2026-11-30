@@ -3,49 +3,49 @@
   "tagline": "पाँच सेकंड में आप कितनी बार टैप कर सकते हैं?",
   "description": "टैप फ़्रेंज़ी मुफ़्त खेलें: पाँच सेकंड तक जितना तेज़ हो सके टैप करें। दो उँगलियों से, अपना रिकॉर्ड तोड़ें या दोस्तों से ऑनलाइन रेस करें।",
   "about": [
-    "Tap Frenzy is five seconds of pure speed. Your first tap starts the clock, and every tap after it adds one to your count until the time runs out. That's the whole game: how many times can you tap in five seconds?",
-    "It's harder to keep up than it sounds. Most people manage six or seven taps a second at the start and slow down as their hand tires, so the trick is a relaxed, steady rhythm. On a phone you can use two fingers, alternating, which is usually faster than one.",
-    "The game is fair about speed: taps closer together than a twentieth of a second don't count, and tapping so perfectly evenly that only a machine could do it voids the run. Your best is kept on this device, and you can race friends online to see whose fingers are quickest."
+    "टैप फ़्रेंज़ी पाँच सेकंड की ख़ालिस रफ़्तार है। आपका पहला टैप घड़ी शुरू करता है, और उसके बाद का हर टैप समय ख़त्म होने तक आपकी गिनती में एक जोड़ता है। बस यही पूरा खेल है: पाँच सेकंड में आप कितनी बार टैप कर सकते हैं?",
+    "यह जितना लगता है, उससे टिके रहना मुश्किल है। ज़्यादातर लोग शुरू में हर सेकंड छह या सात टैप कर पाते हैं और हाथ थकने के साथ धीमे हो जाते हैं, इसलिए तरकीब एक ढीली, स्थिर लय है। फ़ोन पर आप दो उँगलियाँ बारी-बारी से इस्तेमाल कर सकते हैं, जो आम तौर पर एक से तेज़ है।",
+    "खेल रफ़्तार के मामले में निष्पक्ष है: एक सेकंड के बीसवें हिस्से से कम अंतर वाले टैप नहीं गिने जाते, और इतनी एक़दम बराबर टैपिंग जो सिर्फ़ मशीन कर सके, दौर रद्द कर देती है। आपका सर्वश्रेष्ठ इसी डिवाइस पर रखा जाता है, और आप ऑनलाइन दोस्तों से रेस लगाकर देख सकते हैं कि किसकी उँगलियाँ सबसे तेज़ हैं।"
   ],
   "howToPlay": [
-    "Press Start, then tap the big pad. Your first tap starts five seconds.",
-    "Keep tapping as fast as you can until the bar runs out.",
-    "Every tap counts one, unless it comes less than a twentieth of a second after the last.",
-    "When time is up you see your taps and your taps per second."
+    "“शुरू करें” दबाएँ, फिर बड़ा पैड टैप करें। आपका पहला टैप पाँच सेकंड शुरू करता है।",
+    "पट्टी ख़त्म होने तक जितनी तेज़ी से हो सके टैप करते रहें।",
+    "हर टैप एक गिना जाता है, जब तक वह पिछले के एक सेकंड के बीसवें हिस्से से कम बाद न आए।",
+    "समय ख़त्म होने पर आपको अपने टैप और हर सेकंड के टैप दिखते हैं।"
   ],
   "controls": [
-    "Phones and tablets: tap the pad. Two fingers, one after the other, both count.",
-    "Mouse: click the pad. Each press counts as it goes down.",
-    "Keyboard: press Space or Enter again and again (holding a key down doesn't repeat).",
-    "Pause or start again from the bar above the game. Pausing calls off the run in play."
+    "फ़ोन और टैबलेट: पैड टैप करें। एक के बाद एक दो उँगलियाँ, दोनों गिनी जाती हैं।",
+    "माउस: पैड पर क्लिक करें। हर दबाव नीचे जाते ही गिना जाता है।",
+    "कीबोर्ड: Space या Enter बार-बार दबाएँ (कुंजी दबाए रखने से दोहराव नहीं होता)।",
+    "खेल के ऊपर की पट्टी से रोकें या फिर से शुरू करें। रोकने पर चल रहा दौर रद्द हो जाता है।"
   ],
   "tips": [
-    "Use two fingers and alternate them: it's faster than one finger.",
-    "Stay relaxed. A tense hand tires before the five seconds are up.",
-    "Tap close to the screen with small movements rather than lifting your finger high.",
-    "Rest your phone on a table so it doesn't move as you tap.",
-    "Your first tap starts the clock, so get comfortable before you begin."
+    "दो उँगलियाँ इस्तेमाल करें और उन्हें बारी-बारी से चलाएँ: यह एक उँगली से तेज़ है।",
+    "ढीले रहें। तना हुआ हाथ पाँच सेकंड पूरे होने से पहले थक जाता है।",
+    "उँगली ऊँची उठाने के बजाय स्क्रीन के पास छोटी-छोटी हरकतों से टैप करें।",
+    "फ़ोन को मेज़ पर रखें ताकि टैप करते समय वह हिले नहीं।",
+    "आपका पहला टैप घड़ी शुरू करता है, इसलिए शुरू करने से पहले आराम से बैठ जाएँ।"
   ],
   "faq": [
     {
-      "question": "Is Tap Frenzy free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "क्या टैप फ़्रेंज़ी मुफ़्त है?",
+      "answer": "हाँ। kefche मुफ़्त है, बिना विज्ञापन, और खेलने के लिए खाते की ज़रूरत नहीं।"
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 30 to 40 taps in five seconds is typical. Over 50 is very fast, usually with two fingers."
+      "question": "अच्छा स्कोर कितना होता है?",
+      "answer": "पाँच सेकंड में लगभग 30 से 40 टैप आम हैं। 50 से ज़्यादा बहुत तेज़ है, आम तौर पर दो उँगलियों से।"
     },
     {
-      "question": "Why didn't some taps count?",
-      "answer": "Taps less than a twentieth of a second after the one before don't count, because no finger moves that fast: they're usually a bounce or a double touch."
+      "question": "कुछ टैप क्यों नहीं गिने गए?",
+      "answer": "पिछले टैप के एक सेकंड के बीसवें हिस्से से कम बाद के टैप नहीं गिने जाते, क्योंकि कोई उँगली इतनी तेज़ नहीं चलती: वे आम तौर पर उछाल या दोहरा स्पर्श होते हैं।"
     },
     {
-      "question": "Why was my run not counted?",
-      "answer": "If twenty or more taps are spaced so evenly that they vary by less than three thousandths of a second, the game treats it as an autoclicker. No person taps that steadily."
+      "question": "मेरा दौर क्यों नहीं गिना गया?",
+      "answer": "अगर बीस या ज़्यादा टैप इतने बराबर अंतर पर हों कि उनमें एक सेकंड के तीन हज़ारवें हिस्से से कम का फ़र्क़ हो, तो खेल उसे ऑटोक्लिकर मानता है। कोई इंसान इतनी स्थिरता से टैप नहीं करता।"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room has five seconds from their own first tap. The most taps wins."
+      "question": "रेस कैसे होती है?",
+      "answer": "रूम में हर किसी के पास अपने पहले टैप से पाँच सेकंड होते हैं। सबसे ज़्यादा टैप वाला जीतता है।"
     }
   ],
   "ui": {
