@@ -3,49 +3,49 @@
   "tagline": "Сколько нажатий вы успеете за пять секунд?",
   "description": "Играйте в «Бешеный тап» бесплатно: нажимайте как можно быстрее пять секунд. Двумя пальцами, ради рекорда или в онлайн-гонке с друзьями.",
   "about": [
-    "Tap Frenzy is five seconds of pure speed. Your first tap starts the clock, and every tap after it adds one to your count until the time runs out. That's the whole game: how many times can you tap in five seconds?",
-    "It's harder to keep up than it sounds. Most people manage six or seven taps a second at the start and slow down as their hand tires, so the trick is a relaxed, steady rhythm. On a phone you can use two fingers, alternating, which is usually faster than one.",
-    "The game is fair about speed: taps closer together than a twentieth of a second don't count, and tapping so perfectly evenly that only a machine could do it voids the run. Your best is kept on this device, and you can race friends online to see whose fingers are quickest."
+    "Бешеный тап — пять секунд чистой скорости. Первое нажатие запускает время, а каждое следующее прибавляет единицу к счёту, пока время не выйдет. Вот и вся игра: сколько раз вы успеете нажать за пять секунд?",
+    "Держать темп сложнее, чем кажется. Большинство людей поначалу делают шесть-семь нажатий в секунду и замедляются, когда рука устаёт, так что секрет — расслабленный ровный ритм. На телефоне можно попеременно работать двумя пальцами, обычно это быстрее одного.",
+    "Игра честна к скорости: нажатия чаще одного в двадцатую долю секунды не засчитываются, а настолько идеально ровные нажатия, что на такое способна только машина, аннулируют попытку. Рекорд хранится на этом устройстве, а с друзьями можно соревноваться онлайн, чтобы узнать, чьи пальцы быстрее."
   ],
   "howToPlay": [
-    "Press Start, then tap the big pad. Your first tap starts five seconds.",
-    "Keep tapping as fast as you can until the bar runs out.",
-    "Every tap counts one, unless it comes less than a twentieth of a second after the last.",
-    "When time is up you see your taps and your taps per second."
+    "Нажмите «Старт», затем жмите на большую панель. Первое нажатие запускает пять секунд.",
+    "Жмите как можно быстрее, пока полоска не кончится.",
+    "Каждое нажатие — единица, если только оно не пришло меньше чем через двадцатую долю секунды после предыдущего.",
+    "Когда время выйдет, вы увидите число нажатий и нажатия в секунду."
   ],
   "controls": [
-    "Phones and tablets: tap the pad. Two fingers, one after the other, both count.",
-    "Mouse: click the pad. Each press counts as it goes down.",
-    "Keyboard: press Space or Enter again and again (holding a key down doesn't repeat).",
-    "Pause or start again from the bar above the game. Pausing calls off the run in play."
+    "Телефоны и планшеты: жмите на панель. Засчитываются оба пальца, один за другим.",
+    "Мышь: щёлкайте по панели. Каждое нажатие считается в момент, когда кнопка опускается.",
+    "Клавиатура: снова и снова нажимайте пробел или Enter (удержание клавиши не повторяет).",
+    "Пауза и новый старт — в панели над игрой. Пауза отменяет текущую попытку."
   ],
   "tips": [
-    "Use two fingers and alternate them: it's faster than one finger.",
-    "Stay relaxed. A tense hand tires before the five seconds are up.",
-    "Tap close to the screen with small movements rather than lifting your finger high.",
-    "Rest your phone on a table so it doesn't move as you tap.",
-    "Your first tap starts the clock, so get comfortable before you begin."
+    "Работайте двумя пальцами попеременно: это быстрее одного пальца.",
+    "Расслабьтесь. Напряжённая рука устаёт раньше, чем пройдут пять секунд.",
+    "Жмите близко к экрану маленькими движениями, а не поднимайте палец высоко.",
+    "Положите телефон на стол, чтобы он не двигался, пока вы жмёте.",
+    "Первое нажатие запускает время, так что устройтесь поудобнее до начала."
   ],
   "faq": [
     {
-      "question": "Is Tap Frenzy free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Бешеный тап» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 30 to 40 taps in five seconds is typical. Over 50 is very fast, usually with two fingers."
+      "question": "Какой результат хороший?",
+      "answer": "Обычно 30–40 нажатий за пять секунд. Больше 50 — очень быстро, как правило двумя пальцами."
     },
     {
-      "question": "Why didn't some taps count?",
-      "answer": "Taps less than a twentieth of a second after the one before don't count, because no finger moves that fast: they're usually a bounce or a double touch."
+      "question": "Почему некоторые нажатия не засчитались?",
+      "answer": "Нажатия, пришедшие меньше чем через двадцатую долю секунды после предыдущего, не засчитываются: так быстро не двигается ни один палец, обычно это дребезг или двойное касание."
     },
     {
-      "question": "Why was my run not counted?",
-      "answer": "If twenty or more taps are spaced so evenly that they vary by less than three thousandths of a second, the game treats it as an autoclicker. No person taps that steadily."
+      "question": "Почему попытку не засчитали?",
+      "answer": "Если двадцать и больше нажатий разделены настолько ровно, что разброс меньше трёх тысячных секунды, игра считает это автокликером. Так ровно никто не жмёт."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room has five seconds from their own first tap. The most taps wins."
+      "question": "Как устроены гонки?",
+      "answer": "У каждого в комнате пять секунд с собственного первого нажатия. Побеждает больше всего нажатий."
     }
   ],
   "ui": {

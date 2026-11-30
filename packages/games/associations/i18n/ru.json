@@ -3,44 +3,44 @@
   "tagline": "Напишите слово, которое напишут все, и получайте очки за совпадения.",
   "description": "Играйте в «Ассоциации» бесплатно: 2–8 игроков видят слово и пишут то, что напишут другие, с очком за каждое совпадение. С ботами, вдвоём или онлайн.",
   "about": [
-    "Associations is a quick party game of thinking alike, for 2 to 8 players. Each round shows a word, like Beach or Winter, and everyone writes the first word they think the others will write.",
-    "You score a point for every other player who wrote the same word as you: sand and sand match, and so do Ice cream and ice-cream, since case, spaces and accents don't count. Nobody wins by being clever; you win by being in tune.",
-    "Play 5 or 8 rounds; the most points win, and a tie is shared. Online, every answer is held on our server until everyone has written, so nobody can copy."
+    "Ассоциации — быстрая компанейская игра на то, чтобы думать одинаково, для 2–8 игроков. Каждый раунд показывает слово, например «Пляж» или «Зима», и все пишут первое слово, которое, по их мнению, напишут остальные.",
+    "Вы получаете очко за каждого другого игрока, написавшего то же слово: «песок» и «песок» совпадают, как и «Мороженое» с «мороженое», потому что регистр, пробелы и ударения не важны. Хитрость не помогает; побеждает тот, кто на одной волне с остальными.",
+    "Играйте 5 или 8 раундов; побеждает больше всего очков, ничья делится. Онлайн каждый ответ хранится на нашем сервере, пока все не напишут, так что списать нельзя."
   ],
   "howToPlay": [
-    "Choose the language of the words and 5 or 8 rounds, then Play vs bots, Play on this device, or create a room.",
-    "Read the word, then write the one you think everyone else will write, and press Send.",
-    "Your word stays hidden until everyone has written; then all are shown.",
-    "You get a point for each other player who wrote the same word.",
-    "After the last round, the most points win."
+    "Выберите язык слов и 5 или 8 раундов, затем «Играть с ботами», «Играть на этом устройстве» или создайте комнату.",
+    "Прочитайте слово, напишите то, которое, по-вашему, напишут все остальные, и нажмите «Отправить».",
+    "Ваше слово скрыто, пока не напишут все; затем все слова открываются.",
+    "Вы получаете очко за каждого другого игрока, написавшего то же слово.",
+    "После последнего раунда побеждает тот, у кого больше очков."
   ],
   "controls": [
-    "Phones and tablets: tap the field, type your word, then Send.",
-    "Mouse and keyboard: type your word and press Enter.",
-    "Letters, digits, spaces, apostrophes and hyphens, up to 24."
+    "Телефоны и планшеты: нажмите на поле, напечатайте слово, затем «Отправить».",
+    "Мышь и клавиатура: напечатайте слово и нажмите Enter.",
+    "Буквы, цифры, пробелы, апострофы и дефисы, до 24 знаков."
   ],
   "tips": [
-    "Go for the obvious: the most common word is usually the best.",
-    "Watch what the others wrote before: some players think alike.",
-    "One word is safer than two.",
-    "Bots know the most common associations; hard ones go straight for them."
+    "Выбирайте очевидное: самое частое слово обычно и самое удачное.",
+    "Следите, что писали остальные раньше: некоторые игроки думают похоже.",
+    "Одно слово надёжнее двух.",
+    "Боты знают самые частые ассоциации; сложные сразу выбирают их."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Do spelling and capitals matter?",
-      "answer": "Capitals, spaces, hyphens and accents on Latin letters don't. Spelling does: write the word as the others would."
+      "question": "Важны ли правописание и заглавные буквы?",
+      "answer": "Заглавные, пробелы, дефисы и диакритика в латинских буквах — нет. Правописание — да: пишите слово так, как написали бы другие."
     },
     {
-      "question": "Which languages are there?",
-      "answer": "English and Bulgarian words for now; more languages are coming."
+      "question": "Какие языки есть?",
+      "answer": "Пока слова на английском и болгарском; другие языки появятся."
     },
     {
-      "question": "Can others see my word first?",
-      "answer": "No. Online, every answer is held on our server until everyone has written."
+      "question": "Видят ли другие моё слово раньше времени?",
+      "answer": "Нет. Онлайн каждый ответ хранится на нашем сервере, пока не напишут все."
     }
   ],
   "ui": {

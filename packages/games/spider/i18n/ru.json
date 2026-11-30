@@ -3,49 +3,49 @@
   "tagline": "Две колоды, десять столбцов: соберите восемь рядов от короля до туза.",
   "description": "Играйте в «Паука» бесплатно: 1, 2 или 4 масти, отмена хода и компактные карты для телефона. В одиночку на время или в гонке с друзьями онлайн.",
   "about": [
-    "Spider is the solitaire played with two decks: 104 cards in ten columns. The first four columns get six cards and the rest five, only the top card face up, and the other 50 cards wait in the stock. The goal is to build eight complete runs, king down to ace in one suit, which then leave the table.",
-    "You can put any card on a card one rank higher, whatever its suit. But only a run that's all one suit, in order, can be moved together, so mixing suits gets in your way later. Any card or run can go into an empty column. When you're stuck, deal from the stock: one new card on every column, as long as none of them is empty.",
-    "With one suit, Spider is a relaxed game you'll usually win. With two suits it takes thought, and with four it's one of the hardest solitaires there is. Undo takes back your last move. Play alone against the clock, or race friends online on the same deal."
+    "Паук — пасьянс на две колоды: 104 карты в десяти столбцах. В первые четыре столбца сдаётся по шесть карт, в остальные — по пять, открыта только верхняя, а остальные 50 карт ждут в запасе. Цель — собрать восемь полных последовательностей от короля до туза одной масти, которые затем уходят со стола.",
+    "Любую карту можно положить на карту на ранг старше, какой бы масти она ни была. Но переносить вместе можно только последовательность одной масти по порядку, так что смешение мастей потом мешает. В пустой столбец можно положить любую карту или последовательность. Когда ходов нет, раздайте из запаса: по новой карте на каждый столбец, если ни один не пуст.",
+    "С одной мастью Паук — спокойный пасьянс, который обычно сходится. С двумя он требует размышлений, а с четырьмя это один из самых трудных пасьянсов. «Отменить» возвращает последний ход. Играйте в одиночку на время или соревнуйтесь с друзьями онлайн на одной раскладке."
   ],
   "howToPlay": [
-    "Choose 1, 2 or 4 suits.",
-    "Put a card on one a rank higher, of any suit. Move several cards together only when they're one suit in order.",
-    "Any card or run can go into an empty column.",
-    "Tap the stock to deal one card onto each column (no column may be empty).",
-    "A run from king to ace in one suit leaves the table. Clear eight runs to win."
+    "Выберите 1, 2 или 4 масти.",
+    "Кладите карту на карту рангом выше любой масти. Переносите несколько карт вместе, только если они одной масти и по порядку.",
+    "В пустой столбец можно положить любую карту или последовательность.",
+    "Нажмите на запас, чтобы раздать по карте на каждый столбец (пустых столбцов быть не должно).",
+    "Последовательность от короля до туза одной масти уходит со стола. Соберите восемь, чтобы победить."
   ],
   "controls": [
-    "Phones and tablets: tap a card to pick up the run from it, then tap the column it goes on. Tap a picked card again to send it to the best column.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the cards and the stock; Enter picks up and puts down.",
-    "Undo takes back a move (not in races). New game goes back to the choices."
+    "Телефоны и планшеты: нажмите на карту, чтобы взять последовательность с неё, затем на столбец, куда её положить. Нажмите на взятую карту ещё раз, чтобы отправить её в лучший столбец.",
+    "Мышь: то же самое щелчками.",
+    "Клавиатура: Tab переходит по картам и запасу; Enter берёт и кладёт.",
+    "«Отменить» возвращает ход (кроме гонок). «Новая игра» возвращает к выбору."
   ],
   "tips": [
-    "Build in one suit whenever you can: a mixed run can't be moved as a whole.",
-    "An empty column is your most valuable space: use it to rearrange, not to park a single card.",
-    "Turn up face-down cards early, before the stock runs out.",
-    "Deal only when you've done what you can: every deal covers all ten columns."
+    "Стройте в одной масти, когда только можно: смешанную последовательность нельзя перенести целиком.",
+    "Пустой столбец — самое ценное место: используйте его для перестройки, а не чтобы припарковать одну карту.",
+    "Открывайте закрытые карты пораньше, пока запас не кончился.",
+    "Раздавайте, только сделав всё возможное: каждая раздача накрывает все десять столбцов."
   ],
   "faq": [
     {
-      "question": "Is Spider free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли раскладывать Паука бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "How many suits should I choose?",
-      "answer": "One suit for a relaxed game, two for a challenge, four for one of the hardest solitaires there is."
+      "question": "Сколько мастей выбрать?",
+      "answer": "Одну — для спокойной игры, две — для вызова, четыре — для одного из самых трудных пасьянсов."
     },
     {
-      "question": "Why can't I deal?",
-      "answer": "Every column needs at least one card before you deal from the stock."
+      "question": "Почему нельзя раздать?",
+      "answer": "Перед раздачей из запаса в каждом столбце должна быть хотя бы одна карта."
     },
     {
-      "question": "Why is there no undo in races?",
-      "answer": "Undo could show a face-down card and hide it again, which wouldn't be fair when racing on the same deal."
+      "question": "Почему в гонках нет отмены?",
+      "answer": "Отмена могла бы показать закрытую карту и спрятать её снова, а это нечестно, когда все соревнуются на одной раскладке."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same deal and the same suits; the fastest to clear the table takes first place."
+      "question": "Как устроены гонки?",
+      "answer": "Все в комнате получают одну и ту же раскладку и одни и те же масти; кто быстрее очистит стол, тот на первом месте."
     }
   ],
   "ui": {

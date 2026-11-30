@@ -3,45 +3,45 @@
   "tagline": "Восьмёрка: забейте свою группу, а потом чёрный шар.",
   "description": "Играйте в бильярд бесплатно: «восьмёрка» с настоящей физикой шаров, накатом и оттяжкой, против ботов трёх уровней, на одном устройстве или онлайн.",
   "about": [
-    "Billiards is eight-ball pool on a full table in your browser. Aim the cue ball, choose the power and the spin, and shoot. Every ball on the table rolls, collides and bounces off the cushions as real ones do, so a good shot plans where the cue ball stops as well as which ball drops.",
-    "Break the rack, then claim a group: the first ball you pot after the break makes solids (1 to 7) or stripes (9 to 15) yours. Pot every ball of your group and then the black 8 to win. Keep shooting as long as you pot your own balls. Pot the cue ball, miss everything, or hit the other group first, and your opponent gets the cue ball in hand to place anywhere.",
-    "Play against bots of three strengths, pass one device between two, or play a friend online. Alone, practise clearing the whole table with the 8 last in as few shots as you can."
+    "Бильярд — это пул «восьмёрка» на полноразмерном столе прямо в браузере. Нацельте биток, выберите силу и винт и бейте. Каждый шар на столе катится, сталкивается и отскакивает от бортов как настоящий, так что хороший удар продумывает, где остановится биток, а не только какой шар упадёт.",
+    "Разбейте пирамиду и займите группу: первый шар, забитый после разбоя, делает вашими сплошные (с 1 по 7) или полосатые (с 9 по 15). Забейте все шары своей группы, а затем чёрную восьмёрку, чтобы победить. Бейте дальше, пока забиваете свои шары. Забейте биток, ни во что не попадите или сначала заденьте чужую группу — и соперник получит шар в руку, чтобы поставить его куда угодно.",
+    "Играйте с ботами трёх уровней, передавайте одно устройство друг другу или играйте с другом онлайн. В одиночку тренируйтесь очищать весь стол, забивая восьмёрку последней, за как можно меньшее число ударов."
   ],
   "howToPlay": [
-    "Aim by pointing at the table (or dragging on a touch screen). The dotted line shows where the cue ball meets the first ball and where that ball goes.",
-    "Set the power and the spin, then press Shoot. Follow makes the cue ball run on after a hit, draw brings it back.",
-    "After the break, your first potted ball decides your group: solids or stripes.",
-    "Pot all of your group, then the 8. Potting the 8 early, or with a foul, loses.",
-    "A foul gives the other player the cue ball in hand: tap the table to place it."
+    "Цельтесь, указывая на стол (или ведя по сенсорному экрану). Пунктир показывает, где биток встретит первый шар и куда этот шар пойдёт.",
+    "Задайте силу и винт, затем нажмите «Ударить». Накат заставляет биток катиться дальше после удара, оттяжка возвращает его назад.",
+    "После разбоя первый забитый шар определяет вашу группу: сплошные или полосатые.",
+    "Забейте всю свою группу, затем восьмёрку. Восьмёрка, забитая раньше времени или с фолом, — поражение.",
+    "Фол даёт другому игроку шар в руку: коснитесь стола, чтобы поставить его."
   ],
   "controls": [
-    "Phones and tablets: drag on the table to aim; tap to place the cue ball when it's in hand. Use the sliders for power and spin.",
-    "Mouse: point to aim, click to place the cue ball in hand.",
-    "Keyboard: Tab to the Direction, Power and Spin sliders and use the arrow keys, then Tab to Shoot and press Enter or Space."
+    "Телефоны и планшеты: ведите по столу, чтобы целиться; коснитесь, чтобы поставить биток, когда он в руке. Сила и винт — ползунками.",
+    "Мышь: указывайте, чтобы целиться, щёлкните, чтобы поставить биток в руке.",
+    "Клавиатура: Tab к ползункам «Направление», «Сила» и «Винт» и стрелки, затем Tab к «Ударить» и Enter или пробел."
   ],
   "tips": [
-    "Aim at the ghost ball: the cue ball has to touch the object ball on the side away from the pocket.",
-    "Thin cuts need more power and send the cue ball off fast; play them gently near a pocket.",
-    "Use draw to stop the cue ball from following an object ball into the pocket.",
-    "With the cue ball in hand, place it for an easy straight shot rather than a hard long one.",
-    "Leave the 8 near a pocket for when your group is cleared."
+    "Цельтесь в «призрачный шар»: биток должен коснуться прицельного шара с дальней от лузы стороны.",
+    "Тонкие резки требуют больше силы и быстро уводят биток; у лузы играйте их мягко.",
+    "Оттяжка не даст битку уйти в лузу вслед за прицельным шаром.",
+    "С шаром в руке ставьте биток под простой прямой удар, а не под трудный дальний.",
+    "Оставляйте восьмёрку у лузы на то время, когда группа будет очищена."
   ],
   "faq": [
     {
-      "question": "Is Billiards free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в бильярд бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "What happens if the 8 goes down on the break?",
-      "answer": "It goes back on its spot and play goes on. Potting it any other time before your group is cleared loses the game."
+      "question": "Что будет, если восьмёрка упадёт при разбое?",
+      "answer": "Она возвращается на свою отметку, и игра продолжается. Забить её в любой другой момент, пока группа не очищена, — поражение."
     },
     {
-      "question": "What is a foul?",
-      "answer": "Potting the cue ball, hitting no ball at all, or hitting the other player's group (or the 8 too early) first. After a foul, the other player places the cue ball anywhere."
+      "question": "Что такое фол?",
+      "answer": "Забитый биток, удар мимо всех шаров или первое касание чужой группы (или восьмёрки раньше времени). После фола другой игрок ставит биток куда угодно."
     },
     {
-      "question": "Can I practise alone?",
-      "answer": "Yes. Choose one player and clear the table, with the 8 last. Your score is the number of shots you took."
+      "question": "Можно ли тренироваться одному?",
+      "answer": "Да. Выберите одного игрока и очистите стол, забив восьмёрку последней. Ваш результат — число сделанных ударов."
     }
   ],
   "ui": {

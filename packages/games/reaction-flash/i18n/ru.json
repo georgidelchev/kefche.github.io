@@ -3,50 +3,50 @@
   "tagline": "Дождитесь зелёного и жмите. Насколько быстры ваши рефлексы?",
   "description": "Играйте в «Молниеносную реакцию» бесплатно: нажмите, как только поле станет зелёным. Пять раундов, среднее в миллисекундах, одному или в онлайн-гонке.",
   "about": [
-    "Reaction Flash measures one thing: how quickly you respond to what you see. The pad in front of you stays dark for a moment, then flashes bright green. Press it the instant it changes. Five rounds, and your score is your average reaction time in milliseconds, so lower is better.",
-    "The wait before the green is different every round, between one and a half and four seconds, so you can't count your way to a good time. Press too early and it's a false start: that round is played again, and three false starts end the game. Anything faster than a tenth of a second counts as a guess, because nobody sees and reacts that quickly.",
-    "Most people react in about a quarter of a second. Race friends online and you'll all get the same waits at the same moment, so the fastest eyes and fingers win. Your time is measured on your own device, from the frame that shows the green to the moment your press arrives."
+    "Молниеносная реакция измеряет одно: как быстро вы откликаетесь на увиденное. Панель перед вами мгновение остаётся тёмной, затем вспыхивает ярко-зелёным. Нажмите на неё в тот же миг. Пять раундов, и ваш результат — среднее время реакции в миллисекундах, так что чем меньше, тем лучше.",
+    "Ожидание перед зелёным каждый раунд разное, от полутора до четырёх секунд, так что отсчитать хорошее время не получится. Нажмёте слишком рано — это фальстарт: раунд переигрывается, а три фальстарта заканчивают игру. Всё быстрее десятой доли секунды считается догадкой, потому что так быстро никто не видит и не реагирует.",
+    "Большинство людей реагирует примерно за четверть секунды. Соревнуйтесь с друзьями онлайн, и у всех будут одни и те же ожидания в один и тот же момент, так что победят самые быстрые глаза и пальцы. Время измеряется на вашем собственном устройстве — от кадра, показавшего зелёный, до момента, когда пришло ваше нажатие."
   ],
   "howToPlay": [
-    "Press Start. A short break, then the pad goes dark: wait.",
-    "When the pad turns bright green, press it as fast as you can.",
-    "Your reaction time shows, then the next round begins.",
-    "Pressing before the green is a false start: the round is played again. Three false starts end the game.",
-    "After five rounds you get your average, your fastest round and all five times."
+    "Нажмите «Старт». Короткая пауза, затем панель темнеет: ждите.",
+    "Когда панель станет ярко-зелёной, нажмите на неё как можно быстрее.",
+    "Появится ваше время реакции, затем начнётся следующий раунд.",
+    "Нажатие до зелёного — фальстарт: раунд переигрывается. Три фальстарта заканчивают игру.",
+    "После пяти раундов вы получите среднее, самый быстрый раунд и все пять результатов."
   ],
   "controls": [
-    "Phones and tablets: tap anywhere on the pad. It reacts the moment your finger touches, not when you lift it.",
-    "Mouse: press the button down on the pad.",
-    "Keyboard: Space or Enter, with the pad focused (it is when a game starts).",
-    "Pause or start again from the bar above the game. Pausing calls off the round in play."
+    "Телефоны и планшеты: нажмите в любом месте панели. Она реагирует в момент касания, а не когда вы поднимаете палец.",
+    "Мышь: нажмите кнопку на панели.",
+    "Клавиатура: пробел или Enter, когда панель в фокусе (она получает его при старте игры).",
+    "Пауза и новый старт — в панели над игрой. Пауза отменяет текущий раунд."
   ],
   "tips": [
-    "Watch the middle of the pad and keep your finger resting just above it.",
-    "Don't try to guess the timing: the wait is random every round, and early presses cost you a round.",
-    "Play in a quiet moment: you react faster when you're not distracted.",
-    "A screen that refreshes faster can save you a few milliseconds.",
-    "Your best average is kept on this device, so you can see yourself improve."
+    "Смотрите в центр панели и держите палец прямо над ней.",
+    "Не пытайтесь угадать момент: ожидание случайно в каждом раунде, а ранние нажатия стоят раунда.",
+    "Играйте в спокойный момент: без отвлечений вы реагируете быстрее.",
+    "Экран с более высокой частотой обновления может сэкономить несколько миллисекунд.",
+    "Лучшее среднее хранится на этом устройстве, так что вы увидите свой прогресс."
   ],
   "faq": [
     {
-      "question": "Is Reaction Flash free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Молниеносную реакцию» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "What is a good reaction time?",
-      "answer": "Most people average between 200 and 300 milliseconds. Under 200 is very quick."
+      "question": "Какое время реакции хорошее?",
+      "answer": "У большинства людей в среднем 200–300 миллисекунд. Меньше 200 — очень быстро."
     },
     {
-      "question": "Why was my press a false start when the pad was already green?",
-      "answer": "A press within a tenth of a second of the green counts as a false start, because no one can see the change and react that fast: it must have been a guess."
+      "question": "Почему засчитан фальстарт, если панель уже была зелёной?",
+      "answer": "Нажатие в течение десятой доли секунды после зелёного считается фальстартом: никто не успевает так быстро увидеть смену и среагировать, значит, это была догадка."
     },
     {
-      "question": "Are the times accurate?",
-      "answer": "Each time runs from the screen frame that shows the green to the moment your touch, click or key arrives, as your device measures it. Different screens and phones add a little delay, so the leaderboard notes that times are measured on each player's device."
+      "question": "Точны ли результаты?",
+      "answer": "Каждый результат — от кадра экрана, показавшего зелёный, до момента, когда пришло ваше касание, щелчок или клавиша, по измерению вашего устройства. Разные экраны и телефоны добавляют небольшую задержку, поэтому в таблице лидеров отмечено, что время измерено на устройстве каждого игрока."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room plays the same five rounds with the same waits, starting together. The lowest average wins."
+      "question": "Как устроены гонки?",
+      "answer": "Все в комнате играют одни и те же пять раундов с одними и теми же ожиданиями и начинают вместе. Побеждает наименьшее среднее."
     }
   ],
   "ui": {
@@ -59,7 +59,7 @@
     "average": "Среднее",
     "falseStarts": "Фальстарты",
     "ms": "{ms} мс",
-    "press": "Жми!",
+    "press": "Жмите!",
     "wait": "Ждите зелёного…",
     "getReady": "Приготовьтесь",
     "tooSoon": "Слишком рано!",

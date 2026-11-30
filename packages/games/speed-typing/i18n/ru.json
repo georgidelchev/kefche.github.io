@@ -3,50 +3,50 @@
   "tagline": "Наберите отрывок слово за словом: сколько слов в минуту?",
   "description": "Играйте в «Быстрый набор» бесплатно: тест набора на классических и новых текстах, в одиночку или в гонке с друзьями.",
   "about": [
-    "Speed Typing is a typing test and a race: type a passage exactly, word by word, as fast as you can. Your speed is measured in words per minute, counting a word as five characters with spaces, and your accuracy shows how many of your key presses were right.",
-    "The passages come from public-domain classics, such as Jane Austen, Charles Dickens, Lewis Carroll and H. G. Wells, and from short texts written for kefche about everyday things. Choose a short text, a sentence or two, or a whole passage. Speed Typing is played in English and Bulgarian, with Bulgarian classics by Botev, Vazov, Yavorov and Aleko Konstantinov.",
-    "Practise alone and beat your best on this device, or race up to seven friends in a private or public room on the same text. Leaderboards keep the best speeds for each language and length. Speeds are measured on each player's own device."
+    "Быстрый набор — тест скорости печати и гонка: наберите отрывок точно, слово за словом, как можно быстрее. Скорость измеряется в словах в минуту, где слово — пять знаков вместе с пробелами, а точность показывает, какая доля ваших нажатий была верной.",
+    "Отрывки взяты из классики в общественном достоянии — Джейн Остин, Чарльз Диккенс, Льюис Кэрролл, Герберт Уэллс — и из коротких текстов о повседневном, написанных для kefche. Выберите короткий текст, одно-два предложения, или целый отрывок. В быстрый набор играют на английском и болгарском, с болгарской классикой Ботева, Вазова, Яворова и Алеко Константинова.",
+    "Тренируйтесь в одиночку и бейте свой рекорд на этом устройстве или соревнуйтесь с семью друзьями в закрытой или открытой комнате на одном тексте. Таблицы лидеров хранят лучшие скорости для каждого языка и длины. Скорость измеряется на устройстве каждого игрока."
   ],
   "howToPlay": [
-    "Choose a short text or a long one. The text appears with a box to type in below it.",
-    "The clock starts with your first key. Type each word exactly, with its capitals and punctuation, and press Space to go on.",
-    "Each letter shows as you type it: right, wrong, or still to come. A wrong word can't be finished until you fix it.",
-    "The last word needs no space. Your speed is the whole text's characters over your time, and your accuracy counts every wrong key.",
-    "In a race, everyone types the same text, and the fastest speed wins."
+    "Выберите короткий или длинный текст. Появится текст, а под ним поле для ввода.",
+    "Время идёт с первой клавиши. Набирайте каждое слово точно, с заглавными и знаками препинания, и нажимайте пробел, чтобы перейти дальше.",
+    "Каждая буква отображается по мере набора: верная, неверная или ещё впереди. Неверное слово не закончить, пока вы его не исправите.",
+    "После последнего слова пробел не нужен. Скорость — знаки всего текста, делённые на ваше время, а точность учитывает каждое неверное нажатие.",
+    "В гонке все набирают один и тот же текст, и побеждает наибольшая скорость."
   ],
   "controls": [
-    "Use a real keyboard for your best speed; a phone's keyboard works too.",
-    "Backspace takes a letter back. Pasting doesn't work.",
-    "Curly quotes and long dashes from a phone keyboard count as the plain ones.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А)."
+    "Для лучшей скорости используйте настоящую клавиатуру; клавиатура телефона тоже работает.",
+    "Backspace убирает букву. Вставка не работает.",
+    "Типографские кавычки и длинные тире с клавиатуры телефона считаются обычными.",
+    "На болгарском клавиатура без кириллицы печатает фонетически (A даёт А)."
   ],
   "tips": [
-    "Look at the text, not at your hands, and keep your fingers on the middle row.",
-    "Accuracy first: fixing a mistake costs more time than typing steadily.",
-    "Read a word or two ahead while you type the current one.",
-    "Keep a steady rhythm rather than bursts of speed.",
-    "Short texts suit warming up; long ones show your real speed."
+    "Смотрите на текст, а не на руки, и держите пальцы на среднем ряду.",
+    "Сначала точность: исправление ошибки стоит больше времени, чем ровная печать.",
+    "Читайте на слово-два вперёд, пока набираете текущее.",
+    "Держите ровный ритм, а не рывки скорости.",
+    "Короткие тексты хороши для разминки; длинные показывают настоящую скорость."
   ],
   "faq": [
     {
-      "question": "Is Speed Typing free?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Быстрый набор» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "How is my speed counted?",
-      "answer": "In words per minute: every five characters you typed, spaces included, count as one word, over the time from your first key to the last word."
+      "question": "Как считается моя скорость?",
+      "answer": "В словах в минуту: каждые пять набранных знаков, включая пробелы, считаются одним словом, за время от первой клавиши до последнего слова."
     },
     {
-      "question": "Where do the texts come from?",
-      "answer": "From public-domain classics, with their author and work shown, and from texts written for kefche."
+      "question": "Откуда тексты?",
+      "answer": "Из классики в общественном достоянии, с указанием автора и произведения, и из текстов, написанных для kefche."
     },
     {
-      "question": "Can I race my friends?",
-      "answer": "Yes. Make a room, invite up to seven friends, and you all type the same text at the same time."
+      "question": "Можно ли соревноваться с друзьями?",
+      "answer": "Да. Создайте комнату, пригласите до семи друзей, и все наберут один и тот же текст одновременно."
     },
     {
-      "question": "Why are speeds marked as measured on the device?",
-      "answer": "Each player's own browser times their typing, so a speed depends a little on the device. Speeds no human could type don't count."
+      "question": "Почему у скорости пометка «измерено на устройстве»?",
+      "answer": "Браузер каждого игрока сам засекает его набор, так что скорость немного зависит от устройства. Скорости, недоступные человеку, не засчитываются."
     }
   ],
   "ui": {

@@ -3,46 +3,46 @@
   "tagline": "Классическая стратегическая игра: поставьте мат королю раньше, чем падёт ваш.",
   "description": "Играйте в шахматы бесплатно в браузере: против ботов Stockfish, вдвоём на одном устройстве или онлайн, с часами, рейтинговыми партиями и анализом.",
   "about": [
-    "Chess is a strategy game for two players on an 8 × 8 board. Each side starts with sixteen pieces: a king, a queen, two rooks, two bishops, two knights and eight pawns. White moves first, and the players take turns moving one piece at a time. The goal is to checkmate the other king: to attack it so that it has no way to escape.",
-    "Every piece moves in its own way, and the game grows out of how they work together. Pawns march forward and can become a queen on the far side of the board. Kings can castle with a rook to reach safety, and a pawn that has just moved two squares can be captured in passing. A game can also end in a draw: by stalemate, by agreement, by repeating the same position three times, by fifty moves without a capture or a pawn move, or when neither side has enough pieces left to checkmate.",
-    "Here you can play against Stockfish, one of the strongest chess engines, on easy, medium or hard, or choose its level yourself. You can also play with a friend on one device, or online in a private room, a public lobby or a quick match, with the usual bullet, blitz, rapid and classical clocks. Signed-in players can play rated games, and every finished game can be stepped through move by move, with Stockfish's evaluation beside it."
+    "Шахматы — стратегическая игра для двоих на доске 8 × 8. У каждой стороны шестнадцать фигур: король, ферзь, две ладьи, два слона, два коня и восемь пешек. Первыми ходят белые, и игроки по очереди ходят одной фигурой. Цель — поставить мат чужому королю: атаковать его так, чтобы ему некуда было уйти.",
+    "Каждая фигура ходит по-своему, и игра рождается из того, как они действуют вместе. Пешки идут вперёд и на дальнем краю доски могут стать ферзём. Король может сделать рокировку с ладьёй, чтобы укрыться, а пешку, которая только что пошла на два поля, можно взять на проходе. Партия может закончиться и вничью: патом, по соглашению, трёхкратным повторением позиции, правилом пятидесяти ходов без взятий и ходов пешками или когда ни у одной стороны не хватает фигур для мата.",
+    "Здесь можно играть со Stockfish, одним из сильнейших шахматных движков, на лёгком, среднем или сложном уровне или выбрать его уровень самому. Можно играть и с другом на одном устройстве или онлайн — в приватной комнате, в открытом лобби или в быстрой игре, с привычными контролями: пуля, блиц, рапид и классика. Игроки с аккаунтом могут играть рейтинговые партии, а каждую законченную партию можно просмотреть ход за ходом с оценкой Stockfish рядом."
   ],
   "howToPlay": [
-    "Choose how to play: against a bot, on this device with a friend, or online. White moves first.",
-    "Tap or drag a piece to see where it can go, then tap or drop it on a highlighted square.",
-    "Kings move one square in any direction, queens any distance in a straight line or diagonal, rooks along lines, bishops along diagonals, and knights in an L shape, jumping over other pieces.",
-    "Pawns move one square forward, or two from their starting square, and capture one square diagonally forward. A pawn that reaches the last row becomes a queen, rook, bishop or knight of your choice.",
-    "Put the other king in check so that no move can save it, and you win. You can also win when your opponent resigns or runs out of time."
+    "Выберите, как играть: с ботом, на этом устройстве с другом или онлайн. Первыми ходят белые.",
+    "Нажмите на фигуру или потяните её, чтобы увидеть, куда она может пойти, затем нажмите на подсвеченное поле или отпустите фигуру на нём.",
+    "Король ходит на одно поле в любую сторону, ферзь — на любое расстояние по прямой или диагонали, ладья — по прямым, слон — по диагоналям, а конь — буквой «Г», перепрыгивая через другие фигуры.",
+    "Пешка ходит на одно поле вперёд или на два с начального поля и бьёт на одно поле по диагонали вперёд. Пешка, дошедшая до последнего ряда, становится ферзём, ладьёй, слоном или конём на ваш выбор.",
+    "Объявите шах чужому королю так, чтобы никакой ход его не спас, — и вы победили. Победа засчитывается и тогда, когда соперник сдаётся или у него кончается время."
   ],
   "controls": [
-    "Phones and tablets: tap a piece and then a square, or drag the piece there.",
-    "Mouse: click or drag. Dots mark every square the chosen piece can move to.",
-    "Keyboard: move around the board with the arrow keys, press Enter or Space to pick up a piece, and again to put it down.",
-    "Resign, offer a draw and, in casual games, ask to take back a move with the buttons beside the board."
+    "Телефоны и планшеты: нажмите на фигуру, затем на поле, или перетащите фигуру туда.",
+    "Мышь: щёлкайте или перетаскивайте. Точки отмечают все поля, куда может пойти выбранная фигура.",
+    "Клавиатура: перемещайтесь по доске стрелками, нажмите Enter или пробел, чтобы взять фигуру, и ещё раз, чтобы поставить.",
+    "Сдаться, предложить ничью и, в партиях без рейтинга, попросить вернуть ход можно кнопками рядом с доской."
   ],
   "tips": [
-    "Control the centre early: pawns and pieces on the middle squares reach the most of the board.",
-    "Bring out your knights and bishops before moving the same piece twice, and castle to keep your king safe.",
-    "Before every move, check what your opponent is threatening: captures, checks and attacks on undefended pieces.",
-    "Count the material when you trade: a pawn is worth about 1, a knight or bishop 3, a rook 5 and a queen 9.",
-    "In the endgame, the king becomes a strong piece. Bring it towards the centre and help your pawns forward."
+    "Рано занимайте центр: пешки и фигуры в центре контролируют больше всего доски.",
+    "Выводите коней и слонов, прежде чем ходить одной фигурой дважды, и рокируйтесь, чтобы спрятать короля.",
+    "Перед каждым ходом проверяйте, чем грозит соперник: взятия, шахи и нападения на незащищённые фигуры.",
+    "Считайте материал при разменах: пешка стоит около 1, конь или слон 3, ладья 5, ферзь 9.",
+    "В эндшпиле король становится сильной фигурой. Ведите его к центру и помогайте пешкам продвигаться."
   ],
   "faq": [
     {
-      "question": "Is chess free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play. Rated games need a free account."
+      "question": "Можно ли играть в шахматы бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт. Для рейтинговых партий нужен бесплатный аккаунт."
     },
     {
-      "question": "What is a rated game?",
-      "answer": "A rated game changes your rating, a number that shows how strong you play. Ratings use the Glicko-2 system and are kept separately for bullet, blitz, rapid and classical."
+      "question": "Что такое рейтинговая партия?",
+      "answer": "Рейтинговая партия меняет ваш рейтинг — число, которое показывает силу вашей игры. Рейтинги считаются по системе Glicko-2 и ведутся отдельно для пули, блица, рапида и классики."
     },
     {
-      "question": "What happens if I run out of time?",
-      "answer": "You lose the game, unless your opponent has only their king left, or a king and a single knight or bishop. They can't checkmate with that, so the game is a draw."
+      "question": "Что будет, если кончится время?",
+      "answer": "Вы проигрываете, если только у соперника не остался один король или король с одним конём или слоном. Ими мат не поставить, поэтому партия заканчивается вничью."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "The bots are Stockfish, set to play weaker on easy and medium. Hard is a tough opponent for most club players, and you can also pick any of its 21 levels yourself."
+      "question": "Насколько сильны боты?",
+      "answer": "Боты — это Stockfish, ослабленный на лёгком и среднем уровнях. Сложный — серьёзный соперник для большинства клубных игроков, а ещё можно самому выбрать любой из его 21 уровня."
     }
   ],
   "ui": {

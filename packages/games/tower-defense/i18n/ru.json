@@ -3,45 +3,45 @@
   "tagline": "Стройте башни вместе у дороги и остановите каждую волну, пока она не прошла.",
   "description": "Играйте бесплатно: от 1 до 4 игроков строят башни на общей карте против волн, растущих вместе с командой, с ботами, на одном устройстве или онлайн.",
   "about": [
-    "Tower Defense Co-op is one map held together. Creeps walk a path from one edge to another in waves, and every one that gets through costs the team lives. Clear every wave and you all win; lose all twenty lives and you all lose.",
-    "Each player has their own coins and builds their own towers on the grass beside the path: an arrow tower, quick and aimed at one creep at a time; a cannon, slow but hitting a group; and a frost tower, which slows every creep round it. Towers go up two levels, and you can sell your own. Every creep stopped pays every player, so nobody needs to fight over the kills.",
-    "One to four play, with bots as teammates, two on one device, or online, on two maps (Meadow and Canyon), for 6 waves or 10. Waves grow with the players: more people bring more coins, and the creeps get tougher to match."
+    "Защита башнями — одна карта, которую держат вместе. Враги волнами идут по тропе от одного края к другому, и каждый прошедший стоит команде жизней. Отбейте все волны — и победите все вместе; потеряйте все двадцать жизней — и проиграете все.",
+    "У каждого игрока свои монеты и свои башни на траве у тропы: лучник — быстрый и бьёт по одному врагу; пушка — медленная, но задевает группу; и мороз — замедляет всех врагов вокруг. Башни улучшаются на два уровня, а свои можно продать. Каждый остановленный враг платит всем игрокам, так что делить добычу не нужно.",
+    "Играют от одного до четырёх, с ботами в команде, вдвоём на одном устройстве или онлайн, на двух картах («Луг» и «Каньон»), на 6 или 10 волн. Волны растут вместе с числом игроков: больше людей — больше монет, а враги в ответ крепче."
   ],
   "howToPlay": [
-    "Tap a square of grass to choose it, then build an arrow tower, a cannon or a frost tower there, if you have the coins.",
-    "Choose one of your towers to upgrade it or sell it.",
-    "Creeps walk the path in waves; each one that gets through costs lives, and the team has 20.",
-    "Every creep stopped pays everyone, and each wave cleared pays a bonus.",
-    "Clear every wave to win together."
+    "Нажмите на клетку травы, чтобы выбрать её, затем постройте там лучника, пушку или мороз, если хватает монет.",
+    "Выберите свою башню, чтобы улучшить или продать её.",
+    "Враги волнами идут по тропе; каждый прошедший стоит жизней, а у команды их 20.",
+    "Каждый остановленный враг платит всем, а каждая отбитая волна приносит бонус.",
+    "Отбейте все волны, чтобы победить вместе."
   ],
   "controls": [
-    "Phones and tablets: tap a square, then the buttons below the map. Two on one device: switch who is building with the names above the buttons.",
-    "Mouse: click a square, then the buttons.",
-    "Keyboard: focus the map and choose a square with the arrows; 1, 2 and 3 build, U upgrades, S sells."
+    "Телефоны и планшеты: нажмите на клетку, затем на кнопки под картой. Вдвоём на одном устройстве: переключайте строителя именами над кнопками.",
+    "Мышь: щёлкните по клетке, затем по кнопкам.",
+    "Клавиатура: переведите фокус на карту и выбирайте клетку стрелками; 1, 2 и 3 строят, U улучшает, S продаёт."
   ],
   "tips": [
-    "Build where the path bends: a tower there reaches it twice.",
-    "Arrow towers are cheap and quick; start with a few.",
-    "A frost tower before your cannons keeps creeps in their blast.",
-    "Spread out with your teammates so every stretch of the path is covered.",
-    "Upgrading a well-placed tower often beats building a new one."
+    "Стройте там, где тропа делает поворот: башня там достаёт её дважды.",
+    "Лучники дёшевы и быстры; начните с нескольких.",
+    "Мороз перед пушками держит врагов в зоне взрыва.",
+    "Распределитесь с союзниками, чтобы каждый участок тропы был под прицелом.",
+    "Улучшить удачно поставленную башню часто выгоднее, чем строить новую."
   ],
   "faq": [
     {
-      "question": "Is Tower Defense Co-op free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Защиту башнями» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Do we share coins?",
-      "answer": "No, each player has their own, but every creep stopped pays everyone the same, so it doesn't matter whose tower stopped it."
+      "question": "Монеты общие?",
+      "answer": "Нет, у каждого игрока свои, но каждый остановленный враг платит всем одинаково, так что неважно, чья башня его остановила."
     },
     {
-      "question": "Does it get harder with more players?",
-      "answer": "Yes. Each extra player brings more coins, so the waves have more creeps and tougher ones to match."
+      "question": "Становится ли сложнее с большим числом игроков?",
+      "answer": "Да. Каждый новый игрок приносит монеты, поэтому в волнах больше врагов, и они крепче."
     },
     {
-      "question": "Can I pause?",
-      "answer": "With bots or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "Можно ли поставить паузу?",
+      "answer": "С ботами или на одном устройстве — да, кнопкой паузы. Онлайн игра продолжается."
     }
   ],
   "ui": {

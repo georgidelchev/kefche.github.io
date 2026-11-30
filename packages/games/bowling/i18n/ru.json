@@ -3,45 +3,45 @@
   "tagline": "Прицельтесь, закрутите и собьёте все.",
   "description": "Играйте в боулинг бесплатно: десять фреймов с настоящим разлётом кеглей, подкруткой и спэрами, в одиночку против ботов, на одном устройстве или онлайн до шести.",
   "about": [
-    "Bowling is ten-pin bowling on a lane in your browser. Choose where the ball starts at the foul line, the line it takes, how much it hooks and how fast it goes, then throw and watch it roll into the pins. The pins really scatter: they knock each other down, bounce off the side boards and drop into the pit, so the same pocket hit can leave a different pin.",
-    "A game is ten frames, two throws each. Knock all ten down with your first throw for a strike, or with both throws for a spare, and the next throws add to that frame's score. In the tenth frame a strike or spare earns the extra throws to finish it. A perfect game, twelve strikes in a row, is 300.",
-    "Bowl alone against bots of three strengths, pass one device round for up to six, or play online with friends. A short game of five frames is there when time is short."
+    "Боулинг — это боулинг на десять кеглей на дорожке прямо в браузере. Выберите, откуда шар стартует у линии заступа, по какой линии он пойдёт, насколько закрутится и с какой скоростью, затем бросайте и смотрите, как он катится к кеглям. Кегли разлетаются по-настоящему: сбивают друг друга, отскакивают от бортиков и падают в яму, так что одно и то же попадание в «карман» может оставить разные кегли.",
+    "Игра состоит из десяти фреймов по два броска. Сбейте все десять первым броском — это страйк, двумя — спэр, и следующие броски добавляются к очкам этого фрейма. В десятом фрейме страйк или спэр дают дополнительные броски, чтобы его доиграть. Идеальная игра, двенадцать страйков подряд, — 300 очков.",
+    "Играйте в одиночку против ботов трёх уровней, передавайте одно устройство до шести игроков или играйте онлайн с друзьями. Есть и короткая игра на пять фреймов, когда времени мало."
   ],
   "howToPlay": [
-    "Set where the ball starts across the lane, its aim, its hook and its speed.",
-    "Press Throw. The ball rolls down the lane, hooking near the end if you gave it hook.",
-    "Two throws a frame: all ten with the first is a strike, with both a spare.",
-    "A strike scores 10 plus your next two throws; a spare 10 plus your next one.",
-    "After ten frames, the highest total wins."
+    "Задайте, откуда по ширине дорожки стартует шар, прицел, подкрутку и скорость.",
+    "Нажмите «Бросить». Шар катится по дорожке и, если есть подкрутка, уходит в сторону ближе к концу.",
+    "Два броска на фрейм: все десять первым — страйк, двумя — спэр.",
+    "Страйк стоит 10 плюс два следующих броска; спэр — 10 плюс один следующий.",
+    "После десяти фреймов побеждает наибольшая сумма."
   ],
   "controls": [
-    "Phones and tablets: drag on the lane. Press near the foul line to move the ball, then drag up the lane to aim. Use the sliders for hook and speed.",
-    "Mouse: the same, or use the sliders.",
-    "Keyboard: Tab to a slider and use the arrow keys, then Tab to Throw and press Enter or Space."
+    "Телефоны и планшеты: ведите по дорожке. Нажмите у линии заступа, чтобы сдвинуть шар, затем ведите вверх по дорожке, чтобы прицелиться. Подкрутка и скорость — ползунками.",
+    "Мышь: то же самое, или ползунками.",
+    "Клавиатура: Tab к ползунку и стрелки, затем Tab к «Бросить» и Enter или пробел."
   ],
   "tips": [
-    "The pocket is just beside the head pin, between pins 1 and 3 (or 1 and 2). A ball straight into the head pin often leaves pins standing at the back.",
-    "A little hook makes the ball arrive at an angle, which scatters the pins better.",
-    "Use the arrows painted on the lane to line up: they are easier to aim at than the pins.",
-    "For a spare, aim at the pins left rather than the pocket, and go straight with no hook.",
-    "Faster isn't always better: a slower ball hooks more."
+    "«Карман» — рядом с передней кеглей, между кеглями 1 и 3 (или 1 и 2). Шар прямо в переднюю кеглю часто оставляет стоять задние.",
+    "Небольшая подкрутка приводит шар под углом, и кегли разлетаются лучше.",
+    "Ориентируйтесь по стрелкам, нарисованным на дорожке: целиться в них легче, чем в кегли.",
+    "На спэр цельтесь в оставшиеся кегли, а не в «карман», и бросайте прямо, без подкрутки.",
+    "Быстрее — не всегда лучше: медленный шар закручивается сильнее."
   ],
   "faq": [
     {
-      "question": "Is Bowling free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в боулинг бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Why didn't the same throw give the same result?",
-      "answer": "Every throw leaves the hand a tiny bit differently, as a real one does, and pins scatter differently from a slightly different hit."
+      "question": "Почему одинаковый бросок дал разный результат?",
+      "answer": "Каждый бросок срывается с руки чуть по-разному, как настоящий, а кегли разлетаются иначе от чуть иного удара."
     },
     {
-      "question": "How does scoring work?",
-      "answer": "Each frame scores the pins you knock down. A strike adds your next two throws to its frame, a spare your next one, so strikes in a row add up fast. The best possible game is 300."
+      "question": "Как считаются очки?",
+      "answer": "Каждый фрейм приносит сбитые кегли. Страйк добавляет к своему фрейму два следующих броска, спэр — один, так что страйки подряд быстро набирают очки. Лучшая возможная игра — 300."
     },
     {
-      "question": "Can I play with friends?",
-      "answer": "Yes: pass one device round for up to six bowlers, or make a room and invite friends online."
+      "question": "Можно ли играть с друзьями?",
+      "answer": "Да: передавайте одно устройство до шести игроков или создайте комнату и пригласите друзей онлайн."
     }
   ],
   "ui": {

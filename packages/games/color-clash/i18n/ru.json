@@ -3,50 +3,50 @@
   "tagline": "Выбирайте цвет чернил, а не слово. Сложнее, чем кажется.",
   "description": "Играйте в «Цветовой хаос» бесплатно: тест Струпа за 30 секунд. Выбирайте цвет чернил, а не слово, одному или в онлайн-гонке.",
   "about": [
-    "Color Clash is the Stroop test as a game. A colour's name appears, printed in a colour of ink, and your job is to pick the ink, not the word. When the word says RED and it's printed in blue, the right answer is blue. It sounds simple, but reading is so automatic that the word keeps pulling you the wrong way.",
-    "You have thirty seconds. Every right pick scores a point and every wrong one takes a point away, so guessing doesn't pay. A quarter of the time the word and the ink agree, just to keep you honest. Your score is the points you end with.",
-    "The four inks were chosen so that people with every common kind of colour blindness can still tell them apart, and the buttons always show each colour as a swatch with its name, in the same order. Play alone to train your focus, or race friends online through the same words."
+    "Цветовой хаос — тест Струпа в виде игры. Появляется название цвета, напечатанное чернилами другого цвета, и ваша задача — выбрать цвет чернил, а не слово. Если написано КРАСНЫЙ синими буквами, правильный ответ — синий. Звучит просто, но чтение настолько автоматично, что слово всё время тянет не туда.",
+    "У вас тридцать секунд. Каждый верный выбор даёт очко, а каждый неверный отнимает очко, так что гадать невыгодно. В четверти случаев слово и чернила совпадают — просто чтобы вы не расслаблялись. Ваш счёт — очки к концу игры.",
+    "Четыре цвета чернил подобраны так, чтобы их различали люди со всеми распространёнными видами дальтонизма, а кнопки всегда показывают каждый цвет образцом с названием и в одном и том же порядке. Играйте в одиночку, чтобы тренировать внимание, или соревнуйтесь с друзьями онлайн на одних и тех же словах."
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first word appears.",
-    "Look at the colour of the ink the word is printed in.",
-    "Press the button with that colour. Ignore what the word says.",
-    "A right pick scores a point; a wrong one takes a point away.",
-    "After thirty seconds you see your points, right and wrong picks, and accuracy."
+    "Нажмите «Старт». После отсчёта 3, 2, 1 появится первое слово.",
+    "Посмотрите, каким цветом напечатано слово.",
+    "Нажмите кнопку этого цвета. Не обращайте внимания на то, что написано.",
+    "Верный выбор даёт очко, неверный отнимает очко.",
+    "Через тридцать секунд вы увидите очки, верные и неверные ответы и точность."
   ],
   "controls": [
-    "Phones and tablets: tap the colour buttons under the word.",
-    "Mouse: click the colour buttons.",
-    "Keyboard: 1, 2, 3 and 4 pick the buttons in order (red, blue, green, yellow).",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "Телефоны и планшеты: нажимайте кнопки цветов под словом.",
+    "Мышь: щёлкайте по кнопкам цветов.",
+    "Клавиатура: 1, 2, 3 и 4 выбирают кнопки по порядку (красный, синий, зелёный, жёлтый).",
+    "Пауза и новый старт — в панели над игрой. Пауза начинает попытку заново."
   ],
   "tips": [
-    "Blur the word slightly in your mind and look at the colour as a patch, not as letters.",
-    "Learn the button order once; then your fingers can go there without looking.",
-    "Don't rush: a wrong pick costs as much as a right one earns.",
-    "On a keyboard, rest four fingers on 1 to 4.",
-    "When word and ink agree, it's not a trick: just answer."
+    "Мысленно чуть размойте слово и смотрите на цвет как на пятно, а не на буквы.",
+    "Запомните порядок кнопок один раз — дальше пальцы найдут их без взгляда.",
+    "Не спешите: неверный выбор стоит столько же, сколько приносит верный.",
+    "На клавиатуре держите четыре пальца на 1–4.",
+    "Когда слово и цвет совпадают, это не подвох: просто отвечайте."
   ],
   "faq": [
     {
-      "question": "Is Color Clash free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Цветовой хаос» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 20 points in thirty seconds is typical. Over 35 means you're reading the ink, not the word."
+      "question": "Какой результат хороший?",
+      "answer": "Около 20 очков за тридцать секунд — обычно. Больше 35 значит, что вы читаете цвет, а не слово."
     },
     {
-      "question": "Can I play if I'm colour-blind?",
-      "answer": "The four inks are from a colour-blind-safe palette and were checked to stay apart for the common kinds of colour blindness. Each button also shows its colour's name."
+      "question": "Можно ли играть при дальтонизме?",
+      "answer": "Четыре цвета взяты из палитры, безопасной для дальтоников, и проверены на различимость при распространённых видах дальтонизма. На каждой кнопке также написано название цвета."
     },
     {
-      "question": "Why didn't a very fast pick count?",
-      "answer": "A pick within a tenth of a second of the word appearing doesn't count, because no one can read the colour and answer that fast."
+      "question": "Почему очень быстрый выбор не засчитался?",
+      "answer": "Выбор в течение десятой доли секунды после появления слова не засчитывается: никто не успевает так быстро прочитать цвет и ответить."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same words in the same inks. The most points after thirty seconds wins."
+      "question": "Как устроены гонки?",
+      "answer": "Все в комнате получают одни и те же слова одних и тех же цветов. Побеждает больше всего очков за тридцать секунд."
     }
   ],
   "ui": {

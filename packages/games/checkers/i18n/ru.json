@@ -3,46 +3,46 @@
   "tagline": "Бейте шашки соперника, проводите свои в дамки и очистите доску.",
   "description": "Играйте в шашки бесплатно в браузере: русские 8 × 8 или международные 10 × 10, взятие обязательно. Против бота, вдвоём или онлайн.",
   "about": [
-    "Checkers is one of the oldest board games in the world: two players, a chequered board, and pieces that move diagonally on the dark squares. Each side tries to capture all of the other's pieces, or to leave them with no move at all. The rules fit on a page, but the game rewards planning many moves ahead.",
-    "You can play two of the best-known variants. Russian checkers is played on an 8 × 8 board with 12 pieces each, and suits a phone screen well. International checkers uses a 10 × 10 board with 20 pieces each, and adds one strict rule: when you capture, you must take the most pieces possible. In both, men capture backwards as well as forwards, kings fly along whole diagonals, and capturing is never optional.",
-    "A man that reaches the far side of the board is crowned and becomes a king. In Russian checkers this can even happen in the middle of a capture, and the new king carries on capturing straight away. Here you can play against a bot on three levels, with a friend on one device, or online, with an optional timer or a chess-style clock."
+    "Шашки — одна из старейших настольных игр в мире: двое игроков, клетчатая доска и фигуры, которые ходят по диагонали по тёмным полям. Каждая сторона старается взять все шашки противника или оставить его без хода. Правила умещаются на страницу, но игра вознаграждает тех, кто думает на много ходов вперёд.",
+    "Можно играть в два самых известных варианта. Русские шашки играются на доске 8 × 8 по 12 шашек у каждого и хорошо помещаются на экран телефона. Международные шашки — это доска 10 × 10 по 20 шашек и одно строгое правило: при взятии нужно брать наибольшее возможное число шашек. В обоих вариантах простые шашки бьют и вперёд, и назад, дамки ходят по всей диагонали, а бить обязательно всегда.",
+    "Шашка, дошедшая до дальнего края доски, становится дамкой. В русских шашках это может случиться даже посреди взятия, и новая дамка сразу продолжает бить. Здесь можно играть с ботом трёх уровней, с другом на одном устройстве или онлайн, с таймером на ход или шахматными часами по желанию."
   ],
   "howToPlay": [
-    "Choose the variant, then Play vs bots or Play on this device. Light pieces move first.",
-    "Men move one square diagonally forward onto an empty dark square.",
-    "To capture, jump diagonally over an opponent's piece onto the empty square behind it. If you can jump again from there, you must, so one move can take several pieces. Captures are mandatory, and in International checkers you must choose the capture that takes the most.",
-    "A man that ends its move on the far row becomes a king. Kings move and capture any distance along a diagonal.",
-    "You win when your opponent has no pieces left or can't move. The game is drawn if the same position appears three times, or after 25 moves each with only kings moving and nothing captured."
+    "Выберите вариант, затем «Играть с ботами» или «Играть на этом устройстве». Первыми ходят белые.",
+    "Простая шашка ходит на одно поле по диагонали вперёд, на свободное тёмное поле.",
+    "Чтобы бить, перепрыгните по диагонали через шашку противника на свободное поле за ней. Если оттуда можно бить дальше, нужно бить, так что один ход может взять несколько шашек. Бить обязательно, а в международных шашках нужно выбрать взятие с наибольшим числом шашек.",
+    "Шашка, закончившая ход на последнем ряду, становится дамкой. Дамки ходят и бьют на любое расстояние по диагонали.",
+    "Вы побеждаете, когда у противника не осталось шашек или ходов. Ничья — если одна и та же позиция повторилась три раза или если по 25 ходов подряд ходили только дамки и никто ничего не взял."
   ],
   "controls": [
-    "Phones and tablets: tap a piece, then tap where it should go. Pieces that can move are outlined.",
-    "For a capture of several pieces, tap each landing square in turn; the move plays as soon as it's complete.",
-    "Keyboard: move around the dark squares with the arrow keys, and press Enter or Space to pick a piece and its destination.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Телефоны и планшеты: нажмите на шашку, затем на поле, куда ей идти. Шашки, которые могут ходить, обведены.",
+    "Для взятия нескольких шашек нажимайте поочерёдно каждое поле приземления; ход играется, как только он полный.",
+    "Клавиатура: перемещайтесь по тёмным полям стрелками и нажимайте Enter или пробел, чтобы выбрать шашку и поле.",
+    "С ботами «Отменить» возвращает ваш последний ход и ответ бота."
   ],
   "tips": [
-    "Keep your back row covered for as long as you can: it stops your opponent's men from being crowned.",
-    "Control the centre. Pieces there have more moves and support each other.",
-    "Because captures are mandatory, you can force your opponent to jump into a position where you take back more.",
-    "Move in groups. A lone man on the side of the board is easy to trap.",
-    "A king is worth about three men in these variants, so a race to be crowned is often worth a sacrifice."
+    "Как можно дольше держите свой задний ряд прикрытым: это не даёт шашкам противника стать дамками.",
+    "Контролируйте центр. Шашки там имеют больше ходов и поддерживают друг друга.",
+    "Раз бить обязательно, можно заставить противника перепрыгнуть туда, где вы возьмёте больше в ответ.",
+    "Двигайтесь группами. Одинокую шашку на краю доски легко запереть.",
+    "Дамка в этих вариантах стоит примерно трёх шашек, так что ради прохода в дамки часто стоит пожертвовать."
   ],
   "faq": [
     {
-      "question": "Is Checkers free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в шашки бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Which variant should I choose?",
-      "answer": "Russian checkers on 8 × 8 is quicker and fits a small screen. International checkers on 10 × 10 is longer and more strategic, and you must always take the most pieces you can."
+      "question": "Какой вариант выбрать?",
+      "answer": "Русские шашки 8 × 8 быстрее и помещаются на маленький экран. Международные шашки 10 × 10 длиннее и стратегичнее, и в них всегда нужно брать наибольшее возможное число шашек."
     },
     {
-      "question": "Do I have to capture?",
-      "answer": "Yes. If a capture is possible, you must make one, and keep jumping while you can. The game only lets you pick pieces that can capture."
+      "question": "Обязательно ли бить?",
+      "answer": "Да. Если взятие возможно, его нужно сделать и продолжать бить, пока можно. Игра позволяет выбрать только те шашки, которые могут бить."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy often plays carelessly. Medium looks a few moves ahead and counts pieces. Hard looks as far ahead as its time allows and also weighs kings, the centre and the back row."
+      "question": "Насколько сильны боты?",
+      "answer": "Лёгкий часто играет небрежно. Средний смотрит на несколько ходов вперёд и считает шашки. Сложный смотрит так далеко, как позволяет время, и учитывает ещё дамки, центр и задний ряд."
     }
   ],
   "ui": {

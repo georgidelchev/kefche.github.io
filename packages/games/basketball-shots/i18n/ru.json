@@ -3,45 +3,45 @@
   "tagline": "Проведите, чтобы бросить. Сколько мячей забросите за минуту?",
   "description": "Играйте в «Броски в кольцо» бесплатно: бросайте мяч в кольцо 60 секунд с пяти точек и сериями, в одиночку ради рекорда или в гонке с друзьями.",
   "about": [
-    "Basketball Shots is a minute at the hoop. Swipe to throw: the direction of your swipe sets the angle and its length the power, and the first moments of the ball's flight are drawn while you aim. The ball flies, spins and bounces for real, off the rim, the backboard and the floor, so a shot that's a little short can still roll in.",
-    "Every basket moves you to the next of five spots, from close under the hoop out to the long one, where a basket is worth three. Make three in a row and you're on a streak: every basket is worth a point more until you miss. A new ball is ready almost at once, so the quicker you find your rhythm, the more you score.",
-    "Shoot alone to beat your best, or race up to three friends online: everyone shoots for the same minute, and the highest score wins."
+    "Броски в кольцо — минута у корзины. Проведите пальцем, чтобы бросить: направление жеста задаёт угол, а длина — силу, и начало полёта мяча рисуется, пока вы целитесь. Мяч по-настоящему летит, крутится и отскакивает от кольца, щита и пола, так что чуть недолетевший бросок всё ещё может закатиться.",
+    "Каждое попадание переводит вас на следующую из пяти точек, от места прямо под кольцом до дальней, где попадание стоит три очка. Попадите три раза подряд — и начнётся серия: каждое попадание стоит на очко больше, пока вы не промахнётесь. Новый мяч готов почти сразу, так что чем быстрее вы поймаете ритм, тем больше наберёте.",
+    "Бросайте в одиночку, чтобы побить свой рекорд, или соревнуйтесь онлайн с тремя друзьями: все бросают одну и ту же минуту, и побеждает наибольший счёт."
   ],
   "howToPlay": [
-    "Swipe up and towards the hoop: the swipe's direction is the angle, and a longer swipe throws harder.",
-    "The dotted arc shows how the ball will leave your hands.",
-    "A basket is worth 2 points, or 3 from the far spot. Each basket moves you to the next spot.",
-    "Three baskets in a row start a streak: each basket is worth one point more until a miss.",
-    "You have 60 seconds. Balls still in the air when the time runs out count if they go in."
+    "Проведите вверх и в сторону кольца: направление жеста — это угол, а длинный жест бросает сильнее.",
+    "Пунктирная дуга показывает, как мяч уйдёт из рук.",
+    "Попадание стоит 2 очка, а с дальней точки — 3. Каждое попадание переводит вас на следующую точку.",
+    "Три попадания подряд начинают серию: каждое попадание стоит на очко больше до промаха.",
+    "У вас 60 секунд. Мячи, которые ещё в воздухе, когда время выходит, засчитываются, если попадут."
   ],
   "controls": [
-    "Phones and tablets: swipe anywhere on the court.",
-    "Mouse: press, drag and let go.",
-    "Keyboard: Left and Right raise and lower the angle, Up and Down set the power (hold Shift for bigger steps), Space or Enter shoots."
+    "Телефоны и планшеты: проводите в любом месте площадки.",
+    "Мышь: нажмите, протяните и отпустите.",
+    "Клавиатура: влево и вправо поднимают и опускают угол, вверх и вниз меняют силу (с Shift — крупнее шаг), пробел или Enter — бросок."
   ],
   "tips": [
-    "Aim high: a ball that drops steeply into the hoop clears the rim more easily than a flat one.",
-    "Each spot needs a little more power than the one before. Find a swipe that works, then repeat it.",
-    "Don't wait to see whether a shot goes in: the next ball is ready almost at once.",
-    "The backboard is your friend from close in: a ball off the board drops into the net.",
-    "A streak is worth protecting near the end: three points a basket add up fast."
+    "Цельтесь выше: мяч, круто падающий в кольцо, проходит обод легче, чем плоский.",
+    "С каждой точки нужно чуть больше силы, чем с предыдущей. Найдите удачный жест и повторяйте его.",
+    "Не ждите, попадёт ли бросок: следующий мяч готов почти сразу.",
+    "Вблизи щит — ваш друг: мяч от щита падает в сетку.",
+    "Под конец серию стоит беречь: по три очка за попадание набегает быстро."
   ],
   "faq": [
     {
-      "question": "Is Basketball Shots free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Броски в кольцо» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Why did my shot bounce out?",
-      "answer": "The ball bounces off the rim and the board as a real one would. A flatter shot is more likely to catch the front of the rim; try a higher arc."
+      "question": "Почему мяч отскочил?",
+      "answer": "Мяч отскакивает от кольца и щита, как настоящий. Плоский бросок чаще цепляет переднюю часть кольца; попробуйте дугу повыше."
     },
     {
-      "question": "When does the clock start?",
-      "answer": "Alone, with your first shot. In a race, everyone starts together."
+      "question": "Когда начинается отсчёт времени?",
+      "answer": "В одиночку — с первого броска. В гонке все начинают вместе."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the game waits. In a race the clock keeps running for everyone."
+      "question": "Можно ли поставить паузу?",
+      "answer": "В одиночку — да: кнопкой паузы или переключившись на другую вкладку, игра подождёт. В гонке время идёт для всех."
     }
   ],
   "ui": {

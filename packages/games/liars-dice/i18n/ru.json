@@ -3,49 +3,49 @@
   "tagline": "Делайте ставки на кости под всеми стаканами и ловите блеф вовремя.",
   "description": "Играйте в «Кости лжеца» бесплатно, от 2 до 6: блеф со спрятанными костями только на очки, с джокерами-единицами и точными ставками. С ботами, вдвоём или онлайн.",
   "about": [
-    "Liar's Dice is the bluffing game played with cups and dice from South America to the rest of the world. Each player has five dice hidden under a cup, and bids on what's on the whole table.",
-    "A bid is a number of dice and a face: \"five 4s\" means at least five dice on the table show a 4. Each bid must be higher than the last: more dice, or as many of a higher face. Instead of bidding, call the last bid a lie: every cup is lifted, and whoever was wrong loses a die. With wild ones, a 1 counts toward every other face.",
-    "With exact calls on, you may instead say the bid is exactly right: if it is, you get a die back; if not, you lose one. The loser starts the next round. The last player with dice wins. Points only, never stakes. Online, the dice are rolled on our server, so nobody sees another cup."
+    "Кости лжеца — игра на блеф со стаканами и костями, разошедшаяся из Южной Америки по всему миру. У каждого игрока под стаканом спрятаны пять костей, и все делают ставки на то, что лежит на всём столе.",
+    "Ставка — это число костей и грань: «пять четвёрок» значит, что хотя бы на пяти костях стола выпала четвёрка. Каждая ставка должна быть выше предыдущей: больше костей или столько же, но старшей грани. Вместо ставки можно объявить последнюю ставку враньём: все стаканы поднимаются, и ошибившийся теряет кость. Когда единицы — джокеры, единица засчитывается за любую другую грань.",
+    "С точными ставками можно вместо этого сказать, что ставка ровно верна: если так, вы возвращаете себе кость, если нет — теряете одну. Проигравший начинает следующий раунд. Побеждает последний, у кого остались кости. Только на очки, никогда на ставки. Онлайн кости бросаются на нашем сервере, так что под чужой стакан никто не заглянет."
   ],
   "howToPlay": [
-    "Choose wild ones and exact calls, then Play vs bots, Play on this device, or create a room.",
-    "Look at your own dice. Everyone else's are hidden; you only see how many they hold.",
-    "On your turn, pick how many and which face, and bid. Your bid must beat the last one.",
-    "Or call Liar! if you think the last bid is false. The cups are lifted and the dice counted.",
-    "Whoever was wrong loses a die. With no dice left, you're out.",
-    "On one device, pass it on when asked, so nobody sees another player's cup."
+    "Выберите, будут ли единицы джокерами и точные ставки, затем «Играть с ботами», «Играть на этом устройстве» или создайте комнату.",
+    "Посмотрите на свои кости. Чужие скрыты; видно только, сколько их у каждого.",
+    "В свой ход выберите количество и грань и сделайте ставку. Она должна перебить предыдущую.",
+    "Или нажмите «Враньё!», если считаете последнюю ставку ложной. Стаканы поднимаются, кости считаются.",
+    "Ошибившийся теряет кость. Без костей вы выбываете.",
+    "На одном устройстве передавайте его, когда попросят, чтобы никто не видел чужой стакан."
   ],
   "controls": [
-    "Phones and tablets: tap − and + for how many, a die for the face, then Bid, Liar! or Exact!",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the controls; Enter or Space presses one."
+    "Телефоны и планшеты: − и + — количество, кость — грань, затем «Ставка», «Враньё!» или «Точно!».",
+    "Мышь: то же самое щелчками.",
+    "Клавиатура: Tab переходит по элементам управления; Enter или пробел нажимают."
   ],
   "tips": [
-    "Count what you hold: on average a sixth of the dice show each face, or a third with wild ones.",
-    "A player who bids a face probably holds some of it.",
-    "Raise on a face you hold, so a call against you is more likely to fail.",
-    "Bluff now and then, or your bids tell everyone what's in your cup."
+    "Считайте свои кости: в среднем каждую грань показывает шестая часть костей, а с джокерами — треть.",
+    "Игрок, ставящий на грань, скорее всего, её имеет.",
+    "Повышайте на грани, которая есть у вас: обвинение против вас скорее провалится.",
+    "Иногда блефуйте, иначе ваши ставки расскажут всем, что у вас под стаканом."
   ],
   "faq": [
     {
-      "question": "Is Liar's Dice free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play. It's for points only, never stakes."
+      "question": "Можно ли играть в кости лжеца бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт. Играют только на очки, никогда на ставки."
     },
     {
-      "question": "Can anyone see my dice?",
-      "answer": "No. Online, the dice are rolled and kept on our server, and only you are sent yours. The seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "Может ли кто-то увидеть мои кости?",
+      "answer": "Нет. Онлайн кости бросаются и хранятся на нашем сервере, и вам отправляются только ваши. Зерно бросков раскрывается в конце и совпадает с отпечатком, показанным в начале."
     },
     {
-      "question": "What are wild ones?",
-      "answer": "With wild ones, every 1 counts toward a bid on any other face. A bid on 1s counts only 1s."
+      "question": "Что значит «единицы — джокеры»?",
+      "answer": "Каждая единица засчитывается в ставку на любую другую грань. Ставка на единицы считает только единицы."
     },
     {
-      "question": "What is an exact call?",
-      "answer": "Saying the last bid is exactly right. If it is, you get a die back (up to five); if not, you lose a die."
+      "question": "Что такое точная ставка?",
+      "answer": "Заявление, что последняя ставка ровно верна. Если так, вы возвращаете кость (не больше пяти); если нет — теряете одну."
     },
     {
-      "question": "Who starts the next round?",
-      "answer": "The player who lost a die, or the next player if they're out."
+      "question": "Кто начинает следующий раунд?",
+      "answer": "Игрок, потерявший кость, или следующий игрок, если он выбыл."
     }
   ],
   "ui": {
@@ -63,9 +63,9 @@
     "quantity": "Сколько",
     "face": "Грань",
     "bid": "Ставка: {bid}",
-    "liar": "Лжёшь!",
+    "liar": "Враньё!",
     "exact": "Точно!",
-    "calledLiar": "«Лжёшь!» — {caller}; ставка {bid} — {bidder}.",
+    "calledLiar": "«Враньё!» — {caller}; ставка {bid} — {bidder}.",
     "calledExact": "«Точно!» — {caller}; ставка {bid} — {bidder}.",
     "thereWere": "Подходящих костей: {count}.",
     "loses": "Теряет кость: {name}.",

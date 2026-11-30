@@ -3,50 +3,50 @@
   "tagline": "Избегайте червей и дамы пик или «стреляйте в луну».",
   "description": "Играйте в «Черви» бесплатно: передайте три карты, избегайте червей и дамы пик или «стреляйте в луну». С ботами, вчетвером на одном устройстве или онлайн.",
   "about": [
-    "Hearts is a classic card game for four players in which you want to take as few points as possible. Each player gets 13 cards. Before each hand, everyone passes three cards: to the left, then to the right, then across the table, and every fourth hand nobody passes.",
-    "The player holding the two of clubs leads the first trick. Everyone must follow suit if they can; otherwise they may play any card. The highest card of the suit led wins the trick and leads the next. Every heart you take is worth one point and the queen of spades is worth thirteen. Hearts can't be led until someone has played one, and nobody may throw points on the very first trick.",
-    "If you take every heart and the queen of spades, you shoot the moon: you score nothing and everyone else gets 26. The game ends when someone reaches 100 points (or 50 for a quicker game), and the lowest score wins. Play against bots on three levels, with friends on one device, or online, where the cards are dealt on our server so nobody can see anyone else's hand."
+    "Черви — классическая карточная игра на четверых, в которой нужно набрать как можно меньше очков. Каждому сдают 13 карт. Перед каждой раздачей все передают по три карты: налево, потом направо, потом через стол, а каждую четвёртую раздачу никто не передаёт.",
+    "Первую взятку начинает тот, у кого двойка треф. Все обязаны ходить в масть, если могут; если нет — можно сыграть любую карту. Старшая карта заявленной масти берёт взятку и начинает следующую. Каждая взятая черва стоит очко, а дама пик — тринадцать. Начинать с червей нельзя, пока кто-то не сыграл черву, а на самой первой взятке очки сбрасывать нельзя никому.",
+    "Если вы возьмёте все червы и даму пик, вы «стреляете в луну»: вам ноль, а всем остальным по 26. Игра заканчивается, когда кто-то набирает 100 очков (или 50 для быстрой игры), и побеждает наименьший счёт. Играйте с ботами трёх уровней, с друзьями на одном устройстве или онлайн, где карты сдаются на нашем сервере, так что чужую руку никто не увидит."
   ],
   "howToPlay": [
-    "Choose a game to 100 or 50, then Play vs bots or Play on this device.",
-    "Choose three cards to pass, then tap Pass. The direction changes every hand: left, right, across, then no pass.",
-    "The two of clubs leads the first trick. Follow suit if you can; if you can't, play any card.",
-    "The highest card of the suit led takes the trick. Each heart is 1 point and the queen of spades is 13.",
-    "Hearts can't be led until one has been played, and no points may be played on the first trick if you have another choice.",
-    "Take all 26 points to shoot the moon: everyone else scores 26 instead. When someone reaches the target, the lowest score wins."
+    "Выберите игру до 100 или до 50, затем «Играть с ботами» или «Играть на этом устройстве».",
+    "Выберите три карты для передачи и нажмите «Передать». Направление меняется каждую раздачу: налево, направо, через стол, затем без передачи.",
+    "Двойка треф начинает первую взятку. Ходите в масть, если можете; если нет — любой картой.",
+    "Старшая карта заявленной масти берёт взятку. Каждая черва — 1 очко, дама пик — 13.",
+    "Начинать с червей нельзя, пока черву не сыграли, а на первой взятке нельзя играть очки, если есть другой выбор.",
+    "Возьмите все 26 очков, чтобы «выстрелить в луну»: тогда по 26 получают все остальные. Когда кто-то достигает цели, побеждает наименьший счёт."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. When passing, tap three cards, then Pass.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter. Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Телефоны и планшеты: нажмите на карту, чтобы поднять её, и ещё раз, чтобы сыграть, или потяните её вверх. При передаче нажмите три карты, затем «Передать».",
+    "Мышь: щёлкните по карте, чтобы сыграть её.",
+    "Клавиатура: перемещайтесь по руке стрелками и нажимайте Enter. Tab переходит к кнопкам.",
+    "На одном устройстве экран закрывает вашу руку между ходами: передайте устройство, и следующий игрок нажмёт, чтобы увидеть свою."
   ],
   "tips": [
-    "Pass the queen of spades, or the ace and king of spades that might be forced to take her.",
-    "Empty a short suit when passing: being void lets you throw away hearts and the queen later.",
-    "Play your highest card under the one winning the trick to get rid of it safely.",
-    "Watch for a player taking every heart: one point given to someone else stops a moon."
+    "Передавайте даму пик или туза и короля пик, которых могут заставить её забрать.",
+    "При передаче опустошайте короткую масть: без неё потом можно сбрасывать червы и даму.",
+    "Играйте свою старшую карту под ту, что берёт взятку, чтобы безопасно от неё избавиться.",
+    "Следите за игроком, который берёт все червы: одно очко, отданное кому-то другому, срывает «луну»."
   ],
   "faq": [
     {
-      "question": "Is Hearts free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в червы бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "What is shooting the moon?",
-      "answer": "Taking every heart and the queen of spades in one hand. Instead of 26 points for you, everyone else gets 26."
+      "question": "Что значит «выстрелить в луну»?",
+      "answer": "Взять за одну раздачу все червы и даму пик. Вместо 26 очков вам их получают все остальные."
     },
     {
-      "question": "Why can't I lead a heart?",
-      "answer": "Hearts can't be led until a heart has been played on an earlier trick, unless you hold nothing but hearts."
+      "question": "Почему нельзя начать с червей?",
+      "answer": "Начинать с червей нельзя, пока черву не сыграли в одной из прошлых взяток, — если только у вас на руках не одни червы."
     },
     {
-      "question": "Who wins?",
-      "answer": "When anyone reaches the target score (100, or 50), the game ends and the player with the lowest score wins."
+      "question": "Кто побеждает?",
+      "answer": "Когда кто-то достигает целевого счёта (100 или 50), игра заканчивается, и побеждает игрок с наименьшим счётом."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand, and the cards passed to you only to you."
+      "question": "Видят ли другие игроки мои карты онлайн?",
+      "answer": "Нет. Онлайн карты сдаются на нашем сервере, который отправляет каждому игроку только его руку, а переданные вам карты — только вам."
     }
   ],
   "ui": {

@@ -3,45 +3,45 @@
   "tagline": "Удержите рубеж против марширующего строя, волна за волной, из-за бункеров.",
   "description": "Играйте бесплатно: сбивайте марширующий строй, волна за волной, из-за бункеров, в одиночку или с другом или ботом в паре.",
   "about": [
-    "Space Defenders is a fixed shooter. A formation of invaders (crowns, orbs and darts of kefche's own) marches from side to side, drops a step at each edge and fires back. Your ship along the bottom shoots up at it by itself, a shot at a time: all you do is move. Clear every invader to win the wave; the next one starts a little lower, marches faster and fires more.",
-    "Four bunkers shield you, but every hit wears them away, yours and the invaders' alike. The fewer invaders are left, the faster the formation marches. You share three lives (four with two ships); a bomb costs one, and if the formation reaches the bottom the game is lost.",
-    "Play alone or two together, each with a ship in their half of the bottom: with a bot partner, a friend on the same device, or online. Clear three waves to win, or five or eight if you choose."
+    "Космические защитники — стрелялка с неподвижным экраном. Строй захватчиков (короны, сферы и стрелы — собственные kefche) марширует из стороны в сторону, спускается на ступеньку у каждого края и отстреливается. Ваш корабль внизу сам стреляет вверх, по одному выстрелу: вы только двигаетесь. Уничтожьте всех захватчиков, чтобы выиграть волну; следующая начинается чуть ниже, марширует быстрее и стреляет чаще.",
+    "Вас прикрывают четыре укрытия, но каждое попадание их разрушает — и ваше, и захватчиков. Чем меньше захватчиков осталось, тем быстрее марширует строй. Жизни у вас общие: три (четыре с двумя кораблями); бомба стоит жизни, а если строй дойдёт до низа, игра проиграна.",
+    "Играйте в одиночку или вдвоём, у каждого корабль на своей половине низа: с ботом-напарником, с другом на одном устройстве или онлайн. Пройдите три волны, чтобы победить, или пять, или восемь, если вы так выбрали."
   ],
   "howToPlay": [
-    "Move your ship with your finger, the mouse or the keys. It fires by itself, a shot at a time.",
-    "Shoot down every invader to clear the wave.",
-    "Hide behind the bunkers from the bombs, but they wear away with every hit.",
-    "A bomb costs a life. If the formation reaches the bottom, the game is lost.",
-    "Clear the last wave to win."
+    "Двигайте корабль пальцем, мышью или клавишами. Он сам стреляет, по одному выстрелу.",
+    "Уничтожьте всех захватчиков, чтобы пройти волну.",
+    "Прячьтесь от бомб за укрытиями, но каждое попадание их разрушает.",
+    "Бомба стоит жизни. Если строй дойдёт до низа, игра проиграна.",
+    "Пройдите последнюю волну, чтобы победить."
   ],
   "controls": [
-    "Phones and tablets: touch and slide; your ship follows your finger. Two on one device: each has the half of the screen on their side.",
-    "Mouse: hold the button and move.",
-    "Keyboard: A and D or the arrows. Two on one device: WASD for the left ship, the arrows for the right."
+    "Телефоны и планшеты: коснитесь и ведите; корабль следует за пальцем. Вдвоём на одном устройстве: у каждого своя половина экрана.",
+    "Мышь: держите кнопку и двигайте.",
+    "Клавиатура: A и D или стрелки. Вдвоём на одном устройстве: WASD для левого корабля, стрелки для правого."
   ],
   "tips": [
-    "Thin out the edge columns first: the formation turns later and drops less often.",
-    "Watch the bombs, not just the invaders.",
-    "Shoot from under a bunker's edge, not straight through it.",
-    "The last few invaders are fast: lead them.",
-    "With a partner, keep to your half; the formation passes over both of you."
+    "Сначала прореживайте крайние столбцы: строй поворачивает позже и реже спускается.",
+    "Следите за бомбами, а не только за захватчиками.",
+    "Стреляйте из-под края укрытия, а не сквозь него.",
+    "Последние захватчики быстрые: стреляйте с упреждением.",
+    "С напарником держитесь своей половины; строй проходит над вами обоими."
   ],
   "faq": [
     {
-      "question": "Is Space Defenders free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Космических защитников» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "How do I shoot?",
-      "answer": "Your ship fires by itself, a shot at a time, as soon as the last one has hit something or left the screen. You only move."
+      "question": "Как стрелять?",
+      "answer": "Корабль стреляет сам, по одному выстрелу, как только прежний во что-то попал или ушёл за экран. Вы только двигаетесь."
     },
     {
-      "question": "Can two people play?",
-      "answer": "Yes, together: each has a ship in their half of the bottom and you share the lives. On one device, choose Play on this device; online, open a room. A bot can be your partner too."
+      "question": "Можно ли играть вдвоём?",
+      "answer": "Да, вместе: у каждого корабль на своей половине низа, а жизни общие. На одном устройстве выберите «Играть на этом устройстве», онлайн — откройте комнату. Напарником может быть и бот."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "Можно ли поставить паузу?",
+      "answer": "В одиночку или на одном устройстве — да, кнопкой паузы. Онлайн игра продолжается."
     }
   ],
   "ui": {
@@ -50,7 +50,7 @@
     "livesShown": "Жизни: {lives}",
     "waveSaid": "Волна {wave} из {waves}.",
     "livesSaid": "Попадание. Жизни: {lives}.",
-    "controlsHint": "Ведите, чтобы двигать корабль; он стреляет сам. Клавиши: A и D или стрелки.",
+    "controlsHint": "Ведите пальцем, чтобы двигать корабль; он стреляет сам. Клавиши: A и D или стрелки.",
     "wavesOption": "Волны",
     "waves3": "3 волны",
     "waves5": "5 волн",

@@ -3,50 +3,50 @@
   "tagline": "Болгарский белот для двух команд: заказывайте, объявляйте, играйте до 151.",
   "description": "Играйте в болгарский белот бесплатно: заказывайте, контрируйте, объявляйте терцы и белот и играйте до 151 с партнёром. С ботами, на одном устройстве или онлайн.",
   "about": [
-    "Belote is the most popular card game in Bulgaria, and this is the Bulgarian version, sometimes called bridge-belote. Four players play in two teams of two, partners sitting opposite each other, with a deck of 32 cards from seven to ace. Play goes counter-clockwise, to the right.",
-    "Each player is dealt five cards, and then the bidding begins. You can pass or call a contract higher than the last one: clubs, diamonds, hearts and spades make that suit trumps, No Trumps has no trumps and counts double, and All Trumps makes every suit a trump suit. The other team may double, and the bidders may redouble. When three players pass after a call, everyone gets three more cards and play begins.",
-    "You must follow suit; in a suit contract you must trump when you can't follow (and over-trump if you can) unless your partner is already winning. Points come from the cards taken, the last trick, declarations (sequences of three or more, four of a kind) and belote, the king and queen of trumps. The bidders must score more than their opponents, or everything goes to the opponents: they are inside. The first team to 151 game points wins. Play against bots, with friends on one device, or online, where the cards are dealt on our server."
+    "Белот — самая популярная карточная игра в Болгарии, и это её болгарский вариант, который иногда называют бридж-белотом. Четверо игроков играют в двух командах по двое, партнёры сидят друг напротив друга, колодой из 32 карт от семёрки до туза. Ход идёт против часовой стрелки, направо.",
+    "Каждому сдают по пять карт, и начинается торговля. Можно сказать «пас» или заказать контракт выше предыдущего: трефы, бубны, червы и пики делают эту масть козырной, «Без козыря» не имеет козырей и считается вдвойне, а «Всё козырь» делает козырными все масти. Другая команда может сказать контру, а заказавшие — реконтру. Когда после заказа трое говорят «пас», всем сдают ещё по три карты, и начинается игра.",
+    "Нужно ходить в масть; в мастевом контракте, если нечем ответить, нужно бить козырем (и перебивать, если можете), если только ваш партнёр уже не берёт взятку. Очки приносят взятые карты, последняя взятка, объявления (последовательности из трёх и более карт, каре) и белот — король и дама козырей. Заказавшие должны набрать больше соперников, иначе всё уходит соперникам: заказавшие «внутри». Побеждает команда, первой набравшая 151 игровое очко. Играйте с ботами, с друзьями на одном устройстве или онлайн, где карты сдаются на нашем сервере."
   ],
   "howToPlay": [
-    "Play vs bots or Play on this device. You and the player opposite are a team; play goes counter-clockwise.",
-    "With five cards each, bid: pass, or call a higher contract (clubs, diamonds, hearts, spades, No Trumps, All Trumps). Opponents may double; the bidders may redouble.",
-    "After three passes, everyone gets three more cards. Declarations are made automatically: tierce 20, quarte 50, quinte 100, four jacks 200, four nines 150, four aces, kings, queens or tens 100. Only the team with the best sequence scores its sequences.",
-    "Follow suit. In a suit contract, if you can't, trump (and over-trump if you can), unless your partner is winning. On a trump lead, and in All Trumps, play higher if you can.",
-    "Trumps: J 20, 9 14, A 11, 10 10, K 4, Q 3. Other suits: A 11, 10 10, K 4, Q 3, J 2. The last trick is 10, belote 20, all eight tricks 90 more. No Trumps counts double.",
-    "The bidders must score more than the opponents, or all points go to the opponents. The first team to 151 wins."
+    "«Играть с ботами» или «Играть на этом устройстве». Вы и игрок напротив — команда; ход идёт против часовой стрелки.",
+    "С пятью картами на руках торгуйтесь: «пас» или заказ выше (трефы, бубны, червы, пики, «Без козыря», «Всё козырь»). Соперники могут сказать контру, заказавшие — реконтру.",
+    "После трёх пасов всем сдают ещё по три карты. Объявления делаются автоматически: терц 20, кварта 50, квинта 100, четыре валета 200, четыре девятки 150, четыре туза, короля, дамы или десятки 100. Свои последовательности засчитывает только команда с лучшей из них.",
+    "Ходите в масть. В мастевом контракте, если нечем, бейте козырем (и перебивайте, если можете), если только не берёт ваш партнёр. При ходе с козыря и в «Всё козырь» кладите старше, если можете.",
+    "Козыри: В 20, 9 14, Т 11, 10 10, К 4, Д 3. Прочие масти: Т 11, 10 10, К 4, Д 3, В 2. Последняя взятка 10, белот 20, все восемь взяток — ещё 90. «Без козыря» считается вдвойне.",
+    "Заказавшие должны набрать больше соперников, иначе все очки уходят соперникам. Побеждает команда, первой набравшая 151."
   ],
   "controls": [
-    "Phones and tablets: tap a call to bid. Tap a card to lift it and tap it again to play, or drag it up.",
-    "Mouse: click a call or a card.",
-    "Keyboard: Tab to the calls and press Enter. Move through your hand with the arrow keys and press Enter to play.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Телефоны и планшеты: нажмите на заказ, чтобы торговаться. Нажмите на карту, чтобы поднять её, и ещё раз, чтобы сыграть, или потяните её вверх.",
+    "Мышь: щёлкните по заказу или карте.",
+    "Клавиатура: Tab к заказам и Enter. Перемещайтесь по руке стрелками и нажмите Enter, чтобы сыграть.",
+    "На одном устройстве экран закрывает вашу руку между ходами: передайте устройство, и следующий игрок нажмёт, чтобы увидеть свою."
   ],
   "tips": [
-    "The jack and nine are the strongest trumps: with both, a suit contract is usually safe.",
-    "No Trumps wants aces and guarded tens; All Trumps wants jacks and nines.",
-    "Give points to your partner when they're winning the trick: a ten or an ace is worth 10 or 11.",
-    "Double only when you're sure: a doubled contract that's made scores double for the bidders."
+    "Валет и девятка — сильнейшие козыри: с обоими мастевой контракт обычно надёжен.",
+    "«Без козыря» хочет тузов и прикрытых десяток; «Всё козырь» — валетов и девяток.",
+    "Отдавайте очки партнёру, когда он берёт взятку: десятка или туз стоят 10 или 11.",
+    "Говорите контру, только когда уверены: сыгранный контрированный контракт приносит заказавшим вдвое больше."
   ],
   "faq": [
     {
-      "question": "Is Belote free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в белот бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Which rules does this Belote use?",
-      "answer": "Bulgarian rules: 32 cards, teams of two, play counter-clockwise, contracts from clubs to All Trumps with double and redouble, declarations and belote, and a game to 151."
+      "question": "По каким правилам здесь играют?",
+      "answer": "По болгарским: 32 карты, команды по двое, ход против часовой стрелки, контракты от треф до «Всё козырь» с контрой и реконтрой, объявления и белот, игра до 151."
     },
     {
-      "question": "What does it mean to be inside?",
-      "answer": "The bidding team scored no more than the opponents. Then all the points of the deal go to the opponents."
+      "question": "Что значит «быть внутри»?",
+      "answer": "Заказавшая команда набрала не больше соперников. Тогда все очки сдачи уходят соперникам."
     },
     {
-      "question": "Do I have to announce declarations?",
-      "answer": "No. kefche announces tierces, quartes, quintes, carrés and belote for you, as play starts and when you play the king or queen of trumps."
+      "question": "Нужно ли самому объявлять комбинации?",
+      "answer": "Нет. kefche объявляет терцы, кварты, квинты, каре и белот за вас — в начале игры и когда вы ходите королём или дамой козырей."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand. Calls and declarations are public, as at a real table."
+      "question": "Видят ли другие игроки мои карты онлайн?",
+      "answer": "Нет. Онлайн карты сдаются на нашем сервере, который отправляет каждому игроку только его руку. Заказы и объявления открыты, как за настоящим столом."
     }
   ],
   "ui": {

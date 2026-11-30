@@ -3,46 +3,46 @@
   "tagline": "Перепрыгивайте фишками через звезду в противоположный луч.",
   "description": "Играйте в китайские шашки бесплатно: от 2 до 6 игроков пересекают звезду цепочками прыжков. С ботами, вместе на одном устройстве или онлайн.",
   "about": [
-    "Chinese Checkers is a race across a six-pointed star. Each player starts with ten pieces in one point of the star, and the first to move all of them into the point directly opposite wins. Despite its name, the game was invented in Germany in the 1890s; the star-shaped board and the name came later.",
-    "Pieces move one hole at a time, or jump. A jump goes over a single neighbouring piece, yours or anyone's, into the empty hole straight behind it, and you can keep jumping from hole to hole as long as there are pieces to jump. Long chains of jumps are the heart of the game: a good ladder can carry a piece right across the board in one turn.",
-    "Two to six people can play. With two, three, four or six players everyone starts opposite someone or an empty point; with five, one point stays empty. Here you can fill any seat with a bot on three levels, play with friends on one device, or play online."
+    "Китайские шашки — гонка через шестиконечную звезду. Каждый игрок начинает с десятью фишками в одном луче звезды, и побеждает тот, кто первым переведёт их все в противоположный луч. Несмотря на название, игру придумали в Германии в 1890-х; звёздная доска и название появились позже.",
+    "Фишки ходят на одну лунку или прыгают. Прыжок идёт через одну соседнюю фишку, свою или чужую, в свободную лунку прямо за ней, и можно продолжать прыгать из лунки в лунку, пока есть через что прыгать. Длинные цепочки прыжков — суть игры: хорошая лестница переносит фишку через всю доску за один ход.",
+    "Играть могут от двух до шести человек. При двух, трёх, четырёх или шести игроках каждый начинает напротив кого-то или пустого луча; при пяти один луч остаётся пустым. Здесь на любое место можно посадить бота трёх уровней, играть с друзьями на одном устройстве или онлайн."
   ],
   "howToPlay": [
-    "Choose the number of players and who sits where, then start. Turns go round in order.",
-    "On your turn, move one piece: a step into a neighbouring empty hole, or a jump over one neighbouring piece into the empty hole behind it.",
-    "After a jump you may jump again from where you landed, as many times as you can, and stop wherever you like.",
-    "A move can't end in a point of the star that is neither your own nor your goal, though you may jump through one.",
-    "The first player to fill the point opposite their start wins. If a rival's piece is left in your goal, the point counts as filled once the rest of it is yours. If nobody has finished after 100 turns each, the most pieces home wins."
+    "Выберите число игроков и кто где сидит, затем начинайте. Ходы идут по кругу.",
+    "В свой ход двигайте одну фишку: шаг в соседнюю свободную лунку или прыжок через одну соседнюю фишку в свободную лунку за ней.",
+    "После прыжка можно прыгать снова с места приземления сколько угодно раз и остановиться где захотите.",
+    "Ход не может закончиться в луче звезды, который не ваш и не ваша цель, хотя прыгать через него можно.",
+    "Побеждает тот, кто первым заполнит луч напротив своего старта. Если в вашей цели осталась фишка соперника, луч считается заполненным, когда всё остальное в нём ваше. Если за 100 ходов каждого никто не закончил, побеждает тот, у кого больше фишек дома."
   ],
   "controls": [
-    "Phones and tablets: tap one of your pieces, then one of the outlined holes it can reach.",
-    "Mouse: click a piece, then a hole it can reach.",
-    "Keyboard: move between holes with the arrow keys and press Enter or Space to pick a piece and where it goes.",
-    "Against bots, Undo takes back your last move and the bots' replies."
+    "Телефоны и планшеты: нажмите на свою фишку, затем на одну из обведённых лунок, куда она может дойти.",
+    "Мышь: щёлкните по фишке, затем по лунке, куда она может дойти.",
+    "Клавиатура: перемещайтесь по лункам стрелками и нажимайте Enter или пробел, чтобы выбрать фишку и место.",
+    "С ботами «Отменить» возвращает ваш последний ход и ответы ботов."
   ],
   "tips": [
-    "Build ladders: pieces spaced one hole apart make chains you can jump along for many holes at once.",
-    "Don't leave pieces behind. The game is only won when every piece is home, and a lone straggler takes many turns.",
-    "Use your opponents' pieces as stepping stones; jumps over anyone's pieces count.",
-    "Avoid giving others an easy ladder. A piece left in the middle can carry a rival across.",
-    "Near the end, fill your goal from the far tip first, so later pieces have room to land."
+    "Стройте лестницы: фишки через одну лунку образуют цепочки, по которым можно прыгнуть сразу на много лунок.",
+    "Не оставляйте фишки позади. Победа — только когда дома все фишки, а одинокий отстающий тратит много ходов.",
+    "Используйте фишки соперников как ступеньки; прыжки через любые фишки засчитываются.",
+    "Не давайте другим лёгкую лестницу. Фишка, оставленная в середине, может перенести соперника через доску.",
+    "К концу заполняйте цель с дальнего конца, чтобы следующим фишкам было куда встать."
   ],
   "faq": [
     {
-      "question": "Is Chinese Checkers free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в китайские шашки бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Can I jump over other players' pieces?",
-      "answer": "Yes. A jump can go over any single piece, yours or anyone's, and nothing is ever captured."
+      "question": "Можно ли прыгать через фишки других игроков?",
+      "answer": "Да. Прыжок может идти через любую одиночную фишку, свою или чужую, и ничего не берётся."
     },
     {
-      "question": "What if someone's piece blocks my goal?",
-      "answer": "Once every hole in your goal is taken and the rest are yours, the point counts as filled and you win."
+      "question": "А если чужая фишка заняла мою цель?",
+      "answer": "Когда все лунки вашей цели заняты и остальные фишки там ваши, луч считается заполненным, и вы побеждаете."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "They move pieces towards the far tip of their goal. Easy often wanders, medium always takes the longest move forward, and hard also plans its next move and brings its stragglers along."
+      "question": "Насколько сильны боты?",
+      "answer": "Они ведут фишки к дальнему концу своей цели. Лёгкий часто блуждает, средний всегда делает самый длинный ход вперёд, а сложный ещё и планирует следующий ход и подтягивает отстающих."
     }
   ],
   "ui": {

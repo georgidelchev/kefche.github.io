@@ -3,50 +3,50 @@
   "tagline": "Заказывайте взятки с партнёром — пики всегда козыри.",
   "description": "Играйте в «Пики» бесплатно: заказывайте с партнёром, выполняйте контракт, следите за мешками или заказывайте ноль. С ботами, на одном устройстве или онлайн.",
   "about": [
-    "Spades is a partnership trick-taking game for four players: you and the player opposite you are a team. Each player gets 13 cards, and spades are always trumps. Before playing, everyone bids how many tricks they expect to take, and the team's two bids add up to its contract.",
-    "The player to the dealer's left leads the first trick. You must follow the suit led if you can; if you can't, you may play any card, and a spade beats every other suit. Spades can't be led until one has been played on an earlier trick, unless you hold nothing but spades.",
-    "A team that makes its contract scores 10 points for each trick bid and 1 point for each extra trick, called a bag. Ten bags cost 100 points, so bidding too low is risky too. A team that falls short loses 10 points for each trick bid. A player can also bid nil, promising to take no tricks at all: it scores 100 points, or loses 100. The first team to 500 (or 300) wins. Play against bots, with friends on one device, or online, where the cards are dealt on our server."
+    "Пики — командная игра на взятки для четверых: вы и игрок напротив — команда. Каждому сдают 13 карт, и пики всегда козыри. Перед игрой каждый заказывает, сколько взяток рассчитывает взять, и два заказа команды складываются в её контракт.",
+    "Первую взятку начинает игрок слева от сдающего. Нужно ходить в масть, если можете; если нет, можно сыграть любую карту, и пика бьёт любую другую масть. Начинать с пик нельзя, пока пику не сыграли в одной из прошлых взяток, — если только у вас не одни пики.",
+    "Команда, выполнившая контракт, получает 10 очков за каждую заказанную взятку и 1 очко за каждую лишнюю — «мешок». Десять мешков стоят 100 очков, так что заказывать слишком мало тоже рискованно. Команда, не выполнившая контракт, теряет 10 очков за каждую заказанную взятку. Игрок может заказать и ноль, пообещав не взять ни одной взятки: это даёт 100 очков или отнимает 100. Побеждает команда, первой набравшая 500 (или 300). Играйте с ботами, с друзьями на одном устройстве или онлайн, где карты сдаются на нашем сервере."
   ],
   "howToPlay": [
-    "Choose a game to 500 or 300, then Play vs bots or Play on this device. You and the player opposite are a team.",
-    "Bid the number of tricks you expect to take, from 1 to 13, or Nil to take none.",
-    "The player left of the dealer leads. Follow suit if you can; otherwise play any card. A spade beats any other suit.",
-    "Spades can't be led until a spade has been played, unless you hold only spades.",
-    "Making the team's bid scores 10 a trick bid plus 1 a bag; falling short loses 10 a trick bid. Nil scores 100, or loses 100. Every 10 bags cost 100.",
-    "The first team to reach the target wins; a team down to −200 loses."
+    "Выберите игру до 500 или до 300, затем «Играть с ботами» или «Играть на этом устройстве». Вы и игрок напротив — команда.",
+    "Закажите, сколько взяток рассчитываете взять, от 1 до 13, или «Ноль», чтобы не брать ни одной.",
+    "Начинает игрок слева от сдающего. Ходите в масть, если можете; иначе — любой картой. Пика бьёт любую другую масть.",
+    "Начинать с пик нельзя, пока пику не сыграли, — если только у вас не одни пики.",
+    "Выполненный заказ команды даёт 10 за каждую заказанную взятку плюс 1 за мешок; невыполненный отнимает 10 за каждую заказанную. Ноль даёт 100 или отнимает 100. Каждые 10 мешков стоят 100.",
+    "Побеждает команда, первой достигшая цели; команда, опустившаяся до −200, проигрывает."
   ],
   "controls": [
-    "Phones and tablets: tap a number to bid. Tap a card to lift it and tap it again to play, or drag it up.",
-    "Mouse: click a number to bid and a card to play it.",
-    "Keyboard: Tab to the bids and press Enter. Move through your hand with the arrow keys and press Enter to play.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Телефоны и планшеты: нажмите на число, чтобы сделать заказ. Нажмите на карту, чтобы поднять её, и ещё раз, чтобы сыграть, или потяните её вверх.",
+    "Мышь: щёлкните по числу для заказа и по карте, чтобы сыграть её.",
+    "Клавиатура: Tab к заказам и Enter. Перемещайтесь по руке стрелками и нажмите Enter, чтобы сыграть.",
+    "На одном устройстве экран закрывает вашу руку между ходами: передайте устройство, и следующий игрок нажмёт, чтобы увидеть свою."
   ],
   "tips": [
-    "Count your sure tricks: aces, kings with a guard, and long spades. Bid what you're confident of.",
-    "Bags add up: once your team has made its bid, try not to take extra tricks.",
-    "When your partner bids nil, help: win the tricks they might otherwise be forced to take.",
-    "A short side suit is valuable when you hold spades: you can trump that suit early."
+    "Считайте верные взятки: тузы, прикрытые короли и длинные пики. Заказывайте то, в чём уверены.",
+    "Мешки копятся: когда команда выполнила заказ, старайтесь не брать лишних взяток.",
+    "Когда партнёр заказал ноль, помогайте: забирайте взятки, которые его могут заставить взять.",
+    "Короткая масть ценна, когда у вас есть пики: эту масть можно рано бить козырем."
   ],
   "faq": [
     {
-      "question": "Is Spades free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в пики бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "What is a bag?",
-      "answer": "A trick taken above the team's bid. Each one scores a point, but every 10 bags cost the team 100 points."
+      "question": "Что такое мешок?",
+      "answer": "Взятка сверх заказа команды. Каждый мешок даёт очко, но каждые 10 мешков стоят команде 100 очков."
     },
     {
-      "question": "How does nil work?",
-      "answer": "A player who bids nil promises to take no tricks: 100 points if they succeed, minus 100 if they don't. Their partner's bid is scored on its own."
+      "question": "Как работает ноль?",
+      "answer": "Игрок, заказавший ноль, обещает не взять ни одной взятки: 100 очков, если получится, минус 100, если нет. Заказ его партнёра считается отдельно."
     },
     {
-      "question": "Is blind nil included?",
-      "answer": "Not yet. Nil is bid after looking at your cards."
+      "question": "Есть ли слепой ноль?",
+      "answer": "Пока нет. Ноль заказывают, посмотрев на свои карты."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand. Bids are public, as at a real table."
+      "question": "Видят ли другие игроки мои карты онлайн?",
+      "answer": "Нет. Онлайн карты сдаются на нашем сервере, который отправляет каждому игроку только его руку. Заказы открыты, как за настоящим столом."
     }
   ],
   "ui": {

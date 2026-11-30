@@ -3,50 +3,50 @@
   "tagline": "Болгарские «Шестьдесят шесть»: марьяжи, закрытие и гонка до 66.",
   "description": "Играйте в Сантасе, болгарские «Шестьдесят шесть», бесплатно: марьяжи, обмен девятки, закрытие колоды и гонка до 66. С ботом, вдвоём или онлайн.",
   "about": [
-    "Santase is the Bulgarian Sixty-Six, a quick card game for two. It uses 24 cards: the nine, jack, queen, king, ten and ace of each suit. Each player gets six cards, and the next card is turned face up to show trumps, lying under the stock.",
-    "While the stock lasts, you may play any card: the higher card of the suit led, or a trump, takes the trick, and then each player draws a card, the winner first. Once the stock is gone, or closed, the rules get strict: you must follow suit and beat the card if you can, or trump if you can't follow.",
-    "Cards are worth points: ace 11, ten 10, king 4, queen 3, jack 2, nine nothing. A king and queen of the same suit make a marriage, worth 20, or 40 in trumps. The first to reach 66 points wins the deal: one game point, two if the other has less than 33, three if they haven't taken a trick. The first player to 11 game points wins the game. Play against a bot, with a friend on one device, or online."
+    "Сантасе — болгарский «шестьдесят шесть», быстрая карточная игра для двоих. В ней 24 карты: девятка, валет, дама, король, десятка и туз каждой масти. Каждому сдают шесть карт, а следующую открывают, чтобы показать козырь, и кладут под колоду.",
+    "Пока колода не кончилась, можно играть любую карту: старшая карта заявленной масти или козырь берёт взятку, затем каждый игрок берёт по карте, победитель первым. Когда колода кончилась или закрыта, правила становятся строгими: нужно ходить в масть и перебивать, если можете, или бить козырем, если масти нет.",
+    "Карты стоят очков: туз 11, десятка 10, король 4, дама 3, валет 2, девятка ничего. Король и дама одной масти — марьяж, 20 очков, а в козырях — 40. Первый, кто наберёт 66 очков, выигрывает сдачу: одно игровое очко, два, если у другого меньше 33, три, если он не взял ни одной взятки. Побеждает тот, кто первым наберёт 11 игровых очков. Играйте с ботом, с другом на одном устройстве или онлайн."
   ],
   "howToPlay": [
-    "Play vs bots or Play on this device. Each player gets six cards; the face-up card under the stock shows trumps.",
-    "While the stock lasts, play any card. The higher card of the suit led, or a trump, wins; then the winner draws first.",
-    "Lead a king or a queen while holding its partner to announce a marriage: 20, or 40 in trumps. It counts once you've taken a trick.",
-    "When you lead, you may swap the nine of trumps for the face-up trump card, or close the stock: from then on, nobody draws and the strict rules apply.",
-    "Once the stock is gone or closed, follow suit and beat the card if you can, or trump if you can't follow.",
-    "Reach 66 to win the deal: 1 game point, 2 if the other has under 33, 3 if they took no trick. If you close and fall short, the other gets 2. First to 11 wins."
+    "«Играть с ботами» или «Играть на этом устройстве». Каждому сдают по шесть карт; открытая карта под колодой показывает козырь.",
+    "Пока колода не кончилась, играйте любую карту. Старшая карта заявленной масти или козырь выигрывает; затем победитель первым берёт карту.",
+    "Сходите с короля или дамы, держа на руке пару, чтобы объявить марьяж: 20, а в козырях — 40. Он засчитывается, как только вы взяли взятку.",
+    "Делая ход, можно обменять козырную девятку на открытую козырную карту или закрыть колоду: с этого момента никто не берёт карт и действуют строгие правила.",
+    "Когда колода кончилась или закрыта, ходите в масть и перебивайте, если можете, или бейте козырем, если масти нет.",
+    "Наберите 66, чтобы выиграть сдачу: 1 игровое очко, 2, если у другого меньше 33, 3, если он не взял ни взятки. Если вы закрыли колоду и не добрали, другой получает 2. Побеждает первый, набравший 11."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Swap the nine and Close are buttons below your hand.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter. Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Телефоны и планшеты: нажмите на карту, чтобы поднять её, и ещё раз, чтобы сыграть, или потяните её вверх. «Обменять девятку» и «Закрыть» — кнопки под рукой.",
+    "Мышь: щёлкните по карте, чтобы сыграть её.",
+    "Клавиатура: перемещайтесь по руке стрелками и нажимайте Enter. Tab переходит к кнопкам.",
+    "На одном устройстве экран закрывает вашу руку между ходами: передайте устройство, и следующий игрок нажмёт, чтобы увидеть свою."
   ],
   "tips": [
-    "Keep your marriages: leading one is worth 20 or 40 at once.",
-    "While the stock is open, don't waste trumps on cheap tricks: take aces and tens with them.",
-    "Count your points. When you're close to 66 and strong in trumps, closing the stock can win the deal before the other catches up.",
-    "Swap the nine for the trump card when you can: you get a better trump for nothing."
+    "Берегите марьяжи: ход с марьяжа приносит сразу 20 или 40.",
+    "Пока колода открыта, не тратьте козыри на дешёвые взятки: забирайте ими тузы и десятки.",
+    "Считайте очки. Когда вы близки к 66 и сильны в козырях, закрытие колоды может выиграть сдачу, прежде чем соперник догонит.",
+    "Меняйте девятку на козырную карту, когда можете: вы получаете козырь получше даром."
   ],
   "faq": [
     {
-      "question": "Is Santase free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в сантасе бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "What is a marriage?",
-      "answer": "The king and queen of one suit. Lead one of them while holding the other to announce it: 20 points, or 40 in trumps."
+      "question": "Что такое марьяж?",
+      "answer": "Король и дама одной масти. Сходите с одной из этих карт, держа на руке вторую, чтобы объявить его: 20 очков, а в козырях — 40."
     },
     {
-      "question": "What does closing do?",
-      "answer": "It stops the drawing: the strict rules apply at once, and you must reach 66 with the cards left, or the other player gets 2 game points."
+      "question": "Что даёт закрытие колоды?",
+      "answer": "Добор карт прекращается: строгие правила действуют сразу, и вам нужно набрать 66 оставшимися картами, иначе другой игрок получит 2 игровых очка."
     },
     {
-      "question": "Do I have to say when I reach 66?",
-      "answer": "No. kefche ends the deal as soon as you have 66 points."
+      "question": "Нужно ли объявлять, что я набрал 66?",
+      "answer": "Нет. kefche заканчивает сдачу, как только у вас 66 очков."
     },
     {
-      "question": "Can the other player see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and the trump card."
+      "question": "Видит ли другой игрок мои карты онлайн?",
+      "answer": "Нет. Онлайн карты сдаются на нашем сервере, который отправляет каждому игроку только его руку и козырную карту."
     }
   ],
   "ui": {

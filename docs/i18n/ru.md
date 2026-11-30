@@ -8,6 +8,8 @@ How kefche writes Russian, for translators and reviewers (Phase 15). New strings
 - **Quotes:** «…» (inner „…“). Write ё where the word has it.
 - **Plurals:** ICU _one_, _few_, _many_ and _other_ in every count.
 - **Loanwords:** _чат_, _бот_, _аватар_, _эмодзи_; _комната_, _партия_ (a game played), _уровень_, _рейтинг_.
+- **Game names:** a noun or a «мы» form rather than an imperative (_Пары_, _Гасим свет_), so a name never addresses the player as _ты_. Calls in a game avoid it too (_Враньё!_).
+- **Terms:** _ник_ (not _никнейм_), _ежедневное испытание_, _хозяин_ (of a room).
 - **Placeholders:** `{name}`-style placeholders and ICU plurals stay as they are; only the words around them change. Game texts take placeholders but no ICU plurals.
 - **Limits:** a game's description ≤ 170 characters, its tagline ≤ 90, an achievement's description ≤ 120.
 - **Game names:** a game's name is translated for meaning, never a trademark (SPEC §19).
@@ -26,7 +28,7 @@ How kefche writes Russian, for translators and reviewers (Phase 15). New strings
 | Play online         | Играть онлайн             | `lobby:room.playOnline`           |
 | Bot                 | Бот                       | `games:turn.bot`                  |
 | Room                | Комната                   | `admin:audit.targets.room`        |
-| Host                | Хост                      | `admin:games.host`                |
+| Host                | Хозяин                    | `admin:games.host`                |
 | Guest               | Гость                     | `admin:players.guest`             |
 | Match               | Матч                      | `admin:audit.targets.match`       |
 | I'm ready           | Я готов                   | `lobby:room.setReady`             |

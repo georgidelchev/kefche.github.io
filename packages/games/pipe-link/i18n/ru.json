@@ -1,48 +1,48 @@
 {
-  "name": "Соедини трубы",
+  "name": "Трубопровод",
   "tagline": "Соедините пары цветных точек и заполните все клетки.",
-  "description": "Играйте в «Соедини трубы» бесплатно: соединяйте одинаковые точки трубами без пересечений и заполняйте поле, от 5 × 5 до 9 × 9.",
+  "description": "Играйте в «Трубопровод» бесплатно: соединяйте одинаковые точки трубами без пересечений и заполняйте поле, от 5 × 5 до 9 × 9.",
   "about": [
-    "Pipe Link is a path puzzle. The board holds pairs of numbered, coloured dots. Join each pair with a pipe that runs through neighbouring cells, up, down, left or right, so that every cell of the board ends up in some pipe. Pipes can't cross, branch or share a cell.",
-    "Every puzzle has exactly one solution: a solver checks each one before it reaches you. The sizes go from a quick 5 × 5 to a twisty 9 × 9.",
-    "Play alone to beat your best time, or race friends online on the same puzzle."
+    "Трубопровод — головоломка на пути. На поле пары пронумерованных цветных точек. Соедините каждую пару трубой, проходящей по соседним клеткам — вверх, вниз, влево или вправо, — так, чтобы каждая клетка поля оказалась в какой-нибудь трубе. Трубы не могут пересекаться, ветвиться или делить клетку.",
+    "У каждой головоломки ровно одно решение: решатель проверяет каждую, прежде чем она дойдёт до вас. Размеры — от быстрого 5 × 5 до извилистого 9 × 9.",
+    "Играйте в одиночку, чтобы побить своё лучшее время, или соревнуйтесь с друзьями онлайн на одной головоломке."
   ],
   "howToPlay": [
-    "Choose a size. The clock starts with the puzzle.",
-    "Draw a pipe from a dot through neighbouring cells to the other dot with the same number and colour.",
-    "Drawing through another pipe cuts it where they meet; drawing back over your own pipe shortens it.",
-    "You can stop a pipe partway and carry on later from its open end.",
-    "The puzzle is solved when every pair is joined and no cell is left empty."
+    "Выберите размер. Время пойдёт вместе с головоломкой.",
+    "Проведите трубу от точки через соседние клетки к другой точке с тем же номером и цветом.",
+    "Проведённая через другую трубу линия обрезает её в месте встречи; если вести назад по своей трубе, она укорачивается.",
+    "Трубу можно остановить на полпути и продолжить потом с открытого конца.",
+    "Головоломка решена, когда все пары соединены и не осталось ни одной пустой клетки."
   ],
   "controls": [
-    "Phones and tablets: drag from a dot or a pipe's open end. Lift your finger to lay the pipe.",
-    "Mouse: press on a dot and drag.",
-    "Keyboard: move with the arrow keys, press Enter on a dot to start a pipe, extend it with the arrows, and press Enter to lay it. Escape cancels.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Телефоны и планшеты: ведите от точки или открытого конца трубы. Поднимите палец, чтобы проложить трубу.",
+    "Мышь: нажмите на точку и тяните.",
+    "Клавиатура: перемещайтесь стрелками, нажмите Enter на точке, чтобы начать трубу, продолжайте стрелками и нажмите Enter, чтобы проложить её. Escape отменяет.",
+    "Пауза и новая головоломка — в панели над игрой."
   ],
   "tips": [
-    "Start in the corners and along the edges: a dot there has few ways out.",
-    "Pairs that sit close together usually take the short way; long pipes fill the gaps.",
-    "If a cell can only be reached by one colour, that pipe must pass through it.",
-    "An empty pocket no pipe can reach means something earlier went wrong.",
-    "Pipes don't double back beside themselves: a U-turn alongside your own pipe leaves cells nobody else can fill."
+    "Начинайте с углов и краёв: у точки там мало выходов.",
+    "Близко стоящие пары обычно идут коротким путём; длинные трубы заполняют пустоты.",
+    "Если до клетки может добраться только один цвет, эта труба обязана через неё пройти.",
+    "Пустой карман, до которого не добраться ни одной трубе, значит, что раньше где-то ошибка.",
+    "Трубы не делают петлю вдоль самих себя: разворот вплотную к своей трубе оставляет клетки, которые никто не заполнит."
   ],
   "faq": [
     {
-      "question": "Is Pipe Link free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Трубопровод» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Does every puzzle have one answer?",
-      "answer": "Yes. Each puzzle is checked by a solver to have exactly one way to join every pair and fill the board."
+      "question": "У каждой ли головоломки один ответ?",
+      "answer": "Да. Решатель проверяет, что у каждой головоломки ровно один способ соединить все пары и заполнить поле."
     },
     {
-      "question": "Do I have to fill every cell?",
-      "answer": "Yes. Joining all the pairs isn't enough: the puzzle is solved only when no cell is empty."
+      "question": "Нужно ли заполнять все клетки?",
+      "answer": "Да. Соединить все пары недостаточно: головоломка решена, только когда не осталось пустых клеток."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same puzzle at the same moment, and the first to join every pair and fill the board wins."
+      "question": "Как устроены гонки?",
+      "answer": "Все в комнате получают одну и ту же головоломку в один и тот же момент, и побеждает тот, кто первым соединит все пары и заполнит поле."
     }
   ],
   "ui": {
@@ -51,7 +51,7 @@
     "moves": "Ходы",
     "newBest": "Новый рекорд!",
     "changeSize": "Сменить размер",
-    "boardLabel": "Поле игры «Соедини трубы»",
+    "boardLabel": "Поле игры «Трубопровод»",
     "chooseSize": "Выберите размер",
     "sizeLabel": "{size} × {size}",
     "joined": "Соединено",

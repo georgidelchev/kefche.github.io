@@ -3,45 +3,45 @@
   "tagline": "Посылайте мяч свайпом мимо соперника: глубоко в углы или коротко за сетку.",
   "description": "Играйте в теннис бесплатно: свайпните туда, куда нужен мяч, против бота, вдвоём на одном планшете или онлайн. 15, 30, 40, ровно: побеждает первый до трёх геймов.",
   "about": [
-    "Tennis on kefche is seen from above, the court standing up with you at the bottom. Your player runs to the ball by themselves; what you choose is the shot. Swipe towards where you want the ball to go before it reaches you: the direction is where it lands, and the length of the swipe how deep and how hard. A ring on the court shows where you're aiming.",
-    "Points are counted as in tennis: 15, 30, 40 and game, with deuce and advantage when it's level at 40. The first to win three games takes the match, or two or four if you choose. The serve changes ends with every game, and may land anywhere in the other half of the court.",
-    "A hard shot near the lines is how you win points, and how you lose them: the harder you hit, and the more your player has to stretch or hit on the run, the more the ball strays, and a ball that lands outside the lines is out. Play against a bot of three strengths, two on one tablet, or online."
+    "Теннис в kefche виден сверху: корт стоит вертикально, а вы внизу. Ваш игрок сам бежит к мячу; вы выбираете удар. Проведите пальцем туда, куда хотите отправить мяч, пока он не долетел: направление — это место падения, а длина жеста — глубина и сила. Кружок на корте показывает, куда вы целитесь.",
+    "Очки считаются как в теннисе: 15, 30, 40 и гейм, с «ровно» и «больше» при 40:40. Матч выигрывает тот, кто первым возьмёт три гейма, или два, или четыре, если вы так выбрали. Подача меняет сторону каждый гейм и может прийти в любое место другой половины корта.",
+    "Сильный удар у линий — это и способ выигрывать очки, и способ их терять: чем сильнее удар и чем больше игроку приходится тянуться или бить на бегу, тем сильнее мяч отклоняется, а мяч за линиями — аут. Играйте с ботом трёх уровней, вдвоём на одном планшете или онлайн."
   ],
   "howToPlay": [
-    "Your player runs to the ball by themselves. Before it reaches them, swipe towards where you want it to go.",
-    "A longer swipe hits deeper and harder; a short one drops the ball just over the net.",
-    "Without a swipe, your player sends it back down the middle.",
-    "Win a point when the ball bounces twice on your rival's side, or when your rival hits it out or into the net.",
-    "Points go 15, 30, 40 and game; at 40 all it's deuce, and you need two points in a row. The first to three games wins."
+    "Ваш игрок сам бежит к мячу. Пока мяч не долетел, проведите пальцем туда, куда хотите его отправить.",
+    "Длинный жест бьёт глубже и сильнее; короткий кладёт мяч сразу за сетку.",
+    "Без жеста игрок отбивает в центр.",
+    "Очко ваше, когда мяч дважды отскочил на стороне соперника или соперник отбил его в аут или в сетку.",
+    "Очки идут 15, 30, 40 и гейм; при 40:40 — «ровно», и нужно выиграть два очка подряд. Побеждает тот, кто первым возьмёт три гейма."
   ],
   "controls": [
-    "Phones and tablets: swipe on the court. Two on one device: each swipes in the half by them.",
-    "Mouse: hold the button down, drag the way you want the ball to go, and let go.",
-    "Keyboard: the arrows aim (towards your rival for deep, back for short, left and right for the sides), Space or Enter down the middle. Two on one device: WASD and Space for the bottom player, the arrows and Enter for the top."
+    "Телефоны и планшеты: проводите по корту. Вдвоём на одном устройстве: каждый проводит на своей половине.",
+    "Мышь: зажмите кнопку, протяните в сторону, куда должен полететь мяч, и отпустите.",
+    "Клавиатура: стрелки целятся (к сопернику — глубоко, назад — коротко, влево и вправо — в стороны), пробел или Enter — в центр. Вдвоём на одном устройстве: WASD и пробел для нижнего игрока, стрелки и Enter для верхнего."
   ],
   "tips": [
-    "Aim away from your rival: a ball to the side they've just left is hard to reach.",
-    "A short ball after a deep one catches a rival standing far back.",
-    "Swipe early: your player hits the shot you chose last, as soon as the ball is in reach.",
-    "When your player has to run for the ball, play safe: a shot on the run strays more.",
-    "Leave yourself room inside the lines: the hardest shots stray furthest."
+    "Цельтесь подальше от соперника: мяч в сторону, которую он только что покинул, трудно достать.",
+    "Короткий мяч после глубокого ловит соперника, стоящего далеко сзади.",
+    "Проводите заранее: игрок бьёт последний выбранный удар, как только мяч в досягаемости.",
+    "Когда игроку приходится бежать за мячом, играйте надёжно: удар на бегу отклоняется сильнее.",
+    "Оставляйте запас внутри линий: самые сильные удары отклоняются дальше всего."
   ],
   "faq": [
     {
-      "question": "Is Tennis free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в теннис бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Why doesn't my player move where I swipe?",
-      "answer": "Your player runs to the ball by themselves. A swipe chooses where the ball goes when they hit it, not where they run."
+      "question": "Почему мой игрок не бежит туда, куда я провожу?",
+      "answer": "Ваш игрок сам бежит к мячу. Жест выбирает, куда полетит мяч, когда игрок его ударит, а не куда он побежит."
     },
     {
-      "question": "Can two people play on one device?",
-      "answer": "Yes. Choose Play on this device and lay a tablet flat between you: each player swipes in the half by them (or uses WASD or the arrows on a keyboard)."
+      "question": "Можно ли играть вдвоём на одном устройстве?",
+      "answer": "Да. Выберите «Играть на этом устройстве» и положите планшет между собой: каждый проводит на своей половине (или WASD и стрелками на клавиатуре)."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against a bot or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Можно ли поставить паузу?",
+      "answer": "С ботом или на одном устройстве — да, кнопкой паузы. Онлайн матч продолжается."
     }
   ],
   "ui": {

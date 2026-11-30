@@ -3,45 +3,45 @@
   "tagline": "Поворачивайте и укладывайте падающие фигуры. Полный ряд исчезает.",
   "description": "Играйте в «Падающие блоки» бесплатно: поворачивайте и укладывайте фигуры, чтобы убирать ряды, с запасом и тенью, в одиночку или в гонке со штрафными рядами.",
   "about": [
-    "Falling Blocks is a puzzle against gravity. Pieces made of four squares drop one at a time into a well ten squares wide. Move them left and right, turn them, and fit them into the stack below: fill a whole row and it clears, and everything above drops down. Let the stack reach the top of the well and the game is over.",
-    "The longer you last, the faster the pieces fall: every ten rows cleared is a new level. Clearing several rows with one piece is worth far more than clearing them one by one, and four at once is the best of all. A faint outline shows where the piece will land, the next five pieces wait on the right, and you can put one piece aside in the hold box to swap in later.",
-    "Play alone to beat your best, or race up to seven friends online on the very same pieces. With garbage lines turned on in the room, clearing two or more rows at once pushes rows of grey squares up under another racer's stack. Clear rows quickly to cancel what's coming your way. The highest score when the time runs out, or the last one standing, wins."
+    "Падающие блоки — головоломка против гравитации. Фигуры из четырёх квадратиков падают по одной в колодец шириной в десять клеток. Двигайте их влево и вправо, поворачивайте и встраивайте в стопку внизу: заполните целый ряд — он исчезнет, а всё, что выше, опустится. Если стопка дойдёт до верха колодца, игра окончена.",
+    "Чем дольше вы держитесь, тем быстрее падают фигуры: каждые десять убранных рядов — новый уровень. Убрать несколько рядов одной фигурой гораздо выгоднее, чем по одному, а четыре сразу — лучше всего. Бледный контур показывает, куда упадёт фигура, следующие пять фигур ждут справа, а одну фигуру можно отложить в запас, чтобы взять потом.",
+    "Играйте в одиночку, чтобы побить рекорд, или соревнуйтесь онлайн с семью друзьями на тех же самых фигурах. Если в комнате включены мусорные ряды, убранные два и более ряда сразу поднимают ряды серых квадратиков под стопку другого участника. Убирайте ряды быстро, чтобы погасить летящий к вам мусор. Побеждает наибольший счёт к концу времени или последний оставшийся."
   ],
   "howToPlay": [
-    "Move the falling piece left and right and turn it to fit the stack.",
-    "Fill a row from side to side and it clears. Several rows at once score far more.",
-    "Drop a piece straight down at once, or speed it up while you hold Down.",
-    "Put a piece aside with Hold and bring it back later: once per piece.",
-    "The game ends when the stack reaches the top. Every ten rows the pieces fall faster."
+    "Двигайте падающую фигуру влево и вправо и поворачивайте её, чтобы встроить в стопку.",
+    "Заполните ряд от края до края — он исчезнет. Несколько рядов сразу стоят гораздо больше.",
+    "Сбросьте фигуру прямо вниз сразу или ускорьте её, удерживая «вниз».",
+    "Отложите фигуру в запас и верните её позже: один раз на фигуру.",
+    "Игра заканчивается, когда стопка доходит до верха. Каждые десять рядов фигуры падают быстрее."
   ],
   "controls": [
-    "Phones and tablets: the buttons under the well move, turn, drop and hold. Hold Left, Right or Down to keep going.",
-    "Mouse: the same buttons, pressed and held.",
-    "Keyboard: Left and Right (or A and D) move, Up, W or X turns clockwise, Z or Q turns the other way, Down or S drops faster, Space drops at once, C holds."
+    "Телефоны и планшеты: кнопки под колодцем двигают, поворачивают, сбрасывают и откладывают в запас. Удерживайте «Влево», «Вправо» или «Быстрее вниз», чтобы продолжать.",
+    "Мышь: те же кнопки, нажатием и удержанием.",
+    "Клавиатура: влево и вправо (или A и D) двигают, вверх, W или X поворачивают по часовой, Z или Q — против, вниз или S ускоряют, пробел сбрасывает сразу, C — в запас."
   ],
   "tips": [
-    "Keep the stack flat and leave one column open at the side for the long bar: four rows at once is worth the most.",
-    "Use the outline: it shows exactly where the piece will land before you drop it.",
-    "Hold the long bar for when your column is ready.",
-    "A gap covered by a piece is hard to clear. Plan two pieces ahead with the queue on the right.",
-    "In a race with garbage, clearing rows also cancels garbage on its way to you."
+    "Держите стопку ровной и оставляйте сбоку свободный столбец для длинной палки: четыре ряда сразу стоят больше всего.",
+    "Пользуйтесь контуром: он точно показывает, куда ляжет фигура, ещё до сброса.",
+    "Откладывайте длинную палку в запас до момента, когда столбец готов.",
+    "Дыру, накрытую фигурой, трудно убрать. Планируйте на две фигуры вперёд по очереди справа.",
+    "В гонке с мусором убранные ряды ещё и гасят мусор, летящий к вам."
   ],
   "faq": [
     {
-      "question": "Is Falling Blocks free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Падающие блоки» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "What are garbage lines?",
-      "answer": "In a race in a room with garbage turned on, clearing two rows at once sends one grey row to another racer, three send two, and four send four. Grey rows rise under their stack with one gap each."
+      "question": "Что такое мусорные ряды?",
+      "answer": "В гонке в комнате с включённым мусором два убранных разом ряда посылают другому участнику один серый ряд, три — два, а четыре — четыре. Серые ряды поднимаются под его стопку, в каждом по одной дыре."
     },
     {
-      "question": "Does everyone in a race get the same pieces?",
-      "answer": "Yes. Every racer in one race gets exactly the same pieces in the same order."
+      "question": "Все ли в гонке получают одинаковые фигуры?",
+      "answer": "Да. Все участники одной гонки получают ровно те же фигуры в том же порядке."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the game waits. In a race the clock keeps running for everyone."
+      "question": "Можно ли поставить паузу?",
+      "answer": "В одиночку — да: кнопкой паузы или переключившись на другую вкладку, игра подождёт. В гонке время идёт для всех."
     }
   ],
   "ui": {

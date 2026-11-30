@@ -3,45 +3,45 @@
   "tagline": "Разворачивайтесь, догоняйте, стреляйте очередями; собьёт больше — победит.",
   "description": "Играйте бесплатно: самолёты сверху в небе без краёв, стрельба очередями, от 2 до 8 игроков, каждый сам за себя или в двух командах.",
   "about": [
-    "Dogfight is a sky seen from above with up to eight planes in it. A plane never stops: it flies on at one speed and turns, only so fast, towards where you point. Its guns fire ahead in bursts of three, and four hits bring a plane down.",
-    "Two seconds after going down a plane is back, at the spot farthest from its rivals, and can't be hit for a moment unless it fires first. The sky wraps round: fly off one edge and you come in at the other, and so do bullets.",
-    "Two to eight play, each for themselves or in two teams (seats one, three, five and seven against two, four, six and eight), against bots, two on one device, or online. After two minutes whoever shot down the most planes wins; in teams, the team's planes count together."
+    "Воздушный бой — небо, видимое сверху, и до восьми самолётов в нём. Самолёт никогда не останавливается: он летит с одной скоростью и поворачивает, не быстрее определённого, туда, куда вы указываете. Пулемёты стреляют вперёд очередями по три, и четыре попадания сбивают самолёт.",
+    "Через две секунды после падения самолёт возвращается в точке, дальше всего от соперников, и какое-то время неуязвим, если сам не начнёт стрелять. Небо замкнуто: улетите за один край — появитесь с другого, и пули тоже.",
+    "Играют от двух до восьми, каждый сам за себя или в двух командах (места один, три, пять и семь против двух, четырёх, шести и восьми), против ботов, вдвоём на одном устройстве или онлайн. Через две минуты побеждает тот, кто сбил больше самолётов; в командах сбитые самолёты команды считаются вместе."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to head; let go and the plane flies straight on. The arrows or WASD steer too.",
-    "A quick tap fires a burst ahead; so do a second finger, Space and Enter.",
-    "Four hits bring a plane down; it's back two seconds later.",
-    "Get behind a rival, where it can't fire back, and line up your shot.",
-    "After two minutes the most planes shot down wins."
+    "Удерживайте палец (или мышь) там, куда хотите лететь; отпустите — и самолёт полетит прямо. Стрелки или WASD тоже управляют.",
+    "Быстрое касание даёт очередь вперёд; так же работают второй палец, пробел и Enter.",
+    "Четыре попадания сбивают самолёт; через две секунды он возвращается.",
+    "Заходите сопернику в хвост, где он не может ответить, и выцеливайте.",
+    "Через две минуты побеждает больше всего сбитых самолётов."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to head; tap to fire a burst (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to head, click to fire.",
-    "Keyboard: the arrows or WASD to steer, Space or Enter to fire. Two on one device: WASD and Space for one plane, the arrows and Enter for the other."
+    "Телефоны и планшеты: удерживайте палец там, куда лететь; коснитесь, чтобы дать очередь (или вторым пальцем). Вдвоём на одном устройстве: каждый пользуется своей половиной экрана.",
+    "Мышь: держите кнопку там, куда лететь, щёлкните, чтобы стрелять.",
+    "Клавиатура: стрелки или WASD — управление, пробел или Enter — огонь. Вдвоём на одном устройстве: WASD и пробел для одного самолёта, стрелки и Enter для другого."
   ],
   "tips": [
-    "Bullets take a moment to arrive: aim where the rival is going, not where it is.",
-    "A rival on your tail can fire and you can't: turn hard, or fly off an edge.",
-    "Head-on passes trade hits; coming from the side or behind is safer.",
-    "Coming back you're safe until you fire, so pick your moment.",
-    "In teams, two planes on one rival win the fight."
+    "Пулям нужно мгновение, чтобы долететь: цельтесь туда, где соперник будет, а не где он сейчас.",
+    "Соперник на хвосте может стрелять, а вы нет: закладывайте крутой вираж или уходите за край.",
+    "Лобовые атаки — это обмен попаданиями; сбоку или сзади безопаснее.",
+    "После возвращения вы неуязвимы, пока не выстрелите, так что выбирайте момент.",
+    "В командах два самолёта против одного соперника выигрывают бой."
   ],
   "faq": [
     {
-      "question": "Is Dogfight free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Воздушный бой» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Can planes crash into each other?",
-      "answer": "No. They fly at different heights and pass each other; only bullets bring a plane down."
+      "question": "Могут ли самолёты столкнуться?",
+      "answer": "Нет. Они летят на разной высоте и проходят друг мимо друга; сбить самолёт могут только пули."
     },
     {
-      "question": "How do teams work?",
-      "answer": "Choose teams before the start: seats one, three, five and seven play against two, four, six and eight. Your team's bullets pass you by, and the planes each team shoots down count together."
+      "question": "Как устроены команды?",
+      "answer": "Выберите команды перед стартом: места один, три, пять и семь играют против двух, четырёх, шести и восьми. Пули своей команды проходят мимо, а сбитые каждой командой самолёты считаются вместе."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Можно ли поставить паузу?",
+      "answer": "С ботами или на одном устройстве — да, кнопкой паузы. Онлайн матч продолжается."
     }
   ],
   "ui": {

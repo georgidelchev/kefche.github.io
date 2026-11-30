@@ -3,46 +3,46 @@
   "tagline": "Передвигайте фишки через пустое место, пока они не встанут по порядку.",
   "description": "Играйте в пятнашки бесплатно: расставьте фишки по порядку на 3 × 3, 4 × 4 или 5 × 5. Побейте свой рекорд или соревнуйтесь онлайн.",
   "about": [
-    "The 15 Puzzle is the classic sliding puzzle: fifteen numbered tiles in a 4 × 4 frame, with one empty space. Slide tiles into the gap until they read 1 to 15 in order, row by row, with the gap in the bottom-right corner. It became a craze in the 1880s and has been on desks and in pockets ever since.",
-    "Here you can also play the quicker 3 × 3 version, with eight tiles, or the much harder 5 × 5, with twenty-four. Every shuffle is made by sliding tiles at random from the solved position, so every puzzle can be solved. The clock and the move counter run from your first slide.",
-    "Play alone to beat your best time for each size, or race friends online: everyone gets the same shuffle, and the first to finish wins."
+    "Пятнашки — классическая головоломка со сдвигом: пятнадцать пронумерованных фишек в рамке 4 × 4 и одна пустая клетка. Двигайте фишки в пустоту, пока они не встанут по порядку от 1 до 15, ряд за рядом, с пустой клеткой в правом нижнем углу. В 1880-х она стала повальным увлечением и с тех пор не покидает столы и карманы.",
+    "Здесь можно сыграть и в более быструю версию 3 × 3 с восемью фишками, и в куда более сложную 5 × 5 с двадцатью четырьмя. Каждое перемешивание делается случайными сдвигами из собранной позиции, так что любая головоломка решаема. Время и счётчик ходов идут с первого сдвига.",
+    "Играйте в одиночку, чтобы побить своё лучшее время для каждого размера, или соревнуйтесь онлайн с друзьями: все получают одно и то же перемешивание, и побеждает тот, кто закончит первым."
   ],
   "howToPlay": [
-    "Choose a size to start. The clock starts with the puzzle.",
-    "Tap a tile next to the gap to slide it in. Tap a tile further along the same row or column to slide the whole line at once.",
-    "Tiles already in their final place are highlighted.",
-    "Put the tiles in order from 1, left to right and top to bottom, with the gap last.",
-    "Your time and moves are shown when you finish, and your best time for each size is kept."
+    "Выберите размер, чтобы начать. Время пойдёт вместе с головоломкой.",
+    "Нажмите на фишку рядом с пустой клеткой, чтобы сдвинуть её туда. Нажмите на фишку дальше в том же ряду или столбце, чтобы сдвинуть весь ряд сразу.",
+    "Фишки, уже стоящие на своих местах, подсвечены.",
+    "Расставьте фишки по порядку с 1, слева направо и сверху вниз, с пустой клеткой в конце.",
+    "Когда закончите, вы увидите время и число ходов, а лучшее время для каждого размера сохранится."
   ],
   "controls": [
-    "Phones and tablets: tap a tile in the gap's row or column.",
-    "Mouse: click a tile in the gap's row or column.",
-    "Keyboard: move between tiles with the arrow keys and press Enter or Space to slide the focused one.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Телефоны и планшеты: нажмите на фишку в ряду или столбце пустой клетки.",
+    "Мышь: щёлкните по фишке в ряду или столбце пустой клетки.",
+    "Клавиатура: перемещайтесь по фишкам стрелками и нажмите Enter или пробел, чтобы сдвинуть выбранную.",
+    "Пауза и новая головоломка — в панели над игрой."
   ],
   "tips": [
-    "Solve the top row first, then the left column. What's left is a smaller puzzle of the same kind.",
-    "Place the last two tiles of a row together: bring them into position as a pair rather than one by one.",
-    "Don't undo finished rows. You can almost always work in the rest of the frame.",
-    "On 5 × 5, the same plan works: two rows and two columns, and you're left with a 3 × 3.",
-    "Speed comes from planning a few slides ahead, not from tapping fast."
+    "Сначала соберите верхний ряд, потом левый столбец. Останется меньшая головоломка того же типа.",
+    "Ставьте последние две фишки ряда вместе: подводите их парой, а не по одной.",
+    "Не разбирайте собранные ряды. Почти всегда можно работать в остальной части рамки.",
+    "На 5 × 5 работает тот же план: два ряда и два столбца — и остаётся 3 × 3.",
+    "Скорость приходит от планирования на несколько сдвигов вперёд, а не от быстрых нажатий."
   ],
   "faq": [
     {
-      "question": "Is the 15 Puzzle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в пятнашки бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Can every puzzle be solved?",
-      "answer": "Yes. Each start is made by sliding tiles at random from the finished picture, so a way back always exists."
+      "question": "Все ли головоломки решаемы?",
+      "answer": "Да. Каждый старт получается случайными сдвигами из собранной картинки, так что путь назад всегда есть."
     },
     {
-      "question": "Can I slide more than one tile?",
-      "answer": "Yes. Tap any tile in the gap's row or column, and every tile between it and the gap moves with it."
+      "question": "Можно ли сдвинуть сразу несколько фишек?",
+      "answer": "Да. Нажмите на любую фишку в ряду или столбце пустой клетки, и все фишки между ней и пустой клеткой сдвинутся вместе."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same shuffle at the same moment, and the first to finish wins."
+      "question": "Как устроены гонки?",
+      "answer": "Все в комнате получают одно и то же перемешивание в один и тот же момент, и побеждает тот, кто закончит первым."
     }
   ],
   "ui": {

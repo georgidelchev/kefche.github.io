@@ -3,50 +3,50 @@
   "tagline": "Семь букв, две минуты: сколько слов вы составите?",
   "description": "Играйте в «Анаграммы» бесплатно: составьте как можно больше слов из семи букв за две минуты, со словарной проверкой. На английском или болгарском.",
   "about": [
-    "Anagrams gives you seven letters and two minutes. Make as many words as you can from them, three letters or longer, using each letter at most once in a word. Every set of letters hides at least one seven-letter word, and finding it is worth the most.",
-    "Longer words score more: a three-letter word is worth one point, four letters two, five letters four, six letters seven and the full seven twelve. Every word is checked against the game's dictionary as you send it, so you know straight away whether it counts.",
-    "When the time is up you see the seven-letter word and the common words you could have made. Play in English or Bulgarian, keep your best on this device, or race friends online with the very same letters."
+    "Анаграммы дают вам семь букв и две минуты. Составьте из них как можно больше слов из трёх букв и длиннее, используя каждую букву в слове не больше одного раза. В каждом наборе букв спрятано хотя бы одно слово из семи букв, и найти его — дороже всего.",
+    "Длинные слова ценнее: слово из трёх букв стоит одно очко, из четырёх — два, из пяти — четыре, из шести — семь, а из всех семи — двенадцать. Каждое слово проверяется по словарю игры, как только вы его отправите, так что вы сразу знаете, засчитано ли оно.",
+    "Когда время выходит, вы видите слово из семи букв и обычные слова, которые можно было составить. Играйте на английском или болгарском, храните рекорд на этом устройстве или соревнуйтесь с друзьями онлайн на тех же самых буквах."
   ],
   "howToPlay": [
-    "Press Start. Seven letters appear and two minutes begin.",
-    "Tap letters (or type them) to build a word, then press Enter.",
-    "A word counts if it's in the dictionary, has three letters or more, and you haven't found it already.",
-    "Longer words score more; the seven-letter word scores 12.",
-    "When the time runs out, you see your points, the seven-letter word and words you missed."
+    "Нажмите «Старт». Появятся семь букв, и начнутся две минуты.",
+    "Нажимайте на буквы (или печатайте их), чтобы составить слово, затем нажмите Enter.",
+    "Слово засчитывается, если оно есть в словаре, в нём три буквы или больше и вы его ещё не находили.",
+    "Длинные слова стоят больше; слово из семи букв стоит 12.",
+    "Когда время выйдет, вы увидите очки, слово из семи букв и пропущенные слова."
   ],
   "controls": [
-    "Phones and tablets: tap the letter tiles, then Enter. ⌫ takes a letter back; Shuffle mixes the tiles.",
-    "Keyboard: type the letters, Backspace to take one back, Enter to send the word.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Pause from the bar above the game; paused time doesn't count."
+    "Телефоны и планшеты: нажимайте на плитки с буквами, затем Enter. ⌫ убирает букву, «Перемешать» перемешивает плитки.",
+    "Клавиатура: печатайте буквы, Backspace убирает букву, Enter отправляет слово.",
+    "На болгарском клавиатура без кириллицы печатает фонетически (A даёт А).",
+    "Пауза — в панели над игрой; время на паузе не считается."
   ],
   "tips": [
-    "Shuffle the tiles when you're stuck: a new order shows new words.",
-    "Look for common endings: -ING, -ED, -ER and -S make many words.",
-    "Find the seven-letter word early: it's worth as much as a dozen short ones.",
-    "Short words add up: three-letter words are quick to spot.",
-    "Every word you find suggests others: swap one letter, or add one."
+    "Застряли — перемешайте плитки: новый порядок подсказывает новые слова.",
+    "Ищите частые окончания: в английском -ING, -ED, -ER и -S дают много слов.",
+    "Найдите слово из семи букв пораньше: оно стоит как дюжина коротких.",
+    "Короткие слова набегают: слова из трёх букв замечать легко.",
+    "Каждое найденное слово подсказывает другие: замените одну букву или добавьте одну."
   ],
   "faq": [
     {
-      "question": "Is Anagrams free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в анаграммы бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Which words count?",
-      "answer": "Any word in the game's dictionary for that language, three letters or longer, made from the seven letters with each used at most once."
+      "question": "Какие слова засчитываются?",
+      "answer": "Любое слово из словаря игры на этом языке длиной от трёх букв, составленное из семи букв, каждая из которых использована не больше одного раза."
     },
     {
-      "question": "Is there always a seven-letter word?",
-      "answer": "Yes. Every set of letters is made from a seven-letter word, and sometimes there's more than one."
+      "question": "Всегда ли есть слово из семи букв?",
+      "answer": "Да. Каждый набор букв составлен из слова из семи букв, а иногда таких слов несколько."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "question": "На каких языках можно играть?",
+      "answer": "Пока на английском и болгарском. Другие языки появятся вместе со своими словарями."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same seven letters at the same moment. The most points after two minutes wins."
+      "question": "Как устроены гонки?",
+      "answer": "Все в комнате получают одни и те же семь букв в один и тот же момент. Побеждает тот, у кого больше очков через две минуты."
     }
   ],
   "ui": {

@@ -3,50 +3,50 @@
   "tagline": "Соединяйте соседние буквы в слова, пока не вышло время.",
   "description": "Играйте в «Буквенную сетку» бесплатно: находите слова из соседних букв в сетке 4 × 4 или 5 × 5 за три минуты. На английском или болгарском.",
   "about": [
-    "Letter Grid gives you a square of letters and three minutes. Find words by joining letters that touch: across, up and down, or diagonally, using each square at most once in a word. Every word needs three letters or more and has to be in the game's dictionary.",
-    "Longer words are worth more: three or four letters score one point, five letters two, six letters three, seven letters five, and eight or more eleven. A 5 × 5 grid holds far more words than a 4 × 4, and every grid is checked before you see it to make sure there's plenty to find.",
-    "When the time is up you see your score and the words you could have found. Play in English or Bulgarian, keep your best for each size on this device, or race friends online on the very same grid."
+    "Буквенная сетка даёт вам квадрат из букв и три минуты. Находите слова, соединяя соседние буквы — по горизонтали, вертикали или диагонали, — используя каждую клетку в слове не больше одного раза. В каждом слове должно быть от трёх букв, и оно должно быть в словаре игры.",
+    "Длинные слова ценнее: три или четыре буквы — одно очко, пять — два, шесть — три, семь — пять, восемь и больше — одиннадцать. В сетке 5 × 5 слов намного больше, чем в 4 × 4, и каждая сетка проверяется, прежде чем вы её увидите, чтобы было что искать.",
+    "Когда время выходит, вы видите свой счёт и слова, которые могли найти. Играйте на английском или болгарском, храните рекорд для каждого размера на этом устройстве или соревнуйтесь с друзьями онлайн на той же самой сетке."
   ],
   "howToPlay": [
-    "Choose a size. The grid appears and three minutes begin.",
-    "Build a word from touching letters: tap them one after another, drag through them, or type it.",
-    "Press Enter to send it. A word counts if it's in the dictionary, has three letters or more, and you haven't found it already.",
-    "Longer words score more, up to eleven points for eight letters or more.",
-    "When time runs out you see your points and words you missed."
+    "Выберите размер. Появится сетка, и пойдут три минуты.",
+    "Составьте слово из соседних букв: нажимайте их одну за другой, проведите по ним пальцем или напечатайте.",
+    "Нажмите Enter, чтобы отправить. Слово засчитывается, если оно есть в словаре, в нём от трёх букв и вы его ещё не находили.",
+    "Длинные слова стоят больше, до одиннадцати очков за восемь букв и больше.",
+    "Когда время выйдет, вы увидите свои очки и пропущенные слова."
   ],
   "controls": [
-    "Phones and tablets: tap touching letters one after another, or drag through them; lifting your finger sends the word.",
-    "Mouse: click or drag through the letters.",
-    "Keyboard: type the word (its path lights up), Backspace to take a letter back, Enter to send it.",
-    "Tap the last letter again to send a tapped word. Pause from the bar above; paused time doesn't count."
+    "Телефоны и планшеты: нажимайте соседние буквы одну за другой или проведите по ним; поднятый палец отправляет слово.",
+    "Мышь: щёлкайте по буквам или протяните по ним.",
+    "Клавиатура: печатайте слово (его путь подсвечивается), Backspace убирает букву, Enter отправляет.",
+    "Нажмите последнюю букву ещё раз, чтобы отправить слово, набранное нажатиями. Пауза — в панели сверху; время на паузе не считается."
   ],
   "tips": [
-    "Look for common pieces first: TH, ING, ER and ED appear in many words.",
-    "Plurals count: if you find a word, try adding S.",
-    "Long words are worth much more, so look for them once the short ones dry up.",
-    "Work around the grid one letter at a time, seeing what words start there.",
-    "The 5 × 5 grid rewards patience: there are often more than two hundred words in it."
+    "Сначала ищите частые сочетания: в английском TH, ING, ER и ED входят во многие слова.",
+    "Формы множественного числа засчитываются: нашли слово — попробуйте добавить S.",
+    "Длинные слова стоят гораздо больше, ищите их, когда короткие иссякнут.",
+    "Обходите сетку по буквам, глядя, какие слова с каждой начинаются.",
+    "Сетка 5 × 5 вознаграждает терпение: в ней часто больше двухсот слов."
   ],
   "faq": [
     {
-      "question": "Is Letter Grid free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Буквенную сетку» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Can I use a letter twice in one word?",
-      "answer": "Only if it appears twice in the grid: each square can be used once in a word."
+      "question": "Можно ли использовать букву дважды в одном слове?",
+      "answer": "Только если она дважды встречается в сетке: каждую клетку в слове можно использовать один раз."
     },
     {
-      "question": "Do diagonal letters count as touching?",
-      "answer": "Yes. Every square touches up to eight others: across, up and down, and diagonally."
+      "question": "Соседние ли буквы по диагонали?",
+      "answer": "Да. Каждая клетка соседствует с восемью другими: по горизонтали, вертикали и диагонали."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "question": "На каких языках можно играть?",
+      "answer": "Пока на английском и болгарском. Другие языки появятся вместе со своими словарями."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid at the same moment. The most points after three minutes wins."
+      "question": "Как устроены гонки?",
+      "answer": "Все в комнате получают одну и ту же сетку в один и тот же момент. Побеждает больше всего очков за три минуты."
     }
   ],
   "ui": {

@@ -3,45 +3,45 @@
   "tagline": "Прыгайте между машинами и плывите на брёвнах к заводям на том берегу.",
   "description": "Играйте бесплатно: перепрыгните оживлённую дорогу и переплывите реку на брёвнах к заводям на том берегу, в одиночку или с друзьями или ботами.",
   "about": [
-    "River Cross is a road and a river between you and home. Hop lane by lane across the traffic, rest on the bank in the middle, then cross the river on the drifting logs: stand on a log and it carries you along; fall in the water, get caught by a car, or ride a log off the edge, and it costs a life.",
-    "On the far bank are five bays. Land in an empty one to fill it and start again from the near bank; landing anywhere else on that bank costs a life too. Fill all five to clear the level: the next one moves faster, with shorter logs and more cars. Clear three levels to win, or five or eight if you choose.",
-    "Play alone or with up to three more, sharing the lives (three, plus one for each extra player): with bots, two on one device, or online. Every bay anyone fills counts for all of you."
+    "Через реку: между вами и домом — дорога и река. Перепрыгивайте полосу за полосой через поток машин, передохните на среднем берегу, а потом переправьтесь через реку по плывущим брёвнам: встаньте на бревно — и оно понесёт вас; упасть в воду, попасть под машину или уплыть на бревне за край стоит жизни.",
+    "На дальнем берегу пять бухточек. Допрыгните до пустой, чтобы занять её, и начните снова с ближнего берега; приземление в любом другом месте этого берега тоже стоит жизни. Займите все пять, чтобы пройти уровень: следующий быстрее, брёвна короче, машин больше. Пройдите три уровня, чтобы победить, или пять, или восемь, если вы так выбрали.",
+    "Играйте в одиночку или ещё с тремя игроками, деля жизни (три плюс по одной за каждого дополнительного игрока): с ботами, вдвоём на одном устройстве или онлайн. Каждая бухточка, занятая кем-то, засчитывается всем."
   ],
   "howToPlay": [
-    "Tap to hop forward; swipe to hop left, right or back. Each press of an arrow key is a hop.",
-    "On the road, hop between the cars. In the river, hop from log to log: the water costs a life.",
-    "A log carries you along; don't ride it off the edge.",
-    "Land in an empty bay on the far bank to fill it, then start again from the near bank.",
-    "Fill all five bays to clear the level. Clear the last level to win."
+    "Коснитесь, чтобы прыгнуть вперёд; проведите пальцем, чтобы прыгнуть влево, вправо или назад. Каждое нажатие стрелки — прыжок.",
+    "На дороге прыгайте между машинами. На реке прыгайте с бревна на бревно: вода стоит жизни.",
+    "Бревно несёт вас с собой; не уплывайте с ним за край.",
+    "Допрыгните до пустой бухточки на дальнем берегу, чтобы занять её, затем начните с ближнего берега.",
+    "Займите все пять бухточек, чтобы пройти уровень. Пройдите последний уровень, чтобы победить."
   ],
   "controls": [
-    "Phones and tablets: tap to hop forward, swipe to hop any way. Two on one device: each taps and swipes in the half of the screen on their side.",
-    "Mouse: click to hop forward, drag and let go to hop that way.",
-    "Keyboard: the arrows or WASD, a hop for each press. Two on one device: WASD for one hopper, the arrows for the other."
+    "Телефоны и планшеты: коснитесь, чтобы прыгнуть вперёд, проведите, чтобы прыгнуть в любую сторону. Вдвоём на одном устройстве: каждый касается и проводит на своей половине экрана.",
+    "Мышь: щёлкните, чтобы прыгнуть вперёд, протяните и отпустите, чтобы прыгнуть в эту сторону.",
+    "Клавиатура: стрелки или WASD, прыжок за каждое нажатие. Вдвоём на одном устройстве: WASD для одного, стрелки для другого."
   ],
   "tips": [
-    "Wait for a gap, then hop: one lane at a time.",
-    "On the river, watch where the log is taking you, not just where you are.",
-    "If a log is carrying you away from the bay you want, hop down to a log going the other way.",
-    "Rest on the middle bank before the river.",
-    "Together, aim for different bays."
+    "Дождитесь просвета и прыгайте: по одной полосе.",
+    "На реке смотрите, куда вас несёт бревно, а не только где вы стоите.",
+    "Если бревно уносит от нужной бухточки, перепрыгните на бревно, плывущее в другую сторону.",
+    "Передохните на среднем берегу перед рекой.",
+    "Вместе цельтесь в разные бухточки."
   ],
   "faq": [
     {
-      "question": "Is River Cross free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Через реку» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Why did I lose a life on the far bank?",
-      "answer": "Only the five bays are safe there, and only while empty. Landing beside them, or in a bay already filled, costs a life."
+      "question": "Почему я потерял жизнь на дальнем берегу?",
+      "answer": "Там безопасны только пять бухточек, и только пока они пустые. Приземление рядом с ними или в уже занятую бухточку стоит жизни."
     },
     {
-      "question": "Can friends play?",
-      "answer": "Yes, up to four together, sharing the lives and filling the bays for all. On one device two can play; online, open a room. Bots can join too."
+      "question": "Могут ли играть друзья?",
+      "answer": "Да, до четырёх вместе, с общими жизнями и бухточками для всех. На одном устройстве играют двое; онлайн откройте комнату. Присоединиться могут и боты."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "Можно ли поставить паузу?",
+      "answer": "В одиночку или на одном устройстве — да, кнопкой паузы. Онлайн игра продолжается."
     }
   ],
   "ui": {

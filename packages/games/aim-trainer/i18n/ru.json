@@ -3,50 +3,50 @@
   "tagline": "Попадите по сжимающимся мишеням, пока они не исчезли.",
   "description": "Играйте в «Тренажёр меткости» бесплатно: поразите двадцать сжимающихся мишеней как можно быстрее. Очки, точность, рекорд или онлайн-гонка.",
   "about": [
-    "Aim Trainer tests how quickly and precisely you can hit a target. Twenty targets appear one at a time at different places on the board, and each one shrinks from full size to nothing in a second and a half. Tap or click it before it disappears.",
-    "The sooner you hit a target, the more it's worth: up to 100 points for a target hit at full size, fewer as it shrinks. Missing the target doesn't end it, but every click that misses lowers your accuracy, which you see at the end along with your average time to hit.",
-    "It's good practice for anything that needs a quick, steady hand, and a fair test: every hit is judged by where you clicked and how big the target was at that moment, the same way on your screen and on the server. Race friends online and everyone gets the same targets in the same places."
+    "Тренажёр меткости проверяет, как быстро и точно вы попадаете в цель. Двадцать мишеней по очереди появляются в разных местах поля, и каждая за полторы секунды сжимается от полного размера до нуля. Нажмите на неё, пока она не исчезла.",
+    "Чем раньше вы попали, тем дороже мишень: до 100 очков за попадание в мишень полного размера и меньше по мере того, как она сжимается. Промах не убирает мишень, но каждый промах снижает точность, которую вы увидите в конце вместе со средним временем попадания.",
+    "Это хорошая тренировка для всего, где нужна быстрая и твёрдая рука, и честная проверка: каждое попадание оценивается по точке нажатия и размеру мишени в тот миг, одинаково на вашем экране и на сервере. Соревнуйтесь с друзьями онлайн, и у всех будут одни и те же мишени в одних и тех же местах."
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first target appears.",
-    "Tap or click the target. It shrinks away to nothing in a second and a half.",
-    "A hit is worth up to 100 points: the bigger the target still was, the more.",
-    "Clicks that miss lower your accuracy. A target you don't hit in time is lost.",
-    "After twenty targets you see your points, hits, accuracy and average time."
+    "Нажмите «Старт». После отсчёта 3, 2, 1 появится первая мишень.",
+    "Нажмите на мишень. За полторы секунды она сжимается до нуля.",
+    "Попадание стоит до 100 очков: чем крупнее была мишень, тем больше.",
+    "Промахи снижают точность. Мишень, в которую вы не успели попасть, потеряна.",
+    "После двадцати мишеней вы увидите очки, попадания, точность и среднее время."
   ],
   "controls": [
-    "Phones and tablets: tap the targets. The board doesn't scroll or zoom while you play.",
-    "Mouse or trackpad: click the targets.",
-    "Aiming needs a pointer, so there's no keyboard way to play.",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "Телефоны и планшеты: нажимайте на мишени. Во время игры поле не прокручивается и не масштабируется.",
+    "Мышь или тачпад: щёлкайте по мишеням.",
+    "Для прицеливания нужен указатель, поэтому с клавиатуры играть нельзя.",
+    "Пауза и новый старт — в панели над игрой. Пауза начинает попытку заново."
   ],
   "tips": [
-    "Hit early: a target is worth the most the moment it appears.",
-    "Don't chase a tiny target into its last instant if you're unsure: missing costs accuracy.",
-    "Keep your eyes on the board, not on your finger or cursor.",
-    "On a computer, a mouse is usually quicker and steadier than a trackpad.",
-    "Targets never appear right on top of the last one, so be ready to move."
+    "Попадайте рано: мишень дороже всего в момент появления.",
+    "Не гонитесь за крошечной мишенью до последнего мгновения, если не уверены: промах стоит точности.",
+    "Смотрите на поле, а не на палец или курсор.",
+    "На компьютере мышь обычно быстрее и точнее тачпада.",
+    "Мишени никогда не появляются прямо на месте предыдущей, так что будьте готовы двигаться."
   ],
   "faq": [
     {
-      "question": "Is Aim Trainer free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в тренажёр меткости бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Hitting every target at about half size scores around 1,000 points. Above 1,300 means you're consistently quick."
+      "question": "Какой результат хороший?",
+      "answer": "Попадание во все мишени примерно на половине размера даёт около 1000 очков. Больше 1300 значит, что вы стабильно быстры."
     },
     {
-      "question": "Why didn't a very fast hit count?",
-      "answer": "A hit within a tenth of a second of the target appearing counts as a miss, because nobody can see, aim and click that fast."
+      "question": "Почему очень быстрое попадание не засчиталось?",
+      "answer": "Попадание в течение десятой доли секунды после появления мишени считается промахом: никто не успевает так быстро увидеть, прицелиться и нажать."
     },
     {
-      "question": "Can I play with the keyboard?",
-      "answer": "No. Aim Trainer measures aiming, which needs a pointer: a finger, mouse, trackpad or pen."
+      "question": "Можно ли играть с клавиатуры?",
+      "answer": "Нет. Тренажёр меткости измеряет прицеливание, а для него нужен указатель: палец, мышь, тачпад или стилус."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same twenty targets in the same places. The most points wins."
+      "question": "Как устроены гонки?",
+      "answer": "Все в комнате получают те же двадцать мишеней в тех же местах. Побеждает тот, у кого больше очков."
     }
   ],
   "ui": {

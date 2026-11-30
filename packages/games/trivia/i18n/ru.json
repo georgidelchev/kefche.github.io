@@ -3,47 +3,47 @@
   "tagline": "Десять вопросов, четыре ответа и очки за скорость.",
   "description": "Играйте в «Викторину» бесплатно: десять вопросов по географии, истории, науке, спорту и не только, с очками за скорость. Одни или наперегонки с друзьями.",
   "about": [
-    "Trivia is a quick quiz of ten questions, from geography, history, science, nature, sport, art and books, music, and food and drink. Every question has four answers and 15 seconds.",
-    "A right answer scores 100, 150 or 200 points, for an easy, medium or hard question: half for being right, and half that shrinks as the seconds pass. A wrong answer, or none, scores nothing. Each game has three easy questions, four medium and three hard, easiest first.",
-    "Play alone for your best score, or race friends in a room on the same ten questions. The questions are written for kefche in English and Bulgarian, the same in both, and each was checked against an encyclopedia."
+    "Викторина — быстрая игра из десяти вопросов: география, история, наука, природа, спорт, искусство и книги, музыка, еда и напитки. У каждого вопроса четыре варианта ответа и 15 секунд.",
+    "Верный ответ приносит 100, 150 или 200 очков за лёгкий, средний или трудный вопрос: половину — за правильность, а вторая половина тает с каждой секундой. Неверный ответ или его отсутствие не приносит ничего. В каждой игре три лёгких вопроса, четыре средних и три трудных, от лёгких к трудным.",
+    "Играйте в одиночку ради лучшего результата или соревнуйтесь с друзьями в комнате на тех же десяти вопросах. Вопросы написаны для kefche на английском и болгарском, одинаковые в обоих языках, и каждый сверен с энциклопедией."
   ],
   "howToPlay": [
-    "Choose a topic: Mixed for questions from every category, or one category.",
-    "After a 3-2-1 countdown, the first question appears with four answers and a 15-second bar.",
-    "Tap or click an answer, or press 1 to 4. The faster a right answer, the more points.",
-    "The right answer shows for a moment, then the next question comes. After ten, see your score and every answer."
+    "Выберите тему: «Смешанные» — вопросы из всех категорий, или одну категорию.",
+    "После отсчёта 3-2-1 появится первый вопрос с четырьмя ответами и полоской на 15 секунд.",
+    "Нажмите на ответ или клавишу от 1 до 4. Чем быстрее верный ответ, тем больше очков.",
+    "Верный ответ показывается мгновение, затем приходит следующий вопрос. После десяти вы увидите счёт и все ответы."
   ],
   "controls": [
-    "Phones and tablets: tap an answer.",
-    "Mouse: click an answer.",
-    "Keyboard: press 1, 2, 3 or 4, or Tab to an answer and press Enter or Space."
+    "Телефоны и планшеты: нажмите на ответ.",
+    "Мышь: щёлкните по ответу.",
+    "Клавиатура: нажмите 1, 2, 3 или 4 или Tab к ответу и Enter или пробел."
   ],
   "tips": [
-    "Read all four answers before you choose: half the points are for being right.",
-    "If you don't know, rule out the answers you're sure are wrong.",
-    "Pausing gives up the question on screen, so finish it first.",
-    "Play a single topic to learn it: the end of each game shows every right answer."
+    "Прочитайте все четыре ответа, прежде чем выбирать: половина очков — за правильность.",
+    "Если не знаете, отбросьте ответы, которые точно неверны.",
+    "Пауза засчитывает вопрос на экране как пропущенный, так что сначала ответьте.",
+    "Играйте одну тему, чтобы изучить её: в конце каждой игры показаны все верные ответы."
   ],
   "faq": [
     {
-      "question": "Is Trivia free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в викторину бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Where do the questions come from?",
-      "answer": "They're written for kefche, in English and Bulgarian, and each answer was checked against an encyclopedia."
+      "question": "Откуда вопросы?",
+      "answer": "Они написаны для kefche на английском и болгарском, и каждый ответ сверен с энциклопедией."
     },
     {
-      "question": "How are points worked out?",
-      "answer": "An easy question is worth up to 100 points, a medium one 150 and a hard one 200. Half comes for a right answer, and the other half shrinks over the 15 seconds."
+      "question": "Как считаются очки?",
+      "answer": "Лёгкий вопрос стоит до 100 очков, средний — 150, трудный — 200. Половина — за верный ответ, а вторая тает за 15 секунд."
     },
     {
-      "question": "Can I play with friends?",
-      "answer": "Yes. Create a room and race on the same ten questions; the most points win."
+      "question": "Можно ли играть с друзьями?",
+      "answer": "Да. Создайте комнату и соревнуйтесь на тех же десяти вопросах; побеждает больше всего очков."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their questions."
+      "question": "На каких языках можно играть?",
+      "answer": "Пока на английском и болгарском. Другие языки появятся вместе со своими вопросами."
     }
   ],
   "ui": {

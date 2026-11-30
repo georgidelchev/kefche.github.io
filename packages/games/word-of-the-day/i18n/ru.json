@@ -3,51 +3,51 @@
   "tagline": "Угадайте слово дня из пяти букв за шесть попыток.",
   "description": "Играйте в «Слово дня» бесплатно: угадайте ежедневное слово из пяти букв за шесть попыток, держите серию и делитесь своей сеткой.",
   "about": [
-    "Word of the Day is a daily word puzzle: guess the five-letter word in six tries. Type any word and press Enter, and each letter is marked: in the right place, in the word but somewhere else, or not in the word at all. Use what you learn to narrow it down before your tries run out.",
-    "Everyone gets the same word each day in their language, and a new one comes at midnight UTC. Solve it day after day to build your streak; your games, wins and how many tries they took are kept for you. When you're done, share your grid of colours with friends: it shows how you got there without giving away a single letter.",
-    "Want more? Practice gives you a random word as often as you like, and you can race friends in a room on the same word. Word of the Day is played in English and Bulgarian, with every guess checked against a full dictionary of the language."
+    "Слово дня — ежедневная словесная головоломка: угадайте слово из пяти букв за шесть попыток. Введите любое слово и нажмите Enter, и каждая буква будет отмечена: на своём месте, есть в слове, но в другом месте, или её в слове нет. С помощью этих подсказок сужайте варианты, пока не кончились попытки.",
+    "Каждый день все получают одно и то же слово на своём языке, а новое появляется в полночь по UTC. Угадывайте день за днём, чтобы растить серию; ваши игры, победы и число потраченных попыток сохраняются. Закончив, поделитесь с друзьями своей сеткой цветов: она показывает ваш путь, не выдавая ни одной буквы.",
+    "Хочется ещё? Тренировка даёт случайное слово сколько угодно раз, а с друзьями можно соревноваться в комнате на одном слове. В слово дня играют на английском и болгарском, и каждая попытка проверяется по полному словарю языка."
   ],
   "howToPlay": [
-    "Choose today's word or practice.",
-    "Type a five-letter word and press Enter. It has to be a real word.",
-    "Each letter is marked: green with a bar if it's in the right place, yellow with a dot if it's in the word but elsewhere, grey if it isn't in the word.",
-    "A letter the word holds once is marked once, so a double letter in your guess can show one mark and one grey.",
-    "Find the word within six guesses. Today's word counts once a day towards your streak.",
-    "Points: 6 for finding the word at the first guess, 5 at the second, down to 1 at the sixth; nothing if you miss."
+    "Выберите слово дня или тренировку.",
+    "Введите слово из пяти букв и нажмите Enter. Это должно быть настоящее слово.",
+    "Каждая буква отмечается: зелёная с полоской — на своём месте, жёлтая с точкой — есть в слове, но в другом месте, серая — нет в слове.",
+    "Буква, которая есть в слове один раз, отмечается один раз, так что повторённая в попытке буква может получить одну метку и один серый цвет.",
+    "Найдите слово не больше чем за шесть попыток. Слово дня засчитывается в серию раз в день.",
+    "Очки: 6 за слово, найденное с первой попытки, 5 — со второй, и так до 1 — с шестой; ничего, если не угадали."
   ],
   "controls": [
-    "Phones and tablets: tap the letters on the keyboard below, then Enter.",
-    "Keyboard: type the letters, Backspace to delete, Enter to guess.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А), and the on-screen keyboard can switch between the phonetic and БДС layouts.",
-    "The keyboard's keys take the colours of your guesses, so you can see which letters are left."
+    "Телефоны и планшеты: нажимайте буквы на клавиатуре ниже, затем Enter.",
+    "Клавиатура: печатайте буквы, Backspace удаляет, Enter — попытка.",
+    "На болгарском клавиатура без кириллицы печатает фонетически (A даёт А), а экранная клавиатура переключается между фонетической и раскладкой БДС.",
+    "Клавиши экранной клавиатуры окрашиваются по вашим попыткам, так что видно, какие буквы ещё остались."
   ],
   "tips": [
-    "Start with a word that has several common letters, like vowels and R, S, T or N.",
-    "Use your second guess to test new letters rather than to win straight away.",
-    "Remember that letters can repeat: the answer may have two of the same.",
-    "A grey key means the letter is out: don't spend a guess on it again.",
-    "Practice is a good way to try out opening words without risking your streak."
+    "Начинайте со слова, где несколько частых букв, например гласные и R, S, T или N.",
+    "Используйте вторую попытку, чтобы проверить новые буквы, а не чтобы сразу выиграть.",
+    "Помните, что буквы могут повторяться: в ответе может быть две одинаковые.",
+    "Серая клавиша значит, что буквы нет: не тратьте на неё ещё одну попытку.",
+    "Тренировка — хороший способ испытать стартовые слова, не рискуя серией."
   ],
   "faq": [
     {
-      "question": "Is Word of the Day free?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Слово дня» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "When does the word change?",
-      "answer": "At midnight UTC, the same moment for everyone. The menu shows how long until the next one."
+      "question": "Когда меняется слово?",
+      "answer": "В полночь по UTC, в один и тот же момент для всех. Меню показывает, сколько осталось до следующего."
     },
     {
-      "question": "How is my streak kept?",
-      "answer": "With an account, on your profile, so it follows you to any device. As a guest, on this device. A streak counts the days in a row you solved the word."
+      "question": "Как хранится моя серия?",
+      "answer": "С аккаунтом — в вашем профиле, так что она будет с вами на любом устройстве. Как гость — на этом устройстве. Серия считает дни подряд, когда вы угадали слово."
     },
     {
-      "question": "Does sharing give the word away?",
-      "answer": "No. What you share is only the grid of colours, with no letters."
+      "question": "Выдаёт ли слово то, чем я делюсь?",
+      "answer": "Нет. Вы делитесь только сеткой цветов, без единой буквы."
     },
     {
-      "question": "Can I play more than once a day?",
-      "answer": "Today's word counts once, but practice has a new random word as often as you like."
+      "question": "Можно ли играть больше раза в день?",
+      "answer": "Слово дня засчитывается раз в день, а тренировка даёт новое случайное слово сколько угодно раз."
     }
   ],
   "ui": {

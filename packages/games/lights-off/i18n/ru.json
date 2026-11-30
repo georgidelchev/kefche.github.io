@@ -1,48 +1,48 @@
 {
-  "name": "Погаси свет",
+  "name": "Гасим свет",
   "tagline": "Каждое нажатие переключает лампу и её соседей. Погасите все.",
-  "description": "Играйте в «Погаси свет» бесплатно: каждое нажатие переключает лампу и соседей. Погасите всю сетку сами или в онлайн-гонке.",
+  "description": "Играйте в «Гасим свет» бесплатно: каждое нажатие переключает лампу и соседей. Погасите всю сетку сами или в онлайн-гонке.",
   "about": [
-    "Lights Off is a small grid of lights with one simple rule: pressing a light switches it, and also switches the lights directly above, below, left and right of it. Some lights start on. Your job is to turn every one of them off.",
-    "It sounds easy until you try. Every press changes up to five lights, so fixing one corner tends to undo another. There's a pattern to it, though: the order of presses doesn't matter, and pressing the same light twice does nothing at all, so every solution is really just a set of lights to press once.",
-    "Each puzzle is made by pressing random lights on a dark board, so there is always a way back. When you finish, the game tells you the fewest presses that would have done it. Play 4 × 4 up to 7 × 7, alone or racing friends online."
+    "Гасим свет — маленькая сетка ламп с одним простым правилом: нажатие на лампу переключает её, а также лампы прямо над ней, под ней, слева и справа. Некоторые лампы горят с самого начала. Ваша задача — погасить их все.",
+    "Звучит легко, пока не попробуете. Каждое нажатие меняет до пяти ламп, так что, исправляя один угол, часто портишь другой. Но закономерность есть: порядок нажатий не важен, а двойное нажатие на одну лампу ничего не меняет, так что любое решение — это просто набор ламп, на которые нужно нажать по разу.",
+    "Каждая головоломка создаётся случайными нажатиями на тёмном поле, так что путь назад всегда есть. Когда вы закончите, игра скажет, какого наименьшего числа нажатий хватило бы. Играйте от 4 × 4 до 7 × 7, в одиночку или в онлайн-гонке с друзьями."
   ],
   "howToPlay": [
-    "Choose a size to start. The clock starts with the puzzle.",
-    "Tap a light to press it. It switches on or off, and so do its neighbours above, below, left and right.",
-    "Lights on the edge have fewer neighbours, and corner lights fewer still.",
-    "Turn every light off to finish.",
-    "Your time and presses are shown at the end, along with the fewest presses possible."
+    "Выберите размер, чтобы начать. Время пойдёт вместе с головоломкой.",
+    "Нажмите на лампу. Она включится или выключится, как и её соседи сверху, снизу, слева и справа.",
+    "У ламп на краю соседей меньше, а у угловых — ещё меньше.",
+    "Погасите все лампы, чтобы закончить.",
+    "В конце вы увидите время и число нажатий, а также наименьшее возможное число нажатий."
   ],
   "controls": [
-    "Phones and tablets: tap a light.",
-    "Mouse: click a light.",
-    "Keyboard: move with the arrow keys and press Enter or Space to press a light.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Телефоны и планшеты: нажмите на лампу.",
+    "Мышь: щёлкните по лампе.",
+    "Клавиатура: перемещайтесь стрелками и нажмите Enter или пробел, чтобы нажать на лампу.",
+    "Пауза и новая головоломка — в панели над игрой."
   ],
   "tips": [
-    "Work row by row: for each light still on, press the one directly below it. At the end, only the bottom row is left.",
-    "The bottom row's pattern tells you which lights in the top row to press first; then sweep down again.",
-    "Pressing a light twice undoes it, so never press the same light twice in a row.",
-    "The order doesn't matter: you can press the lights of a solution in any order.",
-    "On larger grids, the row-by-row method is reliable even when you can't see the shortcut."
+    "Работайте по рядам: для каждой горящей лампы нажимайте на ту, что прямо под ней. В конце останется только нижний ряд.",
+    "Узор нижнего ряда подсказывает, какие лампы верхнего ряда нажать сначала; потом снова идите вниз.",
+    "Двойное нажатие отменяет само себя, так что не нажимайте одну лампу два раза подряд.",
+    "Порядок не важен: лампы решения можно нажимать в любом порядке.",
+    "На больших сетках метод по рядам надёжен, даже когда короткий путь не виден."
   ],
   "faq": [
     {
-      "question": "Is Lights Off free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Гасим свет» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Can every puzzle be solved?",
-      "answer": "Yes. Each puzzle is made by pressing random lights on a dark board, so pressing the same lights again would always clear it."
+      "question": "Решаема ли каждая головоломка?",
+      "answer": "Да. Каждая создаётся случайными нажатиями на тёмном поле, так что нажатие тех же ламп снова всегда её решит."
     },
     {
-      "question": "What is the 'fewest presses' at the end?",
-      "answer": "The smallest number of presses that solves that starting position, worked out by the game. Matching it is a good challenge."
+      "question": "Что такое «наименьшее число нажатий» в конце?",
+      "answer": "Наименьшее число нажатий, решающее эту начальную позицию, — его считает игра. Повторить его — хороший вызов."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same lights at the same moment, and the first to turn them all off wins."
+      "question": "Как устроены гонки?",
+      "answer": "Все в комнате получают одни и те же лампы в один и тот же момент, и побеждает тот, кто первым погасит все."
     }
   ],
   "ui": {

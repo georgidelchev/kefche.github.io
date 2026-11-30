@@ -3,51 +3,51 @@
   "tagline": "Собирайте искорки, растите и поглощайте клетки поменьше или делитесь, чтобы их поймать.",
   "description": "Играйте бесплатно: ведите клетку по светящейся арене, растите от искорок, поглощайте игроков поменьше и делитесь, чтобы поймать их. Онлайн или в одиночку.",
   "about": [
-    "Cell Clash is an arena game for everyone at once. You steer a cell round a round arena scattered with glowing specks. Every speck you soak up makes it bigger, and the biggest players rise to the top of the live board. Other players' cells share the arena with yours, and bots join in, so there's always someone to chase or run from.",
-    "A cell swallows any other player's cell clearly smaller than it is, by covering it. Big cells are strong but slow, small ones quick but at risk. Split, and your cell becomes two halves, one shooting ahead: the way to catch a quick smaller cell, but each half is easier prey until they merge again a few seconds later.",
-    "Each life is a game. When your last cell is swallowed, you see how big you grew, how many players you swallowed and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "Битва клеток — арена для всех сразу. Вы ведёте клетку по круглой арене, усыпанной светящимися крупинками. Каждая поглощённая крупинка делает клетку больше, и самые крупные игроки поднимаются в топ живой таблицы. Клетки других игроков делят арену с вашей, к ним присоединяются боты, так что всегда есть за кем гнаться и от кого убегать.",
+    "Клетка поглощает любую клетку другого игрока, заметно меньшую её, накрывая её собой. Крупные клетки сильны, но медленны, мелкие быстры, но уязвимы. Разделитесь — и клетка превратится в две половины, одна из которых вылетит вперёд: так ловят быструю мелкую клетку, но каждая половина — более лёгкая добыча, пока через несколько секунд они снова не сольются.",
+    "Каждая жизнь — это партия. Когда поглощают вашу последнюю клетку, вы видите, насколько выросли, скольких игроков поглотили и сколько продержались, и через мгновение возвращаетесь. Играйте онлайн на арене с другими людьми или на одиночной арене с ботами на этом устройстве. Аккаунт не нужен: гости выбирают имя и сразу играют."
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer your cell to the specks to grow.",
-    "Cover a cell clearly smaller than yours to swallow it; keep away from bigger ones.",
-    "Split to shoot half of each of your cells ahead, to catch prey; the halves merge back after a few seconds.",
-    "Big cells slowly shrink, so keep eating.",
-    "When your last cell is swallowed, press Play again for a new life."
+    "Выберите онлайн-арену или одиночную арену.",
+    "Ведите клетку к крупинкам, чтобы расти.",
+    "Накройте заметно меньшую клетку, чтобы поглотить её; держитесь подальше от более крупных.",
+    "Разделитесь, чтобы выбросить вперёд половину каждой своей клетки и поймать добычу; половины снова сливаются через несколько секунд.",
+    "Крупные клетки понемногу уменьшаются, так что продолжайте есть.",
+    "Когда поглотят вашу последнюю клетку, нажмите «Сыграть ещё», чтобы начать новую жизнь."
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and tap the split button. The gear button lets you move the split button or switch to left-handed mode.",
-    "Mouse: the cell heads toward the pointer; click to split.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and Space to split.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so your cell keeps moving."
+    "Телефоны и планшеты: ведите пальцем в любом месте, чтобы управлять, и нажимайте кнопку деления. Кнопка с шестерёнкой позволяет передвинуть кнопку деления или включить режим для левшей.",
+    "Мышь: клетка движется к указателю; щелчок — деление.",
+    "Клавиатура: стрелки или W, A, S, D — управление, пробел — деление.",
+    "Escape открывает меню паузы. Онлайн арена не останавливается, так что ваша клетка продолжает двигаться."
   ],
   "tips": [
-    "Early on, keep away from bigger cells and soak up the scattered specks.",
-    "A cell needs to be a quarter bigger than another to swallow it: the minimap and the board help you judge.",
-    "Split only when the halves are still bigger than your prey, and when nothing big is near.",
-    "The edge of the arena doesn't hurt, but it can trap you: keep room to run.",
-    "Smaller cells are quicker: if something big is chasing you, turn often."
+    "Поначалу держитесь подальше от крупных клеток и собирайте разбросанные крупинки.",
+    "Чтобы поглотить клетку, нужно быть на четверть крупнее неё: миникарта и таблица помогают оценить.",
+    "Делитесь, только когда половины всё ещё крупнее добычи и рядом нет никого большого.",
+    "Край арены не вредит, но может загнать в ловушку: оставляйте себе путь к бегству.",
+    "Мелкие клетки быстрее: если за вами гонится крупная, чаще меняйте направление."
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the biggest-cell board."
+      "question": "Нужен ли аккаунт, чтобы играть онлайн?",
+      "answer": "Нет. Гости выбирают имя и сразу играют. С аккаунтом онлайн-жизни идут ещё и в статистику, опыт и таблицу самых крупных клеток."
     },
     {
-      "question": "Who are the other cells?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "Кто другие клетки?",
+      "answer": "Люди, играющие онлайн, и боты, которые не дают аренам пустовать. Боты отмечены в топ-10."
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The biggest mass you reach in one life in the online arena. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "Что идёт в таблицу лидеров?",
+      "answer": "Наибольшая масса, которой вы достигли за одну жизнь на онлайн-арене. Одиночные жизни идут в статистику и опыт, но не в таблицу лидеров."
     },
     {
-      "question": "Why do other cells sometimes seem a little behind?",
-      "answer": "Online, cells are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps your cell in play for five seconds."
+      "question": "Почему другие клетки иногда будто запаздывают?",
+      "answer": "Онлайн клетки рисуются с отставанием на долю секунды, чтобы движение было плавным. Если связь пропадёт, игра сама переподключится и удержит вашу клетку в игре пять секунд."
     },
     {
-      "question": "Is Cell Clash free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "Можно ли играть в «Битву клеток» бесплатно?",
+      "answer": "Да. kefche бесплатен, и в нём нет рекламы."
     }
   ],
   "ui": {

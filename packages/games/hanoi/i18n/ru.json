@@ -3,46 +3,46 @@
   "tagline": "Перенесите всю башню на правый стержень, по одному диску.",
   "description": "Играйте в Ханойскую башню бесплатно: перенесите от 3 до 8 дисков на правый стержень, не кладя больший на меньший. Побейте свой рекорд.",
   "about": [
-    "The Tower of Hanoi is a classic puzzle from 1883. A tower of discs, each smaller than the one below, sits on the left of three pegs. Move the whole tower to the right peg. You may move only one disc at a time, always the top disc of a peg, and you may never put a disc on top of a smaller one.",
-    "The puzzle has a famous answer: a tower of n discs takes at least 2ⁿ − 1 moves, so three discs take seven moves, eight discs take 255. The game shows the fewest possible next to your own count, so you can see how close you came.",
-    "Choose from 3 to 8 discs. Play alone to beat your best time, or race friends online: everyone starts at the same moment, and the first to finish wins."
+    "Ханойская башня — классическая головоломка 1883 года. Башня из дисков, каждый меньше нижнего, стоит на левом из трёх стержней. Перенесите всю башню на правый стержень. Двигать можно только один диск за раз, всегда верхний на стержне, и никогда нельзя класть диск на меньший.",
+    "У головоломки есть знаменитый ответ: башне из n дисков нужно не меньше 2ⁿ − 1 ходов, то есть трём дискам — семь ходов, восьми — 255. Игра показывает этот минимум рядом с вашим счётом, чтобы было видно, насколько вы были близки.",
+    "Выберите от 3 до 8 дисков. Играйте в одиночку, чтобы побить своё лучшее время, или соревнуйтесь с друзьями онлайн: все начинают в один момент, и побеждает тот, кто закончит первым."
   ],
   "howToPlay": [
-    "Choose how many discs to play with. The clock starts with the puzzle.",
-    "Tap a peg to lift its top disc, then tap another peg to put it down there.",
-    "You can't put a disc on a smaller one; the game won't let you.",
-    "Tap the same peg again to put a lifted disc back.",
-    "Move the whole tower to the right peg to finish. Your time and moves are shown, with the fewest moves possible."
+    "Выберите, со сколькими дисками играть. Время пойдёт вместе с головоломкой.",
+    "Нажмите на стержень, чтобы поднять его верхний диск, затем на другой стержень, чтобы положить его туда.",
+    "Нельзя класть диск на меньший; игра этого не позволит.",
+    "Нажмите на тот же стержень ещё раз, чтобы вернуть поднятый диск.",
+    "Перенесите всю башню на правый стержень, чтобы закончить. Покажут ваше время и ходы, а также наименьшее возможное число ходов."
   ],
   "controls": [
-    "Phones and tablets: tap a peg to lift, then another to drop.",
-    "Mouse: click a peg to lift, then another to drop.",
-    "Keyboard: move between pegs with the arrow keys and press Enter or Space to lift or drop.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Телефоны и планшеты: нажмите на стержень, чтобы поднять, затем на другой, чтобы положить.",
+    "Мышь: щёлкните по стержню, чтобы поднять, затем по другому, чтобы положить.",
+    "Клавиатура: переходите между стержнями стрелками и нажимайте Enter или пробел, чтобы поднять или положить.",
+    "Пауза и новая головоломка — в панели над игрой."
   ],
   "tips": [
-    "The smallest disc moves every other turn, always in the same direction around the pegs.",
-    "With an odd number of discs, move the smallest disc to the right peg first; with an even number, to the middle one.",
-    "Between moves of the smallest disc there is only ever one legal move. Make it.",
-    "Think of a tower of n discs as a tower of n − 1 moved aside, the biggest disc moved, then the smaller tower moved back on top.",
-    "Speed comes from rhythm: once you see the pattern, you hardly need to think."
+    "Самый маленький диск ходит через ход, всегда в одном направлении по кругу стержней.",
+    "При нечётном числе дисков сначала переложите самый маленький на правый стержень; при чётном — на средний.",
+    "Между ходами самого маленького диска всегда есть ровно один возможный ход. Сделайте его.",
+    "Представляйте башню из n дисков как башню из n − 1, отложенную в сторону, перенесённый самый большой диск и меньшую башню, поставленную обратно сверху.",
+    "Скорость приходит от ритма: когда видите закономерность, думать почти не нужно."
   ],
   "faq": [
     {
-      "question": "Is the Tower of Hanoi free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в Ханойскую башню бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "What is the fewest number of moves?",
-      "answer": "2ⁿ − 1 for n discs: 7 for three, 15 for four, up to 255 for eight."
+      "question": "Каково наименьшее число ходов?",
+      "answer": "2ⁿ − 1 для n дисков: 7 для трёх, 15 для четырёх, вплоть до 255 для восьми."
     },
     {
-      "question": "Can I put a disc on the middle peg?",
-      "answer": "Yes. Any peg is fine, as long as the disc below is bigger."
+      "question": "Можно ли класть диск на средний стержень?",
+      "answer": "Да. Подходит любой стержень, лишь бы нижний диск был больше."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room starts the same tower at the same moment, and the first to finish wins."
+      "question": "Как устроены гонки?",
+      "answer": "Все в комнате начинают одну и ту же башню в один и тот же момент, и побеждает тот, кто закончит первым."
     }
   ],
   "ui": {

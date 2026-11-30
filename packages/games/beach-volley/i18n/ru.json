@@ -3,45 +3,45 @@
   "tagline": "Бегите, прыгайте и перебивайте мяч через сетку: один на один или двое на двое.",
   "description": "Играйте в пляжный волейбол бесплатно: один на один или двое на двое, против ботов, вдвоём на одном устройстве или онлайн. Побеждает первый до семи.",
   "about": [
-    "Beach Volleyball on kefche is seen from the side: a net in the middle of the sand, a light ball, and round players who run and jump to knock it over. Where the ball meets your player sends it off: straight up if it lands on top of them, further and flatter the further it meets them from the top. Run or jump into it and it goes harder.",
-    "Every rally wins a point. You win it when the ball lands on the sand on the other side, or when the other side touches it more than three times in a row before sending it back. The side that wins a point serves the next one: the ball drops onto their server's head. The first to seven points wins, two clear, or five or eleven if you choose.",
-    "Play one against one or two against two (seats one and three against two and four; three players make two against one), against bots of three strengths, with a friend on one device, or online with people and bots on either side."
+    "Пляжный волейбол в kefche виден сбоку: сетка посреди песка, лёгкий мяч и круглые игроки, которые бегают и прыгают, чтобы перебить его на другую сторону. Направление мяча зависит от того, где он встретит вашего игрока: прямо вверх, если упадёт ему на макушку, и тем дальше и ниже, чем дальше от макушки он его коснётся. Бегите или прыгайте навстречу — и удар выйдет сильнее.",
+    "Каждый розыгрыш приносит очко. Вы выигрываете его, когда мяч падает на песок на другой стороне или когда другая сторона касается его больше трёх раз подряд, прежде чем отправить назад. Выигравшая очко сторона подаёт следующее: мяч падает на голову её подающему. Побеждает тот, кто первым наберёт семь очков с разницей в два, или пять, или одиннадцать, если вы так выбрали.",
+    "Играйте один на один или двое на двое (места один и три против двух и четырёх; втроём — двое против одного), против ботов трёх уровней, с другом на одном устройстве или онлайн с людьми и ботами с обеих сторон."
   ],
   "howToPlay": [
-    "Run along the sand to where the ball will come down, and let it bounce off your player.",
-    "Stand behind the ball to send it forward over the net: the further behind, the flatter and further it goes.",
-    "Jump into a ball near the net to send it over hard.",
-    "Your side may touch the ball three times in a row before it must go over; a fourth touch loses the point.",
-    "A ball landing on your side's sand is a point to the other side. The first to seven points wins, two clear."
+    "Бегите по песку туда, куда упадёт мяч, и дайте ему отскочить от вашего игрока.",
+    "Встаньте за мячом, чтобы отправить его вперёд через сетку: чем дальше позади, тем ниже и дальше он полетит.",
+    "Прыгайте на мяч у сетки, чтобы отправить его сильно.",
+    "Ваша сторона может коснуться мяча три раза подряд, после чего он должен уйти через сетку; четвёртое касание проигрывает очко.",
+    "Мяч, упавший на песок вашей стороны, — очко другой стороне. Побеждает тот, кто первым наберёт семь очков с разницей в два."
   ],
   "controls": [
-    "Phones and tablets: hold your finger on the beach where you want your player to stand; slide it up above the top of the net to jump. Two on one device: each has the half on their side.",
-    "Mouse: hold the button down where you want to stand, and move it above the net to jump.",
-    "Keyboard: A and D or the arrows to run, W, the Up arrow or Space to jump. Two on one device: WASD and Space for the left side, the arrows and Enter for the right."
+    "Телефоны и планшеты: держите палец на пляже там, где должен стоять игрок; поднимите его выше верха сетки, чтобы прыгнуть. Вдвоём на одном устройстве: у каждого своя половина.",
+    "Мышь: держите кнопку там, где хотите стоять, и поднимите выше сетки, чтобы прыгнуть.",
+    "Клавиатура: A и D или стрелки — бег, W, стрелка вверх или пробел — прыжок. Вдвоём на одном устройстве: WASD и пробел для левой стороны, стрелки и Enter для правой."
   ],
   "tips": [
-    "Get under the ball early and a little behind it.",
-    "Far from the net, stand further behind the ball, so it carries over.",
-    "Aim for where the other side isn't: a ball in the corner is hard to reach.",
-    "Near the net, a jump turns a gentle ball into a hard one.",
-    "On the third touch, make sure it goes over."
+    "Заранее вставайте под мяч, чуть позади него.",
+    "Вдали от сетки вставайте дальше за мячом, чтобы он перелетел.",
+    "Цельтесь туда, где нет соперников: мяч в углу трудно достать.",
+    "У сетки прыжок превращает мягкий мяч в сильный удар.",
+    "На третьем касании убедитесь, что мяч уйдёт на ту сторону."
   ],
   "faq": [
     {
-      "question": "Is Beach Volleyball free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в пляжный волейбол бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "How do I choose where the ball goes?",
-      "answer": "By where it meets your player: on top it goes straight up; the further it meets them from the top, towards the net side, the flatter and further it goes. Running or jumping into it hits harder."
+      "question": "Как выбрать, куда полетит мяч?",
+      "answer": "Тем, где он встретит вашего игрока: на макушке он летит прямо вверх; чем дальше от макушки в сторону сетки, тем ниже и дальше он летит. Разбег или прыжок навстречу дают удар сильнее."
     },
     {
-      "question": "Can four people play?",
-      "answer": "Online, yes: two against two, seats one and three against two and four, with bots in any empty seats. On one device two people play, one on each side; make the other seats bots."
+      "question": "Можно ли играть вчетвером?",
+      "answer": "Онлайн — да: двое на двое, места один и три против двух и четырёх, с ботами на свободных местах. На одном устройстве играют двое, по одному с каждой стороны; на остальные места поставьте ботов."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Можно ли поставить паузу?",
+      "answer": "С ботами или на одном устройстве — да, кнопкой паузы. Онлайн матч продолжается."
     }
   ],
   "ui": {

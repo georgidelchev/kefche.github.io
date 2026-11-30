@@ -4326,6 +4326,14 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
   - **Game names:** 36 used English-style Title Case ("Treino de Mira"); Portuguese capitalises only the first word now, keeping proper names (Torre de Hanói, Mestre do Morse) and the map's place names. Imperative names take _você_: "Desenhe e adivinhe" (was "Desenha e adivinha"), "Ligue os canos" (was "Liga Canos"). Descriptions and board labels follow; the push wording was regenerated. The glossary now says how names are capitalised.
   - **One term each:** "dispositivo" (34 strings said "aparelho"), "desafio diário" (two said "desafio do dia"), "Buscar" in the header as on the games page, "treino" for practice in Mini Crossword as in Word of the Day, and "Atirar de novo" as an option rather than a command.
   - **The interface** read through: it was already Brazilian and in _você_; nothing else changed. The allowlist keeps its 90 entries (names, loanwords Brazilian Portuguese uses such as Chat, Rating, Online, and tennis "games").
+- [x] **Step 7, Russian:**
+  - **The game pages:** the long sections of 99 games in Russian (_вы_, about 42,000 words), with each board's labels quoted exactly; Draw & Guess and Word Builder already had theirs and were kept. Russian has no text left in English. Hangman's common letters are Russian (О, Е, А, И, Н, Т, С) and Word Chain's example words too; familiar generic names mentioned where they fit: «Сто одно» for Crazy Colors, the Schulte table for Number Hunt.
+  - **No _ты_ left:**
+    - **Six names** were _ты_ imperatives. They are a noun or a «мы» form now, the usual way for a Russian title: «Грузчик» (Box Pusher), «Разрушитель кирпичей», «Рисуем и угадываем», «Гасим свет», «Пары» (Memory Pairs), «Трубопровод» (Pipe Link). Descriptions, labels and achievements follow, and the push wording was regenerated.
+    - **Strings:** three moderation notices («твой ник»), three staff messages («Подожди», «Попробуй»), Reaction Flash's «Жми!», War's tagline, and Liar's Dice's call «Лжёшь!», now «Враньё!».
+    - **Left informal on purpose:** the room's share text («Сыграй со мной…»), which a player sends to a friend.
+  - **One term each:** «ник» (19 strings said «никнейм»), «ежедневное испытание» (the games page said «Задание дня»), «хозяин» of a room (the staff pages said «Хост»). Locking a room is «Закрыть вход», no longer «Закрыть комнату», which read like a closed room. Smaller fixes: hints that said «Ведите, чтобы…» without an object, Morse Master's «Увидьте», War's «Играть само» («Автоигра»).
+  - **The glossary** now says how names avoid _ты_ and which terms to use. The allowlist keeps OK and Push.
 
 ## Known issues
 

@@ -3,46 +3,46 @@
   "tagline": "Проводите линии между точками и закройте больше всех квадратов.",
   "description": "Играйте в «Точки и квадраты» бесплатно в браузере: проводите линии, закрывайте квадраты и ходите снова. С ботами или друзьями на одном устройстве, от 2 до 5 игроков.",
   "about": [
-    "Dots and Boxes is a pencil-and-paper classic. The board is a grid of dots. Players take turns drawing one line between two neighbouring dots, across or down. Whoever draws the fourth side of a box claims it, marks it with their colour, and must draw another line straight away. When every line is drawn, the player with the most boxes wins.",
-    "Early on, the game seems calm: everyone draws lines that don't give anything away. Then the safe lines run out, and every new line hands boxes to someone. From that moment the game is about chains, rows of boxes that fall one after another once the first is opened. Good players count chains long before then, and sometimes give away two boxes on purpose to win the rest.",
-    "Here you can play against bots on three levels, or pass one device around for up to five players. The grid grows with the number of players: 4 × 4 boxes for two, 5 × 5 for three, 6 × 5 for four and 6 × 6 for five. Every player's boxes show their shape as well as a colour."
+    "Точки и квадраты — классика на бумаге с карандашом. Поле — сетка точек. Игроки по очереди проводят одну линию между двумя соседними точками, по горизонтали или вертикали. Кто проводит четвёртую сторону квадрата, тот забирает его, отмечает своим цветом и сразу проводит ещё одну линию. Когда все линии проведены, побеждает игрок с наибольшим числом квадратов.",
+    "Поначалу игра кажется спокойной: все проводят линии, которые ничего не отдают. Потом безопасные линии заканчиваются, и каждая новая линия дарит кому-то квадраты. С этого момента игра идёт о цепочках — рядах квадратов, которые падают один за другим, как только открыт первый. Сильные игроки считают цепочки задолго до этого и иногда нарочно отдают два квадрата, чтобы выиграть остальные.",
+    "Здесь можно играть против ботов трёх уровней или передавать одно устройство до пяти игроков. Сетка растёт вместе с числом игроков: 4 × 4 квадрата для двоих, 5 × 5 для троих, 6 × 5 для четверых и 6 × 6 для пятерых. Квадраты каждого игрока показывают его фигуру, а не только цвет."
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device, and the number of players.",
-    "On your turn, draw one line between two neighbouring dots, across or down.",
-    "If your line closes a box, the box is yours and you draw again. One line can close two boxes at once.",
-    "If your line closes no box, the next player goes.",
-    "When every line is drawn, the most boxes wins. Players tied for the most share the win."
+    "Выберите «Играть с ботами» или «Играть на этом устройстве» и число игроков.",
+    "В свой ход проведите одну линию между двумя соседними точками, по горизонтали или вертикали.",
+    "Если ваша линия закрыла квадрат, он ваш, и вы проводите ещё одну. Одна линия может закрыть два квадрата сразу.",
+    "Если ваша линия не закрыла квадрат, ходит следующий игрок.",
+    "Когда все линии проведены, побеждает больше всего квадратов. Игроки, поровну разделившие первое место, делят победу."
   ],
   "controls": [
-    "Phones and tablets: tap a line between two dots.",
-    "Mouse: click a line; it lights up in your colour first.",
-    "Keyboard: move between lines with the arrow keys and press Enter or Space to draw.",
-    "Against bots, Undo takes back your last line and the bots' replies."
+    "Телефоны и планшеты: нажмите на линию между двумя точками.",
+    "Мышь: щёлкните по линии; сначала она подсвечивается вашим цветом.",
+    "Клавиатура: перемещайтесь по линиям стрелками и нажмите Enter или пробел, чтобы провести.",
+    "С ботами «Отменить» возвращает вашу последнюю линию и ответы ботов."
   ],
   "tips": [
-    "Avoid drawing the third side of a box. The next player will close it and go again.",
-    "Count the safe lines left. Whoever draws the last safe line forces the next player to open a chain.",
-    "When you have to give something away, open the shortest chain.",
-    "When you take a long chain, consider leaving the last two boxes: the other player takes them and must open the next chain for you.",
-    "With more players, watch who goes after you: they get whatever you leave open."
+    "Не проводите третью сторону квадрата. Следующий игрок закроет его и походит снова.",
+    "Считайте оставшиеся безопасные линии. Кто проведёт последнюю безопасную, вынудит следующего открыть цепочку.",
+    "Если приходится что-то отдать, открывайте самую короткую цепочку.",
+    "Забирая длинную цепочку, подумайте, не оставить ли два последних квадрата: соперник возьмёт их и должен будет открыть вам следующую цепочку.",
+    "При большем числе игроков следите, кто ходит после вас: ему достанется всё, что вы оставите открытым."
   ],
   "faq": [
     {
-      "question": "Is Dots and Boxes free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Точки и квадраты» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "How many players can play?",
-      "answer": "Two to five. Play against bots, share one phone, tablet or computer, or play online in a room or a quick match."
+      "question": "Сколько человек может играть?",
+      "answer": "От двух до пяти. Играйте с ботами, на одном телефоне, планшете или компьютере или онлайн в комнате или быстрой игре."
     },
     {
-      "question": "Why did I get another turn?",
-      "answer": "Closing a box always earns another line. If that line closes a box too, you keep going."
+      "question": "Почему я получил ещё один ход?",
+      "answer": "Закрытый квадрат всегда даёт ещё одну линию. Если и она закроет квадрат, вы ходите дальше."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy often gives boxes away. Medium never draws a third side while it can avoid it. Hard also plays the endgame, counting chains and giving away two boxes on purpose to keep control."
+      "question": "Насколько сильны боты?",
+      "answer": "Лёгкий часто отдаёт квадраты. Средний никогда не проводит третью сторону, пока может этого избежать. Сложный ещё и разыгрывает концовку, считая цепочки и нарочно отдавая два квадрата, чтобы сохранить контроль."
     }
   ],
   "ui": {

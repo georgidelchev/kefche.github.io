@@ -3,49 +3,49 @@
   "tagline": "Классический пасьянс: соберите четыре масти от туза до короля.",
   "description": "Играйте в «Косынку» бесплатно: по 1 или по 3, решаемые раскладки, отмена хода и автозавершение. В одиночку на время или в гонке с друзьями онлайн.",
   "about": [
-    "Klondike is the solitaire most people simply call solitaire: one deck, seven columns and four foundations. The columns start with one to seven cards, only the top one face up, and the rest of the deck is the stock. The goal is to move all 52 cards onto the foundations, one per suit, from ace to king.",
-    "In the columns, cards are built down in alternating colours: a red six on a black seven, a black five on that. You can move any face-up run together, and only a king, or a run starting with one, can fill an empty column. When you can't move, turn cards from the stock one at a time or three at a time; with three, only the top card of the waste can be played. When the stock runs out, turn the waste over and go again.",
-    "Not every deal of Klondike can be won, so here you can choose winnable deals: each one has been won by our solver before it reached you. Undo takes back your last move, and Finish plays every card up once they're all face up. Play alone against the clock, or race friends online on the same deal."
+    "Косынка — пасьянс, который большинство людей и называет просто пасьянсом: одна колода, семь столбцов и четыре базы. В столбцах сначала лежит от одной до семи карт, открыта только верхняя, а остаток колоды — это запас. Цель — перенести все 52 карты на базы, по одной на масть, от туза до короля.",
+    "В столбцах карты выкладываются по убыванию с чередованием цвета: красная шестёрка на чёрную семёрку, чёрная пятёрка на неё. Любую открытую последовательность можно переносить целиком, а пустой столбец может занять только король или последовательность, которая с него начинается. Когда ходить некуда, открывайте карты из запаса по одной или по три; по три играть можно только верхней картой сброса. Когда запас кончится, переверните сброс и продолжайте.",
+    "Не каждая раскладка косынки решаема, поэтому здесь можно выбрать решаемые раскладки: каждую из них наш решатель прошёл, прежде чем она дошла до вас. «Отменить» возвращает последний ход, а «Завершить» поднимает все карты на базы, когда все они открыты. Играйте в одиночку на время или соревнуйтесь с друзьями онлайн на одной раскладке."
   ],
   "howToPlay": [
-    "Choose draw 1 or draw 3, and winnable deals or any deal.",
-    "Build the columns down in alternating colours. Move any face-up run; only a king goes into an empty column.",
-    "Build the four foundations up by suit, from ace to king.",
-    "Tap the stock to turn cards onto the waste (one or three at a time); when it's empty, tap it to turn the waste over.",
-    "Win by moving all 52 cards to the foundations. Finish does the rest once every card is face up."
+    "Выберите «по 1» или «по 3» и решаемые или любые раскладки.",
+    "Выкладывайте столбцы по убыванию с чередованием цвета. Переносите любую открытую последовательность; в пустой столбец идёт только король.",
+    "Собирайте четыре базы по мастям, от туза до короля.",
+    "Нажимайте на запас, чтобы открывать карты в сброс (по одной или по три); когда он пуст, нажмите на него, чтобы перевернуть сброс.",
+    "Перенесите все 52 карты на базы, чтобы победить. «Завершить» делает остальное, когда все карты открыты."
   ],
   "controls": [
-    "Phones and tablets: tap a card to pick it up with the cards on it, then tap where it goes. Tap a picked card again to send it to the best place.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the piles and cards; Enter picks up and puts down.",
-    "Undo takes back a move (not in races). New game goes back to the choices."
+    "Телефоны и планшеты: нажмите на карту, чтобы взять её вместе с лежащими на ней, затем на место, куда её положить. Нажмите на взятую карту ещё раз, чтобы отправить её в лучшее место.",
+    "Мышь: то же самое щелчками.",
+    "Клавиатура: Tab переходит по стопкам и картам; Enter берёт и кладёт.",
+    "«Отменить» возвращает ход (кроме гонок). «Новая игра» возвращает к выбору."
   ],
   "tips": [
-    "Turn up face-down cards first: moves that free one are usually the best.",
-    "Don't empty a column unless you have a king ready to fill it.",
-    "Don't rush cards to the foundations: a low card in a column can still hold a run.",
-    "With draw 3, think about which card the next turn of the waste will bring up."
+    "Сначала открывайте закрытые карты: ходы, которые освобождают одну из них, обычно лучшие.",
+    "Не освобождайте столбец, если нет короля, готового его занять.",
+    "Не спешите поднимать карты на базы: младшая карта в столбце ещё может держать последовательность.",
+    "При игре «по 3» думайте, какую карту откроет следующий проход по запасу."
   ],
   "faq": [
     {
-      "question": "Is Klondike free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли раскладывать косынку бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Can every deal be won?",
-      "answer": "No: some Klondike deals can't be won. Choose winnable deals, and every deal you get has been won by our solver."
+      "question": "Все ли раскладки решаемы?",
+      "answer": "Нет: некоторые раскладки косынки не решаются. Выберите решаемые, и каждую полученную раскладку уже прошёл наш решатель."
     },
     {
-      "question": "What's the difference between draw 1 and draw 3?",
-      "answer": "With draw 3, three cards are turned at a time and only the top one can be played, which makes the game much harder."
+      "question": "Чем «по 1» отличается от «по 3»?",
+      "answer": "«По 3» открывает три карты за раз, и играть можно только верхней, что делает пасьянс гораздо сложнее."
     },
     {
-      "question": "Why is there no undo in races?",
-      "answer": "Undo could show a face-down card and hide it again, which wouldn't be fair when racing on the same deal."
+      "question": "Почему в гонках нет отмены?",
+      "answer": "Отмена могла бы показать закрытую карту и спрятать её снова, а это нечестно, когда все соревнуются на одной раскладке."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same deal and the same rules; the fastest to win takes first place."
+      "question": "Как устроены гонки?",
+      "answer": "Все в комнате получают одну и ту же раскладку и одни и те же правила; кто быстрее разложит, тот на первом месте."
     }
   ],
   "ui": {

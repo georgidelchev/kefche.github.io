@@ -3,45 +3,45 @@
   "tagline": "Не стойте на месте: каждая плитка под вами осыпается в лаву.",
   "description": "Играйте бесплатно: пол из плиток, осыпающихся в лаву, от 2 до 8 игроков; двигайтесь, перепрыгивайте дыры и останьтесь последним.",
   "about": [
-    "Floor Is Lava is a floor of stone tiles over glowing lava. Every tile wears as you stand on it: stay too long and it cracks, and a moment later it drops into the lava. Run across it quickly and it holds. As time goes on, tiles start cracking by themselves too, so the floor keeps shrinking.",
-    "If there's nothing under you, you fall. A jump carries you over a gap (one tile wide or so), but you can't jump again straight away. Players bump into each other, so mind the edges when others are near.",
-    "Two to eight play, each for themselves, against bots, two on one device, or online. The last one standing wins; if more than one is still standing after two and a half minutes, they share first place."
+    "Пол — это лава: пол из каменных плиток над светящейся лавой. Каждая плитка изнашивается, пока вы на ней стоите: задержитесь — и она треснет, а через мгновение упадёт в лаву. Пробегите быстро — и она выдержит. Со временем плитки начинают трескаться и сами, так что пол всё время сжимается.",
+    "Если под вами ничего нет, вы падаете. Прыжок переносит через дыру (примерно в одну плитку), но сразу прыгнуть снова нельзя. Игроки толкаются, так что берегитесь краёв, когда рядом другие.",
+    "Играют от двух до восьми, каждый сам за себя, против ботов, вдвоём на одном устройстве или онлайн. Побеждает последний оставшийся; если через две с половиной минуты на ногах больше одного, они делят первое место."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to run; the arrows or WASD run too.",
-    "Keep moving: a tile you stand on too long cracks and falls.",
-    "A quick tap, a second finger, Space or Enter jumps, over a gap about a tile wide. Then you wait a moment before the next jump.",
-    "Nothing under you and not in the air: you fall into the lava.",
-    "Be the last one standing."
+    "Удерживайте палец (или мышь) там, куда хотите бежать; стрелки или WASD тоже работают.",
+    "Не стойте на месте: плитка, на которой вы задержались, трескается и падает.",
+    "Быстрое касание, второй палец, пробел или Enter — прыжок через дыру шириной примерно в плитку. Потом нужно немного подождать до следующего прыжка.",
+    "Под вами ничего и вы не в воздухе — вы падаете в лаву.",
+    "Останьтесь последним на ногах."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to run; tap to jump (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to run, click to jump.",
-    "Keyboard: the arrows or WASD to run, Space or Enter to jump. Two on one device: WASD and Space for one player, the arrows and Enter for the other."
+    "Телефоны и планшеты: удерживайте палец там, куда бежать; коснитесь для прыжка (или вторым пальцем). Вдвоём на одном устройстве: каждый пользуется своей половиной экрана.",
+    "Мышь: держите кнопку там, куда бежать, щёлкните для прыжка.",
+    "Клавиатура: стрелки или WASD — бег, пробел или Enter — прыжок. Вдвоём на одном устройстве: WASD и пробел для одного игрока, стрелки и Enter для другого."
   ],
   "tips": [
-    "Stay where the floor is widest, away from the holes.",
-    "Don't trap yourself on an island: keep a way out.",
-    "Save your jump for when you need it.",
-    "A crowded tile wears fast: give the others room, or bump them off.",
-    "Late on, tiles crack by themselves: watch for the red ones."
+    "Держитесь там, где пол шире всего, подальше от дыр.",
+    "Не запирайте себя на островке: оставляйте путь к отступлению.",
+    "Берегите прыжок на нужный момент.",
+    "Плитка, на которой толпятся, изнашивается быстро: уступайте место или сталкивайте других.",
+    "Ближе к концу плитки трескаются сами: следите за красными."
   ],
   "faq": [
     {
-      "question": "Is Floor Is Lava free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Пол — это лава» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Why did a tile fall when I wasn't on it?",
-      "answer": "After the first fifteen seconds, tiles start cracking by themselves, more and more often. A cracking tile shrinks and shows cracks before it falls."
+      "question": "Почему плитка упала, хотя я на ней не стоял?",
+      "answer": "После первых пятнадцати секунд плитки начинают трескаться сами, всё чаще и чаще. Трескающаяся плитка уменьшается и покрывается трещинами, прежде чем упасть."
     },
     {
-      "question": "How far can I jump?",
-      "answer": "About one tile: a jump lasts half a second and carries you a little faster. Then you wait two seconds before the next."
+      "question": "Как далеко можно прыгнуть?",
+      "answer": "Примерно на одну плитку: прыжок длится полсекунды и несёт чуть быстрее. Потом нужно подождать две секунды до следующего."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Можно ли поставить паузу?",
+      "answer": "С ботами или на одном устройстве — да, кнопкой паузы. Онлайн матч продолжается."
     }
   ],
   "ui": {

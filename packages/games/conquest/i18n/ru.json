@@ -3,49 +3,49 @@
   "tagline": "Захватывайте земли кубиками, держите целые области и покорите карту.",
   "description": "Играйте в «Завоевание» бесплатно: своя карта из 30 территорий для 2–6 игроков, подкрепления, битвы на кубиках и честные кубики с сервера онлайн. Есть боты.",
   "about": [
-    "Conquest is kefche's own game of territory for 2 to 6 players, on an original map of thirty territories in six regions, joined by land borders and two sea lanes. The territories are dealt out at the start, and each player's armies spread over theirs.",
-    "Each turn has three parts. Reinforce: you get armies for the territories you hold, more for every whole region, and a little supply if you took a territory last turn. Attack: from one of your territories into a neighbouring enemy one; you roll up to three dice and the defender up to two, the highest are compared in pairs and ties go to the defender. Take a territory and move armies in. Fortify: once, move armies between two neighbouring territories of yours.",
-    "Hold most of the map (or all of it, if you choose) to win; a player with no territories is out. After 40 rounds, whoever holds the most territories wins. Online, the dice are rolled on our server, so nobody can know the next roll."
+    "Завоевание — собственная игра kefche о территориях для 2–6 игроков на оригинальной карте из тридцати территорий в шести регионах, связанных сухопутными границами и двумя морскими путями. Территории раздаются в начале, и армии каждого игрока распределяются по его землям.",
+    "Каждый ход состоит из трёх частей. Подкрепление: вы получаете армии за свои территории, больше — за каждый целый регион и немного снабжения, если в прошлый ход захватили территорию. Атака: со своей территории на соседнюю вражескую; вы бросаете до трёх костей, защитник до двух, старшие сравниваются попарно, а ничья — в пользу защитника. Захватите территорию и введите в неё армии. Укрепление: один раз переведите армии между двумя своими соседними территориями.",
+    "Удержите большую часть карты (или всю карту, если так выбрали), чтобы победить; игрок без территорий выбывает. После 40 раундов побеждает тот, у кого больше территорий. Онлайн кости бросаются на нашем сервере, так что следующий бросок никто знать не может."
   ],
   "howToPlay": [
-    "Choose the goal, most of the map or all of it, then Play vs bots, Play on this device, or create a room.",
-    "Reinforce: tap one of your territories to place an army there; Place puts more on it at once.",
-    "Attack: tap one of your territories with two or more armies, then a ringed neighbouring enemy. Each tap rolls the dice once.",
-    "When you take a territory, choose how many armies move in. Attack again, or end attacks.",
-    "Fortify: tap one of your territories, then a neighbouring one of yours, and how many to move. Or end your turn.",
-    "A whole region adds its bonus to your armies each turn: the bonus is shown by its name."
+    "Выберите цель — большую часть карты или всю карту, затем «Играть с ботами», «Играть на этом устройстве» или создайте комнату.",
+    "Подкрепление: нажмите свою территорию, чтобы поставить туда армию; «Поставить» ставит сразу несколько.",
+    "Атака: нажмите свою территорию с двумя и более армиями, затем обведённую соседнюю вражескую. Каждое нажатие — один бросок костей.",
+    "Захватив территорию, выберите, сколько армий в неё войдёт. Атакуйте снова или закончите атаки.",
+    "Укрепление: нажмите свою территорию, затем соседнюю свою и сколько армий перевести. Или закончите ход.",
+    "Целый регион каждый ход добавляет к армиям свой бонус: он показан рядом с его названием."
   ],
   "controls": [
-    "Phones and tablets: tap territories, then the buttons below the map.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the territories you can use; Enter or Space taps one."
+    "Телефоны и планшеты: нажимайте на территории, затем на кнопки под картой.",
+    "Мышь: то же самое щелчками.",
+    "Клавиатура: Tab переходит по территориям, которые можно использовать; Enter или пробел нажимают одну."
   ],
   "tips": [
-    "Go for one region at a time: its bonus every turn adds up fast.",
-    "Attack with a clear edge: three dice against one or two win most often.",
-    "Keep your borders strong and your interior thin; fortify towards the front.",
-    "Break up an opponent's whole region before its bonus snowballs."
+    "Берите по одному региону: его бонус каждый ход быстро копится.",
+    "Атакуйте с явным перевесом: три кости против одной или двух выигрывают чаще всего.",
+    "Держите границы сильными, а тыл тонким; укрепляйте в сторону фронта.",
+    "Разбивайте целый регион соперника, пока его бонус не разросся как снежный ком."
   ],
   "faq": [
     {
-      "question": "Is Conquest free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Завоевание» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Are the dice fair?",
-      "answer": "Yes. Online they're rolled on our server, and the seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "Честные ли кости?",
+      "answer": "Да. Онлайн они бросаются на нашем сервере, а зерно бросков раскрывается в конце и совпадает с отпечатком, показанным в начале."
     },
     {
-      "question": "How many dice are rolled?",
-      "answer": "The attacker rolls one die for each army that can attack, up to three; the defender one for each army, up to two. The highest are compared in pairs; ties go to the defender."
+      "question": "Сколько костей бросается?",
+      "answer": "Атакующий бросает по кости за каждую армию, которая может атаковать, до трёх; защитник — по кости за каждую армию, до двух. Старшие сравниваются попарно; ничья — в пользу защитника."
     },
     {
-      "question": "How long does a game take?",
-      "answer": "Usually 15 to 45 minutes. A game ends when someone holds the goal, or after 40 rounds, when whoever holds the most territories wins."
+      "question": "Сколько длится партия?",
+      "answer": "Обычно 15–45 минут. Партия заканчивается, когда кто-то достигает цели, или после 40 раундов, когда побеждает тот, у кого больше территорий."
     },
     {
-      "question": "Is this map from another game?",
-      "answer": "No. Conquest's map, regions and rules are kefche's own, in the tradition of map-and-dice war games."
+      "question": "Эта карта из другой игры?",
+      "answer": "Нет. Карта, регионы и правила «Завоевания» — собственные, в традиции военных игр с картой и костями."
     }
   ],
   "ui": {

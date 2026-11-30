@@ -3,49 +3,49 @@
   "tagline": "Спрячьте свой флот, а потом найдите и потопите чужой, клетка за клеткой.",
   "description": "Играйте в морской бой бесплатно в браузере: спрячьте пять кораблей на поле 10 × 10 и потопите чужой флот первым. С ботами, вдвоём или онлайн.",
   "about": [
-    "Sea Battle is the pencil-and-paper game of hidden ships, played on squared paper in classrooms everywhere. Each player hides a fleet on a 10 × 10 grid and takes turns firing at the other's waters, one square at a time.",
-    "Your fleet has five ships, of 5, 4, 3, 3 and 2 squares, each in a straight line across or down; ships can't overlap. A shot is a miss, a hit, or, when the last square of a ship is hit, a sinking, and the whole ship is shown.",
-    "Sink all five ships before the other player sinks yours. Play taking turns, or let a hit fire again. Online, both fleets are kept on our server, so nobody can peek at the other's grid."
+    "Морской бой — игра на бумаге с карандашом о спрятанных кораблях, в которую играют на тетрадных листах в классах по всему миру. Каждый игрок прячет флот на поле 10 × 10, и игроки по очереди стреляют по водам друг друга, по одной клетке.",
+    "В вашем флоте пять кораблей — на 5, 4, 3, 3 и 2 клетки, каждый прямой линией по горизонтали или вертикали; корабли не могут пересекаться. Выстрел — это «мимо», «ранен» или, когда поражена последняя клетка корабля, «потоплен», и тогда корабль показывается целиком.",
+    "Потопите все пять кораблей раньше, чем другой игрок потопит ваши. Играйте строго по очереди или с правилом, что попадание даёт ещё выстрел. Онлайн оба флота хранятся на нашем сервере, так что в чужое поле никто не заглянет."
   ],
   "howToPlay": [
-    "Choose taking turns or shooting again after a hit, then Play vs bots, Play on this device, or create a room.",
-    "Place your fleet: pick a ship, then tap the square where it starts. Rotate turns it across or down.",
-    "Drag a placed ship to move it, or press Random to place the rest. Press Ready when all five are in.",
-    "Then fire: tap a square of the other player's waters. A dot is a miss, a cross a hit.",
-    "A sunk ship is shown whole. Your own waters, below, show where the other player has fired.",
-    "On one device, pass it on when asked, so nobody sees the other fleet."
+    "Выберите «По очереди» или «Ещё выстрел» после попадания, затем «Играть с ботами», «Играть на этом устройстве» или создайте комнату.",
+    "Расставьте флот: выберите корабль, затем нажмите на клетку, где он начинается. Поворот кладёт его по горизонтали или вертикали.",
+    "Перетащите поставленный корабль, чтобы сдвинуть его, или нажмите «Случайно», чтобы расставить остальные. Нажмите «Готово», когда все пять на месте.",
+    "Затем стреляйте: нажмите на клетку в водах другого игрока. Точка — мимо, крестик — попадание.",
+    "Потопленный корабль показывается целиком. Ваши воды внизу показывают, куда стрелял другой игрок.",
+    "На одном устройстве передавайте его, когда попросят, чтобы никто не видел чужой флот."
   ],
   "controls": [
-    "Phones and tablets: tap to place and fire; drag a placed ship to move it.",
-    "Mouse: click to place and fire; drag a placed ship to move it.",
-    "Keyboard: Tab to a grid, the arrow keys to move between squares, Enter to place or fire."
+    "Телефоны и планшеты: нажимайте, чтобы ставить корабли и стрелять; перетащите поставленный корабль, чтобы сдвинуть его.",
+    "Мышь: щёлкайте, чтобы ставить и стрелять; перетащите поставленный корабль, чтобы сдвинуть его.",
+    "Клавиатура: Tab к полю, стрелки по клеткам, Enter — поставить или выстрелить."
   ],
   "tips": [
-    "Every ship covers a square of each colour on a checkerboard: hunt on one colour first.",
-    "After a hit, try the four squares around it; after two in a line, keep going along it.",
-    "Don't line your ships up along the edges: that's where many players look first.",
-    "Ships far apart are harder to find than a cluster."
+    "Любой корабль занимает клетку каждого цвета шахматной раскраски: сначала ищите по одному цвету.",
+    "После попадания пробуйте четыре клетки вокруг; после двух в линию продолжайте вдоль неё.",
+    "Не выстраивайте корабли вдоль краёв: многие игроки ищут там в первую очередь.",
+    "Разбросанные корабли найти труднее, чем кучу."
   ],
   "faq": [
     {
-      "question": "Is Sea Battle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в морской бой бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Can ships touch?",
-      "answer": "Yes, they may touch, but not overlap. Each ship lies in a straight line across or down."
+      "question": "Могут ли корабли касаться?",
+      "answer": "Да, касаться могут, но не пересекаться. Каждый корабль стоит прямой линией по горизонтали или вертикали."
     },
     {
-      "question": "Can the other player see my fleet?",
-      "answer": "No. Online, both fleets are kept on our server; your browser only learns where your own shots landed."
+      "question": "Видит ли другой игрок мой флот?",
+      "answer": "Нет. Онлайн оба флота хранятся на нашем сервере; ваш браузер знает только, куда попали ваши собственные выстрелы."
     },
     {
-      "question": "What does \"shoot again\" do?",
-      "answer": "With it on, a hit fires again at once, as in many schoolyard rules. With it off, players simply take turns."
+      "question": "Что делает «Ещё выстрел»?",
+      "answer": "С этим правилом попадание сразу даёт ещё один выстрел, как во многих дворовых правилах. Без него игроки просто стреляют по очереди."
     },
     {
-      "question": "Can I play on one phone with a friend?",
-      "answer": "Yes. Play on this device asks you to pass the phone between turns, so neither of you sees the other's ships."
+      "question": "Можно ли играть с другом на одном телефоне?",
+      "answer": "Да. «Играть на этом устройстве» просит передавать телефон между ходами, чтобы никто из вас не видел корабли другого."
     }
   ],
   "ui": {

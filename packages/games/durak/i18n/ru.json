@@ -3,50 +3,50 @@
   "tagline": "Отбивайтесь от каждой атаки и не оставайтесь последним с картами.",
   "description": "Играйте в подкидного дурака бесплатно: ходите, отбивайтесь и подкидывайте, по желанию с переводом, и не останьтесь дураком. С ботами, на одном устройстве или онлайн.",
   "about": [
-    "Durak, \"the fool\", is the card game everybody plays in Russia, Bulgaria and much of Eastern Europe. You don't try to win; you try not to lose. Play uses 36 cards, six to ace. Each player gets six cards, and the next card is turned up to show trumps, lying under the deck.",
-    "The attacker plays a card; the defender must beat it with a higher card of the same suit or any trump, or pick up everything on the table. Once a card is beaten, the attackers may throw in more cards of ranks already on the table, and the defender has to beat those too. If the defender beats everything, the cards are discarded and the defender attacks next; if they take, the next player attacks. After each bout everyone draws back up to six.",
-    "When the deck runs out, players who play their last card are out, safe. The last player left holding cards is the durak. This is Podkidnoy, the throw-in version, for 2 to 6 players, with transfers as an option: before beating anything, the defender may add a card of the same rank to pass the attack on. Play against bots, with friends on one device, or online."
+    "Дурак — карточная игра, в которую играют все в России, Болгарии и большей части Восточной Европы. Здесь не стараются выиграть — стараются не проиграть. Играют 36 картами, от шестёрки до туза. Каждому сдают по шесть карт, а следующую открывают, чтобы показать козырь, и кладут под колоду.",
+    "Атакующий ходит картой; защитник должен побить её старшей картой той же масти или любым козырем либо забрать всё со стола. Когда карта побита, атакующие могут подкидывать карты тех достоинств, что уже есть на столе, и защитник должен бить и их. Если защитник отбился, карты уходят в отбой, и ходит он; если взял — ходит следующий игрок. После каждого кона все добирают до шести.",
+    "Когда колода кончилась, тот, кто сыграл последнюю карту, выходит из игры — он в безопасности. Последний, у кого остались карты, — дурак. Это подкидной дурак для 2–6 игроков с переводом по желанию: ещё ничего не побив, защитник может положить карту того же достоинства и перевести атаку дальше. Играйте с ботами, с друзьями на одном устройстве или онлайн."
   ],
   "howToPlay": [
-    "Choose whether transfers are allowed, then Play vs bots or Play on this device. The player with the lowest trump attacks first.",
-    "The attacker plays a card. The defender beats it with a higher card of the same suit or a trump (a trump only by a higher trump), or takes everything.",
-    "Once a card is beaten, the attackers may throw in cards of ranks already on the table, up to six (five in the first bout) and never more than the defender holds. Tap Done when you don't want to add more.",
-    "If the defender beats everything, the cards go away and the defender attacks next. If they take, the attackers may add more for them to pick up, and the next player attacks.",
-    "With transfers on, a defender who hasn't beaten anything may add a card of the same rank to pass the attack to the next player.",
-    "Everyone draws back to six after each bout. When the deck is gone, a player without cards is out. The last one holding cards is the durak."
+    "Выберите, разрешён ли перевод, затем «Играть с ботами» или «Играть на этом устройстве». Первым ходит тот, у кого младший козырь.",
+    "Атакующий ходит картой. Защитник бьёт её старшей картой той же масти или козырем (козырь — только старшим козырем) или забирает всё.",
+    "Когда карта побита, атакующие могут подкидывать карты достоинств, уже лежащих на столе, — до шести (пяти в первом коне) и не больше, чем карт у защитника. Нажмите «Бито», когда больше подкидывать не хотите.",
+    "Если защитник отбился, карты уходят, и следующим ходит он. Если взял, атакующие могут подкинуть ещё, чтобы он забрал и их, а ходит следующий игрок.",
+    "С переводом защитник, ещё ничего не побивший, может положить карту того же достоинства и перевести атаку на следующего игрока.",
+    "После каждого кона все добирают до шести. Когда колода кончилась, игрок без карт выходит. Последний с картами — дурак."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Take, Done and Transfer are buttons below your hand.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter; Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Телефоны и планшеты: нажмите на карту, чтобы поднять её, и ещё раз, чтобы сыграть, или потяните её вверх. «Беру», «Бито» и «Перевожу» — кнопки под рукой.",
+    "Мышь: щёлкните по карте, чтобы сыграть её.",
+    "Клавиатура: перемещайтесь по руке стрелками и нажимайте Enter; Tab переходит к кнопкам.",
+    "На одном устройстве экран закрывает вашу руку между ходами: передайте устройство, и следующий игрок нажмёт, чтобы увидеть свою."
   ],
   "tips": [
-    "Attack with low cards and keep your trumps for defending.",
-    "Taking early isn't a disaster while the deck is long: spending a high trump on a seven usually is.",
-    "Throw in cards the defender is likely missing: if they took hearts before, they may be short of something else.",
-    "Remember which trumps have gone: the endgame is decided by them."
+    "Ходите младшими картами, а козыри берегите для защиты.",
+    "Взять пораньше, пока колода толстая, — не беда; а вот потратить старший козырь на семёрку обычно беда.",
+    "Подкидывайте то, чего у защитника, скорее всего, нет: если он раньше брал черви, может не хватать другой масти.",
+    "Запоминайте, какие козыри вышли: концовку решают они."
   ],
   "faq": [
     {
-      "question": "Is Durak free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в дурака бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Who wins in Durak?",
-      "answer": "Everyone except the durak, the last player left with cards. There's no single winner, only one loser."
+      "question": "Кто выигрывает в дурака?",
+      "answer": "Все, кроме дурака — последнего, у кого остались карты. Победителя нет, есть только проигравший."
     },
     {
-      "question": "How many cards can be thrown in?",
-      "answer": "Up to six in a bout (five in the very first), and never more than the defender holds when the bout starts."
+      "question": "Сколько карт можно подкинуть?",
+      "answer": "До шести за кон (пять в самом первом) и не больше, чем карт у защитника в начале кона."
     },
     {
-      "question": "What is a transfer?",
-      "answer": "With transfers on, a defender who hasn't beaten anything yet may add a card of the same rank, and the next player becomes the defender."
+      "question": "Что такое перевод?",
+      "answer": "При разрешённом переводе защитник, ещё ничего не побивший, может положить карту того же достоинства, и защитником становится следующий игрок."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and the trump card."
+      "question": "Видят ли другие игроки мои карты онлайн?",
+      "answer": "Нет. Онлайн карты сдаются на нашем сервере, который отправляет каждому игроку только его руку и козырную карту."
     }
   ],
   "ui": {

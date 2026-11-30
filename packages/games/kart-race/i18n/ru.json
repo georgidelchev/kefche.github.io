@@ -3,45 +3,45 @@
   "tagline": "Три круга, восемь картов, коробки с предметами на трассе: побеждает первый на финише.",
   "description": "Играйте в «Картинг» бесплатно: карты сверху, три трассы, честные предметы из коробок, от 1 до 8 игроков против ботов, на одном устройстве или онлайн.",
   "about": [
-    "Kart Race is a track seen from above with up to eight karts on it. A kart drives itself forward and turns, only so fast, towards where you point; off the road the grass slows it right down. Three laps, and the first across the line wins.",
-    "Boxes on the road give an item: a boost, a patch of oil to drop behind you, or a spark to fire ahead. Oil and sparks spin a kart round for a second. Every kart has the same chances from a box, whatever its place, so no item is there to help whoever is last or first.",
-    "One to eight play, against bots, two on one device, or online, on three tracks: Ring Road, The Hook and Switchbacks. The grid order is drawn by chance. The race ends when everyone is home, or 15 seconds after the winner."
+    "Картинг — трасса, видимая сверху, и до восьми картов на ней. Карт сам едет вперёд и поворачивает, не быстрее определённого, туда, куда вы указываете; на траве вне дороги он сильно замедляется. Три круга, и побеждает первый на финише.",
+    "Коробки на дороге дают предмет: ускорение, лужу масла, которую можно оставить позади, или искру, которую можно выстрелить вперёд. Масло и искры на секунду закручивают карт. У каждого карта одинаковые шансы в коробке, какое бы место он ни занимал, так что никакой предмет не помогает последнему или первому.",
+    "Играют от одного до восьми, против ботов, вдвоём на одном устройстве или онлайн, на трёх трассах: «Кольцевая», «Крючок» и «Серпантин». Порядок на старте определяется жребием. Гонка заканчивается, когда все финишировали, или через 15 секунд после победителя."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to go; let go and the kart drives straight on. The arrows or WASD steer too.",
-    "Drive over a box to get an item; a quick tap uses it, and so do a second finger, Space and Enter.",
-    "A boost speeds you up for a moment, oil drops behind you, and a spark flies straight ahead.",
-    "Keep to the road: the grass is slow.",
-    "A lap counts only all the way round. After three laps the first across the line wins."
+    "Удерживайте палец (или мышь) там, куда хотите ехать; отпустите — и карт поедет прямо. Стрелки или WASD тоже рулят.",
+    "Проедьте через коробку, чтобы получить предмет; быстрое касание применяет его, так же как второй палец, пробел и Enter.",
+    "Ускорение на мгновение разгоняет вас, масло падает позади, а искра летит прямо вперёд.",
+    "Держитесь дороги: трава медленная.",
+    "Круг засчитывается, только если пройден целиком. После трёх кругов побеждает первый на финише."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to go; tap to use your item (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to go, click to use your item.",
-    "Keyboard: the arrows or WASD to steer, Space or Enter to use your item. Two on one device: WASD and Space for one kart, the arrows and Enter for the other."
+    "Телефоны и планшеты: удерживайте палец там, куда ехать; коснитесь, чтобы применить предмет (или вторым пальцем). Вдвоём на одном устройстве: каждый пользуется своей половиной экрана.",
+    "Мышь: держите кнопку там, куда ехать, щёлкните, чтобы применить предмет.",
+    "Клавиатура: стрелки или WASD — руль, пробел или Enter — предмет. Вдвоём на одном устройстве: WASD и пробел для одного карта, стрелки и Enter для другого."
   ],
   "tips": [
-    "Point a little ahead of the bend, not at it: the kart needs room to turn.",
-    "Take bends on the inside and you go round in less road.",
-    "Save a boost for a straight; in a bend it can push you onto the grass.",
-    "Drop oil just before a bend, where the kart behind can't go round it.",
-    "Fire a spark only with a kart straight ahead: it flies in a line."
+    "Указывайте чуть дальше поворота, а не в сам поворот: карту нужно место, чтобы развернуться.",
+    "Проходите повороты по внутренней стороне — проедете меньше дороги.",
+    "Берегите ускорение для прямой; в повороте оно может вынести вас на траву.",
+    "Бросайте масло прямо перед поворотом, где карт сзади не сможет его объехать.",
+    "Стреляйте искрой, только когда карт прямо впереди: она летит по прямой."
   ],
   "faq": [
     {
-      "question": "Is Kart Race free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в картинг бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Do the items help whoever is behind?",
-      "answer": "No. Every kart has the same chances from a box whatever its place, so the race is won on the road."
+      "question": "Помогают ли предметы отстающим?",
+      "answer": "Нет. У каждого карта одинаковые шансы в коробке, какое бы место он ни занимал, так что гонку выигрывают на дороге."
     },
     {
-      "question": "Can I cut across the grass?",
-      "answer": "You can drive on it, but it's slow, and a lap counts only once you've been all the way round the track."
+      "question": "Можно ли срезать по траве?",
+      "answer": "Ездить по ней можно, но медленно, а круг засчитывается, только когда вы прошли всю трассу."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the race goes on."
+      "question": "Можно ли поставить паузу?",
+      "answer": "С ботами или на одном устройстве — да, кнопкой паузы. Онлайн гонка продолжается."
     }
   ],
   "ui": {

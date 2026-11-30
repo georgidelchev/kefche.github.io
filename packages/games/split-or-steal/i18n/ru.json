@@ -3,45 +3,45 @@
   "tagline": "Поделить банк или забрать всё? Договоритесь и выберите тайно. Только очки.",
   "description": "Играйте в «Делить или красть» бесплатно: 2–10 игроков в парах договариваются, затем тайно делят или крадут, только на очки. С ботами, вдвоём или онлайн.",
   "about": [
-    "Split or Steal is a party game of trust for 2 to 10 players, for points only. Each round the players are paired, and each pair has a pot: 10 points in the first round, 20 in the second, and so on.",
-    "Talk it over with your partner, then both choose at once, in secret. If you both split, you share the pot. If one of you steals, the stealer takes it all and the other gets nothing. If you both steal, nobody gets anything.",
-    "Pairs change every round, so everyone remembers what you did. After 3 or 5 rounds, the most points win. Online, you talk in the room's chat, and every choice is held on our server until your partner has chosen too."
+    "Делить или красть — компанейская игра на доверие для 2–10 игроков, только на очки. Каждый раунд игроки разбиваются на пары, и у каждой пары есть банк: 10 очков в первом раунде, 20 во втором и так далее.",
+    "Обсудите всё с партнёром, затем оба выбирайте одновременно и тайно. Если оба делят, банк делится пополам. Если один крадёт, укравший забирает всё, а другой не получает ничего. Если крадут оба, не получает никто.",
+    "Пары меняются каждый раунд, так что все помнят, что вы сделали. После 3 или 5 раундов побеждает больше всего очков. Онлайн вы разговариваете в чате комнаты, а каждый выбор хранится на нашем сервере, пока не выберет и партнёр."
   ],
   "howToPlay": [
-    "Choose 3 or 5 rounds, then Play vs bots, Play on this device, or create a room.",
-    "See who your partner is this round, and how big the pot is.",
-    "Talk it over: in the room's chat online, or aloud on one device. Promise whatever you like.",
-    "Tap Split or Steal. Your choice stays hidden until your partner has chosen.",
-    "Both split: half each. One steals: the stealer takes it all. Both steal: nothing for anyone.",
-    "With an odd number of players, one sits out each round. The most points after the last round win."
+    "Выберите 3 или 5 раундов, затем «Играть с ботами», «Играть на этом устройстве» или создайте комнату.",
+    "Посмотрите, кто ваш партнёр в этом раунде и какой банк.",
+    "Договаривайтесь: онлайн в чате комнаты или вслух на одном устройстве. Обещайте что угодно.",
+    "Нажмите «Делить» или «Красть». Ваш выбор скрыт, пока партнёр не выберет.",
+    "Оба делят — по половине. Один крадёт — укравший забирает всё. Оба крадут — никому ничего.",
+    "При нечётном числе игроков один пропускает каждый раунд. После последнего раунда побеждает больше всего очков."
   ],
   "controls": [
-    "Phones and tablets: tap Split or Steal.",
-    "Mouse: click Split or Steal.",
-    "Keyboard: Tab to a choice; Enter or Space chooses it."
+    "Телефоны и планшеты: нажмите «Делить» или «Красть».",
+    "Мышь: щёлкните по «Делить» или «Красть».",
+    "Клавиатура: Tab к выбору; Enter или пробел выбирают."
   ],
   "tips": [
-    "A reputation for splitting gets others to split with you, until the last round.",
-    "The pot grows each round: the last one is where temptation is strongest.",
-    "Watch the history: it shows who keeps their word.",
-    "Bots don't talk, but they remember who stole."
+    "Репутация того, кто делит, заставляет других делить с вами — до последнего раунда.",
+    "Банк растёт с каждым раундом: соблазн сильнее всего в последнем.",
+    "Смотрите на историю: она показывает, кто держит слово.",
+    "Боты не говорят, но помнят, кто крал."
   ],
   "faq": [
     {
-      "question": "Is anything real at stake?",
-      "answer": "No. It's for points only; kefche has no stakes, money or prizes."
+      "question": "Есть ли что-то настоящее на кону?",
+      "answer": "Нет. Только очки; в kefche нет ставок, денег и призов."
     },
     {
-      "question": "Can my partner see my choice first?",
-      "answer": "No. Online, each choice is held on our server until both of you have chosen, then both are shown at once."
+      "question": "Видит ли партнёр мой выбор раньше?",
+      "answer": "Нет. Онлайн каждый выбор хранится на нашем сервере, пока не выберете оба, а затем оба открываются одновременно."
     },
     {
-      "question": "How do we talk?",
-      "answer": "Online, in the room's chat; on one device, out loud. The time for each choice leaves room for it."
+      "question": "Как мы разговариваем?",
+      "answer": "Онлайн — в чате комнаты; на одном устройстве — вслух. Время на каждый выбор оставляет для этого место."
     },
     {
-      "question": "What if we both steal?",
-      "answer": "Nobody gets the pot. That's the risk of trying to take it all."
+      "question": "А если крадём оба?",
+      "answer": "Банк не достаётся никому. Таков риск попытки забрать всё."
     }
   ],
   "ui": {

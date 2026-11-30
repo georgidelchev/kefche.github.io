@@ -1,48 +1,48 @@
 {
-  "name": "Толкай ящики",
+  "name": "Грузчик",
   "tagline": "Затолкайте каждый ящик на место и не застряньте.",
-  "description": "Играйте в «Толкай ящики» бесплатно: ставьте ящики на места в тесном складе, 60 уровней и новые, каждый проверен на решаемость.",
+  "description": "Играйте в «Грузчик» бесплатно: ставьте ящики на места в тесном складе, 60 уровней и новые, каждый проверен на решаемость.",
   "about": [
-    "Box Pusher is a warehouse puzzle. You walk the floor and push crates, one at a time, onto the marked goals. You can push but never pull, so a crate shoved into a corner stays there: think before you push.",
-    "Every level here is made for kefche by working backwards from the solved warehouse, which proves it can be solved and finds the fewest pushes it needs. There are 20 fixed levels at each of three difficulties, from a few pushes to more than forty, and a fresh level whenever you want one.",
-    "Play the levels in order and try to beat your fewest moves, or race friends online on the same fresh level."
+    "Грузчик — головоломка на складе. Вы ходите по полу и толкаете ящики, по одному, на отмеченные места. Толкать можно, тянуть нельзя, так что ящик, загнанный в угол, там и останется: думайте, прежде чем толкать.",
+    "Каждый уровень здесь сделан для kefche обратным ходом от решённого склада, что доказывает его решаемость и находит наименьшее нужное число толчков. На каждой из трёх сложностей по 20 готовых уровней, от нескольких толчков до сорока с лишним, и новый уровень, когда захотите.",
+    "Проходите уровни по порядку и старайтесь побить своё наименьшее число ходов или соревнуйтесь с друзьями онлайн на одном и том же новом уровне."
   ],
   "howToPlay": [
-    "Choose a fixed level, or a new level at a difficulty. The clock starts with the level.",
-    "Walk into a crate to push it one cell. You can't push two crates at once or pull one back.",
-    "A crate turns green with a tick when it's on a goal.",
-    "Undo takes back your last step, and Restart puts the level back as it began.",
-    "The level is solved when every goal has a crate."
+    "Выберите готовый уровень или новый уровень нужной сложности. Время пойдёт вместе с уровнем.",
+    "Шагните в ящик, чтобы толкнуть его на одну клетку. Нельзя толкать два ящика сразу или тянуть ящик назад.",
+    "Ящик на своём месте становится зелёным, с галочкой.",
+    "«Отменить» возвращает последний шаг, а «Заново» возвращает уровень к началу.",
+    "Уровень решён, когда на каждом месте стоит ящик."
   ],
   "controls": [
-    "Phones and tablets: swipe on the board or use the arrow pad to step. Tap a cell to walk there, or a crate next to you to push it.",
-    "Mouse: click a cell to walk there, or a crate next to you to push it.",
-    "Keyboard: arrow keys or WASD move, Z or Backspace undoes, R restarts.",
-    "Pause or start again from the bar above the game."
+    "Телефоны и планшеты: проводите по полю или используйте экранные стрелки, чтобы шагать. Нажмите на клетку, чтобы дойти до неё, или на соседний ящик, чтобы толкнуть его.",
+    "Мышь: щёлкните по клетке, чтобы дойти до неё, или по соседнему ящику, чтобы толкнуть его.",
+    "Клавиатура: стрелки или WASD — ходьба, Z или Backspace — отмена, R — заново.",
+    "Пауза и новый старт — в панели над игрой."
   ],
   "tips": [
-    "Never push a crate into a corner that isn't a goal: it can't come out.",
-    "A crate against a wall can only slide along it. If that wall has no goal, the crate is stuck there.",
-    "Two crates side by side against a wall can't be separated.",
-    "Plan the last crates first: work out which crate goes on which goal before you start.",
-    "Undo is free. Use it as soon as a push looks wrong."
+    "Никогда не толкайте ящик в угол, где нет места для него: оттуда он не выйдет.",
+    "Ящик у стены может скользить только вдоль неё. Если у этой стены нет места для ящика, он застрял.",
+    "Два ящика рядом у стены разъединить нельзя.",
+    "Сначала продумайте последние ящики: решите, какой ящик на какое место пойдёт, прежде чем начинать.",
+    "Отмена бесплатна. Пользуйтесь ею, как только толчок кажется неверным."
   ],
   "faq": [
     {
-      "question": "Is Box Pusher free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Грузчика» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Can every level be solved?",
-      "answer": "Yes. Each level is made by working backwards from the solved warehouse, so it always has a solution."
+      "question": "Все ли уровни решаемы?",
+      "answer": "Да. Каждый уровень построен обратным ходом от решённого склада, поэтому решение у него всегда есть."
     },
     {
-      "question": "What's the difference between fixed and new levels?",
-      "answer": "The 60 fixed levels are the same for everyone and remember your fewest moves. A new level is made fresh each time, and its best times count on the leaderboards."
+      "question": "Чем готовые уровни отличаются от новых?",
+      "answer": "60 готовых уровней одинаковы для всех и запоминают ваше наименьшее число ходов. Новый уровень создаётся каждый раз заново, и его лучшие времена идут в таблицы лидеров."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same fresh level at the same moment, and the first to put every crate on a goal wins."
+      "question": "Как устроены гонки?",
+      "answer": "Все в комнате получают один и тот же новый уровень в один и тот же момент, и побеждает тот, кто первым поставит все ящики на места."
     }
   ],
   "ui": {

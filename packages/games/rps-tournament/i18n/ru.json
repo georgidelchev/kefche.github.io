@@ -3,44 +3,44 @@
   "tagline": "Турнир на выбывание в камень, ножницы, бумагу: до двух побед.",
   "description": "Играйте в турнир «Камень, ножницы, бумага» бесплатно: сетка на 2–16, до двух побед, ходы скрыты, пока не сходят оба. С ботами, вдвоём или онлайн.",
   "about": [
-    "Rock Paper Scissors Tournament is the hand game everybody knows, played as a knockout bracket for 2 to 16 players, with friends, bots, or online. Rock blunts scissors, scissors cut paper, and paper wraps rock.",
-    "Each match is best of three (or five): both players throw at once, in secret, and the same throw is thrown again. Win the match and you meet another winner in the next round; the last one standing is champion. With an odd number of players, some start with a bye.",
-    "It looks like pure luck, but people fall into patterns: a favourite throw, or the same move after a win. Online, each throw is held on our server until both are in, so nobody can wait to see yours."
+    "Турнир «Камень, ножницы, бумага» — игра на руках, которую знают все, разыгранная по олимпийской системе для 2–16 игроков, с друзьями, ботами или онлайн. Камень тупит ножницы, ножницы режут бумагу, а бумага накрывает камень.",
+    "Каждый матч идёт до двух побед (или до трёх): оба игрока показывают одновременно и тайно, а одинаковые знаки переигрываются. Выиграйте матч — и встретитесь с другим победителем в следующем круге; последний оставшийся — чемпион. При нечётном числе игроков кто-то проходит первый круг без соперника.",
+    "Кажется, что это чистое везение, но люди попадают в привычки: любимый знак или тот же знак после победы. Онлайн каждый знак хранится на нашем сервере, пока не придут оба, так что дождаться вашего никто не сможет."
   ],
   "howToPlay": [
-    "Choose best of three or five, then Play vs bots, Play on this device, or create a room.",
-    "When your match is on, tap Rock, Paper or Scissors.",
-    "Your throw stays hidden until your opponent throws; then both are shown and the score changes.",
-    "The same throw is thrown again. First to two wins (three, in best of five) goes through.",
-    "Follow the bracket below: the last one standing is champion."
+    "Выберите «До 2 побед» или «До 3 побед», затем «Играть с ботами», «Играть на этом устройстве» или создайте комнату.",
+    "Когда идёт ваш матч, нажмите «Камень», «Бумага» или «Ножницы».",
+    "Ваш знак скрыт, пока соперник не покажет свой; затем оба открываются, и счёт меняется.",
+    "Одинаковые знаки переигрываются. Кто первым одержит две победы (три — в матче до трёх), проходит дальше.",
+    "Следите за сеткой ниже: последний оставшийся — чемпион."
   ],
   "controls": [
-    "Phones and tablets: tap a throw.",
-    "Mouse: click a throw.",
-    "Keyboard: Tab to a throw; Enter or Space throws it."
+    "Телефоны и планшеты: нажмите на знак.",
+    "Мышь: щёлкните по знаку.",
+    "Клавиатура: Tab к знаку; Enter или пробел показывают его."
   ],
   "tips": [
-    "Mix it up: any pattern you fall into can be read.",
-    "Many players repeat a throw that just won, and switch after a loss.",
-    "Watch the other matches: everyone's throws are shown in the bracket's history.",
-    "Against bots, easy ones throw at random; hard ones look for your habits."
+    "Чередуйте: любую вашу привычку можно прочитать.",
+    "Многие повторяют знак, который только что выиграл, и меняют его после поражения.",
+    "Смотрите на другие матчи: знаки всех игроков видны в истории сетки.",
+    "Против ботов: лёгкие показывают наугад, сложные ищут ваши привычки."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Can my opponent see my throw first?",
-      "answer": "No. Online, each throw is held on our server until both players have thrown, then both are shown at once."
+      "question": "Видит ли соперник мой знак раньше?",
+      "answer": "Нет. Онлайн каждый знак хранится на нашем сервере, пока не покажут оба, а затем оба открываются одновременно."
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "The same throw is thrown again, and doesn't count. A match still level after 15 throws goes to whoever has won more, then to the one drawn first."
+      "question": "Что бывает при одинаковых знаках?",
+      "answer": "Знаки переигрываются и не засчитываются. Матч, в котором счёт равен и после 15 показов, достаётся тому, кто выиграл больше, а затем тому, кто раньше вытянут жребием."
     },
     {
-      "question": "How many can play?",
-      "answer": "From 2 to 16. With a number that isn't 2, 4, 8 or 16, the first players drawn get a bye into the second round."
+      "question": "Сколько человек может играть?",
+      "answer": "От 2 до 16. Если игроков не 2, 4, 8 или 16, первые по жребию проходят во второй круг без игры."
     }
   ],
   "ui": {

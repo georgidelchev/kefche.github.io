@@ -3,49 +3,49 @@
   "tagline": "Каждое слово начинается на последнюю букву предыдущего.",
   "description": "Играйте в «Цепочку слов» бесплатно: связывайте слова по последней букве с друзьями на одном устройстве, онлайн или с ботами.",
   "about": [
-    "Word Chain is the word game of linking words: each word must start with the last letter of the word before. Say \"apple\" and the next player needs a word starting with E, such as \"eagle\", and the next one with E again.",
-    "Every word must be a real word from the dictionary, three letters or more, and not said already this game. Stuck? Pass, and lose one of your three lives. Lose all three and you're out; the last player in wins.",
-    "Play with two to eight players: friends on one device or online, or bots at three levels. Word Chain is played in English and Bulgarian. A game ends after 80 words at most, and then the most lives left wins, then the most words said."
+    "Цепочка слов — игра, где слова сцепляются друг с другом: каждое следующее слово должно начинаться на последнюю букву предыдущего. Скажите «арбуз», и следующему игроку нужно слово на З, например «зонт», а следующему — на Т.",
+    "Каждое слово должно быть настоящим словом из словаря, от трёх букв, и не звучать раньше в этой партии. Застряли? Пасуйте и потеряйте одну из трёх жизней. Потеряете все три — выбываете; побеждает последний оставшийся.",
+    "Играйте от двух до восьми игроков: с друзьями на одном устройстве или онлайн или с ботами трёх уровней. В цепочку слов играют на английском и болгарском. Партия заканчивается не позже чем через 80 слов, и тогда побеждает больше всего жизней, а затем — больше всего сказанных слов."
   ],
   "howToPlay": [
-    "Choose the language of the words. The first letter is drawn at random.",
-    "On your turn, type a word that starts with the letter shown. It's checked as you type.",
-    "Press Enter or Play word. The word's last letter is the next player's first.",
-    "No word? Pass, and lose a life. With a clock on, running out of time passes for you.",
-    "Lose all three lives and you're out. The last player in wins; after 80 words, the most lives left wins."
+    "Выберите язык слов. Первая буква выбирается случайно.",
+    "В свой ход напечатайте слово на показанную букву. Оно проверяется по мере ввода.",
+    "Нажмите Enter или «Сыграть слово». Последняя буква слова станет первой для следующего игрока.",
+    "Нет слова? Пасуйте и потеряйте жизнь. С таймером, когда время кончается, пас происходит за вас.",
+    "Потеряете три жизни — выбываете. Побеждает последний оставшийся; после 80 слов — больше всего жизней."
   ],
   "controls": [
-    "Type a word with your keyboard or your phone's, and press Enter.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Play word plays it; Pass gives up your turn for a life."
+    "Печатайте слово на клавиатуре или на клавиатуре телефона и нажмите Enter.",
+    "На болгарском клавиатура без кириллицы печатает фонетически (A даёт А).",
+    "«Сыграть слово» отправляет его; «Пас» отдаёт ход за жизнь."
   ],
   "tips": [
-    "Hand on hard letters: words ending in X, Z, J or Q leave the next player few choices.",
-    "Long words aren't worth more, so a short, sure word is fine.",
-    "Keep a few words ready for the common letters, like S, T and E.",
-    "Words already said can't be used again, so the easy ones run out as the game goes on.",
-    "In Bulgarian, a word ending in Ь or Ъ hands on the letter before it."
+    "Передавайте трудные буквы: слова на X, Z, J или Q оставляют следующему игроку мало выбора.",
+    "Длинные слова не ценнее, так что короткое надёжное слово — это нормально.",
+    "Держите наготове несколько слов на частые буквы, вроде S, T и E.",
+    "Сказанные слова повторять нельзя, так что лёгкие заканчиваются по ходу партии.",
+    "В болгарском слово на Ь или Ъ передаёт букву перед ними."
   ],
   "faq": [
     {
-      "question": "Is Word Chain free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в цепочку слов бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Which words count?",
-      "answer": "Real words from the game's dictionary in that language, three letters or more, not offensive, and not said already this game. Plurals and other forms count."
+      "question": "Какие слова засчитываются?",
+      "answer": "Настоящие слова из словаря игры на этом языке, от трёх букв, не оскорбительные и не звучавшие в этой партии. Формы множественного числа и другие формы засчитываются."
     },
     {
-      "question": "What happens when I pass?",
-      "answer": "You lose one of your three lives, and the next player gets the same letter."
+      "question": "Что будет, если я спасую?",
+      "answer": "Вы теряете одну из трёх жизней, а следующий игрок получает ту же букву."
     },
     {
-      "question": "Can I play alone?",
-      "answer": "Yes, against one to seven bots: easy, medium or hard."
+      "question": "Можно ли играть одному?",
+      "answer": "Да, против одного–семи ботов: лёгких, средних или сложных."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "question": "На каких языках можно играть?",
+      "answer": "Пока на английском и болгарском. Другие языки появятся вместе со своими словарями."
     }
   ],
   "ui": {

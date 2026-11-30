@@ -3,46 +3,46 @@
   "tagline": "Сейте семена по доске и соберите больше в своём амбаре.",
   "description": "Играйте в манкалу бесплатно по правилам калах: сейте, получайте лишний ход и захватывайте. Против бота, вдвоём или онлайн.",
   "about": [
-    "Mancala is one of the oldest families of board games, played across Africa and Asia for centuries. This version uses Kalah rules, the most common in Europe and America. The board has two rows of six pits, one row for each player, and a large store at each end. Every pit starts with the same number of seeds.",
-    "On your turn you scoop up all the seeds from one of your pits and sow them one at a time into the following holes, counter-clockwise, including your own store but skipping your opponent's. If your last seed lands in your store, you play again. If it lands in an empty pit on your side, you capture it along with every seed in the pit opposite.",
-    "When one player's pits are all empty, the game ends, and the other player adds the seeds left on their side to their store. Whoever has more seeds in their store wins. Here you can choose 3 to 6 seeds a pit, and play against a bot on three levels, with a friend on one device, or online."
+    "Манкала — одно из старейших семейств настольных игр, в которое веками играют в Африке и Азии. Эта версия использует правила калаха, самые распространённые в Европе и Америке. На доске два ряда по шесть лунок, по ряду на игрока, и по большому амбару на каждом конце. В каждой лунке поначалу одинаковое число семян.",
+    "В свой ход вы забираете все семена из одной своей лунки и раскладываете их по одному в следующие ячейки против часовой стрелки, включая свой амбар, но пропуская амбар соперника. Если последнее семя попало в ваш амбар, вы ходите снова. Если оно попало в пустую лунку на вашей стороне, вы захватываете его вместе со всеми семенами из лунки напротив.",
+    "Когда все лунки одного игрока пусты, партия заканчивается, и другой игрок добавляет в свой амбар семена, оставшиеся на его стороне. Побеждает тот, у кого в амбаре больше семян. Здесь можно выбрать от 3 до 6 семян на лунку и играть с ботом трёх уровней, с другом на одном устройстве или онлайн."
   ],
   "howToPlay": [
-    "Choose how many seeds go in each pit, then Play vs bots or Play on this device. The first player starts.",
-    "Tap one of your pits that has seeds. They are sown one by one counter-clockwise, into your store but never your opponent's.",
-    "If the last seed lands in your store, take another turn.",
-    "If the last seed lands in an empty pit on your side and the pit opposite has seeds, you capture both into your store.",
-    "When either side is empty, the remaining seeds go to the player whose side they're on. The player with more seeds in their store wins; equal stores are a draw."
+    "Выберите, сколько семян будет в каждой лунке, затем «Играть с ботами» или «Играть на этом устройстве». Начинает первый игрок.",
+    "Нажмите на свою лунку с семенами. Они раскладываются по одному против часовой стрелки — в ваш амбар, но никогда в амбар соперника.",
+    "Если последнее семя упало в ваш амбар, ходите ещё раз.",
+    "Если последнее семя упало в пустую лунку на вашей стороне, а в лунке напротив есть семена, вы забираете и то и другое в свой амбар.",
+    "Когда одна сторона опустела, оставшиеся семена достаются игроку, на чьей стороне они лежат. Побеждает больше семян в амбаре; равные амбары — ничья."
   ],
   "controls": [
-    "Phones and tablets: tap one of your pits to sow it. Your pits are along the bottom; your store is on the right.",
-    "Mouse: click one of your pits.",
-    "Keyboard: move between your pits with the arrow keys and press Enter or Space to sow.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Телефоны и планшеты: нажмите на свою лунку, чтобы сделать ход. Ваши лунки внизу, ваш амбар справа.",
+    "Мышь: щёлкните по своей лунке.",
+    "Клавиатура: переходите между своими лунками стрелками и нажимайте Enter или пробел, чтобы ходить.",
+    "С ботами «Отменить» возвращает ваш последний ход и ответ бота."
   ],
   "tips": [
-    "Count before you sow: a pit whose seeds end exactly in your store gives you another turn.",
-    "Chain extra turns. Sowing a pit close to your store first often sets up another one.",
-    "Keep an empty pit on your side opposite a full one of your opponent's: it's a capture waiting to happen.",
-    "Watch your opponent's empty pits. Leaving seeds opposite them invites a capture.",
-    "Near the end, keeping seeds on your side can be worth more than sowing them across."
+    "Считайте перед ходом: лунка, семена которой заканчиваются ровно в вашем амбаре, даёт лишний ход.",
+    "Сцепляйте лишние ходы. Ход из лунки поближе к амбару часто готовит следующий.",
+    "Держите на своей стороне пустую лунку напротив полной лунки соперника: это захват, который ждёт своего часа.",
+    "Следите за пустыми лунками соперника. Оставленные напротив них семена приглашают к захвату.",
+    "К концу держать семена на своей стороне бывает выгоднее, чем раскладывать их сопернику."
   ],
   "faq": [
     {
-      "question": "Is Mancala free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в манкалу бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Which rules does this Mancala use?",
-      "answer": "Kalah rules: six pits a side, extra turns for a last seed in your store, and captures from an empty pit of your own when the pit opposite has seeds."
+      "question": "По каким правилам здесь играют?",
+      "answer": "По правилам калаха: шесть лунок на сторону, лишний ход за последнее семя в своём амбаре и захват из своей пустой лунки, когда в лунке напротив есть семена."
     },
     {
-      "question": "Do I sow into my opponent's store?",
-      "answer": "No. Seeds go into your own store as they pass it, but your opponent's store is skipped."
+      "question": "Кладу ли я семена в амбар соперника?",
+      "answer": "Нет. Семена попадают в ваш собственный амбар, когда проходят мимо него, а амбар соперника пропускается."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy likes extra turns and captures but often plays carelessly. Medium looks a few moves ahead. Hard looks as far ahead as its time allows, extra turns included."
+      "question": "Насколько сильны боты?",
+      "answer": "Лёгкий любит лишние ходы и захваты, но часто играет небрежно. Средний смотрит на несколько ходов вперёд. Сложный смотрит так далеко, как позволяет время, учитывая и лишние ходы."
     }
   ],
   "ui": {

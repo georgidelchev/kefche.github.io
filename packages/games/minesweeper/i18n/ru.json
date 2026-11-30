@@ -3,46 +3,46 @@
   "tagline": "Разминируйте поле, не задев мину, подсказка за подсказкой.",
   "description": "Играйте в сапёра бесплатно: безопасный первый ход, флажки долгим нажатием, три уровня. Побейте свой рекорд или соревнуйтесь онлайн.",
   "about": [
-    "Minesweeper is a logic puzzle on a grid of hidden cells, some of which hide mines. Reveal a cell without a mine and it shows how many of its eight neighbours do. Use those numbers to work out where the mines are, and reveal every safe cell to win. Reveal a mine and the game is over.",
-    "Three levels are on offer: Beginner, 9 × 9 with 10 mines; Intermediate, 16 × 16 with 40; and Expert, 16 × 30 with 99, set upright to fit a phone. The mines are laid only after your first reveal, never on it or next to it, and the field is checked so that it can almost always be cleared by logic alone, without guessing.",
-    "Play alone to beat your best time on each level, or race friends online. In a race everyone starts on the same marked cell, so everyone gets the same field."
+    "Сапёр — логическая головоломка на сетке закрытых клеток, под некоторыми из которых мины. Откройте клетку без мины — и она покажет, сколько мин среди восьми её соседей. По этим числам выясняйте, где мины, и откройте все безопасные клетки, чтобы победить. Откроете мину — игра окончена.",
+    "Уровней три: «Новичок» — 9 × 9 с 10 минами, «Любитель» — 16 × 16 с 40, и «Эксперт» — 16 × 30 с 99, поставленное вертикально, чтобы помещаться на телефоне. Мины расставляются только после первого открытия, никогда не на открытой клетке и не рядом с ней, а поле проверяется так, чтобы его почти всегда можно было пройти одной логикой, без угадывания.",
+    "Играйте в одиночку, чтобы побить лучшее время на каждом уровне, или соревнуйтесь с друзьями онлайн. В гонке все начинают с одной отмеченной клетки, поэтому поле у всех одинаковое."
   ],
   "howToPlay": [
-    "Choose a level. The clock starts with the field.",
-    "Reveal a cell. A number tells you how many mines touch it; a blank opens its neighbours for you.",
-    "Mark a cell you know hides a mine with a flag.",
-    "When a number already has all its mines flagged, tap it to reveal its other neighbours at once (chording).",
-    "Reveal every cell without a mine to win. Revealing a mine ends the game."
+    "Выберите уровень. Время пойдёт вместе с полем.",
+    "Откройте клетку. Число показывает, сколько мин её касается; пустая клетка открывает соседей за вас.",
+    "Отметьте флажком клетку, под которой точно мина.",
+    "Когда у числа уже отмечены все его мины, нажмите на него, чтобы разом открыть остальных соседей.",
+    "Откройте все клетки без мин, чтобы победить. Открытая мина заканчивает игру."
   ],
   "controls": [
-    "Phones and tablets: tap to reveal; press and hold to place or remove a flag, or turn on Flag mode so taps flag.",
-    "Mouse: click to reveal, right-click to flag, click a number to chord.",
-    "Keyboard: move with the arrow keys, press Enter or Space to reveal (or chord a number), and F to flag.",
-    "Pause or start a new field from the bar above the game."
+    "Телефоны и планшеты: касание открывает; долгое нажатие ставит или снимает флажок, или включите «Режим флажков», чтобы касания ставили флажки.",
+    "Мышь: щелчок открывает, правый щелчок ставит флажок, щелчок по числу открывает соседей.",
+    "Клавиатура: перемещайтесь стрелками, Enter или пробел открывают (или открывают соседей числа), F ставит флажок.",
+    "Пауза и новое поле — в панели над игрой."
   ],
   "tips": [
-    "A 1 with only one hidden neighbour means that neighbour is a mine.",
-    "A number whose mines are all found makes every other neighbour safe.",
-    "Look for patterns along a wall of numbers: 1-2-1 and 1-2-2-1 show exactly where the mines are.",
-    "Flag only what you need. Chording with correct flags is the fastest way to clear ground.",
-    "On Expert, open the easy areas first; the numbers there often solve the hard spots."
+    "Единица, у которой только один закрытый сосед, значит, что этот сосед — мина.",
+    "Число, все мины которого найдены, делает безопасными всех остальных соседей.",
+    "Ищите узоры вдоль стены чисел: 1-2-1 и 1-2-2-1 точно показывают, где мины.",
+    "Ставьте только нужные флажки. Открытие соседей при верных флажках — самый быстрый способ расчищать поле.",
+    "На «Эксперте» сначала откройте лёгкие участки; их числа часто решают трудные места."
   ],
   "faq": [
     {
-      "question": "Is Minesweeper free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в сапёра бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Can my first click hit a mine?",
-      "answer": "No. Mines are laid after your first reveal and never on that cell or its neighbours."
+      "question": "Может ли первый щелчок попасть на мину?",
+      "answer": "Нет. Мины расставляются после первого открытия и никогда не на этой клетке и не на её соседях."
     },
     {
-      "question": "Will I ever have to guess?",
-      "answer": "Rarely. Each field is checked to be clearable by logic from the start; if the check can't find one in time, the field may need a guess."
+      "question": "Придётся ли когда-нибудь угадывать?",
+      "answer": "Редко. Каждое поле проверяется на проходимость логикой с самого начала; если проверка не успевает найти такое поле, может понадобиться догадка."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone starts on the same marked cell, so everyone gets the same field, and the first to clear it wins."
+      "question": "Как устроены гонки?",
+      "answer": "Все начинают с одной отмеченной клетки, поэтому поле у всех одинаковое, и побеждает тот, кто первым его расчистит."
     }
   ],
   "ui": {

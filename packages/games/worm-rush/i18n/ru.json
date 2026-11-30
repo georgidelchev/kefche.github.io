@@ -3,51 +3,51 @@
   "tagline": "Ешьте светящиеся шары, растите и перекрывайте путь другим червям.",
   "description": "Играйте в «Червячью гонку» бесплатно: ведите червя по светящейся арене, ешьте шары, чтобы расти, и перекрывайте путь соперникам. Онлайн или против ботов.",
   "about": [
-    "Worm Rush is an arena game for everyone at once. You steer a worm through a round arena full of glowing orbs. Every orb you eat makes the worm longer, and the longest worms rise to the top of the live board. Other players' worms share the arena with yours, and bots join in, so there is always someone to race.",
-    "The worms never stop moving. When a worm's head touches another worm's body, it's out, and its whole body turns into orbs for everyone else to eat. That is the heart of the game: a long worm is strong, but it is also a big meal. Slip in front of a rival, curl around a smaller worm, or keep a careful distance and grow slowly.",
-    "Each life is a game. When you're knocked out, you see how long you grew, how many worms you took out and how long you lasted, and you're back in the arena in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "Червячья гонка — арена для всех сразу. Вы ведёте червяка по круглой арене, полной светящихся шариков. Каждый съеденный шарик делает червяка длиннее, и самые длинные червяки поднимаются в топ живой таблицы. Червяки других игроков делят арену с вашим, к ним присоединяются боты, так что соперник всегда найдётся.",
+    "Червяки никогда не останавливаются. Когда голова червяка касается тела другого, он выбывает, а всё его тело превращается в шарики для остальных. В этом суть игры: длинный червяк силён, но он же и большой обед. Проскользните перед соперником, обовьтесь вокруг червяка поменьше или осторожно держите дистанцию и растите медленно.",
+    "Каждая жизнь — это партия. Когда вас выбили, вы видите, насколько выросли, скольких червяков выбили и сколько продержались, и через мгновение возвращаетесь на арену. Играйте онлайн на арене с другими людьми или на одиночной арене с ботами на этом устройстве. Аккаунт не нужен: гости выбирают имя и сразу играют."
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer your worm toward the orbs. Bigger orbs are worth more.",
-    "Boost to move almost twice as fast. Boosting costs length, which you leave behind as small orbs.",
-    "If your head touches another worm's body or the edge of the arena, you're out. Two heads that meet both go out.",
-    "Take out other worms by making them run into you: cross in front of them, or circle around them.",
-    "When you're out, press Play again for a new life."
+    "Выберите онлайн-арену или одиночную арену.",
+    "Ведите червяка к шарикам. Крупные шарики стоят больше.",
+    "Ускоряйтесь, чтобы двигаться почти вдвое быстрее. Ускорение стоит длины, которую вы оставляете позади мелкими шариками.",
+    "Если ваша голова коснулась тела другого червяка или края арены, вы выбываете. Две встретившиеся головы выбывают обе.",
+    "Выбивайте других червяков, заставляя их врезаться в вас: пересекайте им путь или окружайте их.",
+    "Когда вы выбыли, нажмите «Сыграть ещё», чтобы начать новую жизнь."
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and hold the boost button. The gear button lets you move the boost button or switch to left-handed mode.",
-    "Mouse: the worm heads toward the pointer; hold the mouse button to boost.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to boost.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so your worm keeps moving."
+    "Телефоны и планшеты: ведите пальцем в любом месте, чтобы управлять, и удерживайте кнопку ускорения. Кнопка с шестерёнкой позволяет передвинуть кнопку ускорения или включить режим для левшей.",
+    "Мышь: червяк движется к указателю; удерживайте кнопку мыши для ускорения.",
+    "Клавиатура: стрелки или W, A, S, D — управление, удерживайте пробел для ускорения.",
+    "Escape открывает меню паузы. Онлайн арена не останавливается, так что ваш червяк продолжает двигаться."
   ],
   "tips": [
-    "Early on, keep away from big worms and eat the scattered orbs. Remember that longer worms turn wider.",
-    "Watch the heads, not the bodies: you only go out when your head touches something, so keep the space in front of you clear.",
-    "Boost in short bursts to cut in front of a rival, then let it run into you.",
-    "When a big worm goes out, a trail of large orbs appears where it was. Get there fast, and watch for others doing the same.",
-    "The edge ends a worm too: the minimap shows where you are, and the red ring marks the end of the arena."
+    "Поначалу держитесь подальше от больших червяков и ешьте рассыпанные шарики. Помните, что длинные червяки поворачивают шире.",
+    "Следите за головами, а не за телами: вы выбываете, только когда ваша голова чего-то касается, так что держите пространство перед собой свободным.",
+    "Ускоряйтесь короткими рывками, чтобы перерезать путь сопернику, и дайте ему врезаться в вас.",
+    "Когда выбывает большой червяк, на его месте появляется след из крупных шариков. Спешите туда и опасайтесь тех, кто спешит туда же.",
+    "Край тоже выбивает: миникарта показывает, где вы, а красное кольцо отмечает границу арены."
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the longest-worm board."
+      "question": "Нужен ли аккаунт, чтобы играть онлайн?",
+      "answer": "Нет. Гости выбирают имя и сразу играют. С аккаунтом онлайн-жизни идут ещё и в статистику, опыт и таблицу самых длинных червяков."
     },
     {
-      "question": "Who are the other worms?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "Кто другие червяки?",
+      "answer": "Люди, играющие онлайн, и боты, которые не дают аренам пустовать. Боты отмечены в топ-10."
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The longest length you reach in one life in the online arena. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "Что идёт в таблицу лидеров?",
+      "answer": "Наибольшая длина, которой вы достигли за одну жизнь на онлайн-арене. Одиночные жизни идут в статистику и опыт, но не в таблицу лидеров."
     },
     {
-      "question": "Why do other worms sometimes seem a little behind?",
-      "answer": "Online, other worms are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps your worm in play for five seconds."
+      "question": "Почему другие червяки иногда будто запаздывают?",
+      "answer": "Онлайн других червяков рисуют с отставанием на долю секунды, чтобы движение было плавным. Если связь пропадёт, игра сама переподключится и удержит вашего червяка в игре пять секунд."
     },
     {
-      "question": "Is Worm Rush free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "Можно ли играть в «Червячью гонку» бесплатно?",
+      "answer": "Да. kefche бесплатен, и в нём нет рекламы."
     }
   ],
   "ui": {

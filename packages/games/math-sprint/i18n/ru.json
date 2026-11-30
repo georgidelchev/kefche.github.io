@@ -3,50 +3,50 @@
   "tagline": "Шестьдесят секунд устного счёта. Сколько решите верно?",
   "description": "Играйте в «Математический спринт» бесплатно: минута устного счёта на лёгком, среднем или сложном уровне. Ставьте рекорды или играйте онлайн.",
   "about": [
-    "Math Sprint is sixty seconds of mental arithmetic. A problem appears, you type the answer, and the next one comes straight away. Every right answer is a point; a wrong one scores nothing and shows you the right answer, so you can keep going without losing your rhythm.",
-    "There are three levels. Easy is adding and taking away up to twenty, good for warming up or for younger players. Medium goes up to a hundred and adds the times tables to twelve. Hard mixes two-digit multiplication, exact division and three-digit sums. Each level has its own best score and leaderboard.",
-    "No answer is ever negative or a fraction, so you only ever type a whole number. Race friends online on the same level and you'll all get the very same problems at the same moment."
+    "Математический спринт — шестьдесят секунд устного счёта. Появляется пример, вы вводите ответ, и следующий приходит сразу. Каждый верный ответ — очко; неверный не даёт ничего и показывает правильный ответ, чтобы вы продолжали, не сбиваясь с ритма.",
+    "Уровней три. Лёгкий — сложение и вычитание в пределах двадцати, хорош для разминки или для младших. Средний — до ста и таблица умножения до двенадцати. Сложный смешивает умножение двузначных чисел, деление нацело и сложение трёхзначных. У каждого уровня свой рекорд и своя таблица лидеров.",
+    "Ни один ответ не бывает отрицательным или дробным, так что вы вводите только целые числа. Соревнуйтесь с друзьями онлайн на одном уровне, и все получат одни и те же примеры в один и тот же момент."
   ],
   "howToPlay": [
-    "Choose a level. After a 3, 2, 1 countdown the first problem appears and the minute starts.",
-    "Type the answer and press OK (or Enter).",
-    "The next problem shows at once, with a note saying whether the last one was right.",
-    "A right answer is a point. A wrong one scores nothing; just carry on.",
-    "When the minute is up you see your right and wrong answers."
+    "Выберите уровень. После отсчёта 3, 2, 1 появится первый пример, и пойдёт минута.",
+    "Введите ответ и нажмите OK (или Enter).",
+    "Следующий пример появляется сразу, с пометкой, был ли верен предыдущий.",
+    "Верный ответ — очко. Неверный не даёт ничего; просто продолжайте.",
+    "Когда минута выйдет, вы увидите число верных и неверных ответов."
   ],
   "controls": [
-    "Phones and tablets: tap the number keys, then OK.",
-    "Mouse: click the number keys, then OK.",
-    "Keyboard: type the digits, Backspace to correct, Enter to answer.",
-    "Pause or start again from the bar above the game. Pausing starts the minute over."
+    "Телефоны и планшеты: нажимайте цифровые клавиши, затем OK.",
+    "Мышь: щёлкайте по цифровым клавишам, затем OK.",
+    "Клавиатура: вводите цифры, Backspace исправляет, Enter отвечает.",
+    "Пауза и новый старт — в панели над игрой. Пауза начинает минуту заново."
   ],
   "tips": [
-    "Break big sums into parts: 47 + 38 is 47 + 30 + 8.",
-    "For times tables, know the squares (7 × 7, 8 × 8) and work from them.",
-    "Division is multiplication backwards: 96 ÷ 8 asks what times 8 makes 96.",
-    "Don't stop after a wrong answer: there's no penalty, only a lost point.",
-    "On a computer, typing with the number keys is much faster than clicking."
+    "Разбивайте большие суммы на части: 47 + 38 — это 47 + 30 + 8.",
+    "В таблице умножения знайте квадраты (7 × 7, 8 × 8) и отталкивайтесь от них.",
+    "Деление — это умножение наоборот: 96 ÷ 8 спрашивает, на что умножить 8, чтобы получить 96.",
+    "Не останавливайтесь после ошибки: штрафа нет, теряется только очко.",
+    "На компьютере ввод цифровыми клавишами гораздо быстрее щелчков."
   ],
   "faq": [
     {
-      "question": "Is Math Sprint free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в математический спринт бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "What is a good score?",
-      "answer": "On easy, 30 or more in a minute is quick. On medium, 25; on hard, 15 is a strong score."
+      "question": "Какой результат хороший?",
+      "answer": "На лёгком 30 и больше за минуту — быстро. На среднем — 25; на сложном 15 — сильный результат."
     },
     {
-      "question": "Are there negative numbers or fractions?",
-      "answer": "No. Every answer is a whole number of zero or more, and divisions always come out exactly."
+      "question": "Бывают ли отрицательные числа или дроби?",
+      "answer": "Нет. Каждый ответ — целое число от нуля и выше, а деление всегда нацело."
     },
     {
-      "question": "Is there a penalty for a wrong answer?",
-      "answer": "No penalty: a wrong answer just doesn't score, and you see the right answer under the next problem."
+      "question": "Есть ли штраф за неверный ответ?",
+      "answer": "Штрафа нет: неверный ответ просто не приносит очка, а правильный вы увидите под следующим примером."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room plays the same level and gets the same problems. The most right answers in the minute wins."
+      "question": "Как устроены гонки?",
+      "answer": "Все в комнате играют на одном уровне и получают одни и те же примеры. Побеждает больше всего верных ответов за минуту."
     }
   ],
   "ui": {

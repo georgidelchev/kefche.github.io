@@ -3,46 +3,46 @@
   "tagline": "Закрашивайте клетки по числам и откройте скрытую картинку.",
   "description": "Решайте японские кроссворды бесплатно: закрашивайте клетки по подсказкам строк и столбцов, от 5 × 5 до 15 × 15, все решаются логикой.",
   "about": [
-    "A nonogram is a picture puzzle solved by logic. Each row and each column has a clue: the lengths of the runs of filled cells in that line, in order. A clue of 3 1 means a run of three filled cells, then at least one empty cell, then a single filled cell. Work out which cells are filled, and a picture appears.",
-    "Every puzzle here is generated for you and checked so that it has exactly one answer, reachable by logic alone, one line at a time. You never need to guess. The sizes go from a quick 5 × 5 to a long 15 × 15.",
-    "Mark cells you know are empty with a cross; crosses are only notes and don't count. Play alone to beat your best time, or race friends online on the same puzzle."
+    "Японский кроссворд — картинка, которую разгадывают логикой. У каждой строки и каждого столбца есть подсказка: длины блоков закрашенных клеток в этой линии, по порядку. Подсказка 3 1 значит блок из трёх закрашенных клеток, затем хотя бы одна пустая, затем одна закрашенная. Выясните, какие клетки закрашены, — и появится картинка.",
+    "Каждый кроссворд здесь создаётся для вас и проверяется так, чтобы у него был ровно один ответ, достижимый одной логикой, линия за линией. Угадывать никогда не нужно. Размеры — от быстрого 5 × 5 до долгого 15 × 15.",
+    "Отмечайте крестиком клетки, которые точно пустые; крестики — лишь заметки и не засчитываются. Играйте в одиночку, чтобы побить лучшее время, или соревнуйтесь с друзьями онлайн на одном кроссворде."
   ],
   "howToPlay": [
-    "Choose a size. The clock starts with the puzzle.",
-    "Read the clues: the numbers beside each row and above each column are the runs of filled cells in that line, in order, separated by at least one empty cell.",
-    "Fill the cells that must be filled. Switch to Cross to mark cells that must be empty.",
-    "A clue dims when its line matches it.",
-    "The puzzle is solved when the filled cells match the picture exactly."
+    "Выберите размер. Время пойдёт вместе с кроссвордом.",
+    "Читайте подсказки: числа слева от строк и над столбцами — это блоки закрашенных клеток в линии, по порядку, разделённые хотя бы одной пустой клеткой.",
+    "Закрашивайте клетки, которые должны быть закрашены. Переключитесь на «Крестик», чтобы отмечать клетки, которые должны остаться пустыми.",
+    "Подсказка тускнеет, когда линия ей соответствует.",
+    "Кроссворд решён, когда закрашенные клетки точно совпадают с картинкой."
   ],
   "controls": [
-    "Phones and tablets: tap a cell to fill it, or switch to Cross first; tap again to clear.",
-    "Mouse: click to fill, or switch to Cross.",
-    "Keyboard: move with the arrow keys, press Enter or Space to fill, and X to cross.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Телефоны и планшеты: нажмите на клетку, чтобы закрасить её, или сначала переключитесь на «Крестик»; повторное нажатие очищает.",
+    "Мышь: щелчок закрашивает, или переключитесь на «Крестик».",
+    "Клавиатура: перемещайтесь стрелками, Enter или пробел закрашивают, X ставит крестик.",
+    "Пауза и новый кроссворд — в панели над игрой."
   ],
   "tips": [
-    "Start with big runs: in a line of 10, a run of 7 must cover the middle four cells wherever it sits.",
-    "A clue of 0 means the whole line is empty: cross it out.",
-    "When the runs plus their gaps fill a line exactly, the whole line is known.",
-    "Cross cells you've ruled out. Crosses at the edges often fix where a run can start.",
-    "Switch between rows and columns: each new cell gives the crossing line more to work with."
+    "Начинайте с больших блоков: в линии из 10 блок из 7 обязательно покроет четыре средние клетки, где бы он ни стоял.",
+    "Подсказка 0 значит, что вся линия пуста: зачеркните её.",
+    "Когда блоки с промежутками ровно заполняют линию, вся линия известна.",
+    "Ставьте крестики в исключённые клетки. Крестики у краёв часто фиксируют, где может начаться блок.",
+    "Чередуйте строки и столбцы: каждая новая клетка даёт пересекающей линии больше материала."
   ],
   "faq": [
     {
-      "question": "Is Nonogram free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли решать японские кроссворды бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Do I ever have to guess?",
-      "answer": "No. Every puzzle is checked to be solvable one line at a time, by logic alone."
+      "question": "Придётся ли угадывать?",
+      "answer": "Нет. Каждый кроссворд проверен на решаемость линия за линией, одной логикой."
     },
     {
-      "question": "Do crosses count?",
-      "answer": "No. Crosses are notes for cells you know are empty. Only the filled cells have to match the picture."
+      "question": "Засчитываются ли крестики?",
+      "answer": "Нет. Крестики — заметки для клеток, которые вы считаете пустыми. С картинкой должны совпасть только закрашенные клетки."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same puzzle at the same moment, and the first to finish the picture wins."
+      "question": "Как устроены гонки?",
+      "answer": "Все в комнате получают один и тот же кроссворд в один и тот же момент, и побеждает тот, кто первым закончит картинку."
     }
   ],
   "ui": {

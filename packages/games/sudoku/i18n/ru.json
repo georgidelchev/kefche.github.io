@@ -3,44 +3,44 @@
   "tagline": "Заполните поле так, чтобы в каждой строке, столбце и квадрате были цифры от 1 до 9.",
   "description": "Играйте в судоку бесплатно в браузере: новые головоломки от лёгких до экспертных, с заметками, подсказками и отменой.",
   "about": [
-    "Sudoku is a logic puzzle played on a 9 × 9 grid divided into nine 3 × 3 boxes. Some cells start with a digit. Your job is to fill every empty cell so that each row, each column and each box contains the digits 1 to 9 exactly once. There is no arithmetic: the numbers are just symbols, and every step comes from working out where a digit can and cannot go.",
-    "Every puzzle here is created fresh when you start, and each one has exactly one solution, so you never need to guess. The four levels are graded by the techniques a person needs. Easy and medium puzzles fall to singles, the only place left for a digit. Hard puzzles need pointing pairs and naked pairs, and expert puzzles call for advanced patterns such as the X-wing.",
-    "The game runs in your browser, with nothing to install and no account. Your unfinished puzzle and your best time for each level stay on this device, so you can close the page and continue later."
+    "Судоку — логическая головоломка на поле 9 × 9, разделённом на девять квадратов 3 × 3. В некоторых клетках с самого начала стоят цифры. Ваша задача — заполнить каждую пустую клетку так, чтобы в каждой строке, каждом столбце и каждом квадрате цифры от 1 до 9 встречались ровно по разу. Никакой арифметики: цифры — просто символы, и каждый шаг — это рассуждение о том, куда цифра может или не может встать.",
+    "Каждая головоломка создаётся заново, когда вы начинаете, и у каждой ровно одно решение, так что угадывать не нужно. Четыре уровня различаются нужными приёмами. Лёгкие и средние решаются одиночками — единственным оставшимся местом для цифры. Сложные требуют указывающих и открытых пар, а уровень «Эксперт» — продвинутых фигур вроде «крыла» (X-wing).",
+    "Игра работает в браузере, без установки и без аккаунта. Незаконченная головоломка и лучшее время на каждом уровне хранятся на этом устройстве, так что можно закрыть страницу и продолжить позже."
   ],
   "howToPlay": [
-    "Choose a difficulty, or continue the puzzle you left.",
-    "Tap a cell to select it, then tap a number to place it. Tap the same number again to remove it.",
-    "Each row, each column and each 3 × 3 box must end up with the digits 1 to 9, each exactly once.",
-    "Turn on Notes to pencil in the digits a cell could still take. Placing a digit removes it from the notes in the same row, column and box.",
-    "The puzzle is solved when every cell is filled in correctly. Your time is shown at the end."
+    "Выберите сложность или продолжите оставленную головоломку.",
+    "Нажмите на клетку, чтобы выбрать её, затем на цифру, чтобы поставить её. Нажмите ту же цифру ещё раз, чтобы убрать.",
+    "В каждой строке, каждом столбце и каждом квадрате 3 × 3 в итоге должны быть цифры от 1 до 9, каждая ровно по разу.",
+    "Включите «Заметки», чтобы карандашом отмечать цифры, которые ещё может принять клетка. Поставленная цифра убирается из заметок той же строки, столбца и квадрата.",
+    "Головоломка решена, когда все клетки заполнены верно. В конце покажут ваше время."
   ],
   "controls": [
-    "Phones and tablets: tap a cell, then a number on the pad below the grid. The small number under each digit shows how many are left to place.",
-    "Keyboard: the arrow keys move, 1 to 9 place a digit, Shift with a digit adds a note, and Backspace or Delete clears a cell.",
-    "Shortcuts: N switches notes on and off, H gives a hint, and Ctrl+Z or U undoes the last change."
+    "Телефоны и планшеты: нажмите на клетку, затем на цифру на панели под полем. Маленькое число под каждой цифрой показывает, сколько ещё их осталось поставить.",
+    "Клавиатура: стрелки перемещают, 1–9 ставят цифру, Shift с цифрой добавляет заметку, Backspace или Delete очищают клетку.",
+    "Сочетания: N включает и выключает заметки, H даёт подсказку, Ctrl+Z или U отменяют последнее изменение."
   ],
   "tips": [
-    "Start with the digit that already appears most often, and look for the one box, row or column where it still fits.",
-    "When a cell has only one possible digit left, fill it in. When a digit has only one possible cell left in a row, column or box, it goes there.",
-    "Use notes on the harder levels. When two cells in a row, column or box can only hold the same two digits, those digits can't go anywhere else in that row, column or box.",
-    "Turn off Highlight mistakes for a real challenge. With it on, a wrong digit shows in red right away."
+    "Начинайте с цифры, которая уже встречается чаще всего, и ищите единственный квадрат, строку или столбец, куда она ещё помещается.",
+    "Когда у клетки осталась одна возможная цифра, впишите её. Когда у цифры осталась одна возможная клетка в строке, столбце или квадрате, она идёт туда.",
+    "На сложных уровнях пользуйтесь заметками. Когда две клетки строки, столбца или квадрата могут содержать только одни и те же две цифры, этим цифрам больше нигде в этой строке, столбце или квадрате не место.",
+    "Выключите «Подсвечивать ошибки» ради настоящего вызова. Когда оно включено, неверная цифра сразу становится красной."
   ],
   "faq": [
     {
-      "question": "Does every puzzle have exactly one solution?",
-      "answer": "Yes. Each puzzle is checked when it is created, and only puzzles with exactly one solution are used."
+      "question": "У каждой ли головоломки ровно одно решение?",
+      "answer": "Да. Каждая головоломка проверяется при создании, и используются только те, у которых решение ровно одно."
     },
     {
-      "question": "What does a hint do?",
-      "answer": "It fills in the selected cell if it is empty or wrong. If that cell is already right, it fills a cell you could work out next from the current grid."
+      "question": "Что делает подсказка?",
+      "answer": "Она заполняет выбранную клетку, если та пуста или заполнена неверно. Если клетка уже верна, подсказка заполняет клетку, которую можно вывести следующей из текущего поля."
     },
     {
-      "question": "Will I lose my puzzle if I close the page?",
-      "answer": "No. Your current puzzle and time are saved on this device. Press Play again and choose Continue."
+      "question": "Потеряю ли я головоломку, закрыв страницу?",
+      "answer": "Нет. Текущая головоломка и время сохраняются на этом устройстве. Нажмите «Играть» снова и выберите «Продолжить»."
     },
     {
-      "question": "Is Sudoku free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в судоку бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     }
   ],
   "ui": {

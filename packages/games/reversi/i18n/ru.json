@@ -3,46 +3,46 @@
   "tagline": "Зажмите фишки соперника между своими и переверните их.",
   "description": "Играйте в реверси бесплатно в браузере: переворачивайте фишки соперника, занимайте углы и закончите с бо́льшим числом. С ботом или вдвоём на одном устройстве.",
   "about": [
-    "Reversi is a strategy game for two players on an 8 × 8 board. Each player has discs of one colour, and the game starts with two discs each in the centre. On your turn you place a disc so that one or more straight lines of your opponent's discs sit between it and another of your discs. Every disc in those lines flips over to your side.",
-    "The board changes hands quickly, which is what makes the game interesting. A move that flips many discs can still be a bad one, because it hands your opponent new places to play. Experienced players care more about which squares they hold than how many: the corners can never be flipped back, while the squares right next to an empty corner often give it away.",
-    "If you have no legal move, you pass, and the game tells you so. When neither player can move, usually with a full board, the game ends and whoever has more discs wins. Here you can play against a bot on three levels, or with a friend on one device, with move hints you can turn on and off and an optional timer or chess-style clock."
+    "Реверси — стратегическая игра для двоих на доске 8 × 8. У каждого игрока фишки своего цвета, и партия начинается с двух фишек каждого в центре. В свой ход вы ставите фишку так, чтобы одна или несколько прямых линий фишек соперника оказались между ней и другой вашей фишкой. Все фишки в этих линиях переворачиваются на вашу сторону.",
+    "Доска быстро переходит из рук в руки, и в этом весь интерес. Ход, переворачивающий много фишек, всё равно может быть плохим, потому что даёт сопернику новые места для хода. Опытные игроки больше думают о том, какие клетки они держат, чем о количестве фишек: углы перевернуть обратно нельзя никогда, а клетки рядом с пустым углом часто его отдают.",
+    "Если у вас нет допустимого хода, вы пропускаете ход, и игра об этом сообщит. Когда не может ходить никто, обычно на заполненной доске, партия заканчивается, и побеждает тот, у кого больше фишек. Здесь можно играть с ботом трёх уровней или с другом на одном устройстве, с отключаемыми подсказками ходов и таймером на ход или шахматными часами по желанию."
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device. The first player moves first.",
-    "Place a disc on an empty square so that it traps at least one straight line of the other player's discs between it and one of yours: across, up and down, or diagonally.",
-    "All the trapped discs flip to your side. One move can flip several lines at once.",
-    "If you can't make a legal move, your turn passes automatically.",
-    "When neither player can move, the game ends. The player with more discs wins; equal counts are a draw."
+    "Выберите «Играть с ботами» или «Играть на этом устройстве». Первым ходит первый игрок.",
+    "Поставьте фишку на пустую клетку так, чтобы она заперла хотя бы одну прямую линию фишек соперника между собой и одной из ваших: по горизонтали, вертикали или диагонали.",
+    "Все запертые фишки переворачиваются на вашу сторону. Один ход может перевернуть несколько линий сразу.",
+    "Если допустимого хода нет, ход пропускается автоматически.",
+    "Когда не может ходить никто, партия заканчивается. Побеждает больше фишек; поровну — ничья."
   ],
   "controls": [
-    "Phones and tablets: tap a square. With hints on, dots mark every square where you can play.",
-    "Mouse: click a square.",
-    "Keyboard: move around the board with the arrow keys and press Enter or Space to play.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Телефоны и планшеты: нажмите на клетку. С включёнными подсказками точки отмечают все клетки, куда можно ходить.",
+    "Мышь: щёлкните по клетке.",
+    "Клавиатура: перемещайтесь по доске стрелками и нажмите Enter или пробел, чтобы сходить.",
+    "С ботами «Отменить» возвращает ваш последний ход и ответ бота."
   ],
   "tips": [
-    "Take the corners. A disc in a corner can never be flipped.",
-    "Stay away from the squares next to an empty corner, especially the diagonal one. They often give your opponent the corner.",
-    "Don't chase big flips early. Fewer discs and more choices of where to play is usually better in the opening and middle game.",
-    "Try to leave your opponent with few moves. A player with only bad moves left has to make one.",
-    "Edges are strong once you control them, but a lone disc on an edge can be trapped."
+    "Занимайте углы. Фишку в углу перевернуть нельзя.",
+    "Избегайте клеток рядом с пустым углом, особенно диагональной. Они часто отдают угол сопернику.",
+    "Не гонитесь рано за большими переворотами. Меньше фишек и больше выбора ходов обычно лучше в дебюте и миттельшпиле.",
+    "Старайтесь оставлять сопернику мало ходов. Игроку, у которого остались только плохие ходы, придётся сделать один из них.",
+    "Края сильны, когда вы их контролируете, но одинокую фишку на краю можно запереть."
   ],
   "faq": [
     {
-      "question": "Is Reversi free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в реверси бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "What happens if I can't move?",
-      "answer": "Your turn passes automatically and the game says so. If neither player can move, the game ends."
+      "question": "Что будет, если мне некуда ходить?",
+      "answer": "Ход пропускается автоматически, и игра об этом сообщит. Если ходить не может никто, партия заканчивается."
     },
     {
-      "question": "Is Reversi the same as Othello?",
-      "answer": "They're the same kind of game. Reversi is the traditional name; this version starts with the usual four discs in the centre."
+      "question": "Реверси — это то же самое, что «Отелло»?",
+      "answer": "Это игры одного рода. Реверси — традиционное название; эта версия начинается с привычных четырёх фишек в центре."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy grabs corners and big flips but often plays carelessly. Medium values the right squares. Hard also counts how many moves each side has, and near the end it works out the game exactly."
+      "question": "Насколько сильны боты?",
+      "answer": "Лёгкий хватает углы и большие перевороты, но часто играет небрежно. Средний ценит правильные клетки. Сложный ещё и считает, сколько ходов у каждой стороны, а ближе к концу просчитывает партию точно."
     }
   ],
   "ui": {

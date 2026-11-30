@@ -3,45 +3,45 @@
   "tagline": "Сталкивайте других с сужающейся платформы и удержитесь сами.",
   "description": "Играйте бесплатно: от 2 до 8 машинок на круглой сужающейся платформе; ускоряйтесь, сталкивайте других с края и останьтесь последним.",
   "about": [
-    "Bumper Cars is a round platform and up to eight cars. Drive into the others to shove them towards the edge; a car whose middle goes over the edge drops off and is out. Cars really bounce off each other, so a hit from the side or behind sends a car flying, and a head-on bump stops you both.",
-    "A boost gives your car a sudden push the way you're steering: the hardest shove there is, but it takes a few seconds to come back. After thirty seconds the platform starts to shrink, slowly, until there's barely room for two.",
-    "Two to eight play, each for themselves, against bots, two on one device, or online. The last car on wins; if more than one is still on after two and a half minutes, they share first place."
+    "Автодром — круглая платформа и до восьми машинок. Толкайте других к краю: машинка, чей центр ушёл за край, падает и выбывает. Машинки по-настоящему отскакивают друг от друга, так что удар сбоку или сзади отбрасывает машинку далеко, а лобовое столкновение останавливает обеих.",
+    "Ускорение даёт машинке резкий толчок в ту сторону, куда вы рулите: сильнейший удар из возможных, но на его восстановление нужно несколько секунд. Через тридцать секунд платформа начинает медленно сжиматься, пока на ней едва помещаются двое.",
+    "Играют от двух до восьми, каждый сам за себя, против ботов, вдвоём на одном устройстве или онлайн. Побеждает последняя машинка на платформе; если через две с половиной минуты их несколько, они делят первое место."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to drive; the arrows or WASD drive too.",
-    "Bump the other cars towards the edge: a car over the edge is out.",
-    "A quick tap, a second finger, Space or Enter boosts: a hard push the way you're heading. It comes back after a couple of seconds.",
-    "After thirty seconds the platform shrinks.",
-    "Be the last car on."
+    "Удерживайте палец (или мышь) там, куда хотите ехать; стрелки или WASD тоже управляют.",
+    "Толкайте другие машинки к краю: машинка за краем выбывает.",
+    "Быстрое касание, второй палец, пробел или Enter — ускорение: сильный толчок в сторону движения. Оно возвращается через пару секунд.",
+    "Через тридцать секунд платформа сжимается.",
+    "Останьтесь последним на платформе."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to drive; tap to boost (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to drive, click to boost.",
-    "Keyboard: the arrows or WASD to drive, Space or Enter to boost. Two on one device: WASD and Space for one car, the arrows and Enter for the other."
+    "Телефоны и планшеты: удерживайте палец там, куда ехать; коснитесь для ускорения (или вторым пальцем). Вдвоём на одном устройстве: каждый пользуется своей половиной экрана.",
+    "Мышь: держите кнопку там, куда ехать, щёлкните для ускорения.",
+    "Клавиатура: стрелки или WASD — езда, пробел или Enter — ускорение. Вдвоём на одном устройстве: WASD и пробел для одной машинки, стрелки и Enter для другой."
   ],
   "tips": [
-    "Hit from the middle's side: the shove sends them outwards.",
-    "Keep away from the edge, and slow down before you get there.",
-    "Save the boost for a car near the edge.",
-    "A head-on bump stops both cars: hit from the side instead.",
-    "When the platform is small, stay in the middle and let the others come."
+    "Бейте со стороны центра: толчок отправит соперника наружу.",
+    "Держитесь подальше от края и тормозите заранее.",
+    "Берегите ускорение для машинки у края.",
+    "Лобовой удар останавливает обе машинки: лучше бейте сбоку.",
+    "Когда платформа маленькая, держитесь в центре и ждите, пока другие подъедут."
   ],
   "faq": [
     {
-      "question": "Is Bumper Cars free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Автодром» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "When is a car out?",
-      "answer": "When its middle goes over the edge of the platform."
+      "question": "Когда машинка выбывает?",
+      "answer": "Когда её центр уходит за край платформы."
     },
     {
-      "question": "What if several cars are left when the time runs out?",
-      "answer": "After two and a half minutes, every car still on shares first place."
+      "question": "А если к концу времени осталось несколько машинок?",
+      "answer": "Через две с половиной минуты все машинки на платформе делят первое место."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Можно ли поставить паузу?",
+      "answer": "С ботами или на одном устройстве — да, кнопкой паузы. Онлайн матч продолжается."
     }
   ],
   "ui": {

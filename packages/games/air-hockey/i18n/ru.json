@@ -3,45 +3,45 @@
   "tagline": "Бейте по шайбе, играйте от бортов и защищайте свои ворота.",
   "description": "Играйте в аэрохоккей бесплатно: забивайте шайбу в ворота соперника против бота, вдвоём на одном планшете или онлайн. Побеждает первый до пяти.",
   "about": [
-    "Air Hockey is a fast game on a slippery rink. Each player has a mallet and a goal at their end of the rink; the puck glides between them, bouncing off the boards. Drive your mallet into the puck to send it at your rival's goal, and get back to guard your own. Get the puck into your rival's goal to score; the first to five wins, or seven or ten if you choose.",
-    "The puck really glides and bounces: the harder you strike it, the faster it goes, and a shot off the side boards can come at the goal from an angle the defender doesn't expect. You keep to your own half. If the puck sits in one half for eight seconds, it goes over to the other player, so nobody can just hold it.",
-    "Play against a bot of three strengths, lay a tablet flat between two people with a half each, or play online. Online, the match runs on the server so both players see the same puck, and your own mallet answers your finger at once."
+    "Аэрохоккей — быстрая игра на скользком столе. У каждого игрока бита и ворота на своём конце стола; шайба скользит между ними, отскакивая от бортов. Бейте битой по шайбе, чтобы отправить её в ворота соперника, и возвращайтесь защищать свои. Забейте шайбу в ворота соперника, чтобы получить очко; побеждает тот, кто первым забьёт пять, или семь, или десять, если вы так выбрали.",
+    "Шайба по-настоящему скользит и отскакивает: чем сильнее удар, тем она быстрее, а удар через боковой борт может прийти в ворота под углом, которого защитник не ждёт. Вы остаётесь на своей половине. Если шайба лежит на одной половине восемь секунд, она переходит к другому игроку, так что держать её никто не может.",
+    "Играйте с ботом трёх уровней, положите планшет между двумя игроками, по половине на каждого, или играйте онлайн. Онлайн матч идёт на сервере, чтобы оба видели одну и ту же шайбу, а ваша бита сразу слушается пальца."
   ],
   "howToPlay": [
-    "Move your mallet with your finger, the mouse held down, or the keys. You keep to your half of the rink.",
-    "Strike the puck into your rival's goal at the far end to score.",
-    "Guard your own goal: stay between the puck and the goal mouth.",
-    "A puck left in one half for eight seconds goes over to the other player.",
-    "The first to five goals wins (or seven or ten, as chosen)."
+    "Двигайте биту пальцем, зажатой кнопкой мыши или клавишами. Вы остаётесь на своей половине стола.",
+    "Бейте по шайбе, чтобы забить её в ворота соперника на дальнем конце.",
+    "Защищайте свои ворота: держитесь между шайбой и воротами.",
+    "Шайба, пролежавшая на одной половине восемь секунд, переходит к другому игроку.",
+    "Побеждает тот, кто первым забьёт пять голов (или семь, или десять — как выбрано)."
   ],
   "controls": [
-    "Phones and tablets: touch the rink and drag; your mallet follows your finger. Two on one device: each has the half by their goal.",
-    "Mouse: hold the button down on the rink and move.",
-    "Keyboard: W, A, S and D, or the arrows. Two on one device: WASD for the bottom mallet, the arrows for the top."
+    "Телефоны и планшеты: коснитесь стола и ведите; бита следует за пальцем. Вдвоём на одном устройстве: у каждого половина у своих ворот.",
+    "Мышь: зажмите кнопку на столе и двигайте.",
+    "Клавиатура: W, A, S и D или стрелки. Вдвоём на одном устройстве: WASD для нижней биты, стрелки для верхней."
   ],
   "tips": [
-    "Strike through the puck, not at it: the faster your mallet is moving, the harder the shot.",
-    "Aim off a side board: a banked shot comes at the goal from an angle.",
-    "After a shot, get back in front of your goal.",
-    "Meet a fast puck square on, between it and your goal.",
-    "Don't trap the puck in a corner: you can't strike it from there."
+    "Бейте сквозь шайбу, а не просто по ней: чем быстрее движется бита, тем сильнее удар.",
+    "Цельтесь в боковой борт: удар от борта приходит в ворота под углом.",
+    "После удара возвращайтесь к своим воротам.",
+    "Встречайте быструю шайбу прямо, между ней и своими воротами.",
+    "Не загоняйте шайбу в угол: оттуда её не ударить."
   ],
   "faq": [
     {
-      "question": "Is Air Hockey free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в аэрохоккей бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Can two people play on one device?",
-      "answer": "Yes. Choose Play on this device and lay a tablet flat between you: each player takes the half by their own goal (or WASD and the arrows on a keyboard)."
+      "question": "Можно ли играть вдвоём на одном устройстве?",
+      "answer": "Да. Выберите «Играть на этом устройстве» и положите планшет между собой: каждый играет на половине у своих ворот (или WASD и стрелками на клавиатуре)."
     },
     {
-      "question": "Why did the puck change sides by itself?",
-      "answer": "A puck kept in one half for eight seconds goes over to the other player, as at a real table, so nobody can hold it forever."
+      "question": "Почему шайба сама перешла на другую сторону?",
+      "answer": "Шайба, которую держат на одной половине восемь секунд, переходит к другому игроку, как за настоящим столом, чтобы никто не держал её вечно."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against a bot or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Можно ли поставить паузу?",
+      "answer": "С ботом или на одном устройстве — да, кнопкой паузы. Онлайн матч продолжается."
     }
   ],
   "ui": {

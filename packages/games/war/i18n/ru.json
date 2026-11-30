@@ -1,57 +1,57 @@
 {
   "name": "Пьяница",
-  "tagline": "Открой, сравни, старшая карта забирает. Равенство — война!",
+  "tagline": "Открывайте и сравнивайте: старшая карта забирает. Равенство — война!",
   "description": "Играйте в «Пьяницу» бесплатно в браузере: открывайте карты, выигрывайте бои и воюйте при равенстве. Против бота, вдвоём на одном устройстве или онлайн.",
   "about": [
-    "War is the card game many people learn first, and it needs no strategy at all: the deck decides. Two players split a shuffled deck of 52 cards face down. In each battle both flip their top card, and the higher card wins both. Aces are high, then kings, queens and jacks, down to the twos.",
-    "When the two cards are the same rank, it's war. Each player lays up to three cards face down, then flips another one, and the higher of those takes everything on the table. A war can follow a war, so a single battle can swing a dozen cards. Won cards go to the bottom of the winner's pile, and the game goes on until one player has every card.",
-    "A full game of War can take a very long time, so here you choose how long it lasts: 100 battles, 300, or to the end (stopping at 1000 battles). When the battles run out, the bigger pile wins. Play against a bot, with a friend on one device, or online, where the shuffles happen on our server so nobody can know the order of the cards. Turn on Play by itself and just watch the battles."
+    "Пьяница — карточная игра, которую многие узнают первой, и стратегии в ней нет вовсе: всё решает колода. Двое игроков делят перемешанную колоду из 52 карт рубашкой вверх. В каждом бою оба открывают верхнюю карту, и старшая забирает обе. Старше всех туз, затем король, дама и валет, и так до двойки.",
+    "Когда карты равны, начинается война. Каждый игрок кладёт до трёх карт рубашкой вверх и открывает ещё одну, и старшая из них забирает всё со стола. За войной может последовать новая война, так что один бой может перекинуть дюжину карт. Выигранные карты идут под низ стопки победителя, и игра продолжается, пока у одного игрока не окажутся все карты.",
+    "Полная партия в пьяницу может длиться очень долго, поэтому здесь вы выбираете длительность: 100 боёв, 300 или до конца (с остановкой на 1000 боях). Когда бои кончились, побеждает большая стопка. Играйте с ботом, с другом на одном устройстве или онлайн, где колоду перемешивает наш сервер, так что порядок карт никто знать не может. Включите «Автоигру» и просто смотрите бои."
   ],
   "howToPlay": [
-    "Choose how many battles to play, then Play vs bots or Play on this device. Each player gets 26 cards face down.",
-    "Both players flip their top card. The higher rank takes both cards; aces are high.",
-    "On a tie it's war: each player lays up to three cards face down and flips one more. The higher card takes everything.",
-    "Won cards go to the bottom of the winner's pile.",
-    "A player who runs out of cards loses. When the battles you chose are over, the player with more cards wins; equal piles are a draw."
+    "Выберите, сколько боёв играть, затем «Играть с ботами» или «Играть на этом устройстве». Каждому сдают 26 карт рубашкой вверх.",
+    "Оба игрока открывают верхнюю карту. Старшая забирает обе карты; туз старше всех.",
+    "При равенстве — война: каждый кладёт до трёх карт рубашкой вверх и открывает ещё одну. Старшая карта забирает всё.",
+    "Выигранные карты идут под низ стопки победителя.",
+    "Игрок, у которого кончились карты, проигрывает. Когда выбранные бои кончились, побеждает тот, у кого больше карт; равные стопки — ничья."
   ],
   "controls": [
-    "Phones and tablets: tap Flip when it's your turn.",
-    "Mouse: click Flip.",
-    "Keyboard: move to Flip with Tab and press Enter or Space.",
-    "Play by itself flips for you as soon as it's your turn."
+    "Телефоны и планшеты: нажмите «Открыть», когда ваш ход.",
+    "Мышь: щёлкните «Открыть».",
+    "Клавиатура: перейдите к «Открыть» клавишей Tab и нажмите Enter или пробел.",
+    "«Автоигра» открывает за вас, как только наступает ваш ход."
   ],
   "tips": [
-    "There's nothing to decide in War, so sit back: Play by itself turns a game into a show.",
-    "Aces only lose to wars. The more aces in your pile, the better your chances.",
-    "Short games of 100 battles end with a count of the piles, so a lucky war near the end can decide them.",
-    "Play online with a friend: the cards are shuffled on the server, so neither of you can know what's coming."
+    "Решать в пьянице нечего, так что расслабьтесь: «Автоигра» превращает партию в зрелище.",
+    "Тузы проигрывают только в войнах. Чем больше тузов в вашей стопке, тем лучше шансы.",
+    "Короткие партии на 100 боёв заканчиваются подсчётом стопок, так что удачная война под конец может всё решить.",
+    "Играйте онлайн с другом: карты перемешивает сервер, так что ни один из вас не знает, что придёт."
   ],
   "faq": [
     {
-      "question": "Is War free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в пьяницу бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "It's war: each player lays up to three cards face down and flips another one. The higher card takes all of them. If that's a tie too, the war goes on."
+      "question": "Что бывает при равенстве?",
+      "answer": "Война: каждый кладёт до трёх карт рубашкой вверх и открывает ещё одну. Старшая карта забирает все. Если снова равенство, война продолжается."
     },
     {
-      "question": "What if I run out of cards in a war?",
-      "answer": "You keep your last card to flip. If you have no card to flip, you lose the game."
+      "question": "А если у меня кончатся карты во время войны?",
+      "answer": "Вы оставляете последнюю карту, чтобы открыть её. Если открывать нечего, вы проигрываете партию."
     },
     {
-      "question": "Why does the game stop before someone has every card?",
-      "answer": "A full game of War can last for hours. You choose 100 or 300 battles, or to the end, which stops at 1000 battles. Then the bigger pile wins."
+      "question": "Почему игра заканчивается раньше, чем у кого-то окажутся все карты?",
+      "answer": "Полная партия в пьяницу может длиться часами. Вы выбираете 100 или 300 боёв или до конца, с остановкой на 1000 боях. Тогда побеждает большая стопка."
     },
     {
-      "question": "Can anyone cheat online?",
-      "answer": "No. Online, the deck is shuffled on our server, which shows each player only what's face up. When the game ends, the server reveals the seed of the shuffle, which matches the fingerprint it published at the start."
+      "question": "Можно ли жульничать онлайн?",
+      "answer": "Нет. Онлайн колоду перемешивает наш сервер, который показывает каждому игроку только открытые карты. В конце партии сервер раскрывает зерно перемешивания, и оно совпадает с отпечатком, опубликованным в начале."
     }
   ],
   "ui": {
     "flip": "Открыть",
     "flipFor": "Открыть: {name}",
-    "auto": "Играть само",
+    "auto": "Автоигра",
     "cards": "Карт: {count}",
     "faceDown": "Рубашкой вверх: {count}",
     "war": "Война!",

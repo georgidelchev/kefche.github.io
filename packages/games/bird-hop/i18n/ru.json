@@ -3,45 +3,45 @@
   "tagline": "Нажимайте, чтобы прыгать сквозь просветы. Как далеко улетите?",
   "description": "Играйте в «Прыгающую птичку» бесплатно: нажимайте, чтобы птичка пролетала сквозь просветы как можно дольше, в одиночку или в гонке с птицами-призраками.",
   "about": [
-    "Bird Hop is a one-button flight. A small round bird flies steadily forward, gravity pulls it down, and every tap gives it a quick hop upwards. Columns stand in the way, each with a gap, and every gap you fly through scores a point. Touch a column or the ground and the flight is over.",
-    "The gaps start wide and slowly close up as you go, and each one sits at a different height, so the rhythm keeps changing. The trick is small, well-timed hops rather than many: the bird rises quickly and falls faster the longer it drops.",
-    "Fly alone to beat your best, or race up to seven friends online. In a race everyone flies the very same gaps at the same moment, and the other racers appear as see-through ghost birds beside yours, so you can see who's ahead. When everyone has crashed, or the time runs out, the most gaps wins."
+    "Прыгающая птичка — полёт на одной кнопке. Маленькая круглая птичка ровно летит вперёд, гравитация тянет её вниз, а каждое нажатие даёт ей короткий подскок вверх. На пути стоят колонны, в каждой есть просвет, и каждый пройденный просвет приносит очко. Коснитесь колонны или земли — и полёт окончен.",
+    "Сначала просветы широкие и постепенно сужаются, и каждый находится на своей высоте, так что ритм постоянно меняется. Секрет в небольших, точно рассчитанных подскоках, а не в частых: птичка быстро поднимается и падает тем быстрее, чем дольше падает.",
+    "Летайте в одиночку, чтобы побить свой рекорд, или соревнуйтесь онлайн с семью друзьями. В гонке все пролетают одни и те же просветы в один и тот же момент, а другие участники видны как полупрозрачные птички-призраки рядом с вашей, так что видно, кто впереди. Когда все разбились или время вышло, побеждает больше всего просветов."
   ],
   "howToPlay": [
-    "Tap the screen, click, or press Space or the Up arrow to hop.",
-    "Alone, your first hop starts the flight. In a race, everyone sets off together.",
-    "Fly through the gaps in the columns: each one scores a point.",
-    "Hitting a column or the ground ends your flight. The sky stops you but doesn't end it.",
-    "In a race, the most gaps wins. Ghost birds show where the other racers are."
+    "Нажмите на экран, щёлкните или нажмите пробел или стрелку вверх, чтобы подпрыгнуть.",
+    "В одиночку первый подскок начинает полёт. В гонке все стартуют вместе.",
+    "Пролетайте через просветы в колоннах: каждый стоит очко.",
+    "Удар о колонну или землю заканчивает полёт. Небо останавливает, но не заканчивает его.",
+    "В гонке побеждает больше всего просветов. Птички-призраки показывают, где другие участники."
   ],
   "controls": [
-    "Phones and tablets: tap anywhere on the game to hop.",
-    "Mouse: click on the game to hop.",
-    "Keyboard: Space, the Up arrow or W hops."
+    "Телефоны и планшеты: нажмите в любом месте игры, чтобы подпрыгнуть.",
+    "Мышь: щёлкните по игре, чтобы подпрыгнуть.",
+    "Клавиатура: пробел, стрелка вверх или W — подскок."
   ],
   "tips": [
-    "Hop a little before you need to: the bird rises for a moment after each hop, then falls faster and faster.",
-    "Aim to pass each gap low and rising rather than high and falling.",
-    "Don't tap too fast: two quick hops shoot the bird into the column above.",
-    "The gaps narrow over the first 30 or so; after that they stay the same size.",
-    "In a race, ignore the ghosts when a gap is close. They can't touch you."
+    "Подпрыгивайте чуть раньше, чем нужно: после каждого подскока птичка мгновение поднимается, а потом падает всё быстрее.",
+    "Старайтесь проходить просвет снизу и на подъёме, а не сверху и в падении.",
+    "Не нажимайте слишком часто: два быстрых подскока швыряют птичку в верхнюю колонну.",
+    "Просветы сужаются примерно первые 30 колонн, потом остаются того же размера.",
+    "В гонке не обращайте внимания на призраков, когда просвет близко. Они вас не касаются."
   ],
   "faq": [
     {
-      "question": "Is Bird Hop free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Прыгающую птичку» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Do the ghost birds get in my way?",
-      "answer": "No. They only show where the other racers are; nothing touches you but the columns and the ground."
+      "question": "Мешают ли птички-призраки?",
+      "answer": "Нет. Они только показывают, где другие участники; задеть вас могут только колонны и земля."
     },
     {
-      "question": "Is every race the same course?",
-      "answer": "Every racer in one race flies exactly the same gaps. A new race, or a new flight alone, brings new ones."
+      "question": "Одинакова ли трасса в каждой гонке?",
+      "answer": "Все участники одной гонки пролетают одни и те же просветы. Новая гонка или новый полёт в одиночку — новые просветы."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the flight waits. In a race the clock keeps running for everyone."
+      "question": "Можно ли поставить паузу?",
+      "answer": "В одиночку — да: кнопкой паузы или переключившись на другую вкладку, полёт подождёт. В гонке время идёт для всех."
     }
   ],
   "ui": {

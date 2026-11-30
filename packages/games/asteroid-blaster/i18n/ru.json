@@ -3,45 +3,45 @@
   "tagline": "Лавируйте в поле раскалывающихся скал, пока ваш корабль превращает их в пыль.",
   "description": "Играйте бесплатно: лавируйте среди скал, которые раскалываются от выстрелов, в одиночку, вместе с друзьями или ботами или против них на очки.",
   "about": [
-    "Asteroid Blaster is a field of drifting rocks that wraps round at the edges: fly off one side and you come back on the other. Your ship fires by itself at the nearest rock in range, aiming where the rock will be, so all you do is steer: close enough to hit, far enough to stay clear. A big rock splits into two middling ones, those into two small ones, and the small ones break up.",
-    "Clear every rock to finish a wave; the next has one more rock, a little faster. A rock that hits your ship costs a life (and the ship is safe for a moment while it blinks); a cleared wave brings a life back.",
-    "Play alone or with up to three more, with bots, two on one device, or online. Together, you share the lives and clear the waves (three, or five or eight) as one. Against each other, rocks score for whoever breaks them (small ones most), each ship has its own lives, and the most points at the end wins."
+    "Астероидный бой — поле дрейфующих камней, замкнутое по краям: улетите за один край — появитесь с другого. Ваш корабль сам стреляет по ближайшему камню в зоне досягаемости, целясь туда, где камень будет, так что вы только ведёте его: достаточно близко, чтобы попасть, и достаточно далеко, чтобы не столкнуться. Большой камень раскалывается на два средних, те — на два маленьких, а маленькие рассыпаются.",
+    "Расстреляйте все камни, чтобы пройти волну; в следующей на один камень больше, и они чуть быстрее. Камень, врезавшийся в корабль, стоит жизни (корабль на мгновение неуязвим, пока мигает); пройденная волна возвращает жизнь.",
+    "Играйте в одиночку или ещё с тремя игроками, с ботами, вдвоём на одном устройстве или онлайн. Вместе вы делите жизни и проходите волны (три, пять или восемь) как одна команда. Друг против друга камни дают очки тому, кто их разбил (маленькие — больше всего), у каждого корабля свои жизни, и в конце побеждает больше всего очков."
   ],
   "howToPlay": [
-    "Move your ship with your finger, the mouse or the keys; it fires by itself at the nearest rock in range.",
-    "Shot rocks split in two, smaller and faster, until the smallest break up.",
-    "Don't let a rock hit you: each hit costs a life. The edges wrap round.",
-    "Clear every rock to finish the wave; a cleared wave brings a life back.",
-    "Together, clear the last wave to win. Against each other, the most points wins."
+    "Ведите корабль пальцем, мышью или клавишами; он сам стреляет по ближайшему камню в зоне досягаемости.",
+    "Подбитые камни раскалываются надвое, становясь меньше и быстрее, пока самые маленькие не рассыплются.",
+    "Не дайте камню в вас врезаться: каждое столкновение стоит жизни. Края поля замкнуты.",
+    "Расстреляйте все камни, чтобы пройти волну; пройденная волна возвращает жизнь.",
+    "Вместе пройдите последнюю волну, чтобы победить. Друг против друга побеждает больше всего очков."
   ],
   "controls": [
-    "Phones and tablets: touch and slide; your ship flies to your finger. Two on one device: each points in the half of the screen on their side.",
-    "Mouse: hold the button where you want your ship.",
-    "Keyboard: WASD or the arrows. Two on one device: WASD for one ship, the arrows for the other."
+    "Телефоны и планшеты: коснитесь и ведите; корабль летит к пальцу. Вдвоём на одном устройстве: каждый указывает на своей половине экрана.",
+    "Мышь: держите кнопку там, где должен быть корабль.",
+    "Клавиатура: WASD или стрелки. Вдвоём на одном устройстве: WASD для одного корабля, стрелки для другого."
   ],
   "tips": [
-    "Stay at the edge of your range: close enough to shoot, far enough to dodge.",
-    "Split the big rocks one at a time, or the field fills with small ones.",
-    "Move across a rock's path, not along it.",
-    "Remember the edges wrap: a rock leaving the bottom comes back at the top.",
-    "Against each other, small rocks are worth the most."
+    "Держитесь на краю зоны досягаемости: достаточно близко, чтобы стрелять, достаточно далеко, чтобы увернуться.",
+    "Раскалывайте большие камни по одному, иначе поле заполнится мелкими.",
+    "Пересекайте путь камня, а не двигайтесь вдоль него.",
+    "Помните, что края замкнуты: камень, ушедший вниз, вернётся сверху.",
+    "Друг против друга маленькие камни стоят больше всего."
   ],
   "faq": [
     {
-      "question": "Is Asteroid Blaster free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Астероидный бой» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "How do I shoot?",
-      "answer": "Your ship fires by itself at the nearest rock in range, leading it. You steer, and choose which rocks to get near."
+      "question": "Как стрелять?",
+      "answer": "Корабль сам стреляет по ближайшему камню в зоне досягаемости, с упреждением. Вы ведёте корабль и выбираете, к каким камням подлететь."
     },
     {
-      "question": "What's the difference between together and against each other?",
-      "answer": "Together, everyone shares the lives and wins or loses as one. Against each other, each ship has its own lives and points, and the most points wins."
+      "question": "Чем «вместе» отличается от «друг против друга»?",
+      "answer": "Вместе все делят жизни и выигрывают или проигрывают как одна команда. Друг против друга у каждого корабля свои жизни и очки, и побеждает больше всего очков."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "Можно ли поставить паузу?",
+      "answer": "В одиночку или на одном устройстве — да, кнопкой паузы. Онлайн игра продолжается."
     }
   ],
   "ui": {
@@ -51,7 +51,7 @@
     "livesShown": "Жизни: {lives}",
     "waveSaid": "Волна {wave} из {waves}.",
     "livesSaid": "Попадание. Жизни: {lives}.",
-    "controlsHint": "Ведите, чтобы вести корабль; он стреляет сам. Клавиши: WASD или стрелки.",
+    "controlsHint": "Ведите пальцем: корабль летит следом и стреляет сам. Клавиши: WASD или стрелки.",
     "modeOption": "Игра",
     "modeTogether": "Вместе",
     "modeVersus": "Друг против друга",

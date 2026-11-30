@@ -3,51 +3,51 @@
   "tagline": "Прицелься, удержи руку и закончи на удвоении.",
   "description": "Играйте в дартс бесплатно в браузере: 501, 301 или «Вокруг часов» для 1–4 игроков. Цельтесь, ловите момент и заканчивайте на удвоении. С ботами, друзьями или онлайн.",
   "about": [
-    "Darts is the pub game played the world over: three darts a visit, a round board split into twenty numbers, and a lot of arithmetic at the end. The thin outer ring doubles a number and the inner ring trebles it, so treble 20, worth 60, is the best single dart on the board. The bull at the centre is worth 50, and the green ring around it 25.",
-    "In 501 everyone starts on 501 points and counts down. The last dart must land on a double (or the bull) and take you to exactly zero. Score more than you have left, leave yourself on 1, or reach zero without a double, and that's a bust: the whole visit is cancelled. 301 is the same game, shorter. Around the Clock is gentler: hit 1, then 2, then 3, all the way to 20, and finish on the bull.",
-    "Your aim sways a little, as a real hand does, so the moment you let go matters as much as where you point. You can play alone to practise, against bots on three levels, with friends on one device, or online with up to four players. A match lasts a few minutes."
+    "Дартс — игра из паба, в которую играют по всему миру: три дротика за подход, круглая мишень, разделённая на двадцать секторов, и немало арифметики в конце. Тонкое внешнее кольцо удваивает число, внутреннее — утраивает, так что утроение 20, то есть 60, — лучший одиночный бросок на мишени. Булл в центре стоит 50, а зелёное кольцо вокруг него — 25.",
+    "В 501 все начинают с 501 очка и считают вниз. Последний дротик должен попасть в удвоение (или в булл) и привести ровно к нулю. Набрать больше, чем осталось, оставить себе 1 или прийти к нулю без удвоения — это перебор: весь подход отменяется. 301 — та же игра, только короче. «Вокруг часов» спокойнее: попадите в 1, потом в 2, потом в 3 и так до 20, а закончите буллом.",
+    "Прицел слегка покачивается, как настоящая рука, так что момент броска важен не меньше, чем точка прицела. Можно тренироваться в одиночку, играть против ботов трёх уровней, с друзьями на одном устройстве или онлайн до четырёх игроков. Матч длится несколько минут."
   ],
   "howToPlay": [
-    "Choose 501, 301 or Around the Clock, then pick the players and start.",
-    "On your visit you throw three darts. Aim at the board, wait for the sway to bring the aim where you want it, and throw.",
-    "A dart in the outer ring counts double, in the inner ring treble. The bull is 50 and the ring around it 25.",
-    "501 and 301: take your score down to exactly zero, with the last dart in a double or the bull. Going below zero, to 1, or to zero without a double is a bust, and your score goes back to where the visit started.",
-    "Around the Clock: hit each number from 1 to 20 in order (any ring counts), then the bull.",
-    "The first player to finish wins. If nobody has finished after 30 visits each, whoever got furthest wins."
+    "Выберите 501, 301 или «Вокруг часов», затем игроков, и начинайте.",
+    "За подход вы бросаете три дротика. Прицельтесь, дождитесь, пока покачивание приведёт прицел куда нужно, и бросайте.",
+    "Дротик во внешнем кольце засчитывается вдвойне, во внутреннем — втройне. Булл стоит 50, кольцо вокруг него — 25.",
+    "501 и 301: сведите счёт ровно к нулю, последним дротиком в удвоение или булл. Уйти ниже нуля, оставить 1 или прийти к нулю без удвоения — перебор, и счёт возвращается к началу подхода.",
+    "«Вокруг часов»: попадайте в каждое число от 1 до 20 по порядку (подходит любое кольцо), затем в булл.",
+    "Побеждает тот, кто первым закончит. Если за 30 подходов каждого никто не закончил, побеждает продвинувшийся дальше всех."
   ],
   "controls": [
-    "Phones and tablets: press on the board and drag to aim (the aim sits just above your finger, so you can see it), then lift your finger to throw.",
-    "Mouse: the aim follows the pointer; click to throw.",
-    "Keyboard: move the aim with the arrow keys (hold Shift for bigger steps) and press Space or Enter to throw. \"Aim at\" jumps to any number, double, treble or the bull.",
-    "Throw also throws, from wherever the aim is. Against bots, Undo takes back your last dart and the bots' replies."
+    "Телефоны и планшеты: нажмите на мишень и ведите, чтобы целиться (прицел чуть выше пальца, чтобы его было видно), затем поднимите палец, чтобы бросить.",
+    "Мышь: прицел следует за указателем; щелчок — бросок.",
+    "Клавиатура: двигайте прицел стрелками (с Shift — крупнее шаг) и нажмите пробел или Enter, чтобы бросить. «Целиться в» переводит прицел на любое число, удвоение, утроение или булл.",
+    "Кнопка «Бросить» тоже бросает, откуда бы ни был прицел. С ботами «Отменить» возвращает ваш последний дротик и ответы ботов."
   ],
   "tips": [
-    "Watch the sway for a moment before throwing: it moves in a steady rhythm, and you can learn when it passes through your target.",
-    "Treble 20 scores the most, but when you keep missing into the 1 and the 5, treble 19 is a safer place to score.",
-    "Plan your finish: from 40 you need one dart (double 20), and a miss into single 20 leaves double 10. Even numbers below 40 are good to leave.",
-    "With an odd number left, hit a single first to make it even. From 41, single 1 leaves double 20.",
-    "In Around the Clock, aim for the wide single areas between the rings: any part of the number counts."
+    "Понаблюдайте за покачиванием перед броском: у него ровный ритм, и можно выучить, когда оно проходит через цель.",
+    "Утроение 20 даёт больше всего, но если вы всё время попадаете в 1 и 5, утроение 19 — более надёжное место для набора.",
+    "Планируйте закрытие: с 40 нужен один дротик (удвоение 20), а промах в одиночное 20 оставит удвоение 10. Чётные числа меньше 40 хорошо оставлять.",
+    "Если осталось нечётное число, сначала попадите в одиночный сектор, чтобы сделать его чётным. С 41 одиночная 1 оставит удвоение 20.",
+    "В «Вокруг часов» цельтесь в широкие одиночные зоны между кольцами: засчитывается любая часть числа."
   ],
   "faq": [
     {
-      "question": "Is this darts game free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в дартс бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Why did my score go back after a visit?",
-      "answer": "That was a bust: the dart took you below zero, left you on 1, or reached zero without landing on a double. In 501 and 301 the whole visit then counts for nothing."
+      "question": "Почему счёт вернулся после подхода?",
+      "answer": "Это был перебор: дротик увёл ниже нуля, оставил 1 или привёл к нулю не через удвоение. В 501 и 301 весь подход тогда не засчитывается."
     },
     {
-      "question": "Why didn't my dart land exactly where I aimed?",
-      "answer": "Two reasons: the aim sways, so it may have moved just as you threw, and every dart lands a few millimetres from the aim, as real darts do."
+      "question": "Почему дротик лёг не точно туда, куда я целился?",
+      "answer": "По двум причинам: прицел покачивается и мог сдвинуться прямо в момент броска, а каждый дротик ложится в нескольких миллиметрах от прицела, как настоящий."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy scores about 35 points a visit, medium about 45 and hard about 75, and they plan their finishes the way players do."
+      "question": "Насколько сильны боты?",
+      "answer": "Лёгкий набирает около 35 очков за подход, средний около 45, а сложный около 75, и закрытия они планируют так же, как игроки."
     },
     {
-      "question": "Can I play alone?",
-      "answer": "Yes: choose one player to practise 501, 301 or Around the Clock. Your result is how many darts you needed."
+      "question": "Можно ли играть одному?",
+      "answer": "Да: выберите одного игрока, чтобы тренировать 501, 301 или «Вокруг часов». Ваш результат — сколько дротиков вам понадобилось."
     }
   ],
   "ui": {

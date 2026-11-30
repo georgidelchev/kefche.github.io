@@ -3,50 +3,50 @@
   "tagline": "Угадайте слово по буквам, пока виселица не готова.",
   "description": "Играйте в «Виселицу» бесплатно: угадывайте слова из тематических наборов одни, с друзьями на одном устройстве или онлайн, или загадывайте слова друг другу.",
   "about": [
-    "Hangman is the classic word-guessing game. A word is hidden behind blank tiles; guess it one letter at a time. Every right letter appears in its places, every wrong one adds a part to the gallows, and six wrong letters lose the word.",
-    "Play alone against the gallows with words from eight themes, such as animals, food or music, and the theme shown as a clue. Or play with friends on one device or online: take turns guessing, score a point for every time your letter appears, and three more for revealing the last letter.",
-    "In versus mode, each player sets a word for the others to guess. Set words must be real words from the dictionary, four to twelve letters long, and the setter scores for every wrong guess and three more if the word survives. Hangman is played in English and Bulgarian."
+    "Виселица — классическая игра в угадывание слов. Слово спрятано за пустыми клетками; угадывайте его по буквам. Каждая верная буква появляется на своих местах, каждая ошибка добавляет деталь к виселице, а шесть неверных букв — и слово проиграно.",
+    "Играйте в одиночку против виселицы со словами восьми тем, например животные, еда или музыка, где тема служит подсказкой. Или играйте с друзьями на одном устройстве или онлайн: угадывайте по очереди, получайте очко каждый раз, когда ваша буква есть в слове, и ещё три за последнюю открытую букву.",
+    "В режиме дуэли каждый загадывает слово для остальных. Загаданные слова должны быть настоящими словами из словаря, от четырёх до двенадцати букв, а загадавший получает очки за каждую ошибку и ещё три, если слово устояло. В виселицу играют на английском и болгарском."
   ],
   "howToPlay": [
-    "Choose the language of the words, how many words, and whether to use the themed packs or set words for each other.",
-    "On your turn, pick a letter. If it's in the word, it shows in every place it appears and you guess again.",
-    "If it isn't, a part is added to the gallows and the turn passes on. Six wrong letters and the word is lost.",
-    "With others, a right letter scores a point for each time it appears, and revealing the last letter scores three more.",
-    "In versus, the setter scores a point for each wrong letter and three if the word survives. The most points win."
+    "Выберите язык слов, число слов и что использовать: тематические наборы или слова, загаданные игроками.",
+    "В свой ход выберите букву. Если она есть в слове, она появится на всех своих местах, и вы ходите снова.",
+    "Если нет, к виселице добавляется деталь, и ход переходит. После шести неверных букв слово проиграно.",
+    "В игре на несколько человек верная буква приносит очко за каждое её появление, а последняя открытая буква — ещё три.",
+    "В дуэли загадавший получает очко за каждую неверную букву и три, если слово устояло. Побеждает больше всего очков."
   ],
   "controls": [
-    "Phones and tablets: tap the letters on the on-screen keyboard.",
-    "Keyboard: type a letter. In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Bulgarian has two on-screen layouts, phonetic and БДС; the choice is kept on this device.",
-    "To set a word in versus, type it in the box and press Enter."
+    "Телефоны и планшеты: нажимайте буквы на экранной клавиатуре.",
+    "Клавиатура: печатайте букву. На болгарском клавиатура без кириллицы печатает фонетически (A даёт А).",
+    "Для болгарского есть две экранные раскладки, фонетическая и БДС; выбор сохраняется на этом устройстве.",
+    "Чтобы загадать слово в дуэли, впишите его в поле и нажмите Enter."
   ],
   "tips": [
-    "Start with common letters: in English E, A, I, O, S, R and T.",
-    "Use the theme: a five-letter animal narrows things down fast.",
-    "Look at the shape: a word ending in a double letter or with one vowel left often has only a few answers.",
-    "In versus, set words with rare letters (J, Q, X, Z) and few vowels.",
-    "Short words are harder than long ones: there are fewer letters to find and many possible answers."
+    "Начинайте с частых букв: в русском это О, Е, А, И, Н, Т и С.",
+    "Используйте тему: животное из пяти букв быстро сужает выбор.",
+    "Смотрите на форму: у слова, кончающегося на двойную букву или с одной недостающей гласной, вариантов часто немного.",
+    "В дуэли загадывайте слова с редкими буквами (Ж, Щ, Ф, Ъ, Э) и малым числом гласных.",
+    "Короткие слова сложнее длинных: букв меньше, а возможных ответов много."
   ],
   "faq": [
     {
-      "question": "Is Hangman free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в виселицу бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "How many wrong guesses do I get?",
-      "answer": "Six. Each wrong letter adds a part to the gallows: head, body, two arms and two legs."
+      "question": "Сколько у меня ошибок?",
+      "answer": "Шесть. Каждая неверная буква добавляет к виселице деталь: голову, туловище, две руки и две ноги."
     },
     {
-      "question": "Can I set any word in versus?",
-      "answer": "It has to be a real word from the game's dictionary in that language, four to twelve letters, and not an offensive word."
+      "question": "Можно ли загадать любое слово в дуэли?",
+      "answer": "Это должно быть настоящее слово из словаря игры на этом языке, от четырёх до двенадцати букв, и не оскорбительное."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their word packs."
+      "question": "На каких языках можно играть?",
+      "answer": "Пока на английском и болгарском. Другие языки появятся вместе со своими наборами слов."
     },
     {
-      "question": "How do I win alone?",
-      "answer": "Solve more than half of the words in the game."
+      "question": "Как выиграть в одиночку?",
+      "answer": "Угадайте больше половины слов партии."
     }
   ],
   "ui": {

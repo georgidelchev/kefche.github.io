@@ -3,46 +3,46 @@
   "tagline": "Открывайте по две карты и найдите все пары.",
   "description": "Играйте в «Игру на память» бесплатно: находите пары среди 12, 20 или 30 карт — одни на время, в онлайн-гонке или с друзьями и ботами.",
   "about": [
-    "Memory Match is the classic game of pairs. The cards lie face down, and every symbol is on exactly two of them. Turn two over: if they match, they stay up; if not, they turn back, and you try to remember where they were.",
-    "Play alone to clear the table in the fewest flips and the least time, or race friends online on the same layout. To play together on one device, pick 2 to 4 players and take turns, or play against bots that remember more of what they've seen at each difficulty.",
-    "There are 12, 20 or 30 cards, with 15 symbols drawn for kefche, each a different shape in a different colour."
+    "Игра на память — классическая игра в пары. Карты лежат рубашкой вверх, и каждый символ есть ровно на двух из них. Переверните две: если они совпали, то остаются открытыми; если нет — переворачиваются обратно, а вы стараетесь запомнить, где они лежали.",
+    "Играйте в одиночку, чтобы очистить стол за наименьшее число переворотов и время, или соревнуйтесь с друзьями онлайн на одной раскладке. Чтобы играть вместе на одном устройстве, выберите от 2 до 4 игроков и ходите по очереди или играйте против ботов, которые с ростом сложности запоминают больше увиденного.",
+    "Карт бывает 12, 20 или 30, с 15 символами, нарисованными для kefche, у каждого своя форма и свой цвет."
   ],
   "howToPlay": [
-    "Choose how many cards. Alone, the clock starts with the first layout.",
-    "Turn a card over, then another.",
-    "A matching pair stays face up. Two cards that don't match show for a moment and turn back.",
-    "Playing together, a player who finds a pair goes again; a miss passes the turn. The most pairs wins.",
-    "Alone, the game ends when every pair is found."
+    "Выберите число карт. В одиночку время пойдёт с первой раскладки.",
+    "Переверните карту, потом ещё одну.",
+    "Совпавшая пара остаётся открытой. Две несовпавшие карты видны мгновение и переворачиваются обратно.",
+    "В игре вместе нашедший пару ходит снова; промах передаёт ход. Побеждает больше всего пар.",
+    "В одиночку игра заканчивается, когда найдены все пары."
   ],
   "controls": [
-    "Phones and tablets: tap a card to turn it.",
-    "Mouse: click a card.",
-    "Keyboard: move between cards with the arrow keys, and press Enter or Space to turn one.",
-    "Pause or start again from the bar above the game."
+    "Телефоны и планшеты: нажмите на карту, чтобы перевернуть её.",
+    "Мышь: щёлкните по карте.",
+    "Клавиатура: переходите между картами стрелками и нажимайте Enter или пробел, чтобы перевернуть.",
+    "Пауза и новый старт — в панели над игрой."
   ],
   "tips": [
-    "Turn the first card of each go somewhere new, and the second where you think its pair is.",
-    "Work along the rows: a fixed order makes places easier to remember.",
-    "Say the symbols to yourself as they turn: words stick better than pictures.",
-    "Against others, watch their flips too: every card they show is one you know.",
-    "Late in the game few cards are left, so a careful second flip is often a sure pair."
+    "Первую карту каждой попытки открывайте на новом месте, а вторую — там, где, по-вашему, лежит её пара.",
+    "Идите по рядам: постоянный порядок помогает запоминать места.",
+    "Называйте символы про себя, когда они открываются: слова запоминаются лучше картинок.",
+    "Играя против других, следите и за их ходами: каждая показанная ими карта — карта, которую знаете вы.",
+    "В конце партии карт мало, и обдуманный второй переворот часто даёт верную пару."
   ],
   "faq": [
     {
-      "question": "Is Memory Match free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в «Игру на память» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Can I play with friends?",
-      "answer": "Yes. Play together on one device with 2 to 4 players, or race friends online on the same layout. To take turns online, play Memory Pairs."
+      "question": "Можно ли играть с друзьями?",
+      "answer": "Да. Играйте вместе на одном устройстве вдвоём–вчетвером или соревнуйтесь с друзьями онлайн на одной раскладке. Чтобы ходить по очереди онлайн, играйте в «Пары»."
     },
     {
-      "question": "How good are the bots?",
-      "answer": "Easy bots forget most of what they see, medium bots remember more, and hard bots remember nearly every card."
+      "question": "Насколько хороши боты?",
+      "answer": "Лёгкие боты забывают большую часть увиденного, средние помнят больше, а сложные помнят почти каждую карту."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same layout at the same moment, and the first to find every pair wins."
+      "question": "Как устроены гонки?",
+      "answer": "Все в комнате получают одну и ту же раскладку в один и тот же момент, и побеждает тот, кто первым найдёт все пары."
     }
   ],
   "ui": {

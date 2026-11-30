@@ -3,45 +3,45 @@
   "tagline": "Ставьте бомбы, ломайте ящики, собирайте бонусы и останьтесь последним.",
   "description": "Играйте бесплатно: ставьте бомбы на поле из стен и ящиков, собирайте бонусы и останьтесь последним, против ботов, друга или онлайн.",
   "about": [
-    "Blast Arena is a grid of solid walls and wooden crates with a player in each corner. Drop a bomb and step away: a moment later it bursts in a cross, as far as its fire reaches, stopped by walls. The fire breaks the first crate in each direction, sets off any other bomb it reaches, and puts out any player standing in it.",
-    "Broken crates sometimes leave a power-up: one more bomb at a time, a longer fire, or faster feet. Walk over it to take it; fire burns it away.",
-    "Two to four play, each for themselves, against bots, two on one device, or online. The last one standing wins; if more than one is still standing after three minutes, they share first place."
+    "Взрывная арена — сетка из каменных стен и деревянных ящиков с игроком в каждом углу. Положите бомбу и отойдите: через мгновение она взрывается крестом, насколько хватает огня, и стены его останавливают. Огонь ломает первый ящик в каждом направлении, подрывает любую бомбу, до которой дотянется, и выбивает любого игрока, стоящего в нём.",
+    "Сломанные ящики иногда оставляют бонус: ещё одну бомбу за раз, более длинный огонь или быстрые ноги. Пройдите по бонусу, чтобы взять его; огонь его сжигает.",
+    "Играют от двух до четырёх, каждый сам за себя, против ботов, вдвоём на одном устройстве или онлайн. Побеждает последний оставшийся; если через три минуты на ногах больше одного, они делят первое место."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to go and your player walks there along the grid; the arrows or WASD walk too.",
-    "A quick tap, a second finger, Space or Enter drops a bomb where you stand.",
-    "Get out of its cross before it bursts: the fire reaches as far as its power, and walls stop it.",
-    "Break crates for power-ups: an extra bomb, a longer fire, faster feet.",
-    "Anyone caught in the fire is out. Be the last one standing."
+    "Удерживайте палец (или мышь) там, куда хотите пойти, и ваш игрок пойдёт туда по сетке; стрелки или WASD тоже двигают его.",
+    "Быстрое касание, второй палец, пробел или Enter кладут бомбу там, где вы стоите.",
+    "Уйдите с её креста до взрыва: огонь достаёт настолько, насколько хватает его силы, и стены его останавливают.",
+    "Ломайте ящики ради бонусов: лишняя бомба, длинный огонь, быстрые ноги.",
+    "Любой, кого задел огонь, выбывает. Останьтесь последним."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to go; tap to drop a bomb (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to go, click to drop a bomb.",
-    "Keyboard: the arrows or WASD to walk, Space or Enter to drop a bomb. Two on one device: WASD and Space for one player, the arrows and Enter for the other."
+    "Телефоны и планшеты: удерживайте палец там, куда идти; коснитесь, чтобы положить бомбу (или вторым пальцем). Вдвоём на одном устройстве: каждый пользуется своей половиной экрана.",
+    "Мышь: держите кнопку там, куда идти, щёлкните, чтобы положить бомбу.",
+    "Клавиатура: стрелки или WASD — ходьба, пробел или Enter — бомба. Вдвоём на одном устройстве: WASD и пробел для одного игрока, стрелки и Enter для другого."
   ],
   "tips": [
-    "Always know where you'll run before you drop a bomb.",
-    "A bomb blocks the way: use it to trap a rival in a corridor.",
-    "One bomb can set off another: watch for chains.",
-    "Longer fire is great until it reaches you in a narrow corridor.",
-    "Grab the power-ups early, while the crates are still between you."
+    "Всегда знайте, куда побежите, прежде чем положить бомбу.",
+    "Бомба перекрывает путь: используйте её, чтобы запереть соперника в коридоре.",
+    "Одна бомба может подорвать другую: следите за цепочками.",
+    "Длинный огонь хорош, пока не достанет вас самих в узком коридоре.",
+    "Собирайте бонусы пораньше, пока между вами ещё стоят ящики."
   ],
   "faq": [
     {
-      "question": "Is Blast Arena free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть во «Взрывную арену» бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Can my own bomb get me?",
-      "answer": "Yes: fire puts out whoever stands in it, the bomb's owner too. Step out of the cross in time."
+      "question": "Может ли меня задеть моя же бомба?",
+      "answer": "Да: огонь выбивает любого, кто в нём стоит, и хозяина бомбы тоже. Вовремя уходите с креста."
     },
     {
-      "question": "What if two players are left when the time runs out?",
-      "answer": "After three minutes, everyone still standing shares first place."
+      "question": "А если к концу времени осталось двое?",
+      "answer": "Через три минуты все, кто остался на ногах, делят первое место."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Можно ли поставить паузу?",
+      "answer": "С ботами или на одном устройстве — да, кнопкой паузы. Онлайн матч продолжается."
     }
   ],
   "ui": {

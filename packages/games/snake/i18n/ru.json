@@ -3,44 +3,44 @@
   "tagline": "Ешьте, растите и не кусайте свой хвост.",
   "description": "Играйте в змейку бесплатно в браузере: ведите змейку к еде и растите как можно длиннее. Три скорости, стены или проход сквозь края.",
   "about": [
-    "Snake is one of the oldest arcade ideas there is. You steer a snake around a grid toward a piece of food. Each piece you eat makes the snake one segment longer and adds to your score, and a new piece appears somewhere else. The longer the snake gets, the less room you have, and the game ends when the snake runs into its own body.",
-    "This version has three speeds. Slow is relaxed and good for learning, normal is the classic pace, and fast is for quick reflexes. Faster speeds earn more points per piece of food, and the snake speeds up a little more with every piece it eats. You can also choose the edges: with walls the game ends if you hit the border, and with wrap-around the snake comes out on the opposite side.",
-    "The game runs in your browser, with nothing to install and no account, and your best score for each speed and edge setting is kept on this device."
+    "Змейка — одна из старейших идей аркадных игр. Вы ведёте змейку по полю к еде. Каждый съеденный кусочек удлиняет змейку на звено и добавляет очки, а новый кусочек появляется в другом месте. Чем длиннее змейка, тем меньше места, и игра заканчивается, когда змейка врезается в собственное тело.",
+    "В этой версии три скорости. Медленная спокойна и хороша для обучения, нормальная — классический темп, а быстрая — для хороших реакций. Высокие скорости дают больше очков за кусочек, а с каждым съеденным змейка немного ускоряется. Можно выбрать и края: со стенами игра заканчивается, если врезаться в границу, а «сквозь края» змейка выходит с противоположной стороны.",
+    "Игра работает в браузере, без установки и без аккаунта, а рекорд для каждой скорости и каждого режима краёв хранится на этом устройстве."
   ],
   "howToPlay": [
-    "Choose a speed and whether the edges are walls or wrap around, then press Start.",
-    "The snake waits until you give it a direction. Swipe, tap an arrow or press an arrow key to set off.",
-    "Steer toward the food. Each piece makes the snake longer and adds points: 1 at slow speed, 2 at normal and 3 at fast.",
-    "The snake can't turn back on itself. It can turn left or right, and quick turns are remembered in order.",
-    "The game ends when the snake hits its own body, or a wall when walls are on."
+    "Выберите скорость и будут ли края стенами или сквозными, затем нажмите «Старт».",
+    "Змейка ждёт, пока вы зададите направление. Проведите пальцем, нажмите стрелку на экране или клавишу со стрелкой, чтобы тронуться.",
+    "Ведите к еде. Каждый кусочек удлиняет змейку и даёт очки: 1 на медленной скорости, 2 на нормальной и 3 на быстрой.",
+    "Змейка не может развернуться назад на себя. Она может повернуть налево или направо, а быстрые повороты запоминаются по порядку.",
+    "Игра заканчивается, когда змейка врезается в своё тело, или в стену, если стены включены."
   ],
   "controls": [
-    "Phones and tablets: swipe on the board, or use the arrow buttons below it.",
-    "Keyboard: arrow keys or W, A, S, D.",
-    "Escape pauses the game."
+    "Телефоны и планшеты: проводите по полю или используйте кнопки со стрелками под ним.",
+    "Клавиатура: стрелки или W, A, S, D.",
+    "Escape ставит игру на паузу."
   ],
   "tips": [
-    "Stay near the edges early on and keep the middle of the board open for later.",
-    "When the snake gets long, move in wide loops so the tail always has room to clear the way.",
-    "Plan two turns ahead at fast speed: you can press both turns quickly, and the snake takes them in order.",
-    "Try wrap-around to learn the game. The edges can't end your run there, so only your own tail can."
+    "Поначалу держитесь у краёв и оставляйте середину поля на потом.",
+    "Когда змейка длинная, двигайтесь широкими петлями, чтобы у хвоста всегда было место освободить путь.",
+    "На быстрой скорости планируйте два поворота вперёд: можно быстро нажать оба, и змейка выполнит их по порядку.",
+    "Попробуйте режим «сквозь края», чтобы освоиться. Там края не заканчивают игру — только собственный хвост."
   ],
   "faq": [
     {
-      "question": "Why didn't the snake turn when I pressed the opposite direction?",
-      "answer": "Turning straight back would run into its own body, so the game ignores it. Turn left or right first, then turn again."
+      "question": "Почему змейка не повернула, когда я нажал в обратную сторону?",
+      "answer": "Разворот прямо назад врезал бы змейку в собственное тело, поэтому игра его игнорирует. Сначала поверните налево или направо, а потом ещё раз."
     },
     {
-      "question": "Does the snake speed up?",
-      "answer": "Yes. Each piece of food makes it a little faster, up to a limit, so long games get harder."
+      "question": "Змейка ускоряется?",
+      "answer": "Да. Каждый кусочек еды делает её чуть быстрее, до предела, так что долгие партии становятся сложнее."
     },
     {
-      "question": "Is my best score saved?",
-      "answer": "Yes, on this device, separately for each speed and edge setting."
+      "question": "Сохраняется ли мой рекорд?",
+      "answer": "Да, на этом устройстве, отдельно для каждой скорости и каждого режима краёв."
     },
     {
-      "question": "Is Snake free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в змейку бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     }
   ],
   "ui": {

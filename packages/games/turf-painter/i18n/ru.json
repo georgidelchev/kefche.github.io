@@ -3,51 +3,51 @@
   "tagline": "Выйдите со своей земли, обведите петлю и замкните её, чтобы забрать всё внутри.",
   "description": "Играйте бесплатно: выйдите со своей земли, обведите петлю и замкните её, чтобы забрать землю внутри, и отрезайте соперников, пересекая их след. Онлайн или в одиночку.",
   "about": [
-    "Turf Painter is an arena game for everyone at once, on a square of ground seen from above. You start with a small patch of your own. Leave it and you paint a trail behind you; come back onto your ground and the trail, and everything it closes in, becomes yours. The players with the most land rise to the top of the live board.",
-    "Out on the open ground you're at risk: anyone who runs into your trail before you're home cuts you off, and your land is lost. The same goes for you: cross a rival's trail and they're out. Your own trail stops you too, and so does the edge. Hold the sprint button to move faster for a moment, to get home or to catch someone.",
-    "Each life is a game. When you're cut off, you see how much land you held, how many players you cut off and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "Захват земли — арена для всех сразу, квадрат земли, видимый сверху. Вы начинаете с маленького участка. Выйдите за него — за вами потянется след краски; вернитесь на свою землю — и след вместе со всем, что он окружил, станет вашим. Игроки с наибольшей землёй поднимаются в топ живой таблицы.",
+    "На открытой земле вы рискуете: любой, кто пересечёт ваш след, пока вы не вернулись, отрезает вас, и ваша земля потеряна. Это работает и в обратную сторону: пересеките след соперника — и он выбывает. Ваш собственный след тоже останавливает вас, как и край. Удерживайте кнопку рывка, чтобы на мгновение ускориться — успеть домой или догнать кого-то.",
+    "Каждая жизнь — это партия. Когда вас отрезали, вы видите, сколько земли держали, скольких игроков отрезали и сколько продержались, и через мгновение возвращаетесь. Играйте онлайн на арене с другими людьми или на одиночной арене с ботами на этом устройстве. Аккаунт не нужен: гости выбирают имя и сразу играют."
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer off your ground to paint a trail, and come back to it to claim the trail and everything it closes in.",
-    "Cross a rival's trail to cut them off; if anyone crosses yours before you're home, you're out.",
-    "Don't run into your own trail or the edge.",
-    "Hold sprint to move faster for a moment; it charges back up.",
-    "When you're out, press Play again for a new life."
+    "Выберите онлайн-арену или одиночную арену.",
+    "Выходите со своей земли, чтобы рисовать след, и возвращайтесь, чтобы забрать след и всё, что он окружил.",
+    "Пересеките след соперника, чтобы отрезать его; если кто-то пересечёт ваш, пока вы не дома, вы выбываете.",
+    "Не врезайтесь в свой след и в край.",
+    "Удерживайте рывок, чтобы на мгновение ускориться; он перезаряжается.",
+    "Когда вы выбыли, нажмите «Сыграть ещё», чтобы начать новую жизнь."
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and hold the sprint button. The gear button lets you move the sprint button or switch to left-handed mode.",
-    "Mouse: steer toward the pointer; hold the mouse button to sprint.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to sprint.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so you keep moving."
+    "Телефоны и планшеты: ведите пальцем в любом месте, чтобы управлять, и удерживайте кнопку рывка. Кнопка с шестерёнкой позволяет передвинуть кнопку рывка или включить режим для левшей.",
+    "Мышь: двигайтесь к указателю; удерживайте кнопку мыши для рывка.",
+    "Клавиатура: стрелки или W, A, S, D — управление, удерживайте пробел для рывка.",
+    "Escape открывает меню паузы. Онлайн арена не останавливается, так что вы продолжаете двигаться."
   ],
   "tips": [
-    "Small loops are safe; big ones claim more but leave you open longer.",
-    "Paint along the edge of your ground, so home is never far.",
-    "Watch the heads near your trail: if one gets close, go home now.",
-    "Sprint to close a loop before a rival reaches your trail, or to catch theirs.",
-    "Claiming a rival's land shrinks them, too: paint into their ground."
+    "Маленькие петли безопасны; большие дают больше, но дольше держат вас открытым.",
+    "Рисуйте вдоль края своей земли, чтобы дом всегда был рядом.",
+    "Следите за головами рядом со своим следом: если одна приближается — сразу домой.",
+    "Делайте рывок, чтобы замкнуть петлю, пока соперник не добрался до следа, или чтобы перехватить его след.",
+    "Забирая землю соперника, вы его уменьшаете: рисуйте прямо по его территории."
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the most-land board."
+      "question": "Нужен ли аккаунт, чтобы играть онлайн?",
+      "answer": "Нет. Гости выбирают имя и сразу играют. С аккаунтом онлайн-жизни идут ещё и в статистику, опыт и таблицу наибольшей земли."
     },
     {
-      "question": "Who are the other players?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "Кто другие игроки?",
+      "answer": "Люди, играющие онлайн, и боты, которые не дают аренам пустовать. Боты отмечены в топ-10."
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The most land you hold at once in one life in the online arena, in squares. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "Что идёт в таблицу лидеров?",
+      "answer": "Наибольшая площадь, которую вы держали одновременно за одну жизнь на онлайн-арене, в клетках. Одиночные жизни идут в статистику и опыт, но не в таблицу лидеров."
     },
     {
-      "question": "Why do other players sometimes seem a little behind?",
-      "answer": "Online, others are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps you in play for five seconds."
+      "question": "Почему другие игроки иногда будто запаздывают?",
+      "answer": "Онлайн других рисуют с отставанием на долю секунды, чтобы движение было плавным. Если связь пропадёт, игра сама переподключится и удержит вас в игре пять секунд."
     },
     {
-      "question": "Is Turf Painter free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "Можно ли играть в «Захват земли» бесплатно?",
+      "answer": "Да. kefche бесплатен, и в нём нет рекламы."
     }
   ],
   "ui": {

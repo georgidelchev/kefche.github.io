@@ -3,46 +3,46 @@
   "tagline": "Крестики-нолики внутри крестиков-ноликов: каждый ход решает, где играет соперник.",
   "description": "Играйте в ультимативные крестики-нолики бесплатно: девять малых полей, одна большая игра. И классика. Против бота, вдвоём или онлайн.",
   "about": [
-    "Ultimate Tic-Tac-Toe takes the game everyone knows and makes it a real strategy game. The board is nine small tic-tac-toe boards arranged in a big 3 × 3 grid. Win a small board by getting three in a row on it, and win the game by winning three small boards in a row.",
-    "The twist is where you're allowed to play. The cell you choose inside a small board sends your opponent to the small board in the same position on the big grid. Play in the top-right cell, and your opponent must play in the top-right board. So every move is two decisions: what it does on its own board, and where it sends the other player. If you're sent to a board that's already won or full, you may play in any open board.",
-    "If you just want a quick game, classic tic-tac-toe is here too, on a single 3 × 3 board. Play against a bot on three levels, with a friend on one device, or online."
+    "Ультимативные крестики-нолики берут игру, которую знают все, и превращают её в настоящую стратегию. Поле — девять маленьких полей крестиков-ноликов, сложенных в большое поле 3 × 3. Выиграйте маленькое поле, поставив на нём три в ряд, а партию — выиграв три маленьких поля в ряд.",
+    "Хитрость — в том, куда можно ходить. Клетка, которую вы выбираете внутри маленького поля, отправляет соперника в маленькое поле на той же позиции большого. Сходите в правую верхнюю клетку — и соперник должен ходить в правом верхнем поле. Поэтому каждый ход — это два решения: что он делает на своём поле и куда отправляет другого игрока. Если вас отправили на уже выигранное или заполненное поле, можно ходить в любое открытое.",
+    "Если хочется просто быстрой партии, здесь есть и классические крестики-нолики на одном поле 3 × 3. Играйте с ботом трёх уровней, с другом на одном устройстве или онлайн."
   ],
   "howToPlay": [
-    "Choose Ultimate or Classic, then Play vs bots or Play on this device. The first player starts and may play anywhere.",
-    "Place your mark in an empty cell of the highlighted board or boards.",
-    "Where you play inside a small board decides which small board your opponent plays in next.",
-    "Three in a row on a small board wins it. A board that fills up with no line counts for nobody. If you're sent to a won or full board, play in any open one.",
-    "Win three small boards in a row, across, down or diagonally, to win the game. If no line of boards is possible, it's a draw. In Classic, three in a row on the one board wins."
+    "Выберите «Ультимативный» или «Классический», затем «Играть с ботами» или «Играть на этом устройстве». Первый игрок начинает и может ходить куда угодно.",
+    "Поставьте свой знак в пустую клетку подсвеченного поля или полей.",
+    "То, куда вы сходили внутри маленького поля, определяет, на каком маленьком поле будет следующий ход соперника.",
+    "Три в ряд на маленьком поле выигрывают его. Поле, заполненное без линии, не достаётся никому. Если вас отправили на выигранное или заполненное поле, ходите в любое открытое.",
+    "Выиграйте три маленьких поля в ряд — по горизонтали, вертикали или диагонали, — чтобы выиграть партию. Если ни одна линия полей уже невозможна, это ничья. В классике побеждают три в ряд на единственном поле."
   ],
   "controls": [
-    "Phones and tablets: tap a cell in a highlighted board.",
-    "Mouse: click a cell in a highlighted board.",
-    "Keyboard: move across the whole grid with the arrow keys and press Enter or Space to play.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Телефоны и планшеты: нажмите на клетку в подсвеченном поле.",
+    "Мышь: щёлкните по клетке в подсвеченном поле.",
+    "Клавиатура: перемещайтесь по всей сетке стрелками и нажмите Enter или пробел, чтобы сходить.",
+    "С ботами «Отменить» возвращает ваш последний ход и ответ бота."
   ],
   "tips": [
-    "Before you play a cell, look at the board it sends your opponent to. A good move on one board can hand them an easy win on another.",
-    "Sending your opponent to a board that's already won lets them play anywhere, which is usually a gift.",
-    "The centre board matters most, as it's part of four lines of boards.",
-    "Sometimes it's worth giving up a small board to keep your opponent away from the one you need.",
-    "In Classic, the first player can't be beaten by perfect play, but never wins against it either: take the centre or a corner."
+    "Прежде чем ходить в клетку, посмотрите, на какое поле она отправит соперника. Хороший ход на одном поле может подарить ему лёгкую победу на другом.",
+    "Отправить соперника на уже выигранное поле — значит разрешить ему ходить куда угодно, а это обычно подарок.",
+    "Важнее всего центральное поле: оно входит в четыре линии полей.",
+    "Иногда стоит уступить маленькое поле, чтобы не пустить соперника на то, которое нужно вам.",
+    "В классике первого игрока нельзя обыграть при идеальной игре, но и он против неё не выигрывает: занимайте центр или угол."
   ],
   "faq": [
     {
-      "question": "Is Ultimate Tic-Tac-Toe free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Можно ли играть в ультимативные крестики-нолики бесплатно?",
+      "answer": "Да. kefche бесплатен, в нём нет рекламы, и для игры не нужен аккаунт."
     },
     {
-      "question": "Where can I play?",
-      "answer": "In the board the highlighting shows: the one matching the cell your opponent last played. If that board is won or full, any open board is highlighted."
+      "question": "Куда мне можно ходить?",
+      "answer": "В поле, которое показывает подсветка: то, что соответствует клетке последнего хода соперника. Если это поле выиграно или заполнено, подсвечены все открытые поля."
     },
     {
-      "question": "What happens to a full board with no winner?",
-      "answer": "It counts for nobody. If no line of three won boards is still possible, the game is a draw."
+      "question": "Что бывает с заполненным полем без победителя?",
+      "answer": "Оно не достаётся никому. Если ни одна линия из трёх выигранных полей уже невозможна, партия заканчивается вничью."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "In Ultimate they play out many random games to choose a move; easy also plays at random now and then. In Classic, hard never loses."
+      "question": "Насколько сильны боты?",
+      "answer": "В ультимативных они разыгрывают много случайных партий, чтобы выбрать ход; лёгкий ещё и иногда ходит наугад. В классике сложный никогда не проигрывает."
     }
   ],
   "ui": {
