@@ -3,45 +3,45 @@
   "tagline": "اكشف المافيا قبل أن تكشفك: أدوار سرية وتحركات ليلية وتصويت نهاري.",
   "description": "العب المافيا مجانًا من 5 إلى 12 لاعبًا: أدوار سرية وطبيب ومحقق، وتحركات ليلية وتصويت نهاري، مع راوٍ. مع روبوتات أو عبر الإنترنت.",
   "about": [
-    "Mafia is the classic party game of hidden roles for 5 to 12 players. Most players are the town: Villagers, a Doctor and a Detective. A few are the Mafia, who know each other and want the town gone.",
-    "At night the Mafia choose someone to eliminate, the Doctor protects someone, and the Detective checks whether someone is Mafia. In the morning the narrator tells what happened. By day everyone talks, in the room's chat or aloud on one device, then votes in secret for who to eliminate, or for no one.",
-    "The town wins when the last Mafia is out; the Mafia win when they're as many as everyone else. A player's role is shown when they're eliminated. Online, roles and night choices are kept on our server, so nobody can peek."
+    "«المافيا» لعبة الأدوار الخفية الجماعية الكلاسيكية من 5 إلى 12 لاعبًا. معظم اللاعبين هم البلدة: قرويون وطبيب ومحقق. وقلة منهم المافيا، يعرف بعضهم بعضًا ويريدون التخلص من البلدة.",
+    "في الليل تختار المافيا من تُقصيه، ويحمي الطبيب أحدًا، ويتحقق المحقق إن كان أحدهم من المافيا. في الصباح يروي الراوي ما حدث. وفي النهار يتحدث الجميع، في دردشة الغرفة أو بصوت عالٍ على جهاز واحد، ثم يصوّتون سرًّا على من يُقصى، أو لا أحد.",
+    "تفوز البلدة حين يخرج آخر فرد من المافيا؛ وتفوز المافيا حين يصبح عددها مساويًا لعدد الآخرين. يُكشف دور اللاعب حين يخرج. عبر الإنترنت تُحفظ الأدوار وخيارات الليل على خادمنا، فلا يستطيع أحد التلصص."
   ],
   "howToPlay": [
-    "Choose Play vs bots, Play on this device, or create a room, with 5 to 12 players.",
-    "Look at your role card. On one device, pass it around so each person sees only their own.",
-    "At night, do what your role does: eliminate, protect, check, or sleep.",
-    "In the morning, hear what happened. Then talk: who's lying?",
-    "When you're ready, press Ready to vote, then vote for someone, or for no one.",
-    "Keep going until the town or the Mafia wins."
+    "اختر «العب ضد الروبوتات» أو «العب على هذا الجهاز» أو أنشئ غرفة، من 5 إلى 12 لاعبًا.",
+    "انظر إلى بطاقة دورك. على جهاز واحد مرّره بينكم ليرى كل شخص بطاقته فقط.",
+    "في الليل افعل ما يفعله دورك: إقصاء أو حماية أو تحقق أو نوم.",
+    "في الصباح اسمع ما حدث. ثم تحدّثوا: من يكذب؟",
+    "حين تكون جاهزًا اضغط «جاهز للتصويت»، ثم صوّت على أحد أو على لا أحد.",
+    "تابعوا حتى تفوز البلدة أو المافيا."
   ],
   "controls": [
-    "Phones and tablets: tap the buttons.",
-    "Mouse: click the buttons.",
-    "Keyboard: Tab between the buttons; Enter or Space presses one."
+    "الهواتف والأجهزة اللوحية: انقر الأزرار.",
+    "الفأرة: انقر على الأزرار.",
+    "لوحة المفاتيح: Tab بين الأزرار؛ Enter أو المسافة يضغط أحدها."
   ],
   "tips": [
-    "Watch the votes: who voted to eliminate players who turned out innocent?",
-    "As the Detective, use what you find, but you can't say how you know without giving yourself away.",
-    "As the Mafia, vote like the town would, and agree on your target at night.",
-    "Voting for no one gives the Mafia another free night."
+    "راقب الأصوات: من صوّت لإقصاء لاعبين تبيّن أنهم أبرياء؟",
+    "كمحقق، استفد مما تعرفه، لكن لا يمكنك قول كيف عرفت دون أن تكشف نفسك.",
+    "كمافيا، صوّت كما ستصوّت البلدة، واتفقوا على هدفكم في الليل.",
+    "التصويت على لا أحد يمنح المافيا ليلة أخرى مجانًا."
   ],
   "faq": [
     {
-      "question": "Is Mafia free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «المافيا» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "How many Mafia are there?",
-      "answer": "One for every four players: one with 5 to 7, two with 8 to 11, three with 12."
+      "question": "كم عدد أفراد المافيا؟",
+      "answer": "واحد لكل أربعة لاعبين: واحد مع 5 إلى 7، واثنان مع 8 إلى 11، وثلاثة مع 12."
     },
     {
-      "question": "Do bots talk?",
-      "answer": "No. Bots act and vote from what's been revealed, and never talk. Mafia is best with people."
+      "question": "هل تتحدث الروبوتات؟",
+      "answer": "لا. تتصرف الروبوتات وتصوّت بناءً على ما كُشف، ولا تتحدث أبدًا. المافيا أجمل مع الناس."
     },
     {
-      "question": "Can anyone see the roles online?",
-      "answer": "No. Roles and night choices are kept on our server; your browser learns only your own role, and the roles of players who are out."
+      "question": "هل يستطيع أحد رؤية الأدوار عبر الإنترنت؟",
+      "answer": "لا. تُحفظ الأدوار وخيارات الليل على خادمنا؛ ولا يعرف متصفحك إلا دورك، وأدوار اللاعبين الذين خرجوا."
     }
   ],
   "ui": {

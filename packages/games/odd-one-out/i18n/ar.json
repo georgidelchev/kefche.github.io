@@ -3,50 +3,50 @@
   "tagline": "حلقة واحدة تتجه إلى جهة أخرى. هل تجدها؟",
   "description": "العب المختلف مجانًا: جد الحلقة المتجهة بشكل مختلف في شبكات تكبر باستمرار. خمس وأربعون ثانية، وحدك أو في سباق مع أصدقائك عبر الإنترنت.",
   "about": [
-    "Odd One Out fills a grid with rings, each with a small gap. Every ring's gap faces the same way, except one. Find the odd ring and tap it, and the next grid appears: a little bigger, and with an odd ring that's harder to tell apart.",
-    "The first grids are easy, a three-by-three square with one ring turned right around. By the later levels there are sixty-four rings and the odd one is turned only a few degrees. You have forty-five seconds to clear as many grids as you can, and a wrong tap costs two of them.",
-    "The rings are the shape eye doctors use, and they differ only in which way they face, never in colour, so the game is the same for everyone. Race friends online and you'll all get the same grids in the same order."
+    "«المختلف» يملأ شبكة بحلقات، في كل منها فتحة صغيرة. فتحات كل الحلقات تتجه إلى الجهة نفسها، إلا واحدة. جد الحلقة المختلفة وانقرها، فتظهر الشبكة التالية: أكبر قليلًا، وحلقتها المختلفة أصعب تمييزًا.",
+    "الشبكات الأولى سهلة، مربع ثلاثة في ثلاثة فيه حلقة مقلوبة تمامًا. وفي المستويات المتأخرة أربع وستون حلقة والمختلفة مُدارة بضع درجات فقط. لديك خمس وأربعون ثانية لإنهاء أكبر عدد من الشبكات، والنقرة الخاطئة تكلّف ثانيتين.",
+    "الحلقات هي الشكل الذي يستعمله أطباء العيون، ولا تختلف إلا في اتجاهها، لا في لونها أبدًا، فاللعبة واحدة للجميع. سابق أصدقاءك عبر الإنترنت فتحصلون جميعًا على الشبكات نفسها بالترتيب نفسه."
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first grid of rings appears and the clock starts.",
-    "Find the ring whose gap faces a different way from all the others, and tap it.",
-    "Each grid you clear brings a bigger one, with an odd ring that's closer to the rest.",
-    "A wrong tap flashes and takes two seconds off your time.",
-    "When the forty-five seconds are up, your score is the number of grids you cleared."
+    "اضغط «ابدأ». بعد العدّ 3، 2، 1 تظهر أول شبكة حلقات ويبدأ الوقت.",
+    "جد الحلقة التي تتجه فتحتها إلى جهة مختلفة عن كل الأخريات، وانقرها.",
+    "كل شبكة تنهيها تأتي بأكبر منها، بحلقة مختلفة أقرب إلى البقية.",
+    "النقرة الخاطئة تومض وتخصم ثانيتين من وقتك.",
+    "حين تنتهي الخمس والأربعون ثانية تكون نتيجتك عدد الشبكات المنجزة."
   ],
   "controls": [
-    "Phones and tablets: tap the odd ring.",
-    "Mouse: click the odd ring.",
-    "Keyboard: move with the arrow keys and press Enter or Space on a ring.",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "الهواتف والأجهزة اللوحية: انقر الحلقة المختلفة.",
+    "الفأرة: انقر على الحلقة المختلفة.",
+    "لوحة المفاتيح: تحرّك بالأسهم واضغط Enter أو المسافة على حلقة.",
+    "أوقف مؤقتًا أو ابدأ من جديد من الشريط فوق اللعبة. الإيقاف المؤقت يعيد المحاولة من بدايتها."
   ],
   "tips": [
-    "Don't look at each ring in turn: relax your eyes and let the odd one stand out.",
-    "Look at the gaps, not the rings: a gap in the wrong place is what catches the eye.",
-    "If you can't spot it in a couple of seconds, scan row by row.",
-    "Guessing costs two seconds, which is usually more than a careful look.",
-    "On big grids, a larger screen or sitting a little further back helps."
+    "لا تنظر إلى كل حلقة بالدور: أرخِ عينيك ودع المختلفة تبرز.",
+    "انظر إلى الفتحات لا إلى الحلقات: الفتحة في غير مكانها هي ما يلفت النظر.",
+    "إن لم تجدها خلال ثانيتين، امسح الشبكة صفًا صفًا.",
+    "التخمين يكلّف ثانيتين، وهو غالبًا أكثر من نظرة متأنية.",
+    "في الشبكات الكبيرة تساعد شاشة أكبر أو الجلوس أبعد قليلًا."
   ],
   "faq": [
     {
-      "question": "Is Odd One Out free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «المختلف» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around ten grids is typical. Clearing eighteen or more in forty-five seconds is very sharp."
+      "question": "ما النتيجة الجيدة؟",
+      "answer": "نحو عشر شبكات أمر معتاد. إنهاء ثماني عشرة أو أكثر في خمس وأربعين ثانية حدّة بصر عالية."
     },
     {
-      "question": "Why rings with gaps?",
-      "answer": "They're the shape used in eye tests: only the direction of the gap differs, so the game depends on looking, not on telling colours apart."
+      "question": "لماذا حلقات بفتحات؟",
+      "answer": "إنها الشكل المستعمل في فحوص النظر: وحده اتجاه الفتحة يختلف، فاللعبة تعتمد على النظر لا على تمييز الألوان."
     },
     {
-      "question": "What happens if I tap the wrong ring?",
-      "answer": "It flashes red and two seconds come off your time. The grid stays until you find the right one."
+      "question": "ماذا يحدث إن نقرت الحلقة الخطأ؟",
+      "answer": "تومض بالأحمر وتُخصم ثانيتان من وقتك. وتبقى الشبكة حتى تجد الصحيحة."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grids in the same order. The most grids cleared wins."
+      "question": "كيف تجري السباقات؟",
+      "answer": "يحصل كل من في الغرفة على الشبكات نفسها بالترتيب نفسه. يفوز صاحب أكثر الشبكات المنجزة."
     }
   ],
   "ui": {

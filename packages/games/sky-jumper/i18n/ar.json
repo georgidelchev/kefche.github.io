@@ -3,45 +3,45 @@
   "tagline": "اقفز من منصة إلى منصة. إلى أي ارتفاع ستصل؟",
   "description": "العب القافز السماوي مجانًا في متصفحك: اقفز صعودًا في برج لا ينتهي من المنصات، بالإمالة أو اللمس أو المفاتيح، وحدك أو في سباق.",
   "about": [
-    "Sky Jumper is an endless climb. Your little jumper bounces by itself every time it lands on a platform; all you do is steer it left and right so that each bounce lands on the next platform up. Miss, and you fall. Drop below the bottom of the screen and the climb is over.",
-    "The tower changes as you rise. Plain platforms stay put, ones with arrows slide from side to side, cracked ones hold you for a single bounce and then fall apart, and springs launch you far higher than a normal bounce. Higher up, platforms get narrower and further apart, and more of them move or crumble.",
-    "The sides of the tower wrap around: leave on the left and you come back on the right, which is often the quickest way to the next platform. Climb alone to beat your best height, or race up to seven friends online on the very same tower. When everyone has fallen, or the time runs out, the highest climber wins."
+    "«القافز السماوي» صعود لا ينتهي. يرتدّ قافزك الصغير وحده كلما هبط على منصة؛ وكل ما عليك توجيهه يسارًا ويمينًا لتحطّ كل قفزة على المنصة التالية الأعلى. أخطأتها فتسقط. انزل تحت أسفل الشاشة فينتهي الصعود.",
+    "يتغير البرج كلما صعدت. المنصات البسيطة ثابتة، وذات الأسهم تنزلق من جانب إلى جانب، والمتشققة تحملك قفزة واحدة ثم تتفتت، والنوابض تقذفك أعلى بكثير من القفزة العادية. وكلما ارتفعت ضاقت المنصات وتباعدت، وكثر ما يتحرك منها أو يتفتت.",
+    "جانبا البرج ملتفّان: اخرج من اليسار تعد من اليمين، وغالبًا هذا أقصر طريق إلى المنصة التالية. اصعد وحدك لتحطم رقم ارتفاعك، أو سابق حتى سبعة أصدقاء عبر الإنترنت على البرج نفسه تمامًا. حين يسقط الجميع أو ينتهي الوقت يفوز الأعلى صعودًا."
   ],
   "howToPlay": [
-    "The jumper bounces by itself whenever it lands on a platform.",
-    "Steer left and right so that each bounce lands on a higher platform.",
-    "Alone, your first touch or key press starts the climb. In a race, everyone sets off together.",
-    "Falling below the bottom of the screen ends your climb. Your score is the height you reached.",
-    "Leave one side of the tower and you come back on the other."
+    "يرتدّ القافز وحده كلما هبط على منصة.",
+    "وجّهه يسارًا ويمينًا لتحطّ كل قفزة على منصة أعلى.",
+    "وحدك، أول لمسة أو ضغطة مفتاح تبدأ الصعود. في السباق ينطلق الجميع معًا.",
+    "السقوط تحت أسفل الشاشة ينهي صعودك. نتيجتك الارتفاع الذي بلغته.",
+    "اخرج من جانب البرج تعد من الجانب الآخر."
   ],
   "controls": [
-    "Phones and tablets: hold the left or right half of the game to steer that way. Or press Tilt to steer and tilt the device.",
-    "Mouse: hold the button down on the left or right half of the game.",
-    "Keyboard: hold the Left and Right arrows, or A and D. Space starts a climb."
+    "الهواتف والأجهزة اللوحية: اضغط مطولًا على النصف الأيسر أو الأيمن من اللعبة للتوجه إلى تلك الجهة. أو اضغط «التوجيه بالإمالة» وأمِل الجهاز.",
+    "الفأرة: اضغط الزر مطولًا على النصف الأيسر أو الأيمن من اللعبة.",
+    "لوحة المفاتيح: اضغط مطولًا على سهمي اليسار واليمين، أو A وD. المسافة تبدأ الصعود."
   ],
   "tips": [
-    "Steer early: the jumper takes a moment to pick up speed sideways.",
-    "Look for the platform you'll land on while you're still rising, not when you're already falling.",
-    "Springs are worth a detour: one of them is worth several normal bounces.",
-    "A cracked platform only holds once, so don't plan to come back to it.",
-    "Going off the side is often shorter than crossing the whole screen."
+    "وجّه مبكرًا: يحتاج القافز لحظة ليكتسب سرعة جانبية.",
+    "ابحث عن المنصة التي ستهبط عليها وأنت ما زلت صاعدًا، لا حين تكون هابطًا.",
+    "النوابض تستحق الالتفاف: واحد منها يساوي عدة قفزات عادية.",
+    "المنصة المتشققة لا تحمل إلا مرة واحدة، فلا تخطط للعودة إليها.",
+    "الخروج من الجانب غالبًا أقصر من عبور الشاشة كلها."
   ],
   "faq": [
     {
-      "question": "Is Sky Jumper free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «القافز السماوي» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Why doesn't tilting work?",
-      "answer": "Press Tilt to steer first. Some phones ask your permission to use motion; if you say no, or your device has no tilt sensor, steer by holding the sides of the game instead."
+      "question": "لماذا لا تعمل الإمالة؟",
+      "answer": "اضغط «التوجيه بالإمالة» أولًا. بعض الهواتف تطلب إذنك لاستعمال الحركة؛ إن رفضت، أو لم يكن في جهازك مستشعر إمالة، فوجّه بالضغط على جانبي اللعبة."
     },
     {
-      "question": "Is every race the same tower?",
-      "answer": "Every racer in one race climbs exactly the same platforms. A new race, or a new climb alone, builds a new tower."
+      "question": "هل كل سباق بالبرج نفسه؟",
+      "answer": "كل متسابقي السباق الواحد يصعدون المنصات نفسها تمامًا. السباق الجديد أو الصعود الجديد وحدك يبني برجًا جديدًا."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the climb waits. In a race the clock keeps running for everyone."
+      "question": "هل يمكنني الإيقاف المؤقت؟",
+      "answer": "وحدك، نعم: استعمل زر الإيقاف المؤقت، أو انتقل إلى تبويب آخر فينتظرك الصعود. في السباق يستمر الوقت للجميع."
     }
   ],
   "ui": {

@@ -3,46 +3,46 @@
   "tagline": "أسقط أقراصك وصفّ أربعة قبل الجميع.",
   "description": "العب أربعة في صف مجانًا في المتصفح: أسقط الأقراص وصفّ أربعة، ضد روبوت أو مع الأصدقاء على جهاز واحد. من لاعبَين إلى أربعة.",
   "about": [
-    "Four in a Row is a classic strategy game played on an upright grid. Players take turns dropping a disc into one of the columns, and the disc falls to the lowest free cell. The first player to line up four of their own discs in a row, across, up and down or diagonally, wins the game. If the grid fills up first, the game is a draw.",
-    "The rules take a minute to learn, but the game rewards planning. Because discs stack from the bottom, every move also decides which cells your opponent can reach next. Strong players build two threats at once, so the other side can only block one of them, and they avoid filling the cell right below their opponent's winning spot.",
-    "Here you can play against a bot on easy, medium or hard, or pass one device around for up to four players. With three players the grid grows to 9 × 7, and with four to 10 × 8, so there is room for everyone while the goal stays four in a row. Every disc carries its player's shape as well as a colour, so the board is easy to read for everyone."
+    "«أربعة في صف» لعبة استراتيجية كلاسيكية على شبكة قائمة. يتناوب اللاعبون على إسقاط قرص في أحد الأعمدة، فيسقط إلى أدنى خانة فارغة. يفوز أول لاعب يصفّ أربعة من أقراصه في خط، أفقيًا أو عموديًا أو قطريًا. وإن امتلأت الشبكة أولًا فالنتيجة تعادل.",
+    "القواعد تُتعلم في دقيقة، لكن اللعبة تكافئ التخطيط. لأن الأقراص تتراكم من الأسفل، فكل حركة تقرر أيضًا أي الخانات سيبلغها خصمك بعدها. اللاعبون الأقوياء يبنون تهديدين معًا، فلا يستطيع الطرف الآخر سدّ إلا واحد، ويتجنبون ملء الخانة التي تحت نقطة فوز الخصم مباشرة.",
+    "هنا يمكنك اللعب ضد روبوت سهل أو متوسط أو صعب، أو تمرير جهاز واحد بين أربعة لاعبين كحد أقصى. مع ثلاثة لاعبين تكبر الشبكة إلى 9 × 7، ومع أربعة إلى 10 × 8، ليتسع المكان للجميع ويبقى الهدف أربعة في صف. يحمل كل قرص شكل لاعبه إلى جانب لونه، فتسهل قراءة اللوحة على الجميع."
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device, pick the number of players and, for each bot, how strong it plays.",
-    "On your turn, choose a column. Your disc drops to the lowest free cell in that column.",
-    "Line up four of your discs in a row, across, up and down, or diagonally, to win.",
-    "If every cell is filled and nobody has four in a row, the game is a draw.",
-    "With a timer on, a player who runs out of time gets a random move in a free column."
+    "اختر «العب ضد الروبوتات» أو «العب على هذا الجهاز»، وعدد اللاعبين، وقوة كل روبوت.",
+    "في دورك اختر عمودًا. يسقط قرصك إلى أدنى خانة فارغة فيه.",
+    "صفّ أربعة من أقراصك أفقيًا أو عموديًا أو قطريًا لتفوز.",
+    "إن امتلأت كل الخانات دون أربعة في صف لأحد، فالنتيجة تعادل.",
+    "مع المؤقت، اللاعب الذي ينفد وقته يحصل على حركة عشوائية في عمود فارغ."
   ],
   "controls": [
-    "Phones and tablets: tap a column to drop your disc there.",
-    "Mouse: click a column; the faded disc shows where yours will land.",
-    "Keyboard: move between columns with the left and right arrows and press Enter or Space to drop, or press a column's number (1–9, and 0 for the tenth).",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "الهواتف والأجهزة اللوحية: انقر عمودًا لتُسقط قرصك فيه.",
+    "الفأرة: انقر عمودًا؛ القرص الباهت يُظهر أين سيستقر قرصك.",
+    "لوحة المفاتيح: تنقّل بين الأعمدة بسهمي اليسار واليمين واضغط Enter أو المسافة للإسقاط، أو اضغط رقم العمود (1–9، و0 للعاشر).",
+    "ضد الروبوتات، «تراجع» يلغي حركتك الأخيرة ورد الروبوت."
   ],
   "tips": [
-    "Start in the middle. The centre column is part of more lines of four than any other.",
-    "Before every move, check whether your opponent could win on their next turn, and block it.",
-    "Look one cell higher too: don't drop a disc right below a cell your opponent needs.",
-    "Build two threats at the same time. Your opponent can block only one.",
-    "With three or four players, watch everyone. The player after you can often block the player before you, but not always."
+    "ابدأ من الوسط. العمود الأوسط جزء من خطوط رباعية أكثر من أي عمود آخر.",
+    "قبل كل حركة تحقق إن كان خصمك يستطيع الفوز في دوره التالي، وسدّه.",
+    "انظر خانة أعلى أيضًا: لا تُسقط قرصًا تحت خانة يحتاجها خصمك مباشرة.",
+    "ابنِ تهديدين في الوقت نفسه. لا يستطيع خصمك سدّ إلا واحد.",
+    "مع ثلاثة أو أربعة لاعبين راقب الجميع. اللاعب بعدك يستطيع غالبًا سدّ من قبلك، لكن ليس دائمًا."
   ],
   "faq": [
     {
-      "question": "Is Four in a Row free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «أربعة في صف» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "How many players can play?",
-      "answer": "Two to four. Play against bots, share one phone, tablet or computer with friends, or play online in a room or a quick match."
+      "question": "كم لاعبًا يمكنهم اللعب؟",
+      "answer": "من اثنين إلى أربعة. العب ضد الروبوتات، أو تشارك هاتفًا أو جهازًا لوحيًا أو حاسوبًا مع أصدقاء، أو العب عبر الإنترنت في غرفة أو مباراة سريعة."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy plays loosely and is good for learning. Medium looks a few moves ahead. Hard searches as deep as it can in about a second and rarely misses a threat."
+      "question": "ما مدى قوة الروبوتات؟",
+      "answer": "السهل يلعب بتساهل ومناسب للتعلم. المتوسط ينظر بضع حركات إلى الأمام. الصعب يبحث أعمق ما يستطيع في نحو ثانية ونادرًا ما يفوته تهديد."
     },
     {
-      "question": "Why is the board bigger with more players?",
-      "answer": "With three or four players there are more discs on the board, so the grid grows to 9 × 7 or 10 × 8. You still need four in a row to win."
+      "question": "لماذا تكبر الرقعة مع زيادة اللاعبين؟",
+      "answer": "مع ثلاثة أو أربعة لاعبين تكثر الأقراص على الرقعة، فتكبر الشبكة إلى 9 × 7 أو 10 × 8. وما زلت تحتاج أربعة في صف لتفوز."
     }
   ],
   "ui": {

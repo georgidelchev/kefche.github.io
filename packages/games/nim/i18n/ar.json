@@ -3,46 +3,46 @@
   "tagline": "خذ أعوادًا من كومة واحدة في كل مرة، وخذ العود الأخير.",
   "description": "العب نيم مجانًا في المتصفح: من 2 إلى 5 لاعبين يأخذون الأعواد من الأكوام، مع خيار ميزير. ضد روبوتات أو مع أصدقاء أو عبر الإنترنت.",
   "about": [
-    "Nim is one of the oldest strategy games: a few piles of sticks, and players taking turns to remove as many sticks as they like from one pile. In the usual game, whoever takes the last stick wins. It was the first game ever completely solved by mathematics, in 1901, which makes it a favourite puzzle for anyone who likes to find the trick.",
-    "You can start from the classic piles of 1, 3, 5 and 7 sticks, or from a random set of three to five piles. In misère Nim the rule is turned round: whoever is left with the last stick loses. With two players there is a perfect strategy to find; with three or more, alliances and timing come into it, since you can't control everyone else's moves.",
-    "Games take a minute or two, so it's easy to play several in a row. Here two to five players can play, against bots on three levels, with friends on one device, or online."
+    "نيم من أقدم ألعاب الاستراتيجية: بضع أكوام من العيدان، ولاعبون يتناوبون على أخذ ما يشاؤون من العيدان من كومة واحدة. في اللعبة المعتادة يفوز من يأخذ العود الأخير. كانت أول لعبة حُلّت بالرياضيات حلًا كاملًا، عام 1901، ما يجعلها لغزًا مفضلًا لكل من يحب اكتشاف الحيلة.",
+    "يمكنك البدء من الأكوام الكلاسيكية 1 و3 و5 و7 عيدان، أو من مجموعة عشوائية من ثلاث إلى خمس أكوام. في «ميزير» تنقلب القاعدة: من يبقى له العود الأخير يخسر. مع لاعبين هناك استراتيجية مثالية تُكتشف؛ ومع ثلاثة فأكثر تدخل التحالفات والتوقيت، إذ لا تتحكم في حركات الآخرين.",
+    "تستغرق الجولة دقيقة أو اثنتين، فمن السهل لعب عدة جولات متتالية. هنا يمكن أن يلعب من اثنين إلى خمسة، ضد روبوتات بثلاثة مستويات، أو مع أصدقاء على جهاز واحد، أو عبر الإنترنت."
   ],
   "howToPlay": [
-    "Choose the piles and whether the last stick wins or loses, then pick the players and start.",
-    "On your turn, take one or more sticks from a single pile. You can take a whole pile.",
-    "Turns go round the players in order.",
-    "Normal play: the player who takes the last stick wins.",
-    "Misère: the player who takes the last stick loses, and everyone else wins."
+    "اختر الأكوام وهل يفوز العود الأخير أم يخسر، ثم اللاعبين، وابدأ.",
+    "في دورك خذ عودًا أو أكثر من كومة واحدة. يمكنك أخذ الكومة كلها.",
+    "تدور الأدوار على اللاعبين بالترتيب.",
+    "اللعب العادي: من يأخذ العود الأخير يفوز.",
+    "ميزير: من يأخذ العود الأخير يخسر، ويفوز كل الآخرين."
   ],
   "controls": [
-    "Phones and tablets: tap a stick to take it and every stick after it in that row.",
-    "Mouse: point at a stick to see which sticks you'd take, then click.",
-    "Keyboard: move between sticks with the arrow keys; the sticks you'd take light up. Press Enter or Space to take them.",
-    "Against bots, Undo takes back your last move and the bots' replies."
+    "الهواتف والأجهزة اللوحية: انقر عودًا لتأخذه مع كل عود بعده في ذلك الصف.",
+    "الفأرة: أشر إلى عود لترى أي العيدان ستأخذ، ثم انقر.",
+    "لوحة المفاتيح: تنقّل بين العيدان بالأسهم؛ تضيء العيدان التي ستأخذها. اضغط Enter أو المسافة لأخذها.",
+    "ضد الروبوتات، «تراجع» يلغي حركتك الأخيرة وردود الروبوتات."
   ],
   "tips": [
-    "Write each pile size in binary and add the columns without carrying (the nim-sum). Leave your opponent a nim-sum of zero and you can't lose a two-player game.",
-    "From the classic 1, 3, 5, 7, the nim-sum is already zero: the first player is the one under pressure.",
-    "In misère, play exactly as in normal Nim until only piles of one are left (or one bigger pile), then leave an odd number of single sticks.",
-    "With three or more players, perfect play isn't possible alone. Watch who would win if nobody stops them.",
-    "Two equal piles are a mirror: whatever your opponent takes from one, take the same from the other."
+    "اكتب حجم كل كومة بالنظام الثنائي واجمع الأعمدة بلا حَمل («مجموع نيم»). اترك لخصمك مجموع نيم صفرًا فلا تخسر لعبة ثنائية.",
+    "من الكلاسيكية 1، 3، 5، 7 مجموع نيم صفر أصلًا: اللاعب الأول هو الذي تحت الضغط.",
+    "في ميزير العب تمامًا كما في نيم العادي حتى لا يبقى إلا أكوام من عود واحد (أو كومة واحدة أكبر)، ثم اترك عددًا فرديًا من العيدان المنفردة.",
+    "مع ثلاثة لاعبين أو أكثر لا يمكن اللعب المثالي وحدك. راقب من سيفوز إن لم يوقفه أحد.",
+    "كومتان متساويتان مرآة: ما يأخذه خصمك من إحداهما خذ مثله من الأخرى."
   ],
   "faq": [
     {
-      "question": "Is Nim free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة نيم مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "What is misère?",
-      "answer": "A version where taking the last stick loses instead of wins. It changes the endgame, not the rest of the strategy."
+      "question": "ما ميزير؟",
+      "answer": "نسخة يُخسر فيها بأخذ العود الأخير بدل الفوز. تغيّر النهاية، لا بقية الاستراتيجية."
     },
     {
-      "question": "Is there a way to always win?",
-      "answer": "With two players, yes, if the position allows it: leave your opponent piles whose nim-sum is zero. The hard bot plays this way."
+      "question": "هل هناك طريقة للفوز دائمًا؟",
+      "answer": "مع لاعبين نعم، إن سمحت الوضعية: اترك لخصمك أكوامًا مجموع نيم لها صفر. الروبوت الصعب يلعب هكذا."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy plays at random but takes an obvious win. With two players, medium usually plays perfectly and hard always does. With more players, they search the possible moves."
+      "question": "ما مدى قوة الروبوتات؟",
+      "answer": "السهل يلعب عشوائيًا لكنه يقتنص فوزًا واضحًا. مع لاعبين، المتوسط يلعب مثاليًا غالبًا والصعب دائمًا. مع لاعبين أكثر يبحثون في الحركات الممكنة."
     }
   ],
   "ui": {

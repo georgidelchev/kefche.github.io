@@ -3,48 +3,48 @@
   "tagline": "حرف وست فئات، والجميع يجيبون في وقت واحد.",
   "description": "العب الفئات مجانًا: اذكر دولة ومدينة وحيوانًا وغيرها تبدأ بحرف عشوائي، ضد الروبوتات أو على جهاز واحد أو عبر الإنترنت، بالإنجليزية والبلغارية.",
   "about": [
-    "Categories is the classic pencil-and-paper word game for 2 to 10 players. Each round a letter is drawn, and everyone at once names a country, a city, an animal and more that start with it.",
-    "Each game uses six of eight categories: country, city, animal, plant, food, first name, job and thing at home. An answer nobody else gave scores 10; one that others gave too scores 5 each. An empty answer, or one with the wrong first letter, scores nothing.",
-    "Answers the game knows count straight away. Any other answer goes to a vote: everyone else says whether it fits, and it counts unless most of them vote it out. Play against bots, with friends on one device, or online, where every sheet is held on our server until all are in."
+    "«الفئات» لعبة الكلمات الكلاسيكية بالورقة والقلم، المعروفة في البلاد العربية باسم «إنسان حيوان جماد»، من لاعبين إلى عشرة. في كل جولة يُسحب حرف، ويسمّي الجميع في الوقت نفسه بلدًا ومدينة وحيوانًا وغيرها تبدأ به.",
+    "تستعمل كل لعبة ست فئات من ثماني: بلد، ومدينة، وحيوان، ونبات، وطعام، واسم، ومهنة، وشيء في البيت. الإجابة التي لم يكتبها غيرك تساوي 10؛ والتي كتبها آخرون أيضًا تساوي 5 لكل منهم. الإجابة الفارغة أو التي تبدأ بحرف خاطئ لا تساوي شيئًا.",
+    "الإجابات التي تعرفها اللعبة تُقبل فورًا. أي إجابة أخرى تُطرح للتصويت: يقرر الآخرون إن كانت مناسبة، وتُقبل ما لم يرفضها أكثرهم. العب ضد الروبوتات، أو مع أصدقاء على جهاز واحد، أو عبر الإنترنت حيث تُحفظ كل ورقة على خادمنا حتى تصل كل الأوراق."
   ],
   "howToPlay": [
-    "Choose the language of the answers and 3 or 5 rounds, then play against bots, on this device or in a room.",
-    "A letter is drawn. Type an answer for each category that starts with it, then press Done. Enter moves to the next field.",
-    "When everyone is done, all the answers are shown. Vote on the ones the game doesn't know: Counts or Doesn't count.",
-    "Unique answers score 10, shared ones 5. After the last round, the most points win.",
-    "With a clock on, your answers are sent as they are when time runs out."
+    "اختر لغة الإجابات و3 أو 5 جولات، ثم العب ضد الروبوتات أو على هذا الجهاز أو في غرفة.",
+    "يُسحب حرف. اكتب لكل فئة إجابة تبدأ به ثم اضغط «تم». مفتاح Enter ينتقل إلى الحقل التالي.",
+    "حين ينتهي الجميع تظهر كل الإجابات. صوّت على التي لا تعرفها اللعبة: «تُحتسب» أو «لا تُحتسب».",
+    "الإجابات الفريدة تساوي 10، والمشتركة 5. بعد الجولة الأخيرة يفوز صاحب أكثر النقاط.",
+    "مع المؤقت تُرسل إجاباتك كما هي عند انتهاء الوقت."
   ],
   "controls": [
-    "Type with your keyboard or your phone's; Enter moves to the next field.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Tap or click Counts or Doesn't count to vote, then Done voting."
+    "اكتب بلوحة مفاتيحك أو بلوحة الهاتف؛ Enter ينتقل إلى الحقل التالي.",
+    "بالبلغارية، لوحة المفاتيح بلا حروف كيريلية تكتب صوتيًا (A تعطي А).",
+    "انقر «تُحتسب» أو «لا تُحتسب» للتصويت، ثم «انتهيت من التصويت»."
   ],
   "tips": [
-    "Fill every field, even with a plain answer: 5 points beat none.",
-    "An unusual answer is worth double, if nobody else thinks of it.",
-    "Spelling matters: answers are compared letter by letter, so a typo isn't shared, but it may be voted out.",
-    "Keep an eye on the clock: what you've typed is sent when it runs out."
+    "املأ كل حقل ولو بإجابة بسيطة: 5 نقاط أفضل من لا شيء.",
+    "الإجابة غير المألوفة تساوي الضعف، إن لم يفكر فيها أحد غيرك.",
+    "الإملاء مهم: تُقارن الإجابات حرفًا بحرف، فالخطأ المطبعي لا يُعدّ مشتركًا، وقد يُرفض بالتصويت.",
+    "راقب المؤقت: ما كتبته يُرسل حين ينتهي."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل اللعبة مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Who decides if an answer counts?",
-      "answer": "Answers in the game's own lists count at once. Any other goes to a vote of the other players; it counts unless most of them vote it out, so a tie lets it in."
+      "question": "من يقرر إن كانت الإجابة مقبولة؟",
+      "answer": "الإجابات الموجودة في قوائم اللعبة تُقبل فورًا. أي إجابة أخرى يصوّت عليها اللاعبون الآخرون؛ وتُقبل ما لم يرفضها أكثرهم، فالتعادل يُدخلها."
     },
     {
-      "question": "Can others see my answers before I'm done?",
-      "answer": "No. Answers stay hidden until everyone has sent theirs; online, they're held on our server."
+      "question": "هل يرى الآخرون إجاباتي قبل أن أنتهي؟",
+      "answer": "لا. تبقى الإجابات مخفية حتى يرسل الجميع إجاباتهم؛ وعبر الإنترنت تُحفظ على خادمنا."
     },
     {
-      "question": "How do the bots play?",
-      "answer": "They answer from the game's lists: easy ones leave many fields empty, hard ones fill nearly all with less obvious answers. Easy bots let every answer in; the others vote by how likely an answer looks."
+      "question": "كيف تلعب الروبوتات؟",
+      "answer": "تجيب من قوائم اللعبة: السهلة تترك حقولًا كثيرة فارغة، والصعبة تملأ أغلبها بإجابات أقل بداهة. الروبوتات السهلة تقبل كل إجابة؛ والأخرى تصوّت بحسب مدى معقولية الإجابة."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their answer lists."
+      "question": "بأي لغات يمكنني اللعب؟",
+      "answer": "حاليًا بالإنجليزية والبلغارية. ستأتي لغات أخرى مع قوائم إجاباتها."
     }
   ],
   "ui": {

@@ -3,46 +3,46 @@
   "tagline": "املأ الشبكة حسب الأرقام واكشف صورة مخفية.",
   "description": "العب نونوغرام مجانًا: املأ الخانات حسب أدلة الصفوف والأعمدة لتكشف صورة، من 5 × 5 إلى 15 × 15، وكلها قابلة للحل بالمنطق.",
   "about": [
-    "A nonogram is a picture puzzle solved by logic. Each row and each column has a clue: the lengths of the runs of filled cells in that line, in order. A clue of 3 1 means a run of three filled cells, then at least one empty cell, then a single filled cell. Work out which cells are filled, and a picture appears.",
-    "Every puzzle here is generated for you and checked so that it has exactly one answer, reachable by logic alone, one line at a time. You never need to guess. The sizes go from a quick 5 × 5 to a long 15 × 15.",
-    "Mark cells you know are empty with a cross; crosses are only notes and don't count. Play alone to beat your best time, or race friends online on the same puzzle."
+    "النونوغرام صورة تُحل بالمنطق. لكل صف وكل عمود تلميح: أطوال مجموعات الخانات الممتلئة في ذلك الخط، بالترتيب. التلميح 3 1 يعني مجموعة من ثلاث خانات ممتلئة، ثم خانة فارغة على الأقل، ثم خانة ممتلئة واحدة. اكتشف أي الخانات ممتلئة فتظهر صورة.",
+    "كل لغز هنا يُولَّد لك ويُفحص ليكون له جواب واحد بالضبط، يُبلغ بالمنطق وحده، خطًا خطًا. لا تحتاج إلى التخمين أبدًا. الأحجام من 5 × 5 السريع إلى 15 × 15 الطويل.",
+    "علّم بعلامة × الخانات التي تعرف أنها فارغة؛ العلامات مجرد ملاحظات ولا تُحسب. العب وحدك لتحطم أفضل وقت لك، أو سابق أصدقاءك عبر الإنترنت على اللغز نفسه."
   ],
   "howToPlay": [
-    "Choose a size. The clock starts with the puzzle.",
-    "Read the clues: the numbers beside each row and above each column are the runs of filled cells in that line, in order, separated by at least one empty cell.",
-    "Fill the cells that must be filled. Switch to Cross to mark cells that must be empty.",
-    "A clue dims when its line matches it.",
-    "The puzzle is solved when the filled cells match the picture exactly."
+    "اختر حجمًا. يبدأ الوقت مع اللغز.",
+    "اقرأ التلميحات: الأرقام بجانب كل صف وفوق كل عمود هي مجموعات الخانات الممتلئة في ذلك الخط، بالترتيب، بينها خانة فارغة على الأقل.",
+    "املأ الخانات التي يجب ملؤها. انتقل إلى «علامة ×» لتعلّم الخانات التي يجب أن تبقى فارغة.",
+    "يبهت التلميح حين يطابقه خطه.",
+    "يُحل اللغز حين تطابق الخانات الممتلئة الصورة تمامًا."
   ],
   "controls": [
-    "Phones and tablets: tap a cell to fill it, or switch to Cross first; tap again to clear.",
-    "Mouse: click to fill, or switch to Cross.",
-    "Keyboard: move with the arrow keys, press Enter or Space to fill, and X to cross.",
-    "Pause or start a new puzzle from the bar above the game."
+    "الهواتف والأجهزة اللوحية: انقر خانة لتملأها، أو انتقل إلى «علامة ×» أولًا؛ وانقر مجددًا للمسح.",
+    "الفأرة: انقر للتعبئة، أو انتقل إلى «علامة ×».",
+    "لوحة المفاتيح: تحرّك بالأسهم، واضغط Enter أو المسافة للتعبئة، وX لعلامة ×.",
+    "أوقف مؤقتًا أو ابدأ لغزًا جديدًا من الشريط فوق اللعبة."
   ],
   "tips": [
-    "Start with big runs: in a line of 10, a run of 7 must cover the middle four cells wherever it sits.",
-    "A clue of 0 means the whole line is empty: cross it out.",
-    "When the runs plus their gaps fill a line exactly, the whole line is known.",
-    "Cross cells you've ruled out. Crosses at the edges often fix where a run can start.",
-    "Switch between rows and columns: each new cell gives the crossing line more to work with."
+    "ابدأ بالمجموعات الكبيرة: في خط من 10، مجموعة من 7 تغطي حتمًا الخانات الأربع الوسطى أينما كانت.",
+    "التلميح 0 يعني أن الخط كله فارغ: علّمه كله.",
+    "حين تملأ المجموعات مع فراغاتها الخط تمامًا، يُعرف الخط كله.",
+    "علّم الخانات التي استبعدتها. العلامات عند الأطراف تحدد غالبًا أين يمكن أن تبدأ المجموعة.",
+    "بدّل بين الصفوف والأعمدة: كل خانة جديدة تمنح الخط المتقاطع معها معلومة أكثر."
   ],
   "faq": [
     {
-      "question": "Is Nonogram free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة النونوغرام مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Do I ever have to guess?",
-      "answer": "No. Every puzzle is checked to be solvable one line at a time, by logic alone."
+      "question": "هل سأضطر إلى التخمين؟",
+      "answer": "لا. يُفحص كل لغز ليُحل خطًا خطًا بالمنطق وحده."
     },
     {
-      "question": "Do crosses count?",
-      "answer": "No. Crosses are notes for cells you know are empty. Only the filled cells have to match the picture."
+      "question": "هل تُحسب علامات ×؟",
+      "answer": "لا. العلامات ملاحظات للخانات التي تعرف أنها فارغة. الخانات الممتلئة وحدها يجب أن تطابق الصورة."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same puzzle at the same moment, and the first to finish the picture wins."
+      "question": "كيف تجري السباقات؟",
+      "answer": "يحصل كل من في الغرفة على اللغز نفسه في اللحظة نفسها، ويفوز أول من يُتمّ الصورة."
     }
   ],
   "ui": {

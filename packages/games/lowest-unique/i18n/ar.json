@@ -3,43 +3,43 @@
   "tagline": "اختر أصغر رقم لا يختاره غيرك: لعبة جماعية سريعة لتوقّع الآخرين.",
   "description": "العب أصغر رقم فريد مجانًا: من 2 إلى 10 لاعبين يختارون سرًا، وأصغر رقم فريد يفوز بالجولة. ضد روبوتات أو على جهاز واحد أو عبر الإنترنت.",
   "about": [
-    "Lowest Unique Number is a quick party game of second-guessing for 2 to 10 players. Each round, everyone picks a number from 1 to 10 at the same time, in secret.",
-    "The lowest number that nobody else picked wins the round. Pick 1 and you win, unless someone else picked 1 too; then both of you are out of that round, and maybe a lone 3 wins. If every number was picked more than once, nobody scores.",
-    "Play 5 or 10 rounds; the most rounds won wins the game, and a tie is shared. Online, every pick is held on our server until all are in, so nobody can wait and see."
+    "«أصغر رقم فريد» لعبة جماعية سريعة لتخمين ما يفكر فيه الآخرون، من 2 إلى 10 لاعبين. في كل جولة يختار الجميع في الوقت نفسه وسرًّا رقمًا من 1 إلى 10.",
+    "أصغر رقم لم يختره أحد غيرك يفوز بالجولة. اختر 1 فتفوز، إلا إن اختاره آخر أيضًا؛ حينها تخرجان كلاكما من تلك الجولة، وربما يفوز 3 وحيد. إن اختير كل رقم أكثر من مرة فلا يسجّل أحد.",
+    "العب 5 أو 10 جولات؛ يفوز صاحب أكثر الجولات المكسوبة، والتعادل يُقتسم. عبر الإنترنت يُحفظ كل اختيار على خادمنا حتى تصل كل الاختيارات، فلا يستطيع أحد الانتظار ليرى."
   ],
   "howToPlay": [
-    "Choose 5 or 10 rounds, then Play vs bots, Play on this device, or create a room.",
-    "Each round, tap a number from 1 to 10. Your pick stays hidden until everyone has picked.",
-    "Then all the numbers are shown: the lowest one that only one player picked wins the round.",
-    "After the last round, the most rounds won wins."
+    "اختر 5 أو 10 جولات، ثم «العب ضد الروبوتات» أو «العب على هذا الجهاز» أو أنشئ غرفة.",
+    "في كل جولة انقر رقمًا من 1 إلى 10. يبقى اختيارك مخفيًا حتى يختار الجميع.",
+    "ثم تظهر كل الأرقام: أصغر رقم اختاره لاعب واحد فقط يفوز بالجولة.",
+    "بعد الجولة الأخيرة يفوز صاحب أكثر الجولات المكسوبة."
   ],
   "controls": [
-    "Phones and tablets: tap a number.",
-    "Mouse: click a number.",
-    "Keyboard: Tab to a number; Enter or Space picks it."
+    "الهواتف والأجهزة اللوحية: انقر رقمًا.",
+    "الفأرة: انقر على رقم.",
+    "لوحة المفاتيح: Tab إلى رقم؛ Enter أو المسافة يختاره."
   ],
   "tips": [
-    "1 is tempting, so it's often taken twice.",
-    "With more players, aim a little higher: the low numbers fill up.",
-    "Watch the history: people repeat what worked for them.",
-    "Don't always pick the same way, or you'll be read."
+    "الرقم 1 مغرٍ، لذا يُختار مرتين غالبًا.",
+    "مع لاعبين أكثر صوّب أعلى قليلًا: الأرقام الصغيرة تمتلئ.",
+    "راقب السجل: يكرر الناس ما نجح معهم.",
+    "لا تختر دائمًا بالطريقة نفسها، وإلا قُرئت."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل اللعبة مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Can others see my number first?",
-      "answer": "No. Online, every pick is held on our server until everyone has picked, then all are shown at once."
+      "question": "هل يرى الآخرون رقمي أولًا؟",
+      "answer": "لا. عبر الإنترنت يُحفظ كل اختيار على خادمنا حتى يختار الجميع، ثم تظهر كلها معًا."
     },
     {
-      "question": "What if nobody has a unique number?",
-      "answer": "Then nobody scores that round."
+      "question": "ماذا لو لم يكن لأحد رقم فريد؟",
+      "answer": "حينها لا يسجّل أحد في تلك الجولة."
     },
     {
-      "question": "How do the bots play?",
-      "answer": "Easy ones pick nearly at random; medium ones favour low numbers; hard ones learn how each player picks and play the odds."
+      "question": "كيف تلعب الروبوتات؟",
+      "answer": "السهلة تختار عشوائيًا تقريبًا؛ والمتوسطة تفضّل الأرقام الصغيرة؛ والصعبة تتعلم كيف يختار كل لاعب وتلعب بالاحتمالات."
     }
   ],
   "ui": {

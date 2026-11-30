@@ -3,46 +3,46 @@
   "tagline": "لعبة الاستراتيجية الكلاسيكية: أمِت الملك قبل أن يسقط ملكك.",
   "description": "العب الشطرنج مجانًا في متصفحك: ضد بوتات Stockfish أو مع صديق على جهاز واحد أو عبر الإنترنت، مع ساعات ومباريات مصنّفة وتحليل.",
   "about": [
-    "Chess is a strategy game for two players on an 8 × 8 board. Each side starts with sixteen pieces: a king, a queen, two rooks, two bishops, two knights and eight pawns. White moves first, and the players take turns moving one piece at a time. The goal is to checkmate the other king: to attack it so that it has no way to escape.",
-    "Every piece moves in its own way, and the game grows out of how they work together. Pawns march forward and can become a queen on the far side of the board. Kings can castle with a rook to reach safety, and a pawn that has just moved two squares can be captured in passing. A game can also end in a draw: by stalemate, by agreement, by repeating the same position three times, by fifty moves without a capture or a pawn move, or when neither side has enough pieces left to checkmate.",
-    "Here you can play against Stockfish, one of the strongest chess engines, on easy, medium or hard, or choose its level yourself. You can also play with a friend on one device, or online in a private room, a public lobby or a quick match, with the usual bullet, blitz, rapid and classical clocks. Signed-in players can play rated games, and every finished game can be stepped through move by move, with Stockfish's evaluation beside it."
+    "الشطرنج لعبة استراتيجية لاعبين على رقعة 8 × 8. يبدأ كل طرف بست عشرة قطعة: ملك ووزير ورخّان وفيلان وحصانان وثمانية بيادق. الأبيض يبدأ، ويتناوب اللاعبان على تحريك قطعة واحدة في كل مرة. الهدف كشّ مات ملك الخصم: مهاجمته بحيث لا يجد مهربًا.",
+    "لكل قطعة طريقتها في الحركة، واللعبة تنبع من تعاونها. البيادق تتقدم ويمكن أن تصير وزيرًا في الطرف البعيد. يمكن للملك أن يبيّت مع رخ ليحتمي، والبيدق الذي تحرك للتو مربعين يمكن أسره في الطريق. وقد تنتهي المباراة بالتعادل: بالجمود، أو بالاتفاق، أو بتكرار الوضعية نفسها ثلاث مرات، أو بخمسين حركة بلا أسر ولا تحريك بيدق، أو حين لا يملك أي طرف قطعًا كافية للمات.",
+    "هنا يمكنك اللعب ضد Stockfish، أحد أقوى محركات الشطرنج، على المستوى السهل أو المتوسط أو الصعب، أو اختيار مستواه بنفسك. ويمكنك اللعب مع صديق على جهاز واحد، أو عبر الإنترنت في غرفة خاصة أو ردهة عامة أو مباراة سريعة، بالإيقاعات المعتادة: الرصاصي والخاطف والسريع والكلاسيكي. يستطيع المسجّلون لعب مباريات مصنّفة، وكل مباراة منتهية يمكن تصفحها حركة حركة مع تقييم Stockfish بجانبها."
   ],
   "howToPlay": [
-    "Choose how to play: against a bot, on this device with a friend, or online. White moves first.",
-    "Tap or drag a piece to see where it can go, then tap or drop it on a highlighted square.",
-    "Kings move one square in any direction, queens any distance in a straight line or diagonal, rooks along lines, bishops along diagonals, and knights in an L shape, jumping over other pieces.",
-    "Pawns move one square forward, or two from their starting square, and capture one square diagonally forward. A pawn that reaches the last row becomes a queen, rook, bishop or knight of your choice.",
-    "Put the other king in check so that no move can save it, and you win. You can also win when your opponent resigns or runs out of time."
+    "اختر طريقة اللعب: ضد روبوت، أو على هذا الجهاز مع صديق، أو عبر الإنترنت. الأبيض يبدأ.",
+    "انقر قطعة أو اسحبها لترى أين يمكنها الذهاب، ثم انقر مربعًا مضاءً أو أفلتها عليه.",
+    "الملك يتحرك مربعًا في أي اتجاه، والوزير أي مسافة في خط مستقيم أو قطري، والرخ على الخطوط، والفيل على الأقطار، والحصان على شكل حرف L قافزًا فوق القطع.",
+    "البيدق يتحرك مربعًا إلى الأمام، أو مربعين من موضعه الأول، ويأسر مربعًا قطريًا إلى الأمام. البيدق الذي يبلغ الصف الأخير يصير وزيرًا أو رخًا أو فيلًا أو حصانًا بحسب اختيارك.",
+    "ضع ملك الخصم في كشّ لا تنقذه منه أي حركة، فتفوز. تفوز أيضًا حين يستسلم خصمك أو ينفد وقته."
   ],
   "controls": [
-    "Phones and tablets: tap a piece and then a square, or drag the piece there.",
-    "Mouse: click or drag. Dots mark every square the chosen piece can move to.",
-    "Keyboard: move around the board with the arrow keys, press Enter or Space to pick up a piece, and again to put it down.",
-    "Resign, offer a draw and, in casual games, ask to take back a move with the buttons beside the board."
+    "الهواتف والأجهزة اللوحية: انقر قطعة ثم مربعًا، أو اسحب القطعة إليه.",
+    "الفأرة: انقر أو اسحب. تعلّم النقاط كل مربع يمكن للقطعة المختارة الذهاب إليه.",
+    "لوحة المفاتيح: تنقّل على الرقعة بالأسهم، واضغط Enter أو المسافة لالتقاط قطعة، ومجددًا لوضعها.",
+    "الاستسلام وعرض التعادل، وفي المباريات الودية طلب التراجع عن حركة، كلها أزرار بجانب الرقعة."
   ],
   "tips": [
-    "Control the centre early: pawns and pieces on the middle squares reach the most of the board.",
-    "Bring out your knights and bishops before moving the same piece twice, and castle to keep your king safe.",
-    "Before every move, check what your opponent is threatening: captures, checks and attacks on undefended pieces.",
-    "Count the material when you trade: a pawn is worth about 1, a knight or bishop 3, a rook 5 and a queen 9.",
-    "In the endgame, the king becomes a strong piece. Bring it towards the centre and help your pawns forward."
+    "سيطر على الوسط مبكرًا: البيادق والقطع في المربعات الوسطى تبلغ أكبر جزء من الرقعة.",
+    "أخرج الأحصنة والفيلة قبل تحريك القطعة نفسها مرتين، وبيّت لتحمي ملكك.",
+    "قبل كل حركة تحقق مما يهدده خصمك: الأسر والكشّ والهجوم على القطع غير المحمية.",
+    "احسب المادة عند التبادل: البيدق يساوي نحو 1، والحصان أو الفيل 3، والرخ 5، والوزير 9.",
+    "في النهاية يصير الملك قطعة قوية. قرّبه من الوسط وساعد بيادقك على التقدم."
   ],
   "faq": [
     {
-      "question": "Is chess free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play. Rated games need a free account."
+      "question": "هل لعبة الشطرنج مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب. المباريات المصنّفة تحتاج حسابًا مجانيًا."
     },
     {
-      "question": "What is a rated game?",
-      "answer": "A rated game changes your rating, a number that shows how strong you play. Ratings use the Glicko-2 system and are kept separately for bullet, blitz, rapid and classical."
+      "question": "ما المباراة المصنّفة؟",
+      "answer": "مباراة تغيّر تصنيفك، وهو رقم يُظهر قوة لعبك. تستعمل التصنيفات نظام Glicko-2 وتُحفظ منفصلة للرصاصي والخاطف والسريع والكلاسيكي."
     },
     {
-      "question": "What happens if I run out of time?",
-      "answer": "You lose the game, unless your opponent has only their king left, or a king and a single knight or bishop. They can't checkmate with that, so the game is a draw."
+      "question": "ماذا يحدث إن نفد وقتي؟",
+      "answer": "تخسر المباراة، إلا إذا لم يبقَ لخصمك سوى ملكه، أو ملك وحصان واحد أو فيل واحد. بهذه القطع لا يمكنه المات، فتنتهي المباراة بالتعادل."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "The bots are Stockfish, set to play weaker on easy and medium. Hard is a tough opponent for most club players, and you can also pick any of its 21 levels yourself."
+      "question": "ما مدى قوة الروبوتات؟",
+      "answer": "الروبوتات هي Stockfish مضبوطًا ليلعب أضعف في السهل والمتوسط. الصعب خصم عنيد لمعظم لاعبي الأندية، ويمكنك أيضًا اختيار أي من مستوياته الواحد والعشرين بنفسك."
     }
   ],
   "ui": {

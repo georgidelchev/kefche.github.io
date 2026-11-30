@@ -3,45 +3,45 @@
   "tagline": "أبقِ الكرة في اللعب ووجّهها بالمضرب وحطّم كل طوبة، مستوى بعد مستوى.",
   "description": "العب محطّم الطوب مجانًا: حطّم الطوب بالكرة والمضرب، والتقط المكافآت واجتز المستويات، وحدك أو مع صديق أو روبوت شريكًا لك.",
   "about": [
-    "Brick Breaker is the classic wall of bricks and a ball. Keep the ball in play with your paddle and send it up into the bricks: where it meets the paddle steers it, straight up from the middle, off to the side from the edges. Break every brick to clear a level; the next one has a new shape, more rows, stronger bricks and a slightly faster ball.",
-    "Plain bricks break at one hit, strong ones (with a frame) at two, and steel ones never break, but a level is clear without them. A broken brick sometimes drops a power-up: catch it with your paddle for a wider paddle, three balls, a slower ball, or a life. You share three lives; lose the last ball and you lose one.",
-    "Play alone or two together, each with a paddle in their half of the bottom: with a bot partner, a friend on the same device, or online. Clear three levels to win, or five or eight if you choose."
+    "«محطّم الطوب» هو الجدار الكلاسيكي من الطوب مع كرة. أبقِ الكرة في اللعب بمضربك وأرسلها إلى الأعلى نحو الطوب: مكان التقائها بالمضرب يوجّهها، مستقيمة إلى الأعلى من الوسط، ومائلة من الأطراف. حطّم كل الطوب لتنهي المستوى؛ للتالي شكل جديد وصفوف أكثر وطوب أمتن وكرة أسرع قليلًا.",
+    "الطوب العادي ينكسر بضربة، والمتين (ذو الإطار) بضربتين، والفولاذي لا ينكسر أبدًا، لكن المستوى ينتهي من دونه. الطوبة المحطمة تُسقط أحيانًا مكافأة: التقطها بمضربك لتحصل على مضرب أعرض أو ثلاث كرات أو كرة أبطأ أو روح. الأرواح ثلاث مشتركة؛ اخسر آخر كرة فتخسر روحًا.",
+    "العب وحدك أو اثنين معًا، لكل منكما مضرب في نصفه من الأسفل: مع شريك روبوت أو صديق على الجهاز نفسه أو عبر الإنترنت. أنهِ ثلاثة مستويات لتفوز، أو خمسة أو ثمانية إن اخترت."
   ],
   "howToPlay": [
-    "Move your paddle with your finger, the mouse or the keys. A touch, a click, Space, Enter or Up sends the ball.",
-    "Meet the ball with the middle of the paddle to send it straight up, or nearer an edge to angle it.",
-    "Break every brick to clear a level. Strong bricks take two hits; steel ones never break, and you don't need to.",
-    "Catch the falling power-ups: arrows widen your paddle, three dots split the ball in three, bars slow it, and a heart is a life.",
-    "Clear the last level to win; lose all your lives and the game is over."
+    "حرّك مضربك بإصبعك أو بالفأرة أو بالمفاتيح. اللمسة أو النقرة أو المسافة أو Enter أو السهم الأعلى تطلق الكرة.",
+    "استقبل الكرة بوسط المضرب لترسلها مستقيمة إلى الأعلى، أو قرب طرفه لتميلها.",
+    "حطّم كل الطوب لتنهي المستوى. المتين يحتاج ضربتين؛ والفولاذي لا ينكسر ولا حاجة إلى كسره.",
+    "التقط المكافآت المتساقطة: الأسهم تعرّض المضرب، والنقاط الثلاث تقسم الكرة ثلاثًا، والخطوط تبطئها، والقلب روح.",
+    "أنهِ المستوى الأخير لتفوز؛ اخسر كل الأرواح فتنتهي اللعبة."
   ],
   "controls": [
-    "Phones and tablets: touch and slide; the paddle follows your finger. Two on one device: each has the half of the screen on their side.",
-    "Mouse: hold the button and move; a click sends the ball.",
-    "Keyboard: A and D or the arrows to move, Space, Enter or Up to send the ball. Two on one device: WASD and Space for the left paddle, the arrows and Enter for the right."
+    "الهواتف والأجهزة اللوحية: المس واسحب؛ يتبع المضرب إصبعك. لاعبان على جهاز واحد: لكل منهما نصف الشاشة من جهته.",
+    "الفأرة: اضغط الزر مطولًا وحرّك؛ النقرة تطلق الكرة.",
+    "لوحة المفاتيح: A وD أو الأسهم للحركة، والمسافة أو Enter أو السهم الأعلى لإطلاق الكرة. لاعبان على جهاز واحد: WASD والمسافة للمضرب الأيسر، والأسهم وEnter للأيمن."
   ],
   "tips": [
-    "Aim for the gaps: a ball that gets above the bricks breaks many at once.",
-    "Use the edges of the paddle to reach the last few bricks.",
-    "Catch three balls and a wide paddle together for a quick clear.",
-    "With a partner, keep to your half; the ball comes to both of you.",
-    "A slow ball is the moment to aim carefully."
+    "صوّب نحو الفجوات: الكرة التي تبلغ ما فوق الطوب تحطّم كثيرًا منه دفعة واحدة.",
+    "استعمل أطراف المضرب لبلوغ آخر الطوبات.",
+    "اجمع ثلاث كرات ومضربًا عريضًا معًا لإنهاء سريع.",
+    "مع شريك، التزم نصفك؛ الكرة تأتي إليكما كليكما.",
+    "الكرة البطيئة هي وقت التصويب بعناية."
   ],
   "faq": [
     {
-      "question": "Is Brick Breaker free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «محطّم الطوب» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Can two people play?",
-      "answer": "Yes, together: each has a paddle in their half of the bottom and you share the lives. On one device, choose Play on this device; online, open a room. A bot can be your partner too."
+      "question": "هل يمكن لشخصين اللعب؟",
+      "answer": "نعم، معًا: لكل منكما مضرب في نصفه من الأسفل وتتقاسمان الأرواح. على جهاز واحد اختر «العب على هذا الجهاز»؛ وعبر الإنترنت افتح غرفة. ويمكن أن يكون الروبوت شريكك أيضًا."
     },
     {
-      "question": "Why won't a brick break?",
-      "answer": "Grey steel bricks never break. You don't need to break them: a level is clear when every other brick is gone."
+      "question": "لماذا لا تنكسر طوبة؟",
+      "answer": "الطوب الفولاذي الرمادي لا ينكسر أبدًا. لا حاجة إلى كسره: ينتهي المستوى حين يختفي كل الطوب الآخر."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "هل يمكنني الإيقاف المؤقت؟",
+      "answer": "وحدك أو على جهاز واحد، نعم، بزر الإيقاف المؤقت. عبر الإنترنت تستمر اللعبة."
     }
   ],
   "ui": {

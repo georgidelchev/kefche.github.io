@@ -3,45 +3,45 @@
   "tagline": "الجميع يعرف المكان إلا الجاسوس. اسألوا وراوغوا وأخرجوه بالتصويت.",
   "description": "العب من هو الجاسوس مجانًا: من 3 إلى 10 لاعبين يعرفون مكانًا سريًا إلا واحدًا. اسألوا وراوغوا وصوّتوا. على جهاز واحد أو عبر الإنترنت.",
   "about": [
-    "Who's the Spy is a party game of questions and bluffing for 3 to 10 players. Everyone is told the same secret location, a beach, a hospital, a submarine, except one player: the spy, who isn't.",
-    "Take turns asking each other questions about the place, in the room's chat or out loud on one device. Answer so the others know you belong, but don't make it easy: the spy is listening, trying to blend in and to work out where you all are. At any moment the spy may stop and name the location; right, the spy wins.",
-    "When everyone is ready, vote in secret for who you think the spy is. Catch them and they still get one guess at the place; vote out anyone else, or tie, and the spy wins. Online, the roles and votes are kept on our server, so nobody can peek."
+    "«من هو الجاسوس» لعبة جماعية من الأسئلة والخداع من 3 إلى 10 لاعبين. يُبلَّغ الجميع بالمكان السري نفسه، شاطئ أو مستشفى أو غواصة، إلا لاعبًا واحدًا: الجاسوس، الذي لا يعرفه.",
+    "تناوبوا على طرح الأسئلة عن المكان، في دردشة الغرفة أو بصوت عالٍ على جهاز واحد. أجب بحيث يعرف الآخرون أنك منهم، لكن لا تجعل الأمر سهلًا: الجاسوس يستمع، ويحاول الاندماج ومعرفة أين أنتم. في أي لحظة يمكن للجاسوس التوقف وتسمية المكان؛ إن أصاب فاز الجاسوس.",
+    "حين يجهز الجميع صوّتوا سرًّا على من تظنونه الجاسوس. إن أمسكتموه فله محاولة واحدة لتخمين المكان؛ وإن أقصيتم غيره أو تعادلت الأصوات فاز الجاسوس. عبر الإنترنت تُحفظ الأدوار والأصوات على خادمنا، فلا يستطيع أحد التلصص."
   ],
   "howToPlay": [
-    "Choose the language of the locations, then Play on this device or create a room. You need at least three people.",
-    "Look at your card: it shows the location, or tells you you're the spy. On one device, pass it around so each person sees their own.",
-    "Ask each other questions in turn, and answer them. Vague enough to fool the spy, clear enough to show you know.",
-    "The spy can name the location at any time: pick it in the list and confirm.",
-    "When you're ready, press Ready to vote. Once everyone is, vote for the spy.",
-    "Caught, the spy gets one last guess at the location."
+    "اختر لغة الأماكن، ثم «العب على هذا الجهاز» أو أنشئ غرفة. تحتاجون ثلاثة أشخاص على الأقل.",
+    "انظر إلى بطاقتك: تُظهر المكان، أو تخبرك أنك الجاسوس. على جهاز واحد مرّروه ليرى كل شخص بطاقته.",
+    "تناوبوا على طرح الأسئلة والإجابة عنها. غامضة بما يكفي لتخدع الجاسوس، وواضحة بما يكفي لتُظهر أنك تعرف.",
+    "يمكن للجاسوس تسمية المكان في أي وقت: يختاره من القائمة ويؤكد.",
+    "حين تكون جاهزًا اضغط «جاهز للتصويت». وحين يجهز الجميع صوّتوا على الجاسوس.",
+    "إن أُمسك الجاسوس فله فرصة أخيرة لتخمين المكان."
   ],
   "controls": [
-    "Phones and tablets: tap the buttons.",
-    "Mouse: click the buttons.",
-    "Keyboard: Tab between the buttons; Enter or Space presses one."
+    "الهواتف والأجهزة اللوحية: انقر الأزرار.",
+    "الفأرة: انقر على الأزرار.",
+    "لوحة المفاتيح: Tab بين الأزرار؛ Enter أو المسافة يضغط أحدها."
   ],
   "tips": [
-    "Ask questions only someone at the location could answer, but don't name it.",
-    "As the spy, give answers that fit many places, and listen for clues.",
-    "A player whose answers are oddly general may be the spy, or just careful.",
-    "The full list of possible locations is on the screen for everyone."
+    "اسأل أسئلة لا يجيب عنها إلا من في المكان، لكن لا تسمّه.",
+    "كجاسوس، أعطِ إجابات تناسب أماكن كثيرة، وأنصت للأدلة.",
+    "اللاعب ذو الإجابات العامة بشكل غريب قد يكون الجاسوس، أو مجرد حذر.",
+    "القائمة الكاملة للأماكن الممكنة ظاهرة على الشاشة للجميع."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل اللعبة مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Why can't I play against bots?",
-      "answer": "Who's the Spy is all about talking and reading people, which bots can't do well. Play with friends on one device, or in a room online."
+      "question": "لماذا لا يمكنني اللعب ضد الروبوتات؟",
+      "answer": "«من هو الجاسوس» قائمة كلها على الحديث وقراءة الناس، وهذا ما لا تجيده الروبوتات. العب مع أصدقاء على جهاز واحد أو في غرفة عبر الإنترنت."
     },
     {
-      "question": "Which languages are there?",
-      "answer": "English and Bulgarian locations for now; more languages are coming."
+      "question": "ما اللغات المتاحة؟",
+      "answer": "أماكن بالإنجليزية والبلغارية حاليًا؛ وستأتي لغات أخرى."
     },
     {
-      "question": "Can anyone see the roles online?",
-      "answer": "No. The location and the spy are kept on our server; your browser learns only your own role."
+      "question": "هل يستطيع أحد رؤية الأدوار عبر الإنترنت؟",
+      "answer": "لا. يُحفظ المكان والجاسوس على خادمنا؛ ولا يعرف متصفحك إلا دورك أنت."
     }
   ],
   "ui": {

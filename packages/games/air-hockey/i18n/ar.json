@@ -3,45 +3,45 @@
   "tagline": "اضرب القرص، ارتدّ به عن الحواف، واحرس مرماك.",
   "description": "العب هوكي الهواء مجانًا في متصفحك: أدخل القرص في مرمى خصمك ضد روبوت أو مع صديق على جهاز لوحي واحد أو عبر الإنترنت. يفوز أول من يصل إلى خمسة.",
   "about": [
-    "Air Hockey is a fast game on a slippery rink. Each player has a mallet and a goal at their end of the rink; the puck glides between them, bouncing off the boards. Drive your mallet into the puck to send it at your rival's goal, and get back to guard your own. Get the puck into your rival's goal to score; the first to five wins, or seven or ten if you choose.",
-    "The puck really glides and bounces: the harder you strike it, the faster it goes, and a shot off the side boards can come at the goal from an angle the defender doesn't expect. You keep to your own half. If the puck sits in one half for eight seconds, it goes over to the other player, so nobody can just hold it.",
-    "Play against a bot of three strengths, lay a tablet flat between two people with a half each, or play online. Online, the match runs on the server so both players see the same puck, and your own mallet answers your finger at once."
+    "هوكي الهواء لعبة سريعة على طاولة زلقة. لكل لاعب مضرب ومرمى في طرفه من الطاولة، والقرص ينزلق بينهما مرتدًا عن الحواف. اضرب القرص بمضربك لترسله نحو مرمى خصمك، ثم عد لتحرس مرماك. أدخل القرص مرمى الخصم لتسجّل؛ يفوز أول من يسجّل خمسة، أو سبعة أو عشرة إن اخترت.",
+    "القرص ينزلق ويرتدّ فعلًا: كلما ضربته بقوة أكبر زادت سرعته، والتسديدة عبر الحافة الجانبية قد تأتي المرمى بزاوية لا يتوقعها المدافع. تبقى في نصفك. إن بقي القرص في نصف واحد ثماني ثوانٍ انتقل إلى اللاعب الآخر، فلا يستطيع أحد الاحتفاظ به.",
+    "العب ضد روبوت بثلاثة مستويات، أو ضع جهازًا لوحيًا بين شخصين لكل منهما نصف، أو العب عبر الإنترنت. عبر الإنترنت تجري المباراة على الخادم ليرى اللاعبان القرص نفسه، ويستجيب مضربك لإصبعك فورًا."
   ],
   "howToPlay": [
-    "Move your mallet with your finger, the mouse held down, or the keys. You keep to your half of the rink.",
-    "Strike the puck into your rival's goal at the far end to score.",
-    "Guard your own goal: stay between the puck and the goal mouth.",
-    "A puck left in one half for eight seconds goes over to the other player.",
-    "The first to five goals wins (or seven or ten, as chosen)."
+    "حرّك مضربك بإصبعك أو بالفأرة مضغوطة أو بالمفاتيح. تبقى في نصفك من الطاولة.",
+    "اضرب القرص نحو مرمى خصمك في الطرف البعيد لتسجّل.",
+    "احرس مرماك: ابقَ بين القرص وفم المرمى.",
+    "القرص الذي يبقى في نصف واحد ثماني ثوانٍ ينتقل إلى اللاعب الآخر.",
+    "يفوز أول من يسجّل خمسة أهداف (أو سبعة أو عشرة حسب الاختيار)."
   ],
   "controls": [
-    "Phones and tablets: touch the rink and drag; your mallet follows your finger. Two on one device: each has the half by their goal.",
-    "Mouse: hold the button down on the rink and move.",
-    "Keyboard: W, A, S and D, or the arrows. Two on one device: WASD for the bottom mallet, the arrows for the top."
+    "الهواتف والأجهزة اللوحية: المس الطاولة واسحب؛ يتبع مضربك إصبعك. لاعبان على جهاز واحد: لكل منهما النصف القريب من مرماه.",
+    "الفأرة: اضغط الزر مطولًا على الطاولة وحرّك.",
+    "لوحة المفاتيح: W وA وS وD أو الأسهم. لاعبان على جهاز واحد: WASD للمضرب السفلي والأسهم للعلوي."
   ],
   "tips": [
-    "Strike through the puck, not at it: the faster your mallet is moving, the harder the shot.",
-    "Aim off a side board: a banked shot comes at the goal from an angle.",
-    "After a shot, get back in front of your goal.",
-    "Meet a fast puck square on, between it and your goal.",
-    "Don't trap the puck in a corner: you can't strike it from there."
+    "اضرب عبر القرص لا عليه فقط: كلما أسرع مضربك اشتدت التسديدة.",
+    "صوّب نحو حافة جانبية: التسديدة المرتدة تأتي المرمى بزاوية.",
+    "بعد التسديد عد إلى أمام مرماك.",
+    "استقبل القرص السريع مواجهةً، بينه وبين مرماك.",
+    "لا تحبس القرص في زاوية: لا يمكنك ضربه من هناك."
   ],
   "faq": [
     {
-      "question": "Is Air Hockey free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة هوكي الهواء مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Can two people play on one device?",
-      "answer": "Yes. Choose Play on this device and lay a tablet flat between you: each player takes the half by their own goal (or WASD and the arrows on a keyboard)."
+      "question": "هل يمكن لشخصين اللعب على جهاز واحد؟",
+      "answer": "نعم. اختر «العب على هذا الجهاز» وضع جهازًا لوحيًا مسطّحًا بينكما: يأخذ كل لاعب النصف القريب من مرماه (أو WASD والأسهم على لوحة مفاتيح)."
     },
     {
-      "question": "Why did the puck change sides by itself?",
-      "answer": "A puck kept in one half for eight seconds goes over to the other player, as at a real table, so nobody can hold it forever."
+      "question": "لماذا انتقل القرص إلى الجهة الأخرى وحده؟",
+      "answer": "القرص الذي يُحتفظ به في نصف واحد ثماني ثوانٍ ينتقل إلى اللاعب الآخر، كما على طاولة حقيقية، حتى لا يحتفظ به أحد إلى الأبد."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against a bot or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "هل يمكنني الإيقاف المؤقت؟",
+      "answer": "ضد روبوت أو على جهاز واحد، نعم، بزر الإيقاف المؤقت. عبر الإنترنت تستمر المباراة."
     }
   ],
   "ui": {

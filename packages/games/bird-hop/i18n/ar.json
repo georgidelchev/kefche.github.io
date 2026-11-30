@@ -3,45 +3,45 @@
   "tagline": "انقر لتقفز عبر الفجوات. إلى أي مدى ستطير؟",
   "description": "العب العصفور القافز مجانًا في متصفحك: انقر ليقفز العصفور الصغير عبر الفجوات أطول مدة ممكنة، وحدك لرقمك القياسي أو في سباق مع طيور أشباح.",
   "about": [
-    "Bird Hop is a one-button flight. A small round bird flies steadily forward, gravity pulls it down, and every tap gives it a quick hop upwards. Columns stand in the way, each with a gap, and every gap you fly through scores a point. Touch a column or the ground and the flight is over.",
-    "The gaps start wide and slowly close up as you go, and each one sits at a different height, so the rhythm keeps changing. The trick is small, well-timed hops rather than many: the bird rises quickly and falls faster the longer it drops.",
-    "Fly alone to beat your best, or race up to seven friends online. In a race everyone flies the very same gaps at the same moment, and the other racers appear as see-through ghost birds beside yours, so you can see who's ahead. When everyone has crashed, or the time runs out, the most gaps wins."
+    "«العصفور القافز» طيران بزر واحد. عصفور صغير مستدير يطير إلى الأمام بثبات، والجاذبية تشدّه إلى الأسفل، وكل نقرة تمنحه قفزة قصيرة إلى الأعلى. تعترض طريقه أعمدة في كل منها فجوة، وكل فجوة تعبرها تمنحك نقطة. المس عمودًا أو الأرض فينتهي الطيران.",
+    "تبدأ الفجوات واسعة ثم تضيق تدريجيًا، وكل منها على ارتفاع مختلف، فيتغير الإيقاع دائمًا. السر في قفزات صغيرة محسوبة التوقيت لا في كثرتها: العصفور يصعد بسرعة ويسقط أسرع كلما طال سقوطه.",
+    "طِر وحدك لتحطم رقمك القياسي، أو سابق حتى سبعة أصدقاء عبر الإنترنت. في السباق يطير الجميع عبر الفجوات نفسها في اللحظة نفسها، ويظهر المتسابقون الآخرون عصافيرَ أشباحًا شفافة بجانب عصفورك، فترى من في المقدمة. حين يصطدم الجميع أو ينتهي الوقت، يفوز صاحب أكثر الفجوات."
   ],
   "howToPlay": [
-    "Tap the screen, click, or press Space or the Up arrow to hop.",
-    "Alone, your first hop starts the flight. In a race, everyone sets off together.",
-    "Fly through the gaps in the columns: each one scores a point.",
-    "Hitting a column or the ground ends your flight. The sky stops you but doesn't end it.",
-    "In a race, the most gaps wins. Ghost birds show where the other racers are."
+    "انقر على الشاشة أو اضغط المسافة أو السهم الأعلى لتقفز.",
+    "وحدك، تبدأ قفزتك الأولى الطيران. في السباق ينطلق الجميع معًا.",
+    "طِر عبر الفجوات في الأعمدة: كل واحدة بنقطة.",
+    "الاصطدام بعمود أو بالأرض ينهي طيرانك. السماء توقفك لكنها لا تنهيه.",
+    "في السباق يفوز صاحب أكثر الفجوات. العصافير الأشباح تُظهر أماكن المتسابقين الآخرين."
   ],
   "controls": [
-    "Phones and tablets: tap anywhere on the game to hop.",
-    "Mouse: click on the game to hop.",
-    "Keyboard: Space, the Up arrow or W hops."
+    "الهواتف والأجهزة اللوحية: انقر في أي مكان من اللعبة لتقفز.",
+    "الفأرة: انقر على اللعبة لتقفز.",
+    "لوحة المفاتيح: المسافة أو السهم الأعلى أو W للقفز."
   ],
   "tips": [
-    "Hop a little before you need to: the bird rises for a moment after each hop, then falls faster and faster.",
-    "Aim to pass each gap low and rising rather than high and falling.",
-    "Don't tap too fast: two quick hops shoot the bird into the column above.",
-    "The gaps narrow over the first 30 or so; after that they stay the same size.",
-    "In a race, ignore the ghosts when a gap is close. They can't touch you."
+    "اقفز قبل الحاجة بقليل: يصعد العصفور لحظة بعد كل قفزة ثم يسقط أسرع فأسرع.",
+    "حاول عبور كل فجوة منخفضًا وصاعدًا لا مرتفعًا وهابطًا.",
+    "لا تنقر بسرعة زائدة: قفزتان سريعتان تقذفان العصفور في العمود العلوي.",
+    "تضيق الفجوات على امتداد الثلاثين الأولى تقريبًا، ثم يبقى حجمها ثابتًا.",
+    "في السباق تجاهل الأشباح حين تقترب فجوة. لا تستطيع لمسك."
   ],
   "faq": [
     {
-      "question": "Is Bird Hop free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «العصفور القافز» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Do the ghost birds get in my way?",
-      "answer": "No. They only show where the other racers are; nothing touches you but the columns and the ground."
+      "question": "هل تعترض العصافيرُ الأشباح طريقي؟",
+      "answer": "لا. هي تُظهر فقط أماكن المتسابقين الآخرين؛ لا يلمسك سوى الأعمدة والأرض."
     },
     {
-      "question": "Is every race the same course?",
-      "answer": "Every racer in one race flies exactly the same gaps. A new race, or a new flight alone, brings new ones."
+      "question": "هل كل سباق بالمسار نفسه؟",
+      "answer": "كل متسابقي السباق الواحد يطيرون عبر الفجوات نفسها تمامًا. السباق الجديد أو الطيران الجديد وحدك يأتي بفجوات جديدة."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the flight waits. In a race the clock keeps running for everyone."
+      "question": "هل يمكنني الإيقاف المؤقت؟",
+      "answer": "وحدك، نعم: استعمل زر الإيقاف المؤقت، أو انتقل إلى تبويب آخر فينتظرك الطيران. في السباق يستمر الوقت للجميع."
     }
   ],
   "ui": {

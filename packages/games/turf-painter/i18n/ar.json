@@ -3,51 +3,51 @@
   "tagline": "ارسم حلقة من أرضك وأغلقها لتأخذ كل ما بداخلها.",
   "description": "العب رسّام الأرض مجانًا: اخرج من أرضك وارسم حلقة وأغلقها لتأخذ الأرض بداخلها، واقطع منافسيك بعبور أثرهم. عبر الإنترنت أو وحدك.",
   "about": [
-    "Turf Painter is an arena game for everyone at once, on a square of ground seen from above. You start with a small patch of your own. Leave it and you paint a trail behind you; come back onto your ground and the trail, and everything it closes in, becomes yours. The players with the most land rise to the top of the live board.",
-    "Out on the open ground you're at risk: anyone who runs into your trail before you're home cuts you off, and your land is lost. The same goes for you: cross a rival's trail and they're out. Your own trail stops you too, and so does the edge. Hold the sprint button to move faster for a moment, to get home or to catch someone.",
-    "Each life is a game. When you're cut off, you see how much land you held, how many players you cut off and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "«رسّام الأرض» لعبة ساحة للجميع في وقت واحد، على مربع من الأرض يُرى من الأعلى. تبدأ برقعة صغيرة لك. اخرج منها فترسم أثرًا خلفك؛ وعُد إلى أرضك فيصير الأثر، مع كل ما يحيط به، لك. أصحاب الأرض الأكبر يصعدون إلى قمة اللوحة الحية.",
+    "في الأرض المكشوفة أنت في خطر: أي أحد يعبر أثرك قبل أن تعود إلى بيتك يقطعك، فتضيع أرضك. والأمر نفسه لك: اعبر أثر منافس فيخرج. أثرك نفسه يوقفك أيضًا، وكذلك الحافة. اضغط زر الاندفاع مطولًا لتسرع لحظة، لتعود إلى البيت أو لتلحق بأحد.",
+    "كل حياة لعبة. حين تُقطع ترى كم أرضًا كانت لك، وكم لاعبًا قطعت، وكم صمدت، وتعود بعد لحظة. العب عبر الإنترنت في ساحة مع أشخاص آخرين، أو في ساحة فردية مع روبوتات على هذا الجهاز. لا حاجة إلى حساب: يختار الضيوف اسمًا ويلعبون فورًا."
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer off your ground to paint a trail, and come back to it to claim the trail and everything it closes in.",
-    "Cross a rival's trail to cut them off; if anyone crosses yours before you're home, you're out.",
-    "Don't run into your own trail or the edge.",
-    "Hold sprint to move faster for a moment; it charges back up.",
-    "When you're out, press Play again for a new life."
+    "اختر الساحة عبر الإنترنت أو الساحة الفردية.",
+    "اخرج من أرضك لترسم أثرًا، وعُد إليها لتأخذ الأثر وكل ما يحيط به.",
+    "اعبر أثر منافس لتقطعه؛ وإن عبر أحد أثرك قبل عودتك خرجت.",
+    "لا تصطدم بأثرك ولا بالحافة.",
+    "اضغط الاندفاع مطولًا لتسرع لحظة؛ ثم يعيد شحن نفسه.",
+    "حين تخرج اضغط «العب مرة أخرى» لحياة جديدة."
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and hold the sprint button. The gear button lets you move the sprint button or switch to left-handed mode.",
-    "Mouse: steer toward the pointer; hold the mouse button to sprint.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to sprint.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so you keep moving."
+    "الهواتف والأجهزة اللوحية: اسحب في أي مكان للتوجيه، واضغط زر الاندفاع مطولًا. زر الترس يتيح نقل زر الاندفاع أو التبديل إلى وضع اليد اليسرى.",
+    "الفأرة: وجّه نحو المؤشر؛ واضغط زر الفأرة مطولًا للاندفاع.",
+    "لوحة المفاتيح: الأسهم أو W وA وS وD للتوجيه، واضغط المسافة مطولًا للاندفاع.",
+    "مفتاح Escape يفتح قائمة الإيقاف المؤقت. عبر الإنترنت لا تتوقف الساحة، فتواصل الحركة."
   ],
   "tips": [
-    "Small loops are safe; big ones claim more but leave you open longer.",
-    "Paint along the edge of your ground, so home is never far.",
-    "Watch the heads near your trail: if one gets close, go home now.",
-    "Sprint to close a loop before a rival reaches your trail, or to catch theirs.",
-    "Claiming a rival's land shrinks them, too: paint into their ground."
+    "الحلقات الصغيرة آمنة؛ والكبيرة تكسب أكثر لكنها تعرّضك أطول.",
+    "ارسم على امتداد حافة أرضك، فلا يكون البيت بعيدًا أبدًا.",
+    "راقب الرؤوس قرب أثرك: إن اقترب أحدها فعد إلى البيت الآن.",
+    "اندفع لتغلق حلقة قبل أن يبلغ منافس أثرك، أو لتلحق بأثره.",
+    "أخذ أرض منافس يقلّصه أيضًا: ارسم داخل أرضه."
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the most-land board."
+      "question": "هل أحتاج إلى حساب للعب عبر الإنترنت؟",
+      "answer": "لا. يختار الضيوف اسمًا ويلعبون فورًا. مع حساب تُحسب حياتك عبر الإنترنت أيضًا في إحصاءاتك وخبرتك ولوحة أكبر أرض."
     },
     {
-      "question": "Who are the other players?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "من اللاعبون الآخرون؟",
+      "answer": "أشخاص يلعبون عبر الإنترنت، وروبوتات تُبقي كل ساحة نشطة. الروبوتات معلّمة في قائمة أفضل 10."
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The most land you hold at once in one life in the online arena, in squares. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "ما الذي يُحسب في لوحة الصدارة؟",
+      "answer": "أكبر أرض تملكها في وقت واحد في حياة واحدة في الساحة عبر الإنترنت، بالخانات. الحيوات الفردية تُحسب في إحصاءاتك وخبرتك، لا في لوحة الصدارة."
     },
     {
-      "question": "Why do other players sometimes seem a little behind?",
-      "answer": "Online, others are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps you in play for five seconds."
+      "question": "لماذا يبدو اللاعبون الآخرون متأخرين قليلًا أحيانًا؟",
+      "answer": "عبر الإنترنت يُرسم الآخرون متأخرين جزءًا من الثانية لتبقى حركتهم سلسة. إن انقطع اتصالك تعيد اللعبة الاتصال وحدها وتُبقيك في اللعب خمس ثوانٍ."
     },
     {
-      "question": "Is Turf Painter free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "هل لعبة «رسّام الأرض» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات."
     }
   ],
   "ui": {

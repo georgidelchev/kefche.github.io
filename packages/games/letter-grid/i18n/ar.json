@@ -3,50 +3,50 @@
   "tagline": "صِل الحروف المتجاورة في كلمات قبل انتهاء الوقت.",
   "description": "العب شبكة الحروف مجانًا: جد كلمات بوصل الحروف المتجاورة في شبكة 4 × 4 أو 5 × 5 خلال ثلاث دقائق. بالإنجليزية أو البلغارية.",
   "about": [
-    "Letter Grid gives you a square of letters and three minutes. Find words by joining letters that touch: across, up and down, or diagonally, using each square at most once in a word. Every word needs three letters or more and has to be in the game's dictionary.",
-    "Longer words are worth more: three or four letters score one point, five letters two, six letters three, seven letters five, and eight or more eleven. A 5 × 5 grid holds far more words than a 4 × 4, and every grid is checked before you see it to make sure there's plenty to find.",
-    "When the time is up you see your score and the words you could have found. Play in English or Bulgarian, keep your best for each size on this device, or race friends online on the very same grid."
+    "تمنحك «شبكة الحروف» مربعًا من الحروف وثلاث دقائق. جد كلمات بوصل حروف متلامسة: أفقيًا أو عموديًا أو قطريًا، مستعملًا كل خانة مرة واحدة على الأكثر في الكلمة. كل كلمة تحتاج ثلاثة حروف فأكثر ويجب أن تكون في قاموس اللعبة.",
+    "الكلمات الأطول أثمن: ثلاثة أو أربعة حروف بنقطة، وخمسة بنقطتين، وستة بثلاث، وسبعة بخمس، وثمانية فأكثر بإحدى عشرة. شبكة 5 × 5 تحوي كلمات أكثر بكثير من 4 × 4، وتُفحص كل شبكة قبل أن تراها لضمان وجود الكثير مما تجده.",
+    "حين ينتهي الوقت ترى نتيجتك والكلمات التي كان يمكنك إيجادها. العب بالإنجليزية أو البلغارية، واحتفظ بأفضل نتيجة لكل حجم على هذا الجهاز، أو سابق أصدقاءك عبر الإنترنت على الشبكة نفسها تمامًا."
   ],
   "howToPlay": [
-    "Choose a size. The grid appears and three minutes begin.",
-    "Build a word from touching letters: tap them one after another, drag through them, or type it.",
-    "Press Enter to send it. A word counts if it's in the dictionary, has three letters or more, and you haven't found it already.",
-    "Longer words score more, up to eleven points for eight letters or more.",
-    "When time runs out you see your points and words you missed."
+    "اختر حجمًا. تظهر الشبكة وتبدأ ثلاث دقائق.",
+    "كوّن كلمة من حروف متلامسة: انقرها واحدًا تلو الآخر، أو اسحب عليها، أو اكتبها.",
+    "اضغط Enter لإرسالها. تُقبل الكلمة إن كانت في القاموس ومن ثلاثة حروف فأكثر ولم تجدها من قبل.",
+    "الكلمات الأطول تمنح أكثر، حتى إحدى عشرة نقطة لثمانية حروف فأكثر.",
+    "حين ينتهي الوقت ترى نقاطك والكلمات التي فاتتك."
   ],
   "controls": [
-    "Phones and tablets: tap touching letters one after another, or drag through them; lifting your finger sends the word.",
-    "Mouse: click or drag through the letters.",
-    "Keyboard: type the word (its path lights up), Backspace to take a letter back, Enter to send it.",
-    "Tap the last letter again to send a tapped word. Pause from the bar above; paused time doesn't count."
+    "الهواتف والأجهزة اللوحية: انقر حروفًا متلامسة واحدًا تلو الآخر، أو اسحب عليها؛ رفع إصبعك يرسل الكلمة.",
+    "الفأرة: انقر الحروف أو اسحب عليها.",
+    "لوحة المفاتيح: اكتب الكلمة (يضيء مسارها)، ومفتاح الحذف يعيد حرفًا، وEnter يرسلها.",
+    "انقر الحرف الأخير مجددًا لإرسال كلمة كوّنتها بالنقر. أوقف مؤقتًا من الشريط أعلاه؛ وقت الإيقاف لا يُحسب."
   ],
   "tips": [
-    "Look for common pieces first: TH, ING, ER and ED appear in many words.",
-    "Plurals count: if you find a word, try adding S.",
-    "Long words are worth much more, so look for them once the short ones dry up.",
-    "Work around the grid one letter at a time, seeing what words start there.",
-    "The 5 × 5 grid rewards patience: there are often more than two hundred words in it."
+    "ابحث أولًا عن المقاطع الشائعة: في الإنجليزية تظهر TH وING وER وED في كلمات كثيرة.",
+    "صيغ الجمع تُقبل: إن وجدت كلمة فجرّب إضافة S.",
+    "الكلمات الطويلة أثمن بكثير، فابحث عنها حين تنضب القصيرة.",
+    "تجوّل في الشبكة حرفًا حرفًا، ناظرًا إلى الكلمات التي تبدأ من كل حرف.",
+    "شبكة 5 × 5 تكافئ الصبر: غالبًا فيها أكثر من مئتي كلمة."
   ],
   "faq": [
     {
-      "question": "Is Letter Grid free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «شبكة الحروف» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Can I use a letter twice in one word?",
-      "answer": "Only if it appears twice in the grid: each square can be used once in a word."
+      "question": "هل يمكنني استعمال حرف مرتين في كلمة واحدة؟",
+      "answer": "فقط إن ظهر مرتين في الشبكة: كل خانة تُستعمل مرة واحدة في الكلمة."
     },
     {
-      "question": "Do diagonal letters count as touching?",
-      "answer": "Yes. Every square touches up to eight others: across, up and down, and diagonally."
+      "question": "هل الحروف القطرية متلامسة؟",
+      "answer": "نعم. كل خانة تلامس حتى ثماني خانات: أفقيًا وعموديًا وقطريًا."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "question": "بأي لغات يمكنني اللعب؟",
+      "answer": "حاليًا بالإنجليزية والبلغارية. ستأتي لغات أخرى مع قواميسها."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid at the same moment. The most points after three minutes wins."
+      "question": "كيف تجري السباقات؟",
+      "answer": "يحصل كل من في الغرفة على الشبكة نفسها في اللحظة نفسها. يفوز صاحب أكثر النقاط بعد ثلاث دقائق."
     }
   ],
   "ui": {

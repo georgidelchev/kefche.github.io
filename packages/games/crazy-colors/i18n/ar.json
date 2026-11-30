@@ -3,49 +3,49 @@
   "tagline": "طابِق اللون أو الرمز، وكن أول من يفرغ يده.",
   "description": "العب الألوان المجنونة مجانًا في متصفحك: طابِق الألوان والرموز والعب الأوراق الجوكر وكن أول من ينهي. ضد روبوتات أو على جهاز واحد أو عبر الإنترنت.",
   "about": [
-    "Crazy Colors is kefche's own take on a family of card games played all over the world, the one Crazy Eights belongs to. Everyone starts with seven cards, and the goal is simple: be the first to get rid of all of them. On your turn you play a card that matches the top card of the pile, by colour or by symbol.",
-    "The deck is ours: four colours, each with its own shape, so the cards read just as well for colour-blind players. Each colour has numbers from 1 to 9 and three action cards. Skip passes over the next player, Turn reverses the order of play, and +2 makes the next player draw two cards and miss their turn. Wild cards go on anything and let you name the next colour.",
-    "When you can't play, or would rather not, draw a card: if it fits you may play it at once, or keep it. Play with 2 to 8 players, against bots on three levels, with friends passing one device, or online, where hands are dealt on our server so no one can see yours. Choose 7 cards for a full game or 5 for a quick one."
+    "«الألوان المجنونة» نسخة kefche من عائلة ألعاب ورق تُلعب في العالم كله، وهي عائلة «الثمانيات المجنونة». يبدأ الجميع بسبع بطاقات، والهدف بسيط: كن أول من يتخلص منها كلها. في دورك تلعب بطاقة تطابق البطاقة العليا في الكومة باللون أو بالرمز.",
+    "الورق من تصميمنا: أربعة ألوان، لكل منها شكله، لتُقرأ البطاقات بالسهولة نفسها لأصحاب عمى الألوان. في كل لون أرقام من 1 إلى 9 وثلاث بطاقات أفعال. «تخطَّ» تتجاوز اللاعب التالي، و«اعكس» تعكس ترتيب اللعب، و«+2» تجعل اللاعب التالي يسحب بطاقتين ويفقد دوره. الجوكر يوضع على أي بطاقة ويتيح لك تسمية اللون التالي.",
+    "حين لا تستطيع اللعب أو لا تريده، اسحب بطاقة: إن ناسبت يمكنك لعبها فورًا أو الاحتفاظ بها. العب من 2 إلى 8 لاعبين، ضد روبوتات بثلاثة مستويات، أو مع أصدقاء بتمرير جهاز واحد، أو عبر الإنترنت حيث تُوزَّع الأيدي على خادمنا فلا يرى أحد يدك. اختر 7 بطاقات للعبة كاملة أو 5 للعبة سريعة."
   ],
   "howToPlay": [
-    "Choose 7 or 5 cards a hand, then Play vs bots or Play on this device. One card is turned up to start the pile.",
-    "On your turn, play a card of the same colour or the same symbol as the top card. A Wild goes on anything: then choose the next colour.",
-    "Skip passes over the next player. Turn reverses the order of play (with two players, you go again). +2 makes the next player draw two cards and miss their turn.",
-    "If you can't or don't want to play, tap the pile to draw a card. If it fits, you may play it; otherwise keep it, and your turn ends.",
-    "The first player to play their last card wins."
+    "اختر 7 أو 5 بطاقات لكل يد، ثم «العب ضد الروبوتات» أو «العب على هذا الجهاز». تُقلب بطاقة لتبدأ الكومة.",
+    "في دورك العب بطاقة من اللون نفسه أو الرمز نفسه للبطاقة العليا. الجوكر يوضع على أي شيء: ثم اختر اللون التالي.",
+    "«تخطَّ» تتجاوز اللاعب التالي. «اعكس» تعكس الترتيب (مع لاعبين تلعب مجددًا). «+2» تجعل اللاعب التالي يسحب بطاقتين ويفقد دوره.",
+    "إن لم تستطع اللعب أو لم ترده، انقر الكومة لتسحب بطاقة. إن ناسبت يمكنك لعبها؛ وإلا احتفظ بها وينتهي دورك.",
+    "يفوز أول لاعب يلعب آخر بطاقة له."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Tap the face-down pile to draw.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter to play. Tab reaches the pile and the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "الهواتف والأجهزة اللوحية: انقر على بطاقة لرفعها ثم مجددًا للعبها، أو اسحبها إلى الأعلى. انقر الكومة المقلوبة لتسحب.",
+    "الفأرة: انقر على بطاقة للعبها.",
+    "لوحة المفاتيح: تنقّل في يدك بالأسهم واضغط Enter للعب. Tab يصل إلى الكومة والأزرار.",
+    "على جهاز واحد تغطي الشاشة يدك بين الأدوار: مرّر الجهاز، ثم ينقر اللاعب التالي ليرى يده."
   ],
   "tips": [
-    "Keep your Wilds for when nothing else fits: they always do.",
-    "When you name a colour, choose the one you hold most of.",
-    "Save Skip and +2 for a player who is close to going out.",
-    "Watch how many cards the others hold: a player with one card left is about to win."
+    "احتفظ بالجوكر لحين لا يناسب شيء آخر: إنه يناسب دائمًا.",
+    "حين تسمّي لونًا، اختر اللون الذي تملك منه أكثر.",
+    "احتفظ بـ«تخطَّ» و«+2» للاعب يقترب من الانتهاء.",
+    "راقب كم بطاقة لدى الآخرين: لاعب ببطاقة واحدة على وشك الفوز."
   ],
   "faq": [
     {
-      "question": "Is Crazy Colors free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «الألوان المجنونة» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Is this Crazy Eights?",
-      "answer": "It belongs to the same family: match the colour or the symbol, and Wild cards change the colour. The deck, the names and the cards are kefche's own."
+      "question": "هل هذه «الثمانيات المجنونة»؟",
+      "answer": "إنها من العائلة نفسها: طابِق اللون أو الرمز، والجوكر يغيّر اللون. الورق والأسماء والبطاقات خاصة بـ kefche."
     },
     {
-      "question": "Can I draw a card even if I could play?",
-      "answer": "Yes. Drawing is always allowed. If the card you draw fits, you may play it straight away, or keep it."
+      "question": "هل يمكنني سحب بطاقة حتى لو استطعت اللعب؟",
+      "answer": "نعم. السحب مسموح دائمًا. إن ناسبت البطاقة المسحوبة يمكنك لعبها فورًا أو الاحتفاظ بها."
     },
     {
-      "question": "What happens when the draw pile runs out?",
-      "answer": "The played cards, except the top one, are shuffled to make a new draw pile."
+      "question": "ماذا يحدث حين تنفد كومة السحب؟",
+      "answer": "تُخلط البطاقات الملعوبة، عدا العليا، لتكوين كومة سحب جديدة."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and how many cards the others hold."
+      "question": "هل يرى اللاعبون الآخرون أوراقي عبر الإنترنت؟",
+      "answer": "لا. عبر الإنترنت يُوزَّع الورق على خادمنا، الذي لا يرسل إلى كل لاعب إلا يده وعدد بطاقات الآخرين."
     }
   ],
   "ui": {

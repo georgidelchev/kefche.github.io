@@ -3,50 +3,50 @@
   "tagline": "خمّن الكلمة حرفًا حرفًا قبل أن تكتمل المشنقة.",
   "description": "العب المشنقة مجانًا: خمّن كلمات من حزم مواضيع وحدك، أو مع أصدقائك على جهاز واحد أو عبر الإنترنت، أو ضعوا الكلمات لبعضكم.",
   "about": [
-    "Hangman is the classic word-guessing game. A word is hidden behind blank tiles; guess it one letter at a time. Every right letter appears in its places, every wrong one adds a part to the gallows, and six wrong letters lose the word.",
-    "Play alone against the gallows with words from eight themes, such as animals, food or music, and the theme shown as a clue. Or play with friends on one device or online: take turns guessing, score a point for every time your letter appears, and three more for revealing the last letter.",
-    "In versus mode, each player sets a word for the others to guess. Set words must be real words from the dictionary, four to twelve letters long, and the setter scores for every wrong guess and three more if the word survives. Hangman is played in English and Bulgarian."
+    "«المشنقة» لعبة تخمين الكلمات الكلاسيكية. تختبئ كلمة خلف خانات فارغة؛ خمّنها حرفًا حرفًا. كل حرف صحيح يظهر في أماكنه، وكل خطأ يضيف جزءًا إلى المشنقة، وستة حروف خاطئة تخسر الكلمة.",
+    "العب وحدك ضد المشنقة بكلمات من ثمانية مواضيع، مثل الحيوانات أو الطعام أو الموسيقى، والموضوع تلميح. أو العب مع أصدقاء على جهاز واحد أو عبر الإنترنت: خمّنوا بالتناوب، وسجّلوا نقطة كلما ظهر حرفكم، وثلاثًا إضافية لكشف الحرف الأخير.",
+    "في وضع المبارزة يقترح كل لاعب كلمة ليخمّنها الآخرون. يجب أن تكون الكلمات المقترحة كلمات حقيقية من القاموس، من أربعة إلى اثني عشر حرفًا، ويسجّل صاحبها عن كل خطأ وثلاثًا إضافية إن صمدت الكلمة. تُلعب «المشنقة» بالإنجليزية والبلغارية."
   ],
   "howToPlay": [
-    "Choose the language of the words, how many words, and whether to use the themed packs or set words for each other.",
-    "On your turn, pick a letter. If it's in the word, it shows in every place it appears and you guess again.",
-    "If it isn't, a part is added to the gallows and the turn passes on. Six wrong letters and the word is lost.",
-    "With others, a right letter scores a point for each time it appears, and revealing the last letter scores three more.",
-    "In versus, the setter scores a point for each wrong letter and three if the word survives. The most points win."
+    "اختر لغة الكلمات وعدد الكلمات، وهل تستعمل حزم المواضيع أو يقترح اللاعبون الكلمات.",
+    "في دورك اختر حرفًا. إن كان في الكلمة ظهر في كل أماكنه ولعبت مجددًا.",
+    "وإلا يُضاف جزء إلى المشنقة وينتقل الدور. بستة حروف خاطئة تضيع الكلمة.",
+    "مع عدة لاعبين، الحرف الصحيح يساوي نقطة لكل ظهور، وكشف الحرف الأخير ثلاثًا إضافية.",
+    "في المبارزة يسجّل صاحب الكلمة نقطة عن كل حرف خاطئ، وثلاثًا إن صمدت. يفوز صاحب أكثر النقاط."
   ],
   "controls": [
-    "Phones and tablets: tap the letters on the on-screen keyboard.",
-    "Keyboard: type a letter. In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Bulgarian has two on-screen layouts, phonetic and БДС; the choice is kept on this device.",
-    "To set a word in versus, type it in the box and press Enter."
+    "الهواتف والأجهزة اللوحية: انقر الحروف على لوحة المفاتيح على الشاشة.",
+    "لوحة المفاتيح: اكتب حرفًا. بالبلغارية، لوحة المفاتيح بلا حروف كيريلية تكتب صوتيًا (A تعطي А).",
+    "للبلغارية تخطيطان على الشاشة، صوتي وБДС؛ ويُحفظ اختيارك على هذا الجهاز.",
+    "لاقتراح كلمة في المبارزة اكتبها في الحقل واضغط Enter."
   ],
   "tips": [
-    "Start with common letters: in English E, A, I, O, S, R and T.",
-    "Use the theme: a five-letter animal narrows things down fast.",
-    "Look at the shape: a word ending in a double letter or with one vowel left often has only a few answers.",
-    "In versus, set words with rare letters (J, Q, X, Z) and few vowels.",
-    "Short words are harder than long ones: there are fewer letters to find and many possible answers."
+    "ابدأ بالحروف الشائعة: في الإنجليزية E وT وA وO وI وN.",
+    "استعمل الموضوع: حيوان من خمسة حروف يضيّق الاحتمالات بسرعة.",
+    "انظر إلى الشكل: كلمة تنتهي بحرف مضاعف أو ينقصها حرف علة واحد لها غالبًا إجابات قليلة.",
+    "في المبارزة اقترح كلمات بحروف نادرة (J وK وW وX وZ) وحروف علة قليلة.",
+    "الكلمات القصيرة أصعب من الطويلة: حروف أقل للعثور عليها وإجابات ممكنة كثيرة."
   ],
   "faq": [
     {
-      "question": "Is Hangman free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «المشنقة» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "How many wrong guesses do I get?",
-      "answer": "Six. Each wrong letter adds a part to the gallows: head, body, two arms and two legs."
+      "question": "كم خطأ مسموح لي؟",
+      "answer": "ستة. كل حرف خاطئ يضيف جزءًا إلى المشنقة: الرأس والجسم وذراعين وساقين."
     },
     {
-      "question": "Can I set any word in versus?",
-      "answer": "It has to be a real word from the game's dictionary in that language, four to twelve letters, and not an offensive word."
+      "question": "هل يمكنني اقتراح أي كلمة في المبارزة؟",
+      "answer": "يجب أن تكون كلمة حقيقية من قاموس اللعبة في تلك اللغة، من أربعة إلى اثني عشر حرفًا، وغير مسيئة."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their word packs."
+      "question": "بأي لغات يمكنني اللعب؟",
+      "answer": "حاليًا بالإنجليزية والبلغارية. ستأتي لغات أخرى مع حزم كلماتها."
     },
     {
-      "question": "How do I win alone?",
-      "answer": "Solve more than half of the words in the game."
+      "question": "كيف أفوز وحدي؟",
+      "answer": "خمّن أكثر من نصف كلمات اللعبة."
     }
   ],
   "ui": {

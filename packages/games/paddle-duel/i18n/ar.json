@@ -3,45 +3,45 @@
   "tagline": "مضربان وكرة واحدة. أبقِها في اللعب ومرّرها من خصمك.",
   "description": "العب مبارزة المضارب مجانًا في متصفحك: المبارزة الكلاسيكية بالمضارب والكرة ضد روبوت أو مع صديق على جهاز واحد أو عبر الإنترنت. يفوز أول من يصل إلى خمس.",
   "about": [
-    "Paddle Duel is the classic duel of two paddles and a ball. Your paddle is at the bottom of the court, your rival's at the top. Slide yours left and right to send the ball back; let it past and your rival scores. The first to five points wins the match, or seven or eleven if you choose.",
-    "Where the ball meets your paddle decides where it goes: in the middle and it flies straight back, near an edge and it's sent off at a sharp angle, bouncing off the side walls. Every return makes the ball a little faster, so long rallies get hard to keep up with.",
-    "Play against a bot of three strengths, share a phone or tablet with a friend (one at each end), or play online. Online, the match runs on the server so both of you see the same ball, and your own paddle answers your finger at once."
+    "«مبارزة المضارب» هي المبارزة الكلاسيكية بمضربين وكرة. مضربك في أسفل الملعب، ومضرب منافسك في أعلاه. حرّك مضربك يسارًا ويمينًا لتعيد الكرة؛ دعها تمرّ فيسجّل منافسك. يفوز بالمباراة أول من يبلغ خمس نقاط، أو سبعًا أو إحدى عشرة إن اخترت.",
+    "مكان التقاء الكرة بمضربك يحدد وجهتها: من الوسط تعود مستقيمة، ومن قرب الطرف تنطلق بزاوية حادة وترتدّ عن الجدارين الجانبيين. كل إرجاع يسرّع الكرة قليلًا، فيصعب مجاراة التبادلات الطويلة.",
+    "العب ضد روبوت بثلاثة مستويات، أو تشارك هاتفًا أو جهازًا لوحيًا مع صديق (واحد في كل طرف)، أو العب عبر الإنترنت. عبر الإنترنت تجري المباراة على الخادم ليرى اللاعبان الكرة نفسها، ويستجيب مضربك لإصبعك فورًا."
   ],
   "howToPlay": [
-    "Move your paddle left and right to meet the ball.",
-    "Let the ball past your paddle and your rival scores a point.",
-    "Hit the ball near an edge of your paddle to send it off at an angle.",
-    "Every return speeds the ball up a little.",
-    "The first to five points wins (or seven or eleven, as chosen)."
+    "حرّك مضربك يسارًا ويمينًا لتلاقي الكرة.",
+    "دع الكرة تتجاوز مضربك فيسجّل منافسك نقطة.",
+    "اضرب الكرة قرب طرف مضربك لترسلها بزاوية.",
+    "كل إرجاع يسرّع الكرة قليلًا.",
+    "يفوز أول من يبلغ خمس نقاط (أو سبعًا أو إحدى عشرة حسب الاختيار)."
   ],
   "controls": [
-    "Phones and tablets: touch the court and slide; your paddle follows your finger. Two on one device: each has their own half.",
-    "Mouse: hold the button down on the court and move.",
-    "Keyboard: A and D, or the Left and Right arrows. Two on one device: A and D for the bottom paddle, the arrows for the top."
+    "الهواتف والأجهزة اللوحية: المس الملعب واسحب؛ يتبع مضربك إصبعك. لاعبان على جهاز واحد: لكل منهما نصفه.",
+    "الفأرة: اضغط الزر مطولًا على الملعب وحرّك.",
+    "لوحة المفاتيح: A وD أو سهما اليسار واليمين. لاعبان على جهاز واحد: A وD للمضرب السفلي والأسهم للعلوي."
   ],
   "tips": [
-    "Don't chase the ball: move to where it will cross your line.",
-    "Watch the side walls: a ball sent off at an angle comes back from the other side.",
-    "Use the edges of your paddle to make your rival run.",
-    "Stay near the middle between returns.",
-    "Late in a long rally the ball is fast: start moving early."
+    "لا تطارد الكرة: اذهب إلى حيث ستعبر خطك.",
+    "راقب الجدارين الجانبيين: الكرة المرسلة بزاوية تعود من الجهة الأخرى.",
+    "استعمل طرفي مضربك لتُركض منافسك.",
+    "ابقَ قرب الوسط بين الإرجاعات.",
+    "في آخر تبادل طويل الكرة سريعة: ابدأ التحرك مبكرًا."
   ],
   "faq": [
     {
-      "question": "Is Paddle Duel free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «مبارزة المضارب» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Can two people play on one device?",
-      "answer": "Yes. Choose Play on this device: one player takes the bottom half of the screen (or A and D), the other the top half (or the arrows)."
+      "question": "هل يمكن لشخصين اللعب على جهاز واحد؟",
+      "answer": "نعم. اختر «العب على هذا الجهاز»: يأخذ لاعب النصف السفلي من الشاشة (أو A وD)، والآخر النصف العلوي (أو الأسهم)."
     },
     {
-      "question": "Is online play fair if the connection is slow?",
-      "answer": "The match runs on the server, so both players see the same ball. Your own paddle moves the moment you do, and the ball is drawn a tenth of a second behind to stay smooth."
+      "question": "هل اللعب عبر الإنترنت عادل إن كان الاتصال بطيئًا؟",
+      "answer": "تجري المباراة على الخادم، فيرى اللاعبان الكرة نفسها. يتحرك مضربك لحظة تتحرك، وتُرسم الكرة متأخرة عُشر ثانية لتبقى سلسة."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against a bot or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "هل يمكنني الإيقاف المؤقت؟",
+      "answer": "ضد روبوت أو على جهاز واحد، نعم، بزر الإيقاف المؤقت. عبر الإنترنت تستمر المباراة."
     }
   ],
   "ui": {

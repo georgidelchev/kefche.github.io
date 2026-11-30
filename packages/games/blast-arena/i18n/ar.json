@@ -3,45 +3,45 @@
   "tagline": "ضع القنابل، حطّم الصناديق، التقط المكافآت وكن آخر الصامدين.",
   "description": "العب ساحة الانفجارات مجانًا: ضع القنابل على شبكة من الجدران والصناديق، والتقط المكافآت وكن آخر الصامدين، ضد روبوتات أو صديق أو عبر الإنترنت.",
   "about": [
-    "Blast Arena is a grid of solid walls and wooden crates with a player in each corner. Drop a bomb and step away: a moment later it bursts in a cross, as far as its fire reaches, stopped by walls. The fire breaks the first crate in each direction, sets off any other bomb it reaches, and puts out any player standing in it.",
-    "Broken crates sometimes leave a power-up: one more bomb at a time, a longer fire, or faster feet. Walk over it to take it; fire burns it away.",
-    "Two to four play, each for themselves, against bots, two on one device, or online. The last one standing wins; if more than one is still standing after three minutes, they share first place."
+    "«ساحة الانفجارات» شبكة من جدران صلبة وصناديق خشبية، وفي كل زاوية لاعب. ضع قنبلة وابتعد: بعد لحظة تنفجر على شكل صليب بقدر ما تبلغ نارها، والجدران توقفها. تحطّم النار أول صندوق في كل اتجاه، وتفجّر أي قنبلة أخرى تبلغها، وتُخرج أي لاعب يقف فيها.",
+    "الصناديق المحطمة تترك أحيانًا مكافأة: قنبلة إضافية في المرة، أو نارًا أطول، أو أقدامًا أسرع. امشِ فوقها لتأخذها؛ والنار تحرقها.",
+    "يلعب من اثنين إلى أربعة، كلٌّ لنفسه، ضد روبوتات أو اثنان على جهاز واحد أو عبر الإنترنت. يفوز آخر من يبقى؛ وإن بقي أكثر من واحد بعد ثلاث دقائق تقاسموا المركز الأول."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to go and your player walks there along the grid; the arrows or WASD walk too.",
-    "A quick tap, a second finger, Space or Enter drops a bomb where you stand.",
-    "Get out of its cross before it bursts: the fire reaches as far as its power, and walls stop it.",
-    "Break crates for power-ups: an extra bomb, a longer fire, faster feet.",
-    "Anyone caught in the fire is out. Be the last one standing."
+    "أبقِ إصبعك (أو الفأرة) حيث تريد الذهاب فيمشي لاعبك إليه على الشبكة؛ والأسهم أو WASD تمشي أيضًا.",
+    "لمسة سريعة أو إصبع ثانٍ أو المسافة أو Enter تضع قنبلة حيث تقف.",
+    "اخرج من صليبها قبل أن تنفجر: تبلغ النار مدى قوتها، والجدران توقفها.",
+    "حطّم الصناديق من أجل المكافآت: قنبلة إضافية، نار أطول، أقدام أسرع.",
+    "كل من تمسكه النار يخرج. كن آخر الباقين."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to go; tap to drop a bomb (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to go, click to drop a bomb.",
-    "Keyboard: the arrows or WASD to walk, Space or Enter to drop a bomb. Two on one device: WASD and Space for one player, the arrows and Enter for the other."
+    "الهواتف والأجهزة اللوحية: أبقِ إصبعك حيث تريد الذهاب؛ المس لتضع قنبلة (أو استعمل إصبعًا ثانيًا). لاعبان على جهاز واحد: كل منهما يستعمل نصف الشاشة من جهته.",
+    "الفأرة: اضغط الزر مطولًا حيث تريد الذهاب، وانقر لتضع قنبلة.",
+    "لوحة المفاتيح: الأسهم أو WASD للمشي، والمسافة أو Enter لوضع قنبلة. لاعبان على جهاز واحد: WASD والمسافة للاعب، والأسهم وEnter للآخر."
   ],
   "tips": [
-    "Always know where you'll run before you drop a bomb.",
-    "A bomb blocks the way: use it to trap a rival in a corridor.",
-    "One bomb can set off another: watch for chains.",
-    "Longer fire is great until it reaches you in a narrow corridor.",
-    "Grab the power-ups early, while the crates are still between you."
+    "اعرف دائمًا أين ستركض قبل أن تضع قنبلة.",
+    "القنبلة تسدّ الطريق: استعملها لحبس خصم في ممر.",
+    "قنبلة قد تفجّر أخرى: انتبه للسلاسل.",
+    "النار الأطول رائعة حتى تبلغك أنت في ممر ضيق.",
+    "خذ المكافآت مبكرًا، ما دامت الصناديق بينكم."
   ],
   "faq": [
     {
-      "question": "Is Blast Arena free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «ساحة الانفجارات» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Can my own bomb get me?",
-      "answer": "Yes: fire puts out whoever stands in it, the bomb's owner too. Step out of the cross in time."
+      "question": "هل يمكن أن تصيبني قنبلتي؟",
+      "answer": "نعم: النار تُخرج كل من يقف فيها، وصاحب القنبلة أيضًا. اخرج من الصليب في الوقت."
     },
     {
-      "question": "What if two players are left when the time runs out?",
-      "answer": "After three minutes, everyone still standing shares first place."
+      "question": "ماذا لو بقي لاعبان عند انتهاء الوقت؟",
+      "answer": "بعد ثلاث دقائق يتقاسم كل الباقين المركز الأول."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "هل يمكنني الإيقاف المؤقت؟",
+      "answer": "ضد الروبوتات أو على جهاز واحد، نعم، بزر الإيقاف المؤقت. عبر الإنترنت تستمر المباراة."
     }
   ],
   "ui": {

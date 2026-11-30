@@ -3,45 +3,45 @@
   "tagline": "راوغ واضغط للتسديد وتغلّب على الحارس في ملعب صغير محاط بحواجز.",
   "description": "العب كرة القدم المصغّرة مجانًا: واحد ضد واحد أو اثنان ضد اثنين في ملعب مغلق، ضد روبوتات أو مع صديق على جهاز لوحي أو عبر الإنترنت. يفوز الأكثر أهدافًا في 3 دقائق.",
   "about": [
-    "Mini Soccer is played on a small pitch seen from above, with boards all round and a goal at each end. Your player runs where you point, pushes the ball along when they run into it, and kicks it where you tap. A kicked ball flies for a moment, over a player standing right beside it, and then rolls and bounces off the boards.",
-    "Score in the far goal. A match lasts three minutes, or two or five if you choose, and the side with more goals when the time is up wins; level is a draw. After a goal everyone goes back to their places and the ball to the centre spot. A ball that gets stuck, pinned against a board or between players, goes back to the centre spot after five seconds.",
-    "Play one against one or two against two (seats one and three against two and four; three players make two against one), against bots of three strengths, with a friend on one tablet, or online with people and bots on either side."
+    "«كرة القدم المصغّرة» تُلعب على ملعب صغير يُرى من الأعلى، تحيط به ألواح، وفي كل طرف مرمى. يركض لاعبك حيث تشير، ويدفع الكرة حين يركض نحوها، ويسدّد حيث تنقر. الكرة المسدّدة تطير لحظة فوق لاعب يقف بجانبها، ثم تتدحرج وترتدّ عن الألواح.",
+    "سجّل في المرمى البعيد. تدوم المباراة ثلاث دقائق، أو دقيقتين أو خمسًا إن اخترت، ويفوز الجانب صاحب الأهداف الأكثر عند انتهاء الوقت؛ والتساوي تعادل. بعد الهدف يعود الجميع إلى أماكنهم والكرة إلى نقطة المنتصف. الكرة العالقة، المحشورة على لوح أو بين لاعبين، تعود إلى المنتصف بعد خمس ثوانٍ.",
+    "العب واحدًا ضد واحد أو اثنين ضد اثنين (المقعدان الأول والثالث ضد الثاني والرابع؛ ثلاثة لاعبين يعني اثنين ضد واحد)، ضد روبوتات بثلاثة مستويات، أو مع صديق على جهاز لوحي واحد، أو عبر الإنترنت مع أشخاص وروبوتات في الجانبين."
   ],
   "howToPlay": [
-    "Hold your finger where you want your player to run. Run into the ball to push it along.",
-    "Tap near the ball to kick it towards where you tapped.",
-    "Score in the goal at the far end; defend the one behind you.",
-    "A kicked ball flies over a player right beside it, then rolls and bounces off the boards.",
-    "A match lasts three minutes; the side with more goals wins."
+    "أبقِ إصبعك حيث تريد أن يركض لاعبك. اركض نحو الكرة لتدفعها.",
+    "انقر قرب الكرة لتسدّدها نحو حيث نقرت.",
+    "سجّل في المرمى في الطرف البعيد؛ ودافع عن الذي خلفك.",
+    "الكرة المسدّدة تطير فوق لاعب بجانبها مباشرة، ثم تتدحرج وترتدّ عن الألواح.",
+    "تدوم المباراة ثلاث دقائق؛ يفوز الجانب صاحب الأهداف الأكثر."
   ],
   "controls": [
-    "Phones and tablets: hold to run, tap to kick towards the tap. A second finger kicks the way you're running. Two on one device: each has the half by their goal.",
-    "Mouse: hold the button to run, click to kick towards the click.",
-    "Keyboard: WASD or the arrows to run, Space or Enter to kick the way you're running. Two on one device: WASD and Space for the bottom player, the arrows and Enter for the top."
+    "الهواتف والأجهزة اللوحية: اضغط مطولًا للركض، وانقر للتسديد نحو النقرة. الإصبع الثاني يسدّد في اتجاه ركضك. لاعبان على جهاز واحد: لكل منهما النصف القريب من مرماه.",
+    "الفأرة: اضغط الزر مطولًا للركض، وانقر للتسديد نحو النقرة.",
+    "لوحة المفاتيح: WASD أو الأسهم للركض، والمسافة أو Enter للتسديد في اتجاه ركضك. لاعبان على جهاز واحد: WASD والمسافة للاعب السفلي، والأسهم وEnter للعلوي."
   ],
   "tips": [
-    "Get goal side of the ball before you go for it.",
-    "Aim for a corner of the goal, away from the defender.",
-    "A kick right past a defender beside the ball goes over them.",
-    "Don't all chase the ball: in two against two, one of you stays back.",
-    "Near your own goal, clear the ball towards a side board."
+    "كن بين الكرة ومرماك قبل أن تذهب إليها.",
+    "صوّب نحو زاوية المرمى، بعيدًا عن المدافع.",
+    "التسديدة التي تمرّ بجانب مدافع ملاصق للكرة تطير فوقه.",
+    "لا تطاردوا الكرة جميعًا: في اثنين ضد اثنين يبقى أحدكما في الخلف.",
+    "قرب مرماك أبعد الكرة نحو لوح جانبي."
   ],
   "faq": [
     {
-      "question": "Is Mini Soccer free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «كرة القدم المصغّرة» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Why did the ball jump to the middle?",
-      "answer": "A ball that hardly moves for five seconds, pinned against a board, between players or in a goal mouth, goes back to the centre spot, so play never gets stuck."
+      "question": "لماذا قفزت الكرة إلى المنتصف؟",
+      "answer": "الكرة التي بالكاد تتحرك خمس ثوانٍ، محشورة على لوح أو بين لاعبين أو عند فم المرمى، تعود إلى المنتصف، حتى لا يعلق اللعب أبدًا."
     },
     {
-      "question": "Can four people play?",
-      "answer": "Online, yes: two against two, seats one and three against two and four, with bots in any empty seats. On one device two people play, one on each side; make the other seats bots."
+      "question": "هل يمكن لأربعة أشخاص اللعب؟",
+      "answer": "عبر الإنترنت، نعم: اثنان ضد اثنين، المقعدان الأول والثالث ضد الثاني والرابع، مع روبوتات في المقاعد الفارغة. على جهاز واحد يلعب شخصان، واحد في كل جانب؛ اجعل المقاعد الأخرى روبوتات."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "هل يمكنني الإيقاف المؤقت؟",
+      "answer": "ضد الروبوتات أو على جهاز واحد، نعم، بزر الإيقاف المؤقت. عبر الإنترنت تستمر المباراة."
     }
   ],
   "ui": {

@@ -3,46 +3,46 @@
   "tagline": "ادفع كل صندوق إلى هدفه دون أن تعلق.",
   "description": "العب ادفع الصناديق مجانًا: ادفع الصناديق إلى أهدافها في مستودع ضيق، 60 مستوى ومستويات جديدة، وكلها مضمونة الحل.",
   "about": [
-    "Box Pusher is a warehouse puzzle. You walk the floor and push crates, one at a time, onto the marked goals. You can push but never pull, so a crate shoved into a corner stays there: think before you push.",
-    "Every level here is made for kefche by working backwards from the solved warehouse, which proves it can be solved and finds the fewest pushes it needs. There are 20 fixed levels at each of three difficulties, from a few pushes to more than forty, and a fresh level whenever you want one.",
-    "Play the levels in order and try to beat your fewest moves, or race friends online on the same fresh level."
+    "«ادفع الصناديق» لغز في مستودع. تمشي على الأرض وتدفع الصناديق، واحدًا في كل مرة، إلى الأماكن المعلّمة. يمكنك الدفع لكن لا يمكنك السحب أبدًا، فالصندوق المدفوع إلى زاوية يبقى هناك: فكّر قبل أن تدفع.",
+    "كل مستوى هنا صُنع لـ kefche بالعمل عكسيًا من المستودع المحلول، وهذا يثبت أنه قابل للحل ويجد أقل عدد من الدفعات يحتاجه. هناك 20 مستوى ثابتًا في كل من الصعوبات الثلاث، من بضع دفعات إلى أكثر من أربعين، ومستوى جديد متى شئت.",
+    "العب المستويات بالترتيب وحاول تحطيم أقل عدد حركات لك، أو سابق أصدقاءك عبر الإنترنت على المستوى الجديد نفسه."
   ],
   "howToPlay": [
-    "Choose a fixed level, or a new level at a difficulty. The clock starts with the level.",
-    "Walk into a crate to push it one cell. You can't push two crates at once or pull one back.",
-    "A crate turns green with a tick when it's on a goal.",
-    "Undo takes back your last step, and Restart puts the level back as it began.",
-    "The level is solved when every goal has a crate."
+    "اختر مستوى ثابتًا، أو مستوى جديدًا بصعوبة ما. يبدأ الوقت مع المستوى.",
+    "امشِ نحو صندوق لتدفعه خانة واحدة. لا يمكنك دفع صندوقين معًا ولا سحب صندوق إلى الخلف.",
+    "يصبح الصندوق أخضر مع علامة صح حين يكون على مكانه.",
+    "«تراجع» يلغي خطوتك الأخيرة، و«أعد البدء» يعيد المستوى كما بدأ.",
+    "يُحل المستوى حين يكون على كل مكان صندوق."
   ],
   "controls": [
-    "Phones and tablets: swipe on the board or use the arrow pad to step. Tap a cell to walk there, or a crate next to you to push it.",
-    "Mouse: click a cell to walk there, or a crate next to you to push it.",
-    "Keyboard: arrow keys or WASD move, Z or Backspace undoes, R restarts.",
-    "Pause or start again from the bar above the game."
+    "الهواتف والأجهزة اللوحية: اسحب على اللوحة أو استعمل أزرار الأسهم للمشي. انقر على خانة لتمشي إليها، أو على صندوق بجانبك لتدفعه.",
+    "الفأرة: انقر على خانة لتمشي إليها، أو على صندوق بجانبك لتدفعه.",
+    "لوحة المفاتيح: الأسهم أو WASD للحركة، وZ أو مفتاح الحذف للتراجع، وR لإعادة البدء.",
+    "أوقف مؤقتًا أو ابدأ من جديد من الشريط فوق اللعبة."
   ],
   "tips": [
-    "Never push a crate into a corner that isn't a goal: it can't come out.",
-    "A crate against a wall can only slide along it. If that wall has no goal, the crate is stuck there.",
-    "Two crates side by side against a wall can't be separated.",
-    "Plan the last crates first: work out which crate goes on which goal before you start.",
-    "Undo is free. Use it as soon as a push looks wrong."
+    "لا تدفع صندوقًا أبدًا إلى زاوية ليست مكانًا له: لن يخرج منها.",
+    "الصندوق الملاصق لجدار لا ينزلق إلا على امتداده. إن لم يكن على ذلك الجدار مكان، فقد علق الصندوق.",
+    "صندوقان متجاوران عند جدار لا يمكن فصلهما.",
+    "خطط للصناديق الأخيرة أولًا: حدد أي صندوق يذهب إلى أي مكان قبل أن تبدأ.",
+    "التراجع مجاني. استعمله فور أن تبدو دفعة خاطئة."
   ],
   "faq": [
     {
-      "question": "Is Box Pusher free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «ادفع الصناديق» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Can every level be solved?",
-      "answer": "Yes. Each level is made by working backwards from the solved warehouse, so it always has a solution."
+      "question": "هل كل مستوى قابل للحل؟",
+      "answer": "نعم. كل مستوى صُنع بالعمل عكسيًا من المستودع المحلول، فله حل دائمًا."
     },
     {
-      "question": "What's the difference between fixed and new levels?",
-      "answer": "The 60 fixed levels are the same for everyone and remember your fewest moves. A new level is made fresh each time, and its best times count on the leaderboards."
+      "question": "ما الفرق بين المستويات الثابتة والجديدة؟",
+      "answer": "المستويات الثابتة الستون واحدة للجميع وتتذكر أقل عدد حركات لك. المستوى الجديد يُصنع من جديد كل مرة، وتُحسب أفضل أوقاته في لوحات الصدارة."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same fresh level at the same moment, and the first to put every crate on a goal wins."
+      "question": "كيف تجري السباقات؟",
+      "answer": "يحصل كل من في الغرفة على المستوى الجديد نفسه في اللحظة نفسها، ويفوز أول من يضع كل الصناديق على أماكنها."
     }
   ],
   "ui": {

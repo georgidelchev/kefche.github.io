@@ -3,49 +3,49 @@
   "tagline": "مجموعتان وعشرة أعمدة: رتّب ثماني سلاسل من الشايب إلى الآص.",
   "description": "العب سوليتير العنكبوت مجانًا في متصفحك بنوع أو نوعين أو 4 أنواع، مع التراجع وأوراق مدمجة للهاتف. وحدك ضد الساعة أو تسابق أصدقاءك.",
   "about": [
-    "Spider is the solitaire played with two decks: 104 cards in ten columns. The first four columns get six cards and the rest five, only the top card face up, and the other 50 cards wait in the stock. The goal is to build eight complete runs, king down to ace in one suit, which then leave the table.",
-    "You can put any card on a card one rank higher, whatever its suit. But only a run that's all one suit, in order, can be moved together, so mixing suits gets in your way later. Any card or run can go into an empty column. When you're stuck, deal from the stock: one new card on every column, as long as none of them is empty.",
-    "With one suit, Spider is a relaxed game you'll usually win. With two suits it takes thought, and with four it's one of the hardest solitaires there is. Undo takes back your last move. Play alone against the clock, or race friends online on the same deal."
+    "سبايدر هي السوليتير التي تُلعب برزمتين: 104 بطاقات في عشرة أعمدة. تأخذ الأعمدة الأربعة الأولى ست بطاقات والبقية خمسًا، العليا وحدها مكشوفة، وتنتظر البطاقات الخمسون الأخرى في المخزون. الهدف بناء ثماني سلاسل كاملة، من الشايب إلى الآس في فئة واحدة، فتغادر الطاولة.",
+    "يمكنك وضع أي بطاقة على بطاقة أعلى منها برتبة، مهما كانت فئتها. لكن السلسلة الكاملة من فئة واحدة بالترتيب وحدها يمكن نقلها معًا، فخلط الفئات يعيقك لاحقًا. أي بطاقة أو سلسلة يمكن أن تدخل عمودًا فارغًا. حين تتعثر وزّع من المخزون: بطاقة جديدة على كل عمود، ما دام لا عمود فارغ.",
+    "بفئة واحدة سبايدر لعبة هادئة تفوز بها غالبًا. وبفئتين تحتاج تفكيرًا، وبأربع هي من أصعب ألعاب السوليتير. «تراجع» يلغي حركتك الأخيرة. العب وحدك ضد الساعة، أو سابق أصدقاءك عبر الإنترنت على التوزيعة نفسها."
   ],
   "howToPlay": [
-    "Choose 1, 2 or 4 suits.",
-    "Put a card on one a rank higher, of any suit. Move several cards together only when they're one suit in order.",
-    "Any card or run can go into an empty column.",
-    "Tap the stock to deal one card onto each column (no column may be empty).",
-    "A run from king to ace in one suit leaves the table. Clear eight runs to win."
+    "اختر 1 أو 2 أو 4 فئات.",
+    "ضع بطاقة على أعلى منها برتبة، من أي فئة. انقل عدة بطاقات معًا فقط حين تكون من فئة واحدة بالترتيب.",
+    "أي بطاقة أو سلسلة يمكن أن تدخل عمودًا فارغًا.",
+    "انقر المخزون لتوزّع بطاقة على كل عمود (لا يجوز أن يكون عمود فارغًا).",
+    "السلسلة من الشايب إلى الآس في فئة واحدة تغادر الطاولة. أنهِ ثماني سلاسل لتفوز."
   ],
   "controls": [
-    "Phones and tablets: tap a card to pick up the run from it, then tap the column it goes on. Tap a picked card again to send it to the best column.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the cards and the stock; Enter picks up and puts down.",
-    "Undo takes back a move (not in races). New game goes back to the choices."
+    "الهواتف والأجهزة اللوحية: انقر بطاقة لتلتقط السلسلة ابتداءً منها، ثم انقر العمود الذي تذهب إليه. انقر البطاقة الملتقطة مجددًا لترسلها إلى أفضل عمود.",
+    "الفأرة: الأمر نفسه بالنقر.",
+    "لوحة المفاتيح: Tab يتنقل بين البطاقات والمخزون؛ وEnter يلتقط ويضع.",
+    "«تراجع» يلغي حركة (لا في السباقات). «لعبة جديدة» تعيدك إلى الخيارات."
   ],
   "tips": [
-    "Build in one suit whenever you can: a mixed run can't be moved as a whole.",
-    "An empty column is your most valuable space: use it to rearrange, not to park a single card.",
-    "Turn up face-down cards early, before the stock runs out.",
-    "Deal only when you've done what you can: every deal covers all ten columns."
+    "ابنِ في فئة واحدة متى استطعت: السلسلة المختلطة لا تُنقل كاملة.",
+    "العمود الفارغ أثمن مساحة لديك: استعمله لإعادة الترتيب، لا لركن بطاقة وحيدة.",
+    "اكشف البطاقات المقلوبة مبكرًا، قبل أن ينفد المخزون.",
+    "لا توزّع إلا بعد أن تفعل ما تستطيع: كل توزيعة تغطي الأعمدة العشرة كلها."
   ],
   "faq": [
     {
-      "question": "Is Spider free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة سبايدر مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "How many suits should I choose?",
-      "answer": "One suit for a relaxed game, two for a challenge, four for one of the hardest solitaires there is."
+      "question": "كم فئة أختار؟",
+      "answer": "فئة واحدة للعبة هادئة، واثنتان للتحدي، وأربع لواحدة من أصعب ألعاب السوليتير."
     },
     {
-      "question": "Why can't I deal?",
-      "answer": "Every column needs at least one card before you deal from the stock."
+      "question": "لماذا لا أستطيع التوزيع؟",
+      "answer": "يحتاج كل عمود بطاقة واحدة على الأقل قبل التوزيع من المخزون."
     },
     {
-      "question": "Why is there no undo in races?",
-      "answer": "Undo could show a face-down card and hide it again, which wouldn't be fair when racing on the same deal."
+      "question": "لماذا لا يوجد تراجع في السباقات؟",
+      "answer": "قد يكشف التراجع بطاقة مقلوبة ثم يخفيها مجددًا، وهذا غير عادل حين يتسابق الجميع على التوزيعة نفسها."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same deal and the same suits; the fastest to clear the table takes first place."
+      "question": "كيف تجري السباقات؟",
+      "answer": "يحصل كل من في الغرفة على التوزيعة نفسها والفئات نفسها؛ والأسرع في إخلاء الطاولة يأخذ المركز الأول."
     }
   ],
   "ui": {

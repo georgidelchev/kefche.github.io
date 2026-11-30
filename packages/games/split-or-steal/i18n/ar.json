@@ -3,45 +3,45 @@
   "tagline": "تقتسم الجائزة أم تأخذها كلها؟ تحدّث ثم اختر سرًا. للنقاط فقط.",
   "description": "العب اقسم أو اسرق مجانًا: من 2 إلى 10 لاعبين في أزواج، يتحدثون ثم يقسمون أو يسرقون سرًا، للنقاط فقط. ضد روبوتات أو على جهاز واحد أو عبر الإنترنت.",
   "about": [
-    "Split or Steal is a party game of trust for 2 to 10 players, for points only. Each round the players are paired, and each pair has a pot: 10 points in the first round, 20 in the second, and so on.",
-    "Talk it over with your partner, then both choose at once, in secret. If you both split, you share the pot. If one of you steals, the stealer takes it all and the other gets nothing. If you both steal, nobody gets anything.",
-    "Pairs change every round, so everyone remembers what you did. After 3 or 5 rounds, the most points win. Online, you talk in the room's chat, and every choice is held on our server until your partner has chosen too."
+    "«اقسم أو اسرق» لعبة جماعية عن الثقة من 2 إلى 10 لاعبين، للنقاط فقط. في كل جولة يُقسَّم اللاعبون أزواجًا، ولكل زوج وعاء: 10 نقاط في الجولة الأولى، و20 في الثانية، وهكذا.",
+    "تحدّث مع شريكك، ثم يختار كلاكما في الوقت نفسه سرًّا. إن قسمتما معًا تقاسمتما الوعاء. إن سرق أحدكما أخذ السارق كل شيء ولم ينل الآخر شيئًا. وإن سرقتما كلاكما لم ينل أحد شيئًا.",
+    "تتغير الأزواج كل جولة، فيتذكر الجميع ما فعلت. بعد 3 أو 5 جولات يفوز صاحب أكثر النقاط. عبر الإنترنت تتحدثون في دردشة الغرفة، ويُحفظ كل اختيار على خادمنا حتى يختار شريكك أيضًا."
   ],
   "howToPlay": [
-    "Choose 3 or 5 rounds, then Play vs bots, Play on this device, or create a room.",
-    "See who your partner is this round, and how big the pot is.",
-    "Talk it over: in the room's chat online, or aloud on one device. Promise whatever you like.",
-    "Tap Split or Steal. Your choice stays hidden until your partner has chosen.",
-    "Both split: half each. One steals: the stealer takes it all. Both steal: nothing for anyone.",
-    "With an odd number of players, one sits out each round. The most points after the last round win."
+    "اختر 3 أو 5 جولات، ثم «العب ضد الروبوتات» أو «العب على هذا الجهاز» أو أنشئ غرفة.",
+    "اعرف من شريكك في هذه الجولة، وحجم الوعاء.",
+    "تحدّثا: في دردشة الغرفة عبر الإنترنت، أو بصوت عالٍ على جهاز واحد. عِد بما شئت.",
+    "انقر «اقسم» أو «اسرق». يبقى اختيارك مخفيًا حتى يختار شريكك.",
+    "قسمتما: نصف لكل منكما. سرق أحدكما: يأخذ السارق كل شيء. سرقتما: لا شيء لأحد.",
+    "مع عدد فردي من اللاعبين يجلس أحدهم خارج كل جولة. بعد الجولة الأخيرة يفوز صاحب أكثر النقاط."
   ],
   "controls": [
-    "Phones and tablets: tap Split or Steal.",
-    "Mouse: click Split or Steal.",
-    "Keyboard: Tab to a choice; Enter or Space chooses it."
+    "الهواتف والأجهزة اللوحية: انقر «اقسم» أو «اسرق».",
+    "الفأرة: انقر على «اقسم» أو «اسرق».",
+    "لوحة المفاتيح: Tab إلى اختيار؛ Enter أو المسافة يختاره."
   ],
   "tips": [
-    "A reputation for splitting gets others to split with you, until the last round.",
-    "The pot grows each round: the last one is where temptation is strongest.",
-    "Watch the history: it shows who keeps their word.",
-    "Bots don't talk, but they remember who stole."
+    "سمعة من يقسم تدفع الآخرين إلى القسمة معك، حتى الجولة الأخيرة.",
+    "يكبر الوعاء كل جولة: في الأخيرة يكون الإغراء في أقصاه.",
+    "راقب السجل: يُظهر من يفي بكلمته.",
+    "الروبوتات لا تتحدث، لكنها تتذكر من سرق."
   ],
   "faq": [
     {
-      "question": "Is anything real at stake?",
-      "answer": "No. It's for points only; kefche has no stakes, money or prizes."
+      "question": "هل هناك شيء حقيقي على المحك؟",
+      "answer": "لا. إنها للنقاط فقط؛ لا رهانات ولا مال ولا جوائز في kefche."
     },
     {
-      "question": "Can my partner see my choice first?",
-      "answer": "No. Online, each choice is held on our server until both of you have chosen, then both are shown at once."
+      "question": "هل يرى شريكي اختياري أولًا؟",
+      "answer": "لا. عبر الإنترنت يُحفظ كل اختيار على خادمنا حتى يختار كلاكما، ثم يظهران معًا."
     },
     {
-      "question": "How do we talk?",
-      "answer": "Online, in the room's chat; on one device, out loud. The time for each choice leaves room for it."
+      "question": "كيف نتحدث؟",
+      "answer": "عبر الإنترنت في دردشة الغرفة؛ وعلى جهاز واحد بصوت عالٍ. الوقت المخصص لكل اختيار يتسع لذلك."
     },
     {
-      "question": "What if we both steal?",
-      "answer": "Nobody gets the pot. That's the risk of trying to take it all."
+      "question": "ماذا لو سرقنا كلانا؟",
+      "answer": "لا ينال أحد الوعاء. هذا خطر محاولة أخذ كل شيء."
     }
   ],
   "ui": {

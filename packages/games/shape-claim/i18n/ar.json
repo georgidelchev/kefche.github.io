@@ -3,46 +3,46 @@
   "tagline": "خذ أشكالًا من صف مشترك واستحوذ على اللوح زاوية بزاوية.",
   "description": "العب استحواذ الأشكال مجانًا: من 2 إلى 4 لاعبين يضعون أشكالًا من صف مشترك تتلامس بالزوايا فقط. مع روبوتات أو أصدقاء أو عبر الإنترنت.",
   "about": [
-    "Shape Claim is a territory game for two to four players, made for kefche. Everyone builds outwards from their own corner of a square board with pieces of one to five squares, and whoever covers the most squares at the end wins.",
-    "Two rules make it tense. First, your pieces may touch each other only at the corners, never along an edge, so you grow in diagonal chains that are easy to cut. Second, there are no personal sets: everyone takes from the same row of four pieces, refilled from a bag after each turn, so taking the big piece you need can also be about keeping it from someone else.",
-    "The board is 14 × 14 for two players, 17 × 17 for three and 20 × 20 for four. If none of the pieces on offer fit, you pass and the row changes. Here you can play against bots on three levels, with friends on one device, or online."
+    "«استحواذ الأشكال» لعبة أراضٍ لاثنين إلى أربعة لاعبين، صُنعت لـ kefche. يتوسع كل لاعب من زاويته في رقعة مربعة بقطع من خانة إلى خمس خانات، ويفوز من يغطي أكثر الخانات في النهاية.",
+    "قاعدتان تجعلان اللعبة مشدودة. أولًا، لا تتلامس قطعك إلا بالزوايا، لا بالأضلاع أبدًا، فتنمو في سلاسل قطرية سهلة القطع. ثانيًا، لا مجموعات شخصية: يأخذ الجميع من صف واحد من أربع قطع، يُعاد ملؤه من كيس بعد كل دور، فأخذ القطعة الكبيرة التي تحتاجها قد يكون أيضًا حرمانًا لغيرك منها.",
+    "الرقعة 14 × 14 للاعبين، و17 × 17 لثلاثة، و20 × 20 لأربعة. إن لم تناسب أي قطعة معروضة تمرّر ويتغير الصف. هنا يمكنك اللعب ضد روبوتات بثلاثة مستويات، أو مع أصدقاء على جهاز واحد، أو عبر الإنترنت."
   ],
   "howToPlay": [
-    "Choose the number of players and who sits where, then start. Turns go round in order.",
-    "On your turn, take any piece from the row of four. Turn or flip it as you like.",
-    "Your first piece must cover your starting corner, which is tinted in your colour.",
-    "Every later piece must touch one of your pieces at a corner and must not touch any of yours along an edge. It may touch other players' pieces any way.",
-    "If no piece in the row fits, pass: the oldest piece is set aside and a new one drawn. When the pieces run out, or everyone passes with the bag empty, the most squares covered wins."
+    "اختر عدد اللاعبين ومن يجلس أين، ثم ابدأ. الأدوار تدور بالترتيب.",
+    "في دورك خذ أي قطعة من صف الأربع. دوّرها أو اقلبها كما تشاء.",
+    "قطعتك الأولى يجب أن تغطي زاوية بدايتك، الملونة بلونك.",
+    "كل قطعة لاحقة يجب أن تلامس إحدى قطعك بزاوية، وألا تلامس أيًا من قطعك بضلع. ويمكنها ملامسة قطع اللاعبين الآخرين بأي شكل.",
+    "إن لم تناسب أي قطعة من الصف فمرّر: تُنحّى أقدم قطعة وتُسحب جديدة. حين تنفد القطع، أو يمرّر الجميع والكيس فارغ، يفوز صاحب أكثر الخانات المغطاة."
   ],
   "controls": [
-    "Pick a piece from the row under the board. Turn and Flip change how it lies.",
-    "Phones and tablets: tap the board to preview the piece there (green where it fits, red where it doesn't), and tap again to place it.",
-    "Mouse: point at the board to preview the piece and click to place it.",
-    "Keyboard: arrow keys move over the board, Enter places, R turns, F flips, and 1 to 4 pick from the row."
+    "اختر قطعة من الصف تحت الرقعة. «تدوير» و«قلب» يغيّران وضعها.",
+    "الهواتف والأجهزة اللوحية: انقر الرقعة لمعاينة القطعة هناك (خضراء حيث تناسب، حمراء حيث لا)، وانقر مجددًا لوضعها.",
+    "الفأرة: أشر إلى الرقعة لمعاينة القطعة وانقر لوضعها.",
+    "لوحة المفاتيح: الأسهم للتنقل على الرقعة، وEnter للوضع، وR للتدوير، وF للقلب، و1 إلى 4 للاختيار من الصف."
   ],
   "tips": [
-    "Race towards the middle early: open space there gives you the most corners to grow from.",
-    "Place big pieces while there's room. Late in the game only small ones still fit.",
-    "Every piece of yours should leave new free corners for your next one.",
-    "Block an opponent's free corners with your own pieces: their colour can't use a corner you've covered.",
-    "Watch the row. Sometimes the best move is taking the piece another player is waiting for."
+    "تسابق نحو الوسط مبكرًا: المساحة المفتوحة هناك تمنحك أكثر الزوايا للنمو.",
+    "ضع القطع الكبيرة ما دام هناك متسع. في آخر اللعبة لا تناسب إلا الصغيرة.",
+    "كل قطعة لك يجب أن تترك زوايا حرة جديدة للتالية.",
+    "سدّ زوايا خصمك الحرة بقطعك: لونه لا يستطيع استعمال زاوية غطيتها.",
+    "راقب الصف. أحيانًا أفضل حركة أخذ القطعة التي ينتظرها لاعب آخر."
   ],
   "faq": [
     {
-      "question": "Is Shape Claim free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «استحواذ الأشكال» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Can my pieces touch other players' pieces?",
-      "answer": "Yes, any way you like. Only your own pieces must meet at corners and never along an edge."
+      "question": "هل يمكن لقطعي ملامسة قطع اللاعبين الآخرين؟",
+      "answer": "نعم، بأي شكل. قطعك وحدها يجب أن تلتقي بالزوايا ولا تلتقي بالأضلاع أبدًا."
     },
     {
-      "question": "What happens when nothing fits?",
-      "answer": "You pass. The oldest piece in the row is set aside and a new one comes from the bag, so the next player may find something that fits."
+      "question": "ماذا يحدث حين لا يناسب شيء؟",
+      "answer": "تمرّر. تُنحّى أقدم قطعة في الصف وتخرج قطعة جديدة من الكيس، فقد يجد اللاعب التالي ما يناسبه."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy places a large piece wherever it can. Medium also keeps room to grow. Hard adds blocking the other players' room."
+      "question": "ما مدى قوة الروبوتات؟",
+      "answer": "السهل يضع قطعة كبيرة حيث استطاع. المتوسط يحتفظ أيضًا بمساحة للنمو. الصعب يضيف سدّ مساحة اللاعبين الآخرين."
     }
   ],
   "ui": {

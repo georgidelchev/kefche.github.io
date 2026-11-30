@@ -3,50 +3,50 @@
   "tagline": "جد الكلمات المخفية في أي اتجاه.",
   "description": "العب البحث عن الكلمات مجانًا: جد كلمات موضوع مخفية في شبكة حروف بثمانية اتجاهات. ثلاثة أحجام بالإنجليزية أو البلغارية، أو تسابق عبر الإنترنت.",
   "about": [
-    "Word Search hides a theme's words in a grid of letters. They run in straight lines in any of eight directions: left to right, right to left, up, down and along the diagonals. The words are listed under the grid; find each one and mark it.",
-    "Choose a small grid with six words for a quick break, or a big one with ten words hidden among a hundred and forty-four letters. The empty squares are filled with letters chosen the way they appear in real words, so the grid is full of false starts and near misses.",
-    "Each grid is made fresh from one of eight themes, such as animals, food, travel or music, in English or Bulgarian. Your best time for each size is kept on this device, and you can race friends online on the very same grid."
+    "«البحث عن الكلمات» يخفي كلمات موضوع ما في شبكة من الحروف. تمتد في خطوط مستقيمة في أي من ثمانية اتجاهات: من اليسار إلى اليمين ومن اليمين إلى اليسار وإلى الأعلى وإلى الأسفل وعلى الأقطار. الكلمات مدرجة تحت الشبكة؛ جد كلًا منها وعلّمها.",
+    "اختر شبكة صغيرة بست كلمات لاستراحة سريعة، أو كبيرة بعشر كلمات مخفية بين مئة وأربعة وأربعين حرفًا. تُملأ الخانات الفارغة بحروف مختارة كما تظهر في الكلمات الحقيقية، فتمتلئ الشبكة ببدايات خادعة وأشباه كلمات.",
+    "تُصنع كل شبكة جديدة من أحد ثمانية مواضيع، مثل الحيوانات أو الطعام أو السفر أو الموسيقى، بالإنجليزية أو البلغارية. يُحفظ أفضل وقت لكل حجم على هذا الجهاز، ويمكنك مسابقة أصدقائك عبر الإنترنت على الشبكة نفسها تمامًا."
   ],
   "howToPlay": [
-    "Choose a size. The grid and its list of words appear, and the clock starts.",
-    "Find a word in the grid: it runs in a straight line, in any direction.",
-    "Mark it by dragging from its first letter to its last, or by tapping both ends.",
-    "Found words stay highlighted and are crossed off the list.",
-    "Find every word to finish. Your time is shown at the end."
+    "اختر حجمًا. تظهر الشبكة وقائمة كلماتها ويبدأ الوقت.",
+    "جد كلمة في الشبكة: تمتد في خط مستقيم، في أي اتجاه.",
+    "علّمها بالسحب من حرفها الأول إلى الأخير، أو بالنقر على طرفيها.",
+    "الكلمات المكتشفة تبقى مضاءة وتُشطب من القائمة.",
+    "جد كل الكلمات لتنتهي. يظهر وقتك في النهاية."
   ],
   "controls": [
-    "Phones and tablets: drag across a word, or tap its first letter and then its last.",
-    "Mouse: drag across a word, or click both ends.",
-    "Keyboard: move with the arrow keys, press Enter or Space on the first letter and again on the last.",
-    "Tap the first letter again to change your mind."
+    "الهواتف والأجهزة اللوحية: اسحب على امتداد كلمة، أو انقر حرفها الأول ثم الأخير.",
+    "الفأرة: اسحب على امتداد كلمة، أو انقر طرفيها.",
+    "لوحة المفاتيح: تحرّك بالأسهم، واضغط Enter أو المسافة على الحرف الأول ثم مجددًا على الأخير.",
+    "انقر الحرف الأول مجددًا لتغيّر رأيك."
   ],
   "tips": [
-    "Look for the rarest letter of a word first: a single K or Z is easier to spot than an E.",
-    "Long words are easier to find; save the short ones for last.",
-    "Scan the grid in strips, one row at a time, then column by column.",
-    "Remember words can run backwards and up.",
-    "On a phone, a quick drag is faster than tapping both ends."
+    "ابحث أولًا عن أندر حرف في الكلمة: K أو Z وحيد أسهل رصدًا من E.",
+    "الكلمات الطويلة أسهل إيجادًا؛ اترك القصيرة للنهاية.",
+    "امسح الشبكة شرائح، صفًا صفًا ثم عمودًا عمودًا.",
+    "تذكّر أن الكلمات قد تمتد معكوسة وإلى الأعلى.",
+    "على الهاتف، السحب السريع أسرع من النقر على الطرفين."
   ],
   "faq": [
     {
-      "question": "Is Word Search free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «البحث عن الكلمات» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Can words go backwards?",
-      "answer": "Yes. Words can run in any of eight directions, including right to left, upwards and diagonally."
+      "question": "هل يمكن أن تمتد الكلمات معكوسة؟",
+      "answer": "نعم. يمكن أن تمتد الكلمات في أي من ثمانية اتجاهات، بما فيها من اليمين إلى اليسار وإلى الأعلى وقطريًا."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their word packs."
+      "question": "بأي لغات يمكنني اللعب؟",
+      "answer": "حاليًا بالإنجليزية والبلغارية. ستأتي لغات أخرى مع حزم كلماتها."
     },
     {
-      "question": "What if a word appears twice?",
-      "answer": "Either place counts. The filler letters sometimes spell a word again by chance."
+      "question": "ماذا لو ظهرت كلمة مرتين؟",
+      "answer": "أيٌّ من الموضعين يُحسب. حروف الحشو تكوّن أحيانًا كلمة مرة أخرى بالمصادفة."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid at the same moment. The first to find every word wins."
+      "question": "كيف تجري السباقات؟",
+      "answer": "يحصل كل من في الغرفة على الشبكة نفسها في اللحظة نفسها. يفوز أول من يجد كل الكلمات."
     }
   ],
   "ui": {

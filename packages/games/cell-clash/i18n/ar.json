@@ -3,51 +3,51 @@
   "tagline": "امتص الشرارات وكبر وابتلع الخلايا الأصغر، أو انقسم لتمسك بها.",
   "description": "العب صراع الخلايا مجانًا: وجّه خلية في ساحة مضيئة، وكبر بالشرارات، وابتلع اللاعبين الأصغر وانقسم لتمسك بهم. عبر الإنترنت أو وحدك.",
   "about": [
-    "Cell Clash is an arena game for everyone at once. You steer a cell round a round arena scattered with glowing specks. Every speck you soak up makes it bigger, and the biggest players rise to the top of the live board. Other players' cells share the arena with yours, and bots join in, so there's always someone to chase or run from.",
-    "A cell swallows any other player's cell clearly smaller than it is, by covering it. Big cells are strong but slow, small ones quick but at risk. Split, and your cell becomes two halves, one shooting ahead: the way to catch a quick smaller cell, but each half is easier prey until they merge again a few seconds later.",
-    "Each life is a game. When your last cell is swallowed, you see how big you grew, how many players you swallowed and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "«صراع الخلايا» لعبة ساحة للجميع في وقت واحد. توجّه خلية في ساحة مستديرة تتناثر فيها ذرات مضيئة. كل ذرة تمتصها تكبّر خليتك، وأكبر اللاعبين يصعدون إلى قمة اللوحة الحية. خلايا اللاعبين الآخرين تشاركك الساحة، وتنضم إليها روبوتات، فهناك دائمًا من تطارده أو تهرب منه.",
+    "تبتلع الخلية أي خلية للاعب آخر أصغر منها بوضوح، بأن تغطيها. الخلايا الكبيرة قوية لكنها بطيئة، والصغيرة سريعة لكنها مهددة. انقسم فتصير خليتك نصفين، ينطلق أحدهما إلى الأمام: هكذا تمسك خلية صغيرة سريعة، لكن كل نصف فريسة أسهل حتى يندمجا مجددًا بعد ثوانٍ.",
+    "كل حياة لعبة. حين تُبتلع آخر خلية لك ترى كم كبرت، وكم لاعبًا ابتلعت، وكم صمدت، وتعود بعد لحظة. العب عبر الإنترنت في ساحة مع أشخاص آخرين، أو في ساحة فردية مع روبوتات على هذا الجهاز. لا حاجة إلى حساب: يختار الضيوف اسمًا ويلعبون فورًا."
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer your cell to the specks to grow.",
-    "Cover a cell clearly smaller than yours to swallow it; keep away from bigger ones.",
-    "Split to shoot half of each of your cells ahead, to catch prey; the halves merge back after a few seconds.",
-    "Big cells slowly shrink, so keep eating.",
-    "When your last cell is swallowed, press Play again for a new life."
+    "اختر الساحة عبر الإنترنت أو الساحة الفردية.",
+    "وجّه خليتك نحو الذرات لتكبر.",
+    "غطِّ خلية أصغر من خليتك بوضوح لتبتلعها؛ وابتعد عن الأكبر.",
+    "انقسم لتطلق نصف كل خلية لك إلى الأمام وتمسك الفريسة؛ يندمج النصفان بعد ثوانٍ.",
+    "الخلايا الكبيرة تتقلص ببطء، فواصل الأكل.",
+    "حين تُبتلع آخر خلية لك، اضغط «العب مرة أخرى» لحياة جديدة."
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and tap the split button. The gear button lets you move the split button or switch to left-handed mode.",
-    "Mouse: the cell heads toward the pointer; click to split.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and Space to split.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so your cell keeps moving."
+    "الهواتف والأجهزة اللوحية: اسحب في أي مكان للتوجيه، وانقر زر الانقسام. زر الترس يتيح نقل زر الانقسام أو التبديل إلى وضع اليد اليسرى.",
+    "الفأرة: تتجه الخلية نحو المؤشر؛ انقر للانقسام.",
+    "لوحة المفاتيح: الأسهم أو W وA وS وD للتوجيه، والمسافة للانقسام.",
+    "مفتاح Escape يفتح قائمة الإيقاف المؤقت. عبر الإنترنت لا تتوقف الساحة، فتواصل خليتك الحركة."
   ],
   "tips": [
-    "Early on, keep away from bigger cells and soak up the scattered specks.",
-    "A cell needs to be a quarter bigger than another to swallow it: the minimap and the board help you judge.",
-    "Split only when the halves are still bigger than your prey, and when nothing big is near.",
-    "The edge of the arena doesn't hurt, but it can trap you: keep room to run.",
-    "Smaller cells are quicker: if something big is chasing you, turn often."
+    "في البداية ابتعد عن الخلايا الأكبر وامتص الذرات المتناثرة.",
+    "تحتاج الخلية أن تكون أكبر من الأخرى بالربع لتبتلعها: الخريطة المصغرة واللوحة تساعدانك على التقدير.",
+    "لا تنقسم إلا حين يبقى النصفان أكبر من الفريسة ولا شيء كبير بالقرب.",
+    "حافة الساحة لا تؤذي، لكنها قد تحاصرك: احتفظ بمساحة للهرب.",
+    "الخلايا الأصغر أسرع: إن طاردتك خلية كبيرة فغيّر اتجاهك كثيرًا."
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the biggest-cell board."
+      "question": "هل أحتاج إلى حساب للعب عبر الإنترنت؟",
+      "answer": "لا. يختار الضيوف اسمًا ويلعبون فورًا. مع حساب تُحسب حياتك عبر الإنترنت أيضًا في إحصاءاتك وخبرتك ولوحة أكبر خلية."
     },
     {
-      "question": "Who are the other cells?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "من الخلايا الأخرى؟",
+      "answer": "أشخاص يلعبون عبر الإنترنت، وروبوتات تُبقي كل ساحة نشطة. الروبوتات معلّمة في قائمة أفضل 10."
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The biggest mass you reach in one life in the online arena. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "ما الذي يُحسب في لوحة الصدارة؟",
+      "answer": "أكبر كتلة تبلغها في حياة واحدة في الساحة عبر الإنترنت. الحيوات الفردية تُحسب في إحصاءاتك وخبرتك، لا في لوحة الصدارة."
     },
     {
-      "question": "Why do other cells sometimes seem a little behind?",
-      "answer": "Online, cells are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps your cell in play for five seconds."
+      "question": "لماذا تبدو الخلايا الأخرى متأخرة قليلًا أحيانًا؟",
+      "answer": "عبر الإنترنت تُرسم الخلايا متأخرة جزءًا من الثانية لتبقى حركتها سلسة. إن انقطع اتصالك تعيد اللعبة الاتصال وحدها وتُبقي خليتك في اللعب خمس ثوانٍ."
     },
     {
-      "question": "Is Cell Clash free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "هل لعبة «صراع الخلايا» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات."
     }
   ],
   "ui": {

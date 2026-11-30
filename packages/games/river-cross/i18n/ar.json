@@ -3,45 +3,45 @@
   "tagline": "اقفز بين السيارات واركب الجذوع إلى الخلجان على الضفة الأخرى.",
   "description": "العب عبور النهر مجانًا: اقفز عبر طريق مزدحم واركب جذوعًا طافية عبر النهر إلى خلجان الضفة الأخرى، وحدك أو مع أصدقاء أو روبوتات.",
   "about": [
-    "River Cross is a road and a river between you and home. Hop lane by lane across the traffic, rest on the bank in the middle, then cross the river on the drifting logs: stand on a log and it carries you along; fall in the water, get caught by a car, or ride a log off the edge, and it costs a life.",
-    "On the far bank are five bays. Land in an empty one to fill it and start again from the near bank; landing anywhere else on that bank costs a life too. Fill all five to clear the level: the next one moves faster, with shorter logs and more cars. Clear three levels to win, or five or eight if you choose.",
-    "Play alone or with up to three more, sharing the lives (three, plus one for each extra player): with bots, two on one device, or online. Every bay anyone fills counts for all of you."
+    "«عبور النهر»: طريق ونهر يفصلانك عن البيت. اقفز حارةً حارة عبر حركة المرور، واسترح على الضفة الوسطى، ثم اعبر النهر على الجذوع العائمة: قف على جذع فيحملك معه؛ والسقوط في الماء أو الاصطدام بسيارة أو الانجراف بجذع خارج الحافة يكلّف روحًا.",
+    "على الضفة البعيدة خمسة ملاجئ. انزل في ملجأ فارغ لتشغله ثم ابدأ من جديد من الضفة القريبة؛ والنزول في أي مكان آخر من تلك الضفة يكلّف روحًا أيضًا. اشغل الخمسة لتنهي المستوى: التالي أسرع، بجذوع أقصر وسيارات أكثر. أنهِ ثلاثة مستويات لتفوز، أو خمسة أو ثمانية إن اخترت.",
+    "العب وحدك أو مع ثلاثة آخرين كحد أقصى، بأرواح مشتركة (ثلاث، وواحدة إضافية لكل لاعب زائد): مع روبوتات أو اثنان على جهاز واحد أو عبر الإنترنت. كل ملجأ يشغله أحدكم يُحسب لكم جميعًا."
   ],
   "howToPlay": [
-    "Tap to hop forward; swipe to hop left, right or back. Each press of an arrow key is a hop.",
-    "On the road, hop between the cars. In the river, hop from log to log: the water costs a life.",
-    "A log carries you along; don't ride it off the edge.",
-    "Land in an empty bay on the far bank to fill it, then start again from the near bank.",
-    "Fill all five bays to clear the level. Clear the last level to win."
+    "انقر لتقفز إلى الأمام؛ واسحب لتقفز يسارًا أو يمينًا أو إلى الخلف. كل ضغطة على سهم قفزة.",
+    "على الطريق اقفز بين السيارات. وفي النهر اقفز من جذع إلى جذع: الماء يكلّف روحًا.",
+    "الجذع يحملك معه؛ لا تخرج معه من الحافة.",
+    "انزل في ملجأ فارغ على الضفة البعيدة لتشغله، ثم ابدأ من الضفة القريبة.",
+    "اشغل الملاجئ الخمسة لتنهي المستوى. أنهِ المستوى الأخير لتفوز."
   ],
   "controls": [
-    "Phones and tablets: tap to hop forward, swipe to hop any way. Two on one device: each taps and swipes in the half of the screen on their side.",
-    "Mouse: click to hop forward, drag and let go to hop that way.",
-    "Keyboard: the arrows or WASD, a hop for each press. Two on one device: WASD for one hopper, the arrows for the other."
+    "الهواتف والأجهزة اللوحية: انقر لتقفز إلى الأمام، واسحب لتقفز في أي اتجاه. لاعبان على جهاز واحد: كل منهما ينقر ويسحب في نصف الشاشة من جهته.",
+    "الفأرة: انقر لتقفز إلى الأمام، واسحب وأفلت لتقفز في ذلك الاتجاه.",
+    "لوحة المفاتيح: الأسهم أو WASD، قفزة لكل ضغطة. لاعبان على جهاز واحد: WASD لأحدهما والأسهم للآخر."
   ],
   "tips": [
-    "Wait for a gap, then hop: one lane at a time.",
-    "On the river, watch where the log is taking you, not just where you are.",
-    "If a log is carrying you away from the bay you want, hop down to a log going the other way.",
-    "Rest on the middle bank before the river.",
-    "Together, aim for different bays."
+    "انتظر فرجة ثم اقفز: حارة واحدة في كل مرة.",
+    "في النهر راقب إلى أين يأخذك الجذع، لا مكانك فقط.",
+    "إن كان الجذع يبعدك عن الملجأ الذي تريده، فانزل إلى جذع يسير في الاتجاه الآخر.",
+    "استرح على الضفة الوسطى قبل النهر.",
+    "معًا، صوّبوا نحو ملاجئ مختلفة."
   ],
   "faq": [
     {
-      "question": "Is River Cross free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «عبور النهر» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Why did I lose a life on the far bank?",
-      "answer": "Only the five bays are safe there, and only while empty. Landing beside them, or in a bay already filled, costs a life."
+      "question": "لماذا خسرت روحًا على الضفة البعيدة؟",
+      "answer": "الملاجئ الخمسة وحدها آمنة هناك، وفقط ما دامت فارغة. النزول بجانبها أو في ملجأ مشغول يكلّف روحًا."
     },
     {
-      "question": "Can friends play?",
-      "answer": "Yes, up to four together, sharing the lives and filling the bays for all. On one device two can play; online, open a room. Bots can join too."
+      "question": "هل يمكن للأصدقاء اللعب؟",
+      "answer": "نعم، حتى أربعة معًا، بأرواح مشتركة وملاجئ تُحسب للجميع. على جهاز واحد يلعب اثنان؛ وعبر الإنترنت افتح غرفة. ويمكن للروبوتات الانضمام أيضًا."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "هل يمكنني الإيقاف المؤقت؟",
+      "answer": "وحدك أو على جهاز واحد، نعم، بزر الإيقاف المؤقت. عبر الإنترنت تستمر اللعبة."
     }
   ],
   "ui": {

@@ -3,45 +3,45 @@
   "tagline": "ابنوا الأبراج معًا بجانب الطريق وأوقفوا كل موجة قبل أن تعبر.",
   "description": "العب مجانًا: من 1 إلى 4 لاعبين يبنون أبراجًا على خريطة واحدة ضد موجات تكبر مع الفريق، مع روبوتات أو على جهاز واحد أو عبر الإنترنت.",
   "about": [
-    "Tower Defense Co-op is one map held together. Creeps walk a path from one edge to another in waves, and every one that gets through costs the team lives. Clear every wave and you all win; lose all twenty lives and you all lose.",
-    "Each player has their own coins and builds their own towers on the grass beside the path: an arrow tower, quick and aimed at one creep at a time; a cannon, slow but hitting a group; and a frost tower, which slows every creep round it. Towers go up two levels, and you can sell your own. Every creep stopped pays every player, so nobody needs to fight over the kills.",
-    "One to four play, with bots as teammates, two on one device, or online, on two maps (Meadow and Canyon), for 6 waves or 10. Waves grow with the players: more people bring more coins, and the creeps get tougher to match."
+    "«الدفاع بالأبراج التعاوني» خريطة واحدة تدافعون عنها معًا. يسير الأعداء في موجات على درب من حافة إلى أخرى، وكل من يعبر يكلّف الفريق أرواحًا. اصمدوا أمام كل الموجات فتفوزون جميعًا؛ واخسروا الأرواح العشرين فتخسرون جميعًا.",
+    "لكل لاعب عملاته وأبراجه على العشب بجانب الدرب: برج السهام، سريع ويصوّب على عدو واحد في كل مرة؛ والمدفع، بطيء لكنه يصيب مجموعة؛ وبرج الصقيع، يبطئ كل عدو حوله. ترتقي الأبراج مستويين، ويمكنك بيع أبراجك. كل عدو يُوقَف يدفع لكل اللاعبين، فلا داعي للتنازع على الإسقاط.",
+    "من لاعب إلى أربعة، مع روبوتات زملاء، أو اثنين على جهاز واحد، أو عبر الإنترنت، على خريطتين («المرج» و«الوادي»)، لست موجات أو عشر. تكبر الموجات مع اللاعبين: أشخاص أكثر يعني عملات أكثر، ويصير الأعداء أصلب بالمقابل."
   ],
   "howToPlay": [
-    "Tap a square of grass to choose it, then build an arrow tower, a cannon or a frost tower there, if you have the coins.",
-    "Choose one of your towers to upgrade it or sell it.",
-    "Creeps walk the path in waves; each one that gets through costs lives, and the team has 20.",
-    "Every creep stopped pays everyone, and each wave cleared pays a bonus.",
-    "Clear every wave to win together."
+    "انقر خانة عشب لتختارها، ثم ابنِ هناك برج سهام أو مدفعًا أو برج صقيع، إن كانت لديك العملات.",
+    "اختر أحد أبراجك لترقيته أو بيعه.",
+    "يسير الأعداء على الدرب في موجات؛ كل من يعبر يكلّف أرواحًا، وللفريق 20.",
+    "كل عدو يُوقَف يدفع للجميع، وكل موجة تُصدّ تمنح مكافأة.",
+    "اصمدوا أمام كل الموجات لتفوزوا معًا."
   ],
   "controls": [
-    "Phones and tablets: tap a square, then the buttons below the map. Two on one device: switch who is building with the names above the buttons.",
-    "Mouse: click a square, then the buttons.",
-    "Keyboard: focus the map and choose a square with the arrows; 1, 2 and 3 build, U upgrades, S sells."
+    "الهواتف والأجهزة اللوحية: انقر خانة ثم الأزرار تحت الخريطة. لاعبان على جهاز واحد: بدّلا الباني بالأسماء فوق الأزرار.",
+    "الفأرة: انقر على خانة ثم على الأزرار.",
+    "لوحة المفاتيح: ركّز على الخريطة واختر خانة بالأسهم؛ 1 و2 و3 للبناء، وU للترقية، وS للبيع."
   ],
   "tips": [
-    "Build where the path bends: a tower there reaches it twice.",
-    "Arrow towers are cheap and quick; start with a few.",
-    "A frost tower before your cannons keeps creeps in their blast.",
-    "Spread out with your teammates so every stretch of the path is covered.",
-    "Upgrading a well-placed tower often beats building a new one."
+    "ابنِ حيث ينعطف الدرب: البرج هناك يبلغه مرتين.",
+    "أبراج السهام رخيصة وسريعة؛ ابدأ ببعضها.",
+    "برج صقيع قبل مدافعك يُبقي الأعداء في انفجارها.",
+    "توزّعوا مع زملائكم لتغطوا كل مقطع من الدرب.",
+    "ترقية برج في مكان جيد غالبًا أفضل من بناء جديد."
   ],
   "faq": [
     {
-      "question": "Is Tower Defense Co-op free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «الدفاع بالأبراج التعاوني» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Do we share coins?",
-      "answer": "No, each player has their own, but every creep stopped pays everyone the same, so it doesn't matter whose tower stopped it."
+      "question": "هل نتقاسم العملات؟",
+      "answer": "لا، لكل لاعب عملاته، لكن كل عدو يُوقَف يدفع للجميع بالتساوي، فلا يهم أي برج أوقفه."
     },
     {
-      "question": "Does it get harder with more players?",
-      "answer": "Yes. Each extra player brings more coins, so the waves have more creeps and tougher ones to match."
+      "question": "هل تصعب مع لاعبين أكثر؟",
+      "answer": "نعم. كل لاعب إضافي يأتي بعملات أكثر، فتضم الموجات أعداءً أكثر وأصلب بالمقابل."
     },
     {
-      "question": "Can I pause?",
-      "answer": "With bots or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "هل يمكنني الإيقاف المؤقت؟",
+      "answer": "مع الروبوتات أو على جهاز واحد، نعم، بزر الإيقاف المؤقت. عبر الإنترنت تستمر اللعبة."
     }
   ],
   "ui": {

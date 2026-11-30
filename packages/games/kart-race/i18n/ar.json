@@ -3,45 +3,45 @@
   "tagline": "ثلاث لفات وثماني سيارات كارت وصناديق أغراض على الحلبة: الأول عند خط النهاية يفوز.",
   "description": "العب سباق الكارت مجانًا: سيارات كارت من الأعلى، ثلاث حلبات، أغراض عادلة من صناديق على الطريق، من 1 إلى 8 لاعبين ضد الروبوتات أو على جهاز واحد أو عبر الإنترنت.",
   "about": [
-    "Kart Race is a track seen from above with up to eight karts on it. A kart drives itself forward and turns, only so fast, towards where you point; off the road the grass slows it right down. Three laps, and the first across the line wins.",
-    "Boxes on the road give an item: a boost, a patch of oil to drop behind you, or a spark to fire ahead. Oil and sparks spin a kart round for a second. Every kart has the same chances from a box, whatever its place, so no item is there to help whoever is last or first.",
-    "One to eight play, against bots, two on one device, or online, on three tracks: Ring Road, The Hook and Switchbacks. The grid order is drawn by chance. The race ends when everyone is home, or 15 seconds after the winner."
+    "«سباق الكارت» حلبة تُرى من الأعلى عليها ما يصل إلى ثماني سيارات كارت. تسير السيارة وحدها إلى الأمام وتنعطف، بقدر محدود، نحو حيث تشير؛ وخارج الطريق يبطئها العشب كثيرًا. ثلاث لفات، ويفوز أول من يعبر الخط.",
+    "الصناديق على الطريق تمنح أداة: دفعة سرعة، أو بقعة زيت تُلقيها خلفك، أو شرارة تطلقها أمامك. الزيت والشرارات تجعل السيارة تدور حول نفسها ثانية. لكل سيارة الفرص نفسها من الصندوق مهما كان ترتيبها، فلا أداة تساعد الأخير أو الأول.",
+    "من واحد إلى ثمانية لاعبين، ضد روبوتات أو اثنان على جهاز واحد أو عبر الإنترنت، على ثلاث حلبات: «الطريق الدائري» و«الخطّاف» و«المنعطفات». ترتيب الانطلاق بالقرعة. ينتهي السباق حين يصل الجميع، أو بعد 15 ثانية من الفائز."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to go; let go and the kart drives straight on. The arrows or WASD steer too.",
-    "Drive over a box to get an item; a quick tap uses it, and so do a second finger, Space and Enter.",
-    "A boost speeds you up for a moment, oil drops behind you, and a spark flies straight ahead.",
-    "Keep to the road: the grass is slow.",
-    "A lap counts only all the way round. After three laps the first across the line wins."
+    "أبقِ إصبعك (أو الفأرة) حيث تريد الذهاب؛ أفلت فتسير السيارة مستقيمة. والأسهم أو WASD توجّه أيضًا.",
+    "مُرّ فوق صندوق لتأخذ أداة؛ اللمسة السريعة تستعملها، وكذلك الإصبع الثاني والمسافة وEnter.",
+    "الدفعة تسرّعك لحظة، والزيت يسقط خلفك، والشرارة تطير مستقيمة إلى الأمام.",
+    "التزم الطريق: العشب بطيء.",
+    "اللفة لا تُحسب إلا كاملة. بعد ثلاث لفات يفوز أول من يعبر الخط."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to go; tap to use your item (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to go, click to use your item.",
-    "Keyboard: the arrows or WASD to steer, Space or Enter to use your item. Two on one device: WASD and Space for one kart, the arrows and Enter for the other."
+    "الهواتف والأجهزة اللوحية: أبقِ إصبعك حيث تريد الذهاب؛ المس لتستعمل أداتك (أو استعمل إصبعًا ثانيًا). لاعبان على جهاز واحد: كل منهما يستعمل نصف الشاشة من جهته.",
+    "الفأرة: اضغط الزر مطولًا حيث تريد الذهاب، وانقر لتستعمل أداتك.",
+    "لوحة المفاتيح: الأسهم أو WASD للتوجيه، والمسافة أو Enter لاستعمال الأداة. لاعبان على جهاز واحد: WASD والمسافة لسيارة، والأسهم وEnter للأخرى."
   ],
   "tips": [
-    "Point a little ahead of the bend, not at it: the kart needs room to turn.",
-    "Take bends on the inside and you go round in less road.",
-    "Save a boost for a straight; in a bend it can push you onto the grass.",
-    "Drop oil just before a bend, where the kart behind can't go round it.",
-    "Fire a spark only with a kart straight ahead: it flies in a line."
+    "أشِر أبعد قليلًا من المنعطف لا إليه: السيارة تحتاج مساحة لتنعطف.",
+    "خذ المنعطفات من الداخل فتقطع طريقًا أقل.",
+    "احتفظ بالدفعة لطريق مستقيم؛ في المنعطف قد ترميك إلى العشب.",
+    "ألقِ الزيت قبل المنعطف مباشرة، حيث لا تستطيع السيارة خلفك الالتفاف حوله.",
+    "لا تطلق الشرارة إلا والسيارة أمامك مباشرة: إنها تطير في خط مستقيم."
   ],
   "faq": [
     {
-      "question": "Is Kart Race free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «سباق الكارت» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Do the items help whoever is behind?",
-      "answer": "No. Every kart has the same chances from a box whatever its place, so the race is won on the road."
+      "question": "هل تساعد الأدوات المتأخرين؟",
+      "answer": "لا. لكل سيارة الفرص نفسها من الصندوق مهما كان ترتيبها، فالسباق يُكسب على الطريق."
     },
     {
-      "question": "Can I cut across the grass?",
-      "answer": "You can drive on it, but it's slow, and a lap counts only once you've been all the way round the track."
+      "question": "هل يمكنني اختصار الطريق عبر العشب؟",
+      "answer": "يمكنك القيادة عليه لكنه بطيء، واللفة لا تُحسب إلا بعد أن تدور حول الحلبة كاملة."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the race goes on."
+      "question": "هل يمكنني الإيقاف المؤقت؟",
+      "answer": "ضد الروبوتات أو على جهاز واحد، نعم، بزر الإيقاف المؤقت. عبر الإنترنت يستمر السباق."
     }
   ],
   "ui": {

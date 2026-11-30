@@ -3,46 +3,46 @@
   "tagline": "رتّب خمسة أحجار في صف قبل خصمك.",
   "description": "العب غوموكو مجانًا في المتصفح: خمسة في صف على لوح 15 × 15، مع خيار خمسة بالضبط. ضد روبوت أو مع صديق أو عبر الإنترنت.",
   "about": [
-    "Gomoku, also called five in a row, is a strategy game for two players on a 15 × 15 grid. Black and White take turns placing a stone on an empty point, and the first to make an unbroken line of five stones, across, down or diagonally, wins. Stones are never moved or removed.",
-    "The rules take a minute to learn, but good play means thinking several moves ahead. A line of four with both ends open can't be stopped, and an open three soon becomes one, so much of the game is making threats your opponent must answer while building a second threat they can't. The first player has an advantage, which is why experienced players care so much about the opening.",
-    "By default five or more in a row wins. With the exactly-five option, a line of six or more doesn't count. Here you can play against a bot on three levels, with a friend on one device, or online, with an optional timer or a chess-style clock."
+    "غوموكو، أو «خمسة في صف»، لعبة استراتيجية لاثنين على شبكة 15 × 15. يتناوب الأسود والأبيض على وضع حجر على نقطة فارغة، ويفوز أول من يكوّن خطًا متصلًا من خمسة أحجار أفقيًا أو عموديًا أو قطريًا. الأحجار لا تُحرَّك ولا تُزال أبدًا.",
+    "القواعد تُتعلم في دقيقة، لكن اللعب الجيد يحتاج تفكيرًا لحركات عدة مقدمًا. الأربعة المفتوحة من طرفيها لا يمكن إيقافها، والثلاثة المفتوحة تصير كذلك سريعًا، فمعظم اللعبة صنع تهديدات يجب على الخصم الرد عليها مع تحضير تهديد ثانٍ لا يستطيع إيقافه. للاعب الأول أفضلية، ولذلك يعتني اللاعبون المتمرسون كثيرًا بالافتتاح.",
+    "افتراضيًا تفوز خمسة أحجار أو أكثر في صف. مع خيار «خمسة بالضبط» لا يُحسب خط من ستة أو أكثر. هنا يمكنك اللعب ضد روبوت بثلاثة مستويات، أو مع صديق على جهاز واحد، أو عبر الإنترنت، مع مؤقت للحركة أو ساعة كالشطرنج إن أردت."
   ],
   "howToPlay": [
-    "Choose the rule, then Play vs bots or Play on this device. Black moves first.",
-    "On your turn, place one stone on any empty point.",
-    "The first player with five stones in an unbroken line, across, down or diagonally, wins.",
-    "With the exactly-five option, a line of six or more doesn't win.",
-    "If the board fills up with no line of five, the game is a draw."
+    "اختر القاعدة، ثم «العب ضد الروبوتات» أو «العب على هذا الجهاز». الأسود يبدأ.",
+    "في دورك ضع حجرًا على أي نقطة فارغة.",
+    "يفوز أول لاعب بخمسة أحجار في خط متصل أفقيًا أو عموديًا أو قطريًا.",
+    "مع خيار «خمسة بالضبط» لا يفوز خط من ستة أو أكثر.",
+    "إن امتلأت الرقعة بلا خط خماسي فالنتيجة تعادل."
   ],
   "controls": [
-    "Phones and tablets: tap a point to see where your stone would go, then tap it again to place it.",
-    "Mouse: click a point to place a stone there.",
-    "Keyboard: move around the board with the arrow keys and press Enter or Space to place a stone.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "الهواتف والأجهزة اللوحية: انقر نقطة لترى أين سيقع حجرك، ثم انقرها مجددًا لوضعه.",
+    "الفأرة: انقر نقطة لتضع حجرًا هناك.",
+    "لوحة المفاتيح: تنقّل على الرقعة بالأسهم واضغط Enter أو المسافة لوضع حجر.",
+    "ضد الروبوتات، «تراجع» يلغي حركتك الأخيرة ورد الروبوت."
   ],
   "tips": [
-    "Block an open three at once: with both ends free it becomes an open four, which wins.",
-    "Make two threats with one stone, such as two open threes, and your opponent can only stop one.",
-    "Play near the centre early on. Stones there can join lines in every direction.",
-    "When you attack, make each move a threat. Your opponent has to answer, so they never get to build their own line.",
-    "Look along all four directions through every new stone, yours and your opponent's."
+    "سدّ الثلاثة المفتوحة فورًا: بطرفيها الحرّين تصير أربعة مفتوحة، وهي تفوز.",
+    "اصنع تهديدين بحجر واحد، كثلاثتين مفتوحتين، فلا يستطيع خصمك إيقاف إلا واحدة.",
+    "العب قرب الوسط في البداية. الأحجار هناك تكوّن خطوطًا في كل الاتجاهات.",
+    "حين تهاجم اجعل كل حركة تهديدًا. يضطر خصمك إلى الرد ولا يجد وقتًا لبناء خطه.",
+    "انظر في الاتجاهات الأربعة حول كل حجر جديد، حجرك وحجر خصمك."
   ],
   "faq": [
     {
-      "question": "Is Gomoku free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة غوموكو مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Does a line of six count?",
-      "answer": "By default, yes: five or more in a row wins. Choose the exactly-five rule before you start if you want only five to count."
+      "question": "هل يُحسب خط من ستة؟",
+      "answer": "افتراضيًا نعم: خمسة فأكثر في صف تفوز. اختر قاعدة «خمسة بالضبط» قبل البدء إن أردت ألا تُحسب إلا الخطوط الخماسية."
     },
     {
-      "question": "Why do I need two taps on my phone?",
-      "answer": "The board's points are close together on a small screen, so the first tap shows where your stone would go and the second places it. With a mouse or the keyboard, one action is enough."
+      "question": "لماذا أحتاج إلى النقر مرتين على هاتفي؟",
+      "answer": "على الشاشة الصغيرة تتقارب نقاط الرقعة جدًا: النقرة الأولى تُظهر أين سيقع حجرك والثانية تضعه. بالفأرة أو لوحة المفاتيح تكفي خطوة واحدة."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Every bot takes a win and blocks yours when it sees one. Easy picks loosely among good points, medium plays the strongest point, and hard also weighs your best reply."
+      "question": "ما مدى قوة الروبوتات؟",
+      "answer": "كل روبوت يقتنص الفوز ويسدّ فوزك حين يراه. السهل يختار بتساهل بين النقاط الجيدة، والمتوسط يلعب النقطة الأقوى، والصعب يأخذ في الحسبان أيضًا أفضل رد لك."
     }
   ],
   "ui": {

@@ -3,50 +3,50 @@
   "tagline": "زايد على لمّاتك مع شريكك، والبستوني دائمًا هو الحَكَم.",
   "description": "العب البستوني مجانًا في متصفحك: زايد مع شريكك وأوفِ بعقدك وتجنّب الأكياس أو اطلب صفرًا. ضد روبوتات أو على جهاز واحد أو عبر الإنترنت.",
   "about": [
-    "Spades is a partnership trick-taking game for four players: you and the player opposite you are a team. Each player gets 13 cards, and spades are always trumps. Before playing, everyone bids how many tricks they expect to take, and the team's two bids add up to its contract.",
-    "The player to the dealer's left leads the first trick. You must follow the suit led if you can; if you can't, you may play any card, and a spade beats every other suit. Spades can't be led until one has been played on an earlier trick, unless you hold nothing but spades.",
-    "A team that makes its contract scores 10 points for each trick bid and 1 point for each extra trick, called a bag. Ten bags cost 100 points, so bidding too low is risky too. A team that falls short loses 10 points for each trick bid. A player can also bid nil, promising to take no tricks at all: it scores 100 points, or loses 100. The first team to 500 (or 300) wins. Play against bots, with friends on one device, or online, where the cards are dealt on our server."
+    "«البستوني» لعبة لمّات بالشراكة لأربعة لاعبين: أنت واللاعب المقابل فريق. يأخذ كل لاعب 13 بطاقة، والبستوني حكم دائمًا. قبل اللعب يزايد كل لاعب على عدد اللمّات التي يتوقع أخذها، ومزايدتا الفريق تكوّنان عقده.",
+    "يبدأ اللاعب الذي على يسار الموزّع اللمّة الأولى. يجب اتباع الفئة المطلوبة إن استطعت؛ وإلا يمكنك لعب أي بطاقة، والبستوني يغلب كل فئة أخرى. لا يمكن البدء بالبستوني حتى يُلعب بستوني في لمّة سابقة، إلا إن لم يكن في يدك سوى بستوني.",
+    "الفريق الذي ينفّذ عقده يسجّل 10 نقاط لكل لمّة مزايد عليها ونقطة لكل لمّة زائدة تُسمّى «كيسًا». عشرة أكياس تكلّف 100 نقطة، فالمزايدة المنخفضة جدًا مخاطرة أيضًا. والفريق الذي يقصّر يخسر 10 نقاط لكل لمّة مزايد عليها. ويمكن للاعب أن يزايد «صفر» واعدًا بألا يأخذ أي لمّة: يكسب 100 نقطة، أو يخسر 100. يفوز أول فريق يبلغ 500 (أو 300). العب ضد روبوتات، أو مع أصدقاء على جهاز واحد، أو عبر الإنترنت حيث يُوزَّع الورق على خادمنا."
   ],
   "howToPlay": [
-    "Choose a game to 500 or 300, then Play vs bots or Play on this device. You and the player opposite are a team.",
-    "Bid the number of tricks you expect to take, from 1 to 13, or Nil to take none.",
-    "The player left of the dealer leads. Follow suit if you can; otherwise play any card. A spade beats any other suit.",
-    "Spades can't be led until a spade has been played, unless you hold only spades.",
-    "Making the team's bid scores 10 a trick bid plus 1 a bag; falling short loses 10 a trick bid. Nil scores 100, or loses 100. Every 10 bags cost 100.",
-    "The first team to reach the target wins; a team down to −200 loses."
+    "اختر لعبة حتى 500 أو 300، ثم «العب ضد الروبوتات» أو «العب على هذا الجهاز». أنت واللاعب المقابل فريق.",
+    "زايِد بعدد اللمّات التي تتوقع أخذها، من 1 إلى 13، أو «صفر» لألا تأخذ شيئًا.",
+    "يبدأ اللاعب على يسار الموزّع. اتبع الفئة إن استطعت؛ وإلا العب أي بطاقة. البستوني يغلب أي فئة أخرى.",
+    "لا يمكن البدء بالبستوني حتى يُلعب بستوني، إلا إن لم يكن لديك سواه.",
+    "تنفيذ مزايدة الفريق يمنح 10 لكل لمّة مزايد عليها ونقطة لكل كيس؛ والتقصير يخسر 10 لكل لمّة مزايد عليها. الصفر يكسب 100 أو يخسر 100. كل عشرة أكياس تكلّف 100.",
+    "يفوز أول فريق يبلغ الهدف؛ والفريق الذي ينزل إلى −200 يخسر."
   ],
   "controls": [
-    "Phones and tablets: tap a number to bid. Tap a card to lift it and tap it again to play, or drag it up.",
-    "Mouse: click a number to bid and a card to play it.",
-    "Keyboard: Tab to the bids and press Enter. Move through your hand with the arrow keys and press Enter to play.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "الهواتف والأجهزة اللوحية: انقر رقمًا لتزايد. انقر على بطاقة لرفعها ثم مجددًا للعبها، أو اسحبها إلى الأعلى.",
+    "الفأرة: انقر رقمًا لتزايد وبطاقة لتلعبها.",
+    "لوحة المفاتيح: Tab إلى المزايدات ثم Enter. تنقّل في يدك بالأسهم واضغط Enter للعب.",
+    "على جهاز واحد تغطي الشاشة يدك بين الأدوار: مرّر الجهاز، ثم ينقر اللاعب التالي ليرى يده."
   ],
   "tips": [
-    "Count your sure tricks: aces, kings with a guard, and long spades. Bid what you're confident of.",
-    "Bags add up: once your team has made its bid, try not to take extra tricks.",
-    "When your partner bids nil, help: win the tricks they might otherwise be forced to take.",
-    "A short side suit is valuable when you hold spades: you can trump that suit early."
+    "احسب لمّاتك المضمونة: الآسات والشياب المحمية والبستوني الطويل. زايِد بما أنت واثق منه.",
+    "الأكياس تتراكم: بعد أن ينفّذ فريقك مزايدته حاول ألا تأخذ لمّات زائدة.",
+    "حين يزايد شريكك صفرًا ساعده: اربح اللمّات التي قد يُجبر على أخذها.",
+    "الفئة القصيرة ثمينة حين تملك بستوني: يمكنك قطع تلك الفئة مبكرًا."
   ],
   "faq": [
     {
-      "question": "Is Spades free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «البستوني» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "What is a bag?",
-      "answer": "A trick taken above the team's bid. Each one scores a point, but every 10 bags cost the team 100 points."
+      "question": "ما الكيس؟",
+      "answer": "لمّة تُؤخذ فوق مزايدة الفريق. كل كيس يمنح نقطة، لكن كل عشرة أكياس تكلّف الفريق 100 نقطة."
     },
     {
-      "question": "How does nil work?",
-      "answer": "A player who bids nil promises to take no tricks: 100 points if they succeed, minus 100 if they don't. Their partner's bid is scored on its own."
+      "question": "كيف يعمل الصفر؟",
+      "answer": "اللاعب الذي يزايد صفرًا يعد ألا يأخذ أي لمّة: 100 نقطة إن نجح، وناقص 100 إن لم ينجح. مزايدة شريكه تُحسب منفصلة."
     },
     {
-      "question": "Is blind nil included?",
-      "answer": "Not yet. Nil is bid after looking at your cards."
+      "question": "هل الصفر الأعمى متاح؟",
+      "answer": "ليس بعد. يُزايد الصفر بعد النظر إلى بطاقاتك."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand. Bids are public, as at a real table."
+      "question": "هل يرى اللاعبون الآخرون أوراقي عبر الإنترنت؟",
+      "answer": "لا. عبر الإنترنت يُوزَّع الورق على خادمنا، الذي لا يرسل إلى كل لاعب إلا يده. والمزايدات علنية كما على طاولة حقيقية."
     }
   ],
   "ui": {

@@ -3,49 +3,49 @@
   "tagline": "أخفِ أسطولك، ثم اعثر على أسطولهم وأغرقه مربعًا بعد مربع.",
   "description": "العب معركة بحرية مجانًا في متصفحك: أخفِ خمس سفن في شبكة 10 × 10 وأغرق الأسطول الآخر أولًا. ضد روبوتات أو على جهاز واحد أو عبر الإنترنت.",
   "about": [
-    "Sea Battle is the pencil-and-paper game of hidden ships, played on squared paper in classrooms everywhere. Each player hides a fleet on a 10 × 10 grid and takes turns firing at the other's waters, one square at a time.",
-    "Your fleet has five ships, of 5, 4, 3, 3 and 2 squares, each in a straight line across or down; ships can't overlap. A shot is a miss, a hit, or, when the last square of a ship is hit, a sinking, and the whole ship is shown.",
-    "Sink all five ships before the other player sinks yours. Play taking turns, or let a hit fire again. Online, both fleets are kept on our server, so nobody can peek at the other's grid."
+    "«معركة بحرية» لعبة الورقة والقلم ذات السفن المخفية، تُلعب على ورق المربعات في الفصول الدراسية في كل مكان. يخفي كل لاعب أسطولًا على شبكة 10 × 10 ويتناوبان على إطلاق النار على مياه الآخر، خانة في كل مرة.",
+    "لأسطولك خمس سفن، من 5 و4 و3 و3 و2 خانات، كل منها في خط مستقيم أفقي أو عمودي؛ ولا يجوز تداخل السفن. الطلقة إما إخفاق، أو إصابة، أو إغراق حين تُصاب آخر خانة في سفينة، فتظهر السفينة كاملة.",
+    "أغرق السفن الخمس قبل أن يُغرق اللاعب الآخر سفنك. العبا بالتناوب، أو دعا الإصابة تمنح طلقة أخرى. عبر الإنترنت يُحفظ الأسطولان على خادمنا، فلا يستطيع أحد التلصص على شبكة الآخر."
   ],
   "howToPlay": [
-    "Choose taking turns or shooting again after a hit, then Play vs bots, Play on this device, or create a room.",
-    "Place your fleet: pick a ship, then tap the square where it starts. Rotate turns it across or down.",
-    "Drag a placed ship to move it, or press Random to place the rest. Press Ready when all five are in.",
-    "Then fire: tap a square of the other player's waters. A dot is a miss, a cross a hit.",
-    "A sunk ship is shown whole. Your own waters, below, show where the other player has fired.",
-    "On one device, pass it on when asked, so nobody sees the other fleet."
+    "اختر «بالتناوب» أو «أطلق مجددًا» بعد الإصابة، ثم «العب ضد الروبوتات» أو «العب على هذا الجهاز» أو أنشئ غرفة.",
+    "ضع أسطولك: اختر سفينة ثم انقر الخانة التي تبدأ منها. التدوير يجعلها أفقية أو عمودية.",
+    "اسحب سفينة موضوعة لتحريكها، أو اضغط «عشوائي» لتضع البقية. اضغط «جاهز» حين تكون السفن الخمس في مكانها.",
+    "ثم أطلق: انقر خانة في مياه اللاعب الآخر. النقطة إخفاق، والعلامة × إصابة.",
+    "السفينة الغارقة تظهر كاملة. مياهك بالأسفل تُظهر أين أطلق اللاعب الآخر.",
+    "على جهاز واحد مرّره حين يُطلب منك، حتى لا يرى أحد الأسطول الآخر."
   ],
   "controls": [
-    "Phones and tablets: tap to place and fire; drag a placed ship to move it.",
-    "Mouse: click to place and fire; drag a placed ship to move it.",
-    "Keyboard: Tab to a grid, the arrow keys to move between squares, Enter to place or fire."
+    "الهواتف والأجهزة اللوحية: انقر للوضع والإطلاق؛ واسحب سفينة موضوعة لتحريكها.",
+    "الفأرة: انقر للوضع والإطلاق؛ واسحب سفينة موضوعة لتحريكها.",
+    "لوحة المفاتيح: Tab إلى شبكة، والأسهم للتنقل بين الخانات، وEnter للوضع أو الإطلاق."
   ],
   "tips": [
-    "Every ship covers a square of each colour on a checkerboard: hunt on one colour first.",
-    "After a hit, try the four squares around it; after two in a line, keep going along it.",
-    "Don't line your ships up along the edges: that's where many players look first.",
-    "Ships far apart are harder to find than a cluster."
+    "كل سفينة تغطي خانة من كل لون على رقعة شطرنج: ابحث على لون واحد أولًا.",
+    "بعد الإصابة جرّب الخانات الأربع حولها؛ وبعد إصابتين في خط تابع على امتداده.",
+    "لا تصفّ سفنك على الحواف: هناك يبحث كثير من اللاعبين أولًا.",
+    "السفن المتباعدة أصعب إيجادًا من المتجمعة."
   ],
   "faq": [
     {
-      "question": "Is Sea Battle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «معركة بحرية» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Can ships touch?",
-      "answer": "Yes, they may touch, but not overlap. Each ship lies in a straight line across or down."
+      "question": "هل يمكن أن تتلامس السفن؟",
+      "answer": "نعم، يمكن أن تتلامس لكن لا تتداخل. كل سفينة في خط مستقيم أفقي أو عمودي."
     },
     {
-      "question": "Can the other player see my fleet?",
-      "answer": "No. Online, both fleets are kept on our server; your browser only learns where your own shots landed."
+      "question": "هل يرى اللاعب الآخر أسطولي؟",
+      "answer": "لا. عبر الإنترنت يُحفظ الأسطولان على خادمنا؛ ولا يعرف متصفحك إلا أين وقعت طلقاتك."
     },
     {
-      "question": "What does \"shoot again\" do?",
-      "answer": "With it on, a hit fires again at once, as in many schoolyard rules. With it off, players simply take turns."
+      "question": "ماذا يفعل «أطلق مجددًا»؟",
+      "answer": "مع تفعيله تمنح الإصابة طلقة أخرى فورًا، كما في قواعد كثيرة في ساحات المدارس. ومن دونه يتناوب اللاعبان ببساطة."
     },
     {
-      "question": "Can I play on one phone with a friend?",
-      "answer": "Yes. Play on this device asks you to pass the phone between turns, so neither of you sees the other's ships."
+      "question": "هل يمكنني اللعب على هاتف واحد مع صديق؟",
+      "answer": "نعم. «العب على هذا الجهاز» يطلب منكما تمرير الهاتف بين الأدوار، فلا يرى أيٌّ منكما سفن الآخر."
     }
   ],
   "ui": {

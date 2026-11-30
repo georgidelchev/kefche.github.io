@@ -3,50 +3,50 @@
   "tagline": "تجنّب القلوب وملكة البستوني، أو أصِب القمر.",
   "description": "العب القلوب مجانًا في متصفحك: مرّر ثلاث أوراق وتجنّب القلوب وملكة البستوني أو أصِب القمر. ضد روبوتات أو على جهاز واحد أو عبر الإنترنت.",
   "about": [
-    "Hearts is a classic card game for four players in which you want to take as few points as possible. Each player gets 13 cards. Before each hand, everyone passes three cards: to the left, then to the right, then across the table, and every fourth hand nobody passes.",
-    "The player holding the two of clubs leads the first trick. Everyone must follow suit if they can; otherwise they may play any card. The highest card of the suit led wins the trick and leads the next. Every heart you take is worth one point and the queen of spades is worth thirteen. Hearts can't be led until someone has played one, and nobody may throw points on the very first trick.",
-    "If you take every heart and the queen of spades, you shoot the moon: you score nothing and everyone else gets 26. The game ends when someone reaches 100 points (or 50 for a quicker game), and the lowest score wins. Play against bots on three levels, with friends on one device, or online, where the cards are dealt on our server so nobody can see anyone else's hand."
+    "«القلوب» لعبة ورق كلاسيكية لأربعة لاعبين تريد فيها جمع أقل عدد ممكن من النقاط. يأخذ كل لاعب 13 بطاقة. قبل كل توزيعة يمرّر الجميع ثلاث بطاقات: إلى اليسار، ثم إلى اليمين، ثم عبر الطاولة، وفي كل توزيعة رابعة لا يمرّر أحد.",
+    "من يحمل اثنين السباتي يبدأ اللمّة الأولى. على الجميع اتباع الفئة إن استطاعوا؛ وإلا يمكنهم لعب أي بطاقة. أعلى بطاقة من الفئة المطلوبة تربح اللمّة وتبدأ التالية. كل قلب تأخذه يساوي نقطة، وبنت البستوني تساوي ثلاث عشرة. لا يمكن البدء بقلب حتى يُلعب قلب، ولا يجوز لأحد رمي نقاط في اللمّة الأولى تمامًا.",
+    "إن أخذت كل القلوب وبنت البستوني فقد «أطلقت النار على القمر»: لا تسجّل شيئًا ويأخذ كل الآخرين 26. تنتهي اللعبة حين يبلغ أحدهم 100 نقطة (أو 50 للعبة أسرع)، ويفوز صاحب أقل نتيجة. العب ضد روبوتات بثلاثة مستويات، أو مع أصدقاء على جهاز واحد، أو عبر الإنترنت حيث يُوزَّع الورق على خادمنا فلا يرى أحد يد غيره."
   ],
   "howToPlay": [
-    "Choose a game to 100 or 50, then Play vs bots or Play on this device.",
-    "Choose three cards to pass, then tap Pass. The direction changes every hand: left, right, across, then no pass.",
-    "The two of clubs leads the first trick. Follow suit if you can; if you can't, play any card.",
-    "The highest card of the suit led takes the trick. Each heart is 1 point and the queen of spades is 13.",
-    "Hearts can't be led until one has been played, and no points may be played on the first trick if you have another choice.",
-    "Take all 26 points to shoot the moon: everyone else scores 26 instead. When someone reaches the target, the lowest score wins."
+    "اختر لعبة حتى 100 أو 50، ثم «العب ضد الروبوتات» أو «العب على هذا الجهاز».",
+    "اختر ثلاث بطاقات للتمرير ثم انقر «مرّر». يتغير الاتجاه كل توزيعة: يسار، يمين، عبر الطاولة، ثم بلا تمرير.",
+    "اثنين السباتي يبدأ اللمّة الأولى. اتبع الفئة إن استطعت؛ وإلا العب أي بطاقة.",
+    "أعلى بطاقة من الفئة المطلوبة تأخذ اللمّة. كل قلب نقطة، وبنت البستوني 13.",
+    "لا يمكن البدء بقلب حتى يُلعب قلب، ولا تُلعب نقاط في اللمّة الأولى إن كان لديك خيار آخر.",
+    "خذ الـ 26 نقطة كلها لتطلق النار على القمر: يسجّل الآخرون 26 بدلًا منك. حين يبلغ أحدهم الهدف يفوز صاحب أقل نتيجة."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. When passing, tap three cards, then Pass.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter. Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "الهواتف والأجهزة اللوحية: انقر على بطاقة لرفعها ثم مجددًا للعبها، أو اسحبها إلى الأعلى. عند التمرير انقر ثلاث بطاقات ثم «مرّر».",
+    "الفأرة: انقر على بطاقة للعبها.",
+    "لوحة المفاتيح: تنقّل في يدك بالأسهم واضغط Enter. Tab يصل إلى الأزرار.",
+    "على جهاز واحد تغطي الشاشة يدك بين الأدوار: مرّر الجهاز، ثم ينقر اللاعب التالي ليرى يده."
   ],
   "tips": [
-    "Pass the queen of spades, or the ace and king of spades that might be forced to take her.",
-    "Empty a short suit when passing: being void lets you throw away hearts and the queen later.",
-    "Play your highest card under the one winning the trick to get rid of it safely.",
-    "Watch for a player taking every heart: one point given to someone else stops a moon."
+    "مرّر بنت البستوني، أو الآس والشايب من البستوني اللذين قد يُجبَران على أخذها.",
+    "أفرغ فئة قصيرة عند التمرير: الخلوّ منها يتيح لك لاحقًا التخلص من القلوب والبنت.",
+    "العب أعلى بطاقة لديك تحت البطاقة الرابحة للّمة لتتخلص منها بأمان.",
+    "راقب لاعبًا يأخذ كل القلوب: نقطة واحدة تُعطى لغيره توقف «القمر»."
   ],
   "faq": [
     {
-      "question": "Is Hearts free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «القلوب» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "What is shooting the moon?",
-      "answer": "Taking every heart and the queen of spades in one hand. Instead of 26 points for you, everyone else gets 26."
+      "question": "ما إطلاق النار على القمر؟",
+      "answer": "أخذ كل القلوب وبنت البستوني في توزيعة واحدة. بدل 26 نقطة لك، يأخذ كل الآخرين 26."
     },
     {
-      "question": "Why can't I lead a heart?",
-      "answer": "Hearts can't be led until a heart has been played on an earlier trick, unless you hold nothing but hearts."
+      "question": "لماذا لا يمكنني البدء بقلب؟",
+      "answer": "لا يمكن البدء بقلب حتى يُلعب قلب في لمّة سابقة، إلا إذا لم يكن في يدك سوى قلوب."
     },
     {
-      "question": "Who wins?",
-      "answer": "When anyone reaches the target score (100, or 50), the game ends and the player with the lowest score wins."
+      "question": "من يفوز؟",
+      "answer": "حين يبلغ أحدهم النتيجة المستهدفة (100 أو 50) تنتهي اللعبة ويفوز صاحب أقل نتيجة."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand, and the cards passed to you only to you."
+      "question": "هل يرى اللاعبون الآخرون أوراقي عبر الإنترنت؟",
+      "answer": "لا. عبر الإنترنت يُوزَّع الورق على خادمنا، الذي لا يرسل إلى كل لاعب إلا يده، والبطاقات الممرَّرة إليك إليك وحدك."
     }
   ],
   "ui": {

@@ -3,49 +3,49 @@
   "tagline": "كل كلمة تبدأ بآخر حرف من الكلمة التي قبلها.",
   "description": "العب سلسلة الكلمات مجانًا: اربط الكلمات بآخر حرف مع أصدقائك على جهاز واحد أو عبر الإنترنت، أو ضد الروبوتات.",
   "about": [
-    "Word Chain is the word game of linking words: each word must start with the last letter of the word before. Say \"apple\" and the next player needs a word starting with E, such as \"eagle\", and the next one with E again.",
-    "Every word must be a real word from the dictionary, three letters or more, and not said already this game. Stuck? Pass, and lose one of your three lives. Lose all three and you're out; the last player in wins.",
-    "Play with two to eight players: friends on one device or online, or bots at three levels. Word Chain is played in English and Bulgarian. A game ends after 80 words at most, and then the most lives left wins, then the most words said."
+    "«سلسلة الكلمات» لعبة ربط الكلمات: يجب أن تبدأ كل كلمة بآخر حرف من الكلمة السابقة. قل «apple» فيحتاج اللاعب التالي كلمة تبدأ بـ E، مثل «eagle»، والذي يليه بـ E مجددًا.",
+    "كل كلمة يجب أن تكون كلمة حقيقية من القاموس، من ثلاثة حروف فأكثر، ولم تُقل في هذه اللعبة. علقت؟ مرّر وتخسر إحدى أرواحك الثلاث. اخسر الثلاث فتخرج؛ ويفوز آخر من يبقى.",
+    "العب من لاعبين إلى ثمانية: أصدقاء على جهاز واحد أو عبر الإنترنت، أو روبوتات بثلاثة مستويات. تُلعب «سلسلة الكلمات» بالإنجليزية والبلغارية. تنتهي اللعبة بعد 80 كلمة على الأكثر، فيفوز حينها صاحب أكثر الأرواح الباقية، ثم صاحب أكثر الكلمات."
   ],
   "howToPlay": [
-    "Choose the language of the words. The first letter is drawn at random.",
-    "On your turn, type a word that starts with the letter shown. It's checked as you type.",
-    "Press Enter or Play word. The word's last letter is the next player's first.",
-    "No word? Pass, and lose a life. With a clock on, running out of time passes for you.",
-    "Lose all three lives and you're out. The last player in wins; after 80 words, the most lives left wins."
+    "اختر لغة الكلمات. يُسحب الحرف الأول عشوائيًا.",
+    "في دورك اكتب كلمة تبدأ بالحرف الظاهر. تُفحص أثناء الكتابة.",
+    "اضغط Enter أو «العب الكلمة». آخر حرف من الكلمة هو أول حرف للاعب التالي.",
+    "لا كلمة؟ مرّر وتخسر روحًا. مع المؤقت، انتهاء الوقت يمرّر عنك.",
+    "اخسر الأرواح الثلاث فتخرج. يفوز آخر من يبقى؛ وبعد 80 كلمة يفوز صاحب أكثر الأرواح الباقية."
   ],
   "controls": [
-    "Type a word with your keyboard or your phone's, and press Enter.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Play word plays it; Pass gives up your turn for a life."
+    "اكتب كلمة بلوحة مفاتيحك أو بلوحة الهاتف واضغط Enter.",
+    "بالبلغارية، لوحة المفاتيح بلا حروف كيريلية تكتب صوتيًا (A تعطي А).",
+    "«العب الكلمة» يلعبها؛ و«تخطَّ» يتنازل عن دورك مقابل روح."
   ],
   "tips": [
-    "Hand on hard letters: words ending in X, Z, J or Q leave the next player few choices.",
-    "Long words aren't worth more, so a short, sure word is fine.",
-    "Keep a few words ready for the common letters, like S, T and E.",
-    "Words already said can't be used again, so the easy ones run out as the game goes on.",
-    "In Bulgarian, a word ending in Ь or Ъ hands on the letter before it."
+    "مرّر حروفًا صعبة: الكلمات المنتهية بـ X أو Z أو J أو Q تترك للاعب التالي خيارات قليلة.",
+    "الكلمات الطويلة لا تساوي أكثر، فالكلمة القصيرة المضمونة تكفي.",
+    "احتفظ ببضع كلمات جاهزة للحروف الشائعة، مثل S وT وE.",
+    "الكلمات التي قيلت لا تُستعمل مجددًا، فتنفد السهلة مع تقدم اللعبة.",
+    "بالبلغارية، الكلمة المنتهية بـ Ь أو Ъ تمرّر الحرف الذي قبلهما."
   ],
   "faq": [
     {
-      "question": "Is Word Chain free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «سلسلة الكلمات» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Which words count?",
-      "answer": "Real words from the game's dictionary in that language, three letters or more, not offensive, and not said already this game. Plurals and other forms count."
+      "question": "ما الكلمات المقبولة؟",
+      "answer": "كلمات حقيقية من قاموس اللعبة في تلك اللغة، من ثلاثة حروف فأكثر، غير مسيئة، ولم تُقل في هذه اللعبة. الجموع والصيغ الأخرى مقبولة."
     },
     {
-      "question": "What happens when I pass?",
-      "answer": "You lose one of your three lives, and the next player gets the same letter."
+      "question": "ماذا يحدث حين أمرّر؟",
+      "answer": "تخسر إحدى أرواحك الثلاث، ويحصل اللاعب التالي على الحرف نفسه."
     },
     {
-      "question": "Can I play alone?",
-      "answer": "Yes, against one to seven bots: easy, medium or hard."
+      "question": "هل يمكنني اللعب وحدي؟",
+      "answer": "نعم، ضد روبوت إلى سبعة: سهل أو متوسط أو صعب."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "question": "بأي لغات يمكنني اللعب؟",
+      "answer": "حاليًا بالإنجليزية والبلغارية. ستأتي لغات أخرى مع قواميسها."
     }
   ],
   "ui": {

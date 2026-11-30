@@ -3,46 +3,46 @@
   "tagline": "اقفز بقطعك عبر النجمة إلى الرأس المقابل.",
   "description": "العب الداما الصينية مجانًا: من 2 إلى 6 لاعبين يعبرون النجمة بسلاسل من القفزات. مع روبوتات أو أصدقاء على جهاز واحد أو عبر الإنترنت.",
   "about": [
-    "Chinese Checkers is a race across a six-pointed star. Each player starts with ten pieces in one point of the star, and the first to move all of them into the point directly opposite wins. Despite its name, the game was invented in Germany in the 1890s; the star-shaped board and the name came later.",
-    "Pieces move one hole at a time, or jump. A jump goes over a single neighbouring piece, yours or anyone's, into the empty hole straight behind it, and you can keep jumping from hole to hole as long as there are pieces to jump. Long chains of jumps are the heart of the game: a good ladder can carry a piece right across the board in one turn.",
-    "Two to six people can play. With two, three, four or six players everyone starts opposite someone or an empty point; with five, one point stays empty. Here you can fill any seat with a bot on three levels, play with friends on one device, or play online."
+    "الداما الصينية سباق عبر نجمة سداسية الرؤوس. يبدأ كل لاعب بعشر قطع في رأس من النجمة، ويفوز أول من ينقلها كلها إلى الرأس المقابل مباشرة. رغم اسمها اختُرعت اللعبة في ألمانيا في تسعينيات القرن التاسع عشر؛ وجاءت الرقعة النجمية والاسم لاحقًا.",
+    "تتحرك القطع ثقبًا واحدًا في كل مرة أو تقفز. القفزة تعبر فوق قطعة مجاورة واحدة، لك أو لغيرك، إلى الثقب الفارغ خلفها مباشرة، ويمكنك مواصلة القفز من ثقب إلى ثقب ما دامت هناك قطع تقفز فوقها. سلاسل القفز الطويلة لبّ اللعبة: سلّم جيد قد ينقل قطعة عبر الرقعة كلها في دور واحد.",
+    "يمكن أن يلعب من اثنين إلى ستة. باثنين أو ثلاثة أو أربعة أو ستة لاعبين يبدأ كل واحد مقابل لاعب أو رأس فارغ؛ وبخمسة يبقى رأس فارغًا. هنا يمكنك وضع روبوت بثلاثة مستويات في أي مقعد، أو اللعب مع أصدقاء على جهاز واحد، أو عبر الإنترنت."
   ],
   "howToPlay": [
-    "Choose the number of players and who sits where, then start. Turns go round in order.",
-    "On your turn, move one piece: a step into a neighbouring empty hole, or a jump over one neighbouring piece into the empty hole behind it.",
-    "After a jump you may jump again from where you landed, as many times as you can, and stop wherever you like.",
-    "A move can't end in a point of the star that is neither your own nor your goal, though you may jump through one.",
-    "The first player to fill the point opposite their start wins. If a rival's piece is left in your goal, the point counts as filled once the rest of it is yours. If nobody has finished after 100 turns each, the most pieces home wins."
+    "اختر عدد اللاعبين ومن يجلس أين، ثم ابدأ. الأدوار تدور بالترتيب.",
+    "في دورك حرّك قطعة واحدة: خطوة إلى ثقب مجاور فارغ، أو قفزة فوق قطعة مجاورة إلى الثقب الفارغ خلفها.",
+    "بعد القفزة يمكنك القفز مجددًا من حيث هبطت، كلما استطعت، والتوقف حيث شئت.",
+    "لا يمكن أن تنتهي الحركة في رأس من النجمة ليس رأسك ولا هدفك، وإن كان يمكنك القفز عبره.",
+    "يفوز أول لاعب يملأ الرأس المقابل لبدايته. إن بقيت قطعة لمنافس في هدفك، يُعدّ الرأس ممتلئًا حين يكون الباقي لك. إن لم ينهِ أحد بعد 100 دور لكل لاعب، يفوز صاحب أكثر القطع في البيت."
   ],
   "controls": [
-    "Phones and tablets: tap one of your pieces, then one of the outlined holes it can reach.",
-    "Mouse: click a piece, then a hole it can reach.",
-    "Keyboard: move between holes with the arrow keys and press Enter or Space to pick a piece and where it goes.",
-    "Against bots, Undo takes back your last move and the bots' replies."
+    "الهواتف والأجهزة اللوحية: انقر إحدى قطعك، ثم أحد الثقوب المحاطة بإطار التي تبلغها.",
+    "الفأرة: انقر قطعة ثم ثقبًا تبلغه.",
+    "لوحة المفاتيح: تنقّل بين الثقوب بالأسهم واضغط Enter أو المسافة لاختيار قطعة ووجهتها.",
+    "ضد الروبوتات، «تراجع» يلغي حركتك الأخيرة وردود الروبوتات."
   ],
   "tips": [
-    "Build ladders: pieces spaced one hole apart make chains you can jump along for many holes at once.",
-    "Don't leave pieces behind. The game is only won when every piece is home, and a lone straggler takes many turns.",
-    "Use your opponents' pieces as stepping stones; jumps over anyone's pieces count.",
-    "Avoid giving others an easy ladder. A piece left in the middle can carry a rival across.",
-    "Near the end, fill your goal from the far tip first, so later pieces have room to land."
+    "ابنِ سلالم: القطع المتباعدة بثقب واحد تكوّن سلاسل تقفز عليها ثقوبًا كثيرة دفعة واحدة.",
+    "لا تترك قطعًا خلفك. لا فوز إلا حين تكون كل القطع في البيت، والمتأخرة الوحيدة تستهلك أدوارًا كثيرة.",
+    "استعمل قطع خصومك درجاتٍ؛ القفز فوق قطع أي أحد مقبول.",
+    "تجنّب منح الآخرين سلّمًا سهلًا. قطعة متروكة في الوسط قد تحمل منافسًا عبر الرقعة.",
+    "قرب النهاية املأ هدفك من الطرف الأبعد أولًا، ليجد ما بعده مكانًا للهبوط."
   ],
   "faq": [
     {
-      "question": "Is Chinese Checkers free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة الداما الصينية مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Can I jump over other players' pieces?",
-      "answer": "Yes. A jump can go over any single piece, yours or anyone's, and nothing is ever captured."
+      "question": "هل يمكنني القفز فوق قطع اللاعبين الآخرين؟",
+      "answer": "نعم. القفزة يمكن أن تعبر فوق أي قطعة واحدة، لك أو لغيرك، ولا يُؤسر شيء أبدًا."
     },
     {
-      "question": "What if someone's piece blocks my goal?",
-      "answer": "Once every hole in your goal is taken and the rest are yours, the point counts as filled and you win."
+      "question": "ماذا لو سدّت قطعة لأحدهم هدفي؟",
+      "answer": "حين تكون كل ثقوب هدفك مشغولة والباقي لك، يُعدّ الرأس ممتلئًا وتفوز."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "They move pieces towards the far tip of their goal. Easy often wanders, medium always takes the longest move forward, and hard also plans its next move and brings its stragglers along."
+      "question": "ما مدى قوة الروبوتات؟",
+      "answer": "تنقل القطع نحو الطرف الأبعد من هدفها. السهل يتجوّل غالبًا، والمتوسط يختار دائمًا أطول حركة إلى الأمام، والصعب يخطط أيضًا لحركته التالية ويجلب قطعه المتأخرة معه."
     }
   ],
   "ui": {

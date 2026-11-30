@@ -3,51 +3,51 @@
   "tagline": "اشدد القوس، ثبِّت يدك، احسب حساب الريح، وأطلق.",
   "description": "الرماية بالقوس مجانًا في متصفحك: من رامٍ إلى 4 رماة يطلقون جولات من ثلاثة أسهم على هدف من عشر حلقات، مع ريح وشدّ في الوقت المناسب. مع بوتات أو أصدقاء أو أونلاين.",
   "about": [
-    "Archery here is target archery: a round face of ten rings, worth 10 in the gold middle down to 1 at the white edge. Each archer shoots an end of three arrows, then the next archer steps up. After six ends (or three, or ten) the highest total wins, and if two archers are level, the one with more arrows in the inner ten, the X, takes it.",
-    "Every end brings a new crosswind, the same for everyone, shown above the target. A strong wind carries an arrow most of three rings sideways, so good archers aim off into it. Drawing the bow takes a moment, and the aim is steadiest just after full draw. Hold too long and your arm starts to shake, and at last the arrow goes on its own.",
-    "Play alone to set your best total, against bots on three levels, with friends on one device, or online with up to four archers. A match of six ends takes a few minutes."
+    "الرماية هنا رماية على هدف: وجه دائري من عشر حلقات، قيمتها من 10 في المركز الذهبي حتى 1 عند الحافة البيضاء. يرمي كل رامٍ جولة من ثلاثة أسهم ثم يتقدّم الرامي التالي. بعد ست جولات (أو ثلاث أو عشر) يفوز صاحب أعلى مجموع، وإن تعادل راميان فاز صاحب الأسهم الأكثر في العشرة الداخلية، أي X.",
+    "تأتي كل جولة بريح جانبية جديدة، واحدة للجميع، تظهر فوق الهدف. الريح القوية تحمل السهم قرابة ثلاث حلقات جانبًا، فيصوّب الرماة الجيدون عكسها. شدّ القوس يستغرق لحظة، والتصويب أثبت ما يكون بعد الشدّ الكامل مباشرة. أطل الإمساك فتبدأ ذراعك بالارتجاف، وفي النهاية ينطلق السهم وحده.",
+    "العب وحدك لتسجّل أفضل مجموع لك، أو ضد روبوتات بثلاثة مستويات، أو مع أصدقاء على جهاز واحد، أو عبر الإنترنت مع ما يصل إلى أربعة رماة. تستغرق مباراة من ست جولات بضع دقائق."
   ],
   "howToPlay": [
-    "Choose how many ends to shoot (3, 6 or 10), then the archers, and start.",
-    "On your turn you shoot three arrows. Aim, then draw: press and hold. The aim settles at full draw.",
-    "Let go to loose. Hold too long and the aim starts to shake; after a few more seconds the arrow looses by itself.",
-    "The wind for this end is shown above the target and pushes every arrow sideways: aim into it.",
-    "Rings score from 10 in the middle to 1 at the edge; off the face scores nothing.",
-    "After the last end, the highest total wins. Arrows in the inner ten (X) break a tie."
+    "اختر عدد الجولات (3 أو 6 أو 10)، ثم الرماة، وابدأ.",
+    "في دورك ترمي ثلاثة أسهم. صوّب ثم اشدد: اضغط مطولًا. يستقرّ التصويب عند الشدّ الكامل.",
+    "أفلت للإطلاق. إن أطلت الإمساك بدأ التصويب يرتجف، وبعد ثوانٍ أخرى ينطلق السهم وحده.",
+    "ريح هذه الجولة ظاهرة فوق الهدف وتدفع كل سهم جانبًا: صوّب عكسها.",
+    "قيمة الحلقات من 10 في المركز إلى 1 عند الحافة؛ خارج الوجه لا شيء.",
+    "بعد الجولة الأخيرة يفوز أعلى مجموع. الأسهم في العشرة الداخلية (X) تكسر التعادل."
   ],
   "controls": [
-    "Phones and tablets: press on the target and drag to aim (the aim sits above your finger, so you can see it). Lift your finger to loose.",
-    "Mouse: the aim follows the pointer. Press and hold to draw, release to loose.",
-    "Keyboard: move the aim with the arrow keys (hold Shift for bigger steps). Hold Space or Enter to draw and let go to loose.",
-    "Draw draws on one press and looses on the next, if holding is hard. Against bots, Undo takes back your last arrow and the bots' replies."
+    "الهواتف والأجهزة اللوحية: اضغط على الهدف واسحب للتصويب (يقع التصويب فوق إصبعك لتراه). ارفع إصبعك للإطلاق.",
+    "الفأرة: يتبع التصويب المؤشر. اضغط مطولًا للشدّ وأفلت للإطلاق.",
+    "لوحة المفاتيح: حرّك التصويب بالأسهم (مع Shift لخطوات أكبر). اضغط المسافة أو Enter مطولًا للشدّ وأفلت للإطلاق.",
+    "زر «اشدد» يشدّ بضغطة ويطلق بالتالية إن كان الإمساك صعبًا. ضد الروبوتات، «تراجع» يلغي سهمك الأخير وردود الروبوتات."
   ],
   "tips": [
-    "Loose soon after the draw meter turns green: that's when the aim moves least.",
-    "Each metre a second of wind moves an arrow about 2.6 cm. At 6 m/s that's two and a half rings, so aim well into the wind.",
-    "Watch the sway for a moment and loose as it passes through the middle.",
-    "If the meter turns orange, you've held too long: loose now, before the shaking grows.",
-    "A steady 9 is worth more than chasing a 10 and landing a 6."
+    "أطلق بعد أن يخضرّ مقياس الشدّ بقليل: حينها يتحرك التصويب أقل ما يمكن.",
+    "كل متر في الثانية من الريح يزيح السهم نحو 2.6 سم. عند 6 م/ث هذا حلقتان ونصف، فصوّب عكس الريح بجرأة.",
+    "راقب تمايل التصويب لحظة وأطلق حين يمرّ بالوسط.",
+    "إن صار المقياس برتقاليًا فقد أطلت الإمساك: أطلق الآن قبل أن يزداد الارتجاف.",
+    "تسعة ثابتة أثمن من مطاردة عشرة تنتهي بستة."
   ],
   "faq": [
     {
-      "question": "Is this archery game free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة الرماية هذه مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Why did my arrow land to the side of where I aimed?",
-      "answer": "The wind. Each end has its own wind, shown above the target, which pushes every arrow the same way. Arrows also land a little apart even with the same aim, as real ones do."
+      "question": "لماذا وقع سهمي جانب المكان الذي صوّبت إليه؟",
+      "answer": "بسبب الريح. لكل جولة ريحها الظاهرة فوق الهدف، وهي تدفع كل الأسهم في الاتجاه نفسه. كما تقع الأسهم متباعدة قليلًا حتى مع التصويب نفسه، كالأسهم الحقيقية."
     },
     {
-      "question": "Why does my aim shake more the longer I hold?",
-      "answer": "Holding a drawn bow is tiring. The aim is steadiest just after full draw, then the shaking grows, and after nine seconds the arrow looses on its own."
+      "question": "لماذا يرتجف التصويب أكثر كلما أطلت الإمساك؟",
+      "answer": "إمساك القوس مشدودًا متعب. التصويب أثبت ما يكون بعد الشدّ الكامل، ثم يزداد الارتجاف، وبعد تسع ثوانٍ ينطلق السهم وحده."
     },
     {
-      "question": "What is an X?",
-      "answer": "An arrow in the inner half of the 10 ring. It scores 10 like the rest of the ring, but if two archers finish level, more Xs wins."
+      "question": "ما هو X؟",
+      "answer": "سهم في النصف الداخلي من حلقة العشرة. قيمته 10 كسائر الحلقة، لكن إن انتهى راميان بالتعادل فاز صاحب الـ X الأكثر."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy averages between 5 and 6 points an arrow and allows for little of the wind, medium about 7.5, and hard nearly 9, allowing for all of it."
+      "question": "ما مدى قوة الروبوتات؟",
+      "answer": "السهل يسجّل في المتوسط بين 5 و6 نقاط للسهم ولا يحسب للريح إلا قليلًا، والمتوسط نحو 7.5، والصعب قرابة 9 مع حساب الريح كلها."
     }
   ],
   "ui": {

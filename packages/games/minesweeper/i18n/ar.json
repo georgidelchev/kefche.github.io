@@ -3,46 +3,46 @@
   "tagline": "طهّر الحقل دون لمس لغم، دليلًا بعد دليل.",
   "description": "العب كاسحة الألغام مجانًا: نقرة أولى آمنة، وأعلام بالضغط المطوّل، وثلاثة مستويات. حطّم وقتك أو تسابق مع أصدقائك عبر الإنترنت.",
   "about": [
-    "Minesweeper is a logic puzzle on a grid of hidden cells, some of which hide mines. Reveal a cell without a mine and it shows how many of its eight neighbours do. Use those numbers to work out where the mines are, and reveal every safe cell to win. Reveal a mine and the game is over.",
-    "Three levels are on offer: Beginner, 9 × 9 with 10 mines; Intermediate, 16 × 16 with 40; and Expert, 16 × 30 with 99, set upright to fit a phone. The mines are laid only after your first reveal, never on it or next to it, and the field is checked so that it can almost always be cleared by logic alone, without guessing.",
-    "Play alone to beat your best time on each level, or race friends online. In a race everyone starts on the same marked cell, so everyone gets the same field."
+    "«كاسحة الألغام» لغز منطقي على شبكة من الخانات المخفية، بعضها يخفي ألغامًا. اكشف خانة بلا لغم فتُظهر كم من جاراتها الثماني فيها ألغام. استعمل هذه الأرقام لتعرف أين الألغام، واكشف كل الخانات الآمنة لتفوز. اكشف لغمًا فتنتهي اللعبة.",
+    "هناك ثلاثة مستويات: مبتدئ، 9 × 9 بعشرة ألغام؛ ومتوسط، 16 × 16 بأربعين؛ وخبير، 16 × 30 بتسعة وتسعين، قائمًا ليناسب الهاتف. لا تُزرع الألغام إلا بعد أول كشف لك، وليس أبدًا فيه ولا بجانبه، ويُفحص الحقل ليمكن تنظيفه بالمنطق وحده تقريبًا دائمًا، بلا تخمين.",
+    "العب وحدك لتحطم أفضل وقت في كل مستوى، أو سابق أصدقاءك عبر الإنترنت. في السباق يبدأ الجميع من الخانة المعلّمة نفسها، فيحصلون على الحقل نفسه."
   ],
   "howToPlay": [
-    "Choose a level. The clock starts with the field.",
-    "Reveal a cell. A number tells you how many mines touch it; a blank opens its neighbours for you.",
-    "Mark a cell you know hides a mine with a flag.",
-    "When a number already has all its mines flagged, tap it to reveal its other neighbours at once (chording).",
-    "Reveal every cell without a mine to win. Revealing a mine ends the game."
+    "اختر مستوى. يبدأ الوقت مع الحقل.",
+    "اكشف خانة. الرقم يخبرك كم لغمًا يلامسها؛ والخانة الفارغة تكشف جاراتها لك.",
+    "علّم بعلم الخانة التي تعرف أنها تخفي لغمًا.",
+    "حين يكون لرقم كل ألغامه معلّمة، انقره لتكشف جاراته الأخرى دفعة واحدة.",
+    "اكشف كل خانة بلا لغم لتفوز. كشف لغم ينهي اللعبة."
   ],
   "controls": [
-    "Phones and tablets: tap to reveal; press and hold to place or remove a flag, or turn on Flag mode so taps flag.",
-    "Mouse: click to reveal, right-click to flag, click a number to chord.",
-    "Keyboard: move with the arrow keys, press Enter or Space to reveal (or chord a number), and F to flag.",
-    "Pause or start a new field from the bar above the game."
+    "الهواتف والأجهزة اللوحية: انقر للكشف؛ واضغط مطولًا لوضع علم أو إزالته، أو فعّل «وضع العلم» لتضع النقراتُ أعلامًا.",
+    "الفأرة: انقر للكشف، وانقر بالزر الأيمن للعلم، وانقر رقمًا لكشف جاراته.",
+    "لوحة المفاتيح: تحرّك بالأسهم، واضغط Enter أو المسافة للكشف (أو لكشف جارات رقم)، وF للعلم.",
+    "أوقف مؤقتًا أو ابدأ حقلًا جديدًا من الشريط فوق اللعبة."
   ],
   "tips": [
-    "A 1 with only one hidden neighbour means that neighbour is a mine.",
-    "A number whose mines are all found makes every other neighbour safe.",
-    "Look for patterns along a wall of numbers: 1-2-1 and 1-2-2-1 show exactly where the mines are.",
-    "Flag only what you need. Chording with correct flags is the fastest way to clear ground.",
-    "On Expert, open the easy areas first; the numbers there often solve the hard spots."
+    "الرقم 1 الذي له جارة مخفية واحدة فقط يعني أن تلك الجارة لغم.",
+    "الرقم الذي وُجدت كل ألغامه يجعل كل جاراته الأخرى آمنة.",
+    "ابحث عن أنماط على امتداد جدار من الأرقام: 1-2-1 و1-2-2-1 تُظهر بالضبط أين الألغام.",
+    "علّم ما تحتاجه فقط. كشف الجارات مع أعلام صحيحة أسرع طريقة لتنظيف الأرض.",
+    "في «خبير» افتح المناطق السهلة أولًا؛ أرقامها تحل غالبًا المواضع الصعبة."
   ],
   "faq": [
     {
-      "question": "Is Minesweeper free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «كاسحة الألغام» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Can my first click hit a mine?",
-      "answer": "No. Mines are laid after your first reveal and never on that cell or its neighbours."
+      "question": "هل يمكن أن تصيب نقرتي الأولى لغمًا؟",
+      "answer": "لا. تُزرع الألغام بعد أول كشف لك ولا تكون أبدًا في تلك الخانة ولا في جاراتها."
     },
     {
-      "question": "Will I ever have to guess?",
-      "answer": "Rarely. Each field is checked to be clearable by logic from the start; if the check can't find one in time, the field may need a guess."
+      "question": "هل سأضطر إلى التخمين؟",
+      "answer": "نادرًا. يُفحص كل حقل ليكون قابلًا للتنظيف بالمنطق من البداية؛ وإن لم يجد الفحص واحدًا في الوقت فقد يحتاج الحقل تخمينًا."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone starts on the same marked cell, so everyone gets the same field, and the first to clear it wins."
+      "question": "كيف تجري السباقات؟",
+      "answer": "يبدأ الجميع من الخانة المعلّمة نفسها، فيحصلون على الحقل نفسه، ويفوز أول من ينظّفه."
     }
   ],
   "ui": {

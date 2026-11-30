@@ -3,46 +3,46 @@
   "tagline": "حرّك البلاطات عبر الفراغ حتى تعود إلى ترتيبها.",
   "description": "العب لغز 15 مجانًا في المتصفح: رتّب البلاطات المرقّمة على 3 × 3 أو 4 × 4 أو 5 × 5. حطّم أفضل وقت لك أو تسابق مع أصدقائك.",
   "about": [
-    "The 15 Puzzle is the classic sliding puzzle: fifteen numbered tiles in a 4 × 4 frame, with one empty space. Slide tiles into the gap until they read 1 to 15 in order, row by row, with the gap in the bottom-right corner. It became a craze in the 1880s and has been on desks and in pockets ever since.",
-    "Here you can also play the quicker 3 × 3 version, with eight tiles, or the much harder 5 × 5, with twenty-four. Every shuffle is made by sliding tiles at random from the solved position, so every puzzle can be solved. The clock and the move counter run from your first slide.",
-    "Play alone to beat your best time for each size, or race friends online: everyone gets the same shuffle, and the first to finish wins."
+    "«لغز 15» لغز الانزلاق الكلاسيكي: خمس عشرة قطعة مرقّمة في إطار 4 × 4 مع خانة فارغة واحدة. حرّك القطع إلى الفراغ حتى تُقرأ من 1 إلى 15 بالترتيب، صفًا صفًا، مع الفراغ في الزاوية السفلية اليمنى. صار هوسًا في ثمانينيات القرن التاسع عشر ولم يغب عن المكاتب والجيوب منذ ذلك الحين.",
+    "يمكنك هنا أيضًا لعب النسخة الأسرع 3 × 3 بثماني قطع، أو الأصعب بكثير 5 × 5 بأربع وعشرين. يُصنع كل خلط بتحريك القطع عشوائيًا من الوضع المحلول، فكل لغز قابل للحل. الوقت وعدّاد الحركات يبدآن مع أول تحريك.",
+    "العب وحدك لتحطم أفضل وقت لكل حجم، أو سابق أصدقاءك عبر الإنترنت: يحصل الجميع على الخلط نفسه، ويفوز أول من ينتهي."
   ],
   "howToPlay": [
-    "Choose a size to start. The clock starts with the puzzle.",
-    "Tap a tile next to the gap to slide it in. Tap a tile further along the same row or column to slide the whole line at once.",
-    "Tiles already in their final place are highlighted.",
-    "Put the tiles in order from 1, left to right and top to bottom, with the gap last.",
-    "Your time and moves are shown when you finish, and your best time for each size is kept."
+    "اختر حجمًا للبدء. يبدأ الوقت مع اللغز.",
+    "انقر قطعة بجانب الفراغ لتنزلق إليه. انقر قطعة أبعد في الصف أو العمود نفسه لتحريك الخط كله دفعة واحدة.",
+    "القطع التي في مكانها النهائي تكون مضاءة.",
+    "رتّب القطع من 1، من اليسار إلى اليمين ومن الأعلى إلى الأسفل، مع الفراغ أخيرًا.",
+    "يظهر وقتك وحركاتك حين تنتهي، ويُحفظ أفضل وقت لكل حجم."
   ],
   "controls": [
-    "Phones and tablets: tap a tile in the gap's row or column.",
-    "Mouse: click a tile in the gap's row or column.",
-    "Keyboard: move between tiles with the arrow keys and press Enter or Space to slide the focused one.",
-    "Pause or start a new puzzle from the bar above the game."
+    "الهواتف والأجهزة اللوحية: انقر قطعة في صف الفراغ أو عموده.",
+    "الفأرة: انقر قطعة في صف الفراغ أو عموده.",
+    "لوحة المفاتيح: تنقّل بين القطع بالأسهم واضغط Enter أو المسافة لتحريك القطعة المحددة.",
+    "أوقف مؤقتًا أو ابدأ لغزًا جديدًا من الشريط فوق اللعبة."
   ],
   "tips": [
-    "Solve the top row first, then the left column. What's left is a smaller puzzle of the same kind.",
-    "Place the last two tiles of a row together: bring them into position as a pair rather than one by one.",
-    "Don't undo finished rows. You can almost always work in the rest of the frame.",
-    "On 5 × 5, the same plan works: two rows and two columns, and you're left with a 3 × 3.",
-    "Speed comes from planning a few slides ahead, not from tapping fast."
+    "حلّ الصف العلوي أولًا ثم العمود الأيسر. ما يتبقى لغز أصغر من النوع نفسه.",
+    "ضع آخر قطعتين في الصف معًا: أوصلهما إلى موضعهما زوجًا لا واحدة واحدة.",
+    "لا تفكّ الصفوف المنتهية. يمكنك دائمًا تقريبًا العمل في بقية الإطار.",
+    "في 5 × 5 تنجح الخطة نفسها: صفان وعمودان، فيبقى لك 3 × 3.",
+    "السرعة تأتي من التخطيط لبضع حركات مقدمًا، لا من النقر السريع."
   ],
   "faq": [
     {
-      "question": "Is the 15 Puzzle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل «لغز 15» مجاني؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Can every puzzle be solved?",
-      "answer": "Yes. Each start is made by sliding tiles at random from the finished picture, so a way back always exists."
+      "question": "هل كل لغز قابل للحل؟",
+      "answer": "نعم. كل بداية تُصنع بتحريك القطع عشوائيًا من الصورة المكتملة، فهناك دائمًا طريق للعودة."
     },
     {
-      "question": "Can I slide more than one tile?",
-      "answer": "Yes. Tap any tile in the gap's row or column, and every tile between it and the gap moves with it."
+      "question": "هل يمكنني تحريك أكثر من قطعة؟",
+      "answer": "نعم. انقر أي قطعة في صف الفراغ أو عموده، فتتحرك معها كل القطع بينها وبين الفراغ."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same shuffle at the same moment, and the first to finish wins."
+      "question": "كيف تجري السباقات؟",
+      "answer": "يحصل كل من في الغرفة على الخلط نفسه في اللحظة نفسها، ويفوز أول من ينتهي."
     }
   ],
   "ui": {

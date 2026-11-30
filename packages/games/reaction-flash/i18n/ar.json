@@ -3,50 +3,50 @@
   "tagline": "انتظر الأخضر ثم اضغط. ما مدى سرعة ردود أفعالك؟",
   "description": "العب ومضة رد الفعل مجانًا: اضغط لحظة تحوّل اللوحة إلى الأخضر. خمس جولات ومتوسطك بالمللي ثانية، وحدك أو في سباق مع أصدقائك عبر الإنترنت.",
   "about": [
-    "Reaction Flash measures one thing: how quickly you respond to what you see. The pad in front of you stays dark for a moment, then flashes bright green. Press it the instant it changes. Five rounds, and your score is your average reaction time in milliseconds, so lower is better.",
-    "The wait before the green is different every round, between one and a half and four seconds, so you can't count your way to a good time. Press too early and it's a false start: that round is played again, and three false starts end the game. Anything faster than a tenth of a second counts as a guess, because nobody sees and reacts that quickly.",
-    "Most people react in about a quarter of a second. Race friends online and you'll all get the same waits at the same moment, so the fastest eyes and fingers win. Your time is measured on your own device, from the frame that shows the green to the moment your press arrives."
+    "«ومضة رد الفعل» تقيس شيئًا واحدًا: سرعة استجابتك لما تراه. تبقى اللوحة أمامك داكنة لحظة، ثم تومض بالأخضر الساطع. اضغطها في اللحظة التي تتغير فيها. خمس جولات، ونتيجتك متوسط زمن ردّ فعلك بالمللي ثانية، فالأقل أفضل.",
+    "الانتظار قبل الأخضر يختلف في كل جولة، بين ثانية ونصف وأربع ثوانٍ، فلا يمكنك العدّ للوصول إلى وقت جيد. اضغط مبكرًا فتكون بداية خاطئة: تُعاد الجولة، وثلاث بدايات خاطئة تنهي اللعبة. كل ما هو أسرع من عُشر ثانية يُحسب تخمينًا، لأن لا أحد يرى ويستجيب بهذه السرعة.",
+    "يستجيب معظم الناس في نحو ربع ثانية. سابق أصدقاءك عبر الإنترنت فتحصلون جميعًا على الانتظارات نفسها في اللحظة نفسها، فتفوز العيون والأصابع الأسرع. يُقاس وقتك على جهازك، من الإطار الذي يُظهر الأخضر حتى لحظة وصول ضغطتك."
   ],
   "howToPlay": [
-    "Press Start. A short break, then the pad goes dark: wait.",
-    "When the pad turns bright green, press it as fast as you can.",
-    "Your reaction time shows, then the next round begins.",
-    "Pressing before the green is a false start: the round is played again. Three false starts end the game.",
-    "After five rounds you get your average, your fastest round and all five times."
+    "اضغط «ابدأ». استراحة قصيرة ثم تصير اللوحة داكنة: انتظر.",
+    "حين تصير اللوحة خضراء ساطعة، اضغطها بأسرع ما تستطيع.",
+    "يظهر زمن ردّ فعلك، ثم تبدأ الجولة التالية.",
+    "الضغط قبل الأخضر بداية خاطئة: تُعاد الجولة. ثلاث بدايات خاطئة تنهي اللعبة.",
+    "بعد خمس جولات تحصل على متوسطك وأسرع جولة والأزمنة الخمسة."
   ],
   "controls": [
-    "Phones and tablets: tap anywhere on the pad. It reacts the moment your finger touches, not when you lift it.",
-    "Mouse: press the button down on the pad.",
-    "Keyboard: Space or Enter, with the pad focused (it is when a game starts).",
-    "Pause or start again from the bar above the game. Pausing calls off the round in play."
+    "الهواتف والأجهزة اللوحية: انقر في أي مكان على اللوحة. تستجيب لحظة لمس إصبعك، لا حين ترفعه.",
+    "الفأرة: اضغط الزر على اللوحة.",
+    "لوحة المفاتيح: المسافة أو Enter، واللوحة في التركيز (تكون كذلك حين تبدأ اللعبة).",
+    "أوقف مؤقتًا أو ابدأ من جديد من الشريط فوق اللعبة. الإيقاف المؤقت يلغي الجولة الجارية."
   ],
   "tips": [
-    "Watch the middle of the pad and keep your finger resting just above it.",
-    "Don't try to guess the timing: the wait is random every round, and early presses cost you a round.",
-    "Play in a quiet moment: you react faster when you're not distracted.",
-    "A screen that refreshes faster can save you a few milliseconds.",
-    "Your best average is kept on this device, so you can see yourself improve."
+    "راقب وسط اللوحة وأبقِ إصبعك فوقها مباشرة.",
+    "لا تحاول تخمين التوقيت: الانتظار عشوائي في كل جولة، والضغط المبكر يكلّفك جولة.",
+    "العب في لحظة هادئة: تستجيب أسرع حين لا تكون مشتتًا.",
+    "الشاشة ذات التحديث الأسرع قد توفّر عليك بضعة مللي ثوانٍ.",
+    "يُحفظ أفضل متوسط لك على هذا الجهاز، فترى تحسّنك."
   ],
   "faq": [
     {
-      "question": "Is Reaction Flash free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «ومضة رد الفعل» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "What is a good reaction time?",
-      "answer": "Most people average between 200 and 300 milliseconds. Under 200 is very quick."
+      "question": "ما زمن ردّ الفعل الجيد؟",
+      "answer": "متوسط معظم الناس بين 200 و300 مللي ثانية. أقل من 200 سريع جدًا."
     },
     {
-      "question": "Why was my press a false start when the pad was already green?",
-      "answer": "A press within a tenth of a second of the green counts as a false start, because no one can see the change and react that fast: it must have been a guess."
+      "question": "لماذا حُسبت ضغطتي بداية خاطئة واللوحة خضراء بالفعل؟",
+      "answer": "الضغطة خلال عُشر ثانية من الأخضر تُحسب بداية خاطئة، لأن لا أحد يرى التغير ويستجيب بهذه السرعة: لا بد أنها كانت تخمينًا."
     },
     {
-      "question": "Are the times accurate?",
-      "answer": "Each time runs from the screen frame that shows the green to the moment your touch, click or key arrives, as your device measures it. Different screens and phones add a little delay, so the leaderboard notes that times are measured on each player's device."
+      "question": "هل الأزمنة دقيقة؟",
+      "answer": "يمتد كل زمن من إطار الشاشة الذي يُظهر الأخضر حتى لحظة وصول لمستك أو نقرتك أو مفتاحك، كما يقيسها جهازك. الشاشات والهواتف المختلفة تضيف تأخيرًا بسيطًا، لذا تنبّه لوحة الصدارة إلى أن الأزمنة مقيسة على جهاز كل لاعب."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room plays the same five rounds with the same waits, starting together. The lowest average wins."
+      "question": "كيف تجري السباقات؟",
+      "answer": "يلعب كل من في الغرفة الجولات الخمس نفسها بالانتظارات نفسها ويبدؤون معًا. يفوز أقل متوسط."
     }
   ],
   "ui": {

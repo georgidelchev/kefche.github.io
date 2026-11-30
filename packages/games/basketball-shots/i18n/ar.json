@@ -3,45 +3,45 @@
   "tagline": "اسحب لترمي. كم سلة تسجل في دقيقة؟",
   "description": "العب رميات السلة مجانًا في متصفحك: اسحب لترمي الكرة في السلة لمدة 60 ثانية، من خمسة مواقع ومع سلاسل، وحدك لرقمك القياسي أو في سباق.",
   "about": [
-    "Basketball Shots is a minute at the hoop. Swipe to throw: the direction of your swipe sets the angle and its length the power, and the first moments of the ball's flight are drawn while you aim. The ball flies, spins and bounces for real, off the rim, the backboard and the floor, so a shot that's a little short can still roll in.",
-    "Every basket moves you to the next of five spots, from close under the hoop out to the long one, where a basket is worth three. Make three in a row and you're on a streak: every basket is worth a point more until you miss. A new ball is ready almost at once, so the quicker you find your rhythm, the more you score.",
-    "Shoot alone to beat your best, or race up to three friends online: everyone shoots for the same minute, and the highest score wins."
+    "«رميات السلة» دقيقة أمام السلة. اسحب لترمي: اتجاه السحب يحدد الزاوية وطوله يحدد القوة، وتُرسم اللحظات الأولى من طيران الكرة أثناء التصويب. الكرة تطير وتدور وترتدّ فعلًا عن الحلقة واللوحة والأرض، فقد تتدحرج رمية قصيرة قليلًا إلى الداخل.",
+    "كل سلة تنقلك إلى التالية من خمس نقاط رمي، من تحت السلة مباشرة إلى الأبعد حيث تساوي السلة ثلاث نقاط. سجّل ثلاث سلات متتالية فتبدأ سلسلة: كل سلة تساوي نقطة إضافية حتى تخطئ. الكرة الجديدة جاهزة فورًا تقريبًا، فكلما أسرعت في إيجاد إيقاعك زادت نقاطك.",
+    "ارمِ وحدك لتحطم رقمك القياسي، أو سابق حتى ثلاثة أصدقاء عبر الإنترنت: يرمي الجميع في الدقيقة نفسها، ويفوز صاحب أعلى نتيجة."
   ],
   "howToPlay": [
-    "Swipe up and towards the hoop: the swipe's direction is the angle, and a longer swipe throws harder.",
-    "The dotted arc shows how the ball will leave your hands.",
-    "A basket is worth 2 points, or 3 from the far spot. Each basket moves you to the next spot.",
-    "Three baskets in a row start a streak: each basket is worth one point more until a miss.",
-    "You have 60 seconds. Balls still in the air when the time runs out count if they go in."
+    "اسحب إلى الأعلى نحو السلة: اتجاه السحب هو الزاوية، والسحب الأطول يرمي بقوة أكبر.",
+    "القوس المنقّط يُظهر كيف ستغادر الكرة يديك.",
+    "السلة بنقطتين، أو بثلاث من أبعد نقطة. كل سلة تنقلك إلى النقطة التالية.",
+    "ثلاث سلات متتالية تبدأ سلسلة: كل سلة بنقطة إضافية حتى الإخطاء.",
+    "لديك 60 ثانية. الكرات التي في الهواء عند انتهاء الوقت تُحسب إن دخلت."
   ],
   "controls": [
-    "Phones and tablets: swipe anywhere on the court.",
-    "Mouse: press, drag and let go.",
-    "Keyboard: Left and Right raise and lower the angle, Up and Down set the power (hold Shift for bigger steps), Space or Enter shoots."
+    "الهواتف والأجهزة اللوحية: اسحب في أي مكان من الملعب.",
+    "الفأرة: اضغط واسحب وأفلت.",
+    "لوحة المفاتيح: اليسار واليمين يرفعان الزاوية ويخفضانها، والأعلى والأسفل يضبطان القوة (مع Shift لخطوات أكبر)، والمسافة أو Enter للرمي."
   ],
   "tips": [
-    "Aim high: a ball that drops steeply into the hoop clears the rim more easily than a flat one.",
-    "Each spot needs a little more power than the one before. Find a swipe that works, then repeat it.",
-    "Don't wait to see whether a shot goes in: the next ball is ready almost at once.",
-    "The backboard is your friend from close in: a ball off the board drops into the net.",
-    "A streak is worth protecting near the end: three points a basket add up fast."
+    "صوّب عاليًا: الكرة التي تهبط بحدة في السلة تعبر الحلقة أسهل من المسطحة.",
+    "كل نقطة تحتاج قوة أكثر قليلًا من سابقتها. جد سحبة تنجح وكرّرها.",
+    "لا تنتظر لترى إن دخلت الرمية: الكرة التالية جاهزة فورًا تقريبًا.",
+    "من القرب، اللوحة صديقتك: الكرة المرتدة عنها تسقط في الشبكة.",
+    "في النهاية تستحق السلسلة الحماية: ثلاث نقاط لكل سلة تتراكم بسرعة."
   ],
   "faq": [
     {
-      "question": "Is Basketball Shots free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «رميات السلة» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Why did my shot bounce out?",
-      "answer": "The ball bounces off the rim and the board as a real one would. A flatter shot is more likely to catch the front of the rim; try a higher arc."
+      "question": "لماذا ارتدّت رميتي إلى الخارج؟",
+      "answer": "ترتدّ الكرة عن الحلقة واللوحة كالكرة الحقيقية. الرمية المسطحة أكثر عرضة لإصابة مقدمة الحلقة؛ جرّب قوسًا أعلى."
     },
     {
-      "question": "When does the clock start?",
-      "answer": "Alone, with your first shot. In a race, everyone starts together."
+      "question": "متى يبدأ الوقت؟",
+      "answer": "وحدك: مع أول رمية. في السباق: يبدأ الجميع معًا."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the game waits. In a race the clock keeps running for everyone."
+      "question": "هل يمكنني الإيقاف المؤقت؟",
+      "answer": "وحدك، نعم: استعمل زر الإيقاف المؤقت، أو انتقل إلى تبويب آخر فتنتظرك اللعبة. في السباق يستمر الوقت للجميع."
     }
   ],
   "ui": {

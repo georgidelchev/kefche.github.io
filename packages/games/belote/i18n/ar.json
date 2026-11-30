@@ -3,50 +3,50 @@
   "tagline": "البلوت البلغاري لفريقين: زايد وأعلن والعب حتى 151.",
   "description": "العب البلوت البلغاري مجانًا في متصفحك: زايد وضاعف وأعلن التسلسلات والبلوت والعب حتى 151 مع شريك. ضد روبوتات أو على جهاز واحد أو عبر الإنترنت.",
   "about": [
-    "Belote is the most popular card game in Bulgaria, and this is the Bulgarian version, sometimes called bridge-belote. Four players play in two teams of two, partners sitting opposite each other, with a deck of 32 cards from seven to ace. Play goes counter-clockwise, to the right.",
-    "Each player is dealt five cards, and then the bidding begins. You can pass or call a contract higher than the last one: clubs, diamonds, hearts and spades make that suit trumps, No Trumps has no trumps and counts double, and All Trumps makes every suit a trump suit. The other team may double, and the bidders may redouble. When three players pass after a call, everyone gets three more cards and play begins.",
-    "You must follow suit; in a suit contract you must trump when you can't follow (and over-trump if you can) unless your partner is already winning. Points come from the cards taken, the last trick, declarations (sequences of three or more, four of a kind) and belote, the king and queen of trumps. The bidders must score more than their opponents, or everything goes to the opponents: they are inside. The first team to 151 game points wins. Play against bots, with friends on one device, or online, where the cards are dealt on our server."
+    "البلوت أكثر ألعاب الورق شعبية في بلغاريا، وهذه نسختها البلغارية التي تُسمى أحيانًا «بريدج بلوت». يلعب أربعة لاعبين في فريقين من اثنين، يجلس الشريكان متقابلين، بورق من 32 بطاقة من السبعة إلى الآس. يدور اللعب عكس عقارب الساعة، نحو اليمين.",
+    "يُوزَّع على كل لاعب خمس بطاقات ثم تبدأ المزايدة. يمكنك أن تقول «باس» أو أن تطلب عقدًا أعلى من السابق: سباتي وديناري وكبة وبستوني تجعل تلك الفئة حكمًا، و«صن» بلا حكم ويُحسب مضاعفًا، و«كلها حكم» يجعل كل الفئات حكمًا. يمكن للفريق الآخر أن يقول «دبل»، وللمزايدين أن يردّوا بـ«ريدبل». حين يقول ثلاثة لاعبين «باس» بعد طلب، يأخذ الجميع ثلاث بطاقات أخرى ويبدأ اللعب.",
+    "يجب اتباع الفئة؛ وفي عقد الفئة يجب القطع بالحكم إن لم تستطع الاتباع (والقطع بأعلى إن أمكن) إلا إذا كان شريكك يربح اللمّة. تأتي النقاط من البطاقات المأخوذة، واللمّة الأخيرة، والإعلانات (متتاليات من ثلاث فأكثر، أربع بطاقات متشابهة)، والبلوت: الشايب والبنت من الحكم. على المزايدين أن يجمعوا أكثر من خصومهم وإلا ذهب كل شيء إلى الخصوم. يفوز أول فريق يبلغ 151 نقطة لعب. العب ضد روبوتات، أو مع أصدقاء على جهاز واحد، أو عبر الإنترنت حيث يُوزَّع الورق على خادمنا."
   ],
   "howToPlay": [
-    "Play vs bots or Play on this device. You and the player opposite are a team; play goes counter-clockwise.",
-    "With five cards each, bid: pass, or call a higher contract (clubs, diamonds, hearts, spades, No Trumps, All Trumps). Opponents may double; the bidders may redouble.",
-    "After three passes, everyone gets three more cards. Declarations are made automatically: tierce 20, quarte 50, quinte 100, four jacks 200, four nines 150, four aces, kings, queens or tens 100. Only the team with the best sequence scores its sequences.",
-    "Follow suit. In a suit contract, if you can't, trump (and over-trump if you can), unless your partner is winning. On a trump lead, and in All Trumps, play higher if you can.",
-    "Trumps: J 20, 9 14, A 11, 10 10, K 4, Q 3. Other suits: A 11, 10 10, K 4, Q 3, J 2. The last trick is 10, belote 20, all eight tricks 90 more. No Trumps counts double.",
-    "The bidders must score more than the opponents, or all points go to the opponents. The first team to 151 wins."
+    "«العب ضد الروبوتات» أو «العب على هذا الجهاز». أنت واللاعب المقابل فريق؛ يدور اللعب عكس عقارب الساعة.",
+    "بخمس بطاقات لكل لاعب، زايِد: «باس» أو عقد أعلى (سباتي، ديناري، كبة، بستوني، صن، كلها حكم). يمكن للخصوم «دبل»، وللمزايدين «ريدبل».",
+    "بعد ثلاث مرات «باس» يأخذ الجميع ثلاث بطاقات أخرى. تُعلَن الإعلانات تلقائيًا: ثلاثية 20، رباعية 50، خماسية 100، أربعة أولاد 200، أربع تسعات 150، أربعة آسات أو شيبان أو بنات أو عشرات 100. لا يسجّل متتالياته إلا الفريق صاحب أفضل متتالية.",
+    "اتبع الفئة. في عقد الفئة إن لم تستطع فاقطع بالحكم (وبأعلى إن أمكن) إلا إذا كان شريكك يربح. عند اللعب بالحكم، وفي «كلها حكم»، العب أعلى إن استطعت.",
+    "الحكم: الولد 20، التسعة 14، الآس 11، العشرة 10، الشايب 4، البنت 3. الفئات الأخرى: الآس 11، العشرة 10، الشايب 4، البنت 3، الولد 2. اللمّة الأخيرة 10، والبلوت 20، واللمّات الثماني كلها 90 إضافية. «صن» يُحسب مضاعفًا.",
+    "على المزايدين أن يجمعوا أكثر من الخصوم، وإلا ذهبت كل النقاط إلى الخصوم. يفوز أول فريق يبلغ 151."
   ],
   "controls": [
-    "Phones and tablets: tap a call to bid. Tap a card to lift it and tap it again to play, or drag it up.",
-    "Mouse: click a call or a card.",
-    "Keyboard: Tab to the calls and press Enter. Move through your hand with the arrow keys and press Enter to play.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "الهواتف والأجهزة اللوحية: انقر على طلب للمزايدة. انقر على بطاقة لرفعها ثم مجددًا للعبها، أو اسحبها إلى الأعلى.",
+    "الفأرة: انقر على طلب أو بطاقة.",
+    "لوحة المفاتيح: Tab إلى الطلبات ثم Enter. تنقّل في يدك بالأسهم واضغط Enter للعب.",
+    "على جهاز واحد تغطي الشاشة يدك بين الأدوار: مرّر الجهاز، ثم ينقر اللاعب التالي ليرى يده."
   ],
   "tips": [
-    "The jack and nine are the strongest trumps: with both, a suit contract is usually safe.",
-    "No Trumps wants aces and guarded tens; All Trumps wants jacks and nines.",
-    "Give points to your partner when they're winning the trick: a ten or an ace is worth 10 or 11.",
-    "Double only when you're sure: a doubled contract that's made scores double for the bidders."
+    "الولد والتسعة أقوى الحكم: بوجودهما معًا يكون عقد الفئة آمنًا عادةً.",
+    "«صن» يريد آسات وعشرات محمية؛ و«كلها حكم» يريد أولادًا وتسعات.",
+    "امنح شريكك النقاط حين يربح اللمّة: العشرة أو الآس يساويان 10 أو 11.",
+    "لا تقل «دبل» إلا وأنت واثق: العقد المضاعف الناجح يمنح المزايدين الضعف."
   ],
   "faq": [
     {
-      "question": "Is Belote free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة البلوت مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Which rules does this Belote use?",
-      "answer": "Bulgarian rules: 32 cards, teams of two, play counter-clockwise, contracts from clubs to All Trumps with double and redouble, declarations and belote, and a game to 151."
+      "question": "بأي قواعد يُلعب هذا البلوت؟",
+      "answer": "بالقواعد البلغارية: 32 بطاقة، فرق من اثنين، اللعب عكس عقارب الساعة، عقود من السباتي حتى «كلها حكم» مع الدبل والريدبل، والإعلانات والبلوت، واللعبة حتى 151."
     },
     {
-      "question": "What does it mean to be inside?",
-      "answer": "The bidding team scored no more than the opponents. Then all the points of the deal go to the opponents."
+      "question": "ماذا يعني أن يخسر المزايدون العقد؟",
+      "answer": "أن الفريق المزايد لم يجمع أكثر من الخصوم. حينها تذهب كل نقاط التوزيعة إلى الخصوم."
     },
     {
-      "question": "Do I have to announce declarations?",
-      "answer": "No. kefche announces tierces, quartes, quintes, carrés and belote for you, as play starts and when you play the king or queen of trumps."
+      "question": "هل عليّ إعلان الإعلانات بنفسي؟",
+      "answer": "لا. يعلن kefche عنك المتتاليات والأربعات والبلوت، عند بدء اللعب وحين تلعب الشايب أو البنت من الحكم."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand. Calls and declarations are public, as at a real table."
+      "question": "هل يرى اللاعبون الآخرون أوراقي عبر الإنترنت؟",
+      "answer": "لا. عبر الإنترنت يُوزَّع الورق على خادمنا، الذي لا يرسل إلى كل لاعب إلا يده. المزايدات والإعلانات علنية كما على طاولة حقيقية."
     }
   ],
   "ui": {

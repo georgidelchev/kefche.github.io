@@ -3,50 +3,50 @@
   "tagline": "اكتب المقطع كلمة كلمة: كم كلمة في الدقيقة؟",
   "description": "العب الكتابة السريعة مجانًا: اختبار كتابة على نصوص كلاسيكية وأصلية، وحدك أو في سباق مع أصدقائك.",
   "about": [
-    "Speed Typing is a typing test and a race: type a passage exactly, word by word, as fast as you can. Your speed is measured in words per minute, counting a word as five characters with spaces, and your accuracy shows how many of your key presses were right.",
-    "The passages come from public-domain classics, such as Jane Austen, Charles Dickens, Lewis Carroll and H. G. Wells, and from short texts written for kefche about everyday things. Choose a short text, a sentence or two, or a whole passage. Speed Typing is played in English and Bulgarian, with Bulgarian classics by Botev, Vazov, Yavorov and Aleko Konstantinov.",
-    "Practise alone and beat your best on this device, or race up to seven friends in a private or public room on the same text. Leaderboards keep the best speeds for each language and length. Speeds are measured on each player's own device."
+    "«الكتابة السريعة» اختبار كتابة وسباق: اكتب مقطعًا بدقة، كلمة كلمة، بأسرع ما تستطيع. تُقاس سرعتك بالكلمات في الدقيقة، والكلمة خمسة محارف مع المسافات، وتُظهر دقتك كم من ضغطاتك كانت صحيحة.",
+    "تأتي المقاطع من كلاسيكيات في الملك العام، مثل جين أوستن وتشارلز ديكنز ولويس كارول وهـ. ج. ويلز، ومن نصوص قصيرة عن أمور يومية كُتبت لـ kefche. اختر نصًا قصيرًا، جملة أو اثنتين، أو مقطعًا كاملًا. تُلعب «الكتابة السريعة» بالإنجليزية والبلغارية، مع كلاسيكيات بلغارية لبوتيف وفازوف وياڤوروف وأليكو كونستانتينوف.",
+    "تدرّب وحدك وحطّم رقمك على هذا الجهاز، أو سابق حتى سبعة أصدقاء في غرفة خاصة أو عامة على النص نفسه. تحفظ لوحات الصدارة أفضل السرعات لكل لغة وطول. السرعات مقيسة على جهاز كل لاعب."
   ],
   "howToPlay": [
-    "Choose a short text or a long one. The text appears with a box to type in below it.",
-    "The clock starts with your first key. Type each word exactly, with its capitals and punctuation, and press Space to go on.",
-    "Each letter shows as you type it: right, wrong, or still to come. A wrong word can't be finished until you fix it.",
-    "The last word needs no space. Your speed is the whole text's characters over your time, and your accuracy counts every wrong key.",
-    "In a race, everyone types the same text, and the fastest speed wins."
+    "اختر نصًا قصيرًا أو طويلًا. يظهر النص ومربع للكتابة تحته.",
+    "يبدأ الوقت مع أول مفتاح. اكتب كل كلمة بدقة، بحروفها الكبيرة وعلامات ترقيمها، واضغط المسافة لتتابع.",
+    "يظهر كل حرف أثناء كتابته: صحيحًا أو خاطئًا أو آتيًا. لا يمكن إنهاء كلمة خاطئة حتى تصححها.",
+    "الكلمة الأخيرة لا تحتاج مسافة. سرعتك هي محارف النص كله مقسومة على وقتك، ودقتك تحسب كل مفتاح خاطئ.",
+    "في السباق يكتب الجميع النص نفسه، وتفوز أعلى سرعة."
   ],
   "controls": [
-    "Use a real keyboard for your best speed; a phone's keyboard works too.",
-    "Backspace takes a letter back. Pasting doesn't work.",
-    "Curly quotes and long dashes from a phone keyboard count as the plain ones.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А)."
+    "استعمل لوحة مفاتيح حقيقية لأفضل سرعة؛ ولوحة الهاتف تعمل أيضًا.",
+    "مفتاح الحذف يعيد حرفًا. اللصق لا يعمل.",
+    "علامات الاقتباس المنحنية والشرطات الطويلة من لوحة الهاتف تُحسب كالعادية.",
+    "بالبلغارية، لوحة المفاتيح بلا حروف كيريلية تكتب صوتيًا (A تعطي А)."
   ],
   "tips": [
-    "Look at the text, not at your hands, and keep your fingers on the middle row.",
-    "Accuracy first: fixing a mistake costs more time than typing steadily.",
-    "Read a word or two ahead while you type the current one.",
-    "Keep a steady rhythm rather than bursts of speed.",
-    "Short texts suit warming up; long ones show your real speed."
+    "انظر إلى النص لا إلى يديك، وأبقِ أصابعك على الصف الأوسط.",
+    "الدقة أولًا: تصحيح خطأ يكلّف وقتًا أكثر من الكتابة بثبات.",
+    "اقرأ كلمة أو اثنتين إلى الأمام وأنت تكتب الحالية.",
+    "حافظ على إيقاع ثابت بدل الاندفاعات.",
+    "النصوص القصيرة للإحماء؛ والطويلة تُظهر سرعتك الحقيقية."
   ],
   "faq": [
     {
-      "question": "Is Speed Typing free?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «الكتابة السريعة» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "How is my speed counted?",
-      "answer": "In words per minute: every five characters you typed, spaces included, count as one word, over the time from your first key to the last word."
+      "question": "كيف تُحسب سرعتي؟",
+      "answer": "بالكلمات في الدقيقة: كل خمسة محارف تكتبها، مع المسافات، تُحسب كلمة، على الوقت من أول مفتاح حتى الكلمة الأخيرة."
     },
     {
-      "question": "Where do the texts come from?",
-      "answer": "From public-domain classics, with their author and work shown, and from texts written for kefche."
+      "question": "من أين تأتي النصوص؟",
+      "answer": "من كلاسيكيات في الملك العام، مع ذكر مؤلفها وعملها، ومن نصوص كُتبت لـ kefche."
     },
     {
-      "question": "Can I race my friends?",
-      "answer": "Yes. Make a room, invite up to seven friends, and you all type the same text at the same time."
+      "question": "هل يمكنني مسابقة أصدقائي؟",
+      "answer": "نعم. أنشئ غرفة وادعُ حتى سبعة أصدقاء، فتكتبون جميعًا النص نفسه في الوقت نفسه."
     },
     {
-      "question": "Why are speeds marked as measured on the device?",
-      "answer": "Each player's own browser times their typing, so a speed depends a little on the device. Speeds no human could type don't count."
+      "question": "لماذا تُوسم السرعات بأنها مقيسة على الجهاز؟",
+      "answer": "متصفح كل لاعب يقيس كتابته بنفسه، فتعتمد السرعة قليلًا على الجهاز. السرعات التي لا يستطيعها إنسان لا تُحسب."
     }
   ],
   "ui": {

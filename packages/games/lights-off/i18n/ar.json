@@ -3,46 +3,46 @@
   "tagline": "كل ضغطة تقلب ضوءًا وجيرانه. أطفئها كلها.",
   "description": "العب أطفئ الأضواء مجانًا: كل ضغطة تقلب ضوءًا وجيرانه. أطفئ الشبكة كلها وحدك أو في سباق مع أصدقائك عبر الإنترنت.",
   "about": [
-    "Lights Off is a small grid of lights with one simple rule: pressing a light switches it, and also switches the lights directly above, below, left and right of it. Some lights start on. Your job is to turn every one of them off.",
-    "It sounds easy until you try. Every press changes up to five lights, so fixing one corner tends to undo another. There's a pattern to it, though: the order of presses doesn't matter, and pressing the same light twice does nothing at all, so every solution is really just a set of lights to press once.",
-    "Each puzzle is made by pressing random lights on a dark board, so there is always a way back. When you finish, the game tells you the fewest presses that would have done it. Play 4 × 4 up to 7 × 7, alone or racing friends online."
+    "«أطفئ الأضواء» شبكة صغيرة من الأضواء بقاعدة واحدة بسيطة: الضغط على ضوء يقلبه، ويقلب أيضًا الأضواء التي فوقه وتحته وعن يساره ويمينه مباشرة. بعض الأضواء مضاءة في البداية. مهمتك إطفاؤها كلها.",
+    "تبدو سهلة حتى تجرّب. كل ضغطة تغيّر حتى خمسة أضواء، فإصلاح زاوية يفسد غالبًا أخرى. لكن هناك نمطًا: ترتيب الضغطات لا يهم، والضغط على الضوء نفسه مرتين لا يفعل شيئًا، فكل حل مجرد مجموعة أضواء تضغط كلًا منها مرة.",
+    "يُصنع كل لغز بالضغط على أضواء عشوائية في لوحة مطفأة، فهناك دائمًا طريق للعودة. حين تنتهي تخبرك اللعبة بأقل عدد ضغطات كان يكفي. العب من 4 × 4 إلى 7 × 7، وحدك أو في سباق مع أصدقائك عبر الإنترنت."
   ],
   "howToPlay": [
-    "Choose a size to start. The clock starts with the puzzle.",
-    "Tap a light to press it. It switches on or off, and so do its neighbours above, below, left and right.",
-    "Lights on the edge have fewer neighbours, and corner lights fewer still.",
-    "Turn every light off to finish.",
-    "Your time and presses are shown at the end, along with the fewest presses possible."
+    "اختر حجمًا للبدء. يبدأ الوقت مع اللغز.",
+    "انقر ضوءًا لتضغطه. يُضاء أو يُطفأ، وكذلك جيرانه فوقه وتحته وعن يساره ويمينه.",
+    "الأضواء على الحافة جيرانها أقل، وأضواء الزوايا أقل أيضًا.",
+    "أطفئ كل الأضواء لتنتهي.",
+    "يظهر وقتك وضغطاتك في النهاية، مع أقل عدد ممكن من الضغطات."
   ],
   "controls": [
-    "Phones and tablets: tap a light.",
-    "Mouse: click a light.",
-    "Keyboard: move with the arrow keys and press Enter or Space to press a light.",
-    "Pause or start a new puzzle from the bar above the game."
+    "الهواتف والأجهزة اللوحية: انقر ضوءًا.",
+    "الفأرة: انقر على ضوء.",
+    "لوحة المفاتيح: تحرّك بالأسهم واضغط Enter أو المسافة لضغط ضوء.",
+    "أوقف مؤقتًا أو ابدأ لغزًا جديدًا من الشريط فوق اللعبة."
   ],
   "tips": [
-    "Work row by row: for each light still on, press the one directly below it. At the end, only the bottom row is left.",
-    "The bottom row's pattern tells you which lights in the top row to press first; then sweep down again.",
-    "Pressing a light twice undoes it, so never press the same light twice in a row.",
-    "The order doesn't matter: you can press the lights of a solution in any order.",
-    "On larger grids, the row-by-row method is reliable even when you can't see the shortcut."
+    "اعمل صفًا صفًا: لكل ضوء ما زال مضاءً اضغط الضوء الذي تحته مباشرة. في النهاية لا يبقى إلا الصف السفلي.",
+    "نمط الصف السفلي يخبرك أي أضواء الصف العلوي تضغط أولًا؛ ثم انزل مجددًا.",
+    "الضغط على ضوء مرتين يلغي الضغطة، فلا تضغط الضوء نفسه مرتين متتاليتين.",
+    "الترتيب لا يهم: يمكنك ضغط أضواء الحل بأي ترتيب.",
+    "في الشبكات الأكبر، طريقة الصف بالصف موثوقة حتى حين لا ترى الاختصار."
   ],
   "faq": [
     {
-      "question": "Is Lights Off free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «أطفئ الأضواء» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Can every puzzle be solved?",
-      "answer": "Yes. Each puzzle is made by pressing random lights on a dark board, so pressing the same lights again would always clear it."
+      "question": "هل كل لغز قابل للحل؟",
+      "answer": "نعم. كل لغز يُصنع بالضغط على أضواء عشوائية في لوحة مطفأة، فالضغط على الأضواء نفسها مجددًا يحلّه دائمًا."
     },
     {
-      "question": "What is the 'fewest presses' at the end?",
-      "answer": "The smallest number of presses that solves that starting position, worked out by the game. Matching it is a good challenge."
+      "question": "ما «أقل عدد ضغطات» في النهاية؟",
+      "answer": "أصغر عدد ضغطات يحلّ تلك الوضعية الأولى، تحسبه اللعبة. مجاراته تحدٍّ جميل."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same lights at the same moment, and the first to turn them all off wins."
+      "question": "كيف تجري السباقات؟",
+      "answer": "يحصل كل من في الغرفة على الأضواء نفسها في اللحظة نفسها، ويفوز أول من يطفئها كلها."
     }
   ],
   "ui": {

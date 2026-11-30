@@ -3,45 +3,45 @@
   "tagline": "اركض واقفز وأرسل الكرة فوق الشبكة: واحد ضد واحد أو اثنان ضد اثنين.",
   "description": "العب الكرة الطائرة الشاطئية مجانًا: واحد ضد واحد أو اثنان ضد اثنين، ضد روبوتات أو مع صديق على جهاز واحد أو عبر الإنترنت. يفوز أول من يصل إلى سبعة.",
   "about": [
-    "Beach Volleyball on kefche is seen from the side: a net in the middle of the sand, a light ball, and round players who run and jump to knock it over. Where the ball meets your player sends it off: straight up if it lands on top of them, further and flatter the further it meets them from the top. Run or jump into it and it goes harder.",
-    "Every rally wins a point. You win it when the ball lands on the sand on the other side, or when the other side touches it more than three times in a row before sending it back. The side that wins a point serves the next one: the ball drops onto their server's head. The first to seven points wins, two clear, or five or eleven if you choose.",
-    "Play one against one or two against two (seats one and three against two and four; three players make two against one), against bots of three strengths, with a friend on one device, or online with people and bots on either side."
+    "الكرة الطائرة الشاطئية في kefche تُرى من الجانب: شبكة وسط الرمل، وكرة خفيفة، ولاعبون مستديرون يركضون ويقفزون لإرسالها إلى الجهة الأخرى. مكان التقاء الكرة بلاعبك يحدد وجهتها: إلى الأعلى مباشرة إن سقطت على رأسه، وأبعد وأكثر انخفاضًا كلما التقته بعيدًا عن رأسه. اركض أو اقفز نحوها فتنطلق أقوى.",
+    "كل تبادل يمنح نقطة. تكسبها حين تسقط الكرة على رمل الجهة الأخرى، أو حين تلمسها الجهة الأخرى أكثر من ثلاث مرات متتالية قبل إعادتها. الجهة التي تكسب النقطة ترسل التالية: تسقط الكرة على رأس مُرسِلها. يفوز أول من يبلغ سبع نقاط بفارق نقطتين، أو خمسًا أو إحدى عشرة إن اخترت.",
+    "العب واحدًا ضد واحد أو اثنين ضد اثنين (المقعدان الأول والثالث ضد الثاني والرابع؛ ثلاثة لاعبين يعني اثنين ضد واحد)، ضد روبوتات بثلاثة مستويات، أو مع صديق على جهاز واحد، أو عبر الإنترنت مع أشخاص وروبوتات في الجهتين."
   ],
   "howToPlay": [
-    "Run along the sand to where the ball will come down, and let it bounce off your player.",
-    "Stand behind the ball to send it forward over the net: the further behind, the flatter and further it goes.",
-    "Jump into a ball near the net to send it over hard.",
-    "Your side may touch the ball three times in a row before it must go over; a fourth touch loses the point.",
-    "A ball landing on your side's sand is a point to the other side. The first to seven points wins, two clear."
+    "اركض على الرمل إلى حيث ستسقط الكرة، ودعها ترتدّ عن لاعبك.",
+    "قف خلف الكرة لترسلها إلى الأمام فوق الشبكة: كلما ابتعدت خلفها انطلقت أكثر انخفاضًا وأبعد.",
+    "اقفز على كرة قرب الشبكة لترسلها بقوة.",
+    "يحق لجهتك لمس الكرة ثلاث مرات متتالية قبل أن تعبر؛ اللمسة الرابعة تخسر النقطة.",
+    "الكرة التي تسقط على رمل جهتك نقطة للجهة الأخرى. يفوز أول من يبلغ سبع نقاط بفارق نقطتين."
   ],
   "controls": [
-    "Phones and tablets: hold your finger on the beach where you want your player to stand; slide it up above the top of the net to jump. Two on one device: each has the half on their side.",
-    "Mouse: hold the button down where you want to stand, and move it above the net to jump.",
-    "Keyboard: A and D or the arrows to run, W, the Up arrow or Space to jump. Two on one device: WASD and Space for the left side, the arrows and Enter for the right."
+    "الهواتف والأجهزة اللوحية: أبقِ إصبعك على الشاطئ حيث تريد أن يقف لاعبك؛ ارفعه فوق أعلى الشبكة لتقفز. لاعبان على جهاز واحد: لكل منهما النصف من جهته.",
+    "الفأرة: اضغط الزر مطولًا حيث تريد الوقوف، وحرّكه فوق الشبكة لتقفز.",
+    "لوحة المفاتيح: A وD أو الأسهم للركض، وW أو السهم الأعلى أو المسافة للقفز. لاعبان على جهاز واحد: WASD والمسافة للجهة اليسرى، والأسهم وEnter لليمنى."
   ],
   "tips": [
-    "Get under the ball early and a little behind it.",
-    "Far from the net, stand further behind the ball, so it carries over.",
-    "Aim for where the other side isn't: a ball in the corner is hard to reach.",
-    "Near the net, a jump turns a gentle ball into a hard one.",
-    "On the third touch, make sure it goes over."
+    "كن تحت الكرة مبكرًا، وخلفها قليلًا.",
+    "بعيدًا عن الشبكة، قف أبعد خلف الكرة لتعبر.",
+    "صوّب حيث لا تكون الجهة الأخرى: الكرة في الزاوية صعبة البلوغ.",
+    "قرب الشبكة، القفزة تحوّل الكرة الهادئة إلى كرة قوية.",
+    "في اللمسة الثالثة تأكد أنها ستعبر."
   ],
   "faq": [
     {
-      "question": "Is Beach Volleyball free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة الكرة الطائرة الشاطئية مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "How do I choose where the ball goes?",
-      "answer": "By where it meets your player: on top it goes straight up; the further it meets them from the top, towards the net side, the flatter and further it goes. Running or jumping into it hits harder."
+      "question": "كيف أختار وجهة الكرة؟",
+      "answer": "بمكان التقائها بلاعبك: على رأسه تصعد مباشرة؛ وكلما التقته أبعد عن رأسه نحو الشبكة انطلقت أكثر انخفاضًا وأبعد. الركض أو القفز نحوها يضرب أقوى."
     },
     {
-      "question": "Can four people play?",
-      "answer": "Online, yes: two against two, seats one and three against two and four, with bots in any empty seats. On one device two people play, one on each side; make the other seats bots."
+      "question": "هل يمكن لأربعة أشخاص اللعب؟",
+      "answer": "عبر الإنترنت، نعم: اثنان ضد اثنين، المقعدان الأول والثالث ضد الثاني والرابع، مع روبوتات في المقاعد الفارغة. على جهاز واحد يلعب شخصان، واحد في كل جهة؛ اجعل المقاعد الأخرى روبوتات."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "هل يمكنني الإيقاف المؤقت؟",
+      "answer": "ضد الروبوتات أو على جهاز واحد، نعم، بزر الإيقاف المؤقت. عبر الإنترنت تستمر المباراة."
     }
   ],
   "ui": {

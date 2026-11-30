@@ -4334,6 +4334,11 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
     - **Left informal on purpose:** the room's share text («Сыграй со мной…»), which a player sends to a friend.
   - **One term each:** «ник» (19 strings said «никнейм»), «ежедневное испытание» (the games page said «Задание дня»), «хозяин» of a room (the staff pages said «Хост»). Locking a room is «Закрыть вход», no longer «Закрыть комнату», which read like a closed room. Smaller fixes: hints that said «Ведите, чтобы…» without an object, Morse Master's «Увидьте», War's «Играть само» («Автоигра»).
   - **The glossary** now says how names avoid _ты_ and which terms to use. The allowlist keeps OK and Push.
+- [x] **Step 8, Arabic:**
+  - **The game pages:** the long sections of 99 games in Modern Standard Arabic (about 38,000 words), with imperatives in the masculine singular as the glossary asks, Arabic punctuation (، ؛ ؟) and «…» quotes, and each board's labels quoted exactly; Draw & Guess and Word Builder already had theirs and were kept. Arabic has no text left in English. Categories mentions its familiar Arabic name, «إنسان حيوان جماد», and Belote uses the baloot terms its board already had (صن، كلها حكم).
+  - **Checked across every Arabic string:** no Latin comma, semicolon or question mark next to Arabic text, and no straight quotes around it.
+  - **One term:** «التحدي اليومي» for the daily challenge (the games page and the leaderboard said «تحدي اليوم»).
+  - **Names:** already translated for meaning and free of trademarks; the imperative ones (ارسم وخمّن، صِل الأنابيب، أطفئ الأضواء) are the usual neutral form in Arabic, so they stay.
 
 ## Known issues
 

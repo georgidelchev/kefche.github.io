@@ -3,45 +3,45 @@
   "tagline": "أدر القطع المتساقطة ورتبها. الصف الممتلئ يختفي.",
   "description": "العب الكتل المتساقطة مجانًا في متصفحك: أدر القطع ورتبها لتمسح الصفوف، مع الحجز والقطعة الظل، وحدك لرقمك القياسي أو في سباق مع صفوف العقوبة.",
   "about": [
-    "Falling Blocks is a puzzle against gravity. Pieces made of four squares drop one at a time into a well ten squares wide. Move them left and right, turn them, and fit them into the stack below: fill a whole row and it clears, and everything above drops down. Let the stack reach the top of the well and the game is over.",
-    "The longer you last, the faster the pieces fall: every ten rows cleared is a new level. Clearing several rows with one piece is worth far more than clearing them one by one, and four at once is the best of all. A faint outline shows where the piece will land, the next five pieces wait on the right, and you can put one piece aside in the hold box to swap in later.",
-    "Play alone to beat your best, or race up to seven friends online on the very same pieces. With garbage lines turned on in the room, clearing two or more rows at once pushes rows of grey squares up under another racer's stack. Clear rows quickly to cancel what's coming your way. The highest score when the time runs out, or the last one standing, wins."
+    "«الكتل المتساقطة» لغز ضد الجاذبية. قطع من أربعة مربعات تسقط واحدة تلو الأخرى في بئر عرضه عشرة مربعات. حرّكها يسارًا ويمينًا، ودوّرها، وثبّتها في الكومة بالأسفل: املأ صفًا كاملًا فيختفي، وينزل كل ما فوقه. إن بلغت الكومة أعلى البئر انتهت اللعبة.",
+    "كلما صمدت أطول سقطت القطع أسرع: كل عشرة صفوف ممسوحة مستوى جديد. مسح عدة صفوف بقطعة واحدة أثمن بكثير من مسحها واحدًا واحدًا، وأربعة معًا هي الأفضل. يُظهر مخطط باهت أين ستستقر القطعة، والقطع الخمس التالية تنتظر في اليمين، ويمكنك وضع قطعة جانبًا في خانة الاحتياط لتعيدها لاحقًا.",
+    "العب وحدك لتحطم رقمك القياسي، أو سابق حتى سبعة أصدقاء عبر الإنترنت على القطع نفسها تمامًا. مع تفعيل صفوف القمامة في الغرفة، مسح صفين أو أكثر معًا يدفع صفوفًا من المربعات الرمادية تحت كومة متسابق آخر. امسح الصفوف بسرعة لتلغي ما هو قادم إليك. يفوز صاحب أعلى نتيجة عند انتهاء الوقت أو آخر من يبقى."
   ],
   "howToPlay": [
-    "Move the falling piece left and right and turn it to fit the stack.",
-    "Fill a row from side to side and it clears. Several rows at once score far more.",
-    "Drop a piece straight down at once, or speed it up while you hold Down.",
-    "Put a piece aside with Hold and bring it back later: once per piece.",
-    "The game ends when the stack reaches the top. Every ten rows the pieces fall faster."
+    "حرّك القطعة الساقطة يسارًا ويمينًا ودوّرها لتناسب الكومة.",
+    "املأ صفًا من طرف إلى طرف فيُمسح. عدة صفوف معًا تساوي أكثر بكثير.",
+    "أسقط القطعة مباشرة دفعة واحدة، أو سرّعها بالضغط على الأسفل.",
+    "ضع قطعة جانبًا بالاحتياط وأعدها لاحقًا: مرة لكل قطعة.",
+    "تنتهي اللعبة حين تبلغ الكومة القمة. كل عشرة صفوف تسقط القطع أسرع."
   ],
   "controls": [
-    "Phones and tablets: the buttons under the well move, turn, drop and hold. Hold Left, Right or Down to keep going.",
-    "Mouse: the same buttons, pressed and held.",
-    "Keyboard: Left and Right (or A and D) move, Up, W or X turns clockwise, Z or Q turns the other way, Down or S drops faster, Space drops at once, C holds."
+    "الهواتف والأجهزة اللوحية: الأزرار تحت البئر تحرّك وتدوّر وتُسقط وتحتفظ. اضغط مطولًا على اليسار أو اليمين أو الأسفل للاستمرار.",
+    "الفأرة: الأزرار نفسها، بالضغط والإمساك.",
+    "لوحة المفاتيح: اليسار واليمين (أو A وD) للتحريك، والأعلى أو W أو X للتدوير مع عقارب الساعة، وZ أو Q عكسها، والأسفل أو S للتسريع، والمسافة للإسقاط فورًا، وC للاحتياط."
   ],
   "tips": [
-    "Keep the stack flat and leave one column open at the side for the long bar: four rows at once is worth the most.",
-    "Use the outline: it shows exactly where the piece will land before you drop it.",
-    "Hold the long bar for when your column is ready.",
-    "A gap covered by a piece is hard to clear. Plan two pieces ahead with the queue on the right.",
-    "In a race with garbage, clearing rows also cancels garbage on its way to you."
+    "أبقِ الكومة مستوية واترك عمودًا فارغًا على الجانب للعصا الطويلة: أربعة صفوف معًا هي الأعلى قيمة.",
+    "استعمل المخطط: يُظهر بالضبط أين ستستقر القطعة قبل إسقاطها.",
+    "احتفظ بالعصا الطويلة لحين يجهز عمودك.",
+    "الفجوة التي تغطيها قطعة صعبة المسح. خطط قطعتين مقدمًا بالطابور على اليمين.",
+    "في سباق القمامة، مسح الصفوف يلغي أيضًا القمامة القادمة إليك."
   ],
   "faq": [
     {
-      "question": "Is Falling Blocks free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «الكتل المتساقطة» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "What are garbage lines?",
-      "answer": "In a race in a room with garbage turned on, clearing two rows at once sends one grey row to another racer, three send two, and four send four. Grey rows rise under their stack with one gap each."
+      "question": "ما صفوف القمامة؟",
+      "answer": "في سباق داخل غرفة فُعّلت فيها القمامة، مسح صفين معًا يرسل صفًا رماديًا إلى متسابق آخر، وثلاثة ترسل اثنين، وأربعة ترسل أربعة. ترتفع الصفوف الرمادية تحت كومته، في كل منها فجوة."
     },
     {
-      "question": "Does everyone in a race get the same pieces?",
-      "answer": "Yes. Every racer in one race gets exactly the same pieces in the same order."
+      "question": "هل يحصل الجميع في السباق على القطع نفسها؟",
+      "answer": "نعم. كل متسابقي السباق الواحد يحصلون على القطع نفسها تمامًا بالترتيب نفسه."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the game waits. In a race the clock keeps running for everyone."
+      "question": "هل يمكنني الإيقاف المؤقت؟",
+      "answer": "وحدك، نعم: استعمل زر الإيقاف المؤقت، أو انتقل إلى تبويب آخر فتنتظرك اللعبة. في السباق يستمر الوقت للجميع."
     }
   ],
   "ui": {

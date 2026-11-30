@@ -3,49 +3,49 @@
   "tagline": "استولِ على الأراضي بالنرد، واحتفظ بمناطق كاملة، واغزُ الخريطة.",
   "description": "العب الغزو مجانًا: خريطة أصلية من 30 أرضًا للاعبين من 2 إلى 6، مع تعزيزات ومعارك بالنرد ونرد عادل من الخادم عبر الإنترنت. وروبوتات أيضًا.",
   "about": [
-    "Conquest is kefche's own game of territory for 2 to 6 players, on an original map of thirty territories in six regions, joined by land borders and two sea lanes. The territories are dealt out at the start, and each player's armies spread over theirs.",
-    "Each turn has three parts. Reinforce: you get armies for the territories you hold, more for every whole region, and a little supply if you took a territory last turn. Attack: from one of your territories into a neighbouring enemy one; you roll up to three dice and the defender up to two, the highest are compared in pairs and ties go to the defender. Take a territory and move armies in. Fortify: once, move armies between two neighbouring territories of yours.",
-    "Hold most of the map (or all of it, if you choose) to win; a player with no territories is out. After 40 rounds, whoever holds the most territories wins. Online, the dice are rolled on our server, so nobody can know the next roll."
+    "«الغزو» لعبة الأراضي الخاصة بـ kefche، من لاعبين إلى ستة، على خريطة أصلية من ثلاثين إقليمًا في ست مناطق، تربطها حدود برية وممران بحريان. تُوزَّع الأقاليم في البداية، وتنتشر جيوش كل لاعب على أقاليمه.",
+    "لكل دور ثلاثة أجزاء. التعزيز: تحصل على جيوش عن أقاليمك، وأكثر عن كل منطقة كاملة، وقليل من الإمداد إن استوليت على إقليم في دورك السابق. الهجوم: من أحد أقاليمك على إقليم معادٍ مجاور؛ ترمي حتى ثلاثة نرود والمدافع حتى اثنين، وتُقارن الأعلى أزواجًا، والتعادل للمدافع. استولِ على إقليم وانقل إليه جيوشًا. التحصين: مرة واحدة، انقل جيوشًا بين إقليمين متجاورين لك.",
+    "سيطر على معظم الخريطة (أو كلها إن اخترت) لتفوز؛ واللاعب بلا أقاليم يخرج. بعد 40 جولة يفوز صاحب أكثر الأقاليم. عبر الإنترنت يُرمى النرد على خادمنا، فلا يعرف أحد الرمية التالية."
   ],
   "howToPlay": [
-    "Choose the goal, most of the map or all of it, then Play vs bots, Play on this device, or create a room.",
-    "Reinforce: tap one of your territories to place an army there; Place puts more on it at once.",
-    "Attack: tap one of your territories with two or more armies, then a ringed neighbouring enemy. Each tap rolls the dice once.",
-    "When you take a territory, choose how many armies move in. Attack again, or end attacks.",
-    "Fortify: tap one of your territories, then a neighbouring one of yours, and how many to move. Or end your turn.",
-    "A whole region adds its bonus to your armies each turn: the bonus is shown by its name."
+    "اختر الهدف، معظم الخريطة أو كلها، ثم «العب ضد الروبوتات» أو «العب على هذا الجهاز» أو أنشئ غرفة.",
+    "التعزيز: انقر أحد أقاليمك لتضع فيه جيشًا؛ زر «ضع» يضع عدة جيوش دفعة واحدة.",
+    "الهجوم: انقر أحد أقاليمك الذي فيه جيشان أو أكثر، ثم إقليمًا معاديًا مجاورًا محاطًا بإطار. كل نقرة ترمي النرد مرة.",
+    "حين تستولي على إقليم اختر عدد الجيوش التي تدخله. هاجم مجددًا أو أنهِ الهجمات.",
+    "التحصين: انقر أحد أقاليمك ثم إقليمًا مجاورًا لك، وعدد الجيوش المنقولة. أو أنهِ دورك.",
+    "المنطقة الكاملة تضيف مكافأتها إلى جيوشك كل دور: المكافأة مكتوبة بجانب اسمها."
   ],
   "controls": [
-    "Phones and tablets: tap territories, then the buttons below the map.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the territories you can use; Enter or Space taps one."
+    "الهواتف والأجهزة اللوحية: انقر على الأقاليم ثم الأزرار تحت الخريطة.",
+    "الفأرة: الأمر نفسه بالنقر.",
+    "لوحة المفاتيح: Tab يتنقل بين الأقاليم التي يمكنك استعمالها؛ Enter أو المسافة ينقر أحدها."
   ],
   "tips": [
-    "Go for one region at a time: its bonus every turn adds up fast.",
-    "Attack with a clear edge: three dice against one or two win most often.",
-    "Keep your borders strong and your interior thin; fortify towards the front.",
-    "Break up an opponent's whole region before its bonus snowballs."
+    "اسعَ إلى منطقة واحدة في كل مرة: مكافأتها كل دور تتراكم بسرعة.",
+    "هاجم بتفوق واضح: ثلاثة نرود ضد واحد أو اثنين تفوز في أغلب الأحيان.",
+    "أبقِ حدودك قوية وداخلك خفيفًا؛ حصّن نحو الجبهة.",
+    "فكّك المنطقة الكاملة لخصمك قبل أن تتضخم مكافأتها."
   ],
   "faq": [
     {
-      "question": "Is Conquest free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «الغزو» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Are the dice fair?",
-      "answer": "Yes. Online they're rolled on our server, and the seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "هل النرد عادل؟",
+      "answer": "نعم. عبر الإنترنت يُرمى على خادمنا، وتُكشف بذرة الرميات في النهاية مطابقةً للبصمة المعروضة في البداية."
     },
     {
-      "question": "How many dice are rolled?",
-      "answer": "The attacker rolls one die for each army that can attack, up to three; the defender one for each army, up to two. The highest are compared in pairs; ties go to the defender."
+      "question": "كم نردًا يُرمى؟",
+      "answer": "يرمي المهاجم نردًا لكل جيش يستطيع الهجوم، حتى ثلاثة؛ والمدافع نردًا لكل جيش، حتى اثنين. تُقارن الأعلى أزواجًا؛ والتعادل للمدافع."
     },
     {
-      "question": "How long does a game take?",
-      "answer": "Usually 15 to 45 minutes. A game ends when someone holds the goal, or after 40 rounds, when whoever holds the most territories wins."
+      "question": "كم تستغرق اللعبة؟",
+      "answer": "عادةً من 15 إلى 45 دقيقة. تنتهي حين يبلغ أحدهم الهدف، أو بعد 40 جولة فيفوز صاحب أكثر الأقاليم."
     },
     {
-      "question": "Is this map from another game?",
-      "answer": "No. Conquest's map, regions and rules are kefche's own, in the tradition of map-and-dice war games."
+      "question": "هل هذه الخريطة من لعبة أخرى؟",
+      "answer": "لا. خريطة «الغزو» ومناطقها وقواعدها خاصة بـ kefche، على تقليد ألعاب الحرب بالخريطة والنرد."
     }
   ],
   "ui": {

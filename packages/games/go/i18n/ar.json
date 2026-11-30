@@ -3,46 +3,46 @@
   "tagline": "طوّق من اللوح أكثر من خصمك، حجرًا بعد حجر.",
   "description": "العب غو مجانًا في المتصفح: 9 × 9 أو 13 × 13 بالعدّ الياباني والكومي. ضد روبوت أو مع صديق أو عبر الإنترنت.",
   "about": [
-    "Go is a strategy game for two players that has been played for thousands of years. Black and White take turns placing stones on the intersections of a grid, and stones never move once placed. The aim is to surround more of the board than your opponent: empty points you enclose become your territory, and stones that are completely surrounded are captured.",
-    "The rules are few, but the game is deep. A group of stones stays on the board while it has at least one empty point next to it, called a liberty. Fill a group's last liberty and it's captured. You may not play a stone that would have no liberties unless it captures something, and the ko rule stops both players from taking back the same single stone forever.",
-    "The game ends when both players pass. The board then shows the count: each side's territory and the stones that can't escape capture. You can mark groups dead or alive before accepting. Here you play on 9 × 9, the size most games online use, or on the larger 13 × 13 board, against a bot on three levels, with a friend on one device, or online."
+    "غو لعبة استراتيجية لاثنين تُلعب منذ آلاف السنين. يتناوب الأسود والأبيض على وضع أحجار على تقاطعات شبكة، والأحجار لا تتحرك بعد وضعها. الهدف أن تحيط بمساحة من الرقعة أكبر من خصمك: النقاط الفارغة التي تحيط بها تصير أرضك، والأحجار المحاطة تمامًا تُؤسر.",
+    "القواعد قليلة لكن اللعبة عميقة. تبقى مجموعة الأحجار على الرقعة ما دامت بجانبها نقطة فارغة واحدة على الأقل تُسمّى «نَفَسًا». احتلّ آخر نَفَس لمجموعة فتُؤسر. لا يمكنك وضع حجر لن يكون له أي نَفَس إلا إذا أسر شيئًا، وقاعدة «كو» تمنع اللاعبين من استعادة الحجر نفسه بلا نهاية.",
+    "تنتهي اللعبة حين يمرّر اللاعبان كلاهما. حينها تُظهر الرقعة العدّ: أرض كل طرف والأحجار التي لا تستطيع النجاة من الأسر. يمكنك تعليم مجموعات ميتة أو حية قبل القبول. تلعب هنا على 9 × 9، حجم معظم المباريات عبر الإنترنت، أو على الرقعة الأكبر 13 × 13، ضد روبوت بثلاثة مستويات أو مع صديق على جهاز واحد أو عبر الإنترنت."
   ],
   "howToPlay": [
-    "Choose the board size, then Play vs bots or Play on this device. Black moves first.",
-    "On your turn, place a stone on any empty intersection, or pass.",
-    "A stone or a group of connected stones is captured when the other player fills every empty point next to it. Captured stones are prisoners.",
-    "You can't play a stone that would have no liberties, unless it captures. When one stone has just captured a single stone, the other player can't take it back at once (ko): play elsewhere first.",
-    "When both players pass, the count starts. Mark any group that can't live as dead, then accept. Each side scores its territory and prisoners, White adds 6.5 points of komi, and the higher score wins."
+    "اختر حجم الرقعة، ثم «العب ضد الروبوتات» أو «العب على هذا الجهاز». الأسود يبدأ.",
+    "في دورك ضع حجرًا على أي تقاطع فارغ، أو مرّر.",
+    "يُؤسر الحجر أو مجموعة الأحجار المتصلة حين يحتل اللاعب الآخر كل نقطة فارغة بجانبها. الأحجار المأسورة أسرى.",
+    "لا يمكنك وضع حجر بلا نَفَس إلا إذا أسر. حين يأسر حجر للتو حجرًا واحدًا، لا يستطيع اللاعب الآخر استعادته فورًا (كو): العب في مكان آخر أولًا.",
+    "حين يمرّر اللاعبان يبدأ العدّ. علّم كميتة كل مجموعة لا تستطيع الحياة ثم اقبل. يعدّ كل طرف أرضه وأسراه، ويضيف الأبيض 6.5 نقاط «كومي»، ويفوز صاحب النتيجة الأعلى."
   ],
   "controls": [
-    "Phones and tablets: tap an intersection to play there. Use Pass when you have nothing useful left to play.",
-    "During the count, tap a group to mark it dead or alive, then Accept count or Resume play.",
-    "Keyboard: move around the board with the arrow keys, and press Enter or Space to play or to mark a group.",
-    "Against bots, Undo takes back your last move and the bot's reply. Resign asks you to tap again to be sure."
+    "الهواتف والأجهزة اللوحية: انقر تقاطعًا لتلعب عليه. استعمل «تمرير» حين لا يبقى شيء مفيد يُلعب.",
+    "أثناء العدّ انقر مجموعة لتعلّمها ميتة أو حية، ثم «قبول العدّ» أو «متابعة اللعب».",
+    "لوحة المفاتيح: تنقّل على الرقعة بالأسهم واضغط Enter أو المسافة لتلعب أو لتعلّم مجموعة.",
+    "ضد الروبوتات، «تراجع» يلغي حركتك الأخيرة ورد الروبوت. «استسلام» يطلب نقرة ثانية للتأكيد."
   ],
   "tips": [
-    "Start in the corners, then the sides, then the centre: territory is easiest to enclose near the edge.",
-    "Keep your stones connected, or close enough to connect. Separate weak groups are easy to attack.",
-    "A group needs two separate eyes, two enclosed empty points, to live for good.",
-    "Count your opponent's liberties before you attack. The group with more liberties usually wins a fight.",
-    "Don't pass too early: check that every border between your territory and your opponent's is closed."
+    "ابدأ بالزوايا ثم الحواف ثم الوسط: قرب الحافة يسهل إحاطة الأرض أكثر.",
+    "أبقِ أحجارك متصلة أو قريبة بما يكفي لتتصل. المجموعات الضعيفة المتفرقة سهلة الهجوم.",
+    "تحتاج المجموعة إلى «عينين» منفصلتين، أي نقطتين فارغتين محاطتين، لتعيش نهائيًا.",
+    "عدّ أنفاس خصمك قبل الهجوم. المجموعة صاحبة الأنفاس الأكثر تكسب المعركة عادةً.",
+    "لا تمرّر مبكرًا: تأكد أن كل حدود بين أرضك وأرض خصمك مغلقة."
   ],
   "faq": [
     {
-      "question": "Is Go free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة غو مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "How is the score counted?",
-      "answer": "With Japanese counting: each side scores the empty points it surrounds plus the stones it captured, including the other side's dead stones at the end. White gets 6.5 points of komi for moving second, so there are no draws."
+      "question": "كيف تُحسب النقاط؟",
+      "answer": "بالعدّ الياباني: يعدّ كل طرف النقاط الفارغة التي يحيط بها زائد الأحجار التي أسرها، بما فيها أحجار الطرف الآخر الميتة في النهاية. يحصل الأبيض على 6.5 نقاط كومي لأنه يلعب ثانيًا، فلا تعادل."
     },
     {
-      "question": "What if we disagree about which stones are dead?",
-      "answer": "During the count, either player can mark a group dead or alive; the other then reviews it. If you can't agree, Resume play and settle it on the board."
+      "question": "ماذا لو اختلفنا على الأحجار الميتة؟",
+      "answer": "أثناء العدّ يمكن لكل لاعب تعليم مجموعة ميتة أو حية؛ ثم يتحقق الآخر. إن لم تتفقا، تابعا اللعب وحسما الأمر على الرقعة."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "They use Monte Carlo search, playing out many random games to choose a move. On 9 × 9 the hard bot is a fair test for a beginner; on 13 × 13 it's weaker."
+      "question": "ما مدى قوة الروبوتات؟",
+      "answer": "تستعمل بحث مونت كارلو، فتلعب مباريات عشوائية كثيرة لاختيار الحركة. على 9 × 9 الروبوت الصعب اختبار جيد للمبتدئ؛ وعلى 13 × 13 أضعف."
     }
   ],
   "ui": {

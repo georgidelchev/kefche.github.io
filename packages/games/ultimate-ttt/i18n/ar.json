@@ -3,46 +3,46 @@
   "tagline": "إكس أو داخل إكس أو: كل حركة تحدد أين يلعب خصمك.",
   "description": "العب إكس أو المطلقة مجانًا في المتصفح: تسع لوحات صغيرة ولعبة واحدة كبيرة، والكلاسيكية أيضًا. ضد روبوت أو مع صديق أو عبر الإنترنت.",
   "about": [
-    "Ultimate Tic-Tac-Toe takes the game everyone knows and makes it a real strategy game. The board is nine small tic-tac-toe boards arranged in a big 3 × 3 grid. Win a small board by getting three in a row on it, and win the game by winning three small boards in a row.",
-    "The twist is where you're allowed to play. The cell you choose inside a small board sends your opponent to the small board in the same position on the big grid. Play in the top-right cell, and your opponent must play in the top-right board. So every move is two decisions: what it does on its own board, and where it sends the other player. If you're sent to a board that's already won or full, you may play in any open board.",
-    "If you just want a quick game, classic tic-tac-toe is here too, on a single 3 × 3 board. Play against a bot on three levels, with a friend on one device, or online."
+    "«إكس أو المطلقة» تأخذ اللعبة التي يعرفها الجميع وتجعلها لعبة استراتيجية حقيقية. الرقعة تسع رقع صغيرة من إكس أو مرتبة في شبكة كبيرة 3 × 3. اربح رقعة صغيرة بثلاثة في صف عليها، واربح المباراة بثلاث رقع صغيرة رابحة في صف.",
+    "الحيلة في المكان المسموح لك اللعب فيه. الخانة التي تختارها داخل رقعة صغيرة ترسل خصمك إلى الرقعة الصغيرة في الموضع نفسه من الشبكة الكبيرة. العب في الخانة العليا اليمنى، فيجب على خصمك اللعب في الرقعة العليا اليمنى. فكل حركة قراران: ما تفعله في رقعتها، وإلى أين ترسل اللاعب الآخر. إن أُرسلت إلى رقعة مربوحة أو ممتلئة، يمكنك اللعب في أي رقعة مفتوحة.",
+    "إن أردت مباراة سريعة فحسب، فإكس أو الكلاسيكية هنا أيضًا على رقعة 3 × 3 واحدة. العب ضد روبوت بثلاثة مستويات، أو مع صديق على جهاز واحد، أو عبر الإنترنت."
   ],
   "howToPlay": [
-    "Choose Ultimate or Classic, then Play vs bots or Play on this device. The first player starts and may play anywhere.",
-    "Place your mark in an empty cell of the highlighted board or boards.",
-    "Where you play inside a small board decides which small board your opponent plays in next.",
-    "Three in a row on a small board wins it. A board that fills up with no line counts for nobody. If you're sent to a won or full board, play in any open one.",
-    "Win three small boards in a row, across, down or diagonally, to win the game. If no line of boards is possible, it's a draw. In Classic, three in a row on the one board wins."
+    "اختر «المطلقة» أو «الكلاسيكية»، ثم «العب ضد الروبوتات» أو «العب على هذا الجهاز». يبدأ اللاعب الأول ويمكنه اللعب في أي مكان.",
+    "ضع علامتك في خانة فارغة من الرقعة أو الرقع المضاءة.",
+    "مكان لعبك داخل رقعة صغيرة يحدد الرقعة الصغيرة التي سيلعب فيها خصمك تاليًا.",
+    "ثلاثة في صف على رقعة صغيرة تربحها. الرقعة التي تمتلئ بلا خط لا تُحسب لأحد. إن أُرسلت إلى رقعة مربوحة أو ممتلئة فالعب في أي رقعة مفتوحة.",
+    "اربح ثلاث رقع صغيرة في صف، أفقيًا أو عموديًا أو قطريًا، لتربح المباراة. إن لم يعد أي خط من الرقع ممكنًا فالنتيجة تعادل. في الكلاسيكية تفوز ثلاثة في صف على الرقعة الوحيدة."
   ],
   "controls": [
-    "Phones and tablets: tap a cell in a highlighted board.",
-    "Mouse: click a cell in a highlighted board.",
-    "Keyboard: move across the whole grid with the arrow keys and press Enter or Space to play.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "الهواتف والأجهزة اللوحية: انقر خانة في رقعة مضاءة.",
+    "الفأرة: انقر على خانة في رقعة مضاءة.",
+    "لوحة المفاتيح: تحرّك عبر الشبكة كلها بالأسهم واضغط Enter أو المسافة للعب.",
+    "ضد الروبوتات، «تراجع» يلغي حركتك الأخيرة ورد الروبوت."
   ],
   "tips": [
-    "Before you play a cell, look at the board it sends your opponent to. A good move on one board can hand them an easy win on another.",
-    "Sending your opponent to a board that's already won lets them play anywhere, which is usually a gift.",
-    "The centre board matters most, as it's part of four lines of boards.",
-    "Sometimes it's worth giving up a small board to keep your opponent away from the one you need.",
-    "In Classic, the first player can't be beaten by perfect play, but never wins against it either: take the centre or a corner."
+    "قبل أن تلعب خانة، انظر إلى الرقعة التي ترسل خصمك إليها. الحركة الجيدة في رقعة قد تهديه فوزًا سهلًا في أخرى.",
+    "إرسال خصمك إلى رقعة مربوحة يتيح له اللعب في أي مكان، وهذا هدية عادةً.",
+    "الرقعة الوسطى هي الأهم، لأنها جزء من أربعة خطوط من الرقع.",
+    "أحيانًا يستحق التنازل عن رقعة صغيرة لإبعاد خصمك عن الرقعة التي تحتاجها.",
+    "في الكلاسيكية لا يُهزم اللاعب الأول باللعب المثالي، لكنه لا يفوز ضده أيضًا: خذ الوسط أو زاوية."
   ],
   "faq": [
     {
-      "question": "Is Ultimate Tic-Tac-Toe free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «إكس أو المطلقة» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Where can I play?",
-      "answer": "In the board the highlighting shows: the one matching the cell your opponent last played. If that board is won or full, any open board is highlighted."
+      "question": "أين يمكنني اللعب؟",
+      "answer": "في الرقعة التي تُظهرها الإضاءة: المقابلة للخانة التي لعب فيها خصمك آخر مرة. إن كانت تلك الرقعة مربوحة أو ممتلئة، تُضاء كل الرقع المفتوحة."
     },
     {
-      "question": "What happens to a full board with no winner?",
-      "answer": "It counts for nobody. If no line of three won boards is still possible, the game is a draw."
+      "question": "ماذا يحدث لرقعة ممتلئة بلا فائز؟",
+      "answer": "لا تُحسب لأحد. إن لم يعد خط من ثلاث رقع مربوحة ممكنًا، تنتهي المباراة بالتعادل."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "In Ultimate they play out many random games to choose a move; easy also plays at random now and then. In Classic, hard never loses."
+      "question": "ما مدى قوة الروبوتات؟",
+      "answer": "في المطلقة تلعب مباريات عشوائية كثيرة لاختيار الحركة؛ والسهل يلعب عشوائيًا أيضًا بين حين وآخر. في الكلاسيكية لا يخسر الصعب أبدًا."
     }
   ],
   "ui": {

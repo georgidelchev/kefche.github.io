@@ -3,45 +3,45 @@
   "tagline": "ناور بين صخور تتشقق بينما تحوّلها سفينتك إلى غبار.",
   "description": "العب عاصفة الكويكبات مجانًا: ناور بين صخور تتشقق عند إصابتها، وحدك أو مع أصدقاء أو روبوتات، أو ضدهم لجمع النقاط.",
   "about": [
-    "Asteroid Blaster is a field of drifting rocks that wraps round at the edges: fly off one side and you come back on the other. Your ship fires by itself at the nearest rock in range, aiming where the rock will be, so all you do is steer: close enough to hit, far enough to stay clear. A big rock splits into two middling ones, those into two small ones, and the small ones break up.",
-    "Clear every rock to finish a wave; the next has one more rock, a little faster. A rock that hits your ship costs a life (and the ship is safe for a moment while it blinks); a cleared wave brings a life back.",
-    "Play alone or with up to three more, with bots, two on one device, or online. Together, you share the lives and clear the waves (three, or five or eight) as one. Against each other, rocks score for whoever breaks them (small ones most), each ship has its own lives, and the most points at the end wins."
+    "«عاصفة الكويكبات» حقل من الصخور السابحة يلتفّ عند الحواف: اخرج من جهة تعد من الجهة الأخرى. تطلق مركبتك النار وحدها على أقرب صخرة في المدى، مصوّبةً حيث ستكون الصخرة، فكل ما عليك هو التوجيه: قريبًا بما يكفي للإصابة وبعيدًا بما يكفي للسلامة. الصخرة الكبيرة تنقسم إلى متوسطتين، وهاتان إلى صغيرتين، والصغيرة تتفتت.",
+    "حطّم كل الصخور لتنهي الموجة؛ في التالية صخرة إضافية وأسرع قليلًا. الصخرة التي تصدم مركبتك تكلّف روحًا (وتبقى المركبة محمية لحظة وهي تومض)؛ والموجة المنجزة تعيد روحًا.",
+    "العب وحدك أو مع ثلاثة آخرين كحد أقصى، مع روبوتات أو اثنين على جهاز واحد أو عبر الإنترنت. معًا تتقاسمون الأرواح وتنهون الموجات (ثلاثًا أو خمسًا أو ثماني) كفريق واحد. ضد بعضكم تمنح الصخور النقاط لمن يحطمها (الصغيرة أكثر)، ولكل مركبة أرواحها، ويفوز صاحب أكثر النقاط في النهاية."
   ],
   "howToPlay": [
-    "Move your ship with your finger, the mouse or the keys; it fires by itself at the nearest rock in range.",
-    "Shot rocks split in two, smaller and faster, until the smallest break up.",
-    "Don't let a rock hit you: each hit costs a life. The edges wrap round.",
-    "Clear every rock to finish the wave; a cleared wave brings a life back.",
-    "Together, clear the last wave to win. Against each other, the most points wins."
+    "حرّك مركبتك بإصبعك أو بالفأرة أو بالمفاتيح؛ تطلق النار وحدها على أقرب صخرة في المدى.",
+    "الصخور المصابة تنقسم إلى اثنتين أصغر وأسرع حتى تتفتت أصغرها.",
+    "لا تدع صخرة تصدمك: كل صدمة تكلّف روحًا. الحواف ملتفة.",
+    "حطّم كل الصخور لتنهي الموجة؛ الموجة المنجزة تعيد روحًا.",
+    "معًا: أنهوا الموجة الأخيرة للفوز. ضد بعضكم: يفوز صاحب أكثر النقاط."
   ],
   "controls": [
-    "Phones and tablets: touch and slide; your ship flies to your finger. Two on one device: each points in the half of the screen on their side.",
-    "Mouse: hold the button where you want your ship.",
-    "Keyboard: WASD or the arrows. Two on one device: WASD for one ship, the arrows for the other."
+    "الهواتف والأجهزة اللوحية: المس واسحب؛ تطير مركبتك نحو إصبعك. لاعبان على جهاز واحد: كل منهما يشير في نصف الشاشة من جهته.",
+    "الفأرة: اضغط الزر مطولًا حيث تريد مركبتك.",
+    "لوحة المفاتيح: WASD أو الأسهم. لاعبان على جهاز واحد: WASD لمركبة والأسهم للأخرى."
   ],
   "tips": [
-    "Stay at the edge of your range: close enough to shoot, far enough to dodge.",
-    "Split the big rocks one at a time, or the field fills with small ones.",
-    "Move across a rock's path, not along it.",
-    "Remember the edges wrap: a rock leaving the bottom comes back at the top.",
-    "Against each other, small rocks are worth the most."
+    "ابقَ عند حافة مداك: قريبًا بما يكفي لتطلق، وبعيدًا بما يكفي لتتفادى.",
+    "اقسم الصخور الكبيرة واحدة تلو الأخرى، وإلا امتلأ الحقل بالصغيرة.",
+    "تحرّك عبر مسار الصخرة لا على امتداده.",
+    "تذكّر أن الحواف ملتفة: صخرة تخرج من الأسفل تعود من الأعلى.",
+    "ضد بعضكم، الصخور الصغيرة هي الأعلى قيمة."
   ],
   "faq": [
     {
-      "question": "Is Asteroid Blaster free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «عاصفة الكويكبات» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "How do I shoot?",
-      "answer": "Your ship fires by itself at the nearest rock in range, leading it. You steer, and choose which rocks to get near."
+      "question": "كيف أطلق النار؟",
+      "answer": "تطلق مركبتك النار وحدها على أقرب صخرة في المدى، مصوّبة أمامها. أنت توجّه وتختار من أي الصخور تقترب."
     },
     {
-      "question": "What's the difference between together and against each other?",
-      "answer": "Together, everyone shares the lives and wins or loses as one. Against each other, each ship has its own lives and points, and the most points wins."
+      "question": "ما الفرق بين «معًا» و«ضد بعضكم»؟",
+      "answer": "معًا يتقاسم الجميع الأرواح ويفوزون أو يخسرون كفريق. ضد بعضكم لكل مركبة أرواحها ونقاطها، ويفوز صاحب أكثر النقاط."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "هل يمكنني الإيقاف المؤقت؟",
+      "answer": "وحدك أو على جهاز واحد، نعم، بزر الإيقاف المؤقت. عبر الإنترنت تستمر اللعبة."
     }
   ],
   "ui": {

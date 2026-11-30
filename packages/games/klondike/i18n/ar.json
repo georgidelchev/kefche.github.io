@@ -3,49 +3,49 @@
   "tagline": "السوليتير الكلاسيكي: رتّب الأنواع الأربعة من الآص إلى الشايب.",
   "description": "العب سوليتير كلوندايك مجانًا في متصفحك: سحب 1 أو 3 وتوزيعات قابلة للحل وتراجع وإنهاء تلقائي. وحدك ضد الساعة أو تسابق أصدقاءك عبر الإنترنت.",
   "about": [
-    "Klondike is the solitaire most people simply call solitaire: one deck, seven columns and four foundations. The columns start with one to seven cards, only the top one face up, and the rest of the deck is the stock. The goal is to move all 52 cards onto the foundations, one per suit, from ace to king.",
-    "In the columns, cards are built down in alternating colours: a red six on a black seven, a black five on that. You can move any face-up run together, and only a king, or a run starting with one, can fill an empty column. When you can't move, turn cards from the stock one at a time or three at a time; with three, only the top card of the waste can be played. When the stock runs out, turn the waste over and go again.",
-    "Not every deal of Klondike can be won, so here you can choose winnable deals: each one has been won by our solver before it reached you. Undo takes back your last move, and Finish plays every card up once they're all face up. Play alone against the clock, or race friends online on the same deal."
+    "كلوندايك هي السوليتير التي يسمّيها معظم الناس «سوليتير» ببساطة: رزمة واحدة وسبعة أعمدة وأربعة أسس. تبدأ الأعمدة ببطاقة إلى سبع، العليا وحدها مكشوفة، وبقية الرزمة هي المخزون. الهدف نقل البطاقات الاثنتين والخمسين كلها إلى الأسس، أساس لكل فئة، من الآس إلى الشايب.",
+    "في الأعمدة تُبنى البطاقات تنازليًا بألوان متناوبة: ستة حمراء على سبعة سوداء، وخمسة سوداء عليها. يمكنك نقل أي سلسلة مكشوفة معًا، ولا يملأ العمود الفارغ إلا شايب أو سلسلة تبدأ به. حين لا تستطيع التحرك، اقلب بطاقات المخزون واحدة واحدة أو ثلاثًا ثلاثًا؛ وبالثلاث لا تُلعب إلا البطاقة العليا من المهملات. حين ينفد المخزون اقلب المهملات وكرّر.",
+    "ليست كل توزيعة كلوندايك قابلة للفوز، لذا يمكنك هنا اختيار توزيعات قابلة للفوز: فاز بكل منها حلّالنا قبل أن تصلك. «تراجع» يلغي حركتك الأخيرة، و«إنهاء» يرفع كل البطاقات حين تُكشف كلها. العب وحدك ضد الساعة، أو سابق أصدقاءك عبر الإنترنت على التوزيعة نفسها."
   ],
   "howToPlay": [
-    "Choose draw 1 or draw 3, and winnable deals or any deal.",
-    "Build the columns down in alternating colours. Move any face-up run; only a king goes into an empty column.",
-    "Build the four foundations up by suit, from ace to king.",
-    "Tap the stock to turn cards onto the waste (one or three at a time); when it's empty, tap it to turn the waste over.",
-    "Win by moving all 52 cards to the foundations. Finish does the rest once every card is face up."
+    "اختر «سحب 1» أو «سحب 3»، وتوزيعات قابلة للفوز أو أي توزيعة.",
+    "ابنِ الأعمدة تنازليًا بألوان متناوبة. انقل أي سلسلة مكشوفة؛ ولا يدخل العمود الفارغ إلا شايب.",
+    "ابنِ الأسس الأربعة تصاعديًا حسب الفئة، من الآس إلى الشايب.",
+    "انقر المخزون لتقلب بطاقات إلى المهملات (واحدة أو ثلاثًا)؛ وحين يفرغ انقره لتقلب المهملات.",
+    "تفوز بنقل البطاقات الاثنتين والخمسين إلى الأسس. «إنهاء» يكمل الباقي حين تُكشف كل البطاقات."
   ],
   "controls": [
-    "Phones and tablets: tap a card to pick it up with the cards on it, then tap where it goes. Tap a picked card again to send it to the best place.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the piles and cards; Enter picks up and puts down.",
-    "Undo takes back a move (not in races). New game goes back to the choices."
+    "الهواتف والأجهزة اللوحية: انقر بطاقة لتلتقطها مع ما فوقها، ثم انقر وجهتها. انقر البطاقة الملتقطة مجددًا لترسلها إلى أفضل مكان.",
+    "الفأرة: الأمر نفسه بالنقر.",
+    "لوحة المفاتيح: Tab يتنقل بين الأكوام والبطاقات؛ وEnter يلتقط ويضع.",
+    "«تراجع» يلغي حركة (لا في السباقات). «لعبة جديدة» تعيدك إلى الخيارات."
   ],
   "tips": [
-    "Turn up face-down cards first: moves that free one are usually the best.",
-    "Don't empty a column unless you have a king ready to fill it.",
-    "Don't rush cards to the foundations: a low card in a column can still hold a run.",
-    "With draw 3, think about which card the next turn of the waste will bring up."
+    "اكشف البطاقات المقلوبة أولًا: الحركات التي تحرر واحدة غالبًا الأفضل.",
+    "لا تُفرغ عمودًا إن لم يكن لديك شايب جاهز لملئه.",
+    "لا تتعجل رفع البطاقات إلى الأسس: البطاقة الصغيرة في عمود قد تحمل سلسلة.",
+    "مع «سحب 3» فكّر في البطاقة التي ستكشفها القلبة التالية للمخزون."
   ],
   "faq": [
     {
-      "question": "Is Klondike free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة كلوندايك مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Can every deal be won?",
-      "answer": "No: some Klondike deals can't be won. Choose winnable deals, and every deal you get has been won by our solver."
+      "question": "هل كل توزيعة قابلة للفوز؟",
+      "answer": "لا: بعض توزيعات كلوندايك لا يمكن الفوز بها. اختر التوزيعات القابلة للفوز، فكل توزيعة تحصل عليها فاز بها حلّالنا."
     },
     {
-      "question": "What's the difference between draw 1 and draw 3?",
-      "answer": "With draw 3, three cards are turned at a time and only the top one can be played, which makes the game much harder."
+      "question": "ما الفرق بين «سحب 1» و«سحب 3»؟",
+      "answer": "مع «سحب 3» تُقلب ثلاث بطاقات معًا ولا تُلعب إلا العليا، وهذا يجعل اللعبة أصعب بكثير."
     },
     {
-      "question": "Why is there no undo in races?",
-      "answer": "Undo could show a face-down card and hide it again, which wouldn't be fair when racing on the same deal."
+      "question": "لماذا لا يوجد تراجع في السباقات؟",
+      "answer": "قد يكشف التراجع بطاقة مقلوبة ثم يخفيها مجددًا، وهذا غير عادل حين يتسابق الجميع على التوزيعة نفسها."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same deal and the same rules; the fastest to win takes first place."
+      "question": "كيف تجري السباقات؟",
+      "answer": "يحصل كل من في الغرفة على التوزيعة نفسها والقواعد نفسها؛ والأسرع فوزًا يأخذ المركز الأول."
     }
   ],
   "ui": {

@@ -3,51 +3,51 @@
   "tagline": "صوِّب، ثبِّت يدك، واختم على حلقة مضاعفة.",
   "description": "العب رمي السهام مجانًا في متصفحك: 501 أو 301 أو حول الساعة من لاعب إلى 4 لاعبين. صوِّب واختر اللحظة واختم على مضاعف. مع بوتات أو أصدقاء أو عبر الإنترنت.",
   "about": [
-    "Darts is the pub game played the world over: three darts a visit, a round board split into twenty numbers, and a lot of arithmetic at the end. The thin outer ring doubles a number and the inner ring trebles it, so treble 20, worth 60, is the best single dart on the board. The bull at the centre is worth 50, and the green ring around it 25.",
-    "In 501 everyone starts on 501 points and counts down. The last dart must land on a double (or the bull) and take you to exactly zero. Score more than you have left, leave yourself on 1, or reach zero without a double, and that's a bust: the whole visit is cancelled. 301 is the same game, shorter. Around the Clock is gentler: hit 1, then 2, then 3, all the way to 20, and finish on the bull.",
-    "Your aim sways a little, as a real hand does, so the moment you let go matters as much as where you point. You can play alone to practise, against bots on three levels, with friends on one device, or online with up to four players. A match lasts a few minutes."
+    "رمي السهام لعبة المقاهي التي تُلعب في العالم كله: ثلاثة سهام في كل زيارة، ولوح دائري مقسّم إلى عشرين رقمًا، وكثير من الحساب في النهاية. الحلقة الخارجية الرفيعة تضاعف الرقم والداخلية تثلّثه، فثلاثي 20 الذي يساوي 60 أفضل سهم مفرد على اللوح. مركز «البول» يساوي 50، والحلقة الخضراء حوله 25.",
+    "في 501 يبدأ الجميع بـ 501 نقطة وينقصون. يجب أن يصيب السهم الأخير مضاعفًا (أو البول) ويوصلك إلى الصفر بالضبط. إن سجّلت أكثر مما بقي، أو أبقيت لنفسك 1، أو بلغت الصفر دون مضاعف، فهذا تجاوز: تُلغى الزيارة كلها. 301 هي اللعبة نفسها بصورة أقصر. أما «حول الساعة» فأهدأ: أصب 1 ثم 2 ثم 3 حتى 20، واختم بالبول.",
+    "يتمايل تصويبك قليلًا كاليد الحقيقية، فلحظة الإفلات مهمة بقدر النقطة التي تصوّب إليها. يمكنك التدرب وحدك، أو اللعب ضد روبوتات بثلاثة مستويات، أو مع أصدقاء على جهاز واحد، أو عبر الإنترنت مع ما يصل إلى أربعة لاعبين. المباراة تستغرق بضع دقائق."
   ],
   "howToPlay": [
-    "Choose 501, 301 or Around the Clock, then pick the players and start.",
-    "On your visit you throw three darts. Aim at the board, wait for the sway to bring the aim where you want it, and throw.",
-    "A dart in the outer ring counts double, in the inner ring treble. The bull is 50 and the ring around it 25.",
-    "501 and 301: take your score down to exactly zero, with the last dart in a double or the bull. Going below zero, to 1, or to zero without a double is a bust, and your score goes back to where the visit started.",
-    "Around the Clock: hit each number from 1 to 20 in order (any ring counts), then the bull.",
-    "The first player to finish wins. If nobody has finished after 30 visits each, whoever got furthest wins."
+    "اختر 501 أو 301 أو «حول الساعة»، ثم اللاعبين، وابدأ.",
+    "في زيارتك ترمي ثلاثة سهام. صوّب نحو اللوح، وانتظر أن يحمل التمايل تصويبك حيث تريد، ثم ارمِ.",
+    "السهم في الحلقة الخارجية يُحسب مضاعفًا، وفي الداخلية ثلاثيًا. البول 50 والحلقة حوله 25.",
+    "في 501 و301: أنزل نقاطك إلى الصفر بالضبط، بآخر سهم في مضاعف أو في البول. النزول تحت الصفر أو إلى 1 أو إلى الصفر دون مضاعف تجاوز، وتعود نقاطك إلى ما كانت عليه في بداية الزيارة.",
+    "«حول الساعة»: أصب كل رقم من 1 إلى 20 بالترتيب (أي حلقة تُقبل)، ثم البول.",
+    "يفوز أول من ينتهي. إن لم ينتهِ أحد بعد 30 زيارة لكل لاعب، يفوز من تقدّم أكثر."
   ],
   "controls": [
-    "Phones and tablets: press on the board and drag to aim (the aim sits just above your finger, so you can see it), then lift your finger to throw.",
-    "Mouse: the aim follows the pointer; click to throw.",
-    "Keyboard: move the aim with the arrow keys (hold Shift for bigger steps) and press Space or Enter to throw. \"Aim at\" jumps to any number, double, treble or the bull.",
-    "Throw also throws, from wherever the aim is. Against bots, Undo takes back your last dart and the bots' replies."
+    "الهواتف والأجهزة اللوحية: اضغط على اللوح واسحب للتصويب (يقع التصويب فوق إصبعك تمامًا لتراه)، ثم ارفع إصبعك لترمي.",
+    "الفأرة: يتبع التصويب المؤشر؛ انقر لترمي.",
+    "لوحة المفاتيح: حرّك التصويب بالأسهم (مع Shift لخطوات أكبر) واضغط المسافة أو Enter لترمي. «صوِّب على» يقفز إلى أي رقم أو مضاعف أو ثلاثي أو البول.",
+    "زر «ارمِ» يرمي أيضًا من حيث التصويب. ضد الروبوتات، «تراجع» يلغي سهمك الأخير وردود الروبوتات."
   ],
   "tips": [
-    "Watch the sway for a moment before throwing: it moves in a steady rhythm, and you can learn when it passes through your target.",
-    "Treble 20 scores the most, but when you keep missing into the 1 and the 5, treble 19 is a safer place to score.",
-    "Plan your finish: from 40 you need one dart (double 20), and a miss into single 20 leaves double 10. Even numbers below 40 are good to leave.",
-    "With an odd number left, hit a single first to make it even. From 41, single 1 leaves double 20.",
-    "In Around the Clock, aim for the wide single areas between the rings: any part of the number counts."
+    "راقب التمايل لحظة قبل الرمي: له إيقاع ثابت، ويمكنك تعلّم متى يمرّ بهدفك.",
+    "ثلاثي 20 يسجّل الأكثر، لكن إن ظللت تخطئ نحو 1 و5 فثلاثي 19 مكان أضمن للتسجيل.",
+    "خطّط لختامك: من 40 تحتاج سهمًا واحدًا (مضاعف 20)، والإخطاء في 20 المفرد يترك مضاعف 10. الأعداد الزوجية تحت 40 جيدة للترك.",
+    "مع عدد فردي متبقٍّ، أصب مفردًا أولًا لتجعله زوجيًا. من 41، الـ 1 المفرد يترك مضاعف 20.",
+    "في «حول الساعة» صوّب نحو المناطق المفردة الواسعة بين الحلقات: أي جزء من الرقم يُقبل."
   ],
   "faq": [
     {
-      "question": "Is this darts game free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة رمي السهام هذه مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Why did my score go back after a visit?",
-      "answer": "That was a bust: the dart took you below zero, left you on 1, or reached zero without landing on a double. In 501 and 301 the whole visit then counts for nothing."
+      "question": "لماذا عادت نقاطي بعد الزيارة؟",
+      "answer": "كان ذلك تجاوزًا: أنزلك السهم تحت الصفر، أو أبقاك على 1، أو بلغ الصفر دون إصابة مضاعف. في 501 و301 لا تُحسب الزيارة كلها حينئذ."
     },
     {
-      "question": "Why didn't my dart land exactly where I aimed?",
-      "answer": "Two reasons: the aim sways, so it may have moved just as you threw, and every dart lands a few millimetres from the aim, as real darts do."
+      "question": "لماذا لم يقع سهمي حيث صوّبت تمامًا؟",
+      "answer": "لسببين: التصويب يتمايل فربما تحرك لحظة الرمي، وكل سهم يقع على بعد ملّيمترات من التصويب كالسهام الحقيقية."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy scores about 35 points a visit, medium about 45 and hard about 75, and they plan their finishes the way players do."
+      "question": "ما مدى قوة الروبوتات؟",
+      "answer": "السهل يسجّل نحو 35 نقطة في الزيارة، والمتوسط نحو 45، والصعب نحو 75، ويخططون لختامهم كما يفعل اللاعبون."
     },
     {
-      "question": "Can I play alone?",
-      "answer": "Yes: choose one player to practise 501, 301 or Around the Clock. Your result is how many darts you needed."
+      "question": "هل يمكنني اللعب وحدي؟",
+      "answer": "نعم: اختر لاعبًا واحدًا لتتدرب على 501 أو 301 أو «حول الساعة». نتيجتك عدد السهام التي احتجتها."
     }
   ],
   "ui": {

@@ -3,50 +3,50 @@
   "tagline": "اختر لون الحبر لا الكلمة. أصعب مما يبدو.",
   "description": "العب صدام الألوان مجانًا: اختبار ستروب في لعبة مدتها 30 ثانية. اختر لون الحبر لا الكلمة، وحدك أو في سباق مع أصدقائك عبر الإنترنت.",
   "about": [
-    "Color Clash is the Stroop test as a game. A colour's name appears, printed in a colour of ink, and your job is to pick the ink, not the word. When the word says RED and it's printed in blue, the right answer is blue. It sounds simple, but reading is so automatic that the word keeps pulling you the wrong way.",
-    "You have thirty seconds. Every right pick scores a point and every wrong one takes a point away, so guessing doesn't pay. A quarter of the time the word and the ink agree, just to keep you honest. Your score is the points you end with.",
-    "The four inks were chosen so that people with every common kind of colour blindness can still tell them apart, and the buttons always show each colour as a swatch with its name, in the same order. Play alone to train your focus, or race friends online through the same words."
+    "«صدام الألوان» هو اختبار ستروب في صورة لعبة. يظهر اسم لون مكتوبًا بحبر لون آخر، ومهمتك اختيار لون الحبر لا الكلمة. حين تقول الكلمة «أحمر» وهي مكتوبة بالأزرق، فالإجابة الصحيحة أزرق. يبدو الأمر بسيطًا، لكن القراءة تلقائية جدًا حتى إن الكلمة تشدّك إلى الاتجاه الخطأ باستمرار.",
+    "لديك ثلاثون ثانية. كل اختيار صحيح يمنح نقطة وكل خاطئ يسلب نقطة، فالتخمين لا يجدي. في ربع المرات تتطابق الكلمة والحبر، فقط لتبقيك منتبهًا. نتيجتك هي النقاط التي تنتهي بها.",
+    "اختيرت ألوان الحبر الأربعة بحيث يميّزها أصحاب كل أنواع عمى الألوان الشائعة، والأزرار تُظهر كل لون عيّنةً مع اسمه وبالترتيب نفسه دائمًا. العب وحدك لتدرّب تركيزك، أو سابق أصدقاءك عبر الإنترنت على الكلمات نفسها."
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first word appears.",
-    "Look at the colour of the ink the word is printed in.",
-    "Press the button with that colour. Ignore what the word says.",
-    "A right pick scores a point; a wrong one takes a point away.",
-    "After thirty seconds you see your points, right and wrong picks, and accuracy."
+    "اضغط «ابدأ». بعد العدّ 3، 2، 1 تظهر الكلمة الأولى.",
+    "انظر إلى لون الحبر الذي كُتبت به الكلمة.",
+    "اضغط زر ذلك اللون. تجاهل ما تقوله الكلمة.",
+    "الاختيار الصحيح يمنح نقطة، والخاطئ يسلب نقطة.",
+    "بعد ثلاثين ثانية ترى نقاطك واختياراتك الصحيحة والخاطئة ودقتك."
   ],
   "controls": [
-    "Phones and tablets: tap the colour buttons under the word.",
-    "Mouse: click the colour buttons.",
-    "Keyboard: 1, 2, 3 and 4 pick the buttons in order (red, blue, green, yellow).",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "الهواتف والأجهزة اللوحية: انقر أزرار الألوان تحت الكلمة.",
+    "الفأرة: انقر على أزرار الألوان.",
+    "لوحة المفاتيح: 1 و2 و3 و4 تختار الأزرار بالترتيب (أحمر، أزرق، أخضر، أصفر).",
+    "أوقف مؤقتًا أو ابدأ من جديد من الشريط فوق اللعبة. الإيقاف المؤقت يعيد المحاولة من بدايتها."
   ],
   "tips": [
-    "Blur the word slightly in your mind and look at the colour as a patch, not as letters.",
-    "Learn the button order once; then your fingers can go there without looking.",
-    "Don't rush: a wrong pick costs as much as a right one earns.",
-    "On a keyboard, rest four fingers on 1 to 4.",
-    "When word and ink agree, it's not a trick: just answer."
+    "اجعل الكلمة ضبابية قليلًا في ذهنك وانظر إلى اللون كبقعة لا كحروف.",
+    "احفظ ترتيب الأزرار مرة واحدة؛ بعدها تذهب أصابعك إليها دون نظر.",
+    "لا تتعجل: الاختيار الخاطئ يكلّف بقدر ما يربح الصحيح.",
+    "على لوحة المفاتيح أرحْ أربعة أصابع على 1 إلى 4.",
+    "حين تتطابق الكلمة والحبر فليست خدعة: أجب فحسب."
   ],
   "faq": [
     {
-      "question": "Is Color Clash free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «صدام الألوان» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 20 points in thirty seconds is typical. Over 35 means you're reading the ink, not the word."
+      "question": "ما النتيجة الجيدة؟",
+      "answer": "نحو 20 نقطة في ثلاثين ثانية أمر معتاد. ما فوق 35 يعني أنك تقرأ الحبر لا الكلمة."
     },
     {
-      "question": "Can I play if I'm colour-blind?",
-      "answer": "The four inks are from a colour-blind-safe palette and were checked to stay apart for the common kinds of colour blindness. Each button also shows its colour's name."
+      "question": "هل يمكنني اللعب إن كنت مصابًا بعمى الألوان؟",
+      "answer": "ألوان الحبر الأربعة من لوحة آمنة لعمى الألوان، وفُحصت لتبقى متمايزة في الأنواع الشائعة منه. ويُظهر كل زر اسم لونه أيضًا."
     },
     {
-      "question": "Why didn't a very fast pick count?",
-      "answer": "A pick within a tenth of a second of the word appearing doesn't count, because no one can read the colour and answer that fast."
+      "question": "لماذا لم يُحسب اختيار سريع جدًا؟",
+      "answer": "الاختيار خلال عُشر ثانية من ظهور الكلمة لا يُحسب، لأن لا أحد يستطيع قراءة اللون والإجابة بهذه السرعة."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same words in the same inks. The most points after thirty seconds wins."
+      "question": "كيف تجري السباقات؟",
+      "answer": "يحصل كل من في الغرفة على الكلمات نفسها بالأحبار نفسها. يفوز صاحب أكثر النقاط بعد ثلاثين ثانية."
     }
   ],
   "ui": {

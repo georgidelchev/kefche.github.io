@@ -3,50 +3,50 @@
   "tagline": "اصدّ كل هجوم، ولا تكن آخر من يحمل الأوراق.",
   "description": "العب دوراك مجانًا في متصفحك: هاجم واصدّ وأضف الأوراق، مع التحويل اختياريًا، ولا تكن الأحمق. ضد روبوتات أو على جهاز واحد أو عبر الإنترنت.",
   "about": [
-    "Durak, \"the fool\", is the card game everybody plays in Russia, Bulgaria and much of Eastern Europe. You don't try to win; you try not to lose. Play uses 36 cards, six to ace. Each player gets six cards, and the next card is turned up to show trumps, lying under the deck.",
-    "The attacker plays a card; the defender must beat it with a higher card of the same suit or any trump, or pick up everything on the table. Once a card is beaten, the attackers may throw in more cards of ranks already on the table, and the defender has to beat those too. If the defender beats everything, the cards are discarded and the defender attacks next; if they take, the next player attacks. After each bout everyone draws back up to six.",
-    "When the deck runs out, players who play their last card are out, safe. The last player left holding cards is the durak. This is Podkidnoy, the throw-in version, for 2 to 6 players, with transfers as an option: before beating anything, the defender may add a card of the same rank to pass the attack on. Play against bots, with friends on one device, or online."
+    "«دوراك»، أي «الأحمق»، لعبة الورق التي يلعبها الجميع في روسيا وبلغاريا ومعظم أوروبا الشرقية. لا تحاول الفوز؛ تحاول ألا تخسر. تُلعب بـ 36 بطاقة من الستة إلى الآس. يأخذ كل لاعب ست بطاقات، وتُقلب البطاقة التالية لتُظهر الحكم وتوضع تحت الرزمة.",
+    "يلعب المهاجم بطاقة؛ وعلى المدافع أن يغلبها ببطاقة أعلى من الفئة نفسها أو بأي حكم، أو أن يأخذ كل ما على الطاولة. بعد أن تُغلب بطاقة، يمكن للمهاجمين رمي بطاقات إضافية من قيم موجودة على الطاولة، وعلى المدافع أن يغلبها أيضًا. إن غلب المدافع كل شيء، ذهبت البطاقات إلى المهملات وصار هو المهاجم؛ وإن أخذ، هاجم اللاعب التالي. بعد كل جولة يسحب الجميع حتى ست بطاقات.",
+    "حين تنفد الرزمة، يخرج من يلعب آخر بطاقة له ناجيًا. آخر من يبقى بيده بطاقات هو «الدوراك». هذه نسخة «بودكيدنوي» التي يُرمى فيها بالبطاقات، من 2 إلى 6 لاعبين، مع التحويل اختيارًا: قبل أن يغلب أي شيء، يمكن للمدافع إضافة بطاقة بالقيمة نفسها ليحوّل الهجوم إلى التالي. العب ضد روبوتات، أو مع أصدقاء على جهاز واحد، أو عبر الإنترنت."
   ],
   "howToPlay": [
-    "Choose whether transfers are allowed, then Play vs bots or Play on this device. The player with the lowest trump attacks first.",
-    "The attacker plays a card. The defender beats it with a higher card of the same suit or a trump (a trump only by a higher trump), or takes everything.",
-    "Once a card is beaten, the attackers may throw in cards of ranks already on the table, up to six (five in the first bout) and never more than the defender holds. Tap Done when you don't want to add more.",
-    "If the defender beats everything, the cards go away and the defender attacks next. If they take, the attackers may add more for them to pick up, and the next player attacks.",
-    "With transfers on, a defender who hasn't beaten anything may add a card of the same rank to pass the attack to the next player.",
-    "Everyone draws back to six after each bout. When the deck is gone, a player without cards is out. The last one holding cards is the durak."
+    "اختر هل يُسمح بالتحويل، ثم «العب ضد الروبوتات» أو «العب على هذا الجهاز». يهاجم أولًا صاحب أصغر حكم.",
+    "يلعب المهاجم بطاقة. يغلبها المدافع بأعلى من الفئة نفسها أو بحكم (والحكم لا يُغلب إلا بحكم أعلى)، أو يأخذ كل شيء.",
+    "بعد غلب بطاقة يمكن للمهاجمين رمي بطاقات من قيم موجودة على الطاولة، حتى ست (خمس في الجولة الأولى) وليس أكثر مما بيد المدافع. اضغط «تم» حين لا تريد إضافة المزيد.",
+    "إن غلب المدافع كل شيء، تذهب البطاقات ويهاجم هو بعدها. وإن أخذ، يمكن للمهاجمين إضافة المزيد ليأخذه، ثم يهاجم اللاعب التالي.",
+    "مع التحويل، المدافع الذي لم يغلب شيئًا بعد يمكنه إضافة بطاقة بالقيمة نفسها ليحوّل الهجوم إلى اللاعب التالي.",
+    "يسحب الجميع حتى ست بعد كل جولة. حين تنفد الرزمة يخرج اللاعب الذي لا بطاقات بيده. آخر من بيده بطاقات هو الدوراك."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Take, Done and Transfer are buttons below your hand.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter; Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "الهواتف والأجهزة اللوحية: انقر على بطاقة لرفعها ثم مجددًا للعبها، أو اسحبها إلى الأعلى. «خذ» و«تم» و«حوّل» أزرار تحت يدك.",
+    "الفأرة: انقر على بطاقة للعبها.",
+    "لوحة المفاتيح: تنقّل في يدك بالأسهم واضغط Enter؛ Tab يصل إلى الأزرار.",
+    "على جهاز واحد تغطي الشاشة يدك بين الأدوار: مرّر الجهاز، ثم ينقر اللاعب التالي ليرى يده."
   ],
   "tips": [
-    "Attack with low cards and keep your trumps for defending.",
-    "Taking early isn't a disaster while the deck is long: spending a high trump on a seven usually is.",
-    "Throw in cards the defender is likely missing: if they took hearts before, they may be short of something else.",
-    "Remember which trumps have gone: the endgame is decided by them."
+    "هاجم بالبطاقات الصغيرة واحتفظ بالحكم للدفاع.",
+    "الأخذ مبكرًا ليس كارثة ما دامت الرزمة طويلة؛ أما إنفاق حكم كبير على سبعة فغالبًا كذلك.",
+    "ارمِ بطاقات يُرجَّح أن المدافع لا يملكها: إن أخذ القلوب من قبل فقد ينقصه نوع آخر.",
+    "تذكّر أي أحكام خرجت: هي التي تحسم النهاية."
   ],
   "faq": [
     {
-      "question": "Is Durak free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة دوراك مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Who wins in Durak?",
-      "answer": "Everyone except the durak, the last player left with cards. There's no single winner, only one loser."
+      "question": "من يفوز في دوراك؟",
+      "answer": "الجميع ما عدا الدوراك، آخر لاعب تبقى بيده بطاقات. لا فائز واحد، بل خاسر واحد."
     },
     {
-      "question": "How many cards can be thrown in?",
-      "answer": "Up to six in a bout (five in the very first), and never more than the defender holds when the bout starts."
+      "question": "كم بطاقة يمكن رميها؟",
+      "answer": "حتى ست في الجولة (خمس في الأولى تمامًا)، وليس أكثر مما بيد المدافع عند بدء الجولة."
     },
     {
-      "question": "What is a transfer?",
-      "answer": "With transfers on, a defender who hasn't beaten anything yet may add a card of the same rank, and the next player becomes the defender."
+      "question": "ما التحويل؟",
+      "answer": "مع التحويل، المدافع الذي لم يغلب شيئًا بعد يمكنه إضافة بطاقة بالقيمة نفسها، فيصبح اللاعب التالي هو المدافع."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and the trump card."
+      "question": "هل يرى اللاعبون الآخرون أوراقي عبر الإنترنت؟",
+      "answer": "لا. عبر الإنترنت يُوزَّع الورق على خادمنا، الذي لا يرسل إلى كل لاعب إلا يده وبطاقة الحكم."
     }
   ],
   "ui": {

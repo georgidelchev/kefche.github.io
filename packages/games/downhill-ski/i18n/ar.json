@@ -3,45 +3,45 @@
   "tagline": "اعبر البوابات وسابق الوقت نزولًا على المنحدر.",
   "description": "العب التزلج المنحدر مجانًا في متصفحك: وجّه المتزلج عبر 30 بوابة بالإمالة أو اللمس أو المفاتيح، وحدك ضد الوقت أو في سباق مع متزلجين أشباح.",
   "about": [
-    "Downhill Ski is a slalom against the clock. Your skier heads down a course of 30 gates, each a pair of flags, and you steer left and right to pass between every one of them on the way to the finish line. The faster you reach the bottom, the better.",
-    "Speed comes from the slope. Pointing your skis straight downhill builds it fast; turning across the hill carves it away. The art is a smooth line: turn early, cut close to each gate, and point back downhill as soon as you can. Miss a gate and your skier stops for two seconds before setting off again, and clipping the fences at the sides slows you right down.",
-    "Ski alone to lower your best time, or race up to seven friends online. In a race everyone skis the very same gates at the same moment, and the other racers appear as see-through ghost skiers, so you can see who's ahead. The fastest to the finish wins."
+    "«التزلج المنحدر» سلالوم ضد الساعة. ينزل متزلجك مسارًا من 30 بوابة، كل منها زوج من الأعلام، وتوجّهه يسارًا ويمينًا ليمرّ بين أعلام كل بوابة في طريقه إلى خط النهاية. كلما وصلت إلى الأسفل أسرع كان أفضل.",
+    "السرعة تأتي من المنحدر. توجيه الزلاجتين نحو الأسفل مباشرة يبنيها بسرعة؛ والانعطاف عرضًا يقتطع منها. الفن في خط سلس: انعطف مبكرًا، ومرّ قريبًا من كل بوابة، وعد إلى الاتجاه نحو الأسفل بأسرع ما يمكن. فوّت بوابة فيتوقف متزلجك ثانيتين قبل أن ينطلق مجددًا، واحتكاكك بالأسوار الجانبية يبطئك كثيرًا.",
+    "تزلّج وحدك لتخفّض أفضل وقت لك، أو سابق حتى سبعة أصدقاء عبر الإنترنت. في السباق يمرّ الجميع بالبوابات نفسها في اللحظة نفسها، ويظهر المتسابقون الآخرون متزلجين أشباحًا شفافين، فترى من في المقدمة. يفوز الأسرع إلى النهاية."
   ],
   "howToPlay": [
-    "Steer left and right to pass between the two flags of every gate.",
-    "Alone, your first touch or key press starts the run. In a race, everyone sets off together.",
-    "Skiing straight down builds speed; turning across the hill slows you.",
-    "Miss a gate and your skier stops for two seconds. The fences at the sides slow you down.",
-    "Cross the finish line below the 30th gate. The fastest time wins."
+    "وجّه يسارًا ويمينًا لتمرّ بين علمي كل بوابة.",
+    "وحدك، أول لمسة أو ضغطة مفتاح تبدأ النزول. في السباق ينطلق الجميع معًا.",
+    "النزول المستقيم يبني السرعة؛ والانعطاف عرضًا يبطئك.",
+    "فوّت بوابة فيتوقف متزلجك ثانيتين. الأسوار الجانبية تبطئك.",
+    "اعبر خط النهاية بعد البوابة الثلاثين. يفوز أسرع وقت."
   ],
   "controls": [
-    "Phones and tablets: hold the left or right half of the game to turn that way. Or press Tilt to steer and tilt the device.",
-    "Mouse: hold the button down on the left or right half of the game.",
-    "Keyboard: hold the Left and Right arrows, or A and D. Space starts a run."
+    "الهواتف والأجهزة اللوحية: المس النصف الأيسر أو الأيمن من اللعبة مطولًا لتنعطف إلى تلك الجهة. أو اضغط «التوجيه بالإمالة» وأمِل الجهاز.",
+    "الفأرة: اضغط الزر مطولًا على النصف الأيسر أو الأيمن من اللعبة.",
+    "لوحة المفاتيح: اضغط مطولًا على سهمي اليسار واليمين، أو A وD. المسافة تبدأ النزول."
   ],
   "tips": [
-    "Start each turn before you reach the gate, not when you're beside it.",
-    "Short taps keep your line tight; long turns across the hill cost speed.",
-    "Look at the gate after next: the best line through one sets up the next.",
-    "A missed gate costs about three seconds in all, more than a slow, careful turn.",
-    "In a race, ignore the ghosts. They can't touch you."
+    "ابدأ كل انعطاف قبل بلوغ البوابة، لا حين تصير بجانبها.",
+    "اللمسات القصيرة تُبقي خطك محكمًا؛ والانعطافات الطويلة عرضًا تكلّف سرعة.",
+    "انظر إلى البوابة التي بعد التالية: أفضل خط عبر بوابة يمهّد للتي بعدها.",
+    "البوابة الفائتة تكلّف نحو ثلاث ثوانٍ إجمالًا، أكثر من انعطاف بطيء حذر.",
+    "في السباق تجاهل الأشباح. لا تستطيع لمسك."
   ],
   "faq": [
     {
-      "question": "Is Downhill Ski free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «التزلج المنحدر» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Why doesn't tilting work?",
-      "answer": "Press Tilt to steer first. Some phones ask your permission to use motion; if you say no, or your device has no tilt sensor, steer by holding the sides of the game instead."
+      "question": "لماذا لا تعمل الإمالة؟",
+      "answer": "اضغط «التوجيه بالإمالة» أولًا. بعض الهواتف تطلب إذنك لاستعمال الحركة؛ إن رفضت، أو لم يكن في جهازك مستشعر إمالة، فوجّه بالضغط على جانبي اللعبة."
     },
     {
-      "question": "Is every race the same course?",
-      "answer": "Every racer in one race skis exactly the same gates. A new race, or a new run alone, sets a new course."
+      "question": "هل كل سباق بالمسار نفسه؟",
+      "answer": "كل متسابقي السباق الواحد يمرّون بالبوابات نفسها تمامًا. السباق الجديد أو النزول الجديد وحدك يضع مسارًا جديدًا."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the run waits. In a race the clock keeps running for everyone."
+      "question": "هل يمكنني الإيقاف المؤقت؟",
+      "answer": "وحدك، نعم: استعمل زر الإيقاف المؤقت، أو انتقل إلى تبويب آخر فينتظرك النزول. في السباق يستمر الوقت للجميع."
     }
   ],
   "ui": {

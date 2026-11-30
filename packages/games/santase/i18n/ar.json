@@ -3,50 +3,50 @@
   "tagline": "الستة والستون البلغارية: الأزواج والإغلاق وسباق إلى 66.",
   "description": "العب سانتاسي، الستة والستين البلغارية، مجانًا في متصفحك: الأزواج وتبديل التسعة وإغلاق الكومة وسباق إلى 66. ضد روبوت أو على جهاز واحد أو عبر الإنترنت.",
   "about": [
-    "Santase is the Bulgarian Sixty-Six, a quick card game for two. It uses 24 cards: the nine, jack, queen, king, ten and ace of each suit. Each player gets six cards, and the next card is turned face up to show trumps, lying under the stock.",
-    "While the stock lasts, you may play any card: the higher card of the suit led, or a trump, takes the trick, and then each player draws a card, the winner first. Once the stock is gone, or closed, the rules get strict: you must follow suit and beat the card if you can, or trump if you can't follow.",
-    "Cards are worth points: ace 11, ten 10, king 4, queen 3, jack 2, nine nothing. A king and queen of the same suit make a marriage, worth 20, or 40 in trumps. The first to reach 66 points wins the deal: one game point, two if the other has less than 33, three if they haven't taken a trick. The first player to 11 game points wins the game. Play against a bot, with a friend on one device, or online."
+    "سانتاسي هي «الستة والستون» البلغارية، لعبة ورق سريعة لاثنين. تستعمل 24 بطاقة: التسعة والولد والبنت والشايب والعشرة والآس من كل فئة. يأخذ كل لاعب ست بطاقات، وتُقلب البطاقة التالية لتُظهر الحكم وتوضع تحت المخزون.",
+    "ما دام المخزون قائمًا يمكنك لعب أي بطاقة: أعلى بطاقة من الفئة المطلوبة، أو حكم، تأخذ اللمّة، ثم يسحب كل لاعب بطاقة، والفائز أولًا. حين ينفد المخزون أو يُغلق تصير القواعد صارمة: يجب اتباع الفئة والعلو عليها إن استطعت، أو القطع بالحكم إن لم تستطع الاتباع.",
+    "للبطاقات نقاط: الآس 11، والعشرة 10، والشايب 4، والبنت 3، والولد 2، والتسعة لا شيء. الشايب والبنت من فئة واحدة «زواج» قيمته 20، أو 40 في الحكم. أول من يبلغ 66 نقطة يكسب التوزيعة: نقطة لعب، أو اثنتان إن كان لدى الآخر أقل من 33، أو ثلاث إن لم يأخذ لمّة. يفوز باللعبة أول من يبلغ 11 نقطة لعب. العب ضد روبوت، أو مع صديق على جهاز واحد، أو عبر الإنترنت."
   ],
   "howToPlay": [
-    "Play vs bots or Play on this device. Each player gets six cards; the face-up card under the stock shows trumps.",
-    "While the stock lasts, play any card. The higher card of the suit led, or a trump, wins; then the winner draws first.",
-    "Lead a king or a queen while holding its partner to announce a marriage: 20, or 40 in trumps. It counts once you've taken a trick.",
-    "When you lead, you may swap the nine of trumps for the face-up trump card, or close the stock: from then on, nobody draws and the strict rules apply.",
-    "Once the stock is gone or closed, follow suit and beat the card if you can, or trump if you can't follow.",
-    "Reach 66 to win the deal: 1 game point, 2 if the other has under 33, 3 if they took no trick. If you close and fall short, the other gets 2. First to 11 wins."
+    "«العب ضد الروبوتات» أو «العب على هذا الجهاز». يأخذ كل لاعب ست بطاقات؛ والبطاقة المكشوفة تحت المخزون تُظهر الحكم.",
+    "ما دام المخزون قائمًا العب أي بطاقة. أعلى بطاقة من الفئة المطلوبة، أو حكم، تفوز؛ ثم يسحب الفائز أولًا.",
+    "ابدأ بشايب أو بنت وفي يدك شريكه لتعلن زواجًا: 20، أو 40 في الحكم. يُحسب حين تأخذ لمّة.",
+    "حين تبدأ، يمكنك تبديل تسعة الحكم ببطاقة الحكم المكشوفة، أو إغلاق المخزون: من حينها لا يسحب أحد وتسري القواعد الصارمة.",
+    "حين ينفد المخزون أو يُغلق، اتبع الفئة واعلُ عليها إن استطعت، أو اقطع بالحكم إن لم تستطع الاتباع.",
+    "ابلغ 66 لتكسب التوزيعة: نقطة لعب، أو 2 إن كان لدى الآخر أقل من 33، أو 3 إن لم يأخذ لمّة. إن أغلقت ولم تبلغها نال الآخر 2. يفوز أول من يبلغ 11."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Swap the nine and Close are buttons below your hand.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter. Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "الهواتف والأجهزة اللوحية: انقر على بطاقة لرفعها ثم مجددًا للعبها، أو اسحبها إلى الأعلى. «بدّل التسعة» و«أغلق» زران تحت يدك.",
+    "الفأرة: انقر على بطاقة للعبها.",
+    "لوحة المفاتيح: تنقّل في يدك بالأسهم واضغط Enter. Tab يصل إلى الأزرار.",
+    "على جهاز واحد تغطي الشاشة يدك بين الأدوار: مرّر الجهاز، ثم ينقر اللاعب التالي ليرى يده."
   ],
   "tips": [
-    "Keep your marriages: leading one is worth 20 or 40 at once.",
-    "While the stock is open, don't waste trumps on cheap tricks: take aces and tens with them.",
-    "Count your points. When you're close to 66 and strong in trumps, closing the stock can win the deal before the other catches up.",
-    "Swap the nine for the trump card when you can: you get a better trump for nothing."
+    "احتفظ بزيجاتك: البدء بواحد منها يمنح 20 أو 40 دفعة واحدة.",
+    "ما دام المخزون مفتوحًا لا تهدر الحكم على لمّات رخيصة: خذ به الآسات والعشرات.",
+    "احسب نقاطك. حين تقترب من 66 وتكون قويًا في الحكم، قد يكسب إغلاق المخزون التوزيعة قبل أن يلحق بك الآخر.",
+    "بدّل التسعة ببطاقة الحكم حين تستطيع: تحصل على حكم أفضل مجانًا."
   ],
   "faq": [
     {
-      "question": "Is Santase free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة سانتاسي مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "What is a marriage?",
-      "answer": "The king and queen of one suit. Lead one of them while holding the other to announce it: 20 points, or 40 in trumps."
+      "question": "ما الزواج؟",
+      "answer": "الشايب والبنت من فئة واحدة. ابدأ بأحدهما وفي يدك الآخر لتعلنه: 20 نقطة، أو 40 في الحكم."
     },
     {
-      "question": "What does closing do?",
-      "answer": "It stops the drawing: the strict rules apply at once, and you must reach 66 with the cards left, or the other player gets 2 game points."
+      "question": "ماذا يفعل الإغلاق؟",
+      "answer": "يوقف السحب: تسري القواعد الصارمة فورًا، وعليك بلوغ 66 بالبطاقات الباقية، وإلا نال اللاعب الآخر نقطتي لعب."
     },
     {
-      "question": "Do I have to say when I reach 66?",
-      "answer": "No. kefche ends the deal as soon as you have 66 points."
+      "question": "هل عليّ أن أعلن حين أبلغ 66؟",
+      "answer": "لا. ينهي kefche التوزيعة فور أن تصبح لديك 66 نقطة."
     },
     {
-      "question": "Can the other player see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and the trump card."
+      "question": "هل يرى اللاعب الآخر أوراقي عبر الإنترنت؟",
+      "answer": "لا. عبر الإنترنت يُوزَّع الورق على خادمنا، الذي لا يرسل إلى كل لاعب إلا يده وبطاقة الحكم."
     }
   ],
   "ui": {

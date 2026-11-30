@@ -3,51 +3,51 @@
   "tagline": "اقرأ شيفرة مورس وأرسلها حرفًا حرفًا لمدة دقيقة.",
   "description": "العب سيد مورس مجانًا: تعلّم شيفرة مورس بالنظر والسمع، بقراءة الحروف وإرسالها في سباق مع الوقت، وحدك أو مع أصدقائك.",
   "about": [
-    "Morse Master is a minute of Morse code, one letter at a time. Read a code, drawn as dots and dashes and played as beeps, and answer with its letter; or see a letter and send its code yourself with the dot and dash keys. Every right answer is a point, and the next letter comes straight away.",
-    "In English you learn International Morse, the code radio amateurs still use, for the 26 letters from A to Z. In Bulgarian it's the Cyrillic table for all 30 letters of the Bulgarian alphabet, from А to Я. The code chart under the menu shows every letter with its code, so you can learn before you play and check the ones you missed afterwards.",
-    "A wrong answer shows you the right code and rests the keys for a second, so guessing doesn't pay. Beat your best on this device for each task, or race up to seven friends in a private or public room on the same letters. Leaderboards keep the best scores for each alphabet and task, measured on each player's own device."
+    "«سيد مورس» دقيقة من شيفرة مورس، حرفًا حرفًا. اقرأ شيفرة مرسومة نقاطًا وشرطات ومسموعة صفارات، وأجب بحرفها؛ أو انظر إلى حرف وأرسل شيفرته بنفسك بمفتاحي النقطة والشرطة. كل جواب صحيح نقطة، ويأتي الحرف التالي فورًا.",
+    "بالإنجليزية تتعلم مورس الدولي، الشيفرة التي ما زال هواة اللاسلكي يستعملونها، للحروف الستة والعشرين من A إلى Z. وبالبلغارية هو الجدول الكيريلي لحروف الأبجدية البلغارية الثلاثين، من А إلى Я. جدول الرموز في القائمة يُظهر كل حرف مع شيفرته، فتتعلم قبل اللعب وتراجع ما فاتك بعده.",
+    "الجواب الخاطئ يُريك الشيفرة الصحيحة ويُوقف المفاتيح ثانية، فالتخمين لا يجدي. حطّم رقمك على هذا الجهاز في كل مهمة، أو سابق حتى سبعة أصدقاء في غرفة خاصة أو عامة على الحروف نفسها. تحفظ لوحات الصدارة أفضل النتائج لكل أبجدية ومهمة، مقيسة على جهاز كل لاعب."
   ],
   "howToPlay": [
-    "Choose a task: Read or Send. After a 3, 2, 1 countdown the first letter comes and the minute starts.",
-    "Read: a code appears as dots and dashes and plays as beeps. Tap its letter on the keyboard below, or type it.",
-    "Send: a letter appears. Key its code with the dot and dash keys; it's judged as soon as it's complete or goes wrong.",
-    "A right answer is a point, and the next letter comes at once. A wrong one shows the right code, and the keys rest for a second.",
-    "When the minute is up you see your right and wrong answers."
+    "اختر مهمة: «قراءة» أو «إرسال». بعد العدّ 3، 2، 1 يأتي الحرف الأول وتبدأ الدقيقة.",
+    "قراءة: تظهر شيفرة نقاطًا وشرطات وتُسمع صفارات. انقر حرفها على لوحة المفاتيح بالأسفل، أو اكتبه.",
+    "إرسال: يظهر حرف. أدخل شيفرته بمفتاحي النقطة والشرطة؛ تُحكم فور اكتمالها أو خطئها.",
+    "الجواب الصحيح نقطة، ويأتي الحرف التالي فورًا. والخاطئ يُظهر الشيفرة الصحيحة، وتتوقف المفاتيح ثانية.",
+    "حين تنتهي الدقيقة ترى أجوبتك الصحيحة والخاطئة."
   ],
   "controls": [
-    "Phones and tablets: tap the letter keys (Read) or the dot and dash keys (Send).",
-    "Keyboard: type the letter (Read), or press . for a dot and - for a dash (Send).",
-    "Play again repeats the beeps. They follow your sound settings, and the code is always drawn too.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Pause or start again from the bar above the game. Pausing starts the minute over."
+    "الهواتف والأجهزة اللوحية: انقر مفاتيح الحروف («قراءة») أو مفتاحي النقطة والشرطة («إرسال»).",
+    "لوحة المفاتيح: اكتب الحرف («قراءة»)، أو اضغط . للنقطة و- للشرطة («إرسال»).",
+    "«شغّل مرة أخرى» يعيد الصفارات. وهي تتبع إعدادات الصوت لديك، والشيفرة مرسومة دائمًا أيضًا.",
+    "بالبلغارية، لوحة المفاتيح بلا حروف كيريلية تكتب صوتيًا (A تعطي А).",
+    "أوقف مؤقتًا أو ابدأ من جديد من الشريط فوق اللعبة. الإيقاف المؤقت يعيد الدقيقة من بدايتها."
   ],
   "tips": [
-    "Learn the short letters first: E is one dot, T is one dash, and I, A, N and M have two symbols each.",
-    "Learn each letter as a rhythm rather than counting: A sounds like \"di-dah\", N like \"dah-dit\".",
-    "Many letters mirror each other: A (·−) and N (−·), D (−··) and U (··−).",
-    "In Send, hum the rhythm in your head as you key it.",
-    "Open the code chart under the menu between games to go over the letters you missed."
+    "تعلّم الحروف القصيرة أولًا: E نقطة واحدة، وT شرطة واحدة، ولكل من I وA وN وM رمزان.",
+    "تعلّم كل حرف إيقاعًا بدل العدّ: A يبدو «دي-داه»، وN «داه-دِت».",
+    "حروف كثيرة صور معكوسة لبعضها: A (·−) وN (−·)، وD (−··) وU (··−).",
+    "في «إرسال» دندن الإيقاع في رأسك وأنت تُدخله.",
+    "افتح جدول الرموز في القائمة بين الألعاب لتراجع الحروف التي فاتتك."
   ],
   "faq": [
     {
-      "question": "Is Morse Master free?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «سيد مورس» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "What is Morse code?",
-      "answer": "A way of sending letters as short and long signals, dots and dashes, by sound, light or radio. It was made for the electric telegraph in the 19th century and radio amateurs still use it."
+      "question": "ما شيفرة مورس؟",
+      "answer": "طريقة لإرسال الحروف إشاراتٍ قصيرة وطويلة، نقاطًا وشرطات، بالصوت أو الضوء أو اللاسلكي. صُنعت للتلغراف الكهربائي في القرن التاسع عشر وما زال هواة اللاسلكي يستعملونها."
     },
     {
-      "question": "Which Morse code does the game use?",
-      "answer": "In English, International Morse (the ITU standard) for the letters A to Z. In Bulgarian, the Cyrillic table as Bulgaria uses it, where Ъ and Ь take the codes of X and Y."
+      "question": "أي شيفرة مورس تستعمل اللعبة؟",
+      "answer": "بالإنجليزية مورس الدولي (معيار الاتحاد الدولي للاتصالات) للحروف من A إلى Z. وبالبلغارية الجدول الكيريلي كما تستعمله بلغاريا، حيث يأخذ Ъ وЬ شيفرتي X وY."
     },
     {
-      "question": "Is there a penalty for a wrong answer?",
-      "answer": "A wrong answer scores nothing, and your next answer only counts a second later, while the right code shows."
+      "question": "هل هناك عقوبة على الجواب الخاطئ؟",
+      "answer": "الجواب الخاطئ لا يسجّل، وجوابك التالي لا يُحسب إلا بعد ثانية، بينما تظهر الشيفرة الصحيحة."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room plays the same alphabet and task and gets the same letters. The most right answers in the minute wins."
+      "question": "كيف تجري السباقات؟",
+      "answer": "يلعب كل من في الغرفة الأبجدية والمهمة نفسيهما ويحصلون على الحروف نفسها. يفوز صاحب أكثر الأجوبة الصحيحة في الدقيقة."
     }
   ],
   "ui": {

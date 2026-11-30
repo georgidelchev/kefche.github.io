@@ -3,46 +3,46 @@
   "tagline": "ارسم خطوطًا بين النقاط وأغلق أكبر عدد من المربعات.",
   "description": "العب النقاط والمربعات مجانًا في المتصفح: ارسم الخطوط وأغلق المربعات والعب مجددًا. ضد الروبوتات أو مع الأصدقاء على جهاز واحد، من 2 إلى 5 لاعبين.",
   "about": [
-    "Dots and Boxes is a pencil-and-paper classic. The board is a grid of dots. Players take turns drawing one line between two neighbouring dots, across or down. Whoever draws the fourth side of a box claims it, marks it with their colour, and must draw another line straight away. When every line is drawn, the player with the most boxes wins.",
-    "Early on, the game seems calm: everyone draws lines that don't give anything away. Then the safe lines run out, and every new line hands boxes to someone. From that moment the game is about chains, rows of boxes that fall one after another once the first is opened. Good players count chains long before then, and sometimes give away two boxes on purpose to win the rest.",
-    "Here you can play against bots on three levels, or pass one device around for up to five players. The grid grows with the number of players: 4 × 4 boxes for two, 5 × 5 for three, 6 × 5 for four and 6 × 6 for five. Every player's boxes show their shape as well as a colour."
+    "«النقاط والمربعات» لعبة كلاسيكية بالورقة والقلم. اللوح شبكة من النقاط. يتناوب اللاعبون على رسم خط واحد بين نقطتين متجاورتين، أفقيًا أو عموديًا. من يرسم الضلع الرابع لمربع يأخذه ويعلّمه بلونه ويجب أن يرسم خطًا آخر فورًا. حين تُرسم كل الخطوط يفوز صاحب أكثر المربعات.",
+    "في البداية تبدو اللعبة هادئة: الجميع يرسم خطوطًا لا تمنح شيئًا. ثم تنفد الخطوط الآمنة، وكل خط جديد يهدي مربعات لأحد. من تلك اللحظة تدور اللعبة حول السلاسل، صفوف من المربعات تسقط واحدًا تلو الآخر حين يُفتح أولها. اللاعبون الجيدون يعدّون السلاسل قبل ذلك بكثير، وأحيانًا يتنازلون عن مربعين عمدًا ليكسبوا الباقي.",
+    "هنا يمكنك اللعب ضد روبوتات بثلاثة مستويات، أو تمرير جهاز واحد بين خمسة لاعبين كحد أقصى. تكبر الشبكة مع عدد اللاعبين: 4 × 4 مربعات لاثنين، و5 × 5 لثلاثة، و6 × 5 لأربعة، و6 × 6 لخمسة. مربعات كل لاعب تُظهر شكله إلى جانب لونه."
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device, and the number of players.",
-    "On your turn, draw one line between two neighbouring dots, across or down.",
-    "If your line closes a box, the box is yours and you draw again. One line can close two boxes at once.",
-    "If your line closes no box, the next player goes.",
-    "When every line is drawn, the most boxes wins. Players tied for the most share the win."
+    "اختر «العب ضد الروبوتات» أو «العب على هذا الجهاز»، وعدد اللاعبين.",
+    "في دورك ارسم خطًا واحدًا بين نقطتين متجاورتين، أفقيًا أو عموديًا.",
+    "إن أغلق خطك مربعًا فهو لك وترسم مجددًا. قد يغلق خط واحد مربعين معًا.",
+    "إن لم يغلق خطك أي مربع، يلعب اللاعب التالي.",
+    "حين تُرسم كل الخطوط يفوز صاحب أكثر المربعات. المتعادلون على الأكثر يتقاسمون الفوز."
   ],
   "controls": [
-    "Phones and tablets: tap a line between two dots.",
-    "Mouse: click a line; it lights up in your colour first.",
-    "Keyboard: move between lines with the arrow keys and press Enter or Space to draw.",
-    "Against bots, Undo takes back your last line and the bots' replies."
+    "الهواتف والأجهزة اللوحية: انقر على خط بين نقطتين.",
+    "الفأرة: انقر على خط؛ يضيء بلونك أولًا.",
+    "لوحة المفاتيح: تنقّل بين الخطوط بالأسهم واضغط Enter أو المسافة للرسم.",
+    "ضد الروبوتات، «تراجع» يلغي خطك الأخير وردود الروبوتات."
   ],
   "tips": [
-    "Avoid drawing the third side of a box. The next player will close it and go again.",
-    "Count the safe lines left. Whoever draws the last safe line forces the next player to open a chain.",
-    "When you have to give something away, open the shortest chain.",
-    "When you take a long chain, consider leaving the last two boxes: the other player takes them and must open the next chain for you.",
-    "With more players, watch who goes after you: they get whatever you leave open."
+    "تجنّب رسم الضلع الثالث لمربع. سيغلقه اللاعب التالي ويلعب مجددًا.",
+    "عدّ الخطوط الآمنة الباقية. من يرسم آخر خط آمن يُجبر التالي على فتح سلسلة.",
+    "حين تضطر إلى التنازل عن شيء، افتح أقصر سلسلة.",
+    "حين تأخذ سلسلة طويلة، فكّر في ترك آخر مربعين: يأخذهما اللاعب الآخر ثم يجب أن يفتح لك السلسلة التالية.",
+    "مع لاعبين أكثر، راقب من يلعب بعدك: سيأخذ كل ما تتركه مفتوحًا."
   ],
   "faq": [
     {
-      "question": "Is Dots and Boxes free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «النقاط والمربعات» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "How many players can play?",
-      "answer": "Two to five. Play against bots, share one phone, tablet or computer, or play online in a room or a quick match."
+      "question": "كم لاعبًا يمكنهم اللعب؟",
+      "answer": "من اثنين إلى خمسة. العب ضد الروبوتات، أو تشارك هاتفًا أو جهازًا لوحيًا أو حاسوبًا، أو العب عبر الإنترنت في غرفة أو مباراة سريعة."
     },
     {
-      "question": "Why did I get another turn?",
-      "answer": "Closing a box always earns another line. If that line closes a box too, you keep going."
+      "question": "لماذا حصلت على دور آخر؟",
+      "answer": "إغلاق مربع يمنح دائمًا خطًا آخر. وإن أغلق ذلك الخط مربعًا أيضًا تواصل."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy often gives boxes away. Medium never draws a third side while it can avoid it. Hard also plays the endgame, counting chains and giving away two boxes on purpose to keep control."
+      "question": "ما مدى قوة الروبوتات؟",
+      "answer": "السهل يتنازل عن المربعات غالبًا. المتوسط لا يرسم ضلعًا ثالثًا أبدًا ما دام يستطيع تجنّبه. الصعب يلعب النهاية أيضًا، فيعدّ السلاسل ويتنازل عن مربعين عمدًا ليبقى مسيطرًا."
     }
   ],
   "ui": {

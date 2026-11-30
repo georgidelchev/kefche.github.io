@@ -3,46 +3,46 @@
   "tagline": "ابذر البذور حول اللوح واجمع أكثر في مخزنك.",
   "description": "العب المنقلة مجانًا في المتصفح بقواعد كالاه: ابذر واحصل على أدوار إضافية واستولِ. ضد روبوت أو مع صديق أو عبر الإنترنت.",
   "about": [
-    "Mancala is one of the oldest families of board games, played across Africa and Asia for centuries. This version uses Kalah rules, the most common in Europe and America. The board has two rows of six pits, one row for each player, and a large store at each end. Every pit starts with the same number of seeds.",
-    "On your turn you scoop up all the seeds from one of your pits and sow them one at a time into the following holes, counter-clockwise, including your own store but skipping your opponent's. If your last seed lands in your store, you play again. If it lands in an empty pit on your side, you capture it along with every seed in the pit opposite.",
-    "When one player's pits are all empty, the game ends, and the other player adds the seeds left on their side to their store. Whoever has more seeds in their store wins. Here you can choose 3 to 6 seeds a pit, and play against a bot on three levels, with a friend on one device, or online."
+    "المنقلة من أقدم عائلات ألعاب الرقعة، لُعبت في أفريقيا وآسيا قرونًا. تستعمل هذه النسخة قواعد «كالاه»، الأكثر شيوعًا في أوروبا وأمريكا. على الرقعة صفّان من ست حفر، صف لكل لاعب، ومخزن كبير في كل طرف. تبدأ كل حفرة بالعدد نفسه من البذور.",
+    "في دورك تأخذ كل بذور إحدى حفرك وتبذرها واحدة واحدة في الخانات التالية عكس عقارب الساعة، بما فيها مخزنك لكن متخطيًا مخزن خصمك. إن سقطت آخر بذرة في مخزنك لعبت مجددًا. وإن سقطت في حفرة فارغة في جهتك أسرتها مع كل بذور الحفرة المقابلة.",
+    "حين تفرغ كل حفر أحد اللاعبين تنتهي اللعبة، ويضيف الآخر إلى مخزنه البذور الباقية في جهته. يفوز صاحب البذور الأكثر في مخزنه. هنا يمكنك اختيار من 3 إلى 6 بذور لكل حفرة، واللعب ضد روبوت بثلاثة مستويات، أو مع صديق على جهاز واحد، أو عبر الإنترنت."
   ],
   "howToPlay": [
-    "Choose how many seeds go in each pit, then Play vs bots or Play on this device. The first player starts.",
-    "Tap one of your pits that has seeds. They are sown one by one counter-clockwise, into your store but never your opponent's.",
-    "If the last seed lands in your store, take another turn.",
-    "If the last seed lands in an empty pit on your side and the pit opposite has seeds, you capture both into your store.",
-    "When either side is empty, the remaining seeds go to the player whose side they're on. The player with more seeds in their store wins; equal stores are a draw."
+    "اختر عدد البذور في كل حفرة، ثم «العب ضد الروبوتات» أو «العب على هذا الجهاز». يبدأ اللاعب الأول.",
+    "انقر إحدى حفرك التي فيها بذور. تُبذر واحدة واحدة عكس عقارب الساعة، في مخزنك لكن لا في مخزن خصمك أبدًا.",
+    "إن سقطت آخر بذرة في مخزنك فالعب دورًا آخر.",
+    "إن سقطت آخر بذرة في حفرة فارغة في جهتك وفي الحفرة المقابلة بذور، تأسر الاثنتين إلى مخزنك.",
+    "حين تفرغ إحدى الجهتين تذهب البذور الباقية إلى اللاعب الذي هي في جهته. يفوز صاحب البذور الأكثر في مخزنه؛ والمخزنان المتساويان تعادل."
   ],
   "controls": [
-    "Phones and tablets: tap one of your pits to sow it. Your pits are along the bottom; your store is on the right.",
-    "Mouse: click one of your pits.",
-    "Keyboard: move between your pits with the arrow keys and press Enter or Space to sow.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "الهواتف والأجهزة اللوحية: انقر إحدى حفرك لتبذرها. حفرك في الأسفل؛ ومخزنك على اليمين.",
+    "الفأرة: انقر على إحدى حفرك.",
+    "لوحة المفاتيح: تنقّل بين حفرك بالأسهم واضغط Enter أو المسافة لتبذر.",
+    "ضد الروبوتات، «تراجع» يلغي حركتك الأخيرة ورد الروبوت."
   ],
   "tips": [
-    "Count before you sow: a pit whose seeds end exactly in your store gives you another turn.",
-    "Chain extra turns. Sowing a pit close to your store first often sets up another one.",
-    "Keep an empty pit on your side opposite a full one of your opponent's: it's a capture waiting to happen.",
-    "Watch your opponent's empty pits. Leaving seeds opposite them invites a capture.",
-    "Near the end, keeping seeds on your side can be worth more than sowing them across."
+    "احسب قبل أن تبذر: الحفرة التي تنتهي بذورها في مخزنك بالضبط تمنحك دورًا آخر.",
+    "سلسِل الأدوار الإضافية. بذر حفرة قريبة من مخزنك أولًا يمهّد غالبًا لأخرى.",
+    "أبقِ في جهتك حفرة فارغة مقابل حفرة ممتلئة لخصمك: إنه أسر ينتظر أن يحدث.",
+    "راقب حفر خصمك الفارغة. ترك البذور مقابلها يدعو إلى الأسر.",
+    "قرب النهاية، إبقاء البذور في جهتك قد يكون أثمن من بذرها إلى الجهة الأخرى."
   ],
   "faq": [
     {
-      "question": "Is Mancala free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة المنقلة مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Which rules does this Mancala use?",
-      "answer": "Kalah rules: six pits a side, extra turns for a last seed in your store, and captures from an empty pit of your own when the pit opposite has seeds."
+      "question": "بأي قواعد تُلعب هذه المنقلة؟",
+      "answer": "بقواعد كالاه: ست حفر لكل جهة، ودور إضافي حين تسقط آخر بذرة في مخزنك، وأسر من حفرة فارغة لك حين تكون في الحفرة المقابلة بذور."
     },
     {
-      "question": "Do I sow into my opponent's store?",
-      "answer": "No. Seeds go into your own store as they pass it, but your opponent's store is skipped."
+      "question": "هل أبذر في مخزن خصمي؟",
+      "answer": "لا. تدخل البذور مخزنك حين تمرّ به، أما مخزن خصمك فيُتخطّى."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy likes extra turns and captures but often plays carelessly. Medium looks a few moves ahead. Hard looks as far ahead as its time allows, extra turns included."
+      "question": "ما مدى قوة الروبوتات؟",
+      "answer": "السهل يحب الأدوار الإضافية والأسر لكنه يلعب بإهمال غالبًا. المتوسط ينظر بضع حركات إلى الأمام. الصعب ينظر أبعد ما يسمح به وقته، بما في ذلك الأدوار الإضافية."
     }
   ],
   "ui": {

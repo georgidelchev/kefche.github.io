@@ -3,45 +3,45 @@
   "tagline": "واصل الحركة: كل بلاطة تقف عليها تتفتت في الحمم.",
   "description": "العب الأرض حمم مجانًا: أرضية من بلاطات تتفتت في الحمم، من 2 إلى 8 لاعبين؛ تحرّك واقفز فوق الفجوات وكن آخر الصامدين.",
   "about": [
-    "Floor Is Lava is a floor of stone tiles over glowing lava. Every tile wears as you stand on it: stay too long and it cracks, and a moment later it drops into the lava. Run across it quickly and it holds. As time goes on, tiles start cracking by themselves too, so the floor keeps shrinking.",
-    "If there's nothing under you, you fall. A jump carries you over a gap (one tile wide or so), but you can't jump again straight away. Players bump into each other, so mind the edges when others are near.",
-    "Two to eight play, each for themselves, against bots, two on one device, or online. The last one standing wins; if more than one is still standing after two and a half minutes, they share first place."
+    "«الأرض حمم» أرضية من بلاطات حجرية فوق حمم متوهجة. كل بلاطة تتآكل حين تقف عليها: ابقَ طويلًا فتتشقق، وبعد لحظة تسقط في الحمم. اركض عليها بسرعة فتصمد. ومع مرور الوقت تبدأ البلاطات بالتشقق وحدها أيضًا، فتتقلص الأرضية باستمرار.",
+    "إن لم يكن تحتك شيء سقطت. القفزة تعبر بك فوق فجوة (بعرض بلاطة تقريبًا)، لكن لا يمكنك القفز مجددًا فورًا. اللاعبون يتدافعون، فاحذر الحواف حين يكون آخرون قريبين.",
+    "يلعب من اثنين إلى ثمانية، كلٌّ لنفسه، ضد روبوتات أو اثنان على جهاز واحد أو عبر الإنترنت. يفوز آخر من يبقى؛ وإن بقي أكثر من واحد بعد دقيقتين ونصف تقاسموا المركز الأول."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to run; the arrows or WASD run too.",
-    "Keep moving: a tile you stand on too long cracks and falls.",
-    "A quick tap, a second finger, Space or Enter jumps, over a gap about a tile wide. Then you wait a moment before the next jump.",
-    "Nothing under you and not in the air: you fall into the lava.",
-    "Be the last one standing."
+    "أبقِ إصبعك (أو الفأرة) حيث تريد الركض؛ والأسهم أو WASD تركض أيضًا.",
+    "لا تتوقف: البلاطة التي تقف عليها طويلًا تتشقق وتسقط.",
+    "لمسة سريعة أو إصبع ثانٍ أو المسافة أو Enter للقفز فوق فجوة بعرض بلاطة تقريبًا. ثم تنتظر لحظة قبل القفزة التالية.",
+    "لا شيء تحتك ولست في الهواء: تسقط في الحمم.",
+    "كن آخر من يبقى واقفًا."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to run; tap to jump (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to run, click to jump.",
-    "Keyboard: the arrows or WASD to run, Space or Enter to jump. Two on one device: WASD and Space for one player, the arrows and Enter for the other."
+    "الهواتف والأجهزة اللوحية: أبقِ إصبعك حيث تريد الركض؛ المس للقفز (أو استعمل إصبعًا ثانيًا). لاعبان على جهاز واحد: كل منهما يستعمل نصف الشاشة من جهته.",
+    "الفأرة: اضغط الزر مطولًا حيث تريد الركض، وانقر للقفز.",
+    "لوحة المفاتيح: الأسهم أو WASD للركض، والمسافة أو Enter للقفز. لاعبان على جهاز واحد: WASD والمسافة للاعب، والأسهم وEnter للآخر."
   ],
   "tips": [
-    "Stay where the floor is widest, away from the holes.",
-    "Don't trap yourself on an island: keep a way out.",
-    "Save your jump for when you need it.",
-    "A crowded tile wears fast: give the others room, or bump them off.",
-    "Late on, tiles crack by themselves: watch for the red ones."
+    "ابقَ حيث الأرضية أوسع، بعيدًا عن الثقوب.",
+    "لا تحبس نفسك على جزيرة: احتفظ بطريق للخروج.",
+    "احتفظ بقفزتك لوقت الحاجة.",
+    "البلاطة المزدحمة تتآكل بسرعة: أفسح المجال للآخرين، أو ادفعهم عنها.",
+    "في آخر اللعبة تتشقق البلاطات وحدها: راقب الحمراء."
   ],
   "faq": [
     {
-      "question": "Is Floor Is Lava free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «الأرض حمم» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "Why did a tile fall when I wasn't on it?",
-      "answer": "After the first fifteen seconds, tiles start cracking by themselves, more and more often. A cracking tile shrinks and shows cracks before it falls."
+      "question": "لماذا سقطت بلاطة لم أكن عليها؟",
+      "answer": "بعد أول خمس عشرة ثانية تبدأ البلاطات بالتشقق وحدها، أكثر فأكثر. البلاطة المتشققة تصغر وتظهر عليها الشقوق قبل أن تسقط."
     },
     {
-      "question": "How far can I jump?",
-      "answer": "About one tile: a jump lasts half a second and carries you a little faster. Then you wait two seconds before the next."
+      "question": "إلى أي مدى أستطيع القفز؟",
+      "answer": "نحو بلاطة واحدة: القفزة تدوم نصف ثانية وتحملك أسرع قليلًا. ثم تنتظر ثانيتين قبل التالية."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "هل يمكنني الإيقاف المؤقت؟",
+      "answer": "ضد الروبوتات أو على جهاز واحد، نعم، بزر الإيقاف المؤقت. عبر الإنترنت تستمر المباراة."
     }
   ],
   "ui": {

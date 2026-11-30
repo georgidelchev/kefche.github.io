@@ -3,44 +3,44 @@
   "tagline": "اقلبوا البطاقات بالتناوب: اعثر على زوج والعب مجددًا.",
   "description": "العب أزواج الذاكرة مجانًا: لعبة أزواج البطاقات من 2 إلى 6 لاعبين بالتناوب مع الأصدقاء أو الروبوتات أو عبر الإنترنت، بـ 12 أو 20 أو 30 بطاقة.",
   "about": [
-    "Memory Pairs is the card game of pairs, played taking turns: Memory Match's cards for 2 to 6 players, with friends, bots, or online. The cards lie face down in pairs; turn two over, and if they match, they're yours and you go again.",
-    "A miss shows both cards for a moment and passes the turn, so everyone gets a look: the game is remembering where each symbol was. When the table is clear, the most pairs win; a tie is shared.",
-    "Choose 12, 20 or 30 cards. Online, the layout is kept on our server and each card is turned as it's chosen, so nobody can peek at the face-down cards. For a race against the clock, play Memory Match."
+    "«أزواج الذاكرة» لعبة بطاقات الأزواج بالتناوب: بطاقات «لعبة الذاكرة» من 2 إلى 6 لاعبين، مع أصدقاء أو روبوتات أو عبر الإنترنت. البطاقات مقلوبة أزواجًا؛ اقلب اثنتين، فإن تطابقتا صارتا لك ولعبت مجددًا.",
+    "الإخفاق يُظهر البطاقتين لحظة وينقل الدور، فيلقي الجميع نظرة: اللعبة كلها تذكّر مكان كل رمز. حين تخلو الطاولة يفوز صاحب أكثر الأزواج؛ والتعادل يُقتسم.",
+    "اختر 12 أو 20 أو 30 بطاقة. عبر الإنترنت يُحفظ الترتيب على خادمنا ولا تُقلب البطاقة إلا حين تُختار، فلا يستطيع أحد التلصص على البطاقات المقلوبة. لسباق ضد الساعة، العب «لعبة الذاكرة»."
   ],
   "howToPlay": [
-    "Choose 12, 20 or 30 cards, then Play vs bots, Play on this device, or create a room.",
-    "On your turn, tap a face-down card, then a second one.",
-    "A pair stays face up and scores, and you go again.",
-    "A miss shows both cards for a moment, then turns them back; the next player goes.",
-    "When every pair is found, the most pairs win."
+    "اختر 12 أو 20 أو 30 بطاقة، ثم «العب ضد الروبوتات» أو «العب على هذا الجهاز» أو أنشئ غرفة.",
+    "في دورك انقر بطاقة مقلوبة، ثم ثانية.",
+    "الزوج يبقى مكشوفًا ويُحسب لك، وتلعب مجددًا.",
+    "الإخفاق يُظهر البطاقتين لحظة ثم يقلبهما؛ ويلعب اللاعب التالي.",
+    "حين تُوجد كل الأزواج يفوز صاحب أكثر الأزواج."
   ],
   "controls": [
-    "Phones and tablets: tap a card to turn it.",
-    "Mouse: click a card.",
-    "Keyboard: Tab or the arrow keys move between cards; Enter or Space turns one."
+    "الهواتف والأجهزة اللوحية: انقر بطاقة لتقلبها.",
+    "الفأرة: انقر على بطاقة.",
+    "لوحة المفاتيح: Tab أو الأسهم تتنقل بين البطاقات؛ Enter أو المسافة تقلب إحداها."
   ],
   "tips": [
-    "Watch the other players' turns: every card they turn is a free look for you.",
-    "Turn a card you've never seen first; if it matches one you remember, you know where to go.",
-    "Late in the game, a known pair is worth more than a guess.",
-    "Bots forget too: easy ones a lot, hard ones hardly at all."
+    "راقب أدوار اللاعبين الآخرين: كل بطاقة يقلبونها نظرة مجانية لك.",
+    "اقلب أولًا بطاقة لم ترها قط؛ إن طابقت واحدة تتذكرها عرفت أين تذهب.",
+    "في آخر اللعبة، الزوج المعروف أثمن من التخمين.",
+    "الروبوتات تنسى أيضًا: السهلة كثيرًا، والصعبة بالكاد."
   ],
   "faq": [
     {
-      "question": "Is Memory Pairs free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "هل لعبة «أزواج الذاكرة» مجانية؟",
+      "answer": "نعم. kefche مجاني بلا إعلانات، ولا تحتاج إلى حساب للعب."
     },
     {
-      "question": "How is it different from Memory Match?",
-      "answer": "Memory Match is a race against the clock, alone or against others on the same layout. Memory Pairs is taking turns at one table, and the most pairs win."
+      "question": "بمَ تختلف عن «لعبة الذاكرة»؟",
+      "answer": "«لعبة الذاكرة» سباق ضد الساعة، وحدك أو ضد آخرين على الترتيب نفسه. «أزواج الذاكرة» لعب بالتناوب على طاولة واحدة، ويفوز صاحب أكثر الأزواج."
     },
     {
-      "question": "Can anyone see the face-down cards online?",
-      "answer": "No. The layout is kept on our server, and each card is turned only when it's chosen. The seed is revealed at the end, matching the fingerprint shown at the start."
+      "question": "هل يرى أحد البطاقات المقلوبة عبر الإنترنت؟",
+      "answer": "لا. يُحفظ الترتيب على خادمنا، ولا تُقلب البطاقة إلا حين تُختار. تُكشف البذرة في النهاية مطابقةً للبصمة المعروضة في البداية."
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "Everyone with the most pairs shares the win."
+      "question": "ماذا يحدث عند التعادل؟",
+      "answer": "يتقاسم الفوز كل من لديه أكثر الأزواج."
     }
   ],
   "ui": {
