@@ -1,51 +1,51 @@
 {
   "name": "Dados mentirosos",
   "tagline": "Aposte nos dados sob cada copo e desmascare o blefe na hora certa.",
-  "description": "Jogue Dados mentirosos grátis, de 2 a 6: blefe com dados escondidos só por pontos, com uns curinga e apostas exatas. Contra bots, num aparelho ou online.",
+  "description": "Jogue Dados mentirosos grátis, de 2 a 6: blefe com dados escondidos só por pontos, com uns curinga e apostas exatas. Contra bots, num dispositivo ou online.",
   "about": [
-    "Liar's Dice is the bluffing game played with cups and dice from South America to the rest of the world. Each player has five dice hidden under a cup, and bids on what's on the whole table.",
-    "A bid is a number of dice and a face: \"five 4s\" means at least five dice on the table show a 4. Each bid must be higher than the last: more dice, or as many of a higher face. Instead of bidding, call the last bid a lie: every cup is lifted, and whoever was wrong loses a die. With wild ones, a 1 counts toward every other face.",
-    "With exact calls on, you may instead say the bid is exactly right: if it is, you get a die back; if not, you lose one. The loser starts the next round. The last player with dice wins. Points only, never stakes. Online, the dice are rolled on our server, so nobody sees another cup."
+    "Dados mentirosos é o jogo de blefe com copos e dados, jogado da América do Sul para o resto do mundo. Cada jogador tem cinco dados escondidos sob um copo e faz apostas sobre o que há na mesa inteira.",
+    "Uma aposta é um número de dados e uma face: “cinco 4” quer dizer que pelo menos cinco dados da mesa mostram um 4. Cada aposta precisa ser maior que a anterior: mais dados, ou a mesma quantidade de uma face mais alta. Em vez de apostar, diga que a última aposta é mentira: todos os copos se levantam, e quem errou perde um dado. Com os uns como curinga, um 1 conta para todas as outras faces.",
+    "Com as apostas exatas ativadas, você pode dizer que a aposta está exatamente certa: se estiver, você recupera um dado; se não, perde um. Quem perdeu começa a rodada seguinte. Vence o último jogador com dados. Só por pontos, nunca apostas de verdade. Online, os dados são jogados no nosso servidor, então ninguém vê o copo de outro."
   ],
   "howToPlay": [
-    "Choose wild ones and exact calls, then Play vs bots, Play on this device, or create a room.",
-    "Look at your own dice. Everyone else's are hidden; you only see how many they hold.",
-    "On your turn, pick how many and which face, and bid. Your bid must beat the last one.",
-    "Or call Liar! if you think the last bid is false. The cups are lifted and the dice counted.",
-    "Whoever was wrong loses a die. With no dice left, you're out.",
-    "On one device, pass it on when asked, so nobody sees another player's cup."
+    "Escolha os uns curinga e as apostas exatas, depois Jogar contra bots, Jogar neste dispositivo, ou crie uma sala.",
+    "Olhe os seus dados. Os dos outros estão escondidos; você só vê quantos eles têm.",
+    "Na sua vez, escolha quantos e qual face, e aposte. A sua aposta precisa superar a anterior.",
+    "Ou diga Mentira! se achar que a última aposta é falsa. Os copos se levantam e os dados são contados.",
+    "Quem errou perde um dado. Sem dados, você está fora.",
+    "Num só dispositivo, passe-o quando pedirem, para que ninguém veja o copo de outro jogador."
   ],
   "controls": [
-    "Phones and tablets: tap − and + for how many, a die for the face, then Bid, Liar! or Exact!",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the controls; Enter or Space presses one."
+    "Celulares e tablets: toque em − e + para a quantidade, num dado para a face, e depois em Apostar, Mentira! ou Exato!",
+    "Mouse: o mesmo, com cliques.",
+    "Teclado: Tab passa pelos controles; Enter ou Espaço aciona um."
   ],
   "tips": [
-    "Count what you hold: on average a sixth of the dice show each face, or a third with wild ones.",
-    "A player who bids a face probably holds some of it.",
-    "Raise on a face you hold, so a call against you is more likely to fail.",
-    "Bluff now and then, or your bids tell everyone what's in your cup."
+    "Conte o que você tem: em média, um sexto dos dados mostra cada face, ou um terço com os uns curinga.",
+    "Um jogador que aposta numa face provavelmente tem alguns dela.",
+    "Aumente numa face que você tem, para que uma acusação contra você tenha mais chance de falhar.",
+    "Blefe de vez em quando, senão as suas apostas contam a todos o que há no seu copo."
   ],
   "faq": [
     {
-      "question": "Is Liar's Dice free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play. It's for points only, never stakes."
+      "question": "Dados mentirosos é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar. É só por pontos, nunca apostas."
     },
     {
-      "question": "Can anyone see my dice?",
-      "answer": "No. Online, the dice are rolled and kept on our server, and only you are sent yours. The seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "Alguém pode ver os meus dados?",
+      "answer": "Não. Online, os dados são jogados e guardados no nosso servidor, e só os seus são enviados para você. A semente dos lances é revelada no fim, batendo com a impressão digital mostrada no início."
     },
     {
-      "question": "What are wild ones?",
-      "answer": "With wild ones, every 1 counts toward a bid on any other face. A bid on 1s counts only 1s."
+      "question": "O que são os uns curinga?",
+      "answer": "Com os uns curinga, cada 1 conta numa aposta de qualquer outra face. Uma aposta em uns conta só os uns."
     },
     {
-      "question": "What is an exact call?",
-      "answer": "Saying the last bid is exactly right. If it is, you get a die back (up to five); if not, you lose a die."
+      "question": "O que é uma aposta exata?",
+      "answer": "Dizer que a última aposta está exatamente certa. Se estiver, você recupera um dado (até cinco); se não, perde um."
     },
     {
-      "question": "Who starts the next round?",
-      "answer": "The player who lost a die, or the next player if they're out."
+      "question": "Quem começa a rodada seguinte?",
+      "answer": "O jogador que perdeu um dado, ou o próximo jogador se ele estiver fora."
     }
   ],
   "ui": {

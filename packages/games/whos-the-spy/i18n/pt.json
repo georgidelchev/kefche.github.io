@@ -1,47 +1,47 @@
 {
   "name": "Quem é o espião?",
   "tagline": "Todos sabem o lugar, menos o espião. Perguntem, blefem e votem.",
-  "description": "Jogue Quem é o espião? grátis: de 3 a 10 compartilham um lugar secreto, menos um. Perguntas, blefe e votação. Num aparelho ou online.",
+  "description": "Jogue Quem é o espião? grátis: de 3 a 10 compartilham um lugar secreto, menos um. Perguntas, blefe e votação. Num dispositivo ou online.",
   "about": [
-    "Who's the Spy is a party game of questions and bluffing for 3 to 10 players. Everyone is told the same secret location, a beach, a hospital, a submarine, except one player: the spy, who isn't.",
-    "Take turns asking each other questions about the place, in the room's chat or out loud on one device. Answer so the others know you belong, but don't make it easy: the spy is listening, trying to blend in and to work out where you all are. At any moment the spy may stop and name the location; right, the spy wins.",
-    "When everyone is ready, vote in secret for who you think the spy is. Catch them and they still get one guess at the place; vote out anyone else, or tie, and the spy wins. Online, the roles and votes are kept on our server, so nobody can peek."
+    "Quem é o espião? é um jogo de festa de perguntas e blefe para 3 a 10 jogadores. Todos ficam sabendo do mesmo lugar secreto, uma praia, um hospital, um submarino, menos um jogador: o espião, que não sabe.",
+    "Façam perguntas uns aos outros sobre o lugar, um de cada vez, no chat da sala ou em voz alta num dispositivo. Responda de um jeito que os outros saibam que você é de lá, mas sem facilitar: o espião está ouvindo, tentando se misturar e descobrir onde vocês estão. A qualquer momento, o espião pode parar e dizer o lugar; se acertar, o espião vence.",
+    "Quando todos estiverem prontos, votem em segredo em quem vocês acham que é o espião. Peguem o espião e ele ainda tem uma chance de adivinhar o lugar; eliminem outra pessoa, ou empatem, e o espião vence. Online, os papéis e os votos ficam no nosso servidor, então ninguém consegue espiar."
   ],
   "howToPlay": [
-    "Choose the language of the locations, then Play on this device or create a room. You need at least three people.",
-    "Look at your card: it shows the location, or tells you you're the spy. On one device, pass it around so each person sees their own.",
-    "Ask each other questions in turn, and answer them. Vague enough to fool the spy, clear enough to show you know.",
-    "The spy can name the location at any time: pick it in the list and confirm.",
-    "When you're ready, press Ready to vote. Once everyone is, vote for the spy.",
-    "Caught, the spy gets one last guess at the location."
+    "Escolha o idioma dos lugares, depois Jogar neste dispositivo ou crie uma sala. São necessárias pelo menos três pessoas.",
+    "Olhe a sua carta: ela mostra o lugar, ou diz que você é o espião. Num só dispositivo, passe-o de mão em mão para que cada pessoa veja a sua.",
+    "Façam perguntas uns aos outros, um de cada vez, e respondam. Vago o bastante para enganar o espião, claro o bastante para mostrar que você sabe.",
+    "O espião pode dizer o lugar a qualquer momento: ele o escolhe na lista e confirma.",
+    "Quando estiver pronto, aperte Pronto para votar. Quando todos estiverem, votem no espião.",
+    "Pego, o espião tem uma última chance de adivinhar o lugar."
   ],
   "controls": [
-    "Phones and tablets: tap the buttons.",
-    "Mouse: click the buttons.",
-    "Keyboard: Tab between the buttons; Enter or Space presses one."
+    "Celulares e tablets: toque nos botões.",
+    "Mouse: clique nos botões.",
+    "Teclado: Tab passa pelos botões; Enter ou Espaço aciona um."
   ],
   "tips": [
-    "Ask questions only someone at the location could answer, but don't name it.",
-    "As the spy, give answers that fit many places, and listen for clues.",
-    "A player whose answers are oddly general may be the spy, or just careful.",
-    "The full list of possible locations is on the screen for everyone."
+    "Faça perguntas que só alguém no lugar saberia responder, mas sem dizê-lo.",
+    "Como espião, dê respostas que sirvam para muitos lugares, e fique atento às pistas.",
+    "Um jogador com respostas estranhamente genéricas pode ser o espião, ou só alguém cuidadoso.",
+    "A lista completa de lugares possíveis fica na tela para todos."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O jogo é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Why can't I play against bots?",
-      "answer": "Who's the Spy is all about talking and reading people, which bots can't do well. Play with friends on one device, or in a room online."
+      "question": "Por que não posso jogar contra bots?",
+      "answer": "Quem é o espião? é todo sobre conversar e ler as pessoas, o que os bots não fazem bem. Jogue com amigos num dispositivo, ou numa sala online."
     },
     {
-      "question": "Which languages are there?",
-      "answer": "English and Bulgarian locations for now; more languages are coming."
+      "question": "Quais idiomas existem?",
+      "answer": "Lugares em inglês e búlgaro, por enquanto; outros idiomas estão chegando."
     },
     {
-      "question": "Can anyone see the roles online?",
-      "answer": "No. The location and the spy are kept on our server; your browser learns only your own role."
+      "question": "Alguém pode ver os papéis online?",
+      "answer": "Não. O lugar e o espião ficam no nosso servidor; o seu navegador só fica sabendo do seu próprio papel."
     }
   ],
   "ui": {

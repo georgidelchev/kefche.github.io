@@ -1,51 +1,51 @@
 {
   "name": "Batalha naval",
   "tagline": "Esconda sua frota e depois encontre e afunde a outra, casa por casa.",
-  "description": "Jogue Batalha naval grátis no navegador: esconda cinco navios numa grade de 10 × 10 e afunde a outra frota primeiro. Contra bots, num aparelho ou online.",
+  "description": "Jogue Batalha naval grátis no navegador: esconda cinco navios numa grade de 10 × 10 e afunde a outra frota primeiro. Contra bots, num dispositivo ou online.",
   "about": [
-    "Sea Battle is the pencil-and-paper game of hidden ships, played on squared paper in classrooms everywhere. Each player hides a fleet on a 10 × 10 grid and takes turns firing at the other's waters, one square at a time.",
-    "Your fleet has five ships, of 5, 4, 3, 3 and 2 squares, each in a straight line across or down; ships can't overlap. A shot is a miss, a hit, or, when the last square of a ship is hit, a sinking, and the whole ship is shown.",
-    "Sink all five ships before the other player sinks yours. Play taking turns, or let a hit fire again. Online, both fleets are kept on our server, so nobody can peek at the other's grid."
+    "Batalha naval é o jogo de lápis e papel dos navios escondidos, jogado em papel quadriculado nas salas de aula do mundo todo. Cada jogador esconde uma frota numa grade de 10 × 10 e os dois se alternam atirando nas águas do outro, uma casa por vez.",
+    "A sua frota tem cinco navios, de 5, 4, 3, 3 e 2 casas, cada um em linha reta, na horizontal ou na vertical; os navios não podem se sobrepor. Um tiro é água, acerto, ou, quando a última casa de um navio é atingida, afundamento, e o navio inteiro aparece.",
+    "Afunde os cinco navios antes que o outro jogador afunde os seus. Jogue alternando, ou deixe um acerto atirar de novo. Online, as duas frotas ficam no nosso servidor, então ninguém consegue espiar a grade do outro."
   ],
   "howToPlay": [
-    "Choose taking turns or shooting again after a hit, then Play vs bots, Play on this device, or create a room.",
-    "Place your fleet: pick a ship, then tap the square where it starts. Rotate turns it across or down.",
-    "Drag a placed ship to move it, or press Random to place the rest. Press Ready when all five are in.",
-    "Then fire: tap a square of the other player's waters. A dot is a miss, a cross a hit.",
-    "A sunk ship is shown whole. Your own waters, below, show where the other player has fired.",
-    "On one device, pass it on when asked, so nobody sees the other fleet."
+    "Escolha alternar ou atirar de novo depois de acertar, depois Jogar contra bots, Jogar neste dispositivo, ou crie uma sala.",
+    "Posicione a sua frota: escolha um navio e toque na casa onde ele começa. Girar o deixa na horizontal ou na vertical.",
+    "Arraste um navio posicionado para movê-lo, ou aperte Aleatório para posicionar o resto. Aperte Pronto quando os cinco estiverem no lugar.",
+    "Depois atire: toque numa casa das águas do outro jogador. Um ponto é água, um X é acerto.",
+    "Um navio afundado aparece inteiro. As suas águas, embaixo, mostram onde o outro jogador atirou.",
+    "Num só dispositivo, passe-o quando pedirem, para que ninguém veja a outra frota."
   ],
   "controls": [
-    "Phones and tablets: tap to place and fire; drag a placed ship to move it.",
-    "Mouse: click to place and fire; drag a placed ship to move it.",
-    "Keyboard: Tab to a grid, the arrow keys to move between squares, Enter to place or fire."
+    "Celulares e tablets: toque para posicionar e atirar; arraste um navio posicionado para movê-lo.",
+    "Mouse: clique para posicionar e atirar; arraste um navio posicionado para movê-lo.",
+    "Teclado: Tab até uma grade, as setas para passar de casa em casa, Enter para posicionar ou atirar."
   ],
   "tips": [
-    "Every ship covers a square of each colour on a checkerboard: hunt on one colour first.",
-    "After a hit, try the four squares around it; after two in a line, keep going along it.",
-    "Don't line your ships up along the edges: that's where many players look first.",
-    "Ships far apart are harder to find than a cluster."
+    "Todo navio cobre uma casa de cada cor de um tabuleiro de xadrez: procure primeiro numa cor só.",
+    "Depois de um acerto, tente as quatro casas em volta; depois de dois em linha, continue nessa linha.",
+    "Não alinhe os seus navios nas bordas: é onde muitos jogadores procuram primeiro.",
+    "Navios espalhados são mais difíceis de achar do que um grupo."
   ],
   "faq": [
     {
-      "question": "Is Sea Battle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Batalha naval é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Can ships touch?",
-      "answer": "Yes, they may touch, but not overlap. Each ship lies in a straight line across or down."
+      "question": "Os navios podem se encostar?",
+      "answer": "Sim, podem se encostar, mas não se sobrepor. Cada navio fica em linha reta, na horizontal ou na vertical."
     },
     {
-      "question": "Can the other player see my fleet?",
-      "answer": "No. Online, both fleets are kept on our server; your browser only learns where your own shots landed."
+      "question": "O outro jogador pode ver a minha frota?",
+      "answer": "Não. Online, as duas frotas ficam no nosso servidor; o seu navegador só fica sabendo onde caíram os seus próprios tiros."
     },
     {
-      "question": "What does \"shoot again\" do?",
-      "answer": "With it on, a hit fires again at once, as in many schoolyard rules. With it off, players simply take turns."
+      "question": "O que “Atirar de novo” faz?",
+      "answer": "Com essa opção, um acerto atira de novo na hora, como em muitas regras de pátio de escola. Sem ela, os jogadores simplesmente se alternam."
     },
     {
-      "question": "Can I play on one phone with a friend?",
-      "answer": "Yes. Play on this device asks you to pass the phone between turns, so neither of you sees the other's ships."
+      "question": "Posso jogar num celular só com um amigo?",
+      "answer": "Sim. Jogar neste dispositivo pede para vocês passarem o celular entre as vezes, para que nenhum dos dois veja os navios do outro."
     }
   ],
   "ui": {
@@ -81,7 +81,7 @@
     "theirWaters": "Águas: {name}",
     "againOption": "Depois de acertar",
     "againOff": "Alternado",
-    "againOn": "Atira de novo"
+    "againOn": "Atirar de novo"
   },
   "achievements": {
     "winner": {

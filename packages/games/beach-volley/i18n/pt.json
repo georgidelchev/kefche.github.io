@@ -1,51 +1,51 @@
 {
-  "name": "Vôlei de Praia",
+  "name": "Vôlei de praia",
   "tagline": "Corra, pule e passe a bola por cima da rede: um contra um ou dois contra dois.",
-  "description": "Jogue vôlei de praia grátis: um contra um ou dois contra dois, contra bots, com um amigo num aparelho ou online. Vence quem chegar primeiro a sete.",
+  "description": "Jogue vôlei de praia grátis: um contra um ou dois contra dois, contra bots, com um amigo num dispositivo ou online. Vence quem chegar primeiro a sete.",
   "about": [
-    "Beach Volleyball on kefche is seen from the side: a net in the middle of the sand, a light ball, and round players who run and jump to knock it over. Where the ball meets your player sends it off: straight up if it lands on top of them, further and flatter the further it meets them from the top. Run or jump into it and it goes harder.",
-    "Every rally wins a point. You win it when the ball lands on the sand on the other side, or when the other side touches it more than three times in a row before sending it back. The side that wins a point serves the next one: the ball drops onto their server's head. The first to seven points wins, two clear, or five or eleven if you choose.",
-    "Play one against one or two against two (seats one and three against two and four; three players make two against one), against bots of three strengths, with a friend on one device, or online with people and bots on either side."
+    "O vôlei de praia do kefche é visto de lado: uma rede no meio da areia, uma bola leve e jogadores redondos que correm e pulam para mandá-la para o outro lado. O ponto onde a bola encontra o seu jogador decide o rumo: reto para cima se ela cair em cima dele, mais longe e mais baixa quanto mais longe do topo ela o encontrar. Corra ou pule em direção a ela e ela vai mais forte.",
+    "Cada disputa vale um ponto. Você o ganha quando a bola cai na areia do outro lado, ou quando o outro lado toca nela mais de três vezes seguidas antes de devolvê-la. Quem ganha o ponto saca o próximo: a bola cai na cabeça do seu sacador. Vence quem fizer sete pontos primeiro, com dois de vantagem, ou cinco ou onze se você escolher.",
+    "Jogue um contra um ou dois contra dois (as vagas um e três contra a dois e a quatro; com três jogadores, dois contra um), contra bots de três níveis, com um amigo num dispositivo ou online com pessoas e bots dos dois lados."
   ],
   "howToPlay": [
-    "Run along the sand to where the ball will come down, and let it bounce off your player.",
-    "Stand behind the ball to send it forward over the net: the further behind, the flatter and further it goes.",
-    "Jump into a ball near the net to send it over hard.",
-    "Your side may touch the ball three times in a row before it must go over; a fourth touch loses the point.",
-    "A ball landing on your side's sand is a point to the other side. The first to seven points wins, two clear."
+    "Corra pela areia até onde a bola vai cair e deixe-a quicar no seu jogador.",
+    "Fique atrás da bola para mandá-la para a frente por cima da rede: quanto mais atrás, mais baixa e mais longe ela vai.",
+    "Pule numa bola perto da rede para mandá-la forte.",
+    "O seu lado pode tocar na bola três vezes seguidas antes de ela ter que passar; um quarto toque perde o ponto.",
+    "Uma bola que cai na areia do seu lado é ponto do outro lado. Vence quem fizer sete pontos primeiro, com dois de vantagem."
   ],
   "controls": [
-    "Phones and tablets: hold your finger on the beach where you want your player to stand; slide it up above the top of the net to jump. Two on one device: each has the half on their side.",
-    "Mouse: hold the button down where you want to stand, and move it above the net to jump.",
-    "Keyboard: A and D or the arrows to run, W, the Up arrow or Space to jump. Two on one device: WASD and Space for the left side, the arrows and Enter for the right."
+    "Celulares e tablets: mantenha o dedo na praia onde você quer que o jogador fique; deslize acima do topo da rede para pular. Dois no mesmo dispositivo: cada um fica com a metade do seu lado.",
+    "Mouse: segure o botão onde você quer ficar e mova acima da rede para pular.",
+    "Teclado: A e D ou as setas para correr, W, a seta para cima ou Espaço para pular. Dois no mesmo dispositivo: WASD e Espaço para o lado esquerdo, as setas e Enter para o direito."
   ],
   "tips": [
-    "Get under the ball early and a little behind it.",
-    "Far from the net, stand further behind the ball, so it carries over.",
-    "Aim for where the other side isn't: a ball in the corner is hard to reach.",
-    "Near the net, a jump turns a gentle ball into a hard one.",
-    "On the third touch, make sure it goes over."
+    "Chegue cedo embaixo da bola, um pouco atrás dela.",
+    "Longe da rede, fique mais atrás da bola, para ela passar.",
+    "Mire onde o outro lado não está: uma bola no canto é difícil de alcançar.",
+    "Perto da rede, um pulo transforma uma bola mansa numa bola forte.",
+    "No terceiro toque, garanta que ela passe."
   ],
   "faq": [
     {
-      "question": "Is Beach Volleyball free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O vôlei de praia é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "How do I choose where the ball goes?",
-      "answer": "By where it meets your player: on top it goes straight up; the further it meets them from the top, towards the net side, the flatter and further it goes. Running or jumping into it hits harder."
+      "question": "Como escolho para onde a bola vai?",
+      "answer": "Pelo ponto onde ela encontra o seu jogador: em cima, ela sobe reto; quanto mais longe do topo ela o encontra, do lado da rede, mais baixa e mais longe vai. Correr ou pular em direção a ela bate mais forte."
     },
     {
-      "question": "Can four people play?",
-      "answer": "Online, yes: two against two, seats one and three against two and four, with bots in any empty seats. On one device two people play, one on each side; make the other seats bots."
+      "question": "Quatro pessoas podem jogar?",
+      "answer": "Online, sim: dois contra dois, as vagas um e três contra a dois e a quatro, com bots nas vagas livres. Num dispositivo jogam duas pessoas, uma de cada lado; coloque bots nas outras vagas."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Posso pausar?",
+      "answer": "Contra bots ou num só dispositivo, sim, com o botão de pausa do jogo. Online a partida continua."
     }
   ],
   "ui": {
-    "beachLabel": "Vôlei de Praia. {a} {sa}, {b} {sb}.",
+    "beachLabel": "Vôlei de praia. {a} {sa}, {b} {sb}.",
     "pointSaid": "Ponto para {name}. {a} {sa}, {b} {sb}.",
     "touchesSaid": "Quatro toques. Ponto para {name}. {a} {sa}, {b} {sb}.",
     "callTouches": "Quatro toques",

@@ -1,51 +1,51 @@
 {
-  "name": "Quebra-Tijolos",
+  "name": "Quebra-tijolos",
   "tagline": "Mantenha a bola em jogo, direcione-a com a raquete e quebre cada tijolo.",
-  "description": "Jogue Quebra-Tijolos grátis: quebre tijolos com bola e raquete, pegue bônus e passe as fases, sozinho ou com um amigo ou um bot como parceiro.",
+  "description": "Jogue Quebra-tijolos grátis: quebre tijolos com bola e raquete, pegue bônus e passe as fases, sozinho ou com um amigo ou um bot como parceiro.",
   "about": [
-    "Brick Breaker is the classic wall of bricks and a ball. Keep the ball in play with your paddle and send it up into the bricks: where it meets the paddle steers it, straight up from the middle, off to the side from the edges. Break every brick to clear a level; the next one has a new shape, more rows, stronger bricks and a slightly faster ball.",
-    "Plain bricks break at one hit, strong ones (with a frame) at two, and steel ones never break, but a level is clear without them. A broken brick sometimes drops a power-up: catch it with your paddle for a wider paddle, three balls, a slower ball, or a life. You share three lives; lose the last ball and you lose one.",
-    "Play alone or two together, each with a paddle in their half of the bottom: with a bot partner, a friend on the same device, or online. Clear three levels to win, or five or eight if you choose."
+    "Quebra-tijolos é o clássico muro de tijolos com uma bola. Mantenha a bola em jogo com a raquete e mande-a para cima, contra os tijolos: o ponto onde ela encontra a raquete a direciona, reto para cima no meio, para o lado nas pontas. Quebre todos os tijolos para passar de fase; a próxima tem um formato novo, mais fileiras, tijolos mais resistentes e uma bola um pouco mais rápida.",
+    "Os tijolos simples quebram com um golpe, os resistentes (com moldura) com dois, e os de aço nunca quebram, mas a fase termina sem eles. Um tijolo quebrado às vezes solta um bônus: pegue-o com a raquete para ter uma raquete mais larga, três bolas, uma bola mais lenta ou uma vida. Vocês dividem três vidas; perca a última bola e você perde uma.",
+    "Jogue sozinho ou em dois, cada um com uma raquete na sua metade de baixo: com um bot como parceiro, um amigo no mesmo dispositivo ou online. Passe de três fases para vencer, ou cinco ou oito se você escolher."
   ],
   "howToPlay": [
-    "Move your paddle with your finger, the mouse or the keys. A touch, a click, Space, Enter or Up sends the ball.",
-    "Meet the ball with the middle of the paddle to send it straight up, or nearer an edge to angle it.",
-    "Break every brick to clear a level. Strong bricks take two hits; steel ones never break, and you don't need to.",
-    "Catch the falling power-ups: arrows widen your paddle, three dots split the ball in three, bars slow it, and a heart is a life.",
-    "Clear the last level to win; lose all your lives and the game is over."
+    "Mova a raquete com o dedo, o mouse ou as teclas. Um toque, um clique, Espaço, Enter ou seta para cima lança a bola.",
+    "Receba a bola com o meio da raquete para mandá-la reto para cima, ou perto de uma ponta para dar ângulo.",
+    "Quebre todos os tijolos para passar de fase. Os resistentes precisam de dois golpes; os de aço nunca quebram, e você não precisa quebrá-los.",
+    "Pegue os bônus que caem: setas alargam a raquete, três pontos dividem a bola em três, barras a deixam mais lenta, e um coração é uma vida.",
+    "Passe da última fase para vencer; perca todas as vidas e o jogo acaba."
   ],
   "controls": [
-    "Phones and tablets: touch and slide; the paddle follows your finger. Two on one device: each has the half of the screen on their side.",
-    "Mouse: hold the button and move; a click sends the ball.",
-    "Keyboard: A and D or the arrows to move, Space, Enter or Up to send the ball. Two on one device: WASD and Space for the left paddle, the arrows and Enter for the right."
+    "Celulares e tablets: toque e deslize; a raquete segue o seu dedo. Dois no mesmo dispositivo: cada um fica com a metade da tela do seu lado.",
+    "Mouse: segure o botão e mova; um clique lança a bola.",
+    "Teclado: A e D ou as setas para mover, Espaço, Enter ou seta para cima para lançar a bola. Dois no mesmo dispositivo: WASD e Espaço para a raquete da esquerda, as setas e Enter para a da direita."
   ],
   "tips": [
-    "Aim for the gaps: a ball that gets above the bricks breaks many at once.",
-    "Use the edges of the paddle to reach the last few bricks.",
-    "Catch three balls and a wide paddle together for a quick clear.",
-    "With a partner, keep to your half; the ball comes to both of you.",
-    "A slow ball is the moment to aim carefully."
+    "Mire nas brechas: uma bola que chega acima dos tijolos quebra vários de uma vez.",
+    "Use as pontas da raquete para alcançar os últimos tijolos.",
+    "Pegue três bolas e uma raquete larga juntas para limpar a fase rápido.",
+    "Com um parceiro, fique na sua metade; a bola chega aos dois.",
+    "Uma bola lenta é a hora de mirar com cuidado."
   ],
   "faq": [
     {
-      "question": "Is Brick Breaker free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Quebra-tijolos é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Can two people play?",
-      "answer": "Yes, together: each has a paddle in their half of the bottom and you share the lives. On one device, choose Play on this device; online, open a room. A bot can be your partner too."
+      "question": "Duas pessoas podem jogar?",
+      "answer": "Sim, juntas: cada uma tem uma raquete na sua metade de baixo e vocês dividem as vidas. Num dispositivo, escolha Jogar neste dispositivo; online, abra uma sala. Um bot também pode ser o seu parceiro."
     },
     {
-      "question": "Why won't a brick break?",
-      "answer": "Grey steel bricks never break. You don't need to break them: a level is clear when every other brick is gone."
+      "question": "Por que um tijolo não quebra?",
+      "answer": "Os tijolos cinza de aço nunca quebram. Você não precisa quebrá-los: a fase termina quando todos os outros tijolos acabam."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "Posso pausar?",
+      "answer": "Sozinho ou num só dispositivo, sim, com o botão de pausa do jogo. Online o jogo continua."
     }
   ],
   "ui": {
-    "wallLabel": "Quebra-Tijolos. Fase {level} de {levels}, vidas: {lives}, pontos {score}.",
+    "wallLabel": "Quebra-tijolos. Fase {level} de {levels}, vidas: {lives}, pontos {score}.",
     "levelShown": "Fase {level} de {levels}",
     "livesShown": "Vidas: {lives}",
     "levelSaid": "Fase {level} de {levels}.",
@@ -63,7 +63,7 @@
     },
     "regular": {
       "name": "Frequente",
-      "description": "Jogue {count, plural, one {# partida} other {# partidas}} de Quebra-Tijolos"
+      "description": "Jogue {count, plural, one {# partida} other {# partidas}} de Quebra-tijolos"
     }
   },
   "leaderboards": {}

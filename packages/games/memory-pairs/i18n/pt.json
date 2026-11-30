@@ -3,44 +3,44 @@
   "tagline": "Virem cartas em turnos: achou um par, joga de novo.",
   "description": "Jogue Pares grátis: o jogo de pares de cartas para 2 a 6, em turnos com amigos, bots ou online, com 12, 20 ou 30 cartas.",
   "about": [
-    "Memory Pairs is the card game of pairs, played taking turns: Memory Match's cards for 2 to 6 players, with friends, bots, or online. The cards lie face down in pairs; turn two over, and if they match, they're yours and you go again.",
-    "A miss shows both cards for a moment and passes the turn, so everyone gets a look: the game is remembering where each symbol was. When the table is clear, the most pairs win; a tie is shared.",
-    "Choose 12, 20 or 30 cards. Online, the layout is kept on our server and each card is turned as it's chosen, so nobody can peek at the face-down cards. For a race against the clock, play Memory Match."
+    "Pares é o jogo de cartas dos pares, jogado um de cada vez: as cartas de Memória para 2 a 6 jogadores, com amigos, bots ou online. As cartas ficam viradas para baixo, em pares; vire duas, e se combinarem, são suas e você joga de novo.",
+    "Um erro mostra as duas cartas por um instante e passa a vez, então todos dão uma olhada: o jogo é lembrar onde estava cada símbolo. Quando a mesa estiver limpa, vence quem tiver mais pares; o empate é dividido.",
+    "Escolha 12, 20 ou 30 cartas. Online, a disposição fica no nosso servidor e cada carta só é virada quando é escolhida, então ninguém consegue espiar as cartas viradas para baixo. Para uma corrida contra o relógio, jogue Memória."
   ],
   "howToPlay": [
-    "Choose 12, 20 or 30 cards, then Play vs bots, Play on this device, or create a room.",
-    "On your turn, tap a face-down card, then a second one.",
-    "A pair stays face up and scores, and you go again.",
-    "A miss shows both cards for a moment, then turns them back; the next player goes.",
-    "When every pair is found, the most pairs win."
+    "Escolha 12, 20 ou 30 cartas, depois Jogar contra bots, Jogar neste dispositivo, ou crie uma sala.",
+    "Na sua vez, toque numa carta virada para baixo, depois numa segunda.",
+    "Um par fica virado para cima e pontua, e você joga de novo.",
+    "Um erro mostra as duas cartas por um instante e depois as vira de volta; é a vez do próximo jogador.",
+    "Quando todos os pares forem encontrados, vence quem tiver mais pares."
   ],
   "controls": [
-    "Phones and tablets: tap a card to turn it.",
-    "Mouse: click a card.",
-    "Keyboard: Tab or the arrow keys move between cards; Enter or Space turns one."
+    "Celulares e tablets: toque numa carta para virá-la.",
+    "Mouse: clique numa carta.",
+    "Teclado: Tab ou as setas passam pelas cartas; Enter ou Espaço vira uma."
   ],
   "tips": [
-    "Watch the other players' turns: every card they turn is a free look for you.",
-    "Turn a card you've never seen first; if it matches one you remember, you know where to go.",
-    "Late in the game, a known pair is worth more than a guess.",
-    "Bots forget too: easy ones a lot, hard ones hardly at all."
+    "Observe as vezes dos outros jogadores: cada carta que eles viram é uma olhada de graça para você.",
+    "Vire primeiro uma carta que você nunca viu; se ela combinar com uma de que você lembra, você sabe aonde ir.",
+    "No fim da partida, um par conhecido vale mais do que um chute.",
+    "Os bots também esquecem: os fáceis bastante, os difíceis quase nada."
   ],
   "faq": [
     {
-      "question": "Is Memory Pairs free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Pares é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "How is it different from Memory Match?",
-      "answer": "Memory Match is a race against the clock, alone or against others on the same layout. Memory Pairs is taking turns at one table, and the most pairs win."
+      "question": "Qual a diferença para Memória?",
+      "answer": "Memória é uma corrida contra o relógio, sozinho ou contra outros na mesma disposição. Pares é jogado um de cada vez numa mesma mesa, e vence quem tiver mais pares."
     },
     {
-      "question": "Can anyone see the face-down cards online?",
-      "answer": "No. The layout is kept on our server, and each card is turned only when it's chosen. The seed is revealed at the end, matching the fingerprint shown at the start."
+      "question": "Alguém pode ver as cartas viradas para baixo online?",
+      "answer": "Não. A disposição fica no nosso servidor, e cada carta só é virada quando é escolhida. A semente é revelada no fim, batendo com a impressão digital mostrada no início."
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "Everyone with the most pairs shares the win."
+      "question": "O que acontece num empate?",
+      "answer": "Todos os que têm mais pares dividem a vitória."
     }
   ],
   "ui": {

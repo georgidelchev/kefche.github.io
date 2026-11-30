@@ -3,44 +3,44 @@
   "tagline": "Preencha a grade para que cada linha, coluna e bloco tenha de 1 a 9.",
   "description": "Jogue sudoku grátis no navegador: quebra-cabeças novos do fácil ao especialista, com notas, dicas e desfazer. No celular, tablet e computador.",
   "about": [
-    "Sudoku is a logic puzzle played on a 9 × 9 grid divided into nine 3 × 3 boxes. Some cells start with a digit. Your job is to fill every empty cell so that each row, each column and each box contains the digits 1 to 9 exactly once. There is no arithmetic: the numbers are just symbols, and every step comes from working out where a digit can and cannot go.",
-    "Every puzzle here is created fresh when you start, and each one has exactly one solution, so you never need to guess. The four levels are graded by the techniques a person needs. Easy and medium puzzles fall to singles, the only place left for a digit. Hard puzzles need pointing pairs and naked pairs, and expert puzzles call for advanced patterns such as the X-wing.",
-    "The game runs in your browser, with nothing to install and no account. Your unfinished puzzle and your best time for each level stay on this device, so you can close the page and continue later."
+    "O sudoku é um quebra-cabeça de lógica jogado numa grade de 9 × 9 dividida em nove quadrados de 3 × 3. Algumas casas começam com um número. A sua tarefa é preencher cada casa vazia para que cada linha, cada coluna e cada quadrado tenha os números de 1 a 9 exatamente uma vez. Não há conta nenhuma: os números são só símbolos, e cada passo vem de descobrir onde um número pode ou não pode ir.",
+    "Cada quebra-cabeça aqui é criado na hora em que você começa, e cada um tem exatamente uma solução, então você nunca precisa chutar. Os quatro níveis são graduados pelas técnicas de que uma pessoa precisa. Os fáceis e médios caem com os únicos, o único lugar que sobra para um número. Os difíceis pedem pares apontadores e pares nus, e os de especialista exigem padrões avançados como o X-wing.",
+    "O jogo roda no seu navegador, sem nada para instalar e sem conta. O seu quebra-cabeça inacabado e o seu melhor tempo em cada nível ficam neste dispositivo, então você pode fechar a página e continuar depois."
   ],
   "howToPlay": [
-    "Choose a difficulty, or continue the puzzle you left.",
-    "Tap a cell to select it, then tap a number to place it. Tap the same number again to remove it.",
-    "Each row, each column and each 3 × 3 box must end up with the digits 1 to 9, each exactly once.",
-    "Turn on Notes to pencil in the digits a cell could still take. Placing a digit removes it from the notes in the same row, column and box.",
-    "The puzzle is solved when every cell is filled in correctly. Your time is shown at the end."
+    "Escolha uma dificuldade, ou continue o quebra-cabeça que deixou.",
+    "Toque numa casa para selecioná-la, depois toque num número para colocá-lo. Toque no mesmo número de novo para tirá-lo.",
+    "Cada linha, cada coluna e cada quadrado de 3 × 3 precisa terminar com os números de 1 a 9, cada um exatamente uma vez.",
+    "Ative Notas para anotar os números que uma casa ainda pode receber. Colocar um número o tira das notas da mesma linha, coluna e quadrado.",
+    "O quebra-cabeça está resolvido quando todas as casas estão preenchidas corretamente. O seu tempo aparece no fim."
   ],
   "controls": [
-    "Phones and tablets: tap a cell, then a number on the pad below the grid. The small number under each digit shows how many are left to place.",
-    "Keyboard: the arrow keys move, 1 to 9 place a digit, Shift with a digit adds a note, and Backspace or Delete clears a cell.",
-    "Shortcuts: N switches notes on and off, H gives a hint, and Ctrl+Z or U undoes the last change."
+    "Celulares e tablets: toque numa casa, depois num número no teclado embaixo da grade. O numerozinho embaixo de cada número mostra quantos ainda faltam colocar.",
+    "Teclado: as setas movem, 1 a 9 colocam um número, Shift com um número acrescenta uma nota, e Backspace ou Delete apaga uma casa.",
+    "Atalhos: N liga e desliga as notas, H dá uma dica, e Ctrl+Z ou U desfaz a última mudança."
   ],
   "tips": [
-    "Start with the digit that already appears most often, and look for the one box, row or column where it still fits.",
-    "When a cell has only one possible digit left, fill it in. When a digit has only one possible cell left in a row, column or box, it goes there.",
-    "Use notes on the harder levels. When two cells in a row, column or box can only hold the same two digits, those digits can't go anywhere else in that row, column or box.",
-    "Turn off Highlight mistakes for a real challenge. With it on, a wrong digit shows in red right away."
+    "Comece pelo número que já aparece mais vezes, e procure o único quadrado, linha ou coluna onde ele ainda cabe.",
+    "Quando uma casa tiver só um número possível, preencha. Quando um número tiver só uma casa possível numa linha, coluna ou quadrado, ele vai ali.",
+    "Use as notas nos níveis mais difíceis. Quando duas casas de uma linha, coluna ou quadrado só puderem ter os mesmos dois números, esses números não podem ir em mais nenhum lugar dessa linha, coluna ou quadrado.",
+    "Desligue Destacar erros para um desafio de verdade. Com ele ligado, um número errado aparece em vermelho na hora."
   ],
   "faq": [
     {
-      "question": "Does every puzzle have exactly one solution?",
-      "answer": "Yes. Each puzzle is checked when it is created, and only puzzles with exactly one solution are used."
+      "question": "Todo quebra-cabeça tem exatamente uma solução?",
+      "answer": "Sim. Cada quebra-cabeça é conferido quando é criado, e só os que têm exatamente uma solução são usados."
     },
     {
-      "question": "What does a hint do?",
-      "answer": "It fills in the selected cell if it is empty or wrong. If that cell is already right, it fills a cell you could work out next from the current grid."
+      "question": "O que uma dica faz?",
+      "answer": "Ela preenche a casa selecionada se estiver vazia ou errada. Se a casa já estiver certa, preenche uma casa que você poderia descobrir em seguida a partir da grade atual."
     },
     {
-      "question": "Will I lose my puzzle if I close the page?",
-      "answer": "No. Your current puzzle and time are saved on this device. Press Play again and choose Continue."
+      "question": "Vou perder o meu quebra-cabeça se fechar a página?",
+      "answer": "Não. O seu quebra-cabeça atual e o tempo ficam salvos neste dispositivo. Aperte Jogar de novo e escolha Continuar."
     },
     {
-      "question": "Is Sudoku free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O sudoku é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     }
   ],
   "ui": {

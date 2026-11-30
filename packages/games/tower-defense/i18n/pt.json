@@ -1,51 +1,51 @@
 {
-  "name": "Defesa de Torres Coop",
+  "name": "Defesa de torres coop",
   "tagline": "Construam torres juntos ao lado do caminho e travem cada onda antes que passe.",
-  "description": "Jogue grátis: de 1 a 4 jogadores constroem torres num mapa comum contra ondas que crescem com a equipa, com bots, num dispositivo ou online.",
+  "description": "Jogue grátis: de 1 a 4 jogadores constroem torres num mapa comum contra ondas que crescem com o time, com bots, num dispositivo ou online.",
   "about": [
-    "Tower Defense Co-op is one map held together. Creeps walk a path from one edge to another in waves, and every one that gets through costs the team lives. Clear every wave and you all win; lose all twenty lives and you all lose.",
-    "Each player has their own coins and builds their own towers on the grass beside the path: an arrow tower, quick and aimed at one creep at a time; a cannon, slow but hitting a group; and a frost tower, which slows every creep round it. Towers go up two levels, and you can sell your own. Every creep stopped pays every player, so nobody needs to fight over the kills.",
-    "One to four play, with bots as teammates, two on one device, or online, on two maps (Meadow and Canyon), for 6 waves or 10. Waves grow with the players: more people bring more coins, and the creeps get tougher to match."
+    "Defesa de torres coop é um mapa defendido em conjunto. Os inimigos percorrem um caminho de uma borda a outra em ondas, e cada um que passa custa vidas ao time. Vençam todas as ondas e todos ganham; percam as vinte vidas e todos perdem.",
+    "Cada jogador tem as suas moedas e constrói as suas torres na grama ao lado do caminho: uma torre de flechas, rápida e mirando um inimigo por vez; um canhão, lento mas atingindo um grupo; e uma torre de gelo, que deixa lentos todos os inimigos em volta. As torres sobem dois níveis, e você pode vender as suas. Cada inimigo parado paga a todos os jogadores, então ninguém precisa disputar os abates.",
+    "De um a quatro jogadores, com bots como colegas, dois no mesmo dispositivo ou online, em dois mapas (Prado e Desfiladeiro), por 6 ou 10 ondas. As ondas crescem com os jogadores: mais gente traz mais moedas, e os inimigos ficam mais resistentes na mesma medida."
   ],
   "howToPlay": [
-    "Tap a square of grass to choose it, then build an arrow tower, a cannon or a frost tower there, if you have the coins.",
-    "Choose one of your towers to upgrade it or sell it.",
-    "Creeps walk the path in waves; each one that gets through costs lives, and the team has 20.",
-    "Every creep stopped pays everyone, and each wave cleared pays a bonus.",
-    "Clear every wave to win together."
+    "Toque numa casa de grama para escolhê-la, depois construa ali uma torre de flechas, um canhão ou uma torre de gelo, se tiver moedas.",
+    "Escolha uma das suas torres para melhorá-la ou vendê-la.",
+    "Os inimigos percorrem o caminho em ondas; cada um que passa custa vidas, e o time tem 20.",
+    "Cada inimigo parado paga a todos, e cada onda vencida paga um bônus.",
+    "Vençam todas as ondas para ganhar juntos."
   ],
   "controls": [
-    "Phones and tablets: tap a square, then the buttons below the map. Two on one device: switch who is building with the names above the buttons.",
-    "Mouse: click a square, then the buttons.",
-    "Keyboard: focus the map and choose a square with the arrows; 1, 2 and 3 build, U upgrades, S sells."
+    "Celulares e tablets: toque numa casa, depois nos botões abaixo do mapa. Dois no mesmo dispositivo: troque quem está construindo com os nomes acima dos botões.",
+    "Mouse: clique numa casa, depois nos botões.",
+    "Teclado: foque o mapa e escolha uma casa com as setas; 1, 2 e 3 constroem, U melhora, S vende."
   ],
   "tips": [
-    "Build where the path bends: a tower there reaches it twice.",
-    "Arrow towers are cheap and quick; start with a few.",
-    "A frost tower before your cannons keeps creeps in their blast.",
-    "Spread out with your teammates so every stretch of the path is covered.",
-    "Upgrading a well-placed tower often beats building a new one."
+    "Construa onde o caminho faz curva: uma torre ali o alcança duas vezes.",
+    "As torres de flechas são baratas e rápidas; comece com algumas.",
+    "Uma torre de gelo antes dos seus canhões mantém os inimigos na explosão.",
+    "Espalhem-se entre os colegas para que cada trecho do caminho fique coberto.",
+    "Melhorar uma torre bem posicionada muitas vezes vale mais do que construir uma nova."
   ],
   "faq": [
     {
-      "question": "Is Tower Defense Co-op free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Defesa de torres coop é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Do we share coins?",
-      "answer": "No, each player has their own, but every creep stopped pays everyone the same, so it doesn't matter whose tower stopped it."
+      "question": "Dividimos as moedas?",
+      "answer": "Não, cada jogador tem as suas, mas cada inimigo parado paga o mesmo a todos, então não importa qual torre o parou."
     },
     {
-      "question": "Does it get harder with more players?",
-      "answer": "Yes. Each extra player brings more coins, so the waves have more creeps and tougher ones to match."
+      "question": "Fica mais difícil com mais jogadores?",
+      "answer": "Sim. Cada jogador a mais traz mais moedas, então as ondas têm mais inimigos, e mais resistentes na mesma medida."
     },
     {
-      "question": "Can I pause?",
-      "answer": "With bots or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "Posso pausar?",
+      "answer": "Com bots ou num só dispositivo, sim, com o botão de pausa do jogo. Online o jogo continua."
     }
   ],
   "ui": {
-    "mapLabel": "Mapa de Defesa de Torres. Onda {wave} de {waves}, {lives} vidas, {coins} moedas. As setas escolhem uma casa; 1, 2 e 3 constroem, U melhora, S vende.",
+    "mapLabel": "Mapa de defesa de torres. Onda {wave} de {waves}, {lives} vidas, {coins} moedas. As setas escolhem uma casa; 1, 2 e 3 constroem, U melhora, S vende.",
     "waveShown": "Onda {wave}/{waves}",
     "nextShown": "Próxima onda em {seconds} s",
     "livesShown": "Vidas {lives}",

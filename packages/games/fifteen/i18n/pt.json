@@ -3,46 +3,46 @@
   "tagline": "Deslize as peças até ficarem em ordem, com um só espaço.",
   "description": "Jogue o quebra-cabeça 15 grátis: ponha as peças numeradas em ordem em 3 × 3, 4 × 4 ou 5 × 5. Bata seu tempo ou dispute com amigos online.",
   "about": [
-    "The 15 Puzzle is the classic sliding puzzle: fifteen numbered tiles in a 4 × 4 frame, with one empty space. Slide tiles into the gap until they read 1 to 15 in order, row by row, with the gap in the bottom-right corner. It became a craze in the 1880s and has been on desks and in pockets ever since.",
-    "Here you can also play the quicker 3 × 3 version, with eight tiles, or the much harder 5 × 5, with twenty-four. Every shuffle is made by sliding tiles at random from the solved position, so every puzzle can be solved. The clock and the move counter run from your first slide.",
-    "Play alone to beat your best time for each size, or race friends online: everyone gets the same shuffle, and the first to finish wins."
+    "O quebra-cabeça 15 é o clássico de deslizar peças: quinze peças numeradas numa moldura de 4 × 4, com um espaço vazio. Deslize as peças para o espaço até que fiquem de 1 a 15 em ordem, linha por linha, com o espaço vazio no canto de baixo à direita. Virou febre na década de 1880 e desde então nunca saiu das mesas e dos bolsos.",
+    "Aqui você também pode jogar a versão mais rápida de 3 × 3, com oito peças, ou a bem mais difícil de 5 × 5, com vinte e quatro. Cada embaralhamento é feito deslizando peças ao acaso a partir da posição resolvida, então todo quebra-cabeça tem solução. O relógio e o contador de jogadas começam no seu primeiro movimento.",
+    "Jogue sozinho para bater o seu melhor tempo em cada tamanho, ou dispute uma corrida online com amigos: todos recebem o mesmo embaralhamento, e vence quem terminar primeiro."
   ],
   "howToPlay": [
-    "Choose a size to start. The clock starts with the puzzle.",
-    "Tap a tile next to the gap to slide it in. Tap a tile further along the same row or column to slide the whole line at once.",
-    "Tiles already in their final place are highlighted.",
-    "Put the tiles in order from 1, left to right and top to bottom, with the gap last.",
-    "Your time and moves are shown when you finish, and your best time for each size is kept."
+    "Escolha um tamanho para começar. O relógio começa com o quebra-cabeça.",
+    "Toque numa peça ao lado do espaço vazio para deslizá-la até ele. Toque numa peça mais longe na mesma linha ou coluna para deslizar a fileira inteira de uma vez.",
+    "As peças que já estão no lugar final ficam destacadas.",
+    "Ponha as peças em ordem a partir do 1, da esquerda para a direita e de cima para baixo, com o espaço vazio por último.",
+    "O seu tempo e as suas jogadas aparecem quando você termina, e o seu melhor tempo para cada tamanho fica guardado."
   ],
   "controls": [
-    "Phones and tablets: tap a tile in the gap's row or column.",
-    "Mouse: click a tile in the gap's row or column.",
-    "Keyboard: move between tiles with the arrow keys and press Enter or Space to slide the focused one.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Celulares e tablets: toque numa peça da linha ou coluna do espaço vazio.",
+    "Mouse: clique numa peça da linha ou coluna do espaço vazio.",
+    "Teclado: passe de peça em peça com as setas e aperte Enter ou Espaço para deslizar a peça selecionada.",
+    "Pause ou comece um novo quebra-cabeça pela barra acima do jogo."
   ],
   "tips": [
-    "Solve the top row first, then the left column. What's left is a smaller puzzle of the same kind.",
-    "Place the last two tiles of a row together: bring them into position as a pair rather than one by one.",
-    "Don't undo finished rows. You can almost always work in the rest of the frame.",
-    "On 5 × 5, the same plan works: two rows and two columns, and you're left with a 3 × 3.",
-    "Speed comes from planning a few slides ahead, not from tapping fast."
+    "Resolva primeiro a linha de cima, depois a coluna da esquerda. O que sobra é um quebra-cabeça menor do mesmo tipo.",
+    "Coloque juntas as duas últimas peças de uma linha: leve-as para a posição como um par, em vez de uma por uma.",
+    "Não desmanche as linhas prontas. Quase sempre dá para trabalhar no resto da moldura.",
+    "No 5 × 5, o mesmo plano funciona: duas linhas e duas colunas, e sobra um 3 × 3.",
+    "A velocidade vem de planejar alguns movimentos à frente, não de tocar rápido."
   ],
   "faq": [
     {
-      "question": "Is the 15 Puzzle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O quebra-cabeça 15 é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Can every puzzle be solved?",
-      "answer": "Yes. Each start is made by sliding tiles at random from the finished picture, so a way back always exists."
+      "question": "Todo quebra-cabeça tem solução?",
+      "answer": "Sim. Cada início é feito deslizando peças ao acaso a partir da figura pronta, então sempre existe um caminho de volta."
     },
     {
-      "question": "Can I slide more than one tile?",
-      "answer": "Yes. Tap any tile in the gap's row or column, and every tile between it and the gap moves with it."
+      "question": "Posso deslizar mais de uma peça?",
+      "answer": "Sim. Toque em qualquer peça da linha ou coluna do espaço vazio, e todas as peças entre ela e o espaço se movem juntas."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same shuffle at the same moment, and the first to finish wins."
+      "question": "Como funcionam as corridas?",
+      "answer": "Todos na sala recebem o mesmo embaralhamento no mesmo momento, e vence quem terminar primeiro."
     }
   ],
   "ui": {

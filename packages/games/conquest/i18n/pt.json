@@ -3,49 +3,49 @@
   "tagline": "Tome territórios nos dados, domine regiões inteiras e conquiste o mapa.",
   "description": "Jogue Conquista grátis: um mapa original de 30 territórios para 2 a 6, com reforços, batalhas de dados e dados justos do servidor online. Bots também.",
   "about": [
-    "Conquest is kefche's own game of territory for 2 to 6 players, on an original map of thirty territories in six regions, joined by land borders and two sea lanes. The territories are dealt out at the start, and each player's armies spread over theirs.",
-    "Each turn has three parts. Reinforce: you get armies for the territories you hold, more for every whole region, and a little supply if you took a territory last turn. Attack: from one of your territories into a neighbouring enemy one; you roll up to three dice and the defender up to two, the highest are compared in pairs and ties go to the defender. Take a territory and move armies in. Fortify: once, move armies between two neighbouring territories of yours.",
-    "Hold most of the map (or all of it, if you choose) to win; a player with no territories is out. After 40 rounds, whoever holds the most territories wins. Online, the dice are rolled on our server, so nobody can know the next roll."
+    "Conquista é o jogo de território do próprio kefche, para 2 a 6 jogadores, num mapa original de trinta territórios em seis regiões, ligados por fronteiras terrestres e duas rotas marítimas. Os territórios são distribuídos no início, e os exércitos de cada jogador se espalham pelos seus.",
+    "Cada vez tem três partes. Reforçar: você recebe exércitos pelos territórios que tem, mais por cada região inteira, e um pouco de suprimento se conquistou um território na vez anterior. Atacar: de um dos seus territórios para um território inimigo vizinho; você joga até três dados e o defensor até dois, os maiores são comparados em pares e o empate é do defensor. Conquiste um território e mova exércitos para dentro. Fortificar: uma vez, mova exércitos entre dois territórios seus vizinhos.",
+    "Domine quase todo o mapa (ou o mapa todo, se você escolher) para vencer; um jogador sem territórios está fora. Depois de 40 rodadas, vence quem tiver mais territórios. Online, os dados são jogados no nosso servidor, então ninguém pode saber o próximo lance."
   ],
   "howToPlay": [
-    "Choose the goal, most of the map or all of it, then Play vs bots, Play on this device, or create a room.",
-    "Reinforce: tap one of your territories to place an army there; Place puts more on it at once.",
-    "Attack: tap one of your territories with two or more armies, then a ringed neighbouring enemy. Each tap rolls the dice once.",
-    "When you take a territory, choose how many armies move in. Attack again, or end attacks.",
-    "Fortify: tap one of your territories, then a neighbouring one of yours, and how many to move. Or end your turn.",
-    "A whole region adds its bonus to your armies each turn: the bonus is shown by its name."
+    "Escolha a meta, quase todo o mapa ou o mapa todo, depois Jogar contra bots, Jogar neste dispositivo, ou crie uma sala.",
+    "Reforçar: toque num dos seus territórios para pôr um exército ali; Colocar põe vários de uma vez.",
+    "Atacar: toque num dos seus territórios com dois ou mais exércitos, depois num inimigo vizinho contornado. Cada toque joga os dados uma vez.",
+    "Quando conquistar um território, escolha quantos exércitos entram. Ataque de novo, ou encerre os ataques.",
+    "Fortificar: toque num dos seus territórios, depois num vizinho seu, e quantos mover. Ou encerre a sua vez.",
+    "Uma região inteira soma o seu bônus aos seus exércitos a cada vez: o bônus aparece ao lado do nome dela."
   ],
   "controls": [
-    "Phones and tablets: tap territories, then the buttons below the map.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the territories you can use; Enter or Space taps one."
+    "Celulares e tablets: toque nos territórios e depois nos botões abaixo do mapa.",
+    "Mouse: o mesmo, com cliques.",
+    "Teclado: Tab passa pelos territórios que você pode usar; Enter ou Espaço toca num deles."
   ],
   "tips": [
-    "Go for one region at a time: its bonus every turn adds up fast.",
-    "Attack with a clear edge: three dice against one or two win most often.",
-    "Keep your borders strong and your interior thin; fortify towards the front.",
-    "Break up an opponent's whole region before its bonus snowballs."
+    "Vá atrás de uma região por vez: o bônus dela a cada vez se acumula rápido.",
+    "Ataque com vantagem clara: três dados contra um ou dois vencem na maioria das vezes.",
+    "Mantenha as fronteiras fortes e o interior enxuto; fortifique em direção à frente.",
+    "Desfaça a região inteira de um adversário antes que o bônus dela vire uma bola de neve."
   ],
   "faq": [
     {
-      "question": "Is Conquest free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Conquista é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Are the dice fair?",
-      "answer": "Yes. Online they're rolled on our server, and the seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "Os dados são justos?",
+      "answer": "Sim. Online, eles são jogados no nosso servidor, e a semente dos lances é revelada no fim, batendo com a impressão digital mostrada no início."
     },
     {
-      "question": "How many dice are rolled?",
-      "answer": "The attacker rolls one die for each army that can attack, up to three; the defender one for each army, up to two. The highest are compared in pairs; ties go to the defender."
+      "question": "Quantos dados são jogados?",
+      "answer": "O atacante joga um dado para cada exército que pode atacar, até três; o defensor um para cada exército, até dois. Os maiores são comparados em pares; o empate é do defensor."
     },
     {
-      "question": "How long does a game take?",
-      "answer": "Usually 15 to 45 minutes. A game ends when someone holds the goal, or after 40 rounds, when whoever holds the most territories wins."
+      "question": "Quanto tempo dura uma partida?",
+      "answer": "Normalmente de 15 a 45 minutos. A partida acaba quando alguém alcança a meta, ou depois de 40 rodadas, quando vence quem tiver mais territórios."
     },
     {
-      "question": "Is this map from another game?",
-      "answer": "No. Conquest's map, regions and rules are kefche's own, in the tradition of map-and-dice war games."
+      "question": "Este mapa é de outro jogo?",
+      "answer": "Não. O mapa, as regiões e as regras de Conquista são do próprio kefche, na tradição dos jogos de guerra com mapa e dados."
     }
   ],
   "ui": {

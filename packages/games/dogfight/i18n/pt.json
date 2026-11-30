@@ -1,51 +1,51 @@
 {
-  "name": "Combate Aéreo",
+  "name": "Combate aéreo",
   "tagline": "Curve, persiga e dispare rajadas; derrube mais aviões em dois minutos.",
   "description": "Jogue grátis: aviões vistos de cima num céu sem bordas, rajadas de tiros, de 2 a 8 jogadores, cada um por si ou em dois times.",
   "about": [
-    "Dogfight is a sky seen from above with up to eight planes in it. A plane never stops: it flies on at one speed and turns, only so fast, towards where you point. Its guns fire ahead in bursts of three, and four hits bring a plane down.",
-    "Two seconds after going down a plane is back, at the spot farthest from its rivals, and can't be hit for a moment unless it fires first. The sky wraps round: fly off one edge and you come in at the other, and so do bullets.",
-    "Two to eight play, each for themselves or in two teams (seats one, three, five and seven against two, four, six and eight), against bots, two on one device, or online. After two minutes whoever shot down the most planes wins; in teams, the team's planes count together."
+    "Combate aéreo é um céu visto de cima com até oito aviões. Um avião nunca para: voa sempre na mesma velocidade e vira, só até certo ponto, para onde você aponta. As metralhadoras atiram para a frente em rajadas de três, e quatro acertos derrubam um avião.",
+    "Dois segundos depois de cair, um avião volta, no ponto mais longe dos rivais, e não pode ser atingido por um instante, a menos que atire primeiro. O céu dá a volta: saia por uma borda e você entra pela outra, e as balas também.",
+    "De dois a oito jogadores, cada um por si ou em dois times (vagas um, três, cinco e sete contra dois, quatro, seis e oito), contra bots, dois no mesmo dispositivo ou online. Depois de dois minutos, vence quem derrubou mais aviões; em times, os aviões do time contam juntos."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to head; let go and the plane flies straight on. The arrows or WASD steer too.",
-    "A quick tap fires a burst ahead; so do a second finger, Space and Enter.",
-    "Four hits bring a plane down; it's back two seconds later.",
-    "Get behind a rival, where it can't fire back, and line up your shot.",
-    "After two minutes the most planes shot down wins."
+    "Mantenha o dedo (ou o mouse) para onde você quer ir; solte e o avião segue reto. As setas ou WASD também guiam.",
+    "Um toque rápido dispara uma rajada para a frente; um segundo dedo, Espaço e Enter também.",
+    "Quatro acertos derrubam um avião; ele volta dois segundos depois.",
+    "Fique atrás de um rival, onde ele não pode revidar, e alinhe o tiro.",
+    "Depois de dois minutos, vence quem derrubou mais aviões."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to head; tap to fire a burst (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to head, click to fire.",
-    "Keyboard: the arrows or WASD to steer, Space or Enter to fire. Two on one device: WASD and Space for one plane, the arrows and Enter for the other."
+    "Celulares e tablets: mantenha o dedo para onde quer ir; toque para disparar uma rajada (ou use um segundo dedo). Dois no mesmo dispositivo: cada um usa a metade da tela do seu lado.",
+    "Mouse: segure o botão para onde quer ir, clique para atirar.",
+    "Teclado: as setas ou WASD para guiar, Espaço ou Enter para atirar. Dois no mesmo dispositivo: WASD e Espaço para um avião, as setas e Enter para o outro."
   ],
   "tips": [
-    "Bullets take a moment to arrive: aim where the rival is going, not where it is.",
-    "A rival on your tail can fire and you can't: turn hard, or fly off an edge.",
-    "Head-on passes trade hits; coming from the side or behind is safer.",
-    "Coming back you're safe until you fire, so pick your moment.",
-    "In teams, two planes on one rival win the fight."
+    "As balas levam um instante para chegar: mire onde o rival vai estar, não onde ele está.",
+    "Um rival na sua cola pode atirar e você não: faça uma curva fechada, ou saia por uma borda.",
+    "Passagens de frente trocam tiros; chegar de lado ou por trás é mais seguro.",
+    "Ao voltar, você fica protegido até atirar, então escolha o momento.",
+    "Em times, dois aviões contra um rival vencem a briga."
   ],
   "faq": [
     {
-      "question": "Is Dogfight free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Combate aéreo é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Can planes crash into each other?",
-      "answer": "No. They fly at different heights and pass each other; only bullets bring a plane down."
+      "question": "Os aviões podem bater uns nos outros?",
+      "answer": "Não. Eles voam em alturas diferentes e passam uns pelos outros; só as balas derrubam um avião."
     },
     {
-      "question": "How do teams work?",
-      "answer": "Choose teams before the start: seats one, three, five and seven play against two, four, six and eight. Your team's bullets pass you by, and the planes each team shoots down count together."
+      "question": "Como funcionam os times?",
+      "answer": "Escolha os times antes da largada: as vagas um, três, cinco e sete jogam contra dois, quatro, seis e oito. As balas do seu time passam por você, e os aviões que cada time derruba contam juntos."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Posso pausar?",
+      "answer": "Contra bots ou num só dispositivo, sim, com o botão de pausa do jogo. Online a partida continua."
     }
   ],
   "ui": {
-    "skyLabel": "Combate Aéreo. Faltam {time}. Seu avião aguenta mais {hp} tiros. Você derrubou {count}.",
+    "skyLabel": "Combate aéreo. Faltam {time}. Seu avião aguenta mais {hp} tiros. Você derrubou {count}.",
     "healthShown": "Avião {hp}/{max}",
     "killsShown": "Derrubados: {count}",
     "teamsShown": "Nós {mine} – {theirs} Eles",

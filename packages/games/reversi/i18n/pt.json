@@ -3,46 +3,46 @@
   "tagline": "Prenda as peças do adversário entre as suas e vire-as para o seu lado.",
   "description": "Jogue Reversi grátis no navegador: vire as peças do adversário, pegue os cantos e termine com mais. Contra um bot ou um amigo em um só dispositivo.",
   "about": [
-    "Reversi is a strategy game for two players on an 8 × 8 board. Each player has discs of one colour, and the game starts with two discs each in the centre. On your turn you place a disc so that one or more straight lines of your opponent's discs sit between it and another of your discs. Every disc in those lines flips over to your side.",
-    "The board changes hands quickly, which is what makes the game interesting. A move that flips many discs can still be a bad one, because it hands your opponent new places to play. Experienced players care more about which squares they hold than how many: the corners can never be flipped back, while the squares right next to an empty corner often give it away.",
-    "If you have no legal move, you pass, and the game tells you so. When neither player can move, usually with a full board, the game ends and whoever has more discs wins. Here you can play against a bot on three levels, or with a friend on one device, with move hints you can turn on and off and an optional timer or chess-style clock."
+    "Reversi é um jogo de estratégia para dois jogadores num tabuleiro de 8 × 8. Cada jogador tem peças de uma cor, e a partida começa com duas peças de cada no centro. Na sua vez, você coloca uma peça de forma que uma ou mais linhas retas de peças do adversário fiquem entre ela e outra peça sua. Todas as peças dessas linhas viram para o seu lado.",
+    "O tabuleiro muda de mãos rápido, e é isso que torna o jogo interessante. Uma jogada que vira muitas peças ainda pode ser ruim, porque abre novas casas para o adversário. Os jogadores experientes se importam mais com quais casas têm do que com quantas: os cantos nunca podem ser virados de volta, enquanto as casas logo ao lado de um canto vazio muitas vezes o entregam.",
+    "Se você não tiver jogada válida, passa, e o jogo avisa. Quando nenhum jogador consegue jogar, normalmente com o tabuleiro cheio, a partida termina e vence quem tiver mais peças. Aqui você pode jogar contra um bot de três níveis, ou com um amigo num dispositivo, com dicas de jogada que você liga e desliga e tempo por lance ou um relógio como no xadrez, se quiser."
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device. The first player moves first.",
-    "Place a disc on an empty square so that it traps at least one straight line of the other player's discs between it and one of yours: across, up and down, or diagonally.",
-    "All the trapped discs flip to your side. One move can flip several lines at once.",
-    "If you can't make a legal move, your turn passes automatically.",
-    "When neither player can move, the game ends. The player with more discs wins; equal counts are a draw."
+    "Escolha Jogar contra bots ou Jogar neste dispositivo. O primeiro jogador começa.",
+    "Coloque uma peça numa casa vazia de forma que ela prenda pelo menos uma linha reta de peças do outro jogador entre ela e uma das suas: na horizontal, na vertical ou na diagonal.",
+    "Todas as peças presas viram para o seu lado. Uma jogada pode virar várias linhas de uma vez.",
+    "Se você não puder fazer uma jogada válida, a sua vez passa automaticamente.",
+    "Quando nenhum jogador consegue jogar, a partida termina. Vence o jogador com mais peças; contagens iguais empatam."
   ],
   "controls": [
-    "Phones and tablets: tap a square. With hints on, dots mark every square where you can play.",
-    "Mouse: click a square.",
-    "Keyboard: move around the board with the arrow keys and press Enter or Space to play.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Celulares e tablets: toque numa casa. Com as dicas ligadas, pontos marcam todas as casas onde você pode jogar.",
+    "Mouse: clique numa casa.",
+    "Teclado: percorra o tabuleiro com as setas e aperte Enter ou Espaço para jogar.",
+    "Contra bots, Desfazer volta a sua última jogada e a resposta do bot."
   ],
   "tips": [
-    "Take the corners. A disc in a corner can never be flipped.",
-    "Stay away from the squares next to an empty corner, especially the diagonal one. They often give your opponent the corner.",
-    "Don't chase big flips early. Fewer discs and more choices of where to play is usually better in the opening and middle game.",
-    "Try to leave your opponent with few moves. A player with only bad moves left has to make one.",
-    "Edges are strong once you control them, but a lone disc on an edge can be trapped."
+    "Pegue os cantos. Uma peça num canto nunca pode ser virada.",
+    "Fique longe das casas ao lado de um canto vazio, principalmente a da diagonal. Elas muitas vezes dão o canto ao adversário.",
+    "Não corra atrás de viradas grandes no começo. Menos peças e mais opções de jogada costumam ser melhores na abertura e no meio do jogo.",
+    "Tente deixar o adversário com poucas jogadas. Um jogador que só tem jogadas ruins precisa fazer uma.",
+    "As bordas são fortes quando você as controla, mas uma peça sozinha numa borda pode ser presa."
   ],
   "faq": [
     {
-      "question": "Is Reversi free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Reversi é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "What happens if I can't move?",
-      "answer": "Your turn passes automatically and the game says so. If neither player can move, the game ends."
+      "question": "O que acontece se eu não puder jogar?",
+      "answer": "A sua vez passa automaticamente e o jogo avisa. Se nenhum jogador puder jogar, a partida termina."
     },
     {
-      "question": "Is Reversi the same as Othello?",
-      "answer": "They're the same kind of game. Reversi is the traditional name; this version starts with the usual four discs in the centre."
+      "question": "Reversi é o mesmo que Othello?",
+      "answer": "São o mesmo tipo de jogo. Reversi é o nome tradicional; esta versão começa com as quatro peças de sempre no centro."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy grabs corners and big flips but often plays carelessly. Medium values the right squares. Hard also counts how many moves each side has, and near the end it works out the game exactly."
+      "question": "Qual é a força dos bots?",
+      "answer": "O fácil pega cantos e viradas grandes, mas muitas vezes joga sem cuidado. O médio valoriza as casas certas. O difícil também conta quantas jogadas cada lado tem, e perto do fim calcula a partida com exatidão."
     }
   ],
   "ui": {

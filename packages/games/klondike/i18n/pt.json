@@ -3,49 +3,49 @@
   "tagline": "A paciência clássica: monte os quatro naipes do ás ao rei.",
   "description": "Jogue Paciência Klondike grátis no navegador: virar 1 ou 3, jogos vencíveis, desfazer e terminar sozinho. Sozinho contra o relógio ou em corrida online.",
   "about": [
-    "Klondike is the solitaire most people simply call solitaire: one deck, seven columns and four foundations. The columns start with one to seven cards, only the top one face up, and the rest of the deck is the stock. The goal is to move all 52 cards onto the foundations, one per suit, from ace to king.",
-    "In the columns, cards are built down in alternating colours: a red six on a black seven, a black five on that. You can move any face-up run together, and only a king, or a run starting with one, can fill an empty column. When you can't move, turn cards from the stock one at a time or three at a time; with three, only the top card of the waste can be played. When the stock runs out, turn the waste over and go again.",
-    "Not every deal of Klondike can be won, so here you can choose winnable deals: each one has been won by our solver before it reached you. Undo takes back your last move, and Finish plays every card up once they're all face up. Play alone against the clock, or race friends online on the same deal."
+    "Klondike é a paciência que a maioria das pessoas chama simplesmente de paciência: um baralho, sete colunas e quatro fundações. As colunas começam com uma a sete cartas, só a de cima virada para cima, e o resto do baralho forma o monte. O objetivo é levar as 52 cartas para as fundações, uma por naipe, do ás ao rei.",
+    "Nas colunas, as cartas se organizam em ordem decrescente, alternando as cores: um seis vermelho sobre um sete preto, um cinco preto em cima. Você pode mover juntas quaisquer sequências viradas para cima, e só um rei, ou uma sequência que comece com um rei, pode ocupar uma coluna vazia. Quando não puder mover nada, vire cartas do monte uma de cada vez ou de três em três; de três em três, só a carta de cima do descarte pode ser jogada. Quando o monte acabar, vire o descarte e recomece.",
+    "Nem todo jogo de Klondike é vencível, então aqui você pode escolher jogos vencíveis: cada um foi vencido pelo nosso solucionador antes de chegar até você. Desfazer volta a sua última jogada, e Terminar leva todas as cartas para as fundações quando estiverem todas viradas para cima. Jogue sozinho contra o relógio, ou dispute uma corrida online com amigos no mesmo jogo."
   ],
   "howToPlay": [
-    "Choose draw 1 or draw 3, and winnable deals or any deal.",
-    "Build the columns down in alternating colours. Move any face-up run; only a king goes into an empty column.",
-    "Build the four foundations up by suit, from ace to king.",
-    "Tap the stock to turn cards onto the waste (one or three at a time); when it's empty, tap it to turn the waste over.",
-    "Win by moving all 52 cards to the foundations. Finish does the rest once every card is face up."
+    "Escolha virar 1 ou virar 3, e jogos vencíveis ou qualquer jogo.",
+    "Organize as colunas em ordem decrescente alternando as cores. Mova qualquer sequência virada para cima; só um rei vai numa coluna vazia.",
+    "Monte as quatro fundações por naipe, do ás ao rei.",
+    "Toque no monte para virar cartas para o descarte (uma ou três de cada vez); quando ele estiver vazio, toque nele para virar o descarte.",
+    "Vença levando as 52 cartas para as fundações. Terminar faz o resto quando todas as cartas estão viradas para cima."
   ],
   "controls": [
-    "Phones and tablets: tap a card to pick it up with the cards on it, then tap where it goes. Tap a picked card again to send it to the best place.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the piles and cards; Enter picks up and puts down.",
-    "Undo takes back a move (not in races). New game goes back to the choices."
+    "Celulares e tablets: toque numa carta para pegá-la com as cartas que estão em cima, depois toque no destino. Toque de novo numa carta pegada para mandá-la ao melhor lugar.",
+    "Mouse: o mesmo, com cliques.",
+    "Teclado: Tab passa pelas pilhas e cartas; Enter pega e coloca.",
+    "Desfazer volta uma jogada (não nas corridas). Novo jogo volta às escolhas."
   ],
   "tips": [
-    "Turn up face-down cards first: moves that free one are usually the best.",
-    "Don't empty a column unless you have a king ready to fill it.",
-    "Don't rush cards to the foundations: a low card in a column can still hold a run.",
-    "With draw 3, think about which card the next turn of the waste will bring up."
+    "Vire primeiro as cartas viradas para baixo: as jogadas que liberam uma costumam ser as melhores.",
+    "Não esvazie uma coluna se não tiver um rei pronto para ocupá-la.",
+    "Não tenha pressa de levar cartas às fundações: uma carta baixa numa coluna ainda pode segurar uma sequência.",
+    "Com virar 3, pense em qual carta a próxima virada do monte vai mostrar."
   ],
   "faq": [
     {
-      "question": "Is Klondike free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O Klondike é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Can every deal be won?",
-      "answer": "No: some Klondike deals can't be won. Choose winnable deals, and every deal you get has been won by our solver."
+      "question": "Todo jogo é vencível?",
+      "answer": "Não: alguns jogos de Klondike não podem ser vencidos. Escolha jogos vencíveis, e cada jogo que você recebe já foi vencido pelo nosso solucionador."
     },
     {
-      "question": "What's the difference between draw 1 and draw 3?",
-      "answer": "With draw 3, three cards are turned at a time and only the top one can be played, which makes the game much harder."
+      "question": "Qual a diferença entre virar 1 e virar 3?",
+      "answer": "Com virar 3, três cartas são viradas de cada vez e só a de cima pode ser jogada, o que deixa o jogo bem mais difícil."
     },
     {
-      "question": "Why is there no undo in races?",
-      "answer": "Undo could show a face-down card and hide it again, which wouldn't be fair when racing on the same deal."
+      "question": "Por que não há desfazer nas corridas?",
+      "answer": "Desfazer poderia mostrar uma carta virada para baixo e escondê-la de novo, o que não seria justo numa corrida com o mesmo jogo."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same deal and the same rules; the fastest to win takes first place."
+      "question": "Como funcionam as corridas?",
+      "answer": "Todos na sala recebem o mesmo jogo e as mesmas regras; quem vencer mais rápido fica em primeiro."
     }
   ],
   "ui": {

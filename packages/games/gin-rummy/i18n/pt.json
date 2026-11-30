@@ -1,52 +1,52 @@
 {
   "name": "Gin Rummy",
   "tagline": "Forme jogos, reduza as cartas soltas e bata, ou faça gin.",
-  "description": "Jogue Gin Rummy grátis no navegador: forme jogos, reduza as cartas soltas, bata ou faça gin e cuidado com o corte. Contra um bot, num aparelho ou online.",
+  "description": "Jogue Gin Rummy grátis no navegador: forme jogos, reduza as cartas soltas, bata ou faça gin e cuidado com o corte. Contra um bot, num dispositivo ou online.",
   "about": [
-    "Gin Rummy is a two-player card game about building melds: three or four cards of the same rank, or three or more cards in a row of the same suit. Each player gets ten cards. On your turn you draw one card, from the face-down stock or from the top of the face-up discard pile, and then discard one.",
-    "Cards that aren't part of a meld are your deadwood: an ace counts 1, face cards 10, and the others their number. Once your deadwood is 10 or less, you may knock: you discard and lay your hand down. Your opponent then lays off cards that fit your melds, and the deadwood is compared. If your opponent has as little deadwood as you, or less, it's an undercut and they score instead.",
-    "Knocking with no deadwood at all is gin, worth a 25-point bonus. If only two cards are left in the stock and nobody has knocked, the hand is a draw. The first player to 100 points (or 50) wins. Play against a bot, with a friend on one device, or online, where the cards are dealt on our server."
+    "Gin rummy é um jogo de cartas para dois que consiste em formar combinações: três ou quatro cartas do mesmo valor, ou três ou mais cartas em sequência do mesmo naipe. Cada jogador recebe dez cartas. Na sua vez, você compra uma carta, do monte virado para baixo ou de cima do descarte virado para cima, e depois descarta uma.",
+    "As cartas que não fazem parte de nenhuma combinação são as cartas soltas: o ás vale 1, as figuras 10 e as outras o seu valor. Assim que as suas cartas soltas somarem 10 ou menos, você pode bater: descarta e mostra a mão. O adversário então encaixa as cartas que completam as suas combinações, e as cartas soltas são comparadas. Se o adversário tiver tantas cartas soltas quanto você, ou menos, é um corte e quem marca é ele.",
+    "Bater sem nenhuma carta solta é gin, com um bônus de 25 pontos. Se restarem só duas cartas no monte e ninguém tiver batido, a mão fica sem pontos. Vence o primeiro a chegar a 100 pontos (ou 50). Jogue contra um bot, com um amigo num dispositivo ou online, onde as cartas são distribuídas no nosso servidor."
   ],
   "howToPlay": [
-    "Choose a game to 100 or 50, then Play vs bots or Play on this device. Each player gets ten cards; one card starts the discard pile.",
-    "On your turn, draw the top card of the stock or of the discard pile, then discard a card (not the one you just took from the pile).",
-    "Make melds: three or four of a kind, or three or more in a row of one suit (ace low). Everything else is deadwood: ace 1, face cards 10, others their number.",
-    "With 10 or less deadwood, turn on Knock and discard: your hand is laid down. Your opponent lays off what fits on your melds.",
-    "The knocker scores the difference in deadwood. If the opponent has the same or less, it's an undercut: they score the difference plus 25. Gin (no deadwood) scores 25 plus the opponent's deadwood.",
-    "With two cards left in the stock and no knock, the hand is a draw. The first to the target wins."
+    "Escolha uma partida até 100 ou até 50, depois Jogar contra bots ou Jogar neste dispositivo. Cada jogador recebe dez cartas; uma carta começa o descarte.",
+    "Na sua vez, compre a carta de cima do monte ou do descarte, e depois descarte uma carta (não a que você acabou de pegar do descarte).",
+    "Forme combinações: três ou quatro cartas do mesmo valor, ou três ou mais em sequência num naipe (o ás é baixo). O resto são cartas soltas: ás 1, figuras 10, as outras o seu valor.",
+    "Com 10 ou menos em cartas soltas, ative Bater e descarte: a sua mão é mostrada. O adversário encaixa o que completa as suas combinações.",
+    "Quem bate marca a diferença das cartas soltas. Se o adversário tiver o mesmo ou menos, é um corte: ele marca a diferença mais 25. Gin (nenhuma carta solta) vale 25 mais as cartas soltas do adversário.",
+    "Com duas cartas no monte e ninguém tendo batido, a mão fica sem pontos. Vence o primeiro a chegar à meta."
   ],
   "controls": [
-    "Phones and tablets: tap the stock or the discard pile to draw, then tap a card to lift it and again to discard it, or drag it up.",
-    "Mouse: click the stock or the discard to draw, and a card to discard.",
-    "Keyboard: Tab to the stock or discard and press Enter; move through your hand with the arrow keys and press Enter to discard.",
-    "Your hand is always sorted into your best melds, then your deadwood, with its total shown."
+    "Celulares e tablets: toque no monte ou no descarte para comprar, depois toque numa carta para levantá-la e toque de novo para descartá-la, ou arraste-a para cima.",
+    "Mouse: clique no monte ou no descarte para comprar, e numa carta para descartá-la.",
+    "Teclado: Tab até o monte ou o descarte e Enter; percorra a sua mão com as setas e aperte Enter para descartar.",
+    "A sua mão fica sempre arrumada nas suas melhores combinações e depois nas cartas soltas, com o total delas à vista."
   ],
   "tips": [
-    "Take from the discard pile only when the card helps a meld: it tells your opponent what you're collecting.",
-    "Throw away high deadwood early: face cards cost 10 each if your opponent knocks.",
-    "Watch what your opponent picks up, and don't discard cards next to it.",
-    "Knock early when you can: waiting for gin is worth it only when you're very close."
+    "Só pegue do descarte se a carta ajudar uma combinação: isso mostra ao adversário o que você está juntando.",
+    "Descarte cedo as cartas soltas altas: as figuras custam 10 cada se o adversário bater.",
+    "Observe o que o adversário pega, e não descarte cartas vizinhas.",
+    "Bata cedo quando puder: esperar o gin só vale a pena se você estiver bem perto."
   ],
   "faq": [
     {
-      "question": "Is Gin Rummy free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O gin rummy é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "What is deadwood?",
-      "answer": "The cards in your hand that aren't part of a meld. Aces count 1, face cards 10, and the rest their number."
+      "question": "O que são as cartas soltas?",
+      "answer": "As cartas da sua mão que não fazem parte de nenhuma combinação. O ás vale 1, as figuras 10 e as outras o seu valor."
     },
     {
-      "question": "What is an undercut?",
-      "answer": "When the player who didn't knock has as little deadwood as the knocker, or less. They score the difference plus 25."
+      "question": "O que é um corte?",
+      "answer": "Quando o jogador que não bateu tem tantas cartas soltas quanto quem bateu, ou menos. Ele marca a diferença mais 25."
     },
     {
-      "question": "Do I have to find my melds myself?",
-      "answer": "No. kefche always sorts your hand into the melds with the least deadwood, and lays off cards for the defender."
+      "question": "Preciso achar as minhas combinações sozinho?",
+      "answer": "Não. O kefche sempre arruma a sua mão nas combinações que deixam menos cartas soltas, e encaixa as cartas pelo defensor."
     },
     {
-      "question": "Can the other player see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and the discard pile."
+      "question": "O outro jogador pode ver as minhas cartas online?",
+      "answer": "Não. Online, as cartas são distribuídas no nosso servidor, que envia a cada jogador só a própria mão e o descarte."
     }
   ],
   "ui": {

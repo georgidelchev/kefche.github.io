@@ -3,51 +3,51 @@
   "tagline": "Arme, segure firme, conte com o vento e solte.",
   "description": "Tiro com arco grátis no navegador: 1 a 4 arqueiros atiram séries de três flechas num alvo de dez anéis, com vento e um tempo de armar. Contra bots, amigos ou online.",
   "about": [
-    "Archery here is target archery: a round face of ten rings, worth 10 in the gold middle down to 1 at the white edge. Each archer shoots an end of three arrows, then the next archer steps up. After six ends (or three, or ten) the highest total wins, and if two archers are level, the one with more arrows in the inner ten, the X, takes it.",
-    "Every end brings a new crosswind, the same for everyone, shown above the target. A strong wind carries an arrow most of three rings sideways, so good archers aim off into it. Drawing the bow takes a moment, and the aim is steadiest just after full draw. Hold too long and your arm starts to shake, and at last the arrow goes on its own.",
-    "Play alone to set your best total, against bots on three levels, with friends on one device, or online with up to four archers. A match of six ends takes a few minutes."
+    "Aqui o tiro com arco é tiro ao alvo: uma face redonda de dez anéis, que valem 10 no centro dourado até 1 na borda branca. Cada arqueiro atira uma série de três flechas, e depois o próximo arqueiro assume. Depois de seis séries (ou três, ou dez), vence o maior total, e se dois arqueiros empatarem, ganha quem tiver mais flechas no dez interno, o X.",
+    "Cada série traz um novo vento lateral, igual para todos, mostrado acima do alvo. Um vento forte leva uma flecha quase três anéis para o lado, então os bons arqueiros miram contra ele. Armar o arco leva um instante, e a mira fica mais firme logo depois de puxar a corda toda. Segure demais e o braço começa a tremer, até que a flecha sai sozinha.",
+    "Jogue sozinho para fazer o seu melhor total, contra bots de três níveis, com amigos num dispositivo ou online com até quatro arqueiros. Uma partida de seis séries leva poucos minutos."
   ],
   "howToPlay": [
-    "Choose how many ends to shoot (3, 6 or 10), then the archers, and start.",
-    "On your turn you shoot three arrows. Aim, then draw: press and hold. The aim settles at full draw.",
-    "Let go to loose. Hold too long and the aim starts to shake; after a few more seconds the arrow looses by itself.",
-    "The wind for this end is shown above the target and pushes every arrow sideways: aim into it.",
-    "Rings score from 10 in the middle to 1 at the edge; off the face scores nothing.",
-    "After the last end, the highest total wins. Arrows in the inner ten (X) break a tie."
+    "Escolha quantas séries atirar (3, 6 ou 10), depois os arqueiros, e comece.",
+    "Na sua vez você atira três flechas. Mire e depois arme: pressione e segure. A mira se assenta com a corda toda puxada.",
+    "Solte para atirar. Segure demais e a mira começa a tremer; alguns segundos depois a flecha sai sozinha.",
+    "O vento desta série aparece acima do alvo e empurra todas as flechas para o lado: mire contra ele.",
+    "Os anéis valem de 10 no centro até 1 na borda; fora da face não vale nada.",
+    "Depois da última série, vence o maior total. As flechas no dez interno (X) desempatam."
   ],
   "controls": [
-    "Phones and tablets: press on the target and drag to aim (the aim sits above your finger, so you can see it). Lift your finger to loose.",
-    "Mouse: the aim follows the pointer. Press and hold to draw, release to loose.",
-    "Keyboard: move the aim with the arrow keys (hold Shift for bigger steps). Hold Space or Enter to draw and let go to loose.",
-    "Draw draws on one press and looses on the next, if holding is hard. Against bots, Undo takes back your last arrow and the bots' replies."
+    "Celulares e tablets: pressione o alvo e arraste para mirar (a mira fica acima do dedo, para você vê-la). Levante o dedo para atirar.",
+    "Mouse: a mira segue o ponteiro. Pressione e segure para armar, solte para atirar.",
+    "Teclado: mova a mira com as setas (segure Shift para passos maiores). Segure Espaço ou Enter para armar e solte para atirar.",
+    "Armar arma com um toque e atira com o seguinte, se segurar for difícil. Contra bots, Desfazer volta a sua última flecha e as respostas dos bots."
   ],
   "tips": [
-    "Loose soon after the draw meter turns green: that's when the aim moves least.",
-    "Each metre a second of wind moves an arrow about 2.6 cm. At 6 m/s that's two and a half rings, so aim well into the wind.",
-    "Watch the sway for a moment and loose as it passes through the middle.",
-    "If the meter turns orange, you've held too long: loose now, before the shaking grows.",
-    "A steady 9 is worth more than chasing a 10 and landing a 6."
+    "Atire logo depois que o medidor de tensão ficar verde: é quando a mira se mexe menos.",
+    "Cada metro por segundo de vento desvia uma flecha uns 2,6 cm. A 6 m/s são dois anéis e meio, então mire bem contra o vento.",
+    "Observe a oscilação por um instante e atire quando ela passar pelo meio.",
+    "Se o medidor ficar laranja, você segurou demais: atire agora, antes que o tremor aumente.",
+    "Um 9 constante vale mais do que buscar um 10 e cair num 6."
   ],
   "faq": [
     {
-      "question": "Is this archery game free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Este jogo de tiro com arco é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Why did my arrow land to the side of where I aimed?",
-      "answer": "The wind. Each end has its own wind, shown above the target, which pushes every arrow the same way. Arrows also land a little apart even with the same aim, as real ones do."
+      "question": "Por que a minha flecha caiu do lado de onde mirei?",
+      "answer": "Por causa do vento. Cada série tem o seu vento, mostrado acima do alvo, que empurra todas as flechas para o mesmo lado. As flechas também caem um pouco separadas mesmo com a mesma mira, como as de verdade."
     },
     {
-      "question": "Why does my aim shake more the longer I hold?",
-      "answer": "Holding a drawn bow is tiring. The aim is steadiest just after full draw, then the shaking grows, and after nine seconds the arrow looses on its own."
+      "question": "Por que a mira treme mais quanto mais eu seguro?",
+      "answer": "Segurar um arco armado cansa. A mira fica mais firme logo depois de puxar a corda toda, depois o tremor aumenta, e após nove segundos a flecha sai sozinha."
     },
     {
-      "question": "What is an X?",
-      "answer": "An arrow in the inner half of the 10 ring. It scores 10 like the rest of the ring, but if two archers finish level, more Xs wins."
+      "question": "O que é um X?",
+      "answer": "Uma flecha na metade interna do anel 10. Vale 10 como o resto do anel, mas se dois arqueiros terminarem empatados, vence quem tiver mais X."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy averages between 5 and 6 points an arrow and allows for little of the wind, medium about 7.5, and hard nearly 9, allowing for all of it."
+      "question": "Qual é a força dos bots?",
+      "answer": "O fácil faz em média entre 5 e 6 pontos por flecha e compensa pouco o vento, o médio uns 7,5, e o difícil quase 9, compensando o vento inteiro."
     }
   ],
   "ui": {

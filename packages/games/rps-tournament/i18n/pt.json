@@ -1,46 +1,46 @@
 {
   "name": "Torneio de pedra, papel e tesoura",
   "tagline": "Um torneio eliminatório de pedra, papel e tesoura: melhor de três.",
-  "description": "Jogue um torneio de pedra, papel e tesoura grátis: chave de 2 a 16, melhor de três, com jogadas escondidas até os dois jogarem. Contra bots, num aparelho ou online.",
+  "description": "Jogue um torneio de pedra, papel e tesoura grátis: chave de 2 a 16, melhor de três, com jogadas escondidas até os dois jogarem. Contra bots, num dispositivo ou online.",
   "about": [
-    "Rock Paper Scissors Tournament is the hand game everybody knows, played as a knockout bracket for 2 to 16 players, with friends, bots, or online. Rock blunts scissors, scissors cut paper, and paper wraps rock.",
-    "Each match is best of three (or five): both players throw at once, in secret, and the same throw is thrown again. Win the match and you meet another winner in the next round; the last one standing is champion. With an odd number of players, some start with a bye.",
-    "It looks like pure luck, but people fall into patterns: a favourite throw, or the same move after a win. Online, each throw is held on our server until both are in, so nobody can wait to see yours."
+    "Torneio de pedra, papel e tesoura é o jogo de mãos que todo mundo conhece, jogado em chave eliminatória para 2 a 16 jogadores, com amigos, bots ou online. A pedra quebra a tesoura, a tesoura corta o papel, e o papel embrulha a pedra.",
+    "Cada partida é melhor de três (ou de cinco): os dois jogadores jogam ao mesmo tempo, em segredo, e uma jogada igual é repetida. Vença a partida e você enfrenta outro vencedor na rodada seguinte; o último que restar é o campeão. Com um número ímpar de jogadores, alguns começam passando direto.",
+    "Parece pura sorte, mas as pessoas caem em padrões: uma jogada favorita, ou a mesma jogada depois de uma vitória. Online, cada jogada fica no nosso servidor até que as duas cheguem, então ninguém pode esperar para ver a sua."
   ],
   "howToPlay": [
-    "Choose best of three or five, then Play vs bots, Play on this device, or create a room.",
-    "When your match is on, tap Rock, Paper or Scissors.",
-    "Your throw stays hidden until your opponent throws; then both are shown and the score changes.",
-    "The same throw is thrown again. First to two wins (three, in best of five) goes through.",
-    "Follow the bracket below: the last one standing is champion."
+    "Escolha melhor de três ou de cinco, depois Jogar contra bots, Jogar neste dispositivo, ou crie uma sala.",
+    "Quando for a sua partida, toque em Pedra, Papel ou Tesoura.",
+    "A sua jogada fica escondida até o adversário jogar; depois as duas aparecem e o placar muda.",
+    "Uma jogada igual é repetida. Quem vencer duas (três, na melhor de cinco) avança.",
+    "Acompanhe a chave abaixo: o último que restar é o campeão."
   ],
   "controls": [
-    "Phones and tablets: tap a throw.",
-    "Mouse: click a throw.",
-    "Keyboard: Tab to a throw; Enter or Space throws it."
+    "Celulares e tablets: toque numa jogada.",
+    "Mouse: clique numa jogada.",
+    "Teclado: Tab até uma jogada; Enter ou Espaço a faz."
   ],
   "tips": [
-    "Mix it up: any pattern you fall into can be read.",
-    "Many players repeat a throw that just won, and switch after a loss.",
-    "Watch the other matches: everyone's throws are shown in the bracket's history.",
-    "Against bots, easy ones throw at random; hard ones look for your habits."
+    "Varie: qualquer padrão em que você cair pode ser lido.",
+    "Muitos jogadores repetem uma jogada que acabou de vencer, e mudam depois de uma derrota.",
+    "Observe as outras partidas: as jogadas de todos aparecem no histórico da chave.",
+    "Contra bots, os fáceis jogam ao acaso; os difíceis procuram os seus hábitos."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O jogo é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Can my opponent see my throw first?",
-      "answer": "No. Online, each throw is held on our server until both players have thrown, then both are shown at once."
+      "question": "O adversário pode ver a minha jogada antes?",
+      "answer": "Não. Online, cada jogada fica no nosso servidor até que os dois jogadores tenham jogado, e então as duas aparecem ao mesmo tempo."
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "The same throw is thrown again, and doesn't count. A match still level after 15 throws goes to whoever has won more, then to the one drawn first."
+      "question": "O que acontece num empate?",
+      "answer": "A jogada é repetida e não conta. Uma partida ainda empatada depois de 15 jogadas fica com quem venceu mais, e depois com quem foi sorteado primeiro."
     },
     {
-      "question": "How many can play?",
-      "answer": "From 2 to 16. With a number that isn't 2, 4, 8 or 16, the first players drawn get a bye into the second round."
+      "question": "Quantos podem jogar?",
+      "answer": "De 2 a 16. Com um número que não seja 2, 4, 8 ou 16, os primeiros jogadores sorteados passam direto para a segunda rodada."
     }
   ],
   "ui": {

@@ -1,54 +1,54 @@
 {
-  "name": "Pássaro Saltitante",
+  "name": "Pássaro saltitante",
   "tagline": "Toque para saltar pelas aberturas. Até onde você voa?",
-  "description": "Jogue Pássaro Saltitante grátis: toque para o passarinho saltar pelas aberturas o máximo que puder, sozinho pelo recorde ou numa corrida com pássaros fantasma.",
+  "description": "Jogue Pássaro saltitante grátis: toque para o passarinho saltar pelas aberturas o máximo que puder, sozinho pelo recorde ou numa corrida com pássaros fantasma.",
   "about": [
-    "Bird Hop is a one-button flight. A small round bird flies steadily forward, gravity pulls it down, and every tap gives it a quick hop upwards. Columns stand in the way, each with a gap, and every gap you fly through scores a point. Touch a column or the ground and the flight is over.",
-    "The gaps start wide and slowly close up as you go, and each one sits at a different height, so the rhythm keeps changing. The trick is small, well-timed hops rather than many: the bird rises quickly and falls faster the longer it drops.",
-    "Fly alone to beat your best, or race up to seven friends online. In a race everyone flies the very same gaps at the same moment, and the other racers appear as see-through ghost birds beside yours, so you can see who's ahead. When everyone has crashed, or the time runs out, the most gaps wins."
+    "Pássaro saltitante é um voo de um botão só. Um passarinho redondo voa sempre para a frente, a gravidade o puxa para baixo, e cada toque dá a ele um pulinho para cima. Colunas atrapalham o caminho, cada uma com uma abertura, e cada abertura que você atravessa vale um ponto. Encoste numa coluna ou no chão e o voo acaba.",
+    "As aberturas começam largas e vão se fechando aos poucos, e cada uma fica numa altura diferente, então o ritmo muda o tempo todo. O segredo são pulinhos pequenos e bem cronometrados, não muitos: o pássaro sobe rápido e cai cada vez mais rápido quanto mais tempo despenca.",
+    "Voe sozinho para bater o seu recorde, ou dispute uma corrida online com até sete amigos. Numa corrida, todos voam pelas mesmas aberturas no mesmo momento, e os outros participantes aparecem como pássaros fantasmas transparentes ao lado do seu, para você ver quem está na frente. Quando todos tiverem batido, ou o tempo acabar, vence quem passou por mais aberturas."
   ],
   "howToPlay": [
-    "Tap the screen, click, or press Space or the Up arrow to hop.",
-    "Alone, your first hop starts the flight. In a race, everyone sets off together.",
-    "Fly through the gaps in the columns: each one scores a point.",
-    "Hitting a column or the ground ends your flight. The sky stops you but doesn't end it.",
-    "In a race, the most gaps wins. Ghost birds show where the other racers are."
+    "Toque na tela, clique ou aperte Espaço ou a seta para cima para pular.",
+    "Sozinho, o seu primeiro pulo começa o voo. Numa corrida, todos saem juntos.",
+    "Voe pelas aberturas das colunas: cada uma vale um ponto.",
+    "Bater numa coluna ou no chão termina o voo. O céu segura você, mas não termina o voo.",
+    "Numa corrida, vence quem passar por mais aberturas. Os pássaros fantasmas mostram onde estão os outros."
   ],
   "controls": [
-    "Phones and tablets: tap anywhere on the game to hop.",
-    "Mouse: click on the game to hop.",
-    "Keyboard: Space, the Up arrow or W hops."
+    "Celulares e tablets: toque em qualquer lugar do jogo para pular.",
+    "Mouse: clique no jogo para pular.",
+    "Teclado: Espaço, a seta para cima ou W pula."
   ],
   "tips": [
-    "Hop a little before you need to: the bird rises for a moment after each hop, then falls faster and faster.",
-    "Aim to pass each gap low and rising rather than high and falling.",
-    "Don't tap too fast: two quick hops shoot the bird into the column above.",
-    "The gaps narrow over the first 30 or so; after that they stay the same size.",
-    "In a race, ignore the ghosts when a gap is close. They can't touch you."
+    "Pule um pouco antes de precisar: o pássaro sobe por um instante depois de cada pulo, e depois cai cada vez mais rápido.",
+    "Tente passar cada abertura embaixo e subindo, e não em cima e caindo.",
+    "Não toque rápido demais: dois pulos seguidos jogam o pássaro na coluna de cima.",
+    "As aberturas estreitam nas primeiras 30 ou mais; depois disso ficam do mesmo tamanho.",
+    "Numa corrida, ignore os fantasmas quando uma abertura estiver perto. Eles não encostam em você."
   ],
   "faq": [
     {
-      "question": "Is Bird Hop free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Pássaro saltitante é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Do the ghost birds get in my way?",
-      "answer": "No. They only show where the other racers are; nothing touches you but the columns and the ground."
+      "question": "Os pássaros fantasmas atrapalham?",
+      "answer": "Não. Eles só mostram onde estão os outros participantes; nada encosta em você além das colunas e do chão."
     },
     {
-      "question": "Is every race the same course?",
-      "answer": "Every racer in one race flies exactly the same gaps. A new race, or a new flight alone, brings new ones."
+      "question": "Toda corrida tem o mesmo percurso?",
+      "answer": "Todos os participantes de uma corrida voam exatamente pelas mesmas aberturas. Uma nova corrida, ou um novo voo sozinho, traz aberturas novas."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the flight waits. In a race the clock keeps running for everyone."
+      "question": "Posso pausar?",
+      "answer": "Sozinho, sim: use o botão de pausa do jogo, ou troque de aba e o voo espera. Numa corrida o relógio continua para todos."
     }
   ],
   "ui": {
     "score": "Pontos",
     "bestLabel": "Recorde",
     "startHint": "Toque, clique ou pressione Espaço para começar",
-    "boardLabel": "Pássaro Saltitante. Pontos: {score}.",
+    "boardLabel": "Pássaro saltitante. Pontos: {score}.",
     "crashed": "Bateu. Pontos: {score}."
   },
   "achievements": {

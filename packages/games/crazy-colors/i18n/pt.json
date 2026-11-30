@@ -1,51 +1,51 @@
 {
   "name": "Crazy Colors",
   "tagline": "Combine a cor ou o símbolo e esvazie a mão primeiro.",
-  "description": "Jogue Crazy Colors grátis no navegador: combine cores e símbolos, jogue curingas e acabe primeiro. Contra bots, num aparelho ou online.",
+  "description": "Jogue Crazy Colors grátis no navegador: combine cores e símbolos, jogue curingas e acabe primeiro. Contra bots, num dispositivo ou online.",
   "about": [
-    "Crazy Colors is kefche's own take on a family of card games played all over the world, the one Crazy Eights belongs to. Everyone starts with seven cards, and the goal is simple: be the first to get rid of all of them. On your turn you play a card that matches the top card of the pile, by colour or by symbol.",
-    "The deck is ours: four colours, each with its own shape, so the cards read just as well for colour-blind players. Each colour has numbers from 1 to 9 and three action cards. Skip passes over the next player, Turn reverses the order of play, and +2 makes the next player draw two cards and miss their turn. Wild cards go on anything and let you name the next colour.",
-    "When you can't play, or would rather not, draw a card: if it fits you may play it at once, or keep it. Play with 2 to 8 players, against bots on three levels, with friends passing one device, or online, where hands are dealt on our server so no one can see yours. Choose 7 cards for a full game or 5 for a quick one."
+    "Crazy Colors é a versão do kefche de uma família de jogos de cartas jogada no mundo todo, a mesma do oito maluco. Todos começam com sete cartas, e o objetivo é simples: ser o primeiro a se livrar de todas. Na sua vez, você joga uma carta que combine com a carta de cima da pilha, pela cor ou pelo símbolo.",
+    "O baralho é nosso: quatro cores, cada uma com a sua forma, para que as cartas fiquem igualmente legíveis para jogadores daltônicos. Cada cor tem números de 1 a 9 e três cartas de ação. Pular passa por cima do próximo jogador, Inverter inverte a ordem do jogo, e +2 faz o próximo jogador comprar duas cartas e perder a vez. Os curingas vão em cima de qualquer carta e deixam você escolher a próxima cor.",
+    "Quando você não pode jogar, ou prefere não jogar, compre uma carta: se ela servir, você pode jogá-la na hora, ou guardá-la. Jogue de 2 a 8 jogadores, contra bots de três níveis, com amigos passando um dispositivo, ou online, onde as mãos são distribuídas no nosso servidor para que ninguém veja a sua. Escolha 7 cartas para uma partida completa ou 5 para uma rápida."
   ],
   "howToPlay": [
-    "Choose 7 or 5 cards a hand, then Play vs bots or Play on this device. One card is turned up to start the pile.",
-    "On your turn, play a card of the same colour or the same symbol as the top card. A Wild goes on anything: then choose the next colour.",
-    "Skip passes over the next player. Turn reverses the order of play (with two players, you go again). +2 makes the next player draw two cards and miss their turn.",
-    "If you can't or don't want to play, tap the pile to draw a card. If it fits, you may play it; otherwise keep it, and your turn ends.",
-    "The first player to play their last card wins."
+    "Escolha 7 ou 5 cartas por mão, depois Jogar contra bots ou Jogar neste dispositivo. Uma carta é virada para começar a pilha.",
+    "Na sua vez, jogue uma carta da mesma cor ou do mesmo símbolo que a carta de cima. Um curinga vai em cima de qualquer carta: depois escolha a próxima cor.",
+    "Pular passa por cima do próximo jogador. Inverter inverte a ordem do jogo (com dois jogadores, você joga de novo). +2 faz o próximo jogador comprar duas cartas e perder a vez.",
+    "Se você não puder ou não quiser jogar, toque no monte para comprar uma carta. Se ela servir, você pode jogá-la; senão, guarde-a, e a sua vez acaba.",
+    "Vence o primeiro jogador a jogar a sua última carta."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Tap the face-down pile to draw.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter to play. Tab reaches the pile and the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Celulares e tablets: toque numa carta para levantá-la e toque de novo para jogá-la, ou arraste-a para cima. Toque no monte virado para baixo para comprar.",
+    "Mouse: clique numa carta para jogá-la.",
+    "Teclado: percorra a sua mão com as setas e aperte Enter para jogar. Tab chega ao monte e aos botões.",
+    "Num só dispositivo, a tela cobre a sua mão entre as vezes: passe o dispositivo, e o próximo jogador toca para ver a dele."
   ],
   "tips": [
-    "Keep your Wilds for when nothing else fits: they always do.",
-    "When you name a colour, choose the one you hold most of.",
-    "Save Skip and +2 for a player who is close to going out.",
-    "Watch how many cards the others hold: a player with one card left is about to win."
+    "Guarde os curingas para quando nada mais servir: eles sempre servem.",
+    "Quando escolher uma cor, escolha a que você mais tem.",
+    "Guarde o Pular e o +2 para um jogador que esteja perto de acabar.",
+    "Fique de olho em quantas cartas os outros têm: um jogador com uma carta só está prestes a vencer."
   ],
   "faq": [
     {
-      "question": "Is Crazy Colors free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Crazy Colors é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Is this Crazy Eights?",
-      "answer": "It belongs to the same family: match the colour or the symbol, and Wild cards change the colour. The deck, the names and the cards are kefche's own."
+      "question": "Isto é o oito maluco?",
+      "answer": "É da mesma família: combine a cor ou o símbolo, e os curingas mudam a cor. O baralho, os nomes e as cartas são do próprio kefche."
     },
     {
-      "question": "Can I draw a card even if I could play?",
-      "answer": "Yes. Drawing is always allowed. If the card you draw fits, you may play it straight away, or keep it."
+      "question": "Posso comprar uma carta mesmo podendo jogar?",
+      "answer": "Sim. Comprar é sempre permitido. Se a carta comprada servir, você pode jogá-la na hora, ou guardá-la."
     },
     {
-      "question": "What happens when the draw pile runs out?",
-      "answer": "The played cards, except the top one, are shuffled to make a new draw pile."
+      "question": "O que acontece quando o monte de compra acaba?",
+      "answer": "As cartas jogadas, menos a de cima, são embaralhadas para formar um novo monte de compra."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and how many cards the others hold."
+      "question": "Os outros jogadores podem ver as minhas cartas online?",
+      "answer": "Não. Online, as cartas são distribuídas no nosso servidor, que envia a cada jogador só a própria mão e quantas cartas os outros têm."
     }
   ],
   "ui": {

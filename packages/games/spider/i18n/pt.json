@@ -3,49 +3,49 @@
   "tagline": "Dois baralhos, dez colunas: monte oito sequências do rei ao ás.",
   "description": "Jogue Paciência Spider grátis com 1, 2 ou 4 naipes, desfazer e cartas compactas para o celular. Sozinho contra o relógio ou em corrida online.",
   "about": [
-    "Spider is the solitaire played with two decks: 104 cards in ten columns. The first four columns get six cards and the rest five, only the top card face up, and the other 50 cards wait in the stock. The goal is to build eight complete runs, king down to ace in one suit, which then leave the table.",
-    "You can put any card on a card one rank higher, whatever its suit. But only a run that's all one suit, in order, can be moved together, so mixing suits gets in your way later. Any card or run can go into an empty column. When you're stuck, deal from the stock: one new card on every column, as long as none of them is empty.",
-    "With one suit, Spider is a relaxed game you'll usually win. With two suits it takes thought, and with four it's one of the hardest solitaires there is. Undo takes back your last move. Play alone against the clock, or race friends online on the same deal."
+    "Spider é a paciência jogada com dois baralhos: 104 cartas em dez colunas. As quatro primeiras colunas recebem seis cartas e as outras cinco, só a de cima virada para cima, e as outras 50 cartas esperam no monte. O objetivo é montar oito sequências completas, do rei ao ás num mesmo naipe, que então saem da mesa.",
+    "Você pode pôr qualquer carta sobre uma carta um valor acima, seja qual for o naipe. Mas só uma sequência toda de um naipe, em ordem, pode ser movida junta, então misturar naipes atrapalha você depois. Qualquer carta ou sequência pode ir para uma coluna vazia. Quando travar, distribua do monte: uma carta nova em cada coluna, desde que nenhuma esteja vazia.",
+    "Com um naipe, o Spider é um jogo tranquilo que você normalmente vence. Com dois naipes, pede reflexão, e com quatro é uma das paciências mais difíceis que existem. Desfazer volta a sua última jogada. Jogue sozinho contra o relógio, ou dispute uma corrida online com amigos no mesmo jogo."
   ],
   "howToPlay": [
-    "Choose 1, 2 or 4 suits.",
-    "Put a card on one a rank higher, of any suit. Move several cards together only when they're one suit in order.",
-    "Any card or run can go into an empty column.",
-    "Tap the stock to deal one card onto each column (no column may be empty).",
-    "A run from king to ace in one suit leaves the table. Clear eight runs to win."
+    "Escolha 1, 2 ou 4 naipes.",
+    "Ponha uma carta sobre outra um valor acima, de qualquer naipe. Mova várias cartas juntas só quando forem de um naipe e estiverem em ordem.",
+    "Qualquer carta ou sequência pode ir para uma coluna vazia.",
+    "Toque no monte para distribuir uma carta em cada coluna (nenhuma coluna pode estar vazia).",
+    "Uma sequência do rei ao ás num mesmo naipe sai da mesa. Complete oito sequências para vencer."
   ],
   "controls": [
-    "Phones and tablets: tap a card to pick up the run from it, then tap the column it goes on. Tap a picked card again to send it to the best column.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the cards and the stock; Enter picks up and puts down.",
-    "Undo takes back a move (not in races). New game goes back to the choices."
+    "Celulares e tablets: toque numa carta para pegar a sequência a partir dela, depois toque na coluna de destino. Toque de novo numa carta pegada para mandá-la à melhor coluna.",
+    "Mouse: o mesmo, com cliques.",
+    "Teclado: Tab passa pelas cartas e pelo monte; Enter pega e coloca.",
+    "Desfazer volta uma jogada (não nas corridas). Novo jogo volta às escolhas."
   ],
   "tips": [
-    "Build in one suit whenever you can: a mixed run can't be moved as a whole.",
-    "An empty column is your most valuable space: use it to rearrange, not to park a single card.",
-    "Turn up face-down cards early, before the stock runs out.",
-    "Deal only when you've done what you can: every deal covers all ten columns."
+    "Monte num naipe só sempre que puder: uma sequência misturada não pode ser movida inteira.",
+    "Uma coluna vazia é o seu espaço mais valioso: use-a para reorganizar, não para estacionar uma carta sozinha.",
+    "Vire cedo as cartas viradas para baixo, antes que o monte acabe.",
+    "Só distribua quando tiver feito o que podia: cada distribuição cobre as dez colunas."
   ],
   "faq": [
     {
-      "question": "Is Spider free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O Spider é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "How many suits should I choose?",
-      "answer": "One suit for a relaxed game, two for a challenge, four for one of the hardest solitaires there is."
+      "question": "Quantos naipes devo escolher?",
+      "answer": "Um naipe para um jogo tranquilo, dois para um desafio, quatro para uma das paciências mais difíceis que existem."
     },
     {
-      "question": "Why can't I deal?",
-      "answer": "Every column needs at least one card before you deal from the stock."
+      "question": "Por que não consigo distribuir?",
+      "answer": "Cada coluna precisa ter pelo menos uma carta antes de você distribuir do monte."
     },
     {
-      "question": "Why is there no undo in races?",
-      "answer": "Undo could show a face-down card and hide it again, which wouldn't be fair when racing on the same deal."
+      "question": "Por que não há desfazer nas corridas?",
+      "answer": "Desfazer poderia mostrar uma carta virada para baixo e escondê-la de novo, o que não seria justo numa corrida com o mesmo jogo."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same deal and the same suits; the fastest to clear the table takes first place."
+      "question": "Como funcionam as corridas?",
+      "answer": "Todos na sala recebem o mesmo jogo e os mesmos naipes; quem limpar a mesa mais rápido fica em primeiro."
     }
   ],
   "ui": {

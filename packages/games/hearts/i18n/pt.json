@@ -1,52 +1,52 @@
 {
   "name": "Copas",
   "tagline": "Fuja das copas e da dama de espadas, ou acerte a lua.",
-  "description": "Jogue Copas grátis no navegador: passe três cartas, fuja das copas e da dama de espadas ou acerte a lua. Contra bots, num aparelho ou online.",
+  "description": "Jogue Copas grátis no navegador: passe três cartas, fuja das copas e da dama de espadas ou acerte a lua. Contra bots, num dispositivo ou online.",
   "about": [
-    "Hearts is a classic card game for four players in which you want to take as few points as possible. Each player gets 13 cards. Before each hand, everyone passes three cards: to the left, then to the right, then across the table, and every fourth hand nobody passes.",
-    "The player holding the two of clubs leads the first trick. Everyone must follow suit if they can; otherwise they may play any card. The highest card of the suit led wins the trick and leads the next. Every heart you take is worth one point and the queen of spades is worth thirteen. Hearts can't be led until someone has played one, and nobody may throw points on the very first trick.",
-    "If you take every heart and the queen of spades, you shoot the moon: you score nothing and everyone else gets 26. The game ends when someone reaches 100 points (or 50 for a quicker game), and the lowest score wins. Play against bots on three levels, with friends on one device, or online, where the cards are dealt on our server so nobody can see anyone else's hand."
+    "Copas é um clássico jogo de cartas para quatro jogadores em que você quer pegar o mínimo de pontos possível. Cada jogador recebe 13 cartas. Antes de cada mão, todos passam três cartas: para a esquerda, depois para a direita, depois para a frente, e a cada quarta mão ninguém passa.",
+    "Quem tem o dois de paus abre a primeira vaza. Todos precisam seguir o naipe se puderem; senão, podem jogar qualquer carta. A carta mais alta do naipe pedido ganha a vaza e abre a seguinte. Cada carta de copas que você pega vale um ponto e a dama de espadas vale treze. Não se pode abrir com copas até que alguém tenha jogado uma, e ninguém pode jogar pontos na primeiríssima vaza.",
+    "Se você pegar todas as copas e a dama de espadas, você dá o tiro na lua: não marca nada e todos os outros levam 26. A partida termina quando alguém chega a 100 pontos (ou 50 para uma partida mais rápida), e vence a menor pontuação. Jogue contra bots de três níveis, com amigos num dispositivo ou online, onde as cartas são distribuídas no nosso servidor para que ninguém veja a mão dos outros."
   ],
   "howToPlay": [
-    "Choose a game to 100 or 50, then Play vs bots or Play on this device.",
-    "Choose three cards to pass, then tap Pass. The direction changes every hand: left, right, across, then no pass.",
-    "The two of clubs leads the first trick. Follow suit if you can; if you can't, play any card.",
-    "The highest card of the suit led takes the trick. Each heart is 1 point and the queen of spades is 13.",
-    "Hearts can't be led until one has been played, and no points may be played on the first trick if you have another choice.",
-    "Take all 26 points to shoot the moon: everyone else scores 26 instead. When someone reaches the target, the lowest score wins."
+    "Escolha uma partida até 100 ou até 50, depois Jogar contra bots ou Jogar neste dispositivo.",
+    "Escolha três cartas para passar e toque em Passar. A direção muda a cada mão: esquerda, direita, frente, depois sem passe.",
+    "O dois de paus abre a primeira vaza. Siga o naipe se puder; se não puder, jogue qualquer carta.",
+    "A carta mais alta do naipe pedido leva a vaza. Cada copas vale 1 ponto e a dama de espadas 13.",
+    "Não se pode abrir com copas até que uma tenha sido jogada, e nenhum ponto pode ser jogado na primeira vaza se você tiver outra opção.",
+    "Pegue os 26 pontos para dar o tiro na lua: todos os outros marcam 26 no seu lugar. Quando alguém chega à meta, vence a menor pontuação."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. When passing, tap three cards, then Pass.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter. Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Celulares e tablets: toque numa carta para levantá-la e toque de novo para jogá-la, ou arraste-a para cima. Para passar, toque em três cartas e depois em Passar.",
+    "Mouse: clique numa carta para jogá-la.",
+    "Teclado: percorra a sua mão com as setas e aperte Enter. Tab chega aos botões.",
+    "Num só dispositivo, a tela cobre a sua mão entre as vezes: passe o dispositivo, e o próximo jogador toca para ver a dele."
   ],
   "tips": [
-    "Pass the queen of spades, or the ace and king of spades that might be forced to take her.",
-    "Empty a short suit when passing: being void lets you throw away hearts and the queen later.",
-    "Play your highest card under the one winning the trick to get rid of it safely.",
-    "Watch for a player taking every heart: one point given to someone else stops a moon."
+    "Passe a dama de espadas, ou o ás e o rei de espadas, que podem ser forçados a levá-la.",
+    "Esvazie um naipe curto no passe: sem esse naipe, você pode descartar copas e a dama depois.",
+    "Jogue a sua carta mais alta abaixo da que está ganhando a vaza para se livrar dela com segurança.",
+    "Fique de olho num jogador que está pegando todas as copas: um ponto dado a outra pessoa impede o tiro na lua."
   ],
   "faq": [
     {
-      "question": "Is Hearts free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Copas é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "What is shooting the moon?",
-      "answer": "Taking every heart and the queen of spades in one hand. Instead of 26 points for you, everyone else gets 26."
+      "question": "O que é dar o tiro na lua?",
+      "answer": "Pegar todas as copas e a dama de espadas numa mesma mão. Em vez de 26 pontos para você, todos os outros levam 26."
     },
     {
-      "question": "Why can't I lead a heart?",
-      "answer": "Hearts can't be led until a heart has been played on an earlier trick, unless you hold nothing but hearts."
+      "question": "Por que não posso abrir com copas?",
+      "answer": "Não se pode abrir com copas até que uma carta de copas tenha sido jogada numa vaza anterior, a menos que você só tenha copas."
     },
     {
-      "question": "Who wins?",
-      "answer": "When anyone reaches the target score (100, or 50), the game ends and the player with the lowest score wins."
+      "question": "Quem vence?",
+      "answer": "Quando alguém chega à pontuação da meta (100, ou 50), a partida termina e vence o jogador com a menor pontuação."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand, and the cards passed to you only to you."
+      "question": "Os outros jogadores podem ver as minhas cartas online?",
+      "answer": "Não. Online, as cartas são distribuídas no nosso servidor, que envia a cada jogador só a própria mão, e as cartas passadas para você só para você."
     }
   ],
   "ui": {

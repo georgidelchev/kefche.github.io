@@ -1,51 +1,51 @@
 {
-  "name": "Hóquei de Mesa",
+  "name": "Hóquei de mesa",
   "tagline": "Acerte o disco, tabele nas laterais e defenda seu gol.",
   "description": "Jogue hóquei de mesa grátis: mande o disco para o gol rival contra um bot, com um amigo num tablet ou online. Vence quem chegar primeiro a cinco.",
   "about": [
-    "Air Hockey is a fast game on a slippery rink. Each player has a mallet and a goal at their end of the rink; the puck glides between them, bouncing off the boards. Drive your mallet into the puck to send it at your rival's goal, and get back to guard your own. Get the puck into your rival's goal to score; the first to five wins, or seven or ten if you choose.",
-    "The puck really glides and bounces: the harder you strike it, the faster it goes, and a shot off the side boards can come at the goal from an angle the defender doesn't expect. You keep to your own half. If the puck sits in one half for eight seconds, it goes over to the other player, so nobody can just hold it.",
-    "Play against a bot of three strengths, lay a tablet flat between two people with a half each, or play online. Online, the match runs on the server so both players see the same puck, and your own mallet answers your finger at once."
+    "O hóquei de mesa é um jogo rápido numa mesa escorregadia. Cada jogador tem um rebatedor e um gol na sua ponta da mesa; o disco desliza entre eles, batendo nas bordas. Jogue o rebatedor contra o disco para mandá-lo ao gol do rival, e volte para proteger o seu. Ponha o disco no gol do rival para marcar; vence quem fizer cinco primeiro, ou sete ou dez se você escolher.",
+    "O disco desliza e quica de verdade: quanto mais forte você bate, mais rápido ele vai, e um chute nas bordas laterais pode chegar ao gol num ângulo que o defensor não espera. Você fica na sua metade. Se o disco ficar parado numa metade por oito segundos, ele passa para o outro jogador, então ninguém consegue segurá-lo.",
+    "Jogue contra um bot de três níveis, deite um tablet entre duas pessoas com uma metade para cada, ou jogue online. Online, a partida roda no servidor para que os dois vejam o mesmo disco, e o seu rebatedor responde na hora ao seu dedo."
   ],
   "howToPlay": [
-    "Move your mallet with your finger, the mouse held down, or the keys. You keep to your half of the rink.",
-    "Strike the puck into your rival's goal at the far end to score.",
-    "Guard your own goal: stay between the puck and the goal mouth.",
-    "A puck left in one half for eight seconds goes over to the other player.",
-    "The first to five goals wins (or seven or ten, as chosen)."
+    "Mova o rebatedor com o dedo, com o mouse pressionado ou com as teclas. Você fica na sua metade da mesa.",
+    "Bata no disco para mandá-lo ao gol do rival, na outra ponta, e marcar.",
+    "Proteja o seu gol: fique entre o disco e a boca do gol.",
+    "Um disco deixado numa metade por oito segundos passa para o outro jogador.",
+    "Vence quem fizer cinco gols primeiro (ou sete ou dez, conforme escolhido)."
   ],
   "controls": [
-    "Phones and tablets: touch the rink and drag; your mallet follows your finger. Two on one device: each has the half by their goal.",
-    "Mouse: hold the button down on the rink and move.",
-    "Keyboard: W, A, S and D, or the arrows. Two on one device: WASD for the bottom mallet, the arrows for the top."
+    "Celulares e tablets: toque na mesa e arraste; o rebatedor segue o seu dedo. Dois no mesmo dispositivo: cada um fica com a metade do seu gol.",
+    "Mouse: mantenha o botão pressionado na mesa e mova.",
+    "Teclado: W, A, S e D, ou as setas. Dois no mesmo dispositivo: WASD para o rebatedor de baixo, as setas para o de cima."
   ],
   "tips": [
-    "Strike through the puck, not at it: the faster your mallet is moving, the harder the shot.",
-    "Aim off a side board: a banked shot comes at the goal from an angle.",
-    "After a shot, get back in front of your goal.",
-    "Meet a fast puck square on, between it and your goal.",
-    "Don't trap the puck in a corner: you can't strike it from there."
+    "Bata atravessando o disco, não só nele: quanto mais rápido o rebatedor estiver, mais forte o chute.",
+    "Mire numa borda lateral: uma tabela chega ao gol de lado.",
+    "Depois de um chute, volte para a frente do seu gol.",
+    "Receba um disco rápido de frente, entre ele e o seu gol.",
+    "Não prenda o disco num canto: dali você não consegue chutar."
   ],
   "faq": [
     {
-      "question": "Is Air Hockey free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O hóquei de mesa é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Can two people play on one device?",
-      "answer": "Yes. Choose Play on this device and lay a tablet flat between you: each player takes the half by their own goal (or WASD and the arrows on a keyboard)."
+      "question": "Duas pessoas podem jogar no mesmo dispositivo?",
+      "answer": "Sim. Escolha Jogar neste dispositivo e deite um tablet entre vocês: cada jogador fica com a metade do seu próprio gol (ou WASD e as setas num teclado)."
     },
     {
-      "question": "Why did the puck change sides by itself?",
-      "answer": "A puck kept in one half for eight seconds goes over to the other player, as at a real table, so nobody can hold it forever."
+      "question": "Por que o disco mudou de lado sozinho?",
+      "answer": "Um disco mantido numa metade por oito segundos passa para o outro jogador, como numa mesa de verdade, para que ninguém o segure para sempre."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against a bot or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Posso pausar?",
+      "answer": "Contra um bot ou num só dispositivo, sim, com o botão de pausa do jogo. Online a partida continua."
     }
   ],
   "ui": {
-    "rinkLabel": "Hóquei de Mesa. {a} {sa}, {b} {sb}.",
+    "rinkLabel": "Hóquei de mesa. {a} {sa}, {b} {sb}.",
     "scoreSaid": "Gol. {a} {sa}, {b} {sb}.",
     "controlsHint": "Mova com o botão do mouse pressionado, WASD ou as setas.",
     "pointsOption": "Gols para vencer",

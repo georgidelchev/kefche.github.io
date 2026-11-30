@@ -1,56 +1,56 @@
 {
-  "name": "Reflexo Relâmpago",
+  "name": "Reflexo relâmpago",
   "tagline": "Espere o verde e toque. Quão rápidos são seus reflexos?",
-  "description": "Jogue Reflexo Relâmpago grátis: toque assim que o painel ficar verde. Cinco rodadas e sua média em milissegundos, sozinho ou em corrida online.",
+  "description": "Jogue Reflexo relâmpago grátis: toque assim que o painel ficar verde. Cinco rodadas e sua média em milissegundos, sozinho ou em corrida online.",
   "about": [
-    "Reaction Flash measures one thing: how quickly you respond to what you see. The pad in front of you stays dark for a moment, then flashes bright green. Press it the instant it changes. Five rounds, and your score is your average reaction time in milliseconds, so lower is better.",
-    "The wait before the green is different every round, between one and a half and four seconds, so you can't count your way to a good time. Press too early and it's a false start: that round is played again, and three false starts end the game. Anything faster than a tenth of a second counts as a guess, because nobody sees and reacts that quickly.",
-    "Most people react in about a quarter of a second. Race friends online and you'll all get the same waits at the same moment, so the fastest eyes and fingers win. Your time is measured on your own device, from the frame that shows the green to the moment your press arrives."
+    "Reflexo relâmpago mede uma coisa só: o quão rápido você reage ao que vê. O painel à sua frente fica escuro por um momento e depois acende num verde forte. Toque nele no instante em que mudar. Cinco rodadas, e a sua pontuação é o seu tempo médio de reação em milissegundos, então quanto menor, melhor.",
+    "A espera antes do verde muda a cada rodada, entre um segundo e meio e quatro segundos, então não dá para contar até um bom tempo. Toque cedo demais e é uma queimada: a rodada é jogada de novo, e três queimadas terminam o jogo. Qualquer coisa mais rápida que um décimo de segundo conta como chute, porque ninguém vê e reage tão rápido.",
+    "A maioria das pessoas reage em cerca de um quarto de segundo. Dispute uma corrida online com amigos e todos recebem as mesmas esperas no mesmo momento, então vencem os olhos e os dedos mais rápidos. O seu tempo é medido no seu próprio dispositivo, do quadro que mostra o verde até o momento em que o seu toque chega."
   ],
   "howToPlay": [
-    "Press Start. A short break, then the pad goes dark: wait.",
-    "When the pad turns bright green, press it as fast as you can.",
-    "Your reaction time shows, then the next round begins.",
-    "Pressing before the green is a false start: the round is played again. Three false starts end the game.",
-    "After five rounds you get your average, your fastest round and all five times."
+    "Aperte Começar. Uma pequena pausa, e o painel escurece: espere.",
+    "Quando o painel ficar verde forte, toque nele o mais rápido que puder.",
+    "O seu tempo de reação aparece, e depois começa a próxima rodada.",
+    "Tocar antes do verde é queimada: a rodada é jogada de novo. Três queimadas terminam o jogo.",
+    "Depois de cinco rodadas, você recebe a sua média, a sua rodada mais rápida e os cinco tempos."
   ],
   "controls": [
-    "Phones and tablets: tap anywhere on the pad. It reacts the moment your finger touches, not when you lift it.",
-    "Mouse: press the button down on the pad.",
-    "Keyboard: Space or Enter, with the pad focused (it is when a game starts).",
-    "Pause or start again from the bar above the game. Pausing calls off the round in play."
+    "Celulares e tablets: toque em qualquer lugar do painel. Ele reage no instante em que o dedo encosta, não quando você o levanta.",
+    "Mouse: aperte o botão no painel.",
+    "Teclado: Espaço ou Enter, com o painel em foco (ele fica assim quando o jogo começa).",
+    "Pause ou recomece pela barra acima do jogo. Pausar cancela a rodada em andamento."
   ],
   "tips": [
-    "Watch the middle of the pad and keep your finger resting just above it.",
-    "Don't try to guess the timing: the wait is random every round, and early presses cost you a round.",
-    "Play in a quiet moment: you react faster when you're not distracted.",
-    "A screen that refreshes faster can save you a few milliseconds.",
-    "Your best average is kept on this device, so you can see yourself improve."
+    "Olhe para o meio do painel e deixe o dedo descansando logo acima dele.",
+    "Não tente adivinhar o momento: a espera é aleatória a cada rodada, e tocar cedo custa uma rodada.",
+    "Jogue num momento tranquilo: você reage mais rápido quando não está distraído.",
+    "Uma tela que atualiza mais rápido pode poupar alguns milissegundos.",
+    "A sua melhor média fica guardada neste dispositivo, para você ver a sua evolução."
   ],
   "faq": [
     {
-      "question": "Is Reaction Flash free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Reflexo relâmpago é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "What is a good reaction time?",
-      "answer": "Most people average between 200 and 300 milliseconds. Under 200 is very quick."
+      "question": "O que é um bom tempo de reação?",
+      "answer": "A maioria das pessoas tem média entre 200 e 300 milissegundos. Abaixo de 200 é muito rápido."
     },
     {
-      "question": "Why was my press a false start when the pad was already green?",
-      "answer": "A press within a tenth of a second of the green counts as a false start, because no one can see the change and react that fast: it must have been a guess."
+      "question": "Por que o meu toque foi queimada se o painel já estava verde?",
+      "answer": "Um toque em menos de um décimo de segundo depois do verde conta como queimada, porque ninguém consegue ver a mudança e reagir tão rápido: só pode ter sido um chute."
     },
     {
-      "question": "Are the times accurate?",
-      "answer": "Each time runs from the screen frame that shows the green to the moment your touch, click or key arrives, as your device measures it. Different screens and phones add a little delay, so the leaderboard notes that times are measured on each player's device."
+      "question": "Os tempos são precisos?",
+      "answer": "Cada tempo vai do quadro da tela que mostra o verde até o momento em que o seu toque, clique ou tecla chega, medido pelo seu dispositivo. Telas e celulares diferentes acrescentam um pequeno atraso, por isso o ranking avisa que os tempos são medidos no dispositivo de cada jogador."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room plays the same five rounds with the same waits, starting together. The lowest average wins."
+      "question": "Como funcionam as corridas?",
+      "answer": "Todos na sala jogam as mesmas cinco rodadas com as mesmas esperas, começando juntos. Vence a menor média."
     }
   ],
   "ui": {
-    "chooseTitle": "Reflexo Relâmpago",
+    "chooseTitle": "Reflexo relâmpago",
     "start": "Começar",
     "startDetail": "Cinco rodadas",
     "best": "Melhor: {ms} ms",

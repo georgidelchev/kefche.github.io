@@ -3,46 +3,46 @@
   "tagline": "Preencha a grade pelas pistas e revele uma imagem escondida.",
   "description": "Jogue nonograma grátis: preencha casas pelas pistas de linhas e colunas para revelar uma imagem, de 5 × 5 a 15 × 15, todas resolvíveis por lógica.",
   "about": [
-    "A nonogram is a picture puzzle solved by logic. Each row and each column has a clue: the lengths of the runs of filled cells in that line, in order. A clue of 3 1 means a run of three filled cells, then at least one empty cell, then a single filled cell. Work out which cells are filled, and a picture appears.",
-    "Every puzzle here is generated for you and checked so that it has exactly one answer, reachable by logic alone, one line at a time. You never need to guess. The sizes go from a quick 5 × 5 to a long 15 × 15.",
-    "Mark cells you know are empty with a cross; crosses are only notes and don't count. Play alone to beat your best time, or race friends online on the same puzzle."
+    "Um nonograma é uma imagem para descobrir com lógica. Cada linha e cada coluna tem uma pista: o comprimento dos blocos de casas preenchidas daquela linha, em ordem. Uma pista 3 1 quer dizer um bloco de três casas preenchidas, depois pelo menos uma casa vazia, depois uma única casa preenchida. Descubra quais casas estão preenchidas e uma imagem aparece.",
+    "Cada nonograma aqui é gerado para você e conferido para ter exatamente uma resposta, alcançável só com lógica, uma linha por vez. Você nunca precisa chutar. Os tamanhos vão de um rápido 5 × 5 a um longo 15 × 15.",
+    "Marque com um X as casas que você sabe que estão vazias; os X são só anotações e não contam. Jogue sozinho para bater o seu melhor tempo, ou dispute uma corrida online com amigos no mesmo nonograma."
   ],
   "howToPlay": [
-    "Choose a size. The clock starts with the puzzle.",
-    "Read the clues: the numbers beside each row and above each column are the runs of filled cells in that line, in order, separated by at least one empty cell.",
-    "Fill the cells that must be filled. Switch to Cross to mark cells that must be empty.",
-    "A clue dims when its line matches it.",
-    "The puzzle is solved when the filled cells match the picture exactly."
+    "Escolha um tamanho. O relógio começa com o nonograma.",
+    "Leia as pistas: os números ao lado de cada linha e acima de cada coluna são os blocos de casas preenchidas daquela linha, em ordem, separados por pelo menos uma casa vazia.",
+    "Preencha as casas que precisam ser preenchidas. Passe para Marcar X para marcar as casas que precisam ficar vazias.",
+    "Uma pista fica esmaecida quando a linha corresponde a ela.",
+    "O nonograma está resolvido quando as casas preenchidas correspondem exatamente à imagem."
   ],
   "controls": [
-    "Phones and tablets: tap a cell to fill it, or switch to Cross first; tap again to clear.",
-    "Mouse: click to fill, or switch to Cross.",
-    "Keyboard: move with the arrow keys, press Enter or Space to fill, and X to cross.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Celulares e tablets: toque numa casa para preenchê-la, ou passe antes para Marcar X; toque de novo para limpar.",
+    "Mouse: clique para preencher, ou passe para Marcar X.",
+    "Teclado: mova-se com as setas, aperte Enter ou Espaço para preencher e X para marcar.",
+    "Pause ou comece um novo nonograma pela barra acima do jogo."
   ],
   "tips": [
-    "Start with big runs: in a line of 10, a run of 7 must cover the middle four cells wherever it sits.",
-    "A clue of 0 means the whole line is empty: cross it out.",
-    "When the runs plus their gaps fill a line exactly, the whole line is known.",
-    "Cross cells you've ruled out. Crosses at the edges often fix where a run can start.",
-    "Switch between rows and columns: each new cell gives the crossing line more to work with."
+    "Comece pelos blocos grandes: numa linha de 10, um bloco de 7 cobre as quatro casas do meio, esteja onde estiver.",
+    "Uma pista 0 quer dizer que a linha inteira está vazia: marque-a toda com X.",
+    "Quando os blocos com os espaços entre eles preenchem exatamente uma linha, a linha inteira é conhecida.",
+    "Marque com X as casas descartadas. Os X nas pontas muitas vezes fixam onde um bloco pode começar.",
+    "Alterne entre linhas e colunas: cada casa nova dá mais informação à linha que a cruza."
   ],
   "faq": [
     {
-      "question": "Is Nonogram free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O nonograma é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Do I ever have to guess?",
-      "answer": "No. Every puzzle is checked to be solvable one line at a time, by logic alone."
+      "question": "Vou precisar chutar algum dia?",
+      "answer": "Não. Cada nonograma é conferido para ser resolvido uma linha por vez, só com lógica."
     },
     {
-      "question": "Do crosses count?",
-      "answer": "No. Crosses are notes for cells you know are empty. Only the filled cells have to match the picture."
+      "question": "Os X contam?",
+      "answer": "Não. Os X são anotações para as casas que você sabe que estão vazias. Só as casas preenchidas precisam corresponder à imagem."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same puzzle at the same moment, and the first to finish the picture wins."
+      "question": "Como funcionam as corridas?",
+      "answer": "Todos na sala recebem o mesmo nonograma no mesmo momento, e vence quem completar a imagem primeiro."
     }
   ],
   "ui": {

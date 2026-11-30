@@ -1,55 +1,55 @@
 {
-  "name": "Frenesi de Toques",
+  "name": "Frenesi de toques",
   "tagline": "Quantos toques cabem em cinco segundos?",
-  "description": "Jogue Frenesi de Toques grátis: toque o mais rápido que puder por cinco segundos. Com dois dedos, pelo seu recorde ou em corrida online.",
+  "description": "Jogue Frenesi de toques grátis: toque o mais rápido que puder por cinco segundos. Com dois dedos, pelo seu recorde ou em corrida online.",
   "about": [
-    "Tap Frenzy is five seconds of pure speed. Your first tap starts the clock, and every tap after it adds one to your count until the time runs out. That's the whole game: how many times can you tap in five seconds?",
-    "It's harder to keep up than it sounds. Most people manage six or seven taps a second at the start and slow down as their hand tires, so the trick is a relaxed, steady rhythm. On a phone you can use two fingers, alternating, which is usually faster than one.",
-    "The game is fair about speed: taps closer together than a twentieth of a second don't count, and tapping so perfectly evenly that only a machine could do it voids the run. Your best is kept on this device, and you can race friends online to see whose fingers are quickest."
+    "Frenesi de toques são cinco segundos de velocidade pura. O seu primeiro toque inicia o relógio, e cada toque depois dele soma um à sua contagem até o tempo acabar. É o jogo todo: quantas vezes você consegue tocar em cinco segundos?",
+    "Manter o ritmo é mais difícil do que parece. A maioria das pessoas faz seis ou sete toques por segundo no começo e desacelera quando a mão cansa, então o segredo é um ritmo relaxado e constante. No celular, você pode usar dois dedos alternados, o que costuma ser mais rápido do que um.",
+    "O jogo é justo com a velocidade: toques com menos de um vigésimo de segundo de intervalo não contam, e tocar com uma regularidade tão perfeita que só uma máquina conseguiria anula a tentativa. O seu recorde fica guardado neste dispositivo, e você pode disputar corridas online com amigos para ver quem tem os dedos mais rápidos."
   ],
   "howToPlay": [
-    "Press Start, then tap the big pad. Your first tap starts five seconds.",
-    "Keep tapping as fast as you can until the bar runs out.",
-    "Every tap counts one, unless it comes less than a twentieth of a second after the last.",
-    "When time is up you see your taps and your taps per second."
+    "Aperte Começar e toque no painel grande. O seu primeiro toque inicia os cinco segundos.",
+    "Continue tocando o mais rápido que puder até a barra acabar.",
+    "Cada toque conta um, a menos que venha menos de um vigésimo de segundo depois do anterior.",
+    "Quando o tempo acaba, você vê os seus toques e os seus toques por segundo."
   ],
   "controls": [
-    "Phones and tablets: tap the pad. Two fingers, one after the other, both count.",
-    "Mouse: click the pad. Each press counts as it goes down.",
-    "Keyboard: press Space or Enter again and again (holding a key down doesn't repeat).",
-    "Pause or start again from the bar above the game. Pausing calls off the run in play."
+    "Celulares e tablets: toque no painel. Dois dedos, um depois do outro, contam os dois.",
+    "Mouse: clique no painel. Cada clique conta quando o botão desce.",
+    "Teclado: aperte Espaço ou Enter várias vezes (segurar a tecla não repete).",
+    "Pause ou recomece pela barra acima do jogo. Pausar cancela a tentativa em andamento."
   ],
   "tips": [
-    "Use two fingers and alternate them: it's faster than one finger.",
-    "Stay relaxed. A tense hand tires before the five seconds are up.",
-    "Tap close to the screen with small movements rather than lifting your finger high.",
-    "Rest your phone on a table so it doesn't move as you tap.",
-    "Your first tap starts the clock, so get comfortable before you begin."
+    "Use dois dedos alternados: é mais rápido do que um dedo só.",
+    "Fique relaxado. Uma mão tensa cansa antes dos cinco segundos acabarem.",
+    "Toque perto da tela com movimentos pequenos em vez de levantar muito o dedo.",
+    "Apoie o celular numa mesa para ele não se mexer enquanto você toca.",
+    "O seu primeiro toque inicia o relógio, então se ajeite bem antes de começar."
   ],
   "faq": [
     {
-      "question": "Is Tap Frenzy free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Frenesi de toques é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 30 to 40 taps in five seconds is typical. Over 50 is very fast, usually with two fingers."
+      "question": "O que é uma boa pontuação?",
+      "answer": "De 30 a 40 toques em cinco segundos é o normal. Mais de 50 é muito rápido, normalmente com dois dedos."
     },
     {
-      "question": "Why didn't some taps count?",
-      "answer": "Taps less than a twentieth of a second after the one before don't count, because no finger moves that fast: they're usually a bounce or a double touch."
+      "question": "Por que alguns toques não contaram?",
+      "answer": "Toques com menos de um vigésimo de segundo depois do anterior não contam, porque nenhum dedo é tão rápido: normalmente é um repique ou um toque duplo."
     },
     {
-      "question": "Why was my run not counted?",
-      "answer": "If twenty or more taps are spaced so evenly that they vary by less than three thousandths of a second, the game treats it as an autoclicker. No person taps that steadily."
+      "question": "Por que a minha tentativa não contou?",
+      "answer": "Se vinte ou mais toques tiverem intervalos tão regulares que variam menos de três milésimos de segundo, o jogo os trata como um clique automático. Ninguém toca com tanta regularidade."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room has five seconds from their own first tap. The most taps wins."
+      "question": "Como funcionam as corridas?",
+      "answer": "Cada um na sala tem cinco segundos a partir do próprio primeiro toque. Vence quem fizer mais toques."
     }
   ],
   "ui": {
-    "chooseTitle": "Frenesi de Toques",
+    "chooseTitle": "Frenesi de toques",
     "start": "Começar",
     "startDetail": "Cinco segundos",
     "best": "Melhor: {taps} toques",

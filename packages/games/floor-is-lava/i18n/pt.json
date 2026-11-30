@@ -1,51 +1,51 @@
 {
-  "name": "O Chão É Lava",
+  "name": "O chão é lava",
   "tagline": "Não pare: cada ladrilho em que você fica desmorona na lava.",
   "description": "Jogue grátis: um chão de ladrilhos que desmoronam na lava, de 2 a 8 jogadores; não pare, pule os buracos e seja o último de pé.",
   "about": [
-    "Floor Is Lava is a floor of stone tiles over glowing lava. Every tile wears as you stand on it: stay too long and it cracks, and a moment later it drops into the lava. Run across it quickly and it holds. As time goes on, tiles start cracking by themselves too, so the floor keeps shrinking.",
-    "If there's nothing under you, you fall. A jump carries you over a gap (one tile wide or so), but you can't jump again straight away. Players bump into each other, so mind the edges when others are near.",
-    "Two to eight play, each for themselves, against bots, two on one device, or online. The last one standing wins; if more than one is still standing after two and a half minutes, they share first place."
+    "O chão é lava é um piso de ladrilhos de pedra sobre lava brilhante. Cada ladrilho se desgasta enquanto você fica em cima dele: fique demais e ele racha, e um instante depois cai na lava. Corra por ele rápido e ele aguenta. Com o tempo, os ladrilhos também começam a rachar sozinhos, então o chão não para de encolher.",
+    "Se não houver nada embaixo de você, você cai. Um pulo leva você por cima de um buraco (de mais ou menos um ladrilho), mas você não pode pular de novo logo em seguida. Os jogadores se esbarram, então cuidado com as beiradas quando houver outros por perto.",
+    "De dois a oito jogadores, cada um por si, contra bots, dois no mesmo dispositivo ou online. Vence o último que restar; se mais de um continuar de pé depois de dois minutos e meio, eles dividem o primeiro lugar."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to run; the arrows or WASD run too.",
-    "Keep moving: a tile you stand on too long cracks and falls.",
-    "A quick tap, a second finger, Space or Enter jumps, over a gap about a tile wide. Then you wait a moment before the next jump.",
-    "Nothing under you and not in the air: you fall into the lava.",
-    "Be the last one standing."
+    "Mantenha o dedo (ou o mouse) onde você quer correr; as setas ou WASD também correm.",
+    "Não pare: um ladrilho em que você fica tempo demais racha e cai.",
+    "Um toque rápido, um segundo dedo, Espaço ou Enter pula, por cima de um buraco de mais ou menos um ladrilho. Depois você espera um instante até o próximo pulo.",
+    "Sem nada embaixo e sem estar no ar: você cai na lava.",
+    "Seja o último de pé."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to run; tap to jump (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to run, click to jump.",
-    "Keyboard: the arrows or WASD to run, Space or Enter to jump. Two on one device: WASD and Space for one player, the arrows and Enter for the other."
+    "Celulares e tablets: mantenha o dedo onde quer correr; toque para pular (ou use um segundo dedo). Dois no mesmo dispositivo: cada um usa a metade da tela do seu lado.",
+    "Mouse: segure o botão onde quer correr, clique para pular.",
+    "Teclado: as setas ou WASD para correr, Espaço ou Enter para pular. Dois no mesmo dispositivo: WASD e Espaço para um jogador, as setas e Enter para o outro."
   ],
   "tips": [
-    "Stay where the floor is widest, away from the holes.",
-    "Don't trap yourself on an island: keep a way out.",
-    "Save your jump for when you need it.",
-    "A crowded tile wears fast: give the others room, or bump them off.",
-    "Late on, tiles crack by themselves: watch for the red ones."
+    "Fique onde o chão é mais largo, longe dos buracos.",
+    "Não se prenda numa ilha: sempre tenha uma saída.",
+    "Guarde o pulo para quando precisar.",
+    "Um ladrilho lotado se desgasta rápido: dê espaço aos outros, ou empurre-os para fora.",
+    "Mais para o fim, os ladrilhos racham sozinhos: fique de olho nos vermelhos."
   ],
   "faq": [
     {
-      "question": "Is Floor Is Lava free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O chão é lava é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Why did a tile fall when I wasn't on it?",
-      "answer": "After the first fifteen seconds, tiles start cracking by themselves, more and more often. A cracking tile shrinks and shows cracks before it falls."
+      "question": "Por que um ladrilho caiu sem eu estar nele?",
+      "answer": "Depois dos primeiros quinze segundos, os ladrilhos começam a rachar sozinhos, cada vez com mais frequência. Um ladrilho rachando encolhe e mostra rachaduras antes de cair."
     },
     {
-      "question": "How far can I jump?",
-      "answer": "About one tile: a jump lasts half a second and carries you a little faster. Then you wait two seconds before the next."
+      "question": "Até onde consigo pular?",
+      "answer": "Mais ou menos um ladrilho: um pulo dura meio segundo e leva você um pouco mais rápido. Depois você espera dois segundos até o próximo."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Posso pausar?",
+      "answer": "Contra bots ou num só dispositivo, sim, com o botão de pausa do jogo. Online a partida continua."
     }
   ],
   "ui": {
-    "floorLabel": "O Chão É Lava. Faltam {time}. Ainda de pé: {count}.",
+    "floorLabel": "O chão é lava. Faltam {time}. Ainda de pé: {count}.",
     "standingShown": "De pé: {count}",
     "fallSaid": "Caiu: {name}.",
     "controlsHint": "Segure onde quer correr; toque (ou Espaço) para pular. Teclas: setas ou WASD."
@@ -53,11 +53,11 @@
   "achievements": {
     "champion": {
       "name": "Último de pé",
-      "description": "Vença {count, plural, one {# rodada} other {# rodadas}} de O Chão É Lava"
+      "description": "Vença {count, plural, one {# rodada} other {# rodadas}} de O chão é lava"
     },
     "regular": {
       "name": "Frequente",
-      "description": "Jogue {count, plural, one {# rodada} other {# rodadas}} de O Chão É Lava"
+      "description": "Jogue {count, plural, one {# rodada} other {# rodadas}} de O chão é lava"
     }
   },
   "leaderboards": {}

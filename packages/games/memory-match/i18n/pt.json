@@ -3,46 +3,46 @@
   "tagline": "Vire duas cartas de cada vez e encontre todos os pares.",
   "description": "Jogue Memória grátis: encontre os pares entre 12, 20 ou 30 cartas, sozinho contra o relógio, em corrida online ou com amigos e bots.",
   "about": [
-    "Memory Match is the classic game of pairs. The cards lie face down, and every symbol is on exactly two of them. Turn two over: if they match, they stay up; if not, they turn back, and you try to remember where they were.",
-    "Play alone to clear the table in the fewest flips and the least time, or race friends online on the same layout. To play together on one device, pick 2 to 4 players and take turns, or play against bots that remember more of what they've seen at each difficulty.",
-    "There are 12, 20 or 30 cards, with 15 symbols drawn for kefche, each a different shape in a different colour."
+    "Memória é o clássico jogo dos pares. As cartas ficam viradas para baixo, e cada símbolo aparece em exatamente duas delas. Vire duas: se combinarem, ficam viradas para cima; se não, voltam a virar, e você tenta lembrar onde estavam.",
+    "Jogue sozinho para limpar a mesa com o mínimo de viradas e de tempo, ou dispute uma corrida online com amigos na mesma disposição. Para jogar juntos num dispositivo, escolha de 2 a 4 jogadores e joguem um de cada vez, ou jogue contra bots que lembram mais do que viram conforme a dificuldade.",
+    "Há 12, 20 ou 30 cartas, com 15 símbolos desenhados para o kefche, cada um com uma forma e uma cor diferentes."
   ],
   "howToPlay": [
-    "Choose how many cards. Alone, the clock starts with the first layout.",
-    "Turn a card over, then another.",
-    "A matching pair stays face up. Two cards that don't match show for a moment and turn back.",
-    "Playing together, a player who finds a pair goes again; a miss passes the turn. The most pairs wins.",
-    "Alone, the game ends when every pair is found."
+    "Escolha quantas cartas. Sozinho, o relógio começa com a primeira disposição.",
+    "Vire uma carta, depois outra.",
+    "Um par que combina fica virado para cima. Duas cartas que não combinam aparecem por um instante e voltam a virar.",
+    "Jogando juntos, quem acha um par joga de novo; um erro passa a vez. Vence quem achar mais pares.",
+    "Sozinho, o jogo termina quando todos os pares forem encontrados."
   ],
   "controls": [
-    "Phones and tablets: tap a card to turn it.",
-    "Mouse: click a card.",
-    "Keyboard: move between cards with the arrow keys, and press Enter or Space to turn one.",
-    "Pause or start again from the bar above the game."
+    "Celulares e tablets: toque numa carta para virá-la.",
+    "Mouse: clique numa carta.",
+    "Teclado: passe de carta em carta com as setas e aperte Enter ou Espaço para virar uma.",
+    "Pause ou recomece pela barra acima do jogo."
   ],
   "tips": [
-    "Turn the first card of each go somewhere new, and the second where you think its pair is.",
-    "Work along the rows: a fixed order makes places easier to remember.",
-    "Say the symbols to yourself as they turn: words stick better than pictures.",
-    "Against others, watch their flips too: every card they show is one you know.",
-    "Late in the game few cards are left, so a careful second flip is often a sure pair."
+    "Vire a primeira carta de cada tentativa num lugar novo, e a segunda onde você acha que está o par.",
+    "Percorra as fileiras: uma ordem fixa ajuda a lembrar os lugares.",
+    "Diga os símbolos para si mesmo quando virarem: palavras grudam melhor que imagens.",
+    "Contra outros, observe as viradas deles também: cada carta que eles mostram é uma carta que você conhece.",
+    "No fim da partida restam poucas cartas, então uma segunda virada cuidadosa muitas vezes é um par certo."
   ],
   "faq": [
     {
-      "question": "Is Memory Match free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Memória é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Can I play with friends?",
-      "answer": "Yes. Play together on one device with 2 to 4 players, or race friends online on the same layout. To take turns online, play Memory Pairs."
+      "question": "Posso jogar com amigos?",
+      "answer": "Sim. Joguem juntos num dispositivo com 2 a 4 jogadores, ou disputem uma corrida online na mesma disposição. Para jogar um de cada vez online, jogue Pares."
     },
     {
-      "question": "How good are the bots?",
-      "answer": "Easy bots forget most of what they see, medium bots remember more, and hard bots remember nearly every card."
+      "question": "Qual é o nível dos bots?",
+      "answer": "Os bots fáceis esquecem quase tudo o que veem, os médios lembram mais, e os difíceis lembram de quase todas as cartas."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same layout at the same moment, and the first to find every pair wins."
+      "question": "Como funcionam as corridas?",
+      "answer": "Todos na sala recebem a mesma disposição no mesmo momento, e vence quem achar todos os pares primeiro."
     }
   ],
   "ui": {

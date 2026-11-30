@@ -1,51 +1,51 @@
 {
-  "name": "Atravesse o Rio",
+  "name": "Atravesse o rio",
   "tagline": "Pule entre o trânsito e atravesse em troncos até as enseadas da outra margem.",
   "description": "Jogue grátis: pule uma estrada movimentada e atravesse o rio em troncos à deriva até as enseadas da outra margem, sozinho ou com amigos ou bots.",
   "about": [
-    "River Cross is a road and a river between you and home. Hop lane by lane across the traffic, rest on the bank in the middle, then cross the river on the drifting logs: stand on a log and it carries you along; fall in the water, get caught by a car, or ride a log off the edge, and it costs a life.",
-    "On the far bank are five bays. Land in an empty one to fill it and start again from the near bank; landing anywhere else on that bank costs a life too. Fill all five to clear the level: the next one moves faster, with shorter logs and more cars. Clear three levels to win, or five or eight if you choose.",
-    "Play alone or with up to three more, sharing the lives (three, plus one for each extra player): with bots, two on one device, or online. Every bay anyone fills counts for all of you."
+    "Atravesse o rio: uma estrada e um rio separam você de casa. Pule pista por pista pelo trânsito, descanse na margem do meio, depois atravesse o rio pelos troncos que descem com a correnteza: fique num tronco e ele leva você junto; cair na água, ser pego por um carro ou sair da tela num tronco custa uma vida.",
+    "Na margem de lá há cinco abrigos. Caia num abrigo vazio para ocupá-lo e recomece da margem de cá; cair em qualquer outro ponto dessa margem também custa uma vida. Ocupe os cinco para passar de fase: a próxima é mais rápida, com troncos mais curtos e mais carros. Passe de três fases para vencer, ou cinco ou oito se você escolher.",
+    "Jogue sozinho ou com até mais três, dividindo as vidas (três, mais uma para cada jogador a mais): com bots, dois no mesmo dispositivo ou online. Cada abrigo que alguém ocupa conta para todos."
   ],
   "howToPlay": [
-    "Tap to hop forward; swipe to hop left, right or back. Each press of an arrow key is a hop.",
-    "On the road, hop between the cars. In the river, hop from log to log: the water costs a life.",
-    "A log carries you along; don't ride it off the edge.",
-    "Land in an empty bay on the far bank to fill it, then start again from the near bank.",
-    "Fill all five bays to clear the level. Clear the last level to win."
+    "Toque para pular para a frente; deslize para pular para a esquerda, para a direita ou para trás. Cada toque numa seta é um pulo.",
+    "Na estrada, pule entre os carros. No rio, pule de tronco em tronco: a água custa uma vida.",
+    "Um tronco leva você junto; não saia da tela com ele.",
+    "Caia num abrigo vazio na margem de lá para ocupá-lo, e recomece da margem de cá.",
+    "Ocupe os cinco abrigos para passar de fase. Passe da última fase para vencer."
   ],
   "controls": [
-    "Phones and tablets: tap to hop forward, swipe to hop any way. Two on one device: each taps and swipes in the half of the screen on their side.",
-    "Mouse: click to hop forward, drag and let go to hop that way.",
-    "Keyboard: the arrows or WASD, a hop for each press. Two on one device: WASD for one hopper, the arrows for the other."
+    "Celulares e tablets: toque para pular para a frente, deslize para pular em qualquer direção. Dois no mesmo dispositivo: cada um toca e desliza na metade da tela do seu lado.",
+    "Mouse: clique para pular para a frente, arraste e solte para pular nessa direção.",
+    "Teclado: as setas ou WASD, um pulo a cada toque. Dois no mesmo dispositivo: WASD para um, as setas para o outro."
   ],
   "tips": [
-    "Wait for a gap, then hop: one lane at a time.",
-    "On the river, watch where the log is taking you, not just where you are.",
-    "If a log is carrying you away from the bay you want, hop down to a log going the other way.",
-    "Rest on the middle bank before the river.",
-    "Together, aim for different bays."
+    "Espere uma brecha e pule: uma pista por vez.",
+    "No rio, observe para onde o tronco está levando você, não só onde você está.",
+    "Se um tronco estiver afastando você do abrigo que quer, pule para um tronco que vá no outro sentido.",
+    "Descanse na margem do meio antes do rio.",
+    "Juntos, mirem em abrigos diferentes."
   ],
   "faq": [
     {
-      "question": "Is River Cross free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Atravesse o rio é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Why did I lose a life on the far bank?",
-      "answer": "Only the five bays are safe there, and only while empty. Landing beside them, or in a bay already filled, costs a life."
+      "question": "Por que perdi uma vida na margem de lá?",
+      "answer": "Só os cinco abrigos são seguros ali, e só enquanto estão vazios. Cair ao lado deles, ou num abrigo já ocupado, custa uma vida."
     },
     {
-      "question": "Can friends play?",
-      "answer": "Yes, up to four together, sharing the lives and filling the bays for all. On one device two can play; online, open a room. Bots can join too."
+      "question": "Amigos podem jogar?",
+      "answer": "Sim, até quatro juntos, dividindo as vidas e ocupando os abrigos para todos. Num dispositivo, jogam dois; online, abra uma sala. Bots também podem entrar."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "Posso pausar?",
+      "answer": "Sozinho ou num só dispositivo, sim, com o botão de pausa do jogo. Online o jogo continua."
     }
   ],
   "ui": {
-    "riverLabel": "Atravesse o Rio. Fase {level} de {levels}, vidas: {lives}, pontos {score}.",
+    "riverLabel": "Atravesse o rio. Fase {level} de {levels}, vidas: {lives}, pontos {score}.",
     "levelShown": "Fase {level} de {levels}",
     "livesShown": "Vidas: {lives}",
     "levelSaid": "Fase {level} de {levels}.",
@@ -63,7 +63,7 @@
     },
     "regular": {
       "name": "Frequente",
-      "description": "Jogue {count, plural, one {# partida} other {# partidas}} de Atravesse o Rio"
+      "description": "Jogue {count, plural, one {# partida} other {# partidas}} de Atravesse o rio"
     }
   },
   "leaderboards": {}

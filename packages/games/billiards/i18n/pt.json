@@ -1,47 +1,47 @@
 {
   "name": "Bilhar",
   "tagline": "Bola oito: encaçape seu grupo e depois a preta.",
-  "description": "Jogue bilhar grátis no navegador: bola oito com física real das bolas, efeito para frente e para trás, contra bots de três níveis, num aparelho ou online.",
+  "description": "Jogue bilhar grátis no navegador: bola oito com física real das bolas, efeito para frente e para trás, contra bots de três níveis, num dispositivo ou online.",
   "about": [
-    "Billiards is eight-ball pool on a full table in your browser. Aim the cue ball, choose the power and the spin, and shoot. Every ball on the table rolls, collides and bounces off the cushions as real ones do, so a good shot plans where the cue ball stops as well as which ball drops.",
-    "Break the rack, then claim a group: the first ball you pot after the break makes solids (1 to 7) or stripes (9 to 15) yours. Pot every ball of your group and then the black 8 to win. Keep shooting as long as you pot your own balls. Pot the cue ball, miss everything, or hit the other group first, and your opponent gets the cue ball in hand to place anywhere.",
-    "Play against bots of three strengths, pass one device between two, or play a friend online. Alone, practise clearing the whole table with the 8 last in as few shots as you can."
+    "Bilhar é sinuca de bola oito numa mesa completa, no seu navegador. Mire a bola branca, escolha a força e o efeito e dê a tacada. Cada bola da mesa rola, colide e bate nas tabelas como as de verdade, então uma boa tacada planeja onde a branca para, além de qual bola cai.",
+    "Faça a saída e depois conquiste um grupo: a primeira bola que você encaçapa depois da saída torna suas as lisas (1 a 7) ou as listradas (9 a 15). Encaçape todas as bolas do seu grupo e depois a 8 preta para vencer. Continue tacando enquanto encaçapar bolas suas. Encaçape a branca, não acerte nada ou acerte primeiro o outro grupo, e o adversário fica com a bola na mão para colocá-la onde quiser.",
+    "Jogue contra bots de três níveis, passe um dispositivo entre dois, ou jogue online com um amigo. Sozinho, treine limpar a mesa toda, com a 8 por último, no menor número de tacadas."
   ],
   "howToPlay": [
-    "Aim by pointing at the table (or dragging on a touch screen). The dotted line shows where the cue ball meets the first ball and where that ball goes.",
-    "Set the power and the spin, then press Shoot. Follow makes the cue ball run on after a hit, draw brings it back.",
-    "After the break, your first potted ball decides your group: solids or stripes.",
-    "Pot all of your group, then the 8. Potting the 8 early, or with a foul, loses.",
-    "A foul gives the other player the cue ball in hand: tap the table to place it."
+    "Mire apontando para a mesa (ou arrastando numa tela de toque). A linha pontilhada mostra onde a branca encontra a primeira bola e para onde essa bola vai.",
+    "Ajuste a força e o efeito e aperte Tacar. O efeito alto faz a branca seguir depois do choque, o efeito baixo a faz voltar.",
+    "Depois da saída, a primeira bola encaçapada decide o seu grupo: lisas ou listradas.",
+    "Encaçape todo o seu grupo, depois a 8. Encaçapar a 8 antes da hora, ou com falta, perde a partida.",
+    "Uma falta dá ao outro jogador a bola na mão: toque na mesa para colocá-la."
   ],
   "controls": [
-    "Phones and tablets: drag on the table to aim; tap to place the cue ball when it's in hand. Use the sliders for power and spin.",
-    "Mouse: point to aim, click to place the cue ball in hand.",
-    "Keyboard: Tab to the Direction, Power and Spin sliders and use the arrow keys, then Tab to Shoot and press Enter or Space."
+    "Celulares e tablets: arraste na mesa para mirar; toque para colocar a branca quando ela estiver na mão. Use os controles deslizantes para força e efeito.",
+    "Mouse: aponte para mirar, clique para colocar a branca na mão.",
+    "Teclado: Tab até os controles Direção, Força e Efeito e use as setas, depois Tab até Tacar e aperte Enter ou Espaço."
   ],
   "tips": [
-    "Aim at the ghost ball: the cue ball has to touch the object ball on the side away from the pocket.",
-    "Thin cuts need more power and send the cue ball off fast; play them gently near a pocket.",
-    "Use draw to stop the cue ball from following an object ball into the pocket.",
-    "With the cue ball in hand, place it for an easy straight shot rather than a hard long one.",
-    "Leave the 8 near a pocket for when your group is cleared."
+    "Mire na bola fantasma: a branca tem que tocar a bola da vez do lado oposto à caçapa.",
+    "Cortes finos pedem mais força e mandam a branca para longe rápido; jogue-os com calma perto de uma caçapa.",
+    "Use efeito baixo para a branca não seguir a bola da vez para dentro da caçapa.",
+    "Com a bola na mão, coloque-a para uma tacada reta e fácil, em vez de uma longa e difícil.",
+    "Deixe a 8 perto de uma caçapa para quando o seu grupo acabar."
   ],
   "faq": [
     {
-      "question": "Is Billiards free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O bilhar é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "What happens if the 8 goes down on the break?",
-      "answer": "It goes back on its spot and play goes on. Potting it any other time before your group is cleared loses the game."
+      "question": "O que acontece se a 8 cair na saída?",
+      "answer": "Ela volta para a sua marca e o jogo continua. Encaçapá-la em qualquer outro momento antes de terminar o seu grupo perde a partida."
     },
     {
-      "question": "What is a foul?",
-      "answer": "Potting the cue ball, hitting no ball at all, or hitting the other player's group (or the 8 too early) first. After a foul, the other player places the cue ball anywhere."
+      "question": "O que é uma falta?",
+      "answer": "Encaçapar a branca, não acertar bola nenhuma, ou acertar primeiro o grupo do outro jogador (ou a 8 cedo demais). Depois de uma falta, o outro jogador coloca a branca onde quiser."
     },
     {
-      "question": "Can I practise alone?",
-      "answer": "Yes. Choose one player and clear the table, with the 8 last. Your score is the number of shots you took."
+      "question": "Posso treinar sozinho?",
+      "answer": "Sim. Escolha um jogador e limpe a mesa, com a 8 por último. A sua pontuação é o número de tacadas que você deu."
     }
   ],
   "ui": {

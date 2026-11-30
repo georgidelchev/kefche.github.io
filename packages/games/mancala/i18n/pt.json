@@ -3,46 +3,46 @@
   "tagline": "Semeie pelo tabuleiro e junte mais sementes no seu depósito.",
   "description": "Jogue mancala grátis no navegador com regras Kalah: semeie, ganhe turnos extras e capture. Contra um bot, com um amigo ou online.",
   "about": [
-    "Mancala is one of the oldest families of board games, played across Africa and Asia for centuries. This version uses Kalah rules, the most common in Europe and America. The board has two rows of six pits, one row for each player, and a large store at each end. Every pit starts with the same number of seeds.",
-    "On your turn you scoop up all the seeds from one of your pits and sow them one at a time into the following holes, counter-clockwise, including your own store but skipping your opponent's. If your last seed lands in your store, you play again. If it lands in an empty pit on your side, you capture it along with every seed in the pit opposite.",
-    "When one player's pits are all empty, the game ends, and the other player adds the seeds left on their side to their store. Whoever has more seeds in their store wins. Here you can choose 3 to 6 seeds a pit, and play against a bot on three levels, with a friend on one device, or online."
+    "A mancala é uma das famílias de jogos de tabuleiro mais antigas, jogada na África e na Ásia há séculos. Esta versão usa as regras do kalah, as mais comuns na Europa e na América. O tabuleiro tem duas fileiras de seis covas, uma para cada jogador, e um depósito grande em cada ponta. Todas as covas começam com o mesmo número de sementes.",
+    "Na sua vez, você pega todas as sementes de uma das suas covas e as semeia uma a uma nas casas seguintes, no sentido anti-horário, incluindo o seu depósito mas pulando o do adversário. Se a última semente cair no seu depósito, você joga de novo. Se ela cair numa cova vazia do seu lado, você a captura junto com todas as sementes da cova em frente.",
+    "Quando as covas de um jogador estiverem todas vazias, a partida termina, e o outro jogador soma ao seu depósito as sementes que restaram do seu lado. Vence quem tiver mais sementes no depósito. Aqui você pode escolher de 3 a 6 sementes por cova, e jogar contra um bot de três níveis, com um amigo num dispositivo ou online."
   ],
   "howToPlay": [
-    "Choose how many seeds go in each pit, then Play vs bots or Play on this device. The first player starts.",
-    "Tap one of your pits that has seeds. They are sown one by one counter-clockwise, into your store but never your opponent's.",
-    "If the last seed lands in your store, take another turn.",
-    "If the last seed lands in an empty pit on your side and the pit opposite has seeds, you capture both into your store.",
-    "When either side is empty, the remaining seeds go to the player whose side they're on. The player with more seeds in their store wins; equal stores are a draw."
+    "Escolha quantas sementes vão em cada cova, depois Jogar contra bots ou Jogar neste dispositivo. O primeiro jogador começa.",
+    "Toque numa das suas covas que tenha sementes. Elas são semeadas uma a uma no sentido anti-horário, no seu depósito mas nunca no do adversário.",
+    "Se a última semente cair no seu depósito, jogue de novo.",
+    "Se a última semente cair numa cova vazia do seu lado e a cova em frente tiver sementes, você captura as duas para o seu depósito.",
+    "Quando um dos lados ficar vazio, as sementes restantes vão para o jogador do lado onde estão. Vence o jogador com mais sementes no depósito; depósitos iguais empatam."
   ],
   "controls": [
-    "Phones and tablets: tap one of your pits to sow it. Your pits are along the bottom; your store is on the right.",
-    "Mouse: click one of your pits.",
-    "Keyboard: move between your pits with the arrow keys and press Enter or Space to sow.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Celulares e tablets: toque numa das suas covas para semeá-la. As suas covas ficam embaixo; o seu depósito fica à direita.",
+    "Mouse: clique numa das suas covas.",
+    "Teclado: passe de cova em cova com as setas e aperte Enter ou Espaço para semear.",
+    "Contra bots, Desfazer volta a sua última jogada e a resposta do bot."
   ],
   "tips": [
-    "Count before you sow: a pit whose seeds end exactly in your store gives you another turn.",
-    "Chain extra turns. Sowing a pit close to your store first often sets up another one.",
-    "Keep an empty pit on your side opposite a full one of your opponent's: it's a capture waiting to happen.",
-    "Watch your opponent's empty pits. Leaving seeds opposite them invites a capture.",
-    "Near the end, keeping seeds on your side can be worth more than sowing them across."
+    "Conte antes de semear: uma cova cujas sementes terminam exatamente no seu depósito dá uma vez a mais.",
+    "Encadeie vezes extras. Semear primeiro uma cova perto do seu depósito muitas vezes prepara outra.",
+    "Mantenha do seu lado uma cova vazia em frente a uma cova cheia do adversário: é uma captura esperando para acontecer.",
+    "Observe as covas vazias do adversário. Deixar sementes em frente a elas convida a uma captura.",
+    "Perto do fim, manter sementes do seu lado pode valer mais do que semeá-las para o outro lado."
   ],
   "faq": [
     {
-      "question": "Is Mancala free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "A mancala é gratuita?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Which rules does this Mancala use?",
-      "answer": "Kalah rules: six pits a side, extra turns for a last seed in your store, and captures from an empty pit of your own when the pit opposite has seeds."
+      "question": "Quais regras esta mancala usa?",
+      "answer": "As regras do kalah: seis covas por lado, vez extra quando a última semente cai no seu depósito, e captura a partir de uma cova vazia sua quando a cova em frente tem sementes."
     },
     {
-      "question": "Do I sow into my opponent's store?",
-      "answer": "No. Seeds go into your own store as they pass it, but your opponent's store is skipped."
+      "question": "Eu semeio no depósito do adversário?",
+      "answer": "Não. As sementes entram no seu próprio depósito quando passam por ele, mas o do adversário é pulado."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy likes extra turns and captures but often plays carelessly. Medium looks a few moves ahead. Hard looks as far ahead as its time allows, extra turns included."
+      "question": "Qual é a força dos bots?",
+      "answer": "O fácil gosta de vezes extras e capturas, mas muitas vezes joga sem cuidado. O médio vê algumas jogadas à frente. O difícil vê tão longe quanto o tempo permite, contando as vezes extras."
     }
   ],
   "ui": {

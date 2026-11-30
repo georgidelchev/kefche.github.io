@@ -1,52 +1,52 @@
 {
   "name": "Espadas",
   "tagline": "Aposte suas vazas com o parceiro: espadas são sempre trunfo.",
-  "description": "Jogue Espadas grátis no navegador: aposte com o parceiro, cumpra o contrato, cuide das sacolas ou vá de nulo. Contra bots, num aparelho ou online.",
+  "description": "Jogue Espadas grátis no navegador: aposte com o parceiro, cumpra o contrato, cuide das sacolas ou vá de nulo. Contra bots, num dispositivo ou online.",
   "about": [
-    "Spades is a partnership trick-taking game for four players: you and the player opposite you are a team. Each player gets 13 cards, and spades are always trumps. Before playing, everyone bids how many tricks they expect to take, and the team's two bids add up to its contract.",
-    "The player to the dealer's left leads the first trick. You must follow the suit led if you can; if you can't, you may play any card, and a spade beats every other suit. Spades can't be led until one has been played on an earlier trick, unless you hold nothing but spades.",
-    "A team that makes its contract scores 10 points for each trick bid and 1 point for each extra trick, called a bag. Ten bags cost 100 points, so bidding too low is risky too. A team that falls short loses 10 points for each trick bid. A player can also bid nil, promising to take no tricks at all: it scores 100 points, or loses 100. The first team to 500 (or 300) wins. Play against bots, with friends on one device, or online, where the cards are dealt on our server."
+    "Espadas é um jogo de vazas em duplas para quatro jogadores: você e o jogador à sua frente são um time. Cada jogador recebe 13 cartas, e espadas é sempre o trunfo. Antes de jogar, todos apostam quantas vazas acham que vão fazer, e as duas apostas do time somam o contrato dele.",
+    "O jogador à esquerda de quem deu as cartas abre a primeira vaza. Você precisa seguir o naipe pedido se puder; se não puder, pode jogar qualquer carta, e uma espada vence todos os outros naipes. Não se pode abrir com espadas até que uma tenha sido jogada numa vaza anterior, a menos que você só tenha espadas.",
+    "Um time que cumpre o contrato marca 10 pontos por vaza apostada e 1 ponto por vaza extra, chamada sacola. Dez sacolas custam 100 pontos, então apostar baixo demais também é arriscado. Um time que não cumpre perde 10 pontos por vaza apostada. Um jogador também pode apostar nulo, prometendo não fazer nenhuma vaza: isso vale 100 pontos, ou tira 100. Vence o primeiro time a 500 (ou 300). Jogue contra bots, com amigos num dispositivo ou online, onde as cartas são distribuídas no nosso servidor."
   ],
   "howToPlay": [
-    "Choose a game to 500 or 300, then Play vs bots or Play on this device. You and the player opposite are a team.",
-    "Bid the number of tricks you expect to take, from 1 to 13, or Nil to take none.",
-    "The player left of the dealer leads. Follow suit if you can; otherwise play any card. A spade beats any other suit.",
-    "Spades can't be led until a spade has been played, unless you hold only spades.",
-    "Making the team's bid scores 10 a trick bid plus 1 a bag; falling short loses 10 a trick bid. Nil scores 100, or loses 100. Every 10 bags cost 100.",
-    "The first team to reach the target wins; a team down to −200 loses."
+    "Escolha uma partida até 500 ou até 300, depois Jogar contra bots ou Jogar neste dispositivo. Você e o jogador à sua frente são um time.",
+    "Aposte o número de vazas que acha que vai fazer, de 1 a 13, ou Nulo para não fazer nenhuma.",
+    "O jogador à esquerda de quem deu abre. Siga o naipe se puder; senão, jogue qualquer carta. Uma espada vence qualquer outro naipe.",
+    "Não se pode abrir com espadas até que uma espada tenha sido jogada, a menos que você só tenha espadas.",
+    "Cumprir a aposta do time vale 10 por vaza apostada mais 1 por sacola; não cumprir tira 10 por vaza apostada. Nulo vale 100, ou tira 100. Cada 10 sacolas custam 100.",
+    "Vence o primeiro time a chegar à meta; um time que cai para −200 perde."
   ],
   "controls": [
-    "Phones and tablets: tap a number to bid. Tap a card to lift it and tap it again to play, or drag it up.",
-    "Mouse: click a number to bid and a card to play it.",
-    "Keyboard: Tab to the bids and press Enter. Move through your hand with the arrow keys and press Enter to play.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Celulares e tablets: toque num número para apostar. Toque numa carta para levantá-la e toque de novo para jogá-la, ou arraste-a para cima.",
+    "Mouse: clique num número para apostar e numa carta para jogá-la.",
+    "Teclado: Tab até as apostas e Enter. Percorra a sua mão com as setas e aperte Enter para jogar.",
+    "Num só dispositivo, a tela cobre a sua mão entre as vezes: passe o dispositivo, e o próximo jogador toca para ver a dele."
   ],
   "tips": [
-    "Count your sure tricks: aces, kings with a guard, and long spades. Bid what you're confident of.",
-    "Bags add up: once your team has made its bid, try not to take extra tricks.",
-    "When your partner bids nil, help: win the tricks they might otherwise be forced to take.",
-    "A short side suit is valuable when you hold spades: you can trump that suit early."
+    "Conte as suas vazas certas: ases, reis protegidos e espadas longas. Aposte no que você tem certeza.",
+    "As sacolas se acumulam: depois que o seu time cumprir a aposta, tente não fazer vazas extras.",
+    "Quando o seu parceiro apostar nulo, ajude: ganhe as vazas que ele poderia ser forçado a levar.",
+    "Um naipe curto é valioso quando você tem espadas: dá para cortar esse naipe cedo."
   ],
   "faq": [
     {
-      "question": "Is Spades free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Espadas é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "What is a bag?",
-      "answer": "A trick taken above the team's bid. Each one scores a point, but every 10 bags cost the team 100 points."
+      "question": "O que é uma sacola?",
+      "answer": "Uma vaza feita acima da aposta do time. Cada uma vale um ponto, mas cada 10 sacolas custam 100 pontos ao time."
     },
     {
-      "question": "How does nil work?",
-      "answer": "A player who bids nil promises to take no tricks: 100 points if they succeed, minus 100 if they don't. Their partner's bid is scored on its own."
+      "question": "Como funciona o nulo?",
+      "answer": "Um jogador que aposta nulo promete não fazer nenhuma vaza: 100 pontos se conseguir, menos 100 se não. A aposta do parceiro é contada à parte."
     },
     {
-      "question": "Is blind nil included?",
-      "answer": "Not yet. Nil is bid after looking at your cards."
+      "question": "O nulo às cegas está incluído?",
+      "answer": "Ainda não. O nulo é apostado depois de olhar as suas cartas."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand. Bids are public, as at a real table."
+      "question": "Os outros jogadores podem ver as minhas cartas online?",
+      "answer": "Não. Online, as cartas são distribuídas no nosso servidor, que envia a cada jogador só a própria mão. As apostas são públicas, como numa mesa de verdade."
     }
   ],
   "ui": {

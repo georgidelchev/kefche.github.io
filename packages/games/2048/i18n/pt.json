@@ -3,44 +3,44 @@
   "tagline": "Deslize, junte e dobre até chegar ao bloco 2048.",
   "description": "Jogue 2048 grátis no navegador: deslize os blocos, junte números iguais e chegue a 2048. No celular, tablet e computador.",
   "about": [
-    "2048 is a sliding puzzle played on a 4 × 4 grid. Every move pushes all tiles as far as they can go in one direction. When two tiles with the same number collide, they merge into one tile worth their sum, and a new 2 or 4 appears in an empty cell.",
-    "The goal is simple to explain and hard to reach: build a single tile with the number 2048. Each merge also adds its value to your score, so even when the board fills up you can keep chasing a better result. Reaching 2048 doesn't end the game; you can keep going for 4096 and beyond.",
-    "The game here runs entirely in your browser. There is nothing to install and no account is needed, and your best score is remembered on this device."
+    "2048 é um quebra-cabeça de deslizar peças numa grade de 4 × 4. Cada jogada empurra todas as peças o máximo possível numa direção. Quando duas peças com o mesmo número se encontram, elas se juntam numa só, que vale a soma das duas, e um novo 2 ou 4 aparece numa casa vazia.",
+    "O objetivo é fácil de explicar e difícil de alcançar: formar uma única peça com o número 2048. Cada junção também soma o seu valor à pontuação, então, mesmo quando a grade enche, você pode continuar buscando um resultado melhor. Chegar a 2048 não encerra o jogo; você pode seguir até 4096 e além.",
+    "Aqui o jogo roda inteiro no seu navegador. Não há nada para instalar nem precisa de conta, e o seu recorde fica guardado neste dispositivo."
   ],
   "howToPlay": [
-    "Swipe on the board, or press an arrow key or W, A, S or D, to slide every tile in that direction.",
-    "Two tiles with the same number that touch during a slide merge into one tile with double the value.",
-    "After every move that changes the board, a new tile (usually a 2, sometimes a 4) appears in an empty cell.",
-    "A tile can only merge once per move: 2, 2, 4 slides into 4, 4, not 8.",
-    "The game ends when the board is full and no slide can merge any tiles."
+    "Deslize o dedo na grade, ou aperte uma seta ou W, A, S ou D, para mover todas as peças nessa direção.",
+    "Duas peças com o mesmo número que se tocam durante o movimento se juntam numa peça com o dobro do valor.",
+    "Depois de cada jogada que muda a grade, uma nova peça (quase sempre um 2, às vezes um 4) aparece numa casa vazia.",
+    "Uma peça só pode se juntar uma vez por jogada: 2, 2, 4 vira 4, 4, e não 8.",
+    "O jogo acaba quando a grade está cheia e nenhum movimento consegue juntar peças."
   ],
   "controls": [
-    "Phones and tablets: swipe up, down, left or right on the board.",
-    "Keyboard: arrow keys or W, A, S, D.",
-    "Undo takes back your last move, once per game."
+    "Celulares e tablets: deslize para cima, para baixo, para a esquerda ou para a direita na grade.",
+    "Teclado: setas ou W, A, S, D.",
+    "Desfazer volta a sua última jogada, uma vez por partida."
   ],
   "tips": [
-    "Pick a corner and keep your biggest tile in it. Most strong games build the large numbers along one edge.",
-    "Avoid the direction that would pull your big tile out of its corner, and use it only when nothing else works.",
-    "Keep the row next to your biggest tile filled and in order, so merges can roll toward the corner like a chain.",
-    "Save the undo for a real mistake late in the game, when one bad tile would end your run."
+    "Escolha um canto e mantenha nele a sua maior peça. A maioria das boas partidas monta os números grandes ao longo de uma borda.",
+    "Evite a direção que tiraria a peça grande do canto, e só use essa direção quando nada mais funcionar.",
+    "Mantenha a fileira ao lado da maior peça cheia e em ordem, para que as junções rolem até o canto como uma corrente.",
+    "Guarde o desfazer para um erro de verdade no fim da partida, quando uma peça ruim acabaria com o seu jogo."
   ],
   "faq": [
     {
-      "question": "Is 2048 free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O 2048 é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "What happens after I reach 2048?",
-      "answer": "You win, and you can choose to keep playing to build 4096, 8192 or more."
+      "question": "O que acontece depois de chegar a 2048?",
+      "answer": "Você vence e pode escolher continuar jogando para formar 4096, 8192 ou mais."
     },
     {
-      "question": "Can I undo a move?",
-      "answer": "Yes, once per game. The undo button takes back your last move."
+      "question": "Posso desfazer uma jogada?",
+      "answer": "Sim, uma vez por partida. O botão desfazer volta a sua última jogada."
     },
     {
-      "question": "Is my best score saved?",
-      "answer": "Yes. Your best score is kept on this device, so it's still there the next time you play here."
+      "question": "Meu recorde fica salvo?",
+      "answer": "Sim. O seu recorde fica guardado neste dispositivo, e continua lá na próxima vez que você jogar aqui."
     }
   ],
   "ui": {

@@ -1,53 +1,53 @@
 {
-  "name": "Pintor de Terreno",
+  "name": "Pintor de terreno",
   "tagline": "Pinte um laço a partir do seu terreno e feche-o para ficar com tudo lá dentro.",
   "description": "Jogue grátis: saia do seu terreno, pinte um laço e feche-o para ficar com a terra lá dentro, e corte rivais cruzando o rasto deles. Online ou a solo.",
   "about": [
-    "Turf Painter is an arena game for everyone at once, on a square of ground seen from above. You start with a small patch of your own. Leave it and you paint a trail behind you; come back onto your ground and the trail, and everything it closes in, becomes yours. The players with the most land rise to the top of the live board.",
-    "Out on the open ground you're at risk: anyone who runs into your trail before you're home cuts you off, and your land is lost. The same goes for you: cross a rival's trail and they're out. Your own trail stops you too, and so does the edge. Hold the sprint button to move faster for a moment, to get home or to catch someone.",
-    "Each life is a game. When you're cut off, you see how much land you held, how many players you cut off and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "Pintor de terreno é um jogo de arena para todo mundo ao mesmo tempo, num quadrado de chão visto de cima. Você começa com um pedacinho de terreno seu. Saia dele e você deixa um rastro de tinta atrás; volte ao seu terreno e o rastro, com tudo o que ele cerca, passa a ser seu. Os jogadores com mais terreno sobem para o topo do placar ao vivo.",
+    "Em campo aberto você corre risco: quem tocar no seu rastro antes de você voltar para casa corta você, e o seu terreno se perde. Vale o mesmo para você: cruze o rastro de um rival e ele está fora. O seu próprio rastro também para você, e a borda também. Segure o botão de sprint para andar mais rápido por um instante, para voltar para casa ou para pegar alguém.",
+    "Cada vida é uma partida. Quando você é cortado, vê quanto terreno tinha, quantos jogadores cortou e quanto tempo durou, e volta num instante. Jogue online numa arena com outras pessoas, ou numa arena solo com bots neste dispositivo. Não precisa de conta: os convidados escolhem um nome e jogam na hora."
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer off your ground to paint a trail, and come back to it to claim the trail and everything it closes in.",
-    "Cross a rival's trail to cut them off; if anyone crosses yours before you're home, you're out.",
-    "Don't run into your own trail or the edge.",
-    "Hold sprint to move faster for a moment; it charges back up.",
-    "When you're out, press Play again for a new life."
+    "Escolha a arena online ou a arena solo.",
+    "Saia do seu terreno para pintar um rastro, e volte a ele para ficar com o rastro e tudo o que ele cerca.",
+    "Cruze o rastro de um rival para cortá-lo; se alguém cruzar o seu antes de você voltar, você está fora.",
+    "Não bata no seu próprio rastro nem na borda.",
+    "Segure o sprint para andar mais rápido por um instante; ele recarrega.",
+    "Quando estiver fora, aperte Jogar de novo para uma nova vida."
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and hold the sprint button. The gear button lets you move the sprint button or switch to left-handed mode.",
-    "Mouse: steer toward the pointer; hold the mouse button to sprint.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to sprint.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so you keep moving."
+    "Celulares e tablets: arraste em qualquer lugar para guiar, e segure o botão de sprint. O botão de engrenagem permite mover o botão de sprint ou passar para o modo canhoto.",
+    "Mouse: guie em direção ao ponteiro; segure o botão do mouse para o sprint.",
+    "Teclado: setas ou W, A, S, D para guiar, e segure Espaço para o sprint.",
+    "Esc abre o menu de pausa. Online, a arena não para, então você continua se movendo."
   ],
   "tips": [
-    "Small loops are safe; big ones claim more but leave you open longer.",
-    "Paint along the edge of your ground, so home is never far.",
-    "Watch the heads near your trail: if one gets close, go home now.",
-    "Sprint to close a loop before a rival reaches your trail, or to catch theirs.",
-    "Claiming a rival's land shrinks them, too: paint into their ground."
+    "Voltas pequenas são seguras; as grandes ganham mais, mas deixam você exposto por mais tempo.",
+    "Pinte ao longo da beirada do seu terreno, para que a casa nunca fique longe.",
+    "Fique de olho nas cabeças perto do seu rastro: se uma chegar perto, volte para casa agora.",
+    "Use o sprint para fechar uma volta antes que um rival chegue ao seu rastro, ou para pegar o dele.",
+    "Tomar o terreno de um rival também o encolhe: pinte dentro do terreno dele."
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the most-land board."
+      "question": "Preciso de conta para jogar online?",
+      "answer": "Não. Os convidados escolhem um nome e jogam na hora. Com uma conta, as suas vidas online também contam para as suas estatísticas, o seu XP e o ranking de mais terreno."
     },
     {
-      "question": "Who are the other players?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "Quem são os outros jogadores?",
+      "answer": "Pessoas jogando online, e bots que mantêm cada arena movimentada. Os bots aparecem marcados no top 10."
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The most land you hold at once in one life in the online arena, in squares. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "O que conta no ranking?",
+      "answer": "O maior terreno que você tem de uma vez numa só vida na arena online, em casas. As vidas solo contam para as suas estatísticas e o seu XP, mas não para o ranking."
     },
     {
-      "question": "Why do other players sometimes seem a little behind?",
-      "answer": "Online, others are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps you in play for five seconds."
+      "question": "Por que os outros jogadores às vezes parecem um pouco atrasados?",
+      "answer": "Online, os outros são desenhados uma fração de segundo no passado, para que o movimento fique suave. Se a sua conexão cair, o jogo se reconecta sozinho e mantém você em jogo por cinco segundos."
     },
     {
-      "question": "Is Turf Painter free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "Pintor de terreno é gratuito?",
+      "answer": "Sim. O kefche é gratuito e não tem anúncios."
     }
   ],
   "ui": {
@@ -62,12 +62,12 @@
     "feedKnockout": "{by} cortou {victim}",
     "feedOut": "{victim} está fora",
     "feedYouTook": "Cortou {victim}",
-    "feedTookYou": "{by} cortou-o",
+    "feedTookYou": "{by} cortou você",
     "feedYouOut": "Está fora",
     "connecting": "Entrando na arena…",
     "reconnecting": "Conexão perdida. Reconectando…",
     "touchHint": "Toque: arraste em qualquer lado para virar, mantenha o botão para acelerar.",
-    "keyboardHint": "Rato e teclado: guie com o ponteiro ou as setas, mantenha o botão do rato ou Espaço para acelerar.",
+    "keyboardHint": "Mouse e teclado: guie com o ponteiro ou as setas; segure o botão do mouse ou Espaço para acelerar.",
     "leftHanded": "Canhoto",
     "leftHandedHint": "O botão de acelerar à esquerda, a guiar com o polegar direito.",
     "moveButton": "Mover o botão de acelerar",

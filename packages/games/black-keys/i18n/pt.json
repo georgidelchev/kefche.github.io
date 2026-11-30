@@ -1,56 +1,56 @@
 {
-  "name": "Teclas Pretas",
+  "name": "Teclas pretas",
   "tagline": "Toque só nas peças pretas enquanto as fileiras descem.",
-  "description": "Jogue Teclas Pretas grátis: toque na peça preta de cada fileira antes que ela escape, cada vez mais rápido. Bata seu recorde ou corra online.",
+  "description": "Jogue Teclas pretas grátis: toque na peça preta de cada fileira antes que ela escape, cada vez mais rápido. Bata seu recorde ou corra online.",
   "about": [
-    "Black Keys is a race against a scrolling board. Rows of four tiles slide down the screen, and each row has exactly one black tile. Tap the black tile in every row, in order, before it slides off the bottom. Tap a white tile, or let a black one get away, and the game is over.",
-    "It starts gently, at two and a half rows a second, and never stops speeding up. After half a minute the rows are coming twice as fast, and your eyes have to read the next few rows ahead while your fingers keep up with the one at the bottom. Your score is the number of black tiles you tapped.",
-    "Every tap is checked against where the rows were at that moment, the same way on your screen and on the server, so scores are fair. Play on a phone with two thumbs, or on a keyboard with D, F, J and K, and race friends online through the very same rows."
+    "Teclas pretas é uma corrida contra uma tela que rola. Fileiras de quatro peças descem pela tela, e cada fileira tem exatamente uma peça preta. Toque na peça preta de cada fileira, em ordem, antes que ela saia por baixo. Toque numa peça branca, ou deixe uma preta escapar, e o jogo acaba.",
+    "Começa devagar, com duas fileiras e meia por segundo, e não para de acelerar. Depois de meio minuto, as fileiras vêm duas vezes mais rápido, e os seus olhos precisam ler as próximas fileiras enquanto os dedos acompanham a de baixo. A sua pontuação é o número de peças pretas que você tocou.",
+    "Cada toque é conferido com a posição das fileiras naquele instante, do mesmo jeito na sua tela e no servidor, então as pontuações são justas. Jogue no celular com os dois polegares, ou no teclado com D, F, J e K, e dispute corridas online com amigos pelas mesmas fileiras."
   ],
   "howToPlay": [
-    "Press Start. Tap the black tile marked Start on the bottom row: the board begins to scroll.",
-    "Keep tapping the black tile in each row, from the bottom up, as the rows slide down.",
-    "Tapping a white tile ends the game, and so does tapping a row out of order.",
-    "If a black tile slides off the bottom before you tap it, the game ends too.",
-    "The board speeds up all the time. Your score is the black tiles you tapped."
+    "Aperte Começar. Toque na peça preta marcada Começar na fileira de baixo: a tela começa a rolar.",
+    "Continue tocando na peça preta de cada fileira, de baixo para cima, enquanto as fileiras descem.",
+    "Tocar numa peça branca termina o jogo, e tocar numa fileira fora de ordem também.",
+    "Se uma peça preta sair por baixo antes que você a toque, o jogo também acaba.",
+    "A tela acelera o tempo todo. A sua pontuação são as peças pretas que você tocou."
   ],
   "controls": [
-    "Phones and tablets: tap the black tiles. Two thumbs, one for each side, work best.",
-    "Mouse: click the black tiles.",
-    "Keyboard: D, F, J and K (or 1, 2, 3 and 4) tap the bottom row's first to fourth column.",
-    "Pause or start again from the bar above the game. Pausing starts the game over."
+    "Celulares e tablets: toque nas peças pretas. Dois polegares, um para cada lado, funcionam melhor.",
+    "Mouse: clique nas peças pretas.",
+    "Teclado: D, F, J e K (ou 1, 2, 3 e 4) tocam da primeira à quarta coluna da fileira de baixo.",
+    "Pause ou recomece pela barra acima do jogo. Pausar recomeça o jogo."
   ],
   "tips": [
-    "Look one or two rows ahead, not at the tile you're tapping.",
-    "Use both hands: left side with one thumb, right side with the other.",
-    "Keep a steady rhythm rather than rushing: a white tile costs everything.",
-    "On a keyboard, rest your fingers on D, F, J and K like home keys.",
-    "The speed only ever goes up, so every early tile is a chance to settle in."
+    "Olhe uma ou duas fileiras à frente, não para a peça que você está tocando.",
+    "Use as duas mãos: o lado esquerdo com um polegar, o direito com o outro.",
+    "Mantenha um ritmo constante em vez de se apressar: uma peça branca custa tudo.",
+    "No teclado, deixe os dedos em D, F, J e K, como na posição básica.",
+    "A velocidade só aumenta, então cada peça do começo é uma chance de pegar o ritmo."
   ],
   "faq": [
     {
-      "question": "Is Black Keys free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Teclas pretas é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Reaching 50 tiles takes concentration; past 100 the rows come very fast. Over 200 is excellent."
+      "question": "O que é uma boa pontuação?",
+      "answer": "Chegar a 50 peças exige concentração; depois de 100, as fileiras vêm muito rápido. Mais de 200 é excelente."
     },
     {
-      "question": "Does it ever end?",
-      "answer": "Only when you tap a white tile or miss a black one. The rows keep coming, faster and faster."
+      "question": "Ele termina algum dia?",
+      "answer": "Só quando você toca numa peça branca ou deixa passar uma preta. As fileiras continuam vindo, cada vez mais rápido."
     },
     {
-      "question": "Why didn't a tap register?",
-      "answer": "Taps on rows you've already played do nothing, and taps less than a twentieth of a second apart don't count."
+      "question": "Por que um toque não foi registrado?",
+      "answer": "Toques em fileiras que você já jogou não fazem nada, e toques com menos de um vigésimo de segundo de intervalo não contam."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same rows, scrolling at the same speeds, from their own first tap. The most tiles wins."
+      "question": "Como funcionam as corridas?",
+      "answer": "Todos na sala recebem as mesmas fileiras, rolando nas mesmas velocidades, a partir do próprio primeiro toque. Vence quem tocar mais peças."
     }
   ],
   "ui": {
-    "chooseTitle": "Teclas Pretas",
+    "chooseTitle": "Teclas pretas",
     "start": "Começar",
     "startDetail": "Sem fim, cada vez mais rápido",
     "best": "Melhor: {n} peças",

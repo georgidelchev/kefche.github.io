@@ -1,47 +1,47 @@
 {
   "name": "Minigolfe",
   "tagline": "Dezoito buracos com curvas, rebatedores, rampas e água.",
-  "description": "Jogue minigolfe grátis no navegador: 18 buracos originais com rampas, rebatedores, areia e água, sozinho contra bots, num aparelho ou online com até oito.",
+  "description": "Jogue minigolfe grátis no navegador: 18 buracos originais com rampas, rebatedores, areia e água, sozinho contra bots, num dispositivo ou online com até oito.",
   "about": [
-    "Mini Golf is a round of putting on kefche's own course of 18 holes. Pull back and let go to putt: the further you pull, the harder the ball goes, and its line is drawn while you aim. The ball rolls, slows, bounces off the rails and posts, and drops in when it reaches the cup gently enough.",
-    "Every hole has its own trick. Round a corner, through a narrow gate, over a bridge with water on both sides, up a ramp that rolls a weak putt back, across a green that leans, or into a funnel that helps you in. Bumpers kick the ball away harder than it came, sand stops it short, and water sends it back to where you putted from, with a stroke added.",
-    "Play the full 18 or the front nine, alone against bots of three strengths, passing one device round, or online with up to eight. Take turns as on a real course, or all putt the same hole at once for a faster round. Fewest strokes wins."
+    "Minigolfe é uma rodada de tacadas no percurso de 18 buracos do próprio kefche. Puxe para trás e solte para tacar: quanto mais longe você puxa, mais forte a bola vai, e a linha dela aparece desenhada enquanto você mira. A bola rola, desacelera, bate nas bordas e nos postes, e cai no buraco quando chega até ele com suavidade.",
+    "Cada buraco tem o seu truque. Contorne uma curva, passe por um portão estreito, atravesse uma ponte com água dos dois lados, suba uma rampa que devolve uma tacada fraca, cruze um green inclinado, ou entre num funil que ajuda você. Os rebatedores mandam a bola de volta mais forte do que ela chegou, a areia a para antes, e a água a devolve para onde você tacou, com uma tacada a mais.",
+    "Jogue os 18 buracos ou os nove primeiros, sozinho contra bots de três níveis, passando um dispositivo de mão em mão, ou online com até oito. Joguem um de cada vez, como num campo de verdade, ou todos o mesmo buraco ao mesmo tempo para uma rodada mais rápida. Vence quem der menos tacadas."
   ],
   "howToPlay": [
-    "Pull back from anywhere on the green and let go: the ball goes the other way, harder the further you pull.",
-    "Or set the direction and power with the sliders and press Putt.",
-    "Hole out in as few strokes as you can. Each hole shows its par, the strokes a good round takes.",
-    "Water sends the ball back to where you putted from, with a stroke added. After six putts the ball is picked up and scores seven.",
-    "After the last hole, the fewest strokes wins."
+    "Puxe para trás de qualquer ponto do green e solte: a bola vai para o outro lado, mais forte quanto mais você puxar.",
+    "Ou ajuste a direção e a força nos controles deslizantes e aperte Tacar.",
+    "Ponha a bola no buraco com o mínimo de tacadas. Cada buraco mostra o seu par, as tacadas de uma boa rodada.",
+    "A água devolve a bola para onde você tacou, com uma tacada a mais. Depois de seis tacadas, a bola é recolhida e você marca sete.",
+    "Depois do último buraco, vence quem tiver menos tacadas."
   ],
   "controls": [
-    "Phones and tablets: press on the green, pull back and let go. Pull back to where you started to cancel.",
-    "Mouse: the same, pressing and dragging.",
-    "Keyboard: Tab to the Direction and Power sliders and use the arrow keys, then Tab to Putt and press Enter or Space."
+    "Celulares e tablets: pressione o green, puxe para trás e solte. Volte ao ponto de partida para cancelar.",
+    "Mouse: o mesmo, pressionando e arrastando.",
+    "Teclado: Tab até os controles Direção e Força e use as setas, depois Tab até Tacar e aperte Enter ou Espaço."
   ],
   "tips": [
-    "Aim to stop the ball just past the cup rather than short: a ball that doesn't reach it never goes in.",
-    "Use the rails: a ball bounces off at the angle it came in, so you can bank it round a corner.",
-    "On a slope, aim uphill of the cup and let the slope bring the ball down to it.",
-    "Over water, give the ball enough to clear it: the bridge is narrower than it looks.",
-    "A hard putt rolls over the cup without dropping. Gentle is good near the hole."
+    "Tente parar a bola logo depois do buraco em vez de antes: uma bola que não chega nunca entra.",
+    "Use as bordas: a bola rebate no mesmo ângulo em que chegou, então você pode contornar uma curva tabelando.",
+    "Numa rampa, mire acima do buraco e deixe a inclinação trazer a bola até ele.",
+    "Sobre a água, dê força suficiente para passar: a ponte é mais estreita do que parece.",
+    "Uma tacada forte demais passa por cima do buraco sem cair. Perto do buraco, suavidade é bom."
   ],
   "faq": [
     {
-      "question": "Is Mini Golf free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O minigolfe é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Can the balls hit each other?",
-      "answer": "No. Each player's ball rolls on its own, so nobody can knock yours away, even when everyone putts at once."
+      "question": "As bolas podem se bater?",
+      "answer": "Não. A bola de cada jogador rola sozinha, então ninguém consegue tirar a sua do lugar, nem quando todos tacam ao mesmo tempo."
     },
     {
-      "question": "What does putting together mean?",
-      "answer": "Everyone plays the same hole at the same time, each at their own pace, and the next hole starts when all are in. It makes a round with many players much quicker."
+      "question": "O que quer dizer jogar todos juntos?",
+      "answer": "Todos jogam o mesmo buraco ao mesmo tempo, cada um no seu ritmo, e o próximo buraco começa quando todas as bolas tiverem entrado. Isso deixa uma rodada com muitos jogadores bem mais rápida."
     },
     {
-      "question": "Why didn't my ball drop?",
-      "answer": "A ball has to reach the cup gently to drop in. One that's going too fast rolls straight over unless it hits the cup dead centre."
+      "question": "Por que a minha bola não caiu?",
+      "answer": "A bola precisa chegar ao buraco com suavidade para cair. Uma bola rápida demais passa direto por cima, a menos que acerte o buraco bem no centro."
     }
   ],
   "ui": {

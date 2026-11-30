@@ -1,46 +1,46 @@
 {
   "name": "Associações",
   "tagline": "Escreva a palavra que todos vão escrever e ganhe a cada coincidência.",
-  "description": "Jogue Associações grátis: de 2 a 8 veem uma palavra e escrevem o que os outros vão escrever, com pontos a cada coincidência. Contra bots, num aparelho ou online.",
+  "description": "Jogue Associações grátis: de 2 a 8 veem uma palavra e escrevem o que os outros vão escrever, com pontos a cada coincidência. Contra bots, num dispositivo ou online.",
   "about": [
-    "Associations is a quick party game of thinking alike, for 2 to 8 players. Each round shows a word, like Beach or Winter, and everyone writes the first word they think the others will write.",
-    "You score a point for every other player who wrote the same word as you: sand and sand match, and so do Ice cream and ice-cream, since case, spaces and accents don't count. Nobody wins by being clever; you win by being in tune.",
-    "Play 5 or 8 rounds; the most points win, and a tie is shared. Online, every answer is held on our server until everyone has written, so nobody can copy."
+    "Associações é um jogo de festa rápido de pensar igual, para 2 a 8 jogadores. Cada rodada mostra uma palavra, como Praia ou Inverno, e todos escrevem a primeira palavra que acham que os outros vão escrever.",
+    "Você ganha um ponto para cada outro jogador que escreveu a mesma palavra: areia e areia combinam, e Guarda-chuva e guarda chuva também, porque maiúsculas, espaços e acentos não contam. Ninguém vence por ser esperto; vence quem está em sintonia.",
+    "Jogue 5 ou 8 rodadas; vence quem fizer mais pontos, e o empate é dividido. Online, cada resposta fica no nosso servidor até que todos tenham escrito, então ninguém consegue copiar."
   ],
   "howToPlay": [
-    "Choose the language of the words and 5 or 8 rounds, then Play vs bots, Play on this device, or create a room.",
-    "Read the word, then write the one you think everyone else will write, and press Send.",
-    "Your word stays hidden until everyone has written; then all are shown.",
-    "You get a point for each other player who wrote the same word.",
-    "After the last round, the most points win."
+    "Escolha o idioma das palavras e 5 ou 8 rodadas, depois Jogar contra bots, Jogar neste dispositivo, ou crie uma sala.",
+    "Leia a palavra, escreva aquela que você acha que todos os outros vão escrever e aperte Enviar.",
+    "A sua palavra fica escondida até que todos tenham escrito; depois todas aparecem.",
+    "Você ganha um ponto para cada outro jogador que escreveu a mesma palavra.",
+    "Depois da última rodada, vence quem tiver mais pontos."
   ],
   "controls": [
-    "Phones and tablets: tap the field, type your word, then Send.",
-    "Mouse and keyboard: type your word and press Enter.",
-    "Letters, digits, spaces, apostrophes and hyphens, up to 24."
+    "Celulares e tablets: toque no campo, digite a palavra e depois Enviar.",
+    "Mouse e teclado: digite a palavra e aperte Enter.",
+    "Letras, números, espaços, apóstrofos e hífens, até 24."
   ],
   "tips": [
-    "Go for the obvious: the most common word is usually the best.",
-    "Watch what the others wrote before: some players think alike.",
-    "One word is safer than two.",
-    "Bots know the most common associations; hard ones go straight for them."
+    "Vá no óbvio: a palavra mais comum costuma ser a melhor.",
+    "Observe o que os outros escreveram antes: alguns jogadores pensam igual.",
+    "Uma palavra é mais segura do que duas.",
+    "Os bots conhecem as associações mais comuns; os difíceis vão direto nelas."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O jogo é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Do spelling and capitals matter?",
-      "answer": "Capitals, spaces, hyphens and accents on Latin letters don't. Spelling does: write the word as the others would."
+      "question": "A ortografia e as maiúsculas importam?",
+      "answer": "Maiúsculas, espaços, hífens e acentos nas letras latinas, não. A ortografia, sim: escreva a palavra como os outros escreveriam."
     },
     {
-      "question": "Which languages are there?",
-      "answer": "English and Bulgarian words for now; more languages are coming."
+      "question": "Quais idiomas existem?",
+      "answer": "Palavras em inglês e búlgaro, por enquanto; outros idiomas estão chegando."
     },
     {
-      "question": "Can others see my word first?",
-      "answer": "No. Online, every answer is held on our server until everyone has written."
+      "question": "Os outros podem ver a minha palavra antes?",
+      "answer": "Não. Online, cada resposta fica no nosso servidor até que todos tenham escrito."
     }
   ],
   "ui": {

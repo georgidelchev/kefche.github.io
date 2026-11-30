@@ -1,55 +1,55 @@
 {
-  "name": "Caça aos Números",
+  "name": "Caça aos números",
   "tagline": "Encontre de 1 a 25 numa grade embaralhada, o mais rápido possível.",
-  "description": "Jogue Caça aos Números grátis: toque nos números de 1 a 25 em ordem numa grade embaralhada. Treine o olhar ou dispute online.",
+  "description": "Jogue Caça aos números grátis: toque nos números de 1 a 25 em ordem numa grade embaralhada. Treine o olhar ou dispute online.",
   "about": [
-    "Number Hunt hides the numbers 1 to 25 in a shuffled five-by-five grid. Find them in order and tap each one: 1, then 2, then 3, all the way to 25. The clock runs from the moment the grid appears until you tap the last number.",
-    "It's a classic exercise for attention and quick eyes, known as a Schulte table. At first you search the whole grid for every number; with practice you start to take in the grid at a glance and your times drop fast. A wrong tap adds a second to your time, so accuracy matters as much as speed.",
-    "Found numbers fade so you can see your progress, and your best time is kept on this device. Race friends online and everyone gets the same grid at the same moment, so the quickest eyes win."
+    "Caça aos números esconde os números de 1 a 25 numa grade embaralhada de cinco por cinco. Ache-os em ordem e toque em cada um: 1, depois 2, depois 3, até o 25. O relógio corre do momento em que a grade aparece até você tocar no último número.",
+    "É um exercício clássico de atenção e olhar rápido, conhecido como tabela de Schulte. No começo, você procura cada número na grade inteira; com a prática, começa a captar a grade num relance e os seus tempos caem rápido. Um toque errado soma um segundo ao seu tempo, então a precisão importa tanto quanto a velocidade.",
+    "Os números encontrados esmaecem para você ver o seu progresso, e o seu melhor tempo fica guardado neste dispositivo. Dispute uma corrida online com amigos e todos recebem a mesma grade no mesmo momento, então vencem os olhos mais rápidos."
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the grid of numbers appears and the clock starts.",
-    "Tap 1, then 2, then 3, and so on up to 25.",
-    "Numbers you've found fade. A wrong tap flashes red and adds one second.",
-    "Your time ends when you tap 25. Lower is better."
+    "Aperte Começar. Depois da contagem 3, 2, 1, a grade de números aparece e o relógio começa.",
+    "Toque no 1, depois no 2, depois no 3, e assim por diante até o 25.",
+    "Os números encontrados esmaecem. Um toque errado pisca em vermelho e soma um segundo.",
+    "O seu tempo para quando você toca no 25. Quanto menor, melhor."
   ],
   "controls": [
-    "Phones and tablets: tap the numbers.",
-    "Mouse: click the numbers.",
-    "Keyboard: move with the arrow keys and press Enter or Space on a number.",
-    "Pause or start again from the bar above the game. Pausing starts the grid over."
+    "Celulares e tablets: toque nos números.",
+    "Mouse: clique nos números.",
+    "Teclado: mova-se com as setas e aperte Enter ou Espaço num número.",
+    "Pause ou recomece pela barra acima do jogo. Pausar recomeça a grade."
   ],
   "tips": [
-    "Keep your eyes near the centre of the grid and use the edges of your vision to spot the next number.",
-    "While tapping one number, already look for the next.",
-    "Don't guess: a wrong tap costs a whole second.",
-    "Play a few rounds in a row; times usually drop quickly at first.",
-    "On a keyboard, it's often faster to tap than to move, so a touch screen or mouse helps."
+    "Mantenha os olhos perto do centro da grade e use a visão periférica para achar o próximo número.",
+    "Enquanto toca num número, já procure o seguinte.",
+    "Não chute: um toque errado custa um segundo inteiro.",
+    "Jogue algumas rodadas seguidas; os tempos costumam cair rápido no começo.",
+    "No teclado, muitas vezes é mais rápido tocar do que se mover, então uma tela de toque ou um mouse ajudam."
   ],
   "faq": [
     {
-      "question": "Is Number Hunt free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Caça aos números é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "What is a good time?",
-      "answer": "Around 25 to 35 seconds is typical at first. Under 15 seconds is very quick."
+      "question": "O que é um bom tempo?",
+      "answer": "De 25 a 35 segundos é o normal no começo. Menos de 15 segundos é muito rápido."
     },
     {
-      "question": "What happens if I tap the wrong number?",
-      "answer": "It flashes red and adds one second to your time. You keep looking for the same number."
+      "question": "O que acontece se eu tocar no número errado?",
+      "answer": "Ele pisca em vermelho e soma um segundo ao seu tempo. Você continua procurando o mesmo número."
     },
     {
-      "question": "Is this a Schulte table?",
-      "answer": "Yes: finding numbers in order on a shuffled grid is the Schulte table, a traditional attention exercise."
+      "question": "Isto é uma tabela de Schulte?",
+      "answer": "Sim: achar números em ordem numa grade embaralhada é a tabela de Schulte, um exercício tradicional de atenção."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid, starting together. The lowest time wins."
+      "question": "Como funcionam as corridas?",
+      "answer": "Todos na sala recebem a mesma grade e começam juntos. Vence o menor tempo."
     }
   ],
   "ui": {
-    "chooseTitle": "Caça aos Números",
+    "chooseTitle": "Caça aos números",
     "start": "Começar",
     "startDetail": "De 1 a 25",
     "best": "Melhor: {time} s",

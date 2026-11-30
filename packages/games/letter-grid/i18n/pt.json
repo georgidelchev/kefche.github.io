@@ -1,52 +1,52 @@
 {
-  "name": "Grade de Letras",
+  "name": "Grade de letras",
   "tagline": "Ligue letras vizinhas em palavras antes que o tempo acabe.",
-  "description": "Jogue Grade de Letras grátis: ache palavras ligando letras vizinhas numa grade 4 × 4 ou 5 × 5 em três minutos. Em inglês ou búlgaro.",
+  "description": "Jogue Grade de letras grátis: ache palavras ligando letras vizinhas numa grade 4 × 4 ou 5 × 5 em três minutos. Em inglês ou búlgaro.",
   "about": [
-    "Letter Grid gives you a square of letters and three minutes. Find words by joining letters that touch: across, up and down, or diagonally, using each square at most once in a word. Every word needs three letters or more and has to be in the game's dictionary.",
-    "Longer words are worth more: three or four letters score one point, five letters two, six letters three, seven letters five, and eight or more eleven. A 5 × 5 grid holds far more words than a 4 × 4, and every grid is checked before you see it to make sure there's plenty to find.",
-    "When the time is up you see your score and the words you could have found. Play in English or Bulgarian, keep your best for each size on this device, or race friends online on the very same grid."
+    "Grade de letras dá a você um quadrado de letras e três minutos. Ache palavras ligando letras que se tocam: na horizontal, na vertical ou na diagonal, usando cada casa no máximo uma vez por palavra. Cada palavra precisa ter três letras ou mais e estar no dicionário do jogo.",
+    "Palavras mais longas valem mais: três ou quatro letras valem um ponto, cinco letras dois, seis letras três, sete letras cinco, e oito ou mais onze. Uma grade de 5 × 5 tem muito mais palavras que uma de 4 × 4, e cada grade é conferida antes de você vê-la, para garantir que haja bastante para achar.",
+    "Quando o tempo acaba, você vê a sua pontuação e as palavras que podia ter achado. Jogue em inglês ou búlgaro, guarde o seu recorde para cada tamanho neste dispositivo, ou dispute uma corrida online com amigos exatamente na mesma grade."
   ],
   "howToPlay": [
-    "Choose a size. The grid appears and three minutes begin.",
-    "Build a word from touching letters: tap them one after another, drag through them, or type it.",
-    "Press Enter to send it. A word counts if it's in the dictionary, has three letters or more, and you haven't found it already.",
-    "Longer words score more, up to eleven points for eight letters or more.",
-    "When time runs out you see your points and words you missed."
+    "Escolha um tamanho. A grade aparece e começam três minutos.",
+    "Forme uma palavra com letras que se tocam: toque nelas uma depois da outra, deslize por elas ou digite.",
+    "Aperte Enter para enviar. Uma palavra conta se estiver no dicionário, tiver três letras ou mais e você ainda não a tiver achado.",
+    "Palavras mais longas valem mais, até onze pontos para oito letras ou mais.",
+    "Quando o tempo acaba, você vê os seus pontos e as palavras que deixou passar."
   ],
   "controls": [
-    "Phones and tablets: tap touching letters one after another, or drag through them; lifting your finger sends the word.",
-    "Mouse: click or drag through the letters.",
-    "Keyboard: type the word (its path lights up), Backspace to take a letter back, Enter to send it.",
-    "Tap the last letter again to send a tapped word. Pause from the bar above; paused time doesn't count."
+    "Celulares e tablets: toque em letras vizinhas uma depois da outra, ou deslize por elas; levantar o dedo envia a palavra.",
+    "Mouse: clique nas letras ou arraste por elas.",
+    "Teclado: digite a palavra (o caminho dela acende), Backspace para tirar uma letra, Enter para enviar.",
+    "Toque de novo na última letra para enviar uma palavra formada com toques. Pause pela barra acima; o tempo em pausa não conta."
   ],
   "tips": [
-    "Look for common pieces first: TH, ING, ER and ED appear in many words.",
-    "Plurals count: if you find a word, try adding S.",
-    "Long words are worth much more, so look for them once the short ones dry up.",
-    "Work around the grid one letter at a time, seeing what words start there.",
-    "The 5 × 5 grid rewards patience: there are often more than two hundred words in it."
+    "Procure primeiro pedaços comuns: em inglês, TH, ING, ER e ED aparecem em muitas palavras.",
+    "Plurais contam: se achar uma palavra, tente acrescentar um S.",
+    "Palavras longas valem muito mais, então procure por elas quando as curtas ficarem escassas.",
+    "Percorra a grade letra por letra, vendo quais palavras começam em cada uma.",
+    "A grade de 5 × 5 recompensa a paciência: muitas vezes há mais de duzentas palavras nela."
   ],
   "faq": [
     {
-      "question": "Is Letter Grid free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Grade de letras é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Can I use a letter twice in one word?",
-      "answer": "Only if it appears twice in the grid: each square can be used once in a word."
+      "question": "Posso usar uma letra duas vezes numa palavra?",
+      "answer": "Só se ela aparecer duas vezes na grade: cada casa só pode ser usada uma vez por palavra."
     },
     {
-      "question": "Do diagonal letters count as touching?",
-      "answer": "Yes. Every square touches up to eight others: across, up and down, and diagonally."
+      "question": "Letras na diagonal se tocam?",
+      "answer": "Sim. Cada casa toca até oito outras: na horizontal, na vertical e na diagonal."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "question": "Em quais idiomas posso jogar?",
+      "answer": "Em inglês e búlgaro, por enquanto. Outros idiomas chegam com os seus dicionários."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid at the same moment. The most points after three minutes wins."
+      "question": "Como funcionam as corridas?",
+      "answer": "Todos na sala recebem a mesma grade no mesmo momento. Vence quem fizer mais pontos em três minutos."
     }
   ],
   "ui": {

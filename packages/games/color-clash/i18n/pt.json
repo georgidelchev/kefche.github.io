@@ -1,56 +1,56 @@
 {
-  "name": "Choque de Cores",
+  "name": "Choque de cores",
   "tagline": "Escolha a cor da tinta, não a palavra. Mais difícil do que parece.",
-  "description": "Jogue Choque de Cores grátis: o teste de Stroop em 30 segundos. Escolha a cor da tinta, não a palavra, sozinho ou em corrida online.",
+  "description": "Jogue Choque de cores grátis: o teste de Stroop em 30 segundos. Escolha a cor da tinta, não a palavra, sozinho ou em corrida online.",
   "about": [
-    "Color Clash is the Stroop test as a game. A colour's name appears, printed in a colour of ink, and your job is to pick the ink, not the word. When the word says RED and it's printed in blue, the right answer is blue. It sounds simple, but reading is so automatic that the word keeps pulling you the wrong way.",
-    "You have thirty seconds. Every right pick scores a point and every wrong one takes a point away, so guessing doesn't pay. A quarter of the time the word and the ink agree, just to keep you honest. Your score is the points you end with.",
-    "The four inks were chosen so that people with every common kind of colour blindness can still tell them apart, and the buttons always show each colour as a swatch with its name, in the same order. Play alone to train your focus, or race friends online through the same words."
+    "Choque de cores é o teste de Stroop em forma de jogo. O nome de uma cor aparece, impresso com uma tinta de outra cor, e a sua tarefa é escolher a tinta, não a palavra. Quando a palavra diz VERMELHO e está impressa em azul, a resposta certa é azul. Parece simples, mas ler é tão automático que a palavra puxa você para o lado errado o tempo todo.",
+    "Você tem trinta segundos. Cada escolha certa vale um ponto e cada errada tira um ponto, então chutar não compensa. Em um quarto das vezes a palavra e a tinta combinam, só para manter você atento. A sua pontuação é o total de pontos no fim.",
+    "As quatro tintas foram escolhidas para que pessoas com todos os tipos comuns de daltonismo ainda consigam diferenciá-las, e os botões sempre mostram cada cor como uma amostra com o nome, na mesma ordem. Jogue sozinho para treinar a concentração, ou dispute uma corrida online com amigos com as mesmas palavras."
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first word appears.",
-    "Look at the colour of the ink the word is printed in.",
-    "Press the button with that colour. Ignore what the word says.",
-    "A right pick scores a point; a wrong one takes a point away.",
-    "After thirty seconds you see your points, right and wrong picks, and accuracy."
+    "Aperte Começar. Depois da contagem 3, 2, 1, a primeira palavra aparece.",
+    "Olhe para a cor da tinta em que a palavra está impressa.",
+    "Aperte o botão dessa cor. Ignore o que a palavra diz.",
+    "Uma escolha certa vale um ponto; uma errada tira um ponto.",
+    "Depois de trinta segundos, você vê os seus pontos, acertos, erros e precisão."
   ],
   "controls": [
-    "Phones and tablets: tap the colour buttons under the word.",
-    "Mouse: click the colour buttons.",
-    "Keyboard: 1, 2, 3 and 4 pick the buttons in order (red, blue, green, yellow).",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "Celulares e tablets: toque nos botões de cor embaixo da palavra.",
+    "Mouse: clique nos botões de cor.",
+    "Teclado: 1, 2, 3 e 4 escolhem os botões em ordem (vermelho, azul, verde, amarelo).",
+    "Pause ou recomece pela barra acima do jogo. Pausar reinicia a rodada."
   ],
   "tips": [
-    "Blur the word slightly in your mind and look at the colour as a patch, not as letters.",
-    "Learn the button order once; then your fingers can go there without looking.",
-    "Don't rush: a wrong pick costs as much as a right one earns.",
-    "On a keyboard, rest four fingers on 1 to 4.",
-    "When word and ink agree, it's not a trick: just answer."
+    "Desfoque um pouco a palavra na mente e olhe para a cor como uma mancha, não como letras.",
+    "Decore a ordem dos botões uma vez; depois os dedos vão até lá sem olhar.",
+    "Não se apresse: uma escolha errada custa o mesmo que uma certa rende.",
+    "No teclado, deixe quatro dedos sobre o 1 a 4.",
+    "Quando a palavra e a tinta combinam, não é pegadinha: é só responder."
   ],
   "faq": [
     {
-      "question": "Is Color Clash free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Choque de cores é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 20 points in thirty seconds is typical. Over 35 means you're reading the ink, not the word."
+      "question": "O que é uma boa pontuação?",
+      "answer": "Uns 20 pontos em trinta segundos é o normal. Mais de 35 quer dizer que você está lendo a tinta, não a palavra."
     },
     {
-      "question": "Can I play if I'm colour-blind?",
-      "answer": "The four inks are from a colour-blind-safe palette and were checked to stay apart for the common kinds of colour blindness. Each button also shows its colour's name."
+      "question": "Posso jogar se tiver daltonismo?",
+      "answer": "As quatro tintas vêm de uma paleta segura para daltônicos e foram conferidas para continuarem distintas nos tipos comuns de daltonismo. Cada botão também mostra o nome da sua cor."
     },
     {
-      "question": "Why didn't a very fast pick count?",
-      "answer": "A pick within a tenth of a second of the word appearing doesn't count, because no one can read the colour and answer that fast."
+      "question": "Por que uma escolha muito rápida não contou?",
+      "answer": "Uma escolha em menos de um décimo de segundo depois que a palavra aparece não conta, porque ninguém consegue ler a cor e responder tão rápido."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same words in the same inks. The most points after thirty seconds wins."
+      "question": "Como funcionam as corridas?",
+      "answer": "Todos na sala recebem as mesmas palavras nas mesmas tintas. Vence quem fizer mais pontos em trinta segundos."
     }
   ],
   "ui": {
-    "chooseTitle": "Choque de Cores",
+    "chooseTitle": "Choque de cores",
     "start": "Começar",
     "startDetail": "Trinta segundos",
     "best": "Melhor: {n} pontos",

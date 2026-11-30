@@ -1,45 +1,45 @@
 {
   "name": "Menor número único",
   "tagline": "Escolha o menor número que ninguém mais escolher: um jogo rápido de adivinhar.",
-  "description": "Jogue Menor número único grátis: de 2 a 10 escolhem em segredo e o menor número único vence a rodada. Contra bots, num aparelho ou online.",
+  "description": "Jogue Menor número único grátis: de 2 a 10 escolhem em segredo e o menor número único vence a rodada. Contra bots, num dispositivo ou online.",
   "about": [
-    "Lowest Unique Number is a quick party game of second-guessing for 2 to 10 players. Each round, everyone picks a number from 1 to 10 at the same time, in secret.",
-    "The lowest number that nobody else picked wins the round. Pick 1 and you win, unless someone else picked 1 too; then both of you are out of that round, and maybe a lone 3 wins. If every number was picked more than once, nobody scores.",
-    "Play 5 or 10 rounds; the most rounds won wins the game, and a tie is shared. Online, every pick is held on our server until all are in, so nobody can wait and see."
+    "Menor número único é um jogo de festa rápido de adivinhar o que os outros pensam, para 2 a 10 jogadores. A cada rodada, todos escolhem em segredo e ao mesmo tempo um número de 1 a 10.",
+    "O menor número que ninguém mais escolheu vence a rodada. Escolha 1 e você vence, a menos que outra pessoa também tenha escolhido 1; aí vocês dois estão fora dessa rodada, e talvez um 3 sozinho vença. Se cada número foi escolhido mais de uma vez, ninguém marca.",
+    "Jogue 5 ou 10 rodadas; vence quem ganhar mais rodadas, e o empate é dividido. Online, cada escolha fica no nosso servidor até que todas tenham chegado, então ninguém pode esperar para ver."
   ],
   "howToPlay": [
-    "Choose 5 or 10 rounds, then Play vs bots, Play on this device, or create a room.",
-    "Each round, tap a number from 1 to 10. Your pick stays hidden until everyone has picked.",
-    "Then all the numbers are shown: the lowest one that only one player picked wins the round.",
-    "After the last round, the most rounds won wins."
+    "Escolha 5 ou 10 rodadas, depois Jogar contra bots, Jogar neste dispositivo, ou crie uma sala.",
+    "A cada rodada, toque num número de 1 a 10. A sua escolha fica escondida até que todos tenham escolhido.",
+    "Depois todos os números aparecem: o menor que só um jogador escolheu vence a rodada.",
+    "Depois da última rodada, vence quem ganhou mais rodadas."
   ],
   "controls": [
-    "Phones and tablets: tap a number.",
-    "Mouse: click a number.",
-    "Keyboard: Tab to a number; Enter or Space picks it."
+    "Celulares e tablets: toque num número.",
+    "Mouse: clique num número.",
+    "Teclado: Tab até um número; Enter ou Espaço o escolhe."
   ],
   "tips": [
-    "1 is tempting, so it's often taken twice.",
-    "With more players, aim a little higher: the low numbers fill up.",
-    "Watch the history: people repeat what worked for them.",
-    "Don't always pick the same way, or you'll be read."
+    "O 1 é tentador, por isso muitas vezes é escolhido duas vezes.",
+    "Com mais jogadores, mire um pouco mais alto: os números baixos lotam.",
+    "Observe o histórico: as pessoas repetem o que deu certo para elas.",
+    "Não escolha sempre do mesmo jeito, senão vão ler você."
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O jogo é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Can others see my number first?",
-      "answer": "No. Online, every pick is held on our server until everyone has picked, then all are shown at once."
+      "question": "Os outros podem ver o meu número antes?",
+      "answer": "Não. Online, cada escolha fica no nosso servidor até que todos tenham escolhido, e então todas aparecem de uma vez."
     },
     {
-      "question": "What if nobody has a unique number?",
-      "answer": "Then nobody scores that round."
+      "question": "E se ninguém tiver um número único?",
+      "answer": "Então ninguém marca nessa rodada."
     },
     {
-      "question": "How do the bots play?",
-      "answer": "Easy ones pick nearly at random; medium ones favour low numbers; hard ones learn how each player picks and play the odds."
+      "question": "Como os bots jogam?",
+      "answer": "Os fáceis escolhem quase ao acaso; os médios preferem números baixos; os difíceis aprendem como cada jogador escolhe e jogam com as probabilidades."
     }
   ],
   "ui": {

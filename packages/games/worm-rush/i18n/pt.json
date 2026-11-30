@@ -3,51 +3,51 @@
   "tagline": "Coma orbes brilhantes, cresça e corte o caminho das outras minhocas.",
   "description": "Jogue Corrida de minhocas grátis no navegador: guie uma minhoca por uma arena brilhante, coma orbes para crescer e corte o caminho dos rivais. Online ou solo contra bots.",
   "about": [
-    "Worm Rush is an arena game for everyone at once. You steer a worm through a round arena full of glowing orbs. Every orb you eat makes the worm longer, and the longest worms rise to the top of the live board. Other players' worms share the arena with yours, and bots join in, so there is always someone to race.",
-    "The worms never stop moving. When a worm's head touches another worm's body, it's out, and its whole body turns into orbs for everyone else to eat. That is the heart of the game: a long worm is strong, but it is also a big meal. Slip in front of a rival, curl around a smaller worm, or keep a careful distance and grow slowly.",
-    "Each life is a game. When you're knocked out, you see how long you grew, how many worms you took out and how long you lasted, and you're back in the arena in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "Corrida de minhocas é um jogo de arena para todo mundo ao mesmo tempo. Você guia uma minhoca por uma arena redonda cheia de orbes brilhantes. Cada orbe que você come deixa a minhoca mais comprida, e as minhocas mais longas sobem para o topo do placar ao vivo. As minhocas dos outros jogadores dividem a arena com a sua, e bots também entram, então sempre há alguém para disputar.",
+    "As minhocas nunca param de se mover. Quando a cabeça de uma minhoca encosta no corpo de outra, ela está fora, e o corpo inteiro vira orbes para os outros comerem. É o coração do jogo: uma minhoca comprida é forte, mas também é um banquete. Passe na frente de um rival, enrole-se em volta de uma minhoca menor, ou mantenha distância com cuidado e cresça devagar.",
+    "Cada vida é uma partida. Quando você é eliminado, vê o quanto cresceu, quantas minhocas eliminou e quanto tempo durou, e volta à arena num instante. Jogue online numa arena com outras pessoas, ou numa arena solo com bots neste dispositivo. Não precisa de conta: os convidados escolhem um nome e jogam na hora."
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer your worm toward the orbs. Bigger orbs are worth more.",
-    "Boost to move almost twice as fast. Boosting costs length, which you leave behind as small orbs.",
-    "If your head touches another worm's body or the edge of the arena, you're out. Two heads that meet both go out.",
-    "Take out other worms by making them run into you: cross in front of them, or circle around them.",
-    "When you're out, press Play again for a new life."
+    "Escolha a arena online ou a arena solo.",
+    "Guie a sua minhoca até os orbes. Os orbes maiores valem mais.",
+    "Acelere para andar quase duas vezes mais rápido. Acelerar custa comprimento, que você deixa para trás em forma de orbes pequenos.",
+    "Se a sua cabeça encostar no corpo de outra minhoca ou na borda da arena, você está fora. Duas cabeças que se encontram saem as duas.",
+    "Elimine outras minhocas fazendo-as bater em você: passe na frente delas, ou cerque-as.",
+    "Quando estiver fora, aperte Jogar de novo para uma nova vida."
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and hold the boost button. The gear button lets you move the boost button or switch to left-handed mode.",
-    "Mouse: the worm heads toward the pointer; hold the mouse button to boost.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to boost.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so your worm keeps moving."
+    "Celulares e tablets: arraste em qualquer lugar para guiar, e segure o botão de acelerar. O botão de engrenagem permite mover o botão de acelerar ou passar para o modo canhoto.",
+    "Mouse: a minhoca vai em direção ao ponteiro; segure o botão do mouse para acelerar.",
+    "Teclado: setas ou W, A, S, D para guiar, e segure Espaço para acelerar.",
+    "Esc abre o menu de pausa. Online, a arena não para, então a sua minhoca continua se movendo."
   ],
   "tips": [
-    "Early on, keep away from big worms and eat the scattered orbs. Remember that longer worms turn wider.",
-    "Watch the heads, not the bodies: you only go out when your head touches something, so keep the space in front of you clear.",
-    "Boost in short bursts to cut in front of a rival, then let it run into you.",
-    "When a big worm goes out, a trail of large orbs appears where it was. Get there fast, and watch for others doing the same.",
-    "The edge ends a worm too: the minimap shows where you are, and the red ring marks the end of the arena."
+    "No começo, fique longe das minhocas grandes e coma os orbes espalhados. Lembre que minhocas mais longas fazem curvas mais abertas.",
+    "Observe as cabeças, não os corpos: você só sai quando a sua cabeça encosta em algo, então mantenha livre o espaço à sua frente.",
+    "Acelere em rajadas curtas para cortar a frente de um rival, e deixe-o bater em você.",
+    "Quando uma minhoca grande sai, uma trilha de orbes grandes aparece onde ela estava. Chegue rápido, e cuidado com os outros fazendo o mesmo.",
+    "A borda também elimina: o minimapa mostra onde você está, e o anel vermelho marca o fim da arena."
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the longest-worm board."
+      "question": "Preciso de conta para jogar online?",
+      "answer": "Não. Os convidados escolhem um nome e jogam na hora. Com uma conta, as suas vidas online também contam para as suas estatísticas, o seu XP e o ranking da minhoca mais longa."
     },
     {
-      "question": "Who are the other worms?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "Quem são as outras minhocas?",
+      "answer": "Pessoas jogando online, e bots que mantêm cada arena movimentada. Os bots aparecem marcados no top 10."
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The longest length you reach in one life in the online arena. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "O que conta no ranking?",
+      "answer": "O maior comprimento que você alcança numa só vida na arena online. As vidas solo contam para as suas estatísticas e o seu XP, mas não para o ranking."
     },
     {
-      "question": "Why do other worms sometimes seem a little behind?",
-      "answer": "Online, other worms are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps your worm in play for five seconds."
+      "question": "Por que as outras minhocas às vezes parecem um pouco atrasadas?",
+      "answer": "Online, as outras minhocas são desenhadas uma fração de segundo no passado, para que o movimento fique suave. Se a sua conexão cair, o jogo se reconecta sozinho e mantém a sua minhoca em jogo por cinco segundos."
     },
     {
-      "question": "Is Worm Rush free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "Corrida de minhocas é gratuito?",
+      "answer": "Sim. O kefche é gratuito e não tem anúncios."
     }
   ],
   "ui": {

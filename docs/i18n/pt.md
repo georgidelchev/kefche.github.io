@@ -8,6 +8,7 @@ How kefche writes Portuguese (Brazil), for translators and reviewers (Phase 15).
 - **Address:** _você_; imperatives in the third person (_Escolha_, _Toque_).
 - **Quotes:** “…”.
 - **Loanwords:** _chat_, _bot_, _emoji_, _avatar_, _ranking_ are fine; _partida_, _sala_, _nível_.
+- **Capitals:** only the first word of a title or button, and proper names (_Torre de Hanói_, _Mestre do Morse_).
 - **Placeholders:** `{name}`-style placeholders and ICU plurals stay as they are; only the words around them change. Game texts take placeholders but no ICU plurals.
 - **Limits:** a game's description ≤ 170 characters, its tagline ≤ 90, an achievement's description ≤ 120.
 - **Game names:** a game's name is translated for meaning, never a trademark (SPEC §19).

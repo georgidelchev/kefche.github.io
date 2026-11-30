@@ -3,46 +3,46 @@
   "tagline": "Cada toque inverte uma luz e as vizinhas. Apague todas.",
   "description": "Jogue Apague as luzes grátis: cada toque inverte uma luz e as vizinhas. Deixe a grade toda escura, sozinho ou disputando online.",
   "about": [
-    "Lights Off is a small grid of lights with one simple rule: pressing a light switches it, and also switches the lights directly above, below, left and right of it. Some lights start on. Your job is to turn every one of them off.",
-    "It sounds easy until you try. Every press changes up to five lights, so fixing one corner tends to undo another. There's a pattern to it, though: the order of presses doesn't matter, and pressing the same light twice does nothing at all, so every solution is really just a set of lights to press once.",
-    "Each puzzle is made by pressing random lights on a dark board, so there is always a way back. When you finish, the game tells you the fewest presses that would have done it. Play 4 × 4 up to 7 × 7, alone or racing friends online."
+    "Apague as luzes é uma pequena grade de luzes com uma regra simples: apertar uma luz a acende ou apaga, e faz o mesmo com as luzes logo acima, abaixo, à esquerda e à direita dela. Algumas luzes começam acesas. A sua tarefa é apagar todas.",
+    "Parece fácil até você tentar. Cada toque muda até cinco luzes, então arrumar um canto costuma desarrumar outro. Mas existe um padrão: a ordem dos toques não importa, e apertar a mesma luz duas vezes não faz nada, então toda solução é só um conjunto de luzes para apertar uma vez.",
+    "Cada quebra-cabeça é feito apertando luzes ao acaso num tabuleiro apagado, então sempre existe um caminho de volta. Quando você termina, o jogo diz o menor número de toques que bastaria. Jogue de 4 × 4 até 7 × 7, sozinho ou em corrida online com amigos."
   ],
   "howToPlay": [
-    "Choose a size to start. The clock starts with the puzzle.",
-    "Tap a light to press it. It switches on or off, and so do its neighbours above, below, left and right.",
-    "Lights on the edge have fewer neighbours, and corner lights fewer still.",
-    "Turn every light off to finish.",
-    "Your time and presses are shown at the end, along with the fewest presses possible."
+    "Escolha um tamanho para começar. O relógio começa com o quebra-cabeça.",
+    "Toque numa luz para apertá-la. Ela acende ou apaga, e as vizinhas de cima, de baixo, da esquerda e da direita também.",
+    "As luzes da borda têm menos vizinhas, e as dos cantos menos ainda.",
+    "Apague todas as luzes para terminar.",
+    "O seu tempo e os seus toques aparecem no fim, junto com o mínimo de toques possível."
   ],
   "controls": [
-    "Phones and tablets: tap a light.",
-    "Mouse: click a light.",
-    "Keyboard: move with the arrow keys and press Enter or Space to press a light.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Celulares e tablets: toque numa luz.",
+    "Mouse: clique numa luz.",
+    "Teclado: mova-se com as setas e aperte Enter ou Espaço para apertar uma luz.",
+    "Pause ou comece um novo quebra-cabeça pela barra acima do jogo."
   ],
   "tips": [
-    "Work row by row: for each light still on, press the one directly below it. At the end, only the bottom row is left.",
-    "The bottom row's pattern tells you which lights in the top row to press first; then sweep down again.",
-    "Pressing a light twice undoes it, so never press the same light twice in a row.",
-    "The order doesn't matter: you can press the lights of a solution in any order.",
-    "On larger grids, the row-by-row method is reliable even when you can't see the shortcut."
+    "Trabalhe linha por linha: para cada luz ainda acesa, aperte a que fica logo abaixo dela. No fim, só sobra a última linha.",
+    "O padrão da última linha diz quais luzes da primeira linha apertar antes; depois desça de novo.",
+    "Apertar uma luz duas vezes desfaz o toque, então nunca aperte a mesma luz duas vezes seguidas.",
+    "A ordem não importa: você pode apertar as luzes de uma solução em qualquer ordem.",
+    "Nas grades maiores, o método linha por linha é confiável mesmo quando você não enxerga o atalho."
   ],
   "faq": [
     {
-      "question": "Is Lights Off free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Apague as luzes é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Can every puzzle be solved?",
-      "answer": "Yes. Each puzzle is made by pressing random lights on a dark board, so pressing the same lights again would always clear it."
+      "question": "Todo quebra-cabeça tem solução?",
+      "answer": "Sim. Cada quebra-cabeça é feito apertando luzes ao acaso num tabuleiro apagado, então apertar as mesmas luzes de novo sempre o resolveria."
     },
     {
-      "question": "What is the 'fewest presses' at the end?",
-      "answer": "The smallest number of presses that solves that starting position, worked out by the game. Matching it is a good challenge."
+      "question": "O que é o “mínimo de toques” no fim?",
+      "answer": "O menor número de toques que resolve aquela posição inicial, calculado pelo jogo. Igualá-lo é um bom desafio."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same lights at the same moment, and the first to turn them all off wins."
+      "question": "Como funcionam as corridas?",
+      "answer": "Todos na sala recebem as mesmas luzes no mesmo momento, e vence quem apagar todas primeiro."
     }
   ],
   "ui": {

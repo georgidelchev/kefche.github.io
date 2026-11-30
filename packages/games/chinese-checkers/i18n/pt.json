@@ -1,48 +1,48 @@
 {
   "name": "Damas chinesas",
   "tagline": "Salte com suas peças pela estrela até a ponta oposta.",
-  "description": "Jogue damas chinesas grátis: de 2 a 6 jogadores cruzam a estrela saltando em cadeia. Com bots, amigos no mesmo aparelho ou online.",
+  "description": "Jogue damas chinesas grátis: de 2 a 6 jogadores cruzam a estrela saltando em cadeia. Com bots, amigos no mesmo dispositivo ou online.",
   "about": [
-    "Chinese Checkers is a race across a six-pointed star. Each player starts with ten pieces in one point of the star, and the first to move all of them into the point directly opposite wins. Despite its name, the game was invented in Germany in the 1890s; the star-shaped board and the name came later.",
-    "Pieces move one hole at a time, or jump. A jump goes over a single neighbouring piece, yours or anyone's, into the empty hole straight behind it, and you can keep jumping from hole to hole as long as there are pieces to jump. Long chains of jumps are the heart of the game: a good ladder can carry a piece right across the board in one turn.",
-    "Two to six people can play. With two, three, four or six players everyone starts opposite someone or an empty point; with five, one point stays empty. Here you can fill any seat with a bot on three levels, play with friends on one device, or play online."
+    "As damas chinesas são uma corrida por uma estrela de seis pontas. Cada jogador começa com dez peças numa ponta da estrela, e vence quem primeiro levar todas para a ponta oposta. Apesar do nome, o jogo foi inventado na Alemanha na década de 1890; o tabuleiro em estrela e o nome vieram depois.",
+    "As peças andam um buraco por vez, ou saltam. Um salto passa por cima de uma única peça vizinha, sua ou de qualquer outro, até o buraco vazio logo atrás, e você pode continuar saltando de buraco em buraco enquanto houver peças para saltar. Longas cadeias de saltos são a alma do jogo: uma boa escada pode levar uma peça de um lado ao outro do tabuleiro numa só vez.",
+    "De duas a seis pessoas podem jogar. Com dois, três, quatro ou seis jogadores, cada um começa na frente de alguém ou de uma ponta vazia; com cinco, uma ponta fica vazia. Aqui você pode pôr um bot de três níveis em qualquer lugar, jogar com amigos num dispositivo ou jogar online."
   ],
   "howToPlay": [
-    "Choose the number of players and who sits where, then start. Turns go round in order.",
-    "On your turn, move one piece: a step into a neighbouring empty hole, or a jump over one neighbouring piece into the empty hole behind it.",
-    "After a jump you may jump again from where you landed, as many times as you can, and stop wherever you like.",
-    "A move can't end in a point of the star that is neither your own nor your goal, though you may jump through one.",
-    "The first player to fill the point opposite their start wins. If a rival's piece is left in your goal, the point counts as filled once the rest of it is yours. If nobody has finished after 100 turns each, the most pieces home wins."
+    "Escolha o número de jogadores e quem senta onde, e comece. As vezes seguem em ordem.",
+    "Na sua vez, mova uma peça: um passo até um buraco vizinho vazio, ou um salto sobre uma peça vizinha até o buraco vazio atrás dela.",
+    "Depois de um salto, você pode saltar de novo de onde pousou, quantas vezes puder, e parar onde quiser.",
+    "Um lance não pode terminar numa ponta da estrela que não seja a sua nem o seu destino, mas você pode saltar por ela.",
+    "Vence o primeiro jogador a preencher a ponta oposta à sua saída. Se uma peça rival ficar no seu destino, a ponta conta como preenchida quando o resto dela for seu. Se ninguém terminar depois de 100 vezes de cada um, vence quem tiver mais peças em casa."
   ],
   "controls": [
-    "Phones and tablets: tap one of your pieces, then one of the outlined holes it can reach.",
-    "Mouse: click a piece, then a hole it can reach.",
-    "Keyboard: move between holes with the arrow keys and press Enter or Space to pick a piece and where it goes.",
-    "Against bots, Undo takes back your last move and the bots' replies."
+    "Celulares e tablets: toque numa das suas peças e depois num dos buracos contornados que ela alcança.",
+    "Mouse: clique numa peça e depois num buraco que ela alcança.",
+    "Teclado: passe de buraco em buraco com as setas e aperte Enter ou Espaço para escolher uma peça e o destino.",
+    "Contra bots, Desfazer volta o seu último lance e as respostas dos bots."
   ],
   "tips": [
-    "Build ladders: pieces spaced one hole apart make chains you can jump along for many holes at once.",
-    "Don't leave pieces behind. The game is only won when every piece is home, and a lone straggler takes many turns.",
-    "Use your opponents' pieces as stepping stones; jumps over anyone's pieces count.",
-    "Avoid giving others an easy ladder. A piece left in the middle can carry a rival across.",
-    "Near the end, fill your goal from the far tip first, so later pieces have room to land."
+    "Monte escadas: peças separadas por um buraco formam cadeias pelas quais você salta muitos buracos de uma vez.",
+    "Não deixe peças para trás. Só se vence com todas as peças em casa, e uma retardatária sozinha leva muitas vezes.",
+    "Use as peças dos adversários como degraus; saltos sobre as peças de qualquer um valem.",
+    "Evite dar aos outros uma escada fácil. Uma peça deixada no meio pode levar um rival de um lado ao outro.",
+    "Perto do fim, preencha o destino a partir da ponta mais distante, para que as próximas peças tenham onde pousar."
   ],
   "faq": [
     {
-      "question": "Is Chinese Checkers free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "As damas chinesas são gratuitas?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Can I jump over other players' pieces?",
-      "answer": "Yes. A jump can go over any single piece, yours or anyone's, and nothing is ever captured."
+      "question": "Posso saltar sobre as peças dos outros jogadores?",
+      "answer": "Sim. Um salto pode passar sobre qualquer peça única, sua ou de qualquer um, e nada é capturado."
     },
     {
-      "question": "What if someone's piece blocks my goal?",
-      "answer": "Once every hole in your goal is taken and the rest are yours, the point counts as filled and you win."
+      "question": "E se a peça de alguém bloquear o meu destino?",
+      "answer": "Quando todos os buracos do seu destino estiverem ocupados e o resto for seu, a ponta conta como preenchida e você vence."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "They move pieces towards the far tip of their goal. Easy often wanders, medium always takes the longest move forward, and hard also plans its next move and brings its stragglers along."
+      "question": "Qual é a força dos bots?",
+      "answer": "Eles levam as peças até a ponta mais distante do destino. O fácil muitas vezes se perde, o médio sempre faz o lance mais longo para a frente, e o difícil também planeja o próximo lance e traz as retardatárias junto."
     }
   ],
   "ui": {

@@ -3,46 +3,46 @@
   "tagline": "Jogo da velha dentro do jogo da velha: cada jogada decide onde o adversário joga.",
   "description": "Jogue o jogo da velha supremo grátis: nove tabuleiros pequenos, uma grande partida. O clássico também. Contra um bot, com um amigo ou online.",
   "about": [
-    "Ultimate Tic-Tac-Toe takes the game everyone knows and makes it a real strategy game. The board is nine small tic-tac-toe boards arranged in a big 3 × 3 grid. Win a small board by getting three in a row on it, and win the game by winning three small boards in a row.",
-    "The twist is where you're allowed to play. The cell you choose inside a small board sends your opponent to the small board in the same position on the big grid. Play in the top-right cell, and your opponent must play in the top-right board. So every move is two decisions: what it does on its own board, and where it sends the other player. If you're sent to a board that's already won or full, you may play in any open board.",
-    "If you just want a quick game, classic tic-tac-toe is here too, on a single 3 × 3 board. Play against a bot on three levels, with a friend on one device, or online."
+    "O jogo da velha supremo pega o jogo que todo mundo conhece e o transforma num jogo de estratégia de verdade. O tabuleiro são nove pequenos jogos da velha organizados numa grande grade de 3 × 3. Ganhe um tabuleiro pequeno fazendo três em linha nele, e ganhe a partida ganhando três tabuleiros pequenos em linha.",
+    "A virada está em onde você pode jogar. A casa que você escolhe dentro de um tabuleiro pequeno manda o adversário para o tabuleiro pequeno na mesma posição da grade grande. Jogue na casa de cima à direita, e o adversário precisa jogar no tabuleiro de cima à direita. Então cada jogada são duas decisões: o que ela faz no próprio tabuleiro, e para onde ela manda o outro jogador. Se você for mandado para um tabuleiro já ganho ou cheio, pode jogar em qualquer tabuleiro aberto.",
+    "Se você só quer uma partida rápida, o jogo da velha clássico também está aqui, num único tabuleiro de 3 × 3. Jogue contra um bot de três níveis, com um amigo num dispositivo ou online."
   ],
   "howToPlay": [
-    "Choose Ultimate or Classic, then Play vs bots or Play on this device. The first player starts and may play anywhere.",
-    "Place your mark in an empty cell of the highlighted board or boards.",
-    "Where you play inside a small board decides which small board your opponent plays in next.",
-    "Three in a row on a small board wins it. A board that fills up with no line counts for nobody. If you're sent to a won or full board, play in any open one.",
-    "Win three small boards in a row, across, down or diagonally, to win the game. If no line of boards is possible, it's a draw. In Classic, three in a row on the one board wins."
+    "Escolha Supremo ou Clássico, depois Jogar contra bots ou Jogar neste dispositivo. O primeiro jogador começa e pode jogar em qualquer lugar.",
+    "Ponha a sua marca numa casa vazia do tabuleiro ou dos tabuleiros destacados.",
+    "O lugar onde você joga dentro de um tabuleiro pequeno decide em qual tabuleiro pequeno o adversário joga em seguida.",
+    "Três em linha num tabuleiro pequeno o ganham. Um tabuleiro que enche sem linha não conta para ninguém. Se for mandado para um tabuleiro ganho ou cheio, jogue em qualquer um aberto.",
+    "Ganhe três tabuleiros pequenos em linha, na horizontal, na vertical ou na diagonal, para vencer a partida. Se nenhuma linha de tabuleiros for mais possível, é empate. No Clássico, três em linha no único tabuleiro vencem."
   ],
   "controls": [
-    "Phones and tablets: tap a cell in a highlighted board.",
-    "Mouse: click a cell in a highlighted board.",
-    "Keyboard: move across the whole grid with the arrow keys and press Enter or Space to play.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Celulares e tablets: toque numa casa de um tabuleiro destacado.",
+    "Mouse: clique numa casa de um tabuleiro destacado.",
+    "Teclado: percorra a grade inteira com as setas e aperte Enter ou Espaço para jogar.",
+    "Contra bots, Desfazer volta a sua última jogada e a resposta do bot."
   ],
   "tips": [
-    "Before you play a cell, look at the board it sends your opponent to. A good move on one board can hand them an easy win on another.",
-    "Sending your opponent to a board that's already won lets them play anywhere, which is usually a gift.",
-    "The centre board matters most, as it's part of four lines of boards.",
-    "Sometimes it's worth giving up a small board to keep your opponent away from the one you need.",
-    "In Classic, the first player can't be beaten by perfect play, but never wins against it either: take the centre or a corner."
+    "Antes de jogar numa casa, olhe o tabuleiro para onde ela manda o adversário. Uma boa jogada num tabuleiro pode dar a ele uma vitória fácil em outro.",
+    "Mandar o adversário para um tabuleiro já ganho deixa ele jogar em qualquer lugar, o que normalmente é um presente.",
+    "O tabuleiro central é o que mais importa, porque faz parte de quatro linhas de tabuleiros.",
+    "Às vezes vale a pena abrir mão de um tabuleiro pequeno para manter o adversário longe daquele de que você precisa.",
+    "No Clássico, o primeiro jogador não pode ser vencido com um jogo perfeito, mas também nunca vence contra ele: pegue o centro ou um canto."
   ],
   "faq": [
     {
-      "question": "Is Ultimate Tic-Tac-Toe free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O jogo da velha supremo é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Where can I play?",
-      "answer": "In the board the highlighting shows: the one matching the cell your opponent last played. If that board is won or full, any open board is highlighted."
+      "question": "Onde eu posso jogar?",
+      "answer": "No tabuleiro que o destaque mostra: o que corresponde à casa em que o adversário jogou por último. Se esse tabuleiro estiver ganho ou cheio, todos os tabuleiros abertos ficam destacados."
     },
     {
-      "question": "What happens to a full board with no winner?",
-      "answer": "It counts for nobody. If no line of three won boards is still possible, the game is a draw."
+      "question": "O que acontece com um tabuleiro cheio sem vencedor?",
+      "answer": "Ele não conta para ninguém. Se nenhuma linha de três tabuleiros ganhos for mais possível, a partida empata."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "In Ultimate they play out many random games to choose a move; easy also plays at random now and then. In Classic, hard never loses."
+      "question": "Qual é a força dos bots?",
+      "answer": "No Supremo, eles jogam muitas partidas ao acaso para escolher uma jogada; o fácil também joga ao acaso de vez em quando. No Clássico, o difícil nunca perde."
     }
   ],
   "ui": {

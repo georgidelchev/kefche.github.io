@@ -1,52 +1,52 @@
 {
   "name": "Belote",
   "tagline": "Belote búlgaro para duas duplas: aposte, declare e jogue até 151.",
-  "description": "Jogue Belote búlgaro grátis no navegador: aposte, dobre, declare sequências e belote e jogue até 151 com o parceiro. Contra bots, num aparelho ou online.",
+  "description": "Jogue Belote búlgaro grátis no navegador: aposte, dobre, declare sequências e belote e jogue até 151 com o parceiro. Contra bots, num dispositivo ou online.",
   "about": [
-    "Belote is the most popular card game in Bulgaria, and this is the Bulgarian version, sometimes called bridge-belote. Four players play in two teams of two, partners sitting opposite each other, with a deck of 32 cards from seven to ace. Play goes counter-clockwise, to the right.",
-    "Each player is dealt five cards, and then the bidding begins. You can pass or call a contract higher than the last one: clubs, diamonds, hearts and spades make that suit trumps, No Trumps has no trumps and counts double, and All Trumps makes every suit a trump suit. The other team may double, and the bidders may redouble. When three players pass after a call, everyone gets three more cards and play begins.",
-    "You must follow suit; in a suit contract you must trump when you can't follow (and over-trump if you can) unless your partner is already winning. Points come from the cards taken, the last trick, declarations (sequences of three or more, four of a kind) and belote, the king and queen of trumps. The bidders must score more than their opponents, or everything goes to the opponents: they are inside. The first team to 151 game points wins. Play against bots, with friends on one device, or online, where the cards are dealt on our server."
+    "A belote é o jogo de cartas mais popular da Bulgária, e esta é a versão búlgara, às vezes chamada de bridge-belote. Quatro jogadores jogam em duas duplas, com os parceiros sentados frente a frente, com um baralho de 32 cartas do sete ao ás. O jogo gira no sentido anti-horário, para a direita.",
+    "Cada jogador recebe cinco cartas, e então começam as apostas. Você pode passar ou chamar um contrato mais alto que o anterior: paus, ouros, copas e espadas fazem desse naipe o trunfo, Sem trunfo não tem trunfo e conta em dobro, e Tudo trunfo torna todos os naipes trunfo. A outra dupla pode dobrar, e quem apostou pode redobrar. Quando três jogadores passam depois de uma chamada, todos recebem mais três cartas e o jogo começa.",
+    "Você precisa seguir o naipe; num contrato de naipe, precisa cortar quando não puder seguir (e sobrecortar se puder), a menos que o seu parceiro já esteja ganhando. Os pontos vêm das cartas recolhidas, da última vaza, das declarações (sequências de três ou mais, quadras) e da belote, o rei e a dama de trunfo. Quem apostou precisa fazer mais pontos que os adversários, senão tudo vai para os adversários: ficam “dentro”. Vence a primeira dupla a chegar a 151 pontos de jogo. Jogue contra bots, com amigos num dispositivo ou online, onde as cartas são distribuídas no nosso servidor."
   ],
   "howToPlay": [
-    "Play vs bots or Play on this device. You and the player opposite are a team; play goes counter-clockwise.",
-    "With five cards each, bid: pass, or call a higher contract (clubs, diamonds, hearts, spades, No Trumps, All Trumps). Opponents may double; the bidders may redouble.",
-    "After three passes, everyone gets three more cards. Declarations are made automatically: tierce 20, quarte 50, quinte 100, four jacks 200, four nines 150, four aces, kings, queens or tens 100. Only the team with the best sequence scores its sequences.",
-    "Follow suit. In a suit contract, if you can't, trump (and over-trump if you can), unless your partner is winning. On a trump lead, and in All Trumps, play higher if you can.",
-    "Trumps: J 20, 9 14, A 11, 10 10, K 4, Q 3. Other suits: A 11, 10 10, K 4, Q 3, J 2. The last trick is 10, belote 20, all eight tricks 90 more. No Trumps counts double.",
-    "The bidders must score more than the opponents, or all points go to the opponents. The first team to 151 wins."
+    "Jogar contra bots ou Jogar neste dispositivo. Você e o jogador à sua frente são uma dupla; o jogo gira no sentido anti-horário.",
+    "Com cinco cartas cada, aposte: passe ou chame um contrato mais alto (paus, ouros, copas, espadas, Sem trunfo, Tudo trunfo). Os adversários podem dobrar; quem apostou pode redobrar.",
+    "Depois de três passes, todos recebem mais três cartas. As declarações são feitas automaticamente: terça 20, quarta 50, quinta 100, quatro valetes 200, quatro noves 150, quatro ases, reis, damas ou dez 100. Só a dupla com a melhor sequência marca as suas sequências.",
+    "Siga o naipe. Num contrato de naipe, se não puder, corte (e sobrecorte se puder), a menos que o seu parceiro esteja ganhando. Quando sai trunfo, e em Tudo trunfo, jogue mais alto se puder.",
+    "Trunfos: V 20, 9 14, A 11, 10 10, R 4, D 3. Outros naipes: A 11, 10 10, R 4, D 3, V 2. A última vaza vale 10, a belote 20, as oito vazas 90 a mais. Sem trunfo conta em dobro.",
+    "Quem apostou precisa fazer mais pontos que os adversários, senão todos os pontos vão para os adversários. Vence a primeira dupla a chegar a 151."
   ],
   "controls": [
-    "Phones and tablets: tap a call to bid. Tap a card to lift it and tap it again to play, or drag it up.",
-    "Mouse: click a call or a card.",
-    "Keyboard: Tab to the calls and press Enter. Move through your hand with the arrow keys and press Enter to play.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Celulares e tablets: toque numa chamada para apostar. Toque numa carta para levantá-la e toque de novo para jogá-la, ou arraste-a para cima.",
+    "Mouse: clique numa chamada ou numa carta.",
+    "Teclado: Tab até as chamadas e Enter. Percorra a sua mão com as setas e aperte Enter para jogar.",
+    "Num só dispositivo, a tela cobre a sua mão entre as vezes: passe o dispositivo, e o próximo jogador toca para ver a dele."
   ],
   "tips": [
-    "The jack and nine are the strongest trumps: with both, a suit contract is usually safe.",
-    "No Trumps wants aces and guarded tens; All Trumps wants jacks and nines.",
-    "Give points to your partner when they're winning the trick: a ten or an ace is worth 10 or 11.",
-    "Double only when you're sure: a doubled contract that's made scores double for the bidders."
+    "O valete e o nove são os trunfos mais fortes: com os dois, um contrato de naipe costuma ser seguro.",
+    "Sem trunfo pede ases e dez protegidos; Tudo trunfo pede valetes e noves.",
+    "Dê pontos ao parceiro quando ele estiver ganhando a vaza: um dez ou um ás vale 10 ou 11.",
+    "Só dobre quando tiver certeza: um contrato dobrado que se cumpre vale o dobro para quem apostou."
   ],
   "faq": [
     {
-      "question": "Is Belote free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "A belote é gratuita?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Which rules does this Belote use?",
-      "answer": "Bulgarian rules: 32 cards, teams of two, play counter-clockwise, contracts from clubs to All Trumps with double and redouble, declarations and belote, and a game to 151."
+      "question": "Quais regras esta belote usa?",
+      "answer": "As regras búlgaras: 32 cartas, duplas, jogo no sentido anti-horário, contratos de paus a Tudo trunfo com dobra e redobra, declarações e belote, e partida até 151."
     },
     {
-      "question": "What does it mean to be inside?",
-      "answer": "The bidding team scored no more than the opponents. Then all the points of the deal go to the opponents."
+      "question": "O que quer dizer ficar “dentro”?",
+      "answer": "A dupla que apostou não fez mais pontos que os adversários. Então todos os pontos da mão vão para os adversários."
     },
     {
-      "question": "Do I have to announce declarations?",
-      "answer": "No. kefche announces tierces, quartes, quintes, carrés and belote for you, as play starts and when you play the king or queen of trumps."
+      "question": "Preciso anunciar as declarações?",
+      "answer": "Não. O kefche anuncia terças, quartas, quintas, quadras e belote por você, no começo do jogo e quando você joga o rei ou a dama de trunfo."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand. Calls and declarations are public, as at a real table."
+      "question": "Os outros jogadores podem ver as minhas cartas online?",
+      "answer": "Não. Online, as cartas são distribuídas no nosso servidor, que envia a cada jogador só a própria mão. As chamadas e as declarações são públicas, como numa mesa de verdade."
     }
   ],
   "ui": {

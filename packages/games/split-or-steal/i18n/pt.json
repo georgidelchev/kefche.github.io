@@ -1,47 +1,47 @@
 {
   "name": "Dividir ou roubar",
   "tagline": "Dividir o pote ou ficar com tudo? Converse e escolha em segredo. Só pontos.",
-  "description": "Jogue Dividir ou roubar grátis: de 2 a 10 em duplas conversam e depois dividem ou roubam em segredo, só por pontos. Contra bots, num aparelho ou online.",
+  "description": "Jogue Dividir ou roubar grátis: de 2 a 10 em duplas conversam e depois dividem ou roubam em segredo, só por pontos. Contra bots, num dispositivo ou online.",
   "about": [
-    "Split or Steal is a party game of trust for 2 to 10 players, for points only. Each round the players are paired, and each pair has a pot: 10 points in the first round, 20 in the second, and so on.",
-    "Talk it over with your partner, then both choose at once, in secret. If you both split, you share the pot. If one of you steals, the stealer takes it all and the other gets nothing. If you both steal, nobody gets anything.",
-    "Pairs change every round, so everyone remembers what you did. After 3 or 5 rounds, the most points win. Online, you talk in the room's chat, and every choice is held on our server until your partner has chosen too."
+    "Dividir ou roubar é um jogo de festa sobre confiança, para 2 a 10 jogadores, só por pontos. A cada rodada os jogadores formam duplas, e cada dupla tem um pote: 10 pontos na primeira rodada, 20 na segunda, e assim por diante.",
+    "Converse com o seu parceiro e depois os dois escolhem ao mesmo tempo, em segredo. Se os dois dividirem, vocês repartem o pote. Se um de vocês roubar, quem roubou leva tudo e o outro fica sem nada. Se os dois roubarem, ninguém leva nada.",
+    "As duplas mudam a cada rodada, então todos lembram o que você fez. Depois de 3 ou 5 rodadas, vence quem tiver mais pontos. Online, vocês conversam no chat da sala, e cada escolha fica no nosso servidor até que o seu parceiro também tenha escolhido."
   ],
   "howToPlay": [
-    "Choose 3 or 5 rounds, then Play vs bots, Play on this device, or create a room.",
-    "See who your partner is this round, and how big the pot is.",
-    "Talk it over: in the room's chat online, or aloud on one device. Promise whatever you like.",
-    "Tap Split or Steal. Your choice stays hidden until your partner has chosen.",
-    "Both split: half each. One steals: the stealer takes it all. Both steal: nothing for anyone.",
-    "With an odd number of players, one sits out each round. The most points after the last round win."
+    "Escolha 3 ou 5 rodadas, depois Jogar contra bots, Jogar neste dispositivo, ou crie uma sala.",
+    "Veja quem é o seu parceiro nesta rodada, e o tamanho do pote.",
+    "Converse: no chat da sala online, ou em voz alta num dispositivo. Prometa o que quiser.",
+    "Toque em Dividir ou Roubar. A sua escolha fica escondida até o seu parceiro escolher.",
+    "Os dois dividem: metade para cada um. Um rouba: quem roubou leva tudo. Os dois roubam: nada para ninguém.",
+    "Com um número ímpar de jogadores, um fica de fora a cada rodada. Vence quem tiver mais pontos depois da última rodada."
   ],
   "controls": [
-    "Phones and tablets: tap Split or Steal.",
-    "Mouse: click Split or Steal.",
-    "Keyboard: Tab to a choice; Enter or Space chooses it."
+    "Celulares e tablets: toque em Dividir ou Roubar.",
+    "Mouse: clique em Dividir ou Roubar.",
+    "Teclado: Tab até uma opção; Enter ou Espaço a escolhe."
   ],
   "tips": [
-    "A reputation for splitting gets others to split with you, until the last round.",
-    "The pot grows each round: the last one is where temptation is strongest.",
-    "Watch the history: it shows who keeps their word.",
-    "Bots don't talk, but they remember who stole."
+    "Uma fama de quem divide faz os outros dividirem com você, até a última rodada.",
+    "O pote cresce a cada rodada: é na última que a tentação é maior.",
+    "Observe o histórico: ele mostra quem cumpre a palavra.",
+    "Os bots não falam, mas lembram quem roubou."
   ],
   "faq": [
     {
-      "question": "Is anything real at stake?",
-      "answer": "No. It's for points only; kefche has no stakes, money or prizes."
+      "question": "Tem algo de verdade em jogo?",
+      "answer": "Não. É só por pontos; o kefche não tem apostas, dinheiro nem prêmios."
     },
     {
-      "question": "Can my partner see my choice first?",
-      "answer": "No. Online, each choice is held on our server until both of you have chosen, then both are shown at once."
+      "question": "O meu parceiro pode ver a minha escolha antes?",
+      "answer": "Não. Online, cada escolha fica no nosso servidor até que os dois tenham escolhido, e então as duas aparecem ao mesmo tempo."
     },
     {
-      "question": "How do we talk?",
-      "answer": "Online, in the room's chat; on one device, out loud. The time for each choice leaves room for it."
+      "question": "Como a gente conversa?",
+      "answer": "Online, no chat da sala; num dispositivo, em voz alta. O tempo de cada escolha deixa espaço para isso."
     },
     {
-      "question": "What if we both steal?",
-      "answer": "Nobody gets the pot. That's the risk of trying to take it all."
+      "question": "E se os dois roubarem?",
+      "answer": "Ninguém leva o pote. É o risco de tentar levar tudo."
     }
   ],
   "ui": {

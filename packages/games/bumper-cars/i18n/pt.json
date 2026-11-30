@@ -1,51 +1,51 @@
 {
-  "name": "Carrinhos de Choque",
+  "name": "Carrinhos de choque",
   "tagline": "Empurre os outros carrinhos para fora de uma plataforma que encolhe e fique nela.",
   "description": "Jogue grátis: de 2 a 8 carrinhos numa plataforma redonda que encolhe; acelere, empurre os outros para fora e seja o último.",
   "about": [
-    "Bumper Cars is a round platform and up to eight cars. Drive into the others to shove them towards the edge; a car whose middle goes over the edge drops off and is out. Cars really bounce off each other, so a hit from the side or behind sends a car flying, and a head-on bump stops you both.",
-    "A boost gives your car a sudden push the way you're steering: the hardest shove there is, but it takes a few seconds to come back. After thirty seconds the platform starts to shrink, slowly, until there's barely room for two.",
-    "Two to eight play, each for themselves, against bots, two on one device, or online. The last car on wins; if more than one is still on after two and a half minutes, they share first place."
+    "Carrinhos de choque é uma plataforma redonda com até oito carrinhos. Bata nos outros para empurrá-los até a borda; um carrinho cujo centro passa da borda cai e está fora. Os carrinhos quicam uns nos outros de verdade, então uma batida de lado ou por trás arremessa um carrinho longe, e uma batida de frente para os dois.",
+    "O turbo dá ao seu carrinho um empurrão súbito na direção em que você está guiando: o empurrão mais forte que existe, mas leva alguns segundos para voltar. Depois de trinta segundos, a plataforma começa a encolher, devagar, até mal caberem dois.",
+    "De dois a oito jogadores, cada um por si, contra bots, dois no mesmo dispositivo ou online. Vence o último carrinho em cima; se mais de um continuar na plataforma depois de dois minutos e meio, eles dividem o primeiro lugar."
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to drive; the arrows or WASD drive too.",
-    "Bump the other cars towards the edge: a car over the edge is out.",
-    "A quick tap, a second finger, Space or Enter boosts: a hard push the way you're heading. It comes back after a couple of seconds.",
-    "After thirty seconds the platform shrinks.",
-    "Be the last car on."
+    "Mantenha o dedo (ou o mouse) onde você quer dirigir; as setas ou WASD também dirigem.",
+    "Bata nos outros carrinhos em direção à borda: um carrinho fora da borda está eliminado.",
+    "Um toque rápido, um segundo dedo, Espaço ou Enter aciona o turbo: um empurrão forte na direção em que você vai. Ele volta depois de alguns segundos.",
+    "Depois de trinta segundos, a plataforma encolhe.",
+    "Seja o último carrinho em cima."
   ],
   "controls": [
-    "Phones and tablets: hold where you want to drive; tap to boost (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to drive, click to boost.",
-    "Keyboard: the arrows or WASD to drive, Space or Enter to boost. Two on one device: WASD and Space for one car, the arrows and Enter for the other."
+    "Celulares e tablets: mantenha o dedo onde quer dirigir; toque para o turbo (ou use um segundo dedo). Dois no mesmo dispositivo: cada um usa a metade da tela do seu lado.",
+    "Mouse: segure o botão onde quer dirigir, clique para o turbo.",
+    "Teclado: as setas ou WASD para dirigir, Espaço ou Enter para o turbo. Dois no mesmo dispositivo: WASD e Espaço para um carrinho, as setas e Enter para o outro."
   ],
   "tips": [
-    "Hit from the middle's side: the shove sends them outwards.",
-    "Keep away from the edge, and slow down before you get there.",
-    "Save the boost for a car near the edge.",
-    "A head-on bump stops both cars: hit from the side instead.",
-    "When the platform is small, stay in the middle and let the others come."
+    "Bata pelo lado do centro: o empurrão manda o outro para fora.",
+    "Fique longe da borda, e desacelere antes de chegar nela.",
+    "Guarde o turbo para um carrinho perto da borda.",
+    "Uma batida de frente para os dois carrinhos: bata de lado.",
+    "Quando a plataforma estiver pequena, fique no meio e deixe os outros virem."
   ],
   "faq": [
     {
-      "question": "Is Bumper Cars free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Carrinhos de choque é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "When is a car out?",
-      "answer": "When its middle goes over the edge of the platform."
+      "question": "Quando um carrinho está fora?",
+      "answer": "Quando o centro dele passa da borda da plataforma."
     },
     {
-      "question": "What if several cars are left when the time runs out?",
-      "answer": "After two and a half minutes, every car still on shares first place."
+      "question": "E se sobrarem vários carrinhos quando o tempo acabar?",
+      "answer": "Depois de dois minutos e meio, todos os carrinhos ainda na plataforma dividem o primeiro lugar."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "Posso pausar?",
+      "answer": "Contra bots ou num só dispositivo, sim, com o botão de pausa do jogo. Online a partida continua."
     }
   ],
   "ui": {
-    "rinkLabel": "Carrinhos de Choque. Faltam {time}. Ainda na pista: {count}.",
+    "rinkLabel": "Carrinhos de choque. Faltam {time}. Ainda na pista: {count}.",
     "onShown": "Na pista: {count}",
     "boostShown": "Turbo",
     "outSaid": "Caiu: {name}.",
@@ -54,11 +54,11 @@
   "achievements": {
     "champion": {
       "name": "Último carrinho",
-      "description": "Vença {count, plural, one {# rodada} other {# rodadas}} de Carrinhos de Choque"
+      "description": "Vença {count, plural, one {# rodada} other {# rodadas}} de Carrinhos de choque"
     },
     "regular": {
       "name": "Frequente",
-      "description": "Jogue {count, plural, one {# rodada} other {# rodadas}} de Carrinhos de Choque"
+      "description": "Jogue {count, plural, one {# rodada} other {# rodadas}} de Carrinhos de choque"
     }
   },
   "leaderboards": {}

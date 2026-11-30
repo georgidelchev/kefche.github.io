@@ -1,51 +1,51 @@
 {
   "name": "Guerra",
   "tagline": "Vire, compare e fique com a carta mais alta. Empate é guerra!",
-  "description": "Jogue Guerra grátis no navegador: vire cartas, vença batalhas e vá à guerra no empate. Contra um bot, com um amigo no mesmo aparelho ou online.",
+  "description": "Jogue Guerra grátis no navegador: vire cartas, vença batalhas e vá à guerra no empate. Contra um bot, com um amigo no mesmo dispositivo ou online.",
   "about": [
-    "War is the card game many people learn first, and it needs no strategy at all: the deck decides. Two players split a shuffled deck of 52 cards face down. In each battle both flip their top card, and the higher card wins both. Aces are high, then kings, queens and jacks, down to the twos.",
-    "When the two cards are the same rank, it's war. Each player lays up to three cards face down, then flips another one, and the higher of those takes everything on the table. A war can follow a war, so a single battle can swing a dozen cards. Won cards go to the bottom of the winner's pile, and the game goes on until one player has every card.",
-    "A full game of War can take a very long time, so here you choose how long it lasts: 100 battles, 300, or to the end (stopping at 1000 battles). When the battles run out, the bigger pile wins. Play against a bot, with a friend on one device, or online, where the shuffles happen on our server so nobody can know the order of the cards. Turn on Play by itself and just watch the battles."
+    "Guerra é o jogo de cartas que muita gente aprende primeiro, e não exige estratégia nenhuma: quem decide é o baralho. Dois jogadores dividem um baralho embaralhado de 52 cartas, viradas para baixo. Em cada batalha, os dois viram a carta de cima, e a mais alta leva as duas. O ás é o mais alto, depois o rei, a dama e o valete, até o dois.",
+    "Quando as duas cartas têm o mesmo valor, é guerra. Cada jogador põe até três cartas viradas para baixo e depois vira mais uma, e a mais alta dessas leva tudo o que está na mesa. Uma guerra pode vir depois de outra, então uma única batalha pode mudar uma dúzia de cartas de lado. As cartas ganhas vão para baixo do monte do vencedor, e o jogo continua até um jogador ter todas as cartas.",
+    "Uma partida completa de Guerra pode durar muito tempo, então aqui você escolhe a duração: 100 batalhas, 300, ou até o fim (parando em 1000 batalhas). Quando as batalhas acabam, vence o maior monte. Jogue contra um bot, com um amigo num dispositivo ou online, onde o embaralhamento acontece no nosso servidor para que ninguém saiba a ordem das cartas. Ative Jogar sozinho e só assista às batalhas."
   ],
   "howToPlay": [
-    "Choose how many battles to play, then Play vs bots or Play on this device. Each player gets 26 cards face down.",
-    "Both players flip their top card. The higher rank takes both cards; aces are high.",
-    "On a tie it's war: each player lays up to three cards face down and flips one more. The higher card takes everything.",
-    "Won cards go to the bottom of the winner's pile.",
-    "A player who runs out of cards loses. When the battles you chose are over, the player with more cards wins; equal piles are a draw."
+    "Escolha quantas batalhas jogar, depois Jogar contra bots ou Jogar neste dispositivo. Cada jogador recebe 26 cartas viradas para baixo.",
+    "Os dois jogadores viram a carta de cima. O valor mais alto leva as duas cartas; o ás é o mais alto.",
+    "No empate é guerra: cada jogador põe até três cartas viradas para baixo e vira mais uma. A carta mais alta leva tudo.",
+    "As cartas ganhas vão para baixo do monte do vencedor.",
+    "Um jogador que fica sem cartas perde. Quando as batalhas escolhidas acabam, vence o jogador com mais cartas; montes iguais empatam."
   ],
   "controls": [
-    "Phones and tablets: tap Flip when it's your turn.",
-    "Mouse: click Flip.",
-    "Keyboard: move to Flip with Tab and press Enter or Space.",
-    "Play by itself flips for you as soon as it's your turn."
+    "Celulares e tablets: toque em Virar quando for a sua vez.",
+    "Mouse: clique em Virar.",
+    "Teclado: vá até Virar com Tab e aperte Enter ou Espaço.",
+    "Jogar sozinho vira por você assim que for a sua vez."
   ],
   "tips": [
-    "There's nothing to decide in War, so sit back: Play by itself turns a game into a show.",
-    "Aces only lose to wars. The more aces in your pile, the better your chances.",
-    "Short games of 100 battles end with a count of the piles, so a lucky war near the end can decide them.",
-    "Play online with a friend: the cards are shuffled on the server, so neither of you can know what's coming."
+    "Não há nada a decidir na Guerra, então relaxe: Jogar sozinho transforma a partida num espetáculo.",
+    "Os ases só perdem em guerras. Quanto mais ases no seu monte, melhores as suas chances.",
+    "Partidas curtas de 100 batalhas terminam com a contagem dos montes, então uma guerra de sorte perto do fim pode decidi-las.",
+    "Jogue online com um amigo: as cartas são embaralhadas no servidor, então nenhum dos dois pode saber o que vem."
   ],
   "faq": [
     {
-      "question": "Is War free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Guerra é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "It's war: each player lays up to three cards face down and flips another one. The higher card takes all of them. If that's a tie too, the war goes on."
+      "question": "O que acontece num empate?",
+      "answer": "É guerra: cada jogador põe até três cartas viradas para baixo e vira mais uma. A carta mais alta leva todas. Se der empate de novo, a guerra continua."
     },
     {
-      "question": "What if I run out of cards in a war?",
-      "answer": "You keep your last card to flip. If you have no card to flip, you lose the game."
+      "question": "E se as minhas cartas acabarem numa guerra?",
+      "answer": "Você guarda a sua última carta para virar. Se não tiver carta para virar, perde a partida."
     },
     {
-      "question": "Why does the game stop before someone has every card?",
-      "answer": "A full game of War can last for hours. You choose 100 or 300 battles, or to the end, which stops at 1000 battles. Then the bigger pile wins."
+      "question": "Por que o jogo para antes de alguém ter todas as cartas?",
+      "answer": "Uma partida completa de Guerra pode durar horas. Você escolhe 100 ou 300 batalhas, ou até o fim, que para em 1000 batalhas. Aí vence o maior monte."
     },
     {
-      "question": "Can anyone cheat online?",
-      "answer": "No. Online, the deck is shuffled on our server, which shows each player only what's face up. When the game ends, the server reveals the seed of the shuffle, which matches the fingerprint it published at the start."
+      "question": "Dá para trapacear online?",
+      "answer": "Não. Online, o baralho é embaralhado no nosso servidor, que mostra a cada jogador só o que está virado para cima. Quando a partida acaba, o servidor revela a semente do embaralhamento, que bate com a impressão digital publicada no início."
     }
   ],
   "ui": {

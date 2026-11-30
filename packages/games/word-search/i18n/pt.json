@@ -1,52 +1,52 @@
 {
-  "name": "Caça-Palavras",
+  "name": "Caça-palavras",
   "tagline": "Ache as palavras escondidas, em qualquer direção.",
-  "description": "Jogue Caça-Palavras grátis: ache as palavras de um tema escondidas numa grade de letras, em oito direções. Três tamanhos, em inglês ou búlgaro.",
+  "description": "Jogue Caça-palavras grátis: ache as palavras de um tema escondidas numa grade de letras, em oito direções. Três tamanhos, em inglês ou búlgaro.",
   "about": [
-    "Word Search hides a theme's words in a grid of letters. They run in straight lines in any of eight directions: left to right, right to left, up, down and along the diagonals. The words are listed under the grid; find each one and mark it.",
-    "Choose a small grid with six words for a quick break, or a big one with ten words hidden among a hundred and forty-four letters. The empty squares are filled with letters chosen the way they appear in real words, so the grid is full of false starts and near misses.",
-    "Each grid is made fresh from one of eight themes, such as animals, food, travel or music, in English or Bulgarian. Your best time for each size is kept on this device, and you can race friends online on the very same grid."
+    "Caça-palavras esconde as palavras de um tema numa grade de letras. Elas ficam em linha reta, em qualquer uma de oito direções: da esquerda para a direita, da direita para a esquerda, para cima, para baixo e nas diagonais. As palavras aparecem listadas embaixo da grade; ache cada uma e marque-a.",
+    "Escolha uma grade pequena com seis palavras para uma pausa rápida, ou uma grande com dez palavras escondidas entre cento e quarenta e quatro letras. As casas vazias são preenchidas com letras escolhidas do jeito que aparecem nas palavras de verdade, então a grade está cheia de falsos começos e quase acertos.",
+    "Cada grade é criada a partir de um de oito temas, como animais, comida, viagem ou música, em inglês ou búlgaro. O seu melhor tempo para cada tamanho fica guardado neste dispositivo, e você pode disputar uma corrida online com amigos exatamente na mesma grade."
   ],
   "howToPlay": [
-    "Choose a size. The grid and its list of words appear, and the clock starts.",
-    "Find a word in the grid: it runs in a straight line, in any direction.",
-    "Mark it by dragging from its first letter to its last, or by tapping both ends.",
-    "Found words stay highlighted and are crossed off the list.",
-    "Find every word to finish. Your time is shown at the end."
+    "Escolha um tamanho. A grade e a sua lista de palavras aparecem, e o relógio começa.",
+    "Ache uma palavra na grade: ela fica em linha reta, em qualquer direção.",
+    "Marque-a arrastando da primeira letra até a última, ou tocando nas duas pontas.",
+    "As palavras encontradas ficam destacadas e são riscadas da lista.",
+    "Ache todas as palavras para terminar. O seu tempo aparece no fim."
   ],
   "controls": [
-    "Phones and tablets: drag across a word, or tap its first letter and then its last.",
-    "Mouse: drag across a word, or click both ends.",
-    "Keyboard: move with the arrow keys, press Enter or Space on the first letter and again on the last.",
-    "Tap the first letter again to change your mind."
+    "Celulares e tablets: arraste ao longo de uma palavra, ou toque na primeira letra e depois na última.",
+    "Mouse: arraste ao longo de uma palavra, ou clique nas duas pontas.",
+    "Teclado: mova-se com as setas, aperte Enter ou Espaço na primeira letra e de novo na última.",
+    "Toque de novo na primeira letra para mudar de ideia."
   ],
   "tips": [
-    "Look for the rarest letter of a word first: a single K or Z is easier to spot than an E.",
-    "Long words are easier to find; save the short ones for last.",
-    "Scan the grid in strips, one row at a time, then column by column.",
-    "Remember words can run backwards and up.",
-    "On a phone, a quick drag is faster than tapping both ends."
+    "Procure primeiro a letra mais rara de uma palavra: um K ou um Z sozinho é mais fácil de achar que um E.",
+    "Palavras longas são mais fáceis de achar; deixe as curtas para o fim.",
+    "Percorra a grade em faixas, uma linha por vez, depois coluna por coluna.",
+    "Lembre que as palavras podem estar de trás para a frente e de baixo para cima.",
+    "No celular, arrastar rápido é mais ligeiro do que tocar nas duas pontas."
   ],
   "faq": [
     {
-      "question": "Is Word Search free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Caça-palavras é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Can words go backwards?",
-      "answer": "Yes. Words can run in any of eight directions, including right to left, upwards and diagonally."
+      "question": "As palavras podem estar de trás para a frente?",
+      "answer": "Sim. As palavras podem estar em qualquer uma de oito direções, inclusive da direita para a esquerda, de baixo para cima e na diagonal."
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their word packs."
+      "question": "Em quais idiomas posso jogar?",
+      "answer": "Em inglês e búlgaro, por enquanto. Outros idiomas chegam com os seus pacotes de palavras."
     },
     {
-      "question": "What if a word appears twice?",
-      "answer": "Either place counts. The filler letters sometimes spell a word again by chance."
+      "question": "E se uma palavra aparecer duas vezes?",
+      "answer": "Qualquer um dos lugares vale. As letras de preenchimento às vezes formam uma palavra de novo por acaso."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid at the same moment. The first to find every word wins."
+      "question": "Como funcionam as corridas?",
+      "answer": "Todos na sala recebem a mesma grade no mesmo momento. Vence quem achar todas as palavras primeiro."
     }
   ],
   "ui": {

@@ -1,56 +1,56 @@
 {
-  "name": "O Diferente",
+  "name": "O diferente",
   "tagline": "Um anel aponta para outro lado. Consegue achá-lo?",
-  "description": "Jogue O Diferente grátis: ache o anel virado de outro jeito em grades que crescem. Quarenta e cinco segundos, sozinho ou em corrida online.",
+  "description": "Jogue O diferente grátis: ache o anel virado de outro jeito em grades que crescem. Quarenta e cinco segundos, sozinho ou em corrida online.",
   "about": [
-    "Odd One Out fills a grid with rings, each with a small gap. Every ring's gap faces the same way, except one. Find the odd ring and tap it, and the next grid appears: a little bigger, and with an odd ring that's harder to tell apart.",
-    "The first grids are easy, a three-by-three square with one ring turned right around. By the later levels there are sixty-four rings and the odd one is turned only a few degrees. You have forty-five seconds to clear as many grids as you can, and a wrong tap costs two of them.",
-    "The rings are the shape eye doctors use, and they differ only in which way they face, never in colour, so the game is the same for everyone. Race friends online and you'll all get the same grids in the same order."
+    "O diferente enche uma grade de anéis, cada um com uma pequena abertura. Todas as aberturas estão viradas para o mesmo lado, menos uma. Ache o anel diferente e toque nele, e a próxima grade aparece: um pouco maior, e com um anel diferente mais difícil de distinguir.",
+    "As primeiras grades são fáceis, um quadrado de três por três com um anel totalmente virado. Nos níveis seguintes há sessenta e quatro anéis e o diferente está virado só alguns graus. Você tem quarenta e cinco segundos para vencer o máximo de grades que puder, e um toque errado custa dois deles.",
+    "Os anéis têm a forma que os oftalmologistas usam, e só diferem na direção para onde estão virados, nunca na cor, então o jogo é igual para todos. Dispute uma corrida online com amigos e todos recebem as mesmas grades na mesma ordem."
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first grid of rings appears and the clock starts.",
-    "Find the ring whose gap faces a different way from all the others, and tap it.",
-    "Each grid you clear brings a bigger one, with an odd ring that's closer to the rest.",
-    "A wrong tap flashes and takes two seconds off your time.",
-    "When the forty-five seconds are up, your score is the number of grids you cleared."
+    "Aperte Começar. Depois da contagem 3, 2, 1, a primeira grade de anéis aparece e o relógio começa.",
+    "Ache o anel cuja abertura está virada para um lado diferente de todos os outros, e toque nele.",
+    "Cada grade vencida traz uma maior, com um anel diferente mais parecido com os outros.",
+    "Um toque errado pisca e tira dois segundos do seu tempo.",
+    "Quando os quarenta e cinco segundos acabam, a sua pontuação é o número de grades vencidas."
   ],
   "controls": [
-    "Phones and tablets: tap the odd ring.",
-    "Mouse: click the odd ring.",
-    "Keyboard: move with the arrow keys and press Enter or Space on a ring.",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "Celulares e tablets: toque no anel diferente.",
+    "Mouse: clique no anel diferente.",
+    "Teclado: mova-se com as setas e aperte Enter ou Espaço num anel.",
+    "Pause ou recomece pela barra acima do jogo. Pausar recomeça a rodada."
   ],
   "tips": [
-    "Don't look at each ring in turn: relax your eyes and let the odd one stand out.",
-    "Look at the gaps, not the rings: a gap in the wrong place is what catches the eye.",
-    "If you can't spot it in a couple of seconds, scan row by row.",
-    "Guessing costs two seconds, which is usually more than a careful look.",
-    "On big grids, a larger screen or sitting a little further back helps."
+    "Não olhe anel por anel: relaxe os olhos e deixe o diferente saltar à vista.",
+    "Olhe para as aberturas, não para os anéis: é uma abertura fora do lugar que chama a atenção.",
+    "Se não o encontrar em uns dois segundos, percorra a grade linha por linha.",
+    "Chutar custa dois segundos, normalmente mais do que um olhar cuidadoso.",
+    "Nas grades grandes, uma tela maior ou sentar um pouco mais longe ajuda."
   ],
   "faq": [
     {
-      "question": "Is Odd One Out free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O diferente é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around ten grids is typical. Clearing eighteen or more in forty-five seconds is very sharp."
+      "question": "O que é uma boa pontuação?",
+      "answer": "Umas dez grades é o normal. Vencer dezoito ou mais em quarenta e cinco segundos é olho de águia."
     },
     {
-      "question": "Why rings with gaps?",
-      "answer": "They're the shape used in eye tests: only the direction of the gap differs, so the game depends on looking, not on telling colours apart."
+      "question": "Por que anéis com aberturas?",
+      "answer": "É a forma usada nos exames de vista: só a direção da abertura muda, então o jogo depende de olhar, não de distinguir cores."
     },
     {
-      "question": "What happens if I tap the wrong ring?",
-      "answer": "It flashes red and two seconds come off your time. The grid stays until you find the right one."
+      "question": "O que acontece se eu tocar no anel errado?",
+      "answer": "Ele pisca em vermelho e dois segundos saem do seu tempo. A grade continua até você achar o certo."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grids in the same order. The most grids cleared wins."
+      "question": "Como funcionam as corridas?",
+      "answer": "Todos na sala recebem as mesmas grades na mesma ordem. Vence quem vencer mais grades."
     }
   ],
   "ui": {
-    "chooseTitle": "O Diferente",
+    "chooseTitle": "O diferente",
     "start": "Começar",
     "startDetail": "Quarenta e cinco segundos",
     "best": "Melhor: {n} grades",

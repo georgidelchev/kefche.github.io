@@ -1,48 +1,48 @@
 {
-  "name": "Liga Canos",
+  "name": "Ligue os canos",
   "tagline": "Ligue cada par de pontos coloridos e preencha todas as casas.",
-  "description": "Jogue Liga Canos grátis: ligue pontos iguais com canos que não se cruzam e preencha a grade toda, de 5 × 5 a 9 × 9, com uma só solução.",
+  "description": "Jogue Ligue os canos grátis: ligue pontos iguais com canos que não se cruzam e preencha a grade toda, de 5 × 5 a 9 × 9, com uma só solução.",
   "about": [
-    "Pipe Link is a path puzzle. The board holds pairs of numbered, coloured dots. Join each pair with a pipe that runs through neighbouring cells, up, down, left or right, so that every cell of the board ends up in some pipe. Pipes can't cross, branch or share a cell.",
-    "Every puzzle has exactly one solution: a solver checks each one before it reaches you. The sizes go from a quick 5 × 5 to a twisty 9 × 9.",
-    "Play alone to beat your best time, or race friends online on the same puzzle."
+    "Ligue os canos é um quebra-cabeça de caminhos. O tabuleiro tem pares de pontos coloridos e numerados. Ligue cada par com um cano que passa por casas vizinhas, para cima, para baixo, para a esquerda ou para a direita, de forma que todas as casas do tabuleiro acabem em algum cano. Os canos não podem se cruzar, se ramificar nem dividir uma casa.",
+    "Cada quebra-cabeça tem exatamente uma solução: um solucionador confere cada um antes de ele chegar até você. Os tamanhos vão de um rápido 5 × 5 a um tortuoso 9 × 9.",
+    "Jogue sozinho para bater o seu melhor tempo, ou dispute uma corrida online com amigos no mesmo quebra-cabeça."
   ],
   "howToPlay": [
-    "Choose a size. The clock starts with the puzzle.",
-    "Draw a pipe from a dot through neighbouring cells to the other dot with the same number and colour.",
-    "Drawing through another pipe cuts it where they meet; drawing back over your own pipe shortens it.",
-    "You can stop a pipe partway and carry on later from its open end.",
-    "The puzzle is solved when every pair is joined and no cell is left empty."
+    "Escolha um tamanho. O relógio começa com o quebra-cabeça.",
+    "Desenhe um cano de um ponto, por casas vizinhas, até o outro ponto com o mesmo número e a mesma cor.",
+    "Desenhar por cima de outro cano o corta onde eles se encontram; voltar pelo seu próprio cano o encurta.",
+    "Você pode parar um cano no meio do caminho e continuar depois pela ponta aberta.",
+    "O quebra-cabeça está resolvido quando todos os pares estão ligados e nenhuma casa fica vazia."
   ],
   "controls": [
-    "Phones and tablets: drag from a dot or a pipe's open end. Lift your finger to lay the pipe.",
-    "Mouse: press on a dot and drag.",
-    "Keyboard: move with the arrow keys, press Enter on a dot to start a pipe, extend it with the arrows, and press Enter to lay it. Escape cancels.",
-    "Pause or start a new puzzle from the bar above the game."
+    "Celulares e tablets: arraste a partir de um ponto ou da ponta aberta de um cano. Levante o dedo para assentar o cano.",
+    "Mouse: pressione um ponto e arraste.",
+    "Teclado: mova-se com as setas, aperte Enter num ponto para começar um cano, estenda-o com as setas e aperte Enter para assentá-lo. Esc cancela.",
+    "Pause ou comece um novo quebra-cabeça pela barra acima do jogo."
   ],
   "tips": [
-    "Start in the corners and along the edges: a dot there has few ways out.",
-    "Pairs that sit close together usually take the short way; long pipes fill the gaps.",
-    "If a cell can only be reached by one colour, that pipe must pass through it.",
-    "An empty pocket no pipe can reach means something earlier went wrong.",
-    "Pipes don't double back beside themselves: a U-turn alongside your own pipe leaves cells nobody else can fill."
+    "Comece pelos cantos e pelas bordas: um ponto ali tem poucas saídas.",
+    "Pares que ficam perto costumam ir pelo caminho curto; os canos longos preenchem os espaços.",
+    "Se uma casa só pode ser alcançada por uma cor, esse cano precisa passar por ela.",
+    "Um bolsão vazio que nenhum cano alcança quer dizer que algo deu errado antes.",
+    "Os canos não fazem curva em U colados neles mesmos: um retorno ao lado do seu próprio cano deixa casas que ninguém mais consegue preencher."
   ],
   "faq": [
     {
-      "question": "Is Pipe Link free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Ligue os canos é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Does every puzzle have one answer?",
-      "answer": "Yes. Each puzzle is checked by a solver to have exactly one way to join every pair and fill the board."
+      "question": "Todo quebra-cabeça tem uma só resposta?",
+      "answer": "Sim. Cada quebra-cabeça é conferido por um solucionador para ter exatamente um jeito de ligar todos os pares e preencher o tabuleiro."
     },
     {
-      "question": "Do I have to fill every cell?",
-      "answer": "Yes. Joining all the pairs isn't enough: the puzzle is solved only when no cell is empty."
+      "question": "Preciso preencher todas as casas?",
+      "answer": "Sim. Ligar todos os pares não basta: o quebra-cabeça só está resolvido quando nenhuma casa fica vazia."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same puzzle at the same moment, and the first to join every pair and fill the board wins."
+      "question": "Como funcionam as corridas?",
+      "answer": "Todos na sala recebem o mesmo quebra-cabeça no mesmo momento, e vence quem primeiro ligar todos os pares e preencher o tabuleiro."
     }
   ],
   "ui": {
@@ -51,7 +51,7 @@
     "moves": "Jogadas",
     "newBest": "Novo melhor tempo!",
     "changeSize": "Mudar tamanho",
-    "boardLabel": "Tabuleiro de Liga Canos",
+    "boardLabel": "Tabuleiro de canos",
     "chooseSize": "Escolha um tamanho",
     "sizeLabel": "{size} × {size}",
     "joined": "Ligados",

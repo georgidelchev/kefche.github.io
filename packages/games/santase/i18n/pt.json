@@ -1,52 +1,52 @@
 {
   "name": "Santase",
   "tagline": "O Sessenta e seis búlgaro: casamentos, fechar e corrida a 66.",
-  "description": "Jogue Santase, o Sessenta e seis búlgaro, grátis: casamentos, troca do nove, fechar o monte e chegar a 66. Contra um bot, num aparelho ou online.",
+  "description": "Jogue Santase, o Sessenta e seis búlgaro, grátis: casamentos, troca do nove, fechar o monte e chegar a 66. Contra um bot, num dispositivo ou online.",
   "about": [
-    "Santase is the Bulgarian Sixty-Six, a quick card game for two. It uses 24 cards: the nine, jack, queen, king, ten and ace of each suit. Each player gets six cards, and the next card is turned face up to show trumps, lying under the stock.",
-    "While the stock lasts, you may play any card: the higher card of the suit led, or a trump, takes the trick, and then each player draws a card, the winner first. Once the stock is gone, or closed, the rules get strict: you must follow suit and beat the card if you can, or trump if you can't follow.",
-    "Cards are worth points: ace 11, ten 10, king 4, queen 3, jack 2, nine nothing. A king and queen of the same suit make a marriage, worth 20, or 40 in trumps. The first to reach 66 points wins the deal: one game point, two if the other has less than 33, three if they haven't taken a trick. The first player to 11 game points wins the game. Play against a bot, with a friend on one device, or online."
+    "O santase é o sessenta e seis búlgaro, um jogo de cartas rápido para dois. Ele usa 24 cartas: o nove, o valete, a dama, o rei, o dez e o ás de cada naipe. Cada jogador recebe seis cartas, e a carta seguinte é virada para cima para mostrar o trunfo, embaixo do monte.",
+    "Enquanto há monte, você pode jogar qualquer carta: a mais alta do naipe pedido, ou um trunfo, leva a vaza, e depois cada jogador compra uma carta, o vencedor primeiro. Quando o monte acaba, ou é fechado, as regras ficam rígidas: você precisa seguir o naipe e superar a carta se puder, ou cortar se não puder seguir.",
+    "As cartas valem pontos: ás 11, dez 10, rei 4, dama 3, valete 2, nove nada. Um rei e uma dama do mesmo naipe formam um casamento, que vale 20, ou 40 em trunfo. Quem primeiro chegar a 66 pontos ganha a mão: um ponto de jogo, dois se o outro tiver menos de 33, três se ele não tiver feito nenhuma vaza. Vence o primeiro jogador a 11 pontos de jogo. Jogue contra um bot, com um amigo num dispositivo ou online."
   ],
   "howToPlay": [
-    "Play vs bots or Play on this device. Each player gets six cards; the face-up card under the stock shows trumps.",
-    "While the stock lasts, play any card. The higher card of the suit led, or a trump, wins; then the winner draws first.",
-    "Lead a king or a queen while holding its partner to announce a marriage: 20, or 40 in trumps. It counts once you've taken a trick.",
-    "When you lead, you may swap the nine of trumps for the face-up trump card, or close the stock: from then on, nobody draws and the strict rules apply.",
-    "Once the stock is gone or closed, follow suit and beat the card if you can, or trump if you can't follow.",
-    "Reach 66 to win the deal: 1 game point, 2 if the other has under 33, 3 if they took no trick. If you close and fall short, the other gets 2. First to 11 wins."
+    "Jogar contra bots ou Jogar neste dispositivo. Cada jogador recebe seis cartas; a carta virada embaixo do monte mostra o trunfo.",
+    "Enquanto há monte, jogue qualquer carta. A mais alta do naipe pedido, ou um trunfo, vence; depois o vencedor compra primeiro.",
+    "Abra com um rei ou uma dama tendo o par na mão para anunciar um casamento: 20, ou 40 em trunfo. Ele conta quando você tiver feito uma vaza.",
+    "Quando você abre, pode trocar o nove de trunfo pela carta de trunfo virada, ou fechar o monte: a partir daí ninguém compra e valem as regras rígidas.",
+    "Quando o monte acabar ou for fechado, siga o naipe e supere a carta se puder, ou corte se não puder seguir.",
+    "Chegue a 66 para ganhar a mão: 1 ponto de jogo, 2 se o outro tiver menos de 33, 3 se ele não fez vaza. Se você fechar e não chegar, o outro ganha 2. Vence o primeiro a 11."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Swap the nine and Close are buttons below your hand.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter. Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Celulares e tablets: toque numa carta para levantá-la e toque de novo para jogá-la, ou arraste-a para cima. Trocar o nove e Fechar são botões abaixo da sua mão.",
+    "Mouse: clique numa carta para jogá-la.",
+    "Teclado: percorra a sua mão com as setas e aperte Enter. Tab chega aos botões.",
+    "Num só dispositivo, a tela cobre a sua mão entre as vezes: passe o dispositivo, e o próximo jogador toca para ver a dele."
   ],
   "tips": [
-    "Keep your marriages: leading one is worth 20 or 40 at once.",
-    "While the stock is open, don't waste trumps on cheap tricks: take aces and tens with them.",
-    "Count your points. When you're close to 66 and strong in trumps, closing the stock can win the deal before the other catches up.",
-    "Swap the nine for the trump card when you can: you get a better trump for nothing."
+    "Guarde os seus casamentos: abrir com um vale 20 ou 40 de uma vez.",
+    "Enquanto o monte está aberto, não gaste trunfos em vazas baratas: use-os para pegar ases e dez.",
+    "Conte os seus pontos. Quando estiver perto de 66 e forte em trunfo, fechar o monte pode ganhar a mão antes que o outro alcance você.",
+    "Troque o nove pela carta de trunfo quando puder: você ganha um trunfo melhor de graça."
   ],
   "faq": [
     {
-      "question": "Is Santase free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O santase é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "What is a marriage?",
-      "answer": "The king and queen of one suit. Lead one of them while holding the other to announce it: 20 points, or 40 in trumps."
+      "question": "O que é um casamento?",
+      "answer": "O rei e a dama de um mesmo naipe. Abra com um deles tendo o outro na mão para anunciá-lo: 20 pontos, ou 40 em trunfo."
     },
     {
-      "question": "What does closing do?",
-      "answer": "It stops the drawing: the strict rules apply at once, and you must reach 66 with the cards left, or the other player gets 2 game points."
+      "question": "O que fechar faz?",
+      "answer": "Para as compras: as regras rígidas valem na hora, e você precisa chegar a 66 com as cartas que restam, senão o outro jogador ganha 2 pontos de jogo."
     },
     {
-      "question": "Do I have to say when I reach 66?",
-      "answer": "No. kefche ends the deal as soon as you have 66 points."
+      "question": "Preciso avisar quando chegar a 66?",
+      "answer": "Não. O kefche encerra a mão assim que você tiver 66 pontos."
     },
     {
-      "question": "Can the other player see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and the trump card."
+      "question": "O outro jogador pode ver as minhas cartas online?",
+      "answer": "Não. Online, as cartas são distribuídas no nosso servidor, que envia a cada jogador só a própria mão e a carta de trunfo."
     }
   ],
   "ui": {

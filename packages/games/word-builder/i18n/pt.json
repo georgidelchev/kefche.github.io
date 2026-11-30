@@ -1,53 +1,53 @@
 {
   "name": "Construtor de palavras",
-  "tagline": "Forme palavras cruzadas com as suas peças de letras e marque mais pontos.",
+  "tagline": "Forme palavras cruzadas com suas peças de letras e marque mais pontos.",
   "description": "Jogue Construtor de palavras grátis: forme palavras cruzadas com peças de letras num tabuleiro de 15 × 15, com amigos, online ou contra bots.",
   "about": [
-    "Construtor de palavras é um jogo de palavras cruzadas para dois a quatro jogadores. Cada um tem um suporte com sete peças de letras e, à vez, coloca algumas num tabuleiro de 15 × 15 para formar palavras que se ligam às que já lá estão, como palavras cruzadas que crescem enquanto joga.",
-    "Cada peça vale pontos, mais as letras raras, e as casas coloridas duplicam ou triplicam uma letra ou uma palavra inteira. Cada palavra que uma jogada forma tem de estar no dicionário do jogo, e todas pontuam, por isso uma peça que forma duas palavras de uma vez conta duas vezes. Use as sete peças numa jogada e ganha mais 50 pontos.",
-    "Jogue com amigos num dispositivo, passando-o entre as vezes para que ninguém veja as peças dos outros, online, ou contra bots de três níveis. Construtor de palavras joga-se em inglês e búlgaro, cada um com as suas peças: quantas há de cada letra e quanto vale vêm do dicionário da língua. O tabuleiro e as casas de bónus são um desenho próprio do kefche."
+    "Construtor de palavras é um jogo de palavras cruzadas para dois a quatro jogadores. Cada jogador tem um suporte com sete peças de letras e, na sua vez, coloca algumas delas num tabuleiro de 15 × 15 para formar palavras que se ligam às que já estão lá, como uma cruzadinha que cresce enquanto vocês jogam.",
+    "Cada peça vale pontos, mais nas letras raras, e casas coloridas do tabuleiro dobram ou triplicam uma letra ou uma palavra inteira. Cada palavra formada numa jogada precisa estar no dicionário do jogo, e cada uma pontua, então uma peça que forma duas palavras de uma vez conta duas vezes. Use as sete peças numa jogada para ganhar mais 50 pontos.",
+    "Jogue com amigos num dispositivo, passando-o entre as vezes para que ninguém veja as peças dos outros, ou online, ou contra bots de três níveis. Construtor de palavras é jogado em inglês e búlgaro, cada um com as suas peças: quantas de cada letra e quanto cada uma vale vêm do dicionário do próprio idioma. O tabuleiro e as casas de bônus são criação do kefche."
   ],
   "howToPlay": [
-    "Escolha a língua das palavras. Todos tiram sete peças do saco.",
-    "A primeira palavra passa pela casa central ★ e tem duas letras ou mais.",
-    "Na sua vez, ponha peças do seu suporte numa linha ou coluna, sem espaços, de modo que se liguem a uma palavra do tabuleiro. Cada palavra que formem, ao longo e através, tem de estar no dicionário.",
-    "Uma palavra soma os pontos das suas letras; uma casa 2L ou 3L duplica ou triplica a sua peça, e uma casa 2P ou 3P a palavra inteira. Os bónus só contam na vez em que a casa é coberta. As sete peças de uma vez valem mais 50.",
-    "Depois de jogar, volta a ter sete peças. Em vez de jogar, pode trocar peças enquanto o saco tiver sete ou mais, ou passar.",
-    "O jogo acaba quando alguém usa a última peça com o saco vazio, ou quando todos passaram ou trocaram duas vezes seguidas. As peças que sobram descontam, e quem terminou ganha-as. Ganha quem tiver mais pontos."
+    "Escolha o idioma das palavras. Todos tiram sete peças do saco.",
+    "A primeira palavra passa pela casa central ★, com duas letras ou mais.",
+    "Na sua vez, ponha peças do seu suporte numa linha ou coluna, sem espaços, ligadas a uma palavra do tabuleiro. Cada palavra que elas formam, na horizontal e na vertical, precisa estar no dicionário.",
+    "Uma palavra vale os pontos das suas letras; uma casa 2L ou 3L dobra ou triplica a sua peça, e uma casa 2P ou 3P a palavra inteira. As casas de bônus só contam na vez em que são cobertas. As sete peças de uma vez valem mais 50.",
+    "Depois de uma jogada, você completa o suporte até sete. Em vez de jogar, pode trocar peças enquanto o saco tiver sete ou mais, ou passar.",
+    "A partida termina quando alguém usa a última peça com o saco vazio, ou quando todos passaram ou trocaram duas vezes seguidas. As peças que sobram no seu suporte contam contra você, e quem terminou ganha esses pontos. Vence quem tiver mais pontos."
   ],
   "controls": [
-    "Toque numa peça do seu suporte e depois numa casa do tabuleiro. Toque numa peça colocada para a retirar.",
-    "Teclado: mova-se no tabuleiro com as setas e escreva uma letra para a colocar; a casa seguinte segue para a direita ou para baixo (prima Espaço na casa, ou toque nela outra vez, para mudar). Retrocesso retira a última peça e Enter joga.",
-    "Uma peça em branco pode ser qualquer letra: escolhe qual ao colocá-la. Não vale pontos.",
-    "Recolher retira todas as peças colocadas, Baralhar mistura o suporte, Trocar troca as peças escolhidas e Passar termina a sua vez."
+    "Toque numa peça do seu suporte e depois numa casa do tabuleiro. Toque numa peça colocada para retirá-la.",
+    "Teclado: percorra o tabuleiro com as setas e digite uma letra para colocá-la; a casa seguinte segue para a direita ou para baixo (aperte Espaço na casa, ou toque nela de novo, para mudar). Backspace retira a última peça, e Enter joga.",
+    "Uma peça em branco pode ser qualquer letra: você escolhe qual ao colocá-la. Ela não vale pontos.",
+    "Recolher pega de volta todas as peças colocadas, Embaralhar mistura o suporte, Trocar troca as peças que você escolher, e Passar encerra a sua vez."
   ],
   "tips": [
-    "Procure palavras paralelas a outra que formem várias palavras curtas de uma vez: cada uma pontua.",
-    "Guarde as letras raras e valiosas para uma casa de bónus, sobretudo 2P ou 3P.",
-    "Mantenha uma boa mistura de vogais e consoantes, e troque quando não houver remédio.",
-    "Vale a pena guardar uma peça em branco para uma grande jogada, como usar as sete peças por mais 50.",
-    "As palavras curtas são suas amigas: as de duas e três letras cabem em espaços apertados."
+    "Procure palavras que corram ao lado de outra, formando várias palavras curtas de uma vez: cada uma pontua.",
+    "Guarde as letras raras e valiosas para uma casa de bônus, principalmente uma 2P ou 3P.",
+    "Mantenha uma boa mistura de vogais e consoantes no suporte, e troque quando não houver saída.",
+    "Vale a pena guardar uma peça em branco para uma jogada grande, como usar as sete peças por mais 50.",
+    "As palavras curtas são suas amigas: palavras de duas e três letras deixam você encaixar peças em espaços apertados."
   ],
   "faq": [
     {
-      "question": "Construtor de palavras é grátis?",
-      "answer": "Sim. O kefche é grátis, sem anúncios, e não precisa de conta para jogar."
+      "question": "Construtor de palavras é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Que palavras contam?",
-      "answer": "As do dicionário do jogo nessa língua, incluindo plurais e outras formas. Nomes, abreviaturas e palavras com maiúscula não contam."
+      "question": "Quais palavras contam?",
+      "answer": "Palavras do dicionário do jogo nesse idioma, incluindo plurais e outras formas. Nomes próprios, abreviações e palavras com maiúscula não contam."
     },
     {
-      "question": "Os outros veem as minhas peças?",
-      "answer": "Não. Online, o servidor distribui as peças e só você vê as suas. Num dispositivo, o jogo pede para o passar antes de cada vez."
+      "question": "Os outros jogadores podem ver as minhas peças?",
+      "answer": "Não. Online, o servidor distribui as peças e só você vê as suas. Num dispositivo, o jogo pede para você passá-lo antes de cada vez."
     },
     {
       "question": "Posso jogar sozinho?",
       "answer": "Sim, contra um a três bots: fácil, médio ou difícil."
     },
     {
-      "question": "Em que línguas posso jogar?",
-      "answer": "Por agora em inglês e búlgaro, cada um com as suas peças. Mais línguas chegarão com os seus dicionários."
+      "question": "Em quais idiomas posso jogar?",
+      "answer": "Em inglês e búlgaro, por enquanto, cada um com as suas peças. Outros idiomas chegam com os seus dicionários."
     }
   ],
   "ui": {
@@ -71,17 +71,17 @@
     "whyCells": "Essas casas não aceitam peças.",
     "whyLine": "Ponha as peças numa linha ou numa coluna.",
     "whyGap": "Não deixe espaços entre as peças.",
-    "whyCentre": "A primeira palavra tem de cobrir a casa central.",
+    "whyCentre": "A primeira palavra precisa cobrir a casa central.",
     "whyTouch": "Ligue as peças a uma palavra do tabuleiro.",
     "whyShort": "Forme uma palavra de duas letras ou mais.",
     "whyWord": "Não está no dicionário: {word}",
     "swapPrompt": "Escolha as peças a trocar.",
-    "yourFirst": "A sua vez: comece com uma palavra pelo centro ★.",
-    "yourTurn": "A sua vez: coloque peças para formar uma palavra.",
+    "yourFirst": "Sua vez: comece com uma palavra pelo centro ★.",
+    "yourTurn": "Sua vez: coloque peças para formar uma palavra.",
     "playPreview": "{words}: {points} pontos",
     "thinking": "Pensando: {name}",
-    "waiting": "À espera de {name}",
-    "rackLabel": "As suas peças",
+    "waiting": "Esperando {name}",
+    "rackLabel": "Suas peças",
     "rackBlank": "Peça em branco",
     "rackTile": "{letter}, pontos: {points}",
     "blankPrompt": "Que letra é a peça em branco?",
@@ -89,13 +89,13 @@
     "swapThese": "Trocar peças: {n}",
     "play": "Jogar",
     "recall": "Recolher",
-    "shuffle": "Baralhar",
+    "shuffle": "Embaralhar",
     "swap": "Trocar",
     "pass": "Passar",
     "passSure": "Passar? Toque outra vez",
     "swapClosed": "Para trocar, o saco precisa de {n} peças ou mais.",
-    "typingAcross": "Escreve-se para a direita →",
-    "typingDown": "Escreve-se para baixo ↓",
+    "typingAcross": "Digitação para a direita →",
+    "typingDown": "Digitação para baixo ↓",
     "finalTitle": "Pontuação final",
     "finalLine": "{points} pontos (peças restantes: {change})",
     "logTitle": "Jogadas",

@@ -3,46 +3,46 @@
   "tagline": "Alinhe três peças para tirar uma do adversário.",
   "description": "Jogue Trilha grátis no navegador: coloque, mova e voe com suas peças para formar moinhos. Contra um bot, com um amigo ou online.",
   "about": [
-    "Nine Men's Morris is a strategy game for two players that goes back to the Roman Empire. The board is three squares, one inside the other, joined at the middle of each side, for 24 points in all. Each player has nine pieces, and the aim is to line up three of them along a line of the board, a mill.",
-    "Every mill you close lets you remove one of your opponent's pieces. The game has three phases: first you take turns placing your nine pieces on empty points; then you move them, one step along a line at a time; and when a player is down to three pieces, they may fly a piece to any empty point. That last phase is an option you can turn off.",
-    "You win when your opponent has only two pieces left, or can't make a move. Here you can play against a bot on three levels, with a friend on one device, or online, with an optional timer or a chess-style clock."
+    "A trilha é um jogo de estratégia para dois que remonta ao Império Romano. O tabuleiro tem três quadrados, um dentro do outro, ligados no meio de cada lado, num total de 24 pontos. Cada jogador tem nove peças, e o objetivo é alinhar três delas numa linha do tabuleiro: um moinho.",
+    "Cada moinho que você fecha deixa você retirar uma peça do adversário. O jogo tem três fases: primeiro vocês se alternam colocando as nove peças em pontos vazios; depois as movem, um passo por vez ao longo de uma linha; e quando um jogador fica com três peças, ele pode voar com uma peça para qualquer ponto vazio. Essa última fase é uma opção que você pode desligar.",
+    "Você vence quando o adversário fica com só duas peças, ou não consegue se mover. Aqui você pode jogar contra um bot de três níveis, com um amigo num dispositivo ou online, com tempo por lance ou um relógio como no xadrez, se quiser."
   ],
   "howToPlay": [
-    "Choose whether flying is on, then Play vs bots or Play on this device. The first player starts.",
-    "Placing: take turns putting a piece on any empty point until both players have placed all nine.",
-    "Moving: on your turn, move one of your pieces along a line to the next empty point.",
-    "When you line up three of your pieces, remove one of your opponent's. Pieces in a mill are safe unless every piece they have is in one.",
-    "With flying on, a player with three pieces may move one to any empty point. A player with two pieces, or with no legal move, loses. The game is drawn if the same position appears three times, or after 50 moves without a capture."
+    "Escolha se o voo vale, depois Jogar contra bots ou Jogar neste dispositivo. O primeiro jogador começa.",
+    "Colocar: alternem-se pondo uma peça em qualquer ponto vazio até os dois jogadores terem colocado as nove.",
+    "Mover: na sua vez, mova uma das suas peças ao longo de uma linha até o ponto vazio seguinte.",
+    "Quando alinhar três peças suas, retire uma do adversário. Peças num moinho estão protegidas, a menos que todas as peças dele estejam em moinhos.",
+    "Com o voo ativado, um jogador com três peças pode mover uma para qualquer ponto vazio. Um jogador com duas peças, ou sem lance possível, perde. A partida empata se a mesma posição aparecer três vezes, ou depois de 50 lances sem captura."
   ],
   "controls": [
-    "Phones and tablets: tap an empty point to place a piece. Later, tap one of your pieces, then the point it should move to.",
-    "When a move closes a mill, the pieces you may take are outlined in red: tap one to remove it.",
-    "Keyboard: move between points with the arrow keys and press Enter or Space to choose.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Celulares e tablets: toque num ponto vazio para colocar uma peça. Depois, toque numa das suas peças e no ponto para onde ela deve ir.",
+    "Quando um lance fecha um moinho, as peças que você pode tirar ficam contornadas de vermelho: toque numa para retirá-la.",
+    "Teclado: passe de ponto em ponto com as setas e aperte Enter ou Espaço para escolher.",
+    "Contra bots, Desfazer volta o seu último lance e a resposta do bot."
   ],
   "tips": [
-    "Don't rush to make mills while placing. Points where several lines meet, like the middle of each side, give you more choices later.",
-    "A double mill, where moving one piece back and forth opens and closes a mill every turn, usually wins the game.",
-    "Keep your pieces mobile. A player whose pieces are all blocked loses.",
-    "Watch for two of your opponent's pieces on a line with an empty third point, and block it.",
-    "When your opponent is down to three pieces and flying, they can close a mill anywhere: block every line they're one piece away from."
+    "Não tenha pressa de fazer moinhos na colocação. Pontos onde várias linhas se cruzam, como o meio de cada lado, dão mais opções depois.",
+    "Um moinho duplo, em que mover uma peça para lá e para cá abre e fecha um moinho a cada vez, costuma ganhar a partida.",
+    "Mantenha as peças móveis. Um jogador com todas as peças bloqueadas perde.",
+    "Fique de olho em duas peças do adversário numa linha com o terceiro ponto vazio, e bloqueie.",
+    "Quando o adversário estiver com três peças e voando, ele pode fechar um moinho em qualquer lugar: bloqueie cada linha em que falta só uma peça para ele."
   ],
   "faq": [
     {
-      "question": "Is Nine Men's Morris free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "A trilha é gratuita?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Can I remove a piece that's in a mill?",
-      "answer": "Only if all of your opponent's pieces are in mills. Otherwise you must take one that isn't."
+      "question": "Posso retirar uma peça que está num moinho?",
+      "answer": "Só se todas as peças do adversário estiverem em moinhos. Senão, você precisa tirar uma que não esteja."
     },
     {
-      "question": "What is flying?",
-      "answer": "When a player has only three pieces left, they may move a piece to any empty point instead of along a line. You can turn this rule off before you start."
+      "question": "O que é o voo?",
+      "answer": "Quando um jogador fica com só três peças, ele pode mover uma peça para qualquer ponto vazio em vez de seguir uma linha. Você pode desligar essa regra antes de começar."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy takes mills when it sees them but often plays carelessly. Medium looks a few moves ahead. Hard looks as far ahead as its time allows and also values mobility and blocking."
+      "question": "Qual é a força dos bots?",
+      "answer": "O fácil fecha moinhos quando os vê, mas muitas vezes joga sem cuidado. O médio vê alguns lances à frente. O difícil vê tão longe quanto o tempo permite e também valoriza a mobilidade e os bloqueios."
     }
   ],
   "ui": {

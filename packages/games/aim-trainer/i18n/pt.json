@@ -1,56 +1,56 @@
 {
-  "name": "Treino de Mira",
+  "name": "Treino de mira",
   "tagline": "Acerte os alvos que encolhem antes que sumam.",
-  "description": "Jogue Treino de Mira grátis: acerte vinte alvos que encolhem o mais rápido possível. Pontos, precisão e seu recorde, ou corrida online.",
+  "description": "Jogue Treino de mira grátis: acerte vinte alvos que encolhem o mais rápido possível. Pontos, precisão e seu recorde, ou corrida online.",
   "about": [
-    "Aim Trainer tests how quickly and precisely you can hit a target. Twenty targets appear one at a time at different places on the board, and each one shrinks from full size to nothing in a second and a half. Tap or click it before it disappears.",
-    "The sooner you hit a target, the more it's worth: up to 100 points for a target hit at full size, fewer as it shrinks. Missing the target doesn't end it, but every click that misses lowers your accuracy, which you see at the end along with your average time to hit.",
-    "It's good practice for anything that needs a quick, steady hand, and a fair test: every hit is judged by where you clicked and how big the target was at that moment, the same way on your screen and on the server. Race friends online and everyone gets the same targets in the same places."
+    "O treino de mira testa a rapidez e a precisão com que você acerta um alvo. Vinte alvos aparecem um de cada vez em lugares diferentes, e cada um encolhe do tamanho total até sumir em um segundo e meio. Toque ou clique nele antes que desapareça.",
+    "Quanto antes você acerta um alvo, mais ele vale: até 100 pontos para um alvo acertado no tamanho total, menos à medida que ele encolhe. Errar o alvo não o elimina, mas cada clique que erra baixa a sua precisão, que você vê no fim junto com o seu tempo médio de acerto.",
+    "É um bom treino para tudo o que pede uma mão rápida e firme, e um teste justo: cada acerto é avaliado pelo ponto onde você clicou e pelo tamanho do alvo naquele instante, do mesmo jeito na sua tela e no servidor. Dispute uma corrida online com amigos e todos recebem os mesmos alvos nos mesmos lugares."
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first target appears.",
-    "Tap or click the target. It shrinks away to nothing in a second and a half.",
-    "A hit is worth up to 100 points: the bigger the target still was, the more.",
-    "Clicks that miss lower your accuracy. A target you don't hit in time is lost.",
-    "After twenty targets you see your points, hits, accuracy and average time."
+    "Aperte Começar. Depois da contagem 3, 2, 1, o primeiro alvo aparece.",
+    "Toque ou clique no alvo. Ele encolhe até sumir em um segundo e meio.",
+    "Um acerto vale até 100 pontos: quanto maior o alvo ainda estava, mais pontos.",
+    "Os cliques que erram baixam a sua precisão. Um alvo que você não acerta a tempo é perdido.",
+    "Depois de vinte alvos, você vê seus pontos, acertos, precisão e tempo médio."
   ],
   "controls": [
-    "Phones and tablets: tap the targets. The board doesn't scroll or zoom while you play.",
-    "Mouse or trackpad: click the targets.",
-    "Aiming needs a pointer, so there's no keyboard way to play.",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "Celulares e tablets: toque nos alvos. A tela não rola nem dá zoom durante o jogo.",
+    "Mouse ou trackpad: clique nos alvos.",
+    "Mirar exige um ponteiro, então não dá para jogar pelo teclado.",
+    "Pause ou recomece pela barra acima do jogo. Pausar reinicia a rodada."
   ],
   "tips": [
-    "Hit early: a target is worth the most the moment it appears.",
-    "Don't chase a tiny target into its last instant if you're unsure: missing costs accuracy.",
-    "Keep your eyes on the board, not on your finger or cursor.",
-    "On a computer, a mouse is usually quicker and steadier than a trackpad.",
-    "Targets never appear right on top of the last one, so be ready to move."
+    "Acerte cedo: um alvo vale mais no instante em que aparece.",
+    "Não persiga um alvo minúsculo até o último instante se estiver em dúvida: errar custa precisão.",
+    "Olhe para a tela, não para o seu dedo ou cursor.",
+    "No computador, um mouse costuma ser mais rápido e firme que um trackpad.",
+    "Os alvos nunca aparecem bem em cima do anterior, então esteja pronto para se mexer."
   ],
   "faq": [
     {
-      "question": "Is Aim Trainer free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O treino de mira é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Hitting every target at about half size scores around 1,000 points. Above 1,300 means you're consistently quick."
+      "question": "O que é uma boa pontuação?",
+      "answer": "Acertar todos os alvos mais ou menos pela metade do tamanho rende uns 1.000 pontos. Acima de 1.300 quer dizer que você é rápido com regularidade."
     },
     {
-      "question": "Why didn't a very fast hit count?",
-      "answer": "A hit within a tenth of a second of the target appearing counts as a miss, because nobody can see, aim and click that fast."
+      "question": "Por que um acerto muito rápido não contou?",
+      "answer": "Um acerto em menos de um décimo de segundo depois que o alvo aparece conta como erro, porque ninguém consegue ver, mirar e clicar tão rápido."
     },
     {
-      "question": "Can I play with the keyboard?",
-      "answer": "No. Aim Trainer measures aiming, which needs a pointer: a finger, mouse, trackpad or pen."
+      "question": "Posso jogar com o teclado?",
+      "answer": "Não. O treino de mira mede a pontaria, que precisa de um ponteiro: dedo, mouse, trackpad ou caneta."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same twenty targets in the same places. The most points wins."
+      "question": "Como funcionam as corridas?",
+      "answer": "Todos na sala recebem os mesmos vinte alvos nos mesmos lugares. Vence quem fizer mais pontos."
     }
   ],
   "ui": {
-    "chooseTitle": "Treino de Mira",
+    "chooseTitle": "Treino de mira",
     "start": "Começar",
     "startDetail": "Vinte alvos",
     "best": "Melhor: {points} pontos",

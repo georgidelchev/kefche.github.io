@@ -1,56 +1,56 @@
 {
-  "name": "Conte os Pontos",
+  "name": "Conte os pontos",
   "tagline": "Um lampejo de pontos: quantos eram?",
-  "description": "Jogue Conte os Pontos grátis: os pontos aparecem por um instante e você diz quantos eram. Dez rodadas de contar e estimar, sozinho ou online.",
+  "description": "Jogue Conte os pontos grátis: os pontos aparecem por um instante e você diz quantos eram. Dez rodadas de contar e estimar, sozinho ou online.",
   "about": [
-    "Dot Count flashes a field of dots for just over a second, then hides it and asks: how many were there? The first rounds have few enough dots to count if you're quick. By the end there are up to forty, far too many to count, and you have to trust your sense of quantity.",
-    "Every round is scored by how close you got. An exact answer earns 100 points; a near miss still earns most of them, and the points fall away the further off you are. Ten rounds make a game, so the best possible score is 1,000.",
-    "Estimating at a glance is a real skill that gets better with practice: you learn to see small groups, like five or six, as a single shape and add them up. Race friends online and you'll all see the same dots in the same places."
+    "Conte os pontos mostra um campo de pontos por pouco mais de um segundo, esconde-o e pergunta: quantos havia? As primeiras rodadas têm poucos pontos, dá para contar se você for rápido. No fim são até quarenta, demais para contar, e você precisa confiar no seu senso de quantidade.",
+    "Cada rodada é pontuada pela proximidade. Uma resposta exata vale 100 pontos; uma resposta quase certa ainda ganha a maior parte deles, e os pontos caem quanto mais longe você estiver. Dez rodadas formam uma partida, então a melhor pontuação possível é 1.000.",
+    "Estimar num relance é uma habilidade de verdade que melhora com a prática: você aprende a ver pequenos grupos, de cinco ou seis, como uma forma só, e a somá-los. Dispute uma corrida online com amigos e todos veem os mesmos pontos nos mesmos lugares."
   ],
   "howToPlay": [
-    "Press Start. Each round, dots appear for 1.2 seconds and then disappear.",
-    "Type how many you think there were and press OK.",
-    "The dots come back with the real count and your points.",
-    "An exact answer scores 100. Close answers score less, the further off the fewer.",
-    "After ten rounds you see your total out of 1,000."
+    "Aperte Começar. A cada rodada, os pontos aparecem por 1,2 segundo e depois somem.",
+    "Digite quantos você acha que havia e aperte OK.",
+    "Os pontos voltam com a contagem real e os seus pontos.",
+    "Uma resposta exata vale 100. Respostas próximas valem menos, quanto mais longe, menos.",
+    "Depois de dez rodadas, você vê o seu total de 1.000."
   ],
   "controls": [
-    "Phones and tablets: tap the number keys under the field, then OK.",
-    "Mouse: click the number keys, then OK.",
-    "Keyboard: type the digits, Backspace to correct, Enter to answer.",
-    "Pause or start again from the bar above the game. Pausing during a showing shows the dots again on return."
+    "Celulares e tablets: toque nas teclas numéricas embaixo do campo, depois em OK.",
+    "Mouse: clique nas teclas numéricas, depois em OK.",
+    "Teclado: digite os números, Backspace para corrigir, Enter para responder.",
+    "Pause ou recomece pela barra acima do jogo. Pausar durante a exibição mostra os pontos de novo na volta."
   ],
   "tips": [
-    "Don't count one by one: look for small groups of three, four or five and add them up.",
-    "Split the field into quarters in your mind and estimate each.",
-    "On the big rounds, a quick estimate beats a count you can't finish.",
-    "Being a little off still scores well, so always answer something.",
-    "Take a breath before each round: the dots show only once."
+    "Não conte um por um: procure pequenos grupos de três, quatro ou cinco e some.",
+    "Divida o campo em quatro partes na cabeça e estime cada uma.",
+    "Nas rodadas grandes, uma estimativa rápida vale mais do que uma contagem que você não termina.",
+    "Errar por pouco ainda rende bem, então sempre responda alguma coisa.",
+    "Respire antes de cada rodada: os pontos só aparecem uma vez."
   ],
   "faq": [
     {
-      "question": "Is Dot Count free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Conte os pontos é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 600 is typical. Over 800 means your estimates are sharp; 900 and up is excellent."
+      "question": "O que é uma boa pontuação?",
+      "answer": "Uns 600 é o normal. Mais de 800 quer dizer que as suas estimativas são afiadas; de 900 para cima é excelente."
     },
     {
-      "question": "How are points worked out?",
-      "answer": "An exact answer is 100. Otherwise you get up to 90, falling the further you are from the real count, to nothing at half the count away."
+      "question": "Como os pontos são calculados?",
+      "answer": "Uma resposta exata vale 100. Senão, você ganha até 90, caindo quanto mais longe estiver da contagem real, até zero quando a diferença chega à metade da contagem."
     },
     {
-      "question": "Can I see the dots again?",
-      "answer": "Only after you answer, when they come back with the real count. Each round shows them once."
+      "question": "Posso ver os pontos de novo?",
+      "answer": "Só depois de responder, quando eles voltam com a contagem real. Cada rodada os mostra uma vez."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room sees the same ten fields of dots. The most points wins."
+      "question": "Como funcionam as corridas?",
+      "answer": "Todos na sala veem os mesmos dez campos de pontos. Vence quem fizer mais pontos."
     }
   ],
   "ui": {
-    "chooseTitle": "Conte os Pontos",
+    "chooseTitle": "Conte os pontos",
     "start": "Começar",
     "startDetail": "Dez rodadas",
     "best": "Melhor: {n} pontos",

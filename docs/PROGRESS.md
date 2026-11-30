@@ -4320,6 +4320,12 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
     - **One term each:** "mise en sourdine" for a mute (the chat said "Rendre muet"), "paramètres" for the settings page (the privacy notice said "Réglages"), and one ordinal style ("2ᵉ").
     - **Typography:** a non-breaking space before ; : ! ? and inside « » in every French string (about 2,400; there were ordinary spaces, which break a line before the mark), and straight apostrophes throughout (199 curly ones). Both are in the glossary now.
     - **The allowlist:** French keeps 132 entries that are rightly the same as English (names such as Gomoku or Sudoku, words French uses: Chat, Bot, Blitz, Avatar, Notifications). Two went stale with "Air hockey".
+- [x] **Step 6, Portuguese (Brazil):**
+  - **The game pages:** the long sections of all 101 games in Brazilian Portuguese (_você_, about 51,000 words), with each board's labels quoted exactly. Portuguese has no text left in English. Tips made Brazilian where they depended on English (Hangman's common letters A, E, O, S, R, I, N; Word Chain's example words), and familiar generic names mentioned: adedonha for Categories, oito maluco for Crazy Colors, jogo dos pontinhos for Dots and Boxes.
+  - **European Portuguese removed:** Draw & Guess, Word Builder and Mini Crossword had been written for Portugal, in their prose and their boards: "grelha" (now "grade", everywhere), "rato", "prima", "partilhar", "equipa", "está a desenhar", "Cinzento", "Castanho", "Rondas", "Baralhar", "À espera", "tem de", "engoliu-o". Their prose was rewritten with the rest.
+  - **Game names:** 36 used English-style Title Case ("Treino de Mira"); Portuguese capitalises only the first word now, keeping proper names (Torre de Hanói, Mestre do Morse) and the map's place names. Imperative names take _você_: "Desenhe e adivinhe" (was "Desenha e adivinha"), "Ligue os canos" (was "Liga Canos"). Descriptions and board labels follow; the push wording was regenerated. The glossary now says how names are capitalised.
+  - **One term each:** "dispositivo" (34 strings said "aparelho"), "desafio diário" (two said "desafio do dia"), "Buscar" in the header as on the games page, "treino" for practice in Mini Crossword as in Word of the Day, and "Atirar de novo" as an option rather than a command.
+  - **The interface** read through: it was already Brazilian and in _você_; nothing else changed. The allowlist keeps its 90 entries (names, loanwords Brazilian Portuguese uses such as Chat, Rating, Online, and tennis "games").
 
 ## Known issues
 

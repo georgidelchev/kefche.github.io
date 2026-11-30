@@ -1,47 +1,47 @@
 {
-  "name": "Blocos em Queda",
+  "name": "Blocos em queda",
   "tagline": "Gire e encaixe as peças que caem. Uma linha cheia some.",
-  "description": "Jogue Blocos em Queda grátis: gire e encaixe peças para limpar linhas, com reserva e peça fantasma, sozinho pelo recorde ou numa corrida com linhas de lixo.",
+  "description": "Jogue Blocos em queda grátis: gire e encaixe peças para limpar linhas, com reserva e peça fantasma, sozinho pelo recorde ou numa corrida com linhas de lixo.",
   "about": [
-    "Falling Blocks is a puzzle against gravity. Pieces made of four squares drop one at a time into a well ten squares wide. Move them left and right, turn them, and fit them into the stack below: fill a whole row and it clears, and everything above drops down. Let the stack reach the top of the well and the game is over.",
-    "The longer you last, the faster the pieces fall: every ten rows cleared is a new level. Clearing several rows with one piece is worth far more than clearing them one by one, and four at once is the best of all. A faint outline shows where the piece will land, the next five pieces wait on the right, and you can put one piece aside in the hold box to swap in later.",
-    "Play alone to beat your best, or race up to seven friends online on the very same pieces. With garbage lines turned on in the room, clearing two or more rows at once pushes rows of grey squares up under another racer's stack. Clear rows quickly to cancel what's coming your way. The highest score when the time runs out, or the last one standing, wins."
+    "Blocos em queda é um quebra-cabeça contra a gravidade. Peças feitas de quatro quadrados caem uma de cada vez num poço de dez quadrados de largura. Mova-as para a esquerda e para a direita, gire-as e encaixe-as na pilha lá embaixo: complete uma linha inteira e ela some, e tudo o que está acima desce. Deixe a pilha chegar ao topo do poço e o jogo acaba.",
+    "Quanto mais você dura, mais rápido as peças caem: a cada dez linhas completadas há um novo nível. Completar várias linhas com uma peça vale muito mais do que completá-las uma a uma, e quatro de uma vez é o melhor de tudo. Um contorno leve mostra onde a peça vai cair, as próximas cinco peças esperam à direita, e você pode deixar uma peça de lado na reserva para trocar depois.",
+    "Jogue sozinho para bater o seu recorde, ou dispute uma corrida online com até sete amigos com exatamente as mesmas peças. Com as linhas de lixo ativadas na sala, completar duas ou mais linhas de uma vez empurra linhas de quadrados cinza para baixo da pilha de outro participante. Complete linhas rápido para anular o que está vindo para você. Vence a maior pontuação quando o tempo acaba, ou o último que restar."
   ],
   "howToPlay": [
-    "Move the falling piece left and right and turn it to fit the stack.",
-    "Fill a row from side to side and it clears. Several rows at once score far more.",
-    "Drop a piece straight down at once, or speed it up while you hold Down.",
-    "Put a piece aside with Hold and bring it back later: once per piece.",
-    "The game ends when the stack reaches the top. Every ten rows the pieces fall faster."
+    "Mova a peça que cai para a esquerda e para a direita e gire-a para encaixar na pilha.",
+    "Complete uma linha de ponta a ponta e ela some. Várias linhas de uma vez valem muito mais.",
+    "Solte a peça direto para baixo de uma vez, ou acelere a queda segurando para baixo.",
+    "Deixe uma peça de lado com Reservar e traga-a de volta depois: uma vez por peça.",
+    "O jogo acaba quando a pilha chega ao topo. A cada dez linhas, as peças caem mais rápido."
   ],
   "controls": [
-    "Phones and tablets: the buttons under the well move, turn, drop and hold. Hold Left, Right or Down to keep going.",
-    "Mouse: the same buttons, pressed and held.",
-    "Keyboard: Left and Right (or A and D) move, Up, W or X turns clockwise, Z or Q turns the other way, Down or S drops faster, Space drops at once, C holds."
+    "Celulares e tablets: os botões embaixo do poço movem, giram, soltam e reservam. Segure esquerda, direita ou baixo para continuar.",
+    "Mouse: os mesmos botões, pressionados e segurados.",
+    "Teclado: esquerda e direita (ou A e D) movem, cima, W ou X giram no sentido horário, Z ou Q no outro sentido, baixo ou S aceleram a queda, Espaço solta de uma vez, C reserva."
   ],
   "tips": [
-    "Keep the stack flat and leave one column open at the side for the long bar: four rows at once is worth the most.",
-    "Use the outline: it shows exactly where the piece will land before you drop it.",
-    "Hold the long bar for when your column is ready.",
-    "A gap covered by a piece is hard to clear. Plan two pieces ahead with the queue on the right.",
-    "In a race with garbage, clearing rows also cancels garbage on its way to you."
+    "Mantenha a pilha plana e deixe uma coluna livre na lateral para a barra comprida: quatro linhas de uma vez valem mais.",
+    "Use o contorno: ele mostra exatamente onde a peça vai cair antes de você soltá-la.",
+    "Guarde a barra comprida na reserva para quando a sua coluna estiver pronta.",
+    "Um buraco coberto por uma peça é difícil de limpar. Planeje duas peças à frente com a fila da direita.",
+    "Numa corrida com lixo, completar linhas também anula o lixo que está vindo para você."
   ],
   "faq": [
     {
-      "question": "Is Falling Blocks free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Blocos em queda é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "What are garbage lines?",
-      "answer": "In a race in a room with garbage turned on, clearing two rows at once sends one grey row to another racer, three send two, and four send four. Grey rows rise under their stack with one gap each."
+      "question": "O que são as linhas de lixo?",
+      "answer": "Numa corrida numa sala com o lixo ativado, completar duas linhas de uma vez manda uma linha cinza para outro participante, três mandam duas, e quatro mandam quatro. As linhas cinza sobem por baixo da pilha dele, cada uma com um buraco."
     },
     {
-      "question": "Does everyone in a race get the same pieces?",
-      "answer": "Yes. Every racer in one race gets exactly the same pieces in the same order."
+      "question": "Todos numa corrida recebem as mesmas peças?",
+      "answer": "Sim. Todos os participantes de uma corrida recebem exatamente as mesmas peças, na mesma ordem."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the game waits. In a race the clock keeps running for everyone."
+      "question": "Posso pausar?",
+      "answer": "Sozinho, sim: use o botão de pausa do jogo, ou troque de aba e o jogo espera. Numa corrida o relógio continua para todos."
     }
   ],
   "ui": {
@@ -51,7 +51,7 @@
     "bestLabel": "Recorde",
     "holdLabel": "Reserva",
     "nextLabel": "Próximas",
-    "boardLabel": "Blocos em Queda. Pontos {score}, linhas {lines}.",
+    "boardLabel": "Blocos em queda. Pontos {score}, linhas {lines}.",
     "left": "Mover para a esquerda",
     "right": "Mover para a direita",
     "down": "Descer mais rápido",

@@ -1,48 +1,48 @@
 {
   "name": "Xadrez",
   "tagline": "O clássico jogo de estratégia: dê xeque-mate no rei antes que o seu caia.",
-  "description": "Jogue xadrez grátis no navegador: contra bots do Stockfish, com um amigo no mesmo aparelho ou online, com relógios, partidas ranqueadas e análise.",
+  "description": "Jogue xadrez grátis no navegador: contra bots do Stockfish, com um amigo no mesmo dispositivo ou online, com relógios, partidas ranqueadas e análise.",
   "about": [
-    "Chess is a strategy game for two players on an 8 × 8 board. Each side starts with sixteen pieces: a king, a queen, two rooks, two bishops, two knights and eight pawns. White moves first, and the players take turns moving one piece at a time. The goal is to checkmate the other king: to attack it so that it has no way to escape.",
-    "Every piece moves in its own way, and the game grows out of how they work together. Pawns march forward and can become a queen on the far side of the board. Kings can castle with a rook to reach safety, and a pawn that has just moved two squares can be captured in passing. A game can also end in a draw: by stalemate, by agreement, by repeating the same position three times, by fifty moves without a capture or a pawn move, or when neither side has enough pieces left to checkmate.",
-    "Here you can play against Stockfish, one of the strongest chess engines, on easy, medium or hard, or choose its level yourself. You can also play with a friend on one device, or online in a private room, a public lobby or a quick match, with the usual bullet, blitz, rapid and classical clocks. Signed-in players can play rated games, and every finished game can be stepped through move by move, with Stockfish's evaluation beside it."
+    "O xadrez é um jogo de estratégia para dois jogadores num tabuleiro de 8 × 8. Cada lado começa com dezesseis peças: um rei, uma dama, duas torres, dois bispos, dois cavalos e oito peões. As brancas começam, e os jogadores se alternam movendo uma peça de cada vez. O objetivo é dar xeque-mate no outro rei: atacá-lo de forma que ele não tenha como escapar.",
+    "Cada peça se move do seu jeito, e o jogo nasce da forma como elas trabalham juntas. Os peões avançam e podem virar dama do outro lado do tabuleiro. O rei pode rocar com uma torre para ficar seguro, e um peão que acabou de andar duas casas pode ser capturado en passant. Uma partida também pode terminar empatada: por afogamento, por acordo, por repetir a mesma posição três vezes, por cinquenta lances sem captura nem movimento de peão, ou quando nenhum lado tem peças suficientes para dar mate.",
+    "Aqui você pode jogar contra o Stockfish, um dos motores de xadrez mais fortes, no fácil, médio ou difícil, ou escolher o nível dele você mesmo. Também pode jogar com um amigo num dispositivo, ou online numa sala privada, numa sala pública ou numa partida rápida, com os ritmos de sempre: bullet, blitz, rápido e clássico. Quem está conectado pode jogar partidas ranqueadas, e cada partida terminada pode ser revista lance a lance, com a avaliação do Stockfish ao lado."
   ],
   "howToPlay": [
-    "Choose how to play: against a bot, on this device with a friend, or online. White moves first.",
-    "Tap or drag a piece to see where it can go, then tap or drop it on a highlighted square.",
-    "Kings move one square in any direction, queens any distance in a straight line or diagonal, rooks along lines, bishops along diagonals, and knights in an L shape, jumping over other pieces.",
-    "Pawns move one square forward, or two from their starting square, and capture one square diagonally forward. A pawn that reaches the last row becomes a queen, rook, bishop or knight of your choice.",
-    "Put the other king in check so that no move can save it, and you win. You can also win when your opponent resigns or runs out of time."
+    "Escolha como jogar: contra um bot, neste dispositivo com um amigo, ou online. As brancas começam.",
+    "Toque numa peça ou arraste-a para ver para onde ela pode ir, e depois toque numa casa destacada ou solte a peça nela.",
+    "O rei anda uma casa em qualquer direção, a dama qualquer distância em linha reta ou na diagonal, a torre em linhas, o bispo em diagonais, e o cavalo em L, saltando sobre outras peças.",
+    "O peão anda uma casa para a frente, ou duas a partir da casa inicial, e captura uma casa na diagonal para a frente. Um peão que chega à última fileira vira dama, torre, bispo ou cavalo, à sua escolha.",
+    "Dê xeque no outro rei de modo que nenhum lance o salve, e você vence. Também vence quando o adversário desiste ou fica sem tempo."
   ],
   "controls": [
-    "Phones and tablets: tap a piece and then a square, or drag the piece there.",
-    "Mouse: click or drag. Dots mark every square the chosen piece can move to.",
-    "Keyboard: move around the board with the arrow keys, press Enter or Space to pick up a piece, and again to put it down.",
-    "Resign, offer a draw and, in casual games, ask to take back a move with the buttons beside the board."
+    "Celulares e tablets: toque numa peça e depois numa casa, ou arraste a peça até lá.",
+    "Mouse: clique ou arraste. Pontos marcam todas as casas para onde a peça escolhida pode ir.",
+    "Teclado: percorra o tabuleiro com as setas, aperte Enter ou Espaço para pegar uma peça, e de novo para colocá-la.",
+    "Desista, ofereça empate e, nas partidas casuais, peça para voltar um lance com os botões ao lado do tabuleiro."
   ],
   "tips": [
-    "Control the centre early: pawns and pieces on the middle squares reach the most of the board.",
-    "Bring out your knights and bishops before moving the same piece twice, and castle to keep your king safe.",
-    "Before every move, check what your opponent is threatening: captures, checks and attacks on undefended pieces.",
-    "Count the material when you trade: a pawn is worth about 1, a knight or bishop 3, a rook 5 and a queen 9.",
-    "In the endgame, the king becomes a strong piece. Bring it towards the centre and help your pawns forward."
+    "Controle o centro cedo: peões e peças nas casas do meio alcançam a maior parte do tabuleiro.",
+    "Desenvolva os cavalos e os bispos antes de mover a mesma peça duas vezes, e faça o roque para proteger o rei.",
+    "Antes de cada lance, veja o que o adversário está ameaçando: capturas, xeques e ataques a peças desprotegidas.",
+    "Conte o material nas trocas: um peão vale cerca de 1, um cavalo ou bispo 3, uma torre 5 e a dama 9.",
+    "No final, o rei vira uma peça forte. Leve-o para o centro e ajude os seus peões a avançar."
   ],
   "faq": [
     {
-      "question": "Is chess free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play. Rated games need a free account."
+      "question": "O xadrez é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar. As partidas ranqueadas precisam de uma conta gratuita."
     },
     {
-      "question": "What is a rated game?",
-      "answer": "A rated game changes your rating, a number that shows how strong you play. Ratings use the Glicko-2 system and are kept separately for bullet, blitz, rapid and classical."
+      "question": "O que é uma partida ranqueada?",
+      "answer": "Uma partida ranqueada muda o seu rating, um número que mostra a sua força de jogo. Os ratings usam o sistema Glicko-2 e são separados para bullet, blitz, rápido e clássico."
     },
     {
-      "question": "What happens if I run out of time?",
-      "answer": "You lose the game, unless your opponent has only their king left, or a king and a single knight or bishop. They can't checkmate with that, so the game is a draw."
+      "question": "O que acontece se o meu tempo acabar?",
+      "answer": "Você perde a partida, a menos que o adversário só tenha o rei, ou um rei e um único cavalo ou bispo. Com isso não dá para dar mate, então a partida empata."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "The bots are Stockfish, set to play weaker on easy and medium. Hard is a tough opponent for most club players, and you can also pick any of its 21 levels yourself."
+      "question": "Qual é a força dos bots?",
+      "answer": "Os bots são o Stockfish, ajustado para jogar mais fraco no fácil e no médio. O difícil é um adversário duro para a maioria dos jogadores de clube, e você também pode escolher qualquer um dos seus 21 níveis."
     }
   ],
   "ui": {

@@ -1,47 +1,47 @@
 {
-  "name": "Arremessos de Basquete",
+  "name": "Arremessos de basquete",
   "tagline": "Deslize para arremessar. Quantas cestas você faz em um minuto?",
-  "description": "Jogue Arremessos de Basquete grátis: deslize para arremessar na cesta por 60 segundos, de cinco posições e em sequência, sozinho ou numa corrida.",
+  "description": "Jogue Arremessos de basquete grátis: deslize para arremessar na cesta por 60 segundos, de cinco posições e em sequência, sozinho ou numa corrida.",
   "about": [
-    "Basketball Shots is a minute at the hoop. Swipe to throw: the direction of your swipe sets the angle and its length the power, and the first moments of the ball's flight are drawn while you aim. The ball flies, spins and bounces for real, off the rim, the backboard and the floor, so a shot that's a little short can still roll in.",
-    "Every basket moves you to the next of five spots, from close under the hoop out to the long one, where a basket is worth three. Make three in a row and you're on a streak: every basket is worth a point more until you miss. A new ball is ready almost at once, so the quicker you find your rhythm, the more you score.",
-    "Shoot alone to beat your best, or race up to three friends online: everyone shoots for the same minute, and the highest score wins."
+    "Arremessos de basquete é um minuto na cesta. Deslize para arremessar: a direção do gesto define o ângulo e o comprimento define a força, e o começo do voo da bola aparece desenhado enquanto você mira. A bola voa, gira e quica de verdade, no aro, na tabela e no chão, então um arremesso um pouco curto ainda pode rolar para dentro.",
+    "Cada cesta leva você à próxima de cinco posições, de bem embaixo do aro até a mais distante, onde a cesta vale três. Acerte três seguidas e você entra numa sequência: cada cesta vale um ponto a mais até você errar. Uma nova bola fica pronta quase na hora, então quanto antes você pegar o ritmo, mais pontos faz.",
+    "Arremesse sozinho para bater o seu recorde, ou dispute uma corrida online com até três amigos: todos arremessam durante o mesmo minuto, e vence a maior pontuação."
   ],
   "howToPlay": [
-    "Swipe up and towards the hoop: the swipe's direction is the angle, and a longer swipe throws harder.",
-    "The dotted arc shows how the ball will leave your hands.",
-    "A basket is worth 2 points, or 3 from the far spot. Each basket moves you to the next spot.",
-    "Three baskets in a row start a streak: each basket is worth one point more until a miss.",
-    "You have 60 seconds. Balls still in the air when the time runs out count if they go in."
+    "Deslize para cima e em direção à cesta: a direção do gesto é o ângulo, e um gesto mais longo arremessa mais forte.",
+    "O arco pontilhado mostra como a bola vai sair das suas mãos.",
+    "Uma cesta vale 2 pontos, ou 3 da posição mais distante. Cada cesta leva você à próxima posição.",
+    "Três cestas seguidas abrem uma sequência: cada cesta vale um ponto a mais até um erro.",
+    "Você tem 60 segundos. As bolas ainda no ar quando o tempo acaba contam se entrarem."
   ],
   "controls": [
-    "Phones and tablets: swipe anywhere on the court.",
-    "Mouse: press, drag and let go.",
-    "Keyboard: Left and Right raise and lower the angle, Up and Down set the power (hold Shift for bigger steps), Space or Enter shoots."
+    "Celulares e tablets: deslize em qualquer lugar da quadra.",
+    "Mouse: pressione, arraste e solte.",
+    "Teclado: esquerda e direita sobem e descem o ângulo, cima e baixo ajustam a força (segure Shift para passos maiores), Espaço ou Enter arremessa."
   ],
   "tips": [
-    "Aim high: a ball that drops steeply into the hoop clears the rim more easily than a flat one.",
-    "Each spot needs a little more power than the one before. Find a swipe that works, then repeat it.",
-    "Don't wait to see whether a shot goes in: the next ball is ready almost at once.",
-    "The backboard is your friend from close in: a ball off the board drops into the net.",
-    "A streak is worth protecting near the end: three points a basket add up fast."
+    "Mire alto: uma bola que cai bem de cima na cesta passa pelo aro mais facilmente do que uma reta.",
+    "Cada posição pede um pouco mais de força que a anterior. Ache um gesto que funcione e repita.",
+    "Não espere para ver se o arremesso entra: a próxima bola fica pronta quase na hora.",
+    "De perto, a tabela é sua amiga: uma bola que bate nela cai na rede.",
+    "Perto do fim, vale a pena proteger uma sequência: três pontos por cesta somam rápido."
   ],
   "faq": [
     {
-      "question": "Is Basketball Shots free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Arremessos de basquete é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Why did my shot bounce out?",
-      "answer": "The ball bounces off the rim and the board as a real one would. A flatter shot is more likely to catch the front of the rim; try a higher arc."
+      "question": "Por que o meu arremesso quicou para fora?",
+      "answer": "A bola quica no aro e na tabela como uma de verdade. Um arremesso mais reto tem mais chance de bater na frente do aro; tente um arco mais alto."
     },
     {
-      "question": "When does the clock start?",
-      "answer": "Alone, with your first shot. In a race, everyone starts together."
+      "question": "Quando o relógio começa?",
+      "answer": "Sozinho, no seu primeiro arremesso. Numa corrida, todos começam juntos."
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the game waits. In a race the clock keeps running for everyone."
+      "question": "Posso pausar?",
+      "answer": "Sozinho, sim: use o botão de pausa do jogo, ou troque de aba e o jogo espera. Numa corrida o relógio continua para todos."
     }
   ],
   "ui": {
@@ -49,7 +49,7 @@
     "timeLeft": "Tempo",
     "bestLabel": "Recorde",
     "streak": "Sequência: +{points} por cesta",
-    "boardLabel": "Arremessos de Basquete. Pontos {score}. Tempo restante: {left} s.",
+    "boardLabel": "Arremessos de basquete. Pontos {score}. Tempo restante: {left} s.",
     "startHint": "Deslize para cima em direção à cesta para arremessar. O relógio começa no primeiro arremesso.",
     "keysHint": "Teclas: Esquerda e Direita para o ângulo, Cima e Baixo para a força, Espaço para arremessar.",
     "basket": "Cesta! {points} pontos.",

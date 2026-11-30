@@ -1,51 +1,51 @@
 {
   "name": "Ludo",
   "tagline": "Jogue o dado, tire suas peças, mande outras para casa e corra ao centro.",
-  "description": "Jogue Ludo grátis no navegador, de 2 a 4 jogadores, com quatro ou duas peças e dado justo do servidor online. Contra bots, num aparelho ou online.",
+  "description": "Jogue Ludo grátis no navegador, de 2 a 4 jogadores, com quatro ou duas peças e dado justo do servidor online. Contra bots, num dispositivo ou online.",
   "about": [
-    "Ludo is the family race game played around the world, from the old Indian game of Pachisi. Two to four players each bring their tokens out of their yard, once around the cross-shaped board, up their own home column and into the middle.",
-    "The die decides how far you go. A 6 brings a token out of the yard and gives you another roll, but a third 6 in a row ends your turn. Land on a lone token of another colour and it goes back to its yard, unless it stands on a start square or a star, which are safe. Two of one colour together can't be hit.",
-    "You need the exact number to reach home. The first player with every token home wins. Play with four tokens each, or two for a quicker game. Online, the die is rolled on our server, so nobody can know the next roll."
+    "O Ludo é o jogo de corrida em família jogado no mundo todo, nascido do antigo jogo indiano do pachisi. De dois a quatro jogadores tiram as suas peças da base, dão uma volta pelo tabuleiro em forma de cruz, sobem pelo próprio corredor de casa e chegam ao centro.",
+    "O dado decide o quanto você anda. Um 6 tira uma peça da base e dá direito a outro lance, mas um terceiro 6 seguido encerra a sua vez. Pare numa peça sozinha de outra cor e ela volta para a base, a menos que esteja numa casa de saída ou numa estrela, que são seguras. Duas peças da mesma cor juntas não podem ser capturadas.",
+    "Você precisa do número exato para chegar em casa. Vence o primeiro jogador com todas as peças em casa. Jogue com quatro peças cada, ou duas para uma partida mais rápida. Online, o dado é jogado no nosso servidor, então ninguém pode saber o próximo lance."
   ],
   "howToPlay": [
-    "Choose four tokens or two, then Play vs bots, Play on this device, or create a room.",
-    "The die is rolled for you at the start of each turn.",
-    "Tap one of your ringed tokens to move it by the roll. You need a 6 to bring a token out of the yard.",
-    "If no token can move, the turn passes on by itself.",
-    "Landing on a lone token of another colour sends it back to its yard, except on start squares and stars.",
-    "Go once around the board and up your home column; the last steps need the exact number."
+    "Escolha quatro peças ou duas, depois Jogar contra bots, Jogar neste dispositivo, ou crie uma sala.",
+    "O dado é jogado para você no começo de cada vez.",
+    "Toque numa das suas peças contornadas para movê-la pelo número tirado. Você precisa de um 6 para tirar uma peça da base.",
+    "Se nenhuma peça puder se mover, a vez passa sozinha.",
+    "Parar numa peça sozinha de outra cor a manda de volta para a base, exceto nas casas de saída e nas estrelas.",
+    "Dê uma volta pelo tabuleiro e suba pelo seu corredor de casa; os últimos passos exigem o número exato."
   ],
   "controls": [
-    "Phones and tablets: tap a ringed token to move it.",
-    "Mouse: click a ringed token.",
-    "Keyboard: Tab moves between the tokens that can move; Enter or Space moves one."
+    "Celulares e tablets: toque numa peça contornada para movê-la.",
+    "Mouse: clique numa peça contornada.",
+    "Teclado: Tab passa pelas peças que podem se mover; Enter ou Espaço move uma."
   ],
   "tips": [
-    "Bring a second token out early: two tokens in play give you a choice on every roll.",
-    "A token just in front of an opponent is in danger; a token on a star or a start square is safe.",
-    "Two of your tokens on one square form a block that can't be hit.",
-    "Hit when you can, above all a token that has gone a long way."
+    "Tire cedo uma segunda peça: com duas peças em jogo, você tem escolha a cada lance.",
+    "Uma peça logo à frente de um adversário está em perigo; uma peça numa estrela ou numa casa de saída está segura.",
+    "Duas peças suas na mesma casa formam um bloqueio que não pode ser capturado.",
+    "Capture quando puder, principalmente uma peça que já andou bastante."
   ],
   "faq": [
     {
-      "question": "Is Ludo free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O Ludo é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Is the die fair?",
-      "answer": "Yes. Online it's rolled on our server, and the seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "O dado é justo?",
+      "answer": "Sim. Online, ele é jogado no nosso servidor, e a semente dos lances é revelada no fim, batendo com a impressão digital mostrada no início."
     },
     {
-      "question": "Why can't I move?",
-      "answer": "A token in the yard needs a 6 to come out, and a token near home needs the exact number. When no token can move, the turn passes on."
+      "question": "Por que não consigo me mover?",
+      "answer": "Uma peça na base precisa de um 6 para sair, e uma peça perto de casa precisa do número exato. Quando nenhuma peça pode se mover, a vez passa."
     },
     {
-      "question": "Which squares are safe?",
-      "answer": "Every start square (in a player's colour) and the squares with a star. A token there can't be hit."
+      "question": "Quais casas são seguras?",
+      "answer": "Todas as casas de saída (na cor de um jogador) e as casas com estrela. Uma peça ali não pode ser capturada."
     },
     {
-      "question": "Can I play with fewer tokens?",
-      "answer": "Yes. Choose two tokens each for a quicker game."
+      "question": "Posso jogar com menos peças?",
+      "answer": "Sim. Escolha duas peças cada para uma partida mais rápida."
     }
   ],
   "ui": {

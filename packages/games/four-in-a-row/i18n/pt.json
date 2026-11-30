@@ -3,46 +3,46 @@
   "tagline": "Solte suas peças e alinhe quatro antes de todo mundo.",
   "description": "Jogue Quatro em linha grátis no navegador: solte peças, alinhe quatro e vença um bot ou amigos em um só dispositivo. De 2 a 4 jogadores.",
   "about": [
-    "Four in a Row is a classic strategy game played on an upright grid. Players take turns dropping a disc into one of the columns, and the disc falls to the lowest free cell. The first player to line up four of their own discs in a row, across, up and down or diagonally, wins the game. If the grid fills up first, the game is a draw.",
-    "The rules take a minute to learn, but the game rewards planning. Because discs stack from the bottom, every move also decides which cells your opponent can reach next. Strong players build two threats at once, so the other side can only block one of them, and they avoid filling the cell right below their opponent's winning spot.",
-    "Here you can play against a bot on easy, medium or hard, or pass one device around for up to four players. With three players the grid grows to 9 × 7, and with four to 10 × 8, so there is room for everyone while the goal stays four in a row. Every disc carries its player's shape as well as a colour, so the board is easy to read for everyone."
+    "Quatro em linha é um clássico de estratégia jogado numa grade em pé. Os jogadores se alternam soltando uma ficha numa das colunas, e a ficha cai até a casa livre mais baixa. Vence o primeiro jogador que alinhar quatro fichas suas, na horizontal, na vertical ou na diagonal. Se a grade encher antes, a partida empata.",
+    "As regras se aprendem num minuto, mas o jogo recompensa quem planeja. Como as fichas se empilham de baixo para cima, cada jogada também decide quais casas o adversário pode alcançar em seguida. Os bons jogadores criam duas ameaças de uma vez, para que o outro lado só consiga bloquear uma, e evitam preencher a casa logo abaixo do ponto vencedor do adversário.",
+    "Aqui você pode jogar contra um bot fácil, médio ou difícil, ou passar um dispositivo entre até quatro jogadores. Com três jogadores, a grade cresce para 9 × 7, e com quatro para 10 × 8, para caber todo mundo enquanto a meta continua sendo quatro em linha. Cada ficha leva a forma do seu jogador, além da cor, então o tabuleiro é fácil de ler para todos."
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device, pick the number of players and, for each bot, how strong it plays.",
-    "On your turn, choose a column. Your disc drops to the lowest free cell in that column.",
-    "Line up four of your discs in a row, across, up and down, or diagonally, to win.",
-    "If every cell is filled and nobody has four in a row, the game is a draw.",
-    "With a timer on, a player who runs out of time gets a random move in a free column."
+    "Escolha Jogar contra bots ou Jogar neste dispositivo, o número de jogadores e, para cada bot, a força dele.",
+    "Na sua vez, escolha uma coluna. A sua ficha cai até a casa livre mais baixa dessa coluna.",
+    "Alinhe quatro fichas suas, na horizontal, na vertical ou na diagonal, para vencer.",
+    "Se todas as casas estiverem cheias e ninguém tiver quatro em linha, a partida empata.",
+    "Com cronômetro, um jogador cujo tempo acaba recebe uma jogada aleatória numa coluna livre."
   ],
   "controls": [
-    "Phones and tablets: tap a column to drop your disc there.",
-    "Mouse: click a column; the faded disc shows where yours will land.",
-    "Keyboard: move between columns with the left and right arrows and press Enter or Space to drop, or press a column's number (1–9, and 0 for the tenth).",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Celulares e tablets: toque numa coluna para soltar a ficha nela.",
+    "Mouse: clique numa coluna; a ficha esmaecida mostra onde a sua vai cair.",
+    "Teclado: passe de coluna em coluna com as setas para a esquerda e para a direita e aperte Enter ou Espaço para soltar, ou aperte o número de uma coluna (1–9, e 0 para a décima).",
+    "Contra bots, Desfazer volta a sua última jogada e a resposta do bot."
   ],
   "tips": [
-    "Start in the middle. The centre column is part of more lines of four than any other.",
-    "Before every move, check whether your opponent could win on their next turn, and block it.",
-    "Look one cell higher too: don't drop a disc right below a cell your opponent needs.",
-    "Build two threats at the same time. Your opponent can block only one.",
-    "With three or four players, watch everyone. The player after you can often block the player before you, but not always."
+    "Comece pelo meio. A coluna central faz parte de mais linhas de quatro do que qualquer outra.",
+    "Antes de cada jogada, veja se o adversário poderia vencer na próxima vez, e bloqueie.",
+    "Olhe também uma casa acima: não solte uma ficha bem embaixo de uma casa de que o adversário precisa.",
+    "Crie duas ameaças ao mesmo tempo. O adversário só consegue bloquear uma.",
+    "Com três ou quatro jogadores, observe todo mundo. O jogador depois de você muitas vezes consegue bloquear o jogador antes de você, mas nem sempre."
   ],
   "faq": [
     {
-      "question": "Is Four in a Row free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Quatro em linha é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "How many players can play?",
-      "answer": "Two to four. Play against bots, share one phone, tablet or computer with friends, or play online in a room or a quick match."
+      "question": "Quantos jogadores podem jogar?",
+      "answer": "De dois a quatro. Jogue contra bots, divida um celular, tablet ou computador com amigos, ou jogue online numa sala ou numa partida rápida."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy plays loosely and is good for learning. Medium looks a few moves ahead. Hard searches as deep as it can in about a second and rarely misses a threat."
+      "question": "Qual é a força dos bots?",
+      "answer": "O fácil joga solto e é bom para aprender. O médio vê algumas jogadas à frente. O difícil calcula o mais fundo que consegue em cerca de um segundo e raramente deixa passar uma ameaça."
     },
     {
-      "question": "Why is the board bigger with more players?",
-      "answer": "With three or four players there are more discs on the board, so the grid grows to 9 × 7 or 10 × 8. You still need four in a row to win."
+      "question": "Por que o tabuleiro é maior com mais jogadores?",
+      "answer": "Com três ou quatro jogadores há mais fichas no tabuleiro, então a grade cresce para 9 × 7 ou 10 × 8. Você continua precisando de quatro em linha para vencer."
     }
   ],
   "ui": {

@@ -1,52 +1,52 @@
 {
   "name": "Durak",
   "tagline": "Defenda cada ataque e não fique por último com cartas.",
-  "description": "Jogue Durak grátis: ataque, defenda e acrescente cartas, com transferência opcional, e não seja o bobo. Contra bots, num aparelho ou online.",
+  "description": "Jogue Durak grátis: ataque, defenda e acrescente cartas, com transferência opcional, e não seja o bobo. Contra bots, num dispositivo ou online.",
   "about": [
-    "Durak, \"the fool\", is the card game everybody plays in Russia, Bulgaria and much of Eastern Europe. You don't try to win; you try not to lose. Play uses 36 cards, six to ace. Each player gets six cards, and the next card is turned up to show trumps, lying under the deck.",
-    "The attacker plays a card; the defender must beat it with a higher card of the same suit or any trump, or pick up everything on the table. Once a card is beaten, the attackers may throw in more cards of ranks already on the table, and the defender has to beat those too. If the defender beats everything, the cards are discarded and the defender attacks next; if they take, the next player attacks. After each bout everyone draws back up to six.",
-    "When the deck runs out, players who play their last card are out, safe. The last player left holding cards is the durak. This is Podkidnoy, the throw-in version, for 2 to 6 players, with transfers as an option: before beating anything, the defender may add a card of the same rank to pass the attack on. Play against bots, with friends on one device, or online."
+    "Durak, “o bobo”, é o jogo de cartas que todo mundo joga na Rússia, na Bulgária e em boa parte do Leste Europeu. Você não tenta ganhar; tenta não perder. Joga-se com 36 cartas, do seis ao ás. Cada jogador recebe seis cartas, e a carta seguinte é virada para mostrar o trunfo, embaixo do monte.",
+    "O atacante joga uma carta; o defensor precisa batê-la com uma carta mais alta do mesmo naipe ou com qualquer trunfo, ou recolher tudo o que está na mesa. Depois que uma carta é batida, os atacantes podem acrescentar mais cartas de valores que já estão na mesa, e o defensor também precisa batê-las. Se o defensor bater tudo, as cartas são descartadas e ele ataca em seguida; se recolher, o próximo jogador ataca. Depois de cada rodada, todos compram até ter seis de novo.",
+    "Quando o monte acaba, quem joga a última carta sai, a salvo. O último jogador com cartas na mão é o durak. Este é o Podkidnoy, a versão em que se acrescentam cartas, para 2 a 6 jogadores, com transferências como opção: antes de bater qualquer carta, o defensor pode acrescentar uma carta do mesmo valor para passar o ataque adiante. Jogue contra bots, com amigos num dispositivo ou online."
   ],
   "howToPlay": [
-    "Choose whether transfers are allowed, then Play vs bots or Play on this device. The player with the lowest trump attacks first.",
-    "The attacker plays a card. The defender beats it with a higher card of the same suit or a trump (a trump only by a higher trump), or takes everything.",
-    "Once a card is beaten, the attackers may throw in cards of ranks already on the table, up to six (five in the first bout) and never more than the defender holds. Tap Done when you don't want to add more.",
-    "If the defender beats everything, the cards go away and the defender attacks next. If they take, the attackers may add more for them to pick up, and the next player attacks.",
-    "With transfers on, a defender who hasn't beaten anything may add a card of the same rank to pass the attack to the next player.",
-    "Everyone draws back to six after each bout. When the deck is gone, a player without cards is out. The last one holding cards is the durak."
+    "Escolha se as transferências valem, depois Jogar contra bots ou Jogar neste dispositivo. Quem tem o trunfo mais baixo ataca primeiro.",
+    "O atacante joga uma carta. O defensor a bate com uma carta mais alta do mesmo naipe ou com um trunfo (um trunfo só com um trunfo mais alto), ou recolhe tudo.",
+    "Depois que uma carta é batida, os atacantes podem acrescentar cartas de valores que já estão na mesa, até seis (cinco na primeira rodada) e nunca mais do que o defensor tem na mão. Toque em Pronto quando não quiser acrescentar mais.",
+    "Se o defensor bater tudo, as cartas saem do jogo e ele ataca em seguida. Se recolher, os atacantes podem acrescentar mais para ele levar, e o próximo jogador ataca.",
+    "Com as transferências ativadas, um defensor que ainda não bateu nada pode acrescentar uma carta do mesmo valor para passar o ataque ao próximo jogador.",
+    "Todos compram até ter seis depois de cada rodada. Quando o monte acaba, um jogador sem cartas está fora. O último com cartas é o durak."
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Take, Done and Transfer are buttons below your hand.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter; Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "Celulares e tablets: toque numa carta para levantá-la e toque de novo para jogá-la, ou arraste-a para cima. Recolher, Pronto e Transferir são botões abaixo da sua mão.",
+    "Mouse: clique numa carta para jogá-la.",
+    "Teclado: percorra a sua mão com as setas e aperte Enter; Tab chega aos botões.",
+    "Num só dispositivo, a tela cobre a sua mão entre as vezes: passe o dispositivo, e o próximo jogador toca para ver a dele."
   ],
   "tips": [
-    "Attack with low cards and keep your trumps for defending.",
-    "Taking early isn't a disaster while the deck is long: spending a high trump on a seven usually is.",
-    "Throw in cards the defender is likely missing: if they took hearts before, they may be short of something else.",
-    "Remember which trumps have gone: the endgame is decided by them."
+    "Ataque com cartas baixas e guarde os trunfos para defender.",
+    "Recolher cedo não é um desastre enquanto o monte é grande: gastar um trunfo alto num sete normalmente é.",
+    "Acrescente cartas que o defensor provavelmente não tem: se ele recolheu copas antes, pode estar sem outro naipe.",
+    "Lembre quais trunfos já saíram: são eles que decidem o final."
   ],
   "faq": [
     {
-      "question": "Is Durak free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Durak é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Who wins in Durak?",
-      "answer": "Everyone except the durak, the last player left with cards. There's no single winner, only one loser."
+      "question": "Quem ganha no Durak?",
+      "answer": "Todos, menos o durak, o último jogador que fica com cartas. Não há um vencedor único, só um perdedor."
     },
     {
-      "question": "How many cards can be thrown in?",
-      "answer": "Up to six in a bout (five in the very first), and never more than the defender holds when the bout starts."
+      "question": "Quantas cartas podem ser acrescentadas?",
+      "answer": "Até seis por rodada (cinco na primeira de todas), e nunca mais do que o defensor tem quando a rodada começa."
     },
     {
-      "question": "What is a transfer?",
-      "answer": "With transfers on, a defender who hasn't beaten anything yet may add a card of the same rank, and the next player becomes the defender."
+      "question": "O que é uma transferência?",
+      "answer": "Com as transferências ativadas, um defensor que ainda não bateu nada pode acrescentar uma carta do mesmo valor, e o próximo jogador vira o defensor."
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and the trump card."
+      "question": "Os outros jogadores podem ver as minhas cartas online?",
+      "answer": "Não. Online, as cartas são distribuídas no nosso servidor, que envia a cada jogador só a própria mão e a carta de trunfo."
     }
   ],
   "ui": {

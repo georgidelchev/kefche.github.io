@@ -3,46 +3,46 @@
   "tagline": "Limpe o campo sem tocar numa mina, pista por pista.",
   "description": "Jogue Campo minado grátis: primeiro toque seguro, bandeiras com toque longo e três níveis. Bata seu melhor tempo ou dispute com amigos online.",
   "about": [
-    "Minesweeper is a logic puzzle on a grid of hidden cells, some of which hide mines. Reveal a cell without a mine and it shows how many of its eight neighbours do. Use those numbers to work out where the mines are, and reveal every safe cell to win. Reveal a mine and the game is over.",
-    "Three levels are on offer: Beginner, 9 × 9 with 10 mines; Intermediate, 16 × 16 with 40; and Expert, 16 × 30 with 99, set upright to fit a phone. The mines are laid only after your first reveal, never on it or next to it, and the field is checked so that it can almost always be cleared by logic alone, without guessing.",
-    "Play alone to beat your best time on each level, or race friends online. In a race everyone starts on the same marked cell, so everyone gets the same field."
+    "O campo minado é um quebra-cabeça de lógica numa grade de casas escondidas, algumas com minas. Abra uma casa sem mina e ela mostra quantas das suas oito vizinhas têm uma. Use esses números para descobrir onde estão as minas, e abra todas as casas seguras para vencer. Abra uma mina e o jogo acaba.",
+    "Há três níveis: Iniciante, 9 × 9 com 10 minas; Intermediário, 16 × 16 com 40; e Especialista, 16 × 30 com 99, em pé para caber num celular. As minas só são colocadas depois da sua primeira casa aberta, nunca nela nem ao lado dela, e o campo é conferido para que quase sempre possa ser resolvido só com lógica, sem chutar.",
+    "Jogue sozinho para bater o seu melhor tempo em cada nível, ou dispute uma corrida online com amigos. Numa corrida, todos começam na mesma casa marcada, então todos recebem o mesmo campo."
   ],
   "howToPlay": [
-    "Choose a level. The clock starts with the field.",
-    "Reveal a cell. A number tells you how many mines touch it; a blank opens its neighbours for you.",
-    "Mark a cell you know hides a mine with a flag.",
-    "When a number already has all its mines flagged, tap it to reveal its other neighbours at once (chording).",
-    "Reveal every cell without a mine to win. Revealing a mine ends the game."
+    "Escolha um nível. O relógio começa com o campo.",
+    "Abra uma casa. Um número diz quantas minas a tocam; uma casa em branco abre as vizinhas para você.",
+    "Marque com uma bandeira uma casa que você sabe que tem mina.",
+    "Quando um número já tem todas as minas marcadas, toque nele para abrir as outras vizinhas de uma vez.",
+    "Abra todas as casas sem mina para vencer. Abrir uma mina termina o jogo."
   ],
   "controls": [
-    "Phones and tablets: tap to reveal; press and hold to place or remove a flag, or turn on Flag mode so taps flag.",
-    "Mouse: click to reveal, right-click to flag, click a number to chord.",
-    "Keyboard: move with the arrow keys, press Enter or Space to reveal (or chord a number), and F to flag.",
-    "Pause or start a new field from the bar above the game."
+    "Celulares e tablets: toque para abrir; pressione e segure para pôr ou tirar uma bandeira, ou ative o Modo bandeira para que os toques ponham bandeiras.",
+    "Mouse: clique para abrir, clique com o botão direito para a bandeira, clique num número para abrir as vizinhas.",
+    "Teclado: mova-se com as setas, aperte Enter ou Espaço para abrir (ou abrir em volta de um número) e F para a bandeira.",
+    "Pause ou comece um novo campo pela barra acima do jogo."
   ],
   "tips": [
-    "A 1 with only one hidden neighbour means that neighbour is a mine.",
-    "A number whose mines are all found makes every other neighbour safe.",
-    "Look for patterns along a wall of numbers: 1-2-1 and 1-2-2-1 show exactly where the mines are.",
-    "Flag only what you need. Chording with correct flags is the fastest way to clear ground.",
-    "On Expert, open the easy areas first; the numbers there often solve the hard spots."
+    "Um 1 com uma única vizinha escondida quer dizer que essa vizinha é uma mina.",
+    "Um número com todas as minas encontradas deixa seguras todas as outras vizinhas.",
+    "Procure padrões ao longo de uma parede de números: 1-2-1 e 1-2-2-1 mostram exatamente onde estão as minas.",
+    "Marque só o necessário. Abrir em volta dos números com as bandeiras certas é o jeito mais rápido de avançar.",
+    "No Especialista, abra primeiro as áreas fáceis; os números delas muitas vezes resolvem os pontos difíceis."
   ],
   "faq": [
     {
-      "question": "Is Minesweeper free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "O campo minado é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Can my first click hit a mine?",
-      "answer": "No. Mines are laid after your first reveal and never on that cell or its neighbours."
+      "question": "O meu primeiro clique pode cair numa mina?",
+      "answer": "Não. As minas são colocadas depois da sua primeira casa aberta e nunca nela nem nas vizinhas."
     },
     {
-      "question": "Will I ever have to guess?",
-      "answer": "Rarely. Each field is checked to be clearable by logic from the start; if the check can't find one in time, the field may need a guess."
+      "question": "Vou precisar chutar algum dia?",
+      "answer": "Raramente. Cada campo é conferido para ser resolvido com lógica desde o começo; se a conferência não achar um a tempo, o campo pode exigir um chute."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone starts on the same marked cell, so everyone gets the same field, and the first to clear it wins."
+      "question": "Como funcionam as corridas?",
+      "answer": "Todos começam na mesma casa marcada, então todos recebem o mesmo campo, e vence quem limpá-lo primeiro."
     }
   ],
   "ui": {

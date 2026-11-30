@@ -1,69 +1,69 @@
 {
   "name": "Minipalavras cruzadas",
-  "tagline": "Umas palavras cruzadas pequenas de 5 × 5 por dia.",
-  "description": "Jogue Minipalavras cruzadas grátis: uma grelha diária de 5 × 5 com palavras do dia a dia, uma sequência a manter e prática quando quiser.",
+  "tagline": "Palavras cruzadas pequenas de 5 × 5, uma por dia, no seu idioma.",
+  "description": "Jogue Minipalavras cruzadas grátis: uma grade diária de 5 × 5 com palavras do dia a dia, uma sequência a manter e treino quando quiser.",
   "about": [
-    "Mini Crossword is a small daily crossword: a 5 × 5 grid with about ten clues, across and down, that you can solve over a cup of coffee. Every answer is an everyday word, and every clue was written for kefche.",
-    "Everyone gets the same puzzle each day in their language, and a new one comes at midnight UTC. Solve it day after day to build your streak; your games, wins and times are kept for you. When you're done, share your time with friends without giving away a single answer.",
-    "Want more? Practice gives you another puzzle whenever you like, and you can race friends in a room on the same grid. Stuck? Check your letters, reveal a square, or reveal the lot. Mini Crossword is played in English and Bulgarian."
+    "Minipalavras cruzadas é uma pequena cruzadinha diária: uma grade de 5 × 5 com umas dez pistas, horizontais e verticais, para resolver tomando um café. Cada resposta é uma palavra do dia a dia, e cada pista foi escrita para o kefche.",
+    "Todos recebem a mesma grade a cada dia no seu idioma, e uma nova chega à meia-noite UTC. Resolva dia após dia para aumentar a sua sequência; as suas partidas, vitórias e tempos ficam guardados para você. Quando terminar, compartilhe o seu tempo com os amigos sem revelar nenhuma resposta.",
+    "Quer mais? O treino dá outra grade quando você quiser, e você pode disputar uma corrida com amigos numa sala na mesma grade. Travou? Verifique as suas letras, revele um quadrado ou revele tudo. Minipalavras cruzadas é jogado em inglês e búlgaro."
   ],
   "howToPlay": [
-    "Choose today's puzzle or practice.",
-    "Pick a square: the clue for its word shows above the grid, and the word is highlighted. Pick the same square again to switch between across and down.",
-    "Type the letters. Each one moves you on to the next empty square of the word, and at the end of a word on to the next clue.",
-    "Check marks wrong letters with a slash; Reveal shows the chosen square's letter, with a corner mark. Reveal all gives up and shows the answers.",
-    "The puzzle is solved when every square holds its letter. Today's puzzle counts once a day towards your streak."
+    "Escolha a grade de hoje ou o treino.",
+    "Escolha um quadrado: a pista da palavra dele aparece acima da grade, e a palavra fica destacada. Escolha o mesmo quadrado de novo para alternar entre horizontal e vertical.",
+    "Digite as letras. Cada uma leva você ao próximo quadrado vazio da palavra, e no fim de uma palavra à próxima pista.",
+    "Verificar marca as letras erradas com um traço; Revelar mostra a letra do quadrado escolhido, com uma marca no canto. Revelar tudo desiste e mostra as respostas.",
+    "A grade está resolvida quando cada quadrado tem a sua letra. A grade de hoje conta uma vez por dia para a sua sequência."
   ],
   "controls": [
-    "Phones and tablets: tap a square, then the letters on the keyboard below. Tap the square again to switch direction.",
-    "Keyboard: type the letters, Backspace to delete, the arrow keys to move, Enter for the next clue.",
-    "Mouse: click a square or a clue in the lists.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А), and the on-screen keyboard can switch between the phonetic and БДС layouts."
+    "Celulares e tablets: toque num quadrado e depois nas letras do teclado abaixo. Toque no quadrado de novo para mudar de direção.",
+    "Teclado: digite as letras, Backspace para apagar, as setas para mover, Enter para a próxima pista.",
+    "Mouse: clique num quadrado ou numa pista das listas.",
+    "Em búlgaro, um teclado sem cirílico digita de forma fonética (A vira А), e o teclado na tela pode alternar entre a disposição fonética e a БДС."
   ],
   "tips": [
-    "Start with the clues you're sure of: every letter you place helps the words that cross it.",
-    "Short words fill fastest. A three-letter answer often unlocks two longer ones.",
-    "Read a clue's tense and number: a clue in the past wants an answer in the past.",
-    "A blank in a clue (___) is a word that fills it.",
-    "Practice puzzles are a good warm-up that won't touch your streak."
+    "Comece pelas pistas de que você tem certeza: cada letra colocada ajuda as palavras que se cruzam com ela.",
+    "Palavras curtas se preenchem mais rápido. Uma resposta de três letras muitas vezes destrava duas mais longas.",
+    "Repare no tempo verbal e no número da pista: uma pista no passado pede uma resposta no passado.",
+    "Um espaço em branco numa pista (___) é uma palavra que o completa.",
+    "As grades de treino são um bom aquecimento e não mexem na sua sequência."
   ],
   "faq": [
     {
-      "question": "Is Mini Crossword free?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Minipalavras cruzadas é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "When does the puzzle change?",
-      "answer": "At midnight UTC, the same moment for everyone. The menu shows how long until the next one."
+      "question": "Quando a grade muda?",
+      "answer": "À meia-noite UTC, no mesmo momento para todos. O menu mostra quanto falta para a próxima."
     },
     {
-      "question": "How is my streak kept?",
-      "answer": "With an account, on your profile, so it follows you to any device. As a guest, on this device. A streak counts the days in a row you solved the puzzle; revealing it all ends the streak."
+      "question": "Como a minha sequência é guardada?",
+      "answer": "Com uma conta, no seu perfil, para que ela acompanhe você em qualquer dispositivo. Como convidado, neste dispositivo. Uma sequência conta os dias seguidos em que você resolveu a grade; revelar tudo encerra a sequência."
     },
     {
-      "question": "Can I leave and come back?",
-      "answer": "Yes. Today's puzzle is kept on this device as you go, with your time so far, so it carries on where you left it."
+      "question": "Posso sair e voltar depois?",
+      "answer": "Sim. A grade de hoje fica guardada neste dispositivo enquanto você joga, com o tempo até ali, então continua de onde você parou."
     },
     {
-      "question": "Does using help count against me?",
-      "answer": "Checks and revealed squares still count as solved, and the end screen says how much help you used. Only Reveal all counts as a loss."
+      "question": "Usar ajuda conta contra mim?",
+      "answer": "Verificações e quadrados revelados ainda contam como resolvida, e a tela final diz quanta ajuda você usou. Só Revelar tudo conta como derrota."
     }
   ],
   "ui": {
     "chooseGame": "Escolha um jogo",
-    "loadFailed": "A grelha não carregou. Tente de novo.",
-    "loading": "A preparar a grelha…",
-    "loadingToday": "A carregar a grelha de hoje…",
-    "noPuzzleToday": "Hoje não há grelha. Experimente a prática.",
-    "doneToday": "Já jogou a grelha de hoje.",
+    "loadFailed": "A grade não carregou. Tente de novo.",
+    "loading": "Preparando a grade…",
+    "loadingToday": "Carregando a grade de hoje…",
+    "noPuzzleToday": "Hoje não tem grade. Experimente o treino.",
+    "doneToday": "Você já jogou a grade de hoje.",
     "todaysPuzzle": "Palavras cruzadas de hoje",
-    "todaysDetail": "A mesma para todos, até à meia-noite UTC",
+    "todaysDetail": "A mesma para todos, até a meia-noite UTC",
     "continueDetail": "Continue onde parou",
-    "practice": "Prática",
-    "practiceDetail": "Outra grelha, quando quiser",
-    "nextPuzzle": "Próxima grelha em {h} h {m} min",
+    "practice": "Treino",
+    "practiceDetail": "Outra grade, quando quiser",
+    "nextPuzzle": "Próxima grade em {h} h {m} min",
     "time": "Tempo",
-    "grid": "Grelha de palavras cruzadas",
+    "grid": "Grade de palavras cruzadas",
     "acrossTitle": "Horizontais",
     "downTitle": "Verticais",
     "acrossN": "{n} horizontal",
@@ -79,17 +79,17 @@
     "checkWrong": "Letras erradas: {n}",
     "revealSquare": "Revelar",
     "revealAll": "Revelar tudo",
-    "revealAllSure": "Tem a certeza? Revelar tudo",
+    "revealAllSure": "Tem certeza? Revelar tudo",
     "revealedNote": "As respostas foram reveladas",
     "solvedIn": "Resolvido em {time}!",
     "helpUsed": "Ajuda: {checks} verificações, {reveals} quadrados revelados",
-    "share": "Partilhar",
-    "shared": "Copiado: o seu tempo, sem respostas.",
+    "share": "Compartilhar",
+    "shared": "Copiado: seu tempo, sem respostas.",
     "shareDaily": "kefche Minipalavras cruzadas {day}: {result}",
-    "sharePractice": "kefche Minipalavras cruzadas, prática: {result}",
+    "sharePractice": "kefche Minipalavras cruzadas, treino: {result}",
     "menu": "Menu",
     "newBest": "Novo melhor tempo!",
-    "statsTitle": "As suas grelhas diárias",
+    "statsTitle": "Suas grades diárias",
     "played": "Jogadas",
     "won": "Resolvidas",
     "percent": "{n}%",
@@ -103,22 +103,22 @@
     "spread5": "5–10 min",
     "spread6": "10 min ou mais",
     "spreadRow": "{label}: {n}",
-    "packOption": "Grelhas em",
+    "packOption": "Grades em",
     "packEn": "inglês",
     "packBg": "búlgaro"
   },
   "achievements": {
     "played": {
       "name": "Entusiasta",
-      "description": "Jogue {count, plural, one {# grelha} other {# grelhas}}"
+      "description": "Jogue {count, plural, one {# grade} other {# grades}}"
     },
     "solver": {
       "name": "Solucionador",
-      "description": "Resolva {count, plural, one {# grelha} other {# grelhas}}"
+      "description": "Resolva {count, plural, one {# grade} other {# grades}}"
     },
     "quick": {
       "name": "Lápis veloz",
-      "description": "Resolva uma grelha em {time} ou menos"
+      "description": "Resolva uma grade em {time} ou menos"
     }
   },
   "leaderboards": {}

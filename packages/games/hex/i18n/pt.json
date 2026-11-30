@@ -3,46 +3,46 @@
   "tagline": "Ligue seus dois lados do tabuleiro antes que o adversário ligue os dele.",
   "description": "Jogue Hex grátis no navegador: ligue suas bordas num tabuleiro de 11 × 11 hexágonos, com regra de troca opcional. Contra um bot ou online.",
   "about": [
-    "Hex is a connection game for two players, invented in the 1940s and loved by mathematicians. The board is a rhombus of hexagons, 11 on each side. Each player owns two opposite edges: the first player joins top and bottom, the second left and right. Players take turns placing a stone on any empty cell, and the first to link their two edges with an unbroken chain wins.",
-    "Hex can never end in a draw: when the board is full, exactly one player has a chain. Stones never move and nothing is ever captured, so every move counts. Because blocking your opponent and building your own path are the same thing, the game is simple to learn but rich to play.",
-    "Moving first is a real advantage, so serious players use the swap rule: after the first stone, the second player may take it over instead of playing. Turn it on and the first player has to open with a fair move. Here you can play against a bot on three levels, with a friend on one device, or online."
+    "Hex é um jogo de conexão para dois, inventado na década de 1940 e adorado pelos matemáticos. O tabuleiro é um losango de hexágonos, 11 de cada lado. Cada jogador fica com duas bordas opostas: o primeiro liga a de cima à de baixo, o segundo a da esquerda à da direita. Os jogadores se alternam colocando uma pedra em qualquer casa vazia, e vence quem primeiro ligar as suas duas bordas com uma corrente contínua.",
+    "Hex nunca termina empatado: quando o tabuleiro enche, exatamente um jogador tem uma corrente. As pedras nunca se movem e nada é capturado, então cada lance conta. Como bloquear o adversário e construir o próprio caminho são a mesma coisa, o jogo é fácil de aprender e rico de jogar.",
+    "Jogar primeiro é uma vantagem real, por isso os jogadores sérios usam a regra de troca: depois da primeira pedra, o segundo jogador pode ficar com ela em vez de jogar. Ative-a e o primeiro jogador precisa abrir com um lance justo. Aqui você pode jogar contra um bot de três níveis, com um amigo num dispositivo ou online."
   ],
   "howToPlay": [
-    "Choose whether the swap rule is on, then Play vs bots or Play on this device. The first player starts.",
-    "On your turn, place a stone on any empty cell.",
-    "The first player connects the top and bottom edges; the second player connects the left and right edges. The coloured borders show whose edges are whose.",
-    "With the swap rule, the second player may answer the first stone with Swap: the stone is mirrored across the board and becomes theirs, and the first player moves again.",
-    "The first to join their two edges with an unbroken chain of their stones wins. A draw is impossible."
+    "Escolha se a regra de troca vale, depois Jogar contra bots ou Jogar neste dispositivo. O primeiro jogador começa.",
+    "Na sua vez, coloque uma pedra em qualquer casa vazia.",
+    "O primeiro jogador liga as bordas de cima e de baixo; o segundo liga as da esquerda e da direita. As bordas coloridas mostram de quem é cada uma.",
+    "Com a regra de troca, o segundo jogador pode responder à primeira pedra com Trocar: a pedra é espelhada no tabuleiro e passa a ser dele, e o primeiro jogador joga de novo.",
+    "Vence quem primeiro ligar as suas duas bordas com uma corrente contínua das suas pedras. O empate é impossível."
   ],
   "controls": [
-    "Phones and tablets: tap a cell to see where your stone would go, then tap it again to place it.",
-    "Mouse: click a cell to place a stone there.",
-    "Keyboard: move with the arrow keys and press Enter or Space to place a stone.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "Celulares e tablets: toque numa casa para ver onde a sua pedra ficaria, e toque de novo para colocá-la.",
+    "Mouse: clique numa casa para colocar uma pedra ali.",
+    "Teclado: mova-se com as setas e aperte Enter ou Espaço para colocar uma pedra.",
+    "Contra bots, Desfazer volta o seu último lance e a resposta do bot."
   ],
   "tips": [
-    "Two of your stones with two empty cells between them form a bridge: if your opponent takes one cell, take the other and they stay connected.",
-    "Play towards the centre early. A central stone can reach either of your edges.",
-    "Block from a distance. A stone placed right next to your opponent's is easy to go around.",
-    "Every stone both builds your chain and blocks theirs, so look for cells that do both.",
-    "With the swap rule on, open away from the centre: a strong first stone will simply be taken."
+    "Duas pedras suas com duas casas vazias entre elas formam uma ponte: se o adversário pegar uma casa, pegue a outra e elas continuam ligadas.",
+    "Jogue em direção ao centro no começo. Uma pedra central alcança qualquer uma das suas bordas.",
+    "Bloqueie à distância. Uma pedra colada na do adversário é fácil de contornar.",
+    "Cada pedra constrói a sua corrente e bloqueia a dele, então procure casas que façam as duas coisas.",
+    "Com a regra de troca, abra longe do centro: uma primeira pedra forte vai simplesmente ser tomada."
   ],
   "faq": [
     {
-      "question": "Is Hex free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Hex é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "Can Hex end in a draw?",
-      "answer": "No. On a full board exactly one player has a connecting chain, so every game has a winner."
+      "question": "Hex pode terminar empatado?",
+      "answer": "Não. Num tabuleiro cheio, exatamente um jogador tem uma corrente ligando as suas bordas, então toda partida tem um vencedor."
     },
     {
-      "question": "What does Swap do?",
-      "answer": "With the swap rule on, the second player's first move may be Swap: the first stone, mirrored across the long diagonal, becomes theirs. It keeps the first player from taking the best cell for free."
+      "question": "Para que serve Trocar?",
+      "answer": "Com a regra de troca, o primeiro lance do segundo jogador pode ser Trocar: a primeira pedra, espelhada pela diagonal maior, passa a ser dele. Isso impede o primeiro jogador de pegar a melhor casa de graça."
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "They play thousands of random games from the position and choose the cell that wins most. Easy also plays a random cell now and then; medium and hard think for longer."
+      "question": "Qual é a força dos bots?",
+      "answer": "Eles jogam milhares de partidas ao acaso a partir da posição e escolhem a casa que mais vence. O fácil também joga uma casa ao acaso de vez em quando; o médio e o difícil pensam por mais tempo."
     }
   ],
   "ui": {

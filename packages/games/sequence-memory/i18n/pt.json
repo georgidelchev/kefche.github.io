@@ -1,55 +1,55 @@
 {
-  "name": "Memória de Sequências",
+  "name": "Memória de sequências",
   "tagline": "Veja, ouça e repita. Qual o tamanho da sequência que você lembra?",
-  "description": "Jogue Memória de Sequências grátis: repita uma sequência crescente de luzes e sons em quatro botões. Bata seu recorde ou corra online.",
+  "description": "Jogue Memória de sequências grátis: repita uma sequência crescente de luzes e sons em quatro botões. Bata seu recorde ou corra online.",
   "about": [
-    "Sequence Memory is a game of watching, listening and remembering. Four pads sit in a square, each with its own colour, shape and sound. The game lights one pad; you press it. Then it lights two in a row, and you press both, in the same order. Each time you get it right, the sequence grows by one more step.",
-    "It gets hard quickly: most people manage seven or eight steps, and the sequences play a little faster as they grow. One wrong pad ends the game, and the game shows you which pad it should have been. Your score is the longest sequence you repeated.",
-    "You can follow the sequence by sight, by sound or both, since every pad has a different note and a different shape as well as a colour. Race friends online and everyone gets the very same sequence: who remembers the most?"
+    "Memória de sequências é um jogo de olhar, ouvir e lembrar. Quatro botões formam um quadrado, cada um com a sua cor, forma e som. O jogo acende um botão; você aperta. Depois acende dois em seguida, e você aperta os dois, na mesma ordem. Cada vez que você acerta, a sequência ganha mais um passo.",
+    "Fica difícil rápido: a maioria das pessoas chega a sete ou oito passos, e as sequências tocam um pouco mais rápido conforme crescem. Um botão errado termina o jogo, e o jogo mostra qual botão era o certo. A sua pontuação é a sequência mais longa que você repetiu.",
+    "Você pode seguir a sequência pela visão, pelo som ou pelos dois, já que cada botão tem uma nota e uma forma diferentes, além da cor. Dispute uma corrida online com amigos e todos recebem exatamente a mesma sequência: quem lembra mais?"
   ],
   "howToPlay": [
-    "Press Start. Watch the pads: the game lights them one at a time, each with its sound.",
-    "When it says it's your turn, press the pads in the same order.",
-    "Get it right and the sequence plays again with one more step at the end.",
-    "One wrong pad ends the game. Your score is the longest sequence you repeated."
+    "Aperte Começar. Observe os botões: o jogo os acende um por vez, cada um com o seu som.",
+    "Quando ele disser que é a sua vez, aperte os botões na mesma ordem.",
+    "Acertou, e a sequência toca de novo com mais um passo no fim.",
+    "Um botão errado termina o jogo. A sua pontuação é a sequência mais longa que você repetiu."
   ],
   "controls": [
-    "Phones and tablets: tap the pads.",
-    "Mouse: click the pads.",
-    "Keyboard: 1, 2, 3 and 4 press the pads, numbered in their corners.",
-    "Pause or start again from the bar above the game. Pausing replays the sequence when you return."
+    "Celulares e tablets: toque nos botões.",
+    "Mouse: clique nos botões.",
+    "Teclado: 1, 2, 3 e 4 apertam os botões, numerados nos cantos.",
+    "Pause ou recomece pela barra acima do jogo. Pausar toca a sequência de novo quando você volta."
   ],
   "tips": [
-    "Say the sequence to yourself as it plays: “circle, square, square, diamond.”",
-    "Group the steps in threes or fours, like a phone number.",
-    "Listen as well as look: each pad's sound is different, and tunes are easy to remember.",
-    "The sequence only ever adds one step at the end, so you just need to remember the newest one.",
-    "Take your time on your turn: there's no clock while you press."
+    "Diga a sequência para si mesmo enquanto ela toca: “círculo, quadrado, quadrado, losango”.",
+    "Agrupe os passos de três em três ou de quatro em quatro, como um número de telefone.",
+    "Ouça além de olhar: cada botão tem um som diferente, e melodias são fáceis de lembrar.",
+    "A sequência só ganha um passo no fim, então você só precisa lembrar o mais novo.",
+    "Na sua vez, vá com calma: não há relógio enquanto você aperta."
   ],
   "faq": [
     {
-      "question": "Is Sequence Memory free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "Memória de sequências é gratuito?",
+      "answer": "Sim. O kefche é gratuito, não tem anúncios, e você não precisa de conta para jogar."
     },
     {
-      "question": "What is a good score?",
-      "answer": "Seven or eight is typical. Twelve and up is a strong memory; past twenty is rare."
+      "question": "O que é uma boa pontuação?",
+      "answer": "Sete ou oito é o normal. De doze para cima é uma memória forte; passar de vinte é raro."
     },
     {
-      "question": "Is there a time limit on my turn?",
-      "answer": "No. Take as long as you need to press each pad. Only the playback gets faster as the sequence grows."
+      "question": "Há limite de tempo na minha vez?",
+      "answer": "Não. Leve o tempo que precisar para apertar cada botão. Só a reprodução fica mais rápida conforme a sequência cresce."
     },
     {
-      "question": "Can I play without colour or sound?",
-      "answer": "Yes: every pad has a different shape and position as well as a colour and a sound, so any one of them is enough to follow."
+      "question": "Posso jogar sem cor ou sem som?",
+      "answer": "Sim: cada botão tem uma forma e uma posição diferentes, além da cor e do som, então qualquer um deles basta para acompanhar."
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same sequence. The longest one repeated wins."
+      "question": "Como funcionam as corridas?",
+      "answer": "Todos na sala recebem a mesma sequência. Vence quem repetir a mais longa."
     }
   ],
   "ui": {
-    "chooseTitle": "Memória de Sequências",
+    "chooseTitle": "Memória de sequências",
     "start": "Começar",
     "startDetail": "Quatro botões",
     "best": "Melhor: {n} passos",
