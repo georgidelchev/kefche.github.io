@@ -3,49 +3,49 @@
   "tagline": "艦隊を隠し、相手の艦隊を1マスずつ探して沈めよう。",
   "description": "ブラウザで無料の海戦ゲーム。10×10のマスに5隻の船を隠し、先に相手の艦隊を沈めよう。ボット、1台で、またはオンラインで。",
   "about": [
-    "Sea Battle is the pencil-and-paper game of hidden ships, played on squared paper in classrooms everywhere. Each player hides a fleet on a 10 × 10 grid and takes turns firing at the other's waters, one square at a time.",
-    "Your fleet has five ships, of 5, 4, 3, 3 and 2 squares, each in a straight line across or down; ships can't overlap. A shot is a miss, a hit, or, when the last square of a ship is hit, a sinking, and the whole ship is shown.",
-    "Sink all five ships before the other player sinks yours. Play taking turns, or let a hit fire again. Online, both fleets are kept on our server, so nobody can peek at the other's grid."
+    "海戦ゲームは、隠した船を探し合う紙と鉛筆のゲームで、世界中の教室で方眼紙を使って遊ばれています。各プレイヤーは10×10のマス目に艦隊を隠し、交互に相手の海へ1マスずつ撃ち込みます。",
+    "艦隊は5隻で、5、4、3、3、2マスの船がそれぞれ縦か横にまっすぐ並びます。船は重なりません。撃った結果は、はずれ、命中、そして船の最後のマスに当たったときは撃沈で、船全体が表示されます。",
+    "相手に自分の5隻を沈められる前に、相手の5隻をすべて沈めましょう。交互に撃つか、命中したらもう一度撃てるルールを選べます。オンラインでは両方の艦隊がサーバーに保管されるので、相手のマス目は誰ものぞけません。"
   ],
   "howToPlay": [
-    "Choose taking turns or shooting again after a hit, then Play vs bots, Play on this device, or create a room.",
-    "Place your fleet: pick a ship, then tap the square where it starts. Rotate turns it across or down.",
-    "Drag a placed ship to move it, or press Random to place the rest. Press Ready when all five are in.",
-    "Then fire: tap a square of the other player's waters. A dot is a miss, a cross a hit.",
-    "A sunk ship is shown whole. Your own waters, below, show where the other player has fired.",
-    "On one device, pass it on when asked, so nobody sees the other fleet."
+    "交互にか、命中したらもう一度かを選び、「ボットと対戦」「この端末で対戦」を選ぶか、ルームを作ります。",
+    "艦隊を配置します。船を選び、始まりのマスをタップします。「回転」で縦と横を切り替えます。",
+    "置いた船はドラッグで動かせ、「おまかせ」で残りを配置できます。5隻すべてを置いたら「準備完了」を押します。",
+    "そのあと撃ちます。相手の海のマスをタップします。点ははずれ、×は命中です。",
+    "撃沈した船は全体が表示されます。下の自分の海には、相手がどこを撃ったかが表示されます。",
+    "1台の端末では、案内されたら端末を渡して、相手の艦隊を見ないようにします。"
   ],
   "controls": [
-    "Phones and tablets: tap to place and fire; drag a placed ship to move it.",
-    "Mouse: click to place and fire; drag a placed ship to move it.",
-    "Keyboard: Tab to a grid, the arrow keys to move between squares, Enter to place or fire."
+    "スマホ・タブレット：タップで置いて撃ち、置いた船はドラッグで動かします。",
+    "マウス：クリックで置いて撃ち、置いた船はドラッグで動かします。",
+    "キーボード：Tabでマス目へ移り、矢印キーでマスを移動し、Enterで置くか撃ちます。"
   ],
   "tips": [
-    "Every ship covers a square of each colour on a checkerboard: hunt on one colour first.",
-    "After a hit, try the four squares around it; after two in a line, keep going along it.",
-    "Don't line your ships up along the edges: that's where many players look first.",
-    "Ships far apart are harder to find than a cluster."
+    "市松模様で見ると、どの船も両方の色のマスにかかります。まず片方の色だけを探しましょう。",
+    "命中したら周りの4マスを試し、2つ並んだらその列に沿って続けましょう。",
+    "船を端に沿って並べないこと。多くの人はまずそこを探します。",
+    "離して置いた船は、固まった船より見つけにくくなります。"
   ],
   "faq": [
     {
-      "question": "Is Sea Battle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "海戦ゲームは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Can ships touch?",
-      "answer": "Yes, they may touch, but not overlap. Each ship lies in a straight line across or down."
+      "question": "船どうしはくっついてもいいですか？",
+      "answer": "はい、くっついてもかまいませんが、重ねることはできません。どの船も縦か横にまっすぐ並びます。"
     },
     {
-      "question": "Can the other player see my fleet?",
-      "answer": "No. Online, both fleets are kept on our server; your browser only learns where your own shots landed."
+      "question": "相手に自分の艦隊を見られますか？",
+      "answer": "いいえ。オンラインでは両方の艦隊がサーバーに保管され、あなたのブラウザにはあなたが撃った結果だけが届きます。"
     },
     {
-      "question": "What does \"shoot again\" do?",
-      "answer": "With it on, a hit fires again at once, as in many schoolyard rules. With it off, players simply take turns."
+      "question": "「もう一度」のルールとは何ですか？",
+      "answer": "オンにすると、多くの学校のルールと同じく、命中したらすぐにもう一度撃てます。オフなら、ただ交互に撃ちます。"
     },
     {
-      "question": "Can I play on one phone with a friend?",
-      "answer": "Yes. Play on this device asks you to pass the phone between turns, so neither of you sees the other's ships."
+      "question": "1台のスマホで友だちと遊べますか？",
+      "answer": "はい。「この端末で対戦」なら手番のたびにスマホを渡すよう案内するので、どちらも相手の船を見ずにすみます。"
     }
   ],
   "ui": {

@@ -3,49 +3,49 @@
   "tagline": "めくって比べて、強いカードが勝ち。同じなら戦争！",
   "description": "ブラウザで無料で戦争を遊ぼう。カードをめくってバトルに勝ち、同じ数字なら戦争へ。ボットと、1台で友だちと、またはオンラインで。",
   "about": [
-    "War is the card game many people learn first, and it needs no strategy at all: the deck decides. Two players split a shuffled deck of 52 cards face down. In each battle both flip their top card, and the higher card wins both. Aces are high, then kings, queens and jacks, down to the twos.",
-    "When the two cards are the same rank, it's war. Each player lays up to three cards face down, then flips another one, and the higher of those takes everything on the table. A war can follow a war, so a single battle can swing a dozen cards. Won cards go to the bottom of the winner's pile, and the game goes on until one player has every card.",
-    "A full game of War can take a very long time, so here you choose how long it lasts: 100 battles, 300, or to the end (stopping at 1000 battles). When the battles run out, the bigger pile wins. Play against a bot, with a friend on one device, or online, where the shuffles happen on our server so nobody can know the order of the cards. Turn on Play by itself and just watch the battles."
+    "戦争は、多くの人が最初に覚えるトランプゲームで、戦略はまったくいりません。決めるのはカードです。2人でよく切った52枚を裏向きに分けます。各勝負で、2人ともいちばん上のカードをめくり、強いほうが両方のカードを取ります。Aがいちばん強く、K、Q、Jと続いて2まで。",
+    "2枚が同じ数字なら「戦争」です。それぞれ最大3枚を裏向きに出してから、もう1枚めくり、強いほうが場のカードをすべて取ります。戦争のあとにまた戦争になることもあるので、1回の勝負で十数枚が動くこともあります。取ったカードは勝った人の山の下に入れ、どちらかがすべてのカードを持つまで続きます。",
+    "戦争をまともに最後まで遊ぶととても時間がかかるので、ここでは長さを選べます。100戦、300戦、または最後まで（1000戦で終了）。勝負が尽きたら、山の大きいほうの勝ちです。ボットと、1台の端末で友だちと、またはオンラインで遊べます。オンラインではサーバーでカードを切るので、誰もカードの順番を知ることはできません。「自動でプレイ」をオンにすれば、勝負を眺めているだけで楽しめます。"
   ],
   "howToPlay": [
-    "Choose how many battles to play, then Play vs bots or Play on this device. Each player gets 26 cards face down.",
-    "Both players flip their top card. The higher rank takes both cards; aces are high.",
-    "On a tie it's war: each player lays up to three cards face down and flips one more. The higher card takes everything.",
-    "Won cards go to the bottom of the winner's pile.",
-    "A player who runs out of cards loses. When the battles you chose are over, the player with more cards wins; equal piles are a draw."
+    "勝負の数を選び、「ボットと対戦」か「この端末で対戦」を選びます。各自26枚を裏向きで受け取ります。",
+    "2人ともいちばん上のカードをめくります。強いほうが両方を取ります。Aがいちばん強いです。",
+    "同じ数字なら戦争です。それぞれ最大3枚を裏向きに出し、もう1枚めくります。強いほうがすべて取ります。",
+    "取ったカードは勝った人の山の下に入ります。",
+    "カードがなくなった人の負けです。選んだ勝負の数が終わったら、カードの多い人の勝ち、同じなら引き分けです。"
   ],
   "controls": [
-    "Phones and tablets: tap Flip when it's your turn.",
-    "Mouse: click Flip.",
-    "Keyboard: move to Flip with Tab and press Enter or Space.",
-    "Play by itself flips for you as soon as it's your turn."
+    "スマホ・タブレット：自分の番に「めくる」をタップします。",
+    "マウス：「めくる」をクリックします。",
+    "キーボード：Tabで「めくる」へ移り、EnterかSpaceを押します。",
+    "「自動でプレイ」は、自分の番が来るとすぐにめくってくれます。"
   ],
   "tips": [
-    "There's nothing to decide in War, so sit back: Play by itself turns a game into a show.",
-    "Aces only lose to wars. The more aces in your pile, the better your chances.",
-    "Short games of 100 battles end with a count of the piles, so a lucky war near the end can decide them.",
-    "Play online with a friend: the cards are shuffled on the server, so neither of you can know what's coming."
+    "戦争に決めることはないので、のんびりどうぞ。「自動でプレイ」でゲームが見ものになります。",
+    "Aが負けるのは戦争のときだけです。山にAが多いほど有利です。",
+    "100戦の短いゲームは山の枚数で決まるので、終盤の運のよい戦争で決着することがあります。",
+    "オンラインで友だちと遊びましょう。カードはサーバーで切られるので、どちらも次に何が来るかわかりません。"
   ],
   "faq": [
     {
-      "question": "Is War free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "戦争は無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "It's war: each player lays up to three cards face down and flips another one. The higher card takes all of them. If that's a tie too, the war goes on."
+      "question": "同じ数字のときはどうなりますか？",
+      "answer": "戦争です。それぞれ最大3枚を裏向きに出し、もう1枚めくります。強いほうがすべてを取ります。それも同じなら、戦争が続きます。"
     },
     {
-      "question": "What if I run out of cards in a war?",
-      "answer": "You keep your last card to flip. If you have no card to flip, you lose the game."
+      "question": "戦争の途中でカードがなくなったら？",
+      "answer": "最後の1枚はめくるために残します。めくるカードがなければ、ゲームは負けです。"
     },
     {
-      "question": "Why does the game stop before someone has every card?",
-      "answer": "A full game of War can last for hours. You choose 100 or 300 battles, or to the end, which stops at 1000 battles. Then the bigger pile wins."
+      "question": "誰かがすべてのカードを持つ前にゲームが終わるのはなぜですか？",
+      "answer": "戦争をまともに最後まで遊ぶと何時間もかかることがあるからです。100戦か300戦、または1000戦で終わる「最後まで」を選び、そのあと山の大きいほうが勝ちます。"
     },
     {
-      "question": "Can anyone cheat online?",
-      "answer": "No. Online, the deck is shuffled on our server, which shows each player only what's face up. When the game ends, the server reveals the seed of the shuffle, which matches the fingerprint it published at the start."
+      "question": "オンラインでずるはできますか？",
+      "answer": "いいえ。オンラインではサーバーでカードを切り、各プレイヤーには表向きのカードだけを見せます。ゲームが終わると、サーバーは切り方のシードを公開し、それは最初に公開したフィンガープリントと一致します。"
     }
   ],
   "ui": {

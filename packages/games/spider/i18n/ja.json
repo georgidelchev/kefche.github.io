@@ -3,49 +3,49 @@
   "tagline": "2組のトランプと10列：KからAまでの8列を完成させよう。",
   "description": "ブラウザで無料のスパイダー・ソリティア。1・2・4スート、元に戻す、スマホ向けのコンパクトなカード。一人で時間と勝負、またはオンラインで競争。",
   "about": [
-    "Spider is the solitaire played with two decks: 104 cards in ten columns. The first four columns get six cards and the rest five, only the top card face up, and the other 50 cards wait in the stock. The goal is to build eight complete runs, king down to ace in one suit, which then leave the table.",
-    "You can put any card on a card one rank higher, whatever its suit. But only a run that's all one suit, in order, can be moved together, so mixing suits gets in your way later. Any card or run can go into an empty column. When you're stuck, deal from the stock: one new card on every column, as long as none of them is empty.",
-    "With one suit, Spider is a relaxed game you'll usually win. With two suits it takes thought, and with four it's one of the hardest solitaires there is. Undo takes back your last move. Play alone against the clock, or race friends online on the same deal."
+    "スパイダーは2組のトランプで遊ぶソリティアです。104枚を10列に並べます。左の4列に6枚、残りの列に5枚配り、いちばん上だけが表向きで、残りの50枚は山札で待っています。同じスートでKからAまでそろった並びを8つ作るのが目標で、完成した並びは場から取り除かれます。",
+    "どのカードも、スートに関係なく1つ大きい数字のカードの上に置けます。ただし、まとめて動かせるのは同じスートで順番に並んだ列だけなので、スートを混ぜるとあとで困ります。空いた列には、どのカードや並びでも置けます。行き詰まったら山札から配りましょう。空いた列がなければ、すべての列に1枚ずつ配られます。",
+    "1スートならのんびり遊べてたいてい勝てるゲーム、2スートなら頭を使い、4スートなら最も難しいソリティアのひとつです。「元に戻す」で直前の1手を戻せます。ひとりで時計と勝負するか、オンラインで友だちと同じ配りでレースしましょう。"
   ],
   "howToPlay": [
-    "Choose 1, 2 or 4 suits.",
-    "Put a card on one a rank higher, of any suit. Move several cards together only when they're one suit in order.",
-    "Any card or run can go into an empty column.",
-    "Tap the stock to deal one card onto each column (no column may be empty).",
-    "A run from king to ace in one suit leaves the table. Clear eight runs to win."
+    "1、2、4スートから選びます。",
+    "1つ大きい数字のカードの上に、どのスートのカードでも置けます。何枚もまとめて動かせるのは、同じスートで順番に並んでいるときだけです。",
+    "空いた列には、どのカードや並びでも置けます。",
+    "山札をタップすると、各列に1枚ずつ配ります（空いた列があってはいけません）。",
+    "同じスートでKからAまでそろった並びは場から取り除かれます。8つの並びを取り除けば勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: tap a card to pick up the run from it, then tap the column it goes on. Tap a picked card again to send it to the best column.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the cards and the stock; Enter picks up and puts down.",
-    "Undo takes back a move (not in races). New game goes back to the choices."
+    "スマホ・タブレット：カードをタップするとそこからの並びが持ち上がり、置きたい列をタップします。持ち上げたカードをもう一度タップすると、いちばんよい列へ送ります。",
+    "マウス：同じ操作をクリックで行います。",
+    "キーボード：Tabでカードと山札を移動し、Enterで持ち上げて置きます。",
+    "「元に戻す」で1手戻せます（レースでは使えません）。「新しいゲーム」で選択画面に戻ります。"
   ],
   "tips": [
-    "Build in one suit whenever you can: a mixed run can't be moved as a whole.",
-    "An empty column is your most valuable space: use it to rearrange, not to park a single card.",
-    "Turn up face-down cards early, before the stock runs out.",
-    "Deal only when you've done what you can: every deal covers all ten columns."
+    "できるだけ同じスートで重ねましょう。スートが混ざった並びは、まとめて動かせません。",
+    "空いた列はいちばん貴重な場所です。1枚を置いておくのではなく、並べ替えに使いましょう。",
+    "山札がなくなる前に、裏向きのカードを早めに表にしましょう。",
+    "できることをやり尽くしてから配りましょう。配るたびに10列すべてにカードが乗ります。"
   ],
   "faq": [
     {
-      "question": "Is Spider free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "スパイダーは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "How many suits should I choose?",
-      "answer": "One suit for a relaxed game, two for a challenge, four for one of the hardest solitaires there is."
+      "question": "スート数はいくつを選べばいいですか？",
+      "answer": "のんびり遊ぶなら1スート、手ごたえが欲しいなら2スート、最も難しいソリティアのひとつに挑むなら4スートです。"
     },
     {
-      "question": "Why can't I deal?",
-      "answer": "Every column needs at least one card before you deal from the stock."
+      "question": "配れないのはなぜですか？",
+      "answer": "山札から配る前に、どの列にも少なくとも1枚のカードが必要です。"
     },
     {
-      "question": "Why is there no undo in races?",
-      "answer": "Undo could show a face-down card and hide it again, which wouldn't be fair when racing on the same deal."
+      "question": "レースで元に戻せないのはなぜですか？",
+      "answer": "元に戻すと裏向きのカードを見てまた隠せてしまい、同じ配りでのレースでは公平でなくなるからです。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same deal and the same suits; the fastest to clear the table takes first place."
+      "question": "レースはどうなっていますか？",
+      "answer": "ルームの全員が同じ配りと同じスート数を受け取り、いちばん早く場を片づけた人が1位です。"
     }
   ],
   "ui": {

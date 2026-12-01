@@ -1,48 +1,48 @@
 {
   "name": "五目並べ",
   "tagline": "相手より先に石を五つ並べよう。",
-  "description": "ブラウザで無料の五目並べ：15 × 15 の盤で五つ並べたら勝ち。ちょうど五つのルールも選べます。ボット対戦、2人対戦、オンライン対戦。",
+  "description": "ブラウザで無料の五目並べ：15 × 15の盤で五つ並べたら勝ち。ちょうど五つのルールも選べます。ボット対戦、2人対戦、オンライン対戦。",
   "about": [
-    "Gomoku, also called five in a row, is a strategy game for two players on a 15 × 15 grid. Black and White take turns placing a stone on an empty point, and the first to make an unbroken line of five stones, across, down or diagonally, wins. Stones are never moved or removed.",
-    "The rules take a minute to learn, but good play means thinking several moves ahead. A line of four with both ends open can't be stopped, and an open three soon becomes one, so much of the game is making threats your opponent must answer while building a second threat they can't. The first player has an advantage, which is why experienced players care so much about the opening.",
-    "By default five or more in a row wins. With the exactly-five option, a line of six or more doesn't count. Here you can play against a bot on three levels, with a friend on one device, or online, with an optional timer or a chess-style clock."
+    "五目並べは、15×15の盤で遊ぶ2人用の戦略ゲームです。黒と白が交互に空いた点に石を置き、縦、横、斜めに途切れない5つの列を最初に作った人の勝ち。石は動かしたり取り除いたりしません。",
+    "ルールは1分で覚えられますが、強く打つには何手も先を読む必要があります。両端が開いた四は止められず、開いた三はすぐにそれになります。だからゲームの大部分は、相手が応じなければならない狙いを作りながら、止められない2つ目の狙いを用意することです。先手が有利なので、経験者は序盤をとても大切にします。",
+    "標準では5つ以上並べば勝ちです。「ちょうど五つ」の設定では、6つ以上の列は数えません。ここでは3段階のボットと、1台の端末で友だちと、またはオンラインで遊べ、持ち時間やチェスのような対局時計も使えます。"
   ],
   "howToPlay": [
-    "Choose the rule, then Play vs bots or Play on this device. Black moves first.",
-    "On your turn, place one stone on any empty point.",
-    "The first player with five stones in an unbroken line, across, down or diagonally, wins.",
-    "With the exactly-five option, a line of six or more doesn't win.",
-    "If the board fills up with no line of five, the game is a draw."
+    "ルールを選び、「ボットと対戦」か「この端末で対戦」を選びます。黒が先手です。",
+    "自分の番に、空いている点に石を1つ置きます。",
+    "縦、横、斜めのいずれかに途切れない5つの石を最初に並べた人の勝ちです。",
+    "「ちょうど五つ」の設定では、6つ以上の列は勝ちになりません。",
+    "5つの列ができないまま盤が埋まると引き分けです。"
   ],
   "controls": [
-    "Phones and tablets: tap a point to see where your stone would go, then tap it again to place it.",
-    "Mouse: click a point to place a stone there.",
-    "Keyboard: move around the board with the arrow keys and press Enter or Space to place a stone.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "スマホ・タブレット：点をタップすると石の置き場所が表示され、もう一度タップすると置けます。",
+    "マウス：点をクリックするとそこに石を置きます。",
+    "キーボード：矢印キーで盤を移動し、EnterかSpaceで石を置きます。",
+    "ボット戦では、「元に戻す」で直前の1手とボットの応手を戻せます。"
   ],
   "tips": [
-    "Block an open three at once: with both ends free it becomes an open four, which wins.",
-    "Make two threats with one stone, such as two open threes, and your opponent can only stop one.",
-    "Play near the centre early on. Stones there can join lines in every direction.",
-    "When you attack, make each move a threat. Your opponent has to answer, so they never get to build their own line.",
-    "Look along all four directions through every new stone, yours and your opponent's."
+    "開いた三はすぐ止めましょう。両端が空いていると開いた四になり、それで勝負が決まります。",
+    "1つの石で2つの狙い、たとえば2つの開いた三を作れば、相手は片方しか止められません。",
+    "序盤は中央の近くに打ちましょう。そこの石はあらゆる方向の列につながれます。",
+    "攻めるときは毎手を狙いにしましょう。相手は応じるしかなく、自分の列を作る暇がありません。",
+    "新しく置かれた石は、自分のものも相手のものも、4方向すべてを確かめましょう。"
   ],
   "faq": [
     {
-      "question": "Is Gomoku free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "五目並べは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Does a line of six count?",
-      "answer": "By default, yes: five or more in a row wins. Choose the exactly-five rule before you start if you want only five to count."
+      "question": "6つの列は数えますか？",
+      "answer": "標準では数えます。5つ以上で勝ちです。5つだけを数えたいなら、始める前に「ちょうど五つ」のルールを選びましょう。"
     },
     {
-      "question": "Why do I need two taps on my phone?",
-      "answer": "The board's points are close together on a small screen, so the first tap shows where your stone would go and the second places it. With a mouse or the keyboard, one action is enough."
+      "question": "スマホで2回タップが必要なのはなぜですか？",
+      "answer": "小さな画面では盤の点が詰まっているので、1回目のタップで置き場所を表示し、2回目で置きます。マウスやキーボードなら1回で済みます。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Every bot takes a win and blocks yours when it sees one. Easy picks loosely among good points, medium plays the strongest point, and hard also weighs your best reply."
+      "question": "ボットはどれくらい強いですか？",
+      "answer": "どのボットも勝てる手は取り、見えたあなたの勝ち筋は止めます。やさしいはよい点の中からおおまかに選び、ふつうはいちばん強い点に打ち、むずかしいはあなたの最善の応手まで考えます。"
     }
   ],
   "ui": {
@@ -52,11 +52,11 @@
     "inLine": "勝ちの列",
     "black": "黒",
     "white": "白",
-    "goal": "{count} 個並べたら勝ち",
-    "placed": "{name} が {point} に打ちました。",
-    "fiveInRow": "{name} が並べて勝ちました。",
+    "goal": "{count}個並べたら勝ち",
+    "placed": "{name}が{point}に打ちました。",
+    "fiveInRow": "{name}が並べて勝ちました。",
     "tapAgain": "もう一度タップでここに置きます。",
-    "undo": "待った",
+    "undo": "元に戻す",
     "rule": "ルール",
     "fiveOrMore": "五つ以上",
     "exactlyFive": "ちょうど五つ"

@@ -3,50 +3,50 @@
   "tagline": "緑になったら押そう。あなたの反射神経はどれくらい速い？",
   "description": "リアクションフラッシュを無料でプレイ：パッドが緑になった瞬間に押そう。5ラウンドの平均をミリ秒で計測。ひとりでも、友だちとオンラインで競争も。",
   "about": [
-    "Reaction Flash measures one thing: how quickly you respond to what you see. The pad in front of you stays dark for a moment, then flashes bright green. Press it the instant it changes. Five rounds, and your score is your average reaction time in milliseconds, so lower is better.",
-    "The wait before the green is different every round, between one and a half and four seconds, so you can't count your way to a good time. Press too early and it's a false start: that round is played again, and three false starts end the game. Anything faster than a tenth of a second counts as a guess, because nobody sees and reacts that quickly.",
-    "Most people react in about a quarter of a second. Race friends online and you'll all get the same waits at the same moment, so the fastest eyes and fingers win. Your time is measured on your own device, from the frame that shows the green to the moment your press arrives."
+    "リアクションフラッシュが測るのはひとつだけ。見たものにどれだけ速く反応できるかです。目の前のパッドが少しのあいだ暗くなり、そのあと明るい緑に光ります。変わった瞬間に押しましょう。5ラウンドで、スコアはミリ秒単位の平均反応時間なので、短いほど好成績です。",
+    "緑になるまでの待ち時間はラウンドごとに1.5〜4秒で変わるので、数えてよいタイムを出すことはできません。早く押しすぎるとフライングで、そのラウンドはやり直し、フライング3回でゲーム終了です。0.1秒より速い反応は当てずっぽうとみなされます。そんなに速く見て反応できる人はいないからです。",
+    "たいていの人は約0.25秒で反応します。オンラインで友だちとレースすれば、全員が同じ瞬間に同じ待ち時間を受け取るので、いちばん速い目と指が勝ちます。タイムはあなたの端末で、緑を表示したフレームから押した操作が届くまでを測ります。"
   ],
   "howToPlay": [
-    "Press Start. A short break, then the pad goes dark: wait.",
-    "When the pad turns bright green, press it as fast as you can.",
-    "Your reaction time shows, then the next round begins.",
-    "Pressing before the green is a false start: the round is played again. Three false starts end the game.",
-    "After five rounds you get your average, your fastest round and all five times."
+    "「スタート」を押します。短い間のあと、パッドが暗くなります。待ちましょう。",
+    "パッドが明るい緑になったら、できるだけ速く押します。",
+    "反応時間が表示され、次のラウンドが始まります。",
+    "緑になる前に押すとフライングで、そのラウンドはやり直しです。フライング3回でゲーム終了です。",
+    "5ラウンド後、平均、いちばん速いラウンド、5回分のタイムが表示されます。"
   ],
   "controls": [
-    "Phones and tablets: tap anywhere on the pad. It reacts the moment your finger touches, not when you lift it.",
-    "Mouse: press the button down on the pad.",
-    "Keyboard: Space or Enter, with the pad focused (it is when a game starts).",
-    "Pause or start again from the bar above the game. Pausing calls off the round in play."
+    "スマホ・タブレット：パッドのどこでもタップします。指を離したときではなく、触れた瞬間に反応します。",
+    "マウス：パッドの上でボタンを押します。",
+    "キーボード：パッドが選ばれた状態でSpaceかEnter（ゲーム開始時に選ばれています）。",
+    "ゲーム上部のバーから一時停止またはやり直しができます。一時停止すると進行中のラウンドは取り消されます。"
   ],
   "tips": [
-    "Watch the middle of the pad and keep your finger resting just above it.",
-    "Don't try to guess the timing: the wait is random every round, and early presses cost you a round.",
-    "Play in a quiet moment: you react faster when you're not distracted.",
-    "A screen that refreshes faster can save you a few milliseconds.",
-    "Your best average is kept on this device, so you can see yourself improve."
+    "パッドの中央を見て、指をそのすぐ上に構えておきましょう。",
+    "タイミングを予想しないこと。待ち時間は毎回ランダムで、早押しはラウンドを失います。",
+    "落ち着いたときに遊びましょう。気が散っていないほうが速く反応できます。",
+    "リフレッシュレートの高い画面なら、数ミリ秒短くなることがあります。",
+    "平均のベストはこの端末に保存されるので、上達が見えます。"
   ],
   "faq": [
     {
-      "question": "Is Reaction Flash free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "リアクションフラッシュは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "What is a good reaction time?",
-      "answer": "Most people average between 200 and 300 milliseconds. Under 200 is very quick."
+      "question": "よい反応時間はどれくらいですか？",
+      "answer": "たいていの人の平均は200〜300ミリ秒です。200ミリ秒未満ならとても速いです。"
     },
     {
-      "question": "Why was my press a false start when the pad was already green?",
-      "answer": "A press within a tenth of a second of the green counts as a false start, because no one can see the change and react that fast: it must have been a guess."
+      "question": "パッドはもう緑だったのに、フライングになったのはなぜですか？",
+      "answer": "緑になってから0.1秒以内の押下はフライングになります。変化を見てそんなに速く反応できる人はいないので、当てずっぽうだったはずだからです。"
     },
     {
-      "question": "Are the times accurate?",
-      "answer": "Each time runs from the screen frame that shows the green to the moment your touch, click or key arrives, as your device measures it. Different screens and phones add a little delay, so the leaderboard notes that times are measured on each player's device."
+      "question": "タイムは正確ですか？",
+      "answer": "各タイムは、緑を表示した画面のフレームから、タッチ、クリック、キーが届くまでを、あなたの端末で測ります。画面やスマホによって少し遅れが加わるので、ランキングにはタイムが各プレイヤーの端末で測られたことが表示されます。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room plays the same five rounds with the same waits, starting together. The lowest average wins."
+      "question": "レースはどうなっていますか？",
+      "answer": "ルームの全員が同じ待ち時間で同じ5ラウンドを、一緒にスタートして遊びます。平均がいちばん短い人の勝ちです。"
     }
   ],
   "ui": {

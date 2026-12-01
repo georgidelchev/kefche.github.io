@@ -3,63 +3,63 @@
   "tagline": "カーブ、バンパー、坂、池のある18ホール。",
   "description": "ブラウザで無料のミニゴルフ。坂やバンパー、バンカー、池のあるオリジナル18ホール。一人でボットと、1台の端末で、またはオンラインで最大8人まで。",
   "about": [
-    "Mini Golf is a round of putting on kefche's own course of 18 holes. Pull back and let go to putt: the further you pull, the harder the ball goes, and its line is drawn while you aim. The ball rolls, slows, bounces off the rails and posts, and drops in when it reaches the cup gently enough.",
-    "Every hole has its own trick. Round a corner, through a narrow gate, over a bridge with water on both sides, up a ramp that rolls a weak putt back, across a green that leans, or into a funnel that helps you in. Bumpers kick the ball away harder than it came, sand stops it short, and water sends it back to where you putted from, with a stroke added.",
-    "Play the full 18 or the front nine, alone against bots of three strengths, passing one device round, or online with up to eight. Take turns as on a real course, or all putt the same hole at once for a faster round. Fewest strokes wins."
+    "ミニゴルフは、kefcheオリジナルの18ホールのコースで遊ぶパットのラウンドです。引いて離すとパットします。強く引くほどボールは強く転がり、狙っているあいだはその道筋が表示されます。ボールは転がり、減速し、レールや柱で跳ね返り、カップにゆっくり届けば入ります。",
+    "どのホールにも仕掛けがあります。角を回る、狭いゲートを抜ける、両側が池の橋を渡る、弱いパットを転がし戻す坂を上る、傾いたグリーンを横切る、入るのを助けるじょうごに入れる。バンパーはボールを来たときより強くはじき、砂はボールを止め、池に入るとパットした場所に戻って1打加算です。",
+    "18ホールか前半9ホールを、3段階の強さのボットとひとりで、1台の端末を回して、またはオンラインで最大8人で遊べます。本物のコースのように順番に打つか、全員で同じホールを同時に打てば速く回れます。打数がいちばん少ない人の勝ちです。"
   ],
   "howToPlay": [
-    "Pull back from anywhere on the green and let go: the ball goes the other way, harder the further you pull.",
-    "Or set the direction and power with the sliders and press Putt.",
-    "Hole out in as few strokes as you can. Each hole shows its par, the strokes a good round takes.",
-    "Water sends the ball back to where you putted from, with a stroke added. After six putts the ball is picked up and scores seven.",
-    "After the last hole, the fewest strokes wins."
+    "グリーン上のどこからでも引いて離します。ボールは反対側へ、引くほど強く転がります。",
+    "またはスライダーで方向と強さを決めて「打つ」を押します。",
+    "できるだけ少ない打数でカップインしましょう。各ホールにはパー、つまりよいラウンドでかかる打数が表示されます。",
+    "池に入るとパットした場所に戻り、1打加算です。6打たってもカップインしなければボールを拾い上げ、7打と数えます。",
+    "最後のホールのあと、打数がいちばん少ない人の勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: press on the green, pull back and let go. Pull back to where you started to cancel.",
-    "Mouse: the same, pressing and dragging.",
-    "Keyboard: Tab to the Direction and Power sliders and use the arrow keys, then Tab to Putt and press Enter or Space."
+    "スマホ・タブレット：グリーンを押し、引いて離します。取り消すには、始めた場所まで戻します。",
+    "マウス：同じ操作を、押してドラッグして行います。",
+    "キーボード：Tabで方向と強さのスライダーへ移り、矢印キーで調整し、Tabで「打つ」へ移ってEnterかSpaceを押します。"
   ],
   "tips": [
-    "Aim to stop the ball just past the cup rather than short: a ball that doesn't reach it never goes in.",
-    "Use the rails: a ball bounces off at the angle it came in, so you can bank it round a corner.",
-    "On a slope, aim uphill of the cup and let the slope bring the ball down to it.",
-    "Over water, give the ball enough to clear it: the bridge is narrower than it looks.",
-    "A hard putt rolls over the cup without dropping. Gentle is good near the hole."
+    "カップの手前ではなく、少し奥で止まるように打ちましょう。届かないボールは決して入りません。",
+    "レールを使いましょう。ボールは入ってきた角度で跳ね返るので、角の向こうへ当てて回せます。",
+    "傾斜ではカップより上を狙い、傾斜にボールを運ばせましょう。",
+    "池の上は、越えられるだけの強さで。橋は見た目より狭いです。",
+    "強すぎるパットは入らずにカップの上を転がります。カップの近くではやさしく。"
   ],
   "faq": [
     {
-      "question": "Is Mini Golf free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ミニゴルフは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Can the balls hit each other?",
-      "answer": "No. Each player's ball rolls on its own, so nobody can knock yours away, even when everyone putts at once."
+      "question": "ボールどうしはぶつかりますか？",
+      "answer": "いいえ。各プレイヤーのボールは別々に転がるので、全員同時に打っても、誰もあなたのボールをはじけません。"
     },
     {
-      "question": "What does putting together mean?",
-      "answer": "Everyone plays the same hole at the same time, each at their own pace, and the next hole starts when all are in. It makes a round with many players much quicker."
+      "question": "全員同時とはどういうことですか？",
+      "answer": "全員が同じホールを同じ時間に、それぞれのペースで打ち、全員がカップインすると次のホールが始まります。人数が多いラウンドがずっと速くなります。"
     },
     {
-      "question": "Why didn't my ball drop?",
-      "answer": "A ball has to reach the cup gently to drop in. One that's going too fast rolls straight over unless it hits the cup dead centre."
+      "question": "ボールが入らなかったのはなぜですか？",
+      "answer": "入るにはカップにゆっくり届く必要があります。速すぎるボールは、カップのど真ん中に当たらないかぎり上を転がっていきます。"
     }
   ],
   "ui": {
-    "holeOf": "ホール {hole}/{holes}、パー{par}",
-    "strokes": "打数: {strokes}",
+    "holeOf": "ホール{hole}/{holes}、パー{par}",
+    "strokes": "打数：{strokes}",
     "gameOver": "ラウンド終了",
     "greenLabel": "ホール{hole}、パー{par}、上から見た図。",
     "direction": "方向",
     "power": "強さ",
     "putt": "打つ",
-    "undo": "取り消す",
+    "undo": "元に戻す",
     "cardLabel": "スコアカード",
     "player": "プレイヤー",
     "parLabel": "パー",
     "totalLabel": "合計",
-    "holed": "{name}: カップイン！打数: {strokes}。",
-    "water": "{name}: 池ポチャ。元の位置から1打追加。",
-    "stopped": "{name}: カップまで{metres}m。",
+    "holed": "{name}：カップイン！打数：{strokes}。",
+    "water": "{name}：池ポチャ。元の位置から1打追加。",
+    "stopped": "{name}：カップまで{metres}m。",
     "holesOption": "ホール数",
     "holes18": "18ホール",
     "holes9": "9ホール",

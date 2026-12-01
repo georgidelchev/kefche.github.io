@@ -3,49 +3,49 @@
   "tagline": "サイコロで領土を取り、地方を丸ごと押さえ、地図を征服しよう。",
   "description": "ブラウザで無料の征服ゲーム。2〜6人用のオリジナル地図に30の領土。増援、サイコロの戦い、オンラインではサーバーが公平にサイコロを振る。ボットも。",
   "about": [
-    "Conquest is kefche's own game of territory for 2 to 6 players, on an original map of thirty territories in six regions, joined by land borders and two sea lanes. The territories are dealt out at the start, and each player's armies spread over theirs.",
-    "Each turn has three parts. Reinforce: you get armies for the territories you hold, more for every whole region, and a little supply if you took a territory last turn. Attack: from one of your territories into a neighbouring enemy one; you roll up to three dice and the defender up to two, the highest are compared in pairs and ties go to the defender. Take a territory and move armies in. Fortify: once, move armies between two neighbouring territories of yours.",
-    "Hold most of the map (or all of it, if you choose) to win; a player with no territories is out. After 40 rounds, whoever holds the most territories wins. Online, the dice are rolled on our server, so nobody can know the next roll."
+    "征服は、kefcheオリジナルの陣取りゲームで、2〜6人で遊べます。オリジナルの地図には30の領土と6つの地方があり、陸の境界と2本の航路でつながっています。最初に領土が配られ、各プレイヤーの軍が自分の領土に配置されます。",
+    "手番は3つの段階に分かれます。増援：持っている領土に応じて軍を受け取り、地方を丸ごと持っていればさらに多く、前の手番で領土を取っていれば少し補給があります。攻撃：自分の領土から隣の敵の領土へ。攻める側は最大3つ、守る側は最大2つサイコロを振り、大きい目どうしをペアで比べて、同じ目なら守る側の勝ちです。領土を取ったら軍を移します。強化：1回だけ、隣り合った自分の領土どうしで軍を動かせます。",
+    "地図の大部分（設定ですべて）を押さえれば勝ちで、領土がなくなったプレイヤーは脱落です。40ラウンドたつと、領土をいちばん多く持つ人の勝ちです。オンラインではサイコロはサーバーで振られるので、次の目は誰にもわかりません。"
   ],
   "howToPlay": [
-    "Choose the goal, most of the map or all of it, then Play vs bots, Play on this device, or create a room.",
-    "Reinforce: tap one of your territories to place an army there; Place puts more on it at once.",
-    "Attack: tap one of your territories with two or more armies, then a ringed neighbouring enemy. Each tap rolls the dice once.",
-    "When you take a territory, choose how many armies move in. Attack again, or end attacks.",
-    "Fortify: tap one of your territories, then a neighbouring one of yours, and how many to move. Or end your turn.",
-    "A whole region adds its bonus to your armies each turn: the bonus is shown by its name."
+    "目標（地図の大部分かすべて）を選び、「ボットと対戦」「この端末で対戦」を選ぶか、ルームを作ります。",
+    "増援：自分の領土をタップすると軍が1つ置かれます。「置く」ボタンでまとめて置けます。",
+    "攻撃：軍が2つ以上ある自分の領土をタップし、輪で示された隣の敵の領土をタップします。タップ1回でサイコロを1回振ります。",
+    "領土を取ったら、移す軍の数を選びます。また攻撃するか、攻撃を終えます。",
+    "強化：自分の領土をタップし、隣の自分の領土と移す数を選びます。または手番を終えます。",
+    "地方を丸ごと持つと、毎手番そのボーナスが軍に加わります。ボーナスは地方名の横に表示されます。"
   ],
   "controls": [
-    "Phones and tablets: tap territories, then the buttons below the map.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the territories you can use; Enter or Space taps one."
+    "スマホ・タブレット：領土をタップし、地図の下のボタンを使います。",
+    "マウス：同じ操作をクリックで行います。",
+    "キーボード：Tabで使える領土を移動し、EnterかSpaceでタップします。"
   ],
   "tips": [
-    "Go for one region at a time: its bonus every turn adds up fast.",
-    "Attack with a clear edge: three dice against one or two win most often.",
-    "Keep your borders strong and your interior thin; fortify towards the front.",
-    "Break up an opponent's whole region before its bonus snowballs."
+    "地方は1つずつ狙いましょう。毎手番のボーナスはすぐに積み重なります。",
+    "はっきり有利なときに攻めましょう。1つか2つに対して3つのサイコロなら、たいてい勝てます。",
+    "国境を厚く、内側を薄く。強化は前線へ向けて行いましょう。",
+    "相手の地方は、ボーナスで雪だるま式に強くなる前に崩しましょう。"
   ],
   "faq": [
     {
-      "question": "Is Conquest free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "征服は無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Are the dice fair?",
-      "answer": "Yes. Online they're rolled on our server, and the seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "サイコロは公平ですか？",
+      "answer": "はい。オンラインではサーバーで振られ、出目のシードは最後に公開されて、最初に表示されたフィンガープリントと一致します。"
     },
     {
-      "question": "How many dice are rolled?",
-      "answer": "The attacker rolls one die for each army that can attack, up to three; the defender one for each army, up to two. The highest are compared in pairs; ties go to the defender."
+      "question": "サイコロはいくつ振りますか？",
+      "answer": "攻める側は攻撃できる軍1つにつき1つ、最大3つ、守る側は軍1つにつき1つ、最大2つです。大きい目どうしをペアで比べ、同じ目なら守る側の勝ちです。"
     },
     {
-      "question": "How long does a game take?",
-      "answer": "Usually 15 to 45 minutes. A game ends when someone holds the goal, or after 40 rounds, when whoever holds the most territories wins."
+      "question": "1ゲームはどれくらいかかりますか？",
+      "answer": "ふつうは15〜45分です。誰かが目標を達成するか、40ラウンドたって領土をいちばん多く持つ人が勝ったときに終わります。"
     },
     {
-      "question": "Is this map from another game?",
-      "answer": "No. Conquest's map, regions and rules are kefche's own, in the tradition of map-and-dice war games."
+      "question": "この地図はほかのゲームのものですか？",
+      "answer": "いいえ。征服の地図、地方、ルールはkefcheのオリジナルで、地図とサイコロの戦争ゲームの伝統にならっています。"
     }
   ],
   "ui": {
@@ -69,14 +69,14 @@
     "hintReinforce": "自分の領土をタップして軍を置きます。",
     "hintAttack": "自分の領土をタップし、次に印のついた隣の敵をタップ。",
     "hintFortify": "自分の領土をタップし、次に隣の自分の領土をタップ。",
-    "round": "ラウンド {n}／{total}",
+    "round": "ラウンド{n}／{total}",
     "goal": "目標：{n}領土",
     "players": "プレイヤー",
     "out": "脱落",
     "stats": "領土：{territories}・軍：{armies}",
     "regionBonus": "{region} +{bonus}",
     "lastRoll": "直前のロール：{from} → {to}",
-    "lost": "損失：攻撃側 {attacker}、防御側 {defender}。",
+    "lost": "損失：攻撃側{attacker}、防御側{defender}。",
     "taken": "占領！",
     "placeN": "{n}置く",
     "moveN": "{n}移す",

@@ -1,47 +1,47 @@
 {
   "name": "マフィア",
-  "tagline": "見つかる前にマフィアを見つけ出せ。秘密の役職、夜の行動、昼の投票。",
+  "tagline": "見つかる前にマフィアを見つけ出そう。秘密の役職、夜の行動、昼の投票。",
   "description": "ブラウザで無料のマフィア。5〜12人で秘密の役職、医者と探偵、夜の行動と昼の投票、進行役つき。ボットでもオンラインでも。",
   "about": [
-    "Mafia is the classic party game of hidden roles for 5 to 12 players. Most players are the town: Villagers, a Doctor and a Detective. A few are the Mafia, who know each other and want the town gone.",
-    "At night the Mafia choose someone to eliminate, the Doctor protects someone, and the Detective checks whether someone is Mafia. In the morning the narrator tells what happened. By day everyone talks, in the room's chat or aloud on one device, then votes in secret for who to eliminate, or for no one.",
-    "The town wins when the last Mafia is out; the Mafia win when they're as many as everyone else. A player's role is shown when they're eliminated. Online, roles and night choices are kept on our server, so nobody can peek."
+    "マフィアは、5〜12人で遊ぶ正体隠しのおなじみのパーティーゲームです。ほとんどのプレイヤーは町の人で、市民、医者、探偵がいます。数人はマフィアで、互いを知っていて、町を滅ぼそうとしています。",
+    "夜になると、マフィアは消す相手を選び、医者は誰かを守り、探偵は誰かがマフィアかどうかを調べます。朝になると、語り手が何が起きたかを伝えます。昼は全員が、ルームのチャットか1台の端末なら声に出して話し合い、追放する人を秘密で投票します。誰も追放しないこともできます。",
+    "最後のマフィアがいなくなれば町の勝ち、マフィアの数がほかの全員と同じになればマフィアの勝ちです。追放されたプレイヤーは役職が明かされます。オンラインでは役職と夜の行動はサーバーに保管されるので、誰ものぞけません。"
   ],
   "howToPlay": [
-    "Choose Play vs bots, Play on this device, or create a room, with 5 to 12 players.",
-    "Look at your role card. On one device, pass it around so each person sees only their own.",
-    "At night, do what your role does: eliminate, protect, check, or sleep.",
-    "In the morning, hear what happened. Then talk: who's lying?",
-    "When you're ready, press Ready to vote, then vote for someone, or for no one.",
-    "Keep going until the town or the Mafia wins."
+    "5〜12人で、「ボットと対戦」「この端末で対戦」を選ぶか、ルームを作ります。",
+    "役職カードを見ましょう。1台の端末では、各自が自分のカードだけを見るように回します。",
+    "夜は自分の役職の行動をします。消す、守る、調べる、または眠る。",
+    "朝、何が起きたかを聞きます。そして話し合いましょう。誰がウソをついている？",
+    "準備ができたら「投票の準備OK」を押し、誰かに、または誰もしないに投票します。",
+    "町かマフィアが勝つまで続けます。"
   ],
   "controls": [
-    "Phones and tablets: tap the buttons.",
-    "Mouse: click the buttons.",
-    "Keyboard: Tab between the buttons; Enter or Space presses one."
+    "スマホ・タブレット：ボタンをタップします。",
+    "マウス：ボタンをクリックします。",
+    "キーボード：Tabでボタンを移動し、EnterかSpaceで押します。"
   ],
   "tips": [
-    "Watch the votes: who voted to eliminate players who turned out innocent?",
-    "As the Detective, use what you find, but you can't say how you know without giving yourself away.",
-    "As the Mafia, vote like the town would, and agree on your target at night.",
-    "Voting for no one gives the Mafia another free night."
+    "投票を見ましょう。無実だった人の追放に投票したのは誰？",
+    "探偵は調べた結果を使いましょう。ただし、正体を明かさずにどうやって知ったかは言えません。",
+    "マフィアは町の人のように投票し、夜は狙う相手を仲間と合わせましょう。",
+    "誰も追放しない投票は、マフィアにもう一晩ただで与えることになります。"
   ],
   "faq": [
     {
-      "question": "Is Mafia free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "マフィアは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "How many Mafia are there?",
-      "answer": "One for every four players: one with 5 to 7, two with 8 to 11, three with 12."
+      "question": "マフィアは何人いますか？",
+      "answer": "4人に1人です。5〜7人なら1人、8〜11人なら2人、12人なら3人です。"
     },
     {
-      "question": "Do bots talk?",
-      "answer": "No. Bots act and vote from what's been revealed, and never talk. Mafia is best with people."
+      "question": "ボットは話しますか？",
+      "answer": "いいえ。ボットは明かされたことをもとに行動し投票しますが、話すことはありません。マフィアは人と遊ぶのがいちばんです。"
     },
     {
-      "question": "Can anyone see the roles online?",
-      "answer": "No. Roles and night choices are kept on our server; your browser learns only your own role, and the roles of players who are out."
+      "question": "オンラインで役職を誰かに見られますか？",
+      "answer": "いいえ。役職と夜の行動はサーバーに保管され、あなたのブラウザにはあなた自身の役職と、脱落したプレイヤーの役職だけが届きます。"
     }
   ],
   "ui": {
@@ -51,7 +51,7 @@
     "roleDetective": "探偵",
     "roleVillager": "市民",
     "hintMafia": "毎晩、誰を消すか選ぶ。昼は正体を隠そう。",
-    "hintDoctor": "毎晩、マフィアから誰かを守る。自分も守れる。",
+    "hintDoctor": "毎晩、マフィアから誰かを守ります。自分も守れます。",
     "hintDetective": "毎晩、誰かがマフィアか調べる。答えはあなただけが知る。",
     "hintVillager": "夜は眠り、昼にマフィアを見つけよう。",
     "nightMafia": "誰を消す？",
@@ -69,9 +69,9 @@
     "nobody": "誰もしない",
     "waiting": "ほかの人を待っています。",
     "storyKilled": "{day}日目の夜・消された：{name}（{role}）。",
-    "storySaved": "{day}日目の夜・誰も消されなかった。",
+    "storySaved": "{day}日目の夜・誰も消されませんでした。",
     "storyExecuted": "{day}日目・追放：{name}（{role}）。",
-    "storySpared": "{day}日目・誰も追放されなかった。",
+    "storySpared": "{day}日目・誰も追放されませんでした。",
     "townWins": "市民の勝ち",
     "mafiaWins": "マフィアの勝ち",
     "drawEnd": "引き分け",

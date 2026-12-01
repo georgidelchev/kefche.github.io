@@ -3,49 +3,49 @@
   "tagline": "5秒で何回タップできる？",
   "description": "タップラッシュを無料でプレイ：5秒間できるだけ速くタップしよう。2本指で、自己ベストを目指すも、友だちとオンラインで競争するも自由。",
   "about": [
-    "Tap Frenzy is five seconds of pure speed. Your first tap starts the clock, and every tap after it adds one to your count until the time runs out. That's the whole game: how many times can you tap in five seconds?",
-    "It's harder to keep up than it sounds. Most people manage six or seven taps a second at the start and slow down as their hand tires, so the trick is a relaxed, steady rhythm. On a phone you can use two fingers, alternating, which is usually faster than one.",
-    "The game is fair about speed: taps closer together than a twentieth of a second don't count, and tapping so perfectly evenly that only a machine could do it voids the run. Your best is kept on this device, and you can race friends online to see whose fingers are quickest."
+    "タップラッシュは、純粋な速さの5秒間です。最初のタップで時計が動き出し、そのあとのタップは時間切れまで1回ずつカウントに加わります。それがゲームのすべて。5秒で何回タップできるでしょう？",
+    "見た目よりも続けるのが大変です。たいていの人は最初は1秒に6〜7回ほどで、手が疲れると遅くなるので、コツは力を抜いた一定のリズムです。スマホなら2本の指を交互に使うのが、たいてい1本より速くなります。",
+    "速さについては公平です。0.05秒より短い間隔のタップは数えず、機械にしかできないほど完全に等間隔なタップはその回を無効にします。ベストはこの端末に保存され、オンラインで友だちとレースして、誰の指がいちばん速いかを競えます。"
   ],
   "howToPlay": [
-    "Press Start, then tap the big pad. Your first tap starts five seconds.",
-    "Keep tapping as fast as you can until the bar runs out.",
-    "Every tap counts one, unless it comes less than a twentieth of a second after the last.",
-    "When time is up you see your taps and your taps per second."
+    "「スタート」を押してから、大きなパッドをタップします。最初のタップで5秒が始まります。",
+    "バーがなくなるまで、できるだけ速くタップし続けます。",
+    "直前のタップから0.05秒未満でなければ、タップは1回ずつ数えられます。",
+    "時間切れになると、タップ数と1秒あたりのタップ数が表示されます。"
   ],
   "controls": [
-    "Phones and tablets: tap the pad. Two fingers, one after the other, both count.",
-    "Mouse: click the pad. Each press counts as it goes down.",
-    "Keyboard: press Space or Enter again and again (holding a key down doesn't repeat).",
-    "Pause or start again from the bar above the game. Pausing calls off the run in play."
+    "スマホ・タブレット：パッドをタップします。2本の指を交互に使っても、どちらも数えられます。",
+    "マウス：パッドをクリックします。ボタンを押し下げた瞬間に数えられます。",
+    "キーボード：SpaceかEnterを何度も押します（押しっぱなしでは連打になりません）。",
+    "ゲーム上部のバーから一時停止またはやり直しができます。一時停止すると進行中の回は取り消されます。"
   ],
   "tips": [
-    "Use two fingers and alternate them: it's faster than one finger.",
-    "Stay relaxed. A tense hand tires before the five seconds are up.",
-    "Tap close to the screen with small movements rather than lifting your finger high.",
-    "Rest your phone on a table so it doesn't move as you tap.",
-    "Your first tap starts the clock, so get comfortable before you begin."
+    "2本の指を交互に使いましょう。1本より速くなります。",
+    "力を抜きましょう。力んだ手は5秒たつ前に疲れてしまいます。",
+    "指を高く上げず、画面の近くで小さく動かしましょう。",
+    "スマホは机に置いて、タップで動かないようにしましょう。",
+    "最初のタップで時計が動き出すので、始める前に楽な姿勢になりましょう。"
   ],
   "faq": [
     {
-      "question": "Is Tap Frenzy free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "タップラッシュは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 30 to 40 taps in five seconds is typical. Over 50 is very fast, usually with two fingers."
+      "question": "よいスコアはどれくらいですか？",
+      "answer": "5秒で30〜40回くらいがふつうです。50回を超えればとても速く、たいていは2本の指を使っています。"
     },
     {
-      "question": "Why didn't some taps count?",
-      "answer": "Taps less than a twentieth of a second after the one before don't count, because no finger moves that fast: they're usually a bounce or a double touch."
+      "question": "数えられなかったタップがあるのはなぜですか？",
+      "answer": "直前から0.05秒未満のタップは数えません。そんなに速く動く指はないので、たいていは指の跳ね返りや二重のタッチだからです。"
     },
     {
-      "question": "Why was my run not counted?",
-      "answer": "If twenty or more taps are spaced so evenly that they vary by less than three thousandths of a second, the game treats it as an autoclicker. No person taps that steadily."
+      "question": "回が数えられなかったのはなぜですか？",
+      "answer": "20回以上のタップの間隔が、ばらつき0.003秒未満とあまりに均一だと、ゲームはオートクリッカーとみなします。人間がそこまで一定にタップすることはありません。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room has five seconds from their own first tap. The most taps wins."
+      "question": "レースはどうなっていますか？",
+      "answer": "ルームの全員が、それぞれの最初のタップから5秒間遊びます。タップ数がいちばん多い人の勝ちです。"
     }
   ],
   "ui": {

@@ -3,44 +3,44 @@
   "tagline": "みんなが書きそうな言葉を書こう。一致するたびに得点。",
   "description": "ブラウザで無料の連想ゲーム。2〜8人がお題を見て、ほかの人が書きそうな言葉を書く。一致ごとに得点。ボット、1台で、またはオンラインで。",
   "about": [
-    "Associations is a quick party game of thinking alike, for 2 to 8 players. Each round shows a word, like Beach or Winter, and everyone writes the first word they think the others will write.",
-    "You score a point for every other player who wrote the same word as you: sand and sand match, and so do Ice cream and ice-cream, since case, spaces and accents don't count. Nobody wins by being clever; you win by being in tune.",
-    "Play 5 or 8 rounds; the most points win, and a tie is shared. Online, every answer is held on our server until everyone has written, so nobody can copy."
+    "連想ゲームは、同じことを考えるのが目的の手軽なパーティーゲームで、2〜8人で遊べます。各ラウンドで「海辺」や「冬」のような言葉が出て、全員が、ほかの人も書きそうだと思う最初の言葉を書きます。",
+    "自分と同じ言葉を書いたほかのプレイヤー1人につき1点です。「砂」と「砂」は一致し、Ice creamとice-creamも一致します。大文字小文字、スペース、アクセント記号は区別しません。ひねった答えでは勝てません。みんなと気持ちを合わせた人が勝ちます。",
+    "5ラウンドか8ラウンドで遊び、得点がいちばん高い人の勝ちです。同点なら勝ちを分け合います。オンラインでは全員が書き終えるまで答えはサーバーに保管されるので、誰もまねできません。"
   ],
   "howToPlay": [
-    "Choose the language of the words and 5 or 8 rounds, then Play vs bots, Play on this device, or create a room.",
-    "Read the word, then write the one you think everyone else will write, and press Send.",
-    "Your word stays hidden until everyone has written; then all are shown.",
-    "You get a point for each other player who wrote the same word.",
-    "After the last round, the most points win."
+    "言葉の言語と5ラウンドか8ラウンドかを選び、「ボットと対戦」「この端末で対戦」を選ぶか、ルームを作ります。",
+    "お題を読み、ほかの全員が書きそうだと思う言葉を書いて「送信」を押します。",
+    "全員が書き終えるまであなたの言葉は隠れていて、そのあと全員分が表示されます。",
+    "同じ言葉を書いたほかのプレイヤー1人につき1点です。",
+    "最後のラウンドのあと、得点がいちばん高い人の勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: tap the field, type your word, then Send.",
-    "Mouse and keyboard: type your word and press Enter.",
-    "Letters, digits, spaces, apostrophes and hyphens, up to 24."
+    "スマホ・タブレット：入力欄をタップして言葉を入力し、「送信」を押します。",
+    "マウスとキーボード：言葉を入力してEnterを押します。",
+    "文字、数字、スペース、アポストロフィ、ハイフンが24文字まで使えます。"
   ],
   "tips": [
-    "Go for the obvious: the most common word is usually the best.",
-    "Watch what the others wrote before: some players think alike.",
-    "One word is safer than two.",
-    "Bots know the most common associations; hard ones go straight for them."
+    "わかりやすさを狙いましょう。いちばんよくある言葉がたいてい最善です。",
+    "ほかの人が前に何を書いたか見ておきましょう。似た考え方のプレイヤーもいます。",
+    "2語より1語のほうが安全です。",
+    "ボットはよくある連想を知っていて、むずかしいボットはまっすぐそれを選びます。"
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "無料で遊べますか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Do spelling and capitals matter?",
-      "answer": "Capitals, spaces, hyphens and accents on Latin letters don't. Spelling does: write the word as the others would."
+      "question": "つづりや大文字は関係ありますか？",
+      "answer": "大文字、スペース、ハイフン、ラテン文字のアクセント記号は関係ありません。つづりは関係します。ほかの人が書きそうなとおりに書きましょう。"
     },
     {
-      "question": "Which languages are there?",
-      "answer": "English and Bulgarian words for now; more languages are coming."
+      "question": "どの言語がありますか？",
+      "answer": "今は英語とブルガリア語のお題です。ほかの言語も追加予定です。"
     },
     {
-      "question": "Can others see my word first?",
-      "answer": "No. Online, every answer is held on our server until everyone has written."
+      "question": "ほかの人に自分の言葉を先に見られますか？",
+      "answer": "いいえ。オンラインでは全員が書き終えるまで、答えはすべてサーバーに保管されます。"
     }
   ],
   "ui": {
@@ -51,7 +51,7 @@
     "scoreLine": "{name}：{points}",
     "answerLine": "{name}：{word}（+{points}）",
     "scores": "得点",
-    "roundN": "ラウンド {n}／{total}",
+    "roundN": "ラウンド{n}／{total}",
     "hint": "ほかの人が書きそうな言葉を書こう。",
     "yourAnswer": "あなたの言葉",
     "send": "送信",

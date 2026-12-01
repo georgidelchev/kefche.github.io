@@ -3,51 +3,51 @@
   "tagline": "光の粒を吸って大きくなり、小さなセルを飲み込もう。分裂して捕まえることも。",
   "description": "セルクラッシュを無料でプレイ：光るアリーナでセルを動かし、粒を吸って成長、小さなプレイヤーを飲み込み、分裂して捕まえよう。オンラインでもソロでも。",
   "about": [
-    "Cell Clash is an arena game for everyone at once. You steer a cell round a round arena scattered with glowing specks. Every speck you soak up makes it bigger, and the biggest players rise to the top of the live board. Other players' cells share the arena with yours, and bots join in, so there's always someone to chase or run from.",
-    "A cell swallows any other player's cell clearly smaller than it is, by covering it. Big cells are strong but slow, small ones quick but at risk. Split, and your cell becomes two halves, one shooting ahead: the way to catch a quick smaller cell, but each half is easier prey until they merge again a few seconds later.",
-    "Each life is a game. When your last cell is swallowed, you see how big you grew, how many players you swallowed and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "セルクラッシュは、全員が同時に遊ぶアリーナゲームです。光の粒が散らばる丸いアリーナで、セルを操作します。粒を吸うたびにセルは大きくなり、いちばん大きいプレイヤーがライブボードの上位に上がります。ほかのプレイヤーのセルも同じアリーナにいて、ボットも加わるので、追いかける相手や逃げる相手がいつもいます。",
+    "セルは、自分よりはっきり小さいほかのプレイヤーのセルを覆うと飲み込めます。大きなセルは強いけれど遅く、小さなセルは速いけれど危険です。分裂すると、セルが半分ずつ2つになり、片方が前へ飛び出します。すばしこい小さなセルを捕まえる方法ですが、数秒後にまた合体するまでは、どちらの半分も狙われやすくなります。",
+    "1回の命が1ゲームです。最後のセルが飲み込まれると、どれだけ大きくなったか、何人飲み込んだか、どれだけ生き延びたかが表示され、すぐに復帰できます。オンラインのアリーナでほかの人と、またはこの端末のソロアリーナでボットと遊べます。アカウントは不要で、ゲストは名前を決めてすぐに遊べます。"
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer your cell to the specks to grow.",
-    "Cover a cell clearly smaller than yours to swallow it; keep away from bigger ones.",
-    "Split to shoot half of each of your cells ahead, to catch prey; the halves merge back after a few seconds.",
-    "Big cells slowly shrink, so keep eating.",
-    "When your last cell is swallowed, press Play again for a new life."
+    "オンラインアリーナかソロアリーナを選びます。",
+    "セルを粒のほうへ動かして大きくなりましょう。",
+    "自分よりはっきり小さいセルを覆うと飲み込めます。大きなセルには近づかないように。",
+    "分裂すると、すべてのセルの半分が前へ飛び出し、獲物を捕まえられます。半分どうしは数秒後に合体します。",
+    "大きなセルは少しずつ縮むので、食べ続けましょう。",
+    "最後のセルが飲み込まれたら、「もう一度遊ぶ」を押して新しい命で始めます。"
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and tap the split button. The gear button lets you move the split button or switch to left-handed mode.",
-    "Mouse: the cell heads toward the pointer; click to split.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and Space to split.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so your cell keeps moving."
+    "スマホ・タブレット：どこでもドラッグして操作し、分裂ボタンをタップします。歯車ボタンで分裂ボタンを動かしたり、左利きモードに切り替えたりできます。",
+    "マウス：セルはポインターのほうへ進みます。クリックで分裂します。",
+    "キーボード：矢印キーかW、A、S、Dで操作し、Spaceで分裂します。",
+    "Escapeで一時停止メニューを開きます。オンラインではアリーナは止まらないので、セルは動き続けます。"
   ],
   "tips": [
-    "Early on, keep away from bigger cells and soak up the scattered specks.",
-    "A cell needs to be a quarter bigger than another to swallow it: the minimap and the board help you judge.",
-    "Split only when the halves are still bigger than your prey, and when nothing big is near.",
-    "The edge of the arena doesn't hurt, but it can trap you: keep room to run.",
-    "Smaller cells are quicker: if something big is chasing you, turn often."
+    "序盤は大きなセルを避けて、散らばった粒を吸いましょう。",
+    "飲み込むには相手より4分の1大きい必要があります。ミニマップとボードで見極めましょう。",
+    "分裂は、半分になっても獲物より大きく、近くに大きなセルがいないときだけに。",
+    "アリーナの端は害はありませんが、追い詰められることがあります。逃げ道を残しましょう。",
+    "小さなセルほど速いので、大きなセルに追われたらこまめに曲がりましょう。"
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the biggest-cell board."
+      "question": "オンラインで遊ぶのにアカウントは必要ですか？",
+      "answer": "いいえ。ゲストは名前を決めてすぐに遊べます。アカウントがあれば、オンラインでの命が統計、XP、最大セルのボードにも数えられます。"
     },
     {
-      "question": "Who are the other cells?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "ほかのセルは誰ですか？",
+      "answer": "オンラインで遊んでいる人と、どのアリーナもにぎやかにするボットです。トップ10ではボットに印がつきます。"
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The biggest mass you reach in one life in the online arena. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "ランキングには何が数えられますか？",
+      "answer": "オンラインアリーナの1回の命で到達した最大の質量です。ソロでの命は統計とXPには数えられますが、ランキングには入りません。"
     },
     {
-      "question": "Why do other cells sometimes seem a little behind?",
-      "answer": "Online, cells are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps your cell in play for five seconds."
+      "question": "ほかのセルが少し遅れて見えることがあるのはなぜですか？",
+      "answer": "オンラインでは、動きがなめらかになるよう、ほかのセルはほんの少し前の位置に描かれます。接続が切れても自動で再接続し、5秒間はセルをプレイ中のまま保ちます。"
     },
     {
-      "question": "Is Cell Clash free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "セルクラッシュは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もありません。"
     }
   ],
   "ui": {
@@ -72,14 +72,14 @@
     "leftHandedHint": "分裂ボタンを左に、右手の親指で操作。",
     "moveButton": "分裂ボタンを移動",
     "moveHint": "分裂ボタンを好きな場所へドラッグ。",
-    "resetButton": "元に戻す",
+    "resetButton": "リセット",
     "done": "完了",
     "close": "閉じる",
     "outTitle": "飲み込まれた",
     "bestMass": "最大質量",
     "knockouts": "飲み込んだ数",
     "timeAlive": "時間",
-    "playAgain": "もう一度",
+    "playAgain": "もう一度遊ぶ",
     "xpEarned": "+{xp} XP",
     "split": "分裂",
     "modeTitle": "どこで遊びますか？",
@@ -92,7 +92,7 @@
     "outdated": "このページは古くなっています。オンラインで遊ぶには再読み込みしてください。",
     "needsName": "オンラインで遊ぶには、ニックネームを決めてアカウントの設定を完了してください。",
     "replaced": "別のタブでこのアリーナをプレイ中です。",
-    "tryAgain": "もう一度試す",
+    "tryAgain": "再試行",
     "playSolo": "ソロで遊ぶ",
     "soloTitle": "アリーナへ行きましょう",
     "skinTitle": "スキン",

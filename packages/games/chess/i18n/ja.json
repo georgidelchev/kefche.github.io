@@ -1,48 +1,48 @@
 {
   "name": "チェス",
   "tagline": "定番の戦略ゲーム。自分のキングより先に相手のキングをチェックメイトしよう。",
-  "description": "ブラウザで無料のチェス。Stockfish のボット、同じ端末で友だちと、またはオンラインで対戦。持ち時間、レーティング戦、解析つき。",
+  "description": "ブラウザで無料のチェス。Stockfishのボット、同じ端末で友だちと、またはオンラインで対戦。持ち時間、レーティング戦、解析つき。",
   "about": [
-    "Chess is a strategy game for two players on an 8 × 8 board. Each side starts with sixteen pieces: a king, a queen, two rooks, two bishops, two knights and eight pawns. White moves first, and the players take turns moving one piece at a time. The goal is to checkmate the other king: to attack it so that it has no way to escape.",
-    "Every piece moves in its own way, and the game grows out of how they work together. Pawns march forward and can become a queen on the far side of the board. Kings can castle with a rook to reach safety, and a pawn that has just moved two squares can be captured in passing. A game can also end in a draw: by stalemate, by agreement, by repeating the same position three times, by fifty moves without a capture or a pawn move, or when neither side has enough pieces left to checkmate.",
-    "Here you can play against Stockfish, one of the strongest chess engines, on easy, medium or hard, or choose its level yourself. You can also play with a friend on one device, or online in a private room, a public lobby or a quick match, with the usual bullet, blitz, rapid and classical clocks. Signed-in players can play rated games, and every finished game can be stepped through move by move, with Stockfish's evaluation beside it."
+    "チェスは8×8の盤で2人が戦う戦略ゲームです。それぞれ16個の駒から始めます。キング1、クイーン1、ルーク2、ビショップ2、ナイト2、ポーン8。白が先手で、交互に1つずつ駒を動かします。目的は相手のキングをチェックメイトすること、つまり逃げ道がないように攻撃することです。",
+    "駒はそれぞれ独自の動きをし、それらがどう連携するかからゲームが生まれます。ポーンは前進し、盤の反対側に着くとクイーンになれます。キングはルークとキャスリングして安全な場所へ移れ、2マス進んだばかりのポーンはアンパッサンで取れます。引き分けで終わることもあります。ステイルメイト、合意、同じ局面の3回くり返し、取りもポーンの移動もない50手、またはどちらにもメイトできる駒が残っていないときです。",
+    "ここでは、最強クラスのチェスエンジンStockfishと、やさしい・ふつう・むずかしい、または自分で選んだレベルで対戦できます。1台の端末で友だちと、またはオンラインのプライベートルーム、公開ロビー、クイックマッチで、おなじみのバレット、ブリッツ、ラピッド、クラシカルの持ち時間で遊べます。サインインしたプレイヤーはレーティング戦ができ、終わった対局はすべて、Stockfishの評価値と一緒に1手ずつたどれます。"
   ],
   "howToPlay": [
-    "Choose how to play: against a bot, on this device with a friend, or online. White moves first.",
-    "Tap or drag a piece to see where it can go, then tap or drop it on a highlighted square.",
-    "Kings move one square in any direction, queens any distance in a straight line or diagonal, rooks along lines, bishops along diagonals, and knights in an L shape, jumping over other pieces.",
-    "Pawns move one square forward, or two from their starting square, and capture one square diagonally forward. A pawn that reaches the last row becomes a queen, rook, bishop or knight of your choice.",
-    "Put the other king in check so that no move can save it, and you win. You can also win when your opponent resigns or runs out of time."
+    "遊び方を選びます。ボットと、この端末で友だちと、またはオンラインで。白が先手です。",
+    "駒をタップかドラッグすると行ける場所が表示されます。光っているマスをタップするか、そこにドロップします。",
+    "キングは全方向に1マス、クイーンは縦横斜めにどこまでも、ルークは縦横、ビショップは斜め、ナイトはL字に、ほかの駒を飛び越えて動きます。",
+    "ポーンは前に1マス、最初の位置からなら2マス進み、斜め前の1マスで取ります。最後の列に着いたポーンは、好きなクイーン、ルーク、ビショップ、ナイトになります。",
+    "どう動いても逃げられないチェックをかければ勝ちです。相手が投了するか時間切れになっても勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: tap a piece and then a square, or drag the piece there.",
-    "Mouse: click or drag. Dots mark every square the chosen piece can move to.",
-    "Keyboard: move around the board with the arrow keys, press Enter or Space to pick up a piece, and again to put it down.",
-    "Resign, offer a draw and, in casual games, ask to take back a move with the buttons beside the board."
+    "スマホ・タブレット：駒をタップしてからマスをタップするか、駒をそこへドラッグします。",
+    "マウス：クリックかドラッグ。選んだ駒が動けるマスには点が表示されます。",
+    "キーボード：矢印キーで盤を移動し、EnterかSpaceで駒を持ち上げ、もう一度押して置きます。",
+    "盤の横のボタンで、投了、引き分けの提案、そしてフリー対局では待ったの依頼ができます。"
   ],
   "tips": [
-    "Control the centre early: pawns and pieces on the middle squares reach the most of the board.",
-    "Bring out your knights and bishops before moving the same piece twice, and castle to keep your king safe.",
-    "Before every move, check what your opponent is threatening: captures, checks and attacks on undefended pieces.",
-    "Count the material when you trade: a pawn is worth about 1, a knight or bishop 3, a rook 5 and a queen 9.",
-    "In the endgame, the king becomes a strong piece. Bring it towards the centre and help your pawns forward."
+    "序盤から中央を押さえましょう。中央のマスのポーンや駒は、盤のいちばん広い範囲に届きます。",
+    "同じ駒を2回動かす前に、ナイトとビショップを展開し、キャスリングでキングを安全にしましょう。",
+    "毎手の前に、相手の狙いを確認しましょう。取り、チェック、守られていない駒への攻撃。",
+    "駒を交換するときは価値を数えましょう。ポーンは約1、ナイトとビショップは3、ルークは5、クイーンは9です。",
+    "終盤ではキングが強い駒になります。中央へ出して、ポーンの前進を助けましょう。"
   ],
   "faq": [
     {
-      "question": "Is chess free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play. Rated games need a free account."
+      "question": "チェスは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。レーティング戦には無料のアカウントが必要です。"
     },
     {
-      "question": "What is a rated game?",
-      "answer": "A rated game changes your rating, a number that shows how strong you play. Ratings use the Glicko-2 system and are kept separately for bullet, blitz, rapid and classical."
+      "question": "レーティング戦とは何ですか？",
+      "answer": "あなたの強さを表す数字、レーティングが変わる対局です。レーティングはGlicko-2方式で計算され、バレット、ブリッツ、ラピッド、クラシカルで別々に管理されます。"
     },
     {
-      "question": "What happens if I run out of time?",
-      "answer": "You lose the game, unless your opponent has only their king left, or a king and a single knight or bishop. They can't checkmate with that, so the game is a draw."
+      "question": "時間切れになったらどうなりますか？",
+      "answer": "負けになります。ただし相手にキングだけ、またはキングとナイトかビショップ1つしか残っていない場合は、メイトできないので引き分けです。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "The bots are Stockfish, set to play weaker on easy and medium. Hard is a tough opponent for most club players, and you can also pick any of its 21 levels yourself."
+      "question": "ボットはどれくらい強いですか？",
+      "answer": "ボットはStockfishで、やさしいとふつうでは弱めに指すよう設定されています。むずかしいはほとんどのクラブプレイヤーにとって手ごわく、21段階のレベルから自分で選ぶこともできます。"
     }
   ],
   "ui": {
@@ -63,25 +63,25 @@
     "squarePiece": "{square}、{piece}",
     "squareMove": "{square}、空き、ここへ移動",
     "squareCapture": "{square}、{piece}、取る",
-    "endCheckmate": "チェックメイト。{name} の勝ち。",
+    "endCheckmate": "チェックメイト。{name}の勝ち。",
     "endStalemate": "ステイルメイト：引き分け。",
     "endInsufficient": "引き分け：どちらもメイトできません。",
     "endThreefold": "引き分け：同じ局面が3回。",
     "endFiftyMoves": "引き分け：駒取りもポーンの移動もない50手。",
-    "endResign": "{name} が投了しました。",
+    "endResign": "{name}が投了しました。",
     "endAgreement": "合意による引き分け。",
     "check": "チェック！",
     "played": "{name}：{move}。",
-    "taken": "{name} が取った駒",
+    "taken": "{name}が取った駒",
     "lead": "+{points}",
     "promoteTo": "昇格先",
     "cancel": "キャンセル",
     "moves": "棋譜",
-    "premoveSet": "プレムーブ：{from} から {to}。盤をタップすると取り消せます。",
-    "drawOffered": "{name} が引き分けを提案しています。",
+    "premoveSet": "プレムーブ：{from}から{to}。盤をタップすると取り消せます。",
+    "drawOffered": "{name}が引き分けを提案しています。",
     "accept": "承諾",
     "decline": "拒否",
-    "takebackAsked": "{name} が直前の手を戻したいと求めています。",
+    "takebackAsked": "{name}が直前の手を戻したいと求めています。",
     "resign": "投了",
     "resignConfirm": "はい、投了します",
     "offerDraw": "引き分けを提案",
@@ -92,7 +92,7 @@
     "themeSand": "砂",
     "themeSea": "海",
     "themeMeadow": "草原",
-    "creditStockfish": "ボットは Stockfish 19 です（GPL-3.0 のフリーソフトウェア）。",
+    "creditStockfish": "ボットはStockfish 19です（GPL-3.0のフリーソフトウェア）。",
     "creditSource": "ソースコード",
     "seat0": "白",
     "seat1": "黒",
@@ -108,11 +108,11 @@
     "engine": "エンジン解析",
     "engineLoading": "Stockfishを読み込み中…",
     "evaluation": "評価値：{score}",
-    "depth": "深さ {depth}",
+    "depth": "深さ{depth}",
     "bestLine": "最善手順：{line}",
     "mateWhite": "白が{moves}手で詰み",
     "mateBlack": "黒が{moves}手で詰み",
-    "creditAnalysis": "解析は Stockfish 19（GPL-3.0 のフリーソフトウェア）によるものです。"
+    "creditAnalysis": "解析はStockfish 19（GPL-3.0のフリーソフトウェア）によるものです。"
   },
   "achievements": {
     "winner": {

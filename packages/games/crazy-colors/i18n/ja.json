@@ -3,49 +3,49 @@
   "tagline": "色か記号を合わせて、最初に手札をなくそう。",
   "description": "ブラウザで無料のクレイジーカラーズ。色や記号を合わせ、ワイルドを使って一番に上がろう。ボット、1台で、またはオンラインで。",
   "about": [
-    "Crazy Colors is kefche's own take on a family of card games played all over the world, the one Crazy Eights belongs to. Everyone starts with seven cards, and the goal is simple: be the first to get rid of all of them. On your turn you play a card that matches the top card of the pile, by colour or by symbol.",
-    "The deck is ours: four colours, each with its own shape, so the cards read just as well for colour-blind players. Each colour has numbers from 1 to 9 and three action cards. Skip passes over the next player, Turn reverses the order of play, and +2 makes the next player draw two cards and miss their turn. Wild cards go on anything and let you name the next colour.",
-    "When you can't play, or would rather not, draw a card: if it fits you may play it at once, or keep it. Play with 2 to 8 players, against bots on three levels, with friends passing one device, or online, where hands are dealt on our server so no one can see yours. Choose 7 cards for a full game or 5 for a quick one."
+    "クレイジーカラーズは、世界中で遊ばれているトランプゲームの一族、クレイジーエイトの仲間を、kefcheなりにアレンジしたものです。全員7枚の手札から始め、目標はシンプル、最初に手札をすべてなくすことです。自分の番には、場の山のいちばん上のカードと色か記号が同じカードを出します。",
+    "デッキはkefcheオリジナルです。4色それぞれに独自の形があるので、色覚に特性のある人にも同じように読めます。各色に1〜9の数字と3種類のアクションカードがあります。「スキップ」は次の人を飛ばし、「リバース」は順番を逆にし、+2は次の人に2枚引かせて番を飛ばします。ワイルドはどのカードにも出せ、次の色を指定できます。",
+    "出せないとき、または出したくないときは1枚引きます。引いたカードが出せるなら、すぐに出すか持っておくかを選べます。2〜8人で、3段階のボットと、1台の端末を回して友だちと、またはオンラインで遊べます。オンラインでは手札はサーバーで配られるので、誰にも見られません。ふつうのゲームなら7枚、手早く遊ぶなら5枚を選びましょう。"
   ],
   "howToPlay": [
-    "Choose 7 or 5 cards a hand, then Play vs bots or Play on this device. One card is turned up to start the pile.",
-    "On your turn, play a card of the same colour or the same symbol as the top card. A Wild goes on anything: then choose the next colour.",
-    "Skip passes over the next player. Turn reverses the order of play (with two players, you go again). +2 makes the next player draw two cards and miss their turn.",
-    "If you can't or don't want to play, tap the pile to draw a card. If it fits, you may play it; otherwise keep it, and your turn ends.",
-    "The first player to play their last card wins."
+    "手札の枚数（7枚か5枚）を選び、「ボットと対戦」か「この端末で対戦」を選びます。1枚が表向きにされて場の山になります。",
+    "自分の番に、場の山のいちばん上と同じ色か同じ記号のカードを出します。ワイルドはどれにでも出せ、出したら次の色を選びます。",
+    "「スキップ」は次の人を飛ばします。「リバース」は順番を逆にします（2人なら、もう一度あなたの番）。+2は次の人に2枚引かせて番を飛ばします。",
+    "出せないか出したくなければ、山札をタップして1枚引きます。出せるなら出してもよく、出さなければ持っておき、番が終わります。",
+    "最後のカードを最初に出した人の勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Tap the face-down pile to draw.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter to play. Tab reaches the pile and the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "スマホ・タブレット：カードをタップして持ち上げ、もう一度タップするか上へドラッグして出します。裏向きの山札をタップすると引きます。",
+    "マウス：カードをクリックして出します。",
+    "キーボード：矢印キーで手札を移動し、Enterで出します。Tabで山札とボタンへ移れます。",
+    "1台の端末では、手番のあいだ画面があなたの手札を隠します。端末を渡すと、次のプレイヤーがタップして自分の手札を見ます。"
   ],
   "tips": [
-    "Keep your Wilds for when nothing else fits: they always do.",
-    "When you name a colour, choose the one you hold most of.",
-    "Save Skip and +2 for a player who is close to going out.",
-    "Watch how many cards the others hold: a player with one card left is about to win."
+    "ワイルドは、ほかに何も出せないときのために取っておきましょう。ワイルドはいつでも出せます。",
+    "色を指定するときは、自分がいちばん多く持っている色を選びましょう。",
+    "「スキップ」と+2は、上がりそうな人のために取っておきましょう。",
+    "ほかの人の手札の枚数を見ておきましょう。残り1枚の人はもうすぐ勝ちます。"
   ],
   "faq": [
     {
-      "question": "Is Crazy Colors free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "クレイジーカラーズは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Is this Crazy Eights?",
-      "answer": "It belongs to the same family: match the colour or the symbol, and Wild cards change the colour. The deck, the names and the cards are kefche's own."
+      "question": "これはクレイジーエイトですか？",
+      "answer": "同じ一族です。色か記号を合わせ、ワイルドで色を変えます。デッキ、名前、カードはkefcheのオリジナルです。"
     },
     {
-      "question": "Can I draw a card even if I could play?",
-      "answer": "Yes. Drawing is always allowed. If the card you draw fits, you may play it straight away, or keep it."
+      "question": "出せるカードがあっても引けますか？",
+      "answer": "はい。引くのはいつでもできます。引いたカードが出せるなら、すぐに出すか持っておくかを選べます。"
     },
     {
-      "question": "What happens when the draw pile runs out?",
-      "answer": "The played cards, except the top one, are shuffled to make a new draw pile."
+      "question": "山札がなくなったらどうなりますか？",
+      "answer": "出されたカードのうち、いちばん上以外をシャッフルして新しい山札にします。"
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and how many cards the others hold."
+      "question": "オンラインでほかの人に手札を見られますか？",
+      "answer": "いいえ。オンラインではカードはサーバーで配られ、各プレイヤーには自分の手札と、ほかの人の枚数だけが送られます。"
     }
   ],
   "ui": {

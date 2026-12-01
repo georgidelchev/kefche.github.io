@@ -3,51 +3,51 @@
   "tagline": "光る玉を食べて伸び、ほかのワームの行く手をさえぎろう。",
   "description": "ワームラッシュをブラウザで無料プレイ。光るアリーナでワームを操り、玉を食べて伸び、ライバルの行く手をさえぎろう。オンラインでも、ボット相手のソロでも。",
   "about": [
-    "Worm Rush is an arena game for everyone at once. You steer a worm through a round arena full of glowing orbs. Every orb you eat makes the worm longer, and the longest worms rise to the top of the live board. Other players' worms share the arena with yours, and bots join in, so there is always someone to race.",
-    "The worms never stop moving. When a worm's head touches another worm's body, it's out, and its whole body turns into orbs for everyone else to eat. That is the heart of the game: a long worm is strong, but it is also a big meal. Slip in front of a rival, curl around a smaller worm, or keep a careful distance and grow slowly.",
-    "Each life is a game. When you're knocked out, you see how long you grew, how many worms you took out and how long you lasted, and you're back in the arena in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "ワームラッシュは、全員が同時に遊ぶアリーナゲームです。光る玉でいっぱいの丸いアリーナで、ワームを操作します。玉を食べるたびにワームは長くなり、いちばん長いワームがライブボードの上位に上がります。ほかのプレイヤーのワームも同じアリーナにいて、ボットも加わるので、競う相手がいつもいます。",
+    "ワームは止まりません。ワームの頭がほかのワームの体に触れるとそのワームは脱落し、体全体がほかの全員が食べられる玉に変わります。これがゲームの核心です。長いワームは強いけれど、大きなごちそうでもあります。ライバルの前に割り込むか、小さなワームを囲むか、距離を取ってゆっくり育つか。",
+    "1回の命が1ゲームです。脱落すると、どれだけ長くなったか、何匹倒したか、どれだけ生き延びたかが表示され、すぐにアリーナに戻れます。オンラインのアリーナでほかの人と、またはこの端末のソロアリーナでボットと遊べます。アカウントは不要で、ゲストは名前を決めてすぐに遊べます。"
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer your worm toward the orbs. Bigger orbs are worth more.",
-    "Boost to move almost twice as fast. Boosting costs length, which you leave behind as small orbs.",
-    "If your head touches another worm's body or the edge of the arena, you're out. Two heads that meet both go out.",
-    "Take out other worms by making them run into you: cross in front of them, or circle around them.",
-    "When you're out, press Play again for a new life."
+    "オンラインアリーナかソロアリーナを選びます。",
+    "ワームを玉のほうへ動かしましょう。大きな玉ほど価値があります。",
+    "ブーストでほぼ2倍の速さになります。ブーストには長さを使い、後ろに小さな玉として残していきます。",
+    "頭がほかのワームの体やアリーナの端に触れると脱落です。頭どうしがぶつかると、両方とも脱落します。",
+    "ほかのワームを自分にぶつからせて倒しましょう。前を横切るか、周りを囲みます。",
+    "脱落したら、「もう一度遊ぶ」を押して新しい命で始めます。"
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and hold the boost button. The gear button lets you move the boost button or switch to left-handed mode.",
-    "Mouse: the worm heads toward the pointer; hold the mouse button to boost.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to boost.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so your worm keeps moving."
+    "スマホ・タブレット：どこでもドラッグして操作し、ブーストボタンを押したままにします。歯車ボタンでブーストボタンを動かしたり、左利きモードに切り替えたりできます。",
+    "マウス：ワームはポインターのほうへ進みます。マウスボタンを押したままでブーストします。",
+    "キーボード：矢印キーかW、A、S、Dで操作し、Spaceを押したままでブーストします。",
+    "Escapeで一時停止メニューを開きます。オンラインではアリーナは止まらないので、ワームは動き続けます。"
   ],
   "tips": [
-    "Early on, keep away from big worms and eat the scattered orbs. Remember that longer worms turn wider.",
-    "Watch the heads, not the bodies: you only go out when your head touches something, so keep the space in front of you clear.",
-    "Boost in short bursts to cut in front of a rival, then let it run into you.",
-    "When a big worm goes out, a trail of large orbs appears where it was. Get there fast, and watch for others doing the same.",
-    "The edge ends a worm too: the minimap shows where you are, and the red ring marks the end of the arena."
+    "序盤は大きなワームを避けて、散らばった玉を食べましょう。長いワームほど大回りになることを忘れずに。",
+    "体ではなく頭を見ましょう。脱落するのは頭が何かに触れたときだけなので、前の空間を空けておきましょう。",
+    "短いブーストでライバルの前に割り込み、相手を自分にぶつからせましょう。",
+    "大きなワームが脱落すると、その跡に大きな玉の列ができます。急いで向かい、同じことを考えるほかの人に注意しましょう。",
+    "端もワームを終わらせます。ミニマップで自分の位置を確かめ、赤い輪がアリーナの終わりを示します。"
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the longest-worm board."
+      "question": "オンラインで遊ぶのにアカウントは必要ですか？",
+      "answer": "いいえ。ゲストは名前を決めてすぐに遊べます。アカウントがあれば、オンラインでの命が統計、XP、最長ワームのボードにも数えられます。"
     },
     {
-      "question": "Who are the other worms?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "ほかのワームは誰ですか？",
+      "answer": "オンラインで遊んでいる人と、どのアリーナもにぎやかにするボットです。トップ10ではボットに印がつきます。"
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The longest length you reach in one life in the online arena. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "ランキングには何が数えられますか？",
+      "answer": "オンラインアリーナの1回の命で到達した最大の長さです。ソロでの命は統計とXPには数えられますが、ランキングには入りません。"
     },
     {
-      "question": "Why do other worms sometimes seem a little behind?",
-      "answer": "Online, other worms are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps your worm in play for five seconds."
+      "question": "ほかのワームが少し遅れて見えることがあるのはなぜですか？",
+      "answer": "オンラインでは、動きがなめらかになるよう、ほかのワームはほんの少し前の位置に描かれます。接続が切れても自動で再接続し、5秒間はワームをプレイ中のまま保ちます。"
     },
     {
-      "question": "Is Worm Rush free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "ワームラッシュは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もありません。"
     }
   ],
   "ui": {
@@ -72,14 +72,14 @@
     "leftHandedHint": "ブーストボタンを左に置き、右の親指で操作します。",
     "moveButton": "ブーストボタンを移動",
     "moveHint": "ブーストボタンを好きな場所へドラッグしてください。",
-    "resetButton": "元に戻す",
+    "resetButton": "リセット",
     "done": "完了",
     "close": "閉じる",
     "outTitle": "やられた",
     "bestLength": "最長",
     "knockouts": "倒した数",
     "timeAlive": "時間",
-    "playAgain": "もう一度",
+    "playAgain": "もう一度遊ぶ",
     "xpEarned": "+{xp} XP",
     "boost": "ブースト",
     "modeTitle": "どこで遊びますか？",
@@ -92,7 +92,7 @@
     "outdated": "このページは古くなっています。オンラインで遊ぶには再読み込みしてください。",
     "needsName": "オンラインで遊ぶには、ニックネームを決めてアカウントの設定を完了してください。",
     "replaced": "別のタブでこのアリーナをプレイ中です。",
-    "tryAgain": "もう一度試す",
+    "tryAgain": "再試行",
     "playSolo": "ソロで遊ぶ",
     "soloTitle": "アリーナへ行きましょう",
     "skinTitle": "スキン",

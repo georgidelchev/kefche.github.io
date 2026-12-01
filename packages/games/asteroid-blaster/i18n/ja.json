@@ -3,55 +3,55 @@
   "tagline": "割れていく岩の間をすり抜けよう。撃つのは自機にお任せ。",
   "description": "ブラウザで無料のアステロイドブラスター。撃つと割れる岩の間をすり抜けよう。ひとりでも、友達やボットと協力しても、得点で対戦しても。",
   "about": [
-    "Asteroid Blaster is a field of drifting rocks that wraps round at the edges: fly off one side and you come back on the other. Your ship fires by itself at the nearest rock in range, aiming where the rock will be, so all you do is steer: close enough to hit, far enough to stay clear. A big rock splits into two middling ones, those into two small ones, and the small ones break up.",
-    "Clear every rock to finish a wave; the next has one more rock, a little faster. A rock that hits your ship costs a life (and the ship is safe for a moment while it blinks); a cleared wave brings a life back.",
-    "Play alone or with up to three more, with bots, two on one device, or online. Together, you share the lives and clear the waves (three, or five or eight) as one. Against each other, rocks score for whoever breaks them (small ones most), each ship has its own lives, and the most points at the end wins."
+    "アステロイドブラスターは、漂う岩でいっぱいの、端がつながったフィールドです。片側から飛び出すと反対側から戻ってきます。自機は射程内のいちばん近い岩を、岩の行き先を読んで自動で撃つので、あなたは操縦するだけです。当てられるほど近く、避けられるほど遠く。大きな岩は中くらいの岩2つに、それが小さな岩2つに割れ、小さな岩は砕け散ります。",
+    "すべての岩を片づけるとウェーブクリアです。次のウェーブは岩が1つ増え、少し速くなります。岩が自機に当たるとライフが1つ減り（自機は点滅しているあいだ少しのあいだ無敵です）、ウェーブをクリアするとライフが1つ戻ります。",
+    "ひとりで、または最大3人と一緒に、ボットと、1台の端末で2人で、またはオンラインで遊べます。協力では、ライフを共有し、ウェーブ（3、5、8）をみんなでクリアします。対戦では、岩を壊した人に得点が入り（小さい岩ほど高得点）、各機が自分のライフを持ち、最後に得点がいちばん高い人の勝ちです。"
   ],
   "howToPlay": [
-    "Move your ship with your finger, the mouse or the keys; it fires by itself at the nearest rock in range.",
-    "Shot rocks split in two, smaller and faster, until the smallest break up.",
-    "Don't let a rock hit you: each hit costs a life. The edges wrap round.",
-    "Clear every rock to finish the wave; a cleared wave brings a life back.",
-    "Together, clear the last wave to win. Against each other, the most points wins."
+    "指、マウス、キーで自機を動かします。射程内のいちばん近い岩を自動で撃ちます。",
+    "撃たれた岩は2つに割れ、小さく速くなり、最小の岩は砕けます。",
+    "岩に当たらないように。当たるたびにライフが1つ減ります。端はつながっています。",
+    "すべての岩を片づけるとウェーブクリアで、ライフが1つ戻ります。",
+    "協力では最後のウェーブをクリアすれば勝ち。対戦では得点がいちばん高い人の勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: touch and slide; your ship flies to your finger. Two on one device: each points in the half of the screen on their side.",
-    "Mouse: hold the button where you want your ship.",
-    "Keyboard: WASD or the arrows. Two on one device: WASD for one ship, the arrows for the other."
+    "スマホ・タブレット：触れてスライドすると、自機が指のほうへ飛びます。1台で2人：それぞれ画面の自分側の半分を使います。",
+    "マウス：自機を置きたい場所でボタンを押したままにします。",
+    "キーボード：WASDか矢印キー。1台で2人：片方の機体はWASD、もう片方は矢印キーです。"
   ],
   "tips": [
-    "Stay at the edge of your range: close enough to shoot, far enough to dodge.",
-    "Split the big rocks one at a time, or the field fills with small ones.",
-    "Move across a rock's path, not along it.",
-    "Remember the edges wrap: a rock leaving the bottom comes back at the top.",
-    "Against each other, small rocks are worth the most."
+    "射程のぎりぎりにいましょう。撃てるほど近く、かわせるほど遠く。",
+    "大きな岩は1つずつ割りましょう。でないとフィールドが小さな岩だらけになります。",
+    "岩の進路に沿ってではなく、横切るように動きましょう。",
+    "端はつながっていることを忘れずに。下から出た岩は上から戻ってきます。",
+    "対戦では、小さな岩がいちばん高得点です。"
   ],
   "faq": [
     {
-      "question": "Is Asteroid Blaster free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "アステロイドブラスターは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "How do I shoot?",
-      "answer": "Your ship fires by itself at the nearest rock in range, leading it. You steer, and choose which rocks to get near."
+      "question": "どうやって撃ちますか？",
+      "answer": "自機が射程内のいちばん近い岩を、動きを読んで自動で撃ちます。あなたは操縦して、どの岩に近づくかを選びます。"
     },
     {
-      "question": "What's the difference between together and against each other?",
-      "answer": "Together, everyone shares the lives and wins or loses as one. Against each other, each ship has its own lives and points, and the most points wins."
+      "question": "協力と対戦の違いは何ですか？",
+      "answer": "協力では全員がライフを共有し、一緒に勝つか負けるかです。対戦では各機が自分のライフと得点を持ち、得点がいちばん高い人の勝ちです。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "一時停止できますか？",
+      "answer": "ひとりや1台の端末なら、プレイヤーの一時停止ボタンでできます。オンラインではゲームは続きます。"
     }
   ],
   "ui": {
-    "fieldLabel": "アステロイドブラスター。ウェーブ {wave}/{waves}、残り {lives}。",
-    "fieldVersusLabel": "アステロイドブラスター。ウェーブ {wave}/{waves}。得点:{scores}。",
-    "waveShown": "ウェーブ {wave}/{waves}",
-    "livesShown": "残り {lives}",
-    "waveSaid": "ウェーブ {wave}/{waves}。",
-    "livesSaid": "被弾。残り {lives}。",
-    "controlsHint": "スライドで自機を操縦。射撃は自動。キー:WASDか矢印。",
+    "fieldLabel": "アステロイドブラスター。ウェーブ{wave}/{waves}、残り{lives}。",
+    "fieldVersusLabel": "アステロイドブラスター。ウェーブ{wave}/{waves}。得点：{scores}。",
+    "waveShown": "ウェーブ{wave}/{waves}",
+    "livesShown": "残り{lives}",
+    "waveSaid": "ウェーブ{wave}/{waves}。",
+    "livesSaid": "被弾。残り{lives}。",
+    "controlsHint": "スライドで自機を操縦。射撃は自動。キー：WASDか矢印。",
     "modeOption": "遊び方",
     "modeTogether": "協力",
     "modeVersus": "対戦",

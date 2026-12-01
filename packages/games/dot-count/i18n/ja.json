@@ -3,50 +3,50 @@
   "tagline": "一瞬だけ見える点。いくつあった？",
   "description": "ドットカウントを無料でプレイ：点が一瞬だけ表示され、その数を答えよう。数えたり見積もったりする10ラウンド。ひとりでも、オンラインで競争も。",
   "about": [
-    "Dot Count flashes a field of dots for just over a second, then hides it and asks: how many were there? The first rounds have few enough dots to count if you're quick. By the end there are up to forty, far too many to count, and you have to trust your sense of quantity.",
-    "Every round is scored by how close you got. An exact answer earns 100 points; a near miss still earns most of them, and the points fall away the further off you are. Ten rounds make a game, so the best possible score is 1,000.",
-    "Estimating at a glance is a real skill that gets better with practice: you learn to see small groups, like five or six, as a single shape and add them up. Race friends online and you'll all see the same dots in the same places."
+    "ドットカウントは、点の集まりを1秒ちょっとだけ見せてから隠し、「いくつあった？」と聞いてきます。最初のラウンドは、すばやければ数えられるくらいの点しかありません。終盤には最大40個になり、数えるにはとても多すぎるので、量の感覚を信じるしかありません。",
+    "各ラウンドは、どれだけ近かったかで採点されます。ぴったりなら100点、少しずれてもほとんどの点がもらえ、離れるほど点は減っていきます。1ゲームは10ラウンドなので、最高は1,000点です。",
+    "ひと目で見積もるのは、練習で伸びる本物の技能です。5つや6つのような小さなまとまりを1つの形として見て、足していけるようになります。オンラインで友だちとレースすれば、全員が同じ場所に同じ点を見ます。"
   ],
   "howToPlay": [
-    "Press Start. Each round, dots appear for 1.2 seconds and then disappear.",
-    "Type how many you think there were and press OK.",
-    "The dots come back with the real count and your points.",
-    "An exact answer scores 100. Close answers score less, the further off the fewer.",
-    "After ten rounds you see your total out of 1,000."
+    "「スタート」を押します。各ラウンドで点が1.2秒表示され、消えます。",
+    "あったと思う数を入力して「OK」を押します。",
+    "点が本当の数とあなたの得点と一緒にまた表示されます。",
+    "ぴったりなら100点。近い答えは、離れるほど点が少なくなります。",
+    "10ラウンド後、1,000点満点の合計が表示されます。"
   ],
   "controls": [
-    "Phones and tablets: tap the number keys under the field, then OK.",
-    "Mouse: click the number keys, then OK.",
-    "Keyboard: type the digits, Backspace to correct, Enter to answer.",
-    "Pause or start again from the bar above the game. Pausing during a showing shows the dots again on return."
+    "スマホ・タブレット：フィールドの下の数字キーをタップし、「OK」を押します。",
+    "マウス：数字キーをクリックし、「OK」を押します。",
+    "キーボード：数字を入力し、Backspaceで直し、Enterで答えます。",
+    "ゲーム上部のバーから一時停止またはやり直しができます。表示中に一時停止すると、戻ったときにもう一度点が表示されます。"
   ],
   "tips": [
-    "Don't count one by one: look for small groups of three, four or five and add them up.",
-    "Split the field into quarters in your mind and estimate each.",
-    "On the big rounds, a quick estimate beats a count you can't finish.",
-    "Being a little off still scores well, so always answer something.",
-    "Take a breath before each round: the dots show only once."
+    "1つずつ数えないこと。3つ、4つ、5つの小さなまとまりを探して足しましょう。",
+    "頭の中でフィールドを4つに分け、それぞれを見積もりましょう。",
+    "大きなラウンドでは、数え切れない数え方より、すばやい見積もりのほうが勝ちます。",
+    "少しずれても高得点なので、必ず何か答えましょう。",
+    "各ラウンドの前にひと呼吸。点は1回しか表示されません。"
   ],
   "faq": [
     {
-      "question": "Is Dot Count free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ドットカウントは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 600 is typical. Over 800 means your estimates are sharp; 900 and up is excellent."
+      "question": "よいスコアはどれくらいですか？",
+      "answer": "600点前後がふつうです。800点を超えれば見積もりが鋭く、900点以上は見事です。"
     },
     {
-      "question": "How are points worked out?",
-      "answer": "An exact answer is 100. Otherwise you get up to 90, falling the further you are from the real count, to nothing at half the count away."
+      "question": "点数はどう計算されますか？",
+      "answer": "ぴったりなら100点です。それ以外は最大90点で、本当の数から離れるほど減り、本当の数の半分だけずれると0点になります。"
     },
     {
-      "question": "Can I see the dots again?",
-      "answer": "Only after you answer, when they come back with the real count. Each round shows them once."
+      "question": "点をもう一度見られますか？",
+      "answer": "答えたあと、本当の数と一緒に表示されるときだけです。各ラウンドで点が表示されるのは1回です。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room sees the same ten fields of dots. The most points wins."
+      "question": "レースはどうなっていますか？",
+      "answer": "ルームの全員が同じ10個の点のフィールドを見ます。得点がいちばん高い人の勝ちです。"
     }
   ],
   "ui": {

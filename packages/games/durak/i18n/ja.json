@@ -1,52 +1,52 @@
 {
   "name": "ドゥラーク",
   "tagline": "攻撃をすべて防ぎ、最後にカードを持って残らないように。",
-  "description": "ブラウザで無料のドゥラーク。攻撃し、防ぎ、カードを足そう。転送ルールも選べる。最後に残った「ばか」にならないで。ボット、1台で、またはオンラインで。",
+  "description": "ブラウザで無料のドゥラーク。攻撃し、防ぎ、カードを足そう。回しルールも選べる。最後に残った「ばか」にならないで。ボット、1台で、またはオンラインで。",
   "about": [
-    "Durak, \"the fool\", is the card game everybody plays in Russia, Bulgaria and much of Eastern Europe. You don't try to win; you try not to lose. Play uses 36 cards, six to ace. Each player gets six cards, and the next card is turned up to show trumps, lying under the deck.",
-    "The attacker plays a card; the defender must beat it with a higher card of the same suit or any trump, or pick up everything on the table. Once a card is beaten, the attackers may throw in more cards of ranks already on the table, and the defender has to beat those too. If the defender beats everything, the cards are discarded and the defender attacks next; if they take, the next player attacks. After each bout everyone draws back up to six.",
-    "When the deck runs out, players who play their last card are out, safe. The last player left holding cards is the durak. This is Podkidnoy, the throw-in version, for 2 to 6 players, with transfers as an option: before beating anything, the defender may add a card of the same rank to pass the attack on. Play against bots, with friends on one device, or online."
+    "ドゥラーク（「ばか」の意味）は、ロシア、ブルガリア、東ヨーロッパの多くで誰もが遊ぶトランプゲームです。勝つのではなく、負けないことを目指します。6からAまでの36枚を使います。各プレイヤーに6枚配り、次の1枚を表にして切り札を示し、山札の下に置きます。",
+    "攻める人が1枚出し、守る人はそれを同じスートのより強いカードか切り札で防ぐか、場のカードをすべて引き取ります。1枚防がれると、攻める側はすでに場にある数字のカードを足すことができ、守る人はそれも防がなければなりません。すべて防げばカードは捨てられて守った人が次に攻め、引き取れば次の人が攻めます。毎回、全員が6枚まで引き直します。",
+    "山札がなくなったあと、最後のカードを出した人は上がりで安全です。最後までカードを持って残った人がドゥラークです。これはカードを足していくポドキドノイで、2〜6人で遊べ、回しのルールも選べます。何も防ぐ前なら、守る人は同じ数字のカードを足して攻撃を次の人へ回せます。ボットと、1台の端末で友だちと、またはオンラインで遊べます。"
   ],
   "howToPlay": [
-    "Choose whether transfers are allowed, then Play vs bots or Play on this device. The player with the lowest trump attacks first.",
-    "The attacker plays a card. The defender beats it with a higher card of the same suit or a trump (a trump only by a higher trump), or takes everything.",
-    "Once a card is beaten, the attackers may throw in cards of ranks already on the table, up to six (five in the first bout) and never more than the defender holds. Tap Done when you don't want to add more.",
-    "If the defender beats everything, the cards go away and the defender attacks next. If they take, the attackers may add more for them to pick up, and the next player attacks.",
-    "With transfers on, a defender who hasn't beaten anything may add a card of the same rank to pass the attack to the next player.",
-    "Everyone draws back to six after each bout. When the deck is gone, a player without cards is out. The last one holding cards is the durak."
+    "回しを使うかを選び、「ボットと対戦」か「この端末で対戦」を選びます。いちばん弱い切り札を持つ人が最初に攻めます。",
+    "攻める人が1枚出します。守る人は同じスートのより強いカードか切り札で防ぐ（切り札にはより強い切り札だけ）か、すべて引き取ります。",
+    "1枚防がれると、攻める側は場にある数字のカードを足せます。最大6枚（最初の勝負では5枚）で、守る人の手札の枚数を超えてはいけません。もう足さないなら「完了」をタップします。",
+    "守る人がすべて防げばカードは捨てられ、守った人が次に攻めます。引き取る場合は、攻める側が引き取らせるカードをさらに足すことができ、次の人が攻めます。",
+    "回しありなら、まだ何も防いでいない守る人は、同じ数字のカードを足して攻撃を次の人へ回せます。",
+    "勝負のたびに全員が6枚まで引き直します。山札がなくなったら、手札のない人は上がりです。最後までカードを持っていた人がドゥラークです。"
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Take, Done and Transfer are buttons below your hand.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter; Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "スマホ・タブレット：カードをタップして持ち上げ、もう一度タップするか上へドラッグして出します。「引き取る」「完了」「回す」は手札の下のボタンです。",
+    "マウス：カードをクリックして出します。",
+    "キーボード：矢印キーで手札を移動してEnter。Tabでボタンへ移れます。",
+    "1台の端末では、手番のあいだ画面があなたの手札を隠します。端末を渡すと、次のプレイヤーがタップして自分の手札を見ます。"
   ],
   "tips": [
-    "Attack with low cards and keep your trumps for defending.",
-    "Taking early isn't a disaster while the deck is long: spending a high trump on a seven usually is.",
-    "Throw in cards the defender is likely missing: if they took hearts before, they may be short of something else.",
-    "Remember which trumps have gone: the endgame is decided by them."
+    "弱いカードで攻め、切り札は守りのために取っておきましょう。",
+    "山札が多いうちは、早めに引き取るのは大したことではありません。7に強い切り札を使うほうが、たいてい痛手です。",
+    "守る人が持っていなさそうなカードを足しましょう。前にハートを引き取ったなら、別のスートが足りないかもしれません。",
+    "どの切り札が出たか覚えておきましょう。終盤はそれで決まります。"
   ],
   "faq": [
     {
-      "question": "Is Durak free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ドゥラークは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Who wins in Durak?",
-      "answer": "Everyone except the durak, the last player left with cards. There's no single winner, only one loser."
+      "question": "ドゥラークでは誰が勝ちますか？",
+      "answer": "ドゥラーク、つまり最後までカードを持って残った人以外の全員です。勝者は1人ではなく、負けが1人だけです。"
     },
     {
-      "question": "How many cards can be thrown in?",
-      "answer": "Up to six in a bout (five in the very first), and never more than the defender holds when the bout starts."
+      "question": "カードは何枚まで足せますか？",
+      "answer": "1回の勝負で6枚まで（いちばん最初は5枚）で、勝負の始めに守る人が持っていた枚数を超えてはいけません。"
     },
     {
-      "question": "What is a transfer?",
-      "answer": "With transfers on, a defender who hasn't beaten anything yet may add a card of the same rank, and the next player becomes the defender."
+      "question": "回しとは何ですか？",
+      "answer": "回しありなら、まだ何も防いでいない守る人は同じ数字のカードを足すことができ、次の人が守る側になります。"
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and the trump card."
+      "question": "オンラインでほかの人に手札を見られますか？",
+      "answer": "いいえ。オンラインではカードはサーバーで配られ、各プレイヤーには自分の手札と切り札のカードだけが送られます。"
     }
   ],
   "ui": {
@@ -65,12 +65,12 @@
     "took": "カードを引き取った：{name}",
     "beaten": "防ぎ切った：{name}",
     "take": "引き取る",
-    "transfer": "転送",
+    "transfer": "回す",
     "done": "完了",
     "out": "上がり",
     "defending": "防御中",
     "attacking": "攻撃中",
-    "transfers": "転送",
+    "transfers": "回し",
     "transferOff": "なし",
     "transferOn": "あり"
   },

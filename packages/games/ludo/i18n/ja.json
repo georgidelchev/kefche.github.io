@@ -3,49 +3,49 @@
   "tagline": "サイコロを振ってコマを出し、相手を戻して中央を目指そう。",
   "description": "ブラウザで無料のルド。2〜4人、コマは4個か2個。オンラインではサーバーが公平にサイコロを振る。ボット、1台で、またはオンラインで。",
   "about": [
-    "Ludo is the family race game played around the world, from the old Indian game of Pachisi. Two to four players each bring their tokens out of their yard, once around the cross-shaped board, up their own home column and into the middle.",
-    "The die decides how far you go. A 6 brings a token out of the yard and gives you another roll, but a third 6 in a row ends your turn. Land on a lone token of another colour and it goes back to its yard, unless it stands on a start square or a star, which are safe. Two of one colour together can't be hit.",
-    "You need the exact number to reach home. The first player with every token home wins. Play with four tokens each, or two for a quicker game. Online, the die is rolled on our server, so nobody can know the next roll."
+    "ルドは世界中で遊ばれている家族向けのすごろく式レースゲームで、インドの古いゲーム、パチーシから生まれました。2〜4人がそれぞれ自分のコマを待機所から出し、十字形の盤をひと回りして、自分のゴールへの通路を上がり、中央を目指します。",
+    "どこまで進むかはサイコロが決めます。6が出るとコマを待機所から出せて、もう一度振れますが、3回続けて6が出ると番は終わります。ほかの色のコマが1つだけいるマスに止まると、そのコマは待機所へ戻ります。ただしスタートのマスや星のマスにいるコマは安全です。同じ色のコマが2つ重なっていると、取られません。",
+    "ゴールに入るにはぴったりの目が必要です。すべてのコマを最初にゴールさせた人の勝ちです。各4個のコマで遊ぶか、短く遊ぶなら2個で。オンラインではサイコロはサーバーで振られるので、次の目は誰にもわかりません。"
   ],
   "howToPlay": [
-    "Choose four tokens or two, then Play vs bots, Play on this device, or create a room.",
-    "The die is rolled for you at the start of each turn.",
-    "Tap one of your ringed tokens to move it by the roll. You need a 6 to bring a token out of the yard.",
-    "If no token can move, the turn passes on by itself.",
-    "Landing on a lone token of another colour sends it back to its yard, except on start squares and stars.",
-    "Go once around the board and up your home column; the last steps need the exact number."
+    "コマを4個か2個か選び、「ボットと対戦」「この端末で対戦」を選ぶか、ルームを作ります。",
+    "各番の始めに、サイコロが自動で振られます。",
+    "輪で囲まれた自分のコマをタップすると、出た目だけ進みます。待機所からコマを出すには6が必要です。",
+    "動かせるコマがなければ、番は自動で移ります。",
+    "ほかの色のコマが1つだけいるマスに止まると、そのコマを待機所へ戻せます。スタートのマスと星のマスは除きます。",
+    "盤をひと回りして自分のゴールへの通路を上がります。最後の数歩はぴったりの目が必要です。"
   ],
   "controls": [
-    "Phones and tablets: tap a ringed token to move it.",
-    "Mouse: click a ringed token.",
-    "Keyboard: Tab moves between the tokens that can move; Enter or Space moves one."
+    "スマホ・タブレット：輪で囲まれたコマをタップして動かします。",
+    "マウス：輪で囲まれたコマをクリックします。",
+    "キーボード：Tabで動かせるコマを移動し、EnterかSpaceで動かします。"
   ],
   "tips": [
-    "Bring a second token out early: two tokens in play give you a choice on every roll.",
-    "A token just in front of an opponent is in danger; a token on a star or a start square is safe.",
-    "Two of your tokens on one square form a block that can't be hit.",
-    "Hit when you can, above all a token that has gone a long way."
+    "2つ目のコマを早めに出しましょう。2つ動いていれば、毎回どちらを動かすか選べます。",
+    "相手のすぐ前にいるコマは危険で、星のマスやスタートのマスにいるコマは安全です。",
+    "自分のコマ2つを同じマスに重ねると、取られないブロックになります。",
+    "取れるときは取りましょう。特に、遠くまで進んだコマを。"
   ],
   "faq": [
     {
-      "question": "Is Ludo free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ルドは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Is the die fair?",
-      "answer": "Yes. Online it's rolled on our server, and the seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "サイコロは公平ですか？",
+      "answer": "はい。オンラインではサーバーで振られ、出目のシードは最後に公開されて、最初に表示されたフィンガープリントと一致します。"
     },
     {
-      "question": "Why can't I move?",
-      "answer": "A token in the yard needs a 6 to come out, and a token near home needs the exact number. When no token can move, the turn passes on."
+      "question": "動かせないのはなぜですか？",
+      "answer": "待機所のコマを出すには6が必要で、ゴール近くのコマにはぴったりの目が必要です。動かせるコマがなければ、番が移ります。"
     },
     {
-      "question": "Which squares are safe?",
-      "answer": "Every start square (in a player's colour) and the squares with a star. A token there can't be hit."
+      "question": "安全なマスはどこですか？",
+      "answer": "各プレイヤーの色のスタートのマスと、星のあるマスです。そこにいるコマは取られません。"
     },
     {
-      "question": "Can I play with fewer tokens?",
-      "answer": "Yes. Choose two tokens each for a quicker game."
+      "question": "コマを減らして遊べますか？",
+      "answer": "はい。短く遊ぶなら、各2個のコマを選びましょう。"
     }
   ],
   "ui": {

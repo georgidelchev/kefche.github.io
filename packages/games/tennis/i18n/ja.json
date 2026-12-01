@@ -3,58 +3,58 @@
   "tagline": "スワイプで相手の届かない所へ。コーナーの奥へ深く、ネット際へ短く。",
   "description": "ブラウザで無料のテニス。ボールを送りたい方向へスワイプして、ボット相手に、1台のタブレットで友達と、またはオンラインで。15、30、40、デュース。3ゲーム先取で勝ち。",
   "about": [
-    "Tennis on kefche is seen from above, the court standing up with you at the bottom. Your player runs to the ball by themselves; what you choose is the shot. Swipe towards where you want the ball to go before it reaches you: the direction is where it lands, and the length of the swipe how deep and how hard. A ring on the court shows where you're aiming.",
-    "Points are counted as in tennis: 15, 30, 40 and game, with deuce and advantage when it's level at 40. The first to win three games takes the match, or two or four if you choose. The serve changes ends with every game, and may land anywhere in the other half of the court.",
-    "A hard shot near the lines is how you win points, and how you lose them: the harder you hit, and the more your player has to stretch or hit on the run, the more the ball strays, and a ball that lands outside the lines is out. Play against a bot of three strengths, two on one tablet, or online."
+    "kefcheのテニスは上から見たゲームで、コートは縦向き、あなたは下側です。プレイヤーはひとりでにボールへ走るので、あなたが選ぶのはショットです。ボールが届く前に、送りたい方へスワイプしましょう。向きが落ちる場所に、スワイプの長さが深さと強さになります。コート上の輪が狙っている場所を示します。",
+    "得点はテニスと同じく、15、30、40、ゲーム。40対40ならデュースとアドバンテージです。先に3ゲーム取った人が試合に勝ち、設定で2ゲームや4ゲームにもできます。サーブはゲームごとにエンドが替わり、相手側のコートの半分のどこに入ってもかまいません。",
+    "ライン際への強いショットは、得点の取り方であり、失い方でもあります。強く打つほど、そしてプレイヤーが体を伸ばしたり走りながら打ったりするほどボールはそれ、ラインの外に落ちたボールはアウトです。3段階の強さのボットと、1台のタブレットで2人で、またはオンラインで遊べます。"
   ],
   "howToPlay": [
-    "Your player runs to the ball by themselves. Before it reaches them, swipe towards where you want it to go.",
-    "A longer swipe hits deeper and harder; a short one drops the ball just over the net.",
-    "Without a swipe, your player sends it back down the middle.",
-    "Win a point when the ball bounces twice on your rival's side, or when your rival hits it out or into the net.",
-    "Points go 15, 30, 40 and game; at 40 all it's deuce, and you need two points in a row. The first to three games wins."
+    "プレイヤーはひとりでにボールへ走ります。ボールが届く前に、送りたい方へスワイプします。",
+    "長いスワイプほど深く強く打ち、短いスワイプはネットのすぐ向こうに落とします。",
+    "スワイプしなければ、プレイヤーは真ん中へ返します。",
+    "ボールが相手側で2回バウンドするか、相手がアウトやネットにすれば、あなたの得点です。",
+    "得点は15、30、40、ゲーム。40対40はデュースで、2点続けて取る必要があります。先に3ゲーム取った人の勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: swipe on the court. Two on one device: each swipes in the half by them.",
-    "Mouse: hold the button down, drag the way you want the ball to go, and let go.",
-    "Keyboard: the arrows aim (towards your rival for deep, back for short, left and right for the sides), Space or Enter down the middle. Two on one device: WASD and Space for the bottom player, the arrows and Enter for the top."
+    "スマホ・タブレット：コートの上でスワイプします。1台で2人：それぞれ自分に近い半分でスワイプします。",
+    "マウス：ボタンを押したまま、ボールを送りたい方へドラッグして離します。",
+    "キーボード：矢印キーで狙い（深くなら相手のほう、短くなら手前、左右でサイドへ）、SpaceかEnterで真ん中へ。1台で2人：下のプレイヤーはWASDとSpace、上は矢印キーとEnterです。"
   ],
   "tips": [
-    "Aim away from your rival: a ball to the side they've just left is hard to reach.",
-    "A short ball after a deep one catches a rival standing far back.",
-    "Swipe early: your player hits the shot you chose last, as soon as the ball is in reach.",
-    "When your player has to run for the ball, play safe: a shot on the run strays more.",
-    "Leave yourself room inside the lines: the hardest shots stray furthest."
+    "相手から離れた所を狙いましょう。相手が今離れた側へのボールは届きにくいものです。",
+    "深いボールのあとの短いボールは、後ろに下がった相手をとらえます。",
+    "早めにスワイプしましょう。ボールが届く範囲に来たとき、最後に選んだショットを打ちます。",
+    "プレイヤーがボールへ走らなければならないときは、安全に。走りながらのショットはそれやすくなります。",
+    "ラインの内側に余裕を残しましょう。いちばん強いショットはいちばんそれます。"
   ],
   "faq": [
     {
-      "question": "Is Tennis free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "テニスは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Why doesn't my player move where I swipe?",
-      "answer": "Your player runs to the ball by themselves. A swipe chooses where the ball goes when they hit it, not where they run."
+      "question": "スワイプした方へプレイヤーが動かないのはなぜですか？",
+      "answer": "プレイヤーはひとりでにボールへ走ります。スワイプで決めるのは、打ったときのボールの行き先で、走る方向ではありません。"
     },
     {
-      "question": "Can two people play on one device?",
-      "answer": "Yes. Choose Play on this device and lay a tablet flat between you: each player swipes in the half by them (or uses WASD or the arrows on a keyboard)."
+      "question": "1台の端末で2人で遊べますか？",
+      "answer": "はい。「この端末で対戦」を選び、タブレットを2人のあいだに平らに置きます。それぞれ自分に近い半分でスワイプします（キーボードならWASDか矢印キー）。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against a bot or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "一時停止できますか？",
+      "answer": "ボットとの対戦や1台の端末なら、プレイヤーの一時停止ボタンでできます。オンラインでは試合は続きます。"
     }
   ],
   "ui": {
-    "courtLabel": "テニス。ゲーム:{a} {sa}、{b} {sb}。{points}",
+    "courtLabel": "テニス。ゲーム：{a} {sa}、{b} {sb}。{points}",
     "pointWon": "{name}のポイント。{points}",
     "pointOut": "アウト。{name}のポイント。{points}",
     "pointNet": "ネット。{name}のポイント。{points}",
-    "gameSaid": "{name}のゲーム。ゲーム:{a} {sa}、{b} {sb}。",
+    "gameSaid": "{name}のゲーム。ゲーム：{a} {sa}、{b} {sb}。",
     "deuce": "デュース",
-    "advantage": "アドバンテージ {name}",
+    "advantage": "アドバンテージ{name}",
     "callOut": "アウト",
     "callNet": "ネット",
-    "controlsHint": "ボールが届く前に送りたい方向へスワイプ。長いほど深く。キー:矢印、スペースで中央へ。",
+    "controlsHint": "ボールが届く前に送りたい方向へスワイプ。長いほど深く。キー：矢印、スペースで中央へ。",
     "gamesOption": "勝利に必要なゲーム数",
     "games2": "2ゲーム",
     "games3": "3ゲーム",

@@ -4,9 +4,11 @@ How kefche writes Japanese, for translators and reviewers (Phase 15). New string
 
 ## Style
 
-- **Register:** polite _です／ます_; buttons as short verbs or nouns (_もう一度プレイ_, _設定_).
-- **Punctuation:** full width 。、！？ and 「」; no spaces between words, and none between Japanese and numbers.
+- **Register:** polite _です／ます_ in sentences, game captions included (_手球が落ちました。_); buttons as short verbs or nouns (_もう一度遊ぶ_, _設定_). Taglines may invite with _〜しよう_, never command with a bare imperative (_生き残れ_, _止まるな_).
+- **Punctuation:** full width 。、！？：（） and 「」 (button names in prose too); ranges with 〜; no spaces between words, and none between Japanese and numbers, placeholders or Latin words (_kefcheの_, _{name}を_, _5ゲーム_).
 - **Loanwords:** in katakana (_ゲーム_, _ボット_, _ルーム_, _チャット_).
+- **Game names:** generic names Japanese players know, never a trademark: _ナンプレ_ (数独 is a trademark in Japan), _ノノグラム_ (not お絵かきロジック), _リバーシ_, _神経衰弱_.
+- **Terms:** _元に戻す_ (undo, never 待った or 取り消し), _再試行_, _もう一度遊ぶ_, _やさしい・ふつう・むずかしい_, _レーティング戦_ and _フリー対局_, _回す_ (Durak's transfer).
 - **Placeholders:** `{name}`-style placeholders and ICU plurals stay as they are; only the words around them change. Game texts take placeholders but no ICU plurals.
 - **Limits:** a game's description ≤ 170 characters, its tagline ≤ 90, an achievement's description ≤ 120.
 - **Game names:** a game's name is translated for meaning, never a trademark (SPEC §19).
@@ -35,7 +37,7 @@ How kefche writes Japanese, for translators and reviewers (Phase 15). New string
 | Allow spectators    | 観戦を許可             | `lobby:room.allowSpectators`      |
 | Invite              | 招待                   | `lobby:invite.send`               |
 | Quick match         | クイックマッチ         | `admin:flags.names.quickMatch`    |
-| Rated               | レート戦               | `admin:players.rated`             |
+| Rated               | レーティング戦         | `admin:players.rated`             |
 | Casual              | フリー対局             | `lobby:rated.casual`              |
 | Rating              | レーティング           | `profile:chart.rating`            |
 | Race                | レース                 | `admin:integrity.modes.race`      |

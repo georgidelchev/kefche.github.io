@@ -18,7 +18,7 @@
   },
   "comingSoon": {
     "badge": "近日公開",
-    "body": "kefche のこの部分はまだ準備中です。もうしばらくお待ちください。",
+    "body": "kefcheのこの部分はまだ準備中です。もうしばらくお待ちください。",
     "back": "ホームに戻る"
   },
   "actions": {
@@ -26,7 +26,7 @@
   },
   "notifications": {
     "label": "通知",
-    "unread": "未読 {count} 件"
+    "unread": "未読{count}件"
   },
   "wordOfTheDay": {
     "title": "今日の言葉",
@@ -42,8 +42,8 @@
   "report": {
     "action": "通報",
     "message": "メッセージを通報",
-    "titleMessage": "{name} さんのメッセージを通報",
-    "titlePlayer": "{name} さんを通報",
+    "titleMessage": "{name}さんのメッセージを通報",
+    "titlePlayer": "{name}さんを通報",
     "what": "何を通報しますか？",
     "whatProfile": "ニックネームまたは自己紹介",
     "whatAvatar": "アバター",

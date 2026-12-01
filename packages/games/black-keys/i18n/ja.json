@@ -3,50 +3,50 @@
   "tagline": "流れてくる列の黒いタイルだけをタップ。",
   "description": "ブラックキーズを無料でプレイ：どんどん速く流れてくる各列の黒いタイルを、消える前にタップしよう。自己ベストに挑戦、オンラインで競争も。",
   "about": [
-    "Black Keys is a race against a scrolling board. Rows of four tiles slide down the screen, and each row has exactly one black tile. Tap the black tile in every row, in order, before it slides off the bottom. Tap a white tile, or let a black one get away, and the game is over.",
-    "It starts gently, at two and a half rows a second, and never stops speeding up. After half a minute the rows are coming twice as fast, and your eyes have to read the next few rows ahead while your fingers keep up with the one at the bottom. Your score is the number of black tiles you tapped.",
-    "Every tap is checked against where the rows were at that moment, the same way on your screen and on the server, so scores are fair. Play on a phone with two thumbs, or on a keyboard with D, F, J and K, and race friends online through the very same rows."
+    "ブラックキーズは、流れてくる盤とのスピード勝負です。4枚のタイルの列が画面を下へ流れ、各列には黒いタイルがちょうど1枚あります。どの列の黒いタイルも、下へ流れ出る前に順番にタップしましょう。白いタイルをタップするか、黒いタイルを逃すとゲーム終了です。",
+    "最初は1秒に2.5列とゆっくりですが、速さは止まらずに上がり続けます。30秒後には列が倍の速さで流れてきて、目は先の数列を読み、指はいちばん下の列についていかなければなりません。スコアはタップした黒いタイルの数です。",
+    "どのタップも、その瞬間の列の位置で判定され、あなたの画面でもサーバーでも同じなので、スコアは公平です。スマホなら両手の親指で、キーボードならD、F、J、Kで遊び、オンラインで友だちとまったく同じ列でレースしましょう。"
   ],
   "howToPlay": [
-    "Press Start. Tap the black tile marked Start on the bottom row: the board begins to scroll.",
-    "Keep tapping the black tile in each row, from the bottom up, as the rows slide down.",
-    "Tapping a white tile ends the game, and so does tapping a row out of order.",
-    "If a black tile slides off the bottom before you tap it, the game ends too.",
-    "The board speeds up all the time. Your score is the black tiles you tapped."
+    "「スタート」を押します。いちばん下の列の「スタート」と書かれた黒いタイルをタップすると、盤が流れ始めます。",
+    "列が下へ流れるあいだ、下から順に各列の黒いタイルをタップし続けます。",
+    "白いタイルをタップしたり、順番を飛ばして列をタップしたりするとゲーム終了です。",
+    "黒いタイルをタップする前に下へ流れ出てしまっても、ゲーム終了です。",
+    "盤はずっと加速し続けます。スコアはタップした黒いタイルの数です。"
   ],
   "controls": [
-    "Phones and tablets: tap the black tiles. Two thumbs, one for each side, work best.",
-    "Mouse: click the black tiles.",
-    "Keyboard: D, F, J and K (or 1, 2, 3 and 4) tap the bottom row's first to fourth column.",
-    "Pause or start again from the bar above the game. Pausing starts the game over."
+    "スマホ・タブレット：黒いタイルをタップします。左右の親指を1本ずつ使うのがいちばんです。",
+    "マウス：黒いタイルをクリックします。",
+    "キーボード：D、F、J、K（または1、2、3、4）で、いちばん下の列の1〜4列目をタップします。",
+    "ゲーム上部のバーから一時停止またはやり直しができます。一時停止するとやり直しになります。"
   ],
   "tips": [
-    "Look one or two rows ahead, not at the tile you're tapping.",
-    "Use both hands: left side with one thumb, right side with the other.",
-    "Keep a steady rhythm rather than rushing: a white tile costs everything.",
-    "On a keyboard, rest your fingers on D, F, J and K like home keys.",
-    "The speed only ever goes up, so every early tile is a chance to settle in."
+    "タップしているタイルではなく、1〜2列先を見ましょう。",
+    "両手を使いましょう。左側は片方の親指、右側はもう片方で。",
+    "急ぐより一定のリズムを。白いタイル1枚ですべてを失います。",
+    "キーボードでは、ホームポジションのようにD、F、J、Kに指を置きましょう。",
+    "速さは上がる一方なので、序盤のタイルは落ち着くチャンスです。"
   ],
   "faq": [
     {
-      "question": "Is Black Keys free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ブラックキーズは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "What is a good score?",
-      "answer": "Reaching 50 tiles takes concentration; past 100 the rows come very fast. Over 200 is excellent."
+      "question": "よいスコアはどれくらいですか？",
+      "answer": "50枚に届くには集中力が必要で、100枚を超えると列がとても速くなります。200枚を超えれば見事です。"
     },
     {
-      "question": "Does it ever end?",
-      "answer": "Only when you tap a white tile or miss a black one. The rows keep coming, faster and faster."
+      "question": "ゲームに終わりはありますか？",
+      "answer": "白いタイルをタップするか、黒いタイルを逃したときだけです。列はどんどん速く流れてきます。"
     },
     {
-      "question": "Why didn't a tap register?",
-      "answer": "Taps on rows you've already played do nothing, and taps less than a twentieth of a second apart don't count."
+      "question": "タップが反応しなかったのはなぜですか？",
+      "answer": "もう済んだ列へのタップは何も起こさず、0.05秒未満の間隔のタップは数えられません。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same rows, scrolling at the same speeds, from their own first tap. The most tiles wins."
+      "question": "レースはどうなっていますか？",
+      "answer": "ルームの全員が同じ列を同じ速さで、それぞれの最初のタップから受け取ります。タイルがいちばん多い人の勝ちです。"
     }
   ],
   "ui": {

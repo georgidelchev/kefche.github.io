@@ -1,55 +1,55 @@
 {
   "name": "ホップバード",
-  "tagline": "タップで跳んで隙間をくぐろう。どこまで飛べる?",
+  "tagline": "タップで跳んで隙間をくぐろう。どこまで飛べる？",
   "description": "ブラウザで無料のホップバード。タップで小鳥を跳ねさせ、できるだけ長く隙間をくぐろう。一人で記録に挑むか、ゴーストの鳥とレースしよう。",
   "about": [
-    "Bird Hop is a one-button flight. A small round bird flies steadily forward, gravity pulls it down, and every tap gives it a quick hop upwards. Columns stand in the way, each with a gap, and every gap you fly through scores a point. Touch a column or the ground and the flight is over.",
-    "The gaps start wide and slowly close up as you go, and each one sits at a different height, so the rhythm keeps changing. The trick is small, well-timed hops rather than many: the bird rises quickly and falls faster the longer it drops.",
-    "Fly alone to beat your best, or race up to seven friends online. In a race everyone flies the very same gaps at the same moment, and the other racers appear as see-through ghost birds beside yours, so you can see who's ahead. When everyone has crashed, or the time runs out, the most gaps wins."
+    "ホップバードはボタンひとつの飛行ゲームです。小さな丸い鳥がまっすぐ前へ飛び、重力で下へ引かれ、タップするたびに上へぴょんと跳ねます。行く手には柱が立ち、それぞれに隙間があって、隙間をくぐるたびに1点。柱か地面に触れたら飛行は終わりです。",
+    "隙間は最初は広く、進むにつれて少しずつ狭くなり、高さもひとつずつ違うので、リズムが変わり続けます。コツはたくさん跳ぶことではなく、小さくタイミングよく跳ぶこと。鳥はすばやく上がり、落ちる時間が長いほど速く落ちます。",
+    "ひとりで自己ベストを目指すか、オンラインで最大7人の友だちとレースしましょう。レースでは全員が同じ瞬間にまったく同じ隙間を飛び、ほかの人は透けたゴーストの鳥としてあなたの鳥の横に見えるので、誰が先にいるかわかります。全員が落ちるか時間切れになったとき、くぐった隙間がいちばん多い人の勝ちです。"
   ],
   "howToPlay": [
-    "Tap the screen, click, or press Space or the Up arrow to hop.",
-    "Alone, your first hop starts the flight. In a race, everyone sets off together.",
-    "Fly through the gaps in the columns: each one scores a point.",
-    "Hitting a column or the ground ends your flight. The sky stops you but doesn't end it.",
-    "In a race, the most gaps wins. Ghost birds show where the other racers are."
+    "画面をタップ、クリック、またはSpaceか上矢印を押して跳ねます。",
+    "ひとりのときは最初のジャンプで飛行が始まります。レースでは全員一緒にスタートします。",
+    "柱の隙間をくぐりましょう。1つごとに1点です。",
+    "柱か地面にぶつかると飛行は終わり。空は天井になるだけで、終わりにはなりません。",
+    "レースではくぐった隙間がいちばん多い人の勝ち。ゴーストの鳥がほかの人の位置を示します。"
   ],
   "controls": [
-    "Phones and tablets: tap anywhere on the game to hop.",
-    "Mouse: click on the game to hop.",
-    "Keyboard: Space, the Up arrow or W hops."
+    "スマホ・タブレット：ゲームのどこでもタップして跳ねます。",
+    "マウス：ゲームをクリックして跳ねます。",
+    "キーボード：Space、上矢印、Wで跳ねます。"
   ],
   "tips": [
-    "Hop a little before you need to: the bird rises for a moment after each hop, then falls faster and faster.",
-    "Aim to pass each gap low and rising rather than high and falling.",
-    "Don't tap too fast: two quick hops shoot the bird into the column above.",
-    "The gaps narrow over the first 30 or so; after that they stay the same size.",
-    "In a race, ignore the ghosts when a gap is close. They can't touch you."
+    "必要になる少し前に跳びましょう。鳥は跳ねたあと一瞬上がり、そこからどんどん速く落ちます。",
+    "隙間は、上から落ちながらではなく、下から上がりながら通るようにしましょう。",
+    "タップしすぎないこと。続けて2回跳ぶと上の柱にぶつかります。",
+    "隙間は最初の30ほどで狭くなり、そのあとは同じ大きさのままです。",
+    "レースでは、隙間が近づいたらゴーストは気にしないこと。ぶつかることはありません。"
   ],
   "faq": [
     {
-      "question": "Is Bird Hop free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ホップバードは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Do the ghost birds get in my way?",
-      "answer": "No. They only show where the other racers are; nothing touches you but the columns and the ground."
+      "question": "ゴーストの鳥は邪魔になりますか？",
+      "answer": "いいえ。ほかの人の位置を示すだけで、あなたに触れるのは柱と地面だけです。"
     },
     {
-      "question": "Is every race the same course?",
-      "answer": "Every racer in one race flies exactly the same gaps. A new race, or a new flight alone, brings new ones."
+      "question": "レースのコースは毎回同じですか？",
+      "answer": "1回のレースでは、全員がまったく同じ隙間を飛びます。新しいレースやひとりでの新しい飛行では、新しい隙間になります。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the flight waits. In a race the clock keeps running for everyone."
+      "question": "一時停止できますか？",
+      "answer": "ひとりのときはできます。プレイヤーの一時停止ボタンを使うか、タブを切り替えると飛行が待ちます。レースでは全員の時計が動き続けます。"
     }
   ],
   "ui": {
     "score": "スコア",
     "bestLabel": "ベスト",
     "startHint": "タップ、クリック、またはスペースでスタート",
-    "boardLabel": "ホップバード。スコア {score}。",
-    "crashed": "墜落。スコア {score}。"
+    "boardLabel": "ホップバード。スコア{score}。",
+    "crashed": "墜落。スコア{score}。"
   },
   "achievements": {
     "high-flyer": {

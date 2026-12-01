@@ -3,50 +3,50 @@
   "tagline": "文字ではなくインクの色を選ぼう。見た目より難しい。",
   "description": "カラークラッシュを無料でプレイ：ストループテストを30秒のゲームに。書かれた言葉ではなく文字の色を選ぼう。ひとりでも、オンラインで競争も。",
   "about": [
-    "Color Clash is the Stroop test as a game. A colour's name appears, printed in a colour of ink, and your job is to pick the ink, not the word. When the word says RED and it's printed in blue, the right answer is blue. It sounds simple, but reading is so automatic that the word keeps pulling you the wrong way.",
-    "You have thirty seconds. Every right pick scores a point and every wrong one takes a point away, so guessing doesn't pay. A quarter of the time the word and the ink agree, just to keep you honest. Your score is the points you end with.",
-    "The four inks were chosen so that people with every common kind of colour blindness can still tell them apart, and the buttons always show each colour as a swatch with its name, in the same order. Play alone to train your focus, or race friends online through the same words."
+    "カラークラッシュは、ストループテストをゲームにしたものです。色の名前が、ある色のインクで表示されます。選ぶのは文字ではなくインクの色です。「あか」という文字が青いインクで書かれていたら、正解は青です。簡単そうですが、文字を読むのはあまりに自動的なので、文字のほうへ何度も引っぱられます。",
+    "持ち時間は30秒。正しく選ぶたびに1点、間違えるたびに1点減るので、当てずっぽうは得になりません。4回に1回は文字とインクが一致していて、気を抜けないようにしています。スコアは最後に残った得点です。",
+    "4色のインクは、よくあるどのタイプの色覚特性の人でも見分けられるように選ばれていて、ボタンはいつも同じ順番で、各色を見本と名前つきで表示します。ひとりで集中力を鍛えるか、オンラインで友だちと同じ文字でレースしましょう。"
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first word appears.",
-    "Look at the colour of the ink the word is printed in.",
-    "Press the button with that colour. Ignore what the word says.",
-    "A right pick scores a point; a wrong one takes a point away.",
-    "After thirty seconds you see your points, right and wrong picks, and accuracy."
+    "「スタート」を押します。3、2、1のカウントダウンのあと、最初の文字が現れます。",
+    "文字が書かれているインクの色を見ます。",
+    "その色のボタンを押します。文字の意味は無視しましょう。",
+    "正解は1点、不正解は1点減点です。",
+    "30秒後、得点、正解と不正解の数、正確さが表示されます。"
   ],
   "controls": [
-    "Phones and tablets: tap the colour buttons under the word.",
-    "Mouse: click the colour buttons.",
-    "Keyboard: 1, 2, 3 and 4 pick the buttons in order (red, blue, green, yellow).",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "スマホ・タブレット：文字の下の色ボタンをタップします。",
+    "マウス：色ボタンをクリックします。",
+    "キーボード：1、2、3、4でボタンを順に選びます（あか、あお、みどり、きいろ）。",
+    "ゲーム上部のバーから一時停止またはやり直しができます。一時停止するとやり直しになります。"
   ],
   "tips": [
-    "Blur the word slightly in your mind and look at the colour as a patch, not as letters.",
-    "Learn the button order once; then your fingers can go there without looking.",
-    "Don't rush: a wrong pick costs as much as a right one earns.",
-    "On a keyboard, rest four fingers on 1 to 4.",
-    "When word and ink agree, it's not a trick: just answer."
+    "頭の中で文字を少しぼかし、文字ではなく色のかたまりとして見ましょう。",
+    "ボタンの順番を一度覚えれば、見なくても指が動きます。",
+    "急がないこと。不正解は正解と同じだけ点を失います。",
+    "キーボードでは、4本の指を1〜4に置いておきましょう。",
+    "文字とインクが一致しているときはひっかけではありません。そのまま答えましょう。"
   ],
   "faq": [
     {
-      "question": "Is Color Clash free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "カラークラッシュは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 20 points in thirty seconds is typical. Over 35 means you're reading the ink, not the word."
+      "question": "よいスコアはどれくらいですか？",
+      "answer": "30秒で20点ほどがふつうです。35点を超えれば、文字ではなくインクを読めています。"
     },
     {
-      "question": "Can I play if I'm colour-blind?",
-      "answer": "The four inks are from a colour-blind-safe palette and were checked to stay apart for the common kinds of colour blindness. Each button also shows its colour's name."
+      "question": "色覚に特性があっても遊べますか？",
+      "answer": "4色のインクは色覚特性に配慮したパレットから選ばれ、よくあるタイプの色覚特性でも見分けられることを確かめてあります。各ボタンには色の名前も表示されます。"
     },
     {
-      "question": "Why didn't a very fast pick count?",
-      "answer": "A pick within a tenth of a second of the word appearing doesn't count, because no one can read the colour and answer that fast."
+      "question": "すごく速く選んだのに数えられなかったのはなぜですか？",
+      "answer": "文字が現れてから0.1秒以内の選択は数えられません。そんなに速く色を読んで答えられる人はいないからです。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same words in the same inks. The most points after thirty seconds wins."
+      "question": "レースはどうなっていますか？",
+      "answer": "ルームの全員が同じ文字を同じインクで受け取ります。30秒後に得点がいちばん高い人の勝ちです。"
     }
   ],
   "ui": {

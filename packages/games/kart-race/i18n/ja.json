@@ -3,45 +3,45 @@
   "tagline": "3周、8台のカート、コースにアイテムボックス。最初にゴールした人の勝ち。",
   "description": "カートレースを無料でプレイ：上から見たカート、3つのコース、公平なアイテム、1〜8人でボット相手に、1台の端末で、またはオンラインで。",
   "about": [
-    "Kart Race is a track seen from above with up to eight karts on it. A kart drives itself forward and turns, only so fast, towards where you point; off the road the grass slows it right down. Three laps, and the first across the line wins.",
-    "Boxes on the road give an item: a boost, a patch of oil to drop behind you, or a spark to fire ahead. Oil and sparks spin a kart round for a second. Every kart has the same chances from a box, whatever its place, so no item is there to help whoever is last or first.",
-    "One to eight play, against bots, two on one device, or online, on three tracks: Ring Road, The Hook and Switchbacks. The grid order is drawn by chance. The race ends when everyone is home, or 15 seconds after the winner."
+    "カートレースは、上から見たコースを最大8台のカートが走るゲームです。カートはひとりでに前へ進み、指した方向へ限られた速さで曲がります。コースを外れると芝生で大きく減速します。3周して、最初にゴールラインを越えた人の勝ちです。",
+    "コース上のボックスからアイテムが出ます。ブースト、後ろに落とすオイルのしみ、前へ撃つスパークです。オイルとスパークはカートを1秒間スピンさせます。順位に関係なく、どのカートもボックスから同じ確率でアイテムを得るので、最下位や首位を助けるアイテムはありません。",
+    "1〜8人が、ボットと、1台の端末で2人で、またはオンラインで、リングロード、フック、つづら折りの3つのコースを走ります。スタート順はランダムです。全員がゴールするか、優勝者から15秒たつとレースは終わります。"
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to go; let go and the kart drives straight on. The arrows or WASD steer too.",
-    "Drive over a box to get an item; a quick tap uses it, and so do a second finger, Space and Enter.",
-    "A boost speeds you up for a moment, oil drops behind you, and a spark flies straight ahead.",
-    "Keep to the road: the grass is slow.",
-    "A lap counts only all the way round. After three laps the first across the line wins."
+    "行きたい場所に指（またはマウス）を置いたままにします。離すとカートはまっすぐ走ります。矢印キーやWASDでも操縦できます。",
+    "ボックスの上を通るとアイテムが手に入ります。すばやいタップで使い、2本目の指、Space、Enterでも使えます。",
+    "ブーストは一瞬加速し、オイルは後ろに落ち、スパークはまっすぐ前へ飛びます。",
+    "コースから出ないように。芝生は遅くなります。",
+    "1周はぐるりと回ったときだけ数えられます。3周したあと、最初にゴールラインを越えた人の勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: hold where you want to go; tap to use your item (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to go, click to use your item.",
-    "Keyboard: the arrows or WASD to steer, Space or Enter to use your item. Two on one device: WASD and Space for one kart, the arrows and Enter for the other."
+    "スマホ・タブレット：行きたい場所を押さえたまま。タップ（または2本目の指）でアイテムを使います。1台で2人：それぞれ画面の自分側の半分を使います。",
+    "マウス：行きたい場所でボタンを押したまま、クリックでアイテムを使います。",
+    "キーボード：矢印キーかWASDで操縦し、SpaceかEnterでアイテム。1台で2人：片方のカートはWASDとSpace、もう片方は矢印キーとEnterです。"
   ],
   "tips": [
-    "Point a little ahead of the bend, not at it: the kart needs room to turn.",
-    "Take bends on the inside and you go round in less road.",
-    "Save a boost for a straight; in a bend it can push you onto the grass.",
-    "Drop oil just before a bend, where the kart behind can't go round it.",
-    "Fire a spark only with a kart straight ahead: it flies in a line."
+    "カーブそのものではなく、少し先を指しましょう。カートには曲がる余裕が必要です。",
+    "カーブはインを回れば、短い距離で回れます。",
+    "ブーストは直線のために取っておきましょう。カーブで使うと芝生へ押し出されます。",
+    "オイルはカーブの直前に落としましょう。後ろのカートがよけられません。",
+    "スパークはまっすぐ前にカートがいるときだけ撃ちましょう。一直線に飛びます。"
   ],
   "faq": [
     {
-      "question": "Is Kart Race free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "カートレースは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Do the items help whoever is behind?",
-      "answer": "No. Every kart has the same chances from a box whatever its place, so the race is won on the road."
+      "question": "アイテムは後ろの人を助けますか？",
+      "answer": "いいえ。順位に関係なく、どのカートもボックスから同じ確率でアイテムを得るので、レースはコースの上で決まります。"
     },
     {
-      "question": "Can I cut across the grass?",
-      "answer": "You can drive on it, but it's slow, and a lap counts only once you've been all the way round the track."
+      "question": "芝生を突っ切って近道できますか？",
+      "answer": "走ることはできますが遅く、1周はコースをぐるりと回ったときだけ数えられます。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the race goes on."
+      "question": "一時停止できますか？",
+      "answer": "ボットとの対戦や1台の端末なら、プレイヤーの一時停止ボタンでできます。オンラインではレースは続きます。"
     }
   ],
   "ui": {

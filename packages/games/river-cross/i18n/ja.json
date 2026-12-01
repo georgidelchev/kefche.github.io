@@ -3,54 +3,54 @@
   "tagline": "車の間を跳び、丸太に乗って向こう岸の入り江へ。",
   "description": "ブラウザで無料のリバークロス。車が行き交う道を跳び越え、流れる丸太で川を渡って向こう岸の入り江へ。ひとりでも、友達やボットと一緒でも。",
   "about": [
-    "River Cross is a road and a river between you and home. Hop lane by lane across the traffic, rest on the bank in the middle, then cross the river on the drifting logs: stand on a log and it carries you along; fall in the water, get caught by a car, or ride a log off the edge, and it costs a life.",
-    "On the far bank are five bays. Land in an empty one to fill it and start again from the near bank; landing anywhere else on that bank costs a life too. Fill all five to clear the level: the next one moves faster, with shorter logs and more cars. Clear three levels to win, or five or eight if you choose.",
-    "Play alone or with up to three more, sharing the lives (three, plus one for each extra player): with bots, two on one device, or online. Every bay anyone fills counts for all of you."
+    "リバークロスでは、あなたと家のあいだに道路と川があります。車の流れを1車線ずつ跳んで渡り、真ん中の岸でひと休みし、流れる丸太に乗って川を渡りましょう。丸太に乗れば一緒に運ばれます。水に落ちる、車にぶつかる、丸太に乗ったまま端から出ると、ライフが1つ減ります。",
+    "向こう岸には5つの入り江があります。空いた入り江に着くとそこが埋まり、手前の岸からやり直しです。向こう岸のそれ以外の場所に着いてもライフが1つ減ります。5つすべてを埋めるとレベルクリアで、次は速くなり、丸太が短くなり、車が増えます。3レベル（設定で5か8）クリアすれば勝ちです。",
+    "ひとりでも、最大3人と一緒に、ライフ（3つと、追加のプレイヤー1人につき1つ）を共有して遊べます。ボットと、1台の端末で2人で、またはオンラインで。誰が埋めた入り江も、全員の分として数えられます。"
   ],
   "howToPlay": [
-    "Tap to hop forward; swipe to hop left, right or back. Each press of an arrow key is a hop.",
-    "On the road, hop between the cars. In the river, hop from log to log: the water costs a life.",
-    "A log carries you along; don't ride it off the edge.",
-    "Land in an empty bay on the far bank to fill it, then start again from the near bank.",
-    "Fill all five bays to clear the level. Clear the last level to win."
+    "タップで前へ跳び、スワイプで左、右、後ろへ跳びます。矢印キーは1回押すごとに1回跳びます。",
+    "道路では車のあいだを跳び、川では丸太から丸太へ跳びます。水に落ちるとライフが減ります。",
+    "丸太は乗っていると運んでくれます。乗ったまま端から出ないように。",
+    "向こう岸の空いた入り江に着くと埋まり、手前の岸からまた始めます。",
+    "5つの入り江すべてを埋めるとレベルクリア。最後のレベルをクリアすれば勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: tap to hop forward, swipe to hop any way. Two on one device: each taps and swipes in the half of the screen on their side.",
-    "Mouse: click to hop forward, drag and let go to hop that way.",
-    "Keyboard: the arrows or WASD, a hop for each press. Two on one device: WASD for one hopper, the arrows for the other."
+    "スマホ・タブレット：タップで前へ、スワイプで好きな方向へ跳びます。1台で2人：それぞれ画面の自分側の半分でタップとスワイプをします。",
+    "マウス：クリックで前へ、ドラッグして離すとその方向へ跳びます。",
+    "キーボード：矢印キーかWASD、1回押すごとに1回。1台で2人：片方はWASD、もう片方は矢印キーです。"
   ],
   "tips": [
-    "Wait for a gap, then hop: one lane at a time.",
-    "On the river, watch where the log is taking you, not just where you are.",
-    "If a log is carrying you away from the bay you want, hop down to a log going the other way.",
-    "Rest on the middle bank before the river.",
-    "Together, aim for different bays."
+    "隙間を待ってから跳びましょう。1車線ずつ。",
+    "川では、今いる場所だけでなく、丸太がどこへ運んでいくかを見ましょう。",
+    "丸太が狙いの入り江から離れていくなら、逆向きに流れる丸太へ跳び移りましょう。",
+    "川の前に、真ん中の岸でひと休みしましょう。",
+    "みんなで遊ぶときは、別々の入り江を狙いましょう。"
   ],
   "faq": [
     {
-      "question": "Is River Cross free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "リバークロスは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Why did I lose a life on the far bank?",
-      "answer": "Only the five bays are safe there, and only while empty. Landing beside them, or in a bay already filled, costs a life."
+      "question": "向こう岸でライフが減ったのはなぜですか？",
+      "answer": "向こう岸で安全なのは5つの入り江だけで、それも空いているあいだだけです。入り江の横や、もう埋まった入り江に着くとライフが1つ減ります。"
     },
     {
-      "question": "Can friends play?",
-      "answer": "Yes, up to four together, sharing the lives and filling the bays for all. On one device two can play; online, open a room. Bots can join too."
+      "question": "友だちと遊べますか？",
+      "answer": "はい、最大4人で、ライフを共有して全員のために入り江を埋めます。1台の端末なら2人で、オンラインならルームを開きます。ボットも参加できます。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "一時停止できますか？",
+      "answer": "ひとりや1台の端末なら、プレイヤーの一時停止ボタンでできます。オンラインではゲームは続きます。"
     }
   ],
   "ui": {
-    "riverLabel": "リバークロス。レベル {level}/{levels}、残り {lives}、スコア {score}。",
-    "levelShown": "レベル {level}/{levels}",
-    "livesShown": "残り {lives}",
-    "levelSaid": "レベル {level}/{levels}。",
-    "livesSaid": "ミス。残り {lives}。",
-    "controlsHint": "タップで前へ、スワイプで好きな方向へジャンプ。キー:矢印かWASD、1回押すごとに1回。",
+    "riverLabel": "リバークロス。レベル{level}/{levels}、残り{lives}、スコア{score}。",
+    "levelShown": "レベル{level}/{levels}",
+    "livesShown": "残り{lives}",
+    "levelSaid": "レベル{level}/{levels}。",
+    "livesSaid": "ミス。残り{lives}。",
+    "controlsHint": "タップで前へ、スワイプで好きな方向へジャンプ。キー：矢印かWASD、1回押すごとに1回。",
     "levelsOption": "レベル数",
     "levels3": "3レベル",
     "levels5": "5レベル",

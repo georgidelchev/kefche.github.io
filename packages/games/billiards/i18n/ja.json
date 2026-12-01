@@ -3,45 +3,45 @@
   "tagline": "エイトボール：自分のグループを落として、最後に黒の8番。",
   "description": "ブラウザで無料のビリヤード。本物のボール物理と押し・引きのあるエイトボール。3段階のボット相手に、1台の端末で2人で、またはオンラインで遊べます。",
   "about": [
-    "Billiards is eight-ball pool on a full table in your browser. Aim the cue ball, choose the power and the spin, and shoot. Every ball on the table rolls, collides and bounces off the cushions as real ones do, so a good shot plans where the cue ball stops as well as which ball drops.",
-    "Break the rack, then claim a group: the first ball you pot after the break makes solids (1 to 7) or stripes (9 to 15) yours. Pot every ball of your group and then the black 8 to win. Keep shooting as long as you pot your own balls. Pot the cue ball, miss everything, or hit the other group first, and your opponent gets the cue ball in hand to place anywhere.",
-    "Play against bots of three strengths, pass one device between two, or play a friend online. Alone, practise clearing the whole table with the 8 last in as few shots as you can."
+    "ビリヤードは、ブラウザのフルサイズの台で遊ぶエイトボールです。手球の狙いを定め、強さと回転を選んで撃ちます。台の上のボールはすべて本物のように転がり、ぶつかり、クッションで跳ね返るので、よいショットはどのボールを落とすかだけでなく、手球がどこで止まるかまで考えます。",
+    "ブレイクしたら、グループを決めます。ブレイク後に最初に落としたボールで、ソリッド（1〜7）かストライプ（9〜15）が自分のものになります。自分のグループを全部落とし、最後に黒の8番を落とせば勝ちです。自分のボールを落とし続けるかぎり撃ち続けられます。手球を落とす、どれにも当てない、相手のグループに先に当てると、相手が手球を好きな場所に置けるフリーボールになります。",
+    "3段階の強さのボットと、1台の端末を2人で交代して、またはオンラインで友だちと遊べます。ひとりなら、8番を最後にしてできるだけ少ない打数で台を空にする練習ができます。"
   ],
   "howToPlay": [
-    "Aim by pointing at the table (or dragging on a touch screen). The dotted line shows where the cue ball meets the first ball and where that ball goes.",
-    "Set the power and the spin, then press Shoot. Follow makes the cue ball run on after a hit, draw brings it back.",
-    "After the break, your first potted ball decides your group: solids or stripes.",
-    "Pot all of your group, then the 8. Potting the 8 early, or with a foul, loses.",
-    "A foul gives the other player the cue ball in hand: tap the table to place it."
+    "台の上を指して（タッチ画面ではドラッグして）狙います。点線が、手球が最初のボールに当たる位置と、そのボールの行き先を示します。",
+    "強さと回転を決めて「撃つ」を押します。フォローは当たったあと手球を前へ進め、ドローは手前へ戻します。",
+    "ブレイク後に最初に落としたボールで、ソリッドかストライプかが決まります。",
+    "自分のグループを全部落としてから8番を。8番を早く落としたり、ファウルと一緒に落としたりすると負けです。",
+    "ファウルすると相手がフリーボールになります。台をタップして手球を置きます。"
   ],
   "controls": [
-    "Phones and tablets: drag on the table to aim; tap to place the cue ball when it's in hand. Use the sliders for power and spin.",
-    "Mouse: point to aim, click to place the cue ball in hand.",
-    "Keyboard: Tab to the Direction, Power and Spin sliders and use the arrow keys, then Tab to Shoot and press Enter or Space."
+    "スマホ・タブレット：台の上をドラッグして狙い、手球を置くときはタップします。強さと回転はスライダーで決めます。",
+    "マウス：ポインターで狙い、フリーボールの手球はクリックで置きます。",
+    "キーボード：Tabで方向、強さ、回転のスライダーへ移り、矢印キーで調整し、Tabで「撃つ」へ移ってEnterかSpaceを押します。"
   ],
   "tips": [
-    "Aim at the ghost ball: the cue ball has to touch the object ball on the side away from the pocket.",
-    "Thin cuts need more power and send the cue ball off fast; play them gently near a pocket.",
-    "Use draw to stop the cue ball from following an object ball into the pocket.",
-    "With the cue ball in hand, place it for an easy straight shot rather than a hard long one.",
-    "Leave the 8 near a pocket for when your group is cleared."
+    "ゴーストボールを狙いましょう。手球は、的球のポケットと反対側に当たる必要があります。",
+    "薄いカットは強さが必要で、手球が速く飛んでいきます。ポケットの近くではやさしく。",
+    "ドローを使えば、手球が的球を追ってポケットに入るのを防げます。",
+    "フリーボールでは、難しい長いショットより、簡単なまっすぐのショットになる位置に置きましょう。",
+    "グループを片づけたときのために、8番はポケットの近くに残しておきましょう。"
   ],
   "faq": [
     {
-      "question": "Is Billiards free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ビリヤードは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "What happens if the 8 goes down on the break?",
-      "answer": "It goes back on its spot and play goes on. Potting it any other time before your group is cleared loses the game."
+      "question": "ブレイクで8番が落ちたらどうなりますか？",
+      "answer": "元の位置に戻され、プレイは続きます。自分のグループを片づける前にそれ以外のときに落とすと、負けになります。"
     },
     {
-      "question": "What is a foul?",
-      "answer": "Potting the cue ball, hitting no ball at all, or hitting the other player's group (or the 8 too early) first. After a foul, the other player places the cue ball anywhere."
+      "question": "ファウルとは何ですか？",
+      "answer": "手球を落とすこと、どのボールにも当てないこと、相手のグループ（または早すぎる8番）に先に当てることです。ファウルのあと、相手は手球を好きな場所に置けます。"
     },
     {
-      "question": "Can I practise alone?",
-      "answer": "Yes. Choose one player and clear the table, with the 8 last. Your score is the number of shots you took."
+      "question": "ひとりで練習できますか？",
+      "answer": "はい。プレイヤーを1人にして、8番を最後に台を空にします。スコアは使った打数です。"
     }
   ],
   "ui": {
@@ -50,24 +50,24 @@
     "open": "オープンテーブル",
     "practice": "練習",
     "toShoot": "{name}のショット",
-    "inHand": "{name}: フリーボール。台をタップして手球を置きます。",
-    "tableLabel": "ビリヤード台。残りのボール: {left}。",
+    "inHand": "{name}：フリーボール。台をタップして手球を置きます。",
+    "tableLabel": "ビリヤード台。残りのボール：{left}。",
     "direction": "方向",
     "power": "強さ",
     "spin": "回転",
     "spinNone": "なし",
-    "spinFollow": "押し {n}",
-    "spinDraw": "引き {n}",
+    "spinFollow": "押し{n}",
+    "spinDraw": "引き{n}",
     "shoot": "撃つ",
-    "undo": "取り消す",
+    "undo": "元に戻す",
     "cantPlace": "手球はそこに置けません。",
-    "potted": "{name}: {balls}が落ちた。",
-    "nothing": "{name}: 何も落ちなかった。",
-    "foulScratch": "ファウル: 手球が落ちた。",
-    "foulMissed": "ファウル: どのボールにも当たらなかった。",
-    "foulWrong": "ファウル: 違うボールに先に当たった。",
+    "potted": "{name}：{balls}が落ちました。",
+    "nothing": "{name}：何も落ちませんでした。",
+    "foulScratch": "ファウル：手球が落ちました。",
+    "foulMissed": "ファウル：どのボールにも当たりませんでした。",
+    "foulWrong": "ファウル：違うボールに先に当たりました。",
     "yourTurn": "{name}のショット。",
-    "wins": "勝者: {name}！",
+    "wins": "勝者：{name}！",
     "clearedIn": "{shots}ショットで台をクリア！",
     "gameOver": "ゲーム終了"
   },

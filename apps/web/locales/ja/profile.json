@@ -1,7 +1,7 @@
 {
-  "description": "{nickname} は無料のブラウザゲームポータル kefche で遊んでいます。",
+  "description": "{nickname}は無料のブラウザゲームポータルkefcheで遊んでいます。",
   "level": "レベル",
-  "xpToNext": "レベル{next}まで {into} / {span} XP",
+  "xpToNext": "レベル{next}まで{into} / {span} XP",
   "joined": "登録",
   "country": "国・地域",
   "opening": "プロフィールを開いています…",
@@ -61,7 +61,7 @@
     "gold": "ゴールド"
   },
   "historyUnavailable": "対局履歴を今は読み込めませんでした。",
-  "versus": "対 {name}",
+  "versus": "対{name}",
   "deletedPlayer": "削除されたプレイヤー",
   "outcome": {
     "win": "勝ち",
@@ -69,8 +69,8 @@
     "draw": "引き分け"
   },
   "game": {
-    "title": "{a} 対 {b}",
-    "description": "kefche で終了した{game}の対局：プレイヤー、結果、指し手。",
+    "title": "{a}対{b}",
+    "description": "kefcheで終了した{game}の対局：プレイヤー、結果、指し手。",
     "played": "{date}に対局",
     "player": "プレイヤー{n}",
     "rating": "レーティング：{before} → {after}（{change}）",

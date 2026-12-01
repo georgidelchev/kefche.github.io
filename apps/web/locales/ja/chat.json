@@ -9,13 +9,13 @@
   "failed": "チャットを読み込めませんでした。",
   "retry": "再試行",
   "earlier": "以前のメッセージを表示",
-  "slowMode": "スローモード：{seconds} 秒に 1 件まで。",
+  "slowMode": "スローモード：{seconds}秒に1件まで。",
   "errors": {
     "tooFast": "送信が速すぎます。少し待ってください。",
-    "tooLong": "メッセージは 500 文字までです。",
-    "tooNewUntil": "新しいアカウントは {until} からチャットに書き込めます。",
-    "slowUntil": "スローモード：{until} に再び書き込めます。",
-    "mutedUntil": "{until} までチャットできません。",
+    "tooLong": "メッセージは500文字までです。",
+    "tooNewUntil": "新しいアカウントは{until}からチャットに書き込めます。",
+    "slowUntil": "スローモード：{until}に再び書き込めます。",
+    "mutedUntil": "{until}までチャットできません。",
     "muted": "チャットできません。",
     "failed": "メッセージを送信できませんでした。もう一度お試しください。"
   },
@@ -30,10 +30,10 @@
     "close": "閉じる",
     "muted": "{name}さんをミュートしました。",
     "durations": {
-      "m10": "10 分",
-      "h1": "1 時間",
-      "h24": "24 時間",
-      "d7": "7 日"
+      "m10": "10分",
+      "h1": "1時間",
+      "h24": "24時間",
+      "d7": "7日"
     }
   },
   "tools": {
@@ -42,13 +42,13 @@
     "emojiEmpty": "絵文字が見つかりません",
     "loading": "読み込み中…",
     "gif": "GIF",
-    "gifSearch": "GIF を検索",
-    "gifEmpty": "GIF が見つかりません",
-    "gifFailed": "現在 GIF は利用できません。",
-    "gifBusy": "GIF が混み合っています。数分後にもう一度お試しください。",
-    "gifMore": "GIF をもっと見る",
+    "gifSearch": "GIFを検索",
+    "gifEmpty": "GIFが見つかりません",
+    "gifFailed": "現在GIFは利用できません。",
+    "gifBusy": "GIFが混み合っています。数分後にもう一度お試しください。",
+    "gifMore": "GIFをもっと見る",
     "gifAlt": "GIF",
-    "gifInvalid": "この GIF は送信できません。別の GIF を選んでください。",
+    "gifInvalid": "このGIFは送信できません。別のGIFを選んでください。",
     "gifPowered": "Powered by GIPHY"
   }
 }

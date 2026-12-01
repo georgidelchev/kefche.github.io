@@ -3,50 +3,50 @@
   "tagline": "ハートとスペードのクイーンを避けよう。シュート・ザ・ムーンも。",
   "description": "ブラウザで無料のハーツ。3枚を渡し、ハートとスペードのクイーンを避けるか、全部取ってシュート・ザ・ムーン。ボット、1台で、またはオンラインで。",
   "about": [
-    "Hearts is a classic card game for four players in which you want to take as few points as possible. Each player gets 13 cards. Before each hand, everyone passes three cards: to the left, then to the right, then across the table, and every fourth hand nobody passes.",
-    "The player holding the two of clubs leads the first trick. Everyone must follow suit if they can; otherwise they may play any card. The highest card of the suit led wins the trick and leads the next. Every heart you take is worth one point and the queen of spades is worth thirteen. Hearts can't be led until someone has played one, and nobody may throw points on the very first trick.",
-    "If you take every heart and the queen of spades, you shoot the moon: you score nothing and everyone else gets 26. The game ends when someone reaches 100 points (or 50 for a quicker game), and the lowest score wins. Play against bots on three levels, with friends on one device, or online, where the cards are dealt on our server so nobody can see anyone else's hand."
+    "ハーツは4人で遊ぶおなじみのトランプゲームで、取る点数をできるだけ少なくするのが目的です。各プレイヤーに13枚配られます。毎回のハンドの前に、全員が3枚ずつ渡します。左、右、向かいの順で、4回に1回は交換なしです。",
+    "クラブの2を持っている人が最初のトリックをリードします。出されたスートを持っていれば必ず出し、なければ何を出してもかまいません。リードされたスートのいちばん強いカードがトリックを取り、次のトリックをリードします。取ったハートは1枚1点、スペードのクイーンは13点です。誰かがハートを出すまでハートはリードできず、最初のトリックでは誰も点数のカードを捨てられません。",
+    "ハートすべてとスペードのクイーンを取ると、シュート・ザ・ムーンです。自分は0点で、ほかの全員に26点が入ります。誰かが100点（短いゲームなら50点）に達するとゲーム終了で、点数がいちばん低い人の勝ちです。3段階のボットと、1台の端末で友だちと、またはオンラインで遊べます。オンラインではカードはサーバーで配られるので、誰もほかの人の手札を見られません。"
   ],
   "howToPlay": [
-    "Choose a game to 100 or 50, then Play vs bots or Play on this device.",
-    "Choose three cards to pass, then tap Pass. The direction changes every hand: left, right, across, then no pass.",
-    "The two of clubs leads the first trick. Follow suit if you can; if you can't, play any card.",
-    "The highest card of the suit led takes the trick. Each heart is 1 point and the queen of spades is 13.",
-    "Hearts can't be led until one has been played, and no points may be played on the first trick if you have another choice.",
-    "Take all 26 points to shoot the moon: everyone else scores 26 instead. When someone reaches the target, the lowest score wins."
+    "100点か50点のゲームを選び、「ボットと対戦」か「この端末で対戦」を選びます。",
+    "渡す3枚を選んで「渡す」をタップします。向きは毎回変わります。左、右、向かい、そして交換なし。",
+    "クラブの2が最初のトリックをリードします。同じスートを持っていれば出し、なければどのカードでも出せます。",
+    "リードされたスートのいちばん強いカードがトリックを取ります。ハートは1枚1点、スペードのクイーンは13点です。",
+    "ハートが出るまでハートはリードできず、ほかに選択肢があるなら最初のトリックで点数のカードは出せません。",
+    "26点すべてを取ればシュート・ザ・ムーンで、ほかの全員が26点になります。誰かが目標点に達したら、点数がいちばん低い人の勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. When passing, tap three cards, then Pass.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter. Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "スマホ・タブレット：カードをタップして持ち上げ、もう一度タップするか上へドラッグして出します。渡すときは3枚タップしてから「渡す」を押します。",
+    "マウス：カードをクリックして出します。",
+    "キーボード：矢印キーで手札を移動してEnter。Tabでボタンへ移れます。",
+    "1台の端末では、手番のあいだ画面があなたの手札を隠します。端末を渡すと、次のプレイヤーがタップして自分の手札を見ます。"
   ],
   "tips": [
-    "Pass the queen of spades, or the ace and king of spades that might be forced to take her.",
-    "Empty a short suit when passing: being void lets you throw away hearts and the queen later.",
-    "Play your highest card under the one winning the trick to get rid of it safely.",
-    "Watch for a player taking every heart: one point given to someone else stops a moon."
+    "スペードのクイーンや、クイーンを取らされそうなスペードのA・Kを渡してしまいましょう。",
+    "渡すときに短いスートを空にしましょう。そのスートがなくなれば、あとでハートやクイーンを捨てられます。",
+    "トリックを取っているカードより下の、いちばん強いカードを出して、安全に処分しましょう。",
+    "ハートを全部取っている人に注意しましょう。誰かに1点渡すだけで、ムーンを止められます。"
   ],
   "faq": [
     {
-      "question": "Is Hearts free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ハーツは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "What is shooting the moon?",
-      "answer": "Taking every heart and the queen of spades in one hand. Instead of 26 points for you, everyone else gets 26."
+      "question": "シュート・ザ・ムーンとは何ですか？",
+      "answer": "1回のハンドでハートすべてとスペードのクイーンを取ることです。自分が26点を取る代わりに、ほかの全員に26点が入ります。"
     },
     {
-      "question": "Why can't I lead a heart?",
-      "answer": "Hearts can't be led until a heart has been played on an earlier trick, unless you hold nothing but hearts."
+      "question": "ハートをリードできないのはなぜですか？",
+      "answer": "それより前のトリックでハートが出されるまで、ハートはリードできません。手札がハートだけのときは別です。"
     },
     {
-      "question": "Who wins?",
-      "answer": "When anyone reaches the target score (100, or 50), the game ends and the player with the lowest score wins."
+      "question": "誰が勝ちますか？",
+      "answer": "誰かが目標点（100点か50点）に達するとゲームが終わり、点数がいちばん低い人の勝ちです。"
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand, and the cards passed to you only to you."
+      "question": "オンラインでほかの人に手札を見られますか？",
+      "answer": "いいえ。オンラインではカードはサーバーで配られ、各プレイヤーには自分の手札だけが送られ、あなたに渡されたカードもあなたにだけ送られます。"
     }
   ],
   "ui": {

@@ -1,58 +1,58 @@
 {
   "name": "計算スプリント",
   "tagline": "60秒の暗算勝負。何問正解できる？",
-  "description": "計算スプリントを無料でプレイ：かんたん・ふつう・むずかしいから選んで1分間の暗算。レベルごとに自己ベストを更新、オンラインで競争も。",
+  "description": "計算スプリントを無料でプレイ：やさしい・ふつう・むずかしいから選んで1分間の暗算。レベルごとに自己ベストを更新、オンラインで競争も。",
   "about": [
-    "Math Sprint is sixty seconds of mental arithmetic. A problem appears, you type the answer, and the next one comes straight away. Every right answer is a point; a wrong one scores nothing and shows you the right answer, so you can keep going without losing your rhythm.",
-    "There are three levels. Easy is adding and taking away up to twenty, good for warming up or for younger players. Medium goes up to a hundred and adds the times tables to twelve. Hard mixes two-digit multiplication, exact division and three-digit sums. Each level has its own best score and leaderboard.",
-    "No answer is ever negative or a fraction, so you only ever type a whole number. Race friends online on the same level and you'll all get the very same problems at the same moment."
+    "計算スプリントは60秒の暗算勝負です。問題が出たら答えを入力し、すぐに次の問題が来ます。正解は1点、不正解は0点で正しい答えが表示されるので、リズムを崩さずに続けられます。",
+    "レベルは3つあります。やさしいは20までのたし算とひき算で、ウォーミングアップや小さな子どもにぴったり。ふつうは100までで、12の段までのかけ算も入ります。むずかしいは2けたのかけ算、割り切れるわり算、3けたのたし算が混ざります。レベルごとにベストスコアとランキングがあります。",
+    "答えが負の数や分数になることはないので、入力するのはいつも整数です。オンラインで友だちと同じレベルでレースすれば、全員が同じ瞬間にまったく同じ問題を受け取ります。"
   ],
   "howToPlay": [
-    "Choose a level. After a 3, 2, 1 countdown the first problem appears and the minute starts.",
-    "Type the answer and press OK (or Enter).",
-    "The next problem shows at once, with a note saying whether the last one was right.",
-    "A right answer is a point. A wrong one scores nothing; just carry on.",
-    "When the minute is up you see your right and wrong answers."
+    "レベルを選びます。3、2、1のカウントダウンのあと最初の問題が出て、1分間が始まります。",
+    "答えを入力して「OK」（またはEnter）を押します。",
+    "すぐに次の問題が表示され、前の問題が正解だったかも示されます。",
+    "正解は1点。不正解は0点ですが、そのまま続けましょう。",
+    "1分たつと、正解と不正解の数が表示されます。"
   ],
   "controls": [
-    "Phones and tablets: tap the number keys, then OK.",
-    "Mouse: click the number keys, then OK.",
-    "Keyboard: type the digits, Backspace to correct, Enter to answer.",
-    "Pause or start again from the bar above the game. Pausing starts the minute over."
+    "スマホ・タブレット：数字キーをタップし、「OK」を押します。",
+    "マウス：数字キーをクリックし、「OK」を押します。",
+    "キーボード：数字を入力し、Backspaceで直し、Enterで答えます。",
+    "ゲーム上部のバーから一時停止またはやり直しができます。一時停止すると1分間がやり直しになります。"
   ],
   "tips": [
-    "Break big sums into parts: 47 + 38 is 47 + 30 + 8.",
-    "For times tables, know the squares (7 × 7, 8 × 8) and work from them.",
-    "Division is multiplication backwards: 96 ÷ 8 asks what times 8 makes 96.",
-    "Don't stop after a wrong answer: there's no penalty, only a lost point.",
-    "On a computer, typing with the number keys is much faster than clicking."
+    "大きなたし算は分けて考えましょう。47 + 38は47 + 30 + 8です。",
+    "九九は平方数（7 × 7、8 × 8）を覚えておき、そこから求めましょう。",
+    "わり算はかけ算の逆です。96 ÷ 8は、8に何をかけると96になるかを聞いています。",
+    "不正解のあとも止まらないこと。罰はなく、1点を逃すだけです。",
+    "パソコンでは、クリックするより数字キーで入力するほうがずっと速いです。"
   ],
   "faq": [
     {
-      "question": "Is Math Sprint free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "計算スプリントは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "What is a good score?",
-      "answer": "On easy, 30 or more in a minute is quick. On medium, 25; on hard, 15 is a strong score."
+      "question": "よいスコアはどれくらいですか？",
+      "answer": "やさしいで1分30問以上なら速いです。ふつうなら25問、むずかしいなら15問で立派なスコアです。"
     },
     {
-      "question": "Are there negative numbers or fractions?",
-      "answer": "No. Every answer is a whole number of zero or more, and divisions always come out exactly."
+      "question": "負の数や分数は出ますか？",
+      "answer": "いいえ。答えはどれも0以上の整数で、わり算は必ず割り切れます。"
     },
     {
-      "question": "Is there a penalty for a wrong answer?",
-      "answer": "No penalty: a wrong answer just doesn't score, and you see the right answer under the next problem."
+      "question": "不正解に罰はありますか？",
+      "answer": "罰はありません。不正解は得点にならないだけで、正しい答えが次の問題の下に表示されます。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room plays the same level and gets the same problems. The most right answers in the minute wins."
+      "question": "レースはどうなっていますか？",
+      "answer": "ルームの全員が同じレベルで同じ問題を受け取ります。1分間で正解がいちばん多い人の勝ちです。"
     }
   ],
   "ui": {
     "chooseLevel": "レベルを選ぶ",
     "level": "レベル",
-    "levelEasy": "かんたん",
+    "levelEasy": "やさしい",
     "levelEasyDetail": "20までのたし算・ひき算",
     "levelMedium": "ふつう",
     "levelMediumDetail": "100まで、そして九九",
@@ -84,7 +84,7 @@
     }
   },
   "leaderboards": {
-    "best-easy": "最多正解 · かんたん",
+    "best-easy": "最多正解 · やさしい",
     "best-medium": "最多正解 · ふつう",
     "best-hard": "最多正解 · むずかしい"
   }

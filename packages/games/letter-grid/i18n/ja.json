@@ -3,50 +3,50 @@
   "tagline": "時間切れまでに、となり合う文字をつないで単語を作ろう。",
   "description": "レターグリッドを無料でプレイ：4×4か5×5の文字の表で、となり合う文字をつないで3分間で単語を探そう。英語かブルガリア語で。",
   "about": [
-    "Letter Grid gives you a square of letters and three minutes. Find words by joining letters that touch: across, up and down, or diagonally, using each square at most once in a word. Every word needs three letters or more and has to be in the game's dictionary.",
-    "Longer words are worth more: three or four letters score one point, five letters two, six letters three, seven letters five, and eight or more eleven. A 5 × 5 grid holds far more words than a 4 × 4, and every grid is checked before you see it to make sure there's plenty to find.",
-    "When the time is up you see your score and the words you could have found. Play in English or Bulgarian, keep your best for each size on this device, or race friends online on the very same grid."
+    "レターグリッドでは、文字が並んだ正方形と3分間が与えられます。隣り合う文字をつないで単語を見つけましょう。横、縦、斜めにつなげられ、1つの単語で各マスは1回までしか使えません。単語は3文字以上で、ゲームの辞書にあるものでなければなりません。",
+    "長い単語ほど高得点です。3文字か4文字は1点、5文字は2点、6文字は3点、7文字は5点、8文字以上は11点。5×5の表には4×4よりずっと多くの単語があり、どの表も表示する前に、見つける単語が十分あるか確かめてあります。",
+    "時間切れになると、スコアと、見つけられたはずの単語が表示されます。英語かブルガリア語で遊び、サイズごとのベストはこの端末に残しましょう。オンラインで友だちとまったく同じ表でレースもできます。"
   ],
   "howToPlay": [
-    "Choose a size. The grid appears and three minutes begin.",
-    "Build a word from touching letters: tap them one after another, drag through them, or type it.",
-    "Press Enter to send it. A word counts if it's in the dictionary, has three letters or more, and you haven't found it already.",
-    "Longer words score more, up to eleven points for eight letters or more.",
-    "When time runs out you see your points and words you missed."
+    "サイズを選ぶと、表が現れて3分間が始まります。",
+    "隣り合う文字で単語を作ります。順にタップするか、なぞるか、入力します。",
+    "Enterで送ります。辞書にあり、3文字以上で、まだ見つけていない単語なら数えられます。",
+    "長い単語ほど高得点で、8文字以上なら最大11点です。",
+    "時間切れになると、得点と見逃した単語が表示されます。"
   ],
   "controls": [
-    "Phones and tablets: tap touching letters one after another, or drag through them; lifting your finger sends the word.",
-    "Mouse: click or drag through the letters.",
-    "Keyboard: type the word (its path lights up), Backspace to take a letter back, Enter to send it.",
-    "Tap the last letter again to send a tapped word. Pause from the bar above; paused time doesn't count."
+    "スマホ・タブレット：隣り合う文字を順にタップするか、なぞります。指を離すと単語が送られます。",
+    "マウス：文字をクリックするか、ドラッグでなぞります。",
+    "キーボード：単語を入力し（たどる道が光ります）、Backspaceで1文字戻し、Enterで送ります。",
+    "タップで作った単語は、最後の文字をもう一度タップすると送れます。上のバーから一時停止でき、止めているあいだの時間は数えません。"
   ],
   "tips": [
-    "Look for common pieces first: TH, ING, ER and ED appear in many words.",
-    "Plurals count: if you find a word, try adding S.",
-    "Long words are worth much more, so look for them once the short ones dry up.",
-    "Work around the grid one letter at a time, seeing what words start there.",
-    "The 5 × 5 grid rewards patience: there are often more than two hundred words in it."
+    "まずよくある組み合わせを探しましょう。英語ならTH、ING、ER、EDは多くの単語に出てきます。",
+    "複数形も数えられます。単語を見つけたら、Sを足してみましょう。",
+    "長い単語はずっと高得点なので、短い単語が尽きてきたら探しましょう。",
+    "表を1文字ずつめぐり、そこから始まる単語を考えましょう。",
+    "5×5の表は根気が報われます。200を超える単語が入っていることもよくあります。"
   ],
   "faq": [
     {
-      "question": "Is Letter Grid free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "レターグリッドは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Can I use a letter twice in one word?",
-      "answer": "Only if it appears twice in the grid: each square can be used once in a word."
+      "question": "1つの単語で同じ文字を2回使えますか？",
+      "answer": "表にその文字が2つある場合だけです。1つの単語で各マスは1回しか使えません。"
     },
     {
-      "question": "Do diagonal letters count as touching?",
-      "answer": "Yes. Every square touches up to eight others: across, up and down, and diagonally."
+      "question": "斜めの文字も隣り合っていると数えますか？",
+      "answer": "はい。各マスは横、縦、斜めの最大8つのマスと隣り合っています。"
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "question": "どの言語で遊べますか？",
+      "answer": "今は英語とブルガリア語です。ほかの言語は辞書とともに追加されます。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid at the same moment. The most points after three minutes wins."
+      "question": "レースはどうなっていますか？",
+      "answer": "ルームの全員が同じ瞬間に同じ表を受け取ります。3分後に得点がいちばん高い人の勝ちです。"
     }
   ],
   "ui": {

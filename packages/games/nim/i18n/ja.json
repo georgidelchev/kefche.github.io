@@ -3,56 +3,56 @@
   "tagline": "1つの山から棒を取り、最後の1本を取ろう。",
   "description": "ブラウザで無料のニム：2〜5人で山から棒を取り合います。ミゼールのルールも選べます。ボット、1台で複数人、オンライン対戦。",
   "about": [
-    "Nim is one of the oldest strategy games: a few piles of sticks, and players taking turns to remove as many sticks as they like from one pile. In the usual game, whoever takes the last stick wins. It was the first game ever completely solved by mathematics, in 1901, which makes it a favourite puzzle for anyone who likes to find the trick.",
-    "You can start from the classic piles of 1, 3, 5 and 7 sticks, or from a random set of three to five piles. In misère Nim the rule is turned round: whoever is left with the last stick loses. With two players there is a perfect strategy to find; with three or more, alliances and timing come into it, since you can't control everyone else's moves.",
-    "Games take a minute or two, so it's easy to play several in a row. Here two to five players can play, against bots on three levels, with friends on one device, or online."
+    "ニムはもっとも古い戦略ゲームのひとつです。棒の山がいくつかあり、プレイヤーは交互に1つの山から好きな本数の棒を取ります。ふつうのルールでは、最後の1本を取った人の勝ちです。1901年に数学で完全に解かれた最初のゲームで、仕掛けを見つけるのが好きな人に人気のパズルです。",
+    "1、3、5、7本のおなじみの山から始めるか、3〜5個のランダムな山から始められます。ミゼールでは逆に、最後の1本を取らされた人の負けです。2人なら見つけるべき必勝法があり、3人以上ではほかの人の手を操れないので、協力やタイミングも関わってきます。",
+    "1ゲームは1〜2分なので、何回も続けて遊びやすいゲームです。ここでは2〜5人で、3段階のボットと、1台の端末で友だちと、またはオンラインで遊べます。"
   ],
   "howToPlay": [
-    "Choose the piles and whether the last stick wins or loses, then pick the players and start.",
-    "On your turn, take one or more sticks from a single pile. You can take a whole pile.",
-    "Turns go round the players in order.",
-    "Normal play: the player who takes the last stick wins.",
-    "Misère: the player who takes the last stick loses, and everyone else wins."
+    "山と、最後の1本が勝ちか負けかを選び、プレイヤーを決めてスタートします。",
+    "自分の番に、1つの山から1本以上の棒を取ります。山をまるごと取ってもかまいません。",
+    "手番はプレイヤーのあいだを順番に回ります。",
+    "ふつうのルール：最後の1本を取った人の勝ちです。",
+    "ミゼール：最後の1本を取った人の負けで、ほかの全員の勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: tap a stick to take it and every stick after it in that row.",
-    "Mouse: point at a stick to see which sticks you'd take, then click.",
-    "Keyboard: move between sticks with the arrow keys; the sticks you'd take light up. Press Enter or Space to take them.",
-    "Against bots, Undo takes back your last move and the bots' replies."
+    "スマホ・タブレット：棒をタップすると、その棒とその列でそれより後ろの棒がすべて取られます。",
+    "マウス：棒を指すと取られる棒が表示され、クリックで取ります。",
+    "キーボード：矢印キーで棒を移動すると、取られる棒が光ります。EnterかSpaceで取ります。",
+    "ボット戦では、「元に戻す」で直前の1手とボットの応手を戻せます。"
   ],
   "tips": [
-    "Write each pile size in binary and add the columns without carrying (the nim-sum). Leave your opponent a nim-sum of zero and you can't lose a two-player game.",
-    "From the classic 1, 3, 5, 7, the nim-sum is already zero: the first player is the one under pressure.",
-    "In misère, play exactly as in normal Nim until only piles of one are left (or one bigger pile), then leave an odd number of single sticks.",
-    "With three or more players, perfect play isn't possible alone. Watch who would win if nobody stops them.",
-    "Two equal piles are a mirror: whatever your opponent takes from one, take the same from the other."
+    "各山の本数を2進数で書き、繰り上がりなしで列ごとに足しましょう（ニム和）。相手にニム和0を残せば、2人のゲームでは負けません。",
+    "おなじみの1、3、5、7はもともとニム和が0です。追い込まれているのは先手のほうです。",
+    "ミゼールでは、1本だけの山（と大きな山1つ）しか残らなくなるまでふつうのニムと同じに打ち、そのあと1本の山を奇数個残しましょう。",
+    "3人以上では、ひとりで完璧に打つことはできません。誰も止めなければ誰が勝つかを見ておきましょう。",
+    "同じ本数の2つの山は鏡です。相手が片方から取ったら、もう片方から同じだけ取りましょう。"
   ],
   "faq": [
     {
-      "question": "Is Nim free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ニムは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "What is misère?",
-      "answer": "A version where taking the last stick loses instead of wins. It changes the endgame, not the rest of the strategy."
+      "question": "ミゼールとは何ですか？",
+      "answer": "最後の1本を取ると勝ちではなく負けになるルールです。変わるのは終盤で、ほかの戦略は同じです。"
     },
     {
-      "question": "Is there a way to always win?",
-      "answer": "With two players, yes, if the position allows it: leave your opponent piles whose nim-sum is zero. The hard bot plays this way."
+      "question": "必ず勝つ方法はありますか？",
+      "answer": "2人なら、局面が許せばあります。相手にニム和が0になる山を残すことです。むずかしいボットはこの打ち方をします。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy plays at random but takes an obvious win. With two players, medium usually plays perfectly and hard always does. With more players, they search the possible moves."
+      "question": "ボットはどれくらい強いですか？",
+      "answer": "やさしいはランダムに打ちますが、はっきりした勝ちは取ります。2人のとき、ふつうはたいてい完璧に、むずかしいは常に完璧に打ちます。人数が多いと、ありうる手を探索します。"
     }
   ],
   "ui": {
     "boardLabel": "ニムの山",
-    "pileLabel": "山 {pile}、{count} 本",
-    "stickLabel": "山 {pile}：{count} 本取る",
-    "took": "{name} が山 {pile} から {count} 本取りました。残り {left} 本。",
+    "pileLabel": "山{pile}、{count}本",
+    "stickLabel": "山{pile}：{count}本取る",
+    "took": "{name}が山{pile}から{count}本取りました。残り{left}本。",
     "ruleNormal": "最後の1本を取った人の勝ち。",
     "ruleMisere": "最後の1本を取った人の負け。",
-    "undo": "待った",
+    "undo": "元に戻す",
     "piles": "山",
     "pilesClassic": "1・3・5・7",
     "pilesRandom": "ランダム",

@@ -1,52 +1,52 @@
 {
-  "name": "神経衰弱 対戦",
+  "name": "対戦神経衰弱",
   "tagline": "順番にカードをめくろう。ペアを当てたらもう一度。",
-  "description": "ブラウザで無料の神経衰弱 対戦。2〜6人で順番に、友だち、ボット、オンラインと。カードは12、20、30枚。",
+  "description": "ブラウザで無料の対戦神経衰弱。2〜6人で順番に、友だち、ボット、オンラインと。カードは12、20、30枚。",
   "about": [
-    "Memory Pairs is the card game of pairs, played taking turns: Memory Match's cards for 2 to 6 players, with friends, bots, or online. The cards lie face down in pairs; turn two over, and if they match, they're yours and you go again.",
-    "A miss shows both cards for a moment and passes the turn, so everyone gets a look: the game is remembering where each symbol was. When the table is clear, the most pairs win; a tie is shared.",
-    "Choose 12, 20 or 30 cards. Online, the layout is kept on our server and each card is turned as it's chosen, so nobody can peek at the face-down cards. For a race against the clock, play Memory Match."
+    "対戦神経衰弱は、交代でめくるペア探しのカードゲームです。神経衰弱のカードを使い、2〜6人で、友だち、ボット、またはオンラインで遊べます。カードはペアで裏向きに並べられ、2枚めくって同じならあなたのものになり、もう一度めくれます。",
+    "外すと2枚とも少し見えてから番が移るので、全員が1回ずつ見られます。それぞれの絵柄がどこにあったかを覚えておくゲームです。場が空になったとき、ペアがいちばん多い人の勝ち。同点なら勝ちを分け合います。",
+    "カードは12枚、20枚、30枚から選べます。オンラインでは並びはサーバーに保管され、カードは選ばれたときにだけめくられるので、裏向きのカードは誰ものぞけません。時計と競うレースなら、神経衰弱を遊びましょう。"
   ],
   "howToPlay": [
-    "Choose 12, 20 or 30 cards, then Play vs bots, Play on this device, or create a room.",
-    "On your turn, tap a face-down card, then a second one.",
-    "A pair stays face up and scores, and you go again.",
-    "A miss shows both cards for a moment, then turns them back; the next player goes.",
-    "When every pair is found, the most pairs win."
+    "12枚、20枚、30枚を選び、「ボットと対戦」「この端末で対戦」を選ぶか、ルームを作ります。",
+    "自分の番に、裏向きのカードを1枚、さらにもう1枚タップします。",
+    "ペアは表のまま残って得点になり、もう一度めくれます。",
+    "外すと2枚とも少し見えてから裏に戻り、次の人の番になります。",
+    "すべてのペアが見つかったら、ペアがいちばん多い人の勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: tap a card to turn it.",
-    "Mouse: click a card.",
-    "Keyboard: Tab or the arrow keys move between cards; Enter or Space turns one."
+    "スマホ・タブレット：カードをタップしてめくります。",
+    "マウス：カードをクリックします。",
+    "キーボード：Tabか矢印キーでカードを移動し、EnterかSpaceでめくります。"
   ],
   "tips": [
-    "Watch the other players' turns: every card they turn is a free look for you.",
-    "Turn a card you've never seen first; if it matches one you remember, you know where to go.",
-    "Late in the game, a known pair is worth more than a guess.",
-    "Bots forget too: easy ones a lot, hard ones hardly at all."
+    "ほかの人の番も見ましょう。めくられたカードは、あなたにとって無料の手がかりです。",
+    "まだ見たことのないカードを先にめくりましょう。覚えているカードと同じなら、どこへ行けばいいかわかります。",
+    "終盤は、わかっているペアのほうが当てずっぽうより価値があります。",
+    "ボットも忘れます。やさしいボットはよく、むずかしいボットはほとんど忘れません。"
   ],
   "faq": [
     {
-      "question": "Is Memory Pairs free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "対戦神経衰弱は無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "How is it different from Memory Match?",
-      "answer": "Memory Match is a race against the clock, alone or against others on the same layout. Memory Pairs is taking turns at one table, and the most pairs win."
+      "question": "神経衰弱とはどう違いますか？",
+      "answer": "神経衰弱は、ひとりで、または同じ並びでほかの人と時計を競うレースです。対戦神経衰弱は1つの場で交代しながら遊び、ペアがいちばん多い人の勝ちです。"
     },
     {
-      "question": "Can anyone see the face-down cards online?",
-      "answer": "No. The layout is kept on our server, and each card is turned only when it's chosen. The seed is revealed at the end, matching the fingerprint shown at the start."
+      "question": "オンラインで裏向きのカードを誰かに見られますか？",
+      "answer": "いいえ。並びはサーバーに保管され、各カードは選ばれたときにだけめくられます。シードは最後に公開されて、最初に表示されたフィンガープリントと一致します。"
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "Everyone with the most pairs shares the win."
+      "question": "同点のときはどうなりますか？",
+      "answer": "ペアの数が最多で並んだ全員が、勝ちを分け合います。"
     }
   ],
   "ui": {
     "boardLabel": "カード",
-    "cardUp": "{number} 枚目、{symbol}",
-    "cardDown": "{number} 枚目、裏向き",
+    "cardUp": "{number}枚目、{symbol}",
+    "cardDown": "{number}枚目、裏向き",
     "cards": "枚数",
     "cards12": "12",
     "cards20": "20",

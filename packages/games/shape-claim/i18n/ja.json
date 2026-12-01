@@ -3,63 +3,63 @@
   "tagline": "共通の列から形を取り、角と角でつなげて盤を広げよう。",
   "description": "ブラウザで無料のシェイプクレーム：2〜4人で共通の列から形を取り、角だけで接するように置こう。ボット、複数人、オンライン。",
   "about": [
-    "Shape Claim is a territory game for two to four players, made for kefche. Everyone builds outwards from their own corner of a square board with pieces of one to five squares, and whoever covers the most squares at the end wins.",
-    "Two rules make it tense. First, your pieces may touch each other only at the corners, never along an edge, so you grow in diagonal chains that are easy to cut. Second, there are no personal sets: everyone takes from the same row of four pieces, refilled from a bag after each turn, so taking the big piece you need can also be about keeping it from someone else.",
-    "The board is 14 × 14 for two players, 17 × 17 for three and 20 × 20 for four. If none of the pieces on offer fit, you pass and the row changes. Here you can play against bots on three levels, with friends on one device, or online."
+    "シェイプクレームは、kefcheのために作られた2〜4人用の陣取りゲームです。全員が正方形の盤の自分の角から、1〜5マスのピースで外へ広がっていき、最後にいちばん多くのマスを覆った人の勝ちです。",
+    "2つのルールが緊張感を生みます。まず、自分のピースどうしは角でしか触れられず、辺で接してはいけないので、斜めにつながる切られやすい鎖で広がっていきます。次に、自分専用のセットはありません。全員が同じ4つのピースの列から取り、列は毎回袋から補充されるので、必要な大きなピースを取ることが、ほかの人からそれを遠ざけることにもなります。",
+    "盤は2人で14×14、3人で17×17、4人で20×20です。選べるピースがどれも置けなければパスで、列が入れ替わります。ここでは3段階のボットと、1台の端末で友だちと、またはオンラインで遊べます。"
   ],
   "howToPlay": [
-    "Choose the number of players and who sits where, then start. Turns go round in order.",
-    "On your turn, take any piece from the row of four. Turn or flip it as you like.",
-    "Your first piece must cover your starting corner, which is tinted in your colour.",
-    "Every later piece must touch one of your pieces at a corner and must not touch any of yours along an edge. It may touch other players' pieces any way.",
-    "If no piece in the row fits, pass: the oldest piece is set aside and a new one drawn. When the pieces run out, or everyone passes with the bag empty, the most squares covered wins."
+    "人数と座る位置を選んでスタートします。手番は順番に回ります。",
+    "自分の番に、4つの列から好きなピースを取ります。好きなように回したり裏返したりできます。",
+    "最初のピースは、自分の色に塗られた最初の角を覆わなければなりません。",
+    "それ以降のピースは、自分のピースのどれかと角で触れ、自分のピースとは辺で接してはいけません。ほかのプレイヤーのピースとは、どう接してもかまいません。",
+    "列のどのピースも置けなければパスします。いちばん古いピースが外され、新しいピースが引かれます。ピースがなくなるか、袋が空で全員がパスしたら、覆ったマスがいちばん多い人の勝ちです。"
   ],
   "controls": [
-    "Pick a piece from the row under the board. Turn and Flip change how it lies.",
-    "Phones and tablets: tap the board to preview the piece there (green where it fits, red where it doesn't), and tap again to place it.",
-    "Mouse: point at the board to preview the piece and click to place it.",
-    "Keyboard: arrow keys move over the board, Enter places, R turns, F flips, and 1 to 4 pick from the row."
+    "盤の下の列からピースを選びます。「回転」と「裏返す」で向きを変えます。",
+    "スマホ・タブレット：盤をタップするとそこにピースのプレビューが出て（置けるなら緑、置けないなら赤）、もう一度タップすると置けます。",
+    "マウス：盤を指すとピースのプレビューが出て、クリックで置きます。",
+    "キーボード：矢印キーで盤を移動し、Enterで置き、Rで回転、Fで裏返し、1〜4で列から選びます。"
   ],
   "tips": [
-    "Race towards the middle early: open space there gives you the most corners to grow from.",
-    "Place big pieces while there's room. Late in the game only small ones still fit.",
-    "Every piece of yours should leave new free corners for your next one.",
-    "Block an opponent's free corners with your own pieces: their colour can't use a corner you've covered.",
-    "Watch the row. Sometimes the best move is taking the piece another player is waiting for."
+    "序盤は中央へ急ぎましょう。中央の空いた場所は、広がるための角をいちばん多くくれます。",
+    "大きなピースは余裕のあるうちに置きましょう。終盤は小さなピースしか入りません。",
+    "どのピースも、次のピースのための新しい空いた角を残すように置きましょう。",
+    "相手の空いた角を自分のピースでふさぎましょう。あなたが覆った角は、相手の色には使えません。",
+    "列を見ましょう。ときには、ほかの人が待っているピースを取るのが最善手です。"
   ],
   "faq": [
     {
-      "question": "Is Shape Claim free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "シェイプクレームは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Can my pieces touch other players' pieces?",
-      "answer": "Yes, any way you like. Only your own pieces must meet at corners and never along an edge."
+      "question": "自分のピースはほかの人のピースに触れてもいいですか？",
+      "answer": "はい、どのように触れてもかまいません。角で接し、辺で接してはいけないのは、自分のピースどうしだけです。"
     },
     {
-      "question": "What happens when nothing fits?",
-      "answer": "You pass. The oldest piece in the row is set aside and a new one comes from the bag, so the next player may find something that fits."
+      "question": "どれも置けないときはどうなりますか？",
+      "answer": "パスします。列のいちばん古いピースが外されて袋から新しいピースが来るので、次の人は置けるピースを見つけられるかもしれません。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy places a large piece wherever it can. Medium also keeps room to grow. Hard adds blocking the other players' room."
+      "question": "ボットはどれくらい強いですか？",
+      "answer": "やさしいは置ける所に大きなピースを置きます。ふつうは広がる余地も残します。むずかしいはさらに、ほかのプレイヤーの余地をふさぎます。"
     }
   ],
   "ui": {
     "boardLabel": "シェイプクレームの盤",
-    "cellName": "{row} 行 {col} 列",
+    "cellName": "{row}行{col}列",
     "cellEmpty": "{cell}、空き",
     "cellOwned": "{cell}、{name}",
-    "placed": "{name} が {count} マスのピースを置きました。",
+    "placed": "{name}が{count}マスのピースを置きました。",
     "passed": "置けるピースがなく、手番が移り列が入れ替わりました。",
     "previewFits": "ここに置けます。",
     "previewNo": "ここには置けません。",
     "rowLabel": "選べるピース",
-    "pieceLabel": "ピース {number}、{count} マス",
+    "pieceLabel": "ピース{number}、{count}マス",
     "rotate": "回転",
     "flip": "裏返す",
     "pass": "パス",
-    "undo": "待った",
+    "undo": "元に戻す",
     "tapAgain": "もう一度タップでここに置きます。"
   },
   "achievements": {

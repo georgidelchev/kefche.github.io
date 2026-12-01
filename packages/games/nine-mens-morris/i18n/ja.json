@@ -3,46 +3,46 @@
   "tagline": "3つ並べて、相手の駒を1つ取ろう。",
   "description": "ブラウザで無料のナインメンズモリス：駒を置き、動かし、飛ばしてミルを作ろう。ボット対戦、1台で2人対戦、オンライン対戦。",
   "about": [
-    "Nine Men's Morris is a strategy game for two players that goes back to the Roman Empire. The board is three squares, one inside the other, joined at the middle of each side, for 24 points in all. Each player has nine pieces, and the aim is to line up three of them along a line of the board, a mill.",
-    "Every mill you close lets you remove one of your opponent's pieces. The game has three phases: first you take turns placing your nine pieces on empty points; then you move them, one step along a line at a time; and when a player is down to three pieces, they may fly a piece to any empty point. That last phase is an option you can turn off.",
-    "You win when your opponent has only two pieces left, or can't make a move. Here you can play against a bot on three levels, with a friend on one device, or online, with an optional timer or a chess-style clock."
+    "ナインメンズモリスは、ローマ帝国の時代までさかのぼる2人用の戦略ゲームです。盤は入れ子になった3つの正方形で、各辺の中央でつながり、点は全部で24。各プレイヤーは9個の駒を持ち、盤の線上に3つ並べる「ミル」を作ることを目指します。",
+    "ミルを作るたびに、相手の駒を1つ取れます。ゲームには3つの段階があります。まず交互に9個の駒を空いた点に置き、次に駒を線に沿って1歩ずつ動かし、駒が3個まで減ったプレイヤーは、駒を好きな空いた点へ飛ばせます。最後の段階は、オフにできるルールです。",
+    "相手の駒が2個になるか、相手が動けなくなれば勝ちです。ここでは3段階のボットと、1台の端末で友だちと、またはオンラインで遊べ、持ち時間やチェスのような対局時計も使えます。"
   ],
   "howToPlay": [
-    "Choose whether flying is on, then Play vs bots or Play on this device. The first player starts.",
-    "Placing: take turns putting a piece on any empty point until both players have placed all nine.",
-    "Moving: on your turn, move one of your pieces along a line to the next empty point.",
-    "When you line up three of your pieces, remove one of your opponent's. Pieces in a mill are safe unless every piece they have is in one.",
-    "With flying on, a player with three pieces may move one to any empty point. A player with two pieces, or with no legal move, loses. The game is drawn if the same position appears three times, or after 50 moves without a capture."
+    "飛びをありにするかを選び、「ボットと対戦」か「この端末で対戦」を選びます。先手から始めます。",
+    "置く段階：両者が9個すべてを置くまで、交互に空いた点に駒を置きます。",
+    "動かす段階：自分の番に、駒を1つ線に沿って隣の空いた点へ動かします。",
+    "自分の駒を3つ並べたら、相手の駒を1つ取ります。ミルの中の駒は、相手のすべての駒がミルの中にあるとき以外は安全です。",
+    "飛びありなら、駒が3個のプレイヤーは好きな空いた点へ駒を動かせます。駒が2個になるか、合法な手がなくなると負けです。同じ局面が3回現れるか、取りのないまま50手たつと引き分けです。"
   ],
   "controls": [
-    "Phones and tablets: tap an empty point to place a piece. Later, tap one of your pieces, then the point it should move to.",
-    "When a move closes a mill, the pieces you may take are outlined in red: tap one to remove it.",
-    "Keyboard: move between points with the arrow keys and press Enter or Space to choose.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "スマホ・タブレット：空いた点をタップして駒を置きます。そのあとは、自分の駒をタップしてから行き先の点をタップします。",
+    "手でミルができると、取れる駒が赤い枠で囲まれます。1つタップして取ります。",
+    "キーボード：矢印キーで点を移動し、EnterかSpaceで選びます。",
+    "ボット戦では、「元に戻す」で直前の1手とボットの応手を戻せます。"
   ],
   "tips": [
-    "Don't rush to make mills while placing. Points where several lines meet, like the middle of each side, give you more choices later.",
-    "A double mill, where moving one piece back and forth opens and closes a mill every turn, usually wins the game.",
-    "Keep your pieces mobile. A player whose pieces are all blocked loses.",
-    "Watch for two of your opponent's pieces on a line with an empty third point, and block it.",
-    "When your opponent is down to three pieces and flying, they can close a mill anywhere: block every line they're one piece away from."
+    "置く段階でミルを急がないこと。各辺の中央のように線が何本も交わる点は、あとで選択肢が増えます。",
+    "1つの駒を行き来させるたびにミルが開いて閉じるダブルミルができれば、たいてい勝てます。",
+    "駒を動ける状態に保ちましょう。駒がすべてふさがれると負けです。",
+    "相手の駒が2つ並んで3つ目の点が空いている線に気をつけ、ふさぎましょう。",
+    "相手が3個で飛べるようになったら、どこでもミルを作れます。あと1つで並ぶ線をすべてふさぎましょう。"
   ],
   "faq": [
     {
-      "question": "Is Nine Men's Morris free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ナインメンズモリスは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Can I remove a piece that's in a mill?",
-      "answer": "Only if all of your opponent's pieces are in mills. Otherwise you must take one that isn't."
+      "question": "ミルの中の駒を取れますか？",
+      "answer": "相手の駒がすべてミルの中にあるときだけです。それ以外は、ミルに入っていない駒を取らなければなりません。"
     },
     {
-      "question": "What is flying?",
-      "answer": "When a player has only three pieces left, they may move a piece to any empty point instead of along a line. You can turn this rule off before you start."
+      "question": "飛びとは何ですか？",
+      "answer": "駒が3個だけになったプレイヤーは、線に沿ってではなく、好きな空いた点へ駒を動かせます。始める前にこのルールをオフにできます。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy takes mills when it sees them but often plays carelessly. Medium looks a few moves ahead. Hard looks as far ahead as its time allows and also values mobility and blocking."
+      "question": "ボットはどれくらい強いですか？",
+      "answer": "やさしいは見えたミルは作りますが、よく不用意な手を指します。ふつうは数手先を読みます。むずかしいは時間の許すかぎり先を読み、駒の動きやすさやふさぐことも評価します。"
     }
   ],
   "ui": {
@@ -53,16 +53,16 @@
     "target": "ここへ動かす",
     "canMove": "動かせる",
     "canRemove": "取れる",
-    "placed": "{name} が {point} に駒を置きました。",
-    "moved": "{name} が {from} から {to} へ動かしました。",
-    "removed": "{name} がミルを作り、{point} の駒を取りました。",
+    "placed": "{name}が{point}に駒を置きました。",
+    "moved": "{name}が{from}から{to}へ動かしました。",
+    "removed": "{name}がミルを作り、{point}の駒を取りました。",
     "promptPlace": "駒を置いてください。",
     "promptMove": "駒を動かしてください。",
-    "promptRemove": "ミル！{name} の駒を1つ取ってください。",
+    "promptRemove": "ミル！{name}の駒を1つ取ってください。",
     "onBoard": "盤上",
     "inHand": "手持ち",
     "cancel": "キャンセル",
-    "undo": "待った",
+    "undo": "元に戻す",
     "flying": "飛び",
     "flyingOn": "あり",
     "flyingOff": "なし"

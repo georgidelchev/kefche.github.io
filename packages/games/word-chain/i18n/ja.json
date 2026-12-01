@@ -3,49 +3,49 @@
   "tagline": "前の単語の最後の文字から始まる単語を言おう。",
   "description": "しりとりを無料でプレイ：最後の文字で単語をつなごう。友だちと同じ端末やオンラインで、またはボットと対戦。",
   "about": [
-    "Word Chain is the word game of linking words: each word must start with the last letter of the word before. Say \"apple\" and the next player needs a word starting with E, such as \"eagle\", and the next one with E again.",
-    "Every word must be a real word from the dictionary, three letters or more, and not said already this game. Stuck? Pass, and lose one of your three lives. Lose all three and you're out; the last player in wins.",
-    "Play with two to eight players: friends on one device or online, or bots at three levels. Word Chain is played in English and Bulgarian. A game ends after 80 words at most, and then the most lives left wins, then the most words said."
+    "しりとりは単語をつなげていくゲームです。どの単語も、前の単語の最後の文字で始めなければなりません。英語なら「apple」と言えば、次の人はEで始まる「eagle」のような単語が必要で、その次の人もまたEで始めます。",
+    "どの単語も辞書にある実在の3文字以上の単語で、このゲームでまだ使われていないものでなければなりません。行き詰まったらパスして、3つのライフのうち1つを失います。3つとも失うと脱落で、最後まで残った人の勝ちです。",
+    "2〜8人で遊べます。1台の端末やオンラインで友だちと、または3段階のボットと。しりとりは英語とブルガリア語で遊べます。1ゲームは最大80語で終わり、そのときはライフが最も多く残った人、次に言った単語が最も多い人の勝ちです。"
   ],
   "howToPlay": [
-    "Choose the language of the words. The first letter is drawn at random.",
-    "On your turn, type a word that starts with the letter shown. It's checked as you type.",
-    "Press Enter or Play word. The word's last letter is the next player's first.",
-    "No word? Pass, and lose a life. With a clock on, running out of time passes for you.",
-    "Lose all three lives and you're out. The last player in wins; after 80 words, the most lives left wins."
+    "単語の言語を選びます。最初の文字はランダムに決まります。",
+    "自分の番に、表示された文字で始まる単語を入力します。入力しながら確かめられます。",
+    "Enterか「単語を出す」を押します。単語の最後の文字が、次の人の最初の文字になります。",
+    "単語が出ない？パスしてライフを1つ失います。制限時間ありなら、時間切れで自動的にパスになります。",
+    "ライフを3つとも失うと脱落です。最後まで残った人の勝ち、80語を過ぎたらライフが最も多く残った人の勝ちです。"
   ],
   "controls": [
-    "Type a word with your keyboard or your phone's, and press Enter.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Play word plays it; Pass gives up your turn for a life."
+    "キーボードかスマホのキーボードで単語を入力し、Enterを押します。",
+    "ブルガリア語では、キリル文字のないキーボードでも発音どおりに入力できます（AでАになります）。",
+    "「単語を出す」で出し、パスはライフ1つと引き換えに番を譲ります。"
   ],
   "tips": [
-    "Hand on hard letters: words ending in X, Z, J or Q leave the next player few choices.",
-    "Long words aren't worth more, so a short, sure word is fine.",
-    "Keep a few words ready for the common letters, like S, T and E.",
-    "Words already said can't be used again, so the easy ones run out as the game goes on.",
-    "In Bulgarian, a word ending in Ь or Ъ hands on the letter before it."
+    "難しい文字を渡しましょう。X、Z、J、Qで終わる単語は、次の人の選択肢を減らします。",
+    "長い単語が高得点になるわけではないので、短くて確実な単語でかまいません。",
+    "S、T、Eのようなよく出る文字で始まる単語を、いくつか用意しておきましょう。",
+    "使った単語は二度と使えないので、ゲームが進むと簡単な単語は尽きていきます。",
+    "ブルガリア語では、ЬやЪで終わる単語は、その前の文字を次の人に渡します。"
   ],
   "faq": [
     {
-      "question": "Is Word Chain free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "しりとりは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Which words count?",
-      "answer": "Real words from the game's dictionary in that language, three letters or more, not offensive, and not said already this game. Plurals and other forms count."
+      "question": "どんな単語が数えられますか？",
+      "answer": "その言語のゲーム辞書にある実在の3文字以上の単語で、不快な言葉でなく、このゲームでまだ使われていないものです。複数形などの変化形も数えます。"
     },
     {
-      "question": "What happens when I pass?",
-      "answer": "You lose one of your three lives, and the next player gets the same letter."
+      "question": "パスするとどうなりますか？",
+      "answer": "3つのライフのうち1つを失い、次の人に同じ文字が回ります。"
     },
     {
-      "question": "Can I play alone?",
-      "answer": "Yes, against one to seven bots: easy, medium or hard."
+      "question": "ひとりで遊べますか？",
+      "answer": "はい。1〜7体のボット（やさしい、ふつう、むずかしい）と遊べます。"
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "question": "どの言語で遊べますか？",
+      "answer": "今は英語とブルガリア語です。ほかの言語は辞書とともに追加されます。"
     }
   ],
   "ui": {
@@ -53,10 +53,10 @@
     "livesLeft": "残りライフ：{n}",
     "startsWith": "次の単語の最初の文字",
     "yourWord": "あなたの単語",
-    "yourTurn": "あなたの番：{letter} で始まる単語",
+    "yourTurn": "あなたの番：{letter}で始まる単語",
     "verdictOk": "OKな単語です。",
     "verdictShort": "3文字以上にしてください。",
-    "verdictLetter": "{letter} で始めてください。",
+    "verdictLetter": "{letter}で始めてください。",
     "verdictUsed": "このゲームですでに使われています。",
     "verdictUnknown": "辞書にない単語です。",
     "pass": "パス（ライフが1減る）",

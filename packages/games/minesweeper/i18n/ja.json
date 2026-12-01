@@ -3,46 +3,46 @@
   "tagline": "数字を手がかりに、地雷を踏まずにマスを開けよう。",
   "description": "ブラウザで無料のマインスイーパー：最初の1手は安全、長押しで旗、3つのレベル。ベストタイムに挑戦、友達とオンライン対戦も。",
   "about": [
-    "Minesweeper is a logic puzzle on a grid of hidden cells, some of which hide mines. Reveal a cell without a mine and it shows how many of its eight neighbours do. Use those numbers to work out where the mines are, and reveal every safe cell to win. Reveal a mine and the game is over.",
-    "Three levels are on offer: Beginner, 9 × 9 with 10 mines; Intermediate, 16 × 16 with 40; and Expert, 16 × 30 with 99, set upright to fit a phone. The mines are laid only after your first reveal, never on it or next to it, and the field is checked so that it can almost always be cleared by logic alone, without guessing.",
-    "Play alone to beat your best time on each level, or race friends online. In a race everyone starts on the same marked cell, so everyone gets the same field."
+    "マインスイーパーは、隠れたマスが並ぶ盤の論理パズルで、いくつかのマスには地雷が隠れています。地雷のないマスを開くと、周りの8マスのうちいくつに地雷があるかが表示されます。その数字を手がかりに地雷の場所を突き止め、安全なマスをすべて開けば勝ちです。地雷を開くとゲーム終了です。",
+    "レベルは3つ。初級は9×9に地雷10個、中級は16×16に40個、上級は16×30に99個で、スマホに収まるよう縦向きです。地雷は最初にマスを開いたあとで置かれ、そのマスにもその周りにも置かれません。また、ほとんどの場合に当てずっぽうなしで論理だけで解けるよう、盤が確かめられています。",
+    "ひとりで各レベルのベストタイムを目指すか、オンラインで友だちとレースしましょう。レースでは全員が同じ印のついたマスから始めるので、全員が同じ盤を受け取ります。"
   ],
   "howToPlay": [
-    "Choose a level. The clock starts with the field.",
-    "Reveal a cell. A number tells you how many mines touch it; a blank opens its neighbours for you.",
-    "Mark a cell you know hides a mine with a flag.",
-    "When a number already has all its mines flagged, tap it to reveal its other neighbours at once (chording).",
-    "Reveal every cell without a mine to win. Revealing a mine ends the game."
+    "レベルを選びます。時計は盤と一緒に動き出します。",
+    "マスを開きます。数字は、そのマスに接する地雷の数です。空白のマスは周りを自動で開きます。",
+    "地雷があるとわかったマスには旗を立てます。",
+    "数字の周りの地雷すべてに旗が立っていれば、その数字をタップすると残りの周りのマスを一度に開けます。",
+    "地雷のないマスをすべて開けば勝ち。地雷を開くとゲーム終了です。"
   ],
   "controls": [
-    "Phones and tablets: tap to reveal; press and hold to place or remove a flag, or turn on Flag mode so taps flag.",
-    "Mouse: click to reveal, right-click to flag, click a number to chord.",
-    "Keyboard: move with the arrow keys, press Enter or Space to reveal (or chord a number), and F to flag.",
-    "Pause or start a new field from the bar above the game."
+    "スマホ・タブレット：タップで開き、長押しで旗を立てたり外したりします。「旗モード」をオンにすると、タップで旗を立てられます。",
+    "マウス：クリックで開き、右クリックで旗、数字をクリックで周りを一度に開きます。",
+    "キーボード：矢印キーで移動し、EnterかSpaceで開き（数字なら周りを開き）、Fで旗を立てます。",
+    "ゲーム上部のバーから一時停止するか、新しい盤を始めます。"
   ],
   "tips": [
-    "A 1 with only one hidden neighbour means that neighbour is a mine.",
-    "A number whose mines are all found makes every other neighbour safe.",
-    "Look for patterns along a wall of numbers: 1-2-1 and 1-2-2-1 show exactly where the mines are.",
-    "Flag only what you need. Chording with correct flags is the fastest way to clear ground.",
-    "On Expert, open the easy areas first; the numbers there often solve the hard spots."
+    "隠れた隣が1つしかない1は、その隣が地雷です。",
+    "地雷がすべて見つかった数字の、ほかの隣はすべて安全です。",
+    "数字の壁に沿ってパターンを探しましょう。1-2-1や1-2-2-1は、地雷の場所を正確に示します。",
+    "旗は必要な分だけに。正しい旗で周りを一度に開くのが、いちばん速く進む方法です。",
+    "上級では、まず簡単な所を開きましょう。そこの数字が難しい所を解いてくれることがよくあります。"
   ],
   "faq": [
     {
-      "question": "Is Minesweeper free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "マインスイーパーは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Can my first click hit a mine?",
-      "answer": "No. Mines are laid after your first reveal and never on that cell or its neighbours."
+      "question": "最初のクリックで地雷を踏むことはありますか？",
+      "answer": "いいえ。地雷は最初にマスを開いたあとで置かれ、そのマスにも周りにも置かれません。"
     },
     {
-      "question": "Will I ever have to guess?",
-      "answer": "Rarely. Each field is checked to be clearable by logic from the start; if the check can't find one in time, the field may need a guess."
+      "question": "当てずっぽうが必要になることはありますか？",
+      "answer": "めったにありません。どの盤も最初から論理で解けるかを確かめていますが、確認が時間内に見つけられなかったときは、当てずっぽうが必要になることもあります。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone starts on the same marked cell, so everyone gets the same field, and the first to clear it wins."
+      "question": "レースはどうなっていますか？",
+      "answer": "全員が同じ印のついたマスから始めるので同じ盤を受け取り、最初に開き終えた人の勝ちです。"
     }
   ],
   "ui": {
@@ -56,11 +56,11 @@
     "beginner": "初級",
     "intermediate": "中級",
     "expert": "上級",
-    "levelDetail": "{cols} × {rows}、地雷 {mines}",
+    "levelDetail": "{cols} × {rows}、地雷{mines}",
     "level": "レベル",
     "minesLeft": "地雷",
     "flagMode": "旗モード",
-    "cellName": "{row} 行 {col} 列",
+    "cellName": "{row}行{col}列",
     "cellHidden": "{cell}、未開封",
     "cellStart": "{cell}、未開封、ここから始める",
     "cellFlag": "{cell}、旗",

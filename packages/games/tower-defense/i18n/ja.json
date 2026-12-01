@@ -3,53 +3,53 @@
   "tagline": "道のそばにみんなでタワーを建て、どのウェーブも通さずに止めよう。",
   "description": "タワーディフェンス協力を無料でプレイ：1〜4人で同じマップにタワーを建て、チームとともに大きくなるウェーブに挑む。ボットと、1台の端末で、またはオンラインで。",
   "about": [
-    "Tower Defense Co-op is one map held together. Creeps walk a path from one edge to another in waves, and every one that gets through costs the team lives. Clear every wave and you all win; lose all twenty lives and you all lose.",
-    "Each player has their own coins and builds their own towers on the grass beside the path: an arrow tower, quick and aimed at one creep at a time; a cannon, slow but hitting a group; and a frost tower, which slows every creep round it. Towers go up two levels, and you can sell your own. Every creep stopped pays every player, so nobody needs to fight over the kills.",
-    "One to four play, with bots as teammates, two on one device, or online, on two maps (Meadow and Canyon), for 6 waves or 10. Waves grow with the players: more people bring more coins, and the creeps get tougher to match."
+    "タワーディフェンス協力は、1つのマップをみんなで守るゲームです。敵はウェーブごとに、道を通ってマップの端から端へ進み、通り抜けた敵1体ごとにチームのライフが減ります。すべてのウェーブを止めれば全員の勝ち、20のライフを失えば全員の負けです。",
+    "各プレイヤーは自分のコインを持ち、道の横の草地に自分のタワーを建てます。1体ずつを狙う速いアロー、群れにまとめて当たる遅いキャノン、周りの敵をすべて遅くするフロストです。タワーは2段階まで強化でき、自分のタワーは売れます。止めた敵1体ごとに全員にコインが入るので、とどめを取り合う必要はありません。",
+    "1〜4人が、ボットを仲間に、1台の端末で2人で、またはオンラインで、2つのマップ（草原と峡谷）で6ウェーブか10ウェーブを遊びます。ウェーブは人数に合わせて大きくなります。人が増えればコインも増え、敵もそれに合わせて強くなります。"
   ],
   "howToPlay": [
-    "Tap a square of grass to choose it, then build an arrow tower, a cannon or a frost tower there, if you have the coins.",
-    "Choose one of your towers to upgrade it or sell it.",
-    "Creeps walk the path in waves; each one that gets through costs lives, and the team has 20.",
-    "Every creep stopped pays everyone, and each wave cleared pays a bonus.",
-    "Clear every wave to win together."
+    "草地のマスをタップして選び、コインが足りればアロー、キャノン、フロストのどれかを建てます。",
+    "自分のタワーを選ぶと、強化するか売れます。",
+    "敵はウェーブごとに道を進みます。通り抜けた1体ごとにライフが減り、チームのライフは20です。",
+    "止めた敵1体ごとに全員にコインが入り、ウェーブを止めるたびにボーナスもあります。",
+    "すべてのウェーブを止めて、一緒に勝ちましょう。"
   ],
   "controls": [
-    "Phones and tablets: tap a square, then the buttons below the map. Two on one device: switch who is building with the names above the buttons.",
-    "Mouse: click a square, then the buttons.",
-    "Keyboard: focus the map and choose a square with the arrows; 1, 2 and 3 build, U upgrades, S sells."
+    "スマホ・タブレット：マスをタップし、マップの下のボタンを使います。1台で2人：ボタンの上の名前で建てる人を切り替えます。",
+    "マウス：マスをクリックし、ボタンをクリックします。",
+    "キーボード：マップを選んで矢印キーでマスを選び、1、2、3で建て、Uで強化、Sで売ります。"
   ],
   "tips": [
-    "Build where the path bends: a tower there reaches it twice.",
-    "Arrow towers are cheap and quick; start with a few.",
-    "A frost tower before your cannons keeps creeps in their blast.",
-    "Spread out with your teammates so every stretch of the path is covered.",
-    "Upgrading a well-placed tower often beats building a new one."
+    "道が曲がる所に建てましょう。そこのタワーは道に2回届きます。",
+    "アローは安くて速いので、最初に何基か建てましょう。",
+    "キャノンの前にフロストを置くと、敵が爆発の範囲にとどまります。",
+    "仲間と散らばって、道のどの区間もカバーしましょう。",
+    "よい場所のタワーを強化するほうが、新しく建てるより有利なことが多いです。"
   ],
   "faq": [
     {
-      "question": "Is Tower Defense Co-op free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "タワーディフェンス協力は無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Do we share coins?",
-      "answer": "No, each player has their own, but every creep stopped pays everyone the same, so it doesn't matter whose tower stopped it."
+      "question": "コインは共有しますか？",
+      "answer": "いいえ、それぞれ自分のコインを持ちますが、止めた敵1体ごとに全員に同じだけ入るので、誰のタワーが止めたかは関係ありません。"
     },
     {
-      "question": "Does it get harder with more players?",
-      "answer": "Yes. Each extra player brings more coins, so the waves have more creeps and tougher ones to match."
+      "question": "人数が多いと難しくなりますか？",
+      "answer": "はい。プレイヤーが増えるとコインも増えるので、ウェーブの敵もそれに合わせて多く強くなります。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "With bots or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "一時停止できますか？",
+      "answer": "ボットと一緒のときや1台の端末なら、プレイヤーの一時停止ボタンでできます。オンラインではゲームは続きます。"
     }
   ],
   "ui": {
     "mapLabel": "タワーディフェンスのマップ。ウェーブ{wave}/{waves}、残りライフ{lives}、コイン{coins}。矢印でマスを選び、1・2・3で建設、Uで強化、Sで売却。",
-    "waveShown": "ウェーブ {wave}/{waves}",
+    "waveShown": "ウェーブ{wave}/{waves}",
     "nextShown": "次のウェーブまで{seconds}秒",
-    "livesShown": "ライフ {lives}",
-    "coinsShown": "コイン {coins}",
+    "livesShown": "ライフ{lives}",
+    "coinsShown": "コイン{coins}",
     "towerArrow": "アロー",
     "towerCannon": "キャノン",
     "towerFrost": "フロスト",
@@ -61,7 +61,7 @@
     "cellEmpty": "草地：ここにタワーを建てられます。",
     "cellPath": "道：敵がここを通ります。",
     "cellTower": "タワー：{tower}、レベル{level}、{owner}が建設。",
-    "cellLabel": "マス {col}, {row}：{what}",
+    "cellLabel": "マス{col}, {row}：{what}",
     "whoBuilds": "建てる人",
     "waveSaid": "ウェーブ{wave}/{waves}。",
     "leakSaid": "敵が通り抜けた：残りライフ{lives}。",

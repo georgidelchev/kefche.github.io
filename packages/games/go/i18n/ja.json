@@ -1,48 +1,48 @@
 {
   "name": "囲碁",
   "tagline": "石を一つずつ置いて、相手より広く盤を囲もう。",
-  "description": "ブラウザで無料の囲碁：9 路または 13 路、日本ルールの整地とコミ。ボット対戦、1台で2人対戦、オンライン対戦。",
+  "description": "ブラウザで無料の囲碁：9路または13路、日本ルールの整地とコミ。ボット対戦、1台で2人対戦、オンライン対戦。",
   "about": [
-    "Go is a strategy game for two players that has been played for thousands of years. Black and White take turns placing stones on the intersections of a grid, and stones never move once placed. The aim is to surround more of the board than your opponent: empty points you enclose become your territory, and stones that are completely surrounded are captured.",
-    "The rules are few, but the game is deep. A group of stones stays on the board while it has at least one empty point next to it, called a liberty. Fill a group's last liberty and it's captured. You may not play a stone that would have no liberties unless it captures something, and the ko rule stops both players from taking back the same single stone forever.",
-    "The game ends when both players pass. The board then shows the count: each side's territory and the stones that can't escape capture. You can mark groups dead or alive before accepting. Here you play on 9 × 9, the size most games online use, or on the larger 13 × 13 board, against a bot on three levels, with a friend on one device, or online."
+    "囲碁は、何千年も前から打たれてきた2人用の戦略ゲームです。黒と白が交互に盤の線の交点に石を置き、置いた石は二度と動きません。目的は相手より広く盤を囲むこと。囲んだ空いた交点が自分の地になり、完全に囲まれた石は取られます。",
+    "ルールは少なくても、奥はとても深いゲームです。石のまとまりは、隣に空いた交点（呼吸点、ダメ）が1つでもあるかぎり盤に残ります。最後のダメをふさがれると取られます。何かを取るのでないかぎり、ダメのない所には打てず、コウのルールがあるので、同じ1つの石を互いに永遠に取り合うことはできません。",
+    "両者がパスするとゲームは終わり、盤に整地の結果が表示されます。それぞれの地と、取られるしかない石です。結果を受け入れる前に、石の生き死にを指定できます。ここでは、オンライン対局でいちばんよく使われる9路盤か、大きな13路盤で、3段階のボットと、1台の端末で友だちと、またはオンラインで打てます。"
   ],
   "howToPlay": [
-    "Choose the board size, then Play vs bots or Play on this device. Black moves first.",
-    "On your turn, place a stone on any empty intersection, or pass.",
-    "A stone or a group of connected stones is captured when the other player fills every empty point next to it. Captured stones are prisoners.",
-    "You can't play a stone that would have no liberties, unless it captures. When one stone has just captured a single stone, the other player can't take it back at once (ko): play elsewhere first.",
-    "When both players pass, the count starts. Mark any group that can't live as dead, then accept. Each side scores its territory and prisoners, White adds 6.5 points of komi, and the higher score wins."
+    "盤の大きさを選び、「ボットと対戦」か「この端末で対戦」を選びます。黒が先手です。",
+    "自分の番に、空いている交点に石を置くか、パスします。",
+    "石や、つながった石のまとまりは、隣の空いた交点をすべて相手にふさがれると取られます。取った石はアゲハマになります。",
+    "取るのでないかぎり、ダメのない所には打てません。石1つを取ったばかりの所は、相手がすぐに取り返すことはできません（コウ）。先にほかの所に打ちます。",
+    "両者がパスすると整地が始まります。生きられない石を死に石に指定し、結果を受け入れます。それぞれの地とアゲハマを数え、白にコミ6.5目を足して、多いほうの勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: tap an intersection to play there. Use Pass when you have nothing useful left to play.",
-    "During the count, tap a group to mark it dead or alive, then Accept count or Resume play.",
-    "Keyboard: move around the board with the arrow keys, and press Enter or Space to play or to mark a group.",
-    "Against bots, Undo takes back your last move and the bot's reply. Resign asks you to tap again to be sure."
+    "スマホ・タブレット：交点をタップして打ちます。打つ価値のある所がなくなったら「パス」を使います。",
+    "整地のあいだは、石のまとまりをタップして死に石か生き石かを指定し、「結果を受け入れる」か「対局を続ける」を選びます。",
+    "キーボード：矢印キーで盤を移動し、EnterかSpaceで打つか、まとまりを指定します。",
+    "ボット戦では、「元に戻す」で直前の1手とボットの応手を戻せます。「投了」は、念のためもう一度タップを求めます。"
   ],
   "tips": [
-    "Start in the corners, then the sides, then the centre: territory is easiest to enclose near the edge.",
-    "Keep your stones connected, or close enough to connect. Separate weak groups are easy to attack.",
-    "A group needs two separate eyes, two enclosed empty points, to live for good.",
-    "Count your opponent's liberties before you attack. The group with more liberties usually wins a fight.",
-    "Don't pass too early: check that every border between your territory and your opponent's is closed."
+    "隅、辺、中央の順に打ちましょう。地は盤の端の近くがいちばん囲みやすいからです。",
+    "石はつなげておくか、つなげられる距離に保ちましょう。ばらばらの弱い石は攻められやすくなります。",
+    "石が永遠に生きるには、2つの別々の眼、つまり囲まれた空いた交点が2つ必要です。",
+    "攻める前に相手のダメを数えましょう。ダメが多いほうがたいてい戦いに勝ちます。",
+    "早くパスしすぎないこと。自分の地と相手の地のあいだの境界が、すべて閉じているか確かめましょう。"
   ],
   "faq": [
     {
-      "question": "Is Go free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "囲碁は無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "How is the score counted?",
-      "answer": "With Japanese counting: each side scores the empty points it surrounds plus the stones it captured, including the other side's dead stones at the end. White gets 6.5 points of komi for moving second, so there are no draws."
+      "question": "得点はどう数えますか？",
+      "answer": "日本ルールです。それぞれ自分が囲んだ空いた交点と取った石を数え、最後の相手の死に石も含めます。白は後手なのでコミ6.5目を受け取り、引き分けはありません。"
     },
     {
-      "question": "What if we disagree about which stones are dead?",
-      "answer": "During the count, either player can mark a group dead or alive; the other then reviews it. If you can't agree, Resume play and settle it on the board."
+      "question": "どの石が死んでいるかで意見が分かれたら？",
+      "answer": "整地のあいだ、どちらのプレイヤーも石の生き死にを指定でき、相手がそれを確認します。合意できなければ「対局を続ける」で盤上で決着をつけましょう。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "They use Monte Carlo search, playing out many random games to choose a move. On 9 × 9 the hard bot is a fair test for a beginner; on 13 × 13 it's weaker."
+      "question": "ボットはどれくらい強いですか？",
+      "answer": "モンテカルロ探索を使い、たくさんのランダムな対局を打ってみて手を選びます。9路盤のむずかしいボットは初心者にとってよい腕試しで、13路盤では弱くなります。"
     }
   ],
   "ui": {
@@ -57,26 +57,26 @@
     "black": "黒",
     "white": "白",
     "captures": "アゲハマ",
-    "komi": "コミ {komi}",
+    "komi": "コミ{komi}",
     "pass": "パス",
     "resign": "投了",
     "confirmResign": "もう一度タップで投了",
-    "undo": "待った",
-    "played": "{name} が {point} に打ちました。",
-    "capturedStones": "{name} が {point} に打ち、{count} 子取りました。",
-    "passed": "{name} がパスしました。",
+    "undo": "元に戻す",
+    "played": "{name}が{point}に打ちました。",
+    "capturedStones": "{name}が{point}に打ち、{count}子取りました。",
+    "passed": "{name}がパスしました。",
     "passedTwice": "両者パス：整地です。",
     "scoringTitle": "整地",
     "scoringHelp": "石の塊をタップして死活を指定し、結果を受け入れてください。",
     "accept": "結果を受け入れる",
     "resume": "対局を続ける",
-    "waiting": "{name} を待っています。",
-    "scoreLine": "{name}：{total}（地 {territory} + アゲハマ {prisoners}）",
-    "scoreLineKomi": "{name}：{total}（地 {territory} + アゲハマ {prisoners} + コミ {komi}）",
-    "resigned": "{name} が投了しました。",
+    "waiting": "{name}を待っています。",
+    "scoreLine": "{name}：{total}（地{territory} + アゲハマ{prisoners}）",
+    "scoreLineKomi": "{name}：{total}（地{territory} + アゲハマ{prisoners} + コミ{komi}）",
+    "resigned": "{name}が投了しました。",
     "size": "碁盤",
-    "size9": "9 路",
-    "size13": "13 路"
+    "size9": "9路",
+    "size13": "13路"
   },
   "achievements": {
     "winner": {

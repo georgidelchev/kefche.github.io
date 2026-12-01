@@ -3,50 +3,50 @@
   "tagline": "どの向きにも隠れている単語を探そう。",
   "description": "ワードサーチを無料でプレイ：文字の表に8方向で隠れたテーマの単語を探そう。3つのサイズ、英語かブルガリア語で。オンラインで競争も。",
   "about": [
-    "Word Search hides a theme's words in a grid of letters. They run in straight lines in any of eight directions: left to right, right to left, up, down and along the diagonals. The words are listed under the grid; find each one and mark it.",
-    "Choose a small grid with six words for a quick break, or a big one with ten words hidden among a hundred and forty-four letters. The empty squares are filled with letters chosen the way they appear in real words, so the grid is full of false starts and near misses.",
-    "Each grid is made fresh from one of eight themes, such as animals, food, travel or music, in English or Bulgarian. Your best time for each size is kept on this device, and you can race friends online on the very same grid."
+    "ワードサーチは、テーマの単語を文字の表に隠すゲームです。単語は8方向のどれかにまっすぐ並んでいます。左から右、右から左、上、下、そして斜め。単語は表の下に一覧があるので、1つずつ見つけて印をつけましょう。",
+    "6語の小さな表でひと休みするか、144文字の中に10語が隠れた大きな表を選びましょう。空いたマスは本物の単語に出てくる割合で選んだ文字で埋められるので、表は惜しい並びやまぎらわしい始まりでいっぱいです。",
+    "どの表も、動物、食べ物、旅行、音楽など8つのテーマの1つから、英語かブルガリア語で毎回新しく作られます。サイズごとのベストタイムはこの端末に保存され、オンラインで友だちとまったく同じ表でレースもできます。"
   ],
   "howToPlay": [
-    "Choose a size. The grid and its list of words appear, and the clock starts.",
-    "Find a word in the grid: it runs in a straight line, in any direction.",
-    "Mark it by dragging from its first letter to its last, or by tapping both ends.",
-    "Found words stay highlighted and are crossed off the list.",
-    "Find every word to finish. Your time is shown at the end."
+    "サイズを選びます。表と単語の一覧が現れ、時計が動き出します。",
+    "表の中から単語を探します。単語はどの方向にもまっすぐ並んでいます。",
+    "最初の文字から最後の文字までなぞるか、両端をタップして印をつけます。",
+    "見つけた単語は強調されたままになり、一覧で線が引かれます。",
+    "すべての単語を見つければ完成です。最後にタイムが表示されます。"
   ],
   "controls": [
-    "Phones and tablets: drag across a word, or tap its first letter and then its last.",
-    "Mouse: drag across a word, or click both ends.",
-    "Keyboard: move with the arrow keys, press Enter or Space on the first letter and again on the last.",
-    "Tap the first letter again to change your mind."
+    "スマホ・タブレット：単語をなぞるか、最初の文字と最後の文字をタップします。",
+    "マウス：単語をドラッグでなぞるか、両端をクリックします。",
+    "キーボード：矢印キーで移動し、最初の文字と最後の文字でそれぞれEnterかSpaceを押します。",
+    "最初の文字をもう一度タップすると、選び直せます。"
   ],
   "tips": [
-    "Look for the rarest letter of a word first: a single K or Z is easier to spot than an E.",
-    "Long words are easier to find; save the short ones for last.",
-    "Scan the grid in strips, one row at a time, then column by column.",
-    "Remember words can run backwards and up.",
-    "On a phone, a quick drag is faster than tapping both ends."
+    "まず単語のいちばん珍しい文字を探しましょう。1つだけのKやZは、Eより見つけやすいものです。",
+    "長い単語のほうが見つけやすいので、短い単語は最後に回しましょう。",
+    "表を帯状に、1行ずつ、次に1列ずつ見ていきましょう。",
+    "単語は逆向きや上向きにも並ぶことを忘れずに。",
+    "スマホでは、両端をタップするより、すばやくなぞるほうが速いです。"
   ],
   "faq": [
     {
-      "question": "Is Word Search free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ワードサーチは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Can words go backwards?",
-      "answer": "Yes. Words can run in any of eight directions, including right to left, upwards and diagonally."
+      "question": "単語は逆向きにもなりますか？",
+      "answer": "はい。単語は右から左、上向き、斜めを含む8方向のどれにでも並びます。"
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their word packs."
+      "question": "どの言語で遊べますか？",
+      "answer": "今は英語とブルガリア語です。ほかの言語は単語パックとともに追加されます。"
     },
     {
-      "question": "What if a word appears twice?",
-      "answer": "Either place counts. The filler letters sometimes spell a word again by chance."
+      "question": "同じ単語が2か所にあったら？",
+      "answer": "どちらでも数えられます。埋め草の文字が、偶然もう一度単語を作ることがあります。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid at the same moment. The first to find every word wins."
+      "question": "レースはどうなっていますか？",
+      "answer": "ルームの全員が同じ瞬間に同じ表を受け取ります。最初にすべての単語を見つけた人の勝ちです。"
     }
   ],
   "ui": {

@@ -1,48 +1,48 @@
 {
-  "name": "お絵かきロジック",
+  "name": "ノノグラム",
   "tagline": "数字のヒントでマスを塗り、隠れた絵を見つけよう。",
-  "description": "ブラウザで無料のお絵かきロジック：行と列のヒントでマスを塗って絵を完成させよう。5 × 5〜15 × 15、すべて論理で解けます。",
+  "description": "ブラウザで無料のノノグラム：行と列のヒントでマスを塗って絵を完成させよう。5 × 5〜15 × 15、すべて論理で解けます。",
   "about": [
-    "A nonogram is a picture puzzle solved by logic. Each row and each column has a clue: the lengths of the runs of filled cells in that line, in order. A clue of 3 1 means a run of three filled cells, then at least one empty cell, then a single filled cell. Work out which cells are filled, and a picture appears.",
-    "Every puzzle here is generated for you and checked so that it has exactly one answer, reachable by logic alone, one line at a time. You never need to guess. The sizes go from a quick 5 × 5 to a long 15 × 15.",
-    "Mark cells you know are empty with a cross; crosses are only notes and don't count. Play alone to beat your best time, or race friends online on the same puzzle."
+    "ノノグラムは、論理で解く絵のパズルです。各行と各列にヒントがあります。その列で塗られたマスの連なりの長さを、順番に並べたものです。「3 1」なら、塗られたマスが3つ続き、少なくとも1つ空きマスをはさんで、塗られたマスが1つあるという意味です。どのマスを塗るかを突き止めると、絵が現れます。",
+    "ここにあるパズルはすべて自動で作られ、答えがちょうど1つで、1列ずつ論理だけでたどり着けることを確かめてあります。当てずっぽうは一切不要です。サイズは手軽な5×5から、じっくり取り組む15×15まであります。",
+    "空きだとわかったマスには×印をつけましょう。×印はメモにすぎず、判定には数えません。ひとりでベストタイムを目指すか、オンラインで友だちと同じパズルでレースしましょう。"
   ],
   "howToPlay": [
-    "Choose a size. The clock starts with the puzzle.",
-    "Read the clues: the numbers beside each row and above each column are the runs of filled cells in that line, in order, separated by at least one empty cell.",
-    "Fill the cells that must be filled. Switch to Cross to mark cells that must be empty.",
-    "A clue dims when its line matches it.",
-    "The puzzle is solved when the filled cells match the picture exactly."
+    "サイズを選びます。時計はパズルと一緒に動き出します。",
+    "ヒントを読みましょう。各行の横と各列の上の数字は、その列で塗られたマスの連なりを順番に示し、連なりのあいだには少なくとも1つの空きマスがあります。",
+    "塗るべきマスを塗ります。空きにすべきマスに印をつけるには「×印」に切り替えます。",
+    "列がヒントと一致すると、ヒントが薄くなります。",
+    "塗られたマスが絵とぴったり一致すれば完成です。"
   ],
   "controls": [
-    "Phones and tablets: tap a cell to fill it, or switch to Cross first; tap again to clear.",
-    "Mouse: click to fill, or switch to Cross.",
-    "Keyboard: move with the arrow keys, press Enter or Space to fill, and X to cross.",
-    "Pause or start a new puzzle from the bar above the game."
+    "スマホ・タブレット：マスをタップして塗るか、先に「×印」に切り替えます。もう一度タップすると消えます。",
+    "マウス：クリックで塗るか、「×印」に切り替えます。",
+    "キーボード：矢印キーで移動し、EnterかSpaceで塗り、Xで×印をつけます。",
+    "ゲーム上部のバーから一時停止するか、新しいパズルを始めます。"
   ],
   "tips": [
-    "Start with big runs: in a line of 10, a run of 7 must cover the middle four cells wherever it sits.",
-    "A clue of 0 means the whole line is empty: cross it out.",
-    "When the runs plus their gaps fill a line exactly, the whole line is known.",
-    "Cross cells you've ruled out. Crosses at the edges often fix where a run can start.",
-    "Switch between rows and columns: each new cell gives the crossing line more to work with."
+    "大きな連なりから始めましょう。10マスの列で7の連なりは、どこにあっても真ん中の4マスを必ず覆います。",
+    "ヒントが0なら、その列はすべて空きです。×印をつけましょう。",
+    "連なりとそのあいだの空きで列がちょうど埋まるなら、列全体がわかります。",
+    "ありえないとわかったマスには×印を。端の×印で、連なりの始まる位置が決まることがよくあります。",
+    "行と列を行き来しましょう。新しく決まったマスは、交わる列の手がかりになります。"
   ],
   "faq": [
     {
-      "question": "Is Nonogram free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ノノグラムは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Do I ever have to guess?",
-      "answer": "No. Every puzzle is checked to be solvable one line at a time, by logic alone."
+      "question": "当てずっぽうが必要になることはありますか？",
+      "answer": "いいえ。どのパズルも、1列ずつ論理だけで解けることを確かめてあります。"
     },
     {
-      "question": "Do crosses count?",
-      "answer": "No. Crosses are notes for cells you know are empty. Only the filled cells have to match the picture."
+      "question": "×印は数えられますか？",
+      "answer": "いいえ。×印は空きだとわかったマスのメモです。絵と一致しなければならないのは塗ったマスだけです。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same puzzle at the same moment, and the first to finish the picture wins."
+      "question": "レースはどうなっていますか？",
+      "answer": "ルームの全員が同じ瞬間に同じパズルを受け取り、最初に絵を完成させた人の勝ちです。"
     }
   ],
   "ui": {
@@ -51,16 +51,16 @@
     "moves": "手数",
     "newBest": "ベストタイム更新！",
     "changeSize": "サイズを変える",
-    "boardLabel": "お絵かきロジック",
+    "boardLabel": "ノノグラム",
     "chooseSize": "サイズを選ぶ",
     "sizeLabel": "{size} × {size}",
     "fill": "塗る",
     "cross": "×印",
-    "colClue": "{col} 列目：{clue}",
-    "rowClue": "{row} 行目：{clue}",
-    "cellEmpty": "{row} 行 {col} 列、空き",
-    "cellFilled": "{row} 行 {col} 列、塗り",
-    "cellCrossed": "{row} 行 {col} 列、×",
+    "colClue": "{col}列目：{clue}",
+    "rowClue": "{row}行目：{clue}",
+    "cellEmpty": "{row}行{col}列、空き",
+    "cellFilled": "{row}行{col}列、塗り",
+    "cellCrossed": "{row}行{col}列、×",
     "solved": "絵が完成！",
     "size5": "5 × 5",
     "size10": "10 × 10",

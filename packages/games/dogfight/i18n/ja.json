@@ -3,55 +3,55 @@
   "tagline": "旋回し、追いかけ、連射。2分間でいちばん多く撃墜しよう。",
   "description": "ブラウザで無料のドッグファイト。端のない空を見下ろして飛ぶ飛行機、3連射の機銃。2〜8人、個人戦かチーム戦で。",
   "about": [
-    "Dogfight is a sky seen from above with up to eight planes in it. A plane never stops: it flies on at one speed and turns, only so fast, towards where you point. Its guns fire ahead in bursts of three, and four hits bring a plane down.",
-    "Two seconds after going down a plane is back, at the spot farthest from its rivals, and can't be hit for a moment unless it fires first. The sky wraps round: fly off one edge and you come in at the other, and so do bullets.",
-    "Two to eight play, each for themselves or in two teams (seats one, three, five and seven against two, four, six and eight), against bots, two on one device, or online. After two minutes whoever shot down the most planes wins; in teams, the team's planes count together."
+    "ドッグファイトは、上から見た空に最大8機の飛行機が飛ぶゲームです。飛行機は止まりません。一定の速さで飛び続け、指した方向へ限られた速さで旋回します。機銃は前方へ3発ずつ連射し、4発当たると撃墜です。",
+    "撃墜された飛行機は2秒後、ライバルからいちばん遠い場所に復活し、自分から撃たないかぎり少しのあいだ無敵です。空の端はつながっていて、片側から出ると反対側から入ってきます。弾も同じです。",
+    "2〜8人が個人戦か2チーム（1、3、5、7番の席と2、4、6、8番の席）で、ボットと、1台の端末で2人で、またはオンラインで戦います。2分後に撃墜数がいちばん多い人の勝ち。チーム戦ではチームの撃墜数を合計します。"
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to head; let go and the plane flies straight on. The arrows or WASD steer too.",
-    "A quick tap fires a burst ahead; so do a second finger, Space and Enter.",
-    "Four hits bring a plane down; it's back two seconds later.",
-    "Get behind a rival, where it can't fire back, and line up your shot.",
-    "After two minutes the most planes shot down wins."
+    "向かいたい場所に指（またはマウス）を置いたままにします。離すとまっすぐ飛びます。矢印キーやWASDでも操縦できます。",
+    "すばやいタップで前方へ連射します。2本目の指、Space、Enterでも撃てます。",
+    "4発当たると撃墜。2秒後に復活します。",
+    "撃ち返されないライバルの後ろに回り込み、狙いを定めましょう。",
+    "2分後、撃墜数がいちばん多い人の勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: hold where you want to head; tap to fire a burst (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to head, click to fire.",
-    "Keyboard: the arrows or WASD to steer, Space or Enter to fire. Two on one device: WASD and Space for one plane, the arrows and Enter for the other."
+    "スマホ・タブレット：向かいたい場所を押さえたまま。タップ（または2本目の指）で連射します。1台で2人：それぞれ画面の自分側の半分を使います。",
+    "マウス：向かいたい場所でボタンを押したまま、クリックで撃ちます。",
+    "キーボード：矢印キーかWASDで操縦し、SpaceかEnterで撃ちます。1台で2人：片方の機はWASDとSpace、もう片方は矢印キーとEnterです。"
   ],
   "tips": [
-    "Bullets take a moment to arrive: aim where the rival is going, not where it is.",
-    "A rival on your tail can fire and you can't: turn hard, or fly off an edge.",
-    "Head-on passes trade hits; coming from the side or behind is safer.",
-    "Coming back you're safe until you fire, so pick your moment.",
-    "In teams, two planes on one rival win the fight."
+    "弾が届くまで少しかかります。ライバルが今いる所ではなく、向かう先を狙いましょう。",
+    "後ろにつかれたら、相手は撃てて自分は撃てません。急旋回するか、端から飛び出しましょう。",
+    "正面からのすれ違いは撃ち合いになります。横や後ろから近づくほうが安全です。",
+    "復活直後は撃つまで無敵なので、タイミングを選びましょう。",
+    "チーム戦では、1機に2機で当たれば勝てます。"
   ],
   "faq": [
     {
-      "question": "Is Dogfight free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ドッグファイトは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Can planes crash into each other?",
-      "answer": "No. They fly at different heights and pass each other; only bullets bring a plane down."
+      "question": "飛行機どうしはぶつかりますか？",
+      "answer": "いいえ。違う高さを飛んですれ違います。飛行機を落とすのは弾だけです。"
     },
     {
-      "question": "How do teams work?",
-      "answer": "Choose teams before the start: seats one, three, five and seven play against two, four, six and eight. Your team's bullets pass you by, and the planes each team shoots down count together."
+      "question": "チーム戦はどうなっていますか？",
+      "answer": "開始前にチームを選びます。1、3、5、7番の席が2、4、6、8番の席と戦います。味方の弾は当たらず、各チームの撃墜数は合計されます。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "一時停止できますか？",
+      "answer": "ボットとの対戦や1台の端末なら、プレイヤーの一時停止ボタンでできます。オンラインでは試合は続きます。"
     }
   ],
   "ui": {
-    "skyLabel": "ドッグファイト。残り {time}。あと {hp} 発まで耐えられる。撃墜 {count}。",
-    "healthShown": "機体 {hp}/{max}",
-    "killsShown": "撃墜 {count}",
-    "teamsShown": "味方 {mine} – {theirs} 敵",
+    "skyLabel": "ドッグファイト。残り{time}。あと{hp}発まで耐えられる。撃墜{count}。",
+    "healthShown": "機体{hp}/{max}",
+    "killsShown": "撃墜{count}",
+    "teamsShown": "味方{mine} – {theirs}敵",
     "downBy": "{other}が{name}を撃墜。",
     "downSaid": "{name}が墜落。",
-    "controlsHint": "飛びたい方向を押さえ、タップ(かスペース)で発射。キー:矢印かWASD。",
+    "controlsHint": "飛びたい方向を押さえ、タップ（かスペース）で発射。キー：矢印かWASD。",
     "modeOption": "遊び方",
     "modeFree": "個人戦",
     "modeTeams": "2チーム"

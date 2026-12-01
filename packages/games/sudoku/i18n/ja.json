@@ -1,46 +1,46 @@
 {
-  "name": "数独",
-  "tagline": "どの行・列・ブロックにも 1〜9 が入るようにマスを埋めよう。",
-  "description": "ブラウザで無料で遊べる数独。やさしいからエキスパートまで毎回新しい問題を、メモ・ヒント・元に戻す付きで。スマホでもパソコンでも遊べます。",
+  "name": "ナンプレ",
+  "tagline": "どの行・列・ブロックにも1〜9が入るようにマスを埋めよう。",
+  "description": "ブラウザで無料で遊べるナンプレ。やさしいからエキスパートまで毎回新しい問題を、メモ・ヒント・元に戻す付きで。スマホでもパソコンでも遊べます。",
   "about": [
-    "Sudoku is a logic puzzle played on a 9 × 9 grid divided into nine 3 × 3 boxes. Some cells start with a digit. Your job is to fill every empty cell so that each row, each column and each box contains the digits 1 to 9 exactly once. There is no arithmetic: the numbers are just symbols, and every step comes from working out where a digit can and cannot go.",
-    "Every puzzle here is created fresh when you start, and each one has exactly one solution, so you never need to guess. The four levels are graded by the techniques a person needs. Easy and medium puzzles fall to singles, the only place left for a digit. Hard puzzles need pointing pairs and naked pairs, and expert puzzles call for advanced patterns such as the X-wing.",
-    "The game runs in your browser, with nothing to install and no account. Your unfinished puzzle and your best time for each level stay on this device, so you can close the page and continue later."
+    "ナンプレは、9つの3×3のブロックに分かれた9×9のマスで遊ぶ論理パズルです。いくつかのマスには最初から数字が入っています。空いたマスをすべて埋めて、どの行、どの列、どのブロックにも1から9までの数字がちょうど1回ずつ入るようにしましょう。計算はいりません。数字はただの記号で、どの手も、ある数字がどこに入れてどこに入れないかを考えることから生まれます。",
+    "ここにある問題は、始めるたびに新しく作られ、どれも答えがちょうど1つなので、当てずっぽうは一切不要です。4つの難易度は、人が必要とするテクニックで分けられています。やさしいとふつうは、数字が入れる場所が1つしか残っていない「シングル」で解けます。むずかしいにはポインティングペアやネイキッドペアが、エキスパートにはXウィングのような高度なパターンが必要です。",
+    "ゲームはブラウザで動き、インストールもアカウントも不要です。解きかけの問題と、難易度ごとのベストタイムはこの端末に残るので、ページを閉じてもあとで続きから遊べます。"
   ],
   "howToPlay": [
-    "Choose a difficulty, or continue the puzzle you left.",
-    "Tap a cell to select it, then tap a number to place it. Tap the same number again to remove it.",
-    "Each row, each column and each 3 × 3 box must end up with the digits 1 to 9, each exactly once.",
-    "Turn on Notes to pencil in the digits a cell could still take. Placing a digit removes it from the notes in the same row, column and box.",
-    "The puzzle is solved when every cell is filled in correctly. Your time is shown at the end."
+    "難易度を選ぶか、中断した問題を続けます。",
+    "マスをタップして選び、数字をタップして入れます。同じ数字をもう一度タップすると消えます。",
+    "どの行、どの列、どの3×3のブロックにも、最後には1から9までの数字がちょうど1回ずつ入らなければなりません。",
+    "「メモ」をオンにすると、まだ入る可能性のある数字を書き込めます。数字を入れると、同じ行、列、ブロックのメモからその数字が消えます。",
+    "すべてのマスに正しい数字が入れば完成です。最後にタイムが表示されます。"
   ],
   "controls": [
-    "Phones and tablets: tap a cell, then a number on the pad below the grid. The small number under each digit shows how many are left to place.",
-    "Keyboard: the arrow keys move, 1 to 9 place a digit, Shift with a digit adds a note, and Backspace or Delete clears a cell.",
-    "Shortcuts: N switches notes on and off, H gives a hint, and Ctrl+Z or U undoes the last change."
+    "スマホ・タブレット：マスをタップし、盤の下のパッドで数字をタップします。各数字の下の小さな数は、あと何個入れられるかを示します。",
+    "キーボード：矢印キーで移動し、1〜9で数字を入れ、Shiftと数字でメモを追加し、BackspaceかDeleteでマスを消します。",
+    "ショートカット：Nでメモのオン・オフ、Hでヒント、Ctrl+ZかUで直前の変更を元に戻します。"
   ],
   "tips": [
-    "Start with the digit that already appears most often, and look for the one box, row or column where it still fits.",
-    "When a cell has only one possible digit left, fill it in. When a digit has only one possible cell left in a row, column or box, it goes there.",
-    "Use notes on the harder levels. When two cells in a row, column or box can only hold the same two digits, those digits can't go anywhere else in that row, column or box.",
-    "Turn off Highlight mistakes for a real challenge. With it on, a wrong digit shows in red right away."
+    "すでにいちばん多く出ている数字から始め、その数字がまだ入るブロック、行、列が1つだけの所を探しましょう。",
+    "マスに入る数字が1つしかなければ、それを入れましょう。行、列、ブロックの中で、ある数字が入れるマスが1つしかなければ、そこに入ります。",
+    "難しいレベルではメモを使いましょう。行、列、ブロックの中の2つのマスに同じ2つの数字しか入らないなら、その2つの数字はその行、列、ブロックのほかの場所には入りません。",
+    "本当の挑戦には「ミスを表示」をオフにしましょう。オンだと、間違った数字がすぐ赤く表示されます。"
   ],
   "faq": [
     {
-      "question": "Does every puzzle have exactly one solution?",
-      "answer": "Yes. Each puzzle is checked when it is created, and only puzzles with exactly one solution are used."
+      "question": "どの問題も答えはちょうど1つですか？",
+      "answer": "はい。どの問題も作るときに確かめていて、答えがちょうど1つの問題だけを使っています。"
     },
     {
-      "question": "What does a hint do?",
-      "answer": "It fills in the selected cell if it is empty or wrong. If that cell is already right, it fills a cell you could work out next from the current grid."
+      "question": "ヒントは何をしますか？",
+      "answer": "選んだマスが空か間違っていれば、そこを埋めます。そのマスがすでに正しければ、今の盤から次に解けるマスを埋めます。"
     },
     {
-      "question": "Will I lose my puzzle if I close the page?",
-      "answer": "No. Your current puzzle and time are saved on this device. Press Play again and choose Continue."
+      "question": "ページを閉じると問題は消えますか？",
+      "answer": "いいえ。今の問題とタイムはこの端末に保存されます。もう一度遊ぶを押して「続きから」を選びましょう。"
     },
     {
-      "question": "Is Sudoku free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ナンプレは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     }
   ],
   "ui": {
@@ -50,7 +50,7 @@
     "medium": "ふつう",
     "hard": "むずかしい",
     "expert": "エキスパート",
-    "best": "ベスト {time}",
+    "best": "ベスト{time}",
     "continue": "続きから",
     "continueDetail": "{difficulty} · {time}",
     "generating": "問題を作成しています…",
@@ -62,12 +62,12 @@
     "erase": "消す",
     "notes": "メモ",
     "hint": "ヒント",
-    "boardLabel": "数独の盤面",
-    "cellGiven": "{row} 行 {col} 列：{value}（初期配置）",
-    "cellValue": "{row} 行 {col} 列：{value}",
-    "cellNotes": "{row} 行 {col} 列：空き、メモ {notes}",
-    "cellEmpty": "{row} 行 {col} 列：空き",
-    "digitLabel": "{digit}、残り {count}"
+    "boardLabel": "ナンプレの盤面",
+    "cellGiven": "{row}行{col}列：{value}（初期配置）",
+    "cellValue": "{row}行{col}列：{value}",
+    "cellNotes": "{row}行{col}列：空き、メモ{notes}",
+    "cellEmpty": "{row}行{col}列：空き",
+    "digitLabel": "{digit}、残り{count}"
   },
   "achievements": {
     "solver": {

@@ -3,49 +3,49 @@
   "tagline": "バラバラの表から1〜25をできるだけ速く探そう。",
   "description": "ナンバーハントを無料でプレイ：シャッフルされた5×5の表で1から25を順にタップしよう。視野を鍛えて自己ベストを更新、オンラインで競争も。",
   "about": [
-    "Number Hunt hides the numbers 1 to 25 in a shuffled five-by-five grid. Find them in order and tap each one: 1, then 2, then 3, all the way to 25. The clock runs from the moment the grid appears until you tap the last number.",
-    "It's a classic exercise for attention and quick eyes, known as a Schulte table. At first you search the whole grid for every number; with practice you start to take in the grid at a glance and your times drop fast. A wrong tap adds a second to your time, so accuracy matters as much as speed.",
-    "Found numbers fade so you can see your progress, and your best time is kept on this device. Race friends online and everyone gets the same grid at the same moment, so the quickest eyes win."
+    "ナンバーハントは、1から25までの数を、ばらばらに並んだ5×5の表に隠します。順番に探してタップしましょう。1、次に2、次に3と、25まで。時計は表が現れた瞬間から、最後の数をタップするまで動きます。",
+    "シュルテ表として知られる、注意力と目の速さを鍛える定番の練習です。最初は数ごとに表全体を探しますが、練習するうちにひと目で表がつかめるようになり、タイムがぐんと縮みます。間違ったタップはタイムに1秒加わるので、速さと同じくらい正確さも大切です。",
+    "見つけた数は薄くなって進み具合がわかり、ベストタイムはこの端末に保存されます。オンラインで友だちとレースすれば、全員が同じ瞬間に同じ表を受け取るので、いちばん目の速い人が勝ちます。"
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the grid of numbers appears and the clock starts.",
-    "Tap 1, then 2, then 3, and so on up to 25.",
-    "Numbers you've found fade. A wrong tap flashes red and adds one second.",
-    "Your time ends when you tap 25. Lower is better."
+    "「スタート」を押します。3、2、1のカウントダウンのあと数の表が現れ、時計が動き出します。",
+    "1、2、3と順に、25までタップします。",
+    "見つけた数は薄くなります。間違ったタップは赤く光り、1秒加わります。",
+    "25をタップした時点でタイムが止まります。短いほど好成績です。"
   ],
   "controls": [
-    "Phones and tablets: tap the numbers.",
-    "Mouse: click the numbers.",
-    "Keyboard: move with the arrow keys and press Enter or Space on a number.",
-    "Pause or start again from the bar above the game. Pausing starts the grid over."
+    "スマホ・タブレット：数をタップします。",
+    "マウス：数をクリックします。",
+    "キーボード：矢印キーで移動し、数の上でEnterかSpaceを押します。",
+    "ゲーム上部のバーから一時停止またはやり直しができます。一時停止すると表がやり直しになります。"
   ],
   "tips": [
-    "Keep your eyes near the centre of the grid and use the edges of your vision to spot the next number.",
-    "While tapping one number, already look for the next.",
-    "Don't guess: a wrong tap costs a whole second.",
-    "Play a few rounds in a row; times usually drop quickly at first.",
-    "On a keyboard, it's often faster to tap than to move, so a touch screen or mouse helps."
+    "視線を表の中央近くに置き、視野の端で次の数を見つけましょう。",
+    "1つの数をタップしながら、もう次を探しましょう。",
+    "当てずっぽうは禁物です。間違ったタップは丸1秒の損です。",
+    "何回か続けて遊びましょう。最初のうちはタイムがすぐに縮みます。",
+    "キーボードでは移動より直接押すほうが速いことが多いので、タッチ画面やマウスが有利です。"
   ],
   "faq": [
     {
-      "question": "Is Number Hunt free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ナンバーハントは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "What is a good time?",
-      "answer": "Around 25 to 35 seconds is typical at first. Under 15 seconds is very quick."
+      "question": "よいタイムはどれくらいですか？",
+      "answer": "最初は25〜35秒くらいがふつうです。15秒未満ならとても速いです。"
     },
     {
-      "question": "What happens if I tap the wrong number?",
-      "answer": "It flashes red and adds one second to your time. You keep looking for the same number."
+      "question": "違う数をタップしたらどうなりますか？",
+      "answer": "赤く光り、タイムに1秒加わります。同じ数を探し続けます。"
     },
     {
-      "question": "Is this a Schulte table?",
-      "answer": "Yes: finding numbers in order on a shuffled grid is the Schulte table, a traditional attention exercise."
+      "question": "これはシュルテ表ですか？",
+      "answer": "はい。ばらばらの表から順番に数を探すのがシュルテ表で、昔からある注意力の練習です。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid, starting together. The lowest time wins."
+      "question": "レースはどうなっていますか？",
+      "answer": "ルームの全員が同じ表を受け取り、一緒にスタートします。タイムがいちばん短い人の勝ちです。"
     }
   ],
   "ui": {

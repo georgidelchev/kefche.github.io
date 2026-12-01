@@ -3,45 +3,45 @@
   "tagline": "2つのパドルと1つのボール。打ち返して、相手を抜こう。",
   "description": "ブラウザで無料のパドルデュエル。おなじみのパドルとボールの対決を、ボット相手に、1台の端末で友達と、またはオンラインで。先に5点取った方の勝ち。",
   "about": [
-    "Paddle Duel is the classic duel of two paddles and a ball. Your paddle is at the bottom of the court, your rival's at the top. Slide yours left and right to send the ball back; let it past and your rival scores. The first to five points wins the match, or seven or eleven if you choose.",
-    "Where the ball meets your paddle decides where it goes: in the middle and it flies straight back, near an edge and it's sent off at a sharp angle, bouncing off the side walls. Every return makes the ball a little faster, so long rallies get hard to keep up with.",
-    "Play against a bot of three strengths, share a phone or tablet with a friend (one at each end), or play online. Online, the match runs on the server so both of you see the same ball, and your own paddle answers your finger at once."
+    "パドルデュエルは、2つのパドルと1つのボールのおなじみの対決です。あなたのパドルはコートの下、ライバルのパドルは上にあります。自分のパドルを左右に動かしてボールを打ち返し、抜かれたらライバルの得点です。先に5点（設定で7点か11点）取った人が試合に勝ちます。",
+    "ボールがパドルのどこに当たるかで行き先が決まります。真ん中ならまっすぐ戻り、端の近くなら鋭い角度で飛んで横の壁で跳ね返ります。打ち返すたびにボールは少し速くなるので、長いラリーはついていくのが大変になります。",
+    "3段階の強さのボットと対戦したり、スマホやタブレットを友だちと共有して両端に分かれたり、オンラインで遊んだりできます。オンラインでは試合がサーバー上で進むので、2人とも同じボールを見られ、自分のパドルは指にすぐついてきます。"
   ],
   "howToPlay": [
-    "Move your paddle left and right to meet the ball.",
-    "Let the ball past your paddle and your rival scores a point.",
-    "Hit the ball near an edge of your paddle to send it off at an angle.",
-    "Every return speeds the ball up a little.",
-    "The first to five points wins (or seven or eleven, as chosen)."
+    "パドルを左右に動かして、ボールを受けます。",
+    "ボールがパドルを抜けると、ライバルに1点入ります。",
+    "パドルの端の近くで打つと、ボールが斜めに飛びます。",
+    "打ち返すたびにボールは少し速くなります。",
+    "先に5点（または設定した7点か11点）取った人の勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: touch the court and slide; your paddle follows your finger. Two on one device: each has their own half.",
-    "Mouse: hold the button down on the court and move.",
-    "Keyboard: A and D, or the Left and Right arrows. Two on one device: A and D for the bottom paddle, the arrows for the top."
+    "スマホ・タブレット：コートに触れてスライドすると、パドルが指についてきます。1台で2人：それぞれ自分の半分を使います。",
+    "マウス：コートの上でボタンを押したまま動かします。",
+    "キーボード：AとDか、左右の矢印キー。1台で2人：下のパドルはAとD、上は矢印キーです。"
   ],
   "tips": [
-    "Don't chase the ball: move to where it will cross your line.",
-    "Watch the side walls: a ball sent off at an angle comes back from the other side.",
-    "Use the edges of your paddle to make your rival run.",
-    "Stay near the middle between returns.",
-    "Late in a long rally the ball is fast: start moving early."
+    "ボールを追いかけないこと。自分のラインを横切る場所へ先回りしましょう。",
+    "横の壁を見ましょう。斜めに打たれたボールは反対側から戻ってきます。",
+    "パドルの端を使って、ライバルを走らせましょう。",
+    "打ち返したあとは真ん中の近くに戻りましょう。",
+    "長いラリーの終わりはボールが速いので、早めに動き出しましょう。"
   ],
   "faq": [
     {
-      "question": "Is Paddle Duel free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "パドルデュエルは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Can two people play on one device?",
-      "answer": "Yes. Choose Play on this device: one player takes the bottom half of the screen (or A and D), the other the top half (or the arrows)."
+      "question": "1台の端末で2人で遊べますか？",
+      "answer": "はい。「この端末で対戦」を選びます。1人が画面の下半分（またはAとD）、もう1人が上半分（または矢印キー）を使います。"
     },
     {
-      "question": "Is online play fair if the connection is slow?",
-      "answer": "The match runs on the server, so both players see the same ball. Your own paddle moves the moment you do, and the ball is drawn a tenth of a second behind to stay smooth."
+      "question": "接続が遅くてもオンライン対戦は公平ですか？",
+      "answer": "試合はサーバー上で進むので、2人とも同じボールを見ています。自分のパドルは操作した瞬間に動き、ボールはなめらかに見えるよう0.1秒遅れて描かれます。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against a bot or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "一時停止できますか？",
+      "answer": "ボットとの対戦や1台の端末なら、プレイヤーの一時停止ボタンでできます。オンラインでは試合は続きます。"
     }
   ],
   "ui": {

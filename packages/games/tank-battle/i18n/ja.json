@@ -3,53 +3,53 @@
   "tagline": "走り、狙い、砲弾を壁で跳ね返そう。最後まで残った戦車の勝ち。",
   "description": "ブラウザで無料のタンクバトル。壁に囲まれたアリーナで見下ろし型の戦車戦。砲弾は壁で跳ね返る。2〜8人、個人戦かチーム戦で。",
   "about": [
-    "Tank Battle is a walled arena with blocks to hide behind and up to eight tanks. Drive where you point and fire: shells bounce off walls twice before they burst, so a shot can come round a corner, and so can one back at you. Three hits and a tank is out.",
-    "After a hit a tank blinks for a moment and can't be hit again until it stops. A tank can have three shells in the air at once, with a short wait between shots. Shells from your own team pass your teammates by; your own shell can catch you once it has bounced.",
-    "Two to eight play, each for themselves or in two teams (seats one, three, five and seven against two, four, six and eight), against bots, two on one device, or online. The last tank or team standing wins; after three minutes, those still in share first place."
+    "タンクバトルは、壁に囲まれ、隠れるためのブロックがあるアリーナに、最大8両の戦車が並ぶゲームです。指した方へ走って撃ちましょう。砲弾は破裂する前に壁で2回跳ね返るので、角の向こうへ撃ち込めますし、自分にも返ってきます。3発当たると戦車は脱落です。",
+    "当たった戦車は少しのあいだ点滅し、止まるまでは当たりません。1両が同時に撃てる砲弾は3発までで、撃つたびに少し間があります。味方の砲弾は味方をすり抜けますが、自分の砲弾は跳ね返ったあとなら自分に当たります。",
+    "2〜8人が個人戦か2チーム（1、3、5、7番の席と2、4、6、8番の席）で、ボットと、1台の端末で2人で、またはオンラインで戦います。最後まで残った戦車かチームの勝ち。3分たったら、残っている全員が1位を分け合います。"
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to drive; the arrows or WASD drive too.",
-    "A quick tap fires towards where you tapped. A second finger, Space or Enter fires the way your tank faces.",
-    "Shells bounce off walls twice: bank them round corners.",
-    "Three hits and a tank is out; after a hit it blinks and can't be hit for a moment.",
-    "Be the last tank (or team) standing."
+    "走りたい場所に指（またはマウス）を置いたままにします。矢印キーやWASDでも走れます。",
+    "すばやいタップでタップした方へ撃ちます。2本目の指、Space、Enterでは戦車の向いている方へ撃ちます。",
+    "砲弾は壁で2回跳ね返ります。角の向こうへ当てて送り込みましょう。",
+    "3発当たると脱落。当たったあとは点滅し、少しのあいだ当たりません。",
+    "最後まで残った戦車（またはチーム）になりましょう。"
   ],
   "controls": [
-    "Phones and tablets: hold where you want to drive; tap to fire there (or a second finger to fire ahead). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to drive, click to fire towards the click.",
-    "Keyboard: the arrows or WASD to drive, Space or Enter to fire ahead. Two on one device: WASD and Space for one tank, the arrows and Enter for the other."
+    "スマホ・タブレット：走りたい場所を押さえたまま。タップでその場所へ撃ちます（2本目の指で前方へ）。1台で2人：それぞれ画面の自分側の半分を使います。",
+    "マウス：走りたい場所でボタンを押したまま、クリックした方へ撃ちます。",
+    "キーボード：矢印キーかWASDで走り、SpaceかEnterで前方へ撃ちます。1台で2人：片方の戦車はWASDとSpace、もう片方は矢印キーとEnterです。"
   ],
   "tips": [
-    "Keep a block between you and the others while you line up a shot.",
-    "A bank shot off a wall reaches a tank hiding behind a block.",
-    "Keep moving across a shell's path, not along it.",
-    "Watch your own shells: after a bounce they can hit you.",
-    "In teams, stay near your teammates and pick off one tank together."
+    "狙いを定めるあいだは、自分とほかの戦車のあいだにブロックを置きましょう。",
+    "壁に当てた跳弾は、ブロックの陰に隠れた戦車にも届きます。",
+    "砲弾の進路に沿ってではなく、横切るように動き続けましょう。",
+    "自分の砲弾に注意。跳ね返ったあとは自分に当たります。",
+    "チーム戦では味方の近くにいて、1両を一緒に狙いましょう。"
   ],
   "faq": [
     {
-      "question": "Is Tank Battle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "タンクバトルは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Can my own shell hit me?",
-      "answer": "Yes, once it has bounced off a wall. A shell leaving your barrel can't."
+      "question": "自分の砲弾が自分に当たることはありますか？",
+      "answer": "はい、壁で跳ね返ったあとなら当たります。砲身から出たばかりの砲弾は当たりません。"
     },
     {
-      "question": "How do teams work?",
-      "answer": "Choose teams before the start: seats one, three, five and seven play against two, four, six and eight. Your team's shells pass you by, and the last team with a tank left wins."
+      "question": "チーム戦はどうなっていますか？",
+      "answer": "開始前にチームを選びます。1、3、5、7番の席が2、4、6、8番の席と戦います。味方の砲弾は当たらず、最後に戦車が残ったチームの勝ちです。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "一時停止できますか？",
+      "answer": "ボットとの対戦や1台の端末なら、プレイヤーの一時停止ボタンでできます。オンラインでは試合は続きます。"
     }
   ],
   "ui": {
-    "arenaLabel": "タンクバトル。残り {time}。装甲 {hp}。残り戦車 {count}。",
-    "armourShown": "装甲 {hp}/{max}",
-    "inShown": "戦車 {count}",
-    "outSaid": "脱落:{name}。",
-    "controlsHint": "走りたい場所を押さえ、タップでそこへ発射(スペースで前方へ)。キー:矢印かWASD。",
+    "arenaLabel": "タンクバトル。残り{time}。装甲{hp}。残り戦車{count}。",
+    "armourShown": "装甲{hp}/{max}",
+    "inShown": "戦車{count}",
+    "outSaid": "脱落：{name}。",
+    "controlsHint": "走りたい場所を押さえ、タップでそこへ発射（スペースで前方へ）。キー：矢印かWASD。",
     "modeOption": "遊び方",
     "modeFree": "個人戦",
     "modeTeams": "2チーム"

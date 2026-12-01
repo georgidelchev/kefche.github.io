@@ -3,50 +3,50 @@
   "tagline": "パートナーとトリック数をビッド。スペードは常に切り札。",
   "description": "ブラウザで無料のスペード。パートナーとビッドして契約を果たし、バッグに注意、ニルにも挑戦。ボット、1台で、またはオンラインで。",
   "about": [
-    "Spades is a partnership trick-taking game for four players: you and the player opposite you are a team. Each player gets 13 cards, and spades are always trumps. Before playing, everyone bids how many tricks they expect to take, and the team's two bids add up to its contract.",
-    "The player to the dealer's left leads the first trick. You must follow the suit led if you can; if you can't, you may play any card, and a spade beats every other suit. Spades can't be led until one has been played on an earlier trick, unless you hold nothing but spades.",
-    "A team that makes its contract scores 10 points for each trick bid and 1 point for each extra trick, called a bag. Ten bags cost 100 points, so bidding too low is risky too. A team that falls short loses 10 points for each trick bid. A player can also bid nil, promising to take no tricks at all: it scores 100 points, or loses 100. The first team to 500 (or 300) wins. Play against bots, with friends on one device, or online, where the cards are dealt on our server."
+    "スペードは、4人がペアを組んで遊ぶトリックテイキングゲームです。あなたと向かいのプレイヤーがチームです。各プレイヤーに13枚配られ、スペードは常に切り札です。プレイの前に、全員が取れると思うトリック数をビッドし、チームの2人のビッドの合計がそのチームの契約になります。",
+    "ディーラーの左の人が最初のトリックをリードします。リードされたスートを持っていれば必ず出し、なければどのカードでもかまいません。スペードはほかのどのスートにも勝ちます。それより前のトリックでスペードが出されるまで、スペードはリードできません。手札がスペードだけのときは別です。",
+    "契約を達成したチームは、ビッドしたトリック1つにつき10点、余分に取ったトリック（バッグ）1つにつき1点を得ます。バッグが10個たまると100点引かれるので、低すぎるビッドも危険です。届かなかったチームは、ビッドしたトリック1つにつき10点を失います。トリックを1つも取らないと約束するニルもビッドでき、成功すれば100点、失敗すれば100点減点です。先に500点（または300点）に達したチームの勝ちです。ボットと、1台の端末で友だちと、またはオンラインで遊べます。オンラインではカードはサーバーで配られます。"
   ],
   "howToPlay": [
-    "Choose a game to 500 or 300, then Play vs bots or Play on this device. You and the player opposite are a team.",
-    "Bid the number of tricks you expect to take, from 1 to 13, or Nil to take none.",
-    "The player left of the dealer leads. Follow suit if you can; otherwise play any card. A spade beats any other suit.",
-    "Spades can't be led until a spade has been played, unless you hold only spades.",
-    "Making the team's bid scores 10 a trick bid plus 1 a bag; falling short loses 10 a trick bid. Nil scores 100, or loses 100. Every 10 bags cost 100.",
-    "The first team to reach the target wins; a team down to −200 loses."
+    "500点か300点のゲームを選び、「ボットと対戦」か「この端末で対戦」を選びます。あなたと向かいのプレイヤーがチームです。",
+    "取れると思うトリック数を1〜13でビッドするか、1つも取らないならニルにします。",
+    "ディーラーの左の人がリードします。同じスートがあれば出し、なければどのカードでも出せます。スペードはほかのどのスートにも勝ちます。",
+    "スペードが出されるまでスペードはリードできません。手札がスペードだけのときは別です。",
+    "チームのビッドを達成するとビッド1つにつき10点とバッグ1つにつき1点、届かなければビッド1つにつき10点減点です。ニルは成功で100点、失敗で100点減点。バッグ10個ごとに100点減点です。",
+    "目標点に最初に達したチームの勝ちで、-200点まで下がったチームは負けです。"
   ],
   "controls": [
-    "Phones and tablets: tap a number to bid. Tap a card to lift it and tap it again to play, or drag it up.",
-    "Mouse: click a number to bid and a card to play it.",
-    "Keyboard: Tab to the bids and press Enter. Move through your hand with the arrow keys and press Enter to play.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "スマホ・タブレット：数字をタップしてビッドします。カードをタップして持ち上げ、もう一度タップするか上へドラッグして出します。",
+    "マウス：数字をクリックしてビッドし、カードをクリックして出します。",
+    "キーボード：Tabでビッドへ移ってEnter。矢印キーで手札を移動し、Enterで出します。",
+    "1台の端末では、手番のあいだ画面があなたの手札を隠します。端末を渡すと、次のプレイヤーがタップして自分の手札を見ます。"
   ],
   "tips": [
-    "Count your sure tricks: aces, kings with a guard, and long spades. Bid what you're confident of.",
-    "Bags add up: once your team has made its bid, try not to take extra tricks.",
-    "When your partner bids nil, help: win the tricks they might otherwise be forced to take.",
-    "A short side suit is valuable when you hold spades: you can trump that suit early."
+    "確実なトリックを数えましょう。A、守られたK、長いスペード。自信のある分だけビッドしましょう。",
+    "バッグはたまっていきます。チームがビッドを達成したら、余分なトリックは取らないようにしましょう。",
+    "パートナーがニルなら助けましょう。パートナーが取らされそうなトリックを勝ち取ります。",
+    "スペードを持っているなら、短いサイドスートは貴重です。早めにそのスートを切り札で取れます。"
   ],
   "faq": [
     {
-      "question": "Is Spades free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "スペードは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "What is a bag?",
-      "answer": "A trick taken above the team's bid. Each one scores a point, but every 10 bags cost the team 100 points."
+      "question": "バッグとは何ですか？",
+      "answer": "チームのビッドより多く取ったトリックです。1つ1点になりますが、10個たまるたびにチームは100点を失います。"
     },
     {
-      "question": "How does nil work?",
-      "answer": "A player who bids nil promises to take no tricks: 100 points if they succeed, minus 100 if they don't. Their partner's bid is scored on its own."
+      "question": "ニルはどうなっていますか？",
+      "answer": "ニルをビッドした人は、トリックを1つも取らないと約束します。成功すれば100点、失敗すれば100点減点です。パートナーのビッドは別に計算されます。"
     },
     {
-      "question": "Is blind nil included?",
-      "answer": "Not yet. Nil is bid after looking at your cards."
+      "question": "ブラインドニルはありますか？",
+      "answer": "まだありません。ニルは手札を見てからビッドします。"
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand. Bids are public, as at a real table."
+      "question": "オンラインでほかの人に手札を見られますか？",
+      "answer": "いいえ。オンラインではカードはサーバーで配られ、各プレイヤーには自分の手札だけが送られます。ビッドは、本物のテーブルと同じく全員に公開されます。"
     }
   ],
   "ui": {
@@ -59,7 +59,7 @@
     "yourBid": "あなたのビッド",
     "bidding": "ビッド中",
     "nil": "ニル",
-    "bidTricks": "ビッド {bid} · {tricks}",
+    "bidTricks": "ビッド{bid} · {tricks}",
     "team": "{names}：{score}（バッグ{bags}）",
     "took": "トリック獲得：{name}。",
     "playedBy": "{name}：{card}",

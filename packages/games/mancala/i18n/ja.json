@@ -3,57 +3,57 @@
   "tagline": "種をまいて回し、自分のストアに多く集めよう。",
   "description": "ブラウザで無料のマンカラ（カラハのルール）：種をまき、もう一手を得て、横取りしよう。ボット対戦、2人対戦、オンライン。",
   "about": [
-    "Mancala is one of the oldest families of board games, played across Africa and Asia for centuries. This version uses Kalah rules, the most common in Europe and America. The board has two rows of six pits, one row for each player, and a large store at each end. Every pit starts with the same number of seeds.",
-    "On your turn you scoop up all the seeds from one of your pits and sow them one at a time into the following holes, counter-clockwise, including your own store but skipping your opponent's. If your last seed lands in your store, you play again. If it lands in an empty pit on your side, you capture it along with every seed in the pit opposite.",
-    "When one player's pits are all empty, the game ends, and the other player adds the seeds left on their side to their store. Whoever has more seeds in their store wins. Here you can choose 3 to 6 seeds a pit, and play against a bot on three levels, with a friend on one device, or online."
+    "マンカラは、アフリカとアジアで何世紀も遊ばれてきた、もっとも古いボードゲームの一族のひとつです。この版は、ヨーロッパやアメリカでいちばん一般的なカラハのルールを使います。盤には6つの穴が2列、プレイヤー1人に1列ずつあり、両端に大きなストアがあります。どの穴も同じ数の種から始まります。",
+    "自分の番には、自分の穴の1つから種を全部すくい、反時計回りに次の穴へ1つずつまいていきます。自分のストアには入れ、相手のストアは飛ばします。最後の種が自分のストアに入れば、もう一度番が来ます。最後の種が自分の側の空いた穴に入ったら、その種と、向かいの穴の種をすべて取ります。",
+    "どちらかの穴がすべて空になるとゲームは終わり、もう片方のプレイヤーは自分の側に残った種を自分のストアに加えます。ストアの種が多い人の勝ちです。ここでは1穴の種を3〜6個から選べ、3段階のボットと、1台の端末で友だちと、またはオンラインで遊べます。"
   ],
   "howToPlay": [
-    "Choose how many seeds go in each pit, then Play vs bots or Play on this device. The first player starts.",
-    "Tap one of your pits that has seeds. They are sown one by one counter-clockwise, into your store but never your opponent's.",
-    "If the last seed lands in your store, take another turn.",
-    "If the last seed lands in an empty pit on your side and the pit opposite has seeds, you capture both into your store.",
-    "When either side is empty, the remaining seeds go to the player whose side they're on. The player with more seeds in their store wins; equal stores are a draw."
+    "1穴の種の数を選び、「ボットと対戦」か「この端末で対戦」を選びます。先手から始めます。",
+    "種の入った自分の穴をタップします。種は反時計回りに1つずつまかれ、自分のストアには入りますが、相手のストアには入りません。",
+    "最後の種が自分のストアに入れば、もう一度番が来ます。",
+    "最後の種が自分の側の空いた穴に入り、向かいの穴に種があれば、両方を自分のストアに取ります。",
+    "どちらかの側が空になったら、残りの種はその種がある側のプレイヤーのものになります。ストアの種が多い人の勝ち、同じなら引き分けです。"
   ],
   "controls": [
-    "Phones and tablets: tap one of your pits to sow it. Your pits are along the bottom; your store is on the right.",
-    "Mouse: click one of your pits.",
-    "Keyboard: move between your pits with the arrow keys and press Enter or Space to sow.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "スマホ・タブレット：自分の穴をタップしてまきます。自分の穴は下の列、自分のストアは右側です。",
+    "マウス：自分の穴をクリックします。",
+    "キーボード：矢印キーで自分の穴を移動し、EnterかSpaceでまきます。",
+    "ボット戦では、「元に戻す」で直前の1手とボットの応手を戻せます。"
   ],
   "tips": [
-    "Count before you sow: a pit whose seeds end exactly in your store gives you another turn.",
-    "Chain extra turns. Sowing a pit close to your store first often sets up another one.",
-    "Keep an empty pit on your side opposite a full one of your opponent's: it's a capture waiting to happen.",
-    "Watch your opponent's empty pits. Leaving seeds opposite them invites a capture.",
-    "Near the end, keeping seeds on your side can be worth more than sowing them across."
+    "まく前に数えましょう。種がちょうど自分のストアで終わる穴は、もう一度番をくれます。",
+    "追加の番をつなげましょう。ストアに近い穴を先にまくと、次の追加の番が用意できることが多いです。",
+    "相手の種がいっぱいの穴の向かいに、自分の空いた穴を残しておきましょう。いつでも取れる構えになります。",
+    "相手の空いた穴に注意しましょう。その向かいに種を残すと取られてしまいます。",
+    "終盤は、種を相手側へまくより自分の側に残すほうが得なこともあります。"
   ],
   "faq": [
     {
-      "question": "Is Mancala free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "マンカラは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Which rules does this Mancala use?",
-      "answer": "Kalah rules: six pits a side, extra turns for a last seed in your store, and captures from an empty pit of your own when the pit opposite has seeds."
+      "question": "このマンカラはどのルールですか？",
+      "answer": "カラハのルールです。各側6穴、最後の種がストアに入れば追加の番、向かいの穴に種があるとき自分の空いた穴から取れます。"
     },
     {
-      "question": "Do I sow into my opponent's store?",
-      "answer": "No. Seeds go into your own store as they pass it, but your opponent's store is skipped."
+      "question": "相手のストアにもまきますか？",
+      "answer": "いいえ。自分のストアは通るときに種を入れますが、相手のストアは飛ばします。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy likes extra turns and captures but often plays carelessly. Medium looks a few moves ahead. Hard looks as far ahead as its time allows, extra turns included."
+      "question": "ボットはどれくらい強いですか？",
+      "answer": "やさしいは追加の番や取りが好きですが、よく不用意な手を打ちます。ふつうは数手先を読みます。むずかしいは追加の番も含めて、時間の許すかぎり先を読みます。"
     }
   ],
   "ui": {
-    "pitLabel": "{name} の穴 {number}、種 {count}",
-    "storeLabel": "{name} のストア、種 {count}",
-    "sideOf": "{name} の穴",
-    "sowed": "{name} が穴 {number} をまきました。",
-    "captured": "{name} が種を {count} 個取りました。",
-    "again": "{name} がもう一手。",
+    "pitLabel": "{name}の穴{number}、種{count}",
+    "storeLabel": "{name}のストア、種{count}",
+    "sideOf": "{name}の穴",
+    "sowed": "{name}が穴{number}をまきました。",
+    "captured": "{name}が種を{count}個取りました。",
+    "again": "{name}がもう一手。",
     "yourAgain": "最後の種がストアに入りました：もう一手。",
-    "undo": "待った",
+    "undo": "元に戻す",
     "seeds": "1穴の種",
     "seeds3": "3",
     "seeds4": "4",

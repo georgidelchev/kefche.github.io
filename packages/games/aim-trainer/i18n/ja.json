@@ -3,50 +3,50 @@
   "tagline": "縮んで消える前に的を撃ち抜こう。",
   "description": "エイムトレーナーを無料でプレイ：縮んでいく20個の的をできるだけ速く撃ち抜こう。得点と命中率、自己ベストを記録。オンラインで競争も。",
   "about": [
-    "Aim Trainer tests how quickly and precisely you can hit a target. Twenty targets appear one at a time at different places on the board, and each one shrinks from full size to nothing in a second and a half. Tap or click it before it disappears.",
-    "The sooner you hit a target, the more it's worth: up to 100 points for a target hit at full size, fewer as it shrinks. Missing the target doesn't end it, but every click that misses lowers your accuracy, which you see at the end along with your average time to hit.",
-    "It's good practice for anything that needs a quick, steady hand, and a fair test: every hit is judged by where you clicked and how big the target was at that moment, the same way on your screen and on the server. Race friends online and everyone gets the same targets in the same places."
+    "エイムトレーナーは、的をどれだけ速く正確に撃ち抜けるかを試すゲームです。20個の的が盤のあちこちに1つずつ現れ、どれも1.5秒で最大の大きさから消えるまで縮んでいきます。消える前にタップかクリックしましょう。",
+    "早く当てるほど高得点です。最大の大きさで当てれば最大100点、縮むほど点は下がります。外しても的は消えませんが、外したクリックはすべて命中率を下げます。命中率は最後に、当てるまでの平均時間と一緒に表示されます。",
+    "すばやく安定した手が必要なことの練習にぴったりで、公平なテストでもあります。どの命中も、クリックした場所とその瞬間の的の大きさで判定され、あなたの画面でもサーバーでも同じように計算されます。オンラインで友だちとレースすれば、全員が同じ場所に同じ的を受け取ります。"
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first target appears.",
-    "Tap or click the target. It shrinks away to nothing in a second and a half.",
-    "A hit is worth up to 100 points: the bigger the target still was, the more.",
-    "Clicks that miss lower your accuracy. A target you don't hit in time is lost.",
-    "After twenty targets you see your points, hits, accuracy and average time."
+    "「スタート」を押します。3、2、1のカウントダウンのあと、最初の的が現れます。",
+    "的をタップかクリックします。的は1.5秒で縮んで消えます。",
+    "命中は最大100点です。的が大きいうちに当てるほど高くなります。",
+    "外したクリックは命中率を下げます。時間内に当てられなかった的は失われます。",
+    "20個の的のあと、得点、命中数、命中率、平均時間が表示されます。"
   ],
   "controls": [
-    "Phones and tablets: tap the targets. The board doesn't scroll or zoom while you play.",
-    "Mouse or trackpad: click the targets.",
-    "Aiming needs a pointer, so there's no keyboard way to play.",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "スマホ・タブレット：的をタップします。プレイ中、盤はスクロールもズームもしません。",
+    "マウスかトラックパッド：的をクリックします。",
+    "狙うにはポインターが必要なため、キーボードでは遊べません。",
+    "ゲーム上部のバーから一時停止またはやり直しができます。一時停止するとやり直しになります。"
   ],
   "tips": [
-    "Hit early: a target is worth the most the moment it appears.",
-    "Don't chase a tiny target into its last instant if you're unsure: missing costs accuracy.",
-    "Keep your eyes on the board, not on your finger or cursor.",
-    "On a computer, a mouse is usually quicker and steadier than a trackpad.",
-    "Targets never appear right on top of the last one, so be ready to move."
+    "早く当てましょう。的は現れた瞬間がいちばん高得点です。",
+    "自信がないなら、小さくなった的を最後の一瞬まで追わないこと。外すと命中率が下がります。",
+    "指やカーソルではなく、盤に目を向けておきましょう。",
+    "パソコンでは、たいていマウスのほうがトラックパッドより速く安定します。",
+    "的が直前の的のすぐ上に出ることはないので、動く準備をしておきましょう。"
   ],
   "faq": [
     {
-      "question": "Is Aim Trainer free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "エイムトレーナーは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "What is a good score?",
-      "answer": "Hitting every target at about half size scores around 1,000 points. Above 1,300 means you're consistently quick."
+      "question": "よいスコアはどれくらいですか？",
+      "answer": "すべての的を半分ほどの大きさで当てると、およそ1,000点です。1,300点を超えれば、安定して速いといえます。"
     },
     {
-      "question": "Why didn't a very fast hit count?",
-      "answer": "A hit within a tenth of a second of the target appearing counts as a miss, because nobody can see, aim and click that fast."
+      "question": "すごく速く当てたのに数えられなかったのはなぜですか？",
+      "answer": "的が現れてから0.1秒以内の命中はミスとして扱われます。そんなに速く見て、狙って、クリックできる人はいないからです。"
     },
     {
-      "question": "Can I play with the keyboard?",
-      "answer": "No. Aim Trainer measures aiming, which needs a pointer: a finger, mouse, trackpad or pen."
+      "question": "キーボードで遊べますか？",
+      "answer": "いいえ。エイムトレーナーは狙う力を測るので、指、マウス、トラックパッド、ペンなどのポインターが必要です。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same twenty targets in the same places. The most points wins."
+      "question": "レースはどうなっていますか？",
+      "answer": "ルームの全員が同じ場所に同じ20個の的を受け取ります。得点がいちばん高い人の勝ちです。"
     }
   ],
   "ui": {

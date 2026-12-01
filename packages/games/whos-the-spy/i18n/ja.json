@@ -3,45 +3,45 @@
   "tagline": "場所を知らないのはスパイだけ。質問し、ごまかし、投票で見つけよう。",
   "description": "ブラウザで無料のスパイは誰だ。3〜10人が秘密の場所を共有、ただし一人を除いて。質問、ブラフ、投票。1台で、またはオンラインで。",
   "about": [
-    "Who's the Spy is a party game of questions and bluffing for 3 to 10 players. Everyone is told the same secret location, a beach, a hospital, a submarine, except one player: the spy, who isn't.",
-    "Take turns asking each other questions about the place, in the room's chat or out loud on one device. Answer so the others know you belong, but don't make it easy: the spy is listening, trying to blend in and to work out where you all are. At any moment the spy may stop and name the location; right, the spy wins.",
-    "When everyone is ready, vote in secret for who you think the spy is. Catch them and they still get one guess at the place; vote out anyone else, or tie, and the spy wins. Online, the roles and votes are kept on our server, so nobody can peek."
+    "スパイは誰だは、3〜10人で遊ぶ、質問とごまかしのパーティーゲームです。全員に、海辺、病院、潜水艦などの同じ秘密の場所が知らされますが、1人だけ知らされません。それがスパイです。",
+    "ルームのチャットか、1台の端末なら声に出して、順番にその場所について質問し合いましょう。仲間だとわかるように答えますが、簡単にしすぎないこと。スパイは聞き耳を立て、まぎれ込みながら、みんながどこにいるかを突き止めようとしています。スパイはいつでも手を止めて場所を当てることができ、当たればスパイの勝ちです。",
+    "全員の準備ができたら、スパイだと思う人にこっそり投票します。スパイを捕まえても、スパイには場所を当てるチャンスが1回あります。ほかの人を追放したり同数だったりすれば、スパイの勝ちです。オンラインでは役と投票はサーバーに保管されるので、誰ものぞけません。"
   ],
   "howToPlay": [
-    "Choose the language of the locations, then Play on this device or create a room. You need at least three people.",
-    "Look at your card: it shows the location, or tells you you're the spy. On one device, pass it around so each person sees their own.",
-    "Ask each other questions in turn, and answer them. Vague enough to fool the spy, clear enough to show you know.",
-    "The spy can name the location at any time: pick it in the list and confirm.",
-    "When you're ready, press Ready to vote. Once everyone is, vote for the spy.",
-    "Caught, the spy gets one last guess at the location."
+    "場所の言語を選び、「この端末で対戦」を選ぶか、ルームを作ります。3人以上必要です。",
+    "カードを見ましょう。場所が書かれているか、あなたがスパイだと書かれています。1台の端末では、各自が自分のカードを見るように回します。",
+    "順番に質問し合い、答えます。スパイをだませるくらいぼんやりと、わかっていると示せるくらいはっきりと。",
+    "スパイはいつでも場所を当てられます。リストから選んで確定します。",
+    "準備ができたら「投票の準備OK」を押します。全員がそろったら、スパイに投票します。",
+    "捕まったスパイには、場所を当てる最後のチャンスがあります。"
   ],
   "controls": [
-    "Phones and tablets: tap the buttons.",
-    "Mouse: click the buttons.",
-    "Keyboard: Tab between the buttons; Enter or Space presses one."
+    "スマホ・タブレット：ボタンをタップします。",
+    "マウス：ボタンをクリックします。",
+    "キーボード：Tabでボタンを移動し、EnterかSpaceで押します。"
   ],
   "tips": [
-    "Ask questions only someone at the location could answer, but don't name it.",
-    "As the spy, give answers that fit many places, and listen for clues.",
-    "A player whose answers are oddly general may be the spy, or just careful.",
-    "The full list of possible locations is on the screen for everyone."
+    "その場所にいる人にしか答えられない質問をしましょう。ただし場所の名前は出さないこと。",
+    "スパイなら、多くの場所に当てはまる答えをして、手がかりに耳をすませましょう。",
+    "答えが妙にあいまいな人はスパイかもしれません。あるいは、ただ慎重なだけかも。",
+    "ありうる場所の一覧は、全員の画面に表示されています。"
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "無料で遊べますか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Why can't I play against bots?",
-      "answer": "Who's the Spy is all about talking and reading people, which bots can't do well. Play with friends on one device, or in a room online."
+      "question": "ボットと対戦できないのはなぜですか？",
+      "answer": "スパイは誰だは、話すことと人を読むことがすべてで、ボットにはうまくできないからです。1台の端末で友だちと、またはオンラインのルームで遊びましょう。"
     },
     {
-      "question": "Which languages are there?",
-      "answer": "English and Bulgarian locations for now; more languages are coming."
+      "question": "どの言語がありますか？",
+      "answer": "今は英語とブルガリア語の場所です。ほかの言語も追加予定です。"
     },
     {
-      "question": "Can anyone see the roles online?",
-      "answer": "No. The location and the spy are kept on our server; your browser learns only your own role."
+      "question": "オンラインで役を誰かに見られますか？",
+      "answer": "いいえ。場所とスパイはサーバーに保管され、あなたのブラウザにはあなた自身の役だけが届きます。"
     }
   ],
   "ui": {

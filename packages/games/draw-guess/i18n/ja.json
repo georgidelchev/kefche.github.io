@@ -16,8 +16,8 @@
   ],
   "controls": [
     "白い紙に指・マウス・ペンで描きます。描くにはポインターが必要です。当てるのはどのキーボードでもできます。",
-    "色とブラシの太さを選びます。「取り消し」で最後の線を消し、「全消去」で紙をまっさらにします。",
-    "答えを入力して Enter か「当てる」を押します。ブルガリア語では、キリル文字のないキーボードは発音どおりに入力されます。"
+    "色とブラシの太さを選びます。「元に戻す」で最後の線を消し、「全消去」で紙をまっさらにします。",
+    "答えを入力してEnterか「当てる」を押します。ブルガリア語では、キリル文字のないキーボードは発音どおりに入力されます。"
   ],
   "tips": [
     "まず大きな形、それから細部を描きましょう。みんな最初の線から当て始めます。",
@@ -29,7 +29,7 @@
   "faq": [
     {
       "question": "お絵かき当ては無料ですか？",
-      "answer": "はい。kefche は無料で広告もなく、友だちのルームにゲストとして参加するならアカウントは不要です。"
+      "answer": "はい。kefcheは無料で広告もなく、友だちのルームにゲストとして参加するならアカウントは不要です。"
     },
     {
       "question": "何人必要ですか？",
@@ -53,25 +53,25 @@
     "points": "点数：{n}",
     "drawingTag": "描いている",
     "guessedTag": "✓ 正解",
-    "turnOf": "ターン {n} / {total}",
-    "wordWas": "答えは {word}。正解者：{n}",
+    "turnOf": "ターン{n} / {total}",
+    "wordWas": "答えは{word}。正解者：{n}",
     "chooseWord": "描く単語を選んでください：",
-    "choosing": "{name} が単語を選んでいます…",
+    "choosing": "{name}が単語を選んでいます…",
     "wordsTitle": "描いた単語",
-    "historyLine": "{name} が {word} を描いた（正解者：{n}）",
+    "historyLine": "{name}が{word}を描いた（正解者：{n}）",
     "yourWord": "描いてください：{word}",
     "youGotIt": "正解：{word}。ほかの人を待ちましょう。",
-    "guessThis": "{name} が描いています。単語を当てよう（文字数：{n}）",
+    "guessThis": "{name}が描いています。単語を当てよう（文字数：{n}）",
     "giveUp": "この単語をあきらめる",
     "giveUpSure": "あきらめますか？もう一度タップ",
     "guessLabel": "あなたの答え",
     "guessSend": "当てる",
-    "closeHint": "{guess} は惜しい！",
+    "closeHint": "{guess}は惜しい！",
     "noGuessesLeft": "このターンの回答回数はもうありません。",
     "guessesLeft": "残りの回答：{n}",
     "you": "あなた",
-    "feedRight": "{name} が正解しました！",
-    "feedRightWord": "{name} が正解：{guess}",
+    "feedRight": "{name}が正解しました！",
+    "feedRightWord": "{name}が正解：{guess}",
     "feedClose": "{name}：{guess}（惜しい）",
     "feedHidden": "{name}：***",
     "feedWrong": "{name}：{guess}",
@@ -92,7 +92,7 @@
     "sizeSmall": "細い",
     "sizeMedium": "ふつう",
     "sizeLarge": "太い",
-    "undo": "取り消し",
+    "undo": "元に戻す",
     "clear": "全消去",
     "drawNote": "絵に文字や数字は書かないでください。",
     "packOption": "単語の言語",

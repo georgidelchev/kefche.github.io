@@ -3,43 +3,43 @@
   "tagline": "誰とも重ならない、いちばん小さい数を選ぼう。読み合いのパーティーゲーム。",
   "description": "ブラウザで無料のいちばん小さいユニーク数。2〜10人が同時に秘密で選び、重ならない最小の数がラウンドの勝ち。ボット、1台で、またはオンラインで。",
   "about": [
-    "Lowest Unique Number is a quick party game of second-guessing for 2 to 10 players. Each round, everyone picks a number from 1 to 10 at the same time, in secret.",
-    "The lowest number that nobody else picked wins the round. Pick 1 and you win, unless someone else picked 1 too; then both of you are out of that round, and maybe a lone 3 wins. If every number was picked more than once, nobody scores.",
-    "Play 5 or 10 rounds; the most rounds won wins the game, and a tie is shared. Online, every pick is held on our server until all are in, so nobody can wait and see."
+    "いちばん小さいユニーク数は、2〜10人で遊ぶ読み合いの手軽なパーティーゲームです。各ラウンドで、全員が同時にこっそり1〜10の数を1つ選びます。",
+    "ほかの誰も選ばなかった数のうち、いちばん小さい数がそのラウンドを勝ちます。1を選べば勝ち、ただし誰かも1を選んでいたら2人ともそのラウンドは脱落で、ひとりだけの3が勝つかもしれません。すべての数が2人以上に選ばれていたら、誰も得点しません。",
+    "5ラウンドか10ラウンドで遊び、勝ったラウンドがいちばん多い人の勝ち。同点なら勝ちを分け合います。オンラインでは全員がそろうまで選んだ数はサーバーに保管されるので、様子見はできません。"
   ],
   "howToPlay": [
-    "Choose 5 or 10 rounds, then Play vs bots, Play on this device, or create a room.",
-    "Each round, tap a number from 1 to 10. Your pick stays hidden until everyone has picked.",
-    "Then all the numbers are shown: the lowest one that only one player picked wins the round.",
-    "After the last round, the most rounds won wins."
+    "5ラウンドか10ラウンドかを選び、「ボットと対戦」「この端末で対戦」を選ぶか、ルームを作ります。",
+    "各ラウンドで1〜10の数をタップします。全員が選ぶまで、あなたの数は隠れています。",
+    "そのあとすべての数が表示されます。1人だけが選んだ数のうち、いちばん小さい数がラウンドの勝ちです。",
+    "最後のラウンドのあと、勝ったラウンドがいちばん多い人の勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: tap a number.",
-    "Mouse: click a number.",
-    "Keyboard: Tab to a number; Enter or Space picks it."
+    "スマホ・タブレット：数をタップします。",
+    "マウス：数をクリックします。",
+    "キーボード：Tabで数へ移り、EnterかSpaceで選びます。"
   ],
   "tips": [
-    "1 is tempting, so it's often taken twice.",
-    "With more players, aim a little higher: the low numbers fill up.",
-    "Watch the history: people repeat what worked for them.",
-    "Don't always pick the same way, or you'll be read."
+    "1は魅力的なので、よく2人以上に選ばれます。",
+    "人数が多いときは少し大きめを狙いましょう。小さい数は埋まっていきます。",
+    "履歴を見ましょう。人はうまくいったやり方をくり返します。",
+    "いつも同じ選び方をしないこと。読まれてしまいます。"
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "無料で遊べますか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Can others see my number first?",
-      "answer": "No. Online, every pick is held on our server until everyone has picked, then all are shown at once."
+      "question": "ほかの人に自分の数を先に見られますか？",
+      "answer": "いいえ。オンラインでは全員が選ぶまで、選んだ数はすべてサーバーに保管され、そのあと一度に表示されます。"
     },
     {
-      "question": "What if nobody has a unique number?",
-      "answer": "Then nobody scores that round."
+      "question": "誰もユニークな数を選ばなかったら？",
+      "answer": "そのラウンドは誰も得点しません。"
     },
     {
-      "question": "How do the bots play?",
-      "answer": "Easy ones pick nearly at random; medium ones favour low numbers; hard ones learn how each player picks and play the odds."
+      "question": "ボットはどう遊びますか？",
+      "answer": "やさしいボットはほぼランダムに選び、ふつうは小さい数を好み、むずかしいは各プレイヤーの選び方を学んで確率で勝負します。"
     }
   ],
   "ui": {
@@ -48,7 +48,7 @@
     "scores": "勝ったラウンド",
     "scoreLine": "{name}：{points}",
     "pickTitle": "数を選ぶ",
-    "roundN": "ラウンド {n}／{total}",
+    "roundN": "ラウンド{n}／{total}",
     "noWinner": "前のラウンド：ユニークな数なし。",
     "lastWinner": "前のラウンドの勝ち（{number}）：{name}",
     "stillChoosing": "選んでいる人：{names}",

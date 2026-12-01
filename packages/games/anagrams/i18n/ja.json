@@ -3,50 +3,50 @@
   "tagline": "7文字で2分間。いくつ単語を作れる？",
   "description": "アナグラムを無料でプレイ：2分間で7つの文字からできるだけ多くの単語を作ろう。辞書でチェック。英語かブルガリア語で。",
   "about": [
-    "Anagrams gives you seven letters and two minutes. Make as many words as you can from them, three letters or longer, using each letter at most once in a word. Every set of letters hides at least one seven-letter word, and finding it is worth the most.",
-    "Longer words score more: a three-letter word is worth one point, four letters two, five letters four, six letters seven and the full seven twelve. Every word is checked against the game's dictionary as you send it, so you know straight away whether it counts.",
-    "When the time is up you see the seven-letter word and the common words you could have made. Play in English or Bulgarian, keep your best on this device, or race friends online with the very same letters."
+    "アナグラムでは、7つの文字と2分間が与えられます。その文字から、3文字以上の単語をできるだけたくさん作りましょう。1つの単語で各文字は1回までしか使えません。どの文字の組にも7文字の単語が少なくとも1つ隠れていて、それを見つけるのがいちばん高得点です。",
+    "長い単語ほど高得点です。3文字の単語は1点、4文字は2点、5文字は4点、6文字は7点、7文字すべてで12点。送った単語はすぐにゲームの辞書で確かめられるので、数えられたかどうかがその場でわかります。",
+    "時間切れになると、7文字の単語と、作れたはずのよくある単語が表示されます。英語かブルガリア語で遊び、ベストはこの端末に残しましょう。オンラインで友だちと、まったく同じ文字でレースすることもできます。"
   ],
   "howToPlay": [
-    "Press Start. Seven letters appear and two minutes begin.",
-    "Tap letters (or type them) to build a word, then press Enter.",
-    "A word counts if it's in the dictionary, has three letters or more, and you haven't found it already.",
-    "Longer words score more; the seven-letter word scores 12.",
-    "When the time runs out, you see your points, the seven-letter word and words you missed."
+    "「スタート」を押すと、7つの文字が現れて2分間が始まります。",
+    "文字をタップ（または入力）して単語を作り、Enterを押します。",
+    "辞書にあり、3文字以上で、まだ見つけていない単語なら数えられます。",
+    "長い単語ほど高得点で、7文字の単語は12点です。",
+    "時間切れになると、得点、7文字の単語、見逃した単語が表示されます。"
   ],
   "controls": [
-    "Phones and tablets: tap the letter tiles, then Enter. ⌫ takes a letter back; Shuffle mixes the tiles.",
-    "Keyboard: type the letters, Backspace to take one back, Enter to send the word.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Pause from the bar above the game; paused time doesn't count."
+    "スマホ・タブレット：文字タイルをタップしてからEnter。⌫で1文字戻し、「シャッフル」でタイルを混ぜます。",
+    "キーボード：文字を入力し、Backspaceで1文字戻し、Enterで単語を送ります。",
+    "ブルガリア語では、キリル文字のないキーボードでも発音どおりに入力できます（AでАになります）。",
+    "ゲーム上部のバーから一時停止できます。止めているあいだの時間は数えません。"
   ],
   "tips": [
-    "Shuffle the tiles when you're stuck: a new order shows new words.",
-    "Look for common endings: -ING, -ED, -ER and -S make many words.",
-    "Find the seven-letter word early: it's worth as much as a dozen short ones.",
-    "Short words add up: three-letter words are quick to spot.",
-    "Every word you find suggests others: swap one letter, or add one."
+    "行き詰まったらタイルをシャッフルしましょう。並びが変わると新しい単語が見えてきます。",
+    "よくある語尾を探しましょう。英語では -ING、-ED、-ER、-Sから多くの単語ができます。",
+    "7文字の単語は早めに見つけましょう。短い単語十数個分の価値があります。",
+    "短い単語も積み重なります。3文字の単語はすぐ見つかります。",
+    "見つけた単語はほかの単語のヒントになります。1文字変えたり、1文字足したりしてみましょう。"
   ],
   "faq": [
     {
-      "question": "Is Anagrams free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "アナグラムは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Which words count?",
-      "answer": "Any word in the game's dictionary for that language, three letters or longer, made from the seven letters with each used at most once."
+      "question": "どんな単語が数えられますか？",
+      "answer": "その言語のゲーム辞書にある3文字以上の単語で、7つの文字から各文字を1回までしか使わずに作れるものです。"
     },
     {
-      "question": "Is there always a seven-letter word?",
-      "answer": "Yes. Every set of letters is made from a seven-letter word, and sometimes there's more than one."
+      "question": "7文字の単語は必ずありますか？",
+      "answer": "はい。どの文字の組も7文字の単語から作られていて、1つ以上あることもあります。"
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "question": "どの言語で遊べますか？",
+      "answer": "今は英語とブルガリア語です。ほかの言語は辞書とともに追加されます。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same seven letters at the same moment. The most points after two minutes wins."
+      "question": "レースはどうなっていますか？",
+      "answer": "ルームの全員が同じ瞬間に同じ7文字を受け取ります。2分後に得点がいちばん高い人の勝ちです。"
     }
   ],
   "ui": {

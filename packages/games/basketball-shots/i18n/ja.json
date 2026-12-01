@@ -1,60 +1,60 @@
 {
   "name": "バスケットシュート",
-  "tagline": "スワイプでシュート。1分で何本決められる?",
+  "tagline": "スワイプでシュート。1分で何本決められる？",
   "description": "ブラウザで無料のバスケットシュート。スワイプで60秒間ゴールを狙おう。5つの位置から、連続成功でボーナス。一人で記録に挑むか、友達とレースで競おう。",
   "about": [
-    "Basketball Shots is a minute at the hoop. Swipe to throw: the direction of your swipe sets the angle and its length the power, and the first moments of the ball's flight are drawn while you aim. The ball flies, spins and bounces for real, off the rim, the backboard and the floor, so a shot that's a little short can still roll in.",
-    "Every basket moves you to the next of five spots, from close under the hoop out to the long one, where a basket is worth three. Make three in a row and you're on a streak: every basket is worth a point more until you miss. A new ball is ready almost at once, so the quicker you find your rhythm, the more you score.",
-    "Shoot alone to beat your best, or race up to three friends online: everyone shoots for the same minute, and the highest score wins."
+    "バスケットシュートは、ゴール下での1分間です。スワイプで投げます。スワイプの向きで角度が、長さで強さが決まり、狙っているあいだはボールの飛び始めが表示されます。ボールは本当に飛び、回転し、リング、ボード、床で跳ねるので、少し短いシュートでも転がって入ることがあります。",
+    "シュートが決まるたびに、ゴール真下から遠い位置まで5か所ある立ち位置の次へ移ります。いちばん遠い位置では3点です。3本続けて決めると連続ボーナスが始まり、外すまで1本ごとに1点ずつ上乗せされます。次のボールはほぼすぐに用意されるので、早くリズムをつかむほど得点が伸びます。",
+    "ひとりで自己ベストを目指すか、オンラインで最大3人の友だちとレースしましょう。全員が同じ1分間シュートし、いちばん得点の高い人の勝ちです。"
   ],
   "howToPlay": [
-    "Swipe up and towards the hoop: the swipe's direction is the angle, and a longer swipe throws harder.",
-    "The dotted arc shows how the ball will leave your hands.",
-    "A basket is worth 2 points, or 3 from the far spot. Each basket moves you to the next spot.",
-    "Three baskets in a row start a streak: each basket is worth one point more until a miss.",
-    "You have 60 seconds. Balls still in the air when the time runs out count if they go in."
+    "上へ、ゴールのほうへスワイプします。向きが角度になり、長いスワイプほど強く投げます。",
+    "点線の弧が、ボールが手を離れたあとの軌道を示します。",
+    "シュートは2点、いちばん遠い位置からは3点です。決まるたびに次の位置へ移ります。",
+    "3本続けて決めると連続ボーナスが始まり、外すまで1本ごとに1点多くなります。",
+    "持ち時間は60秒。時間切れの瞬間に空中にあるボールも、入れば数えられます。"
   ],
   "controls": [
-    "Phones and tablets: swipe anywhere on the court.",
-    "Mouse: press, drag and let go.",
-    "Keyboard: Left and Right raise and lower the angle, Up and Down set the power (hold Shift for bigger steps), Space or Enter shoots."
+    "スマホ・タブレット：コートのどこでもスワイプします。",
+    "マウス：押して、ドラッグして、離します。",
+    "キーボード：左右で角度を上げ下げし、上下で強さを決め（Shiftを押したままで大きく変わります）、SpaceかEnterでシュートします。"
   ],
   "tips": [
-    "Aim high: a ball that drops steeply into the hoop clears the rim more easily than a flat one.",
-    "Each spot needs a little more power than the one before. Find a swipe that works, then repeat it.",
-    "Don't wait to see whether a shot goes in: the next ball is ready almost at once.",
-    "The backboard is your friend from close in: a ball off the board drops into the net.",
-    "A streak is worth protecting near the end: three points a basket add up fast."
+    "高く狙いましょう。リングに急角度で落ちるボールは、低いボールより入りやすくなります。",
+    "立ち位置ごとに、前より少し強さが必要です。うまくいくスワイプを見つけたら、くり返しましょう。",
+    "入ったかどうか見届けなくていいです。次のボールはほぼすぐに用意されます。",
+    "近い位置ではボードが味方です。ボードに当てたボールはネットに落ちます。",
+    "終盤の連続ボーナスは守る価値があります。1本3点はすぐに積み重なります。"
   ],
   "faq": [
     {
-      "question": "Is Basketball Shots free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "バスケットシュートは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Why did my shot bounce out?",
-      "answer": "The ball bounces off the rim and the board as a real one would. A flatter shot is more likely to catch the front of the rim; try a higher arc."
+      "question": "シュートが跳ね出てしまったのはなぜですか？",
+      "answer": "ボールは本物と同じようにリングやボードで跳ねます。低い軌道のシュートはリングの手前に当たりやすいので、高い弧を試してみましょう。"
     },
     {
-      "question": "When does the clock start?",
-      "answer": "Alone, with your first shot. In a race, everyone starts together."
+      "question": "時計はいつ動き出しますか？",
+      "answer": "ひとりのときは最初のシュートから。レースでは全員一緒にスタートします。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the game waits. In a race the clock keeps running for everyone."
+      "question": "一時停止できますか？",
+      "answer": "ひとりのときはできます。プレイヤーの一時停止ボタンを使うか、タブを切り替えるとゲームが待ちます。レースでは全員の時計が動き続けます。"
     }
   ],
   "ui": {
     "score": "スコア",
     "timeLeft": "時間",
     "bestLabel": "ベスト",
-    "streak": "連続: 1本ごとに+{points}",
-    "boardLabel": "バスケットシュート。スコア {score}。残り{left}秒。",
+    "streak": "連続：1本ごとに+{points}",
+    "boardLabel": "バスケットシュート。スコア{score}。残り{left}秒。",
     "startHint": "ゴールに向かって上にスワイプしてシュート。最初のシュートで時計が動きます。",
-    "keysHint": "キー: 左右で角度、上下で強さ、スペースでシュート。",
-    "basket": "ゴール! {points}点。",
-    "basketStreak": "ゴール! {points}点、{run}本連続。",
-    "over": "タイムアップ。スコア {score}。成功 {makes}、シュート {shots}。"
+    "keysHint": "キー：左右で角度、上下で強さ、スペースでシュート。",
+    "basket": "ゴール！{points}点。",
+    "basketStreak": "ゴール！{points}点、{run}本連続。",
+    "over": "タイムアップ。スコア{score}。成功{makes}、シュート{shots}。"
   },
   "achievements": {
     "sharpshooter": {

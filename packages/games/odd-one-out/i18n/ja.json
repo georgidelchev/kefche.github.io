@@ -3,50 +3,50 @@
   "tagline": "1つだけ向きの違う輪がある。見つけられる？",
   "description": "仲間はずれを無料でプレイ：だんだん大きくなる表から、向きの違う輪を見つけよう。45秒で何面クリアできるか、ひとりでもオンラインでも。",
   "about": [
-    "Odd One Out fills a grid with rings, each with a small gap. Every ring's gap faces the same way, except one. Find the odd ring and tap it, and the next grid appears: a little bigger, and with an odd ring that's harder to tell apart.",
-    "The first grids are easy, a three-by-three square with one ring turned right around. By the later levels there are sixty-four rings and the odd one is turned only a few degrees. You have forty-five seconds to clear as many grids as you can, and a wrong tap costs two of them.",
-    "The rings are the shape eye doctors use, and they differ only in which way they face, never in colour, so the game is the same for everyone. Race friends online and you'll all get the same grids in the same order."
+    "仲間はずれは、小さな切れ目のある輪で表を埋めます。輪の切れ目はすべて同じ向きですが、1つだけ違います。その仲間はずれの輪を見つけてタップすると、次の表が現れます。少し大きく、仲間はずれが見分けにくくなった表です。",
+    "最初の表は簡単で、3×3の正方形に、1つだけ逆向きに回った輪があります。後半には輪が64個になり、仲間はずれはほんの数度しか回っていません。45秒でできるだけ多くの表をクリアしましょう。間違ったタップは2秒の損です。",
+    "輪は眼科の視力検査で使われる形で、違うのは向きだけ、色は決して違わないので、誰にとっても同じゲームです。オンラインで友だちとレースすれば、全員が同じ表を同じ順番で受け取ります。"
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first grid of rings appears and the clock starts.",
-    "Find the ring whose gap faces a different way from all the others, and tap it.",
-    "Each grid you clear brings a bigger one, with an odd ring that's closer to the rest.",
-    "A wrong tap flashes and takes two seconds off your time.",
-    "When the forty-five seconds are up, your score is the number of grids you cleared."
+    "「スタート」を押します。3、2、1のカウントダウンのあと最初の輪の表が現れ、時計が動き出します。",
+    "切れ目がほかのすべてと違う向きの輪を見つけて、タップします。",
+    "表をクリアするたびに、より大きく、仲間はずれがほかに近い表になります。",
+    "間違ったタップは光り、残り時間から2秒引かれます。",
+    "45秒たつと、クリアした表の数がスコアになります。"
   ],
   "controls": [
-    "Phones and tablets: tap the odd ring.",
-    "Mouse: click the odd ring.",
-    "Keyboard: move with the arrow keys and press Enter or Space on a ring.",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "スマホ・タブレット：仲間はずれの輪をタップします。",
+    "マウス：仲間はずれの輪をクリックします。",
+    "キーボード：矢印キーで移動し、輪の上でEnterかSpaceを押します。",
+    "ゲーム上部のバーから一時停止またはやり直しができます。一時停止するとやり直しになります。"
   ],
   "tips": [
-    "Don't look at each ring in turn: relax your eyes and let the odd one stand out.",
-    "Look at the gaps, not the rings: a gap in the wrong place is what catches the eye.",
-    "If you can't spot it in a couple of seconds, scan row by row.",
-    "Guessing costs two seconds, which is usually more than a careful look.",
-    "On big grids, a larger screen or sitting a little further back helps."
+    "輪を1つずつ見ないこと。目の力を抜いて、仲間はずれが浮き上がるのを待ちましょう。",
+    "輪ではなく切れ目を見ましょう。違う場所にある切れ目が目を引きます。",
+    "1〜2秒で見つからなければ、1行ずつ探しましょう。",
+    "当てずっぽうは2秒の損で、たいていは慎重に見るより高くつきます。",
+    "大きな表では、大きな画面か、少し離れて見るのが役立ちます。"
   ],
   "faq": [
     {
-      "question": "Is Odd One Out free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "仲間はずれは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around ten grids is typical. Clearing eighteen or more in forty-five seconds is very sharp."
+      "question": "よいスコアはどれくらいですか？",
+      "answer": "10面くらいがふつうです。45秒で18面以上クリアできれば、とても鋭い目です。"
     },
     {
-      "question": "Why rings with gaps?",
-      "answer": "They're the shape used in eye tests: only the direction of the gap differs, so the game depends on looking, not on telling colours apart."
+      "question": "なぜ切れ目のある輪なのですか？",
+      "answer": "視力検査で使われる形だからです。違うのは切れ目の向きだけなので、色を見分ける力ではなく、見る力が試されます。"
     },
     {
-      "question": "What happens if I tap the wrong ring?",
-      "answer": "It flashes red and two seconds come off your time. The grid stays until you find the right one."
+      "question": "違う輪をタップしたらどうなりますか？",
+      "answer": "赤く光り、残り時間から2秒引かれます。正しい輪を見つけるまで、表はそのままです。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grids in the same order. The most grids cleared wins."
+      "question": "レースはどうなっていますか？",
+      "answer": "ルームの全員が同じ表を同じ順番で受け取ります。クリアした表がいちばん多い人の勝ちです。"
     }
   ],
   "ui": {

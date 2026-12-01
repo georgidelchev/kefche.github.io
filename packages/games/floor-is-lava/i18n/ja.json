@@ -1,54 +1,54 @@
 {
   "name": "床はマグマ",
-  "tagline": "止まるな:立っている床はマグマへ崩れ落ちる。",
+  "tagline": "止まらないで。立っている床はマグマへ崩れ落ちる。",
   "description": "ブラウザで無料の床はマグマ。マグマへ崩れていく床の上で2〜8人、動き続け、穴を跳び越え、最後まで残ろう。",
   "about": [
-    "Floor Is Lava is a floor of stone tiles over glowing lava. Every tile wears as you stand on it: stay too long and it cracks, and a moment later it drops into the lava. Run across it quickly and it holds. As time goes on, tiles start cracking by themselves too, so the floor keeps shrinking.",
-    "If there's nothing under you, you fall. A jump carries you over a gap (one tile wide or so), but you can't jump again straight away. Players bump into each other, so mind the edges when others are near.",
-    "Two to eight play, each for themselves, against bots, two on one device, or online. The last one standing wins; if more than one is still standing after two and a half minutes, they share first place."
+    "床はマグマは、光るマグマの上に石のタイルが敷かれたフィールドです。立っているタイルはすり減っていき、長くいるとひびが入り、少しすると崩れてマグマに落ちます。すばやく走り抜ければもちます。時間がたつとタイルがひとりでにひび割れ始め、床はどんどん小さくなります。",
+    "足元に何もなければ落ちてしまいます。ジャンプすれば（1タイルほどの）隙間を越えられますが、すぐにはもう一度跳べません。プレイヤーどうしはぶつかるので、近くにほかの人がいるときは端に気をつけましょう。",
+    "2〜8人がそれぞれ自分のために、ボットと、1台の端末で2人で、またはオンラインで遊びます。最後まで残った人の勝ち。2分30秒たっても複数人が残っていれば、1位を分け合います。"
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to run; the arrows or WASD run too.",
-    "Keep moving: a tile you stand on too long cracks and falls.",
-    "A quick tap, a second finger, Space or Enter jumps, over a gap about a tile wide. Then you wait a moment before the next jump.",
-    "Nothing under you and not in the air: you fall into the lava.",
-    "Be the last one standing."
+    "走りたい場所に指（またはマウス）を置いたままにします。矢印キーやWASDでも走れます。",
+    "動き続けましょう。長く立っていたタイルはひび割れて落ちます。",
+    "すばやいタップ、2本目の指、Space、Enterでジャンプし、1タイルほどの隙間を越えます。次のジャンプまで少し待ちます。",
+    "足元に何もなく、空中にもいなければ、マグマに落ちます。",
+    "最後まで残りましょう。"
   ],
   "controls": [
-    "Phones and tablets: hold where you want to run; tap to jump (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to run, click to jump.",
-    "Keyboard: the arrows or WASD to run, Space or Enter to jump. Two on one device: WASD and Space for one player, the arrows and Enter for the other."
+    "スマホ・タブレット：走りたい場所を押さえたまま。タップ（または2本目の指）でジャンプします。1台で2人：それぞれ画面の自分側の半分を使います。",
+    "マウス：走りたい場所でボタンを押したまま、クリックでジャンプします。",
+    "キーボード：矢印キーかWASDで走り、SpaceかEnterでジャンプ。1台で2人：片方はWASDとSpace、もう片方は矢印キーとEnterです。"
   ],
   "tips": [
-    "Stay where the floor is widest, away from the holes.",
-    "Don't trap yourself on an island: keep a way out.",
-    "Save your jump for when you need it.",
-    "A crowded tile wears fast: give the others room, or bump them off.",
-    "Late on, tiles crack by themselves: watch for the red ones."
+    "穴から離れた、床がいちばん広い所にいましょう。",
+    "島に閉じ込められないように。出口を残しておきましょう。",
+    "ジャンプは必要なときのために取っておきましょう。",
+    "人が集まったタイルはすぐすり減ります。ほかの人に場所を譲るか、押し出しましょう。",
+    "終盤はタイルがひとりでにひび割れます。赤いタイルに注意しましょう。"
   ],
   "faq": [
     {
-      "question": "Is Floor Is Lava free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "床はマグマは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Why did a tile fall when I wasn't on it?",
-      "answer": "After the first fifteen seconds, tiles start cracking by themselves, more and more often. A cracking tile shrinks and shows cracks before it falls."
+      "question": "乗っていないのにタイルが落ちたのはなぜですか？",
+      "answer": "最初の15秒を過ぎると、タイルがひとりでにひび割れ始め、だんだん頻繁になります。ひび割れたタイルは落ちる前に縮み、ひびが見えます。"
     },
     {
-      "question": "How far can I jump?",
-      "answer": "About one tile: a jump lasts half a second and carries you a little faster. Then you wait two seconds before the next."
+      "question": "どれくらい跳べますか？",
+      "answer": "1タイルほどです。ジャンプは0.5秒続き、少し速く進みます。そのあと次のジャンプまで2秒待ちます。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "一時停止できますか？",
+      "answer": "ボットとの対戦や1台の端末なら、プレイヤーの一時停止ボタンでできます。オンラインでは試合は続きます。"
     }
   ],
   "ui": {
-    "floorLabel": "床はマグマ。残り {time}。生存 {count}。",
-    "standingShown": "生存 {count}",
-    "fallSaid": "落下:{name}。",
-    "controlsHint": "走りたい場所を押さえ、タップ(かスペース)でジャンプ。キー:矢印かWASD。"
+    "floorLabel": "床はマグマ。残り{time}。生存{count}。",
+    "standingShown": "生存{count}",
+    "fallSaid": "落下：{name}。",
+    "controlsHint": "走りたい場所を押さえ、タップ（かスペース）でジャンプ。キー：矢印かWASD。"
   },
   "achievements": {
     "champion": {

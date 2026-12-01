@@ -1,48 +1,48 @@
 {
   "name": "チェッカー",
   "tagline": "相手の駒を飛び越えて取り、自分の駒をキングにして盤を制しよう。",
-  "description": "ブラウザで無料で遊べるチェッカー：ロシア式 8 × 8 または国際式 10 × 10。取りは強制、キングは斜めに遠くまで動けます。ボット対戦、1台で2人対戦、オンライン対戦に対応。",
+  "description": "ブラウザで無料で遊べるチェッカー：ロシア式8 × 8または国際式10 × 10。取りは強制、キングは斜めに遠くまで動けます。ボット対戦、1台で2人対戦、オンライン対戦に対応。",
   "about": [
-    "Checkers is one of the oldest board games in the world: two players, a chequered board, and pieces that move diagonally on the dark squares. Each side tries to capture all of the other's pieces, or to leave them with no move at all. The rules fit on a page, but the game rewards planning many moves ahead.",
-    "You can play two of the best-known variants. Russian checkers is played on an 8 × 8 board with 12 pieces each, and suits a phone screen well. International checkers uses a 10 × 10 board with 20 pieces each, and adds one strict rule: when you capture, you must take the most pieces possible. In both, men capture backwards as well as forwards, kings fly along whole diagonals, and capturing is never optional.",
-    "A man that reaches the far side of the board is crowned and becomes a king. In Russian checkers this can even happen in the middle of a capture, and the new king carries on capturing straight away. Here you can play against a bot on three levels, with a friend on one device, or online, with an optional timer or a chess-style clock."
+    "チェッカーは世界でもっとも古いボードゲームのひとつです。2人のプレイヤーが、市松模様の盤の暗いマスの上で駒を斜めに動かします。相手の駒をすべて取るか、相手を動けなくするのが目的です。ルールは1ページに収まりますが、何手も先を読むほど強くなれるゲームです。",
+    "よく知られた2つのルールで遊べます。ロシア式は8×8の盤で各12個の駒を使い、スマホの画面にもよく合います。国際式は10×10の盤で各20個の駒を使い、厳しいルールがひとつ加わります。取るときは、取れるだけ多くの駒を取らなければなりません。どちらも、ふつうの駒は前にも後ろにも取れ、キングは斜めの列を一気に進み、取るのは強制です。",
+    "盤の反対側まで進んだ駒は成ってキングになります。ロシア式では取りの途中でも成ることができ、新しいキングはそのまま取り続けます。ここでは3段階のボットと、1台の端末で友だちと、またはオンラインで遊べ、持ち時間やチェスのような対局時計も使えます。"
   ],
   "howToPlay": [
-    "Choose the variant, then Play vs bots or Play on this device. Light pieces move first.",
-    "Men move one square diagonally forward onto an empty dark square.",
-    "To capture, jump diagonally over an opponent's piece onto the empty square behind it. If you can jump again from there, you must, so one move can take several pieces. Captures are mandatory, and in International checkers you must choose the capture that takes the most.",
-    "A man that ends its move on the far row becomes a king. Kings move and capture any distance along a diagonal.",
-    "You win when your opponent has no pieces left or can't move. The game is drawn if the same position appears three times, or after 25 moves each with only kings moving and nothing captured."
+    "ルールを選び、「ボットと対戦」か「この端末で対戦」を選びます。明るい色の駒が先手です。",
+    "ふつうの駒は、斜め前の空いた暗いマスへ1マス進みます。",
+    "取るときは、相手の駒を斜めに飛び越えて、その後ろの空いたマスへ着地します。そこからさらに飛び越えられるなら続けなければならず、1手で何個も取れます。取りは強制で、国際式ではいちばん多く取れる取り方を選ばなければなりません。",
+    "いちばん奥の列で手を終えた駒はキングになります。キングは斜めの列をどこまでも動き、取ることができます。",
+    "相手の駒がなくなるか、相手が動けなくなれば勝ちです。同じ局面が3回現れるか、取りがないまま双方キングだけで25手ずつ動くと引き分けです。"
   ],
   "controls": [
-    "Phones and tablets: tap a piece, then tap where it should go. Pieces that can move are outlined.",
-    "For a capture of several pieces, tap each landing square in turn; the move plays as soon as it's complete.",
-    "Keyboard: move around the dark squares with the arrow keys, and press Enter or Space to pick a piece and its destination.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "スマホ・タブレット：駒をタップしてから、行き先をタップします。動かせる駒は枠で囲まれています。",
+    "何個も取るときは、着地するマスを順にタップします。手がそろった時点で指されます。",
+    "キーボード：矢印キーで暗いマスを移動し、EnterかSpaceで駒と行き先を選びます。",
+    "ボット戦では、「元に戻す」で直前の1手とボットの応手を戻せます。"
   ],
   "tips": [
-    "Keep your back row covered for as long as you can: it stops your opponent's men from being crowned.",
-    "Control the centre. Pieces there have more moves and support each other.",
-    "Because captures are mandatory, you can force your opponent to jump into a position where you take back more.",
-    "Move in groups. A lone man on the side of the board is easy to trap.",
-    "A king is worth about three men in these variants, so a race to be crowned is often worth a sacrifice."
+    "いちばん後ろの列はできるだけ長く埋めておきましょう。相手の駒がキングになるのを防げます。",
+    "中央を押さえましょう。中央の駒は動ける手が多く、互いに支え合います。",
+    "取りは強制なので、相手に飛び込ませて、あなたがそれ以上に取り返す形を作れます。",
+    "まとまって動きましょう。盤の端に1つだけの駒はすぐに捕まります。",
+    "これらのルールではキングはふつうの駒3つ分ほどの価値があるので、キングを目指す競争は犠牲を払う価値があることが多いです。"
   ],
   "faq": [
     {
-      "question": "Is Checkers free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "チェッカーは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Which variant should I choose?",
-      "answer": "Russian checkers on 8 × 8 is quicker and fits a small screen. International checkers on 10 × 10 is longer and more strategic, and you must always take the most pieces you can."
+      "question": "どのルールを選べばいいですか？",
+      "answer": "8×8のロシア式は短く、小さな画面に合います。10×10の国際式は長くより戦略的で、取れるだけ多く取らなければなりません。"
     },
     {
-      "question": "Do I have to capture?",
-      "answer": "Yes. If a capture is possible, you must make one, and keep jumping while you can. The game only lets you pick pieces that can capture."
+      "question": "取らなければなりませんか？",
+      "answer": "はい。取れるなら必ず取り、取れるかぎり飛び越え続けます。ゲームは取れる駒しか選ばせません。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy often plays carelessly. Medium looks a few moves ahead and counts pieces. Hard looks as far ahead as its time allows and also weighs kings, the centre and the back row."
+      "question": "ボットはどれくらい強いですか？",
+      "answer": "やさしいはよく不用意な手を指します。ふつうは数手先を読んで駒を数えます。むずかしいは時間の許すかぎり先を読み、キング、中央、後ろの列も評価します。"
     }
   ],
   "ui": {
@@ -53,13 +53,13 @@
     "selected": "選択中",
     "target": "ここへ動かす",
     "canMove": "動かせる",
-    "moved": "{name} が {from} から {to} へ動かしました。",
-    "captured": "{name} が {from} から {to} へ動かし、{count} 個取りました。",
+    "moved": "{name}が{from}から{to}へ動かしました。",
+    "captured": "{name}が{from}から{to}へ動かし、{count}個取りました。",
     "mustCapture": "取りは強制です。",
-    "undo": "取り消し",
+    "undo": "元に戻す",
     "variant": "ルール",
-    "russian": "ロシア式 8 × 8",
-    "international": "国際式 10 × 10"
+    "russian": "ロシア式8 × 8",
+    "international": "国際式10 × 10"
   },
   "achievements": {
     "winner": {

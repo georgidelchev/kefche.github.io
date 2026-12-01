@@ -1,54 +1,54 @@
 {
   "name": "ブラストアリーナ",
-  "tagline": "爆弾を置き、木箱を壊し、パワーアップを取って最後まで生き残れ。",
+  "tagline": "爆弾を置き、木箱を壊し、パワーアップを取って最後まで生き残ろう。",
   "description": "ブラウザで無料のブラストアリーナ。壁と木箱の盤面で爆弾を置き、パワーアップを取って最後まで生き残ろう。ボット、友達、オンラインで対戦。",
   "about": [
-    "Blast Arena is a grid of solid walls and wooden crates with a player in each corner. Drop a bomb and step away: a moment later it bursts in a cross, as far as its fire reaches, stopped by walls. The fire breaks the first crate in each direction, sets off any other bomb it reaches, and puts out any player standing in it.",
-    "Broken crates sometimes leave a power-up: one more bomb at a time, a longer fire, or faster feet. Walk over it to take it; fire burns it away.",
-    "Two to four play, each for themselves, against bots, two on one device, or online. The last one standing wins; if more than one is still standing after three minutes, they share first place."
+    "ブラストアリーナは、固い壁と木箱が並ぶマス目のフィールドで、四隅にプレイヤーが1人ずついます。爆弾を置いて離れましょう。少しすると十字に爆発し、炎は火力の届く所まで広がって、壁で止まります。炎は各方向で最初の木箱を壊し、届いたほかの爆弾を誘爆させ、炎の中に立っているプレイヤーを脱落させます。",
+    "壊れた木箱からときどきパワーアップが出ます。同時に置ける爆弾が1つ増える、炎が長くなる、足が速くなる、のどれかです。上を歩けば取れ、炎に当たると燃えてなくなります。",
+    "2〜4人がそれぞれ自分のために、ボットと、1台の端末で2人で、またはオンラインで戦います。最後まで残った人の勝ち。3分たっても複数人が残っていれば、1位を分け合います。"
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to go and your player walks there along the grid; the arrows or WASD walk too.",
-    "A quick tap, a second finger, Space or Enter drops a bomb where you stand.",
-    "Get out of its cross before it bursts: the fire reaches as far as its power, and walls stop it.",
-    "Break crates for power-ups: an extra bomb, a longer fire, faster feet.",
-    "Anyone caught in the fire is out. Be the last one standing."
+    "行きたい場所に指（またはマウス）を置いたままにすると、プレイヤーがマス目に沿って歩きます。矢印キーやWASDでも歩けます。",
+    "すばやいタップ、2本目の指、Space、Enterで、立っている場所に爆弾を置きます。",
+    "爆発する前に十字の範囲から出ましょう。炎は火力の分だけ届き、壁で止まります。",
+    "木箱を壊してパワーアップを。爆弾追加、長い炎、速い足。",
+    "炎に巻き込まれたら脱落です。最後まで生き残りましょう。"
   ],
   "controls": [
-    "Phones and tablets: hold where you want to go; tap to drop a bomb (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to go, click to drop a bomb.",
-    "Keyboard: the arrows or WASD to walk, Space or Enter to drop a bomb. Two on one device: WASD and Space for one player, the arrows and Enter for the other."
+    "スマホ・タブレット：行きたい場所を押さえたまま。タップ（または2本目の指）で爆弾を置きます。1台で2人：それぞれ画面の自分側の半分を使います。",
+    "マウス：行きたい場所でボタンを押したまま、クリックで爆弾を置きます。",
+    "キーボード：矢印キーかWASDで歩き、SpaceかEnterで爆弾。1台で2人：片方はWASDとSpace、もう片方は矢印キーとEnterです。"
   ],
   "tips": [
-    "Always know where you'll run before you drop a bomb.",
-    "A bomb blocks the way: use it to trap a rival in a corridor.",
-    "One bomb can set off another: watch for chains.",
-    "Longer fire is great until it reaches you in a narrow corridor.",
-    "Grab the power-ups early, while the crates are still between you."
+    "爆弾を置く前に、どこへ逃げるかを必ず決めておきましょう。",
+    "爆弾は通路をふさぎます。相手を通路に閉じ込めるのに使いましょう。",
+    "爆弾は別の爆弾を誘爆させます。連鎖に注意しましょう。",
+    "長い炎は強力ですが、狭い通路では自分にも届きます。",
+    "まだ木箱があいだにあるうちに、パワーアップを早めに取りましょう。"
   ],
   "faq": [
     {
-      "question": "Is Blast Arena free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ブラストアリーナは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Can my own bomb get me?",
-      "answer": "Yes: fire puts out whoever stands in it, the bomb's owner too. Step out of the cross in time."
+      "question": "自分の爆弾でやられることはありますか？",
+      "answer": "はい。炎は中に立っている人を、置いた本人も含めて脱落させます。間に合ううちに十字から出ましょう。"
     },
     {
-      "question": "What if two players are left when the time runs out?",
-      "answer": "After three minutes, everyone still standing shares first place."
+      "question": "時間切れで2人残っていたらどうなりますか？",
+      "answer": "3分たった時点で残っている全員が1位を分け合います。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "一時停止できますか？",
+      "answer": "ボットとの対戦や1台の端末なら、プレイヤーの一時停止ボタンでできます。オンラインでは試合は続きます。"
     }
   ],
   "ui": {
-    "boardLabel": "ブラストアリーナ。残り {time}。爆弾 {bombs}、火力 {fire}。",
-    "powersShown": "爆弾 {bombs} · 火力 {fire} · 速さ {speed}",
-    "outSaid": "脱落:{name}。",
-    "controlsHint": "行きたい場所を押さえ、タップ(かスペース)で爆弾。キー:矢印かWASD。"
+    "boardLabel": "ブラストアリーナ。残り{time}。爆弾{bombs}、火力{fire}。",
+    "powersShown": "爆弾{bombs} · 火力{fire} · 速さ{speed}",
+    "outSaid": "脱落：{name}。",
+    "controlsHint": "行きたい場所を押さえ、タップ（かスペース）で爆弾。キー：矢印かWASD。"
   },
   "achievements": {
     "champion": {

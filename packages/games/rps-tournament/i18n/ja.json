@@ -1,46 +1,46 @@
 {
   "name": "じゃんけんトーナメント",
-  "tagline": "じゃんけんの勝ち抜きトーナメント。3本勝負で最後まで勝ち残れ。",
+  "tagline": "じゃんけんの勝ち抜きトーナメント。3本勝負で最後まで勝ち残ろう。",
   "description": "ブラウザで無料のじゃんけんトーナメント。2〜16人の勝ち抜き戦、3本勝負。手は両者が出すまで隠れたまま。ボット、1台で、またはオンラインで。",
   "about": [
-    "Rock Paper Scissors Tournament is the hand game everybody knows, played as a knockout bracket for 2 to 16 players, with friends, bots, or online. Rock blunts scissors, scissors cut paper, and paper wraps rock.",
-    "Each match is best of three (or five): both players throw at once, in secret, and the same throw is thrown again. Win the match and you meet another winner in the next round; the last one standing is champion. With an odd number of players, some start with a bye.",
-    "It looks like pure luck, but people fall into patterns: a favourite throw, or the same move after a win. Online, each throw is held on our server until both are in, so nobody can wait to see yours."
+    "じゃんけんトーナメントは、誰もが知っている手遊びを、2〜16人の勝ち抜きトーナメントにしたものです。友だちと、ボットと、またはオンラインで。グーはチョキに勝ち、チョキはパーに勝ち、パーはグーに勝ちます。",
+    "各試合は3本勝負（または5本勝負）です。両者が同時にこっそり手を出し、あいこならもう一度。試合に勝つと次のラウンドで別の勝者と当たり、最後まで勝ち残った人が優勝です。人数が奇数なら、何人かはシードで次に進みます。",
+    "運だけに見えて、人にはくせがあります。好きな手や、勝ったあとの同じ手。オンラインでは両者がそろうまで手はサーバーに保管されるので、あなたの手を見てから出すことはできません。"
   ],
   "howToPlay": [
-    "Choose best of three or five, then Play vs bots, Play on this device, or create a room.",
-    "When your match is on, tap Rock, Paper or Scissors.",
-    "Your throw stays hidden until your opponent throws; then both are shown and the score changes.",
-    "The same throw is thrown again. First to two wins (three, in best of five) goes through.",
-    "Follow the bracket below: the last one standing is champion."
+    "3本勝負か5本勝負かを選び、「ボットと対戦」「この端末で対戦」を選ぶか、ルームを作ります。",
+    "自分の試合の番が来たら、グー、チョキ、パーのどれかをタップします。",
+    "相手が手を出すまであなたの手は隠れていて、そのあと両方が表示されてスコアが変わります。",
+    "あいこはもう一度。先に2勝（5本勝負なら3勝）した人が勝ち上がります。",
+    "下のトーナメント表を見ましょう。最後まで勝ち残った人が優勝です。"
   ],
   "controls": [
-    "Phones and tablets: tap a throw.",
-    "Mouse: click a throw.",
-    "Keyboard: Tab to a throw; Enter or Space throws it."
+    "スマホ・タブレット：手をタップします。",
+    "マウス：手をクリックします。",
+    "キーボード：Tabで手へ移り、EnterかSpaceで出します。"
   ],
   "tips": [
-    "Mix it up: any pattern you fall into can be read.",
-    "Many players repeat a throw that just won, and switch after a loss.",
-    "Watch the other matches: everyone's throws are shown in the bracket's history.",
-    "Against bots, easy ones throw at random; hard ones look for your habits."
+    "手を散らしましょう。どんなくせも読まれます。",
+    "勝ったばかりの手をくり返し、負けたあとは変える人が多いです。",
+    "ほかの試合も見ましょう。全員の手はトーナメント表の履歴に表示されます。",
+    "ボット戦では、やさしいボットはランダムに出し、むずかしいボットはあなたのくせを探します。"
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "無料で遊べますか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Can my opponent see my throw first?",
-      "answer": "No. Online, each throw is held on our server until both players have thrown, then both are shown at once."
+      "question": "相手に自分の手を先に見られますか？",
+      "answer": "いいえ。オンラインでは両者が手を出すまで、手はすべてサーバーに保管され、そのあと両方が一度に表示されます。"
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "The same throw is thrown again, and doesn't count. A match still level after 15 throws goes to whoever has won more, then to the one drawn first."
+      "question": "あいこのときはどうなりますか？",
+      "answer": "もう一度出し直し、数えません。15回出しても決着しない試合は、勝ち数の多い人、それも同じならトーナメント表で先に名前のある人の勝ちです。"
     },
     {
-      "question": "How many can play?",
-      "answer": "From 2 to 16. With a number that isn't 2, 4, 8 or 16, the first players drawn get a bye into the second round."
+      "question": "何人で遊べますか？",
+      "answer": "2〜16人です。人数が2、4、8、16でなければ、トーナメント表で先に名前のある人がシードで2回戦に進みます。"
     }
   ],
   "ui": {
@@ -48,7 +48,7 @@
     "throw1": "パー",
     "throw2": "チョキ",
     "yourMatch": "あなたの試合",
-    "vs": "{a} 対 {b}",
+    "vs": "{a}対{b}",
     "score": "{a}–{b}",
     "throwPair": "{a}：{x}・{b}：{y}",
     "throwLabel": "あなたの手",

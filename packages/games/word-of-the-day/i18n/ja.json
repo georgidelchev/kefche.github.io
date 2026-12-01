@@ -3,51 +3,51 @@
   "tagline": "今日の5文字の単語を6回以内に当てよう。",
   "description": "今日の単語を無料でプレイ：毎日の5文字の単語を6回以内に当て、連続記録を伸ばし、結果をシェアしよう。",
   "about": [
-    "Word of the Day is a daily word puzzle: guess the five-letter word in six tries. Type any word and press Enter, and each letter is marked: in the right place, in the word but somewhere else, or not in the word at all. Use what you learn to narrow it down before your tries run out.",
-    "Everyone gets the same word each day in their language, and a new one comes at midnight UTC. Solve it day after day to build your streak; your games, wins and how many tries they took are kept for you. When you're done, share your grid of colours with friends: it shows how you got there without giving away a single letter.",
-    "Want more? Practice gives you a random word as often as you like, and you can race friends in a room on the same word. Word of the Day is played in English and Bulgarian, with every guess checked against a full dictionary of the language."
+    "今日の単語は毎日の単語パズルです。5文字の単語を6回以内に当てましょう。どんな単語でも入力してEnterを押すと、各文字に印がつきます。正しい位置、単語に入っているが別の位置、単語に入っていない、のどれかです。わかったことを使って、回数がなくなる前に絞り込みましょう。",
+    "毎日、全員が自分の言語で同じ単語に挑み、新しい単語はUTCの午前0時に届きます。毎日解いて連続記録を伸ばしましょう。プレイ数、勝利数、何回で当てたかが記録されます。解き終わったら、色のマス目を友だちと共有しましょう。1文字も明かさずに、どうやって当てたかが伝わります。",
+    "もっと遊びたいときは、練習でいつでもランダムな単語が遊べ、ルームで友だちと同じ単語でレースもできます。今日の単語は英語とブルガリア語で遊べ、どの回答もその言語の辞書全体で確かめられます。"
   ],
   "howToPlay": [
-    "Choose today's word or practice.",
-    "Type a five-letter word and press Enter. It has to be a real word.",
-    "Each letter is marked: green with a bar if it's in the right place, yellow with a dot if it's in the word but elsewhere, grey if it isn't in the word.",
-    "A letter the word holds once is marked once, so a double letter in your guess can show one mark and one grey.",
-    "Find the word within six guesses. Today's word counts once a day towards your streak.",
-    "Points: 6 for finding the word at the first guess, 5 at the second, down to 1 at the sixth; nothing if you miss."
+    "今日の単語か練習を選びます。",
+    "5文字の単語を入力してEnterを押します。実在の単語でなければなりません。",
+    "各文字に印がつきます。正しい位置なら線つきの緑、単語に入っているが別の位置なら点つきの黄色、入っていなければ灰色です。",
+    "単語に1回しか入っていない文字は1回しか印がつかないので、回答に同じ文字が2つあると、片方に印、もう片方が灰色になることがあります。",
+    "6回以内に単語を当てましょう。今日の単語は1日1回、連続記録に数えられます。",
+    "得点：1回目で当てれば6点、2回目で5点、6回目で1点まで。当てられなければ0点です。"
   ],
   "controls": [
-    "Phones and tablets: tap the letters on the keyboard below, then Enter.",
-    "Keyboard: type the letters, Backspace to delete, Enter to guess.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А), and the on-screen keyboard can switch between the phonetic and БДС layouts.",
-    "The keyboard's keys take the colours of your guesses, so you can see which letters are left."
+    "スマホ・タブレット：下のキーボードで文字をタップし、Enterを押します。",
+    "キーボード：文字を入力し、Backspaceで消し、Enterで回答します。",
+    "ブルガリア語では、キリル文字のないキーボードでも発音どおりに入力でき（AでАになります）、画面のキーボードはフォネティック配列とБДС配列を切り替えられます。",
+    "キーボードのキーは回答の色に変わるので、どの文字が残っているかがわかります。"
   ],
   "tips": [
-    "Start with a word that has several common letters, like vowels and R, S, T or N.",
-    "Use your second guess to test new letters rather than to win straight away.",
-    "Remember that letters can repeat: the answer may have two of the same.",
-    "A grey key means the letter is out: don't spend a guess on it again.",
-    "Practice is a good way to try out opening words without risking your streak."
+    "母音やR、S、T、Nのようによく使われる文字がいくつも入った単語から始めましょう。",
+    "2回目は、すぐに当てるより新しい文字を試すのに使いましょう。",
+    "文字は重なることがあるのを忘れずに。答えに同じ文字が2つあるかもしれません。",
+    "灰色のキーはその文字が入っていないという意味です。もうその文字に回答を使わないこと。",
+    "練習は、連続記録を危険にさらさずに最初の単語を試すのにぴったりです。"
   ],
   "faq": [
     {
-      "question": "Is Word of the Day free?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "今日の単語は無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "When does the word change?",
-      "answer": "At midnight UTC, the same moment for everyone. The menu shows how long until the next one."
+      "question": "単語はいつ変わりますか？",
+      "answer": "UTCの午前0時、全員同じ瞬間です。メニューに次の単語までの時間が表示されます。"
     },
     {
-      "question": "How is my streak kept?",
-      "answer": "With an account, on your profile, so it follows you to any device. As a guest, on this device. A streak counts the days in a row you solved the word."
+      "question": "連続記録はどう保存されますか？",
+      "answer": "アカウントがあればプロフィールに保存され、どの端末でも引き継がれます。ゲストならこの端末に保存されます。連続記録は単語を解いた連続日数です。"
     },
     {
-      "question": "Does sharing give the word away?",
-      "answer": "No. What you share is only the grid of colours, with no letters."
+      "question": "共有すると答えがばれますか？",
+      "answer": "いいえ。共有するのは色のマス目だけで、文字は含まれません。"
     },
     {
-      "question": "Can I play more than once a day?",
-      "answer": "Today's word counts once, but practice has a new random word as often as you like."
+      "question": "1日に何回も遊べますか？",
+      "answer": "今日の単語が数えられるのは1回ですが、練習ならいつでも新しいランダムな単語で遊べます。"
     }
   ],
   "ui": {
@@ -62,7 +62,7 @@
     "continueDetail": "続きから：6回中{n}回使用",
     "practice": "練習",
     "practiceDetail": "ランダムな単語で何度でも",
-    "nextWord": "次の単語まで {h}時間{m}分",
+    "nextWord": "次の単語まで{h}時間{m}分",
     "guessOf": "{total}回中{n}回目",
     "board": "あなたの回答",
     "guessN": "{n}回目",
@@ -73,11 +73,11 @@
     "unknownWord": "単語リストにありません",
     "repeatWord": "もう試しました",
     "solvedIn": "{total}回中{n}回で正解！",
-    "theWordWas": "答えは {word}",
+    "theWordWas": "答えは{word}",
     "share": "シェア",
     "shared": "コピーしました：色だけで文字はありません。",
-    "shareDaily": "kefche 今日の単語 {day}：{score}/6",
-    "sharePractice": "kefche 今日の単語・練習：{score}/6",
+    "shareDaily": "kefche今日の単語{day}：{score}/6",
+    "sharePractice": "kefche今日の単語・練習：{score}/6",
     "playAgain": "別の単語",
     "menu": "メニュー",
     "newBest": "ベスト更新！",

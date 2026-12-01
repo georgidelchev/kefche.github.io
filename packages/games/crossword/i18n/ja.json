@@ -3,50 +3,50 @@
   "tagline": "毎日の小さな5×5クロスワード。",
   "description": "ミニクロスワードを無料でプレイ：身近な言葉の5×5デイリーパズル、続ける連続記録、いつでも遊べる練習問題。",
   "about": [
-    "Mini Crossword is a small daily crossword: a 5 × 5 grid with about ten clues, across and down, that you can solve over a cup of coffee. Every answer is an everyday word, and every clue was written for kefche.",
-    "Everyone gets the same puzzle each day in their language, and a new one comes at midnight UTC. Solve it day after day to build your streak; your games, wins and times are kept for you. When you're done, share your time with friends without giving away a single answer.",
-    "Want more? Practice gives you another puzzle whenever you like, and you can race friends in a room on the same grid. Stuck? Check your letters, reveal a square, or reveal the lot. Mini Crossword is played in English and Bulgarian."
+    "ミニクロスワードは、毎日の小さなクロスワードです。カギが10個ほどの5×5の盤で、ヨコとタテがあり、お茶を飲むあいだに解けます。答えはどれも日常の言葉で、カギはすべてkefcheのために書かれています。",
+    "毎日、全員が自分の言語で同じパズルに挑み、新しいパズルはUTCの午前0時に届きます。毎日解いて連続記録を伸ばしましょう。プレイ数、正解数、タイムは記録されます。解き終わったら、答えを1つも明かさずに、タイムを友だちと共有できます。",
+    "もっと遊びたいときは、練習でいつでも別のパズルが遊べ、ルームで友だちと同じ盤でレースもできます。行き詰まったら、文字をチェックしたり、1マス表示したり、全部表示したりできます。ミニクロスワードは英語とブルガリア語で遊べます。"
   ],
   "howToPlay": [
-    "Choose today's puzzle or practice.",
-    "Pick a square: the clue for its word shows above the grid, and the word is highlighted. Pick the same square again to switch between across and down.",
-    "Type the letters. Each one moves you on to the next empty square of the word, and at the end of a word on to the next clue.",
-    "Check marks wrong letters with a slash; Reveal shows the chosen square's letter, with a corner mark. Reveal all gives up and shows the answers.",
-    "The puzzle is solved when every square holds its letter. Today's puzzle counts once a day towards your streak."
+    "今日のパズルか練習を選びます。",
+    "マスを選ぶと、その単語のカギが盤の上に表示され、単語が強調されます。同じマスをもう一度選ぶと、ヨコとタテが切り替わります。",
+    "文字を入力します。1文字ごとに単語の次の空きマスへ進み、単語の終わりで次のカギへ進みます。",
+    "「チェック」は間違った文字に斜線をつけ、「表示」は選んだマスの文字を角の印つきで表示します。「すべて表示」はあきらめて答えを表示します。",
+    "すべてのマスに正しい文字が入ると完成です。今日のパズルは1日1回、連続記録に数えられます。"
   ],
   "controls": [
-    "Phones and tablets: tap a square, then the letters on the keyboard below. Tap the square again to switch direction.",
-    "Keyboard: type the letters, Backspace to delete, the arrow keys to move, Enter for the next clue.",
-    "Mouse: click a square or a clue in the lists.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А), and the on-screen keyboard can switch between the phonetic and БДС layouts."
+    "スマホ・タブレット：マスをタップし、下のキーボードで文字をタップします。もう一度マスをタップすると向きが変わります。",
+    "キーボード：文字を入力、Backspaceで消去、矢印キーで移動、Enterで次のカギへ。",
+    "マウス：マスか、リストのカギをクリックします。",
+    "ブルガリア語では、キリル文字のないキーボードでも発音どおりに入力でき（AでАになります）、画面のキーボードはフォネティック配列とБДС配列を切り替えられます。"
   ],
   "tips": [
-    "Start with the clues you're sure of: every letter you place helps the words that cross it.",
-    "Short words fill fastest. A three-letter answer often unlocks two longer ones.",
-    "Read a clue's tense and number: a clue in the past wants an answer in the past.",
-    "A blank in a clue (___) is a word that fills it.",
-    "Practice puzzles are a good warm-up that won't touch your streak."
+    "自信のあるカギから始めましょう。置いた文字はどれも、交差する単語の助けになります。",
+    "短い単語がいちばん早く埋まります。3文字の答えが長い答えを2つ開くこともよくあります。",
+    "カギの時制や数を読みましょう。過去形のカギには過去形の答えが入ります。",
+    "カギの中の空欄（___）は、そこを埋める単語です。",
+    "練習のパズルは、連続記録に影響しないよいウォーミングアップです。"
   ],
   "faq": [
     {
-      "question": "Is Mini Crossword free?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ミニクロスワードは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "When does the puzzle change?",
-      "answer": "At midnight UTC, the same moment for everyone. The menu shows how long until the next one."
+      "question": "パズルはいつ変わりますか？",
+      "answer": "UTCの午前0時、全員同じ瞬間です。メニューに次のパズルまでの時間が表示されます。"
     },
     {
-      "question": "How is my streak kept?",
-      "answer": "With an account, on your profile, so it follows you to any device. As a guest, on this device. A streak counts the days in a row you solved the puzzle; revealing it all ends the streak."
+      "question": "連続記録はどう保存されますか？",
+      "answer": "アカウントがあればプロフィールに保存され、どの端末でも引き継がれます。ゲストならこの端末に保存されます。連続記録はパズルを解いた連続日数で、すべて表示すると途切れます。"
     },
     {
-      "question": "Can I leave and come back?",
-      "answer": "Yes. Today's puzzle is kept on this device as you go, with your time so far, so it carries on where you left it."
+      "question": "途中でやめて戻ってこられますか？",
+      "answer": "はい。今日のパズルは進めるたびにこの端末に保存され、それまでのタイムも残るので、中断したところから続けられます。"
     },
     {
-      "question": "Does using help count against me?",
-      "answer": "Checks and revealed squares still count as solved, and the end screen says how much help you used. Only Reveal all counts as a loss."
+      "question": "ヒントを使うと不利になりますか？",
+      "answer": "チェックや表示したマスがあっても解けたことになり、終了画面にどれだけヒントを使ったかが表示されます。負けになるのは「すべて表示」だけです。"
     }
   ],
   "ui": {
@@ -85,8 +85,8 @@
     "helpUsed": "ヘルプ：チェック{checks}回、表示したマス{reveals}",
     "share": "共有",
     "shared": "コピーしました：タイムのみ、答えなし。",
-    "shareDaily": "kefche ミニクロスワード {day}：{result}",
-    "sharePractice": "kefche ミニクロスワード（練習）：{result}",
+    "shareDaily": "kefcheミニクロスワード{day}：{result}",
+    "sharePractice": "kefcheミニクロスワード（練習）：{result}",
     "menu": "メニュー",
     "newBest": "ベストタイム更新！",
     "statsTitle": "あなたのデイリークロスワード",

@@ -1,48 +1,48 @@
 {
   "name": "15パズル",
   "tagline": "空きマスを使って、タイルを順番に並べ直そう。",
-  "description": "ブラウザで無料の15パズル：3 × 3、4 × 4、5 × 5 で数字のタイルを並べよう。ベストタイムに挑戦、友達とオンライン対戦も。",
+  "description": "ブラウザで無料の15パズル：3 × 3、4 × 4、5 × 5で数字のタイルを並べよう。ベストタイムに挑戦、友達とオンライン対戦も。",
   "about": [
-    "The 15 Puzzle is the classic sliding puzzle: fifteen numbered tiles in a 4 × 4 frame, with one empty space. Slide tiles into the gap until they read 1 to 15 in order, row by row, with the gap in the bottom-right corner. It became a craze in the 1880s and has been on desks and in pockets ever since.",
-    "Here you can also play the quicker 3 × 3 version, with eight tiles, or the much harder 5 × 5, with twenty-four. Every shuffle is made by sliding tiles at random from the solved position, so every puzzle can be solved. The clock and the move counter run from your first slide.",
-    "Play alone to beat your best time for each size, or race friends online: everyone gets the same shuffle, and the first to finish wins."
+    "15パズルは、おなじみのスライドパズルです。4×4の枠に15枚の番号つきタイルと空きマスが1つ。タイルを空きマスへすべらせて、1行ずつ1から15まで順に並べ、空きマスを右下の角にします。1880年代に大流行し、それ以来ずっと机の上やポケットの中にあり続けています。",
+    "ここでは、8枚の手軽な3×3版や、24枚のずっと難しい5×5版でも遊べます。どの並びも完成した状態からタイルをランダムにすべらせて作るので、どのパズルも必ず解けます。時計と手数は最初のスライドから数えます。",
+    "ひとりで各サイズのベストタイムを目指すか、オンラインで友だちとレースしましょう。全員が同じ並びを受け取り、最初に完成させた人の勝ちです。"
   ],
   "howToPlay": [
-    "Choose a size to start. The clock starts with the puzzle.",
-    "Tap a tile next to the gap to slide it in. Tap a tile further along the same row or column to slide the whole line at once.",
-    "Tiles already in their final place are highlighted.",
-    "Put the tiles in order from 1, left to right and top to bottom, with the gap last.",
-    "Your time and moves are shown when you finish, and your best time for each size is kept."
+    "サイズを選んで始めます。時計はパズルと一緒に動き出します。",
+    "空きマスの隣のタイルをタップすると、そこへすべります。同じ行か列のもっと先のタイルをタップすると、その列が一度にすべります。",
+    "最終的な位置にあるタイルは強調表示されます。",
+    "1から順に、左から右、上から下へ並べ、空きマスを最後にします。",
+    "完成するとタイムと手数が表示され、各サイズのベストタイムが保存されます。"
   ],
   "controls": [
-    "Phones and tablets: tap a tile in the gap's row or column.",
-    "Mouse: click a tile in the gap's row or column.",
-    "Keyboard: move between tiles with the arrow keys and press Enter or Space to slide the focused one.",
-    "Pause or start a new puzzle from the bar above the game."
+    "スマホ・タブレット：空きマスと同じ行か列のタイルをタップします。",
+    "マウス：空きマスと同じ行か列のタイルをクリックします。",
+    "キーボード：矢印キーでタイルを移動し、EnterかSpaceで選んだタイルをすべらせます。",
+    "ゲーム上部のバーから一時停止するか、新しいパズルを始めます。"
   ],
   "tips": [
-    "Solve the top row first, then the left column. What's left is a smaller puzzle of the same kind.",
-    "Place the last two tiles of a row together: bring them into position as a pair rather than one by one.",
-    "Don't undo finished rows. You can almost always work in the rest of the frame.",
-    "On 5 × 5, the same plan works: two rows and two columns, and you're left with a 3 × 3.",
-    "Speed comes from planning a few slides ahead, not from tapping fast."
+    "まず上の行、次に左の列を完成させましょう。残りは同じ種類の小さなパズルです。",
+    "行の最後の2枚は一緒に並べましょう。1枚ずつではなく、ペアとして位置に運びます。",
+    "完成した行は崩さないこと。たいていは枠の残りの部分だけで作業できます。",
+    "5×5でも同じ作戦です。2行と2列を片づければ3×3が残ります。",
+    "速さは速いタップではなく、数手先を考えることから生まれます。"
   ],
   "faq": [
     {
-      "question": "Is the 15 Puzzle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "15パズルは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Can every puzzle be solved?",
-      "answer": "Yes. Each start is made by sliding tiles at random from the finished picture, so a way back always exists."
+      "question": "どのパズルも解けますか？",
+      "answer": "はい。どのスタートも完成図からタイルをランダムにすべらせて作るので、必ず戻る道があります。"
     },
     {
-      "question": "Can I slide more than one tile?",
-      "answer": "Yes. Tap any tile in the gap's row or column, and every tile between it and the gap moves with it."
+      "question": "一度に何枚もすべらせられますか？",
+      "answer": "はい。空きマスと同じ行か列のタイルをタップすると、そのタイルと空きマスのあいだのタイルが全部一緒に動きます。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same shuffle at the same moment, and the first to finish wins."
+      "question": "レースはどうなっていますか？",
+      "answer": "ルームの全員が同じ瞬間に同じ並びを受け取り、最初に完成させた人の勝ちです。"
     }
   ],
   "ui": {
@@ -54,11 +54,11 @@
     "boardLabel": "15パズル",
     "chooseSize": "サイズを選ぶ",
     "sizeLabel": "{size} × {size}",
-    "cellName": "{row} 行 {col} 列",
-    "tile": "{cell}、タイル {number}",
-    "tileMovable": "{cell}、タイル {number}、動かせる",
+    "cellName": "{row}行{col}列",
+    "tile": "{cell}、タイル{number}",
+    "tileMovable": "{cell}、タイル{number}、動かせる",
     "gap": "{cell}、空き",
-    "solved": "{moves} 手で完成。",
+    "solved": "{moves}手で完成。",
     "size": "サイズ",
     "size3": "3 × 3",
     "size4": "4 × 4",

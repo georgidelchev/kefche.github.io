@@ -3,45 +3,45 @@
   "tagline": "落ちてくるピースを回して積もう。そろった列は消える。",
   "description": "ブラウザで無料のフォーリングブロック。ピースを回して積み、列をそろえて消そう。ホールドとゴースト付き。一人で記録に挑むか、おじゃま列ありのレースで競おう。",
   "about": [
-    "Falling Blocks is a puzzle against gravity. Pieces made of four squares drop one at a time into a well ten squares wide. Move them left and right, turn them, and fit them into the stack below: fill a whole row and it clears, and everything above drops down. Let the stack reach the top of the well and the game is over.",
-    "The longer you last, the faster the pieces fall: every ten rows cleared is a new level. Clearing several rows with one piece is worth far more than clearing them one by one, and four at once is the best of all. A faint outline shows where the piece will land, the next five pieces wait on the right, and you can put one piece aside in the hold box to swap in later.",
-    "Play alone to beat your best, or race up to seven friends online on the very same pieces. With garbage lines turned on in the room, clearing two or more rows at once pushes rows of grey squares up under another racer's stack. Clear rows quickly to cancel what's coming your way. The highest score when the time runs out, or the last one standing, wins."
+    "フォーリングブロックは重力との勝負のパズルです。4つの正方形でできたピースが、幅10マスの井戸に1つずつ落ちてきます。左右に動かし、回して、下の積み上がりにはめ込みましょう。横1列を埋めるとその列が消え、上のものがすべて下がります。積み上がりが井戸のてっぺんに届くとゲーム終了です。",
+    "長く続けるほどピースは速く落ちます。10列消すごとに新しいレベルです。1つのピースで何列も消すと、1列ずつ消すよりずっと高得点で、4列同時が最高です。うっすらした影がピースの落ちる位置を示し、次の5つのピースが右で待ち、1つをホールド欄に取っておいて、あとで入れ替えることもできます。",
+    "ひとりで自己ベストを目指すか、オンラインで最大7人の友だちと、まったく同じピースでレースしましょう。ルームでおじゃま列をオンにすると、2列以上を同時に消すたびに、ほかのレーサーの積み上がりの下に灰色の列が押し上がります。早く列を消せば、こちらへ来るおじゃまを打ち消せます。時間切れのときにスコアがいちばん高い人、または最後まで残った人の勝ちです。"
   ],
   "howToPlay": [
-    "Move the falling piece left and right and turn it to fit the stack.",
-    "Fill a row from side to side and it clears. Several rows at once score far more.",
-    "Drop a piece straight down at once, or speed it up while you hold Down.",
-    "Put a piece aside with Hold and bring it back later: once per piece.",
-    "The game ends when the stack reaches the top. Every ten rows the pieces fall faster."
+    "落ちてくるピースを左右に動かし、回して積み上がりにはめ込みます。",
+    "横の端から端まで1列埋めると消えます。何列も同時に消すとずっと高得点です。",
+    "ピースをすぐ真下へ落とすか、下を押したままで速く落とします。",
+    "「ホールド」でピースを取っておき、あとで戻せます。ピース1つにつき1回です。",
+    "積み上がりがてっぺんに届くとゲーム終了です。10列ごとにピースが速くなります。"
   ],
   "controls": [
-    "Phones and tablets: the buttons under the well move, turn, drop and hold. Hold Left, Right or Down to keep going.",
-    "Mouse: the same buttons, pressed and held.",
-    "Keyboard: Left and Right (or A and D) move, Up, W or X turns clockwise, Z or Q turns the other way, Down or S drops faster, Space drops at once, C holds."
+    "スマホ・タブレット：井戸の下のボタンで移動、回転、落下、ホールドします。左、右、下は押したままで続けて動きます。",
+    "マウス：同じボタンを押したり押したままにしたりします。",
+    "キーボード：左右（またはAとD）で移動、上、W、Xで右回転、ZかQで左回転、下かSで速く落とし、Spaceですぐ落とし、Cでホールドします。"
   ],
   "tips": [
-    "Keep the stack flat and leave one column open at the side for the long bar: four rows at once is worth the most.",
-    "Use the outline: it shows exactly where the piece will land before you drop it.",
-    "Hold the long bar for when your column is ready.",
-    "A gap covered by a piece is hard to clear. Plan two pieces ahead with the queue on the right.",
-    "In a race with garbage, clearing rows also cancels garbage on its way to you."
+    "積み上がりを平らに保ち、長い棒のために端の1列を空けておきましょう。4列同時がいちばん高得点です。",
+    "影を使いましょう。落とす前に、ピースがどこに着くか正確に示してくれます。",
+    "長い棒は、空けた列の準備ができるまでホールドしておきましょう。",
+    "ピースでふさいだ隙間は消しにくくなります。右の列を見て2ピース先まで計画しましょう。",
+    "おじゃまありのレースでは、列を消すとこちらへ向かうおじゃまも打ち消せます。"
   ],
   "faq": [
     {
-      "question": "Is Falling Blocks free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "フォーリングブロックは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "What are garbage lines?",
-      "answer": "In a race in a room with garbage turned on, clearing two rows at once sends one grey row to another racer, three send two, and four send four. Grey rows rise under their stack with one gap each."
+      "question": "おじゃま列とは何ですか？",
+      "answer": "おじゃまをオンにしたルームのレースでは、2列同時に消すとほかのレーサーに灰色の列が1列、3列で2列、4列で4列送られます。灰色の列は、それぞれ1つ隙間を空けて相手の積み上がりの下から上がってきます。"
     },
     {
-      "question": "Does everyone in a race get the same pieces?",
-      "answer": "Yes. Every racer in one race gets exactly the same pieces in the same order."
+      "question": "レースでは全員が同じピースを受け取りますか？",
+      "answer": "はい。1回のレースの全員が、まったく同じピースを同じ順番で受け取ります。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the game waits. In a race the clock keeps running for everyone."
+      "question": "一時停止できますか？",
+      "answer": "ひとりのときはできます。プレイヤーの一時停止ボタンを使うか、タブを切り替えるとゲームが待ちます。レースでは全員の時計が動き続けます。"
     }
   ],
   "ui": {
@@ -51,7 +51,7 @@
     "bestLabel": "ベスト",
     "holdLabel": "ホールド",
     "nextLabel": "ネクスト",
-    "boardLabel": "フォーリングブロック。スコア {score}、列 {lines}。",
+    "boardLabel": "フォーリングブロック。スコア{score}、列{lines}。",
     "left": "左へ",
     "right": "右へ",
     "down": "速く落とす",
@@ -59,8 +59,8 @@
     "turnLeft": "左回転",
     "turnRight": "右回転",
     "hold": "ホールド",
-    "cleared": "消した列: {rows}。",
-    "over": "ゲームオーバー。スコア {score}、列 {lines}。",
+    "cleared": "消した列：{rows}。",
+    "over": "ゲームオーバー。スコア{score}、列{lines}。",
     "garbageOption": "おじゃま列",
     "garbageOff": "オフ",
     "garbageOn": "オン"

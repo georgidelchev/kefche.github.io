@@ -3,51 +3,51 @@
   "tagline": "自分の陣地から線を描いて囲み、閉じれば中が全部自分のものに。",
   "description": "ターフペインターを無料でプレイ：陣地から出て線で囲み、閉じて中の土地を手に入れよう。ライバルの線を横切れば切り落とせる。オンラインでもソロでも。",
   "about": [
-    "Turf Painter is an arena game for everyone at once, on a square of ground seen from above. You start with a small patch of your own. Leave it and you paint a trail behind you; come back onto your ground and the trail, and everything it closes in, becomes yours. The players with the most land rise to the top of the live board.",
-    "Out on the open ground you're at risk: anyone who runs into your trail before you're home cuts you off, and your land is lost. The same goes for you: cross a rival's trail and they're out. Your own trail stops you too, and so does the edge. Hold the sprint button to move faster for a moment, to get home or to catch someone.",
-    "Each life is a game. When you're cut off, you see how much land you held, how many players you cut off and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "ターフペインターは、上から見た正方形の地面で全員が同時に遊ぶアリーナゲームです。自分の小さな陣地から始まります。陣地から出ると後ろに線を引き、自分の陣地に戻ると、その線と線が囲んだものすべてが自分のものになります。陣地がいちばん広いプレイヤーが、ライブボードの上位に上がります。",
+    "外に出ているあいだは危険です。あなたが戻る前に誰かがあなたの線に触れると、あなたは切られて陣地を失います。あなたも同じで、ライバルの線を横切れば相手は脱落です。自分の線や端に当たっても止まってしまいます。ダッシュボタンを押したままにすると少しのあいだ速く動け、家に戻ったり誰かを捕まえたりできます。",
+    "1回の命が1ゲームです。切られると、どれだけ陣地を持っていたか、何人切ったか、どれだけ生き延びたかが表示され、すぐに復帰できます。オンラインのアリーナでほかの人と、またはこの端末のソロアリーナでボットと遊べます。アカウントは不要で、ゲストは名前を決めてすぐに遊べます。"
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer off your ground to paint a trail, and come back to it to claim the trail and everything it closes in.",
-    "Cross a rival's trail to cut them off; if anyone crosses yours before you're home, you're out.",
-    "Don't run into your own trail or the edge.",
-    "Hold sprint to move faster for a moment; it charges back up.",
-    "When you're out, press Play again for a new life."
+    "オンラインアリーナかソロアリーナを選びます。",
+    "陣地から出て線を引き、陣地に戻ると、線とそれが囲んだものすべてを手に入れます。",
+    "ライバルの線を横切ると相手を切れます。戻る前に誰かに自分の線を横切られると、脱落です。",
+    "自分の線や端にぶつからないように。",
+    "ダッシュを押したままにすると少しのあいだ速く動けます。ゲージはまたたまります。",
+    "脱落したら、「もう一度遊ぶ」を押して新しい命で始めます。"
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and hold the sprint button. The gear button lets you move the sprint button or switch to left-handed mode.",
-    "Mouse: steer toward the pointer; hold the mouse button to sprint.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to sprint.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so you keep moving."
+    "スマホ・タブレット：どこでもドラッグして操作し、ダッシュボタンを押したままにします。歯車ボタンでダッシュボタンを動かしたり、左利きモードに切り替えたりできます。",
+    "マウス：ポインターのほうへ進みます。マウスボタンを押したままでダッシュします。",
+    "キーボード：矢印キーかW、A、S、Dで操作し、Spaceを押したままでダッシュします。",
+    "Escapeで一時停止メニューを開きます。オンラインではアリーナは止まらないので、動き続けます。"
   ],
   "tips": [
-    "Small loops are safe; big ones claim more but leave you open longer.",
-    "Paint along the edge of your ground, so home is never far.",
-    "Watch the heads near your trail: if one gets close, go home now.",
-    "Sprint to close a loop before a rival reaches your trail, or to catch theirs.",
-    "Claiming a rival's land shrinks them, too: paint into their ground."
+    "小さな輪は安全です。大きな輪はたくさん取れますが、長く無防備になります。",
+    "自分の陣地の縁に沿って線を引けば、家がいつも近くにあります。",
+    "自分の線の近くにいる頭に注意しましょう。誰かが近づいたら、すぐに家へ戻りましょう。",
+    "ライバルが線に届く前に輪を閉じるため、または相手の線を捕まえるためにダッシュしましょう。",
+    "ライバルの陣地を取ると相手も小さくなります。相手の陣地の中へ線を引きましょう。"
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the most-land board."
+      "question": "オンラインで遊ぶのにアカウントは必要ですか？",
+      "answer": "いいえ。ゲストは名前を決めてすぐに遊べます。アカウントがあれば、オンラインでの命が統計、XP、最大陣地のボードにも数えられます。"
     },
     {
-      "question": "Who are the other players?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "ほかのプレイヤーは誰ですか？",
+      "answer": "オンラインで遊んでいる人と、どのアリーナもにぎやかにするボットです。トップ10ではボットに印がつきます。"
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The most land you hold at once in one life in the online arena, in squares. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "ランキングには何が数えられますか？",
+      "answer": "オンラインアリーナの1回の命で、同時に持っていた陣地の最大のマス数です。ソロでの命は統計とXPには数えられますが、ランキングには入りません。"
     },
     {
-      "question": "Why do other players sometimes seem a little behind?",
-      "answer": "Online, others are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps you in play for five seconds."
+      "question": "ほかのプレイヤーが少し遅れて見えることがあるのはなぜですか？",
+      "answer": "オンラインでは、動きがなめらかになるよう、ほかのプレイヤーはほんの少し前の位置に描かれます。接続が切れても自動で再接続し、5秒間はプレイ中のまま保ちます。"
     },
     {
-      "question": "Is Turf Painter free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "ターフペインターは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もありません。"
     }
   ],
   "ui": {
@@ -72,17 +72,17 @@
     "leftHandedHint": "ダッシュボタンを左に、右手の親指で操作。",
     "moveButton": "ダッシュボタンを移動",
     "moveHint": "ダッシュボタンを好きな場所へドラッグ。",
-    "resetButton": "元に戻す",
+    "resetButton": "リセット",
     "done": "完了",
     "close": "閉じる",
     "outTitle": "脱落",
     "bestMass": "最大陣地",
     "knockouts": "切った数",
     "timeAlive": "時間",
-    "playAgain": "もう一度",
+    "playAgain": "もう一度遊ぶ",
     "xpEarned": "+{xp} XP",
     "sprint": "ダッシュ",
-    "sprintShown": "ダッシュ {charge}",
+    "sprintShown": "ダッシュ{charge}",
     "modeTitle": "どこで遊びますか？",
     "online": "オンラインアリーナ",
     "onlineHint": "人と対戦。足りない分はボットが入ります。",
@@ -93,7 +93,7 @@
     "outdated": "このページは古くなっています。オンラインで遊ぶには再読み込みしてください。",
     "needsName": "オンラインで遊ぶには、ニックネームを決めてアカウントの設定を完了してください。",
     "replaced": "別のタブでこのアリーナをプレイ中です。",
-    "tryAgain": "もう一度試す",
+    "tryAgain": "再試行",
     "playSolo": "ソロで遊ぶ",
     "soloTitle": "アリーナへ行きましょう",
     "skinTitle": "スキン",

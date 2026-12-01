@@ -3,46 +3,46 @@
   "tagline": "相手の石を自分の石ではさんで、裏返そう。",
   "description": "ブラウザでリバーシを無料でプレイ。相手の石を裏返し、角を取り、最後に多いほうが勝ち。ボットとも、1台の端末で友だちとも遊べます。",
   "about": [
-    "Reversi is a strategy game for two players on an 8 × 8 board. Each player has discs of one colour, and the game starts with two discs each in the centre. On your turn you place a disc so that one or more straight lines of your opponent's discs sit between it and another of your discs. Every disc in those lines flips over to your side.",
-    "The board changes hands quickly, which is what makes the game interesting. A move that flips many discs can still be a bad one, because it hands your opponent new places to play. Experienced players care more about which squares they hold than how many: the corners can never be flipped back, while the squares right next to an empty corner often give it away.",
-    "If you have no legal move, you pass, and the game tells you so. When neither player can move, usually with a full board, the game ends and whoever has more discs wins. Here you can play against a bot on three levels, or with a friend on one device, with move hints you can turn on and off and an optional timer or chess-style clock."
+    "リバーシは8×8の盤で遊ぶ2人用の戦略ゲームです。各プレイヤーは片面の色の石を持ち、中央に2つずつ置いた状態から始めます。自分の番には、相手の石が1列以上、置いた石と自分のほかの石のあいだにはさまるように石を置きます。はさまれた列の石はすべて裏返って自分の色になります。",
+    "盤面がめまぐるしく入れ替わるのが、このゲームのおもしろさです。たくさん裏返す手でも、相手に新しく打てる場所を与えてしまえば悪手になります。経験者は数より、どのマスを持っているかを重視します。隅は二度と裏返らず、空いた隅の隣のマスはたいてい隅を相手に渡してしまいます。",
+    "打てる場所がなければパスになり、ゲームがそれを知らせます。両者とも打てなくなると（たいていは盤が埋まったとき）ゲームは終わり、石の多い人の勝ちです。ここでは3段階のボットと、または1台の端末で友だちと遊べ、打てる場所の表示を切り替えたり、持ち時間やチェスのような対局時計を使ったりできます。"
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device. The first player moves first.",
-    "Place a disc on an empty square so that it traps at least one straight line of the other player's discs between it and one of yours: across, up and down, or diagonally.",
-    "All the trapped discs flip to your side. One move can flip several lines at once.",
-    "If you can't make a legal move, your turn passes automatically.",
-    "When neither player can move, the game ends. The player with more discs wins; equal counts are a draw."
+    "「ボットと対戦」か「この端末で対戦」を選びます。先手から打ちます。",
+    "空いたマスに、相手の石の列を少なくとも1つ、自分の石とのあいだにはさむように置きます。横、縦、斜めのどれでもかまいません。",
+    "はさまれた石はすべて裏返って自分の色になります。1手で何列も同時に裏返せます。",
+    "合法な手がなければ、自動でパスになります。",
+    "両者とも打てなくなるとゲーム終了です。石が多い人の勝ちで、同じ数なら引き分けです。"
   ],
   "controls": [
-    "Phones and tablets: tap a square. With hints on, dots mark every square where you can play.",
-    "Mouse: click a square.",
-    "Keyboard: move around the board with the arrow keys and press Enter or Space to play.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "スマホ・タブレット：マスをタップします。表示をオンにすると、打てるマスすべてに点が出ます。",
+    "マウス：マスをクリックします。",
+    "キーボード：矢印キーで盤を移動し、EnterかSpaceで打ちます。",
+    "ボット戦では、「元に戻す」で直前の1手とボットの応手を戻せます。"
   ],
   "tips": [
-    "Take the corners. A disc in a corner can never be flipped.",
-    "Stay away from the squares next to an empty corner, especially the diagonal one. They often give your opponent the corner.",
-    "Don't chase big flips early. Fewer discs and more choices of where to play is usually better in the opening and middle game.",
-    "Try to leave your opponent with few moves. A player with only bad moves left has to make one.",
-    "Edges are strong once you control them, but a lone disc on an edge can be trapped."
+    "隅を取りましょう。隅の石は二度と裏返りません。",
+    "空いた隅の隣のマス、特に斜めのマスは避けましょう。たいてい相手に隅を渡します。",
+    "序盤に大きく裏返そうとしないこと。序盤と中盤は、石が少なく打てる場所が多いほうがたいてい有利です。",
+    "相手の打てる場所を減らしましょう。悪い手しか残っていない人は、そのどれかを打つしかありません。",
+    "辺は押さえれば強いですが、辺にぽつんとある石ははさまれることがあります。"
   ],
   "faq": [
     {
-      "question": "Is Reversi free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "リバーシは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "What happens if I can't move?",
-      "answer": "Your turn passes automatically and the game says so. If neither player can move, the game ends."
+      "question": "打てないときはどうなりますか？",
+      "answer": "自動でパスになり、ゲームがそれを知らせます。両者とも打てなければ、ゲームは終わります。"
     },
     {
-      "question": "Is Reversi the same as Othello?",
-      "answer": "They're the same kind of game. Reversi is the traditional name; this version starts with the usual four discs in the centre."
+      "question": "リバーシはオセロと同じですか？",
+      "answer": "同じ種類のゲームです。リバーシは昔からの名前で、この版はおなじみの中央4つの石から始まります。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy grabs corners and big flips but often plays carelessly. Medium values the right squares. Hard also counts how many moves each side has, and near the end it works out the game exactly."
+      "question": "ボットはどれくらい強いですか？",
+      "answer": "やさしいは隅や大きな裏返しを狙いますが、よく不用意な手を打ちます。ふつうは大事なマスを重視します。むずかしいは両者の打てる場所の数も数え、終盤は最後まで正確に読み切ります。"
     }
   ],
   "ui": {
@@ -50,10 +50,10 @@
     "cellEmpty": "{cell}、空き",
     "cellMove": "{cell}、空き、ここに打てます",
     "cellDisc": "{cell}、{name}",
-    "played": "{name} が {cell} に打ち、{count} 個を裏返しました。",
-    "passed": "{name} は打てる場所がないのでパスします。",
+    "played": "{name}が{cell}に打ち、{count}個を裏返しました。",
+    "passed": "{name}は打てる場所がないのでパスします。",
     "hints": "打てる場所を表示",
-    "undo": "取り消し"
+    "undo": "元に戻す"
   },
   "achievements": {
     "winner": {

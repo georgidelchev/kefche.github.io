@@ -15,14 +15,14 @@
     "invite": "{name}さんから{game}への招待が届きました。",
     "message": "{name}さんからメッセージが届きました。",
     "achievement": "実績を解除：{name}（{tier}）。",
-    "rating": "{game}（{pool}）のレーティングが {rating} に到達しました。",
-    "daily": "{date} のデイリーチャレンジ（{game}）：{total} 人中 {rank} 位でした。"
+    "rating": "{game}（{pool}）のレーティングが{rating}に到達しました。",
+    "daily": "{date}のデイリーチャレンジ（{game}）：{total}人中{rank}位でした。"
   },
   "moderation": {
     "warn": "モデレーターから警告が届きました。",
-    "muteUntil": "{until} までチャットできません。",
+    "muteUntil": "{until}までチャットできません。",
     "mute": "チャットできません。",
-    "suspendUntil": "{until} までオンライン対戦できません。",
+    "suspendUntil": "{until}までオンライン対戦できません。",
     "suspend": "オンライン対戦できません。",
     "ban": "アカウントが停止されています。",
     "reason": "理由：{reason}。",

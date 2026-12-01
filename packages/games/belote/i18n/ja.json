@@ -3,50 +3,50 @@
   "tagline": "2チームで遊ぶブルガリア式ブロット。ビッド、宣言、151点まで。",
   "description": "ブラウザで無料のブルガリア式ブロット。ビッド、コントラ、テルツやブロットの宣言をして、パートナーと151点を目指そう。ボット、1台で、またはオンラインで。",
   "about": [
-    "Belote is the most popular card game in Bulgaria, and this is the Bulgarian version, sometimes called bridge-belote. Four players play in two teams of two, partners sitting opposite each other, with a deck of 32 cards from seven to ace. Play goes counter-clockwise, to the right.",
-    "Each player is dealt five cards, and then the bidding begins. You can pass or call a contract higher than the last one: clubs, diamonds, hearts and spades make that suit trumps, No Trumps has no trumps and counts double, and All Trumps makes every suit a trump suit. The other team may double, and the bidders may redouble. When three players pass after a call, everyone gets three more cards and play begins.",
-    "You must follow suit; in a suit contract you must trump when you can't follow (and over-trump if you can) unless your partner is already winning. Points come from the cards taken, the last trick, declarations (sequences of three or more, four of a kind) and belote, the king and queen of trumps. The bidders must score more than their opponents, or everything goes to the opponents: they are inside. The first team to 151 game points wins. Play against bots, with friends on one device, or online, where the cards are dealt on our server."
+    "ブロットはブルガリアでいちばん人気のトランプゲームで、これはブリッジ・ブロットとも呼ばれるブルガリア式のルールです。4人が2人ずつ2チームに分かれ、パートナーは向かい合って座ります。使うのは7からAまでの32枚。プレイは反時計回り、つまり右へ進みます。",
+    "まず全員に5枚ずつ配られ、ビッドが始まります。パスするか、直前より高い契約を宣言します。クラブ、ダイヤ、ハート、スペードはそのスートが切り札に、ノートランプは切り札なしで得点が2倍、オールトランプはすべてのスートが切り札になります。相手チームはコントラ、ビッドした側はルコントラをかけられます。宣言のあと3人が続けてパスすると、全員にさらに3枚ずつ配られてプレイが始まります。",
+    "出されたスートは必ずフォローします。スートの契約でフォローできないときは、パートナーがすでに勝っていないかぎり切り札を出し（できればより強い切り札で）ます。得点は取ったカード、最後のトリック、宣言（3枚以上の連番、4枚組）、そして切り札のキングとクイーンのブロットから入ります。ビッドした側は相手より多く取らなければならず、届かなければ得点はすべて相手に入ります。これを「中に入る」といいます。先に151点に達したチームの勝ちです。ボットと、1台の端末で友だちと、またはオンラインで遊べます。オンラインではカードはサーバーで配られます。"
   ],
   "howToPlay": [
-    "Play vs bots or Play on this device. You and the player opposite are a team; play goes counter-clockwise.",
-    "With five cards each, bid: pass, or call a higher contract (clubs, diamonds, hearts, spades, No Trumps, All Trumps). Opponents may double; the bidders may redouble.",
-    "After three passes, everyone gets three more cards. Declarations are made automatically: tierce 20, quarte 50, quinte 100, four jacks 200, four nines 150, four aces, kings, queens or tens 100. Only the team with the best sequence scores its sequences.",
-    "Follow suit. In a suit contract, if you can't, trump (and over-trump if you can), unless your partner is winning. On a trump lead, and in All Trumps, play higher if you can.",
-    "Trumps: J 20, 9 14, A 11, 10 10, K 4, Q 3. Other suits: A 11, 10 10, K 4, Q 3, J 2. The last trick is 10, belote 20, all eight tricks 90 more. No Trumps counts double.",
-    "The bidders must score more than the opponents, or all points go to the opponents. The first team to 151 wins."
+    "「ボットと対戦」か「この端末で対戦」を選びます。向かいのプレイヤーとあなたがチームで、プレイは反時計回りです。",
+    "5枚ずつでビッドします。パスか、より高い契約（クラブ、ダイヤ、ハート、スペード、ノートランプ、オールトランプ）です。相手はコントラ、ビッドした側はルコントラができます。",
+    "3人がパスすると、全員にさらに3枚配られます。宣言は自動です。テルツ20、カルト50、カント100、Jの4枚組200、9の4枚組150、A、K、Q、10の4枚組100。連番の得点は、いちばんよい連番を持つチームだけに入ります。",
+    "スートをフォローします。スートの契約でフォローできなければ、パートナーが勝っていないかぎり切り札を出し（できればより強い切り札で）ます。切り札がリードされたときとオールトランプでは、出せるならより高いカードを出します。",
+    "切り札：J 20、9 14、A 11、10 10、K 4、Q 3。ほかのスート：A 11、10 10、K 4、Q 3、J 2。最後のトリック10、ブロット20、8トリック全部でさらに90。ノートランプは2倍です。",
+    "ビッドした側は相手より多く取らなければならず、届かなければ得点はすべて相手のものです。先に151点に達したチームの勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: tap a call to bid. Tap a card to lift it and tap it again to play, or drag it up.",
-    "Mouse: click a call or a card.",
-    "Keyboard: Tab to the calls and press Enter. Move through your hand with the arrow keys and press Enter to play.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "スマホ・タブレット：ビッドをタップして宣言します。カードをタップして持ち上げ、もう一度タップするか上へドラッグして出します。",
+    "マウス：ビッドやカードをクリックします。",
+    "キーボード：Tabでビッドへ移動してEnter。矢印キーで手札を移動し、Enterで出します。",
+    "1台の端末では、手番のあいだ画面があなたの手札を隠します。端末を渡すと、次のプレイヤーがタップして自分の手札を見ます。"
   ],
   "tips": [
-    "The jack and nine are the strongest trumps: with both, a suit contract is usually safe.",
-    "No Trumps wants aces and guarded tens; All Trumps wants jacks and nines.",
-    "Give points to your partner when they're winning the trick: a ten or an ace is worth 10 or 11.",
-    "Double only when you're sure: a doubled contract that's made scores double for the bidders."
+    "Jと9がいちばん強い切り札です。両方あれば、スートの契約はたいてい安全です。",
+    "ノートランプにはAと守られた10が、オールトランプにはJと9が必要です。",
+    "パートナーがトリックを取っているときは点を渡しましょう。10やAは10点か11点です。",
+    "コントラは確信があるときだけに。コントラされた契約が成立すると、ビッドした側の得点が2倍になります。"
   ],
   "faq": [
     {
-      "question": "Is Belote free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ブロットは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Which rules does this Belote use?",
-      "answer": "Bulgarian rules: 32 cards, teams of two, play counter-clockwise, contracts from clubs to All Trumps with double and redouble, declarations and belote, and a game to 151."
+      "question": "このブロットはどのルールですか？",
+      "answer": "ブルガリアのルールです。32枚、2人ずつのチーム、反時計回り、クラブからオールトランプまでの契約とコントラ・ルコントラ、宣言とブロット、151点までのゲームです。"
     },
     {
-      "question": "What does it mean to be inside?",
-      "answer": "The bidding team scored no more than the opponents. Then all the points of the deal go to the opponents."
+      "question": "「中に入る」とはどういう意味ですか？",
+      "answer": "ビッドしたチームの得点が相手を上回らなかったことです。その場合、そのディールの得点はすべて相手に入ります。"
     },
     {
-      "question": "Do I have to announce declarations?",
-      "answer": "No. kefche announces tierces, quartes, quintes, carrés and belote for you, as play starts and when you play the king or queen of trumps."
+      "question": "宣言は自分でしなければなりませんか？",
+      "answer": "いいえ。テルツ、カルト、カント、カレ、ブロットは、プレイ開始時と、切り札のKかQを出したときにkefcheが宣言します。"
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand. Calls and declarations are public, as at a real table."
+      "question": "オンラインでほかの人に手札を見られますか？",
+      "answer": "いいえ。オンラインではカードはサーバーで配られ、各プレイヤーには自分の手札だけが送られます。ビッドと宣言は、本物のテーブルと同じく全員に公開されます。"
     }
   ],
   "ui": {

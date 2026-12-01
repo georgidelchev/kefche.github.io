@@ -3,46 +3,46 @@
   "tagline": "最大5人で、誰が先に石を並べるか競おう。",
   "description": "ブラウザで無料のファイブカラーズ：2人なら五つ並べ、3人以上は四つ並べ。ボット、1台で複数人、オンラインで遊べます。",
   "about": [
-    "Five Colors is a line game for two to five players. Everyone has stones of their own colour and shape, and takes turns placing one on an empty point of a large grid. The first to make an unbroken line, across, down or diagonally, wins.",
-    "Two players need five in a row on a 15 × 15 board, as in Gomoku. From three players on, four in a row is enough, because with more than one opponent to block it, a line is much harder to keep open; with four or five players the board grows to 17 × 17. Blocking matters as much as building: if you don't stop a rival's line, the next player might not either.",
-    "You can fill any seat with a bot on one of three levels, play with friends on one device, or play online. A per-move timer keeps games moving when there are several players."
+    "ファイブカラーズは、2〜5人で遊ぶ並べるゲームです。全員が自分の色と形の石を持ち、交互に大きなマス目の空いた点に1つずつ置きます。縦、横、斜めのいずれかに途切れない列を最初に作った人の勝ちです。",
+    "2人なら、五目並べと同じく15×15の盤で5つ並べる必要があります。3人以上なら4つで十分です。止めに来る相手が複数いると、列を開いたまま保つのがずっと難しいからです。4人か5人になると盤は17×17に広がります。止めることは作ることと同じくらい大切です。あなたがライバルの列を止めなければ、次の人も止めないかもしれません。",
+    "どの席にも3段階のどれかのボットを置け、1台の端末で友だちと、またはオンラインで遊べます。人数が多いときは、1手ごとの制限時間でゲームのテンポを保てます。"
   ],
   "howToPlay": [
-    "Choose the number of players and who sits where, then start. The first seat moves first and turns go round in order.",
-    "On your turn, place one stone on any empty point.",
-    "With two players, five stones in an unbroken line win. With three or more players, four in a line win.",
-    "Lines count across, down and diagonally.",
-    "If the board fills up with no winning line, the game is a draw for everyone."
+    "人数と座る位置を選んでスタートします。最初の席が先手で、手番は順番に回ります。",
+    "自分の番に、空いている点に石を1つ置きます。",
+    "2人なら途切れない5つの列で勝ち。3人以上なら4つの列で勝ちです。",
+    "列は縦、横、斜めで数えます。",
+    "勝ちの列がないまま盤が埋まると、全員引き分けです。"
   ],
   "controls": [
-    "Phones and tablets: tap a point to see where your stone would go, then tap it again to place it.",
-    "Mouse: click a point to place a stone there.",
-    "Keyboard: move around the board with the arrow keys and press Enter or Space to place a stone.",
-    "Against bots, Undo takes back your last move and the bots' replies."
+    "スマホ・タブレット：点をタップすると石の置き場所が表示され、もう一度タップすると置けます。",
+    "マウス：点をクリックするとそこに石を置きます。",
+    "キーボード：矢印キーで盤を移動し、EnterかSpaceで石を置きます。",
+    "ボット戦では、「元に戻す」で直前の1手とボットの応手を戻せます。"
   ],
   "tips": [
-    "Watch every player, not just the one after you. A line can grow while two others play.",
-    "Block an open line one short of winning at once; you can't count on someone else to do it.",
-    "Build where your stones help two lines at once, so one block can't stop both.",
-    "With three or more players, threes are already dangerous: four wins.",
-    "Stay near the action. Stones far from the others rarely become part of a line."
+    "次の人だけでなく、全員を見ましょう。ほかの2人が打つあいだに列は伸びます。",
+    "勝ちまであと1つの開いた列はすぐ止めましょう。誰かが止めてくれるとは限りません。",
+    "1つの石が2つの列に効く場所に置けば、1回では両方止められません。",
+    "3人以上なら、3つ並びでもう危険です。4つで勝ちだからです。",
+    "戦いの近くにいましょう。ほかの石から遠い石は、めったに列の一部になりません。"
   ],
   "faq": [
     {
-      "question": "Is Five Colors free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ファイブカラーズは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "How long a line do I need?",
-      "answer": "Five in a row with two players, and four in a row with three or more, since there's more than one opponent to block you."
+      "question": "何個並べればいいですか？",
+      "answer": "2人なら5つ、3人以上なら4つです。止めに来る相手が複数いるからです。"
     },
     {
-      "question": "Can bots fill the empty seats?",
-      "answer": "Yes. Any seat can be a bot on easy, medium or hard, alone or mixed with people on one device."
+      "question": "空いた席をボットで埋められますか？",
+      "answer": "はい。どの席もやさしい、ふつう、むずかしいのボットにでき、1台の端末で人と混ぜることもできます。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Every bot takes a win and blocks one it sees. Easy picks loosely among good points, medium plays the strongest point, and hard also weighs the next player's best reply."
+      "question": "ボットはどれくらい強いですか？",
+      "answer": "どのボットも勝てる手は取り、見えた勝ち筋は止めます。やさしいはよい点の中からおおまかに選び、ふつうはいちばん強い点に打ち、むずかしいは次の人の最善の応手まで考えます。"
     }
   ],
   "ui": {
@@ -52,11 +52,11 @@
     "inLine": "勝ちの列",
     "black": "黒",
     "white": "白",
-    "goal": "{count} 個並べたら勝ち",
-    "placed": "{name} が {point} に打ちました。",
-    "fiveInRow": "{name} が並べて勝ちました。",
+    "goal": "{count}個並べたら勝ち",
+    "placed": "{name}が{point}に打ちました。",
+    "fiveInRow": "{name}が並べて勝ちました。",
     "tapAgain": "もう一度タップでここに置きます。",
-    "undo": "待った",
+    "undo": "元に戻す",
     "rule": "ルール",
     "fiveOrMore": "五つ以上",
     "exactlyFive": "ちょうど五つ"

@@ -3,54 +3,54 @@
   "tagline": "行進する編隊から、バンカーの陰で一波ずつ守り抜こう。",
   "description": "ブラウザで無料のスペースディフェンダー。バンカーの陰から行進する編隊を一波ずつ撃ち落とそう。ひとりでも、友達やボットと協力しても。",
   "about": [
-    "Space Defenders is a fixed shooter. A formation of invaders (crowns, orbs and darts of kefche's own) marches from side to side, drops a step at each edge and fires back. Your ship along the bottom shoots up at it by itself, a shot at a time: all you do is move. Clear every invader to win the wave; the next one starts a little lower, marches faster and fires more.",
-    "Four bunkers shield you, but every hit wears them away, yours and the invaders' alike. The fewer invaders are left, the faster the formation marches. You share three lives (four with two ships); a bomb costs one, and if the formation reaches the bottom the game is lost.",
-    "Play alone or two together, each with a ship in their half of the bottom: with a bot partner, a friend on the same device, or online. Clear three waves to win, or five or eight if you choose."
+    "スペースディフェンダーは固定画面のシューティングです。侵略者の編隊（kefcheオリジナルの王冠、球、矢）が左右に行進し、端に着くたびに1段下がって撃ち返してきます。下にいる自機は、1発ずつ自動で上へ撃つので、あなたは動くだけ。侵略者を全滅させるとウェーブクリアで、次のウェーブは少し低い位置から始まり、行進が速く、撃つ弾も増えます。",
+    "4つのバンカーが守ってくれますが、当たるたびに削れていきます。自分の弾でも侵略者の弾でも同じです。残りの侵略者が少ないほど、編隊は速く行進します。ライフは3つ（2機なら4つ）を共有し、爆弾1発でライフが1つ減り、編隊が下まで来たらゲームオーバーです。",
+    "ひとりでも、2人で協力して下の半分ずつに機体を持っても遊べます。相棒はボットでも、同じ端末の友だちでも、オンラインでも。3ウェーブ（設定で5か8）クリアすれば勝ちです。"
   ],
   "howToPlay": [
-    "Move your ship with your finger, the mouse or the keys. It fires by itself, a shot at a time.",
-    "Shoot down every invader to clear the wave.",
-    "Hide behind the bunkers from the bombs, but they wear away with every hit.",
-    "A bomb costs a life. If the formation reaches the bottom, the game is lost.",
-    "Clear the last wave to win."
+    "指、マウス、キーで自機を動かします。1発ずつ自動で撃ちます。",
+    "侵略者をすべて撃ち落とすとウェーブクリアです。",
+    "爆弾はバンカーの陰でよけましょう。ただしバンカーは当たるたびに削れます。",
+    "爆弾が当たるとライフが1つ減ります。編隊が下まで来るとゲームオーバーです。",
+    "最後のウェーブをクリアすれば勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: touch and slide; your ship follows your finger. Two on one device: each has the half of the screen on their side.",
-    "Mouse: hold the button and move.",
-    "Keyboard: A and D or the arrows. Two on one device: WASD for the left ship, the arrows for the right."
+    "スマホ・タブレット：触れてスライドすると、自機が指についてきます。1台で2人：それぞれ画面の自分側の半分を使います。",
+    "マウス：ボタンを押したまま動かします。",
+    "キーボード：AとDか矢印キー。1台で2人：左の機体はWASD、右は矢印キーです。"
   ],
   "tips": [
-    "Thin out the edge columns first: the formation turns later and drops less often.",
-    "Watch the bombs, not just the invaders.",
-    "Shoot from under a bunker's edge, not straight through it.",
-    "The last few invaders are fast: lead them.",
-    "With a partner, keep to your half; the formation passes over both of you."
+    "まず端の列を減らしましょう。編隊が折り返すのが遅くなり、下がる回数も減ります。",
+    "侵略者だけでなく、爆弾も見ましょう。",
+    "バンカーの真ん中を撃ち抜くのではなく、端の下から撃ちましょう。",
+    "最後の数体は速いので、先を狙いましょう。",
+    "2人のときは自分の半分を守りましょう。編隊は2人の上を通ります。"
   ],
   "faq": [
     {
-      "question": "Is Space Defenders free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "スペースディフェンダーは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "How do I shoot?",
-      "answer": "Your ship fires by itself, a shot at a time, as soon as the last one has hit something or left the screen. You only move."
+      "question": "どうやって撃ちますか？",
+      "answer": "前の弾が何かに当たるか画面の外へ出るとすぐ、自機が1発ずつ自動で撃ちます。あなたは動くだけです。"
     },
     {
-      "question": "Can two people play?",
-      "answer": "Yes, together: each has a ship in their half of the bottom and you share the lives. On one device, choose Play on this device; online, open a room. A bot can be your partner too."
+      "question": "2人で遊べますか？",
+      "answer": "はい、協力プレイです。それぞれ下の自分の半分に機体を持ち、ライフを共有します。1台の端末なら「この端末で対戦」を、オンラインならルームを開きます。ボットを相棒にもできます。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "一時停止できますか？",
+      "answer": "ひとりや1台の端末なら、プレイヤーの一時停止ボタンでできます。オンラインではゲームは続きます。"
     }
   ],
   "ui": {
-    "skyLabel": "スペースディフェンダー。ウェーブ {wave}/{waves}、残り {lives}、スコア {score}。",
-    "waveShown": "ウェーブ {wave}/{waves}",
-    "livesShown": "残り {lives}",
-    "waveSaid": "ウェーブ {wave}/{waves}。",
-    "livesSaid": "被弾。残り {lives}。",
-    "controlsHint": "スライドで自機を移動。射撃は自動。キー:AとDか矢印。",
+    "skyLabel": "スペースディフェンダー。ウェーブ{wave}/{waves}、残り{lives}、スコア{score}。",
+    "waveShown": "ウェーブ{wave}/{waves}",
+    "livesShown": "残り{lives}",
+    "waveSaid": "ウェーブ{wave}/{waves}。",
+    "livesSaid": "被弾。残り{lives}。",
+    "controlsHint": "スライドで自機を移動。射撃は自動。キー：AとDか矢印。",
     "wavesOption": "ウェーブ数",
     "waves3": "3ウェーブ",
     "waves5": "5ウェーブ",

@@ -1,46 +1,46 @@
 {
   "name": "スネーク",
   "tagline": "食べて、伸びて、自分のしっぽはかまないで。",
-  "description": "ブラウザで無料で遊べるスネーク。ヘビをエサへ導いて、できるだけ長く伸ばそう。3 段階のスピードと、壁あり・壁なしを選べます。",
+  "description": "ブラウザで無料で遊べるスネーク。ヘビをエサへ導いて、できるだけ長く伸ばそう。3段階のスピードと、壁あり・壁なしを選べます。",
   "about": [
-    "Snake is one of the oldest arcade ideas there is. You steer a snake around a grid toward a piece of food. Each piece you eat makes the snake one segment longer and adds to your score, and a new piece appears somewhere else. The longer the snake gets, the less room you have, and the game ends when the snake runs into its own body.",
-    "This version has three speeds. Slow is relaxed and good for learning, normal is the classic pace, and fast is for quick reflexes. Faster speeds earn more points per piece of food, and the snake speeds up a little more with every piece it eats. You can also choose the edges: with walls the game ends if you hit the border, and with wrap-around the snake comes out on the opposite side.",
-    "The game runs in your browser, with nothing to install and no account, and your best score for each speed and edge setting is kept on this device."
+    "スネークは、もっとも古いアーケードのアイデアのひとつです。マス目の上でヘビを動かし、食べ物を目指します。1つ食べるごとにヘビが1節長くなってスコアが増え、新しい食べ物が別の場所に現れます。ヘビが長くなるほど動ける場所が減り、ヘビが自分の体にぶつかるとゲーム終了です。",
+    "この版には3つのスピードがあります。ゆっくりはのんびり遊べて練習向き、ふつうはおなじみの速さ、はやいは反射神経の勝負です。速いほど食べ物1つの得点が高く、食べるたびにヘビは少しずつ速くなります。端も選べます。壁ありなら端にぶつかるとゲーム終了、通り抜けならヘビは反対側から出てきます。",
+    "ゲームはブラウザで動き、インストールもアカウントも不要で、スピードと端の設定ごとのベストスコアはこの端末に保存されます。"
   ],
   "howToPlay": [
-    "Choose a speed and whether the edges are walls or wrap around, then press Start.",
-    "The snake waits until you give it a direction. Swipe, tap an arrow or press an arrow key to set off.",
-    "Steer toward the food. Each piece makes the snake longer and adds points: 1 at slow speed, 2 at normal and 3 at fast.",
-    "The snake can't turn back on itself. It can turn left or right, and quick turns are remembered in order.",
-    "The game ends when the snake hits its own body, or a wall when walls are on."
+    "スピードと、端を壁ありにするか通り抜けにするかを選び、「スタート」を押します。",
+    "向きを指示するまでヘビは待っています。スワイプ、矢印のタップ、矢印キーで動き出します。",
+    "食べ物へ向かいましょう。1つ食べるごとにヘビが長くなり、ゆっくりで1点、ふつうで2点、はやいで3点入ります。",
+    "ヘビは真後ろには曲がれません。左右には曲がれ、すばやく入力した曲がりは順番どおりに覚えられます。",
+    "ヘビが自分の体に、壁ありなら壁にぶつかるとゲーム終了です。"
   ],
   "controls": [
-    "Phones and tablets: swipe on the board, or use the arrow buttons below it.",
-    "Keyboard: arrow keys or W, A, S, D.",
-    "Escape pauses the game."
+    "スマホ・タブレット：盤の上でスワイプするか、下の矢印ボタンを使います。",
+    "キーボード：矢印キーかW、A、S、D。",
+    "Escapeで一時停止します。"
   ],
   "tips": [
-    "Stay near the edges early on and keep the middle of the board open for later.",
-    "When the snake gets long, move in wide loops so the tail always has room to clear the way.",
-    "Plan two turns ahead at fast speed: you can press both turns quickly, and the snake takes them in order.",
-    "Try wrap-around to learn the game. The edges can't end your run there, so only your own tail can."
+    "序盤は端の近くにいて、盤の真ん中はあとのために空けておきましょう。",
+    "ヘビが長くなったら大きく回り、しっぽが道を空ける余裕を常に作りましょう。",
+    "はやいでは2つ先の曲がりまで計画しましょう。2回の曲がりをすばやく入力すれば、ヘビは順番どおりに曲がります。",
+    "練習には通り抜けがおすすめです。端で終わることはなく、終わるのは自分のしっぽにぶつかったときだけです。"
   ],
   "faq": [
     {
-      "question": "Why didn't the snake turn when I pressed the opposite direction?",
-      "answer": "Turning straight back would run into its own body, so the game ignores it. Turn left or right first, then turn again."
+      "question": "反対向きを押したのにヘビが曲がらなかったのはなぜですか？",
+      "answer": "真後ろに曲がると自分の体にぶつかるので、ゲームが無視します。先に左か右へ曲がってから、もう一度曲がりましょう。"
     },
     {
-      "question": "Does the snake speed up?",
-      "answer": "Yes. Each piece of food makes it a little faster, up to a limit, so long games get harder."
+      "question": "ヘビは速くなりますか？",
+      "answer": "はい。食べ物を1つ食べるごとに少し速くなり、上限まで上がるので、長いゲームほど難しくなります。"
     },
     {
-      "question": "Is my best score saved?",
-      "answer": "Yes, on this device, separately for each speed and edge setting."
+      "question": "ベストスコアは保存されますか？",
+      "answer": "はい、この端末に、スピードと端の設定ごとに別々に保存されます。"
     },
     {
-      "question": "Is Snake free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "スネークは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     }
   ],
   "ui": {
@@ -52,11 +52,11 @@
     "walls": "壁あり",
     "wrap": "通り抜け",
     "start": "スタート",
-    "best": "ベスト {score}",
+    "best": "ベスト{score}",
     "score": "スコア",
     "bestLabel": "ベスト",
     "startHint": "スワイプ、矢印ボタン、または矢印キーでスタート",
-    "boardLabel": "スネークの盤面。スコア {score}。",
+    "boardLabel": "スネークの盤面。スコア{score}。",
     "controlsLabel": "方向",
     "up": "上",
     "down": "下",

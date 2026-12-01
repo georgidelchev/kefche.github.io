@@ -3,56 +3,56 @@
   "tagline": "点と点を線で結び、いちばん多くの箱を閉じよう。",
   "description": "ブラウザでドット・アンド・ボックスを無料でプレイ。線を引いて箱を閉じ、もう一手。ボットとも、1台の端末で友だちとも、2〜5人で遊べます。",
   "about": [
-    "Dots and Boxes is a pencil-and-paper classic. The board is a grid of dots. Players take turns drawing one line between two neighbouring dots, across or down. Whoever draws the fourth side of a box claims it, marks it with their colour, and must draw another line straight away. When every line is drawn, the player with the most boxes wins.",
-    "Early on, the game seems calm: everyone draws lines that don't give anything away. Then the safe lines run out, and every new line hands boxes to someone. From that moment the game is about chains, rows of boxes that fall one after another once the first is opened. Good players count chains long before then, and sometimes give away two boxes on purpose to win the rest.",
-    "Here you can play against bots on three levels, or pass one device around for up to five players. The grid grows with the number of players: 4 × 4 boxes for two, 5 × 5 for three, 6 × 5 for four and 6 × 6 for five. Every player's boxes show their shape as well as a colour."
+    "ドット・アンド・ボックスは、紙と鉛筆でおなじみのゲームです。盤は点が並んだマス目です。プレイヤーは交互に、隣り合う2つの点のあいだに縦か横の線を1本引きます。箱の4辺目を引いた人がその箱を取り、自分の色で印をつけて、すぐにもう1本引かなければなりません。すべての線が引かれたとき、箱をいちばん多く取った人の勝ちです。",
+    "序盤は静かに見えます。誰も相手に何も与えない線を引くからです。やがて安全な線がなくなり、新しい線を引くたびに誰かに箱を渡すことになります。そこからは「チェーン」、最初の1つが開くと次々に取られていく箱の列の勝負です。うまいプレイヤーはずっと前からチェーンを数え、残りを勝ち取るためにわざと2つの箱を渡すこともあります。",
+    "ここでは3段階のボットと対戦するか、最大5人で1台の端末を回して遊べます。盤は人数に合わせて大きくなり、2人で4×4、3人で5×5、4人で6×5、5人で6×6の箱です。各プレイヤーの箱には、色に加えて形も表示されます。"
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device, and the number of players.",
-    "On your turn, draw one line between two neighbouring dots, across or down.",
-    "If your line closes a box, the box is yours and you draw again. One line can close two boxes at once.",
-    "If your line closes no box, the next player goes.",
-    "When every line is drawn, the most boxes wins. Players tied for the most share the win."
+    "「ボットと対戦」か「この端末で対戦」を選び、人数を決めます。",
+    "自分の番に、隣り合う2つの点のあいだに縦か横の線を1本引きます。",
+    "その線で箱が閉じれば、箱はあなたのもので、もう1本引きます。1本で箱を2つ同時に閉じることもあります。",
+    "箱が閉じなければ、次の人の番です。",
+    "すべての線が引かれたら、箱がいちばん多い人の勝ちです。最多で並んだ人は勝ちを分け合います。"
   ],
   "controls": [
-    "Phones and tablets: tap a line between two dots.",
-    "Mouse: click a line; it lights up in your colour first.",
-    "Keyboard: move between lines with the arrow keys and press Enter or Space to draw.",
-    "Against bots, Undo takes back your last line and the bots' replies."
+    "スマホ・タブレット：2つの点のあいだの線をタップします。",
+    "マウス：線をクリックします。先にあなたの色で光ります。",
+    "キーボード：矢印キーで線を移動し、EnterかSpaceで引きます。",
+    "ボット戦では、「元に戻す」で直前の線とボットの応手を戻せます。"
   ],
   "tips": [
-    "Avoid drawing the third side of a box. The next player will close it and go again.",
-    "Count the safe lines left. Whoever draws the last safe line forces the next player to open a chain.",
-    "When you have to give something away, open the shortest chain.",
-    "When you take a long chain, consider leaving the last two boxes: the other player takes them and must open the next chain for you.",
-    "With more players, watch who goes after you: they get whatever you leave open."
+    "箱の3辺目を引くのは避けましょう。次の人がそれを閉じて、もう一度引きます。",
+    "残りの安全な線を数えましょう。最後の安全な線を引いた人が、次の人にチェーンを開かせます。",
+    "何かを渡すしかないときは、いちばん短いチェーンを開きましょう。",
+    "長いチェーンを取るときは、最後の2つを残すことを考えましょう。相手がそれを取り、あなたのために次のチェーンを開かなければなりません。",
+    "人数が多いときは、自分の次が誰かを見ておきましょう。あなたが開けたままにしたものは、その人のものです。"
   ],
   "faq": [
     {
-      "question": "Is Dots and Boxes free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ドット・アンド・ボックスは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "How many players can play?",
-      "answer": "Two to five. Play against bots, share one phone, tablet or computer, or play online in a room or a quick match."
+      "question": "何人で遊べますか？",
+      "answer": "2〜5人です。ボットと対戦するか、スマホ、タブレット、パソコンを1台共有するか、オンラインでルームやクイックマッチで遊べます。"
     },
     {
-      "question": "Why did I get another turn?",
-      "answer": "Closing a box always earns another line. If that line closes a box too, you keep going."
+      "question": "もう一度自分の番になったのはなぜですか？",
+      "answer": "箱を閉じると、必ずもう1本引けます。その線でも箱が閉じれば、さらに続きます。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy often gives boxes away. Medium never draws a third side while it can avoid it. Hard also plays the endgame, counting chains and giving away two boxes on purpose to keep control."
+      "question": "ボットはどれくらい強いですか？",
+      "answer": "やさしいはよく箱を渡してしまいます。ふつうは避けられるかぎり3辺目を引きません。むずかしいは終盤も読み、チェーンを数えて、主導権を保つためにわざと2つの箱を渡します。"
     }
   ],
   "ui": {
     "boardLabel": "ドット・アンド・ボックスの盤",
-    "line": "線 {from}–{to}",
-    "lineDrawn": "線 {from}–{to}、{name} が引いた線",
-    "drew": "{name} が {from}–{to} を引きました。",
-    "closed": "{name} が {from}–{to} を引いて箱を閉じました：{count}。{name} がもう一手。",
+    "line": "線{from}–{to}",
+    "lineDrawn": "線{from}–{to}、{name}が引いた線",
+    "drew": "{name}が{from}–{to}を引きました。",
+    "closed": "{name}が{from}–{to}を引いて箱を閉じました：{count}。{name}がもう一手。",
     "score": "{name}：{count}",
-    "undo": "取り消し"
+    "undo": "元に戻す"
   },
   "achievements": {
     "winner": {

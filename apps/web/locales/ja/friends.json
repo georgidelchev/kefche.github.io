@@ -1,6 +1,6 @@
 {
   "title": "フレンド",
-  "description": "kefche のフレンド、フレンド申請、ブロックしたプレイヤー。",
+  "description": "kefcheのフレンド、フレンド申請、ブロックしたプレイヤー。",
   "tabs": {
     "friends": "フレンド",
     "requests": "申請",
@@ -9,15 +9,15 @@
   "add": {
     "label": "ニックネームでフレンドを追加",
     "submit": "申請を送る",
-    "requested": "{name} さんにフレンド申請を送りました。",
-    "friends": "{name} さんとフレンドになりました。",
+    "requested": "{name}さんにフレンド申請を送りました。",
+    "friends": "{name}さんとフレンドになりました。",
     "notFound": "そのニックネームのプレイヤーはいません。"
   },
   "list": {
-    "since": "{date} からフレンド",
+    "since": "{date}からフレンド",
     "incoming": "フレンド申請が届いています",
     "outgoing": "返事を待っています",
-    "blockedOn": "{date} にブロック"
+    "blockedOn": "{date}にブロック"
   },
   "empty": {
     "friends": "まだフレンドがいません",
@@ -43,15 +43,15 @@
     "blocked": "ブロック中"
   },
   "confirm": {
-    "removeTitle": "{name} さんとのフレンドを解除しますか？",
+    "removeTitle": "{name}さんとのフレンドを解除しますか？",
     "removeBody": "あとでもう一度フレンド申請を送れます。",
-    "blockTitle": "{name} さんをブロックしますか？",
+    "blockTitle": "{name}さんをブロックしますか？",
     "blockBody": "お互いのメッセージが見えなくなり、フレンド申請・メッセージ・招待を送り合えず、オンラインのルームで一緒になることもありません。ブロックするとフレンドも解除されます。相手には通知されません。",
     "keep": "キャンセル",
     "close": "閉じる"
   },
   "mutual": "共通のフレンド",
-  "mutualMore": "ほか {count} 人",
+  "mutualMore": "ほか{count}人",
   "loading": "フレンドを読み込んでいます…",
   "failed": "フレンドを読み込めませんでした。",
   "retry": "再試行",

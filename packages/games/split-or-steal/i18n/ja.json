@@ -3,45 +3,45 @@
   "tagline": "賞金を分ける？全部取る？話し合って秘密で選ぼう。ポイントのみ。",
   "description": "ブラウザで無料の山分けか横取りか。2〜10人がペアで話し合い、秘密で山分けか横取りを選ぶ。ポイントのみ。ボット、1台で、またはオンラインで。",
   "about": [
-    "Split or Steal is a party game of trust for 2 to 10 players, for points only. Each round the players are paired, and each pair has a pot: 10 points in the first round, 20 in the second, and so on.",
-    "Talk it over with your partner, then both choose at once, in secret. If you both split, you share the pot. If one of you steals, the stealer takes it all and the other gets nothing. If you both steal, nobody gets anything.",
-    "Pairs change every round, so everyone remembers what you did. After 3 or 5 rounds, the most points win. Online, you talk in the room's chat, and every choice is held on our server until your partner has chosen too."
+    "山分けか横取りかは、2〜10人で遊ぶ信頼のパーティーゲームで、ポイントだけを賭けます。各ラウンドでプレイヤーはペアになり、ペアごとに賞金があります。1ラウンド目は10ポイント、2ラウンド目は20ポイントと増えていきます。",
+    "相手と話し合ってから、2人同時にこっそり選びます。2人とも山分けなら賞金を半分ずつ。片方が横取りなら、横取りした人が全部取り、もう片方は何ももらえません。2人とも横取りなら、誰も何ももらえません。",
+    "ペアは毎ラウンド変わるので、あなたが何をしたかは全員が覚えています。3ラウンドか5ラウンドのあと、ポイントがいちばん多い人の勝ちです。オンラインではルームのチャットで話し、相手も選ぶまで選択はサーバーに保管されます。"
   ],
   "howToPlay": [
-    "Choose 3 or 5 rounds, then Play vs bots, Play on this device, or create a room.",
-    "See who your partner is this round, and how big the pot is.",
-    "Talk it over: in the room's chat online, or aloud on one device. Promise whatever you like.",
-    "Tap Split or Steal. Your choice stays hidden until your partner has chosen.",
-    "Both split: half each. One steals: the stealer takes it all. Both steal: nothing for anyone.",
-    "With an odd number of players, one sits out each round. The most points after the last round win."
+    "3ラウンドか5ラウンドかを選び、「ボットと対戦」「この端末で対戦」を選ぶか、ルームを作ります。",
+    "このラウンドの相手と、賞金の大きさを確かめます。",
+    "話し合いましょう。オンラインならルームのチャットで、1台の端末なら声に出して。何を約束してもかまいません。",
+    "「山分け」か「横取り」をタップします。相手が選ぶまで、あなたの選択は隠れています。",
+    "2人とも山分け：半分ずつ。片方が横取り：横取りした人が全部。2人とも横取り：誰も何も。",
+    "人数が奇数なら、毎ラウンド1人がお休みです。最後のラウンドのあと、ポイントがいちばん多い人の勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: tap Split or Steal.",
-    "Mouse: click Split or Steal.",
-    "Keyboard: Tab to a choice; Enter or Space chooses it."
+    "スマホ・タブレット：「山分け」か「横取り」をタップします。",
+    "マウス：「山分け」か「横取り」をクリックします。",
+    "キーボード：Tabで選択肢へ移り、EnterかSpaceで選びます。"
   ],
   "tips": [
-    "A reputation for splitting gets others to split with you, until the last round.",
-    "The pot grows each round: the last one is where temptation is strongest.",
-    "Watch the history: it shows who keeps their word.",
-    "Bots don't talk, but they remember who stole."
+    "山分けする人だという評判があれば、ほかの人も山分けしてくれます。最後のラウンドまでは。",
+    "賞金は毎ラウンド増えます。最後のラウンドがいちばん誘惑の強い場面です。",
+    "履歴を見ましょう。誰が約束を守るかがわかります。",
+    "ボットは話しませんが、誰が横取りしたかは覚えています。"
   ],
   "faq": [
     {
-      "question": "Is anything real at stake?",
-      "answer": "No. It's for points only; kefche has no stakes, money or prizes."
+      "question": "本物のものを賭けますか？",
+      "answer": "いいえ。ポイントだけです。kefcheには賭け、お金、賞品はありません。"
     },
     {
-      "question": "Can my partner see my choice first?",
-      "answer": "No. Online, each choice is held on our server until both of you have chosen, then both are shown at once."
+      "question": "相手に自分の選択を先に見られますか？",
+      "answer": "いいえ。オンラインでは2人とも選ぶまで選択はサーバーに保管され、そのあと両方が一度に表示されます。"
     },
     {
-      "question": "How do we talk?",
-      "answer": "Online, in the room's chat; on one device, out loud. The time for each choice leaves room for it."
+      "question": "どうやって話しますか？",
+      "answer": "オンラインならルームのチャットで、1台の端末なら声に出して。選ぶまでの時間には、話す余裕があります。"
     },
     {
-      "question": "What if we both steal?",
-      "answer": "Nobody gets the pot. That's the risk of trying to take it all."
+      "question": "2人とも横取りしたら？",
+      "answer": "誰も賞金をもらえません。全部取ろうとするリスクです。"
     }
   ],
   "ui": {
@@ -62,7 +62,7 @@
     "yourChoice": "あなたの選択",
     "waitingFor": "待機中：{name}",
     "scores": "ポイント",
-    "roundN": "ラウンド {n}／{total}",
+    "roundN": "ラウンド{n}／{total}",
     "rounds": "ラウンド",
     "roundsOption": "ラウンド"
   },

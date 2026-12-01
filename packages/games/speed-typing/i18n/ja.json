@@ -3,50 +3,50 @@
   "tagline": "文章を1語ずつ入力：1分で何語打てる？",
   "description": "タイピングを無料でプレイ：名作とオリジナルの文章でタイピングテスト。ひとりでも、友だちとの競争でも。",
   "about": [
-    "Speed Typing is a typing test and a race: type a passage exactly, word by word, as fast as you can. Your speed is measured in words per minute, counting a word as five characters with spaces, and your accuracy shows how many of your key presses were right.",
-    "The passages come from public-domain classics, such as Jane Austen, Charles Dickens, Lewis Carroll and H. G. Wells, and from short texts written for kefche about everyday things. Choose a short text, a sentence or two, or a whole passage. Speed Typing is played in English and Bulgarian, with Bulgarian classics by Botev, Vazov, Yavorov and Aleko Konstantinov.",
-    "Practise alone and beat your best on this device, or race up to seven friends in a private or public room on the same text. Leaderboards keep the best speeds for each language and length. Speeds are measured on each player's own device."
+    "タイピングは、タイピングテストでありレースでもあります。文章を1語ずつ、正確に、できるだけ速く入力しましょう。速さはスペースを含む5文字を1語として数えたWPM（1分あたりの語数）で測り、正確さはキーを押したうち正しかった割合を示します。",
+    "文章は、ジェーン・オースティン、チャールズ・ディケンズ、ルイス・キャロル、H・G・ウェルズなどのパブリックドメインの名作と、日常の話題についてkefcheのために書いた短い文章から出題されます。1〜2文の短い文章か、1節まるごとを選べます。タイピングは英語とブルガリア語で遊べ、ブルガリア語ではボテフ、ヴァゾフ、ヤヴォロフ、アレコ・コンスタンティノフの名作が出ます。",
+    "ひとりで練習してこの端末でベストを更新するか、プライベートや公開のルームで最大7人の友だちと同じ文章でレースしましょう。ランキングは言語と長さごとに最高の速さを記録します。速さは各プレイヤーの端末で計測されます。"
   ],
   "howToPlay": [
-    "Choose a short text or a long one. The text appears with a box to type in below it.",
-    "The clock starts with your first key. Type each word exactly, with its capitals and punctuation, and press Space to go on.",
-    "Each letter shows as you type it: right, wrong, or still to come. A wrong word can't be finished until you fix it.",
-    "The last word needs no space. Your speed is the whole text's characters over your time, and your accuracy counts every wrong key.",
-    "In a race, everyone types the same text, and the fastest speed wins."
+    "短い文章か長い文章を選びます。文章と、その下に入力欄が表示されます。",
+    "最初のキーで時計が動き出します。大文字や句読点も含めて各単語を正確に入力し、Spaceで次へ進みます。",
+    "入力した文字はそれぞれ、正しい、間違い、まだ、のいずれかで表示されます。間違った単語は直すまで先へ進めません。",
+    "最後の単語のあとはスペース不要です。速さは文章全体の文字数をタイムで割ったもので、正確さには間違ったキーがすべて数えられます。",
+    "レースでは全員が同じ文章を入力し、いちばん速い人の勝ちです。"
   ],
   "controls": [
-    "Use a real keyboard for your best speed; a phone's keyboard works too.",
-    "Backspace takes a letter back. Pasting doesn't work.",
-    "Curly quotes and long dashes from a phone keyboard count as the plain ones.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А)."
+    "いちばん速く打つには物理キーボードを使いましょう。スマホのキーボードでも遊べます。",
+    "Backspaceで1文字戻します。貼り付けはできません。",
+    "スマホのキーボードの曲がった引用符や長いダッシュは、ふつうの記号として数えられます。",
+    "ブルガリア語では、キリル文字のないキーボードでも発音どおりに入力できます（AでАになります）。"
   ],
   "tips": [
-    "Look at the text, not at your hands, and keep your fingers on the middle row.",
-    "Accuracy first: fixing a mistake costs more time than typing steadily.",
-    "Read a word or two ahead while you type the current one.",
-    "Keep a steady rhythm rather than bursts of speed.",
-    "Short texts suit warming up; long ones show your real speed."
+    "手ではなく文章を見て、指はホームポジションに置きましょう。",
+    "まず正確さを。間違いを直すほうが、落ち着いて打つより時間がかかります。",
+    "今の単語を打ちながら、1〜2語先を読みましょう。",
+    "急に速くするより、一定のリズムを保ちましょう。",
+    "短い文章はウォーミングアップに、長い文章は本当の速さを測るのに向いています。"
   ],
   "faq": [
     {
-      "question": "Is Speed Typing free?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "タイピングは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "How is my speed counted?",
-      "answer": "In words per minute: every five characters you typed, spaces included, count as one word, over the time from your first key to the last word."
+      "question": "速さはどう数えますか？",
+      "answer": "WPM（1分あたりの語数）です。スペースを含めて入力した5文字を1語として数え、最初のキーから最後の単語までの時間で割ります。"
     },
     {
-      "question": "Where do the texts come from?",
-      "answer": "From public-domain classics, with their author and work shown, and from texts written for kefche."
+      "question": "文章はどこから来ていますか？",
+      "answer": "作者と作品名を表示したパブリックドメインの名作と、kefcheのために書かれた文章です。"
     },
     {
-      "question": "Can I race my friends?",
-      "answer": "Yes. Make a room, invite up to seven friends, and you all type the same text at the same time."
+      "question": "友だちとレースできますか？",
+      "answer": "はい。ルームを作って最大7人の友だちを招待すれば、全員が同時に同じ文章を入力します。"
     },
     {
-      "question": "Why are speeds marked as measured on the device?",
-      "answer": "Each player's own browser times their typing, so a speed depends a little on the device. Speeds no human could type don't count."
+      "question": "速さが「端末で計測」と表示されるのはなぜですか？",
+      "answer": "各プレイヤーのブラウザが自分の入力時間を測るので、速さは端末に少し左右されるからです。人間には打てない速さは数えられません。"
     }
   ],
   "ui": {
@@ -68,8 +68,8 @@
     "typeHere": "ここに入力",
     "startTyping": "入力を始めよう：最初のキーで計測開始",
     "from": "出典：{source}",
-    "original": "kefche のために書かれた文章",
-    "wpmTotal": "毎分 {n} 語",
+    "original": "kefcheのために書かれた文章",
+    "wpmTotal": "毎分{n}語",
     "accuracyTotal": "正確さ：{n}%",
     "timeTotal": "時間：{s}秒",
     "newBest": "ベスト更新！",
@@ -85,7 +85,7 @@
     },
     "swift": {
       "name": "速い指",
-      "description": "毎分 {count} 語で入力する"
+      "description": "毎分{count}語で入力する"
     }
   },
   "leaderboards": {

@@ -3,46 +3,46 @@
   "tagline": "円盤を1枚ずつ動かして、塔ごと右の棒へ移そう。",
   "description": "ブラウザで無料のハノイの塔：3〜8枚の円盤を右の棒へ。大きい円盤を小さい円盤の上には置けません。ベストタイムやオンライン対戦も。",
   "about": [
-    "The Tower of Hanoi is a classic puzzle from 1883. A tower of discs, each smaller than the one below, sits on the left of three pegs. Move the whole tower to the right peg. You may move only one disc at a time, always the top disc of a peg, and you may never put a disc on top of a smaller one.",
-    "The puzzle has a famous answer: a tower of n discs takes at least 2ⁿ − 1 moves, so three discs take seven moves, eight discs take 255. The game shows the fewest possible next to your own count, so you can see how close you came.",
-    "Choose from 3 to 8 discs. Play alone to beat your best time, or race friends online: everyone starts at the same moment, and the first to finish wins."
+    "ハノイの塔は1883年からあるおなじみのパズルです。下の円盤より小さい円盤を積み重ねた塔が、3本の棒のうち左の棒に立っています。塔をまるごと右の棒へ移しましょう。一度に動かせる円盤は1枚、いつも棒のいちばん上の円盤だけで、小さい円盤の上に大きい円盤を置くことはできません。",
+    "このパズルには有名な答えがあります。n枚の円盤の塔は最低2ⁿ − 1手かかるので、3枚なら7手、8枚なら255手です。ゲームはあなたの手数の横に最少手数を表示するので、どれだけ近づけたかがわかります。",
+    "円盤は3〜8枚から選べます。ひとりでベストタイムを目指すか、オンラインで友だちとレースしましょう。全員が同じ瞬間に始め、最初に完成させた人の勝ちです。"
   ],
   "howToPlay": [
-    "Choose how many discs to play with. The clock starts with the puzzle.",
-    "Tap a peg to lift its top disc, then tap another peg to put it down there.",
-    "You can't put a disc on a smaller one; the game won't let you.",
-    "Tap the same peg again to put a lifted disc back.",
-    "Move the whole tower to the right peg to finish. Your time and moves are shown, with the fewest moves possible."
+    "使う円盤の枚数を選びます。時計はパズルと一緒に動き出します。",
+    "棒をタップするといちばん上の円盤を持ち上げ、別の棒をタップするとそこに置きます。",
+    "小さい円盤の上には置けません。ゲームがそうさせません。",
+    "持ち上げた円盤は、同じ棒をもう一度タップすると戻せます。",
+    "塔をまるごと右の棒へ移せば完成です。タイムと手数が、最少手数と一緒に表示されます。"
   ],
   "controls": [
-    "Phones and tablets: tap a peg to lift, then another to drop.",
-    "Mouse: click a peg to lift, then another to drop.",
-    "Keyboard: move between pegs with the arrow keys and press Enter or Space to lift or drop.",
-    "Pause or start a new puzzle from the bar above the game."
+    "スマホ・タブレット：棒をタップして持ち上げ、別の棒をタップして置きます。",
+    "マウス：棒をクリックして持ち上げ、別の棒をクリックして置きます。",
+    "キーボード：矢印キーで棒を移動し、EnterかSpaceで持ち上げるか置きます。",
+    "ゲーム上部のバーから一時停止するか、新しいパズルを始めます。"
   ],
   "tips": [
-    "The smallest disc moves every other turn, always in the same direction around the pegs.",
-    "With an odd number of discs, move the smallest disc to the right peg first; with an even number, to the middle one.",
-    "Between moves of the smallest disc there is only ever one legal move. Make it.",
-    "Think of a tower of n discs as a tower of n − 1 moved aside, the biggest disc moved, then the smaller tower moved back on top.",
-    "Speed comes from rhythm: once you see the pattern, you hardly need to think."
+    "いちばん小さい円盤は1手おきに動き、いつも同じ向きに棒を回ります。",
+    "円盤が奇数枚なら、いちばん小さい円盤を最初に右の棒へ、偶数枚なら真ん中の棒へ動かしましょう。",
+    "いちばん小さい円盤を動かしたあいだの手は、合法な手が必ず1つだけです。それを指しましょう。",
+    "n枚の塔は、n − 1枚の塔をよけて、いちばん大きい円盤を動かし、小さい塔をその上に戻すもの、と考えましょう。",
+    "速さはリズムから生まれます。パターンが見えれば、ほとんど考える必要はありません。"
   ],
   "faq": [
     {
-      "question": "Is the Tower of Hanoi free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "ハノイの塔は無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "What is the fewest number of moves?",
-      "answer": "2ⁿ − 1 for n discs: 7 for three, 15 for four, up to 255 for eight."
+      "question": "最少手数はいくつですか？",
+      "answer": "n枚で2ⁿ − 1手です。3枚で7手、4枚で15手、8枚で255手まで。"
     },
     {
-      "question": "Can I put a disc on the middle peg?",
-      "answer": "Yes. Any peg is fine, as long as the disc below is bigger."
+      "question": "真ん中の棒に円盤を置いてもいいですか？",
+      "answer": "はい。下の円盤のほうが大きければ、どの棒でもかまいません。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room starts the same tower at the same moment, and the first to finish wins."
+      "question": "レースはどうなっていますか？",
+      "answer": "ルームの全員が同じ瞬間に同じ塔を始め、最初に完成させた人の勝ちです。"
     }
   ],
   "ui": {
@@ -53,17 +53,17 @@
     "changeSize": "サイズを変える",
     "boardLabel": "棒",
     "chooseDiscs": "円盤の数を選ぶ",
-    "discsLabel": "円盤 {count} 枚",
+    "discsLabel": "円盤{count}枚",
     "minimum": "最少手数：{moves}",
     "fewestLabel": "最少",
     "pegLeft": "左の棒",
     "pegMiddle": "真ん中の棒",
     "pegRight": "右の棒",
     "pegEmpty": "{peg}、空き",
-    "pegDiscs": "{peg}、{count} 枚、いちばん上は {top}",
+    "pegDiscs": "{peg}、{count}枚、いちばん上は{top}",
     "lifted": "円盤を持ち上げ中",
     "canDrop": "ここに置けます",
-    "solved": "{moves} 手で完成（最少 {fewest} 手）。",
+    "solved": "{moves}手で完成（最少{fewest}手）。",
     "changeDiscs": "枚数を変える",
     "discs": "円盤",
     "discs3": "3",
@@ -84,9 +84,9 @@
     }
   },
   "leaderboards": {
-    "best-time-5": "ベストタイム · 5 枚",
-    "best-time-6": "ベストタイム · 6 枚",
-    "best-time-7": "ベストタイム · 7 枚",
-    "best-time-8": "ベストタイム · 8 枚"
+    "best-time-5": "ベストタイム · 5枚",
+    "best-time-6": "ベストタイム · 6枚",
+    "best-time-7": "ベストタイム · 7枚",
+    "best-time-8": "ベストタイム · 8枚"
   }
 }

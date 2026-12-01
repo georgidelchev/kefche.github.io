@@ -1,48 +1,48 @@
 {
   "name": "箱押し",
   "tagline": "行き詰まらないように、箱をすべてゴールへ押そう。",
-  "description": "ブラウザで無料の箱押し：狭い倉庫で箱をゴールへ押し込もう。60 ステージと新しいステージ、どれも解けることを確認済み。",
+  "description": "ブラウザで無料の箱押し：狭い倉庫で箱をゴールへ押し込もう。60ステージと新しいステージ、どれも解けることを確認済み。",
   "about": [
-    "Box Pusher is a warehouse puzzle. You walk the floor and push crates, one at a time, onto the marked goals. You can push but never pull, so a crate shoved into a corner stays there: think before you push.",
-    "Every level here is made for kefche by working backwards from the solved warehouse, which proves it can be solved and finds the fewest pushes it needs. There are 20 fixed levels at each of three difficulties, from a few pushes to more than forty, and a fresh level whenever you want one.",
-    "Play the levels in order and try to beat your fewest moves, or race friends online on the same fresh level."
+    "箱押しは倉庫のパズルです。床を歩いて、箱を1つずつ印のついたゴールへ押していきます。押すことはできても引くことはできないので、角に押し込んだ箱はそのまま動かせません。押す前に考えましょう。",
+    "ここにあるステージはどれも、kefcheのために、解けた状態の倉庫から逆にたどって作られています。そのため必ず解けることが保証され、必要な最少の押し回数もわかります。3つの難易度にそれぞれ20の固定ステージがあり、数回押すだけのものから40回以上のものまで。好きなときに新しいステージも遊べます。",
+    "ステージを順番に遊んで最少手数の更新を目指すか、オンラインで友だちと同じ新しいステージでレースしましょう。"
   ],
   "howToPlay": [
-    "Choose a fixed level, or a new level at a difficulty. The clock starts with the level.",
-    "Walk into a crate to push it one cell. You can't push two crates at once or pull one back.",
-    "A crate turns green with a tick when it's on a goal.",
-    "Undo takes back your last step, and Restart puts the level back as it began.",
-    "The level is solved when every goal has a crate."
+    "固定ステージか、難易度を選んで新しいステージを選びます。時計はステージと一緒に動き出します。",
+    "箱に向かって歩くと、1マス押せます。2つの箱を同時に押すことも、引き戻すこともできません。",
+    "ゴールに乗った箱は、チェックマーク付きで緑になります。",
+    "「元に戻す」で直前の1歩を戻し、「やり直し」でステージを最初の状態に戻します。",
+    "すべてのゴールに箱が乗るとクリアです。"
   ],
   "controls": [
-    "Phones and tablets: swipe on the board or use the arrow pad to step. Tap a cell to walk there, or a crate next to you to push it.",
-    "Mouse: click a cell to walk there, or a crate next to you to push it.",
-    "Keyboard: arrow keys or WASD move, Z or Backspace undoes, R restarts.",
-    "Pause or start again from the bar above the game."
+    "スマホ・タブレット：盤の上でスワイプするか、矢印パッドで1歩ずつ動きます。マスをタップするとそこまで歩き、隣の箱をタップすると押せます。",
+    "マウス：マスをクリックするとそこまで歩き、隣の箱をクリックすると押せます。",
+    "キーボード：矢印キーかWASDで移動、ZかBackspaceで元に戻す、Rでやり直しです。",
+    "ゲーム上部のバーから一時停止またはやり直しができます。"
   ],
   "tips": [
-    "Never push a crate into a corner that isn't a goal: it can't come out.",
-    "A crate against a wall can only slide along it. If that wall has no goal, the crate is stuck there.",
-    "Two crates side by side against a wall can't be separated.",
-    "Plan the last crates first: work out which crate goes on which goal before you start.",
-    "Undo is free. Use it as soon as a push looks wrong."
+    "ゴールでない角に箱を押し込まないこと。二度と出せません。",
+    "壁に接した箱は壁に沿ってしか動かせません。その壁にゴールがなければ、箱は動けなくなります。",
+    "壁際で横に並んだ2つの箱は、引き離せません。",
+    "最後の箱から計画を立てましょう。始める前に、どの箱をどのゴールに運ぶか決めておきます。",
+    "元に戻すのは無料です。押し方がまずいと思ったら、すぐに使いましょう。"
   ],
   "faq": [
     {
-      "question": "Is Box Pusher free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "箱押しは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Can every level be solved?",
-      "answer": "Yes. Each level is made by working backwards from the solved warehouse, so it always has a solution."
+      "question": "どのステージも解けますか？",
+      "answer": "はい。どのステージも解けた倉庫から逆にたどって作られているので、必ず解答があります。"
     },
     {
-      "question": "What's the difference between fixed and new levels?",
-      "answer": "The 60 fixed levels are the same for everyone and remember your fewest moves. A new level is made fresh each time, and its best times count on the leaderboards."
+      "question": "固定ステージと新しいステージの違いは何ですか？",
+      "answer": "60の固定ステージは全員共通で、あなたの最少手数を記録します。新しいステージは毎回新しく作られ、そのベストタイムがランキングに数えられます。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same fresh level at the same moment, and the first to put every crate on a goal wins."
+      "question": "レースはどうなっていますか？",
+      "answer": "ルームの全員が同じ瞬間に同じ新しいステージを受け取り、最初にすべての箱をゴールに乗せた人の勝ちです。"
     }
   ],
   "ui": {
@@ -54,30 +54,30 @@
     "boardLabel": "倉庫",
     "freshTitle": "新しいステージ",
     "levelsTitle": "ステージ",
-    "easy": "かんたん",
+    "easy": "やさしい",
     "medium": "ふつう",
     "hard": "むずかしい",
     "difficulty": "難易度",
     "level": "ステージ",
     "freshLevel": "新しいステージ",
     "fixedLevel": "固定ステージ",
-    "levelLabel": "ステージ {level}",
-    "levelSolved": "ステージ {level}、{moves} 手でクリア",
-    "levelName": "{difficulty} · ステージ {level}",
+    "levelLabel": "ステージ{level}",
+    "levelSolved": "ステージ{level}、{moves}手でクリア",
+    "levelName": "{difficulty} · ステージ{level}",
     "freshName": "{difficulty} · 新しいステージ",
     "pushes": "押した数",
     "onGoals": "ゴール",
     "onGoalsCount": "{placed} / {total}",
     "onGoalsStatus": "ゴールにある箱：{placed} / {total}",
-    "keysHelp": "矢印キーか WASD で移動。Z で戻す、R でやり直し。",
-    "solvedIn": "{moves} 手、{pushes} 押しでクリア！",
+    "keysHelp": "矢印キーかWASDで移動。Zで戻す、Rでやり直し。",
+    "solvedIn": "{moves}手、{pushes}押しでクリア！",
     "newBestMoves": "最少手数を更新！",
     "padLabel": "移動",
     "up": "上",
     "down": "下",
     "left": "左",
     "right": "右",
-    "undo": "戻す",
+    "undo": "元に戻す",
     "restart": "やり直し",
     "chooseLevel": "ステージを選ぶ"
   },
@@ -92,7 +92,7 @@
     }
   },
   "leaderboards": {
-    "best-time-easy": "ベストタイム · かんたん · 新しいステージ",
+    "best-time-easy": "ベストタイム · やさしい · 新しいステージ",
     "best-time-medium": "ベストタイム · ふつう · 新しいステージ",
     "best-time-hard": "ベストタイム · むずかしい · 新しいステージ"
   }

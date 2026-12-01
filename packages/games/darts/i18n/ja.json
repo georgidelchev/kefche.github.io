@@ -3,77 +3,77 @@
   "tagline": "狙って、手を止めて、ダブルで上がろう。",
   "description": "ブラウザで無料のダーツ。1〜4人で501、301、アラウンド・ザ・クロック。狙いを定め、タイミングを合わせ、ダブルで上がろう。ボット、友達、オンラインで。",
   "about": [
-    "Darts is the pub game played the world over: three darts a visit, a round board split into twenty numbers, and a lot of arithmetic at the end. The thin outer ring doubles a number and the inner ring trebles it, so treble 20, worth 60, is the best single dart on the board. The bull at the centre is worth 50, and the green ring around it 25.",
-    "In 501 everyone starts on 501 points and counts down. The last dart must land on a double (or the bull) and take you to exactly zero. Score more than you have left, leave yourself on 1, or reach zero without a double, and that's a bust: the whole visit is cancelled. 301 is the same game, shorter. Around the Clock is gentler: hit 1, then 2, then 3, all the way to 20, and finish on the bull.",
-    "Your aim sways a little, as a real hand does, so the moment you let go matters as much as where you point. You can play alone to practise, against bots on three levels, with friends on one device, or online with up to four players. A match lasts a few minutes."
+    "ダーツは世界中のパブで遊ばれているゲームです。1回のスローで3本、20の数字に分かれた丸いボード、そして最後にはたくさんの計算。細い外側のリングは数字を2倍（ダブル）、内側のリングは3倍（トリプル）にするので、60点のトリプル20が1本でいちばん高い得点です。中央のブルは50点、そのまわりの緑のリングは25点です。",
+    "501では全員が501点から始めて減らしていきます。最後の1本はダブル（またはブル）に入れて、ちょうど0点にしなければなりません。残りより多く取る、1点を残す、ダブル以外で0点にすると、バーストでそのスローは丸ごと無効です。301は同じゲームの短い版です。アラウンド・ザ・クロックはもっと気軽で、1、2、3と順に20まで当て、最後にブルで終わります。",
+    "本物の手のように狙いが少し揺れるので、どこを狙うかと同じくらい、放つ瞬間が大切です。ひとりで練習したり、3段階のボットと、1台の端末で友だちと、またはオンラインで最大4人で遊べます。1試合は数分です。"
   ],
   "howToPlay": [
-    "Choose 501, 301 or Around the Clock, then pick the players and start.",
-    "On your visit you throw three darts. Aim at the board, wait for the sway to bring the aim where you want it, and throw.",
-    "A dart in the outer ring counts double, in the inner ring treble. The bull is 50 and the ring around it 25.",
-    "501 and 301: take your score down to exactly zero, with the last dart in a double or the bull. Going below zero, to 1, or to zero without a double is a bust, and your score goes back to where the visit started.",
-    "Around the Clock: hit each number from 1 to 20 in order (any ring counts), then the bull.",
-    "The first player to finish wins. If nobody has finished after 30 visits each, whoever got furthest wins."
+    "501、301、アラウンド・ザ・クロックから選び、プレイヤーを決めてスタートします。",
+    "自分のスローでは3本投げます。ボードを狙い、揺れが狙いを望みの所へ運ぶのを待って投げます。",
+    "外側のリングに入ると2倍、内側のリングは3倍です。ブルは50点、そのまわりのリングは25点です。",
+    "501と301：最後の1本をダブルかブルに入れて、ちょうど0点にします。0点未満、残り1点、ダブル以外での0点はバーストで、点数はそのスローの前に戻ります。",
+    "アラウンド・ザ・クロック：1から20までを順に当て（どのリングでも可）、最後にブルを当てます。",
+    "最初に上がった人の勝ちです。各自30スローを過ぎても誰も上がっていなければ、いちばん進んだ人の勝ちです。"
   ],
   "controls": [
-    "Phones and tablets: press on the board and drag to aim (the aim sits just above your finger, so you can see it), then lift your finger to throw.",
-    "Mouse: the aim follows the pointer; click to throw.",
-    "Keyboard: move the aim with the arrow keys (hold Shift for bigger steps) and press Space or Enter to throw. \"Aim at\" jumps to any number, double, treble or the bull.",
-    "Throw also throws, from wherever the aim is. Against bots, Undo takes back your last dart and the bots' replies."
+    "スマホ・タブレット：ボードを押してドラッグして狙い（狙いは指の少し上にあるので見えます）、指を離して投げます。",
+    "マウス：狙いはポインターについてきます。クリックで投げます。",
+    "キーボード：矢印キーで狙いを動かし（Shiftを押したままで大きく動きます）、SpaceかEnterで投げます。「狙う場所」で、好きな数字、ダブル、トリプル、ブルへ一気に移れます。",
+    "「投げる」でも、今の狙いの位置から投げられます。ボット戦では、「元に戻す」で直前の1本とボットの応手を戻せます。"
   ],
   "tips": [
-    "Watch the sway for a moment before throwing: it moves in a steady rhythm, and you can learn when it passes through your target.",
-    "Treble 20 scores the most, but when you keep missing into the 1 and the 5, treble 19 is a safer place to score.",
-    "Plan your finish: from 40 you need one dart (double 20), and a miss into single 20 leaves double 10. Even numbers below 40 are good to leave.",
-    "With an odd number left, hit a single first to make it even. From 41, single 1 leaves double 20.",
-    "In Around the Clock, aim for the wide single areas between the rings: any part of the number counts."
+    "投げる前に少し揺れを観察しましょう。揺れは一定のリズムで動くので、目標を通る瞬間がつかめます。",
+    "トリプル20がいちばん高得点ですが、1や5に外れてばかりなら、トリプル19のほうが安全に稼げます。",
+    "上がり方を計画しましょう。40点からならダブル20の1本で、シングル20に外れてもダブル10が残ります。40未満の偶数を残すのがよい形です。",
+    "奇数が残ったら、まずシングルで偶数にしましょう。41点からならシングル1でダブル20が残ります。",
+    "アラウンド・ザ・クロックでは、リングのあいだの広いシングルの部分を狙いましょう。数字のどこに当たっても有効です。"
   ],
   "faq": [
     {
-      "question": "Is this darts game free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "このダーツゲームは無料ですか？",
+      "answer": "はい。kefcheは無料で広告もなく、アカウントなしで遊べます。"
     },
     {
-      "question": "Why did my score go back after a visit?",
-      "answer": "That was a bust: the dart took you below zero, left you on 1, or reached zero without landing on a double. In 501 and 301 the whole visit then counts for nothing."
+      "question": "スローのあと点数が戻ってしまったのはなぜですか？",
+      "answer": "バーストです。0点を下回ったか、1点が残ったか、ダブル以外で0点になりました。501と301では、そのスローはまるごと無効になります。"
     },
     {
-      "question": "Why didn't my dart land exactly where I aimed?",
-      "answer": "Two reasons: the aim sways, so it may have moved just as you threw, and every dart lands a few millimetres from the aim, as real darts do."
+      "question": "狙った所にぴったり刺さらなかったのはなぜですか？",
+      "answer": "理由は2つです。狙いが揺れるので投げた瞬間に動いていたかもしれないこと、そして本物のダーツと同じく、どの1本も狙いから数ミリずれることです。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy scores about 35 points a visit, medium about 45 and hard about 75, and they plan their finishes the way players do."
+      "question": "ボットはどれくらい強いですか？",
+      "answer": "やさしいは1スロー約35点、ふつうは約45点、むずかしいは約75点で、上がり方もプレイヤーと同じように計画します。"
     },
     {
-      "question": "Can I play alone?",
-      "answer": "Yes: choose one player to practise 501, 301 or Around the Clock. Your result is how many darts you needed."
+      "question": "ひとりで遊べますか？",
+      "answer": "はい。プレイヤーを1人にして、501、301、アラウンド・ザ・クロックを練習できます。結果は必要だった本数です。"
     }
   ],
   "ui": {
     "boardLabel": "ダーツボード",
     "keysHint": "矢印キーで狙い、Shiftで大きく動かし、スペースで投げる。",
-    "aiming": "狙い: {hit}。",
+    "aiming": "狙い：{hit}。",
     "aimAt": "狙う場所",
     "throw": "投げる",
-    "undo": "取り消す",
-    "left": "残り {count}",
-    "next": "次: {target}",
+    "undo": "元に戻す",
+    "left": "残り{count}",
+    "next": "次：{target}",
     "done": "完了",
-    "visit": "スロー: {score}",
+    "visit": "スロー：{score}",
     "bust": "バースト",
     "hitSingle": "{n}",
-    "hitDouble": "ダブル {n}",
-    "hitTriple": "トリプル {n}",
+    "hitDouble": "ダブル{n}",
+    "hitTriple": "トリプル{n}",
     "hitOuter": "アウターブル",
     "hitBull": "ブル",
     "hitMiss": "ミス",
     "shortDouble": "D{n}",
     "shortTriple": "T{n}",
-    "saidScore": "{name}: {hit}。残り {left}。",
-    "saidClock": "{name}: {hit}。次: {target}。",
-    "saidBust": "{name}: {hit}。バースト、{left} に戻る。",
-    "saidCheckout": "上がり、{name}: {hit}!",
+    "saidScore": "{name}：{hit}。残り{left}。",
+    "saidClock": "{name}：{hit}。次：{target}。",
+    "saidBust": "{name}：{hit}。バースト、{left}に戻る。",
+    "saidCheckout": "上がり、{name}：{hit}！",
     "variant": "ゲーム",
     "v501": "501",
     "v301": "301",
