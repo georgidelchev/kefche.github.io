@@ -1,0 +1,61 @@
+# Wörter, die gültig bleiben (man darf sie tippen), aber nie eine Lösung,
+# eine Vorgabe, ein Hinweis oder ein Zug eines Bots sind: Beleidigungen,
+# vulgäre und sexuelle Wörter.
+# Words that stay valid but are never an answer, a prompt, a hint or a
+# bot's play. One headword per line, as the dictionary writes it; every form
+# the dictionary makes from it is blocked too. Lines starting with # are
+# comments.
+Arsch
+Arschficker
+Arschloch
+Bastard
+Bimbo
+Dildo
+Fick
+ficken
+Ficker
+Fotze
+geil
+Hure
+Hurensohn
+Judensau
+Kacke
+kacken
+Kanake
+Krüppel
+masturbieren
+Missgeburt
+Mongo
+Möse
+Muschi
+Nazi
+Neger
+Nigger
+Nutte
+Penis
+Pimmel
+Pisse
+pissen
+Porno
+Pornografie
+scheiße
+Scheiße
+scheißen
+Schlampe
+Schlitzauge
+Schwanz
+Schwanzlutscher
+Schwuchtel
+Spast
+Spasti
+Sperma
+Titte
+Tunte
+Vagina
+verdammt
+vergewaltigen
+Vergewaltiger
+Vergewaltigung
+wichsen
+Wichser
+Zigeuner

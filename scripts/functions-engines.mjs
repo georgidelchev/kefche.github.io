@@ -21,6 +21,8 @@ import { gunzipSync } from "node:zlib";
 
 import { build } from "esbuild";
 
+import { WORD_LANGS } from "../packages/game-sdk/src/words.ts";
+
 const root = fileURLToPath(new URL("..", import.meta.url));
 const out = join(root, "supabase/functions/_shared");
 // A game folder without a manifest yet is a game being built (Worm Rush's
@@ -151,7 +153,7 @@ writeFileSync(
     "  has(word: string): boolean;",
     "}",
     'export declare function provideLexicon(name: "all" | "common" | "blocked", lexicon: Lexicon): void;',
-    'export declare function lexiconOf(lang: "en" | "bg", name: "all" | "common" | "blocked"): Lexicon;',
+    `export declare function lexiconOf(lang: ${WORD_LANGS.map((l) => JSON.stringify(l)).join(" | ")}, name: "all" | "common" | "blocked"): Lexicon;`,
     "",
   ].join("\n"),
 );

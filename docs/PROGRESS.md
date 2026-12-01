@@ -4361,6 +4361,53 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
   - **Typography:** 1,020 strings dropped the space between Chinese and a number, placeholder or Latin word, as the glossary asks («{name} 的» became «{name}的», «1 小时» «1小时»), and half-width punctuation inside Chinese became full width.
   - **One term each:** Undo is «撤销» (eleven boards said 悔棋, which stays only in chess's «请求悔棋», the idiom for asking to take back a move), «账号» (28 places said 账户), and «新的最佳用时！» for a new best time (two wordings). The prose names the Bulgarian keyboard's layout as the board does (语音式).
   - **The glossary** now covers typography and terms. The allowlist keeps its three entries (darts' D/T/M).
+- [x] **Step 12, dictionaries** for German, Spanish, French, Portuguese, Russian and Arabic (ADR-0057):
+  - **Sources and licences** (`packages/lexicons/CREDITS.md`, each file byte for byte as published, with its SHA-256):
+    - **Dictionaries:** LibreOffice's Hunspell files at one commit. German frami (GPL 2 or 3), Spanish RLA-ES, French Grammalecte 7.7, Portuguese VERO, Russian Lebedev (BSD-style) and Arabic Ayaspell.
+    - **Spanish:** the `es_GQ` files, which hold all 23 countries' words and the voseo forms.
+    - **MPL 2.0** wherever a licence gives the choice. The built German lists are GPL 3, as the owner allowed (Q2).
+    - **Words people know:** FrequencyWords' 2018 subtitle lists (CC BY-SA 4.0). The built common lists are shared under the same licence; German's is GPL 3, which BY-SA 4.0 allows. The Credits page (Phase 17) will carry the credit.
+  - **The build** (`pnpm words:build`, about 85 s):
+    - **Expander:** `scripts/hunspell.mjs` handles prefixes, two levels of suffixes, cross products, continuation and special flags, flag modes, aliases and encodings. Bulgarian now goes through it too, and its list kept its hash.
+    - **Folding:** the build imports `foldWord` and the alphabets from `words.ts`, so a list can't fold differently from the games.
+    - **Proper names:** left out where a capital marks them. German capitalises nouns, so there only abbreviations go, and some names stay valid but never in its common list. Arabic leaves out what its dictionary tags as a place or person.
+    - **Arabic:** its prefixes are clitics (و ف ب ك ل ال), so they aren't applied.
+  - **Lists:**
+    - **Every word, gzipped:**
+
+      | Language   | Words     | Size     |
+      | ---------- | --------- | -------- |
+      | German     | 706,907   | 969 KB   |
+      | Spanish    | 619,031   | 246 KB   |
+      | French     | 416,832   | 271 KB   |
+      | Portuguese | 2,613,365 | 1,078 KB |
+      | Russian    | 1,350,292 | 459 KB   |
+      | Arabic     | 2,987,720 | 199 KB   |
+
+    - **Common:** 30,000 words a language (German 29,655, Arabic 22,811), 41–92 KB.
+    - **Blocklists:** written for kefche, one headword a line, each blocking every form the dictionary makes from it.
+  - **Read through:** the top of each common list and samples at four depths. Fixed along the way:
+    - **Arabic names:** about 18,000 forms of places and people left out, using its names section and the morphology tags.
+    - **Blocklists:** a few sexual words added.
+    - **Left as they are:** an occasional name the dictionary also spells as an ordinary word (Portuguese «camila», «sansão»; Arabic «توم»), and rare forms the rules make (Portuguese diminutives, Spanish verbs with pronouns attached), which still count as words.
+  - **The word kit** (`words.ts`):
+    - **Letters:** German ä ö ü (ß as ss), Spanish ñ, French and Portuguese with every accent dropped (ç → c, œ → oe), Russian with ё as е (exactly 32 letters, the most a list file holds), Arabic without vowel marks and with a hamza's seat as the bare letter (أ → ا, ئ ى → ي).
+    - **Keyboards:**
+      - **Layouts:** QWERTZ and QWERTY (German), QWERTY with ñ (Spanish), AZERTY and QWERTY (French), QWERTY (Portuguese), ЙЦУКЕН (Russian), and the usual Arabic layout, left to right as on a phone.
+      - **Names:** a layout is named by its first keys, so no new strings were needed.
+      - **Latin keyboards:** they type Russian and Arabic by key position, and German's and Spanish's extra letters where those layouts have them.
+  - **Servers:**
+    - **Tables:** a table now reads only its match's language, at 1.5–5 ms a list on this machine. Reading all eight would take 19 ms.
+    - **Arena Worker:** 1.6 → 6.4 MiB. Cloudflare's limits page, read again today, allows 64 MiB with no compressed limit. Parsing the bundle takes 23 ms, up from 18.
+    - **Edge Functions:** they read every language for a replay (about 20 ms of their 2 s), and `engines.gen.d.ts` takes the languages from `WORD_LANGS`.
+  - **Checked:**
+    - **Repo checks:** the green chain; Deno lint, check and tests, 184 passed, including a new one for the six languages.
+    - **Browser:** the dev gallery in Chrome, on `/en/` and `/ar/`, 52/52. Each language's list loads, the keyboard has exactly its alphabet, typed words are judged with its folding («Straße», «cœur», «ёжики» count; «Hauser», «nino» and «والمدرسة» don't), Latin keys type ü ö ä, ñ, Russian and Arabic letters, French switches between AZERTY and QWERTY, and axe finds nothing.
+  - **No game changes yet:** every game keeps its own packs, so none offers the new languages until its own step (19 to 26).
+  - **For later steps:**
+    - **Draw & Guess** reads a blocklist in its pack's language, so step 15 needs blocklists for Hindi, Japanese and Chinese, or a guard in the engine.
+    - **Bulgarian** still has no common list. FrequencyWords has a Bulgarian one, if hints and easier bots should use one.
+    - **Redeploy:** the arena (on push, by CI) and `submit-match` (with the owner's word) carry the new lists.
 
 ## Known issues
 

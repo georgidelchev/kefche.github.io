@@ -1,0 +1,51 @@
+# Palavras que continuam válidas (dá para digitá-las), mas nunca são uma
+# resposta, um tema, uma dica nem a jogada de um bot: insultos, palavras
+# vulgares e sexuais.
+# Words that stay valid but are never an answer, a prompt, a hint or a
+# bot's play. One headword per line; every form the dictionary makes from
+# it is blocked too. Lines starting with # are comments.
+arrombado
+babaca
+bicha
+boceta
+bosta
+broxa
+buceta
+bunda
+cacete
+cagar
+caralho
+crioulo
+cu
+cuzão
+escroto
+estuprador
+estuprar
+estupro
+foda
+foder
+fodido
+merda
+mijar
+mongoloide
+nazista
+pênis
+pica
+piroca
+porra
+pornô
+pornografia
+punheta
+punheteiro
+puta
+puto
+retardado
+sapatão
+teta
+traveco
+vadia
+vagabunda
+vagina
+viado
+xereca
+xoxota

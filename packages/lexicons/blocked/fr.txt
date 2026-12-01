@@ -1,0 +1,60 @@
+# Mots qui restent valides (on peut les taper), mais ne sont jamais une
+# réponse, une consigne, un indice ni le coup d'un bot : insultes, mots
+# vulgaires et sexuels.
+# Words that stay valid but are never an answer, a prompt, a hint or a
+# bot's play. One headword per line; every form the dictionary makes from
+# it is blocked too. Lines starting with # are comments.
+bamboula
+bâtard
+bicot
+bite
+bordel
+bougnoule
+branler
+branlette
+branleur
+chatte
+chier
+chinetoque
+cochonne
+con
+conne
+connard
+connasse
+couille
+emmerder
+emmerdeur
+enculé
+enculer
+enfoiré
+foufoune
+foutre
+gode
+godemiché
+gouine
+merde
+merdique
+nazi
+nègre
+négro
+nichon
+niquer
+pédé
+pénis
+pisse
+pisser
+porno
+pornographie
+pute
+putain
+salaud
+salope
+saloperie
+sperme
+teub
+vagin
+viol
+violer
+violeur
+youpin
+zob

@@ -286,16 +286,16 @@ Word games judge words against **lists** that are files, not code: the same byte
 
 ```mermaid
 flowchart LR
-  B["pnpm words:build<br/>(ENABLE, SCOWL, BgOffice,<br/>blocklists)"] --> F["/lexicons/lang-list-hash.kwl<br/>(immutable, never deleted)"]
+  B["pnpm words:build<br/>(ENABLE, SCOWL, Hunspell<br/>dictionaries, frequency lists,<br/>blocklists)"] --> F["/lexicons/lang-list-hash.kwl<br/>(immutable, never deleted)"]
   B --> G["lexicons.gen.ts<br/>(the server's copy)"]
   F -->|"loadLexicons(lang)"| P["Page: engine"]
   F -->|"loadLexicons(state's lang)"| W["Bot worker"]
-  G -->|readyLexicons| T["Table"]
+  G -->|"readyLexicons(pack)"| T["Table"]
   G -->|readyLexicons| SM["submit-match"]
 ```
 
-- **Lists:** a minimal automaton per list, named by its SHA-256 and checked on load: every valid word (English 173,528 words, 337 KB; Bulgarian 861,087 forms, 217 KB), the common words answers come from (English, 81 KB), and a blocklist that stays valid as a guess but never becomes an answer, prompt or bot play. An engine reads them with `lexiconOf(lang, name)`, after its page, worker or server has provided them. On a slow connection, English Word Builder's three lists take 3.2 s to load on slow 4G and 11 s on 3G (Bulgarian 1.9 s and 7 s), once: the files are immutable. The game says it's getting the words ready, and offers a retry if they fail.
-- **Letters:** each language's alphabet and one way to fold a typed word (NFC, lower case, accents dropped, but Bulgarian's й kept apart from и), shared by engines, bots and the server. Phone keyboards' composition is left alone until a word is complete, and the on-screen keyboards cover QWERTY and Bulgarian's phonetic and БДС layouts.
+- **Lists:** a minimal automaton per list, named by its SHA-256 and checked on load: every valid word (English 173,528 words, 337 KB; Bulgarian 861,087 forms, 217 KB; six more languages from Hunspell dictionaries since Phase 15, ADR-0057), the common words answers come from (English, 81 KB; the six from subtitle word frequencies), and a blocklist that stays valid as a guess but never becomes an answer, prompt or bot play. An engine reads them with `lexiconOf(lang, name)`, after its page, worker or server has provided them. On a slow connection, English Word Builder's three lists take 3.2 s to load on slow 4G and 11 s on 3G (Bulgarian 1.9 s and 7 s), once: the files are immutable. The game says it's getting the words ready, and offers a retry if they fail.
+- **Letters:** each language's alphabet and one way to fold a typed word (NFC, lower case, accents dropped, but a letter written with a mark kept apart: Bulgarian й, German ä ö ü, Spanish ñ; ADR-0057 for each language), shared by engines, bots, the server and the build. Phone keyboards' composition is left alone until a word is complete, and the on-screen keyboards cover QWERTY, QWERTZ, AZERTY, ЙЦУКЕН, the Arabic layout and Bulgarian's phonetic and БДС layouts.
 - **Languages:** the 13 word and knowledge games are offered in English and Bulgarian only, like Phase 12's pack games (ADR-0049), so the catalog has 73 games in those two languages and 58 elsewhere. The speed games need no words and are everywhere.
 - **Daily puzzles:** Word of the Day and the Mini Crossword have one puzzle a day for each language (UTC), scheduled ahead in the database with an admin override, and a streak per player, game and language (`daily_streaks`). The answer reaches the browser when the day's game starts, so neither has a leaderboard; `submit-match` checks a daily play was that day's puzzle.
 - **Speed:** a stimulus is timed from the animation frame that draws it and a press by its own event's timestamp, both on `performance.now()`'s clock; on a CPU slowed six times, Reaction Flash still measured within a frame (11 ms early to 2 ms late). What no person could do is a rule of each engine (a reaction under 100 ms is a guess, taps closer than 50 ms don't count, 20 or more gaps between taps with a spread under 3 ms are a machine), so the server's replay applies it too. Speed boards say their times were measured on each player's own device.

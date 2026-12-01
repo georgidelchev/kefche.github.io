@@ -3,8 +3,9 @@
 // before it runs one. They're the Edge Functions' generated copy (written by
 // `pnpm words:build`), so the table, the server's replay and the browser
 // judge words with the same files. Read once an instance, checked against
-// their hashes.
-import { Lexicon, provideLexicon, type GameManifest } from "@kefche/game-sdk";
+// their hashes, and only in the match's language: eight languages' lists
+// would cost a table far more CPU to read than one (Phase 15).
+import { Lexicon, provideLexicon, roomConfig, type GameManifest } from "@kefche/game-sdk";
 
 import { LEXICON_FILES } from "../../../supabase/functions/_shared/lexicons.gen";
 
@@ -20,16 +21,25 @@ async function sha256(bytes: Uint8Array): Promise<string> {
   return Array.from(new Uint8Array(digest), (b) => b.toString(16).padStart(2, "0")).join("");
 }
 
-/** Provides the lists a game's engine reads, in every language there's a file for. */
-export async function readyLexicons(manifest: GameManifest): Promise<void> {
+/**
+ * Provides the lists a game's engine reads, in the language of the match's
+ * pack (its `pack` option, from the room's chosen options), or in every
+ * language there's a file for when the game has no pack option.
+ */
+export async function readyLexicons(
+  manifest: GameManifest,
+  options: Readonly<Record<string, unknown>> | undefined,
+): Promise<void> {
+  const pack = roomConfig(manifest.options, options ?? {})?.pack;
   for (const name of manifest.lexicons ?? []) {
-    if (ready.has(name)) continue;
     for (const file of Object.values(LEXICON_FILES)) {
-      if (file.name !== name) continue;
+      if (file.name !== name || (typeof pack === "string" && file.lang !== pack)) continue;
+      const key = `${file.lang}:${name}`;
+      if (ready.has(key)) continue;
       const bytes = await gunzip(Uint8Array.from(atob(file.gz), (c) => c.charCodeAt(0)));
       if ((await sha256(bytes)) !== file.sha256) throw new Error(`lexicon ${file.file}: bad hash`);
       provideLexicon(name, Lexicon.decode(bytes));
+      ready.add(key);
     }
-    ready.add(name);
   }
 }

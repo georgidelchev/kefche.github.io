@@ -170,7 +170,7 @@ export class Table extends DurableObject<Env> {
     const match = this.match;
     const game = match ? TABLE_GAMES[match.room.gameId] : undefined;
     if (!match || !game || me.seat === null) return;
-    await readyLexicons(game.manifest);
+    await readyLexicons(game.manifest, match.room.settings.options);
     const now = Date.now();
     this.catchUp(match, game, now);
     const expired = this.expireDue(match, game, now);
@@ -212,7 +212,7 @@ export class Table extends DurableObject<Env> {
     }
     const game = TABLE_GAMES[match.room.gameId];
     if (!game) return;
-    await readyLexicons(game.manifest);
+    await readyLexicons(game.manifest, match.room.settings.options);
     this.catchUp(match, game, now);
     const changed = this.expireDue(match, game, now);
     await this.settle(match, game, now, changed);
@@ -246,7 +246,7 @@ export class Table extends DurableObject<Env> {
       this.refuse(ws, "unknown_game");
       return;
     }
-    await readyLexicons(game.manifest);
+    await readyLexicons(game.manifest, entry.settings.options);
     // The first to arrive sets the match up, from the room's row.
     this.creating ??= this.match ? Promise.resolve(this.match) : this.create(name, entry, game);
     const match = (this.match ??= await this.creating);
@@ -353,7 +353,7 @@ export class Table extends DurableObject<Env> {
     match.awaySince[me.seat] = Date.now();
     const game = TABLE_GAMES[match.room.gameId];
     if (!game) return;
-    await readyLexicons(game.manifest);
+    await readyLexicons(game.manifest, match.room.settings.options);
     await this.settle(match, game, Date.now(), true);
   }
 

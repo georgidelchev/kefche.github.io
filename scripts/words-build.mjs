@@ -1,15 +1,21 @@
 // Builds the word lists the word games check words against (Phase 13,
-// ADR-0050): `pnpm words:build`.
+// ADR-0050; more languages in Phase 15): `pnpm words:build`.
 //
-// For each language it reads the sources in packages/lexicons/sources,
-// folds and filters the words to the language's alphabet (the same alphabet
-// as @kefche/game-sdk's words.ts, read from it), and packs each list as a
-// minimal acyclic automaton (a DAFSA: words that share an ending share
-// nodes, so 861,087 Bulgarian forms fit in a few hundred KB):
+// For each language it reads the sources in packages/lexicons/sources
+// (CREDITS.md there names each one and its licence), folds the words and
+// keeps those of the language's alphabet (foldWord and ALPHABETS from
+// @kefche/game-sdk's words.ts, imported as they are, so a word is folded here
+// exactly as the games fold it), and packs each list as a minimal acyclic
+// automaton (a DAFSA: words that share an ending share nodes, so 861,087
+// Bulgarian forms fit in a few hundred KB):
 //
-//   all      every valid word (what a guess or a play is checked against)
-//   common   words people know, for answers and bot plays (English: SCOWL
-//            levels 10 to 35); blocked words left out
+//   all      every valid word (what a guess or a play is checked against):
+//            English from ENABLE; the others every form of a Hunspell
+//            dictionary (scripts/hunspell.mjs)
+//   common   words people know, for hints and easier bots: English from
+//            SCOWL levels 10 to 35; German, Spanish, French, Portuguese,
+//            Russian and Arabic the most frequent words of film subtitles
+//            that the dictionary has; blocked words left out
 //   blocked  words that stay valid but are never an answer, a prompt or a
 //            bot's play (packages/lexicons/blocked)
 //
@@ -34,7 +40,11 @@
 //         bits 7-31  first edge of the target node (0: none)
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
+
+import { dictionaryEntries, expandEntry, readAffixes } from "./hunspell.mjs";
+import * as WORDS from "../packages/game-sdk/src/words.ts";
 
 const ROOT = new URL("../", import.meta.url);
 const path = (p) => new URL(p, ROOT);
@@ -44,24 +54,21 @@ const INDEX = "packages/lexicons/index.gen.ts";
 
 // ------------------------------------------------------------- alphabets
 
-const wordsTs = read("packages/game-sdk/src/words.ts");
-const alphabetBlock = /export const ALPHABETS[^=]*=\s*\{([^}]*)\}/.exec(wordsTs)?.[1];
-if (!alphabetBlock) throw new Error("ALPHABETS not found in words.ts");
-const ALPHABETS = Object.fromEntries(
-  [...alphabetBlock.matchAll(/(\w+):\s*"([^"]+)"/g)].map((m) => [m[1], m[2]]),
-);
+const ALPHABETS = WORDS.ALPHABETS;
+const fold = (lang, raw) => WORDS.foldWord(lang, raw);
 
-/** The same folding as words.ts foldWord. */
-const ACCENTS = { en: /\p{M}/gu, bg: /[̀́]/gu };
-const fold = (lang, raw) =>
-  raw.normalize("NFD").replace(ACCENTS[lang], "").normalize("NFC").toLocaleLowerCase(lang).trim();
+/** Whether a folded word is made only of the language's letters. */
+function inAlphabet(lang, word) {
+  if (word.length === 0) return false;
+  for (const ch of word) if (!WORDS.isLetter(lang, ch)) return false;
+  return true;
+}
 
 function clean(lang, words) {
-  const letters = new Set(ALPHABETS[lang]);
   const out = new Set();
   for (const raw of words) {
     const w = fold(lang, raw);
-    if (w.length > 0 && Array.from(w).every((c) => letters.has(c))) out.add(w);
+    if (inAlphabet(lang, w)) out.add(w);
   }
   return [...out].sort(compare);
 }
@@ -73,47 +80,121 @@ const lines = (p) =>
     .map((l) => l.trim())
     .filter((l) => l !== "" && !l.startsWith("#"));
 
-// ------------------------------------------------------- Bulgarian forms
+// ---------------------------------------------------------- dictionaries
+
+const lowerCase = (lang) => (entry) => entry.word === entry.word.toLocaleLowerCase(lang);
 
 /**
- * Every form of every lower-case headword (proper names are left out), from
- * BgOffice's Hunspell rules. The rules are suffixes only (SFX), with no
- * prefixes and no flags on affixes, which is all this expands. Returns the
- * forms, and each headword's forms (for blocking a headword whole).
+ * The Hunspell dictionaries (packages/lexicons/sources/<lang>/), as their
+ * projects publish them:
+ *   headword  which entries to expand (scripts/hunspell.mjs's entries):
+ *             lower-case ones only where a capital marks a proper name.
+ *             German capitalises every noun, so there only abbreviations (a
+ *             capital after the first letter) go. Arabic has no capitals:
+ *             entries its morphology marks as a place or a person (#مكان,
+ *             #شخص) go, and so does its names section, all but the
+ *             adjectives of nationality (flag alias 58: تركي, أمريكي)
+ *   nameLike  entries that make no common words (German: capitalised, with
+ *             no flags but the genitive's, as names are; a few nouns too)
+ *   prefixes  false: Arabic's prefixes are clitics (and, so, with, like,
+ *             for, the, and the question's a-), which word games leave off
+ *   frequency the subtitle word counts, most frequent first
  */
-function bulgarian() {
-  const rules = new Map();
-  for (const line of read("packages/lexicons/sources/bg/bg_BG.aff").split("\n")) {
-    const f = line.trim().split(/\s+/);
-    if (f[0] === "PFX") throw new Error("bg_BG.aff: prefixes aren't supported");
-    if (f[0] !== "SFX" || f.length < 5) continue;
-    const [, flag, strip, add, cond] = f;
-    if (add.includes("/")) throw new Error("bg_BG.aff: flags on affixes aren't supported");
-    const list = rules.get(flag) ?? [];
-    list.push({
-      strip: strip === "0" ? "" : strip,
-      add: add === "0" ? "" : add,
-      cond: new RegExp(`${cond === "." ? "" : cond}$`, "u"),
-    });
-    rules.set(flag, list);
+const DICTIONARIES = {
+  bg: { aff: "bg/bg_BG.aff", dic: "bg/bg_BG.dic", headword: lowerCase("bg") },
+  de: {
+    aff: "de/de_DE_frami.aff",
+    dic: "de/de_DE_frami.dic",
+    headword: (e) => !/\p{Lu}/u.test(e.word.slice(1)),
+    nameLike: (e) => /^\p{Lu}/u.test(e.word) && e.flags.every((f) => "SmM".includes(f)),
+    frequency: "de/de_50k.txt",
+  },
+  es: {
+    aff: "es/es_GQ.aff",
+    dic: "es/es_GQ.dic",
+    headword: lowerCase("es"),
+    frequency: "es/es_50k.txt",
+  },
+  fr: { aff: "fr/fr.aff", dic: "fr/fr.dic", headword: lowerCase("fr"), frequency: "fr/fr_50k.txt" },
+  pt: {
+    aff: "pt/pt_BR.aff",
+    dic: "pt/pt_BR.dic",
+    headword: lowerCase("pt"),
+    frequency: "pt/pt_br_50k.txt",
+  },
+  ru: {
+    aff: "ru/ru_RU.aff",
+    dic: "ru/ru_RU.dic",
+    headword: lowerCase("ru"),
+    frequency: "ru/ru_50k.txt",
+  },
+  ar: {
+    aff: "ar/ar.aff",
+    dic: "ar/ar.dic",
+    headword: (e) =>
+      !/^#(مكان|شخص)/u.test(e.morph) &&
+      (!e.comments.has("# names.dic #") ||
+        e.comments.has("####الأسماء####") ||
+        e.flagText === "58"),
+    prefixes: false,
+    frequency: "ar/ar_50k.txt",
+  },
+};
+
+/** How many of the most frequent known words make a language's common list. */
+const COMMON_SIZE = 30000;
+
+/**
+ * A dictionary's lists. Every form of every kept entry is valid; the forms
+ * of a blocked headword (packages/lexicons/blocked/<lang>.txt, folded) are
+ * blocked, as is a listed word that isn't a headword.
+ */
+function dictionaryLists(lang) {
+  const d = DICTIONARIES[lang];
+  const at = (p) => fileURLToPath(path(`packages/lexicons/sources/${p}`));
+  const aff = readAffixes(at(d.aff));
+  if (d.prefixes === false) aff.pfx.clear();
+  const useAffix = (rule) => rule.add === "" || inAlphabet(lang, fold(lang, rule.add));
+  const blockedLines = lines(`packages/lexicons/blocked/${lang}.txt`);
+  const blockedHeads = new Set(blockedLines.map((w) => fold(lang, w)));
+  const valid = new Set();
+  const blockedForms = new Set();
+  const nameForms = new Set();
+  const otherForms = new Set();
+  for (const entry of dictionaryEntries(aff, at(d.dic))) {
+    if (!d.headword(entry)) continue;
+    const blocked = blockedHeads.has(fold(lang, entry.word));
+    const named = d.nameLike?.(entry) ?? false;
+    expandEntry(
+      aff,
+      entry.word,
+      entry.flags,
+      (form) => {
+        const w = fold(lang, form);
+        if (!inAlphabet(lang, w)) return;
+        valid.add(w);
+        if (blocked) blockedForms.add(w);
+        if (d.nameLike) (named ? nameForms : otherForms).add(w);
+      },
+      useAffix,
+    );
   }
-  const forms = [];
-  const byHeadword = new Map();
-  for (const line of read("packages/lexicons/sources/bg/bg_BG.dic").split("\n").slice(1)) {
-    if (line.trim() === "") continue;
-    const [stem, flags = ""] = line.trim().split("/");
-    if (stem !== stem.toLocaleLowerCase("bg")) continue;
-    const mine = [stem];
-    for (const flag of flags) {
-      for (const r of rules.get(flag) ?? []) {
-        if (!r.cond.test(stem) || !stem.endsWith(r.strip)) continue;
-        mine.push(stem.slice(0, stem.length - r.strip.length) + r.add);
-      }
+  for (const w of blockedLines) blockedForms.add(fold(lang, w));
+  const all = [...valid].sort(compare);
+  const blocked = [...blockedForms].filter((w) => valid.has(w)).sort(compare);
+  const out = { all, blocked };
+  if (d.frequency) {
+    const common = new Set();
+    for (const line of lines(`packages/lexicons/sources/${d.frequency}`)) {
+      if (common.size >= COMMON_SIZE) break;
+      const w = fold(lang, line.split(" ")[0] ?? "");
+      if (Array.from(w).length < 2 || !valid.has(w) || blockedForms.has(w)) continue;
+      if (nameForms.has(w) && !otherForms.has(w)) continue;
+      common.add(w);
     }
-    forms.push(...mine);
-    byHeadword.set(stem, [...(byHeadword.get(stem) ?? []), ...mine]);
+    out.common = [...common].sort(compare);
   }
-  return { forms, byHeadword };
+  return out;
 }
 
 // ------------------------------------------------------------- the DAFSA
@@ -249,16 +330,9 @@ function lists() {
     );
     out.en = { all, common, blocked };
   }
-  // Bulgarian.
-  {
-    const { forms, byHeadword } = bulgarian();
-    const all = clean("bg", forms);
-    const valid = new Set(all);
-    const blockedForms = lines("packages/lexicons/blocked/bg.txt").flatMap(
-      (w) => byHeadword.get(w) ?? [w],
-    );
-    const blocked = clean("bg", blockedForms).filter((w) => valid.has(w));
-    out.bg = { all, blocked };
+  // The Hunspell dictionaries, in WORD_LANGS order.
+  for (const lang of WORDS.WORD_LANGS) {
+    if (DICTIONARIES[lang]) out[lang] = dictionaryLists(lang);
   }
   return out;
 }

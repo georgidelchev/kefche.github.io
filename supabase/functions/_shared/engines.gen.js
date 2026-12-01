@@ -526,22 +526,64 @@ function canonicalJson(value2) {
 var sameAction = (a, b) => canonicalJson(a) === canonicalJson(b);
 
 // packages/game-sdk/src/words.ts
+var WORD_LANGS = ["en", "bg", "de", "es", "fr", "pt", "ru", "ar"];
+var isWordLang = (value2) => typeof value2 === "string" && WORD_LANGS.includes(value2);
 var ALPHABETS = {
   en: "abcdefghijklmnopqrstuvwxyz",
-  bg: "\u0430\u0431\u0432\u0433\u0434\u0435\u0436\u0437\u0438\u0439\u043A\u043B\u043C\u043D\u043E\u043F\u0440\u0441\u0442\u0443\u0444\u0445\u0446\u0447\u0448\u0449\u044A\u044C\u044E\u044F"
+  bg: "\u0430\u0431\u0432\u0433\u0434\u0435\u0436\u0437\u0438\u0439\u043A\u043B\u043C\u043D\u043E\u043F\u0440\u0441\u0442\u0443\u0444\u0445\u0446\u0447\u0448\u0449\u044A\u044C\u044E\u044F",
+  de: "abcdefghijklmnopqrstuvwxyz\xE4\xF6\xFC",
+  es: "abcdefghijklmn\xF1opqrstuvwxyz",
+  fr: "abcdefghijklmnopqrstuvwxyz",
+  pt: "abcdefghijklmnopqrstuvwxyz",
+  // No ё (folded to е), so exactly 32 letters: the most a list file holds.
+  ru: "\u0430\u0431\u0432\u0433\u0434\u0435\u0436\u0437\u0438\u0439\u043A\u043B\u043C\u043D\u043E\u043F\u0440\u0441\u0442\u0443\u0444\u0445\u0446\u0447\u0448\u0449\u044A\u044B\u044C\u044D\u044E\u044F",
+  // The 28 letters, with ة and a hamza on its own (ء).
+  ar: "\u0621\u0627\u0628\u0629\u062A\u062B\u062C\u062D\u062E\u062F\u0630\u0631\u0632\u0633\u0634\u0635\u0636\u0637\u0638\u0639\u063A\u0641\u0642\u0643\u0644\u0645\u0646\u0647\u0648\u064A"
 };
-var LETTER_SETS = {
-  en: new Set(ALPHABETS.en),
-  bg: new Set(ALPHABETS.bg)
-};
+var LETTER_SETS = Object.fromEntries(
+  WORD_LANGS.map((lang) => [lang, new Set(ALPHABETS[lang])])
+);
 var ACCENTS = {
   // Latin letters lose every mark: naïve, café, über.
   en: /\p{M}/gu,
   // Stress marks only (grave, acute); the breve makes й a letter of its own.
-  bg: /[̀́]/gu
+  bg: /[̀́]/gu,
+  // Every mark but the umlaut on a, o and u.
+  de: /(?<![aouAOU])̈|(?!̈)\p{M}/gu,
+  // Every mark but the tilde on n.
+  es: /(?<![nN])̃|(?!̃)\p{M}/gu,
+  fr: /\p{M}/gu,
+  pt: /\p{M}/gu,
+  // Stress marks and ё's dots; the breve makes й a letter of its own.
+  ru: /[̀́̈]/gu,
+  // Vowel marks, shadda, sukun, the hamza above or below its seat, madda,
+  // Quranic marks, and the tatweel that stretches a word.
+  ar: /[ؐ-ًؚ-ٰٟۖ-ۭـ]/gu
+};
+var SPELLED = {
+  en: [],
+  bg: [],
+  de: [["\xDF", "ss"]],
+  es: [],
+  fr: [
+    ["\u0153", "oe"],
+    ["\xE6", "ae"]
+  ],
+  pt: [],
+  ru: [],
+  // Alef maqsura and alef wasla as the letters they are in a word game, and
+  // the Persian forms of yeh and kaf some keyboards type.
+  ar: [
+    ["\u0649", "\u064A"],
+    ["\u0671", "\u0627"],
+    ["\u06CC", "\u064A"],
+    ["\u06A9", "\u0643"]
+  ]
 };
 function foldWord(lang, raw) {
-  return raw.normalize("NFD").replace(ACCENTS[lang], "").normalize("NFC").toLocaleLowerCase(lang).trim();
+  let word = raw.normalize("NFD").replace(ACCENTS[lang], "").normalize("NFC").toLocaleLowerCase(lang);
+  for (const [from, to] of SPELLED[lang]) word = word.replaceAll(from, to);
+  return word.trim();
 }
 var charsOf = (word) => Array.from(word);
 var isLetter = (lang, ch) => LETTER_SETS[lang].has(ch);
@@ -572,6 +614,22 @@ function canSpell(word, letters2) {
 }
 var PHYSICAL = {
   en: {},
+  de: { BracketLeft: "\xFC", Semicolon: "\xF6", Quote: "\xE4" },
+  es: { Semicolon: "\xF1" },
+  fr: {},
+  pt: {},
+  ru: physicalMap([
+    ["KeyQ KeyW KeyE KeyR KeyT KeyY KeyU KeyI KeyO KeyP BracketLeft BracketRight", "\u0439\u0446\u0443\u043A\u0435\u043D\u0433\u0448\u0449\u0437\u0445\u044A"],
+    ["KeyA KeyS KeyD KeyF KeyG KeyH KeyJ KeyK KeyL Semicolon Quote", "\u0444\u044B\u0432\u0430\u043F\u0440\u043E\u043B\u0434\u0436\u044D"],
+    ["KeyZ KeyX KeyC KeyV KeyB KeyN KeyM Comma Period", "\u044F\u0447\u0441\u043C\u0438\u0442\u044C\u0431\u044E"]
+  ]),
+  // KeyB is لا, two letters, so it types nothing here; ئ ؤ ى type the
+  // letters they fold to.
+  ar: physicalMap([
+    ["KeyQ KeyW KeyE KeyR KeyT KeyY KeyU KeyI KeyO KeyP BracketLeft BracketRight", "\u0636\u0635\u062B\u0642\u0641\u063A\u0639\u0647\u062E\u062D\u062C\u062F"],
+    ["KeyA KeyS KeyD KeyF KeyG KeyH KeyJ KeyK KeyL Semicolon Quote", "\u0634\u0633\u064A\u0628\u0644\u0627\u062A\u0646\u0645\u0643\u0637"],
+    ["Backquote KeyZ KeyX KeyC KeyV KeyN KeyM Comma Period Slash", "\u0630\u064A\u0621\u0648\u0631\u064A\u0629\u0648\u0632\u0638"]
+  ]),
   bg: physicalMap([
     ["KeyQ KeyW KeyE KeyR KeyT KeyY KeyU KeyI KeyO KeyP BracketLeft BracketRight", "\u044F\u0432\u0435\u0440\u0442\u044A\u0443\u0438\u043E\u043F\u0448\u0449"],
     ["KeyA KeyS KeyD KeyF KeyG KeyH KeyJ KeyK KeyL Backquote Backslash", "\u0430\u0441\u0434\u0444\u0433\u0445\u0439\u043A\u043B\u0447\u044E"],
@@ -619,7 +677,7 @@ var Lexicon = class _Lexicon {
     if (bytes.byteLength < HEADER || magic !== MAGIC || view26.getUint8(4) !== 1)
       throw new Error("lexicon: not a word list");
     const lang = String.fromCharCode(...bytes.subarray(6, 12).filter((b) => b !== 0));
-    if (!(lang === "en" || lang === "bg")) throw new Error(`lexicon: unknown language ${lang}`);
+    if (!isWordLang(lang)) throw new Error(`lexicon: unknown language ${lang}`);
     if (view26.getUint8(5) !== charsOf(ALPHABETS[lang]).length)
       throw new Error("lexicon: alphabet differs");
     const count3 = (bytes.byteLength - HEADER) / 4;

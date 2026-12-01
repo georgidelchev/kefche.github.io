@@ -22,6 +22,12 @@ import { LEXICONS } from "@kefche/lexicons";
 const SAMPLE: Record<WordLang, { word: string; states: TileState[] }> = {
   en: { word: "crane", states: ["good", "miss", "near", "miss", "good"] },
   bg: { word: "чайка", states: ["good", "near", "miss", "good", "miss"] },
+  de: { word: "würze", states: ["good", "near", "miss", "good", "miss"] },
+  es: { word: "señor", states: ["good", "near", "miss", "good", "miss"] },
+  fr: { word: "coeur", states: ["good", "near", "miss", "good", "miss"] },
+  pt: { word: "praia", states: ["good", "near", "miss", "good", "miss"] },
+  ru: { word: "белка", states: ["good", "near", "miss", "good", "miss"] },
+  ar: { word: "مدرسة", states: ["good", "near", "miss", "good", "miss"] },
 };
 
 export function DevWords({ ui }: { ui: Record<string, string> }) {

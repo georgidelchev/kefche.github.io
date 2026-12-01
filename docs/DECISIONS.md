@@ -1208,3 +1208,26 @@ Lobby chat already existed (ADR-0023).
 - **Checked locally:** Paddle Duel against a bot, replayed and counted (7/7); two on one device; and online with two accounts (10/10): seats, 30 snapshots a second, one player's moves reaching the other, at most ten inputs a second from a moving finger, the court turned round for the player at the top, the same end for both, and the match recorded once for both accounts. Deno replays the fixture and a small tug of war through the judge (4/4).
 - **An absent player's side stands still,** and a match nobody is connected to for 30 s is dropped unreported. A Durable Object evicted mid-match loses it (rare while it ticks).
 - **Results go through the room:** like tables' matches, room matches never reach the boards.
+
+## ADR-0057: Word lists in six more languages, from Hunspell dictionaries
+
+**Date:** 2026-12-01 · **Status:** Accepted (Phase 15 Q1, Q2)
+
+**Context.** Phase 15 brings the dictionary games to German, Spanish, French, Portuguese, Russian and Arabic (Q1). ADR-0050's lists came from a word list (English) and a dictionary whose rules were suffixes only (Bulgarian). The six languages' open dictionaries are Hunspell files with prefixes, two levels of suffixes, circumfixes, flag aliases and other encodings, and their words people know need a source of their own. Each language also has its own convention for which marks make a letter.
+
+**Decision.**
+
+- **Sources:** the Hunspell dictionaries LibreOffice ships (frami for German, RLA-ES's `es_GQ` for Spanish, which holds every country's words, Grammalecte for French, VERO for Portuguese, Lebedev's for Russian, Ayaspell for Arabic), kept byte for byte as published, under the MPL 2.0 where there's a choice, German's under the GPL (owner decision Q2). Words people know: FrequencyWords' 2018 subtitle lists (CC BY-SA 4.0), cut to the dictionary's words. Each source, hash and licence is in `packages/lexicons/CREDITS.md`.
+- **One expander** (`scripts/hunspell.mjs`) for every dictionary, Bulgarian's included (its list kept its hash): prefixes, two suffixes, cross products, continuation flags, circumfixes, NEEDAFFIX, ONLYINCOMPOUND and FORBIDDENWORD, flag modes and aliases. No compounding: a German compound counts if the dictionary lists it.
+- **Folding,** in `words.ts`, read by the build itself (Node imports the TypeScript), so the lists can't drift from the games: German keeps ä ö ü and writes ß as ss; Spanish keeps ñ; French and Portuguese drop every mark (ç → c, œ → oe); Russian writes ё as е (32 letters, the most the file format holds); Arabic drops vowel marks and tatweel, and writes a hamza's seat as the bare letter (أ إ آ → ا, ؤ → و, ئ ى → ي), keeping ة and ء.
+- **Arabic without clitics:** its prefixes (و ف ب ك ل ال, the question's أ) are not applied, so a word is a word, not "and with the word". Without them the list is 3 million forms, not 4.7 or more.
+- **Proper names** are left out where a capital marks them; German capitalises nouns, so there only abbreviations go and some names stay valid (never in its common list), and Arabic drops what its dictionary tags as a place or person.
+- **Keyboards:** QWERTZ (and QWERTY) for German, QWERTY with ñ for Spanish, AZERTY (and QWERTY) for French, QWERTY for Portuguese, ЙЦУКЕН for Russian, the usual Arabic layout, left to right as on a phone. A Latin keyboard types Russian and Arabic by key position, and ü ö ä and ñ where German and Spanish layouts have them.
+- **The table reads one language:** a table provides only its match's pack's lists, not every language's.
+
+**Consequences.**
+
+- **Sizes** (gzipped): German 969 KB, Portuguese 1,078 KB, Russian 459 KB, French 271 KB, Spanish 246 KB, Arabic 199 KB, each common list 41 to 92 KB. A player downloads one language's lists once.
+- **The arena Worker** grows from 1.6 to 6.4 MiB (64 MiB allowed, no compressed limit); parsing it takes 23 ms rather than 18. A table reads one language's list in 1.5 to 5 ms; the Edge Functions, which read every language's lists for a replay, about 20 ms.
+- **The build** takes about 85 s.
+- **Generous lists:** Hunspell rules make some rare forms (Portuguese diminutives and superlatives, Spanish verbs with pronouns attached), which count as words; the common lists keep hints and easier bots to frequent words.

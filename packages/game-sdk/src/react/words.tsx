@@ -1,5 +1,6 @@
 // The word games' kit (Phase 13): letter tiles, an on-screen keyboard for
-// each language (Bulgarian in its phonetic and БДС layouts, the choice kept
+// each language (Bulgarian in its phonetic and БДС layouts, German and French
+// with QWERTY as well, the choice kept
 // per device), letters typed on a physical keyboard, and a text input that
 // works with phone keyboards. Letters and folding come from ../words, so a
 // word is judged the same in the browser, in bots and on the server.
@@ -46,8 +47,9 @@ export interface WordText {
 
 /** The kit's words in the page's language, from the site's shared strings. */
 export function wordText(t: GameContext["t"]): WordText {
-  const names: Record<KeyboardLayout, string> = {
-    qwerty: "QWERTY",
+  // Bulgarian's two layouts have names; the others are named by their first
+  // six keys, as people call them (QWERTY, QWERTZ, AZERTY, ЙЦУКЕН).
+  const names: Partial<Record<KeyboardLayout, string>> = {
     "bg-phonetic": t("kit.word.phonetic"),
     "bg-bds": t("kit.word.bds"),
   };
@@ -56,7 +58,12 @@ export function wordText(t: GameContext["t"]): WordText {
     backspace: t("kit.word.backspace"),
     keyboard: t("kit.word.keyboard"),
     layout: t("kit.word.layout"),
-    layoutName: (layout) => names[layout],
+    layoutName: (layout) =>
+      names[layout] ??
+      charsOf(KEYBOARD_ROWS[layout][0] ?? "")
+        .slice(0, 6)
+        .join("")
+        .toUpperCase(),
   };
 }
 

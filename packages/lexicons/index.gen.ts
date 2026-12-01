@@ -47,5 +47,161 @@ export const LEXICONS = {
       "words": 68,
       "bytes": 312
     }
+  },
+  "de": {
+    "all": {
+      "lang": "de",
+      "name": "all",
+      "file": "de-all-6e14d18c08703017.kwl",
+      "sha256": "6e14d18c087030179d12d8c8637a9a5137e5d2ac6c9080d3fb4f73418a19c669",
+      "words": 706907,
+      "bytes": 1298172
+    },
+    "blocked": {
+      "lang": "de",
+      "name": "blocked",
+      "file": "de-blocked-a203dceccf6d07af.kwl",
+      "sha256": "a203dceccf6d07afe81afebfaa0e32e3c3f3b838a2104a164faa12fbf6395962",
+      "words": 225,
+      "bytes": 1064
+    },
+    "common": {
+      "lang": "de",
+      "name": "common",
+      "file": "de-common-b3512725f98c5279.kwl",
+      "sha256": "b3512725f98c52790f19ef58935de3970c71a20e7738bae14a71eb6a6e6abdf6",
+      "words": 29655,
+      "bytes": 134272
+    }
+  },
+  "es": {
+    "all": {
+      "lang": "es",
+      "name": "all",
+      "file": "es-all-ef6d10de1ce0847b.kwl",
+      "sha256": "ef6d10de1ce0847b4e521a430db2906183e1216f327b4b61ab799fec9b738862",
+      "words": 619031,
+      "bytes": 433668
+    },
+    "blocked": {
+      "lang": "es",
+      "name": "blocked",
+      "file": "es-blocked-d4e77466e3ea0f7e.kwl",
+      "sha256": "d4e77466e3ea0f7ec1195bb1a939ebcb4e4e529b38d5c7ca5a61d0c6f035fb76",
+      "words": 478,
+      "bytes": 1520
+    },
+    "common": {
+      "lang": "es",
+      "name": "common",
+      "file": "es-common-e84fdb8086c01102.kwl",
+      "sha256": "e84fdb8086c011022dc59dae236c1be3cb2266ca183b6931ef6df83ef4f7da70",
+      "words": 30000,
+      "bytes": 116628
+    }
+  },
+  "fr": {
+    "all": {
+      "lang": "fr",
+      "name": "all",
+      "file": "fr-all-f4162f19c44c17c8.kwl",
+      "sha256": "f4162f19c44c17c83d999adf46ef1e7bcefbc767487e707403e2a70c782d0a51",
+      "words": 416832,
+      "bytes": 434820
+    },
+    "blocked": {
+      "lang": "fr",
+      "name": "blocked",
+      "file": "fr-blocked-6727097df338745c.kwl",
+      "sha256": "6727097df338745c7e52727e04377049e09d89c3da40a792bc99eda1ffc63f44",
+      "words": 390,
+      "bytes": 1108
+    },
+    "common": {
+      "lang": "fr",
+      "name": "common",
+      "file": "fr-common-561f5805ccb23c90.kwl",
+      "sha256": "561f5805ccb23c90a5a04f4d67ab393748e06578b81745b8b830a87a47608ce6",
+      "words": 30000,
+      "bytes": 117532
+    }
+  },
+  "pt": {
+    "all": {
+      "lang": "pt",
+      "name": "all",
+      "file": "pt-all-d3c4cb8208476726.kwl",
+      "sha256": "d3c4cb820847672630499b969de4008b646ad5e2ff4e66858822d9863a61780f",
+      "words": 2613365,
+      "bytes": 1645196
+    },
+    "blocked": {
+      "lang": "pt",
+      "name": "blocked",
+      "file": "pt-blocked-a7b4e4edbd338c0e.kwl",
+      "sha256": "a7b4e4edbd338c0ed624dd7d2685e57202d175b0fbcf753ae9ea7d80750187ac",
+      "words": 394,
+      "bytes": 1308
+    },
+    "common": {
+      "lang": "pt",
+      "name": "common",
+      "file": "pt-common-242a20805183cbc8.kwl",
+      "sha256": "242a20805183cbc8f8e7f3b2862c0e37ffd982ef9aebabc4f6f75c8ce87733ad",
+      "words": 30000,
+      "bytes": 114744
+    }
+  },
+  "ru": {
+    "all": {
+      "lang": "ru",
+      "name": "all",
+      "file": "ru-all-9f2147889ff4e0f9.kwl",
+      "sha256": "9f2147889ff4e0f9ab064e942579de30246fad71d582a8e6b30ebf29568b437f",
+      "words": 1350292,
+      "bytes": 756020
+    },
+    "blocked": {
+      "lang": "ru",
+      "name": "blocked",
+      "file": "ru-blocked-26d67c6909ae47a9.kwl",
+      "sha256": "26d67c6909ae47a9799e77d8aa441453c8b3facf4e4101da5b5767cd34915df8",
+      "words": 237,
+      "bytes": 940
+    },
+    "common": {
+      "lang": "ru",
+      "name": "common",
+      "file": "ru-common-0641ee328588b9f5.kwl",
+      "sha256": "0641ee328588b9f563e57007f2dbb33871aa551669957337cd51272006b42680",
+      "words": 30000,
+      "bytes": 121352
+    }
+  },
+  "ar": {
+    "all": {
+      "lang": "ar",
+      "name": "all",
+      "file": "ar-all-9211952f02fa43b8.kwl",
+      "sha256": "9211952f02fa43b8a8714da03c6da67a4ea74d95f6ff8fe4140c2644692acdd1",
+      "words": 2987720,
+      "bytes": 491168
+    },
+    "blocked": {
+      "lang": "ar",
+      "name": "blocked",
+      "file": "ar-blocked-9af3f73f7f86d2c9.kwl",
+      "sha256": "9af3f73f7f86d2c9b4695f62374c2ee3ff3a820a07e9d20d3e3c8dc7c3a5737b",
+      "words": 1431,
+      "bytes": 1032
+    },
+    "common": {
+      "lang": "ar",
+      "name": "common",
+      "file": "ar-common-d2b1cf4c89a30e6d.kwl",
+      "sha256": "d2b1cf4c89a30e6dc2fe326a8e30940e3bfc70ff6bba50b69975291d1c8fa846",
+      "words": 22811,
+      "bytes": 73156
+    }
   }
 } as const satisfies Record<string, Record<string, LexiconRef>>;

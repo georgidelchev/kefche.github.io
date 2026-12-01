@@ -7,7 +7,7 @@
 //
 // Words are looked up folded (words.ts foldWord); a letter outside the
 // language's alphabet is never in a list.
-import { ALPHABETS, charsOf, type WordLang } from "./words";
+import { ALPHABETS, charsOf, isWordLang, type WordLang } from "./words";
 
 /** A list file as packages/lexicons/index.gen.ts names it. */
 export interface LexiconRef {
@@ -55,7 +55,7 @@ export class Lexicon {
     if (bytes.byteLength < HEADER || magic !== MAGIC || view.getUint8(4) !== 1)
       throw new Error("lexicon: not a word list");
     const lang = String.fromCharCode(...bytes.subarray(6, 12).filter((b) => b !== 0));
-    if (!(lang === "en" || lang === "bg")) throw new Error(`lexicon: unknown language ${lang}`);
+    if (!isWordLang(lang)) throw new Error(`lexicon: unknown language ${lang}`);
     if (view.getUint8(5) !== charsOf(ALPHABETS[lang]).length)
       throw new Error("lexicon: alphabet differs");
     const count = (bytes.byteLength - HEADER) / 4;
