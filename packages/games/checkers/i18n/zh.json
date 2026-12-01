@@ -1,48 +1,48 @@
 {
   "name": "西洋跳棋",
   "tagline": "跳吃对手的棋子，让自己的棋子升王，清空棋盘。",
-  "description": "在浏览器中免费玩西洋跳棋：俄式 8 × 8 或国际 10 × 10，必须吃子，王棋可长距离飞行。对战机器人、同一设备双人或在线对战。",
+  "description": "在浏览器中免费玩西洋跳棋：俄式8 × 8或国际10 × 10，必须吃子，王棋可长距离飞行。对战机器人、同一设备双人或在线对战。",
   "about": [
-    "Checkers is one of the oldest board games in the world: two players, a chequered board, and pieces that move diagonally on the dark squares. Each side tries to capture all of the other's pieces, or to leave them with no move at all. The rules fit on a page, but the game rewards planning many moves ahead.",
-    "You can play two of the best-known variants. Russian checkers is played on an 8 × 8 board with 12 pieces each, and suits a phone screen well. International checkers uses a 10 × 10 board with 20 pieces each, and adds one strict rule: when you capture, you must take the most pieces possible. In both, men capture backwards as well as forwards, kings fly along whole diagonals, and capturing is never optional.",
-    "A man that reaches the far side of the board is crowned and becomes a king. In Russian checkers this can even happen in the middle of a capture, and the new king carries on capturing straight away. Here you can play against a bot on three levels, with a friend on one device, or online, with an optional timer or a chess-style clock."
+    "西洋跳棋是世界上最古老的棋盘游戏之一：两名玩家，一张格子棋盘，棋子在深色格子上斜着走。双方都想吃掉对方所有的棋子，或者让对方无棋可走。规则一页纸就能写完，但这个游戏奖励能看得很远的人。",
+    "你可以玩两种最知名的规则。俄式跳棋在8×8棋盘上，每方12枚棋子，很适合手机屏幕。国际跳棋用10×10棋盘，每方20枚棋子，还多一条严格规则：吃子时必须吃掉尽可能多的棋子。两种规则中，普通棋子都能向前和向后吃子，王可以沿整条斜线飞行，而且吃子是强制的。",
+    "走到棋盘对面底线的普通棋子会升为王。在俄式跳棋中，这甚至可以发生在连吃的中途，新的王会立刻继续吃下去。这里你可以和三个难度的机器人、在同一设备上和朋友，或在线对战，还可以选择每步限时或像国际象棋那样的棋钟。"
   ],
   "howToPlay": [
-    "Choose the variant, then Play vs bots or Play on this device. Light pieces move first.",
-    "Men move one square diagonally forward onto an empty dark square.",
-    "To capture, jump diagonally over an opponent's piece onto the empty square behind it. If you can jump again from there, you must, so one move can take several pieces. Captures are mandatory, and in International checkers you must choose the capture that takes the most.",
-    "A man that ends its move on the far row becomes a king. Kings move and capture any distance along a diagonal.",
-    "You win when your opponent has no pieces left or can't move. The game is drawn if the same position appears three times, or after 25 moves each with only kings moving and nothing captured."
+    "选择规则，然后选“与机器人对战”或“在此设备上对战”。浅色棋子先走。",
+    "普通棋子斜向前走一格，走到空的深色格子上。",
+    "吃子时，沿斜线跳过对手的棋子，落到它后面的空格上。如果从那里还能再跳，就必须继续跳，所以一步可以吃掉好几枚。吃子是强制的，在国际跳棋中必须选择吃得最多的走法。",
+    "在对面底线结束一步的普通棋子会升为王。王可以沿斜线移动和吃子任意距离。",
+    "对手没有棋子或无棋可走时，你就赢了。同一局面出现三次，或者双方都只走王、无吃子地各走25步，就是和棋。"
   ],
   "controls": [
-    "Phones and tablets: tap a piece, then tap where it should go. Pieces that can move are outlined.",
-    "For a capture of several pieces, tap each landing square in turn; the move plays as soon as it's complete.",
-    "Keyboard: move around the dark squares with the arrow keys, and press Enter or Space to pick a piece and its destination.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "手机和平板：点击一枚棋子，再点击它要去的地方。可以走的棋子会有轮廓提示。",
+    "连吃好几枚时，依次点击每个落点；走法完整后就会自动走出。",
+    "键盘：用方向键在深色格子间移动，按回车或空格选择棋子和目标。",
+    "与机器人对战时，“撤销”会收回你的上一步和机器人的回应。"
   ],
   "tips": [
-    "Keep your back row covered for as long as you can: it stops your opponent's men from being crowned.",
-    "Control the centre. Pieces there have more moves and support each other.",
-    "Because captures are mandatory, you can force your opponent to jump into a position where you take back more.",
-    "Move in groups. A lone man on the side of the board is easy to trap.",
-    "A king is worth about three men in these variants, so a race to be crowned is often worth a sacrifice."
+    "尽量长时间守住自己的底线：这样对方的棋子就无法升王。",
+    "控制中心。中间的棋子走法更多，还能互相支援。",
+    "因为吃子是强制的，你可以逼对手跳进一个让你吃回更多的位置。",
+    "成群推进。棋盘边上落单的棋子很容易被困住。",
+    "在这些规则中，一个王大约抵三枚普通棋子，所以抢先升王往往值得牺牲一子。"
   ],
   "faq": [
     {
-      "question": "Is Checkers free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "西洋跳棋免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Which variant should I choose?",
-      "answer": "Russian checkers on 8 × 8 is quicker and fits a small screen. International checkers on 10 × 10 is longer and more strategic, and you must always take the most pieces you can."
+      "question": "应该选哪种规则？",
+      "answer": "8×8的俄式跳棋节奏更快，适合小屏幕。10×10的国际跳棋时间更长、更讲策略，而且必须总是吃掉尽可能多的棋子。"
     },
     {
-      "question": "Do I have to capture?",
-      "answer": "Yes. If a capture is possible, you must make one, and keep jumping while you can. The game only lets you pick pieces that can capture."
+      "question": "必须吃子吗？",
+      "answer": "是的。能吃子时就必须吃，而且只要还能跳就要继续跳。游戏只会让你选择能吃子的棋子。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy often plays carelessly. Medium looks a few moves ahead and counts pieces. Hard looks as far ahead as its time allows and also weighs kings, the centre and the back row."
+      "question": "机器人有多强？",
+      "answer": "简单难度常常走得很随意。中等会往前看几步并计算子数。困难在时间允许内看得尽可能远，还会考虑王、中心和底线。"
     }
   ],
   "ui": {
@@ -53,26 +53,26 @@
     "selected": "已选中",
     "target": "移到这里",
     "canMove": "可以移动",
-    "moved": "{name} 从 {from} 走到 {to}。",
-    "captured": "{name} 从 {from} 走到 {to}，吃掉 {count} 子。",
+    "moved": "{name}从{from}走到{to}。",
+    "captured": "{name}从{from}走到{to}，吃掉{count}子。",
     "mustCapture": "必须吃子。",
-    "undo": "悔棋",
+    "undo": "撤销",
     "variant": "规则",
-    "russian": "俄式 8 × 8",
-    "international": "国际 10 × 10"
+    "russian": "俄式8 × 8",
+    "international": "国际10 × 10"
   },
   "achievements": {
     "winner": {
       "name": "胜利者",
-      "description": "赢得 {count, number} 局"
+      "description": "赢得{count, number}局"
     },
     "streak": {
       "name": "连胜",
-      "description": "连续赢得 {count, number} 局"
+      "description": "连续赢得{count, number}局"
     },
     "rated": {
       "name": "积分玩家",
-      "description": "在 10 局积分赛后积分达到 {count, number}"
+      "description": "在10局积分赛后积分达到{count, number}"
     }
   },
   "leaderboards": {}

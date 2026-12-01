@@ -1,47 +1,47 @@
 {
   "name": "平分还是独吞",
   "tagline": "平分奖池，还是全部拿走？先商量，再秘密选择。只为积分。",
-  "description": "在浏览器中免费玩平分还是独吞：2 到 10 人两两配对，商量后秘密选择平分或独吞，只为积分。可对战机器人、同设备多人或在线。",
+  "description": "在浏览器中免费玩平分还是独吞：2到10人两两配对，商量后秘密选择平分或独吞，只为积分。可对战机器人、同设备多人或在线。",
   "about": [
-    "Split or Steal is a party game of trust for 2 to 10 players, for points only. Each round the players are paired, and each pair has a pot: 10 points in the first round, 20 in the second, and so on.",
-    "Talk it over with your partner, then both choose at once, in secret. If you both split, you share the pot. If one of you steals, the stealer takes it all and the other gets nothing. If you both steal, nobody gets anything.",
-    "Pairs change every round, so everyone remembers what you did. After 3 or 5 rounds, the most points win. Online, you talk in the room's chat, and every choice is held on our server until your partner has chosen too."
+    "平分还是独吞是一款2到10人的信任派对游戏，只为积分。每一轮玩家两两配对，每对都有一个奖池：第一轮10分，第二轮20分，依此类推。",
+    "和你的搭档商量好，然后两人同时秘密选择。如果两人都选平分，你们平分奖池。如果有一人独吞，独吞者全拿，另一人什么也得不到。如果两人都独吞，谁也拿不到。",
+    "每轮搭档都会换，所以大家都会记得你做过什么。3轮或5轮之后，积分最多者获胜。在线时你们在房间聊天里商量，每个人的选择都会保存在我们的服务器上，直到你的搭档也选好。"
   ],
   "howToPlay": [
-    "Choose 3 or 5 rounds, then Play vs bots, Play on this device, or create a room.",
-    "See who your partner is this round, and how big the pot is.",
-    "Talk it over: in the room's chat online, or aloud on one device. Promise whatever you like.",
-    "Tap Split or Steal. Your choice stays hidden until your partner has chosen.",
-    "Both split: half each. One steals: the stealer takes it all. Both steal: nothing for anyone.",
-    "With an odd number of players, one sits out each round. The most points after the last round win."
+    "选择3轮或5轮，然后选“与机器人对战”“在此设备上对战”，或创建房间。",
+    "看看这一轮你的搭档是谁，奖池有多大。",
+    "商量一下：在线就用房间聊天，在同一设备上就大声说。随便承诺什么都行。",
+    "点击“平分”或“独吞”。在你的搭档选好之前，你的选择是隐藏的。",
+    "都平分：一人一半。一人独吞：独吞者全拿。都独吞：谁也拿不到。",
+    "人数为奇数时，每轮有一人轮空。最后一轮之后积分最多者获胜。"
   ],
   "controls": [
-    "Phones and tablets: tap Split or Steal.",
-    "Mouse: click Split or Steal.",
-    "Keyboard: Tab to a choice; Enter or Space chooses it."
+    "手机和平板：点击“平分”或“独吞”。",
+    "鼠标：单击“平分”或“独吞”。",
+    "键盘：用Tab移到一个选项；回车或空格选择。"
   ],
   "tips": [
-    "A reputation for splitting gets others to split with you, until the last round.",
-    "The pot grows each round: the last one is where temptation is strongest.",
-    "Watch the history: it shows who keeps their word.",
-    "Bots don't talk, but they remember who stole."
+    "有“爱平分”的名声，别人也会和你平分，直到最后一轮。",
+    "奖池每轮都在变大：最后一轮的诱惑最强。",
+    "看看历史记录：它会告诉你谁说话算话。",
+    "机器人不说话，但它们记得谁独吞过。"
   ],
   "faq": [
     {
-      "question": "Is anything real at stake?",
-      "answer": "No. It's for points only; kefche has no stakes, money or prizes."
+      "question": "有真实的东西作赌注吗？",
+      "answer": "没有。只为积分；kefche没有赌注、金钱或奖品。"
     },
     {
-      "question": "Can my partner see my choice first?",
-      "answer": "No. Online, each choice is held on our server until both of you have chosen, then both are shown at once."
+      "question": "搭档能先看到我的选择吗？",
+      "answer": "不能。在线时，每个选择都保存在我们的服务器上，直到你们两人都选好，然后同时亮出。"
     },
     {
-      "question": "How do we talk?",
-      "answer": "Online, in the room's chat; on one device, out loud. The time for each choice leaves room for it."
+      "question": "我们怎么商量？",
+      "answer": "在线就用房间聊天；在同一设备上就大声说。每次选择的时间都留出了商量的余地。"
     },
     {
-      "question": "What if we both steal?",
-      "answer": "Nobody gets the pot. That's the risk of trying to take it all."
+      "question": "如果我们两个都独吞呢？",
+      "answer": "谁也拿不到奖池。这就是想全拿的风险。"
     }
   ],
   "ui": {
@@ -62,18 +62,18 @@
     "yourChoice": "你的选择",
     "waitingFor": "等待：{name}",
     "scores": "积分",
-    "roundN": "第 {n} 轮，共 {total} 轮",
+    "roundN": "第{n}轮，共{total}轮",
     "rounds": "各轮",
     "roundsOption": "轮数"
   },
   "achievements": {
     "winner": {
       "name": "赢家",
-      "description": "赢得 {count, plural, other {# 局}}"
+      "description": "赢得{count, plural, other {# 局}}"
     },
     "veteran": {
       "name": "老手",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

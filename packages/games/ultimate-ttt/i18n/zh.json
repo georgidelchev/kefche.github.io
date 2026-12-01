@@ -3,60 +3,60 @@
   "tagline": "井字棋中的井字棋：你的每一步都决定对手下在哪里。",
   "description": "在浏览器中免费玩终极井字棋：九个小棋盘，一局大游戏，也可玩经典井字棋。对战机器人、双人或在线对战。",
   "about": [
-    "Ultimate Tic-Tac-Toe takes the game everyone knows and makes it a real strategy game. The board is nine small tic-tac-toe boards arranged in a big 3 × 3 grid. Win a small board by getting three in a row on it, and win the game by winning three small boards in a row.",
-    "The twist is where you're allowed to play. The cell you choose inside a small board sends your opponent to the small board in the same position on the big grid. Play in the top-right cell, and your opponent must play in the top-right board. So every move is two decisions: what it does on its own board, and where it sends the other player. If you're sent to a board that's already won or full, you may play in any open board.",
-    "If you just want a quick game, classic tic-tac-toe is here too, on a single 3 × 3 board. Play against a bot on three levels, with a friend on one device, or online."
+    "终极井字棋把人人都会的游戏变成了真正的策略游戏。棋盘由九个小井字棋盘组成，排成一个大的3×3。在小棋盘上连成三个就赢下它，在大棋盘上连赢三个小棋盘就赢下整局。",
+    "妙处在于你能下在哪里。你在小棋盘里选的格子，会把对手送到大棋盘上相同位置的那个小棋盘。你下在右上角的格子，对手就必须下在右上角的棋盘。所以每一步都是两个决定：它在自己的棋盘上起什么作用，以及把对手送到哪里。如果你被送到一个已经分出胜负或下满的棋盘，你可以下在任何开放的棋盘上。",
+    "只想快快玩一局的话，这里也有经典井字棋，在单个3×3棋盘上。可以和三个难度的机器人、在同一设备上和朋友，或在线对战。"
   ],
   "howToPlay": [
-    "Choose Ultimate or Classic, then Play vs bots or Play on this device. The first player starts and may play anywhere.",
-    "Place your mark in an empty cell of the highlighted board or boards.",
-    "Where you play inside a small board decides which small board your opponent plays in next.",
-    "Three in a row on a small board wins it. A board that fills up with no line counts for nobody. If you're sent to a won or full board, play in any open one.",
-    "Win three small boards in a row, across, down or diagonally, to win the game. If no line of boards is possible, it's a draw. In Classic, three in a row on the one board wins."
+    "选择终极或经典，然后选“与机器人对战”或“在此设备上对战”。先手开始，第一步可以下在任何地方。",
+    "在高亮的棋盘中选一个空格落下你的标记。",
+    "你在小棋盘中下的位置，决定对手下一步要下在哪个小棋盘。",
+    "在小棋盘上连成三个就赢下它。下满却没人连成线的棋盘不归任何人。如果被送到已分胜负或已下满的棋盘，就下在任何开放的棋盘上。",
+    "横、竖或斜连赢三个小棋盘，就赢下整局。如果已不可能连成一排棋盘，就是和棋。经典模式中，在唯一的棋盘上连成三个即获胜。"
   ],
   "controls": [
-    "Phones and tablets: tap a cell in a highlighted board.",
-    "Mouse: click a cell in a highlighted board.",
-    "Keyboard: move across the whole grid with the arrow keys and press Enter or Space to play.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "手机和平板：点击高亮棋盘中的一个格子。",
+    "鼠标：单击高亮棋盘中的一个格子。",
+    "键盘：用方向键在整个大棋盘上移动，按回车或空格落子。",
+    "与机器人对战时，“撤销”会收回你的上一步和机器人的回应。"
   ],
   "tips": [
-    "Before you play a cell, look at the board it sends your opponent to. A good move on one board can hand them an easy win on another.",
-    "Sending your opponent to a board that's already won lets them play anywhere, which is usually a gift.",
-    "The centre board matters most, as it's part of four lines of boards.",
-    "Sometimes it's worth giving up a small board to keep your opponent away from the one you need.",
-    "In Classic, the first player can't be beaten by perfect play, but never wins against it either: take the centre or a corner."
+    "下一个格子之前，先看它会把对手送到哪个棋盘。一个棋盘上的好棋，可能在另一个棋盘上白送对手一场胜利。",
+    "把对手送到已分胜负的棋盘，等于让他想下哪里就下哪里，通常是送礼。",
+    "中间的棋盘最重要，因为它参与四条棋盘连线。",
+    "有时值得放弃一个小棋盘，好让对手远离你需要的那个。",
+    "经典模式中，双方都下出完美棋时先手不会输，但也赢不了：占中间或一个角。"
   ],
   "faq": [
     {
-      "question": "Is Ultimate Tic-Tac-Toe free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "终极井字棋免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Where can I play?",
-      "answer": "In the board the highlighting shows: the one matching the cell your opponent last played. If that board is won or full, any open board is highlighted."
+      "question": "我能下在哪里？",
+      "answer": "高亮显示的棋盘：就是和对手上一步所下格子相对应的那个。如果那个棋盘已分胜负或已下满，所有开放的棋盘都会高亮。"
     },
     {
-      "question": "What happens to a full board with no winner?",
-      "answer": "It counts for nobody. If no line of three won boards is still possible, the game is a draw."
+      "question": "下满却没人赢的棋盘怎么算？",
+      "answer": "它不归任何人。如果已经不可能连成三个已赢的棋盘，整局就是和棋。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "In Ultimate they play out many random games to choose a move; easy also plays at random now and then. In Classic, hard never loses."
+      "question": "机器人有多强？",
+      "answer": "终极模式中，它们靠下大量随机对局来选择一步；简单难度还会偶尔随机走。经典模式中，困难机器人从不会输。"
     }
   ],
   "ui": {
     "boardLabel": "井字棋棋盘",
-    "cellClassic": "第 {cell} 格",
-    "cellUltimate": "第 {board} 盘第 {cell} 格",
+    "cellClassic": "第{cell}格",
+    "cellUltimate": "第{board}盘第{cell}格",
     "cellEmpty": "{cell}，空",
     "cellMark": "{cell}，{name}",
     "canPlay": "可以下在这里",
-    "played": "{name} 下在{cell}。",
-    "wonBoard": "{name} 赢下第 {board} 盘。",
-    "nextBoard": "下一步在第 {board} 盘。",
+    "played": "{name}下在{cell}。",
+    "wonBoard": "{name}赢下第{board}盘。",
+    "nextBoard": "下一步在第{board}盘。",
     "anyBoard": "下一步可在任意开放的盘。",
-    "undo": "悔棋",
+    "undo": "撤销",
     "mode": "模式",
     "modeUltimate": "终极",
     "modeClassic": "经典"
@@ -64,11 +64,11 @@
   "achievements": {
     "winner": {
       "name": "胜利者",
-      "description": "赢得 {count, number} 局"
+      "description": "赢得{count, number}局"
     },
     "streak": {
       "name": "连胜",
-      "description": "连续赢得 {count, number} 局"
+      "description": "连续赢得{count, number}局"
     }
   },
   "leaderboards": {}

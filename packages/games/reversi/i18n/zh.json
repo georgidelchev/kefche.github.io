@@ -3,46 +3,46 @@
   "tagline": "把对手的棋子夹在你的棋子之间，翻成你的颜色。",
   "description": "在浏览器中免费玩黑白棋：翻转对手的棋子，占据角落，以更多棋子获胜。可与机器人或朋友在同一设备上对战。",
   "about": [
-    "Reversi is a strategy game for two players on an 8 × 8 board. Each player has discs of one colour, and the game starts with two discs each in the centre. On your turn you place a disc so that one or more straight lines of your opponent's discs sit between it and another of your discs. Every disc in those lines flips over to your side.",
-    "The board changes hands quickly, which is what makes the game interesting. A move that flips many discs can still be a bad one, because it hands your opponent new places to play. Experienced players care more about which squares they hold than how many: the corners can never be flipped back, while the squares right next to an empty corner often give it away.",
-    "If you have no legal move, you pass, and the game tells you so. When neither player can move, usually with a full board, the game ends and whoever has more discs wins. Here you can play against a bot on three levels, or with a friend on one device, with move hints you can turn on and off and an optional timer or chess-style clock."
+    "黑白棋是在8×8棋盘上进行的两人策略游戏。每位玩家使用一种颜色的棋子，开局时中央各有两枚。轮到你时，落一枚棋子，让对手的一排或多排棋子被夹在它和你的另一枚棋子之间。这些排里的每一枚棋子都会翻成你的颜色。",
+    "棋盘易手极快，这正是它的趣味所在。翻转很多棋子的一手也可能是坏棋，因为它给了对手新的落子位置。有经验的棋手更在意占住哪些格子，而不是占了多少：角永远不会被翻回去，而空角旁边的格子常常会把角送给对手。",
+    "如果你没有合法的落子位置，就只能跳过，游戏会告诉你。双方都无法落子时（通常是棋盘下满时），游戏结束，棋子多的一方获胜。这里你可以和三个难度的机器人对战，或在同一设备上和朋友下，可以开关落子提示，还可以选择每步限时或像国际象棋那样的棋钟。"
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device. The first player moves first.",
-    "Place a disc on an empty square so that it traps at least one straight line of the other player's discs between it and one of yours: across, up and down, or diagonally.",
-    "All the trapped discs flip to your side. One move can flip several lines at once.",
-    "If you can't make a legal move, your turn passes automatically.",
-    "When neither player can move, the game ends. The player with more discs wins; equal counts are a draw."
+    "选“与机器人对战”或“在此设备上对战”。先手先走。",
+    "在一个空格上落子，使对方至少一排棋子被夹在它和你的一枚棋子之间：横向、纵向或斜向都行。",
+    "被夹住的棋子全部翻成你的颜色。一步可以同时翻转好几排。",
+    "如果你无法合法落子，回合会自动跳过。",
+    "双方都无法落子时游戏结束。棋子多者获胜；数量相同为和棋。"
   ],
   "controls": [
-    "Phones and tablets: tap a square. With hints on, dots mark every square where you can play.",
-    "Mouse: click a square.",
-    "Keyboard: move around the board with the arrow keys and press Enter or Space to play.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "手机和平板：点击一个格子。开启提示时，所有能落子的格子都会有圆点标记。",
+    "鼠标：单击一个格子。",
+    "键盘：用方向键在棋盘上移动，按回车或空格落子。",
+    "与机器人对战时，“撤销”会收回你的上一步和机器人的回应。"
   ],
   "tips": [
-    "Take the corners. A disc in a corner can never be flipped.",
-    "Stay away from the squares next to an empty corner, especially the diagonal one. They often give your opponent the corner.",
-    "Don't chase big flips early. Fewer discs and more choices of where to play is usually better in the opening and middle game.",
-    "Try to leave your opponent with few moves. A player with only bad moves left has to make one.",
-    "Edges are strong once you control them, but a lone disc on an edge can be trapped."
+    "抢角。角上的棋子永远不会被翻。",
+    "远离空角旁边的格子，尤其是斜对角的那一格。它们常常会把角送给对手。",
+    "开局别贪多翻。开局和中盘时，棋子少一些、可下的位置多一些通常更好。",
+    "尽量让对手无处可下。只剩坏棋的人只能挑一步坏棋走。",
+    "边一旦控制住就很强，但边上落单的棋子可能被夹住。"
   ],
   "faq": [
     {
-      "question": "Is Reversi free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "黑白棋免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "What happens if I can't move?",
-      "answer": "Your turn passes automatically and the game says so. If neither player can move, the game ends."
+      "question": "我无法落子时会怎样？",
+      "answer": "你的回合会自动跳过，游戏会提示。如果双方都无法落子，游戏结束。"
     },
     {
-      "question": "Is Reversi the same as Othello?",
-      "answer": "They're the same kind of game. Reversi is the traditional name; this version starts with the usual four discs in the centre."
+      "question": "黑白棋和奥赛罗一样吗？",
+      "answer": "它们是同一类游戏。黑白棋是传统的名字；这个版本从常见的中央四子开局。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy grabs corners and big flips but often plays carelessly. Medium values the right squares. Hard also counts how many moves each side has, and near the end it works out the game exactly."
+      "question": "机器人有多强？",
+      "answer": "简单难度会抢角和大量翻子，但常常下得随意。中等重视关键格子。困难还会计算双方的可下位置数量，并在终盘精确算到底。"
     }
   ],
   "ui": {
@@ -50,19 +50,19 @@
     "cellEmpty": "{cell}，空",
     "cellMove": "{cell}，空，可以落子",
     "cellDisc": "{cell}，{name}",
-    "played": "{name} 落子 {cell}，翻转 {count} 枚。",
-    "passed": "{name} 无棋可下，跳过。",
+    "played": "{name}落子{cell}，翻转{count}枚。",
+    "passed": "{name}无棋可下，跳过。",
     "hints": "显示可走位置",
     "undo": "撤销"
   },
   "achievements": {
     "winner": {
       "name": "胜利者",
-      "description": "赢得 {count, number} 局"
+      "description": "赢得{count, number}局"
     },
     "streak": {
       "name": "连胜",
-      "description": "连续赢得 {count, number} 局"
+      "description": "连续赢得{count, number}局"
     }
   },
   "leaderboards": {}

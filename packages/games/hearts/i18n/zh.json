@@ -1,68 +1,68 @@
 {
   "name": "红心大战",
-  "tagline": "躲开红心和黑桃 Q，或者全收“射月”。",
-  "description": "在浏览器中免费玩红心大战：传三张牌，躲开红心和黑桃 Q，或者全收射月。可对战机器人、同设备多人或在线。",
+  "tagline": "躲开红心和黑桃Q，或者全收“射月”。",
+  "description": "在浏览器中免费玩红心大战：传三张牌，躲开红心和黑桃Q，或者全收射月。可对战机器人、同设备多人或在线。",
   "about": [
-    "Hearts is a classic card game for four players in which you want to take as few points as possible. Each player gets 13 cards. Before each hand, everyone passes three cards: to the left, then to the right, then across the table, and every fourth hand nobody passes.",
-    "The player holding the two of clubs leads the first trick. Everyone must follow suit if they can; otherwise they may play any card. The highest card of the suit led wins the trick and leads the next. Every heart you take is worth one point and the queen of spades is worth thirteen. Hearts can't be led until someone has played one, and nobody may throw points on the very first trick.",
-    "If you take every heart and the queen of spades, you shoot the moon: you score nothing and everyone else gets 26. The game ends when someone reaches 100 points (or 50 for a quicker game), and the lowest score wins. Play against bots on three levels, with friends on one device, or online, where the cards are dealt on our server so nobody can see anyone else's hand."
+    "红心大战是一款四人经典纸牌游戏，目标是拿尽可能少的分。每人发13张牌。每一局开始前，每个人都要传出三张牌：先传左边，再传右边，然后传给对面，每第四局不传牌。",
+    "拿着梅花2的玩家领出第一墩。能跟同花色就必须跟；跟不了就可以出任何牌。领出花色中最大的牌赢下这一墩，并领出下一墩。你拿到的每张红心算一分，黑桃Q算十三分。在有人出过红心之前不能领出红心，而第一墩谁都不能垫分牌。",
+    "如果你拿下所有红心和黑桃Q，就是“射月”：你得零分，其他每人得26分。有人达到100分（快速局为50分）时游戏结束，分数最低者获胜。可以和三个难度的机器人、在同一设备上和朋友，或在线玩，在线时牌由我们的服务器发出，谁也看不到别人的手牌。"
   ],
   "howToPlay": [
-    "Choose a game to 100 or 50, then Play vs bots or Play on this device.",
-    "Choose three cards to pass, then tap Pass. The direction changes every hand: left, right, across, then no pass.",
-    "The two of clubs leads the first trick. Follow suit if you can; if you can't, play any card.",
-    "The highest card of the suit led takes the trick. Each heart is 1 point and the queen of spades is 13.",
-    "Hearts can't be led until one has been played, and no points may be played on the first trick if you have another choice.",
-    "Take all 26 points to shoot the moon: everyone else scores 26 instead. When someone reaches the target, the lowest score wins."
+    "选择打到100分或50分，然后选“与机器人对战”或“在此设备上对战”。",
+    "选三张要传的牌，然后点“传牌”。方向每局都变：左、右、对面，然后不传。",
+    "梅花2领出第一墩。能跟同花色就跟；跟不了就出任何牌。",
+    "领出花色中最大的牌赢下这一墩。每张红心1分，黑桃Q 13分。",
+    "在有人出过红心之前不能领出红心；如果还有别的选择，第一墩不能出分牌。",
+    "拿下全部26分即为射月：其他每人得26分。有人达到目标分数时，分数最低者获胜。"
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. When passing, tap three cards, then Pass.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter. Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "手机和平板：点一张牌把它拿起，再点一次打出，或向上拖动。传牌时点三张牌，再点“传牌”。",
+    "鼠标：单击一张牌把它打出。",
+    "键盘：用方向键在手牌中移动，按回车。Tab可以移到按钮。",
+    "在同一设备上，回合之间屏幕会遮住你的手牌：把设备交出去，下一位玩家点击即可查看自己的牌。"
   ],
   "tips": [
-    "Pass the queen of spades, or the ace and king of spades that might be forced to take her.",
-    "Empty a short suit when passing: being void lets you throw away hearts and the queen later.",
-    "Play your highest card under the one winning the trick to get rid of it safely.",
-    "Watch for a player taking every heart: one point given to someone else stops a moon."
+    "把黑桃Q传出去，或者传出可能被迫吃进它的黑桃A和K。",
+    "传牌时清空一门短花色：缺门之后，你就能把红心和黑桃Q垫出去。",
+    "出比当前赢牌小的最大一张牌，安全地把它甩掉。",
+    "留意正在收下所有红心的玩家：送给别人一分就能阻止射月。"
   ],
   "faq": [
     {
-      "question": "Is Hearts free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "红心大战免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "What is shooting the moon?",
-      "answer": "Taking every heart and the queen of spades in one hand. Instead of 26 points for you, everyone else gets 26."
+      "question": "什么是射月？",
+      "answer": "在一局中拿下所有红心和黑桃Q。你不得26分，而是其他每人得26分。"
     },
     {
-      "question": "Why can't I lead a heart?",
-      "answer": "Hearts can't be led until a heart has been played on an earlier trick, unless you hold nothing but hearts."
+      "question": "为什么我不能领出红心？",
+      "answer": "在之前的某一墩出过红心之前，不能领出红心，除非你手里只剩红心。"
     },
     {
-      "question": "Who wins?",
-      "answer": "When anyone reaches the target score (100, or 50), the game ends and the player with the lowest score wins."
+      "question": "谁赢？",
+      "answer": "任何人达到目标分数（100或50）时游戏结束，分数最低的玩家获胜。"
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand, and the cards passed to you only to you."
+      "question": "在线时其他玩家能看到我的牌吗？",
+      "answer": "不能。在线时牌由我们的服务器发出，每位玩家只会收到自己的手牌，传给你的牌也只发给你。"
     }
   ],
   "ui": {
     "players": "玩家",
     "trick": "一墩",
     "yourHand": "你的手牌",
-    "points": "{total} 分（+{hand}）",
+    "points": "{total}分（+{hand}）",
     "took": "赢得这一墩：{name}。",
     "playedBy": "{name}：{card}",
     "broken": "红心已破",
-    "to": "打到 {target} 分",
+    "to": "打到{target}分",
     "received": "你收到：{cards}",
     "lastHand": "上一局：{points}",
-    "passLeft": "传三张牌给左边的 {name}",
-    "passRight": "传三张牌给右边的 {name}",
-    "passAcross": "传三张牌给对面的 {name}",
+    "passLeft": "传三张牌给左边的{name}",
+    "passRight": "传三张牌给右边的{name}",
+    "passAcross": "传三张牌给对面的{name}",
     "passNone": "本局不传牌",
     "passThree": "传牌（{count}/3）",
     "waiting": "等待其他人传牌",
@@ -73,11 +73,11 @@
   "achievements": {
     "winner": {
       "name": "赢家",
-      "description": "赢得 {count, plural, other {# 局}}"
+      "description": "赢得{count, plural, other {# 局}}"
     },
     "veteran": {
       "name": "老手",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

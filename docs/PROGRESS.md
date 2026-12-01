@@ -4356,6 +4356,11 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
   - **Typography:** 529 strings were set the way the glossary asks: full-width ：？！（） instead of half-width, and no space between Japanese and a number, placeholder or Latin word («{name} の» became «{name}の», «1 時間» «1時間»). Ranges use 〜 throughout.
   - **One term each:** Undo is «元に戻す» (it was 元に戻す, 取り消す, 取り消し, 戻す and 待った), Try again «再試行», Play again «もう一度遊ぶ», Easy «やさしい» (two boards said かんたん), «レーティング戦» (chess and the staff pages said レート戦), and the arenas' control-layout Reset is «リセット» so it no longer reads like Undo. Durak's Transfer said «転送» (as for an email) and is «回す» now.
   - **The glossary** now covers register, typography, names and terms. The allowlist keeps its seven entries (OK, WPM, XP, ms and darts' D/T/M).
+- [x] **Step 11, Chinese (Simplified):**
+  - **The game pages:** the long sections of 99 games in Mainland Simplified Chinese (你, about 82,000 characters), with each board's labels quoted exactly in “…”; Draw & Guess and Word Builder already had theirs and were kept. Chinese has no text left in English, and so no locale does now: `i18n:check` reports none in any of the eleven. The names were already generic Chinese names, free of trademarks (推箱子, 数字华容道, 贪吃蛇, 数织), and the interface already used 你 throughout.
+  - **Typography:** 1,020 strings dropped the space between Chinese and a number, placeholder or Latin word, as the glossary asks («{name} 的» became «{name}的», «1 小时» «1小时»), and half-width punctuation inside Chinese became full width.
+  - **One term each:** Undo is «撤销» (eleven boards said 悔棋, which stays only in chess's «请求悔棋», the idiom for asking to take back a move), «账号» (28 places said 账户), and «新的最佳用时！» for a new best time (two wordings). The prose names the Bulgarian keyboard's layout as the board does (语音式).
+  - **The glossary** now covers typography and terms. The allowlist keeps its three entries (darts' D/T/M).
 
 ## Known issues
 

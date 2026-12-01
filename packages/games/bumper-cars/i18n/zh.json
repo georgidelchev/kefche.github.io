@@ -1,64 +1,64 @@
 {
   "name": "碰碰车",
   "tagline": "把其他车撞下不断缩小的平台，自己留在上面。",
-  "description": "在浏览器里免费玩碰碰车：2 到 8 辆车在不断缩小的圆形平台上；加速，把别人撞下边缘，坚持到最后。",
+  "description": "在浏览器里免费玩碰碰车：2到8辆车在不断缩小的圆形平台上；加速，把别人撞下边缘，坚持到最后。",
   "about": [
-    "Bumper Cars is a round platform and up to eight cars. Drive into the others to shove them towards the edge; a car whose middle goes over the edge drops off and is out. Cars really bounce off each other, so a hit from the side or behind sends a car flying, and a head-on bump stops you both.",
-    "A boost gives your car a sudden push the way you're steering: the hardest shove there is, but it takes a few seconds to come back. After thirty seconds the platform starts to shrink, slowly, until there's barely room for two.",
-    "Two to eight play, each for themselves, against bots, two on one device, or online. The last car on wins; if more than one is still on after two and a half minutes, they share first place."
+    "碰碰车是一个圆形平台加上最多八辆车。撞向别人，把他们推向边缘；车身中心越过边缘的车会掉下去出局。车子真的会互相弹开，所以从侧面或后面撞过去能把对方撞飞，正面相撞则会让两辆车都停下。",
+    "加速会让你的车朝着你转向的方向猛冲一下：这是最强的一撞，但需要几秒才能恢复。三十秒后平台开始慢慢缩小，直到勉强只够两辆车站住。",
+    "二到八人各自为战，可以和机器人、在同一设备上两人，或在线玩。最后留在平台上的车获胜；如果两分半后还剩不止一辆，它们并列第一。"
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to drive; the arrows or WASD drive too.",
-    "Bump the other cars towards the edge: a car over the edge is out.",
-    "A quick tap, a second finger, Space or Enter boosts: a hard push the way you're heading. It comes back after a couple of seconds.",
-    "After thirty seconds the platform shrinks.",
-    "Be the last car on."
+    "把手指（或鼠标）按在想开去的地方；方向键或WASD也能开。",
+    "把别的车撞向边缘：越过边缘的车出局。",
+    "快速点击、第二根手指、空格或回车加速：朝前进方向猛冲一下。几秒后就会恢复。",
+    "三十秒后平台开始缩小。",
+    "做最后一辆留在台上的车。"
   ],
   "controls": [
-    "Phones and tablets: hold where you want to drive; tap to boost (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to drive, click to boost.",
-    "Keyboard: the arrows or WASD to drive, Space or Enter to boost. Two on one device: WASD and Space for one car, the arrows and Enter for the other."
+    "手机和平板：按住想开去的地方；点击加速（或用第二根手指）。同一设备两人：各自使用屏幕靠自己的一半。",
+    "鼠标：在想开去的地方按住按钮，单击加速。",
+    "键盘：方向键或WASD驾驶，空格或回车加速。同一设备两人：一辆车用WASD和空格，另一辆用方向键和回车。"
   ],
   "tips": [
-    "Hit from the middle's side: the shove sends them outwards.",
-    "Keep away from the edge, and slow down before you get there.",
-    "Save the boost for a car near the edge.",
-    "A head-on bump stops both cars: hit from the side instead.",
-    "When the platform is small, stay in the middle and let the others come."
+    "从靠平台中心的一侧去撞：对方会被推向外面。",
+    "离边缘远一点，靠近边缘前先减速。",
+    "把加速留给靠近边缘的车。",
+    "正面相撞会让两辆车都停下：改从侧面撞。",
+    "平台变小后待在中间，让别人过来。"
   ],
   "faq": [
     {
-      "question": "Is Bumper Cars free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "碰碰车免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "When is a car out?",
-      "answer": "When its middle goes over the edge of the platform."
+      "question": "车什么时候出局？",
+      "answer": "车身中心越过平台边缘时。"
     },
     {
-      "question": "What if several cars are left when the time runs out?",
-      "answer": "After two and a half minutes, every car still on shares first place."
+      "question": "时间到时还剩好几辆车怎么办？",
+      "answer": "两分半后，所有还在平台上的车并列第一。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "可以暂停吗？",
+      "answer": "与机器人对战或在同一设备上时可以，用播放器的暂停按钮。在线时比赛会继续。"
     }
   ],
   "ui": {
-    "rinkLabel": "碰碰车。剩余 {time}。平台上：{count}。",
+    "rinkLabel": "碰碰车。剩余{time}。平台上：{count}。",
     "onShown": "平台上：{count}",
     "boostShown": "加速",
     "outSaid": "掉下：{name}。",
-    "controlsHint": "按住想开去的位置；轻点（或空格）加速。按键：方向键或 WASD。"
+    "controlsHint": "按住想开去的位置；轻点（或空格）加速。按键：方向键或WASD。"
   },
   "achievements": {
     "champion": {
       "name": "最后一辆车",
-      "description": "赢得 {count, plural, other {# 局}}碰碰车"
+      "description": "赢得{count, plural, other {# 局}}碰碰车"
     },
     "regular": {
       "name": "常客",
-      "description": "玩 {count, plural, other {# 局}}碰碰车"
+      "description": "玩{count, plural, other {# 局}}碰碰车"
     }
   },
   "leaderboards": {}

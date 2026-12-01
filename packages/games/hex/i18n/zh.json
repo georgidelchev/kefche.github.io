@@ -1,48 +1,48 @@
 {
   "name": "六贯棋",
   "tagline": "抢在对手之前连通你的两条边。",
-  "description": "在浏览器中免费玩六贯棋：在 11 × 11 的六边形棋盘上连通你的两边，可选交换规则。对战机器人、双人或在线对战。",
+  "description": "在浏览器中免费玩六贯棋：在11 × 11的六边形棋盘上连通你的两边，可选交换规则。对战机器人、双人或在线对战。",
   "about": [
-    "Hex is a connection game for two players, invented in the 1940s and loved by mathematicians. The board is a rhombus of hexagons, 11 on each side. Each player owns two opposite edges: the first player joins top and bottom, the second left and right. Players take turns placing a stone on any empty cell, and the first to link their two edges with an unbroken chain wins.",
-    "Hex can never end in a draw: when the board is full, exactly one player has a chain. Stones never move and nothing is ever captured, so every move counts. Because blocking your opponent and building your own path are the same thing, the game is simple to learn but rich to play.",
-    "Moving first is a real advantage, so serious players use the swap rule: after the first stone, the second player may take it over instead of playing. Turn it on and the first player has to open with a fair move. Here you can play against a bot on three levels, with a friend on one device, or online."
+    "六贯棋是一款两人连接游戏，诞生于20世纪40年代，深受数学家喜爱。棋盘是由六边形组成的菱形，每边11格。每位玩家拥有两条相对的边：先手连接上下，后手连接左右。双方轮流在任意空格上放一枚棋子，最先用一条不间断的链把自己两条边连起来的人获胜。",
+    "六贯棋永远不会和棋：棋盘下满时，恰好有一位玩家连成了链。棋子不移动，也不会被吃，所以每一手都很重要。因为堵对手和连自己的路是同一件事，这个游戏易学而耐玩。",
+    "先手有真正的优势，所以认真的棋手会用交换规则：第一枚棋子落下后，后手可以选择把它据为己有，而不是自己下。开启它，先手就得用一个公平的开局。这里你可以和三个难度的机器人、在同一设备上和朋友，或在线对弈。"
   ],
   "howToPlay": [
-    "Choose whether the swap rule is on, then Play vs bots or Play on this device. The first player starts.",
-    "On your turn, place a stone on any empty cell.",
-    "The first player connects the top and bottom edges; the second player connects the left and right edges. The coloured borders show whose edges are whose.",
-    "With the swap rule, the second player may answer the first stone with Swap: the stone is mirrored across the board and becomes theirs, and the first player moves again.",
-    "The first to join their two edges with an unbroken chain of their stones wins. A draw is impossible."
+    "选择是否开启交换规则，然后选“与机器人对战”或“在此设备上对战”。先手开始。",
+    "轮到你时，在任意空格上放一枚棋子。",
+    "先手连接上下两条边；后手连接左右两条边。彩色的边框标出哪两条边属于谁。",
+    "开启交换规则时，后手可以用“交换”回应第一枚棋子：这枚棋子沿棋盘镜像翻转并归后手所有，先手再走一次。",
+    "最先用自己棋子组成的不间断链连接两条边的人获胜。不可能和棋。"
   ],
   "controls": [
-    "Phones and tablets: tap a cell to see where your stone would go, then tap it again to place it.",
-    "Mouse: click a cell to place a stone there.",
-    "Keyboard: move with the arrow keys and press Enter or Space to place a stone.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "手机和平板：点击一个格子预览落子位置，再点一次落子。",
+    "鼠标：单击一个格子在那里落子。",
+    "键盘：用方向键移动，按回车或空格落子。",
+    "与机器人对战时，“撤销”会收回你的上一步和机器人的回应。"
   ],
   "tips": [
-    "Two of your stones with two empty cells between them form a bridge: if your opponent takes one cell, take the other and they stay connected.",
-    "Play towards the centre early. A central stone can reach either of your edges.",
-    "Block from a distance. A stone placed right next to your opponent's is easy to go around.",
-    "Every stone both builds your chain and blocks theirs, so look for cells that do both.",
-    "With the swap rule on, open away from the centre: a strong first stone will simply be taken."
+    "你的两枚棋子之间隔着两个空格，就形成一座“桥”：对手占一个，你占另一个，它们就仍然相连。",
+    "开局往中间下。中间的棋子能通向你的任何一条边。",
+    "远距离阻挡。紧挨着对手棋子放的子很容易被绕过去。",
+    "每枚棋子既在连你的链，也在堵对方的链，所以要找能同时做到两点的格子。",
+    "开启交换规则时，开局离中心远一点：太强的第一手会直接被拿走。"
   ],
   "faq": [
     {
-      "question": "Is Hex free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "六贯棋免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can Hex end in a draw?",
-      "answer": "No. On a full board exactly one player has a connecting chain, so every game has a winner."
+      "question": "六贯棋会和棋吗？",
+      "answer": "不会。下满的棋盘上恰好有一位玩家连成了链，所以每局都有胜者。"
     },
     {
-      "question": "What does Swap do?",
-      "answer": "With the swap rule on, the second player's first move may be Swap: the first stone, mirrored across the long diagonal, becomes theirs. It keeps the first player from taking the best cell for free."
+      "question": "交换有什么用？",
+      "answer": "开启交换规则时，后手的第一手可以是“交换”：第一枚棋子沿长对角线镜像翻转，归后手所有。这样先手就无法白白占到最好的格子。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "They play thousands of random games from the position and choose the cell that wins most. Easy also plays a random cell now and then; medium and hard think for longer."
+      "question": "机器人有多强？",
+      "answer": "它们会从当前局面下几千盘随机对局，选择胜率最高的格子。简单难度偶尔还会随机落子；中等和困难想得更久。"
     }
   ],
   "ui": {
@@ -52,12 +52,12 @@
     "inChain": "在获胜连线中",
     "goalTopBottom": "{name}：从上到下",
     "goalLeftRight": "{name}：从左到右",
-    "placed": "{name} 下在 {cell}。",
-    "connected": "{name} 连通并获胜。",
-    "swapped": "{name} 选择交换，拿下第一颗棋子。",
+    "placed": "{name}下在{cell}。",
+    "connected": "{name}连通并获胜。",
+    "swapped": "{name}选择交换，拿下第一颗棋子。",
     "tapAgain": "再点一次落在这里。",
     "swap": "交换",
-    "undo": "悔棋",
+    "undo": "撤销",
     "swapRule": "交换规则",
     "swapOff": "关",
     "swapOn": "开"
@@ -65,11 +65,11 @@
   "achievements": {
     "winner": {
       "name": "胜利者",
-      "description": "赢得 {count, number} 局"
+      "description": "赢得{count, number}局"
     },
     "streak": {
       "name": "连胜",
-      "description": "连续赢得 {count, number} 局"
+      "description": "连续赢得{count, number}局"
     }
   },
   "leaderboards": {}

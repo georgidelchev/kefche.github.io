@@ -1,60 +1,60 @@
 {
   "name": "吹牛骰子",
   "tagline": "猜所有骰盅下的骰子，在恰当时机揭穿吹牛。",
-  "description": "在浏览器中免费玩吹牛骰子，2 到 6 人：用藏起来的骰子吹牛，只为积分，不涉赌注，可选 1 点万能和精确开。可对战机器人、同设备多人或在线。",
+  "description": "在浏览器中免费玩吹牛骰子，2到6人：用藏起来的骰子吹牛，只为积分，不涉赌注，可选1点万能和精确开。可对战机器人、同设备多人或在线。",
   "about": [
-    "Liar's Dice is the bluffing game played with cups and dice from South America to the rest of the world. Each player has five dice hidden under a cup, and bids on what's on the whole table.",
-    "A bid is a number of dice and a face: \"five 4s\" means at least five dice on the table show a 4. Each bid must be higher than the last: more dice, or as many of a higher face. Instead of bidding, call the last bid a lie: every cup is lifted, and whoever was wrong loses a die. With wild ones, a 1 counts toward every other face.",
-    "With exact calls on, you may instead say the bid is exactly right: if it is, you get a die back; if not, you lose one. The loser starts the next round. The last player with dice wins. Points only, never stakes. Online, the dice are rolled on our server, so nobody sees another cup."
+    "吹牛骰子是用骰盅和骰子玩的诈唬游戏，从南美洲传遍了全世界。每位玩家有五颗骰子藏在骰盅下，大家对整张桌子上的骰子叫数。",
+    "叫数由骰子个数和点数组成：“五个4”的意思是桌上至少有五颗骰子是4点。每次叫数都必须比上一次大：个数更多，或者个数相同但点数更大。你也可以不叫，而是指出上一个叫数是吹牛：所有骰盅揭开，错的一方失去一颗骰子。开启1点万能时，1可以当作任何其他点数。",
+    "开启精确开时，你还可以说上一个叫数刚好正确：如果对了，你拿回一颗骰子；错了就失去一颗。输的人开始下一轮。最后还有骰子的玩家获胜。只为积分，绝无赌注。在线时骰子在我们的服务器上掷出，谁也看不到别人的骰盅。"
   ],
   "howToPlay": [
-    "Choose wild ones and exact calls, then Play vs bots, Play on this device, or create a room.",
-    "Look at your own dice. Everyone else's are hidden; you only see how many they hold.",
-    "On your turn, pick how many and which face, and bid. Your bid must beat the last one.",
-    "Or call Liar! if you think the last bid is false. The cups are lifted and the dice counted.",
-    "Whoever was wrong loses a die. With no dice left, you're out.",
-    "On one device, pass it on when asked, so nobody sees another player's cup."
+    "选择是否开启1点万能和精确开，然后选“与机器人对战”“在此设备上对战”，或创建房间。",
+    "看看你自己的骰子。其他人的都是隐藏的；你只能看到他们还有几颗。",
+    "轮到你时，选好个数和点数，然后叫数。你的叫数必须比上一个大。",
+    "如果你觉得上一个叫数是假的，就喊“开！”。骰盅揭开，开始数骰子。",
+    "错的一方失去一颗骰子。骰子没了你就出局。",
+    "在同一设备上，提示时把设备交给下一位，这样谁也看不到别人的骰盅。"
   ],
   "controls": [
-    "Phones and tablets: tap − and + for how many, a die for the face, then Bid, Liar! or Exact!",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the controls; Enter or Space presses one."
+    "手机和平板：点−和+选个数，点一颗骰子选点数，然后叫数、“开！”或“精确！”。",
+    "鼠标：同样的操作，用单击。",
+    "键盘：Tab在控件之间移动；回车或空格按下。"
   ],
   "tips": [
-    "Count what you hold: on average a sixth of the dice show each face, or a third with wild ones.",
-    "A player who bids a face probably holds some of it.",
-    "Raise on a face you hold, so a call against you is more likely to fail.",
-    "Bluff now and then, or your bids tell everyone what's in your cup."
+    "数数你手里的：平均每种点数占骰子的六分之一，开启1点万能时占三分之一。",
+    "叫某个点数的玩家，手里大概有几颗这个点数。",
+    "在你自己有的点数上加码，这样别人开你时更可能失败。",
+    "时不时诈唬一下，否则你的叫数会让所有人知道你骰盅里有什么。"
   ],
   "faq": [
     {
-      "question": "Is Liar's Dice free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play. It's for points only, never stakes."
+      "question": "吹牛骰子免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。只为积分，绝无赌注。"
     },
     {
-      "question": "Can anyone see my dice?",
-      "answer": "No. Online, the dice are rolled and kept on our server, and only you are sent yours. The seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "有人能看到我的骰子吗？",
+      "answer": "不能。在线时骰子在我们的服务器上掷出并保存，你的骰子只发给你。掷骰的种子会在最后公开，并与开始时显示的指纹相符。"
     },
     {
-      "question": "What are wild ones?",
-      "answer": "With wild ones, every 1 counts toward a bid on any other face. A bid on 1s counts only 1s."
+      "question": "什么是1点万能？",
+      "answer": "开启1点万能时，每个1都算在任何其他点数的叫数里。叫1点时只数1。"
     },
     {
-      "question": "What is an exact call?",
-      "answer": "Saying the last bid is exactly right. If it is, you get a die back (up to five); if not, you lose a die."
+      "question": "什么是精确开？",
+      "answer": "说上一个叫数刚好正确。对了就拿回一颗骰子（最多五颗）；错了就失去一颗骰子。"
     },
     {
-      "question": "Who starts the next round?",
-      "answer": "The player who lost a die, or the next player if they're out."
+      "question": "下一轮谁先开始？",
+      "answer": "失去骰子的玩家；如果他已出局，就由下一位玩家开始。"
     }
   ],
   "ui": {
     "players": "玩家",
     "out": "出局",
     "cup": "骰盅下的骰子：{count}",
-    "round": "第 {n} 轮",
-    "onesWild": "1 点万能",
-    "bidText": "{qty} 个 {face}",
+    "round": "第{n}轮",
+    "onesWild": "1点万能",
+    "bidText": "{qty}个{face}",
     "opens": "先叫：{name}",
     "bidBy": "{name}：{bid}",
     "yourDice": "你的骰子",
@@ -62,16 +62,16 @@
     "more": "增加",
     "quantity": "数量",
     "face": "点数",
-    "bid": "叫 {bid}",
+    "bid": "叫{bid}",
     "liar": "开！",
     "exact": "精确！",
-    "calledLiar": "{caller} 开：{bid}（{bidder} 叫的）。",
-    "calledExact": "{caller} 精确开：{bid}（{bidder} 叫的）。",
-    "thereWere": "符合的骰子：{count} 个。",
+    "calledLiar": "{caller}开：{bid}（{bidder}叫的）。",
+    "calledExact": "{caller}精确开：{bid}（{bidder}叫的）。",
+    "thereWere": "符合的骰子：{count}个。",
     "loses": "失去一颗骰子：{name}。",
     "gains": "拿回一颗骰子：{name}。",
     "lastCall": "上一次开",
-    "wildOption": "1 点",
+    "wildOption": "1点",
     "wildOn": "万能",
     "wildOff": "普通",
     "exactOption": "精确开",
@@ -81,11 +81,11 @@
   "achievements": {
     "winner": {
       "name": "赢家",
-      "description": "赢得 {count, plural, other {# 局}}"
+      "description": "赢得{count, plural, other {# 局}}"
     },
     "veteran": {
       "name": "老手",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

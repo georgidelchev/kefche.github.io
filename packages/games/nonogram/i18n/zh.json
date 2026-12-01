@@ -1,66 +1,66 @@
 {
   "name": "数织",
   "tagline": "根据数字提示涂满格子，揭开隐藏的图画。",
-  "description": "在浏览器中免费玩数织：依照行列数字提示涂格子，揭开图画，5 × 5 到 15 × 15，都能靠逻辑解出。",
+  "description": "在浏览器中免费玩数织：依照行列数字提示涂格子，揭开图画，5 × 5到15 × 15，都能靠逻辑解出。",
   "about": [
-    "A nonogram is a picture puzzle solved by logic. Each row and each column has a clue: the lengths of the runs of filled cells in that line, in order. A clue of 3 1 means a run of three filled cells, then at least one empty cell, then a single filled cell. Work out which cells are filled, and a picture appears.",
-    "Every puzzle here is generated for you and checked so that it has exactly one answer, reachable by logic alone, one line at a time. You never need to guess. The sizes go from a quick 5 × 5 to a long 15 × 15.",
-    "Mark cells you know are empty with a cross; crosses are only notes and don't count. Play alone to beat your best time, or race friends online on the same puzzle."
+    "数织是一种靠逻辑解开的图画谜题。每一行和每一列都有一条提示：按顺序写出这一行里连续涂色格子的长度。提示“3 1”表示先有三个连续涂色的格子，至少隔一个空格后，再有一个单独的涂色格。推出哪些格子要涂，一幅图画就会显现出来。",
+    "这里的每道谜题都是为你生成的，并经过检查，保证恰好只有一个答案，而且只靠逻辑、一行一行就能推出来。你永远不需要猜。大小从快速的5×5到耗时的15×15。",
+    "确定为空的格子可以打叉；叉只是笔记，不计入判定。一个人挑战最佳用时，或在线和朋友在同一道谜题上比赛。"
   ],
   "howToPlay": [
-    "Choose a size. The clock starts with the puzzle.",
-    "Read the clues: the numbers beside each row and above each column are the runs of filled cells in that line, in order, separated by at least one empty cell.",
-    "Fill the cells that must be filled. Switch to Cross to mark cells that must be empty.",
-    "A clue dims when its line matches it.",
-    "The puzzle is solved when the filled cells match the picture exactly."
+    "选择大小。计时随谜题开始。",
+    "读提示：每行旁边和每列上方的数字，是这一行（列）中连续涂色格子的长度，按顺序排列，之间至少隔一个空格。",
+    "把必须涂的格子涂上。切换到“打叉”来标记必须为空的格子。",
+    "一行与提示相符时，提示会变暗。",
+    "涂色的格子与图画完全一致时，谜题就解开了。"
   ],
   "controls": [
-    "Phones and tablets: tap a cell to fill it, or switch to Cross first; tap again to clear.",
-    "Mouse: click to fill, or switch to Cross.",
-    "Keyboard: move with the arrow keys, press Enter or Space to fill, and X to cross.",
-    "Pause or start a new puzzle from the bar above the game."
+    "手机和平板：点击格子涂色，或先切换到“打叉”；再点一次清除。",
+    "鼠标：单击涂色，或切换到“打叉”。",
+    "键盘：用方向键移动，按回车或空格涂色，按X打叉。",
+    "可以在游戏上方的栏中暂停或开始新谜题。"
   ],
   "tips": [
-    "Start with big runs: in a line of 10, a run of 7 must cover the middle four cells wherever it sits.",
-    "A clue of 0 means the whole line is empty: cross it out.",
-    "When the runs plus their gaps fill a line exactly, the whole line is known.",
-    "Cross cells you've ruled out. Crosses at the edges often fix where a run can start.",
-    "Switch between rows and columns: each new cell gives the crossing line more to work with."
+    "从长的连续段开始：在10格的行里，长度7的一段无论放在哪儿，都必定盖住中间四格。",
+    "提示为0表示整行都是空的：把它全部打叉。",
+    "当连续段加上它们之间的空格正好填满一行，整行就确定了。",
+    "把已排除的格子打叉。边缘的叉常常能确定一段从哪里开始。",
+    "在行和列之间来回切换：每确定一个新格子，都会给与它交叉的那一行更多线索。"
   ],
   "faq": [
     {
-      "question": "Is Nonogram free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "数织免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Do I ever have to guess?",
-      "answer": "No. Every puzzle is checked to be solvable one line at a time, by logic alone."
+      "question": "会不得不靠猜吗？",
+      "answer": "不会。每道谜题都经过检查，可以只靠逻辑一行一行解开。"
     },
     {
-      "question": "Do crosses count?",
-      "answer": "No. Crosses are notes for cells you know are empty. Only the filled cells have to match the picture."
+      "question": "叉算数吗？",
+      "answer": "不算。叉只是标记你确定为空的格子。只有涂色的格子需要和图画一致。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same puzzle at the same moment, and the first to finish the picture wins."
+      "question": "比赛是怎么进行的？",
+      "answer": "房间里每个人在同一时刻得到相同的谜题，最先完成图画的人获胜。"
     }
   ],
   "ui": {
     "best": "最佳：{time}",
     "time": "时间",
     "moves": "步数",
-    "newBest": "新的最佳时间！",
+    "newBest": "新的最佳用时！",
     "changeSize": "更换大小",
     "boardLabel": "数织",
     "chooseSize": "选择大小",
     "sizeLabel": "{size} × {size}",
     "fill": "涂色",
     "cross": "打叉",
-    "colClue": "第 {col} 列：{clue}",
-    "rowClue": "第 {row} 行：{clue}",
-    "cellEmpty": "第 {row} 行第 {col} 列，空",
-    "cellFilled": "第 {row} 行第 {col} 列，已涂",
-    "cellCrossed": "第 {row} 行第 {col} 列，打叉",
+    "colClue": "第{col}列：{clue}",
+    "rowClue": "第{row}行：{clue}",
+    "cellEmpty": "第{row}行第{col}列，空",
+    "cellFilled": "第{row}行第{col}列，已涂",
+    "cellCrossed": "第{row}行第{col}列，打叉",
     "solved": "图画完成！",
     "size5": "5 × 5",
     "size10": "10 × 10",
@@ -70,11 +70,11 @@
   "achievements": {
     "solver": {
       "name": "解谜高手",
-      "description": "解开 {count, number} 道谜题"
+      "description": "解开{count, number}道谜题"
     },
     "speed": {
       "name": "快速解题",
-      "description": "在 {time} 内解开一道谜题"
+      "description": "在{time}内解开一道谜题"
     }
   },
   "leaderboards": {

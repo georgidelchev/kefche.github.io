@@ -3,51 +3,51 @@
   "tagline": "用六次机会猜出今天的五字母单词。",
   "description": "免费玩每日一词：用六次机会猜出每天的五字母单词，保持连胜，分享你的色块结果。",
   "about": [
-    "Word of the Day is a daily word puzzle: guess the five-letter word in six tries. Type any word and press Enter, and each letter is marked: in the right place, in the word but somewhere else, or not in the word at all. Use what you learn to narrow it down before your tries run out.",
-    "Everyone gets the same word each day in their language, and a new one comes at midnight UTC. Solve it day after day to build your streak; your games, wins and how many tries they took are kept for you. When you're done, share your grid of colours with friends: it shows how you got there without giving away a single letter.",
-    "Want more? Practice gives you a random word as often as you like, and you can race friends in a room on the same word. Word of the Day is played in English and Bulgarian, with every guess checked against a full dictionary of the language."
+    "每日一词是每天一道的猜词谜题：用六次机会猜出一个五字母单词。输入任何单词并按回车，每个字母都会被标记：位置正确、在单词里但位置不对，或者根本不在单词里。用你得到的信息缩小范围，在机会用完前猜中。",
+    "每天所有人都会用自己的语言猜同一个单词，新单词在UTC午夜送到。天天解开它，累积你的连续天数；你的局数、胜局和每局用了几次都会为你记录。完成后，把你的彩色方格分享给朋友：它展示你是怎么猜到的，却不透露一个字母。",
+    "还想玩？练习模式随时给你一个随机单词，你还可以在房间里和朋友猜同一个词比赛。每日一词可以用英语和保加利亚语玩，每次猜测都会用该语言的完整词典核对。"
   ],
   "howToPlay": [
-    "Choose today's word or practice.",
-    "Type a five-letter word and press Enter. It has to be a real word.",
-    "Each letter is marked: green with a bar if it's in the right place, yellow with a dot if it's in the word but elsewhere, grey if it isn't in the word.",
-    "A letter the word holds once is marked once, so a double letter in your guess can show one mark and one grey.",
-    "Find the word within six guesses. Today's word counts once a day towards your streak.",
-    "Points: 6 for finding the word at the first guess, 5 at the second, down to 1 at the sixth; nothing if you miss."
+    "选择今日单词或练习。",
+    "输入一个五字母单词并按回车。它必须是真实的单词。",
+    "每个字母都会被标记：位置正确是带横条的绿色，在单词里但位置不对是带圆点的黄色，不在单词里是灰色。",
+    "单词里只出现一次的字母只会被标记一次，所以你猜测中的重复字母可能一个有标记、一个是灰色。",
+    "在六次之内找出单词。今日单词每天计入一次连续天数。",
+    "得分：第一次就猜中得6分，第二次得5分，直到第六次得1分；没猜中不得分。"
   ],
   "controls": [
-    "Phones and tablets: tap the letters on the keyboard below, then Enter.",
-    "Keyboard: type the letters, Backspace to delete, Enter to guess.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А), and the on-screen keyboard can switch between the phonetic and БДС layouts.",
-    "The keyboard's keys take the colours of your guesses, so you can see which letters are left."
+    "手机和平板：点击下方键盘上的字母，然后点回车。",
+    "键盘：输入字母，退格键删除，回车提交猜测。",
+    "保加利亚语时，没有西里尔字母的键盘会按发音输入（A会变成А），屏幕键盘也可以在语音式布局和БДС布局之间切换。",
+    "键盘上的按键会显示你猜测的颜色，让你看到还剩哪些字母。"
   ],
   "tips": [
-    "Start with a word that has several common letters, like vowels and R, S, T or N.",
-    "Use your second guess to test new letters rather than to win straight away.",
-    "Remember that letters can repeat: the answer may have two of the same.",
-    "A grey key means the letter is out: don't spend a guess on it again.",
-    "Practice is a good way to try out opening words without risking your streak."
+    "用一个含有好几个常见字母的单词开头，比如元音和R、S、T或N。",
+    "第二次猜测用来试新字母，而不是急着猜中。",
+    "记住字母可能重复：答案里可能有两个相同的字母。",
+    "灰色的键说明这个字母不在单词里：别再在它身上浪费机会。",
+    "练习模式很适合试开局词，不会影响你的连续天数。"
   ],
   "faq": [
     {
-      "question": "Is Word of the Day free?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "每日一词免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "When does the word change?",
-      "answer": "At midnight UTC, the same moment for everyone. The menu shows how long until the next one."
+      "question": "单词什么时候更新？",
+      "answer": "在UTC午夜，所有人同一时刻。菜单会显示离下一个单词还有多久。"
     },
     {
-      "question": "How is my streak kept?",
-      "answer": "With an account, on your profile, so it follows you to any device. As a guest, on this device. A streak counts the days in a row you solved the word."
+      "question": "我的连续天数是怎么保存的？",
+      "answer": "有账号的话保存在你的个人资料里，换任何设备都跟着你。游客则保存在这台设备上。连续天数是你连续猜中单词的天数。"
     },
     {
-      "question": "Does sharing give the word away?",
-      "answer": "No. What you share is only the grid of colours, with no letters."
+      "question": "分享会泄露答案吗？",
+      "answer": "不会。你分享的只是彩色方格，没有任何字母。"
     },
     {
-      "question": "Can I play more than once a day?",
-      "answer": "Today's word counts once, but practice has a new random word as often as you like."
+      "question": "一天可以玩不止一次吗？",
+      "answer": "今日单词只计一次，但练习模式随时都有新的随机单词。"
     }
   ],
   "ui": {
@@ -58,26 +58,26 @@
     "noWordToday": "今天没有单词。试试练习吧。",
     "doneToday": "你已经玩过今天的单词了。",
     "todaysWord": "今日单词",
-    "todaysWordDetail": "所有人同一个词，到 UTC 午夜为止",
-    "continueDetail": "继续：已用 {n}/6 次",
+    "todaysWordDetail": "所有人同一个词，到UTC午夜为止",
+    "continueDetail": "继续：已用{n}/6次",
     "practice": "练习",
     "practiceDetail": "随机单词，想玩几次都行",
-    "nextWord": "下一个单词还有 {h} 小时 {m} 分钟",
-    "guessOf": "第 {n}/{total} 次",
+    "nextWord": "下一个单词还有{h}小时{m}分钟",
+    "guessOf": "第{n}/{total}次",
     "board": "你的猜测",
-    "guessN": "第 {n} 次",
+    "guessN": "第{n}次",
     "tileGood": "{letter}：位置正确",
     "tileNear": "{letter}：在词中但位置不对",
     "tileMiss": "{letter}：不在词中",
     "tooShort": "请输入五个字母",
     "unknownWord": "不在词表中",
     "repeatWord": "已经试过了",
-    "solvedIn": "{n}/{total} 次猜中！",
-    "theWordWas": "答案是 {word}",
+    "solvedIn": "{n}/{total}次猜中！",
+    "theWordWas": "答案是{word}",
     "share": "分享",
     "shared": "已复制：只有颜色，没有字母。",
-    "shareDaily": "kefche 每日一词 {day}：{score}/6",
-    "sharePractice": "kefche 每日一词·练习：{score}/6",
+    "shareDaily": "kefche每日一词{day}：{score}/6",
+    "sharePractice": "kefche每日一词·练习：{score}/6",
     "playAgain": "再来一个",
     "menu": "菜单",
     "newBest": "新纪录！",
@@ -88,7 +88,7 @@
     "streak": "连胜",
     "bestStreak": "最长连胜",
     "spreadTitle": "按次数统计的猜中",
-    "spreadRow": "{tries} 次：{n}",
+    "spreadRow": "{tries}次：{n}",
     "packOption": "单词语言",
     "packEn": "英语",
     "packBg": "保加利亚语"
@@ -96,11 +96,11 @@
   "achievements": {
     "played": {
       "name": "文字匠人",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     },
     "sharp": {
       "name": "火眼金睛",
-      "description": "一局得到 {count} 分：第一次猜中得 6 分，第六次得 1 分"
+      "description": "一局得到{count}分：第一次猜中得6分，第六次得1分"
     }
   },
   "leaderboards": {}

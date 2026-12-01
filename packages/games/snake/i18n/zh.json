@@ -3,44 +3,44 @@
   "tagline": "吃东西、变长，别咬到自己的尾巴。",
   "description": "在浏览器中免费玩贪吃蛇：引导小蛇吃到食物，尽量长得更长。三种速度，可选墙壁或穿越边缘。",
   "about": [
-    "Snake is one of the oldest arcade ideas there is. You steer a snake around a grid toward a piece of food. Each piece you eat makes the snake one segment longer and adds to your score, and a new piece appears somewhere else. The longer the snake gets, the less room you have, and the game ends when the snake runs into its own body.",
-    "This version has three speeds. Slow is relaxed and good for learning, normal is the classic pace, and fast is for quick reflexes. Faster speeds earn more points per piece of food, and the snake speeds up a little more with every piece it eats. You can also choose the edges: with walls the game ends if you hit the border, and with wrap-around the snake comes out on the opposite side.",
-    "The game runs in your browser, with nothing to install and no account, and your best score for each speed and edge setting is kept on this device."
+    "贪吃蛇是最古老的街机点子之一。你操控一条蛇在方格上爬向食物。每吃掉一个，蛇就长一节，分数也随之增加，新的食物会出现在别处。蛇越长，空间越小，蛇撞上自己的身体时游戏就结束。",
+    "这个版本有三种速度。慢速轻松，适合练习；普通是经典的节奏；快速考验反应。速度越快，每个食物的得分越高，而且蛇每吃一个都会再快一点。你还可以选择边缘：选墙壁时撞到边界游戏结束，选穿越时蛇会从对面钻出来。",
+    "游戏在你的浏览器里运行，无需安装，无需账号，每种速度和边缘设置的最高分都保存在这台设备上。"
   ],
   "howToPlay": [
-    "Choose a speed and whether the edges are walls or wrap around, then press Start.",
-    "The snake waits until you give it a direction. Swipe, tap an arrow or press an arrow key to set off.",
-    "Steer toward the food. Each piece makes the snake longer and adds points: 1 at slow speed, 2 at normal and 3 at fast.",
-    "The snake can't turn back on itself. It can turn left or right, and quick turns are remembered in order.",
-    "The game ends when the snake hits its own body, or a wall when walls are on."
+    "选择速度，以及边缘是墙壁还是可以穿越，然后按“开始”。",
+    "在你给出方向之前，蛇会一直等着。滑动、点击方向按钮或按方向键就出发。",
+    "朝食物前进。每吃一个，蛇变长并加分：慢速1分，普通2分，快速3分。",
+    "蛇不能原路掉头。它可以向左或向右转，快速连按的转向会按顺序记住。",
+    "蛇撞到自己的身体，或在开启墙壁时撞到墙，游戏结束。"
   ],
   "controls": [
-    "Phones and tablets: swipe on the board, or use the arrow buttons below it.",
-    "Keyboard: arrow keys or W, A, S, D.",
-    "Escape pauses the game."
+    "手机和平板：在方格上滑动，或使用下方的方向按钮。",
+    "键盘：方向键或W、A、S、D。",
+    "Esc暂停游戏。"
   ],
   "tips": [
-    "Stay near the edges early on and keep the middle of the board open for later.",
-    "When the snake gets long, move in wide loops so the tail always has room to clear the way.",
-    "Plan two turns ahead at fast speed: you can press both turns quickly, and the snake takes them in order.",
-    "Try wrap-around to learn the game. The edges can't end your run there, so only your own tail can."
+    "开局靠着边缘走，把棋盘中间留到后面用。",
+    "蛇变长后绕大圈，让尾巴始终有空间让出路来。",
+    "快速模式下提前规划两个转弯：你可以快速连按两次，蛇会按顺序转。",
+    "学玩时试试穿越模式。边缘不会让你结束，只有你自己的尾巴会。"
   ],
   "faq": [
     {
-      "question": "Why didn't the snake turn when I pressed the opposite direction?",
-      "answer": "Turning straight back would run into its own body, so the game ignores it. Turn left or right first, then turn again."
+      "question": "为什么我按了反方向蛇却没转？",
+      "answer": "直接掉头会撞上自己的身体，所以游戏会忽略它。先向左或向右转，再转一次。"
     },
     {
-      "question": "Does the snake speed up?",
-      "answer": "Yes. Each piece of food makes it a little faster, up to a limit, so long games get harder."
+      "question": "蛇会变快吗？",
+      "answer": "会。每吃一个食物它就快一点，直到上限，所以长局会越来越难。"
     },
     {
-      "question": "Is my best score saved?",
-      "answer": "Yes, on this device, separately for each speed and edge setting."
+      "question": "我的最高分会保存吗？",
+      "answer": "会，保存在这台设备上，每种速度和边缘设置分开记录。"
     },
     {
-      "question": "Is Snake free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "贪吃蛇免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     }
   ],
   "ui": {
@@ -52,11 +52,11 @@
     "walls": "墙壁",
     "wrap": "穿越",
     "start": "开始",
-    "best": "最高 {score}",
+    "best": "最高{score}",
     "score": "得分",
     "bestLabel": "最高分",
     "startHint": "滑动、点按箭头或按方向键开始",
-    "boardLabel": "贪吃蛇棋盘。得分 {score}。",
+    "boardLabel": "贪吃蛇棋盘。得分{score}。",
     "controlsLabel": "方向",
     "up": "上",
     "down": "下",
@@ -66,11 +66,11 @@
   "achievements": {
     "high-score": {
       "name": "高分玩家",
-      "description": "在一局中获得 {count, number} 分"
+      "description": "在一局中获得{count, number}分"
     },
     "dedicated": {
       "name": "坚持不懈",
-      "description": "完成 {count, number} 局游戏"
+      "description": "完成{count, number}局游戏"
     }
   },
   "leaderboards": {

@@ -1,69 +1,69 @@
 {
   "name": "汉诺塔",
   "tagline": "一次一个圆盘，把整座塔移到右边的柱子。",
-  "description": "在浏览器中免费玩汉诺塔：把 3 到 8 个圆盘移到右柱，大盘不能压小盘。刷新最佳时间，或与朋友在线比赛。",
+  "description": "在浏览器中免费玩汉诺塔：把3到8个圆盘移到右柱，大盘不能压小盘。刷新最佳时间，或与朋友在线比赛。",
   "about": [
-    "The Tower of Hanoi is a classic puzzle from 1883. A tower of discs, each smaller than the one below, sits on the left of three pegs. Move the whole tower to the right peg. You may move only one disc at a time, always the top disc of a peg, and you may never put a disc on top of a smaller one.",
-    "The puzzle has a famous answer: a tower of n discs takes at least 2ⁿ − 1 moves, so three discs take seven moves, eight discs take 255. The game shows the fewest possible next to your own count, so you can see how close you came.",
-    "Choose from 3 to 8 discs. Play alone to beat your best time, or race friends online: everyone starts at the same moment, and the first to finish wins."
+    "汉诺塔是一道1883年的经典谜题。一座由圆盘叠成的塔立在三根柱子中最左边的那根上，每个圆盘都比下面的小。把整座塔移到最右边的柱子上。每次只能移动一个圆盘，而且只能拿柱子最上面的那个，永远不能把大圆盘放在小圆盘上。",
+    "这道谜题有个著名的答案：n个圆盘的塔至少需要2ⁿ − 1步，所以三个圆盘要七步，八个圆盘要255步。游戏会在你的步数旁边显示最少步数，让你看看自己离最优有多近。",
+    "可以选3到8个圆盘。一个人挑战最佳用时，或在线和朋友比赛：大家同时开始，最先完成的人获胜。"
   ],
   "howToPlay": [
-    "Choose how many discs to play with. The clock starts with the puzzle.",
-    "Tap a peg to lift its top disc, then tap another peg to put it down there.",
-    "You can't put a disc on a smaller one; the game won't let you.",
-    "Tap the same peg again to put a lifted disc back.",
-    "Move the whole tower to the right peg to finish. Your time and moves are shown, with the fewest moves possible."
+    "选择用几个圆盘。计时随谜题开始。",
+    "点击一根柱子拿起最上面的圆盘，再点击另一根柱子把它放下。",
+    "不能把圆盘放在更小的圆盘上；游戏不会让你这么做。",
+    "再点一次同一根柱子，可以把拿起的圆盘放回去。",
+    "把整座塔移到右边的柱子即可完成。会显示你的用时和步数，以及最少步数。"
   ],
   "controls": [
-    "Phones and tablets: tap a peg to lift, then another to drop.",
-    "Mouse: click a peg to lift, then another to drop.",
-    "Keyboard: move between pegs with the arrow keys and press Enter or Space to lift or drop.",
-    "Pause or start a new puzzle from the bar above the game."
+    "手机和平板：点一根柱子拿起，再点另一根放下。",
+    "鼠标：单击一根柱子拿起，再单击另一根放下。",
+    "键盘：用方向键在柱子间移动，按回车或空格拿起或放下。",
+    "可以在游戏上方的栏中暂停或开始新谜题。"
   ],
   "tips": [
-    "The smallest disc moves every other turn, always in the same direction around the pegs.",
-    "With an odd number of discs, move the smallest disc to the right peg first; with an even number, to the middle one.",
-    "Between moves of the smallest disc there is only ever one legal move. Make it.",
-    "Think of a tower of n discs as a tower of n − 1 moved aside, the biggest disc moved, then the smaller tower moved back on top.",
-    "Speed comes from rhythm: once you see the pattern, you hardly need to think."
+    "最小的圆盘每隔一步移动一次，而且总是沿着同一个方向绕着柱子走。",
+    "圆盘个数是奇数时，先把最小的圆盘移到右边的柱子；是偶数时，移到中间的柱子。",
+    "在两次移动最小圆盘之间，合法的走法永远只有一种。照着走就行。",
+    "把n个圆盘的塔看成：先把n − 1个的塔挪开，移动最大的圆盘，再把小塔放回它上面。",
+    "速度来自节奏：一旦看出规律，几乎不用思考。"
   ],
   "faq": [
     {
-      "question": "Is the Tower of Hanoi free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "汉诺塔免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "What is the fewest number of moves?",
-      "answer": "2ⁿ − 1 for n discs: 7 for three, 15 for four, up to 255 for eight."
+      "question": "最少需要几步？",
+      "answer": "n个圆盘需要2ⁿ − 1步：三个7步，四个15步，八个最多255步。"
     },
     {
-      "question": "Can I put a disc on the middle peg?",
-      "answer": "Yes. Any peg is fine, as long as the disc below is bigger."
+      "question": "可以把圆盘放在中间的柱子上吗？",
+      "answer": "可以。任何柱子都行，只要下面的圆盘更大。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room starts the same tower at the same moment, and the first to finish wins."
+      "question": "比赛是怎么进行的？",
+      "answer": "房间里每个人在同一时刻开始同一座塔，最先完成的人获胜。"
     }
   ],
   "ui": {
     "best": "最佳：{time}",
     "time": "时间",
     "moves": "步数",
-    "newBest": "新的最佳时间！",
+    "newBest": "新的最佳用时！",
     "changeSize": "更换大小",
     "boardLabel": "柱子",
     "chooseDiscs": "选择圆盘数量",
-    "discsLabel": "{count} 个圆盘",
+    "discsLabel": "{count}个圆盘",
     "minimum": "最少步数：{moves}",
     "fewestLabel": "最少",
     "pegLeft": "左柱",
     "pegMiddle": "中柱",
     "pegRight": "右柱",
     "pegEmpty": "{peg}，空",
-    "pegDiscs": "{peg}，{count} 个圆盘，最上面是 {top}",
+    "pegDiscs": "{peg}，{count}个圆盘，最上面是{top}",
     "lifted": "已拿起圆盘",
     "canDrop": "可以放在这里",
-    "solved": "用 {moves} 步完成（最少 {fewest} 步）。",
+    "solved": "用{moves}步完成（最少{fewest}步）。",
     "changeDiscs": "更换圆盘数",
     "discs": "圆盘",
     "discs3": "3",
@@ -76,17 +76,17 @@
   "achievements": {
     "solver": {
       "name": "解谜高手",
-      "description": "解开 {count, number} 道谜题"
+      "description": "解开{count, number}道谜题"
     },
     "speed": {
       "name": "快速解题",
-      "description": "在 {time} 内解开一道谜题"
+      "description": "在{time}内解开一道谜题"
     }
   },
   "leaderboards": {
-    "best-time-5": "最佳用时 · 5 个圆盘",
-    "best-time-6": "最佳用时 · 6 个圆盘",
-    "best-time-7": "最佳用时 · 7 个圆盘",
-    "best-time-8": "最佳用时 · 8 个圆盘"
+    "best-time-5": "最佳用时 · 5个圆盘",
+    "best-time-6": "最佳用时 · 6个圆盘",
+    "best-time-7": "最佳用时 · 7个圆盘",
+    "best-time-8": "最佳用时 · 8个圆盘"
   }
 }

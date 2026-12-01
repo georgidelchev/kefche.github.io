@@ -1,14 +1,14 @@
 {
-  "description": "{nickname} 正在 kefche 玩游戏——免费的网页游戏平台。",
+  "description": "{nickname}正在kefche玩游戏——免费的网页游戏平台。",
   "level": "等级",
-  "xpToNext": "距等级 {next}：{into} / {span} XP",
+  "xpToNext": "距等级{next}：{into} / {span} XP",
   "joined": "加入时间",
   "country": "国家/地区",
   "opening": "正在打开你的个人资料…",
   "unavailable": "暂时无法加载此个人资料，请稍后再试。",
   "ratings": "积分",
   "ratingGames": "对局数：{count}",
-  "provisional": "暂定：积分赛少于 10 局",
+  "provisional": "暂定：积分赛少于10局",
   "recentGames": "最近对局",
   "noGames": "还没有对局。",
   "stats": {
@@ -29,7 +29,7 @@
   },
   "chart": {
     "heading": "积分走势",
-    "summary": "从 {from} 到 {to}",
+    "summary": "从{from}到{to}",
     "table": "以表格显示",
     "date": "日期",
     "rating": "积分"
@@ -40,19 +40,19 @@
     "unlocked": "已解锁：{count, number}",
     "pin": "放入展示柜",
     "unpin": "移出展示柜",
-    "full": "展示柜最多放 3 个，请先移出一个。",
+    "full": "展示柜最多放3个，请先移出一个。",
     "failed": "无法保存你的展示柜，请重试。",
     "regular": {
       "name": "常客",
-      "description": "完成 {count, number} 局游戏"
+      "description": "完成{count, number}局游戏"
     },
     "explorer": {
       "name": "探索者",
-      "description": "玩 {count, number} 款不同的游戏"
+      "description": "玩{count, number}款不同的游戏"
     },
     "risingStar": {
       "name": "新星",
-      "description": "达到等级 {count, number}"
+      "description": "达到等级{count, number}"
     }
   },
   "tier": {
@@ -61,7 +61,7 @@
     "gold": "金"
   },
   "historyUnavailable": "暂时无法加载对局记录。",
-  "versus": "对阵 {name}",
+  "versus": "对阵{name}",
   "deletedPlayer": "已删除的玩家",
   "outcome": {
     "win": "胜",
@@ -69,16 +69,16 @@
     "draw": "和"
   },
   "game": {
-    "title": "{a} 对阵 {b}",
-    "description": "kefche 上一局已结束的{game}：玩家、结果和着法。",
-    "played": "对局于 {date}",
-    "player": "玩家 {n}",
+    "title": "{a}对阵{b}",
+    "description": "kefche上一局已结束的{game}：玩家、结果和着法。",
+    "played": "对局于{date}",
+    "player": "玩家{n}",
     "rating": "积分：{before} → {after}（{change}）",
     "moves": "着法（PGN）",
-    "copy": "复制 PGN",
+    "copy": "复制PGN",
     "copied": "已复制",
     "copyFailed": "无法复制。请选中文字后自行复制。",
-    "download": "下载 PGN",
+    "download": "下载PGN",
     "unavailable": "暂时无法加载这局对局，请稍后再试。",
     "analysis": "分析"
   }

@@ -3,64 +3,64 @@
   "tagline": "根据数字线索，避开地雷清空雷区。",
   "description": "在浏览器中免费玩扫雷：首次点击必定安全，长按插旗，三种难度。刷新最佳时间，或与朋友在线比赛。",
   "about": [
-    "Minesweeper is a logic puzzle on a grid of hidden cells, some of which hide mines. Reveal a cell without a mine and it shows how many of its eight neighbours do. Use those numbers to work out where the mines are, and reveal every safe cell to win. Reveal a mine and the game is over.",
-    "Three levels are on offer: Beginner, 9 × 9 with 10 mines; Intermediate, 16 × 16 with 40; and Expert, 16 × 30 with 99, set upright to fit a phone. The mines are laid only after your first reveal, never on it or next to it, and the field is checked so that it can almost always be cleared by logic alone, without guessing.",
-    "Play alone to beat your best time on each level, or race friends online. In a race everyone starts on the same marked cell, so everyone gets the same field."
+    "扫雷是在隐藏格子上进行的逻辑谜题，其中一些格子下面埋着雷。翻开一个没有雷的格子，它会显示周围八个格子中有几颗雷。用这些数字推出雷在哪里，翻开所有安全的格子就赢了。翻开一颗雷，游戏就结束。",
+    "有三个难度：初级是9×9、10颗雷；中级是16×16、40颗雷；高级是16×30、99颗雷，竖着摆放以适应手机。雷只在你第一次翻格之后才布下，绝不会在那个格子或它旁边，而且雷区经过检查，几乎总能只靠逻辑、不用猜就清空。",
+    "一个人挑战每个难度的最佳用时，或在线和朋友比赛。比赛时所有人都从同一个标记好的格子开始，所以大家得到的是同一个雷区。"
   ],
   "howToPlay": [
-    "Choose a level. The clock starts with the field.",
-    "Reveal a cell. A number tells you how many mines touch it; a blank opens its neighbours for you.",
-    "Mark a cell you know hides a mine with a flag.",
-    "When a number already has all its mines flagged, tap it to reveal its other neighbours at once (chording).",
-    "Reveal every cell without a mine to win. Revealing a mine ends the game."
+    "选择难度。计时随雷区开始。",
+    "翻开一个格子。数字表示有几颗雷挨着它；空白格会自动帮你翻开它的邻居。",
+    "在你确定有雷的格子上插旗。",
+    "当一个数字周围的雷都已插旗时，点击它可以一次翻开它剩下的邻居（双击翻开）。",
+    "翻开所有没有雷的格子即可获胜。翻开雷就结束游戏。"
   ],
   "controls": [
-    "Phones and tablets: tap to reveal; press and hold to place or remove a flag, or turn on Flag mode so taps flag.",
-    "Mouse: click to reveal, right-click to flag, click a number to chord.",
-    "Keyboard: move with the arrow keys, press Enter or Space to reveal (or chord a number), and F to flag.",
-    "Pause or start a new field from the bar above the game."
+    "手机和平板：点击翻开；长按插旗或拔旗，或打开“插旗模式”让点击变成插旗。",
+    "鼠标：单击翻开，右键插旗，单击数字一次翻开周围。",
+    "键盘：用方向键移动，按回车或空格翻开（或对数字一次翻开周围），按F插旗。",
+    "可以在游戏上方的栏中暂停或开始新雷区。"
   ],
   "tips": [
-    "A 1 with only one hidden neighbour means that neighbour is a mine.",
-    "A number whose mines are all found makes every other neighbour safe.",
-    "Look for patterns along a wall of numbers: 1-2-1 and 1-2-2-1 show exactly where the mines are.",
-    "Flag only what you need. Chording with correct flags is the fastest way to clear ground.",
-    "On Expert, open the easy areas first; the numbers there often solve the hard spots."
+    "一个1只有一个隐藏邻居时，那个邻居就是雷。",
+    "一个数字的雷都找到了，它的其他邻居就都是安全的。",
+    "沿着一排数字找规律：1-2-1和1-2-2-1能准确指出雷的位置。",
+    "只插必要的旗。用正确的旗一次翻开周围，是清场最快的方法。",
+    "高级难度先翻开容易的区域；那里的数字常常能解开难点。"
   ],
   "faq": [
     {
-      "question": "Is Minesweeper free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "扫雷免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can my first click hit a mine?",
-      "answer": "No. Mines are laid after your first reveal and never on that cell or its neighbours."
+      "question": "第一下会踩到雷吗？",
+      "answer": "不会。雷在你第一次翻格之后才布下，绝不会在那个格子或它的邻居上。"
     },
     {
-      "question": "Will I ever have to guess?",
-      "answer": "Rarely. Each field is checked to be clearable by logic from the start; if the check can't find one in time, the field may need a guess."
+      "question": "会不得不靠猜吗？",
+      "answer": "很少。每个雷区都会检查能否从一开始靠逻辑清空；如果检查没能及时找到这样的雷区，就可能需要猜一次。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone starts on the same marked cell, so everyone gets the same field, and the first to clear it wins."
+      "question": "比赛是怎么进行的？",
+      "answer": "所有人从同一个标记好的格子开始，所以得到同一个雷区，最先清空的人获胜。"
     }
   ],
   "ui": {
     "best": "最佳：{time}",
     "time": "时间",
     "moves": "步数",
-    "newBest": "新的最佳时间！",
+    "newBest": "新的最佳用时！",
     "changeSize": "更换大小",
     "boardLabel": "雷区",
     "chooseLevel": "选择难度",
     "beginner": "初级",
     "intermediate": "中级",
     "expert": "高级",
-    "levelDetail": "{cols} × {rows}，{mines} 颗雷",
+    "levelDetail": "{cols} × {rows}，{mines}颗雷",
     "level": "难度",
     "minesLeft": "雷",
     "flagMode": "插旗模式",
-    "cellName": "第 {row} 行第 {col} 列",
+    "cellName": "第{row}行第{col}列",
     "cellHidden": "{cell}，未翻开",
     "cellStart": "{cell}，未翻开，从这里开始",
     "cellFlag": "{cell}，已插旗",
@@ -76,11 +76,11 @@
   "achievements": {
     "solver": {
       "name": "解谜高手",
-      "description": "解开 {count, number} 道谜题"
+      "description": "解开{count, number}道谜题"
     },
     "speed": {
       "name": "快速解题",
-      "description": "在 {time} 内解开一道谜题"
+      "description": "在{time}内解开一道谜题"
     }
   },
   "leaderboards": {

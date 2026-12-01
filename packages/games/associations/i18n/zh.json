@@ -1,46 +1,46 @@
 {
   "name": "联想",
   "tagline": "写出大家都会写的那个词，每有一人相同就得一分。",
-  "description": "在浏览器中免费玩联想：2 到 8 人看到一个词，写下别人也会写的词，每次相同得一分。可对战机器人、同设备多人或在线。",
+  "description": "在浏览器中免费玩联想：2到8人看到一个词，写下别人也会写的词，每次相同得一分。可对战机器人、同设备多人或在线。",
   "about": [
-    "Associations is a quick party game of thinking alike, for 2 to 8 players. Each round shows a word, like Beach or Winter, and everyone writes the first word they think the others will write.",
-    "You score a point for every other player who wrote the same word as you: sand and sand match, and so do Ice cream and ice-cream, since case, spaces and accents don't count. Nobody wins by being clever; you win by being in tune.",
-    "Play 5 or 8 rounds; the most points win, and a tie is shared. Online, every answer is held on our server until everyone has written, so nobody can copy."
+    "联想是一款比拼“想到一块儿”的轻松派对游戏，适合2到8人。每轮会出现一个词，比如“海滩”或“冬天”，大家都写下自己认为别人也会写的第一个词。",
+    "每有一位其他玩家和你写了同一个词，你就得一分：“沙子”和“沙子”算相同，Ice cream和ice-cream也算，因为大小写、空格和重音符号不计。耍聪明赢不了，心有灵犀才能赢。",
+    "玩5轮或8轮；得分最高者获胜，平分则共享胜利。在线时，所有答案都会保存在我们的服务器上，直到大家都写完，所以谁也抄不了。"
   ],
   "howToPlay": [
-    "Choose the language of the words and 5 or 8 rounds, then Play vs bots, Play on this device, or create a room.",
-    "Read the word, then write the one you think everyone else will write, and press Send.",
-    "Your word stays hidden until everyone has written; then all are shown.",
-    "You get a point for each other player who wrote the same word.",
-    "After the last round, the most points win."
+    "选择词语的语言和5轮或8轮，然后选“与机器人对战”“在此设备上对战”，或创建房间。",
+    "读题，写下你认为其他人都会写的那个词，然后按“发送”。",
+    "在大家都写完之前，你的词是隐藏的；之后会全部亮出。",
+    "每有一位其他玩家写了相同的词，你就得一分。",
+    "最后一轮之后，得分最高者获胜。"
   ],
   "controls": [
-    "Phones and tablets: tap the field, type your word, then Send.",
-    "Mouse and keyboard: type your word and press Enter.",
-    "Letters, digits, spaces, apostrophes and hyphens, up to 24."
+    "手机和平板：点击输入框，输入你的词，然后点“发送”。",
+    "鼠标和键盘：输入你的词并按回车。",
+    "可用字母、数字、空格、撇号和连字符，最多24个字符。"
   ],
   "tips": [
-    "Go for the obvious: the most common word is usually the best.",
-    "Watch what the others wrote before: some players think alike.",
-    "One word is safer than two.",
-    "Bots know the most common associations; hard ones go straight for them."
+    "选最直白的：最常见的词通常最好。",
+    "看看别人之前写了什么：有些玩家想法很像。",
+    "一个词比两个词更稳。",
+    "机器人知道最常见的联想；困难机器人会直接选它们。"
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Do spelling and capitals matter?",
-      "answer": "Capitals, spaces, hyphens and accents on Latin letters don't. Spelling does: write the word as the others would."
+      "question": "拼写和大小写有影响吗？",
+      "answer": "大小写、空格、连字符和拉丁字母上的重音符号没有影响。拼写有影响：按别人会写的样子写。"
     },
     {
-      "question": "Which languages are there?",
-      "answer": "English and Bulgarian words for now; more languages are coming."
+      "question": "有哪些语言？",
+      "answer": "目前有英语和保加利亚语的题目；更多语言即将推出。"
     },
     {
-      "question": "Can others see my word first?",
-      "answer": "No. Online, every answer is held on our server until everyone has written."
+      "question": "别人能先看到我的词吗？",
+      "answer": "不能。在线时，所有答案都会保存在我们的服务器上，直到大家都写完。"
     }
   ],
   "ui": {
@@ -51,11 +51,11 @@
     "scoreLine": "{name}：{points}",
     "answerLine": "{name}：{word}（+{points}）",
     "scores": "积分",
-    "roundN": "第 {n} 轮，共 {total} 轮",
+    "roundN": "第{n}轮，共{total}轮",
     "hint": "写下你认为其他人会写的词。",
     "yourAnswer": "你的词",
     "send": "发送",
-    "invalid": "可用字母、数字、空格、撇号或连字符，最多 24 个。",
+    "invalid": "可用字母、数字、空格、撇号或连字符，最多24个。",
     "yourWord": "你写的是：{word}",
     "noAnswer": "未作答",
     "writtenCount": "已写：{n} / {total}",
@@ -66,11 +66,11 @@
   "achievements": {
     "winner": {
       "name": "赢家",
-      "description": "赢得 {count, plural, other {# 局}}"
+      "description": "赢得{count, plural, other {# 局}}"
     },
     "veteran": {
       "name": "老手",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

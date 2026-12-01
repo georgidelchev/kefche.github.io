@@ -3,67 +3,67 @@
   "tagline": "奔跑、跳跃，把球打过网：一对一或二对二。",
   "description": "在浏览器里免费玩沙滩排球：一对一或二对二，对战机器人、在一台设备上和朋友对战或在线对战。先得七分者获胜。",
   "about": [
-    "Beach Volleyball on kefche is seen from the side: a net in the middle of the sand, a light ball, and round players who run and jump to knock it over. Where the ball meets your player sends it off: straight up if it lands on top of them, further and flatter the further it meets them from the top. Run or jump into it and it goes harder.",
-    "Every rally wins a point. You win it when the ball lands on the sand on the other side, or when the other side touches it more than three times in a row before sending it back. The side that wins a point serves the next one: the ball drops onto their server's head. The first to seven points wins, two clear, or five or eleven if you choose.",
-    "Play one against one or two against two (seats one and three against two and four; three players make two against one), against bots of three strengths, with a friend on one device, or online with people and bots on either side."
+    "kefche的沙滩排球是从侧面看的：沙滩中间一张网，一个轻盈的球，还有圆滚滚的球员跑来跳去把球打过网。球碰到球员的位置决定它的去向：落在头顶正上方就直直向上，离头顶越远，飞得越远越平。跑动或跳起时碰球，球会飞得更猛。",
+    "每个回合都能得一分。球落在对方场地的沙子上，或对方在把球打回来之前连续触球超过三次，你就得分。得分的一方发下一个球：球会落到他们发球员的头上。先得七分者获胜，需领先两分，也可以选择五分或十一分。",
+    "可以一对一或二对二（一号和三号座位对二号和四号座位；三人时是二对一），和三种强度的机器人对战，在同一设备上和朋友玩，或在线玩，双方都可以有真人和机器人。"
   ],
   "howToPlay": [
-    "Run along the sand to where the ball will come down, and let it bounce off your player.",
-    "Stand behind the ball to send it forward over the net: the further behind, the flatter and further it goes.",
-    "Jump into a ball near the net to send it over hard.",
-    "Your side may touch the ball three times in a row before it must go over; a fourth touch loses the point.",
-    "A ball landing on your side's sand is a point to the other side. The first to seven points wins, two clear."
+    "在沙滩上跑到球要落下的地方，让它从你的球员身上弹起。",
+    "想把球向前打过网，就站到球的后面：站得越靠后，球飞得越平越远。",
+    "在网前跳起迎球，可以把球狠狠扣过去。",
+    "球过网前，你这一方最多可以连续触球三次；第四次触球就丢分。",
+    "球落在你这边的沙子上，就是对方得分。先得七分者获胜，需领先两分。"
   ],
   "controls": [
-    "Phones and tablets: hold your finger on the beach where you want your player to stand; slide it up above the top of the net to jump. Two on one device: each has the half on their side.",
-    "Mouse: hold the button down where you want to stand, and move it above the net to jump.",
-    "Keyboard: A and D or the arrows to run, W, the Up arrow or Space to jump. Two on one device: WASD and Space for the left side, the arrows and Enter for the right."
+    "手机和平板：把手指按在你想让球员站的沙滩位置；滑到网顶以上即可跳起。同一设备两人：各用自己那一侧的一半。",
+    "鼠标：在想站的位置按住按钮，移到网上方即可跳起。",
+    "键盘：A和D或方向键移动，W、上方向键或空格跳起。同一设备两人：左侧用WASD和空格，右侧用方向键和回车。"
   ],
   "tips": [
-    "Get under the ball early and a little behind it.",
-    "Far from the net, stand further behind the ball, so it carries over.",
-    "Aim for where the other side isn't: a ball in the corner is hard to reach.",
-    "Near the net, a jump turns a gentle ball into a hard one.",
-    "On the third touch, make sure it goes over."
+    "早点跑到球下面，稍微靠后一点。",
+    "离网远时，站得更靠球后，球才能飞过网。",
+    "瞄准对方没人的地方：角落的球很难救。",
+    "在网前，一跳就能把软球变成重扣。",
+    "第三次触球时，一定要让球过网。"
   ],
   "faq": [
     {
-      "question": "Is Beach Volleyball free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "沙滩排球免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "How do I choose where the ball goes?",
-      "answer": "By where it meets your player: on top it goes straight up; the further it meets them from the top, towards the net side, the flatter and further it goes. Running or jumping into it hits harder."
+      "question": "怎么决定球的去向？",
+      "answer": "看球碰到你球员的位置：落在头顶就直直向上；离头顶越远、越偏向网的一侧，飞得越平越远。跑动或跳起时碰球会更有力。"
     },
     {
-      "question": "Can four people play?",
-      "answer": "Online, yes: two against two, seats one and three against two and four, with bots in any empty seats. On one device two people play, one on each side; make the other seats bots."
+      "question": "四个人可以玩吗？",
+      "answer": "在线可以：二对二，一号和三号座位对二号和四号座位，空位由机器人补上。在同一设备上两人玩，每边一人；其他座位设为机器人。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "可以暂停吗？",
+      "answer": "与机器人对战或在同一设备上时可以，用播放器的暂停按钮。在线时比赛会继续。"
     }
   ],
   "ui": {
     "beachLabel": "沙滩排球。{a} {sa}，{b} {sb}。",
-    "pointSaid": "{name} 得分。{a} {sa}，{b} {sb}。",
-    "touchesSaid": "四次击球。{name} 得分。{a} {sa}，{b} {sb}。",
+    "pointSaid": "{name}得分。{a} {sa}，{b} {sb}。",
+    "touchesSaid": "四次击球。{name}得分。{a} {sa}，{b} {sb}。",
     "callTouches": "四次击球",
-    "pair": "{a} 和 {b}",
-    "controlsHint": "按住想站的位置；移到网上方即跳起。按键：A 和 D 或方向键，W、上或空格跳起。",
+    "pair": "{a}和{b}",
+    "controlsHint": "按住想站的位置；移到网上方即跳起。按键：A和D或方向键，W、上或空格跳起。",
     "pointsOption": "获胜分数",
-    "points5": "5 分",
-    "points7": "7 分",
-    "points11": "11 分"
+    "points5": "5分",
+    "points7": "7分",
+    "points11": "11分"
   },
   "achievements": {
     "champion": {
       "name": "冠军",
-      "description": "赢得 {count, plural, other {# 场}}沙滩排球"
+      "description": "赢得{count, plural, other {# 场}}沙滩排球"
     },
     "regular": {
       "name": "常客",
-      "description": "玩 {count, plural, other {# 场}}沙滩排球"
+      "description": "玩{count, plural, other {# 场}}沙滩排球"
     }
   },
   "leaderboards": {}

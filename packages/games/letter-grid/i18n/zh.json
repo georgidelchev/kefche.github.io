@@ -1,65 +1,65 @@
 {
   "name": "字母方格",
   "tagline": "在时间耗尽前把相邻的字母连成单词。",
-  "description": "免费玩字母方格：在 4 × 4 或 5 × 5 的方格中三分钟内连接相邻字母找出单词。支持英语或保加利亚语。",
+  "description": "免费玩字母方格：在4 × 4或5 × 5的方格中三分钟内连接相邻字母找出单词。支持英语或保加利亚语。",
   "about": [
-    "Letter Grid gives you a square of letters and three minutes. Find words by joining letters that touch: across, up and down, or diagonally, using each square at most once in a word. Every word needs three letters or more and has to be in the game's dictionary.",
-    "Longer words are worth more: three or four letters score one point, five letters two, six letters three, seven letters five, and eight or more eleven. A 5 × 5 grid holds far more words than a 4 × 4, and every grid is checked before you see it to make sure there's plenty to find.",
-    "When the time is up you see your score and the words you could have found. Play in English or Bulgarian, keep your best for each size on this device, or race friends online on the very same grid."
+    "字母方格给你一块字母方阵和三分钟。把相邻的字母连起来找单词：横着、竖着或斜着都行，一个单词里每个格子最多用一次。每个单词至少三个字母，而且必须在游戏词典里。",
+    "单词越长越值钱：三或四个字母1分，五个字母2分，六个字母3分，七个字母5分，八个字母以上11分。5×5的方格里单词比4×4多得多，每块方格在给你之前都会检查过，确保有足够多的单词可找。",
+    "时间到时，你会看到自己的得分和本可以找到的单词。可以用英语或保加利亚语玩，在这台设备上保留每种大小的最好成绩，或在线和朋友在完全相同的方格上比赛。"
   ],
   "howToPlay": [
-    "Choose a size. The grid appears and three minutes begin.",
-    "Build a word from touching letters: tap them one after another, drag through them, or type it.",
-    "Press Enter to send it. A word counts if it's in the dictionary, has three letters or more, and you haven't found it already.",
-    "Longer words score more, up to eleven points for eight letters or more.",
-    "When time runs out you see your points and words you missed."
+    "选择大小。方格出现，三分钟开始计时。",
+    "用相邻的字母组成单词：依次点击，从上面划过，或者直接输入。",
+    "按回车提交。单词在词典中、有三个以上字母、而且你还没找到过，就算数。",
+    "单词越长得分越高，八个字母以上最多11分。",
+    "时间用完时，你会看到得分和漏掉的单词。"
   ],
   "controls": [
-    "Phones and tablets: tap touching letters one after another, or drag through them; lifting your finger sends the word.",
-    "Mouse: click or drag through the letters.",
-    "Keyboard: type the word (its path lights up), Backspace to take a letter back, Enter to send it.",
-    "Tap the last letter again to send a tapped word. Pause from the bar above; paused time doesn't count."
+    "手机和平板：依次点击相邻的字母，或从上面划过；抬起手指就会提交单词。",
+    "鼠标：单击字母，或拖动划过它们。",
+    "键盘：输入单词（它的路径会亮起），退格键收回一个字母，回车提交。",
+    "点击组成的单词，再点一次最后一个字母即可提交。可以在上方的栏中暂停；暂停的时间不计入。"
   ],
   "tips": [
-    "Look for common pieces first: TH, ING, ER and ED appear in many words.",
-    "Plurals count: if you find a word, try adding S.",
-    "Long words are worth much more, so look for them once the short ones dry up.",
-    "Work around the grid one letter at a time, seeing what words start there.",
-    "The 5 × 5 grid rewards patience: there are often more than two hundred words in it."
+    "先找常见的字母组合：英语里TH、ING、ER和ED出现在很多单词中。",
+    "复数也算：找到一个单词，就试试加上S。",
+    "长单词值钱得多，所以短单词找得差不多时就去找长的。",
+    "一个字母一个字母地绕着方格走，看看从那里能开头哪些单词。",
+    "5×5方格奖励耐心：里面常常有两百多个单词。"
   ],
   "faq": [
     {
-      "question": "Is Letter Grid free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "字母方格免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can I use a letter twice in one word?",
-      "answer": "Only if it appears twice in the grid: each square can be used once in a word."
+      "question": "一个单词里可以用同一个字母两次吗？",
+      "answer": "只有方格里出现两次时才行：一个单词里每个格子只能用一次。"
     },
     {
-      "question": "Do diagonal letters count as touching?",
-      "answer": "Yes. Every square touches up to eight others: across, up and down, and diagonally."
+      "question": "斜着的字母算相邻吗？",
+      "answer": "算。每个格子最多和八个格子相邻：横向、纵向和斜向。"
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "question": "可以用哪些语言玩？",
+      "answer": "目前是英语和保加利亚语。更多语言会随词典一起加入。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid at the same moment. The most points after three minutes wins."
+      "question": "比赛是怎么进行的？",
+      "answer": "房间里每个人在同一时刻得到相同的方格。三分钟后得分最高者获胜。"
     }
   ],
   "ui": {
     "chooseSize": "选择大小",
     "sizeLabel": "{size} × {size}",
     "threeMinutes": "三分钟",
-    "best": "最佳：{n} 分",
+    "best": "最佳：{n}分",
     "loadFailed": "词典未能加载。请检查网络后重试。",
     "loading": "正在加载词典…",
     "points": "得分",
     "words": "单词",
     "timeLeft": "剩余时间",
-    "seconds": "{s} 秒",
+    "seconds": "{s}秒",
     "gridLabel": "字母方格：连接相邻的字母组成单词",
     "verdictOk": "+{points}",
     "verdictShort": "太短",
@@ -68,7 +68,7 @@
     "verdictUnknown": "词典里没有",
     "clear": "清除",
     "foundLabel": "找到的单词",
-    "pointsTotal": "{n} 分",
+    "pointsTotal": "{n}分",
     "wordsTotal": "找到的单词：{n}",
     "newBest": "新纪录！",
     "missed": "你本可以找到的单词：",
@@ -82,11 +82,11 @@
   "achievements": {
     "played": {
       "name": "方格漫步者",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     },
     "explorer": {
       "name": "猎词人",
-      "description": "单局得到 {count} 分"
+      "description": "单局得到{count}分"
     }
   },
   "leaderboards": {

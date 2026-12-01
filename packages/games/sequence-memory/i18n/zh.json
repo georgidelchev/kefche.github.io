@@ -3,60 +3,60 @@
   "tagline": "看、听、重复。你能记住多长的序列？",
   "description": "免费玩序列记忆：在四个按键上重复不断变长的灯光与声音序列。挑战个人纪录，或和朋友在线比赛。",
   "about": [
-    "Sequence Memory is a game of watching, listening and remembering. Four pads sit in a square, each with its own colour, shape and sound. The game lights one pad; you press it. Then it lights two in a row, and you press both, in the same order. Each time you get it right, the sequence grows by one more step.",
-    "It gets hard quickly: most people manage seven or eight steps, and the sequences play a little faster as they grow. One wrong pad ends the game, and the game shows you which pad it should have been. Your score is the longest sequence you repeated.",
-    "You can follow the sequence by sight, by sound or both, since every pad has a different note and a different shape as well as a colour. Race friends online and everyone gets the very same sequence: who remembers the most?"
+    "序列记忆是一个看、听、记的游戏。四个按键排成一个正方形，每个都有自己的颜色、形状和声音。游戏点亮一个按键，你就按它。然后它连续点亮两个，你按同样的顺序按这两个。每答对一次，序列就多一步。",
+    "难度上升得很快：大多数人能记住七八步，而且序列越长，播放得越快一点。按错一个按键游戏就结束，游戏还会告诉你本该按哪一个。你的分数就是你成功重复的最长序列。",
+    "你可以靠看、靠听，或两者结合来跟上序列，因为每个按键除了颜色，还有不同的音调和形状。在线和朋友比赛时，大家得到完全相同的序列：谁能记得最多？"
   ],
   "howToPlay": [
-    "Press Start. Watch the pads: the game lights them one at a time, each with its sound.",
-    "When it says it's your turn, press the pads in the same order.",
-    "Get it right and the sequence plays again with one more step at the end.",
-    "One wrong pad ends the game. Your score is the longest sequence you repeated."
+    "按“开始”。看着按键：游戏一个一个点亮它们，每个都有自己的声音。",
+    "提示轮到你时，按相同的顺序按下按键。",
+    "答对后，序列会在末尾多加一步再播放一遍。",
+    "按错一个就结束游戏。你的分数是成功重复的最长序列。"
   ],
   "controls": [
-    "Phones and tablets: tap the pads.",
-    "Mouse: click the pads.",
-    "Keyboard: 1, 2, 3 and 4 press the pads, numbered in their corners.",
-    "Pause or start again from the bar above the game. Pausing replays the sequence when you return."
+    "手机和平板：点击按键。",
+    "鼠标：单击按键。",
+    "键盘：1、2、3和4按下按键，编号标在各自的角上。",
+    "可以在游戏上方的栏中暂停或重新开始。暂停后回来时序列会重新播放。"
   ],
   "tips": [
-    "Say the sequence to yourself as it plays: “circle, square, square, diamond.”",
-    "Group the steps in threes or fours, like a phone number.",
-    "Listen as well as look: each pad's sound is different, and tunes are easy to remember.",
-    "The sequence only ever adds one step at the end, so you just need to remember the newest one.",
-    "Take your time on your turn: there's no clock while you press."
+    "播放时在心里默念序列：“圆形、方形、方形、菱形。”",
+    "像记电话号码一样，三四个一组地记。",
+    "边看边听：每个按键的声音都不一样，旋律很好记。",
+    "序列每次只在末尾加一步，所以你只需要记住最新的那一步。",
+    "轮到你时慢慢来：按的时候没有计时。"
   ],
   "faq": [
     {
-      "question": "Is Sequence Memory free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "序列记忆免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "What is a good score?",
-      "answer": "Seven or eight is typical. Twelve and up is a strong memory; past twenty is rare."
+      "question": "多少分算好成绩？",
+      "answer": "七八步很常见。十二步以上说明记忆力很强；超过二十步很少见。"
     },
     {
-      "question": "Is there a time limit on my turn?",
-      "answer": "No. Take as long as you need to press each pad. Only the playback gets faster as the sequence grows."
+      "question": "轮到我时有时间限制吗？",
+      "answer": "没有。每个按键想花多久按都行。只有序列的播放会随着变长而加快。"
     },
     {
-      "question": "Can I play without colour or sound?",
-      "answer": "Yes: every pad has a different shape and position as well as a colour and a sound, so any one of them is enough to follow."
+      "question": "没有颜色或声音也能玩吗？",
+      "answer": "能：每个按键除了颜色和声音，还有不同的形状和位置，所以任何一种都足以跟上。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same sequence. The longest one repeated wins."
+      "question": "比赛是怎么进行的？",
+      "answer": "房间里每个人得到相同的序列。重复出最长序列的人获胜。"
     }
   ],
   "ui": {
     "chooseTitle": "序列记忆",
     "start": "开始",
     "startDetail": "四个按键",
-    "best": "最佳：{n} 步",
+    "best": "最佳：{n}步",
     "length": "序列",
     "bestRun": "已重复",
-    "over": "游戏结束：你重复了 {n} 步。亮起的按键才是下一个。",
-    "yourTurn": "轮到你：还剩 {n}",
+    "over": "游戏结束：你重复了{n}步。亮起的按键才是下一个。",
+    "yourTurn": "轮到你：还剩{n}",
     "watch": "看和听…",
     "padsLabel": "按键",
     "pad1": "红色圆形",
@@ -69,11 +69,11 @@
   "achievements": {
     "played": {
       "name": "好听众",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     },
     "memory": {
       "name": "超强记忆",
-      "description": "重复 {count} 步的序列"
+      "description": "重复{count}步的序列"
     }
   },
   "leaderboards": {

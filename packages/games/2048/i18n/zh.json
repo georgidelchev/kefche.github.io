@@ -1,64 +1,64 @@
 {
   "name": "2048",
-  "tagline": "滑动、合并、翻倍，直到拼出 2048。",
-  "description": "在浏览器中免费玩 2048：滑动方块，合并相同数字，拼出 2048。手机、平板和电脑都能玩。",
+  "tagline": "滑动、合并、翻倍，直到拼出2048。",
+  "description": "在浏览器中免费玩2048：滑动方块，合并相同数字，拼出2048。手机、平板和电脑都能玩。",
   "about": [
-    "2048 is a sliding puzzle played on a 4 × 4 grid. Every move pushes all tiles as far as they can go in one direction. When two tiles with the same number collide, they merge into one tile worth their sum, and a new 2 or 4 appears in an empty cell.",
-    "The goal is simple to explain and hard to reach: build a single tile with the number 2048. Each merge also adds its value to your score, so even when the board fills up you can keep chasing a better result. Reaching 2048 doesn't end the game; you can keep going for 4096 and beyond.",
-    "The game here runs entirely in your browser. There is nothing to install and no account is needed, and your best score is remembered on this device."
+    "2048是在4×4方格上玩的滑块谜题。每一步都会把所有方块朝一个方向推到尽头。两个数字相同的方块相撞时，会合并成一个数值为两者之和的方块，同时空格里会出现一个新的2或4。",
+    "目标说起来简单，做起来很难：拼出一个数字为2048的方块。每次合并也会把它的数值加进你的分数，所以就算方格快满了，你也可以继续追求更好的成绩。拼出2048并不会结束游戏，你可以继续冲击4096甚至更高。",
+    "这里的游戏完全在你的浏览器中运行。无需安装，无需账号，你的最高分会保存在这台设备上。"
   ],
   "howToPlay": [
-    "Swipe on the board, or press an arrow key or W, A, S or D, to slide every tile in that direction.",
-    "Two tiles with the same number that touch during a slide merge into one tile with double the value.",
-    "After every move that changes the board, a new tile (usually a 2, sometimes a 4) appears in an empty cell.",
-    "A tile can only merge once per move: 2, 2, 4 slides into 4, 4, not 8.",
-    "The game ends when the board is full and no slide can merge any tiles."
+    "在方格上滑动，或按方向键或W、A、S、D，让所有方块朝那个方向滑动。",
+    "滑动时相碰的两个相同数字方块，会合并成一个数值翻倍的方块。",
+    "每次改变方格的移动之后，空格里会出现一个新方块（通常是2，偶尔是4）。",
+    "一个方块在一步中只能合并一次：2、2、4会滑成4、4，而不是8。",
+    "当方格填满且任何方向都无法合并时，游戏结束。"
   ],
   "controls": [
-    "Phones and tablets: swipe up, down, left or right on the board.",
-    "Keyboard: arrow keys or W, A, S, D.",
-    "Undo takes back your last move, once per game."
+    "手机和平板：在方格上向上、下、左、右滑动。",
+    "键盘：方向键或W、A、S、D。",
+    "“撤销”可收回你的上一步，每局一次。"
   ],
   "tips": [
-    "Pick a corner and keep your biggest tile in it. Most strong games build the large numbers along one edge.",
-    "Avoid the direction that would pull your big tile out of its corner, and use it only when nothing else works.",
-    "Keep the row next to your biggest tile filled and in order, so merges can roll toward the corner like a chain.",
-    "Save the undo for a real mistake late in the game, when one bad tile would end your run."
+    "选定一个角，把最大的方块一直放在那里。大多数高分局都沿着一条边堆出大数字。",
+    "避开会把大方块拉出角落的方向，只在别无选择时才用它。",
+    "让最大方块旁边的那一行保持填满且有序，合并就能像链条一样滚向角落。",
+    "把撤销留给后期真正的失误，那时一个坏方块就可能终结整局。"
   ],
   "faq": [
     {
-      "question": "Is 2048 free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "2048免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "What happens after I reach 2048?",
-      "answer": "You win, and you can choose to keep playing to build 4096, 8192 or more."
+      "question": "拼出2048之后会怎样？",
+      "answer": "你赢了，还可以选择继续玩，去拼4096、8192甚至更大的方块。"
     },
     {
-      "question": "Can I undo a move?",
-      "answer": "Yes, once per game. The undo button takes back your last move."
+      "question": "可以撤销一步吗？",
+      "answer": "可以，每局一次。“撤销”按钮会收回你的上一步。"
     },
     {
-      "question": "Is my best score saved?",
-      "answer": "Yes. Your best score is kept on this device, so it's still there the next time you play here."
+      "question": "我的最高分会保存吗？",
+      "answer": "会。你的最高分保存在这台设备上，下次在这里玩时依然在。"
     }
   ],
   "ui": {
     "score": "分数",
     "best": "最高分",
     "undo": "撤销",
-    "won": "你拼出了 2048！",
+    "won": "你拼出了2048！",
     "keepGoing": "继续游戏",
-    "boardLabel": "2048 棋盘。分数 {score}，最大方块 {best}。"
+    "boardLabel": "2048棋盘。分数{score}，最大方块{best}。"
   },
   "achievements": {
     "high-score": {
       "name": "高分玩家",
-      "description": "在一局中获得 {count, number} 分"
+      "description": "在一局中获得{count, number}分"
     },
     "dedicated": {
       "name": "坚持不懈",
-      "description": "完成 {count, number} 局游戏"
+      "description": "完成{count, number}局游戏"
     }
   },
   "leaderboards": {

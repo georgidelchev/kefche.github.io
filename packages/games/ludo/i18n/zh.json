@@ -1,51 +1,51 @@
 {
   "name": "鲁多棋",
   "tagline": "掷骰子，出棋，把别人打回去，率先跑到中央。",
-  "description": "在浏览器中免费玩 Ludo，2 到 4 人，每人四枚或两枚棋子，在线时由服务器公平掷骰。可对战机器人、同设备多人或在线。",
+  "description": "在浏览器中免费玩Ludo，2到4人，每人四枚或两枚棋子，在线时由服务器公平掷骰。可对战机器人、同设备多人或在线。",
   "about": [
-    "Ludo is the family race game played around the world, from the old Indian game of Pachisi. Two to four players each bring their tokens out of their yard, once around the cross-shaped board, up their own home column and into the middle.",
-    "The die decides how far you go. A 6 brings a token out of the yard and gives you another roll, but a third 6 in a row ends your turn. Land on a lone token of another colour and it goes back to its yard, unless it stands on a start square or a star, which are safe. Two of one colour together can't be hit.",
-    "You need the exact number to reach home. The first player with every token home wins. Play with four tokens each, or two for a quicker game. Online, the die is rolled on our server, so nobody can know the next roll."
+    "鲁多棋是风靡全球的家庭竞速游戏，源自印度的古老游戏帕契希。二到四名玩家各自把棋子从基地里放出来，沿十字形棋盘绕一圈，走上自己颜色的回家路线，最后到达中央。",
+    "骰子决定你能走多远。掷出6可以把一枚棋子放出基地，还能再掷一次，但连续第三次掷出6会结束你的回合。落在另一种颜色的单独棋子上，它就会被打回基地，除非它站在起点格或星形格上，那些格子是安全的。同色的两枚棋子在一起时不会被打。",
+    "到家需要正好的点数。最先让所有棋子到家的玩家获胜。可以每人四枚棋子，也可以用两枚来一局快的。在线时骰子在我们的服务器上掷出，所以没人能知道下一次的点数。"
   ],
   "howToPlay": [
-    "Choose four tokens or two, then Play vs bots, Play on this device, or create a room.",
-    "The die is rolled for you at the start of each turn.",
-    "Tap one of your ringed tokens to move it by the roll. You need a 6 to bring a token out of the yard.",
-    "If no token can move, the turn passes on by itself.",
-    "Landing on a lone token of another colour sends it back to its yard, except on start squares and stars.",
-    "Go once around the board and up your home column; the last steps need the exact number."
+    "选择四枚或两枚棋子，然后选“与机器人对战”“在此设备上对战”，或创建房间。",
+    "每个回合开始时会自动为你掷骰子。",
+    "点击带圆环标记的一枚棋子，按点数移动它。要把棋子放出基地需要掷出6。",
+    "如果没有棋子能走，回合会自动跳过。",
+    "落在另一种颜色的单独棋子上，会把它打回基地，起点格和星形格除外。",
+    "绕棋盘一圈，再走上自己的回家路线；最后几步需要正好的点数。"
   ],
   "controls": [
-    "Phones and tablets: tap a ringed token to move it.",
-    "Mouse: click a ringed token.",
-    "Keyboard: Tab moves between the tokens that can move; Enter or Space moves one."
+    "手机和平板：点击带圆环标记的棋子来移动它。",
+    "鼠标：单击带圆环标记的棋子。",
+    "键盘：Tab在能走的棋子之间移动；回车或空格移动选中的棋子。"
   ],
   "tips": [
-    "Bring a second token out early: two tokens in play give you a choice on every roll.",
-    "A token just in front of an opponent is in danger; a token on a star or a start square is safe.",
-    "Two of your tokens on one square form a block that can't be hit.",
-    "Hit when you can, above all a token that has gone a long way."
+    "早点放出第二枚棋子：场上有两枚，每次掷骰都有得选。",
+    "正好在对手前面的棋子很危险；站在星形格或起点格上的棋子是安全的。",
+    "你的两枚棋子在同一格，就组成一道打不掉的屏障。",
+    "能打就打，尤其是已经走了很远的棋子。"
   ],
   "faq": [
     {
-      "question": "Is Ludo free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "鲁多棋免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Is the die fair?",
-      "answer": "Yes. Online it's rolled on our server, and the seed of the rolls is revealed at the end, matching the fingerprint shown at the start."
+      "question": "骰子公平吗？",
+      "answer": "公平。在线时骰子在我们的服务器上掷出，掷骰的种子会在最后公开，并与开始时显示的指纹相符。"
     },
     {
-      "question": "Why can't I move?",
-      "answer": "A token in the yard needs a 6 to come out, and a token near home needs the exact number. When no token can move, the turn passes on."
+      "question": "为什么我走不了？",
+      "answer": "基地里的棋子需要6才能出来，快到家的棋子需要正好的点数。没有棋子能走时，回合就会跳过。"
     },
     {
-      "question": "Which squares are safe?",
-      "answer": "Every start square (in a player's colour) and the squares with a star. A token there can't be hit."
+      "question": "哪些格子是安全的？",
+      "answer": "每个起点格（玩家自己颜色的格子）和带星形的格子。站在那里的棋子不会被打。"
     },
     {
-      "question": "Can I play with fewer tokens?",
-      "answer": "Yes. Choose two tokens each for a quicker game."
+      "question": "可以用更少的棋子玩吗？",
+      "answer": "可以。选每人两枚棋子，玩一局快的。"
     }
   ],
   "ui": {
@@ -54,26 +54,26 @@
     "colour1": "蓝色",
     "colour2": "绿色",
     "colour3": "黄色",
-    "token": "棋子 {n}（{colour}），{where}",
+    "token": "棋子{n}（{colour}），{where}",
     "inYard": "在基地",
     "atHome": "已到家",
-    "inColumn": "回家通道第 {n} 格",
-    "onTrack": "跑道第 {n} 格",
+    "inColumn": "回家通道第{n}格",
+    "onTrack": "跑道第{n}格",
     "canMove": "可以走。",
-    "rolled": "掷出 {value}：{name}",
+    "rolled": "掷出{value}：{name}",
     "passed": "无法移动：{name}",
     "tokensOption": "棋子",
-    "tokens4": "每人 4 枚",
-    "tokens2": "每人 2 枚"
+    "tokens4": "每人4枚",
+    "tokens2": "每人2枚"
   },
   "achievements": {
     "winner": {
       "name": "赢家",
-      "description": "赢得 {count, plural, other {# 局}}"
+      "description": "赢得{count, plural, other {# 局}}"
     },
     "veteran": {
       "name": "老手",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

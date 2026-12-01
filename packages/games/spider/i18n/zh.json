@@ -1,67 +1,67 @@
 {
   "name": "蜘蛛纸牌",
-  "tagline": "两副牌、十列：凑齐八组从 K 到 A 的顺子。",
-  "description": "在浏览器中免费玩蜘蛛纸牌：1、2 或 4 种花色，可撤销，手机上有紧凑牌面。独自挑战时间，或与朋友在线竞速。",
+  "tagline": "两副牌、十列：凑齐八组从K到A的顺子。",
+  "description": "在浏览器中免费玩蜘蛛纸牌：1、2或4种花色，可撤销，手机上有紧凑牌面。独自挑战时间，或与朋友在线竞速。",
   "about": [
-    "Spider is the solitaire played with two decks: 104 cards in ten columns. The first four columns get six cards and the rest five, only the top card face up, and the other 50 cards wait in the stock. The goal is to build eight complete runs, king down to ace in one suit, which then leave the table.",
-    "You can put any card on a card one rank higher, whatever its suit. But only a run that's all one suit, in order, can be moved together, so mixing suits gets in your way later. Any card or run can go into an empty column. When you're stuck, deal from the stock: one new card on every column, as long as none of them is empty.",
-    "With one suit, Spider is a relaxed game you'll usually win. With two suits it takes thought, and with four it's one of the hardest solitaires there is. Undo takes back your last move. Play alone against the clock, or race friends online on the same deal."
+    "蜘蛛纸牌是用两副牌玩的接龙：104张牌分成十列。前四列各发六张，其余各发五张，只有最上面一张翻开，剩下的50张在牌堆里等着。目标是凑齐八组同花色从K到A的顺子，凑齐的顺子会离开桌面。",
+    "任何牌都可以放在比它大一点的牌上，不论花色。但只有同一花色、顺序排好的一串才能整体移动，所以混了花色以后会碍事。任何牌或牌串都可以放进空列。卡住时就从牌堆发牌：每列各发一张新牌，前提是没有空列。",
+    "一种花色时，蜘蛛纸牌轻松惬意，通常都能赢。两种花色需要动脑，四种花色则是最难的接龙之一。“撤销”会收回你的上一步。一个人和时间赛跑，或在线和朋友在同一牌局上比赛。"
   ],
   "howToPlay": [
-    "Choose 1, 2 or 4 suits.",
-    "Put a card on one a rank higher, of any suit. Move several cards together only when they're one suit in order.",
-    "Any card or run can go into an empty column.",
-    "Tap the stock to deal one card onto each column (no column may be empty).",
-    "A run from king to ace in one suit leaves the table. Clear eight runs to win."
+    "选择1、2或4种花色。",
+    "把一张牌放在比它大一点的牌上，任何花色都行。只有同花色且顺序排好时，才能一次移动多张。",
+    "任何牌或牌串都可以放进空列。",
+    "点击牌堆，给每一列各发一张牌（不能有空列）。",
+    "同一花色从K到A的顺子会离开桌面。清除八组即可获胜。"
   ],
   "controls": [
-    "Phones and tablets: tap a card to pick up the run from it, then tap the column it goes on. Tap a picked card again to send it to the best column.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the cards and the stock; Enter picks up and puts down.",
-    "Undo takes back a move (not in races). New game goes back to the choices."
+    "手机和平板：点击一张牌，从它开始拿起一串，再点击它要去的那一列。再点一次拿起的牌，会把它送到最合适的列。",
+    "鼠标：同样的操作，用单击。",
+    "键盘：Tab在牌和牌堆之间移动；回车拿起和放下。",
+    "“撤销”收回一步（比赛中不可用）。“新牌局”回到选择界面。"
   ],
   "tips": [
-    "Build in one suit whenever you can: a mixed run can't be moved as a whole.",
-    "An empty column is your most valuable space: use it to rearrange, not to park a single card.",
-    "Turn up face-down cards early, before the stock runs out.",
-    "Deal only when you've done what you can: every deal covers all ten columns."
+    "能同花色就同花色：混了花色的一串没法整体移动。",
+    "空列是你最宝贵的空间：用它来重新整理，而不是放一张牌在那儿。",
+    "趁牌堆还没发完，尽早翻开背面朝下的牌。",
+    "能做的都做完了再发牌：每次发牌都会盖住全部十列。"
   ],
   "faq": [
     {
-      "question": "Is Spider free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "蜘蛛纸牌免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "How many suits should I choose?",
-      "answer": "One suit for a relaxed game, two for a challenge, four for one of the hardest solitaires there is."
+      "question": "应该选几种花色？",
+      "answer": "想轻松就选一种，想有挑战就选两种，想挑战最难的接龙之一就选四种。"
     },
     {
-      "question": "Why can't I deal?",
-      "answer": "Every column needs at least one card before you deal from the stock."
+      "question": "为什么不能发牌？",
+      "answer": "从牌堆发牌前，每一列都必须至少有一张牌。"
     },
     {
-      "question": "Why is there no undo in races?",
-      "answer": "Undo could show a face-down card and hide it again, which wouldn't be fair when racing on the same deal."
+      "question": "为什么比赛中不能撤销？",
+      "answer": "撤销可能让你看到一张背面朝下的牌再把它藏回去，在同一牌局上比赛时就不公平了。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same deal and the same suits; the fastest to clear the table takes first place."
+      "question": "比赛是怎么进行的？",
+      "answer": "房间里每个人得到相同的牌局和花色数；最快清空桌面的人拿第一。"
     }
   ],
   "ui": {
     "choose": "选择花色数",
-    "suits1": "1 种花色",
-    "suits2": "2 种花色",
-    "suits4": "4 种花色",
+    "suits1": "1种花色",
+    "suits2": "2种花色",
+    "suits4": "4种花色",
     "suitsOption": "花色",
     "best": "最佳：{time}",
     "time": "时间",
     "moves": "步数",
     "runs": "完成：{done}/8",
-    "deal": "牌堆：还能发 {count} 次，点击发牌",
-    "column": "第 {n} 列",
-    "emptyColumn": "空的第 {n} 列",
-    "won": "用 {moves} 步完成！",
+    "deal": "牌堆：还能发{count}次，点击发牌",
+    "column": "第{n}列",
+    "emptyColumn": "空的第{n}列",
+    "won": "用{moves}步完成！",
     "newBest": "新的最佳用时！",
     "undo": "撤销",
     "newGame": "新牌局"
@@ -69,16 +69,16 @@
   "achievements": {
     "solver": {
       "name": "耐心玩家",
-      "description": "完成 {count, plural, other {# 局}}"
+      "description": "完成{count, plural, other {# 局}}"
     },
     "speed": {
       "name": "快手",
-      "description": "在 {time} 内完成一局"
+      "description": "在{time}内完成一局"
     }
   },
   "leaderboards": {
-    "best-time-1": "最佳用时 · 1 种花色",
-    "best-time-2": "最佳用时 · 2 种花色",
-    "best-time-4": "最佳用时 · 4 种花色"
+    "best-time-1": "最佳用时 · 1种花色",
+    "best-time-2": "最佳用时 · 2种花色",
+    "best-time-4": "最佳用时 · 4种花色"
   }
 }

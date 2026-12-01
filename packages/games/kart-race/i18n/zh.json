@@ -1,61 +1,61 @@
 {
   "name": "卡丁车赛",
   "tagline": "三圈、八辆卡丁车、赛道上的道具箱：最先冲线者获胜。",
-  "description": "免费玩卡丁车赛：俯视的卡丁车，三条赛道，路上道具箱里的公平道具，1 到 8 名玩家对战机器人、同屏或在线。",
+  "description": "免费玩卡丁车赛：俯视的卡丁车，三条赛道，路上道具箱里的公平道具，1到8名玩家对战机器人、同屏或在线。",
   "about": [
-    "Kart Race is a track seen from above with up to eight karts on it. A kart drives itself forward and turns, only so fast, towards where you point; off the road the grass slows it right down. Three laps, and the first across the line wins.",
-    "Boxes on the road give an item: a boost, a patch of oil to drop behind you, or a spark to fire ahead. Oil and sparks spin a kart round for a second. Every kart has the same chances from a box, whatever its place, so no item is there to help whoever is last or first.",
-    "One to eight play, against bots, two on one device, or online, on three tracks: Ring Road, The Hook and Switchbacks. The grid order is drawn by chance. The race ends when everyone is home, or 15 seconds after the winner."
+    "卡丁车赛是俯视角的赛道，最多八辆卡丁车同场竞技。卡丁车会自己往前开，并以有限的速度转向你指的方向；开出赛道到草地上会大大减速。跑三圈，最先冲过终点线的人获胜。",
+    "赛道上的道具箱会给你一个道具：加速、扔在身后的一摊油渍，或者向前发射的火花。油渍和火花会让卡丁车打转一秒。不论排名如何，每辆卡丁车从道具箱里拿到各种道具的机会都一样，所以没有专门帮最后一名或第一名的道具。",
+    "一到八人可以玩，和机器人、在同一设备上两人，或在线，有三条赛道：环路、弯钩和之字弯道。发车顺序随机决定。所有人都到达终点，或冠军冲线15秒后，比赛结束。"
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to go; let go and the kart drives straight on. The arrows or WASD steer too.",
-    "Drive over a box to get an item; a quick tap uses it, and so do a second finger, Space and Enter.",
-    "A boost speeds you up for a moment, oil drops behind you, and a spark flies straight ahead.",
-    "Keep to the road: the grass is slow.",
-    "A lap counts only all the way round. After three laps the first across the line wins."
+    "把手指（或鼠标）按在想去的地方；松开后卡丁车直线行驶。方向键或WASD也能操控。",
+    "开过道具箱即可获得道具；快速点击使用它，第二根手指、空格和回车也可以。",
+    "加速让你瞬间变快，油渍落在你身后，火花向正前方飞去。",
+    "待在赛道上：草地很慢。",
+    "一圈只有完整跑完才算。三圈后最先冲线的人获胜。"
   ],
   "controls": [
-    "Phones and tablets: hold where you want to go; tap to use your item (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to go, click to use your item.",
-    "Keyboard: the arrows or WASD to steer, Space or Enter to use your item. Two on one device: WASD and Space for one kart, the arrows and Enter for the other."
+    "手机和平板：按住想去的地方；点击使用道具（或用第二根手指）。同一设备两人：各自使用屏幕靠自己的一半。",
+    "鼠标：在想去的地方按住按钮，单击使用道具。",
+    "键盘：方向键或WASD转向，空格或回车使用道具。同一设备两人：一辆用WASD和空格，另一辆用方向键和回车。"
   ],
   "tips": [
-    "Point a little ahead of the bend, not at it: the kart needs room to turn.",
-    "Take bends on the inside and you go round in less road.",
-    "Save a boost for a straight; in a bend it can push you onto the grass.",
-    "Drop oil just before a bend, where the kart behind can't go round it.",
-    "Fire a spark only with a kart straight ahead: it flies in a line."
+    "指向弯道稍前方，而不是弯道本身：卡丁车需要空间转弯。",
+    "从内侧过弯，跑的路程更短。",
+    "把加速留到直道上；在弯道里用可能把你推到草地上。",
+    "在弯道前一点扔油渍，后面的车就绕不过去。",
+    "只在正前方有车时发射火花：它沿直线飞。"
   ],
   "faq": [
     {
-      "question": "Is Kart Race free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "卡丁车赛免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Do the items help whoever is behind?",
-      "answer": "No. Every kart has the same chances from a box whatever its place, so the race is won on the road."
+      "question": "道具会帮助落后的人吗？",
+      "answer": "不会。不论排名如何，每辆卡丁车从道具箱得到道具的机会都一样，所以比赛要在赛道上赢。"
     },
     {
-      "question": "Can I cut across the grass?",
-      "answer": "You can drive on it, but it's slow, and a lap counts only once you've been all the way round the track."
+      "question": "可以从草地抄近路吗？",
+      "answer": "可以开上去，但速度很慢，而且只有完整绕赛道一圈才算一圈。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the race goes on."
+      "question": "可以暂停吗？",
+      "answer": "与机器人对战或在同一设备上时可以，用播放器的暂停按钮。在线时比赛会继续。"
     }
   ],
   "ui": {
-    "trackLabel": "卡丁车赛。第 {lap}/{laps} 圈，第 {place}/{count} 名。道具：{item}。",
-    "lapShown": "第 {lap}/{laps} 圈",
-    "placeShown": "第 {place}/{count} 名",
+    "trackLabel": "卡丁车赛。第{lap}/{laps}圈，第{place}/{count}名。道具：{item}。",
+    "lapShown": "第{lap}/{laps}圈",
+    "placeShown": "第{place}/{count}名",
     "itemNone": "无道具",
     "itemBoost": "加速",
     "itemOil": "油渍",
     "itemSpark": "火花",
     "goSaid": "出发！",
-    "lapSaid": "第 {lap}/{laps} 圈。",
-    "homeSaid": "{name} 以第 {place} 名完赛。",
-    "controlsHint": "按住想去的方向；轻点（或空格）使用道具。按键：方向键或 WASD。",
+    "lapSaid": "第{lap}/{laps}圈。",
+    "homeSaid": "{name}以第{place}名完赛。",
+    "controlsHint": "按住想去的方向；轻点（或空格）使用道具。按键：方向键或WASD。",
     "trackOption": "赛道",
     "trackRing": "环路",
     "trackHook": "弯钩",
@@ -64,11 +64,11 @@
   "achievements": {
     "champion": {
       "name": "冲线旗",
-      "description": "赢得 {count, plural, other {# 场卡丁车赛}}"
+      "description": "赢得{count, plural, other {# 场卡丁车赛}}"
     },
     "regular": {
       "name": "常客",
-      "description": "玩 {count, plural, other {# 场卡丁车赛}}"
+      "description": "玩{count, plural, other {# 场卡丁车赛}}"
     }
   },
   "leaderboards": {}

@@ -3,64 +3,64 @@
   "tagline": "有一个圆环朝向不同。你能找到它吗？",
   "description": "免费玩找不同：在不断变大的方格中找出朝向不同的圆环。四十五秒，可以单人玩，也可以和朋友在线比赛。",
   "about": [
-    "Odd One Out fills a grid with rings, each with a small gap. Every ring's gap faces the same way, except one. Find the odd ring and tap it, and the next grid appears: a little bigger, and with an odd ring that's harder to tell apart.",
-    "The first grids are easy, a three-by-three square with one ring turned right around. By the later levels there are sixty-four rings and the odd one is turned only a few degrees. You have forty-five seconds to clear as many grids as you can, and a wrong tap costs two of them.",
-    "The rings are the shape eye doctors use, and they differ only in which way they face, never in colour, so the game is the same for everyone. Race friends online and you'll all get the same grids in the same order."
+    "找不同会用一个个带小缺口的圆环填满方格。每个圆环的缺口都朝同一个方向，只有一个例外。找到那个与众不同的圆环点击它，下一关就会出现：方格大一点，与众不同的那个也更难分辨。",
+    "前几关很简单，是一个3×3的方阵，有一个圆环完全转了过去。到后面会有六十四个圆环，与众不同的那个只偏了几度。你有四十五秒尽可能多地过关，点错一次要扣两秒。",
+    "圆环就是眼科医生用的那种形状，它们只在朝向上不同，颜色上从不不同，所以这个游戏对每个人都一样。在线和朋友比赛时，大家会按相同顺序得到相同的方格。"
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first grid of rings appears and the clock starts.",
-    "Find the ring whose gap faces a different way from all the others, and tap it.",
-    "Each grid you clear brings a bigger one, with an odd ring that's closer to the rest.",
-    "A wrong tap flashes and takes two seconds off your time.",
-    "When the forty-five seconds are up, your score is the number of grids you cleared."
+    "按“开始”。3、2、1倒数后第一组圆环出现，计时开始。",
+    "找到缺口朝向与其他所有圆环都不同的那个，点击它。",
+    "每过一关，就会出现更大的方格，与众不同的圆环也和其他的更接近。",
+    "点错会闪一下，并从剩余时间里扣两秒。",
+    "四十五秒到时，你的分数就是通过的关数。"
   ],
   "controls": [
-    "Phones and tablets: tap the odd ring.",
-    "Mouse: click the odd ring.",
-    "Keyboard: move with the arrow keys and press Enter or Space on a ring.",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "手机和平板：点击与众不同的圆环。",
+    "鼠标：单击与众不同的圆环。",
+    "键盘：用方向键移动，在圆环上按回车或空格。",
+    "可以在游戏上方的栏中暂停或重新开始。暂停会让这一轮重新开始。"
   ],
   "tips": [
-    "Don't look at each ring in turn: relax your eyes and let the odd one stand out.",
-    "Look at the gaps, not the rings: a gap in the wrong place is what catches the eye.",
-    "If you can't spot it in a couple of seconds, scan row by row.",
-    "Guessing costs two seconds, which is usually more than a careful look.",
-    "On big grids, a larger screen or sitting a little further back helps."
+    "别一个一个地看：放松眼睛，让与众不同的那个自己跳出来。",
+    "看缺口，而不是圆环：位置不对的缺口最抓眼。",
+    "一两秒还没找到，就一行一行地扫。",
+    "乱猜要扣两秒，通常比仔细看一眼更亏。",
+    "大方格时，用大一点的屏幕或坐远一点会有帮助。"
   ],
   "faq": [
     {
-      "question": "Is Odd One Out free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "找不同免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around ten grids is typical. Clearing eighteen or more in forty-five seconds is very sharp."
+      "question": "多少分算好成绩？",
+      "answer": "十关左右很常见。四十五秒过十八关以上，眼力就非常敏锐了。"
     },
     {
-      "question": "Why rings with gaps?",
-      "answer": "They're the shape used in eye tests: only the direction of the gap differs, so the game depends on looking, not on telling colours apart."
+      "question": "为什么是带缺口的圆环？",
+      "answer": "这是视力检查用的形状：只有缺口的方向不同，所以游戏考的是观察，而不是分辨颜色。"
     },
     {
-      "question": "What happens if I tap the wrong ring?",
-      "answer": "It flashes red and two seconds come off your time. The grid stays until you find the right one."
+      "question": "点错圆环会怎样？",
+      "answer": "它会闪红，从剩余时间里扣两秒。在你找到正确的那个之前，方格不会变。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grids in the same order. The most grids cleared wins."
+      "question": "比赛是怎么进行的？",
+      "answer": "房间里每个人按相同顺序得到相同的方格。通过关数最多者获胜。"
     }
   ],
   "ui": {
     "chooseTitle": "找不同",
     "start": "开始",
     "startDetail": "四十五秒",
-    "best": "最佳：{n} 关",
+    "best": "最佳：{n}关",
     "level": "关",
     "timeLeft": "剩余时间",
-    "seconds": "{s} 秒",
-    "gridLabel": "{n} 个圆环的方格：找出朝向不同的那个",
-    "ringLabel": "第 {row} 行，第 {col} 个圆环",
-    "wrongTap": "选错了：扣 {s} 秒",
-    "levelsTotal": "通过 {n} 关",
+    "seconds": "{s}秒",
+    "gridLabel": "{n}个圆环的方格：找出朝向不同的那个",
+    "ringLabel": "第{row}行，第{col}个圆环",
+    "wrongTap": "选错了：扣{s}秒",
+    "levelsTotal": "通过{n}关",
     "mistakesTotal": "点错：{n}",
     "newBest": "新纪录！",
     "quit": "退出"
@@ -68,11 +68,11 @@
   "achievements": {
     "played": {
       "name": "再看一眼",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     },
     "spotter": {
       "name": "眼尖",
-      "description": "单局通过 {count} 关"
+      "description": "单局通过{count}关"
     }
   },
   "leaderboards": {

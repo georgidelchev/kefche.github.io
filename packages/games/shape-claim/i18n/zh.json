@@ -1,75 +1,75 @@
 {
   "name": "拼块占地",
   "tagline": "从共享的一排拼块中选取，角对角占领棋盘。",
-  "description": "在浏览器中免费玩拼块占地：2 到 4 名玩家从共享的一排拼块中选取放置，只能以角相接。可与机器人、多人或在线对战。",
+  "description": "在浏览器中免费玩拼块占地：2到4名玩家从共享的一排拼块中选取放置，只能以角相接。可与机器人、多人或在线对战。",
   "about": [
-    "Shape Claim is a territory game for two to four players, made for kefche. Everyone builds outwards from their own corner of a square board with pieces of one to five squares, and whoever covers the most squares at the end wins.",
-    "Two rules make it tense. First, your pieces may touch each other only at the corners, never along an edge, so you grow in diagonal chains that are easy to cut. Second, there are no personal sets: everyone takes from the same row of four pieces, refilled from a bag after each turn, so taking the big piece you need can also be about keeping it from someone else.",
-    "The board is 14 × 14 for two players, 17 × 17 for three and 20 × 20 for four. If none of the pieces on offer fit, you pass and the row changes. Here you can play against bots on three levels, with friends on one device, or online."
+    "拼块占地是为kefche设计的二到四人占地游戏。每个人从方形棋盘上自己的角落出发，用一到五格的拼块向外扩张，最后盖住格子最多的人获胜。",
+    "两条规则让它很紧张。第一，你自己的拼块之间只能角对角接触，绝不能边挨边，所以你会沿着容易被切断的斜链扩张。第二，没有个人专属的一套：所有人都从同一排四个拼块中拿，每回合后从袋子里补充，所以拿走你需要的大拼块，也可能是不让别人拿到它。",
+    "两人用14×14的棋盘，三人17×17，四人20×20。如果可选的拼块都放不下，你就停一手，这一排会更换。这里你可以和三个难度的机器人、在同一设备上和朋友，或在线玩。"
   ],
   "howToPlay": [
-    "Choose the number of players and who sits where, then start. Turns go round in order.",
-    "On your turn, take any piece from the row of four. Turn or flip it as you like.",
-    "Your first piece must cover your starting corner, which is tinted in your colour.",
-    "Every later piece must touch one of your pieces at a corner and must not touch any of yours along an edge. It may touch other players' pieces any way.",
-    "If no piece in the row fits, pass: the oldest piece is set aside and a new one drawn. When the pieces run out, or everyone passes with the bag empty, the most squares covered wins."
+    "选择人数和各自的座位，然后开始。按顺序轮流。",
+    "轮到你时，从四个一排中任选一个拼块。可以随意旋转或翻转。",
+    "你的第一个拼块必须盖住你的起始角，它涂着你的颜色。",
+    "之后的每个拼块都必须和你的某个拼块角对角接触，并且不能和你自己的任何拼块边挨边。它和其他玩家的拼块怎么接触都行。",
+    "如果这一排没有拼块能放下，就停一手：最旧的拼块被移走，再抽一个新的。拼块用完，或袋子空了且所有人都停一手时，盖住格子最多的人获胜。"
   ],
   "controls": [
-    "Pick a piece from the row under the board. Turn and Flip change how it lies.",
-    "Phones and tablets: tap the board to preview the piece there (green where it fits, red where it doesn't), and tap again to place it.",
-    "Mouse: point at the board to preview the piece and click to place it.",
-    "Keyboard: arrow keys move over the board, Enter places, R turns, F flips, and 1 to 4 pick from the row."
+    "从棋盘下方的一排中选一个拼块。“旋转”和“翻转”改变它的摆放方向。",
+    "手机和平板：点击棋盘预览拼块放在那里（能放是绿色，不能放是红色），再点一次放下。",
+    "鼠标：指向棋盘预览拼块，单击放下。",
+    "键盘：方向键在棋盘上移动，回车放下，R旋转，F翻转，1到4从这一排中选择。"
   ],
   "tips": [
-    "Race towards the middle early: open space there gives you the most corners to grow from.",
-    "Place big pieces while there's room. Late in the game only small ones still fit.",
-    "Every piece of yours should leave new free corners for your next one.",
-    "Block an opponent's free corners with your own pieces: their colour can't use a corner you've covered.",
-    "Watch the row. Sometimes the best move is taking the piece another player is waiting for."
+    "开局抢着往中间去：那里的空地给你最多可以扩张的角。",
+    "有空间时先放大拼块。游戏后期只有小拼块还放得下。",
+    "你放的每个拼块都应该为下一个留出新的空角。",
+    "用自己的拼块堵住对手的空角：你盖住的角，他的颜色就用不了。",
+    "留意那一排。有时最好的一步是拿走别人正等着的那个拼块。"
   ],
   "faq": [
     {
-      "question": "Is Shape Claim free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "拼块占地免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can my pieces touch other players' pieces?",
-      "answer": "Yes, any way you like. Only your own pieces must meet at corners and never along an edge."
+      "question": "我的拼块可以碰到其他玩家的拼块吗？",
+      "answer": "可以，怎么碰都行。只有你自己的拼块之间必须角对角接触，绝不能边挨边。"
     },
     {
-      "question": "What happens when nothing fits?",
-      "answer": "You pass. The oldest piece in the row is set aside and a new one comes from the bag, so the next player may find something that fits."
+      "question": "什么都放不下时会怎样？",
+      "answer": "你停一手。这一排中最旧的拼块被移走，袋子里来一个新的，这样下一位玩家也许能找到可以放的。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy places a large piece wherever it can. Medium also keeps room to grow. Hard adds blocking the other players' room."
+      "question": "机器人有多强？",
+      "answer": "简单难度能放哪儿就放一个大拼块。中等还会给扩张留空间。困难再加上封堵其他玩家的空间。"
     }
   ],
   "ui": {
     "boardLabel": "拼块占地棋盘",
-    "cellName": "第 {row} 行第 {col} 列",
+    "cellName": "第{row}行第{col}列",
     "cellEmpty": "{cell}，空",
     "cellOwned": "{cell}，{name}",
-    "placed": "{name} 放下了 {count} 格的拼块。",
+    "placed": "{name}放下了{count}格的拼块。",
     "passed": "没有可放的拼块：轮到下一位，并换了一块。",
     "previewFits": "拼块可以放在这里。",
     "previewNo": "拼块放不下。",
     "rowLabel": "可选拼块",
-    "pieceLabel": "拼块 {number}，{count} 格",
+    "pieceLabel": "拼块{number}，{count}格",
     "rotate": "旋转",
     "flip": "翻转",
     "pass": "停一手",
-    "undo": "悔棋",
+    "undo": "撤销",
     "tapAgain": "再点一次放在这里。"
   },
   "achievements": {
     "winner": {
       "name": "胜利者",
-      "description": "赢得 {count, number} 局"
+      "description": "赢得{count, number}局"
     },
     "streak": {
       "name": "连胜",
-      "description": "连续赢得 {count, number} 局"
+      "description": "连续赢得{count, number}局"
     }
   },
   "leaderboards": {}

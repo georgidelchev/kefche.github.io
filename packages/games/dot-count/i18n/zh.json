@@ -3,65 +3,65 @@
   "tagline": "一闪而过的点：有多少个？",
   "description": "免费玩数点点：点会闪现片刻，然后由你说出有几个。十个回合的计数与估算，可以单人玩，也可以和朋友在线比赛。",
   "about": [
-    "Dot Count flashes a field of dots for just over a second, then hides it and asks: how many were there? The first rounds have few enough dots to count if you're quick. By the end there are up to forty, far too many to count, and you have to trust your sense of quantity.",
-    "Every round is scored by how close you got. An exact answer earns 100 points; a near miss still earns most of them, and the points fall away the further off you are. Ten rounds make a game, so the best possible score is 1,000.",
-    "Estimating at a glance is a real skill that gets better with practice: you learn to see small groups, like five or six, as a single shape and add them up. Race friends online and you'll all see the same dots in the same places."
+    "数点点会让一片点只闪现一秒多一点，然后藏起来问你：刚才有几个？前几个回合的点很少，手快的话还能数清。到最后会多达四十个，根本数不过来，你只能相信自己对数量的感觉。",
+    "每个回合按你猜得有多接近来计分。完全正确得100分；差一点也能拿到大部分分数，差得越远分数越少。十个回合为一局，所以最高可得1,000分。",
+    "一眼估数是一项真实的技能，越练越准：你会学会把五六个点的小团看成一个形状，再把它们加起来。在线和朋友比赛时，大家看到的都是同样位置的同样的点。"
   ],
   "howToPlay": [
-    "Press Start. Each round, dots appear for 1.2 seconds and then disappear.",
-    "Type how many you think there were and press OK.",
-    "The dots come back with the real count and your points.",
-    "An exact answer scores 100. Close answers score less, the further off the fewer.",
-    "After ten rounds you see your total out of 1,000."
+    "按“开始”。每个回合点会显示1.2秒，然后消失。",
+    "输入你认为的点数，按“确定”。",
+    "点会带着正确数量和你的得分重新出现。",
+    "完全正确得100分。接近的答案得分较少，差得越远越少。",
+    "十个回合后，你会看到满分1,000分中的总分。"
   ],
   "controls": [
-    "Phones and tablets: tap the number keys under the field, then OK.",
-    "Mouse: click the number keys, then OK.",
-    "Keyboard: type the digits, Backspace to correct, Enter to answer.",
-    "Pause or start again from the bar above the game. Pausing during a showing shows the dots again on return."
+    "手机和平板：点击点阵区域下方的数字键，然后点“确定”。",
+    "鼠标：单击数字键，然后点“确定”。",
+    "键盘：输入数字，退格键修改，回车作答。",
+    "可以在游戏上方的栏中暂停或重新开始。在显示点时暂停，回来后会重新显示一次。"
   ],
   "tips": [
-    "Don't count one by one: look for small groups of three, four or five and add them up.",
-    "Split the field into quarters in your mind and estimate each.",
-    "On the big rounds, a quick estimate beats a count you can't finish.",
-    "Being a little off still scores well, so always answer something.",
-    "Take a breath before each round: the dots show only once."
+    "别一个一个数：找三个、四个或五个的小团，再加起来。",
+    "在心里把区域分成四块，分别估算。",
+    "在点很多的回合，快速估算胜过数不完的计数。",
+    "差一点也能拿高分，所以一定要作答。",
+    "每个回合前深吸一口气：点只会显示一次。"
   ],
   "faq": [
     {
-      "question": "Is Dot Count free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "数点点免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 600 is typical. Over 800 means your estimates are sharp; 900 and up is excellent."
+      "question": "多少分算好成绩？",
+      "answer": "600分左右很常见。超过800分说明你的估算很准；900分以上就很出色了。"
     },
     {
-      "question": "How are points worked out?",
-      "answer": "An exact answer is 100. Otherwise you get up to 90, falling the further you are from the real count, to nothing at half the count away."
+      "question": "分数怎么算？",
+      "answer": "完全正确得100分。否则最多得90分，离正确数量越远分数越低，差到正确数量的一半时为零分。"
     },
     {
-      "question": "Can I see the dots again?",
-      "answer": "Only after you answer, when they come back with the real count. Each round shows them once."
+      "question": "可以再看一次点吗？",
+      "answer": "只能在作答之后，它们会和正确数量一起再次出现。每个回合只显示一次。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room sees the same ten fields of dots. The most points wins."
+      "question": "比赛是怎么进行的？",
+      "answer": "房间里每个人看到相同的十组点。得分最高者获胜。"
     }
   ],
   "ui": {
     "chooseTitle": "数点点",
     "start": "开始",
     "startDetail": "十个回合",
-    "best": "最佳：{n} 分",
+    "best": "最佳：{n}分",
     "round": "回合",
     "of": "{n} / {total}",
     "points": "得分",
     "dotsShowing": "点正在显示：数一数",
-    "reveal": "共有 {n} 个。你的答案是 {guess}：{points} 分。",
+    "reveal": "共有{n}个。你的答案是{guess}：{points}分。",
     "fieldLabel": "点阵区域",
     "getReady": "准备",
-    "final": "游戏结束：满分 1000，你得了 {n} 分。",
+    "final": "游戏结束：满分1000，你得了{n}分。",
     "howMany": "有多少个点？",
     "yourAnswer": "你的答案",
     "keypad": "数字键",
@@ -73,11 +73,11 @@
   "achievements": {
     "played": {
       "name": "数字头脑",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     },
     "sharp-eye": {
       "name": "火眼金睛",
-      "description": "单局得到 {count} 分"
+      "description": "单局得到{count}分"
     }
   },
   "leaderboards": {

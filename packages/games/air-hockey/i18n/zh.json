@@ -3,64 +3,64 @@
   "tagline": "击打冰球，借边框反弹，守住自己的球门。",
   "description": "在浏览器里免费玩桌上冰球：对战机器人，在一台平板上和朋友对战，或在线对战，把冰球打进对方球门。先进五球者获胜。",
   "about": [
-    "Air Hockey is a fast game on a slippery rink. Each player has a mallet and a goal at their end of the rink; the puck glides between them, bouncing off the boards. Drive your mallet into the puck to send it at your rival's goal, and get back to guard your own. Get the puck into your rival's goal to score; the first to five wins, or seven or ten if you choose.",
-    "The puck really glides and bounces: the harder you strike it, the faster it goes, and a shot off the side boards can come at the goal from an angle the defender doesn't expect. You keep to your own half. If the puck sits in one half for eight seconds, it goes over to the other player, so nobody can just hold it.",
-    "Play against a bot of three strengths, lay a tablet flat between two people with a half each, or play online. Online, the match runs on the server so both players see the same puck, and your own mallet answers your finger at once."
+    "桌上冰球是在光滑球台上进行的快节奏游戏。每位玩家有一个击球器，在球台自己那一端有一个球门；冰球在两者之间滑行，并在边框上反弹。用击球器把冰球击向对手的球门，再回防自己的球门。把冰球打进对手球门就得分；先进五球者获胜，也可以选择七球或十球。",
+    "冰球真的会滑行和反弹：击得越重，它就越快，而从侧边框反弹的球会以防守方意想不到的角度飞向球门。你只能待在自己的半场。如果冰球在某一半场停留八秒，它就会交给另一位玩家，所以没人能一直控着它。",
+    "可以和三种强度的机器人对战，把平板平放在两人之间各用一半，或者在线对战。在线时比赛在服务器上运行，双方看到的是同一个冰球，而你自己的击球器会立刻跟上你的手指。"
   ],
   "howToPlay": [
-    "Move your mallet with your finger, the mouse held down, or the keys. You keep to your half of the rink.",
-    "Strike the puck into your rival's goal at the far end to score.",
-    "Guard your own goal: stay between the puck and the goal mouth.",
-    "A puck left in one half for eight seconds goes over to the other player.",
-    "The first to five goals wins (or seven or ten, as chosen)."
+    "用手指、按住的鼠标或按键移动击球器。你只能在自己的半场活动。",
+    "把冰球打进远端对手的球门即可得分。",
+    "守住自己的球门：站在冰球和球门口之间。",
+    "在一个半场停留八秒的冰球会交给另一位玩家。",
+    "先进五球者获胜（或按选择的七球、十球）。"
   ],
   "controls": [
-    "Phones and tablets: touch the rink and drag; your mallet follows your finger. Two on one device: each has the half by their goal.",
-    "Mouse: hold the button down on the rink and move.",
-    "Keyboard: W, A, S and D, or the arrows. Two on one device: WASD for the bottom mallet, the arrows for the top."
+    "手机和平板：触摸球台并拖动，击球器会跟着手指。同一设备两人：各用靠近自己球门的那一半。",
+    "鼠标：在球台上按住按钮并移动。",
+    "键盘：W、A、S、D或方向键。同一设备两人：下方击球器用WASD，上方用方向键。"
   ],
   "tips": [
-    "Strike through the puck, not at it: the faster your mallet is moving, the harder the shot.",
-    "Aim off a side board: a banked shot comes at the goal from an angle.",
-    "After a shot, get back in front of your goal.",
-    "Meet a fast puck square on, between it and your goal.",
-    "Don't trap the puck in a corner: you can't strike it from there."
+    "击穿冰球，而不只是碰到它：击球器移动得越快，射门越有力。",
+    "瞄准侧边框：反弹球会从斜角飞向球门。",
+    "射门之后，回到自己球门前。",
+    "迎面接住快球，站在它和你的球门之间。",
+    "别把冰球困在角落：在那里你击不到它。"
   ],
   "faq": [
     {
-      "question": "Is Air Hockey free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "桌上冰球免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can two people play on one device?",
-      "answer": "Yes. Choose Play on this device and lay a tablet flat between you: each player takes the half by their own goal (or WASD and the arrows on a keyboard)."
+      "question": "两个人可以在同一台设备上玩吗？",
+      "answer": "可以。选择“在此设备上对战”，把平板平放在你们之间：每位玩家使用靠近自己球门的那一半（键盘上则是WASD和方向键）。"
     },
     {
-      "question": "Why did the puck change sides by itself?",
-      "answer": "A puck kept in one half for eight seconds goes over to the other player, as at a real table, so nobody can hold it forever."
+      "question": "为什么冰球自己换到了另一边？",
+      "answer": "在一个半场停留八秒的冰球会交给另一位玩家，就像真正的球台那样，这样没人能一直控着它。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against a bot or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "可以暂停吗？",
+      "answer": "与机器人对战或在同一设备上时可以，用播放器的暂停按钮。在线时比赛会继续。"
     }
   ],
   "ui": {
     "rinkLabel": "桌上冰球。{a} {sa}，{b} {sb}。",
     "scoreSaid": "进球。{a} {sa}，{b} {sb}。",
-    "controlsHint": "按住鼠标移动，或用 WASD、方向键操作。",
+    "controlsHint": "按住鼠标移动，或用WASD、方向键操作。",
     "pointsOption": "获胜进球数",
-    "points5": "5 球",
-    "points7": "7 球",
-    "points10": "10 球"
+    "points5": "5球",
+    "points7": "7球",
+    "points10": "10球"
   },
   "achievements": {
     "champion": {
       "name": "冠军",
-      "description": "赢得 {count, plural, other {# 场}}桌上冰球"
+      "description": "赢得{count, plural, other {# 场}}桌上冰球"
     },
     "regular": {
       "name": "常客",
-      "description": "玩 {count, plural, other {# 场}}桌上冰球"
+      "description": "玩{count, plural, other {# 场}}桌上冰球"
     }
   },
   "leaderboards": {}

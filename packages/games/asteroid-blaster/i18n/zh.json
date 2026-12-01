@@ -3,71 +3,71 @@
   "tagline": "在不断碎裂的岩石间穿梭，让飞船把它们炸成粉末。",
   "description": "在浏览器里免费玩小行星爆破：在被击中就碎裂的岩石间穿梭，可以独自玩、与朋友或机器人合作，或与他们比拼得分。",
   "about": [
-    "Asteroid Blaster is a field of drifting rocks that wraps round at the edges: fly off one side and you come back on the other. Your ship fires by itself at the nearest rock in range, aiming where the rock will be, so all you do is steer: close enough to hit, far enough to stay clear. A big rock splits into two middling ones, those into two small ones, and the small ones break up.",
-    "Clear every rock to finish a wave; the next has one more rock, a little faster. A rock that hits your ship costs a life (and the ship is safe for a moment while it blinks); a cleared wave brings a life back.",
-    "Play alone or with up to three more, with bots, two on one device, or online. Together, you share the lives and clear the waves (three, or five or eight) as one. Against each other, rocks score for whoever breaks them (small ones most), each ship has its own lives, and the most points at the end wins."
+    "小行星爆破是一片漂浮着岩石、边缘首尾相连的区域：从一侧飞出，就会从另一侧回来。你的飞船会自动瞄准射程内最近的岩石开火，并预判它的位置，所以你只需要驾驶：近到能打中，远到能躲开。大岩石会裂成两块中等的，中等的再裂成两块小的，小岩石会被击碎。",
+    "清除所有岩石就完成一波；下一波多一块岩石，速度也稍快。岩石撞到飞船会扣一条命（飞船闪烁期间会短暂无敌）；完成一波会恢复一条命。",
+    "可以一个人玩，也可以和最多三人一起，和机器人、在同一设备上两人，或在线玩。合作模式下大家共享生命，一起清完各波（三波、五波或八波）。对战模式下，谁打碎岩石谁得分（小岩石分最高），每艘飞船有自己的生命，最后得分最高者获胜。"
   ],
   "howToPlay": [
-    "Move your ship with your finger, the mouse or the keys; it fires by itself at the nearest rock in range.",
-    "Shot rocks split in two, smaller and faster, until the smallest break up.",
-    "Don't let a rock hit you: each hit costs a life. The edges wrap round.",
-    "Clear every rock to finish the wave; a cleared wave brings a life back.",
-    "Together, clear the last wave to win. Against each other, the most points wins."
+    "用手指、鼠标或按键移动飞船；它会自动射击射程内最近的岩石。",
+    "被击中的岩石会一分为二，变小变快，直到最小的被击碎。",
+    "别让岩石撞到你：每次撞击扣一条命。边缘是相连的。",
+    "清除所有岩石完成一波；完成一波恢复一条命。",
+    "合作时清完最后一波即获胜。对战时得分最高者获胜。"
   ],
   "controls": [
-    "Phones and tablets: touch and slide; your ship flies to your finger. Two on one device: each points in the half of the screen on their side.",
-    "Mouse: hold the button where you want your ship.",
-    "Keyboard: WASD or the arrows. Two on one device: WASD for one ship, the arrows for the other."
+    "手机和平板：触摸并滑动，飞船会飞向你的手指。同一设备两人：各自在屏幕靠自己的一半操作。",
+    "鼠标：在想让飞船去的位置按住按钮。",
+    "键盘：WASD或方向键。同一设备两人：一艘飞船用WASD，另一艘用方向键。"
   ],
   "tips": [
-    "Stay at the edge of your range: close enough to shoot, far enough to dodge.",
-    "Split the big rocks one at a time, or the field fills with small ones.",
-    "Move across a rock's path, not along it.",
-    "Remember the edges wrap: a rock leaving the bottom comes back at the top.",
-    "Against each other, small rocks are worth the most."
+    "待在射程边缘：近到能射，远到能躲。",
+    "大岩石一块一块地打，不然场上会满是小岩石。",
+    "横穿岩石的路线移动，而不是顺着它。",
+    "记住边缘是相连的：从下方离开的岩石会从上方回来。",
+    "对战时，小岩石分值最高。"
   ],
   "faq": [
     {
-      "question": "Is Asteroid Blaster free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "小行星爆破免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "How do I shoot?",
-      "answer": "Your ship fires by itself at the nearest rock in range, leading it. You steer, and choose which rocks to get near."
+      "question": "怎么射击？",
+      "answer": "飞船会自动预判并射击射程内最近的岩石。你负责驾驶，并选择靠近哪些岩石。"
     },
     {
-      "question": "What's the difference between together and against each other?",
-      "answer": "Together, everyone shares the lives and wins or loses as one. Against each other, each ship has its own lives and points, and the most points wins."
+      "question": "合作和对战有什么区别？",
+      "answer": "合作时大家共享生命，一起赢或一起输。对战时每艘飞船有自己的生命和得分，得分最高者获胜。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "可以暂停吗？",
+      "answer": "一个人或在同一设备上时可以，用播放器的暂停按钮。在线时游戏会继续。"
     }
   ],
   "ui": {
-    "fieldLabel": "小行星爆破。第 {wave}/{waves} 波，生命：{lives}。",
-    "fieldVersusLabel": "小行星爆破。第 {wave}/{waves} 波。得分：{scores}。",
-    "waveShown": "第 {wave}/{waves} 波",
+    "fieldLabel": "小行星爆破。第{wave}/{waves}波，生命：{lives}。",
+    "fieldVersusLabel": "小行星爆破。第{wave}/{waves}波。得分：{scores}。",
+    "waveShown": "第{wave}/{waves}波",
     "livesShown": "生命：{lives}",
-    "waveSaid": "第 {wave}/{waves} 波。",
+    "waveSaid": "第{wave}/{waves}波。",
     "livesSaid": "被击中。生命：{lives}。",
-    "controlsHint": "滑动驾驶飞船；它会自动射击。按键：WASD 或方向键。",
+    "controlsHint": "滑动驾驶飞船；它会自动射击。按键：WASD或方向键。",
     "modeOption": "玩法",
     "modeTogether": "合作",
     "modeVersus": "对战",
     "wavesOption": "波数",
-    "waves3": "3 波",
-    "waves5": "5 波",
-    "waves8": "8 波"
+    "waves3": "3波",
+    "waves5": "5波",
+    "waves8": "8波"
   },
   "achievements": {
     "champion": {
       "name": "碎石者",
-      "description": "赢得 {count, plural, other {# 局}}小行星爆破"
+      "description": "赢得{count, plural, other {# 局}}小行星爆破"
     },
     "regular": {
       "name": "常客",
-      "description": "玩 {count, plural, other {# 局}}小行星爆破"
+      "description": "玩{count, plural, other {# 局}}小行星爆破"
     }
   },
   "leaderboards": {}

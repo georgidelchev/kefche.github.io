@@ -3,48 +3,48 @@
   "tagline": "一个字母，六个类别，大家同时作答。",
   "description": "免费玩分类游戏：用随机字母说出国家、城市、动物等，可对战机器人、在一台设备上或在线玩，支持英语和保加利亚语。",
   "about": [
-    "Categories is the classic pencil-and-paper word game for 2 to 10 players. Each round a letter is drawn, and everyone at once names a country, a city, an animal and more that start with it.",
-    "Each game uses six of eight categories: country, city, animal, plant, food, first name, job and thing at home. An answer nobody else gave scores 10; one that others gave too scores 5 each. An empty answer, or one with the wrong first letter, scores nothing.",
-    "Answers the game knows count straight away. Any other answer goes to a vote: everyone else says whether it fits, and it counts unless most of them vote it out. Play against bots, with friends on one device, or online, where every sheet is held on our server until all are in."
+    "分类游戏是经典的纸笔文字游戏，适合2到10人。每轮抽出一个字母，大家同时说出以它开头的国家、城市、动物等等。",
+    "每局从八个类别中用六个：国家、城市、动物、植物、食物、人名、职业和家中物品。别人都没写的答案得10分；和别人相同的答案每人得5分。空着不写，或首字母不对的答案不得分。",
+    "游戏认识的答案立刻算数。其他答案交给大家投票：其余所有人判断它是否合适，只要多数人没有否决，它就算数。可以和机器人、在同一设备上和朋友，或在线玩，在线时每张答题纸都会保存在我们的服务器上，直到大家都交齐。"
   ],
   "howToPlay": [
-    "Choose the language of the answers and 3 or 5 rounds, then play against bots, on this device or in a room.",
-    "A letter is drawn. Type an answer for each category that starts with it, then press Done. Enter moves to the next field.",
-    "When everyone is done, all the answers are shown. Vote on the ones the game doesn't know: Counts or Doesn't count.",
-    "Unique answers score 10, shared ones 5. After the last round, the most points win.",
-    "With a clock on, your answers are sent as they are when time runs out."
+    "选择答案的语言和3轮或5轮，然后和机器人、在此设备上或在房间里玩。",
+    "抽出一个字母。为每个类别输入以它开头的答案，然后按“完成”。回车会跳到下一个输入框。",
+    "大家都完成后，所有答案都会显示出来。对游戏不认识的答案投票：“算数”或“不算”。",
+    "独一无二的答案得10分，相同的得5分。最后一轮之后得分最高者获胜。",
+    "开启计时时，时间一到，你的答案会按当时的样子提交。"
   ],
   "controls": [
-    "Type with your keyboard or your phone's; Enter moves to the next field.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Tap or click Counts or Doesn't count to vote, then Done voting."
+    "用你的键盘或手机键盘输入；回车跳到下一个输入框。",
+    "保加利亚语时，没有西里尔字母的键盘会按发音输入（A会变成А）。",
+    "点击或单击“算数”或“不算”来投票，然后点“投票完成”。"
   ],
   "tips": [
-    "Fill every field, even with a plain answer: 5 points beat none.",
-    "An unusual answer is worth double, if nobody else thinks of it.",
-    "Spelling matters: answers are compared letter by letter, so a typo isn't shared, but it may be voted out.",
-    "Keep an eye on the clock: what you've typed is sent when it runs out."
+    "每一格都填上，哪怕是普通答案：5分总比0分好。",
+    "冷门答案如果没人想到，价值翻倍。",
+    "拼写很重要：答案逐字母比较，所以打错的字不会被算作相同，还可能被否决。",
+    "留意计时：时间一到，你已经输入的内容就会提交。"
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Who decides if an answer counts?",
-      "answer": "Answers in the game's own lists count at once. Any other goes to a vote of the other players; it counts unless most of them vote it out, so a tie lets it in."
+      "question": "谁来决定答案算不算？",
+      "answer": "游戏自带列表里的答案立刻算数。其他答案交给其他玩家投票；只要多数人没有否决就算数，所以平票时也算。"
     },
     {
-      "question": "Can others see my answers before I'm done?",
-      "answer": "No. Answers stay hidden until everyone has sent theirs; online, they're held on our server."
+      "question": "我还没写完时别人能看到我的答案吗？",
+      "answer": "不能。在大家都提交之前答案都是隐藏的；在线时它们保存在我们的服务器上。"
     },
     {
-      "question": "How do the bots play?",
-      "answer": "They answer from the game's lists: easy ones leave many fields empty, hard ones fill nearly all with less obvious answers. Easy bots let every answer in; the others vote by how likely an answer looks."
+      "question": "机器人怎么玩？",
+      "answer": "它们从游戏的列表里作答：简单机器人会空着很多格，困难机器人几乎全部填上，而且答案不那么常见。简单机器人让每个答案都通过；其他机器人按答案的可信程度投票。"
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their answer lists."
+      "question": "可以用哪些语言玩？",
+      "answer": "目前是英语和保加利亚语。更多语言会随答案列表一起加入。"
     }
   ],
   "ui": {
@@ -58,7 +58,7 @@
     "packBg": "保加利亚语",
     "roundsOption": "轮数",
     "scores": "得分",
-    "roundN": "第 {n} 轮，共 {total} 轮",
+    "roundN": "第{n}轮，共{total}轮",
     "letterIs": "字母",
     "catCountry": "国家",
     "catCity": "城市",
@@ -69,8 +69,8 @@
     "catJob": "职业",
     "catThing": "家中物品",
     "sheet": "你的答案",
-    "answerHint": "每个答案都以 {letter} 开头。想不出来就留空。",
-    "wrongLetter": "不是以 {letter} 开头",
+    "answerHint": "每个答案都以{letter}开头。想不出来就留空。",
+    "wrongLetter": "不是以{letter}开头",
     "send": "完成",
     "stillAnswering": "仍在作答：{names}",
     "stillVoting": "仍在投票：{names}",
@@ -78,14 +78,14 @@
     "voteHelp": "每个答案符合它的类别吗？除非多数人反对，否则就算数。",
     "voteIn": "算数",
     "voteOut": "不算",
-    "voteOn": "{answer}，来自 {name}",
+    "voteOn": "{answer}，来自{name}",
     "yours": "你的答案：由其他人决定",
     "sendVotes": "投票完成",
     "thisRound": "本轮：{letter}",
     "lastRound": "上一轮：{letter}",
-    "roundLetter": "第 {n} 轮：{letter}",
+    "roundLetter": "第{n}轮：{letter}",
     "earlier": "之前的轮次",
-    "tally": "{answer}：{yes} 票赞成，{no} 票反对",
+    "tally": "{answer}：{yes}票赞成，{no}票反对",
     "markEmpty": "未作答",
     "markLetter": "字母不对",
     "markBlocked": "不允许",
@@ -95,11 +95,11 @@
   "achievements": {
     "winner": {
       "name": "赢家",
-      "description": "赢得 {count, plural, other {# 局}}"
+      "description": "赢得{count, plural, other {# 局}}"
     },
     "veteran": {
       "name": "老手",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

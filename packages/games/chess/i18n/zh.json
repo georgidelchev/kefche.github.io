@@ -1,48 +1,48 @@
 {
   "name": "国际象棋",
   "tagline": "经典策略游戏：在自己的王倒下之前将死对方的王。",
-  "description": "在浏览器中免费下国际象棋：对战 Stockfish 机器人、与朋友在同一设备上对弈或在线对战，支持棋钟、积分对局和复盘分析。",
+  "description": "在浏览器中免费下国际象棋：对战Stockfish机器人、与朋友在同一设备上对弈或在线对战，支持棋钟、积分对局和复盘分析。",
   "about": [
-    "Chess is a strategy game for two players on an 8 × 8 board. Each side starts with sixteen pieces: a king, a queen, two rooks, two bishops, two knights and eight pawns. White moves first, and the players take turns moving one piece at a time. The goal is to checkmate the other king: to attack it so that it has no way to escape.",
-    "Every piece moves in its own way, and the game grows out of how they work together. Pawns march forward and can become a queen on the far side of the board. Kings can castle with a rook to reach safety, and a pawn that has just moved two squares can be captured in passing. A game can also end in a draw: by stalemate, by agreement, by repeating the same position three times, by fifty moves without a capture or a pawn move, or when neither side has enough pieces left to checkmate.",
-    "Here you can play against Stockfish, one of the strongest chess engines, on easy, medium or hard, or choose its level yourself. You can also play with a friend on one device, or online in a private room, a public lobby or a quick match, with the usual bullet, blitz, rapid and classical clocks. Signed-in players can play rated games, and every finished game can be stepped through move by move, with Stockfish's evaluation beside it."
+    "国际象棋是两人在8×8棋盘上对弈的策略游戏。每方开局有十六枚棋子：一王、一后、两车、两象、两马和八兵。白方先走，双方轮流每次移动一枚棋子。目标是将死对方的王：攻击它，让它无路可逃。",
+    "每种棋子都有自己的走法，棋局就在它们的配合中展开。兵向前推进，到达对面底线时可以升变成后。王可以和车一起王车易位躲到安全处，刚走两格的兵可以被吃过路兵。棋局也可能以和棋告终：逼和、双方同意、同一局面重复三次、五十步内没有吃子也没有走兵，或者双方都没有足够的子力将死对方。",
+    "在这里，你可以和最强的国际象棋引擎之一Stockfish对弈，选择简单、中等、困难，或自己挑选它的等级。你也可以在同一设备上和朋友下，或在线在私人房间、公开大厅或快速匹配里下，使用常见的子弹、闪电、快棋和慢棋时限。登录的玩家可以下积分赛，每一盘下完的棋都可以逐步回放，旁边还有Stockfish的评估。"
   ],
   "howToPlay": [
-    "Choose how to play: against a bot, on this device with a friend, or online. White moves first.",
-    "Tap or drag a piece to see where it can go, then tap or drop it on a highlighted square.",
-    "Kings move one square in any direction, queens any distance in a straight line or diagonal, rooks along lines, bishops along diagonals, and knights in an L shape, jumping over other pieces.",
-    "Pawns move one square forward, or two from their starting square, and capture one square diagonally forward. A pawn that reaches the last row becomes a queen, rook, bishop or knight of your choice.",
-    "Put the other king in check so that no move can save it, and you win. You can also win when your opponent resigns or runs out of time."
+    "选择对弈方式：和机器人、在此设备上和朋友，或在线。白方先走。",
+    "点击或拖动一枚棋子，查看它能去哪里，然后点击或把它放到高亮的格子上。",
+    "王向任意方向走一格，后沿直线或斜线走任意格，车走直线，象走斜线，马走“日”字，可以越过其他棋子。",
+    "兵向前走一格，从初始位置可以走两格，吃子时斜向前吃一格。到达最后一行的兵可以升变成你选择的后、车、象或马。",
+    "让对方的王被将军且无法解救，你就赢了。对手认输或超时，你也会获胜。"
   ],
   "controls": [
-    "Phones and tablets: tap a piece and then a square, or drag the piece there.",
-    "Mouse: click or drag. Dots mark every square the chosen piece can move to.",
-    "Keyboard: move around the board with the arrow keys, press Enter or Space to pick up a piece, and again to put it down.",
-    "Resign, offer a draw and, in casual games, ask to take back a move with the buttons beside the board."
+    "手机和平板：点击棋子再点击格子，或把棋子拖过去。",
+    "鼠标：单击或拖动。所选棋子能走到的每个格子都会有圆点标记。",
+    "键盘：用方向键在棋盘上移动，按回车或空格拿起棋子，再按一次放下。",
+    "用棋盘旁的按钮认输、提议和棋，在休闲对局中还可以请求悔棋。"
   ],
   "tips": [
-    "Control the centre early: pawns and pieces on the middle squares reach the most of the board.",
-    "Bring out your knights and bishops before moving the same piece twice, and castle to keep your king safe.",
-    "Before every move, check what your opponent is threatening: captures, checks and attacks on undefended pieces.",
-    "Count the material when you trade: a pawn is worth about 1, a knight or bishop 3, a rook 5 and a queen 9.",
-    "In the endgame, the king becomes a strong piece. Bring it towards the centre and help your pawns forward."
+    "尽早控制中心：中间格子上的兵和棋子能控制棋盘的最大范围。",
+    "在同一枚棋子走第二次之前，先出动马和象，并通过王车易位保护王的安全。",
+    "每走一步前，先看看对手在威胁什么：吃子、将军，以及对无保护棋子的攻击。",
+    "交换时算清子力：兵约值1，马或象值3，车值5，后值9。",
+    "残局中王会变成强大的棋子。把它带向中心，帮助你的兵前进。"
   ],
   "faq": [
     {
-      "question": "Is chess free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play. Rated games need a free account."
+      "question": "国际象棋免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。积分赛需要一个免费账号。"
     },
     {
-      "question": "What is a rated game?",
-      "answer": "A rated game changes your rating, a number that shows how strong you play. Ratings use the Glicko-2 system and are kept separately for bullet, blitz, rapid and classical."
+      "question": "什么是积分赛？",
+      "answer": "积分赛会改变你的等级分，这个数字显示你的棋力。等级分采用Glicko-2系统计算，子弹、闪电、快棋和慢棋分别记录。"
     },
     {
-      "question": "What happens if I run out of time?",
-      "answer": "You lose the game, unless your opponent has only their king left, or a king and a single knight or bishop. They can't checkmate with that, so the game is a draw."
+      "question": "时间用完会怎样？",
+      "answer": "你会输掉这一局，除非对手只剩一个王，或者只剩王加一个马或象。这些子力无法将死，所以算和棋。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "The bots are Stockfish, set to play weaker on easy and medium. Hard is a tough opponent for most club players, and you can also pick any of its 21 levels yourself."
+      "question": "机器人有多强？",
+      "answer": "机器人就是Stockfish，在简单和中等难度下被设定为下得弱一些。困难对大多数俱乐部棋手来说都是难缠的对手，你也可以自己挑选它21个等级中的任何一个。"
     }
   ],
   "ui": {
@@ -63,25 +63,25 @@
     "squarePiece": "{square}，{piece}",
     "squareMove": "{square}，空，走到这里",
     "squareCapture": "{square}，{piece}，吃子",
-    "endCheckmate": "将死。{name} 获胜。",
+    "endCheckmate": "将死。{name}获胜。",
     "endStalemate": "逼和：和棋。",
     "endInsufficient": "和棋：双方都无法将死对方。",
     "endThreefold": "和棋：同一局面重复三次。",
     "endFiftyMoves": "和棋：五十步内无吃子也无兵的移动。",
-    "endResign": "{name} 认输了。",
+    "endResign": "{name}认输了。",
     "endAgreement": "双方同意和棋。",
     "check": "将军！",
     "played": "{name}：{move}。",
-    "taken": "{name} 吃掉的棋子",
+    "taken": "{name}吃掉的棋子",
     "lead": "+{points}",
     "promoteTo": "升变为",
     "cancel": "取消",
     "moves": "着法",
-    "premoveSet": "预走：{from} 到 {to}。轻触棋盘可取消。",
-    "drawOffered": "{name} 提议和棋。",
+    "premoveSet": "预走：{from}到{to}。轻触棋盘可取消。",
+    "drawOffered": "{name}提议和棋。",
     "accept": "接受",
     "decline": "拒绝",
-    "takebackAsked": "{name} 请求悔一步棋。",
+    "takebackAsked": "{name}请求悔一步棋。",
     "resign": "认输",
     "resignConfirm": "是的，认输",
     "offerDraw": "提议和棋",
@@ -92,40 +92,40 @@
     "themeSand": "沙",
     "themeSea": "海",
     "themeMeadow": "草地",
-    "creditStockfish": "机器人使用 Stockfish 19，这是遵循 GPL-3.0 许可的自由软件。",
+    "creditStockfish": "机器人使用Stockfish 19，这是遵循GPL-3.0许可的自由软件。",
     "creditSource": "源代码",
     "seat0": "白方",
     "seat1": "黑方",
-    "endTimeout": "{name} 超时。",
+    "endTimeout": "{name}超时。",
     "endTimeoutDraw": "和棋：时间用完，但对方无法将死。",
-    "copyPgn": "复制 PGN",
+    "copyPgn": "复制PGN",
     "copied": "已复制",
-    "downloadPgn": "下载 PGN",
+    "downloadPgn": "下载PGN",
     "navFirst": "回到开局",
     "navPrev": "上一步",
     "navNext": "下一步",
     "navLast": "跳到结尾",
     "engine": "引擎分析",
-    "engineLoading": "正在加载 Stockfish…",
+    "engineLoading": "正在加载Stockfish…",
     "evaluation": "评估：{score}",
-    "depth": "深度 {depth}",
+    "depth": "深度{depth}",
     "bestLine": "最佳着法：{line}",
-    "mateWhite": "白方 {moves} 步杀",
-    "mateBlack": "黑方 {moves} 步杀",
-    "creditAnalysis": "分析来自 Stockfish 19，GPL-3.0 许可的自由软件。"
+    "mateWhite": "白方{moves}步杀",
+    "mateBlack": "黑方{moves}步杀",
+    "creditAnalysis": "分析来自Stockfish 19，GPL-3.0许可的自由软件。"
   },
   "achievements": {
     "winner": {
       "name": "胜利者",
-      "description": "赢得 {count, number} 局"
+      "description": "赢得{count, number}局"
     },
     "streak": {
       "name": "连胜",
-      "description": "连续赢得 {count, number} 局"
+      "description": "连续赢得{count, number}局"
     },
     "rated": {
       "name": "积分玩家",
-      "description": "在 10 局积分赛后积分达到 {count, number}"
+      "description": "在10局积分赛后积分达到{count, number}"
     }
   },
   "leaderboards": {}

@@ -1,52 +1,52 @@
 {
   "name": "记忆对战",
   "tagline": "轮流翻牌：配上一对就再翻一次，对子最多者胜。",
-  "description": "在浏览器中免费玩记忆对战：2 到 6 人轮流翻牌找对子，可与朋友、机器人或在线对战，12、20 或 30 张牌。",
+  "description": "在浏览器中免费玩记忆对战：2到6人轮流翻牌找对子，可与朋友、机器人或在线对战，12、20或30张牌。",
   "about": [
-    "Memory Pairs is the card game of pairs, played taking turns: Memory Match's cards for 2 to 6 players, with friends, bots, or online. The cards lie face down in pairs; turn two over, and if they match, they're yours and you go again.",
-    "A miss shows both cards for a moment and passes the turn, so everyone gets a look: the game is remembering where each symbol was. When the table is clear, the most pairs win; a tie is shared.",
-    "Choose 12, 20 or 30 cards. Online, the layout is kept on our server and each card is turned as it's chosen, so nobody can peek at the face-down cards. For a race against the clock, play Memory Match."
+    "记忆对战是轮流翻牌的配对纸牌游戏：用记忆配对的卡牌，2到6人，可以和朋友、机器人或在线玩。卡牌成对背面朝上排开；翻开两张，如果相同，它们就归你，你还可以再翻一次。",
+    "没配上时，两张牌会亮出片刻再轮到下一位，所以每个人都能看一眼：这个游戏比的就是记住每个图案在哪里。桌面清空时，对子最多者获胜；平局则共享胜利。",
+    "可以选12、20或30张牌。在线时布局保存在我们的服务器上，每张牌只有被选中时才会翻开，所以谁也偷看不到背面朝上的牌。想和时间赛跑，就玩记忆配对。"
   ],
   "howToPlay": [
-    "Choose 12, 20 or 30 cards, then Play vs bots, Play on this device, or create a room.",
-    "On your turn, tap a face-down card, then a second one.",
-    "A pair stays face up and scores, and you go again.",
-    "A miss shows both cards for a moment, then turns them back; the next player goes.",
-    "When every pair is found, the most pairs win."
+    "选择12、20或30张牌，然后选“与机器人对战”“在此设备上对战”，或创建房间。",
+    "轮到你时，点击一张背面朝上的牌，再点另一张。",
+    "配上的一对保持翻开并得分，你再翻一次。",
+    "没配上时两张牌显示片刻后翻回去；轮到下一位玩家。",
+    "所有对子都找到后，对子最多者获胜。"
   ],
   "controls": [
-    "Phones and tablets: tap a card to turn it.",
-    "Mouse: click a card.",
-    "Keyboard: Tab or the arrow keys move between cards; Enter or Space turns one."
+    "手机和平板：点击一张牌把它翻开。",
+    "鼠标：单击一张牌。",
+    "键盘：Tab或方向键在牌之间移动；回车或空格翻牌。"
   ],
   "tips": [
-    "Watch the other players' turns: every card they turn is a free look for you.",
-    "Turn a card you've never seen first; if it matches one you remember, you know where to go.",
-    "Late in the game, a known pair is worth more than a guess.",
-    "Bots forget too: easy ones a lot, hard ones hardly at all."
+    "看着其他玩家的回合：他们翻开的每张牌，对你都是免费的线索。",
+    "先翻一张你从没见过的牌；如果它和你记得的某张相同，你就知道该去哪儿了。",
+    "游戏后期，一对确定的牌比瞎猜更值钱。",
+    "机器人也会忘：简单的忘得多，困难的几乎不忘。"
   ],
   "faq": [
     {
-      "question": "Is Memory Pairs free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "记忆对战免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "How is it different from Memory Match?",
-      "answer": "Memory Match is a race against the clock, alone or against others on the same layout. Memory Pairs is taking turns at one table, and the most pairs win."
+      "question": "它和记忆配对有什么不同？",
+      "answer": "记忆配对是和时间赛跑，一个人玩，或和别人在同一布局上比赛。记忆对战是在同一张桌上轮流翻牌，对子最多者获胜。"
     },
     {
-      "question": "Can anyone see the face-down cards online?",
-      "answer": "No. The layout is kept on our server, and each card is turned only when it's chosen. The seed is revealed at the end, matching the fingerprint shown at the start."
+      "question": "在线时有人能看到背面朝上的牌吗？",
+      "answer": "不能。布局保存在我们的服务器上，每张牌只有被选中时才会翻开。种子会在最后公开，并与开始时显示的指纹相符。"
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "Everyone with the most pairs shares the win."
+      "question": "平局怎么办？",
+      "answer": "对子数并列最多的所有人共享胜利。"
     }
   ],
   "ui": {
     "boardLabel": "卡牌",
-    "cardUp": "第 {number} 张，{symbol}",
-    "cardDown": "第 {number} 张，背面朝上",
+    "cardUp": "第{number}张，{symbol}",
+    "cardDown": "第{number}张，背面朝上",
     "cards": "牌数",
     "cards12": "12",
     "cards20": "20",
@@ -75,11 +75,11 @@
   "achievements": {
     "winner": {
       "name": "赢家",
-      "description": "赢得 {count, plural, other {# 局}}"
+      "description": "赢得{count, plural, other {# 局}}"
     },
     "veteran": {
       "name": "老手",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

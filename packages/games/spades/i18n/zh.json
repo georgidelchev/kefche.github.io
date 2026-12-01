@@ -3,50 +3,50 @@
   "tagline": "和搭档一起叫墩数，黑桃永远是将牌。",
   "description": "在浏览器中免费玩黑桃王：和搭档叫牌、完成定约、小心超墩袋，或叫零。可对战机器人、同设备多人或在线。",
   "about": [
-    "Spades is a partnership trick-taking game for four players: you and the player opposite you are a team. Each player gets 13 cards, and spades are always trumps. Before playing, everyone bids how many tricks they expect to take, and the team's two bids add up to its contract.",
-    "The player to the dealer's left leads the first trick. You must follow the suit led if you can; if you can't, you may play any card, and a spade beats every other suit. Spades can't be led until one has been played on an earlier trick, unless you hold nothing but spades.",
-    "A team that makes its contract scores 10 points for each trick bid and 1 point for each extra trick, called a bag. Ten bags cost 100 points, so bidding too low is risky too. A team that falls short loses 10 points for each trick bid. A player can also bid nil, promising to take no tricks at all: it scores 100 points, or loses 100. The first team to 500 (or 300) wins. Play against bots, with friends on one device, or online, where the cards are dealt on our server."
+    "黑桃王是四人搭档的吃墩游戏：你和对面的玩家是一队。每人发13张牌，黑桃永远是将牌。出牌前，每个人叫出自己预计能拿几墩，一队两人的叫牌之和就是这一队的定约。",
+    "发牌者左边的玩家领出第一墩。能跟出领出的花色就必须跟；跟不了可以出任何牌，黑桃能压过其他所有花色。在之前的某一墩出过黑桃之前，不能领出黑桃，除非你手里只剩黑桃。",
+    "完成定约的一队，每叫一墩得10分，每多拿一墩（叫做“袋”）得1分。袋子攒到10个要扣100分，所以叫得太低也有风险。没完成的一队每叫一墩扣10分。玩家也可以叫零，承诺一墩都不拿：成功得100分，失败扣100分。最先到500分（或300分）的队伍获胜。可以和机器人、在同一设备上和朋友，或在线玩，在线时牌由我们的服务器发出。"
   ],
   "howToPlay": [
-    "Choose a game to 500 or 300, then Play vs bots or Play on this device. You and the player opposite are a team.",
-    "Bid the number of tricks you expect to take, from 1 to 13, or Nil to take none.",
-    "The player left of the dealer leads. Follow suit if you can; otherwise play any card. A spade beats any other suit.",
-    "Spades can't be led until a spade has been played, unless you hold only spades.",
-    "Making the team's bid scores 10 a trick bid plus 1 a bag; falling short loses 10 a trick bid. Nil scores 100, or loses 100. Every 10 bags cost 100.",
-    "The first team to reach the target wins; a team down to −200 loses."
+    "选择打到500分或300分，然后选“与机器人对战”或“在此设备上对战”。你和对面的玩家是一队。",
+    "叫出你预计能拿的墩数，1到13，或者叫零表示一墩都不拿。",
+    "发牌者左边的玩家领出。能跟花色就跟；否则出任何牌。黑桃压过任何其他花色。",
+    "在有人出过黑桃之前不能领出黑桃，除非你手里只有黑桃。",
+    "完成本队叫牌，每叫一墩得10分，每个袋子得1分；没完成每叫一墩扣10分。叫零成功得100分，失败扣100分。每攒10个袋子扣100分。",
+    "最先到达目标分数的队伍获胜；跌到−200分的队伍输。"
   ],
   "controls": [
-    "Phones and tablets: tap a number to bid. Tap a card to lift it and tap it again to play, or drag it up.",
-    "Mouse: click a number to bid and a card to play it.",
-    "Keyboard: Tab to the bids and press Enter. Move through your hand with the arrow keys and press Enter to play.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "手机和平板：点击一个数字叫牌。点一张牌把它拿起，再点一次打出，或向上拖动。",
+    "鼠标：单击一个数字叫牌，单击一张牌打出。",
+    "键盘：用Tab移到叫牌选项并按回车。用方向键在手牌中移动，按回车出牌。",
+    "在同一设备上，回合之间屏幕会遮住你的手牌：把设备交出去，下一位玩家点击即可查看自己的牌。"
   ],
   "tips": [
-    "Count your sure tricks: aces, kings with a guard, and long spades. Bid what you're confident of.",
-    "Bags add up: once your team has made its bid, try not to take extra tricks.",
-    "When your partner bids nil, help: win the tricks they might otherwise be forced to take.",
-    "A short side suit is valuable when you hold spades: you can trump that suit early."
+    "数清你稳拿的墩：A、有保护的K和长黑桃。有把握的再叫。",
+    "袋子会越攒越多：本队完成叫牌后，尽量别再多拿墩。",
+    "搭档叫零时要帮他：把他可能被迫拿到的墩赢下来。",
+    "手里有黑桃时，一门短的副花色很有价值：你可以早早用将牌吃那门花色。"
   ],
   "faq": [
     {
-      "question": "Is Spades free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "黑桃王免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "What is a bag?",
-      "answer": "A trick taken above the team's bid. Each one scores a point, but every 10 bags cost the team 100 points."
+      "question": "什么是袋子？",
+      "answer": "超出本队叫牌多拿的一墩。每个得1分，但每攒10个，本队就要扣100分。"
     },
     {
-      "question": "How does nil work?",
-      "answer": "A player who bids nil promises to take no tricks: 100 points if they succeed, minus 100 if they don't. Their partner's bid is scored on its own."
+      "question": "叫零怎么算？",
+      "answer": "叫零的玩家承诺一墩都不拿：成功得100分，失败扣100分。他搭档的叫牌单独计算。"
     },
     {
-      "question": "Is blind nil included?",
-      "answer": "Not yet. Nil is bid after looking at your cards."
+      "question": "有盲叫零吗？",
+      "answer": "暂时没有。叫零要在看过自己的牌之后。"
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand. Bids are public, as at a real table."
+      "question": "在线时其他玩家能看到我的牌吗？",
+      "answer": "不能。在线时牌由我们的服务器发出，每位玩家只会收到自己的手牌。叫牌是公开的，就像真正的牌桌一样。"
     }
   ],
   "ui": {
@@ -59,22 +59,22 @@
     "yourBid": "你的叫牌",
     "bidding": "叫牌中",
     "nil": "零",
-    "bidTricks": "叫 {bid} · {tricks}",
-    "team": "{names}：{score}（{bags} 袋）",
+    "bidTricks": "叫{bid} · {tricks}",
+    "team": "{names}：{score}（{bags}袋）",
     "took": "赢得这一墩：{name}。",
     "playedBy": "{name}：{card}",
     "broken": "黑桃已破",
-    "to": "打到 {target} 分",
-    "lastHand": "上一局：{a} 和 {b}"
+    "to": "打到{target}分",
+    "lastHand": "上一局：{a}和{b}"
   },
   "achievements": {
     "winner": {
       "name": "赢家",
-      "description": "赢得 {count, plural, other {# 局}}"
+      "description": "赢得{count, plural, other {# 局}}"
     },
     "veteran": {
       "name": "老手",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

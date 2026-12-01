@@ -1,62 +1,62 @@
 {
   "name": "颜色冲突",
   "tagline": "选墨水的颜色，而不是文字。比看上去难。",
-  "description": "免费玩颜色冲突：30 秒的斯特鲁普测试。选择文字墨水的颜色而不是文字本身，可以单人玩，也可以和朋友在线比赛。",
+  "description": "免费玩颜色冲突：30秒的斯特鲁普测试。选择文字墨水的颜色而不是文字本身，可以单人玩，也可以和朋友在线比赛。",
   "about": [
-    "Color Clash is the Stroop test as a game. A colour's name appears, printed in a colour of ink, and your job is to pick the ink, not the word. When the word says RED and it's printed in blue, the right answer is blue. It sounds simple, but reading is so automatic that the word keeps pulling you the wrong way.",
-    "You have thirty seconds. Every right pick scores a point and every wrong one takes a point away, so guessing doesn't pay. A quarter of the time the word and the ink agree, just to keep you honest. Your score is the points you end with.",
-    "The four inks were chosen so that people with every common kind of colour blindness can still tell them apart, and the buttons always show each colour as a swatch with its name, in the same order. Play alone to train your focus, or race friends online through the same words."
+    "颜色冲突是做成游戏的斯特鲁普测试。屏幕上会出现一个颜色名称，用某种颜色的墨水印出来，你要选的是墨水的颜色，而不是文字。当文字写着“红”却印成蓝色时，正确答案是蓝。听起来简单，但阅读是如此自动，文字会一次次把你往错的方向拉。",
+    "你有三十秒。每次选对得一分，每次选错扣一分，所以乱猜不划算。有四分之一的时候文字和墨水颜色一致，只是为了让你保持警惕。你的分数就是最后剩下的分数。",
+    "四种墨水经过挑选，常见各类色觉障碍的人都能分清，按钮也总是按相同顺序显示每种颜色的色块和名称。一个人练习专注力，或在线和朋友比拼相同的文字。"
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first word appears.",
-    "Look at the colour of the ink the word is printed in.",
-    "Press the button with that colour. Ignore what the word says.",
-    "A right pick scores a point; a wrong one takes a point away.",
-    "After thirty seconds you see your points, right and wrong picks, and accuracy."
+    "按“开始”。3、2、1倒数后，第一个词出现。",
+    "看这个词是用什么颜色的墨水印的。",
+    "按下那种颜色的按钮。别管文字写的是什么。",
+    "选对得一分；选错扣一分。",
+    "三十秒后，你会看到得分、对错次数和正确率。"
   ],
   "controls": [
-    "Phones and tablets: tap the colour buttons under the word.",
-    "Mouse: click the colour buttons.",
-    "Keyboard: 1, 2, 3 and 4 pick the buttons in order (red, blue, green, yellow).",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "手机和平板：点击文字下方的颜色按钮。",
+    "鼠标：单击颜色按钮。",
+    "键盘：1、2、3、4按顺序选择按钮（红、蓝、绿、黄）。",
+    "可以在游戏上方的栏中暂停或重新开始。暂停会让这一轮重新开始。"
   ],
   "tips": [
-    "Blur the word slightly in your mind and look at the colour as a patch, not as letters.",
-    "Learn the button order once; then your fingers can go there without looking.",
-    "Don't rush: a wrong pick costs as much as a right one earns.",
-    "On a keyboard, rest four fingers on 1 to 4.",
-    "When word and ink agree, it's not a trick: just answer."
+    "在心里把文字稍微模糊掉，把颜色当成一块色斑，而不是文字。",
+    "记住一次按钮顺序，手指就能不看也按对。",
+    "别急：选错扣的分和选对得的一样多。",
+    "用键盘时，把四根手指放在1到4上。",
+    "文字和墨水一致时不是陷阱：直接作答就好。"
   ],
   "faq": [
     {
-      "question": "Is Color Clash free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "颜色冲突免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 20 points in thirty seconds is typical. Over 35 means you're reading the ink, not the word."
+      "question": "多少分算好成绩？",
+      "answer": "三十秒内约20分很常见。超过35分说明你读的是墨水而不是文字。"
     },
     {
-      "question": "Can I play if I'm colour-blind?",
-      "answer": "The four inks are from a colour-blind-safe palette and were checked to stay apart for the common kinds of colour blindness. Each button also shows its colour's name."
+      "question": "色觉障碍的人能玩吗？",
+      "answer": "四种墨水来自对色觉障碍友好的配色，并经过检查，在常见的色觉障碍下也能区分。每个按钮上还写着颜色的名称。"
     },
     {
-      "question": "Why didn't a very fast pick count?",
-      "answer": "A pick within a tenth of a second of the word appearing doesn't count, because no one can read the colour and answer that fast."
+      "question": "为什么一次非常快的选择没有算分？",
+      "answer": "文字出现后十分之一秒内的选择不算，因为没有人能那么快地看清颜色并作答。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same words in the same inks. The most points after thirty seconds wins."
+      "question": "比赛是怎么进行的？",
+      "answer": "房间里每个人得到相同的文字和相同的墨水。三十秒后得分最高者获胜。"
     }
   ],
   "ui": {
     "chooseTitle": "颜色冲突",
     "start": "开始",
     "startDetail": "三十秒",
-    "best": "最佳：{n} 分",
+    "best": "最佳：{n}分",
     "points": "得分",
     "timeLeft": "剩余时间",
-    "seconds": "{s} 秒",
+    "seconds": "{s}秒",
     "colourRed": "红",
     "colourBlue": "蓝",
     "colourGreen": "绿",
@@ -65,7 +65,7 @@
     "pickLabel": "选择墨水颜色",
     "right": "正确",
     "wrong": "错误",
-    "pointsTotal": "{n} 分",
+    "pointsTotal": "{n}分",
     "rightWrong": "正确：{right} · 错误：{wrong}",
     "accuracy": "正确率：{n}%",
     "newBest": "新纪录！"
@@ -73,11 +73,11 @@
   "achievements": {
     "played": {
       "name": "辨色眼",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     },
     "focus": {
       "name": "不为所动",
-      "description": "单局得到 {count} 分"
+      "description": "单局得到{count}分"
     }
   },
   "leaderboards": {

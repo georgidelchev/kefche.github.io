@@ -3,67 +3,67 @@
   "tagline": "躲在掩体后，一波接一波地挡住行进的编队。",
   "description": "在浏览器里免费玩太空守卫：躲在掩体后一波接一波地击落行进的编队，可以独自玩，也可以和朋友或机器人搭档。",
   "about": [
-    "Space Defenders is a fixed shooter. A formation of invaders (crowns, orbs and darts of kefche's own) marches from side to side, drops a step at each edge and fires back. Your ship along the bottom shoots up at it by itself, a shot at a time: all you do is move. Clear every invader to win the wave; the next one starts a little lower, marches faster and fires more.",
-    "Four bunkers shield you, but every hit wears them away, yours and the invaders' alike. The fewer invaders are left, the faster the formation marches. You share three lives (four with two ships); a bomb costs one, and if the formation reaches the bottom the game is lost.",
-    "Play alone or two together, each with a ship in their half of the bottom: with a bot partner, a friend on the same device, or online. Clear three waves to win, or five or eight if you choose."
+    "太空守卫是一款固定画面射击游戏。一支入侵者编队（kefche原创的皇冠、球体和飞镖）左右行进，每到边缘就下降一步，还会向你开火。你在底部的飞船会自动向上射击，一次一发：你只需要移动。消灭所有入侵者就赢下这一波；下一波从稍低的位置开始，行进更快，火力更猛。",
+    "四座掩体保护着你，但每次被击中都会磨损，无论是你的子弹还是入侵者的。剩下的入侵者越少，编队行进越快。你们共享三条命（两艘飞船时为四条）；被炸弹击中扣一条命，如果编队抵达底部，游戏就输了。",
+    "可以一个人玩，也可以两人合作，各自在底部的一半有一艘飞船：搭档可以是机器人、同一设备上的朋友，或在线的人。完成三波获胜，也可以选择五波或八波。"
   ],
   "howToPlay": [
-    "Move your ship with your finger, the mouse or the keys. It fires by itself, a shot at a time.",
-    "Shoot down every invader to clear the wave.",
-    "Hide behind the bunkers from the bombs, but they wear away with every hit.",
-    "A bomb costs a life. If the formation reaches the bottom, the game is lost.",
-    "Clear the last wave to win."
+    "用手指、鼠标或按键移动飞船。它会自动射击，一次一发。",
+    "击落所有入侵者以清除这一波。",
+    "躲在掩体后面避开炸弹，但每次被击中掩体都会磨损。",
+    "炸弹会扣一条命。如果编队抵达底部，游戏就输了。",
+    "清除最后一波即可获胜。"
   ],
   "controls": [
-    "Phones and tablets: touch and slide; your ship follows your finger. Two on one device: each has the half of the screen on their side.",
-    "Mouse: hold the button and move.",
-    "Keyboard: A and D or the arrows. Two on one device: WASD for the left ship, the arrows for the right."
+    "手机和平板：触摸并滑动，飞船会跟着手指。同一设备两人：各自使用屏幕靠自己的一半。",
+    "鼠标：按住按钮并移动。",
+    "键盘：A和D或方向键。同一设备两人：左边飞船用WASD，右边用方向键。"
   ],
   "tips": [
-    "Thin out the edge columns first: the formation turns later and drops less often.",
-    "Watch the bombs, not just the invaders.",
-    "Shoot from under a bunker's edge, not straight through it.",
-    "The last few invaders are fast: lead them.",
-    "With a partner, keep to your half; the formation passes over both of you."
+    "先削掉边上的几列：编队会晚点掉头，下降得也更少。",
+    "别只盯着入侵者，也要看炸弹。",
+    "从掩体边缘下方射击，而不是直接打穿它。",
+    "最后几个入侵者很快：提前量要打足。",
+    "和搭档一起时守好自己的一半；编队会从你们俩上方经过。"
   ],
   "faq": [
     {
-      "question": "Is Space Defenders free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "太空守卫免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "How do I shoot?",
-      "answer": "Your ship fires by itself, a shot at a time, as soon as the last one has hit something or left the screen. You only move."
+      "question": "怎么射击？",
+      "answer": "上一发子弹一击中目标或飞出屏幕，你的飞船就会自动再射一发。你只需要移动。"
     },
     {
-      "question": "Can two people play?",
-      "answer": "Yes, together: each has a ship in their half of the bottom and you share the lives. On one device, choose Play on this device; online, open a room. A bot can be your partner too."
+      "question": "两个人可以玩吗？",
+      "answer": "可以，合作模式：每人在底部自己的一半有一艘飞船，你们共享生命。在同一设备上选“在此设备上对战”；在线就开一个房间。机器人也可以当你的搭档。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "可以暂停吗？",
+      "answer": "一个人或在同一设备上时可以，用播放器的暂停按钮。在线时游戏会继续。"
     }
   ],
   "ui": {
-    "skyLabel": "太空守卫。第 {wave}/{waves} 波，生命：{lives}，得分 {score}。",
-    "waveShown": "第 {wave}/{waves} 波",
+    "skyLabel": "太空守卫。第{wave}/{waves}波，生命：{lives}，得分{score}。",
+    "waveShown": "第{wave}/{waves}波",
     "livesShown": "生命：{lives}",
-    "waveSaid": "第 {wave}/{waves} 波。",
+    "waveSaid": "第{wave}/{waves}波。",
     "livesSaid": "被击中。生命：{lives}。",
-    "controlsHint": "滑动移动飞船；它会自动射击。按键：A 和 D 或方向键。",
+    "controlsHint": "滑动移动飞船；它会自动射击。按键：A和D或方向键。",
     "wavesOption": "波数",
-    "waves3": "3 波",
-    "waves5": "5 波",
-    "waves8": "8 波"
+    "waves3": "3波",
+    "waves5": "5波",
+    "waves8": "8波"
   },
   "achievements": {
     "defender": {
       "name": "守卫者",
-      "description": "通过所有波次 {count, plural, other {# 次}}"
+      "description": "通过所有波次{count, plural, other {# 次}}"
     },
     "regular": {
       "name": "常客",
-      "description": "玩 {count, plural, other {# 局}}太空守卫"
+      "description": "玩{count, plural, other {# 局}}太空守卫"
     }
   },
   "leaderboards": {}

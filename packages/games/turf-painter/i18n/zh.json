@@ -3,66 +3,66 @@
   "tagline": "从自己的领地画出一圈并把它闭合，圈里的一切都归你。",
   "description": "免费玩领地画家：离开领地画一圈并闭合，拿下圈内的土地；穿过对手的轨迹就能切掉他们。在线或单人。",
   "about": [
-    "Turf Painter is an arena game for everyone at once, on a square of ground seen from above. You start with a small patch of your own. Leave it and you paint a trail behind you; come back onto your ground and the trail, and everything it closes in, becomes yours. The players with the most land rise to the top of the live board.",
-    "Out on the open ground you're at risk: anyone who runs into your trail before you're home cuts you off, and your land is lost. The same goes for you: cross a rival's trail and they're out. Your own trail stops you too, and so does the edge. Hold the sprint button to move faster for a moment, to get home or to catch someone.",
-    "Each life is a game. When you're cut off, you see how much land you held, how many players you cut off and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "领地画家是一款所有人同时参与的竞技场游戏，在一块俯视的方形地面上进行。你从一小块自己的领地出发。离开领地就会在身后画出一条轨迹；回到自己的领地，这条轨迹和它圈起来的一切都归你。领地最多的玩家会升到实时排行的顶端。",
+    "在外面的空地上很危险：你回家之前，谁碰到你的轨迹就会切断你，你的领地也就没了。反过来也一样：越过对手的轨迹，他就出局。你自己的轨迹也会挡住你，边缘也一样。按住冲刺按钮可以短暂加速，用来赶回家或抓住别人。",
+    "每条命就是一局。被切断时，你会看到自己占过多少领地、切断了多少玩家、坚持了多久，然后马上就能回来。可以在线和其他人在竞技场里玩，或在这台设备上的单人竞技场里和机器人玩。不需要账号：游客取个名字就能直接开玩。"
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer off your ground to paint a trail, and come back to it to claim the trail and everything it closes in.",
-    "Cross a rival's trail to cut them off; if anyone crosses yours before you're home, you're out.",
-    "Don't run into your own trail or the edge.",
-    "Hold sprint to move faster for a moment; it charges back up.",
-    "When you're out, press Play again for a new life."
+    "选择在线竞技场或单人竞技场。",
+    "离开你的领地画出一条轨迹，再回到领地，把轨迹和它圈起来的一切都收入囊中。",
+    "越过对手的轨迹就能切断他；如果你回家前有人越过你的轨迹，你就出局。",
+    "别撞上你自己的轨迹或边缘。",
+    "按住冲刺可以短暂加速；它会重新充满。",
+    "出局后，按“再玩一次”开始新的一条命。"
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and hold the sprint button. The gear button lets you move the sprint button or switch to left-handed mode.",
-    "Mouse: steer toward the pointer; hold the mouse button to sprint.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to sprint.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so you keep moving."
+    "手机和平板：在任意位置拖动来操控，按住冲刺按钮。齿轮按钮可以移动冲刺按钮或切换到左手模式。",
+    "鼠标：朝指针方向移动；按住鼠标按钮冲刺。",
+    "键盘：方向键或W、A、S、D操控，按住空格冲刺。",
+    "Esc打开暂停菜单。在线时竞技场不会停，所以你会继续移动。"
   ],
   "tips": [
-    "Small loops are safe; big ones claim more but leave you open longer.",
-    "Paint along the edge of your ground, so home is never far.",
-    "Watch the heads near your trail: if one gets close, go home now.",
-    "Sprint to close a loop before a rival reaches your trail, or to catch theirs.",
-    "Claiming a rival's land shrinks them, too: paint into their ground."
+    "小圈安全；大圈收获多，但让你暴露得更久。",
+    "沿着自己领地的边缘画，家就永远不远。",
+    "留意靠近你轨迹的那些头：一有人靠近，马上回家。",
+    "冲刺可以在对手碰到你的轨迹前把圈闭合，或者去抓他的轨迹。",
+    "抢对手的领地也会让他变小：画进他的领地里去。"
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the most-land board."
+      "question": "在线玩需要账号吗？",
+      "answer": "不需要。游客取个名字就能马上玩。有账号的话，你的在线生命还会计入统计、XP和最大领地榜。"
     },
     {
-      "question": "Who are the other players?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "其他玩家是谁？",
+      "answer": "在线玩的人，以及让每个竞技场都热闹起来的机器人。机器人在前10名中会有标记。"
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The most land you hold at once in one life in the online arena, in squares. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "排行榜记录什么？",
+      "answer": "你在在线竞技场的一条命中同时拥有的最多领地，以格子计。单人模式的生命会计入统计和XP，但不计入排行榜。"
     },
     {
-      "question": "Why do other players sometimes seem a little behind?",
-      "answer": "Online, others are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps you in play for five seconds."
+      "question": "为什么其他玩家有时看起来慢半拍？",
+      "answer": "在线时，其他玩家显示的是零点几秒前的位置，这样他们的移动更平滑。如果你的连接断开，游戏会自动重连，并让你保留在场上五秒钟。"
     },
     {
-      "question": "Is Turf Painter free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "领地画家免费吗？",
+      "answer": "是的。kefche免费、无广告。"
     }
   ],
   "ui": {
     "mass": "领地",
-    "place": "第 {place} 名 / 共 {count}",
-    "ping": "{ms} 毫秒",
+    "place": "第{place}名 / 共{count}",
+    "ping": "{ms}毫秒",
     "map": "竞技场地图",
     "controls": "操作",
-    "board": "前 10 名",
+    "board": "前10名",
     "you": "你",
     "bot": "机器人",
-    "feedKnockout": "{by} 切掉了 {victim}",
-    "feedOut": "{victim} 出局",
-    "feedYouTook": "你切掉了 {victim}",
-    "feedTookYou": "{by} 切掉了你",
+    "feedKnockout": "{by}切掉了{victim}",
+    "feedOut": "{victim}出局",
+    "feedYouTook": "你切掉了{victim}",
+    "feedTookYou": "{by}切掉了你",
     "feedYouOut": "你出局了",
     "connecting": "正在进入竞技场…",
     "reconnecting": "连接已断开，正在重新连接…",
@@ -82,7 +82,7 @@
     "playAgain": "再玩一次",
     "xpEarned": "+{xp} XP",
     "sprint": "冲刺",
-    "sprintShown": "冲刺 {charge}",
+    "sprintShown": "冲刺{charge}",
     "modeTitle": "你想在哪里玩？",
     "online": "在线竞技场",
     "onlineHint": "与真人对战，机器人补满竞技场。",
@@ -97,9 +97,9 @@
     "playSolo": "单人游戏",
     "soloTitle": "准备好进入竞技场了吗？",
     "skinTitle": "皮肤",
-    "unlockLevel": "{level} 级解锁",
-    "unlockMass": "领地达到 {mass} 格时解锁",
-    "unlockLives": "玩 {count} 条命后解锁",
+    "unlockLevel": "{level}级解锁",
+    "unlockMass": "领地达到{mass}格时解锁",
+    "unlockLives": "玩{count}条命后解锁",
     "skinEmber": "余烬",
     "skinLagoon": "泻湖",
     "skinHoney": "蜂蜜",
@@ -116,11 +116,11 @@
   "achievements": {
     "big-turf": {
       "name": "地主",
-      "description": "在一条命中拥有 {count, number} 格领地"
+      "description": "在一条命中拥有{count, number}格领地"
     },
     "regular": {
       "name": "常客",
-      "description": "玩 {count, number} 条命"
+      "description": "玩{count, number}条命"
     }
   },
   "leaderboards": {

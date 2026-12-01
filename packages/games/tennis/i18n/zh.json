@@ -3,71 +3,71 @@
   "tagline": "滑动出手，让球避开对手：深打底角，或轻放网前。",
   "description": "在浏览器里免费打网球：朝你想让球去的方向滑动，对战机器人、在一台平板上和朋友对战或在线对战。15、30、40、平分：先赢三局者获胜。",
   "about": [
-    "Tennis on kefche is seen from above, the court standing up with you at the bottom. Your player runs to the ball by themselves; what you choose is the shot. Swipe towards where you want the ball to go before it reaches you: the direction is where it lands, and the length of the swipe how deep and how hard. A ring on the court shows where you're aiming.",
-    "Points are counted as in tennis: 15, 30, 40 and game, with deuce and advantage when it's level at 40. The first to win three games takes the match, or two or four if you choose. The serve changes ends with every game, and may land anywhere in the other half of the court.",
-    "A hard shot near the lines is how you win points, and how you lose them: the harder you hit, and the more your player has to stretch or hit on the run, the more the ball strays, and a ball that lands outside the lines is out. Play against a bot of three strengths, two on one tablet, or online."
+    "kefche的网球是俯视角的，球场竖着摆放，你在下方。你的球员会自己跑向球；你要选择的是击球方式。在球到你之前，朝你想让它去的方向滑动：方向决定落点，滑动的长度决定打得多深、多重。球场上的圆圈显示你瞄准的位置。",
+    "计分和网球一样：15、30、40，然后赢下一局，40平时就是平分和占先。先赢三局的人拿下比赛，也可以选择两局或四局。每局结束后发球方交换场地，发球可以落在对方半场的任何地方。",
+    "压线的重球是得分的方式，也是失分的方式：打得越重，球员越是要伸手够球或边跑边打，球就偏得越多，落在线外的球就是出界。可以和三种强度的机器人对战，在同一台平板上两人玩，或在线对战。"
   ],
   "howToPlay": [
-    "Your player runs to the ball by themselves. Before it reaches them, swipe towards where you want it to go.",
-    "A longer swipe hits deeper and harder; a short one drops the ball just over the net.",
-    "Without a swipe, your player sends it back down the middle.",
-    "Win a point when the ball bounces twice on your rival's side, or when your rival hits it out or into the net.",
-    "Points go 15, 30, 40 and game; at 40 all it's deuce, and you need two points in a row. The first to three games wins."
+    "你的球员会自己跑向球。在球到他之前，朝你想送球的方向滑动。",
+    "滑得越长，球打得越深越重；滑得短，球就刚好吊过网。",
+    "不滑动时，你的球员会把球回到中路。",
+    "球在对方场内弹地两次，或对方把球打出界或下网，你就得分。",
+    "比分按15、30、40、一局进行；40平是平分，需要连得两分。先赢三局者获胜。"
   ],
   "controls": [
-    "Phones and tablets: swipe on the court. Two on one device: each swipes in the half by them.",
-    "Mouse: hold the button down, drag the way you want the ball to go, and let go.",
-    "Keyboard: the arrows aim (towards your rival for deep, back for short, left and right for the sides), Space or Enter down the middle. Two on one device: WASD and Space for the bottom player, the arrows and Enter for the top."
+    "手机和平板：在球场上滑动。同一设备两人：各在靠近自己的半场滑动。",
+    "鼠标：按住按钮，朝想让球去的方向拖动，再松开。",
+    "键盘：方向键瞄准（深球朝对手方向，短球朝自己方向，左右打两侧），空格或回车打中路。同一设备两人：下方球员用WASD和空格，上方用方向键和回车。"
   ],
   "tips": [
-    "Aim away from your rival: a ball to the side they've just left is hard to reach.",
-    "A short ball after a deep one catches a rival standing far back.",
-    "Swipe early: your player hits the shot you chose last, as soon as the ball is in reach.",
-    "When your player has to run for the ball, play safe: a shot on the run strays more.",
-    "Leave yourself room inside the lines: the hardest shots stray furthest."
+    "瞄准远离对手的地方：他刚离开的那一侧的球很难接。",
+    "深球之后来一记短球，能抓住退在后场的对手。",
+    "早点滑动：球一进入可击打范围，你的球员就会打出你最后选的那一拍。",
+    "球员需要跑动接球时打稳一点：跑动中的击球偏得更多。",
+    "在边线内留些余地：最重的击球偏得最远。"
   ],
   "faq": [
     {
-      "question": "Is Tennis free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "网球免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Why doesn't my player move where I swipe?",
-      "answer": "Your player runs to the ball by themselves. A swipe chooses where the ball goes when they hit it, not where they run."
+      "question": "为什么我的球员不往我滑动的方向跑？",
+      "answer": "你的球员会自己跑向球。滑动选择的是击球后球的去向，而不是他往哪儿跑。"
     },
     {
-      "question": "Can two people play on one device?",
-      "answer": "Yes. Choose Play on this device and lay a tablet flat between you: each player swipes in the half by them (or uses WASD or the arrows on a keyboard)."
+      "question": "两个人可以在同一台设备上玩吗？",
+      "answer": "可以。选择“在此设备上对战”，把平板平放在你们之间：每位玩家在靠近自己的半场滑动（键盘上则用WASD或方向键）。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against a bot or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "可以暂停吗？",
+      "answer": "与机器人对战或在同一设备上时可以，用播放器的暂停按钮。在线时比赛会继续。"
     }
   ],
   "ui": {
     "courtLabel": "网球。局数：{a} {sa}，{b} {sb}。{points}",
-    "pointWon": "{name} 得分。{points}",
-    "pointOut": "出界。{name} 得分。{points}",
-    "pointNet": "下网。{name} 得分。{points}",
-    "gameSaid": "{name} 赢下一局。局数：{a} {sa}，{b} {sb}。",
+    "pointWon": "{name}得分。{points}",
+    "pointOut": "出界。{name}得分。{points}",
+    "pointNet": "下网。{name}得分。{points}",
+    "gameSaid": "{name}赢下一局。局数：{a} {sa}，{b} {sb}。",
     "deuce": "平分",
-    "advantage": "{name} 占先",
+    "advantage": "{name}占先",
     "callOut": "出界",
     "callNet": "下网",
     "controlsHint": "在球到来前朝你想让它去的方向滑动：越长越深。按键：方向键，空格打中路。",
     "gamesOption": "获胜局数",
-    "games2": "2 局",
-    "games3": "3 局",
-    "games4": "4 局"
+    "games2": "2局",
+    "games3": "3局",
+    "games4": "4局"
   },
   "achievements": {
     "champion": {
       "name": "冠军",
-      "description": "赢得 {count, plural, other {# 场}}网球比赛"
+      "description": "赢得{count, plural, other {# 场}}网球比赛"
     },
     "regular": {
       "name": "常客",
-      "description": "打 {count, plural, other {# 场}}网球比赛"
+      "description": "打{count, plural, other {# 场}}网球比赛"
     }
   },
   "leaderboards": {}

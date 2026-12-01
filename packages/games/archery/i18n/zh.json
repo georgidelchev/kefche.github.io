@@ -1,83 +1,83 @@
 {
   "name": "射箭",
   "tagline": "拉弓、稳住、算好风向，然后放箭。",
-  "description": "在浏览器里免费射箭：1 到 4 名射手向十环靶射出每组三箭，有风，也要把握拉弓的时机。可对战机器人、朋友或在线。",
+  "description": "在浏览器里免费射箭：1到4名射手向十环靶射出每组三箭，有风，也要把握拉弓的时机。可对战机器人、朋友或在线。",
   "about": [
-    "Archery here is target archery: a round face of ten rings, worth 10 in the gold middle down to 1 at the white edge. Each archer shoots an end of three arrows, then the next archer steps up. After six ends (or three, or ten) the highest total wins, and if two archers are level, the one with more arrows in the inner ten, the X, takes it.",
-    "Every end brings a new crosswind, the same for everyone, shown above the target. A strong wind carries an arrow most of three rings sideways, so good archers aim off into it. Drawing the bow takes a moment, and the aim is steadiest just after full draw. Hold too long and your arm starts to shake, and at last the arrow goes on its own.",
-    "Play alone to set your best total, against bots on three levels, with friends on one device, or online with up to four archers. A match of six ends takes a few minutes."
+    "这里的射箭是靶场射箭：圆形靶面有十个环，中间金色区10分，外圈白色区1分。每位射手一组射三支箭，然后换下一位射手。六组（或三组、十组）之后总分最高者获胜；如果两位射手同分，射中内十环（X）箭数多的一方获胜。",
+    "每一组都会刮起新的侧风，所有人相同，显示在箭靶上方。强风能把箭横向吹偏将近三个环，所以好射手会迎着风偏移瞄准。拉弓需要一点时间，满弓之后瞄准最稳。拉得太久手臂就会开始发抖，最后箭会自己射出去。",
+    "可以一个人挑战自己的最高总分，和三个难度的机器人对战，在同一设备上和朋友玩，或者在线和最多四位射手比赛。一场六组的比赛只需几分钟。"
   ],
   "howToPlay": [
-    "Choose how many ends to shoot (3, 6 or 10), then the archers, and start.",
-    "On your turn you shoot three arrows. Aim, then draw: press and hold. The aim settles at full draw.",
-    "Let go to loose. Hold too long and the aim starts to shake; after a few more seconds the arrow looses by itself.",
-    "The wind for this end is shown above the target and pushes every arrow sideways: aim into it.",
-    "Rings score from 10 in the middle to 1 at the edge; off the face scores nothing.",
-    "After the last end, the highest total wins. Arrows in the inner ten (X) break a tie."
+    "选择要射几组（3、6或10），再选好射手，开始。",
+    "轮到你时射三支箭。先瞄准，再拉弓：按住。满弓时瞄准会稳定下来。",
+    "松开即放箭。拉得太久瞄准会开始发抖；再过几秒箭会自己射出。",
+    "这一组的风向显示在箭靶上方，会把每支箭往一侧吹：迎着风瞄准。",
+    "环数从中心的10分到边缘的1分；脱靶不得分。",
+    "最后一组之后总分最高者获胜。平分时比内十环（X）的箭数。"
   ],
   "controls": [
-    "Phones and tablets: press on the target and drag to aim (the aim sits above your finger, so you can see it). Lift your finger to loose.",
-    "Mouse: the aim follows the pointer. Press and hold to draw, release to loose.",
-    "Keyboard: move the aim with the arrow keys (hold Shift for bigger steps). Hold Space or Enter to draw and let go to loose.",
-    "Draw draws on one press and looses on the next, if holding is hard. Against bots, Undo takes back your last arrow and the bots' replies."
+    "手机和平板：在箭靶上按住并拖动来瞄准（准星在手指上方，方便你看见）。抬起手指即放箭。",
+    "鼠标：准星跟随指针。按住拉弓，松开放箭。",
+    "键盘：用方向键移动准星（按住Shift可大步移动）。按住空格或回车拉弓，松开放箭。",
+    "如果难以一直按住，“拉弓”按一次拉弓，再按一次放箭。与机器人对战时，“撤销”会收回你的上一支箭和机器人的回应。"
   ],
   "tips": [
-    "Loose soon after the draw meter turns green: that's when the aim moves least.",
-    "Each metre a second of wind moves an arrow about 2.6 cm. At 6 m/s that's two and a half rings, so aim well into the wind.",
-    "Watch the sway for a moment and loose as it passes through the middle.",
-    "If the meter turns orange, you've held too long: loose now, before the shaking grows.",
-    "A steady 9 is worth more than chasing a 10 and landing a 6."
+    "拉弓条一变绿就尽快放箭：那时准星晃得最少。",
+    "风速每1米/秒会让箭偏移约2.6厘米。6米/秒就是两个半环，所以要大幅迎风瞄准。",
+    "先看一会儿晃动，在准星经过中心时放箭。",
+    "如果拉弓条变成橙色，说明拉得太久了：在抖动加剧前马上放箭。",
+    "稳稳的9分比冲10分却只射中6分更值。"
   ],
   "faq": [
     {
-      "question": "Is this archery game free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "这个射箭游戏免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Why did my arrow land to the side of where I aimed?",
-      "answer": "The wind. Each end has its own wind, shown above the target, which pushes every arrow the same way. Arrows also land a little apart even with the same aim, as real ones do."
+      "question": "为什么箭落在瞄准点旁边？",
+      "answer": "因为风。每一组都有自己的风，显示在箭靶上方，会把每支箭往同一个方向吹。就像真箭一样，即使瞄准相同，箭也会稍有散布。"
     },
     {
-      "question": "Why does my aim shake more the longer I hold?",
-      "answer": "Holding a drawn bow is tiring. The aim is steadiest just after full draw, then the shaking grows, and after nine seconds the arrow looses on its own."
+      "question": "为什么拉得越久，瞄准抖得越厉害？",
+      "answer": "拉满的弓很费力。满弓后瞄准最稳，然后抖动加剧，九秒后箭会自己射出。"
     },
     {
-      "question": "What is an X?",
-      "answer": "An arrow in the inner half of the 10 ring. It scores 10 like the rest of the ring, but if two archers finish level, more Xs wins."
+      "question": "什么是X？",
+      "answer": "射中10环内侧一半的箭。它和10环其他部分一样得10分，但两位射手同分时，X多的一方获胜。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy averages between 5 and 6 points an arrow and allows for little of the wind, medium about 7.5, and hard nearly 9, allowing for all of it."
+      "question": "机器人有多强？",
+      "answer": "简单难度每支箭平均5到6分，几乎不考虑风；中等约7.5分；困难接近9分，会把风完全算进去。"
     }
   ],
   "ui": {
     "targetLabel": "箭靶",
-    "keysHint": "方向键瞄准，Shift 移动更远，按住空格拉弓，松开放箭。",
-    "aiming": "瞄准：{score} 环。",
+    "keysHint": "方向键瞄准，Shift移动更远，按住空格拉弓，松开放箭。",
+    "aiming": "瞄准：{score}环。",
     "aimOff": "瞄准在靶外。",
     "draw": "拉弓",
     "loose": "放箭",
     "undo": "撤销",
-    "endOf": "第 {end}/{ends} 组",
+    "endOf": "第{end}/{ends}组",
     "calm": "无风",
-    "windRight": "风速 {speed} 米/秒，向右",
-    "windLeft": "风速 {speed} 米/秒，向左",
+    "windRight": "风速{speed}米/秒，向右",
+    "windLeft": "风速{speed}米/秒，向左",
     "xLabel": "X",
     "missLabel": "M",
-    "said": "{name}：{arrow}。总分 {total}。",
+    "said": "{name}：{arrow}。总分{total}。",
     "endsOption": "组数",
-    "ends6": "6 组",
-    "ends3": "3 组",
-    "ends10": "10 组"
+    "ends6": "6组",
+    "ends3": "3组",
+    "ends10": "10组"
   },
   "achievements": {
     "champion": {
       "name": "冠军",
-      "description": "赢得 {count, plural, other {# 场比赛}}"
+      "description": "赢得{count, plural, other {# 场比赛}}"
     },
     "archer": {
       "name": "射手",
-      "description": "进行 {count, plural, other {# 场比赛}}"
+      "description": "进行{count, plural, other {# 场比赛}}"
     }
   },
   "leaderboards": {}

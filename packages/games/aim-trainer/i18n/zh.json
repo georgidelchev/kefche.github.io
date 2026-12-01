@@ -3,57 +3,57 @@
   "tagline": "在目标缩小消失前击中它。",
   "description": "免费玩瞄准训练：尽快击中二十个不断缩小的目标。记录得分、命中率和个人最佳，也可以和朋友在线比赛。",
   "about": [
-    "Aim Trainer tests how quickly and precisely you can hit a target. Twenty targets appear one at a time at different places on the board, and each one shrinks from full size to nothing in a second and a half. Tap or click it before it disappears.",
-    "The sooner you hit a target, the more it's worth: up to 100 points for a target hit at full size, fewer as it shrinks. Missing the target doesn't end it, but every click that misses lowers your accuracy, which you see at the end along with your average time to hit.",
-    "It's good practice for anything that needs a quick, steady hand, and a fair test: every hit is judged by where you clicked and how big the target was at that moment, the same way on your screen and on the server. Race friends online and everyone gets the same targets in the same places."
+    "瞄准训练考验你击中目标的速度和精度。二十个目标会一个接一个地出现在面板的不同位置，每个目标在一秒半内从最大缩小到消失。在它消失前点击或单击它。",
+    "越早击中，得分越高：在最大时击中最多得100分，越小分数越低。没击中不会让目标消失，但每次落空的点击都会降低你的命中率，命中率会在最后和平均击中时间一起显示。",
+    "它很适合练习任何需要又快又稳的手的事情，也是一场公平的测试：每次命中都按你点击的位置和那一刻目标的大小来判定，在你的屏幕上和服务器上完全一样。在线和朋友比赛时，大家会在相同位置得到相同的目标。"
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the first target appears.",
-    "Tap or click the target. It shrinks away to nothing in a second and a half.",
-    "A hit is worth up to 100 points: the bigger the target still was, the more.",
-    "Clicks that miss lower your accuracy. A target you don't hit in time is lost.",
-    "After twenty targets you see your points, hits, accuracy and average time."
+    "按“开始”。3、2、1倒数后，第一个目标出现。",
+    "点击或单击目标。它会在一秒半内缩小消失。",
+    "一次命中最多得100分：目标越大，得分越高。",
+    "落空的点击会降低命中率。没能及时击中的目标就丢了。",
+    "二十个目标之后，你会看到得分、命中数、命中率和平均时间。"
   ],
   "controls": [
-    "Phones and tablets: tap the targets. The board doesn't scroll or zoom while you play.",
-    "Mouse or trackpad: click the targets.",
-    "Aiming needs a pointer, so there's no keyboard way to play.",
-    "Pause or start again from the bar above the game. Pausing starts the run over."
+    "手机和平板：点击目标。游戏时面板不会滚动或缩放。",
+    "鼠标或触控板：单击目标。",
+    "瞄准需要指针，所以不能用键盘玩。",
+    "可以在游戏上方的栏中暂停或重新开始。暂停会让这一轮重新开始。"
   ],
   "tips": [
-    "Hit early: a target is worth the most the moment it appears.",
-    "Don't chase a tiny target into its last instant if you're unsure: missing costs accuracy.",
-    "Keep your eyes on the board, not on your finger or cursor.",
-    "On a computer, a mouse is usually quicker and steadier than a trackpad.",
-    "Targets never appear right on top of the last one, so be ready to move."
+    "早点出手：目标刚出现时分值最高。",
+    "没把握的话，别把很小的目标追到最后一刻：落空会降低命中率。",
+    "眼睛盯着面板，而不是你的手指或光标。",
+    "在电脑上，鼠标通常比触控板更快更稳。",
+    "目标不会出现在上一个目标的正上方，所以要随时准备移动。"
   ],
   "faq": [
     {
-      "question": "Is Aim Trainer free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "瞄准训练免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "What is a good score?",
-      "answer": "Hitting every target at about half size scores around 1,000 points. Above 1,300 means you're consistently quick."
+      "question": "多少分算好成绩？",
+      "answer": "在目标大约一半大小时击中所有目标，大约能得1,000分。超过1,300分说明你一直都很快。"
     },
     {
-      "question": "Why didn't a very fast hit count?",
-      "answer": "A hit within a tenth of a second of the target appearing counts as a miss, because nobody can see, aim and click that fast."
+      "question": "为什么一次非常快的命中没有算分？",
+      "answer": "目标出现后十分之一秒内的命中会算作落空，因为没有人能那么快地看到、瞄准并点击。"
     },
     {
-      "question": "Can I play with the keyboard?",
-      "answer": "No. Aim Trainer measures aiming, which needs a pointer: a finger, mouse, trackpad or pen."
+      "question": "可以用键盘玩吗？",
+      "answer": "不能。瞄准训练测量的是瞄准，需要指针：手指、鼠标、触控板或触控笔。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same twenty targets in the same places. The most points wins."
+      "question": "比赛是怎么进行的？",
+      "answer": "房间里每个人都会在相同位置得到相同的二十个目标。得分最高者获胜。"
     }
   ],
   "ui": {
     "chooseTitle": "瞄准训练",
     "start": "开始",
     "startDetail": "二十个目标",
-    "best": "最佳：{points} 分",
+    "best": "最佳：{points}分",
     "target": "目标",
     "of": "{n} / {total}",
     "points": "得分",
@@ -61,20 +61,20 @@
     "percent": "{n}%",
     "boardLabel": "目标：在每个目标缩小消失前点击它",
     "quit": "退出",
-    "pointsTotal": "{n} 分",
+    "pointsTotal": "{n}分",
     "hitOf": "击中目标：{n} / {total}",
     "accuracyIs": "命中率：{n}%",
-    "averageHit": "平均命中时间：{ms} 毫秒",
+    "averageHit": "平均命中时间：{ms}毫秒",
     "newBest": "新纪录！"
   },
   "achievements": {
     "played": {
       "name": "正中目标",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     },
     "sharpshooter": {
       "name": "神枪手",
-      "description": "单局得到 {count} 分"
+      "description": "单局得到{count}分"
     }
   },
   "leaderboards": {

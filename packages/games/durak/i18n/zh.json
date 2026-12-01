@@ -3,60 +3,60 @@
   "tagline": "挡住每一次进攻，别成为最后拿着牌的人。",
   "description": "在浏览器中免费玩杜拉克：进攻、防守、追加牌，可选转移规则，别当最后的傻瓜。可对战机器人、同设备多人或在线。",
   "about": [
-    "Durak, \"the fool\", is the card game everybody plays in Russia, Bulgaria and much of Eastern Europe. You don't try to win; you try not to lose. Play uses 36 cards, six to ace. Each player gets six cards, and the next card is turned up to show trumps, lying under the deck.",
-    "The attacker plays a card; the defender must beat it with a higher card of the same suit or any trump, or pick up everything on the table. Once a card is beaten, the attackers may throw in more cards of ranks already on the table, and the defender has to beat those too. If the defender beats everything, the cards are discarded and the defender attacks next; if they take, the next player attacks. After each bout everyone draws back up to six.",
-    "When the deck runs out, players who play their last card are out, safe. The last player left holding cards is the durak. This is Podkidnoy, the throw-in version, for 2 to 6 players, with transfers as an option: before beating anything, the defender may add a card of the same rank to pass the attack on. Play against bots, with friends on one device, or online."
+    "杜拉克（意思是“傻瓜”）是俄罗斯、保加利亚和东欧大部分地区人人都玩的纸牌游戏。你的目标不是赢，而是不输。游戏使用从6到A的36张牌。每人发六张，再翻开下一张牌表示将牌花色，压在牌堆下面。",
+    "进攻方出一张牌；防守方必须用同花色更大的牌或任意将牌挡住它，否则就要把桌上的牌全部收走。一张牌被挡住后，进攻方可以追加桌上已有点数的牌，防守方也得把它们挡住。如果防守方全部挡住，这些牌就弃掉，防守方下一个进攻；如果收牌，就由下一位玩家进攻。每一回合之后，大家都补到六张。",
+    "牌堆摸完后，打出最后一张牌的玩家就脱身了，安全了。最后手里还拿着牌的人就是杜拉克。这里玩的是可追加牌的“波德基德诺伊”，适合2到6人，还可以选择转移规则：在挡住任何牌之前，防守方可以加一张同点数的牌，把进攻转给下一位。可以和机器人、在同一设备上和朋友，或在线玩。"
   ],
   "howToPlay": [
-    "Choose whether transfers are allowed, then Play vs bots or Play on this device. The player with the lowest trump attacks first.",
-    "The attacker plays a card. The defender beats it with a higher card of the same suit or a trump (a trump only by a higher trump), or takes everything.",
-    "Once a card is beaten, the attackers may throw in cards of ranks already on the table, up to six (five in the first bout) and never more than the defender holds. Tap Done when you don't want to add more.",
-    "If the defender beats everything, the cards go away and the defender attacks next. If they take, the attackers may add more for them to pick up, and the next player attacks.",
-    "With transfers on, a defender who hasn't beaten anything may add a card of the same rank to pass the attack to the next player.",
-    "Everyone draws back to six after each bout. When the deck is gone, a player without cards is out. The last one holding cards is the durak."
+    "选择是否允许转移，然后选“与机器人对战”或“在此设备上对战”。将牌最小的玩家先进攻。",
+    "进攻方出一张牌。防守方用同花色更大的牌或将牌挡住（将牌只能被更大的将牌挡住），或者全部收走。",
+    "一张牌被挡住后，进攻方可以追加桌上已有点数的牌，最多六张（第一回合五张），而且不能超过防守方的手牌数。不想再追加时点“完成”。",
+    "防守方全部挡住，牌就弃掉，由防守方下一个进攻。防守方收牌时，进攻方还可以追加更多牌让他一起收走，然后由下一位玩家进攻。",
+    "开启转移时，还没挡任何牌的防守方可以加一张同点数的牌，把进攻转给下一位玩家。",
+    "每一回合后大家补到六张。牌堆摸完后，没有手牌的玩家出局脱身。最后拿着牌的人就是杜拉克。"
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Take, Done and Transfer are buttons below your hand.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter; Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "手机和平板：点一张牌把它拿起，再点一次打出，或向上拖动。“收牌”“完成”和“转移”是手牌下方的按钮。",
+    "鼠标：单击一张牌把它打出。",
+    "键盘：用方向键在手牌中移动，按回车；Tab可以移到按钮。",
+    "在同一设备上，回合之间屏幕会遮住你的手牌：把设备交出去，下一位玩家点击即可查看自己的牌。"
   ],
   "tips": [
-    "Attack with low cards and keep your trumps for defending.",
-    "Taking early isn't a disaster while the deck is long: spending a high trump on a seven usually is.",
-    "Throw in cards the defender is likely missing: if they took hearts before, they may be short of something else.",
-    "Remember which trumps have gone: the endgame is decided by them."
+    "用小牌进攻，把将牌留着防守。",
+    "牌堆还厚时，早点收牌不算什么灾难：拿一张大将牌去挡7，通常才是真的亏。",
+    "追加防守方可能没有的牌：如果他之前收过红桃，可能缺别的花色。",
+    "记住哪些将牌已经出过：残局就靠它们决定。"
   ],
   "faq": [
     {
-      "question": "Is Durak free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "杜拉克免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Who wins in Durak?",
-      "answer": "Everyone except the durak, the last player left with cards. There's no single winner, only one loser."
+      "question": "杜拉克里谁赢？",
+      "answer": "除了杜拉克以外的所有人，也就是除了最后还拿着牌的那位玩家。没有唯一的赢家，只有一个输家。"
     },
     {
-      "question": "How many cards can be thrown in?",
-      "answer": "Up to six in a bout (five in the very first), and never more than the defender holds when the bout starts."
+      "question": "最多能追加几张牌？",
+      "answer": "一回合最多六张（最开始的那一回合五张），而且不能超过回合开始时防守方的手牌数。"
     },
     {
-      "question": "What is a transfer?",
-      "answer": "With transfers on, a defender who hasn't beaten anything yet may add a card of the same rank, and the next player becomes the defender."
+      "question": "什么是转移？",
+      "answer": "开启转移时，还没挡过任何牌的防守方可以加一张同点数的牌，下一位玩家就成了防守方。"
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and the trump card."
+      "question": "在线时其他玩家能看到我的牌吗？",
+      "answer": "不能。在线时牌由我们的服务器发出，每位玩家只会收到自己的手牌和那张将牌。"
     }
   ],
   "ui": {
     "players": "玩家",
     "yourHand": "你的手牌",
     "table": "桌面",
-    "deck": "牌堆：{count} 张",
+    "deck": "牌堆：{count}张",
     "trumpCard": "将牌：{card}",
     "trumps": "将牌：{suit}",
-    "beatenBy": "被 {card} 挡住",
+    "beatenBy": "被{card}挡住",
     "bout": "进攻：{attacker} · 防守：{defender}",
     "promptAttack": "出一张牌进攻",
     "promptDefend": "挡住亮出的牌，或收牌",
@@ -81,7 +81,7 @@
     },
     "veteran": {
       "name": "老手",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

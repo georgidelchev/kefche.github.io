@@ -3,49 +3,49 @@
   "tagline": "翻牌比大小，大牌赢。点数相同就开战！",
   "description": "在浏览器中免费玩比大小：翻牌、赢下战斗，平局就开战。可以对战机器人、在同一设备上和朋友玩，或在线对战。",
   "about": [
-    "War is the card game many people learn first, and it needs no strategy at all: the deck decides. Two players split a shuffled deck of 52 cards face down. In each battle both flip their top card, and the higher card wins both. Aces are high, then kings, queens and jacks, down to the twos.",
-    "When the two cards are the same rank, it's war. Each player lays up to three cards face down, then flips another one, and the higher of those takes everything on the table. A war can follow a war, so a single battle can swing a dozen cards. Won cards go to the bottom of the winner's pile, and the game goes on until one player has every card.",
-    "A full game of War can take a very long time, so here you choose how long it lasts: 100 battles, 300, or to the end (stopping at 1000 battles). When the battles run out, the bigger pile wins. Play against a bot, with a friend on one device, or online, where the shuffles happen on our server so nobody can know the order of the cards. Turn on Play by itself and just watch the battles."
+    "比大小是很多人学会的第一个纸牌游戏，完全不需要策略：牌说了算。两名玩家把洗好的52张牌背面朝上分成两份。每场对决中，双方各翻开最上面一张牌，大的那张赢走两张牌。A最大，然后是K、Q、J，一直到2。",
+    "两张牌点数相同时，就开战。每人背面朝上放下最多三张牌，再翻开一张，较大的那张赢走桌上所有的牌。开战之后还可能再开战，所以一场对决就能让十几张牌易手。赢来的牌放到赢家那叠牌的底下，游戏一直持续到一方拿到所有的牌。",
+    "完整的一局比大小可能要玩很久，所以这里你可以选择时长：100场、300场，或者打到底（打满1000场为止）。场数用完时，牌多的一方获胜。可以和机器人、在同一设备上和朋友，或在线玩，在线时牌在我们的服务器上洗，所以没人能知道牌的顺序。打开“自动进行”，就可以只看对决。"
   ],
   "howToPlay": [
-    "Choose how many battles to play, then Play vs bots or Play on this device. Each player gets 26 cards face down.",
-    "Both players flip their top card. The higher rank takes both cards; aces are high.",
-    "On a tie it's war: each player lays up to three cards face down and flips one more. The higher card takes everything.",
-    "Won cards go to the bottom of the winner's pile.",
-    "A player who runs out of cards loses. When the battles you chose are over, the player with more cards wins; equal piles are a draw."
+    "选择要打多少场，然后选“与机器人对战”或“在此设备上对战”。每人得到背面朝上的26张牌。",
+    "双方翻开最上面的一张牌。点数大的拿走两张牌；A最大。",
+    "点数相同就开战：每人背面朝上放最多三张牌，再翻开一张。较大的那张拿走全部。",
+    "赢来的牌放到赢家那叠牌的底下。",
+    "牌用完的玩家输。选定的场数打完时，牌多的玩家获胜；牌一样多就是平局。"
   ],
   "controls": [
-    "Phones and tablets: tap Flip when it's your turn.",
-    "Mouse: click Flip.",
-    "Keyboard: move to Flip with Tab and press Enter or Space.",
-    "Play by itself flips for you as soon as it's your turn."
+    "手机和平板：轮到你时点击“翻牌”。",
+    "鼠标：单击“翻牌”。",
+    "键盘：用Tab移到“翻牌”，按回车或空格。",
+    "“自动进行”会在轮到你时立刻替你翻牌。"
   ],
   "tips": [
-    "There's nothing to decide in War, so sit back: Play by itself turns a game into a show.",
-    "Aces only lose to wars. The more aces in your pile, the better your chances.",
-    "Short games of 100 battles end with a count of the piles, so a lucky war near the end can decide them.",
-    "Play online with a friend: the cards are shuffled on the server, so neither of you can know what's coming."
+    "比大小里没什么要决定的，所以放轻松：“自动进行”能让一局变成一场表演。",
+    "A只会在开战时输。你那叠牌里A越多，机会越大。",
+    "100场的短局最后比的是牌数，所以临近结束时一场幸运的开战就可能定胜负。",
+    "和朋友在线玩：牌在服务器上洗，所以你们谁也不知道接下来是什么。"
   ],
   "faq": [
     {
-      "question": "Is War free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "比大小免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "It's war: each player lays up to three cards face down and flips another one. The higher card takes all of them. If that's a tie too, the war goes on."
+      "question": "点数相同怎么办？",
+      "answer": "就开战：每人背面朝上放最多三张牌，再翻开一张。较大的那张赢走所有的牌。如果又相同，就继续开战。"
     },
     {
-      "question": "What if I run out of cards in a war?",
-      "answer": "You keep your last card to flip. If you have no card to flip, you lose the game."
+      "question": "开战时我的牌用完了怎么办？",
+      "answer": "你会留下最后一张牌来翻。如果没有牌可翻，你就输掉这一局。"
     },
     {
-      "question": "Why does the game stop before someone has every card?",
-      "answer": "A full game of War can last for hours. You choose 100 or 300 battles, or to the end, which stops at 1000 battles. Then the bigger pile wins."
+      "question": "为什么在有人拿到所有牌之前游戏就停了？",
+      "answer": "完整的一局比大小可能要打好几个小时。你可以选100场或300场，或者打到底（打满1000场为止）。然后牌多的一方获胜。"
     },
     {
-      "question": "Can anyone cheat online?",
-      "answer": "No. Online, the deck is shuffled on our server, which shows each player only what's face up. When the game ends, the server reveals the seed of the shuffle, which matches the fingerprint it published at the start."
+      "question": "在线时有人能作弊吗？",
+      "answer": "不能。在线时牌在我们的服务器上洗，服务器只让每位玩家看到翻开的牌。游戏结束时，服务器会公开洗牌的种子，它与开始时公布的指纹相符。"
     }
   ],
   "ui": {
@@ -55,23 +55,23 @@
     "cards": "牌数：{count}",
     "faceDown": "背面朝上：{count}",
     "war": "战争！",
-    "takes": "赢得 {count} 张牌：{name}",
-    "battleOf": "第 {n} 场，共 {total} 场",
-    "battleCount": "第 {n} 场",
+    "takes": "赢得{count}张牌：{name}",
+    "battleOf": "第{n}场，共{total}场",
+    "battleCount": "第{n}场",
     "battles": "时长",
-    "battles100": "100 场",
-    "battles300": "300 场",
+    "battles100": "100场",
+    "battles300": "300场",
     "battlesEnd": "打到底",
     "ready": "已翻牌"
   },
   "achievements": {
     "winner": {
       "name": "赢家",
-      "description": "赢得 {count, plural, other {# 局}}"
+      "description": "赢得{count, plural, other {# 局}}"
     },
     "veteran": {
       "name": "老手",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

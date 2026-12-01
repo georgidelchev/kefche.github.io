@@ -1,77 +1,77 @@
 {
   "name": "数字猎手",
-  "tagline": "在打乱的方格中尽快按顺序找到 1 到 25。",
-  "description": "免费玩数字猎手：在打乱的 5×5 方格中按顺序点击 1 到 25。锻炼眼力，刷新个人最佳，或和朋友在线比赛。",
+  "tagline": "在打乱的方格中尽快按顺序找到1到25。",
+  "description": "免费玩数字猎手：在打乱的5×5方格中按顺序点击1到25。锻炼眼力，刷新个人最佳，或和朋友在线比赛。",
   "about": [
-    "Number Hunt hides the numbers 1 to 25 in a shuffled five-by-five grid. Find them in order and tap each one: 1, then 2, then 3, all the way to 25. The clock runs from the moment the grid appears until you tap the last number.",
-    "It's a classic exercise for attention and quick eyes, known as a Schulte table. At first you search the whole grid for every number; with practice you start to take in the grid at a glance and your times drop fast. A wrong tap adds a second to your time, so accuracy matters as much as speed.",
-    "Found numbers fade so you can see your progress, and your best time is kept on this device. Race friends online and everyone gets the same grid at the same moment, so the quickest eyes win."
+    "数字猎手把1到25藏在一个打乱的五乘五方格里。按顺序找到它们并逐一点击：先1，再2，再3，一直到25。计时从方格出现的那一刻开始，到你点下最后一个数字为止。",
+    "这是锻炼注意力和眼力的经典练习，叫做舒尔特方格。一开始你会为每个数字把整个方格找一遍；练得多了，就能一眼看全方格，用时会迅速下降。点错一次会在用时上加一秒，所以准确和速度同样重要。",
+    "找到的数字会变淡，让你看到进度，最佳用时会保存在这台设备上。在线和朋友比赛时，大家在同一时刻得到同一个方格，眼睛最快的人获胜。"
   ],
   "howToPlay": [
-    "Press Start. After a 3, 2, 1 countdown the grid of numbers appears and the clock starts.",
-    "Tap 1, then 2, then 3, and so on up to 25.",
-    "Numbers you've found fade. A wrong tap flashes red and adds one second.",
-    "Your time ends when you tap 25. Lower is better."
+    "按“开始”。3、2、1倒数后数字方格出现，计时开始。",
+    "点击1，再点2，再点3，依此类推直到25。",
+    "找到的数字会变淡。点错会闪红，并加一秒。",
+    "点下25时计时结束。用时越短越好。"
   ],
   "controls": [
-    "Phones and tablets: tap the numbers.",
-    "Mouse: click the numbers.",
-    "Keyboard: move with the arrow keys and press Enter or Space on a number.",
-    "Pause or start again from the bar above the game. Pausing starts the grid over."
+    "手机和平板：点击数字。",
+    "鼠标：单击数字。",
+    "键盘：用方向键移动，在数字上按回车或空格。",
+    "可以在游戏上方的栏中暂停或重新开始。暂停会让方格重新开始。"
   ],
   "tips": [
-    "Keep your eyes near the centre of the grid and use the edges of your vision to spot the next number.",
-    "While tapping one number, already look for the next.",
-    "Don't guess: a wrong tap costs a whole second.",
-    "Play a few rounds in a row; times usually drop quickly at first.",
-    "On a keyboard, it's often faster to tap than to move, so a touch screen or mouse helps."
+    "把视线放在方格中心附近，用余光去发现下一个数字。",
+    "点一个数字的同时，就开始找下一个。",
+    "别乱猜：点错要付出整整一秒。",
+    "连着玩几局；一开始用时通常下降得很快。",
+    "用键盘时，直接点往往比移动更快，所以触摸屏或鼠标更有优势。"
   ],
   "faq": [
     {
-      "question": "Is Number Hunt free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "数字猎手免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "What is a good time?",
-      "answer": "Around 25 to 35 seconds is typical at first. Under 15 seconds is very quick."
+      "question": "多少用时算好成绩？",
+      "answer": "一开始25到35秒左右很常见。少于15秒就非常快了。"
     },
     {
-      "question": "What happens if I tap the wrong number?",
-      "answer": "It flashes red and adds one second to your time. You keep looking for the same number."
+      "question": "点错数字会怎样？",
+      "answer": "它会闪红，用时加一秒。你继续找同一个数字。"
     },
     {
-      "question": "Is this a Schulte table?",
-      "answer": "Yes: finding numbers in order on a shuffled grid is the Schulte table, a traditional attention exercise."
+      "question": "这就是舒尔特方格吗？",
+      "answer": "是的：在打乱的方格中按顺序找数字，就是舒尔特方格，一种传统的注意力练习。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid, starting together. The lowest time wins."
+      "question": "比赛是怎么进行的？",
+      "answer": "房间里每个人得到相同的方格，一起开始。用时最短者获胜。"
     }
   ],
   "ui": {
     "chooseTitle": "数字猎手",
     "start": "开始",
-    "startDetail": "1 到 25",
-    "best": "最佳：{time} 秒",
+    "startDetail": "1到25",
+    "best": "最佳：{time}秒",
     "find": "寻找",
     "time": "时间",
-    "secondsShort": "{s} 秒",
+    "secondsShort": "{s}秒",
     "mistakes": "失误",
-    "gridLabel": "数字方格：找到 {n}",
+    "gridLabel": "数字方格：找到{n}",
     "foundCell": "{n}，已找到",
-    "wrongTap": "数字错误：加 {s} 秒",
+    "wrongTap": "数字错误：加{s}秒",
     "quit": "退出",
-    "timeAndPenalty": "用时 {time} 秒，失误：{n}",
-    "newBest": "新的最佳时间！"
+    "timeAndPenalty": "用时{time}秒，失误：{n}",
+    "newBest": "新的最佳用时！"
   },
   "achievements": {
     "played": {
       "name": "数感",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     },
     "eagle-eye": {
       "name": "鹰眼",
-      "description": "在 {time} 内找到全部 25 个"
+      "description": "在{time}内找到全部25个"
     }
   },
   "leaderboards": {

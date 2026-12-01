@@ -3,50 +3,50 @@
   "tagline": "在任意方向找出隐藏的单词。",
   "description": "免费玩单词搜索：在字母方格中按八个方向找出某个主题的单词。三种大小，英语或保加利亚语，也可以在线比赛。",
   "about": [
-    "Word Search hides a theme's words in a grid of letters. They run in straight lines in any of eight directions: left to right, right to left, up, down and along the diagonals. The words are listed under the grid; find each one and mark it.",
-    "Choose a small grid with six words for a quick break, or a big one with ten words hidden among a hundred and forty-four letters. The empty squares are filled with letters chosen the way they appear in real words, so the grid is full of false starts and near misses.",
-    "Each grid is made fresh from one of eight themes, such as animals, food, travel or music, in English or Bulgarian. Your best time for each size is kept on this device, and you can race friends online on the very same grid."
+    "单词搜索把一个主题的单词藏在字母方格里。它们沿直线朝八个方向之一排列：从左到右、从右到左、向上、向下，以及沿对角线。单词列在方格下方；把每一个都找出来并标记。",
+    "想快速放松一下就选只有六个词的小方格，或者选在一百四十四个字母里藏着十个词的大方格。空格会用按真实单词中出现频率挑选的字母填满，所以方格里满是似是而非的开头和差一点的组合。",
+    "每块方格都是从动物、食物、旅行或音乐等八个主题之一重新生成的，用英语或保加利亚语。每种大小的最佳用时都保存在这台设备上，你还可以在线和朋友在完全相同的方格上比赛。"
   ],
   "howToPlay": [
-    "Choose a size. The grid and its list of words appear, and the clock starts.",
-    "Find a word in the grid: it runs in a straight line, in any direction.",
-    "Mark it by dragging from its first letter to its last, or by tapping both ends.",
-    "Found words stay highlighted and are crossed off the list.",
-    "Find every word to finish. Your time is shown at the end."
+    "选择大小。方格和单词列表出现，计时开始。",
+    "在方格里找一个单词：它沿直线排列，可以朝任何方向。",
+    "从第一个字母拖到最后一个字母，或者点击两端，来标记它。",
+    "找到的单词会保持高亮，并在列表中划掉。",
+    "找到所有单词即可完成。最后会显示你的用时。"
   ],
   "controls": [
-    "Phones and tablets: drag across a word, or tap its first letter and then its last.",
-    "Mouse: drag across a word, or click both ends.",
-    "Keyboard: move with the arrow keys, press Enter or Space on the first letter and again on the last.",
-    "Tap the first letter again to change your mind."
+    "手机和平板：在单词上拖过去，或先点第一个字母，再点最后一个。",
+    "鼠标：在单词上拖动，或单击两端。",
+    "键盘：用方向键移动，在第一个字母上按回车或空格，在最后一个字母上再按一次。",
+    "再点一次第一个字母可以改变主意。"
   ],
   "tips": [
-    "Look for the rarest letter of a word first: a single K or Z is easier to spot than an E.",
-    "Long words are easier to find; save the short ones for last.",
-    "Scan the grid in strips, one row at a time, then column by column.",
-    "Remember words can run backwards and up.",
-    "On a phone, a quick drag is faster than tapping both ends."
+    "先找单词里最少见的字母：一个K或Z比E更容易发现。",
+    "长单词更好找；短的留到最后。",
+    "分条扫描方格，先一行一行，再一列一列。",
+    "记住单词可能倒着排或向上排。",
+    "在手机上，快速拖一下比点两端更快。"
   ],
   "faq": [
     {
-      "question": "Is Word Search free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "单词搜索免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can words go backwards?",
-      "answer": "Yes. Words can run in any of eight directions, including right to left, upwards and diagonally."
+      "question": "单词会倒着排吗？",
+      "answer": "会。单词可以朝八个方向中的任何一个排列，包括从右到左、向上和斜向。"
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their word packs."
+      "question": "可以用哪些语言玩？",
+      "answer": "目前是英语和保加利亚语。更多语言会随词包一起加入。"
     },
     {
-      "question": "What if a word appears twice?",
-      "answer": "Either place counts. The filler letters sometimes spell a word again by chance."
+      "question": "如果一个单词出现了两次呢？",
+      "answer": "哪一处都算。填充的字母有时会碰巧又拼出一个单词。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same grid at the same moment. The first to find every word wins."
+      "question": "比赛是怎么进行的？",
+      "answer": "房间里每个人在同一时刻得到相同的方格。最先找到所有单词的人获胜。"
     }
   ],
   "ui": {
@@ -62,8 +62,8 @@
     "cellFound": "{letter}，在已找到的词中",
     "wordsLabel": "要找的词",
     "foundWord": "（已找到）",
-    "solved": "用时 {time} 全部找到。",
-    "newBest": "新的最佳时间！",
+    "solved": "用时{time}全部找到。",
+    "newBest": "新的最佳用时！",
     "changeSize": "更换大小",
     "packOption": "单词语言",
     "packEn": "英语",
@@ -84,11 +84,11 @@
   "achievements": {
     "finder": {
       "name": "寻词者",
-      "description": "完成 {count, plural, other {# 个}}谜题"
+      "description": "完成{count, plural, other {# 个}}谜题"
     },
     "speed": {
       "name": "火眼金睛",
-      "description": "在 {time} 内完成一个谜题"
+      "description": "在{time}内完成一个谜题"
     }
   },
   "leaderboards": {

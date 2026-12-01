@@ -1,55 +1,55 @@
 {
   "name": "推箱子",
   "tagline": "把每个箱子推到目标点，别把自己卡住。",
-  "description": "在浏览器中免费玩推箱子：在狭窄的仓库里把箱子推到目标点，60 个关卡外加新关卡，每关都保证有解。",
+  "description": "在浏览器中免费玩推箱子：在狭窄的仓库里把箱子推到目标点，60个关卡外加新关卡，每关都保证有解。",
   "about": [
-    "Box Pusher is a warehouse puzzle. You walk the floor and push crates, one at a time, onto the marked goals. You can push but never pull, so a crate shoved into a corner stays there: think before you push.",
-    "Every level here is made for kefche by working backwards from the solved warehouse, which proves it can be solved and finds the fewest pushes it needs. There are 20 fixed levels at each of three difficulties, from a few pushes to more than forty, and a fresh level whenever you want one.",
-    "Play the levels in order and try to beat your fewest moves, or race friends online on the same fresh level."
+    "推箱子是一个仓库谜题。你在地面上走动，把箱子一个个推到标记好的目标点上。只能推不能拉，所以推进角落的箱子就出不来了：推之前先想好。",
+    "这里的每一关都是为kefche制作的，从已解开的仓库倒推出来，这既证明它一定有解，也算出了它最少需要推几次。三种难度各有20个固定关卡，从推几次就能过到四十多次不等，你也可以随时来一个新关卡。",
+    "按顺序闯关并刷新自己的最少步数，或者在线和朋友在同一个新关卡上比赛。"
   ],
   "howToPlay": [
-    "Choose a fixed level, or a new level at a difficulty. The clock starts with the level.",
-    "Walk into a crate to push it one cell. You can't push two crates at once or pull one back.",
-    "A crate turns green with a tick when it's on a goal.",
-    "Undo takes back your last step, and Restart puts the level back as it began.",
-    "The level is solved when every goal has a crate."
+    "选择一个固定关卡，或选一个难度开新关卡。计时随关卡开始。",
+    "走向箱子就能把它推一格。你不能同时推两个箱子，也不能把箱子拉回来。",
+    "箱子到达目标点后会变绿并打勾。",
+    "“撤销”收回你的上一步，“重来”让关卡恢复到开始的样子。",
+    "每个目标点上都有箱子时，关卡就完成了。"
   ],
   "controls": [
-    "Phones and tablets: swipe on the board or use the arrow pad to step. Tap a cell to walk there, or a crate next to you to push it.",
-    "Mouse: click a cell to walk there, or a crate next to you to push it.",
-    "Keyboard: arrow keys or WASD move, Z or Backspace undoes, R restarts.",
-    "Pause or start again from the bar above the game."
+    "手机和平板：在方格上滑动，或用方向键盘一步一步走。点击一个格子就走过去，点击身旁的箱子就推它。",
+    "鼠标：单击一个格子就走过去，单击身旁的箱子就推它。",
+    "键盘：方向键或WASD移动，Z或退格键撤销，R重来。",
+    "可以在游戏上方的栏中暂停或重新开始。"
   ],
   "tips": [
-    "Never push a crate into a corner that isn't a goal: it can't come out.",
-    "A crate against a wall can only slide along it. If that wall has no goal, the crate is stuck there.",
-    "Two crates side by side against a wall can't be separated.",
-    "Plan the last crates first: work out which crate goes on which goal before you start.",
-    "Undo is free. Use it as soon as a push looks wrong."
+    "永远别把箱子推进不是目标点的角落：它出不来了。",
+    "贴着墙的箱子只能沿墙滑动。如果那面墙上没有目标点，箱子就卡死了。",
+    "贴墙并排的两个箱子分不开。",
+    "先规划最后几个箱子：开始前就想好哪个箱子去哪个目标点。",
+    "撤销不花代价。一推错就马上用。"
   ],
   "faq": [
     {
-      "question": "Is Box Pusher free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "推箱子免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can every level be solved?",
-      "answer": "Yes. Each level is made by working backwards from the solved warehouse, so it always has a solution."
+      "question": "每一关都能解开吗？",
+      "answer": "能。每一关都从已解开的仓库倒推出来，所以一定有解。"
     },
     {
-      "question": "What's the difference between fixed and new levels?",
-      "answer": "The 60 fixed levels are the same for everyone and remember your fewest moves. A new level is made fresh each time, and its best times count on the leaderboards."
+      "question": "固定关卡和新关卡有什么区别？",
+      "answer": "60个固定关卡对所有人都一样，会记录你的最少步数。新关卡每次都重新生成，它的最佳用时会计入排行榜。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same fresh level at the same moment, and the first to put every crate on a goal wins."
+      "question": "比赛是怎么进行的？",
+      "answer": "房间里每个人在同一时刻得到相同的新关卡，最先把所有箱子推到目标点的人获胜。"
     }
   ],
   "ui": {
     "best": "最佳：{time}",
     "time": "时间",
     "moves": "步数",
-    "newBest": "新的最佳时间！",
+    "newBest": "新的最佳用时！",
     "changeSize": "更换大小",
     "boardLabel": "仓库",
     "freshTitle": "新关卡",
@@ -61,16 +61,16 @@
     "level": "关卡",
     "freshLevel": "新关卡",
     "fixedLevel": "固定关卡",
-    "levelLabel": "第 {level} 关",
-    "levelSolved": "第 {level} 关，{moves} 步完成",
-    "levelName": "{difficulty} · 第 {level} 关",
+    "levelLabel": "第{level}关",
+    "levelSolved": "第{level}关，{moves}步完成",
+    "levelName": "{difficulty} · 第{level}关",
     "freshName": "{difficulty} · 新关卡",
     "pushes": "推动",
     "onGoals": "到位",
     "onGoalsCount": "{placed} / {total}",
     "onGoalsStatus": "到位的箱子：{placed} / {total}",
-    "keysHelp": "方向键或 WASD 移动。Z 撤销，R 重来。",
-    "solvedIn": "完成！{moves} 步，推动 {pushes} 次！",
+    "keysHelp": "方向键或WASD移动。Z撤销，R重来。",
+    "solvedIn": "完成！{moves}步，推动{pushes}次！",
     "newBestMoves": "步数新纪录！",
     "padLabel": "移动",
     "up": "上",
@@ -84,11 +84,11 @@
   "achievements": {
     "solver": {
       "name": "解谜高手",
-      "description": "解开 {count, number} 道谜题"
+      "description": "解开{count, number}道谜题"
     },
     "speed": {
       "name": "快速解题",
-      "description": "在 {time} 内解开一道谜题"
+      "description": "在{time}内解开一道谜题"
     }
   },
   "leaderboards": {

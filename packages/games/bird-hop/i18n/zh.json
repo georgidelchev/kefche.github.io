@@ -3,62 +3,62 @@
   "tagline": "点击跳过空隙。你能飞多远？",
   "description": "在浏览器里免费玩跳跳鸟：点击让小鸟跳过空隙，飞得越久越好。可以独自挑战纪录，也可以和幽灵鸟赛跑。",
   "about": [
-    "Bird Hop is a one-button flight. A small round bird flies steadily forward, gravity pulls it down, and every tap gives it a quick hop upwards. Columns stand in the way, each with a gap, and every gap you fly through scores a point. Touch a column or the ground and the flight is over.",
-    "The gaps start wide and slowly close up as you go, and each one sits at a different height, so the rhythm keeps changing. The trick is small, well-timed hops rather than many: the bird rises quickly and falls faster the longer it drops.",
-    "Fly alone to beat your best, or race up to seven friends online. In a race everyone flies the very same gaps at the same moment, and the other racers appear as see-through ghost birds beside yours, so you can see who's ahead. When everyone has crashed, or the time runs out, the most gaps wins."
+    "跳跳鸟是一个按钮就能玩的飞行游戏。一只圆圆的小鸟稳定地向前飞，重力把它往下拉，每点一下它就向上轻跳一下。路上立着柱子，每根柱子都有一个空隙，每穿过一个空隙得一分。碰到柱子或地面，飞行就结束了。",
+    "空隙一开始很宽，随着前进慢慢变窄，而且高度各不相同，所以节奏一直在变。诀窍是小而准的跳跃，而不是频繁地跳：小鸟上升很快，下落得越久就落得越快。",
+    "一个人挑战自己的最好成绩，或在线和最多七位朋友比赛。比赛时大家在同一时刻穿过完全相同的空隙，其他选手会以半透明的幽灵小鸟出现在你身边，让你看到谁领先。所有人都撞上，或时间用完时，穿过空隙最多的人获胜。"
   ],
   "howToPlay": [
-    "Tap the screen, click, or press Space or the Up arrow to hop.",
-    "Alone, your first hop starts the flight. In a race, everyone sets off together.",
-    "Fly through the gaps in the columns: each one scores a point.",
-    "Hitting a column or the ground ends your flight. The sky stops you but doesn't end it.",
-    "In a race, the most gaps wins. Ghost birds show where the other racers are."
+    "点击屏幕、单击，或按空格或上方向键来跳。",
+    "一个人玩时，第一次跳跃开始飞行。比赛时大家一起出发。",
+    "穿过柱子之间的空隙：每个得一分。",
+    "撞到柱子或地面就结束飞行。天空会挡住你，但不会结束飞行。",
+    "比赛时穿过空隙最多者获胜。幽灵小鸟显示其他选手的位置。"
   ],
   "controls": [
-    "Phones and tablets: tap anywhere on the game to hop.",
-    "Mouse: click on the game to hop.",
-    "Keyboard: Space, the Up arrow or W hops."
+    "手机和平板：点击游戏任意位置来跳。",
+    "鼠标：单击游戏来跳。",
+    "键盘：空格、上方向键或W来跳。"
   ],
   "tips": [
-    "Hop a little before you need to: the bird rises for a moment after each hop, then falls faster and faster.",
-    "Aim to pass each gap low and rising rather than high and falling.",
-    "Don't tap too fast: two quick hops shoot the bird into the column above.",
-    "The gaps narrow over the first 30 or so; after that they stay the same size.",
-    "In a race, ignore the ghosts when a gap is close. They can't touch you."
+    "在需要之前稍早一点跳：每次跳跃后小鸟会上升片刻，然后越落越快。",
+    "尽量从低处上升着穿过每个空隙，而不是从高处下落着穿过。",
+    "别点得太快：连跳两下会把小鸟送进上方的柱子。",
+    "前30个左右的空隙会逐渐变窄；之后大小保持不变。",
+    "比赛时，空隙临近就别管幽灵了。它们碰不到你。"
   ],
   "faq": [
     {
-      "question": "Is Bird Hop free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "跳跳鸟免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Do the ghost birds get in my way?",
-      "answer": "No. They only show where the other racers are; nothing touches you but the columns and the ground."
+      "question": "幽灵小鸟会挡路吗？",
+      "answer": "不会。它们只显示其他选手的位置；能碰到你的只有柱子和地面。"
     },
     {
-      "question": "Is every race the same course?",
-      "answer": "Every racer in one race flies exactly the same gaps. A new race, or a new flight alone, brings new ones."
+      "question": "每场比赛的路线都一样吗？",
+      "answer": "同一场比赛的所有选手飞的是完全相同的空隙。新的比赛，或一个人重新开始，都会带来新的空隙。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the flight waits. In a race the clock keeps running for everyone."
+      "question": "可以暂停吗？",
+      "answer": "一个人玩时可以：用播放器的暂停按钮，或切换标签页，飞行就会等你。比赛时所有人的计时都会继续。"
     }
   ],
   "ui": {
     "score": "得分",
     "bestLabel": "最佳",
     "startHint": "点击或按空格开始",
-    "boardLabel": "跳跳鸟。得分 {score}。",
-    "crashed": "撞上了。得分 {score}。"
+    "boardLabel": "跳跳鸟。得分{score}。",
+    "crashed": "撞上了。得分{score}。"
   },
   "achievements": {
     "high-flyer": {
       "name": "高飞者",
-      "description": "一次飞行穿过 {count, plural, other {# 个空隙}}"
+      "description": "一次飞行穿过{count, plural, other {# 个空隙}}"
     },
     "frequent-flyer": {
       "name": "常飞客",
-      "description": "飞行 {count, plural, other {# 次}}"
+      "description": "飞行{count, plural, other {# 次}}"
     }
   },
   "leaderboards": {

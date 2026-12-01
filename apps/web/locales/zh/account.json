@@ -1,5 +1,5 @@
 {
   "signIn": "登录",
-  "yourAccount": "你的账户",
-  "yourAccountLevel": "你的账户，等级 {level}"
+  "yourAccount": "你的账号",
+  "yourAccountLevel": "你的账号，等级{level}"
 }

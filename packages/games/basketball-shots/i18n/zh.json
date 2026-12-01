@@ -1,47 +1,47 @@
 {
   "name": "投篮挑战",
   "tagline": "滑动投篮。一分钟能投进几个？",
-  "description": "在浏览器里免费玩投篮挑战：在 60 秒内滑动投篮，从五个位置出手，连中还有加分，可以独自挑战纪录，也可以和朋友比赛。",
+  "description": "在浏览器里免费玩投篮挑战：在60秒内滑动投篮，从五个位置出手，连中还有加分，可以独自挑战纪录，也可以和朋友比赛。",
   "about": [
-    "Basketball Shots is a minute at the hoop. Swipe to throw: the direction of your swipe sets the angle and its length the power, and the first moments of the ball's flight are drawn while you aim. The ball flies, spins and bounces for real, off the rim, the backboard and the floor, so a shot that's a little short can still roll in.",
-    "Every basket moves you to the next of five spots, from close under the hoop out to the long one, where a basket is worth three. Make three in a row and you're on a streak: every basket is worth a point more until you miss. A new ball is ready almost at once, so the quicker you find your rhythm, the more you score.",
-    "Shoot alone to beat your best, or race up to three friends online: everyone shoots for the same minute, and the highest score wins."
+    "投篮挑战是篮筐下的一分钟。滑动即可投篮：滑动方向决定角度，长度决定力度，瞄准时会画出球刚出手的轨迹。球会真实地飞行、旋转，并在篮圈、篮板和地面上弹跳，所以稍短一点的投篮也可能滚进去。",
+    "每投进一球，你就移到五个投篮点中的下一个，从篮下一直到最远处，在最远处投进算三分。连进三球就进入连中状态：在失手之前，每球多加一分。新球几乎马上就准备好，所以你越快找到节奏，得分就越多。",
+    "一个人挑战自己的最好成绩，或在线和最多三位朋友比赛：大家都投同样的一分钟，得分最高者获胜。"
   ],
   "howToPlay": [
-    "Swipe up and towards the hoop: the swipe's direction is the angle, and a longer swipe throws harder.",
-    "The dotted arc shows how the ball will leave your hands.",
-    "A basket is worth 2 points, or 3 from the far spot. Each basket moves you to the next spot.",
-    "Three baskets in a row start a streak: each basket is worth one point more until a miss.",
-    "You have 60 seconds. Balls still in the air when the time runs out count if they go in."
+    "朝篮筐向上滑动：滑动方向就是角度，滑得越长投得越用力。",
+    "虚线弧线显示球出手的轨迹。",
+    "投进一球得2分，在最远的投篮点得3分。每进一球就换到下一个投篮点。",
+    "连进三球开始连中：在失手之前，每球多得一分。",
+    "你有60秒。时间到时还在空中的球，如果投进也算分。"
   ],
   "controls": [
-    "Phones and tablets: swipe anywhere on the court.",
-    "Mouse: press, drag and let go.",
-    "Keyboard: Left and Right raise and lower the angle, Up and Down set the power (hold Shift for bigger steps), Space or Enter shoots."
+    "手机和平板：在球场任意位置滑动。",
+    "鼠标：按下、拖动、松开。",
+    "键盘：左右键调高或调低角度，上下键调整力度（按住Shift可大步调整），空格或回车投篮。"
   ],
   "tips": [
-    "Aim high: a ball that drops steeply into the hoop clears the rim more easily than a flat one.",
-    "Each spot needs a little more power than the one before. Find a swipe that works, then repeat it.",
-    "Don't wait to see whether a shot goes in: the next ball is ready almost at once.",
-    "The backboard is your friend from close in: a ball off the board drops into the net.",
-    "A streak is worth protecting near the end: three points a basket add up fast."
+    "瞄高一点：陡直落进篮筐的球比平直的球更容易越过篮圈。",
+    "每个投篮点都比上一个需要多一点力度。找到有效的滑动，然后重复它。",
+    "不用等着看球进没进：下一个球几乎马上就准备好。",
+    "近距离时篮板是你的朋友：打板的球会落进网里。",
+    "接近结束时值得保住连中：每球三分，累积很快。"
   ],
   "faq": [
     {
-      "question": "Is Basketball Shots free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "投篮挑战免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Why did my shot bounce out?",
-      "answer": "The ball bounces off the rim and the board as a real one would. A flatter shot is more likely to catch the front of the rim; try a higher arc."
+      "question": "我的投篮为什么弹出去了？",
+      "answer": "球会像真球一样在篮圈和篮板上弹跳。弧线越平越容易打到篮圈前沿；试试更高的弧线。"
     },
     {
-      "question": "When does the clock start?",
-      "answer": "Alone, with your first shot. In a race, everyone starts together."
+      "question": "计时什么时候开始？",
+      "answer": "一个人玩时从第一次投篮开始。比赛时大家同时开始。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the game waits. In a race the clock keeps running for everyone."
+      "question": "可以暂停吗？",
+      "answer": "一个人玩时可以：用播放器的暂停按钮，或切换标签页，游戏就会等你。比赛时所有人的计时都会继续。"
     }
   ],
   "ui": {
@@ -49,21 +49,21 @@
     "timeLeft": "时间",
     "bestLabel": "最佳",
     "streak": "连中：每球 +{points}",
-    "boardLabel": "投篮挑战。得分 {score}。剩余 {left} 秒。",
+    "boardLabel": "投篮挑战。得分{score}。剩余{left}秒。",
     "startHint": "朝篮筐向上滑动即可投篮。第一次投篮时开始计时。",
     "keysHint": "按键：左右调整角度，上下调整力度，空格投篮。",
-    "basket": "进球！{points} 分。",
-    "basketStreak": "进球！{points} 分，连中 {run} 个。",
-    "over": "时间到。得分 {score}。进球 {makes}，出手 {shots}。"
+    "basket": "进球！{points}分。",
+    "basketStreak": "进球！{points}分，连中{run}个。",
+    "over": "时间到。得分{score}。进球{makes}，出手{shots}。"
   },
   "achievements": {
     "sharpshooter": {
       "name": "神射手",
-      "description": "一轮得到 {count, plural, other {# 分}}"
+      "description": "一轮得到{count, plural, other {# 分}}"
     },
     "regular-shooter": {
       "name": "常客射手",
-      "description": "玩 {count, plural, other {# 轮}}"
+      "description": "玩{count, plural, other {# 轮}}"
     }
   },
   "leaderboards": {

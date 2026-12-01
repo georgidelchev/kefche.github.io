@@ -3,46 +3,46 @@
   "tagline": "三子连成一线，就能吃掉对手一子。",
   "description": "在浏览器中免费玩九子棋：落子、走子、飞子，连成三子吃掉对方。可对战机器人、同一设备双人或在线对战。",
   "about": [
-    "Nine Men's Morris is a strategy game for two players that goes back to the Roman Empire. The board is three squares, one inside the other, joined at the middle of each side, for 24 points in all. Each player has nine pieces, and the aim is to line up three of them along a line of the board, a mill.",
-    "Every mill you close lets you remove one of your opponent's pieces. The game has three phases: first you take turns placing your nine pieces on empty points; then you move them, one step along a line at a time; and when a player is down to three pieces, they may fly a piece to any empty point. That last phase is an option you can turn off.",
-    "You win when your opponent has only two pieces left, or can't make a move. Here you can play against a bot on three levels, with a friend on one device, or online, with an optional timer or a chess-style clock."
+    "九子棋是一款两人策略游戏，历史可以追溯到罗马帝国。棋盘是三个套在一起的正方形，在每条边的中点相连，共有24个点。每位玩家有九枚棋子，目标是沿棋盘的一条线把三枚连成一排，叫做“成三”。",
+    "每成三一次，你就可以吃掉对手的一枚棋子。游戏分三个阶段：先轮流把九枚棋子放到空点上；然后沿线一步一步移动它们；当某位玩家只剩三枚棋子时，可以把棋子飞到任何空点。最后这个阶段是可以关闭的选项。",
+    "对手只剩两枚棋子或无棋可走时，你就赢了。这里你可以和三个难度的机器人、在同一设备上和朋友，或在线对弈，还可以选择每步限时或像国际象棋那样的棋钟。"
   ],
   "howToPlay": [
-    "Choose whether flying is on, then Play vs bots or Play on this device. The first player starts.",
-    "Placing: take turns putting a piece on any empty point until both players have placed all nine.",
-    "Moving: on your turn, move one of your pieces along a line to the next empty point.",
-    "When you line up three of your pieces, remove one of your opponent's. Pieces in a mill are safe unless every piece they have is in one.",
-    "With flying on, a player with three pieces may move one to any empty point. A player with two pieces, or with no legal move, loses. The game is drawn if the same position appears three times, or after 50 moves without a capture."
+    "选择是否开启飞子，然后选“与机器人对战”或“在此设备上对战”。先手开始。",
+    "落子：轮流把棋子放到任意空点上，直到双方都放完九枚。",
+    "走子：轮到你时，沿线把你的一枚棋子移到相邻的空点。",
+    "三枚棋子连成一排时，吃掉对手的一枚。成三中的棋子是安全的，除非对手所有棋子都在成三之中。",
+    "开启飞子时，只剩三枚棋子的玩家可以把一枚棋子移到任意空点。只剩两枚或无合法走法的玩家输。同一局面出现三次，或连续50步无人吃子，即为和棋。"
   ],
   "controls": [
-    "Phones and tablets: tap an empty point to place a piece. Later, tap one of your pieces, then the point it should move to.",
-    "When a move closes a mill, the pieces you may take are outlined in red: tap one to remove it.",
-    "Keyboard: move between points with the arrow keys and press Enter or Space to choose.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "手机和平板：点击空点落子。之后，点击你的一枚棋子，再点击它要去的点。",
+    "当一步走成三时，可以吃掉的棋子会用红色轮廓标出：点击其中一枚吃掉它。",
+    "键盘：用方向键在点之间移动，按回车或空格选择。",
+    "与机器人对战时，“撤销”会收回你的上一步和机器人的回应。"
   ],
   "tips": [
-    "Don't rush to make mills while placing. Points where several lines meet, like the middle of each side, give you more choices later.",
-    "A double mill, where moving one piece back and forth opens and closes a mill every turn, usually wins the game.",
-    "Keep your pieces mobile. A player whose pieces are all blocked loses.",
-    "Watch for two of your opponent's pieces on a line with an empty third point, and block it.",
-    "When your opponent is down to three pieces and flying, they can close a mill anywhere: block every line they're one piece away from."
+    "落子时别急着成三。几条线交会的点，比如每条边的中点，之后会给你更多选择。",
+    "双三（来回移动一枚棋子，每回合都能打开再合上一个三）通常能赢下比赛。",
+    "保持棋子的活动性。所有棋子都被堵死的玩家会输。",
+    "留意对手在一条线上的两枚棋子加一个空着的第三点，把它堵住。",
+    "对手只剩三枚能飞时，他可以在任何地方成三：堵住他差一子就能成三的每一条线。"
   ],
   "faq": [
     {
-      "question": "Is Nine Men's Morris free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "九子棋免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can I remove a piece that's in a mill?",
-      "answer": "Only if all of your opponent's pieces are in mills. Otherwise you must take one that isn't."
+      "question": "可以吃掉成三中的棋子吗？",
+      "answer": "只有当对手的所有棋子都在成三之中时才可以。否则必须吃一枚不在成三里的棋子。"
     },
     {
-      "question": "What is flying?",
-      "answer": "When a player has only three pieces left, they may move a piece to any empty point instead of along a line. You can turn this rule off before you start."
+      "question": "什么是飞子？",
+      "answer": "当一位玩家只剩三枚棋子时，可以把棋子移到任意空点，而不必沿线移动。开局前可以关闭这条规则。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy takes mills when it sees them but often plays carelessly. Medium looks a few moves ahead. Hard looks as far ahead as its time allows and also values mobility and blocking."
+      "question": "机器人有多强？",
+      "answer": "简单难度看到成三就会走，但常常下得随意。中等会往前看几步。困难在时间允许内看得尽可能远，还会重视活动性和封堵。"
     }
   ],
   "ui": {
@@ -53,16 +53,16 @@
     "target": "移到这里",
     "canMove": "可以移动",
     "canRemove": "可以吃掉",
-    "placed": "{name} 在 {point} 落子。",
-    "moved": "{name} 从 {from} 走到 {to}。",
-    "removed": "{name} 连成一线，吃掉 {point} 的棋子。",
+    "placed": "{name}在{point}落子。",
+    "moved": "{name}从{from}走到{to}。",
+    "removed": "{name}连成一线，吃掉{point}的棋子。",
     "promptPlace": "请落子。",
     "promptMove": "请走子。",
-    "promptRemove": "成三！吃掉 {name} 的一颗棋子。",
+    "promptRemove": "成三！吃掉{name}的一颗棋子。",
     "onBoard": "棋盘上",
     "inHand": "待落子",
     "cancel": "取消",
-    "undo": "悔棋",
+    "undo": "撤销",
     "flying": "飞子",
     "flyingOn": "开",
     "flyingOff": "关"
@@ -70,11 +70,11 @@
   "achievements": {
     "winner": {
       "name": "胜利者",
-      "description": "赢得 {count, number} 局"
+      "description": "赢得{count, number}局"
     },
     "streak": {
       "name": "连胜",
-      "description": "连续赢得 {count, number} 局"
+      "description": "连续赢得{count, number}局"
     }
   },
   "leaderboards": {}

@@ -1,6 +1,6 @@
 {
   "title": "好友",
-  "description": "你在 kefche 上的好友、好友请求，以及你屏蔽的玩家。",
+  "description": "你在kefche上的好友、好友请求，以及你屏蔽的玩家。",
   "tabs": {
     "friends": "好友",
     "requests": "请求",
@@ -9,15 +9,15 @@
   "add": {
     "label": "通过昵称添加好友",
     "submit": "发送请求",
-    "requested": "已向 {name} 发送好友请求。",
-    "friends": "你和 {name} 现在是好友了。",
+    "requested": "已向{name}发送好友请求。",
+    "friends": "你和{name}现在是好友了。",
     "notFound": "没有使用这个昵称的玩家。"
   },
   "list": {
-    "since": "{date} 成为好友",
+    "since": "{date}成为好友",
     "incoming": "想加你为好友",
     "outgoing": "等待对方回应",
-    "blockedOn": "{date} 屏蔽"
+    "blockedOn": "{date}屏蔽"
   },
   "empty": {
     "friends": "还没有好友",
@@ -43,15 +43,15 @@
     "blocked": "已屏蔽"
   },
   "confirm": {
-    "removeTitle": "要将 {name} 从好友中删除吗？",
+    "removeTitle": "要将{name}从好友中删除吗？",
     "removeBody": "之后你可以再次发送好友请求。",
-    "blockTitle": "要屏蔽 {name} 吗？",
+    "blockTitle": "要屏蔽{name}吗？",
     "blockBody": "你们将看不到对方的消息，无法互相发送好友请求、消息或邀请，也不会在在线房间中相遇。屏蔽还会解除你们的好友关系。对方不会收到通知。",
     "keep": "取消",
     "close": "关闭"
   },
   "mutual": "共同好友",
-  "mutualMore": "等另外 {count} 人",
+  "mutualMore": "等另外{count}人",
   "loading": "正在加载你的好友…",
   "failed": "无法加载你的好友。",
   "retry": "重试",
@@ -71,7 +71,7 @@
     "away": "离开"
   },
   "invite": {
-    "title": "邀请 {name} 玩游戏",
-    "hint": "选择一个游戏：将打开一个新房间，{name} 会收到你的邀请。"
+    "title": "邀请{name}玩游戏",
+    "hint": "选择一个游戏：将打开一个新房间，{name}会收到你的邀请。"
   }
 }

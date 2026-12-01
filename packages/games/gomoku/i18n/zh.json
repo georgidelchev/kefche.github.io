@@ -1,48 +1,48 @@
 {
   "name": "五子棋",
   "tagline": "抢在对手之前连成五子。",
-  "description": "在浏览器中免费下五子棋：15 × 15 棋盘上连成五子，可选恰好五子规则。对战机器人、同一设备双人或在线对战。",
+  "description": "在浏览器中免费下五子棋：15 × 15棋盘上连成五子，可选恰好五子规则。对战机器人、同一设备双人或在线对战。",
   "about": [
-    "Gomoku, also called five in a row, is a strategy game for two players on a 15 × 15 grid. Black and White take turns placing a stone on an empty point, and the first to make an unbroken line of five stones, across, down or diagonally, wins. Stones are never moved or removed.",
-    "The rules take a minute to learn, but good play means thinking several moves ahead. A line of four with both ends open can't be stopped, and an open three soon becomes one, so much of the game is making threats your opponent must answer while building a second threat they can't. The first player has an advantage, which is why experienced players care so much about the opening.",
-    "By default five or more in a row wins. With the exactly-five option, a line of six or more doesn't count. Here you can play against a bot on three levels, with a friend on one device, or online, with an optional timer or a chess-style clock."
+    "五子棋是在15×15棋盘上进行的两人策略游戏。黑白双方轮流在空交叉点上落一子，最先连成不间断的五子（横、竖或斜）的一方获胜。棋子落下后既不移动也不被提走。",
+    "规则一分钟就能学会，但下得好需要往前看好几步。两头都通的活四挡不住，活三很快就会变成活四，所以对局的大部分都是在制造对手必须应对的威胁，同时准备一个他挡不住的第二个威胁。先手占有优势，这也是为什么有经验的棋手特别重视开局。",
+    "默认规则下，连成五子或更多即获胜。选择“恰好五子”规则时，六子或更长的连线不算。在这里你可以和三个难度的机器人、在同一设备上和朋友，或在线对弈，还可以选择每步限时或像国际象棋那样的棋钟。"
   ],
   "howToPlay": [
-    "Choose the rule, then Play vs bots or Play on this device. Black moves first.",
-    "On your turn, place one stone on any empty point.",
-    "The first player with five stones in an unbroken line, across, down or diagonally, wins.",
-    "With the exactly-five option, a line of six or more doesn't win.",
-    "If the board fills up with no line of five, the game is a draw."
+    "选择规则，然后选“与机器人对战”或“在此设备上对战”。黑方先走。",
+    "轮到你时，在任意空交叉点上落一子。",
+    "最先把五子连成一条不间断的线（横、竖或斜）的一方获胜。",
+    "选择“恰好五子”规则时，六子或更长的连线不能获胜。",
+    "如果棋盘下满也没人连成五子，就是和棋。"
   ],
   "controls": [
-    "Phones and tablets: tap a point to see where your stone would go, then tap it again to place it.",
-    "Mouse: click a point to place a stone there.",
-    "Keyboard: move around the board with the arrow keys and press Enter or Space to place a stone.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "手机和平板：点击一个交叉点预览落子位置，再点一次落子。",
+    "鼠标：单击一个交叉点在那里落子。",
+    "键盘：用方向键在棋盘上移动，按回车或空格落子。",
+    "与机器人对战时，“撤销”会收回你的上一步和机器人的回应。"
   ],
   "tips": [
-    "Block an open three at once: with both ends free it becomes an open four, which wins.",
-    "Make two threats with one stone, such as two open threes, and your opponent can only stop one.",
-    "Play near the centre early on. Stones there can join lines in every direction.",
-    "When you attack, make each move a threat. Your opponent has to answer, so they never get to build their own line.",
-    "Look along all four directions through every new stone, yours and your opponent's."
+    "活三要马上堵：两头都空着，它就会变成活四，那就赢定了。",
+    "一子做出两个威胁，比如两个活三，对手只能堵住一个。",
+    "开局时靠近中心落子。那里的棋子可以朝各个方向连线。",
+    "进攻时让每一手都成为威胁。对手不得不应对，就没机会做自己的线。",
+    "每落一颗新子，不论是你的还是对手的，都要看看它的四个方向。"
   ],
   "faq": [
     {
-      "question": "Is Gomoku free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "五子棋免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Does a line of six count?",
-      "answer": "By default, yes: five or more in a row wins. Choose the exactly-five rule before you start if you want only five to count."
+      "question": "六子连线算吗？",
+      "answer": "默认算：五子或更多即获胜。如果只想让五子算数，开局前选择“恰好五子”规则。"
     },
     {
-      "question": "Why do I need two taps on my phone?",
-      "answer": "The board's points are close together on a small screen, so the first tap shows where your stone would go and the second places it. With a mouse or the keyboard, one action is enough."
+      "question": "为什么在手机上要点两次？",
+      "answer": "小屏幕上棋盘的交叉点挨得很近，所以第一次点击显示落子位置，第二次才落子。用鼠标或键盘时一次就够了。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Every bot takes a win and blocks yours when it sees one. Easy picks loosely among good points, medium plays the strongest point, and hard also weighs your best reply."
+      "question": "机器人有多强？",
+      "answer": "每个机器人都会抓住胜机，并在看到你的胜机时把它堵住。简单难度在好点中随意挑选，中等下最强的点，困难还会考虑你的最佳应对。"
     }
   ],
   "ui": {
@@ -52,11 +52,11 @@
     "inLine": "在获胜连线中",
     "black": "黑方",
     "white": "白方",
-    "goal": "连成 {count} 子获胜",
-    "placed": "{name} 下在 {point}。",
-    "fiveInRow": "{name} 连成一线，获胜。",
+    "goal": "连成{count}子获胜",
+    "placed": "{name}下在{point}。",
+    "fiveInRow": "{name}连成一线，获胜。",
     "tapAgain": "再点一次落在这里。",
-    "undo": "悔棋",
+    "undo": "撤销",
     "rule": "规则",
     "fiveOrMore": "五子或更多",
     "exactlyFive": "恰好五子"
@@ -64,11 +64,11 @@
   "achievements": {
     "winner": {
       "name": "胜利者",
-      "description": "赢得 {count, number} 局"
+      "description": "赢得{count, number}局"
     },
     "streak": {
       "name": "连胜",
-      "description": "连续赢得 {count, number} 局"
+      "description": "连续赢得{count, number}局"
     }
   },
   "leaderboards": {}

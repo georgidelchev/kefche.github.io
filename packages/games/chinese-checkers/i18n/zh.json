@@ -1,72 +1,72 @@
 {
   "name": "跳棋",
   "tagline": "让棋子跳过星盘，进入对面的角。",
-  "description": "在浏览器中免费玩跳棋：2 到 6 名玩家连跳穿越星形棋盘。可与机器人、同一设备多人或在线对战。",
+  "description": "在浏览器中免费玩跳棋：2到6名玩家连跳穿越星形棋盘。可与机器人、同一设备多人或在线对战。",
   "about": [
-    "Chinese Checkers is a race across a six-pointed star. Each player starts with ten pieces in one point of the star, and the first to move all of them into the point directly opposite wins. Despite its name, the game was invented in Germany in the 1890s; the star-shaped board and the name came later.",
-    "Pieces move one hole at a time, or jump. A jump goes over a single neighbouring piece, yours or anyone's, into the empty hole straight behind it, and you can keep jumping from hole to hole as long as there are pieces to jump. Long chains of jumps are the heart of the game: a good ladder can carry a piece right across the board in one turn.",
-    "Two to six people can play. With two, three, four or six players everyone starts opposite someone or an empty point; with five, one point stays empty. Here you can fill any seat with a bot on three levels, play with friends on one device, or play online."
+    "跳棋是一场横穿六角星棋盘的竞赛。每位玩家在星的一个角上摆十枚棋子，谁先把它们全部移到正对面的角，谁就获胜。虽然英文名叫“中国跳棋”，这个游戏其实是19世纪90年代在德国发明的；星形棋盘和这个名字都是后来才有的。",
+    "棋子可以一次走一个孔，也可以跳。跳的时候越过一枚相邻的棋子（你的或任何人的），落到它正后方的空孔里；只要还有棋子可以跳，就能一孔接一孔地连跳。长长的连跳是这个游戏的精髓：搭好一座“梯子”，一回合就能把棋子送过整个棋盘。",
+    "二到六人可以玩。两人、三人、四人或六人时，每个人都从某位玩家或空角的对面出发；五人时有一个角空着。这里你可以让任何座位由三个难度的机器人担任，在同一设备上和朋友玩，或在线玩。"
   ],
   "howToPlay": [
-    "Choose the number of players and who sits where, then start. Turns go round in order.",
-    "On your turn, move one piece: a step into a neighbouring empty hole, or a jump over one neighbouring piece into the empty hole behind it.",
-    "After a jump you may jump again from where you landed, as many times as you can, and stop wherever you like.",
-    "A move can't end in a point of the star that is neither your own nor your goal, though you may jump through one.",
-    "The first player to fill the point opposite their start wins. If a rival's piece is left in your goal, the point counts as filled once the rest of it is yours. If nobody has finished after 100 turns each, the most pieces home wins."
+    "选择人数和各自的座位，然后开始。按顺序轮流行棋。",
+    "轮到你时移动一枚棋子：走进相邻的空孔，或越过一枚相邻棋子跳进它后面的空孔。",
+    "跳过之后，可以从落点继续跳，想跳几次就跳几次，并可以在任何地方停下。",
+    "一步不能停在既不是你的起点、也不是你的目标的角里，但可以跳着经过。",
+    "最先填满起点对面那个角的玩家获胜。如果对手有棋子留在你的目标角里，其余孔位被你占满就算填满。如果每人走了100回合还没人完成，进入目标角棋子最多的人获胜。"
   ],
   "controls": [
-    "Phones and tablets: tap one of your pieces, then one of the outlined holes it can reach.",
-    "Mouse: click a piece, then a hole it can reach.",
-    "Keyboard: move between holes with the arrow keys and press Enter or Space to pick a piece and where it goes.",
-    "Against bots, Undo takes back your last move and the bots' replies."
+    "手机和平板：点击你的一枚棋子，再点击它能到达的带轮廓的孔。",
+    "鼠标：单击一枚棋子，再单击它能到达的孔。",
+    "键盘：用方向键在孔之间移动，按回车或空格选择棋子和落点。",
+    "与机器人对战时，“撤销”会收回你的上一步和机器人的回应。"
   ],
   "tips": [
-    "Build ladders: pieces spaced one hole apart make chains you can jump along for many holes at once.",
-    "Don't leave pieces behind. The game is only won when every piece is home, and a lone straggler takes many turns.",
-    "Use your opponents' pieces as stepping stones; jumps over anyone's pieces count.",
-    "Avoid giving others an easy ladder. A piece left in the middle can carry a rival across.",
-    "Near the end, fill your goal from the far tip first, so later pieces have room to land."
+    "搭梯子：每隔一个孔摆一枚棋子，就能连成一次跳过好几个孔的路线。",
+    "别把棋子落下。只有每枚棋子都到家才算赢，落单的一枚会耗掉很多回合。",
+    "把对手的棋子当作垫脚石；跳过任何人的棋子都可以。",
+    "别给别人搭好现成的梯子。留在中间的棋子可能把对手送过去。",
+    "接近尾声时，先从目标角最远的尖端开始填，后面的棋子才有地方落。"
   ],
   "faq": [
     {
-      "question": "Is Chinese Checkers free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "跳棋免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can I jump over other players' pieces?",
-      "answer": "Yes. A jump can go over any single piece, yours or anyone's, and nothing is ever captured."
+      "question": "可以跳过其他玩家的棋子吗？",
+      "answer": "可以。一次跳跃可以越过任何一枚棋子，你的或任何人的，而且不会吃掉任何棋子。"
     },
     {
-      "question": "What if someone's piece blocks my goal?",
-      "answer": "Once every hole in your goal is taken and the rest are yours, the point counts as filled and you win."
+      "question": "如果有人的棋子堵在我的目标角里怎么办？",
+      "answer": "只要你目标角的每个孔都被占满，其余都是你的棋子，这个角就算填满，你获胜。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "They move pieces towards the far tip of their goal. Easy often wanders, medium always takes the longest move forward, and hard also plans its next move and brings its stragglers along."
+      "question": "机器人有多强？",
+      "answer": "它们会把棋子移向目标角最远的尖端。简单难度常常乱走，中等总是走向前最远的一步，困难还会规划下一步，并把落后的棋子带上。"
     }
   ],
   "ui": {
     "boardLabel": "跳棋棋盘",
-    "holeName": "第 {row} 行第 {col} 位",
+    "holeName": "第{row}行第{col}位",
     "holeEmpty": "{hole}，空",
     "holePiece": "{hole}，{name}",
     "selected": "已选中",
     "target": "移到这里",
     "canMove": "可以移动",
-    "stepped": "{name} 走了一格。",
-    "jumped": "{name} 连跳 {count} 次。",
-    "home": "{count}/10 到家",
+    "stepped": "{name}走了一格。",
+    "jumped": "{name}连跳{count}次。",
+    "home": "{count}/10到家",
     "cancel": "取消",
-    "undo": "悔棋"
+    "undo": "撤销"
   },
   "achievements": {
     "winner": {
       "name": "胜利者",
-      "description": "赢得 {count, number} 局"
+      "description": "赢得{count, number}局"
     },
     "streak": {
       "name": "连胜",
-      "description": "连续赢得 {count, number} 局"
+      "description": "连续赢得{count, number}局"
     }
   },
   "leaderboards": {}

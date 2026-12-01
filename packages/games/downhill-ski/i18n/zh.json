@@ -1,47 +1,47 @@
 {
   "name": "高山滑雪",
   "tagline": "穿过旗门，下坡与时间赛跑。",
-  "description": "在浏览器里免费玩高山滑雪：用倾斜、触摸或按键穿过 30 道回转旗门，可以独自挑战时间，也可以和幽灵滑雪者比赛。",
+  "description": "在浏览器里免费玩高山滑雪：用倾斜、触摸或按键穿过30道回转旗门，可以独自挑战时间，也可以和幽灵滑雪者比赛。",
   "about": [
-    "Downhill Ski is a slalom against the clock. Your skier heads down a course of 30 gates, each a pair of flags, and you steer left and right to pass between every one of them on the way to the finish line. The faster you reach the bottom, the better.",
-    "Speed comes from the slope. Pointing your skis straight downhill builds it fast; turning across the hill carves it away. The art is a smooth line: turn early, cut close to each gate, and point back downhill as soon as you can. Miss a gate and your skier stops for two seconds before setting off again, and clipping the fences at the sides slows you right down.",
-    "Ski alone to lower your best time, or race up to seven friends online. In a race everyone skis the very same gates at the same moment, and the other racers appear as see-through ghost skiers, so you can see who's ahead. The fastest to the finish wins."
+    "高山滑雪是一场与时间赛跑的回转赛。你的滑雪者沿着一条有30道旗门的赛道往下滑，每道旗门由两面旗子组成，你要左右转向，在冲向终点线的途中从每一道旗门中间穿过。越快到达山脚越好。",
+    "速度来自坡度。雪板对准正下方，速度很快就会上去；横着坡转弯，速度就会被削掉。诀窍是一条流畅的路线：早点转弯，贴着每道旗门切过去，然后尽快重新对准下坡方向。错过一道旗门，滑雪者会停两秒再出发，擦到两侧的护栏会大幅减速。",
+    "一个人滑，刷新自己的最好成绩，或在线和最多七位朋友比赛。比赛时大家在同一时刻滑过完全相同的旗门，其他选手会以半透明的幽灵滑雪者出现，让你看到谁领先。最快到达终点的人获胜。"
   ],
   "howToPlay": [
-    "Steer left and right to pass between the two flags of every gate.",
-    "Alone, your first touch or key press starts the run. In a race, everyone sets off together.",
-    "Skiing straight down builds speed; turning across the hill slows you.",
-    "Miss a gate and your skier stops for two seconds. The fences at the sides slow you down.",
-    "Cross the finish line below the 30th gate. The fastest time wins."
+    "左右转向，从每道旗门的两面旗子之间穿过。",
+    "一个人玩时，第一次触摸或按键就开始下滑。比赛时大家一起出发。",
+    "直着往下滑会加速；横着坡转弯会减速。",
+    "错过一道旗门，滑雪者会停两秒。两侧的护栏会让你减速。",
+    "冲过第30道旗门下方的终点线。用时最短者获胜。"
   ],
   "controls": [
-    "Phones and tablets: hold the left or right half of the game to turn that way. Or press Tilt to steer and tilt the device.",
-    "Mouse: hold the button down on the left or right half of the game.",
-    "Keyboard: hold the Left and Right arrows, or A and D. Space starts a run."
+    "手机和平板：按住游戏的左半边或右半边，就朝那个方向转。或者按“倾斜控制”，倾斜设备来转向。",
+    "鼠标：在游戏的左半边或右半边按住按钮。",
+    "键盘：按住左右方向键，或A和D。空格开始下滑。"
   ],
   "tips": [
-    "Start each turn before you reach the gate, not when you're beside it.",
-    "Short taps keep your line tight; long turns across the hill cost speed.",
-    "Look at the gate after next: the best line through one sets up the next.",
-    "A missed gate costs about three seconds in all, more than a slow, careful turn.",
-    "In a race, ignore the ghosts. They can't touch you."
+    "在到达旗门之前就开始转弯，而不是到了旗门旁边才转。",
+    "短促的点按让路线更紧凑；横着坡的长转弯会损失速度。",
+    "看下下道旗门：穿过一道旗门的最佳路线会为下一道做好准备。",
+    "错过一道旗门总共要损失约三秒，比慢慢稳稳地转弯更亏。",
+    "比赛时别管幽灵。它们碰不到你。"
   ],
   "faq": [
     {
-      "question": "Is Downhill Ski free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "高山滑雪免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Why doesn't tilting work?",
-      "answer": "Press Tilt to steer first. Some phones ask your permission to use motion; if you say no, or your device has no tilt sensor, steer by holding the sides of the game instead."
+      "question": "为什么倾斜没有反应？",
+      "answer": "先按“倾斜控制”。有些手机会请求使用运动传感器的权限；如果你拒绝，或设备没有倾斜传感器，就按住游戏的两侧来转向。"
     },
     {
-      "question": "Is every race the same course?",
-      "answer": "Every racer in one race skis exactly the same gates. A new race, or a new run alone, sets a new course."
+      "question": "每场比赛的赛道都一样吗？",
+      "answer": "同一场比赛的所有选手滑的是完全相同的旗门。新的比赛，或一个人重新滑一次，都会生成新的赛道。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the run waits. In a race the clock keeps running for everyone."
+      "question": "可以暂停吗？",
+      "answer": "一个人玩时可以：用播放器的暂停按钮，或切换标签页，滑行就会等你。比赛时所有人的计时都会继续。"
     }
   ],
   "ui": {
@@ -50,9 +50,9 @@
     "gatesCount": "{passed}/{total}",
     "bestLabel": "最佳",
     "startHint": "触摸、点击或按方向键开始",
-    "boardLabel": "高山滑雪。已通过 {passed} 道旗门。",
+    "boardLabel": "高山滑雪。已通过{passed}道旗门。",
     "missedGate": "错过了一道旗门。",
-    "finished": "用时 {time} 秒到达终点。错过的旗门：{missed}。",
+    "finished": "用时{time}秒到达终点。错过的旗门：{missed}。",
     "tilt": "倾斜控制",
     "tiltDenied": "不允许使用动作传感器，请按住游戏两侧来控制方向。",
     "tiltMissing": "未找到倾斜传感器，请按住游戏两侧来控制方向。"
@@ -60,11 +60,11 @@
   "achievements": {
     "fast-run": {
       "name": "极速滑行",
-      "description": "在 {time} 以内完成一次滑行"
+      "description": "在{time}以内完成一次滑行"
     },
     "regular-skier": {
       "name": "常客滑雪者",
-      "description": "滑行 {count, plural, other {# 次}}"
+      "description": "滑行{count, plural, other {# 次}}"
     }
   },
   "leaderboards": {

@@ -1,51 +1,51 @@
 {
   "name": "海战游戏",
   "tagline": "藏好你的舰队，再一格一格找出并击沉对方的。",
-  "description": "在浏览器中免费玩海战游戏：在 10 × 10 的格子里藏五艘船，先击沉对方的舰队。可对战机器人、同设备双人或在线。",
+  "description": "在浏览器中免费玩海战游戏：在10 × 10的格子里藏五艘船，先击沉对方的舰队。可对战机器人、同设备双人或在线。",
   "about": [
-    "Sea Battle is the pencil-and-paper game of hidden ships, played on squared paper in classrooms everywhere. Each player hides a fleet on a 10 × 10 grid and takes turns firing at the other's waters, one square at a time.",
-    "Your fleet has five ships, of 5, 4, 3, 3 and 2 squares, each in a straight line across or down; ships can't overlap. A shot is a miss, a hit, or, when the last square of a ship is hit, a sinking, and the whole ship is shown.",
-    "Sink all five ships before the other player sinks yours. Play taking turns, or let a hit fire again. Online, both fleets are kept on our server, so nobody can peek at the other's grid."
+    "海战游戏是藏船的纸笔游戏，世界各地的教室里都在方格纸上玩。每位玩家在10×10的方格里藏好一支舰队，然后轮流向对方海域开炮，一次一格。",
+    "你的舰队有五艘船，分别占5、4、3、3和2格，每艘都横着或竖着排成一条直线；船不能重叠。一炮的结果是未中、命中，或者当一艘船的最后一格被命中时，击沉，整艘船都会显示出来。",
+    "在对方击沉你的五艘船之前，击沉他的五艘。可以轮流开炮，也可以命中后再开一炮。在线时双方的舰队都保存在我们的服务器上，所以谁也偷看不到对方的方格。"
   ],
   "howToPlay": [
-    "Choose taking turns or shooting again after a hit, then Play vs bots, Play on this device, or create a room.",
-    "Place your fleet: pick a ship, then tap the square where it starts. Rotate turns it across or down.",
-    "Drag a placed ship to move it, or press Random to place the rest. Press Ready when all five are in.",
-    "Then fire: tap a square of the other player's waters. A dot is a miss, a cross a hit.",
-    "A sunk ship is shown whole. Your own waters, below, show where the other player has fired.",
-    "On one device, pass it on when asked, so nobody sees the other fleet."
+    "选择轮流开炮或命中后再开一炮，然后选“与机器人对战”“在此设备上对战”，或创建房间。",
+    "布置舰队：选一艘船，然后点击它的起始格。“旋转”可以切换横向或纵向。",
+    "拖动已放好的船可以移动它，或者按“随机”放好剩下的船。五艘都放好后按“准备好了”。",
+    "然后开炮：点击对方海域的一个格子。圆点表示未中，叉表示命中。",
+    "被击沉的船会完整显示。下方你自己的海域会显示对方打过哪里。",
+    "在同一设备上，提示时把设备交出去，这样谁也看不到对方的舰队。"
   ],
   "controls": [
-    "Phones and tablets: tap to place and fire; drag a placed ship to move it.",
-    "Mouse: click to place and fire; drag a placed ship to move it.",
-    "Keyboard: Tab to a grid, the arrow keys to move between squares, Enter to place or fire."
+    "手机和平板：点击来放船和开炮；拖动已放好的船来移动它。",
+    "鼠标：单击来放船和开炮；拖动已放好的船来移动它。",
+    "键盘：用Tab移到一块方格，方向键在格子间移动，回车放船或开炮。"
   ],
   "tips": [
-    "Every ship covers a square of each colour on a checkerboard: hunt on one colour first.",
-    "After a hit, try the four squares around it; after two in a line, keep going along it.",
-    "Don't line your ships up along the edges: that's where many players look first.",
-    "Ships far apart are harder to find than a cluster."
+    "像棋盘一样分成两种颜色看，每艘船都会占到两种颜色的格子：先只在一种颜色上找。",
+    "命中后，试试它周围的四格；连着两格命中，就沿着那条线继续打。",
+    "别把船都沿着边排：很多人最先找那里。",
+    "分散的船比挤在一起的更难找。"
   ],
   "faq": [
     {
-      "question": "Is Sea Battle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "海战游戏免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can ships touch?",
-      "answer": "Yes, they may touch, but not overlap. Each ship lies in a straight line across or down."
+      "question": "船可以挨着吗？",
+      "answer": "可以挨着，但不能重叠。每艘船都横着或竖着排成一条直线。"
     },
     {
-      "question": "Can the other player see my fleet?",
-      "answer": "No. Online, both fleets are kept on our server; your browser only learns where your own shots landed."
+      "question": "对方能看到我的舰队吗？",
+      "answer": "不能。在线时双方的舰队都保存在我们的服务器上；你的浏览器只知道你自己的炮弹落在了哪里。"
     },
     {
-      "question": "What does \"shoot again\" do?",
-      "answer": "With it on, a hit fires again at once, as in many schoolyard rules. With it off, players simply take turns."
+      "question": "“再开一炮”是什么？",
+      "answer": "开启后，命中就能立刻再开一炮，就像很多校园玩法一样。关闭时，玩家就只是轮流开炮。"
     },
     {
-      "question": "Can I play on one phone with a friend?",
-      "answer": "Yes. Play on this device asks you to pass the phone between turns, so neither of you sees the other's ships."
+      "question": "可以和朋友在一部手机上玩吗？",
+      "answer": "可以。“在此设备上对战”会在回合之间提示你们传递手机，这样谁也看不到对方的船。"
     }
   ],
   "ui": {
@@ -86,11 +86,11 @@
   "achievements": {
     "winner": {
       "name": "赢家",
-      "description": "赢得 {count, plural, other {# 局}}"
+      "description": "赢得{count, plural, other {# 局}}"
     },
     "veteran": {
       "name": "老手",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

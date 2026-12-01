@@ -1,47 +1,47 @@
 {
   "name": "黑手党",
   "tagline": "在黑手党找到你之前找到他们：秘密身份、夜间行动、白天投票。",
-  "description": "在浏览器中免费玩黑手党，5 到 12 人：秘密身份、医生和侦探、夜间行动和白天投票，有自动主持人。可对战机器人或在线。",
+  "description": "在浏览器中免费玩黑手党，5到12人：秘密身份、医生和侦探、夜间行动和白天投票，有自动主持人。可对战机器人或在线。",
   "about": [
-    "Mafia is the classic party game of hidden roles for 5 to 12 players. Most players are the town: Villagers, a Doctor and a Detective. A few are the Mafia, who know each other and want the town gone.",
-    "At night the Mafia choose someone to eliminate, the Doctor protects someone, and the Detective checks whether someone is Mafia. In the morning the narrator tells what happened. By day everyone talks, in the room's chat or aloud on one device, then votes in secret for who to eliminate, or for no one.",
-    "The town wins when the last Mafia is out; the Mafia win when they're as many as everyone else. A player's role is shown when they're eliminated. Online, roles and night choices are kept on our server, so nobody can peek."
+    "黑手党是经典的隐藏身份派对游戏，适合5到12人。大多数玩家属于城镇：平民、一名医生和一名侦探。少数几人是黑手党，他们互相认识，想要毁掉城镇。",
+    "夜晚，黑手党选一个人淘汰，医生保护一个人，侦探查验某人是不是黑手党。早晨，主持人讲述发生了什么。白天大家在房间聊天里，或在同一设备上大声讨论，然后秘密投票选出要淘汰的人，也可以选择不淘汰任何人。",
+    "最后一名黑手党被淘汰时城镇获胜；黑手党人数和其他人一样多时黑手党获胜。玩家被淘汰时会公开身份。在线时身份和夜间行动都保存在我们的服务器上，所以谁也偷看不了。"
   ],
   "howToPlay": [
-    "Choose Play vs bots, Play on this device, or create a room, with 5 to 12 players.",
-    "Look at your role card. On one device, pass it around so each person sees only their own.",
-    "At night, do what your role does: eliminate, protect, check, or sleep.",
-    "In the morning, hear what happened. Then talk: who's lying?",
-    "When you're ready, press Ready to vote, then vote for someone, or for no one.",
-    "Keep going until the town or the Mafia wins."
+    "选“与机器人对战”“在此设备上对战”，或创建房间，5到12名玩家。",
+    "看你的身份牌。在同一设备上，把设备传一圈，让每个人只看到自己的身份。",
+    "夜晚执行你身份的行动：淘汰、保护、查验或睡觉。",
+    "早晨听听发生了什么。然后讨论：谁在说谎？",
+    "准备好了就按“准备投票”，然后投给某个人，或选择不淘汰任何人。",
+    "一直进行到城镇或黑手党获胜。"
   ],
   "controls": [
-    "Phones and tablets: tap the buttons.",
-    "Mouse: click the buttons.",
-    "Keyboard: Tab between the buttons; Enter or Space presses one."
+    "手机和平板：点击按钮。",
+    "鼠标：单击按钮。",
+    "键盘：Tab在按钮间移动；回车或空格按下。"
   ],
   "tips": [
-    "Watch the votes: who voted to eliminate players who turned out innocent?",
-    "As the Detective, use what you find, but you can't say how you know without giving yourself away.",
-    "As the Mafia, vote like the town would, and agree on your target at night.",
-    "Voting for no one gives the Mafia another free night."
+    "留意投票：谁投票淘汰了最后被证明无辜的人？",
+    "当侦探时要利用你查到的信息，但你没法在不暴露自己的情况下说出你是怎么知道的。",
+    "当黑手党时要像城镇一样投票，夜里和同伙商量好目标。",
+    "投票不淘汰任何人，等于白送黑手党一个夜晚。"
   ],
   "faq": [
     {
-      "question": "Is Mafia free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "黑手党免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "How many Mafia are there?",
-      "answer": "One for every four players: one with 5 to 7, two with 8 to 11, three with 12."
+      "question": "有几个黑手党？",
+      "answer": "每四名玩家一名：5到7人时一名，8到11人时两名，12人时三名。"
     },
     {
-      "question": "Do bots talk?",
-      "answer": "No. Bots act and vote from what's been revealed, and never talk. Mafia is best with people."
+      "question": "机器人会说话吗？",
+      "answer": "不会。机器人根据已公开的信息行动和投票，从不说话。黑手党和真人玩最好玩。"
     },
     {
-      "question": "Can anyone see the roles online?",
-      "answer": "No. Roles and night choices are kept on our server; your browser learns only your own role, and the roles of players who are out."
+      "question": "在线时有人能看到身份吗？",
+      "answer": "不能。身份和夜间行动保存在我们的服务器上；你的浏览器只知道你自己的身份，以及已出局玩家的身份。"
     }
   ],
   "ui": {
@@ -68,15 +68,15 @@
     "votePrompt": "你投票淘汰谁？",
     "nobody": "不淘汰",
     "waiting": "等待其他人。",
-    "storyKilled": "第 {day} 夜 · 被淘汰：{name}，{role}。",
-    "storySaved": "第 {day} 夜 · 无人被淘汰。",
-    "storyExecuted": "第 {day} 天 · 被投出：{name}，{role}。",
-    "storySpared": "第 {day} 天 · 无人被投出。",
+    "storyKilled": "第{day}夜 · 被淘汰：{name}，{role}。",
+    "storySaved": "第{day}夜 · 无人被淘汰。",
+    "storyExecuted": "第{day}天 · 被投出：{name}，{role}。",
+    "storySpared": "第{day}天 · 无人被投出。",
     "townWins": "城镇获胜",
     "mafiaWins": "黑手党获胜",
     "drawEnd": "平局",
-    "phaseNight": "第 {day} 夜",
-    "phaseDay": "第 {day} 天",
+    "phaseNight": "第{day}夜",
+    "phaseDay": "第{day}天",
     "yourRole": "你的身份",
     "youAre": "你的身份：{role}",
     "partners": "你的同伙：{names}",
@@ -91,11 +91,11 @@
   "achievements": {
     "winner": {
       "name": "赢家",
-      "description": "赢得 {count, plural, other {# 局}}"
+      "description": "赢得{count, plural, other {# 局}}"
     },
     "veteran": {
       "name": "老手",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

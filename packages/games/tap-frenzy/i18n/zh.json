@@ -3,75 +3,75 @@
   "tagline": "五秒内你能点多少下？",
   "description": "免费玩疯狂点击：在五秒内尽可能快地点击。可以用两根手指，挑战个人纪录，或与朋友在线比赛。",
   "about": [
-    "Tap Frenzy is five seconds of pure speed. Your first tap starts the clock, and every tap after it adds one to your count until the time runs out. That's the whole game: how many times can you tap in five seconds?",
-    "It's harder to keep up than it sounds. Most people manage six or seven taps a second at the start and slow down as their hand tires, so the trick is a relaxed, steady rhythm. On a phone you can use two fingers, alternating, which is usually faster than one.",
-    "The game is fair about speed: taps closer together than a twentieth of a second don't count, and tapping so perfectly evenly that only a machine could do it voids the run. Your best is kept on this device, and you can race friends online to see whose fingers are quickest."
+    "疯狂点击是纯粹拼速度的五秒钟。第一下点击开始计时，此后每一下都给你的计数加一，直到时间用完。这就是全部玩法：五秒内你能点多少下？",
+    "要坚持下来比听起来难。大多数人一开始每秒能点六七下，手累了就会慢下来，所以诀窍是放松而稳定的节奏。在手机上可以用两根手指交替点，通常比一根快。",
+    "这个游戏在速度上很公平：间隔不到二十分之一秒的点击不算，而均匀到只有机器才做得到的点击会让这一轮作废。你的最好成绩保存在这台设备上，还可以在线和朋友比一比谁的手指最快。"
   ],
   "howToPlay": [
-    "Press Start, then tap the big pad. Your first tap starts five seconds.",
-    "Keep tapping as fast as you can until the bar runs out.",
-    "Every tap counts one, unless it comes less than a twentieth of a second after the last.",
-    "When time is up you see your taps and your taps per second."
+    "按“开始”，然后点击大按钮。你的第一下点击开始五秒计时。",
+    "尽可能快地一直点，直到进度条用完。",
+    "每次点击算一下，除非它和上一次的间隔不到二十分之一秒。",
+    "时间到时，你会看到点击次数和每秒点击数。"
   ],
   "controls": [
-    "Phones and tablets: tap the pad. Two fingers, one after the other, both count.",
-    "Mouse: click the pad. Each press counts as it goes down.",
-    "Keyboard: press Space or Enter again and again (holding a key down doesn't repeat).",
-    "Pause or start again from the bar above the game. Pausing calls off the run in play."
+    "手机和平板：点击按钮。两根手指一前一后点，都算数。",
+    "鼠标：单击按钮。每次按下的瞬间就会计数。",
+    "键盘：一下一下地按空格或回车（按住不放不会连发）。",
+    "可以在游戏上方的栏中暂停或重新开始。暂停会取消正在进行的这一轮。"
   ],
   "tips": [
-    "Use two fingers and alternate them: it's faster than one finger.",
-    "Stay relaxed. A tense hand tires before the five seconds are up.",
-    "Tap close to the screen with small movements rather than lifting your finger high.",
-    "Rest your phone on a table so it doesn't move as you tap.",
-    "Your first tap starts the clock, so get comfortable before you begin."
+    "用两根手指交替点：比一根手指快。",
+    "保持放松。紧绷的手撑不到五秒就累了。",
+    "贴近屏幕做小幅度的动作，而不是把手指抬得很高。",
+    "把手机放在桌上，点的时候它就不会晃。",
+    "第一下点击就开始计时，所以开始前先调整好姿势。"
   ],
   "faq": [
     {
-      "question": "Is Tap Frenzy free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "疯狂点击免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "What is a good score?",
-      "answer": "Around 30 to 40 taps in five seconds is typical. Over 50 is very fast, usually with two fingers."
+      "question": "多少分算好成绩？",
+      "answer": "五秒内30到40下很常见。超过50下就非常快了，通常是用两根手指。"
     },
     {
-      "question": "Why didn't some taps count?",
-      "answer": "Taps less than a twentieth of a second after the one before don't count, because no finger moves that fast: they're usually a bounce or a double touch."
+      "question": "为什么有些点击没算？",
+      "answer": "和上一次间隔不到二十分之一秒的点击不算，因为没有手指能那么快：它们通常是手指回弹或重复触碰。"
     },
     {
-      "question": "Why was my run not counted?",
-      "answer": "If twenty or more taps are spaced so evenly that they vary by less than three thousandths of a second, the game treats it as an autoclicker. No person taps that steadily."
+      "question": "为什么我这一轮没被记录？",
+      "answer": "如果二十次以上的点击间隔均匀到相差不到千分之三秒，游戏会把它视为连点器。没有人能点得那么稳定。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room has five seconds from their own first tap. The most taps wins."
+      "question": "比赛是怎么进行的？",
+      "answer": "房间里每个人从自己的第一下点击起有五秒钟。点击最多者获胜。"
     }
   ],
   "ui": {
     "chooseTitle": "疯狂点击",
     "start": "开始",
     "startDetail": "五秒",
-    "best": "最佳：{taps} 次",
+    "best": "最佳：{taps}次",
     "taps": "点击",
     "timeLeft": "剩余时间",
-    "seconds": "{s} 秒",
+    "seconds": "{s}秒",
     "tapToStart": "点击开始",
     "keepTapping": "继续点！",
     "quit": "退出",
-    "tapsTotal": "{n} 次",
-    "perSecond": "每秒 {rate} 次",
+    "tapsTotal": "{n}次",
+    "perSecond": "每秒{rate}次",
     "newBest": "新纪录！",
     "machine": "这些点击间隔过于均匀，不像人手所为，因此本次不计成绩。"
   },
   "achievements": {
     "played": {
       "name": "热身",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     },
     "fast-fingers": {
       "name": "快手指",
-      "description": "五秒内点击 {count} 次"
+      "description": "五秒内点击{count}次"
     }
   },
   "leaderboards": {

@@ -3,47 +3,47 @@
   "tagline": "十道题，四个选项，答得快得分高。",
   "description": "免费玩知识问答：地理、历史、科学、体育等十道题，答得越快得分越高。可以独自挑战，也可以和朋友比赛。",
   "about": [
-    "Trivia is a quick quiz of ten questions, from geography, history, science, nature, sport, art and books, music, and food and drink. Every question has four answers and 15 seconds.",
-    "A right answer scores 100, 150 or 200 points, for an easy, medium or hard question: half for being right, and half that shrinks as the seconds pass. A wrong answer, or none, scores nothing. Each game has three easy questions, four medium and three hard, easiest first.",
-    "Play alone for your best score, or race friends in a room on the same ten questions. The questions are written for kefche in English and Bulgarian, the same in both, and each was checked against an encyclopedia."
+    "知识问答是一场十道题的快速测验，题目来自地理、历史、科学、自然、体育、艺术与书籍、音乐和饮食。每道题有四个选项和15秒时间。",
+    "答对一道简单、中等或困难的题，分别得100、150或200分：一半分数是答对就有的，另一半随着秒数流逝而减少。答错或没答不得分。每局有三道简单题、四道中等题和三道困难题，由易到难。",
+    "一个人挑战最高分，或在房间里和朋友用同样的十道题比赛。题目是为kefche用英语和保加利亚语写的，两种语言内容相同，每道题都对照百科全书核实过。"
   ],
   "howToPlay": [
-    "Choose a topic: Mixed for questions from every category, or one category.",
-    "After a 3-2-1 countdown, the first question appears with four answers and a 15-second bar.",
-    "Tap or click an answer, or press 1 to 4. The faster a right answer, the more points.",
-    "The right answer shows for a moment, then the next question comes. After ten, see your score and every answer."
+    "选择主题：“综合”出所有类别的题，或者选一个类别。",
+    "3-2-1倒数后，第一道题出现，带四个选项和一条15秒的进度条。",
+    "点击或单击一个答案，或按1到4。答对得越快，分数越高。",
+    "正确答案会显示片刻，然后进入下一题。十道题之后，查看你的分数和每道题的答案。"
   ],
   "controls": [
-    "Phones and tablets: tap an answer.",
-    "Mouse: click an answer.",
-    "Keyboard: press 1, 2, 3 or 4, or Tab to an answer and press Enter or Space."
+    "手机和平板：点击一个答案。",
+    "鼠标：单击一个答案。",
+    "键盘：按1、2、3或4，或用Tab移到一个答案并按回车或空格。"
   ],
   "tips": [
-    "Read all four answers before you choose: half the points are for being right.",
-    "If you don't know, rule out the answers you're sure are wrong.",
-    "Pausing gives up the question on screen, so finish it first.",
-    "Play a single topic to learn it: the end of each game shows every right answer."
+    "选之前把四个答案都读完：一半分数是给答对的。",
+    "不知道的话，先排除你确定是错的答案。",
+    "暂停会放弃屏幕上的这道题，所以先答完再暂停。",
+    "想学某个主题就只玩它：每局结束都会显示所有正确答案。"
   ],
   "faq": [
     {
-      "question": "Is Trivia free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "知识问答免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Where do the questions come from?",
-      "answer": "They're written for kefche, in English and Bulgarian, and each answer was checked against an encyclopedia."
+      "question": "题目从哪里来？",
+      "answer": "题目是为kefche用英语和保加利亚语写的，每个答案都对照百科全书核实过。"
     },
     {
-      "question": "How are points worked out?",
-      "answer": "An easy question is worth up to 100 points, a medium one 150 and a hard one 200. Half comes for a right answer, and the other half shrinks over the 15 seconds."
+      "question": "分数怎么算？",
+      "answer": "简单题最多100分，中等题150分，困难题200分。答对就得一半，另一半在15秒内逐渐减少。"
     },
     {
-      "question": "Can I play with friends?",
-      "answer": "Yes. Create a room and race on the same ten questions; the most points win."
+      "question": "可以和朋友一起玩吗？",
+      "answer": "可以。创建一个房间，用同样的十道题比赛；分数最高者获胜。"
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their questions."
+      "question": "可以用哪些语言玩？",
+      "answer": "目前是英语和保加利亚语。更多语言会随题库一起加入。"
     }
   ],
   "ui": {
@@ -63,12 +63,12 @@
     "topicMixedDetail": "所有类别的题目",
     "topicOneDetail": "这个主题的十道题",
     "chooseTopic": "选择主题",
-    "best": "最佳：{n} 分",
+    "best": "最佳：{n}分",
     "question": "题目",
     "questionOf": "{n} / {total}",
     "points": "得分",
-    "pointsTotal": "{n} 分",
-    "resultNote": "答对 {n} / {total}",
+    "pointsTotal": "{n}分",
+    "resultNote": "答对{n} / {total}",
     "newBest": "本设备上的新纪录！",
     "reviewRight": "答对：{answer}（+{points}）",
     "reviewWrong": "{answer}（你的答案：{yours}）",
@@ -85,11 +85,11 @@
   "achievements": {
     "played": {
       "name": "答题爱好者",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     },
     "brainbox": {
       "name": "学霸",
-      "description": "单局得到 {count} 分"
+      "description": "单局得到{count}分"
     }
   },
   "leaderboards": {

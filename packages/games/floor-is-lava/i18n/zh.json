@@ -1,63 +1,63 @@
 {
   "name": "地板是岩浆",
   "tagline": "别停下：你站过的每块地砖都会碎落进岩浆。",
-  "description": "在浏览器里免费玩地板是岩浆：不断碎落进岩浆的地砖，2 到 8 名玩家；不停移动，跳过缺口，坚持到最后。",
+  "description": "在浏览器里免费玩地板是岩浆：不断碎落进岩浆的地砖，2到8名玩家；不停移动，跳过缺口，坚持到最后。",
   "about": [
-    "Floor Is Lava is a floor of stone tiles over glowing lava. Every tile wears as you stand on it: stay too long and it cracks, and a moment later it drops into the lava. Run across it quickly and it holds. As time goes on, tiles start cracking by themselves too, so the floor keeps shrinking.",
-    "If there's nothing under you, you fall. A jump carries you over a gap (one tile wide or so), but you can't jump again straight away. Players bump into each other, so mind the edges when others are near.",
-    "Two to eight play, each for themselves, against bots, two on one device, or online. The last one standing wins; if more than one is still standing after two and a half minutes, they share first place."
+    "地板是岩浆是一片铺在发光岩浆上的石砖地面。你站着的每块地砖都会磨损：待得太久就会裂开，片刻之后掉进岩浆。快速跑过去它就撑得住。随着时间推移，地砖还会自己开裂，所以地面会越来越小。",
+    "脚下什么都没有时你就会掉下去。跳跃能越过一个空洞（大约一块地砖宽），但不能马上再跳。玩家之间会互相碰撞，所以有人靠近时要小心边缘。",
+    "二到八人各自为战，可以和机器人、在同一设备上两人，或在线玩。坚持到最后的人获胜；如果两分半后还剩不止一人，他们并列第一。"
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to run; the arrows or WASD run too.",
-    "Keep moving: a tile you stand on too long cracks and falls.",
-    "A quick tap, a second finger, Space or Enter jumps, over a gap about a tile wide. Then you wait a moment before the next jump.",
-    "Nothing under you and not in the air: you fall into the lava.",
-    "Be the last one standing."
+    "把手指（或鼠标）按在想跑去的地方；方向键或WASD也能跑。",
+    "一直动起来：站得太久的地砖会裂开掉落。",
+    "快速点击、第二根手指、空格或回车可以跳跃，越过约一块地砖宽的空洞。之后要等一会儿才能再跳。",
+    "脚下没有地面又不在空中：你就会掉进岩浆。",
+    "坚持到最后。"
   ],
   "controls": [
-    "Phones and tablets: hold where you want to run; tap to jump (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to run, click to jump.",
-    "Keyboard: the arrows or WASD to run, Space or Enter to jump. Two on one device: WASD and Space for one player, the arrows and Enter for the other."
+    "手机和平板：按住想跑去的地方；点击跳跃（或用第二根手指）。同一设备两人：各自使用屏幕靠自己的一半。",
+    "鼠标：在想跑去的地方按住按钮，单击跳跃。",
+    "键盘：方向键或WASD奔跑，空格或回车跳跃。同一设备两人：一人用WASD和空格，另一人用方向键和回车。"
   ],
   "tips": [
-    "Stay where the floor is widest, away from the holes.",
-    "Don't trap yourself on an island: keep a way out.",
-    "Save your jump for when you need it.",
-    "A crowded tile wears fast: give the others room, or bump them off.",
-    "Late on, tiles crack by themselves: watch for the red ones."
+    "待在地面最宽的地方，远离空洞。",
+    "别把自己困在孤岛上：留一条出路。",
+    "把跳跃留到真正需要的时候。",
+    "人多的地砖磨损得快：给别人让点地方，或者把他们撞下去。",
+    "后期地砖会自己裂开：留意变红的那些。"
   ],
   "faq": [
     {
-      "question": "Is Floor Is Lava free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "地板是岩浆免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Why did a tile fall when I wasn't on it?",
-      "answer": "After the first fifteen seconds, tiles start cracking by themselves, more and more often. A cracking tile shrinks and shows cracks before it falls."
+      "question": "我没站在上面，地砖为什么也掉了？",
+      "answer": "前十五秒之后，地砖会开始自己开裂，而且越来越频繁。正在开裂的地砖掉落前会缩小并出现裂纹。"
     },
     {
-      "question": "How far can I jump?",
-      "answer": "About one tile: a jump lasts half a second and carries you a little faster. Then you wait two seconds before the next."
+      "question": "能跳多远？",
+      "answer": "大约一块地砖：一次跳跃持续半秒，会让你稍微快一点。之后要等两秒才能再跳。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "可以暂停吗？",
+      "answer": "与机器人对战或在同一设备上时可以，用播放器的暂停按钮。在线时比赛会继续。"
     }
   ],
   "ui": {
-    "floorLabel": "地板是岩浆。剩余 {time}。仍站着：{count}。",
+    "floorLabel": "地板是岩浆。剩余{time}。仍站着：{count}。",
     "standingShown": "仍站着：{count}",
     "fallSaid": "落下：{name}。",
-    "controlsHint": "按住想跑去的位置；轻点（或空格）跳跃。按键：方向键或 WASD。"
+    "controlsHint": "按住想跑去的位置；轻点（或空格）跳跃。按键：方向键或WASD。"
   },
   "achievements": {
     "champion": {
       "name": "最后的幸存者",
-      "description": "赢得 {count, plural, other {# 局}}地板是岩浆"
+      "description": "赢得{count, plural, other {# 局}}地板是岩浆"
     },
     "regular": {
       "name": "常客",
-      "description": "玩 {count, plural, other {# 局}}地板是岩浆"
+      "description": "玩{count, plural, other {# 局}}地板是岩浆"
     }
   },
   "leaderboards": {}

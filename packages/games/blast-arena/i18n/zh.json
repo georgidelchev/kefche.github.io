@@ -3,61 +3,61 @@
   "tagline": "放炸弹、炸木箱、捡道具，坚持到最后。",
   "description": "在浏览器里免费玩爆破竞技场：在墙壁与木箱组成的格子上放炸弹，捡道具，坚持到最后，对战机器人、朋友或在线对战。",
   "about": [
-    "Blast Arena is a grid of solid walls and wooden crates with a player in each corner. Drop a bomb and step away: a moment later it bursts in a cross, as far as its fire reaches, stopped by walls. The fire breaks the first crate in each direction, sets off any other bomb it reaches, and puts out any player standing in it.",
-    "Broken crates sometimes leave a power-up: one more bomb at a time, a longer fire, or faster feet. Walk over it to take it; fire burns it away.",
-    "Two to four play, each for themselves, against bots, two on one device, or online. The last one standing wins; if more than one is still standing after three minutes, they share first place."
+    "爆破竞技场是一个由坚固墙壁和木箱组成的方格场地，四个角各有一名玩家。放下炸弹就离开：片刻之后它会呈十字形爆炸，火焰能烧多远就延伸多远，墙壁会挡住它。火焰会炸掉每个方向上的第一个木箱，引爆它碰到的其他炸弹，并淘汰站在火里的玩家。",
+    "被炸开的木箱有时会掉出道具：同时可放的炸弹多一个、火焰更长，或者跑得更快。走过去就能拿到；火焰会把它烧掉。",
+    "二到四人各自为战，可以和机器人、在同一设备上两人，或在线玩。坚持到最后的人获胜；如果三分钟后还剩不止一人，他们并列第一。"
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to go and your player walks there along the grid; the arrows or WASD walk too.",
-    "A quick tap, a second finger, Space or Enter drops a bomb where you stand.",
-    "Get out of its cross before it bursts: the fire reaches as far as its power, and walls stop it.",
-    "Break crates for power-ups: an extra bomb, a longer fire, faster feet.",
-    "Anyone caught in the fire is out. Be the last one standing."
+    "把手指（或鼠标）按在想去的地方，你的角色就会沿着方格走过去；方向键或WASD也能走。",
+    "快速点击、第二根手指、空格或回车，会在你站的位置放下炸弹。",
+    "在爆炸前离开它的十字范围：火焰能延伸到它的火力范围，墙壁会挡住它。",
+    "炸开木箱获得道具：多一个炸弹、更长的火焰、更快的速度。",
+    "被火焰波及就出局。坚持到最后。"
   ],
   "controls": [
-    "Phones and tablets: hold where you want to go; tap to drop a bomb (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to go, click to drop a bomb.",
-    "Keyboard: the arrows or WASD to walk, Space or Enter to drop a bomb. Two on one device: WASD and Space for one player, the arrows and Enter for the other."
+    "手机和平板：按住想去的地方；点击放炸弹（或用第二根手指）。同一设备两人：各自使用屏幕靠自己的一半。",
+    "鼠标：在想去的地方按住按钮，单击放炸弹。",
+    "键盘：方向键或WASD移动，空格或回车放炸弹。同一设备两人：一人用WASD和空格，另一人用方向键和回车。"
   ],
   "tips": [
-    "Always know where you'll run before you drop a bomb.",
-    "A bomb blocks the way: use it to trap a rival in a corridor.",
-    "One bomb can set off another: watch for chains.",
-    "Longer fire is great until it reaches you in a narrow corridor.",
-    "Grab the power-ups early, while the crates are still between you."
+    "放炸弹前一定要想好往哪儿跑。",
+    "炸弹会挡路：用它把对手困在走廊里。",
+    "一个炸弹能引爆另一个：留意连锁反应。",
+    "长火焰很强，直到它在狭窄的走廊里烧到你自己。",
+    "趁木箱还隔在你们中间，尽早拿道具。"
   ],
   "faq": [
     {
-      "question": "Is Blast Arena free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "爆破竞技场免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can my own bomb get me?",
-      "answer": "Yes: fire puts out whoever stands in it, the bomb's owner too. Step out of the cross in time."
+      "question": "我自己的炸弹会炸到我吗？",
+      "answer": "会：火焰会淘汰站在里面的任何人，包括放炸弹的人。及时离开十字范围。"
     },
     {
-      "question": "What if two players are left when the time runs out?",
-      "answer": "After three minutes, everyone still standing shares first place."
+      "question": "时间到时还剩两名玩家怎么办？",
+      "answer": "三分钟后，所有还站着的人并列第一。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "可以暂停吗？",
+      "answer": "与机器人对战或在同一设备上时可以，用播放器的暂停按钮。在线时比赛会继续。"
     }
   ],
   "ui": {
-    "boardLabel": "爆破竞技场。剩余 {time}。你的炸弹：{bombs}，火力：{fire}。",
-    "powersShown": "炸弹 {bombs} · 火力 {fire} · 速度 {speed}",
+    "boardLabel": "爆破竞技场。剩余{time}。你的炸弹：{bombs}，火力：{fire}。",
+    "powersShown": "炸弹{bombs} · 火力{fire} · 速度{speed}",
     "outSaid": "出局：{name}。",
-    "controlsHint": "按住想去的位置；轻点（或空格）放炸弹。按键：方向键或 WASD。"
+    "controlsHint": "按住想去的位置；轻点（或空格）放炸弹。按键：方向键或WASD。"
   },
   "achievements": {
     "champion": {
       "name": "最后的幸存者",
-      "description": "赢得 {count, plural, other {# 场}}爆破竞技场"
+      "description": "赢得{count, plural, other {# 场}}爆破竞技场"
     },
     "regular": {
       "name": "常客",
-      "description": "玩 {count, plural, other {# 场}}爆破竞技场"
+      "description": "玩{count, plural, other {# 场}}爆破竞技场"
     }
   },
   "leaderboards": {}

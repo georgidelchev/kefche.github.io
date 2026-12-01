@@ -1,57 +1,57 @@
 {
   "name": "空中格斗",
   "tagline": "转弯、追击、连发射击；两分钟内击落最多的飞机。",
-  "description": "在浏览器里免费玩空中格斗：俯视无边天空里的飞机，三连发射击，2 到 8 名玩家，各自为战或分两队。",
+  "description": "在浏览器里免费玩空中格斗：俯视无边天空里的飞机，三连发射击，2到8名玩家，各自为战或分两队。",
   "about": [
-    "Dogfight is a sky seen from above with up to eight planes in it. A plane never stops: it flies on at one speed and turns, only so fast, towards where you point. Its guns fire ahead in bursts of three, and four hits bring a plane down.",
-    "Two seconds after going down a plane is back, at the spot farthest from its rivals, and can't be hit for a moment unless it fires first. The sky wraps round: fly off one edge and you come in at the other, and so do bullets.",
-    "Two to eight play, each for themselves or in two teams (seats one, three, five and seven against two, four, six and eight), against bots, two on one device, or online. After two minutes whoever shot down the most planes wins; in teams, the team's planes count together."
+    "空中格斗是俯视角的天空，最多有八架飞机。飞机从不停下：它以固定速度一直飞，并以有限的速度转向你指的方向。机枪向前三发连射，被击中四次就会坠毁。",
+    "坠毁两秒后飞机会重新出现，在离对手最远的位置，并在短时间内无敌，除非它自己先开火。天空的边缘是相连的：从一边飞出就从另一边飞回来，子弹也一样。",
+    "二到八人可以各自为战，也可以分成两队（一、三、五、七号座位对二、四、六、八号座位），和机器人、在同一设备上两人，或在线玩。两分钟后击落飞机最多者获胜；分队时，队伍的击落数合计。"
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to head; let go and the plane flies straight on. The arrows or WASD steer too.",
-    "A quick tap fires a burst ahead; so do a second finger, Space and Enter.",
-    "Four hits bring a plane down; it's back two seconds later.",
-    "Get behind a rival, where it can't fire back, and line up your shot.",
-    "After two minutes the most planes shot down wins."
+    "把手指（或鼠标）按在你想飞去的方向；松开后飞机直线飞行。方向键或WASD也能操控。",
+    "快速点击会向前连射；第二根手指、空格和回车也可以。",
+    "被击中四次的飞机会坠毁；两秒后重新出现。",
+    "绕到对手身后，在它无法还击的位置瞄准射击。",
+    "两分钟后，击落最多者获胜。"
   ],
   "controls": [
-    "Phones and tablets: hold where you want to head; tap to fire a burst (or use a second finger). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to head, click to fire.",
-    "Keyboard: the arrows or WASD to steer, Space or Enter to fire. Two on one device: WASD and Space for one plane, the arrows and Enter for the other."
+    "手机和平板：按住你想飞去的方向；点击连射（或用第二根手指）。同一设备两人：各自使用屏幕靠自己的一半。",
+    "鼠标：在想飞去的方向按住按钮，单击开火。",
+    "键盘：方向键或WASD操控，空格或回车开火。同一设备两人：一架用WASD和空格，另一架用方向键和回车。"
   ],
   "tips": [
-    "Bullets take a moment to arrive: aim where the rival is going, not where it is.",
-    "A rival on your tail can fire and you can't: turn hard, or fly off an edge.",
-    "Head-on passes trade hits; coming from the side or behind is safer.",
-    "Coming back you're safe until you fire, so pick your moment.",
-    "In teams, two planes on one rival win the fight."
+    "子弹飞过去需要一点时间：瞄准对手要去的地方，而不是它现在的位置。",
+    "被咬住尾巴时，对方能开火你却不能：急转弯，或从边缘飞出去。",
+    "迎头对冲会互相中弹；从侧面或后方接近更安全。",
+    "复活后在你开火之前都是安全的，所以挑好时机。",
+    "分队时，两架飞机打一架就能赢下这场缠斗。"
   ],
   "faq": [
     {
-      "question": "Is Dogfight free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "空中格斗免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can planes crash into each other?",
-      "answer": "No. They fly at different heights and pass each other; only bullets bring a plane down."
+      "question": "飞机会互相撞上吗？",
+      "answer": "不会。它们在不同高度飞行，会擦身而过；只有子弹能击落飞机。"
     },
     {
-      "question": "How do teams work?",
-      "answer": "Choose teams before the start: seats one, three, five and seven play against two, four, six and eight. Your team's bullets pass you by, and the planes each team shoots down count together."
+      "question": "分队是怎么回事？",
+      "answer": "开始前选择分队：一、三、五、七号座位对二、四、六、八号座位。队友的子弹不会打到你，每队击落的飞机数合计。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "可以暂停吗？",
+      "answer": "与机器人对战或在同一设备上时可以，用播放器的暂停按钮。在线时比赛会继续。"
     }
   ],
   "ui": {
-    "skyLabel": "空中格斗。剩余 {time}。你的飞机还能承受 {hp} 次命中。已击落 {count}。",
-    "healthShown": "飞机 {hp}/{max}",
+    "skyLabel": "空中格斗。剩余{time}。你的飞机还能承受{hp}次命中。已击落{count}。",
+    "healthShown": "飞机{hp}/{max}",
     "killsShown": "击落：{count}",
-    "teamsShown": "我方 {mine} – {theirs} 对方",
-    "downBy": "{other} 击落了 {name}。",
-    "downSaid": "{name} 坠落了。",
-    "controlsHint": "按住想飞去的方向；轻点（或空格）开火。按键：方向键或 WASD。",
+    "teamsShown": "我方{mine} – {theirs}对方",
+    "downBy": "{other}击落了{name}。",
+    "downSaid": "{name}坠落了。",
+    "controlsHint": "按住想飞去的方向；轻点（或空格）开火。按键：方向键或WASD。",
     "modeOption": "玩法",
     "modeFree": "各自为战",
     "modeTeams": "两队"
@@ -59,11 +59,11 @@
   "achievements": {
     "champion": {
       "name": "王牌",
-      "description": "赢得 {count, plural, other {# 场}}空中格斗"
+      "description": "赢得{count, plural, other {# 场}}空中格斗"
     },
     "regular": {
       "name": "常客",
-      "description": "玩 {count, plural, other {# 场}}空中格斗"
+      "description": "玩{count, plural, other {# 场}}空中格斗"
     }
   },
   "leaderboards": {}

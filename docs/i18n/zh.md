@@ -5,7 +5,8 @@ How kefche writes Chinese (Simplified), for translators and reviewers (Phase 15)
 ## Style
 
 - **Address:** _你_ (not _您_), as the whole site does.
-- **Punctuation:** full width ，。！？：；and quotes “…”; no spaces between Chinese and numbers or Latin letters.
+- **Punctuation:** full width ，。！？：；（） and quotes “…” (button names in prose too); no spaces between Chinese and numbers, placeholders or Latin letters (_kefche的_, _{name}的_, _1小时_).
+- **Terms:** _撤销_ (undo; _请求悔棋_ only for asking to take back a chess move), _账号_ (not 账户), _机器人_, _房间_, _积分赛_ and _休闲_, _新的最佳用时！_, _简单／中等／困难_, the Bulgarian keyboard's _语音式_ layout.
 - **Variety:** Mainland usage and Simplified characters (_房间_, _对局_, _机器人_, _排行榜_).
 - **Placeholders:** `{name}`-style placeholders and ICU plurals stay as they are; only the words around them change. Game texts take placeholders but no ICU plurals.
 - **Limits:** a game's description ≤ 170 characters, its tagline ≤ 90, an achievement's description ≤ 120.

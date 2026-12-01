@@ -3,57 +3,57 @@
   "tagline": "沿着棋盘播撒种子，把更多种子收进自己的仓。",
   "description": "在浏览器中免费玩播棋（卡拉哈规则）：播种、获得额外回合并吃子。对战机器人、同一设备双人或在线对战。",
   "about": [
-    "Mancala is one of the oldest families of board games, played across Africa and Asia for centuries. This version uses Kalah rules, the most common in Europe and America. The board has two rows of six pits, one row for each player, and a large store at each end. Every pit starts with the same number of seeds.",
-    "On your turn you scoop up all the seeds from one of your pits and sow them one at a time into the following holes, counter-clockwise, including your own store but skipping your opponent's. If your last seed lands in your store, you play again. If it lands in an empty pit on your side, you capture it along with every seed in the pit opposite.",
-    "When one player's pits are all empty, the game ends, and the other player adds the seeds left on their side to their store. Whoever has more seeds in their store wins. Here you can choose 3 to 6 seeds a pit, and play against a bot on three levels, with a friend on one device, or online."
+    "播棋是最古老的棋盘游戏家族之一，几百年来在非洲和亚洲各地流行。这个版本使用卡拉哈规则，在欧洲和美洲最常见。棋盘有两排各六个坑，每位玩家一排，两端各有一个大仓。每个坑开局时都放着相同数量的种子。",
+    "轮到你时，从你的一个坑里舀起全部种子，逆时针一颗一颗播进后面的坑里，经过自己的仓要放一颗，经过对手的仓则跳过。最后一颗种子落进你的仓，你就再走一次。如果它落进你这边的空坑，你就把它连同对面坑里的所有种子一起收走。",
+    "一方的坑全部空了时游戏结束，另一方把自己这边剩下的种子收进自己的仓。仓里种子多的一方获胜。这里你可以选每坑3到6颗种子，和三个难度的机器人、在同一设备上和朋友，或在线对弈。"
   ],
   "howToPlay": [
-    "Choose how many seeds go in each pit, then Play vs bots or Play on this device. The first player starts.",
-    "Tap one of your pits that has seeds. They are sown one by one counter-clockwise, into your store but never your opponent's.",
-    "If the last seed lands in your store, take another turn.",
-    "If the last seed lands in an empty pit on your side and the pit opposite has seeds, you capture both into your store.",
-    "When either side is empty, the remaining seeds go to the player whose side they're on. The player with more seeds in their store wins; equal stores are a draw."
+    "选择每个坑放几颗种子，然后选“与机器人对战”或“在此设备上对战”。先手开始。",
+    "点击你这边一个有种子的坑。种子会一颗一颗逆时针播出，会进入你的仓，但不会进入对手的仓。",
+    "最后一颗种子落进你的仓，就再走一回合。",
+    "最后一颗种子落进你这边的空坑，而对面坑里有种子，就把两者一起收进你的仓。",
+    "任何一边空了时，剩下的种子归所在那一边的玩家。仓里种子多者获胜；数量相同为和棋。"
   ],
   "controls": [
-    "Phones and tablets: tap one of your pits to sow it. Your pits are along the bottom; your store is on the right.",
-    "Mouse: click one of your pits.",
-    "Keyboard: move between your pits with the arrow keys and press Enter or Space to sow.",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "手机和平板：点击你的一个坑来播种。你的坑在下面一排，你的仓在右边。",
+    "鼠标：单击你的一个坑。",
+    "键盘：用方向键在你的坑之间移动，按回车或空格播种。",
+    "与机器人对战时，“撤销”会收回你的上一步和机器人的回应。"
   ],
   "tips": [
-    "Count before you sow: a pit whose seeds end exactly in your store gives you another turn.",
-    "Chain extra turns. Sowing a pit close to your store first often sets up another one.",
-    "Keep an empty pit on your side opposite a full one of your opponent's: it's a capture waiting to happen.",
-    "Watch your opponent's empty pits. Leaving seeds opposite them invites a capture.",
-    "Near the end, keeping seeds on your side can be worth more than sowing them across."
+    "播之前先数一数：种子正好落进你仓里的坑，能让你再走一次。",
+    "把额外回合串起来。先播离仓近的坑，往往能为下一次额外回合铺路。",
+    "在你这边留一个空坑，正对着对手装满种子的坑：那就是随时可以收的一笔。",
+    "留意对手的空坑。在它们对面留种子，等于请对手来收。",
+    "接近尾声时，把种子留在自己这边，可能比播到对面更划算。"
   ],
   "faq": [
     {
-      "question": "Is Mancala free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "播棋免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Which rules does this Mancala use?",
-      "answer": "Kalah rules: six pits a side, extra turns for a last seed in your store, and captures from an empty pit of your own when the pit opposite has seeds."
+      "question": "这里的播棋用什么规则？",
+      "answer": "卡拉哈规则：每边六个坑，最后一颗落进自己的仓可以再走一次，从自己的空坑收子时对面坑里必须有种子。"
     },
     {
-      "question": "Do I sow into my opponent's store?",
-      "answer": "No. Seeds go into your own store as they pass it, but your opponent's store is skipped."
+      "question": "会播进对手的仓吗？",
+      "answer": "不会。种子经过你自己的仓时会放进去，但对手的仓会被跳过。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy likes extra turns and captures but often plays carelessly. Medium looks a few moves ahead. Hard looks as far ahead as its time allows, extra turns included."
+      "question": "机器人有多强？",
+      "answer": "简单难度喜欢额外回合和收子，但常常走得随意。中等会往前看几步。困难在时间允许内看得尽可能远，额外回合也算在内。"
     }
   ],
   "ui": {
-    "pitLabel": "{name} 的第 {number} 坑，{count} 颗种子",
-    "storeLabel": "{name} 的仓，{count} 颗种子",
-    "sideOf": "{name} 的坑",
-    "sowed": "{name} 播了第 {number} 坑。",
-    "captured": "{name} 吃掉 {count} 颗种子。",
-    "again": "{name} 再走一次。",
+    "pitLabel": "{name}的第{number}坑，{count}颗种子",
+    "storeLabel": "{name}的仓，{count}颗种子",
+    "sideOf": "{name}的坑",
+    "sowed": "{name}播了第{number}坑。",
+    "captured": "{name}吃掉{count}颗种子。",
+    "again": "{name}再走一次。",
     "yourAgain": "最后一颗种子落进你的仓：再走一次。",
-    "undo": "悔棋",
+    "undo": "撤销",
     "seeds": "每坑种子",
     "seeds3": "3",
     "seeds4": "4",
@@ -63,11 +63,11 @@
   "achievements": {
     "winner": {
       "name": "胜利者",
-      "description": "赢得 {count, number} 局"
+      "description": "赢得{count, number}局"
     },
     "streak": {
       "name": "连胜",
-      "description": "连续赢得 {count, number} 局"
+      "description": "连续赢得{count, number}局"
     }
   },
   "leaderboards": {}

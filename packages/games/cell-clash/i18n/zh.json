@@ -3,66 +3,66 @@
   "tagline": "吸收光点，长大，吞掉更小的细胞，或分裂去抓住它们。",
   "description": "免费玩细胞大战：在发光的竞技场中操控细胞，吸收光点成长，吞掉更小的玩家，分裂去抓住他们。在线或单人。",
   "about": [
-    "Cell Clash is an arena game for everyone at once. You steer a cell round a round arena scattered with glowing specks. Every speck you soak up makes it bigger, and the biggest players rise to the top of the live board. Other players' cells share the arena with yours, and bots join in, so there's always someone to chase or run from.",
-    "A cell swallows any other player's cell clearly smaller than it is, by covering it. Big cells are strong but slow, small ones quick but at risk. Split, and your cell becomes two halves, one shooting ahead: the way to catch a quick smaller cell, but each half is easier prey until they merge again a few seconds later.",
-    "Each life is a game. When your last cell is swallowed, you see how big you grew, how many players you swallowed and how long you lasted, and you're back in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "细胞大战是一款所有人同时参与的竞技场游戏。你在散落着发光光点的圆形竞技场里操控一个细胞。每吸收一个光点它就变大一点，最大的玩家会升到实时排行的顶端。其他玩家的细胞和你在同一个竞技场里，还有机器人加入，所以总有可以追的，也总有需要躲的。",
+    "细胞覆盖住明显比自己小的其他玩家细胞，就能把它吞掉。大细胞强壮但缓慢，小细胞灵活但危险。分裂时，你的细胞会变成两半，其中一半向前冲出：这是抓住灵活小细胞的办法，但在几秒后重新合并之前，每一半都更容易被吃掉。",
+    "每条命就是一局。你最后一个细胞被吞掉时，会看到你长到多大、吞了多少玩家、坚持了多久，然后马上就能回来。可以在线和其他人在竞技场里玩，或在这台设备上的单人竞技场里和机器人玩。不需要账号：游客取个名字就能直接开玩。"
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer your cell to the specks to grow.",
-    "Cover a cell clearly smaller than yours to swallow it; keep away from bigger ones.",
-    "Split to shoot half of each of your cells ahead, to catch prey; the halves merge back after a few seconds.",
-    "Big cells slowly shrink, so keep eating.",
-    "When your last cell is swallowed, press Play again for a new life."
+    "选择在线竞技场或单人竞技场。",
+    "把细胞移向光点来长大。",
+    "覆盖明显比你小的细胞就能吞掉它；远离比你大的。",
+    "分裂会让你每个细胞的一半向前冲出，用来捕捉猎物；几秒后两半会重新合并。",
+    "大细胞会慢慢缩小，所以要不停地吃。",
+    "最后一个细胞被吞掉后，按“再玩一次”开始新的一条命。"
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and tap the split button. The gear button lets you move the split button or switch to left-handed mode.",
-    "Mouse: the cell heads toward the pointer; click to split.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and Space to split.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so your cell keeps moving."
+    "手机和平板：在任意位置拖动来操控，点击分裂按钮。齿轮按钮可以移动分裂按钮或切换到左手模式。",
+    "鼠标：细胞朝指针方向移动；单击分裂。",
+    "键盘：方向键或W、A、S、D操控，空格分裂。",
+    "Esc打开暂停菜单。在线时竞技场不会停，所以你的细胞会继续移动。"
   ],
   "tips": [
-    "Early on, keep away from bigger cells and soak up the scattered specks.",
-    "A cell needs to be a quarter bigger than another to swallow it: the minimap and the board help you judge.",
-    "Split only when the halves are still bigger than your prey, and when nothing big is near.",
-    "The edge of the arena doesn't hurt, but it can trap you: keep room to run.",
-    "Smaller cells are quicker: if something big is chasing you, turn often."
+    "开局远离大细胞，吸收散落的光点。",
+    "要吞掉别人，你得比对方大四分之一：小地图和排行能帮你判断。",
+    "只在分裂后的每一半仍比猎物大、而且附近没有大细胞时才分裂。",
+    "竞技场边缘不会伤害你，但可能把你困住：留好逃跑的空间。",
+    "小细胞更快：被大细胞追时，要频繁转向。"
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the biggest-cell board."
+      "question": "在线玩需要账号吗？",
+      "answer": "不需要。游客取个名字就能马上玩。有账号的话，你的在线生命还会计入统计、XP和最大细胞榜。"
     },
     {
-      "question": "Who are the other cells?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "其他细胞是谁？",
+      "answer": "在线玩的人，以及让每个竞技场都热闹起来的机器人。机器人在前10名中会有标记。"
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The biggest mass you reach in one life in the online arena. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "排行榜记录什么？",
+      "answer": "你在在线竞技场的一条命中达到的最大质量。单人模式的生命会计入统计和XP，但不计入排行榜。"
     },
     {
-      "question": "Why do other cells sometimes seem a little behind?",
-      "answer": "Online, cells are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps your cell in play for five seconds."
+      "question": "为什么其他细胞有时看起来慢半拍？",
+      "answer": "在线时，其他细胞显示的是零点几秒前的位置，这样它们的移动更平滑。如果你的连接断开，游戏会自动重连，并让你的细胞保留在场上五秒钟。"
     },
     {
-      "question": "Is Cell Clash free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "细胞大战免费吗？",
+      "answer": "是的。kefche免费、无广告。"
     }
   ],
   "ui": {
     "mass": "质量",
-    "place": "第 {place} 名 / 共 {count}",
-    "ping": "{ms} 毫秒",
+    "place": "第{place}名 / 共{count}",
+    "ping": "{ms}毫秒",
     "map": "竞技场地图",
     "controls": "操作",
-    "board": "前 10 名",
+    "board": "前10名",
     "you": "你",
     "bot": "机器人",
-    "feedKnockout": "{by} 吞掉了 {victim}",
-    "feedOut": "{victim} 出局",
-    "feedYouTook": "你吞掉了 {victim}",
-    "feedTookYou": "{by} 吞掉了你",
+    "feedKnockout": "{by}吞掉了{victim}",
+    "feedOut": "{victim}出局",
+    "feedYouTook": "你吞掉了{victim}",
+    "feedTookYou": "{by}吞掉了你",
     "feedYouOut": "你出局了",
     "connecting": "正在进入竞技场…",
     "reconnecting": "连接已断开，正在重新连接…",
@@ -96,9 +96,9 @@
     "playSolo": "单人游戏",
     "soloTitle": "准备好进入竞技场了吗？",
     "skinTitle": "皮肤",
-    "unlockLevel": "{level} 级解锁",
-    "unlockMass": "质量达到 {mass} 时解锁",
-    "unlockLives": "玩 {count} 条命后解锁",
+    "unlockLevel": "{level}级解锁",
+    "unlockMass": "质量达到{mass}时解锁",
+    "unlockLives": "玩{count}条命后解锁",
     "skinEmber": "余烬",
     "skinLagoon": "泻湖",
     "skinHoney": "蜂蜜",
@@ -115,11 +115,11 @@
   "achievements": {
     "big-cell": {
       "name": "大细胞",
-      "description": "在一条命中达到 {count, number} 的质量"
+      "description": "在一条命中达到{count, number}的质量"
     },
     "regular": {
       "name": "常客",
-      "description": "玩 {count, number} 条命"
+      "description": "玩{count, number}条命"
     }
   },
   "leaderboards": {

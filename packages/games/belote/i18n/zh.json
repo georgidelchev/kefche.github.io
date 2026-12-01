@@ -1,52 +1,52 @@
 {
   "name": "布洛特",
-  "tagline": "两队对战的保加利亚布洛特：叫牌、报牌，先到 151 分。",
-  "description": "在浏览器中免费玩保加利亚布洛特：叫牌、加倍、报顺子和布洛特，和搭档打到 151 分。可对战机器人、同设备多人或在线。",
+  "tagline": "两队对战的保加利亚布洛特：叫牌、报牌，先到151分。",
+  "description": "在浏览器中免费玩保加利亚布洛特：叫牌、加倍、报顺子和布洛特，和搭档打到151分。可对战机器人、同设备多人或在线。",
   "about": [
-    "Belote is the most popular card game in Bulgaria, and this is the Bulgarian version, sometimes called bridge-belote. Four players play in two teams of two, partners sitting opposite each other, with a deck of 32 cards from seven to ace. Play goes counter-clockwise, to the right.",
-    "Each player is dealt five cards, and then the bidding begins. You can pass or call a contract higher than the last one: clubs, diamonds, hearts and spades make that suit trumps, No Trumps has no trumps and counts double, and All Trumps makes every suit a trump suit. The other team may double, and the bidders may redouble. When three players pass after a call, everyone gets three more cards and play begins.",
-    "You must follow suit; in a suit contract you must trump when you can't follow (and over-trump if you can) unless your partner is already winning. Points come from the cards taken, the last trick, declarations (sequences of three or more, four of a kind) and belote, the king and queen of trumps. The bidders must score more than their opponents, or everything goes to the opponents: they are inside. The first team to 151 game points wins. Play against bots, with friends on one device, or online, where the cards are dealt on our server."
+    "布洛特是保加利亚最受欢迎的纸牌游戏，这里玩的是保加利亚规则，有时也叫桥牌布洛特。四名玩家分成两队，搭档相对而坐，使用从7到A的32张牌。出牌按逆时针方向，也就是向右进行。",
+    "每人先发五张牌，然后开始叫牌。你可以过牌，或叫一个比上一个更高的定约：梅花、方块、红桃和黑桃让该花色成为将牌，无将没有将牌且分数翻倍，全将则让每种花色都成为将牌。另一队可以加倍，叫牌方可以再加倍。有人叫牌后其余三人都过，每人再发三张牌，开始出牌。",
+    "必须跟出同花色；在花色定约中跟不出时，除非搭档已经赢着这一墩，否则必须出将牌（能压就要压）。分数来自赢得的牌、最后一墩、报牌（三张以上的顺子、四条）以及布洛特，即将牌的K和Q。叫牌方的得分必须多于对方，否则所有分数都归对方：叫牌方被“打进去”了。先拿到151局分的队伍获胜。可以和机器人、在同一设备上和朋友，或在线玩，在线时牌由我们的服务器发出。"
   ],
   "howToPlay": [
-    "Play vs bots or Play on this device. You and the player opposite are a team; play goes counter-clockwise.",
-    "With five cards each, bid: pass, or call a higher contract (clubs, diamonds, hearts, spades, No Trumps, All Trumps). Opponents may double; the bidders may redouble.",
-    "After three passes, everyone gets three more cards. Declarations are made automatically: tierce 20, quarte 50, quinte 100, four jacks 200, four nines 150, four aces, kings, queens or tens 100. Only the team with the best sequence scores its sequences.",
-    "Follow suit. In a suit contract, if you can't, trump (and over-trump if you can), unless your partner is winning. On a trump lead, and in All Trumps, play higher if you can.",
-    "Trumps: J 20, 9 14, A 11, 10 10, K 4, Q 3. Other suits: A 11, 10 10, K 4, Q 3, J 2. The last trick is 10, belote 20, all eight tricks 90 more. No Trumps counts double.",
-    "The bidders must score more than the opponents, or all points go to the opponents. The first team to 151 wins."
+    "选“与机器人对战”或“在此设备上对战”。你和对面的玩家是一队；出牌按逆时针方向。",
+    "每人五张牌时叫牌：过，或叫更高的定约（梅花、方块、红桃、黑桃、无将、全将）。对方可以加倍；叫牌方可以再加倍。",
+    "三人过牌后，每人再发三张。报牌自动进行：三连20、四连50、五连100、四个J 200、四个9 150、四个A、K、Q或10各100。只有顺子最好的一队能得顺子分。",
+    "跟出同花色。在花色定约中跟不出时，除非搭档正赢着，否则出将牌（能压就压）。首家出将牌时以及全将定约中，能出大牌就出大牌。",
+    "将牌：J 20、9 14、A 11、10 10、K 4、Q 3。其他花色：A 11、10 10、K 4、Q 3、J 2。最后一墩10分，布洛特20分，八墩全拿再加90分。无将分数翻倍。",
+    "叫牌方的得分必须多于对方，否则所有分数归对方。先到151分的队伍获胜。"
   ],
   "controls": [
-    "Phones and tablets: tap a call to bid. Tap a card to lift it and tap it again to play, or drag it up.",
-    "Mouse: click a call or a card.",
-    "Keyboard: Tab to the calls and press Enter. Move through your hand with the arrow keys and press Enter to play.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "手机和平板：点击叫牌选项叫牌。点一张牌把它拿起，再点一次打出，或向上拖动。",
+    "鼠标：单击叫牌选项或牌。",
+    "键盘：用Tab移到叫牌选项并按回车。用方向键在手牌中移动，按回车出牌。",
+    "在同一设备上，回合之间屏幕会遮住你的手牌：把设备交出去，下一位玩家点击即可查看自己的牌。"
   ],
   "tips": [
-    "The jack and nine are the strongest trumps: with both, a suit contract is usually safe.",
-    "No Trumps wants aces and guarded tens; All Trumps wants jacks and nines.",
-    "Give points to your partner when they're winning the trick: a ten or an ace is worth 10 or 11.",
-    "Double only when you're sure: a doubled contract that's made scores double for the bidders."
+    "J和9是最大的将牌：两张都有，花色定约通常很稳。",
+    "无将需要A和有保护的10；全将需要J和9。",
+    "搭档赢着这一墩时，给他送分：10或A值10或11分。",
+    "只有把握时才加倍：被加倍的定约完成后，叫牌方得分翻倍。"
   ],
   "faq": [
     {
-      "question": "Is Belote free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "布洛特免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Which rules does this Belote use?",
-      "answer": "Bulgarian rules: 32 cards, teams of two, play counter-clockwise, contracts from clubs to All Trumps with double and redouble, declarations and belote, and a game to 151."
+      "question": "这里的布洛特用什么规则？",
+      "answer": "保加利亚规则：32张牌，两人一队，逆时针出牌，从梅花到全将的定约，有加倍和再加倍，有报牌和布洛特，打到151分。"
     },
     {
-      "question": "What does it mean to be inside?",
-      "answer": "The bidding team scored no more than the opponents. Then all the points of the deal go to the opponents."
+      "question": "“打进去”是什么意思？",
+      "answer": "叫牌队的得分没有超过对方。这时这一副牌的所有分数都归对方。"
     },
     {
-      "question": "Do I have to announce declarations?",
-      "answer": "No. kefche announces tierces, quartes, quintes, carrés and belote for you, as play starts and when you play the king or queen of trumps."
+      "question": "报牌需要我自己宣布吗？",
+      "answer": "不需要。kefche会在开始出牌时，以及你打出将牌K或Q时，替你宣布三连、四连、五连、四条和布洛特。"
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand. Calls and declarations are public, as at a real table."
+      "question": "在线时其他玩家能看到我的牌吗？",
+      "answer": "不能。在线时牌由我们的服务器发出，每位玩家只会收到自己的手牌。叫牌和报牌是公开的，就像真正的牌桌一样。"
     }
   ],
   "ui": {
@@ -57,8 +57,8 @@
     "calls": "叫牌",
     "declarations": "报牌",
     "team": "{names}：{score}",
-    "to": "打到 {target} 分",
-    "contract": "{contract}，{name} 叫",
+    "to": "打到{target}分",
+    "contract": "{contract}，{name}叫",
     "pass": "过",
     "double": "加倍",
     "redouble": "再加倍",
@@ -74,17 +74,17 @@
     "carre": "四条",
     "belote": "布洛特",
     "playedBy": "{name}：{card}",
-    "lastDeal": "上一副：{a} 和 {b}",
-    "lastInside": "上一副，定约失败：{a} 和 {b}"
+    "lastDeal": "上一副：{a}和{b}",
+    "lastInside": "上一副，定约失败：{a}和{b}"
   },
   "achievements": {
     "winner": {
       "name": "赢家",
-      "description": "赢得 {count, plural, other {# 局}}"
+      "description": "赢得{count, plural, other {# 局}}"
     },
     "veteran": {
       "name": "老手",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

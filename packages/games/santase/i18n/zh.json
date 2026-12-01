@@ -1,78 +1,78 @@
 {
   "name": "桑塔塞",
-  "tagline": "保加利亚六十六：配对、关牌，抢先到 66 分。",
-  "description": "在浏览器中免费玩桑塔塞（保加利亚六十六）：配对、换 9、关闭牌堆，抢先到 66 分。可对战机器人、同设备双人或在线。",
+  "tagline": "保加利亚六十六：配对、关牌，抢先到66分。",
+  "description": "在浏览器中免费玩桑塔塞（保加利亚六十六）：配对、换9、关闭牌堆，抢先到66分。可对战机器人、同设备双人或在线。",
   "about": [
-    "Santase is the Bulgarian Sixty-Six, a quick card game for two. It uses 24 cards: the nine, jack, queen, king, ten and ace of each suit. Each player gets six cards, and the next card is turned face up to show trumps, lying under the stock.",
-    "While the stock lasts, you may play any card: the higher card of the suit led, or a trump, takes the trick, and then each player draws a card, the winner first. Once the stock is gone, or closed, the rules get strict: you must follow suit and beat the card if you can, or trump if you can't follow.",
-    "Cards are worth points: ace 11, ten 10, king 4, queen 3, jack 2, nine nothing. A king and queen of the same suit make a marriage, worth 20, or 40 in trumps. The first to reach 66 points wins the deal: one game point, two if the other has less than 33, three if they haven't taken a trick. The first player to 11 game points wins the game. Play against a bot, with a friend on one device, or online."
+    "桑塔塞是保加利亚的“六十六”，一款节奏很快的两人纸牌游戏。它使用24张牌：每种花色的9、J、Q、K、10和A。每人发六张，下一张牌翻开表示将牌花色，压在牌堆下面。",
+    "牌堆还在时，你可以出任何牌：领出花色中更大的牌或将牌赢下这一墩，然后每人摸一张牌，赢家先摸。牌堆摸完或被关牌后，规则就变严格了：必须跟出同花色，能压就要压，跟不出就必须出将牌。",
+    "牌有分值：A 11，10 10，K 4，Q 3，J 2，9不计分。同花色的K和Q组成“配对”，值20分，将牌配对值40分。最先达到66分的人赢下这一副：得一个局分；对方不到33分得两个；对方一墩没拿得三个。最先拿到11个局分的玩家赢得整场。可以和机器人、在同一设备上和朋友，或在线玩。"
   ],
   "howToPlay": [
-    "Play vs bots or Play on this device. Each player gets six cards; the face-up card under the stock shows trumps.",
-    "While the stock lasts, play any card. The higher card of the suit led, or a trump, wins; then the winner draws first.",
-    "Lead a king or a queen while holding its partner to announce a marriage: 20, or 40 in trumps. It counts once you've taken a trick.",
-    "When you lead, you may swap the nine of trumps for the face-up trump card, or close the stock: from then on, nobody draws and the strict rules apply.",
-    "Once the stock is gone or closed, follow suit and beat the card if you can, or trump if you can't follow.",
-    "Reach 66 to win the deal: 1 game point, 2 if the other has under 33, 3 if they took no trick. If you close and fall short, the other gets 2. First to 11 wins."
+    "选“与机器人对战”或“在此设备上对战”。每人六张牌；牌堆下面翻开的那张牌表示将牌。",
+    "牌堆还在时出任何牌都行。领出花色中更大的牌或将牌获胜；然后赢家先摸。",
+    "手里有配对的另一张时，领出K或Q即可宣布配对：20分，将牌40分。拿到过一墩后才计分。",
+    "你领出时，可以用将牌9换掉翻开的那张将牌，或者关牌：此后谁都不再摸牌，严格规则生效。",
+    "牌堆摸完或关牌后，跟出同花色，能压就压，跟不出就出将牌。",
+    "达到66分赢下这一副：1个局分；对方不到33分得2个；对方一墩没拿得3个。如果你关了牌却没达到66分，对方得2个。最先到11个局分者获胜。"
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Swap the nine and Close are buttons below your hand.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter. Tab reaches the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "手机和平板：点一张牌把它拿起，再点一次打出，或向上拖动。“换9”和“关牌”是手牌下方的按钮。",
+    "鼠标：单击一张牌把它打出。",
+    "键盘：用方向键在手牌中移动，按回车。Tab可以移到按钮。",
+    "在同一设备上，回合之间屏幕会遮住你的手牌：把设备交出去，下一位玩家点击即可查看自己的牌。"
   ],
   "tips": [
-    "Keep your marriages: leading one is worth 20 or 40 at once.",
-    "While the stock is open, don't waste trumps on cheap tricks: take aces and tens with them.",
-    "Count your points. When you're close to 66 and strong in trumps, closing the stock can win the deal before the other catches up.",
-    "Swap the nine for the trump card when you can: you get a better trump for nothing."
+    "留着你的配对：领出一张就立刻得20或40分。",
+    "牌堆还开着时，别在不值钱的墩上浪费将牌：用将牌去拿A和10。",
+    "随时算分。接近66分且将牌强时，关牌能在对方追上之前赢下这一副。",
+    "能换就用9换将牌：白白换来一张更好的将牌。"
   ],
   "faq": [
     {
-      "question": "Is Santase free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "桑塔塞免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "What is a marriage?",
-      "answer": "The king and queen of one suit. Lead one of them while holding the other to announce it: 20 points, or 40 in trumps."
+      "question": "什么是配对？",
+      "answer": "同一花色的K和Q。手里有另一张时领出其中一张即可宣布：20分，将牌40分。"
     },
     {
-      "question": "What does closing do?",
-      "answer": "It stops the drawing: the strict rules apply at once, and you must reach 66 with the cards left, or the other player gets 2 game points."
+      "question": "关牌有什么作用？",
+      "answer": "它让摸牌停止：严格规则立刻生效，你必须用剩下的牌达到66分，否则对方得2个局分。"
     },
     {
-      "question": "Do I have to say when I reach 66?",
-      "answer": "No. kefche ends the deal as soon as you have 66 points."
+      "question": "达到66分时需要我宣布吗？",
+      "answer": "不需要。你一有66分，kefche就会结束这一副。"
     },
     {
-      "question": "Can the other player see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and the trump card."
+      "question": "在线时对方能看到我的牌吗？",
+      "answer": "不能。在线时牌由我们的服务器发出，每位玩家只会收到自己的手牌和那张将牌。"
     }
   ],
   "ui": {
     "players": "玩家",
     "trick": "一墩",
     "yourHand": "你的手牌",
-    "points": "{points} 分 · {score}/11",
-    "stock": "牌堆：{count} 张",
+    "points": "{points}分 · {score}/11",
+    "stock": "牌堆：{count}张",
     "trumpCard": "将牌：{card}",
     "trumps": "将牌：{suit}",
-    "closedBy": "{name} 关闭了牌堆",
+    "closedBy": "{name}关闭了牌堆",
     "marriage": "{name}：{suit}配对",
-    "to": "打到 {target} 分",
+    "to": "打到{target}分",
     "lastDeal": "上一副：{name}，{points}",
-    "exchange": "换 9",
+    "exchange": "换9",
     "close": "关牌",
     "playedBy": "{name}：{card}"
   },
   "achievements": {
     "winner": {
       "name": "赢家",
-      "description": "赢得 {count, plural, other {# 局}}"
+      "description": "赢得{count, plural, other {# 局}}"
     },
     "streak": {
       "name": "连胜",
-      "description": "连续赢得 {count, plural, other {# 局}}"
+      "description": "连续赢得{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

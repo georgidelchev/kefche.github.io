@@ -1,46 +1,46 @@
 {
   "name": "石头剪刀布锦标赛",
   "tagline": "石头剪刀布淘汰赛：三局两胜，坚持到最后的人获胜。",
-  "description": "在浏览器中免费玩石头剪刀布锦标赛：2 到 16 人淘汰赛，三局两胜，双方出手前互不可见。可对战机器人、同设备多人或在线。",
+  "description": "在浏览器中免费玩石头剪刀布锦标赛：2到16人淘汰赛，三局两胜，双方出手前互不可见。可对战机器人、同设备多人或在线。",
   "about": [
-    "Rock Paper Scissors Tournament is the hand game everybody knows, played as a knockout bracket for 2 to 16 players, with friends, bots, or online. Rock blunts scissors, scissors cut paper, and paper wraps rock.",
-    "Each match is best of three (or five): both players throw at once, in secret, and the same throw is thrown again. Win the match and you meet another winner in the next round; the last one standing is champion. With an odd number of players, some start with a bye.",
-    "It looks like pure luck, but people fall into patterns: a favourite throw, or the same move after a win. Online, each throw is held on our server until both are in, so nobody can wait to see yours."
+    "石头剪刀布锦标赛就是人人都会的那个手势游戏，变成2到16人的淘汰赛，可以和朋友、机器人，或在线玩。石头砸钝剪刀，剪刀剪开布，布包住石头。",
+    "每场比赛三局两胜（或五局三胜）：两人同时秘密出手，出一样就重来。赢下比赛，你就在下一轮遇到另一位胜者；坚持到最后的人就是冠军。人数为奇数时，有些人会轮空直接晋级。",
+    "看起来全凭运气，但人都有习惯：偏爱的手势，或者赢了之后还出同一个。在线时，每次出手都会保存在我们的服务器上，直到双方都出了，所以谁也不能等着看你的。"
   ],
   "howToPlay": [
-    "Choose best of three or five, then Play vs bots, Play on this device, or create a room.",
-    "When your match is on, tap Rock, Paper or Scissors.",
-    "Your throw stays hidden until your opponent throws; then both are shown and the score changes.",
-    "The same throw is thrown again. First to two wins (three, in best of five) goes through.",
-    "Follow the bracket below: the last one standing is champion."
+    "选择三局两胜或五局三胜，然后选“与机器人对战”“在此设备上对战”，或创建房间。",
+    "轮到你的比赛时，点击石头、剪刀或布。",
+    "对手出手之前，你的出手是隐藏的；之后双方同时亮出，比分随之更新。",
+    "出一样就重来。先赢两局（五局三胜时为三局）的人晋级。",
+    "看着下方的对阵表：坚持到最后的人就是冠军。"
   ],
   "controls": [
-    "Phones and tablets: tap a throw.",
-    "Mouse: click a throw.",
-    "Keyboard: Tab to a throw; Enter or Space throws it."
+    "手机和平板：点击一个手势。",
+    "鼠标：单击一个手势。",
+    "键盘：用Tab移到一个手势；回车或空格出手。"
   ],
   "tips": [
-    "Mix it up: any pattern you fall into can be read.",
-    "Many players repeat a throw that just won, and switch after a loss.",
-    "Watch the other matches: everyone's throws are shown in the bracket's history.",
-    "Against bots, easy ones throw at random; hard ones look for your habits."
+    "多变一点：你陷入的任何模式都会被看穿。",
+    "很多玩家会重复刚刚赢了的手势，输了之后就换。",
+    "看看其他比赛：每个人的出手都会显示在对阵表的历史里。",
+    "对战机器人时，简单机器人随机出手；困难机器人会找你的习惯。"
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can my opponent see my throw first?",
-      "answer": "No. Online, each throw is held on our server until both players have thrown, then both are shown at once."
+      "question": "对手能先看到我的出手吗？",
+      "answer": "不能。在线时，每次出手都保存在我们的服务器上，直到双方都出了，然后同时亮出。"
     },
     {
-      "question": "What happens on a tie?",
-      "answer": "The same throw is thrown again, and doesn't count. A match still level after 15 throws goes to whoever has won more, then to the one drawn first."
+      "question": "出一样怎么办？",
+      "answer": "重新出一次，这次不算。出了15次仍未分出胜负的比赛，判给赢得局数多的一方，再相同则判给对阵表中排在前面的人。"
     },
     {
-      "question": "How many can play?",
-      "answer": "From 2 to 16. With a number that isn't 2, 4, 8 or 16, the first players drawn get a bye into the second round."
+      "question": "最多几个人能玩？",
+      "answer": "2到16人。人数不是2、4、8或16时，对阵表中排在前面的玩家会轮空，直接进入第二轮。"
     }
   ],
   "ui": {
@@ -48,7 +48,7 @@
     "throw1": "布",
     "throw2": "剪刀",
     "yourMatch": "你的比赛",
-    "vs": "{a} 对 {b}",
+    "vs": "{a}对{b}",
     "score": "{a}–{b}",
     "throwPair": "{a}：{x} · {b}：{y}",
     "throwLabel": "你的出手",
@@ -60,7 +60,7 @@
     "bracket": "对阵表",
     "final": "决赛",
     "semi": "半决赛",
-    "roundN": "第 {n} 轮",
+    "roundN": "第{n}轮",
     "bestOfOption": "比赛",
     "bestOf3": "三局两胜",
     "bestOf5": "五局三胜"
@@ -68,11 +68,11 @@
   "achievements": {
     "winner": {
       "name": "赢家",
-      "description": "赢得 {count, plural, other {# 局}}"
+      "description": "赢得{count, plural, other {# 局}}"
     },
     "veteran": {
       "name": "老手",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

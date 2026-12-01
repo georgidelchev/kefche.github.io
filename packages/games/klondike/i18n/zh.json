@@ -1,69 +1,69 @@
 {
   "name": "克朗代克接龙",
-  "tagline": "经典接龙：把四种花色从 A 排到 K。",
-  "description": "在浏览器中免费玩克朗代克接龙：翻 1 张或 3 张、可解牌局、撤销和自动完成。独自挑战时间，或与朋友在线竞速。",
+  "tagline": "经典接龙：把四种花色从A排到K。",
+  "description": "在浏览器中免费玩克朗代克接龙：翻1张或3张、可解牌局、撤销和自动完成。独自挑战时间，或与朋友在线竞速。",
   "about": [
-    "Klondike is the solitaire most people simply call solitaire: one deck, seven columns and four foundations. The columns start with one to seven cards, only the top one face up, and the rest of the deck is the stock. The goal is to move all 52 cards onto the foundations, one per suit, from ace to king.",
-    "In the columns, cards are built down in alternating colours: a red six on a black seven, a black five on that. You can move any face-up run together, and only a king, or a run starting with one, can fill an empty column. When you can't move, turn cards from the stock one at a time or three at a time; with three, only the top card of the waste can be played. When the stock runs out, turn the waste over and go again.",
-    "Not every deal of Klondike can be won, so here you can choose winnable deals: each one has been won by our solver before it reached you. Undo takes back your last move, and Finish plays every card up once they're all face up. Play alone against the clock, or race friends online on the same deal."
+    "克朗代克就是大多数人直接叫作“接龙”的纸牌游戏：一副牌、七列牌和四个收牌区。七列开局时分别有一到七张牌，只有最上面一张翻开，其余的牌组成牌堆。目标是把全部52张牌按花色从A到K移到收牌区。",
+    "在牌列中，牌按红黑交替、点数递减排列：黑7上放红6，再放黑5。任何翻开的连续牌组都可以整体移动，只有K或以K开头的牌组才能放进空列。走不动时，从牌堆一次翻一张或三张；翻三张时，只有废牌堆最上面那张能用。牌堆用完后，把废牌翻回牌堆再来。",
+    "并不是每局克朗代克都能解开，所以这里可以选择“可解牌局”：每一局在到达你手里之前都已被我们的求解器解开过。“撤销”会收回你的上一步，所有牌都翻开后，“自动完成”会把每张牌都收上去。一个人和时间赛跑，或在线和朋友在同一牌局上比赛。"
   ],
   "howToPlay": [
-    "Choose draw 1 or draw 3, and winnable deals or any deal.",
-    "Build the columns down in alternating colours. Move any face-up run; only a king goes into an empty column.",
-    "Build the four foundations up by suit, from ace to king.",
-    "Tap the stock to turn cards onto the waste (one or three at a time); when it's empty, tap it to turn the waste over.",
-    "Win by moving all 52 cards to the foundations. Finish does the rest once every card is face up."
+    "选择翻1张或翻3张，以及可解牌局或随机牌局。",
+    "牌列按红黑交替向下排列。可以移动任何翻开的牌组；只有K能放进空列。",
+    "四个收牌区按花色从A到K向上叠放。",
+    "点击牌堆把牌翻到废牌堆（一次一张或三张）；牌堆空了，点击它把废牌翻回来。",
+    "把全部52张牌移到收牌区即可获胜。所有牌都翻开后，“自动完成”会帮你做完剩下的。"
   ],
   "controls": [
-    "Phones and tablets: tap a card to pick it up with the cards on it, then tap where it goes. Tap a picked card again to send it to the best place.",
-    "Mouse: the same, with clicks.",
-    "Keyboard: Tab moves between the piles and cards; Enter picks up and puts down.",
-    "Undo takes back a move (not in races). New game goes back to the choices."
+    "手机和平板：点击一张牌，把它连同上面的牌一起拿起，再点击它要去的地方。再点一次拿起的牌，会把它送到最合适的位置。",
+    "鼠标：同样的操作，用单击。",
+    "键盘：Tab在牌堆和牌之间移动；回车拿起和放下。",
+    "“撤销”收回一步（比赛中不可用）。“新牌局”回到选择界面。"
   ],
   "tips": [
-    "Turn up face-down cards first: moves that free one are usually the best.",
-    "Don't empty a column unless you have a king ready to fill it.",
-    "Don't rush cards to the foundations: a low card in a column can still hold a run.",
-    "With draw 3, think about which card the next turn of the waste will bring up."
+    "先翻开背面朝下的牌：能放出一张牌的走法通常最好。",
+    "手里没有准备好的K，就别清空一列。",
+    "别急着把牌收上去：牌列里的小牌也许还撑着一串牌。",
+    "翻3张时，想想下一次翻废牌会露出哪张牌。"
   ],
   "faq": [
     {
-      "question": "Is Klondike free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "克朗代克免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can every deal be won?",
-      "answer": "No: some Klondike deals can't be won. Choose winnable deals, and every deal you get has been won by our solver."
+      "question": "每一局都能解开吗？",
+      "answer": "不能：有些克朗代克牌局是解不开的。选择“可解牌局”，你拿到的每一局都已被我们的求解器解开过。"
     },
     {
-      "question": "What's the difference between draw 1 and draw 3?",
-      "answer": "With draw 3, three cards are turned at a time and only the top one can be played, which makes the game much harder."
+      "question": "翻1张和翻3张有什么区别？",
+      "answer": "翻3张时一次翻三张牌，只有最上面一张能用，游戏会难得多。"
     },
     {
-      "question": "Why is there no undo in races?",
-      "answer": "Undo could show a face-down card and hide it again, which wouldn't be fair when racing on the same deal."
+      "question": "为什么比赛中不能撤销？",
+      "answer": "撤销可能让你看到一张背面朝下的牌再把它藏回去，在同一牌局上比赛时就不公平了。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same deal and the same rules; the fastest to win takes first place."
+      "question": "比赛是怎么进行的？",
+      "answer": "房间里每个人得到相同的牌局和规则；最快获胜的人拿第一。"
     }
   ],
   "ui": {
-    "draw1": "翻 1 张",
-    "draw3": "翻 3 张",
+    "draw1": "翻1张",
+    "draw3": "翻3张",
     "choose": "选择牌局",
     "winnable": "可解牌局",
     "anyDeal": "随机牌局",
     "best": "最佳：{time}",
     "time": "时间",
     "moves": "步数",
-    "drawLabel": "牌堆：{count} 张，点击翻牌",
+    "drawLabel": "牌堆：{count}张，点击翻牌",
     "recycle": "把废牌翻回牌堆",
     "foundationEmpty": "空收牌区",
     "foundation": "收牌区：{card}",
-    "column": "第 {n} 列",
-    "emptyColumn": "空的第 {n} 列",
-    "won": "用 {moves} 步完成！",
+    "column": "第{n}列",
+    "emptyColumn": "空的第{n}列",
+    "won": "用{moves}步完成！",
     "newBest": "新的最佳用时！",
     "undo": "撤销",
     "finish": "自动完成",
@@ -74,15 +74,15 @@
   "achievements": {
     "solver": {
       "name": "耐心玩家",
-      "description": "完成 {count, plural, other {# 局}}"
+      "description": "完成{count, plural, other {# 局}}"
     },
     "speed": {
       "name": "快手",
-      "description": "在 {time} 内完成一局"
+      "description": "在{time}内完成一局"
     }
   },
   "leaderboards": {
-    "best-time-1": "最佳用时 · 翻 1 张",
-    "best-time-3": "最佳用时 · 翻 3 张"
+    "best-time-1": "最佳用时 · 翻1张",
+    "best-time-3": "最佳用时 · 翻3张"
   }
 }

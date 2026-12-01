@@ -3,67 +3,67 @@
   "tagline": "在车流中跳跃，踩着浮木抵达对岸的港湾。",
   "description": "在浏览器里免费玩过河：跳过繁忙的马路，踩着漂流的浮木过河，抵达对岸的港湾，可以独自玩，也可以和朋友或机器人一起。",
   "about": [
-    "River Cross is a road and a river between you and home. Hop lane by lane across the traffic, rest on the bank in the middle, then cross the river on the drifting logs: stand on a log and it carries you along; fall in the water, get caught by a car, or ride a log off the edge, and it costs a life.",
-    "On the far bank are five bays. Land in an empty one to fill it and start again from the near bank; landing anywhere else on that bank costs a life too. Fill all five to clear the level: the next one moves faster, with shorter logs and more cars. Clear three levels to win, or five or eight if you choose.",
-    "Play alone or with up to three more, sharing the lives (three, plus one for each extra player): with bots, two on one device, or online. Every bay anyone fills counts for all of you."
+    "过河：你和家之间隔着一条马路和一条河。一车道一车道地跳过车流，在中间的河岸上歇一歇，再踩着漂流的浮木过河：站在浮木上，它会载着你走；掉进水里、被车撞到，或者跟着浮木漂出边缘，都会失去一条命。",
+    "对岸有五个港湾。跳进一个空港湾就把它占满，然后从近岸重新出发；落在对岸的其他地方也会失去一条命。五个都占满就过关：下一关速度更快、浮木更短、车更多。完成三关获胜，也可以选择五关或八关。",
+    "可以一个人玩，也可以和最多三人一起，共享生命（三条，每多一名玩家加一条）：和机器人、在同一设备上两人，或在线。任何人占满的港湾都算大家的。"
   ],
   "howToPlay": [
-    "Tap to hop forward; swipe to hop left, right or back. Each press of an arrow key is a hop.",
-    "On the road, hop between the cars. In the river, hop from log to log: the water costs a life.",
-    "A log carries you along; don't ride it off the edge.",
-    "Land in an empty bay on the far bank to fill it, then start again from the near bank.",
-    "Fill all five bays to clear the level. Clear the last level to win."
+    "点击向前跳；滑动向左、右或后跳。每按一次方向键跳一下。",
+    "在马路上，在车辆之间跳。在河里，从一根浮木跳到另一根：掉进水里会失去一条命。",
+    "浮木会载着你走；别跟着它漂出边缘。",
+    "跳进对岸的一个空港湾把它占满，然后从近岸重新出发。",
+    "五个港湾都占满就过关。完成最后一关获胜。"
   ],
   "controls": [
-    "Phones and tablets: tap to hop forward, swipe to hop any way. Two on one device: each taps and swipes in the half of the screen on their side.",
-    "Mouse: click to hop forward, drag and let go to hop that way.",
-    "Keyboard: the arrows or WASD, a hop for each press. Two on one device: WASD for one hopper, the arrows for the other."
+    "手机和平板：点击向前跳，滑动朝任意方向跳。同一设备两人：各自在屏幕靠自己的一半点击和滑动。",
+    "鼠标：单击向前跳，拖动再松开就朝那个方向跳。",
+    "键盘：方向键或WASD，每按一次跳一下。同一设备两人：一人用WASD，另一人用方向键。"
   ],
   "tips": [
-    "Wait for a gap, then hop: one lane at a time.",
-    "On the river, watch where the log is taking you, not just where you are.",
-    "If a log is carrying you away from the bay you want, hop down to a log going the other way.",
-    "Rest on the middle bank before the river.",
-    "Together, aim for different bays."
+    "等出现空隙再跳：一次一条车道。",
+    "在河上，要看浮木会把你带到哪里，而不只是你现在在哪里。",
+    "如果浮木正把你带离想去的港湾，就跳到往反方向漂的浮木上。",
+    "过河前在中间的河岸上歇一歇。",
+    "一起玩时，各自瞄准不同的港湾。"
   ],
   "faq": [
     {
-      "question": "Is River Cross free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "过河免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Why did I lose a life on the far bank?",
-      "answer": "Only the five bays are safe there, and only while empty. Landing beside them, or in a bay already filled, costs a life."
+      "question": "为什么我在对岸失去了一条命？",
+      "answer": "对岸只有五个港湾是安全的，而且只在空着的时候。落在它们旁边，或已经占满的港湾里，都会失去一条命。"
     },
     {
-      "question": "Can friends play?",
-      "answer": "Yes, up to four together, sharing the lives and filling the bays for all. On one device two can play; online, open a room. Bots can join too."
+      "question": "朋友可以一起玩吗？",
+      "answer": "可以，最多四人一起，共享生命，为大家占满港湾。在同一设备上两人可以玩；在线就开一个房间。机器人也可以加入。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "可以暂停吗？",
+      "answer": "一个人或在同一设备上时可以，用播放器的暂停按钮。在线时游戏会继续。"
     }
   ],
   "ui": {
-    "riverLabel": "过河。第 {level}/{levels} 关，生命：{lives}，得分 {score}。",
-    "levelShown": "第 {level}/{levels} 关",
+    "riverLabel": "过河。第{level}/{levels}关，生命：{lives}，得分{score}。",
+    "levelShown": "第{level}/{levels}关",
     "livesShown": "生命：{lives}",
-    "levelSaid": "第 {level}/{levels} 关。",
+    "levelSaid": "第{level}/{levels}关。",
     "livesSaid": "失去一条命。生命：{lives}。",
-    "controlsHint": "轻点向前跳，滑动向任意方向跳。按键：方向键或 WASD，按一次跳一次。",
+    "controlsHint": "轻点向前跳，滑动向任意方向跳。按键：方向键或WASD，按一次跳一次。",
     "levelsOption": "关卡数",
-    "levels3": "3 关",
-    "levels5": "5 关",
-    "levels8": "8 关"
+    "levels3": "3关",
+    "levels5": "5关",
+    "levels8": "8关"
   },
   "achievements": {
     "crosser": {
       "name": "平安过河",
-      "description": "通关 {count, plural, other {# 次}}"
+      "description": "通关{count, plural, other {# 次}}"
     },
     "regular": {
       "name": "常客",
-      "description": "玩 {count, plural, other {# 局}}过河"
+      "description": "玩{count, plural, other {# 局}}过河"
     }
   },
   "leaderboards": {}

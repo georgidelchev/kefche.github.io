@@ -1,12 +1,12 @@
 {
   "title": "设置",
-  "description": "你的个人资料、偏好、隐私和账户。",
+  "description": "你的个人资料、偏好、隐私和账号。",
   "sections": {
     "profile": "个人资料",
     "preferences": "偏好",
     "privacy": "隐私",
     "notifications": "通知",
-    "account": "账户",
+    "account": "账号",
     "data": "你的数据"
   },
   "saved": "已保存。",
@@ -15,18 +15,18 @@
     "avatar": "头像",
     "initials": "姓名首字母",
     "presets": "选择头像",
-    "preset": "头像 {number}",
+    "preset": "头像{number}",
     "upload": "上传照片",
-    "uploadHint": "JPG、PNG 或 WebP。我们会裁成正方形并缩小到 256 × 256 像素。",
-    "uploadLocked": "账户注册满一天后才能上传照片。",
+    "uploadHint": "JPG、PNG或WebP。我们会裁成正方形并缩小到256 × 256像素。",
+    "uploadLocked": "账号注册满一天后才能上传照片。",
     "uploading": "正在上传…",
-    "uploadInvalid": "无法使用此文件。请尝试 JPG、PNG 或 WebP 图片。",
-    "nicknameHint": "昵称每 30 天可以修改一次。",
-    "nicknameCooldown": "你可以在 {date} 再次修改昵称。",
+    "uploadInvalid": "无法使用此文件。请尝试JPG、PNG或WebP图片。",
+    "nicknameHint": "昵称每30天可以修改一次。",
+    "nicknameCooldown": "你可以在{date}再次修改昵称。",
     "country": "国家/地区",
     "countryNone": "不显示",
     "bio": "关于你",
-    "bioHint": "最多 160 个字符，所有人都能看到。",
+    "bioHint": "最多160个字符，所有人都能看到。",
     "save": "保存个人资料",
     "view": "查看你的公开资料"
   },
@@ -37,17 +37,17 @@
     "streak": "连续游玩天数：{current}（最高：{best}）",
     "locked": "未解锁",
     "names": {
-      "streak3": "连续 3 天",
-      "streak7": "连续 7 天",
-      "streak30": "连续 30 天",
-      "streak100": "连续 100 天",
+      "streak3": "连续3天",
+      "streak7": "连续7天",
+      "streak30": "连续30天",
+      "streak100": "连续100天",
       "gold": "金牌得主"
     },
     "hints": {
-      "streak3": "连续 3 天游玩",
-      "streak7": "连续 7 天游玩",
-      "streak30": "连续 30 天游玩",
-      "streak100": "连续 100 天游玩",
+      "streak3": "连续3天游玩",
+      "streak7": "连续7天游玩",
+      "streak30": "连续30天游玩",
+      "streak100": "连续100天游玩",
       "gold": "获得任意金牌成就"
     }
   },
@@ -95,13 +95,13 @@
     },
     "push": {
       "title": "此设备上的推送",
-      "hint": "当你不在 kefche 时，推送通知会发送到此设备。每台设备需要分别开启。",
+      "hint": "当你不在kefche时，推送通知会发送到此设备。每台设备需要分别开启。",
       "on": "此设备已开启推送。",
       "off": "此设备已关闭推送。",
       "turnOn": "开启推送",
       "turnOff": "关闭推送",
       "unsupported": "此浏览器无法接收推送通知。",
-      "install": "在 iPhone 和 iPad 上，请先将 kefche 添加到主屏幕，从那里打开，再开启推送。",
+      "install": "在iPhone和iPad上，请先将kefche添加到主屏幕，从那里打开，再开启推送。",
       "denied": "此网站的通知已被屏蔽。请在浏览器设置中允许通知，然后回到这里。",
       "failed": "无法更改此设备的推送设置，请重试。"
     },
@@ -111,7 +111,7 @@
     "email": "电子邮箱",
     "newEmail": "新邮箱",
     "changeEmail": "更改邮箱",
-    "emailSent": "我们已向 {email} 发送确认链接。打开链接后邮箱才会更改。",
+    "emailSent": "我们已向{email}发送确认链接。打开链接后邮箱才会更改。",
     "changePassword": "更改密码",
     "passwordChanged": "你的密码已更改。",
     "reauth": "为了安全，请先退出并重新登录，再更改密码。",
@@ -125,13 +125,13 @@
   },
   "data": {
     "download": "下载我的数据",
-    "downloadHint": "一个包含我们为你保存的全部数据的 JSON 文件。",
+    "downloadHint": "一个包含我们为你保存的全部数据的JSON文件。",
     "downloadFailed": "无法准备你的数据，请几分钟后再试。",
-    "delete": "删除我的账户",
-    "deleteWarning": "确认后 7 天，你的账户、个人资料、头像和设置将被删除。如要取消，请在这 7 天内登录。之后将无法恢复。",
+    "delete": "删除我的账号",
+    "deleteWarning": "确认后7天，你的账号、个人资料、头像和设置将被删除。如要取消，请在这7天内登录。之后将无法恢复。",
     "deleteConfirm": "我明白",
-    "keep": "保留我的账户",
-    "pending": "你的账户将于 {date} 删除。",
-    "cancel": "保留我的账户"
+    "keep": "保留我的账号",
+    "pending": "你的账号将于{date}删除。",
+    "cancel": "保留我的账号"
   }
 }

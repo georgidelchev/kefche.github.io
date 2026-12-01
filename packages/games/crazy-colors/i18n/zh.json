@@ -3,49 +3,49 @@
   "tagline": "跟出相同颜色或符号，最先出完手牌。",
   "description": "在浏览器中免费玩疯狂色彩：跟色、跟符号、出万能牌，最先出完就赢。可对战机器人、同设备多人或在线。",
   "about": [
-    "Crazy Colors is kefche's own take on a family of card games played all over the world, the one Crazy Eights belongs to. Everyone starts with seven cards, and the goal is simple: be the first to get rid of all of them. On your turn you play a card that matches the top card of the pile, by colour or by symbol.",
-    "The deck is ours: four colours, each with its own shape, so the cards read just as well for colour-blind players. Each colour has numbers from 1 to 9 and three action cards. Skip passes over the next player, Turn reverses the order of play, and +2 makes the next player draw two cards and miss their turn. Wild cards go on anything and let you name the next colour.",
-    "When you can't play, or would rather not, draw a card: if it fits you may play it at once, or keep it. Play with 2 to 8 players, against bots on three levels, with friends passing one device, or online, where hands are dealt on our server so no one can see yours. Choose 7 cards for a full game or 5 for a quick one."
+    "疯狂色彩是kefche对一类风靡全球的纸牌游戏的演绎，“疯狂八”也属于这一类。每人开局七张牌，目标很简单：最先出完所有手牌。轮到你时，出一张和牌堆顶部那张颜色或符号相同的牌。",
+    "牌组是我们自己设计的：四种颜色各有自己的形状，所以色觉障碍的玩家也能同样轻松地看清。每种颜色有1到9的数字牌和三种功能牌。“跳过”让下一位玩家跳过，“反转”改变出牌顺序，+2让下一位玩家摸两张牌并跳过回合。万能牌可以出在任何牌上，还能指定下一个颜色。",
+    "出不了牌，或者不想出时，就摸一张：如果能出，可以马上出，也可以留着。2到8人都能玩，可以和三个难度的机器人、轮流使用一台设备的朋友，或在线玩，在线时手牌由我们的服务器发出，谁也看不到你的牌。选7张牌玩完整一局，或选5张来一局快的。"
   ],
   "howToPlay": [
-    "Choose 7 or 5 cards a hand, then Play vs bots or Play on this device. One card is turned up to start the pile.",
-    "On your turn, play a card of the same colour or the same symbol as the top card. A Wild goes on anything: then choose the next colour.",
-    "Skip passes over the next player. Turn reverses the order of play (with two players, you go again). +2 makes the next player draw two cards and miss their turn.",
-    "If you can't or don't want to play, tap the pile to draw a card. If it fits, you may play it; otherwise keep it, and your turn ends.",
-    "The first player to play their last card wins."
+    "选择每手7张或5张牌，然后选“与机器人对战”或“在此设备上对战”。翻开一张牌作为牌堆的开始。",
+    "轮到你时，出一张和顶部牌颜色或符号相同的牌。万能牌可以出在任何牌上：然后选择下一个颜色。",
+    "“跳过”让下一位玩家跳过。“反转”改变出牌顺序（两人时会再次轮到你）。+2让下一位玩家摸两张牌并跳过回合。",
+    "如果出不了或不想出，点击牌堆摸一张牌。能出就可以出；否则留着，你的回合结束。",
+    "最先打出最后一张牌的玩家获胜。"
   ],
   "controls": [
-    "Phones and tablets: tap a card to lift it and tap it again to play, or drag it up. Tap the face-down pile to draw.",
-    "Mouse: click a card to play it.",
-    "Keyboard: move through your hand with the arrow keys and press Enter to play. Tab reaches the pile and the buttons.",
-    "On one device, the screen covers your hand between turns: pass the device, and the next player taps to see theirs."
+    "手机和平板：点一张牌把它拿起，再点一次打出，或向上拖动。点击背面朝上的牌堆摸牌。",
+    "鼠标：单击一张牌把它打出。",
+    "键盘：用方向键在手牌中移动，按回车出牌。Tab可以移到牌堆和按钮。",
+    "在同一设备上，回合之间屏幕会遮住你的手牌：把设备交出去，下一位玩家点击即可查看自己的牌。"
   ],
   "tips": [
-    "Keep your Wilds for when nothing else fits: they always do.",
-    "When you name a colour, choose the one you hold most of.",
-    "Save Skip and +2 for a player who is close to going out.",
-    "Watch how many cards the others hold: a player with one card left is about to win."
+    "把万能牌留到别的牌都出不了时：它们永远能出。",
+    "指定颜色时，选你手里最多的那种。",
+    "把“跳过”和+2留给快要出完的玩家。",
+    "留意别人手里有几张牌：只剩一张的玩家马上就要赢了。"
   ],
   "faq": [
     {
-      "question": "Is Crazy Colors free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "疯狂色彩免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Is this Crazy Eights?",
-      "answer": "It belongs to the same family: match the colour or the symbol, and Wild cards change the colour. The deck, the names and the cards are kefche's own."
+      "question": "这就是疯狂八吗？",
+      "answer": "它属于同一类：配颜色或符号，万能牌可以改变颜色。牌组、名称和牌面都是kefche原创的。"
     },
     {
-      "question": "Can I draw a card even if I could play?",
-      "answer": "Yes. Drawing is always allowed. If the card you draw fits, you may play it straight away, or keep it."
+      "question": "能出牌时也可以摸牌吗？",
+      "answer": "可以。摸牌随时都行。摸到的牌如果能出，可以马上出，也可以留着。"
     },
     {
-      "question": "What happens when the draw pile runs out?",
-      "answer": "The played cards, except the top one, are shuffled to make a new draw pile."
+      "question": "摸牌堆用完了怎么办？",
+      "answer": "除顶部那张以外，已出过的牌会洗成新的摸牌堆。"
     },
     {
-      "question": "Can other players see my cards online?",
-      "answer": "No. Online, the cards are dealt on our server, which sends each player only their own hand and how many cards the others hold."
+      "question": "在线时其他玩家能看到我的牌吗？",
+      "answer": "不能。在线时牌由我们的服务器发出，每位玩家只会收到自己的手牌，以及其他人各有几张牌。"
     }
   ],
   "ui": {
@@ -66,7 +66,7 @@
     "pass": "过",
     "keep": "保留",
     "drewFits": "可以出：出牌或保留",
-    "played": "出了 {card}：{name}。",
+    "played": "出了{card}：{name}。",
     "named": "下一个颜色：{colour}。",
     "skipped": "跳过一轮：{name}。",
     "drew": "摸了一张牌：{name}。",
@@ -78,11 +78,11 @@
   "achievements": {
     "winner": {
       "name": "赢家",
-      "description": "赢得 {count, plural, other {# 局}}"
+      "description": "赢得{count, plural, other {# 局}}"
     },
     "streak": {
       "name": "连胜",
-      "description": "连续赢得 {count, plural, other {# 局}}"
+      "description": "连续赢得{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

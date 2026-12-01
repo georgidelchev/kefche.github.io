@@ -1,67 +1,67 @@
 {
   "name": "点格棋",
   "tagline": "在点之间连线，围出最多的格子。",
-  "description": "在浏览器中免费玩点格棋：连线、围格并再走一步。可与机器人或朋友在同一设备上对战，支持 2 到 5 名玩家。",
+  "description": "在浏览器中免费玩点格棋：连线、围格并再走一步。可与机器人或朋友在同一设备上对战，支持2到5名玩家。",
   "about": [
-    "Dots and Boxes is a pencil-and-paper classic. The board is a grid of dots. Players take turns drawing one line between two neighbouring dots, across or down. Whoever draws the fourth side of a box claims it, marks it with their colour, and must draw another line straight away. When every line is drawn, the player with the most boxes wins.",
-    "Early on, the game seems calm: everyone draws lines that don't give anything away. Then the safe lines run out, and every new line hands boxes to someone. From that moment the game is about chains, rows of boxes that fall one after another once the first is opened. Good players count chains long before then, and sometimes give away two boxes on purpose to win the rest.",
-    "Here you can play against bots on three levels, or pass one device around for up to five players. The grid grows with the number of players: 4 × 4 boxes for two, 5 × 5 for three, 6 × 5 for four and 6 × 6 for five. Every player's boxes show their shape as well as a colour."
+    "点格棋是经典的纸笔游戏。棋盘是由点组成的方格。玩家轮流在两个相邻的点之间画一条横线或竖线。谁画上一个格子的第四条边，谁就拿下这个格子，涂上自己的颜色，并且必须马上再画一条线。所有线都画完时，格子最多的玩家获胜。",
+    "开局看起来很平静：大家都画不会送出任何东西的线。然后安全的线用完了，每画一条新线都会把格子送给别人。从那一刻起，比的就是“链”：一旦打开第一个，就会一个接一个被拿走的一排格子。高手很早就开始数链，有时还会故意送出两个格子，来赢下剩下的全部。",
+    "这里你可以和三个难度的机器人对战，或者最多五人轮流使用一台设备。方格会随人数变大：两人4×4个格子，三人5×5，四人6×5，五人6×6。每位玩家的格子除了颜色，还会显示自己的形状。"
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device, and the number of players.",
-    "On your turn, draw one line between two neighbouring dots, across or down.",
-    "If your line closes a box, the box is yours and you draw again. One line can close two boxes at once.",
-    "If your line closes no box, the next player goes.",
-    "When every line is drawn, the most boxes wins. Players tied for the most share the win."
+    "选“与机器人对战”或“在此设备上对战”，再选择人数。",
+    "轮到你时，在两个相邻的点之间画一条横线或竖线。",
+    "如果你的线围住了一个格子，格子归你，你再画一条。一条线可以同时围住两个格子。",
+    "如果你的线没有围住格子，就轮到下一位玩家。",
+    "所有线都画完后，格子最多者获胜。并列最多的玩家共享胜利。"
   ],
   "controls": [
-    "Phones and tablets: tap a line between two dots.",
-    "Mouse: click a line; it lights up in your colour first.",
-    "Keyboard: move between lines with the arrow keys and press Enter or Space to draw.",
-    "Against bots, Undo takes back your last line and the bots' replies."
+    "手机和平板：点击两个点之间的线。",
+    "鼠标：单击一条线；它会先以你的颜色亮起。",
+    "键盘：用方向键在线之间移动，按回车或空格画线。",
+    "与机器人对战时，“撤销”会收回你的上一条线和机器人的回应。"
   ],
   "tips": [
-    "Avoid drawing the third side of a box. The next player will close it and go again.",
-    "Count the safe lines left. Whoever draws the last safe line forces the next player to open a chain.",
-    "When you have to give something away, open the shortest chain.",
-    "When you take a long chain, consider leaving the last two boxes: the other player takes them and must open the next chain for you.",
-    "With more players, watch who goes after you: they get whatever you leave open."
+    "避免画格子的第三条边。下一位玩家会把它围上再接着画。",
+    "数一数剩下的安全线。画最后一条安全线的人，会逼下一位玩家打开一条链。",
+    "不得不送东西时，打开最短的链。",
+    "拿一条长链时，考虑留下最后两个格子：对方拿走它们后，就得为你打开下一条链。",
+    "人多时，留意你后面是谁：你留下的开口都会归他。"
   ],
   "faq": [
     {
-      "question": "Is Dots and Boxes free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "点格棋免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "How many players can play?",
-      "answer": "Two to five. Play against bots, share one phone, tablet or computer, or play online in a room or a quick match."
+      "question": "几个人可以玩？",
+      "answer": "二到五人。可以和机器人对战，共用一部手机、平板或电脑，或在线在房间或快速匹配中玩。"
     },
     {
-      "question": "Why did I get another turn?",
-      "answer": "Closing a box always earns another line. If that line closes a box too, you keep going."
+      "question": "为什么我又多了一个回合？",
+      "answer": "围住一个格子总能再画一条线。如果那条线也围住了格子，你就继续画。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy often gives boxes away. Medium never draws a third side while it can avoid it. Hard also plays the endgame, counting chains and giving away two boxes on purpose to keep control."
+      "question": "机器人有多强？",
+      "answer": "简单难度常常送出格子。中等只要能避免就绝不画第三条边。困难还会打残局，数链，并故意送出两个格子来保持主动。"
     }
   ],
   "ui": {
     "boardLabel": "点格棋棋盘",
-    "line": "连线 {from}–{to}",
-    "lineDrawn": "连线 {from}–{to}，由 {name} 画出",
-    "drew": "{name} 画了 {from}–{to}。",
-    "closed": "{name} 画了 {from}–{to}，围成格子：{count}。{name} 再走一步。",
+    "line": "连线{from}–{to}",
+    "lineDrawn": "连线{from}–{to}，由{name}画出",
+    "drew": "{name}画了{from}–{to}。",
+    "closed": "{name}画了{from}–{to}，围成格子：{count}。{name}再走一步。",
     "score": "{name}：{count}",
     "undo": "撤销"
   },
   "achievements": {
     "winner": {
       "name": "胜利者",
-      "description": "赢得 {count, number} 局"
+      "description": "赢得{count, number}局"
     },
     "streak": {
       "name": "连胜",
-      "description": "连续赢得 {count, number} 局"
+      "description": "连续赢得{count, number}局"
     }
   },
   "leaderboards": {}

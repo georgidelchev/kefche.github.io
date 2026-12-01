@@ -1,55 +1,55 @@
 {
   "name": "坦克大战",
   "tagline": "驾驶、瞄准，让炮弹从墙上反弹；最后一辆坦克获胜。",
-  "description": "在浏览器里免费玩坦克大战：围墙竞技场里的俯视坦克战，炮弹会反弹，2 到 8 名玩家，各自为战或分两队。",
+  "description": "在浏览器里免费玩坦克大战：围墙竞技场里的俯视坦克战，炮弹会反弹，2到8名玩家，各自为战或分两队。",
   "about": [
-    "Tank Battle is a walled arena with blocks to hide behind and up to eight tanks. Drive where you point and fire: shells bounce off walls twice before they burst, so a shot can come round a corner, and so can one back at you. Three hits and a tank is out.",
-    "After a hit a tank blinks for a moment and can't be hit again until it stops. A tank can have three shells in the air at once, with a short wait between shots. Shells from your own team pass your teammates by; your own shell can catch you once it has bounced.",
-    "Two to eight play, each for themselves or in two teams (seats one, three, five and seven against two, four, six and eight), against bots, two on one device, or online. The last tank or team standing wins; after three minutes, those still in share first place."
+    "坦克大战是一个四周有墙、内有掩体方块的竞技场，最多容纳八辆坦克。往你指的地方开，然后开炮：炮弹在爆炸前会在墙上反弹两次，所以一发炮弹可以拐过墙角，也可能弹回来打到你。被击中三次，坦克就出局。",
+    "被击中后，坦克会闪烁一会儿，停止闪烁前不会再被击中。一辆坦克最多同时有三发炮弹在空中，每两发之间要稍等片刻。己方的炮弹会穿过队友；你自己的炮弹反弹之后会打到你。",
+    "二到八人可以各自为战，也可以分成两队（一、三、五、七号座位对二、四、六、八号座位），和机器人、在同一设备上两人，或在线玩。坚持到最后的坦克或队伍获胜；三分钟后，仍在场上的人并列第一。"
   ],
   "howToPlay": [
-    "Hold a finger (or the mouse) where you want to drive; the arrows or WASD drive too.",
-    "A quick tap fires towards where you tapped. A second finger, Space or Enter fires the way your tank faces.",
-    "Shells bounce off walls twice: bank them round corners.",
-    "Three hits and a tank is out; after a hit it blinks and can't be hit for a moment.",
-    "Be the last tank (or team) standing."
+    "把手指（或鼠标）按在想开去的地方；方向键或WASD也能开。",
+    "快速点击会朝你点的位置开炮。第二根手指、空格或回车会朝坦克面向的方向开炮。",
+    "炮弹会在墙上反弹两次：借墙角把它弹过去。",
+    "被击中三次就出局；被击中后会闪烁，短时间内不会再被击中。",
+    "做最后一辆（或最后一队）留在场上的坦克。"
   ],
   "controls": [
-    "Phones and tablets: hold where you want to drive; tap to fire there (or a second finger to fire ahead). Two on one device: each uses the half of the screen on their side.",
-    "Mouse: hold the button where you want to drive, click to fire towards the click.",
-    "Keyboard: the arrows or WASD to drive, Space or Enter to fire ahead. Two on one device: WASD and Space for one tank, the arrows and Enter for the other."
+    "手机和平板：按住想开去的地方；点击朝那里开炮（或用第二根手指朝前方开炮）。同一设备两人：各自使用屏幕靠自己的一半。",
+    "鼠标：在想开去的地方按住按钮，单击朝单击位置开炮。",
+    "键盘：方向键或WASD驾驶，空格或回车朝前方开炮。同一设备两人：一辆用WASD和空格，另一辆用方向键和回车。"
   ],
   "tips": [
-    "Keep a block between you and the others while you line up a shot.",
-    "A bank shot off a wall reaches a tank hiding behind a block.",
-    "Keep moving across a shell's path, not along it.",
-    "Watch your own shells: after a bounce they can hit you.",
-    "In teams, stay near your teammates and pick off one tank together."
+    "瞄准时让一块掩体挡在你和别人之间。",
+    "从墙上反弹的炮弹能打到躲在掩体后面的坦克。",
+    "横穿炮弹的路线移动，而不是顺着它。",
+    "小心你自己的炮弹：反弹之后它会打到你。",
+    "分队时靠近队友，一起集火一辆坦克。"
   ],
   "faq": [
     {
-      "question": "Is Tank Battle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "坦克大战免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can my own shell hit me?",
-      "answer": "Yes, once it has bounced off a wall. A shell leaving your barrel can't."
+      "question": "我自己的炮弹会打到我吗？",
+      "answer": "会，在它从墙上反弹之后。刚出炮管的炮弹不会。"
     },
     {
-      "question": "How do teams work?",
-      "answer": "Choose teams before the start: seats one, three, five and seven play against two, four, six and eight. Your team's shells pass you by, and the last team with a tank left wins."
+      "question": "分队是怎么回事？",
+      "answer": "开始前选择分队：一、三、五、七号座位对二、四、六、八号座位。己方的炮弹不会打到你，最后还剩坦克的队伍获胜。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "可以暂停吗？",
+      "answer": "与机器人对战或在同一设备上时可以，用播放器的暂停按钮。在线时比赛会继续。"
     }
   ],
   "ui": {
-    "arenaLabel": "坦克大战。剩余 {time}。你的装甲：{hp}。场上坦克：{count}。",
-    "armourShown": "装甲 {hp}/{max}",
+    "arenaLabel": "坦克大战。剩余{time}。你的装甲：{hp}。场上坦克：{count}。",
+    "armourShown": "装甲{hp}/{max}",
     "inShown": "坦克：{count}",
     "outSaid": "出局：{name}。",
-    "controlsHint": "按住想开去的位置；轻点向那里开炮（空格向前开炮）。按键：方向键或 WASD。",
+    "controlsHint": "按住想开去的位置；轻点向那里开炮（空格向前开炮）。按键：方向键或WASD。",
     "modeOption": "玩法",
     "modeFree": "各自为战",
     "modeTeams": "两队"
@@ -57,11 +57,11 @@
   "achievements": {
     "champion": {
       "name": "最后的坦克",
-      "description": "赢得 {count, plural, other {# 场}}坦克大战"
+      "description": "赢得{count, plural, other {# 场}}坦克大战"
     },
     "regular": {
       "name": "常客",
-      "description": "玩 {count, plural, other {# 场}}坦克大战"
+      "description": "玩{count, plural, other {# 场}}坦克大战"
     }
   },
   "leaderboards": {}

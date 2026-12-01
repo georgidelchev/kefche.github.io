@@ -3,56 +3,56 @@
   "tagline": "在绞刑架画完之前，一个字母一个字母地猜出单词。",
   "description": "免费玩猜词绞刑架：独自猜主题词包里的单词，或和朋友在同一设备上或在线玩，也可以互相出题。",
   "about": [
-    "Hangman is the classic word-guessing game. A word is hidden behind blank tiles; guess it one letter at a time. Every right letter appears in its places, every wrong one adds a part to the gallows, and six wrong letters lose the word.",
-    "Play alone against the gallows with words from eight themes, such as animals, food or music, and the theme shown as a clue. Or play with friends on one device or online: take turns guessing, score a point for every time your letter appears, and three more for revealing the last letter.",
-    "In versus mode, each player sets a word for the others to guess. Set words must be real words from the dictionary, four to twelve letters long, and the setter scores for every wrong guess and three more if the word survives. Hangman is played in English and Bulgarian."
+    "猜词绞刑架是经典的猜词游戏。一个单词藏在空白方块后面；一个字母一个字母地猜出它。猜对的字母会出现在它所有的位置上，猜错的字母会给绞刑架添上一部分，错六次这个词就失败了。",
+    "一个人玩时，对抗绞刑架，单词来自八个主题，比如动物、食物或音乐，主题会作为提示显示。也可以和朋友在同一设备上或在线玩：轮流猜，你的字母出现几次就得几分，揭开最后一个字母再加三分。",
+    "对战模式中，每位玩家给别人出一个词来猜。出的词必须是词典里真实存在的词，长度四到十二个字母，出题者每次别人猜错都得分，词没被猜出还再加三分。猜词绞刑架可以用英语和保加利亚语玩。"
   ],
   "howToPlay": [
-    "Choose the language of the words, how many words, and whether to use the themed packs or set words for each other.",
-    "On your turn, pick a letter. If it's in the word, it shows in every place it appears and you guess again.",
-    "If it isn't, a part is added to the gallows and the turn passes on. Six wrong letters and the word is lost.",
-    "With others, a right letter scores a point for each time it appears, and revealing the last letter scores three more.",
-    "In versus, the setter scores a point for each wrong letter and three if the word survives. The most points win."
+    "选择单词的语言、单词数量，以及使用主题词包还是互相出题。",
+    "轮到你时选一个字母。如果单词里有，它会在所有位置出现，你接着猜。",
+    "如果没有，绞刑架会添上一部分，轮到下一位。错六个字母，这个词就失败了。",
+    "多人时，猜对的字母出现几次得几分，揭开最后一个字母再加三分。",
+    "对战时，出题者每有一个错误字母得一分，词没被猜出得三分。得分最高者获胜。"
   ],
   "controls": [
-    "Phones and tablets: tap the letters on the on-screen keyboard.",
-    "Keyboard: type a letter. In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Bulgarian has two on-screen layouts, phonetic and БДС; the choice is kept on this device.",
-    "To set a word in versus, type it in the box and press Enter."
+    "手机和平板：点击屏幕键盘上的字母。",
+    "键盘：输入一个字母。保加利亚语时，没有西里尔字母的键盘会按发音输入（A会变成А）。",
+    "保加利亚语有两种屏幕键盘布局，语音式布局和БДС布局；你的选择会保存在这台设备上。",
+    "对战时出题，在输入框里输入单词并按回车。"
   ],
   "tips": [
-    "Start with common letters: in English E, A, I, O, S, R and T.",
-    "Use the theme: a five-letter animal narrows things down fast.",
-    "Look at the shape: a word ending in a double letter or with one vowel left often has only a few answers.",
-    "In versus, set words with rare letters (J, Q, X, Z) and few vowels.",
-    "Short words are harder than long ones: there are fewer letters to find and many possible answers."
+    "从常见字母开始：英语里是E、A、I、O、S、R和T。",
+    "利用主题：五个字母的动物能迅速缩小范围。",
+    "看单词的形状：以双写字母结尾，或只剩一个元音的单词，答案往往没几个。",
+    "对战时出含有罕见字母（J、Q、X、Z）、元音少的单词。",
+    "短单词比长单词难：要找的字母少，可能的答案却很多。"
   ],
   "faq": [
     {
-      "question": "Is Hangman free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "猜词绞刑架免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "How many wrong guesses do I get?",
-      "answer": "Six. Each wrong letter adds a part to the gallows: head, body, two arms and two legs."
+      "question": "可以猜错几次？",
+      "answer": "六次。每猜错一个字母，绞刑架就多一部分：头、身体、两只手臂和两条腿。"
     },
     {
-      "question": "Can I set any word in versus?",
-      "answer": "It has to be a real word from the game's dictionary in that language, four to twelve letters, and not an offensive word."
+      "question": "对战时可以随便出词吗？",
+      "answer": "必须是该语言游戏词典中真实存在的词，四到十二个字母，而且不能是冒犯性的词。"
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their word packs."
+      "question": "可以用哪些语言玩？",
+      "answer": "目前是英语和保加利亚语。更多语言会随词包一起加入。"
     },
     {
-      "question": "How do I win alone?",
-      "answer": "Solve more than half of the words in the game."
+      "question": "一个人玩怎样算赢？",
+      "answer": "猜出这一局中超过一半的单词。"
     }
   ],
   "ui": {
     "scores": "得分",
     "scoreLine": "{name}：{points}",
-    "roundOf": "第 {n} 个词，共 {total} 个",
+    "roundOf": "第{n}个词，共{total}个",
     "themeAnimals": "动物",
     "themeFood": "食物",
     "themeHome": "家里",
@@ -62,12 +62,12 @@
     "themeTravel": "旅行",
     "themeMusic": "音乐",
     "missesLeft": "剩余错误次数：{n}",
-    "wordLabel": "单词：{total} 个字母中显示了 {shown} 个",
+    "wordLabel": "单词：{total}个字母中显示了{shown}个",
     "choosing": "正在出题：{name}",
     "setPrompt": "轮到你给其他人出一个词。",
     "setLabel": "你的词",
     "loadingWords": "正在加载词典…",
-    "setRules": "一个真实的词，4 到 12 个字母。",
+    "setRules": "一个真实的词，4到12个字母。",
     "notAWord": "词典里没有这个词。",
     "looksGood": "好词。",
     "setWord": "出这个词",
@@ -79,7 +79,7 @@
     "roundLost": "失败",
     "roundSolvedSolo": "猜中",
     "roundSolved": "猜中者：{name}",
-    "soloEnd": "你猜中了 {total} 个中的 {n} 个。",
+    "soloEnd": "你猜中了{total}个中的{n}个。",
     "packOption": "单词语言",
     "packEn": "英语",
     "packBg": "保加利亚语",
@@ -93,11 +93,11 @@
   "achievements": {
     "winner": {
       "name": "文字工匠",
-      "description": "赢得 {count, plural, other {# 局}}"
+      "description": "赢得{count, plural, other {# 局}}"
     },
     "veteran": {
       "name": "常客",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

@@ -1,55 +1,55 @@
 {
   "name": "塔防合作",
   "tagline": "一起在路边建塔，在每一波敌人通过之前挡住它们。",
-  "description": "免费玩塔防合作：1 到 4 名玩家在同一张地图上建塔，抵御随队伍壮大的敌潮，可与机器人、同屏或在线。",
+  "description": "免费玩塔防合作：1到4名玩家在同一张地图上建塔，抵御随队伍壮大的敌潮，可与机器人、同屏或在线。",
   "about": [
-    "Tower Defense Co-op is one map held together. Creeps walk a path from one edge to another in waves, and every one that gets through costs the team lives. Clear every wave and you all win; lose all twenty lives and you all lose.",
-    "Each player has their own coins and builds their own towers on the grass beside the path: an arrow tower, quick and aimed at one creep at a time; a cannon, slow but hitting a group; and a frost tower, which slows every creep round it. Towers go up two levels, and you can sell your own. Every creep stopped pays every player, so nobody needs to fight over the kills.",
-    "One to four play, with bots as teammates, two on one device, or online, on two maps (Meadow and Canyon), for 6 waves or 10. Waves grow with the players: more people bring more coins, and the creeps get tougher to match."
+    "塔防合作是大家一起守住一张地图。敌人一波一波地沿着道路从一边走到另一边，每有一个敌人通过，队伍就会失去生命。挡住每一波，大家一起赢；二十条命全丢了，大家一起输。",
+    "每位玩家有自己的金币，在道路旁的草地上建自己的塔：箭塔，速度快，一次瞄准一个敌人；炮塔，速度慢，但能打中一群；冰塔，让它周围的所有敌人减速。塔最多能升两级，自己的塔也可以卖掉。每挡住一个敌人，所有玩家都有收入，所以没人需要抢人头。",
+    "一到四人可以玩，机器人可以当队友，在同一设备上两人，或在线，有两张地图（草地和峡谷），6波或10波。敌人会随人数增多：人越多金币越多，敌人也相应变得更难对付。"
   ],
   "howToPlay": [
-    "Tap a square of grass to choose it, then build an arrow tower, a cannon or a frost tower there, if you have the coins.",
-    "Choose one of your towers to upgrade it or sell it.",
-    "Creeps walk the path in waves; each one that gets through costs lives, and the team has 20.",
-    "Every creep stopped pays everyone, and each wave cleared pays a bonus.",
-    "Clear every wave to win together."
+    "点击一块草地选中它，金币够的话，就在那里建箭塔、炮塔或冰塔。",
+    "选中你的一座塔，可以升级或卖掉它。",
+    "敌人一波一波地沿着道路前进；每通过一个就扣生命，队伍共有20条命。",
+    "每挡住一个敌人，所有人都有收入，每挡住一波还有奖励。",
+    "挡住每一波，大家一起获胜。"
   ],
   "controls": [
-    "Phones and tablets: tap a square, then the buttons below the map. Two on one device: switch who is building with the names above the buttons.",
-    "Mouse: click a square, then the buttons.",
-    "Keyboard: focus the map and choose a square with the arrows; 1, 2 and 3 build, U upgrades, S sells."
+    "手机和平板：点击一个格子，再使用地图下方的按钮。同一设备两人：用按钮上方的名字切换谁在建造。",
+    "鼠标：单击一个格子，再单击按钮。",
+    "键盘：选中地图后用方向键选择格子；1、2、3建造，U升级，S卖出。"
   ],
   "tips": [
-    "Build where the path bends: a tower there reaches it twice.",
-    "Arrow towers are cheap and quick; start with a few.",
-    "A frost tower before your cannons keeps creeps in their blast.",
-    "Spread out with your teammates so every stretch of the path is covered.",
-    "Upgrading a well-placed tower often beats building a new one."
+    "在道路拐弯处建塔：那里的塔能打到道路两次。",
+    "箭塔便宜又快；先建几座。",
+    "把冰塔放在炮塔前面，敌人就会停留在炮火范围里。",
+    "和队友分散开，让道路的每一段都有人守。",
+    "升级一座位置好的塔，往往比新建一座更划算。"
   ],
   "faq": [
     {
-      "question": "Is Tower Defense Co-op free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "塔防合作免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Do we share coins?",
-      "answer": "No, each player has their own, but every creep stopped pays everyone the same, so it doesn't matter whose tower stopped it."
+      "question": "我们共享金币吗？",
+      "answer": "不共享，每人有自己的金币，但每挡住一个敌人，所有人得到一样多，所以是谁的塔挡住的并不重要。"
     },
     {
-      "question": "Does it get harder with more players?",
-      "answer": "Yes. Each extra player brings more coins, so the waves have more creeps and tougher ones to match."
+      "question": "人越多越难吗？",
+      "answer": "是的。每多一名玩家就多一份金币，所以每一波的敌人也会相应更多、更强。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "With bots or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "可以暂停吗？",
+      "answer": "有机器人队友或在同一设备上时可以，用播放器的暂停按钮。在线时游戏会继续。"
     }
   ],
   "ui": {
-    "mapLabel": "塔防地图。第 {wave}/{waves} 波，剩余 {lives} 条命，{coins} 金币。方向键选择格子；1、2、3 建造，U 升级，S 出售。",
-    "waveShown": "第 {wave}/{waves} 波",
-    "nextShown": "下一波 {seconds} 秒后",
-    "livesShown": "生命 {lives}",
-    "coinsShown": "金币 {coins}",
+    "mapLabel": "塔防地图。第{wave}/{waves}波，剩余{lives}条命，{coins}金币。方向键选择格子；1、2、3建造，U升级，S出售。",
+    "waveShown": "第{wave}/{waves}波",
+    "nextShown": "下一波{seconds}秒后",
+    "livesShown": "生命{lives}",
+    "coinsShown": "金币{coins}",
     "towerArrow": "箭塔",
     "towerCannon": "炮塔",
     "towerFrost": "冰塔",
@@ -60,27 +60,27 @@
     "cellNone": "在地图上选择一个格子。",
     "cellEmpty": "草地：可以在这里建塔。",
     "cellPath": "道路：敌人从这里走过。",
-    "cellTower": "塔：{tower}，{level} 级，由 {owner} 建造。",
-    "cellLabel": "格子 {col}, {row}：{what}",
+    "cellTower": "塔：{tower}，{level}级，由{owner}建造。",
+    "cellLabel": "格子{col}, {row}：{what}",
     "whoBuilds": "谁在建造",
-    "waveSaid": "第 {wave}/{waves} 波。",
-    "leakSaid": "有敌人通过：剩余 {lives} 条命。",
-    "controlsHint": "点格子即可建造。按键：方向键选格子，1 2 3 建造，U 升级，S 出售。",
+    "waveSaid": "第{wave}/{waves}波。",
+    "leakSaid": "有敌人通过：剩余{lives}条命。",
+    "controlsHint": "点格子即可建造。按键：方向键选格子，1 2 3建造，U升级，S出售。",
     "mapOption": "地图",
     "mapMeadow": "草地",
     "mapCanyon": "峡谷",
     "wavesOption": "波数",
-    "waves6": "6 波",
-    "waves10": "10 波"
+    "waves6": "6波",
+    "waves10": "10波"
   },
   "achievements": {
     "champion": {
       "name": "守住防线",
-      "description": "赢得 {count, plural, other {# 局塔防}}"
+      "description": "赢得{count, plural, other {# 局塔防}}"
     },
     "regular": {
       "name": "常客",
-      "description": "玩 {count, plural, other {# 局塔防}}"
+      "description": "玩{count, plural, other {# 局塔防}}"
     }
   },
   "leaderboards": {}

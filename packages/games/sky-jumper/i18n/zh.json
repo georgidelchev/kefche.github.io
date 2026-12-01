@@ -3,53 +3,53 @@
   "tagline": "从一个平台跳到另一个平台。你能爬多高？",
   "description": "在浏览器里免费玩天空跳跃者：在无尽的平台高塔上弹跳攀登，用倾斜、触摸或按键控制方向，可以独自挑战纪录，也可以和朋友赛跑。",
   "about": [
-    "Sky Jumper is an endless climb. Your little jumper bounces by itself every time it lands on a platform; all you do is steer it left and right so that each bounce lands on the next platform up. Miss, and you fall. Drop below the bottom of the screen and the climb is over.",
-    "The tower changes as you rise. Plain platforms stay put, ones with arrows slide from side to side, cracked ones hold you for a single bounce and then fall apart, and springs launch you far higher than a normal bounce. Higher up, platforms get narrower and further apart, and more of them move or crumble.",
-    "The sides of the tower wrap around: leave on the left and you come back on the right, which is often the quickest way to the next platform. Climb alone to beat your best height, or race up to seven friends online on the very same tower. When everyone has fallen, or the time runs out, the highest climber wins."
+    "天空跳跃者是一场没有尽头的攀登。你的小跳跳人每次落到平台上都会自己弹起；你只需要左右控制它，让每次弹跳都落到上方的下一个平台上。落空了你就会往下掉。掉出屏幕底部，攀登就结束了。",
+    "越往上，塔就越不一样。普通平台不会动，带箭头的会左右滑动，有裂纹的只能撑住一次弹跳就会碎掉，弹簧则能把你弹得比普通弹跳高得多。再往上，平台越来越窄、间距越来越大，会动或会碎的也越来越多。",
+    "塔的两侧是相连的：从左边出去就会从右边回来，这往往是到下一个平台最快的路。一个人挑战最高高度，或在线和最多七位朋友在完全相同的塔上比赛。所有人都掉下去或时间用完时，爬得最高的人获胜。"
   ],
   "howToPlay": [
-    "The jumper bounces by itself whenever it lands on a platform.",
-    "Steer left and right so that each bounce lands on a higher platform.",
-    "Alone, your first touch or key press starts the climb. In a race, everyone sets off together.",
-    "Falling below the bottom of the screen ends your climb. Your score is the height you reached.",
-    "Leave one side of the tower and you come back on the other."
+    "跳跳人落到平台上就会自己弹起。",
+    "左右控制，让每次弹跳都落到更高的平台上。",
+    "一个人玩时，第一次触摸或按键就开始攀登。比赛时大家一起出发。",
+    "掉出屏幕底部就结束攀登。你的分数是达到的高度。",
+    "从塔的一侧出去，就会从另一侧回来。"
   ],
   "controls": [
-    "Phones and tablets: hold the left or right half of the game to steer that way. Or press Tilt to steer and tilt the device.",
-    "Mouse: hold the button down on the left or right half of the game.",
-    "Keyboard: hold the Left and Right arrows, or A and D. Space starts a climb."
+    "手机和平板：按住游戏的左半边或右半边，就朝那个方向移动。或者按“倾斜控制”，倾斜设备来控制。",
+    "鼠标：在游戏的左半边或右半边按住按钮。",
+    "键盘：按住左右方向键，或A和D。空格开始攀登。"
   ],
   "tips": [
-    "Steer early: the jumper takes a moment to pick up speed sideways.",
-    "Look for the platform you'll land on while you're still rising, not when you're already falling.",
-    "Springs are worth a detour: one of them is worth several normal bounces.",
-    "A cracked platform only holds once, so don't plan to come back to it.",
-    "Going off the side is often shorter than crossing the whole screen."
+    "早点转向：跳跳人横向加速需要一点时间。",
+    "在还在上升时就找好要落的平台，别等开始下落才找。",
+    "弹簧值得绕点路：一个弹簧顶得上好几次普通弹跳。",
+    "有裂纹的平台只能撑一次，所以别打算回到它上面。",
+    "从侧边穿出去，往往比横穿整个屏幕更近。"
   ],
   "faq": [
     {
-      "question": "Is Sky Jumper free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "天空跳跃者免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Why doesn't tilting work?",
-      "answer": "Press Tilt to steer first. Some phones ask your permission to use motion; if you say no, or your device has no tilt sensor, steer by holding the sides of the game instead."
+      "question": "为什么倾斜没有反应？",
+      "answer": "先按“倾斜控制”。有些手机会请求使用运动传感器的权限；如果你拒绝，或设备没有倾斜传感器，就按住游戏的两侧来控制。"
     },
     {
-      "question": "Is every race the same tower?",
-      "answer": "Every racer in one race climbs exactly the same platforms. A new race, or a new climb alone, builds a new tower."
+      "question": "每场比赛的塔都一样吗？",
+      "answer": "同一场比赛的所有选手爬的是完全相同的平台。新的比赛，或一个人重新爬一次，都会搭起一座新塔。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the climb waits. In a race the clock keeps running for everyone."
+      "question": "可以暂停吗？",
+      "answer": "一个人玩时可以：用播放器的暂停按钮，或切换标签页，攀登就会等你。比赛时所有人的计时都会继续。"
     }
   ],
   "ui": {
     "height": "高度",
     "bestLabel": "最佳",
     "startHint": "触摸、点击或按方向键开始",
-    "boardLabel": "天空跳跃者。高度 {score}。",
-    "fell": "掉下去了。高度 {score}。",
+    "boardLabel": "天空跳跃者。高度{score}。",
+    "fell": "掉下去了。高度{score}。",
     "tilt": "倾斜控制",
     "tiltDenied": "不允许使用动作传感器，请按住游戏两侧来控制方向。",
     "tiltMissing": "未找到倾斜传感器，请按住游戏两侧来控制方向。"
@@ -57,11 +57,11 @@
   "achievements": {
     "sky-high": {
       "name": "直上云霄",
-      "description": "一次爬到 {count, plural, other {#}} 的高度"
+      "description": "一次爬到{count, plural, other {#}}的高度"
     },
     "regular-climber": {
       "name": "常客攀登者",
-      "description": "攀登 {count, plural, other {# 次}}"
+      "description": "攀登{count, plural, other {# 次}}"
     }
   },
   "leaderboards": {

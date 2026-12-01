@@ -3,49 +3,49 @@
   "tagline": "每个单词都以上一个单词的最后一个字母开头。",
   "description": "免费玩单词接龙：用最后一个字母把单词连起来，可以和朋友在同一设备上或在线玩，也可以和机器人对战。",
   "about": [
-    "Word Chain is the word game of linking words: each word must start with the last letter of the word before. Say \"apple\" and the next player needs a word starting with E, such as \"eagle\", and the next one with E again.",
-    "Every word must be a real word from the dictionary, three letters or more, and not said already this game. Stuck? Pass, and lose one of your three lives. Lose all three and you're out; the last player in wins.",
-    "Play with two to eight players: friends on one device or online, or bots at three levels. Word Chain is played in English and Bulgarian. A game ends after 80 words at most, and then the most lives left wins, then the most words said."
+    "单词接龙是把单词连起来的文字游戏：每个单词都必须以前一个单词的最后一个字母开头。英语里说“apple”，下一位就需要一个以E开头的词，比如“eagle”，再下一位又要以E开头。",
+    "每个单词都必须是词典里真实的单词，至少三个字母，而且本局还没说过。卡住了？跳过，失去三条命中的一条。三条命都没了你就出局；最后留下的人获胜。",
+    "二到八人可以玩：在同一设备上或在线和朋友，或和三个难度的机器人。单词接龙可以用英语和保加利亚语玩。一局最多80个词就结束，届时剩余生命最多者获胜，再相同就比说出的单词数。"
   ],
   "howToPlay": [
-    "Choose the language of the words. The first letter is drawn at random.",
-    "On your turn, type a word that starts with the letter shown. It's checked as you type.",
-    "Press Enter or Play word. The word's last letter is the next player's first.",
-    "No word? Pass, and lose a life. With a clock on, running out of time passes for you.",
-    "Lose all three lives and you're out. The last player in wins; after 80 words, the most lives left wins."
+    "选择单词的语言。第一个字母随机抽出。",
+    "轮到你时，输入以显示的字母开头的单词。输入时就会检查。",
+    "按回车或“出词”。这个词的最后一个字母就是下一位的开头字母。",
+    "想不出词？跳过，失去一条命。开启计时时，时间用完就自动替你跳过。",
+    "三条命都没了你就出局。最后留下的人获胜；80个词之后，剩余生命最多者获胜。"
   ],
   "controls": [
-    "Type a word with your keyboard or your phone's, and press Enter.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Play word plays it; Pass gives up your turn for a life."
+    "用你的键盘或手机键盘输入单词，按回车。",
+    "保加利亚语时，没有西里尔字母的键盘会按发音输入（A会变成А）。",
+    "“出词”提交单词；“跳过”用一条命换掉你的回合。"
   ],
   "tips": [
-    "Hand on hard letters: words ending in X, Z, J or Q leave the next player few choices.",
-    "Long words aren't worth more, so a short, sure word is fine.",
-    "Keep a few words ready for the common letters, like S, T and E.",
-    "Words already said can't be used again, so the easy ones run out as the game goes on.",
-    "In Bulgarian, a word ending in Ь or Ъ hands on the letter before it."
+    "把难接的字母传下去：以X、Z、J或Q结尾的词让下一位选择很少。",
+    "长单词不加分，所以短而稳的词就行。",
+    "为常见字母准备几个词，比如S、T和E。",
+    "说过的词不能再用，所以随着游戏进行，容易的词会越来越少。",
+    "保加利亚语中，以Ь或Ъ结尾的单词，传下去的是它前面那个字母。"
   ],
   "faq": [
     {
-      "question": "Is Word Chain free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "单词接龙免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Which words count?",
-      "answer": "Real words from the game's dictionary in that language, three letters or more, not offensive, and not said already this game. Plurals and other forms count."
+      "question": "哪些单词算数？",
+      "answer": "该语言游戏词典中真实的单词，至少三个字母，不能是冒犯性的词，而且本局还没说过。复数和其他变形也算。"
     },
     {
-      "question": "What happens when I pass?",
-      "answer": "You lose one of your three lives, and the next player gets the same letter."
+      "question": "跳过会怎样？",
+      "answer": "你失去三条命中的一条，下一位玩家接到同一个字母。"
     },
     {
-      "question": "Can I play alone?",
-      "answer": "Yes, against one to seven bots: easy, medium or hard."
+      "question": "可以一个人玩吗？",
+      "answer": "可以，和一到七个机器人对战：简单、中等或困难。"
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "question": "可以用哪些语言玩？",
+      "answer": "目前是英语和保加利亚语。更多语言会随词典一起加入。"
     }
   ],
   "ui": {
@@ -53,10 +53,10 @@
     "livesLeft": "剩余生命：{n}",
     "startsWith": "下一个单词的开头字母",
     "yourWord": "你的单词",
-    "yourTurn": "轮到你：以 {letter} 开头的单词",
+    "yourTurn": "轮到你：以{letter}开头的单词",
     "verdictOk": "好词。",
-    "verdictShort": "至少 3 个字母。",
-    "verdictLetter": "必须以 {letter} 开头。",
+    "verdictShort": "至少3个字母。",
+    "verdictLetter": "必须以{letter}开头。",
     "verdictUsed": "本局已经说过了。",
     "verdictUnknown": "词典里没有这个词。",
     "pass": "跳过（失去一条命）",
@@ -71,11 +71,11 @@
   "achievements": {
     "winner": {
       "name": "坚持到最后",
-      "description": "赢得 {count, plural, other {# 局}}"
+      "description": "赢得{count, plural, other {# 局}}"
     },
     "veteran": {
       "name": "环环相扣",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

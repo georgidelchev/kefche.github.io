@@ -3,65 +3,65 @@
   "tagline": "带球、轻点射门，在有围板的小球场上攻破门将。",
   "description": "在浏览器里免费玩迷你足球：在有围板的球场上一对一或二对二，对战机器人、在一台平板上和朋友对战或在线对战。三分钟内进球多者获胜。",
   "about": [
-    "Mini Soccer is played on a small pitch seen from above, with boards all round and a goal at each end. Your player runs where you point, pushes the ball along when they run into it, and kicks it where you tap. A kicked ball flies for a moment, over a player standing right beside it, and then rolls and bounces off the boards.",
-    "Score in the far goal. A match lasts three minutes, or two or five if you choose, and the side with more goals when the time is up wins; level is a draw. After a goal everyone goes back to their places and the ball to the centre spot. A ball that gets stuck, pinned against a board or between players, goes back to the centre spot after five seconds.",
-    "Play one against one or two against two (seats one and three against two and four; three players make two against one), against bots of three strengths, with a friend on one tablet, or online with people and bots on either side."
+    "迷你足球在一个俯视角的小球场上进行，四周有围板，两端各有一个球门。你的球员会跑向你指的地方，撞到球就推着它走，并朝你点击的方向踢球。踢出的球会飞起片刻，越过紧挨着它的球员，然后滚动并在围板上反弹。",
+    "把球踢进远端的球门。一场比赛三分钟，也可以选两分钟或五分钟，时间到时进球多的一方获胜；比分相同就是平局。进球后大家都回到原位，球回到中点。卡住的球，比如被压在围板边或夹在球员之间，五秒后会回到中点。",
+    "可以一对一或二对二（一号和三号座位对二号和四号座位；三人时是二对一），和三种强度的机器人对战，在同一台平板上和朋友玩，或在线玩，双方都可以有真人和机器人。"
   ],
   "howToPlay": [
-    "Hold your finger where you want your player to run. Run into the ball to push it along.",
-    "Tap near the ball to kick it towards where you tapped.",
-    "Score in the goal at the far end; defend the one behind you.",
-    "A kicked ball flies over a player right beside it, then rolls and bounces off the boards.",
-    "A match lasts three minutes; the side with more goals wins."
+    "把手指按在想让球员跑去的地方。撞到球就能推着它走。",
+    "在球附近点击，球就朝你点击的方向踢出。",
+    "把球踢进远端的球门；守住你身后的球门。",
+    "踢出的球会越过紧挨着它的球员，然后滚动并在围板上反弹。",
+    "比赛三分钟；进球多的一方获胜。"
   ],
   "controls": [
-    "Phones and tablets: hold to run, tap to kick towards the tap. A second finger kicks the way you're running. Two on one device: each has the half by their goal.",
-    "Mouse: hold the button to run, click to kick towards the click.",
-    "Keyboard: WASD or the arrows to run, Space or Enter to kick the way you're running. Two on one device: WASD and Space for the bottom player, the arrows and Enter for the top."
+    "手机和平板：按住奔跑，点击朝点击方向踢球。第二根手指朝奔跑方向踢球。同一设备两人：各用靠近自己球门的那一半。",
+    "鼠标：按住按钮奔跑，单击朝单击方向踢球。",
+    "键盘：WASD或方向键奔跑，空格或回车朝奔跑方向踢球。同一设备两人：下方球员用WASD和空格，上方用方向键和回车。"
   ],
   "tips": [
-    "Get goal side of the ball before you go for it.",
-    "Aim for a corner of the goal, away from the defender.",
-    "A kick right past a defender beside the ball goes over them.",
-    "Don't all chase the ball: in two against two, one of you stays back.",
-    "Near your own goal, clear the ball towards a side board."
+    "抢球前先跑到球和自己球门之间。",
+    "瞄准球门的一角，远离防守球员。",
+    "紧贴着球边防守球员踢出的球会从他头上越过。",
+    "别所有人都追球：二对二时，留一个人在后面。",
+    "在自己球门附近，把球往侧边的围板解围。"
   ],
   "faq": [
     {
-      "question": "Is Mini Soccer free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "迷你足球免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Why did the ball jump to the middle?",
-      "answer": "A ball that hardly moves for five seconds, pinned against a board, between players or in a goal mouth, goes back to the centre spot, so play never gets stuck."
+      "question": "球为什么跳到了中间？",
+      "answer": "五秒内几乎不动的球，无论是压在围板边、夹在球员之间还是卡在球门口，都会回到中点，这样比赛就不会卡住。"
     },
     {
-      "question": "Can four people play?",
-      "answer": "Online, yes: two against two, seats one and three against two and four, with bots in any empty seats. On one device two people play, one on each side; make the other seats bots."
+      "question": "四个人可以玩吗？",
+      "answer": "在线可以：二对二，一号和三号座位对二号和四号座位，空位由机器人补上。在同一设备上两人玩，每边一人；其他座位设为机器人。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Against bots or on one device, yes, with the player's pause button. Online the match goes on."
+      "question": "可以暂停吗？",
+      "answer": "与机器人对战或在同一设备上时可以，用播放器的暂停按钮。在线时比赛会继续。"
     }
   ],
   "ui": {
     "pitchLabel": "迷你足球。{a} {sa}，{b} {sb}。",
-    "goalSaid": "{name} 进球。{a} {sa}，{b} {sb}。",
-    "pair": "{a} 和 {b}",
-    "controlsHint": "按住奔跑，轻点朝该处踢球。按键：WASD 或方向键，空格或回车踢球。",
+    "goalSaid": "{name}进球。{a} {sa}，{b} {sb}。",
+    "pair": "{a}和{b}",
+    "controlsHint": "按住奔跑，轻点朝该处踢球。按键：WASD或方向键，空格或回车踢球。",
     "lengthOption": "比赛时长",
-    "minutes3": "3 分钟",
-    "minutes2": "2 分钟",
-    "minutes5": "5 分钟"
+    "minutes3": "3分钟",
+    "minutes2": "2分钟",
+    "minutes5": "5分钟"
   },
   "achievements": {
     "champion": {
       "name": "冠军",
-      "description": "赢得 {count, plural, other {# 场}}迷你足球"
+      "description": "赢得{count, plural, other {# 场}}迷你足球"
     },
     "regular": {
       "name": "常客",
-      "description": "玩 {count, plural, other {# 场}}迷你足球"
+      "description": "玩{count, plural, other {# 场}}迷你足球"
     }
   },
   "leaderboards": {}

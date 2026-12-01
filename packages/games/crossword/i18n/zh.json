@@ -3,50 +3,50 @@
   "tagline": "每天一个5×5的小填字游戏。",
   "description": "免费玩迷你填字：每日5×5填字，答案都是常用词，保持连续纪录，还能随时练习。",
   "about": [
-    "Mini Crossword is a small daily crossword: a 5 × 5 grid with about ten clues, across and down, that you can solve over a cup of coffee. Every answer is an everyday word, and every clue was written for kefche.",
-    "Everyone gets the same puzzle each day in their language, and a new one comes at midnight UTC. Solve it day after day to build your streak; your games, wins and times are kept for you. When you're done, share your time with friends without giving away a single answer.",
-    "Want more? Practice gives you another puzzle whenever you like, and you can race friends in a room on the same grid. Stuck? Check your letters, reveal a square, or reveal the lot. Mini Crossword is played in English and Bulgarian."
+    "迷你填字是每天一个的小填字游戏：5×5的方格，横向和纵向大约十条提示，喝杯茶的工夫就能解完。每个答案都是日常词语，每条提示都是为kefche写的。",
+    "每天所有人都会用自己的语言玩同一道谜题，新谜题在UTC午夜送到。天天解开它，累积你的连续天数；你的局数、胜局和用时都会为你记录。完成后，可以和朋友分享你的用时，一个答案都不透露。",
+    "还想玩？练习模式随时给你另一道谜题，你还可以在房间里和朋友在同一个方格上比赛。卡住了？可以检查你的字母、揭示一个格子，或者全部揭示。迷你填字可以用英语和保加利亚语玩。"
   ],
   "howToPlay": [
-    "Choose today's puzzle or practice.",
-    "Pick a square: the clue for its word shows above the grid, and the word is highlighted. Pick the same square again to switch between across and down.",
-    "Type the letters. Each one moves you on to the next empty square of the word, and at the end of a word on to the next clue.",
-    "Check marks wrong letters with a slash; Reveal shows the chosen square's letter, with a corner mark. Reveal all gives up and shows the answers.",
-    "The puzzle is solved when every square holds its letter. Today's puzzle counts once a day towards your streak."
+    "选择今日谜题或练习。",
+    "选一个格子：它所在单词的提示会显示在方格上方，单词会高亮。再选一次同一个格子，可以在横向和纵向之间切换。",
+    "输入字母。每个字母都会把你带到单词的下一个空格，到单词末尾就跳到下一条提示。",
+    "“检查”会在错误字母上划斜线；“揭示”会显示所选格子的字母，并在角上做标记。“全部揭示”表示放弃并显示答案。",
+    "每个格子都填上正确的字母，谜题就解开了。今日谜题每天计入一次连续天数。"
   ],
   "controls": [
-    "Phones and tablets: tap a square, then the letters on the keyboard below. Tap the square again to switch direction.",
-    "Keyboard: type the letters, Backspace to delete, the arrow keys to move, Enter for the next clue.",
-    "Mouse: click a square or a clue in the lists.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А), and the on-screen keyboard can switch between the phonetic and БДС layouts."
+    "手机和平板：点击一个格子，再点下方键盘上的字母。再次点击格子可切换方向。",
+    "键盘：输入字母，退格键删除，方向键移动，回车跳到下一条提示。",
+    "鼠标：单击一个格子，或列表中的一条提示。",
+    "保加利亚语时，没有西里尔字母的键盘会按发音输入（A会变成А），屏幕键盘也可以在语音式布局和БДС布局之间切换。"
   ],
   "tips": [
-    "Start with the clues you're sure of: every letter you place helps the words that cross it.",
-    "Short words fill fastest. A three-letter answer often unlocks two longer ones.",
-    "Read a clue's tense and number: a clue in the past wants an answer in the past.",
-    "A blank in a clue (___) is a word that fills it.",
-    "Practice puzzles are a good warm-up that won't touch your streak."
+    "从你有把握的提示开始：你填的每个字母都会帮到和它交叉的单词。",
+    "短单词填得最快。一个三字母的答案常常能解开两个长答案。",
+    "看清提示的时态和单复数：过去时的提示需要过去时的答案。",
+    "提示中的空格（___）就是填进去的那个词。",
+    "练习谜题是很好的热身，不会影响你的连续天数。"
   ],
   "faq": [
     {
-      "question": "Is Mini Crossword free?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "迷你填字免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "When does the puzzle change?",
-      "answer": "At midnight UTC, the same moment for everyone. The menu shows how long until the next one."
+      "question": "谜题什么时候更新？",
+      "answer": "在UTC午夜，所有人同一时刻。菜单会显示离下一道谜题还有多久。"
     },
     {
-      "question": "How is my streak kept?",
-      "answer": "With an account, on your profile, so it follows you to any device. As a guest, on this device. A streak counts the days in a row you solved the puzzle; revealing it all ends the streak."
+      "question": "我的连续天数是怎么保存的？",
+      "answer": "有账号的话保存在你的个人资料里，换任何设备都跟着你。游客则保存在这台设备上。连续天数是你连续解开谜题的天数；全部揭示会中断连续。"
     },
     {
-      "question": "Can I leave and come back?",
-      "answer": "Yes. Today's puzzle is kept on this device as you go, with your time so far, so it carries on where you left it."
+      "question": "可以中途离开再回来吗？",
+      "answer": "可以。今日谜题会边玩边保存在这台设备上，连同你目前的用时，所以能从上次停下的地方继续。"
     },
     {
-      "question": "Does using help count against me?",
-      "answer": "Checks and revealed squares still count as solved, and the end screen says how much help you used. Only Reveal all counts as a loss."
+      "question": "用了帮助会对我不利吗？",
+      "answer": "用过检查和揭示的格子仍然算解开，结束画面会显示你用了多少帮助。只有“全部揭示”算作失败。"
     }
   ],
   "ui": {
@@ -85,8 +85,8 @@
     "helpUsed": "帮助：检查{checks}次，揭示{reveals}格",
     "share": "分享",
     "shared": "已复制：只有你的用时，没有答案。",
-    "shareDaily": "kefche 迷你填字 {day}：{result}",
-    "sharePractice": "kefche 迷你填字（练习）：{result}",
+    "shareDaily": "kefche迷你填字{day}：{result}",
+    "sharePractice": "kefche迷你填字（练习）：{result}",
     "menu": "菜单",
     "newBest": "新的最佳用时！",
     "statsTitle": "你的每日填字",

@@ -3,63 +3,63 @@
   "tagline": "七个字母，两分钟：你能拼出多少个词？",
   "description": "免费玩字母重组：两分钟内用七个字母拼出尽可能多的单词，经词典核对。支持英语或保加利亚语。",
   "about": [
-    "Anagrams gives you seven letters and two minutes. Make as many words as you can from them, three letters or longer, using each letter at most once in a word. Every set of letters hides at least one seven-letter word, and finding it is worth the most.",
-    "Longer words score more: a three-letter word is worth one point, four letters two, five letters four, six letters seven and the full seven twelve. Every word is checked against the game's dictionary as you send it, so you know straight away whether it counts.",
-    "When the time is up you see the seven-letter word and the common words you could have made. Play in English or Bulgarian, keep your best on this device, or race friends online with the very same letters."
+    "字母重组给你七个字母和两分钟。用它们拼出尽可能多的三个字母以上的单词，每个单词中每个字母最多用一次。每组字母里至少藏着一个七字母单词，找到它得分最高。",
+    "单词越长，得分越高：三个字母1分，四个字母2分，五个字母4分，六个字母7分，七个字母全用上12分。每个单词提交时都会立刻用游戏词典检查，所以你马上就知道它算不算。",
+    "时间到时，你会看到那个七字母单词，以及你本可以拼出的常见单词。可以用英语或保加利亚语玩，在这台设备上保留最好成绩，或者在线和朋友用完全相同的字母比赛。"
   ],
   "howToPlay": [
-    "Press Start. Seven letters appear and two minutes begin.",
-    "Tap letters (or type them) to build a word, then press Enter.",
-    "A word counts if it's in the dictionary, has three letters or more, and you haven't found it already.",
-    "Longer words score more; the seven-letter word scores 12.",
-    "When the time runs out, you see your points, the seven-letter word and words you missed."
+    "按“开始”。七个字母出现，两分钟开始计时。",
+    "点击（或输入）字母拼成单词，然后按回车。",
+    "单词在词典中、有三个以上字母、而且你还没找到过，就算数。",
+    "单词越长得分越高；七字母单词得12分。",
+    "时间用完时，你会看到得分、七字母单词和漏掉的单词。"
   ],
   "controls": [
-    "Phones and tablets: tap the letter tiles, then Enter. ⌫ takes a letter back; Shuffle mixes the tiles.",
-    "Keyboard: type the letters, Backspace to take one back, Enter to send the word.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
-    "Pause from the bar above the game; paused time doesn't count."
+    "手机和平板：点击字母方块，然后点回车。⌫收回一个字母；“打乱”会重排方块。",
+    "键盘：输入字母，退格键收回一个，回车键提交单词。",
+    "保加利亚语时，没有西里尔字母的键盘会按发音输入（A会变成А）。",
+    "可以在游戏上方的栏中暂停；暂停的时间不计入。"
   ],
   "tips": [
-    "Shuffle the tiles when you're stuck: a new order shows new words.",
-    "Look for common endings: -ING, -ED, -ER and -S make many words.",
-    "Find the seven-letter word early: it's worth as much as a dozen short ones.",
-    "Short words add up: three-letter words are quick to spot.",
-    "Every word you find suggests others: swap one letter, or add one."
+    "卡住时就打乱方块：新的顺序会让你看到新单词。",
+    "找常见词尾：英语里-ING、-ED、-ER和-S能组成很多单词。",
+    "早点找到七字母单词：它抵得上十几个短单词。",
+    "短单词积少成多：三字母单词很容易发现。",
+    "找到的每个单词都会启发别的单词：换一个字母，或加一个字母。"
   ],
   "faq": [
     {
-      "question": "Is Anagrams free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "字母重组免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Which words count?",
-      "answer": "Any word in the game's dictionary for that language, three letters or longer, made from the seven letters with each used at most once."
+      "question": "哪些单词算数？",
+      "answer": "该语言游戏词典中的任何单词，三个字母以上，用这七个字母拼成且每个字母最多用一次。"
     },
     {
-      "question": "Is there always a seven-letter word?",
-      "answer": "Yes. Every set of letters is made from a seven-letter word, and sometimes there's more than one."
+      "question": "一定有七字母单词吗？",
+      "answer": "一定有。每组字母都由一个七字母单词得来，有时还不止一个。"
     },
     {
-      "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "question": "可以用哪些语言玩？",
+      "answer": "目前是英语和保加利亚语。更多语言会随词典一起加入。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same seven letters at the same moment. The most points after two minutes wins."
+      "question": "比赛是怎么进行的？",
+      "answer": "房间里每个人在同一时刻得到相同的七个字母。两分钟后得分最高者获胜。"
     }
   ],
   "ui": {
     "chooseTitle": "字母重组",
     "start": "开始",
     "startDetail": "七个字母，两分钟",
-    "best": "最佳：{n} 分",
+    "best": "最佳：{n}分",
     "loadFailed": "词典未能加载。请检查网络后重试。",
     "loading": "正在加载词典…",
     "points": "得分",
     "words": "单词",
     "timeLeft": "剩余时间",
-    "seconds": "{s} 秒",
+    "seconds": "{s}秒",
     "yourWord": "你的单词",
     "verdictOk": "+{points}",
     "verdictShort": "太短",
@@ -69,7 +69,7 @@
     "lettersLabel": "字母",
     "shuffle": "打乱",
     "foundLabel": "找到的单词",
-    "pointsTotal": "{n} 分",
+    "pointsTotal": "{n}分",
     "seven": "七字母单词：{word}",
     "newBest": "新纪录！",
     "missed": "你本可以拼出的单词：",
@@ -80,11 +80,11 @@
   "achievements": {
     "played": {
       "name": "字母杂耍",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     },
     "wordsmith": {
       "name": "活词典",
-      "description": "单局得到 {count} 分"
+      "description": "单局得到{count}分"
     }
   },
   "leaderboards": {

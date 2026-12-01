@@ -3,67 +3,67 @@
   "tagline": "接住小球，用挡板调整角度，一关接一关打碎所有砖块。",
   "description": "在浏览器里免费玩打砖块：用小球和挡板打碎砖块，接住道具并通过关卡，可以独自玩，也可以和朋友或机器人搭档。",
   "about": [
-    "Brick Breaker is the classic wall of bricks and a ball. Keep the ball in play with your paddle and send it up into the bricks: where it meets the paddle steers it, straight up from the middle, off to the side from the edges. Break every brick to clear a level; the next one has a new shape, more rows, stronger bricks and a slightly faster ball.",
-    "Plain bricks break at one hit, strong ones (with a frame) at two, and steel ones never break, but a level is clear without them. A broken brick sometimes drops a power-up: catch it with your paddle for a wider paddle, three balls, a slower ball, or a life. You share three lives; lose the last ball and you lose one.",
-    "Play alone or two together, each with a paddle in their half of the bottom: with a bot partner, a friend on the same device, or online. Clear three levels to win, or five or eight if you choose."
+    "打砖块就是那面经典的砖墙和一个小球。用挡板接住小球，把它打向上方的砖块：球碰到挡板的位置决定方向，中间直直向上，边缘斜着飞出。打碎所有砖块就过关；下一关会换新形状，砖块行数更多、更结实，球也稍快一点。",
+    "普通砖一碰就碎，结实的（带边框）要打两次，钢砖永远打不碎，但没有它们关卡也能完成。打碎的砖块有时会掉落道具：用挡板接住，可以让挡板变宽、变出三个球、让球变慢，或者加一条命。你们共享三条命；最后一个球掉下去就扣一条命。",
+    "可以一个人玩，也可以两人合作，各自在底部的一半有一块挡板：搭档可以是机器人、同一设备上的朋友，或在线的人。完成三关获胜，也可以选择五关或八关。"
   ],
   "howToPlay": [
-    "Move your paddle with your finger, the mouse or the keys. A touch, a click, Space, Enter or Up sends the ball.",
-    "Meet the ball with the middle of the paddle to send it straight up, or nearer an edge to angle it.",
-    "Break every brick to clear a level. Strong bricks take two hits; steel ones never break, and you don't need to.",
-    "Catch the falling power-ups: arrows widen your paddle, three dots split the ball in three, bars slow it, and a heart is a life.",
-    "Clear the last level to win; lose all your lives and the game is over."
+    "用手指、鼠标或按键移动挡板。触摸、单击、空格、回车或上方向键发球。",
+    "想让球直直向上，就用挡板中间接；想打出角度，就用靠近边缘的地方接。",
+    "打碎所有砖块即可过关。结实的砖要打两次；钢砖永远打不碎，也不需要打碎。",
+    "接住掉落的道具：箭头让挡板变宽，三个点把球一分为三，横条让球变慢，爱心是一条命。",
+    "完成最后一关获胜；命用完游戏就结束。"
   ],
   "controls": [
-    "Phones and tablets: touch and slide; the paddle follows your finger. Two on one device: each has the half of the screen on their side.",
-    "Mouse: hold the button and move; a click sends the ball.",
-    "Keyboard: A and D or the arrows to move, Space, Enter or Up to send the ball. Two on one device: WASD and Space for the left paddle, the arrows and Enter for the right."
+    "手机和平板：触摸并滑动，挡板会跟着手指。同一设备两人：各自使用屏幕靠自己的一半。",
+    "鼠标：按住按钮移动；单击发球。",
+    "键盘：A和D或方向键移动，空格、回车或上方向键发球。同一设备两人：左边挡板用WASD和空格，右边用方向键和回车。"
   ],
   "tips": [
-    "Aim for the gaps: a ball that gets above the bricks breaks many at once.",
-    "Use the edges of the paddle to reach the last few bricks.",
-    "Catch three balls and a wide paddle together for a quick clear.",
-    "With a partner, keep to your half; the ball comes to both of you.",
-    "A slow ball is the moment to aim carefully."
+    "瞄准缝隙：钻到砖块上方的球会一次打碎很多块。",
+    "用挡板边缘去够最后几块砖。",
+    "同时接住三个球和宽挡板，就能快速清场。",
+    "和搭档一起玩时守好自己的一半；球会来到你们俩面前。",
+    "球慢下来的时候，正是仔细瞄准的好时机。"
   ],
   "faq": [
     {
-      "question": "Is Brick Breaker free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "打砖块免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can two people play?",
-      "answer": "Yes, together: each has a paddle in their half of the bottom and you share the lives. On one device, choose Play on this device; online, open a room. A bot can be your partner too."
+      "question": "两个人可以玩吗？",
+      "answer": "可以，合作模式：每人在底部自己的一半有一块挡板，你们共享生命。在同一设备上选“在此设备上对战”；在线就开一个房间。机器人也可以当你的搭档。"
     },
     {
-      "question": "Why won't a brick break?",
-      "answer": "Grey steel bricks never break. You don't need to break them: a level is clear when every other brick is gone."
+      "question": "为什么有的砖块打不碎？",
+      "answer": "灰色的钢砖永远打不碎。你不需要打碎它们：其他砖块全部消失，关卡就完成了。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone or on one device, yes, with the player's pause button. Online the game goes on."
+      "question": "可以暂停吗？",
+      "answer": "一个人或在同一设备上时可以，用播放器的暂停按钮。在线时游戏会继续。"
     }
   ],
   "ui": {
-    "wallLabel": "打砖块。第 {level}/{levels} 关，生命：{lives}，得分 {score}。",
-    "levelShown": "第 {level}/{levels} 关",
+    "wallLabel": "打砖块。第{level}/{levels}关，生命：{lives}，得分{score}。",
+    "levelShown": "第{level}/{levels}关",
     "livesShown": "生命：{lives}",
-    "levelSaid": "第 {level}/{levels} 关。",
+    "levelSaid": "第{level}/{levels}关。",
     "livesSaid": "丢了一球。生命：{lives}。",
-    "controlsHint": "滑动移动挡板；轻点或单击发球。按键：A 和 D 或方向键，空格发球。",
+    "controlsHint": "滑动移动挡板；轻点或单击发球。按键：A和D或方向键，空格发球。",
     "levelsOption": "关卡数",
-    "levels3": "3 关",
-    "levels5": "5 关",
-    "levels8": "8 关"
+    "levels3": "3关",
+    "levels5": "5关",
+    "levels8": "8关"
   },
   "achievements": {
     "breaker": {
       "name": "拆墙能手",
-      "description": "通关 {count, plural, other {# 次}}"
+      "description": "通关{count, plural, other {# 次}}"
     },
     "regular": {
       "name": "常客",
-      "description": "玩 {count, plural, other {# 局}}打砖块"
+      "description": "玩{count, plural, other {# 局}}打砖块"
     }
   },
   "leaderboards": {}

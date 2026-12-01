@@ -1,54 +1,54 @@
 {
   "name": "迷你高尔夫",
   "tagline": "十八个洞，有弯道、弹板、坡道和水池。",
-  "description": "在浏览器里免费玩迷你高尔夫：18 个原创球洞，有坡道、弹板、沙坑和水池，可以独自对战机器人，在一台设备上轮流玩，或与最多八人在线对战。",
+  "description": "在浏览器里免费玩迷你高尔夫：18个原创球洞，有坡道、弹板、沙坑和水池，可以独自对战机器人，在一台设备上轮流玩，或与最多八人在线对战。",
   "about": [
-    "Mini Golf is a round of putting on kefche's own course of 18 holes. Pull back and let go to putt: the further you pull, the harder the ball goes, and its line is drawn while you aim. The ball rolls, slows, bounces off the rails and posts, and drops in when it reaches the cup gently enough.",
-    "Every hole has its own trick. Round a corner, through a narrow gate, over a bridge with water on both sides, up a ramp that rolls a weak putt back, across a green that leans, or into a funnel that helps you in. Bumpers kick the ball away harder than it came, sand stops it short, and water sends it back to where you putted from, with a stroke added.",
-    "Play the full 18 or the front nine, alone against bots of three strengths, passing one device round, or online with up to eight. Take turns as on a real course, or all putt the same hole at once for a faster round. Fewest strokes wins."
+    "迷你高尔夫是在kefche原创的18洞球场上打的一轮推杆。向后拉再松开就能推杆：拉得越远，球滚得越用力，瞄准时会画出它的路线。球会滚动、减速、撞到栏杆和柱子反弹，速度够慢地到达球洞时就会落进去。",
+    "每个洞都有自己的花样。绕过拐角、穿过窄门、走过两边是水的小桥、爬上会把力度不够的球滚回来的坡道、横穿倾斜的果岭，或者进入帮你入洞的漏斗。弹板会把球弹得比来时更猛，沙坑会让球早早停下，掉进水里球会回到你推杆的地方，并加罚一杆。",
+    "打满18洞或前9洞，一个人和三种强度的机器人对战，大家轮流用一台设备，或在线最多八人一起玩。可以像真球场那样轮流推杆，也可以所有人同时打同一个洞，节奏更快。杆数最少者获胜。"
   ],
   "howToPlay": [
-    "Pull back from anywhere on the green and let go: the ball goes the other way, harder the further you pull.",
-    "Or set the direction and power with the sliders and press Putt.",
-    "Hole out in as few strokes as you can. Each hole shows its par, the strokes a good round takes.",
-    "Water sends the ball back to where you putted from, with a stroke added. After six putts the ball is picked up and scores seven.",
-    "After the last hole, the fewest strokes wins."
+    "在果岭任意位置向后拉再松开：球朝反方向滚出，拉得越远越用力。",
+    "或者用滑块设定方向和力度，然后按“推杆”。",
+    "用尽可能少的杆数把球打进洞。每个洞都会显示标准杆，也就是一轮好成绩所需的杆数。",
+    "掉进水里，球会回到你推杆的地方，并加罚一杆。推了六杆还没进，球会被捡起，按七杆计算。",
+    "最后一个洞之后，杆数最少者获胜。"
   ],
   "controls": [
-    "Phones and tablets: press on the green, pull back and let go. Pull back to where you started to cancel.",
-    "Mouse: the same, pressing and dragging.",
-    "Keyboard: Tab to the Direction and Power sliders and use the arrow keys, then Tab to Putt and press Enter or Space."
+    "手机和平板：在果岭上按住，向后拉再松开。拉回到开始的位置即可取消。",
+    "鼠标：同样操作，按住并拖动。",
+    "键盘：用Tab移到方向和力度滑块，用方向键调整，再用Tab移到“推杆”并按回车或空格。"
   ],
   "tips": [
-    "Aim to stop the ball just past the cup rather than short: a ball that doesn't reach it never goes in.",
-    "Use the rails: a ball bounces off at the angle it came in, so you can bank it round a corner.",
-    "On a slope, aim uphill of the cup and let the slope bring the ball down to it.",
-    "Over water, give the ball enough to clear it: the bridge is narrower than it looks.",
-    "A hard putt rolls over the cup without dropping. Gentle is good near the hole."
+    "争取让球停在洞的稍远处，而不是差一点：到不了洞的球永远进不去。",
+    "利用栏杆：球会以入射的角度弹开，你可以借反弹绕过拐角。",
+    "在坡上，瞄准洞的上坡一侧，让坡度把球带下去。",
+    "过水时力度要够：桥比看起来窄。",
+    "太用力的推杆会从洞上滚过去而不落下。靠近洞时轻一点好。"
   ],
   "faq": [
     {
-      "question": "Is Mini Golf free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "迷你高尔夫免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can the balls hit each other?",
-      "answer": "No. Each player's ball rolls on its own, so nobody can knock yours away, even when everyone putts at once."
+      "question": "球会互相碰撞吗？",
+      "answer": "不会。每位玩家的球各自滚动，所以谁也撞不走你的球，即使所有人同时推杆也一样。"
     },
     {
-      "question": "What does putting together mean?",
-      "answer": "Everyone plays the same hole at the same time, each at their own pace, and the next hole starts when all are in. It makes a round with many players much quicker."
+      "question": "同时推杆是什么意思？",
+      "answer": "所有人同时打同一个洞，各按自己的节奏，所有人都进洞后才开始下一个洞。人多时一轮会快得多。"
     },
     {
-      "question": "Why didn't my ball drop?",
-      "answer": "A ball has to reach the cup gently to drop in. One that's going too fast rolls straight over unless it hits the cup dead centre."
+      "question": "我的球为什么没进？",
+      "answer": "球要慢慢到达球洞才会落进去。太快的球会直接滚过去，除非它正中洞心。"
     }
   ],
   "ui": {
-    "holeOf": "第 {hole} 洞（共 {holes} 洞），标准杆 {par}",
+    "holeOf": "第{hole}洞（共{holes}洞），标准杆{par}",
     "strokes": "杆数：{strokes}",
     "gameOver": "本轮结束",
-    "greenLabel": "第 {hole} 洞，标准杆 {par}，俯视图。",
+    "greenLabel": "第{hole}洞，标准杆{par}，俯视图。",
     "direction": "方向",
     "power": "力度",
     "putt": "推杆",
@@ -59,10 +59,10 @@
     "totalLabel": "总杆",
     "holed": "{name}：进洞！杆数：{strokes}。",
     "water": "{name}：落水。回到原处，加罚一杆。",
-    "stopped": "{name}：距球洞 {metres} 米。",
+    "stopped": "{name}：距球洞{metres}米。",
     "holesOption": "洞数",
-    "holes18": "18 洞",
-    "holes9": "9 洞",
+    "holes18": "18洞",
+    "holes9": "9洞",
     "playOption": "玩法",
     "playTurns": "轮流",
     "playTogether": "同时"
@@ -70,11 +70,11 @@
   "achievements": {
     "champion": {
       "name": "冠军",
-      "description": "赢得 {count, plural, other {# 轮}}迷你高尔夫"
+      "description": "赢得{count, plural, other {# 轮}}迷你高尔夫"
     },
     "golfer": {
       "name": "高尔夫球手",
-      "description": "玩 {count, plural, other {# 轮}}迷你高尔夫"
+      "description": "玩{count, plural, other {# 轮}}迷你高尔夫"
     }
   },
   "leaderboards": {}

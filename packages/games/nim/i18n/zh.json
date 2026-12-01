@@ -1,58 +1,58 @@
 {
   "name": "尼姆",
   "tagline": "每次从一堆里取走火柴，拿到最后一根。",
-  "description": "在浏览器中免费玩尼姆游戏：2 到 5 名玩家从火柴堆中取火柴，可选反尼姆规则。对战机器人、同一设备多人或在线对战。",
+  "description": "在浏览器中免费玩尼姆游戏：2到5名玩家从火柴堆中取火柴，可选反尼姆规则。对战机器人、同一设备多人或在线对战。",
   "about": [
-    "Nim is one of the oldest strategy games: a few piles of sticks, and players taking turns to remove as many sticks as they like from one pile. In the usual game, whoever takes the last stick wins. It was the first game ever completely solved by mathematics, in 1901, which makes it a favourite puzzle for anyone who likes to find the trick.",
-    "You can start from the classic piles of 1, 3, 5 and 7 sticks, or from a random set of three to five piles. In misère Nim the rule is turned round: whoever is left with the last stick loses. With two players there is a perfect strategy to find; with three or more, alliances and timing come into it, since you can't control everyone else's moves.",
-    "Games take a minute or two, so it's easy to play several in a row. Here two to five players can play, against bots on three levels, with friends on one device, or online."
+    "尼姆是最古老的策略游戏之一：几堆火柴，玩家轮流从某一堆里拿走任意根。通常的规则是拿到最后一根的人获胜。它是1901年第一个被数学完全解开的游戏，所以深受喜欢找窍门的人欢迎。",
+    "可以从经典的1、3、5、7根四堆开始，也可以从随机的三到五堆开始。在反尼姆（misère）规则中，规则反过来：被迫拿最后一根的人输。两人对局有完美策略可寻；三人以上时，你无法控制所有人的走法，结盟和时机也就成了关键。",
+    "一局只要一两分钟，很容易一连玩好几局。这里二到五人都能玩，可以和三个难度的机器人、在同一设备上和朋友，或在线玩。"
   ],
   "howToPlay": [
-    "Choose the piles and whether the last stick wins or loses, then pick the players and start.",
-    "On your turn, take one or more sticks from a single pile. You can take a whole pile.",
-    "Turns go round the players in order.",
-    "Normal play: the player who takes the last stick wins.",
-    "Misère: the player who takes the last stick loses, and everyone else wins."
+    "选择火柴堆，以及拿最后一根是赢还是输，然后选好玩家开始。",
+    "轮到你时，从一堆中拿走一根或多根火柴。你可以拿走整堆。",
+    "按顺序在玩家间轮流。",
+    "普通规则：拿到最后一根的玩家获胜。",
+    "反尼姆：拿到最后一根的玩家输，其他人都赢。"
   ],
   "controls": [
-    "Phones and tablets: tap a stick to take it and every stick after it in that row.",
-    "Mouse: point at a stick to see which sticks you'd take, then click.",
-    "Keyboard: move between sticks with the arrow keys; the sticks you'd take light up. Press Enter or Space to take them.",
-    "Against bots, Undo takes back your last move and the bots' replies."
+    "手机和平板：点击一根火柴，就会拿走它和这一排在它后面的所有火柴。",
+    "鼠标：指向一根火柴查看会拿走哪些，然后单击。",
+    "键盘：用方向键在火柴间移动；会被拿走的火柴会亮起。按回车或空格拿走它们。",
+    "与机器人对战时，“撤销”会收回你的上一步和机器人的回应。"
   ],
   "tips": [
-    "Write each pile size in binary and add the columns without carrying (the nim-sum). Leave your opponent a nim-sum of zero and you can't lose a two-player game.",
-    "From the classic 1, 3, 5, 7, the nim-sum is already zero: the first player is the one under pressure.",
-    "In misère, play exactly as in normal Nim until only piles of one are left (or one bigger pile), then leave an odd number of single sticks.",
-    "With three or more players, perfect play isn't possible alone. Watch who would win if nobody stops them.",
-    "Two equal piles are a mirror: whatever your opponent takes from one, take the same from the other."
+    "把每堆的根数写成二进制，按列不进位相加（尼姆和）。给对手留下尼姆和为零的局面，两人对局你就不会输。",
+    "经典的1、3、5、7尼姆和本来就是零：处于下风的是先手。",
+    "反尼姆时，一直按普通尼姆的方式走，直到只剩单根的堆（或者只剩一个大堆），然后留下奇数个单根。",
+    "三人以上时，一个人没法下出完美棋。看看如果没人阻止，谁会赢。",
+    "两堆一样多就是镜子：对手从一堆拿多少，你就从另一堆拿多少。"
   ],
   "faq": [
     {
-      "question": "Is Nim free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "尼姆免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "What is misère?",
-      "answer": "A version where taking the last stick loses instead of wins. It changes the endgame, not the rest of the strategy."
+      "question": "什么是反尼姆？",
+      "answer": "一种拿最后一根算输而不是算赢的版本。它改变的是残局，其余策略不变。"
     },
     {
-      "question": "Is there a way to always win?",
-      "answer": "With two players, yes, if the position allows it: leave your opponent piles whose nim-sum is zero. The hard bot plays this way."
+      "question": "有必胜的方法吗？",
+      "answer": "两人对局时，只要局面允许就有：给对手留下尼姆和为零的几堆。困难机器人就是这样下的。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy plays at random but takes an obvious win. With two players, medium usually plays perfectly and hard always does. With more players, they search the possible moves."
+      "question": "机器人有多强？",
+      "answer": "简单难度随机走，但明显能赢时会抓住。两人对局时，中等通常下得完美，困难总是完美。人多时，它们会搜索可能的走法。"
     }
   ],
   "ui": {
     "boardLabel": "尼姆火柴堆",
-    "pileLabel": "第 {pile} 堆，{count} 根",
-    "stickLabel": "第 {pile} 堆：取 {count} 根",
-    "took": "{name} 从第 {pile} 堆取了 {count} 根；还剩 {left} 根。",
+    "pileLabel": "第{pile}堆，{count}根",
+    "stickLabel": "第{pile}堆：取{count}根",
+    "took": "{name}从第{pile}堆取了{count}根；还剩{left}根。",
     "ruleNormal": "取走最后一根的人获胜。",
     "ruleMisere": "取走最后一根的人输。",
-    "undo": "悔棋",
+    "undo": "撤销",
     "piles": "火柴堆",
     "pilesClassic": "1、3、5、7",
     "pilesRandom": "随机",
@@ -63,11 +63,11 @@
   "achievements": {
     "winner": {
       "name": "胜利者",
-      "description": "赢得 {count, number} 局"
+      "description": "赢得{count, number}局"
     },
     "streak": {
       "name": "连胜",
-      "description": "连续赢得 {count, number} 局"
+      "description": "连续赢得{count, number}局"
     }
   },
   "leaderboards": {}

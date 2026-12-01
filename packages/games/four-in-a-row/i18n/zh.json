@@ -1,65 +1,65 @@
 {
   "name": "四子连线",
   "tagline": "投下棋子，抢先连成四个。",
-  "description": "在浏览器中免费玩四子连线：投下棋子，连成四个，与机器人或朋友在同一设备上对战。支持 2 到 4 名玩家。",
+  "description": "在浏览器中免费玩四子连线：投下棋子，连成四个，与机器人或朋友在同一设备上对战。支持2到4名玩家。",
   "about": [
-    "Four in a Row is a classic strategy game played on an upright grid. Players take turns dropping a disc into one of the columns, and the disc falls to the lowest free cell. The first player to line up four of their own discs in a row, across, up and down or diagonally, wins the game. If the grid fills up first, the game is a draw.",
-    "The rules take a minute to learn, but the game rewards planning. Because discs stack from the bottom, every move also decides which cells your opponent can reach next. Strong players build two threats at once, so the other side can only block one of them, and they avoid filling the cell right below their opponent's winning spot.",
-    "Here you can play against a bot on easy, medium or hard, or pass one device around for up to four players. With three players the grid grows to 9 × 7, and with four to 10 × 8, so there is room for everyone while the goal stays four in a row. Every disc carries its player's shape as well as a colour, so the board is easy to read for everyone."
+    "四子连线是在竖立的棋盘上玩的经典策略游戏。玩家轮流把棋子投进某一列，棋子会落到最下面的空格。最先把自己的四枚棋子连成一线（横、竖或斜）的玩家获胜。如果棋盘先满了，就是和棋。",
+    "规则一分钟就能学会，但这个游戏奖励提前规划。因为棋子从下往上堆，每一步也决定了对手下一步能落到哪些格子。高手会同时制造两个威胁，让对方只能堵住一个，还会避免填满对手获胜格正下方的那一格。",
+    "这里你可以和简单、中等或困难的机器人对战，或者最多四人轮流使用一台设备。三人时棋盘扩大到9×7，四人时扩大到10×8，大家都有空间，而目标仍是连成四子。每枚棋子除了颜色，还带有玩家自己的形状，所以人人都能轻松看清棋盘。"
   ],
   "howToPlay": [
-    "Choose Play vs bots or Play on this device, pick the number of players and, for each bot, how strong it plays.",
-    "On your turn, choose a column. Your disc drops to the lowest free cell in that column.",
-    "Line up four of your discs in a row, across, up and down, or diagonally, to win.",
-    "If every cell is filled and nobody has four in a row, the game is a draw.",
-    "With a timer on, a player who runs out of time gets a random move in a free column."
+    "选“与机器人对战”或“在此设备上对战”，选择人数，并为每个机器人选择强度。",
+    "轮到你时选择一列。你的棋子会落到这一列最下面的空格。",
+    "把自己的四枚棋子连成一线即可获胜：横、竖或斜。",
+    "如果每个格子都满了还没人连成四子，就是和棋。",
+    "开启计时时，用完时间的玩家会在随机的空列中自动落子。"
   ],
   "controls": [
-    "Phones and tablets: tap a column to drop your disc there.",
-    "Mouse: click a column; the faded disc shows where yours will land.",
-    "Keyboard: move between columns with the left and right arrows and press Enter or Space to drop, or press a column's number (1–9, and 0 for the tenth).",
-    "Against bots, Undo takes back your last move and the bot's reply."
+    "手机和平板：点击一列，把棋子投进去。",
+    "鼠标：单击一列；半透明的棋子显示你的棋子会落在哪里。",
+    "键盘：用左右方向键在列之间移动，按回车或空格投子，或者按列的编号（1–9，第十列按0）。",
+    "与机器人对战时，“撤销”会收回你的上一步和机器人的回应。"
   ],
   "tips": [
-    "Start in the middle. The centre column is part of more lines of four than any other.",
-    "Before every move, check whether your opponent could win on their next turn, and block it.",
-    "Look one cell higher too: don't drop a disc right below a cell your opponent needs.",
-    "Build two threats at the same time. Your opponent can block only one.",
-    "With three or four players, watch everyone. The player after you can often block the player before you, but not always."
+    "从中间开始。中间那一列参与的四连线比任何一列都多。",
+    "每走一步前，检查对手下一步能不能赢，能就堵住。",
+    "也要往上看一格：别把棋子投在对手需要的格子正下方。",
+    "同时制造两个威胁。对手只能堵住一个。",
+    "三人或四人时要留意每个人。你的下家往往能堵住你的上家，但并不总是。"
   ],
   "faq": [
     {
-      "question": "Is Four in a Row free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "四子连线免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "How many players can play?",
-      "answer": "Two to four. Play against bots, share one phone, tablet or computer with friends, or play online in a room or a quick match."
+      "question": "几个人可以玩？",
+      "answer": "二到四人。可以和机器人对战，和朋友共用一部手机、平板或电脑，或在线在房间或快速匹配中玩。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy plays loosely and is good for learning. Medium looks a few moves ahead. Hard searches as deep as it can in about a second and rarely misses a threat."
+      "question": "机器人有多强？",
+      "answer": "简单难度下得随意，适合学习。中等会往前看几步。困难会在大约一秒内搜索得尽可能深，很少漏掉威胁。"
     },
     {
-      "question": "Why is the board bigger with more players?",
-      "answer": "With three or four players there are more discs on the board, so the grid grows to 9 × 7 or 10 × 8. You still need four in a row to win."
+      "question": "为什么人多时棋盘更大？",
+      "answer": "三人或四人时棋盘上的棋子更多，所以棋盘扩大到9×7或10×8。获胜仍然需要连成四子。"
     }
   ],
   "ui": {
     "boardLabel": "四子连线棋盘",
-    "columnLabel": "第 {column} 列，剩余 {free} 格",
-    "columnFull": "第 {column} 列，已满",
-    "dropped": "{name}：第 {column} 列",
+    "columnLabel": "第{column}列，剩余{free}格",
+    "columnFull": "第{column}列，已满",
+    "dropped": "{name}：第{column}列",
     "undo": "撤销"
   },
   "achievements": {
     "winner": {
       "name": "胜利者",
-      "description": "赢得 {count, number} 局"
+      "description": "赢得{count, number}局"
     },
     "streak": {
       "name": "连胜",
-      "description": "连续赢得 {count, number} 局"
+      "description": "连续赢得{count, number}局"
     }
   },
   "leaderboards": {}

@@ -1,78 +1,78 @@
 {
   "name": "飞镖",
   "tagline": "瞄准、稳住手，用双倍区收官。",
-  "description": "在浏览器里免费玩飞镖：501、301 或绕钟，1 到 4 名玩家。瞄准、把握时机，用双倍区收官。可对战机器人、朋友或在线。",
+  "description": "在浏览器里免费玩飞镖：501、301或绕钟，1到4名玩家。瞄准、把握时机，用双倍区收官。可对战机器人、朋友或在线。",
   "about": [
-    "Darts is the pub game played the world over: three darts a visit, a round board split into twenty numbers, and a lot of arithmetic at the end. The thin outer ring doubles a number and the inner ring trebles it, so treble 20, worth 60, is the best single dart on the board. The bull at the centre is worth 50, and the green ring around it 25.",
-    "In 501 everyone starts on 501 points and counts down. The last dart must land on a double (or the bull) and take you to exactly zero. Score more than you have left, leave yourself on 1, or reach zero without a double, and that's a bust: the whole visit is cancelled. 301 is the same game, shorter. Around the Clock is gentler: hit 1, then 2, then 3, all the way to 20, and finish on the bull.",
-    "Your aim sways a little, as a real hand does, so the moment you let go matters as much as where you point. You can play alone to practise, against bots on three levels, with friends on one device, or online with up to four players. A match lasts a few minutes."
+    "飞镖是风靡全世界酒吧的游戏：每轮三支镖，一块分成二十个数字区的圆形镖盘，最后还要算不少数。细细的外环让分数翻倍（双倍区），内环让分数翻三倍（三倍区），所以60分的三倍20是镖盘上单镖最高分。中心的靶心是50分，它周围的绿环是25分。",
+    "在501中，每人从501分开始往下减。最后一镖必须落在双倍区（或靶心），并且正好减到零。减过头、剩下1分，或没在双倍区就到了零，都算爆分：整轮作废。301是同样的玩法，只是更短。绕钟更轻松：依次击中1、2、3，一直到20，最后命中靶心收尾。",
+    "你的准星会轻微晃动，就像真实的手一样，所以出手的时机和瞄准的位置同样重要。可以一个人练习，和三个难度的机器人对战，在同一设备上和朋友玩，或在线最多四人一起玩。一场比赛只要几分钟。"
   ],
   "howToPlay": [
-    "Choose 501, 301 or Around the Clock, then pick the players and start.",
-    "On your visit you throw three darts. Aim at the board, wait for the sway to bring the aim where you want it, and throw.",
-    "A dart in the outer ring counts double, in the inner ring treble. The bull is 50 and the ring around it 25.",
-    "501 and 301: take your score down to exactly zero, with the last dart in a double or the bull. Going below zero, to 1, or to zero without a double is a bust, and your score goes back to where the visit started.",
-    "Around the Clock: hit each number from 1 to 20 in order (any ring counts), then the bull.",
-    "The first player to finish wins. If nobody has finished after 30 visits each, whoever got furthest wins."
+    "选择501、301或绕钟，然后选好玩家开始。",
+    "轮到你时投三支镖。瞄准镖盘，等晃动把准星带到你想要的位置，然后投出。",
+    "落在外环的镖算双倍，内环算三倍。靶心50分，周围的环25分。",
+    "501和301：把分数正好减到零，最后一镖落在双倍区或靶心。减到零以下、剩下1分，或没在双倍区就到零，都算爆分，分数回到这一轮开始时。",
+    "绕钟：按顺序击中1到20的每个数字（任何环都算），最后是靶心。",
+    "最先完成的玩家获胜。如果每人投了30轮还没人完成，进度最远者获胜。"
   ],
   "controls": [
-    "Phones and tablets: press on the board and drag to aim (the aim sits just above your finger, so you can see it), then lift your finger to throw.",
-    "Mouse: the aim follows the pointer; click to throw.",
-    "Keyboard: move the aim with the arrow keys (hold Shift for bigger steps) and press Space or Enter to throw. \"Aim at\" jumps to any number, double, treble or the bull.",
-    "Throw also throws, from wherever the aim is. Against bots, Undo takes back your last dart and the bots' replies."
+    "手机和平板：在镖盘上按住并拖动来瞄准（准星在手指上方一点，方便你看见），然后抬起手指投出。",
+    "鼠标：准星跟随指针；单击投出。",
+    "键盘：用方向键移动准星（按住Shift可大步移动），按空格或回车投出。“瞄准”可以直接跳到任何数字、双倍区、三倍区或靶心。",
+    "“投掷”也能投出，从准星当前所在位置。与机器人对战时，“撤销”会收回你的上一支镖和机器人的回应。"
   ],
   "tips": [
-    "Watch the sway for a moment before throwing: it moves in a steady rhythm, and you can learn when it passes through your target.",
-    "Treble 20 scores the most, but when you keep missing into the 1 and the 5, treble 19 is a safer place to score.",
-    "Plan your finish: from 40 you need one dart (double 20), and a miss into single 20 leaves double 10. Even numbers below 40 are good to leave.",
-    "With an odd number left, hit a single first to make it even. From 41, single 1 leaves double 20.",
-    "In Around the Clock, aim for the wide single areas between the rings: any part of the number counts."
+    "投之前先观察一下晃动：它有稳定的节奏，你能学会判断它何时经过目标。",
+    "三倍20得分最高，但如果你总是偏到1和5，三倍19是更稳的得分点。",
+    "规划收官：从40分起只需一镖（双倍20），偏到单倍20还会剩下双倍10。40以下的偶数都是好的剩余分。",
+    "剩奇数时，先打一个单倍把它变成偶数。从41分起，单倍1会留下双倍20。",
+    "绕钟时，瞄准环与环之间宽大的单倍区：数字区的任何部分都算。"
   ],
   "faq": [
     {
-      "question": "Is this darts game free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "这个飞镖游戏免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Why did my score go back after a visit?",
-      "answer": "That was a bust: the dart took you below zero, left you on 1, or reached zero without landing on a double. In 501 and 301 the whole visit then counts for nothing."
+      "question": "为什么一轮之后我的分数又回去了？",
+      "answer": "那是爆分：这一镖让你减到零以下、剩下1分，或者没落在双倍区就到了零。在501和301中，这一整轮都不算。"
     },
     {
-      "question": "Why didn't my dart land exactly where I aimed?",
-      "answer": "Two reasons: the aim sways, so it may have moved just as you threw, and every dart lands a few millimetres from the aim, as real darts do."
+      "question": "为什么镖没有正好落在我瞄准的地方？",
+      "answer": "两个原因：准星会晃动，可能在你投出时刚好移开了；而且每支镖都会落在离准星几毫米的地方，就像真飞镖一样。"
     },
     {
-      "question": "How strong are the bots?",
-      "answer": "Easy scores about 35 points a visit, medium about 45 and hard about 75, and they plan their finishes the way players do."
+      "question": "机器人有多强？",
+      "answer": "简单难度每轮约35分，中等约45分，困难约75分，而且它们会像玩家一样规划收官。"
     },
     {
-      "question": "Can I play alone?",
-      "answer": "Yes: choose one player to practise 501, 301 or Around the Clock. Your result is how many darts you needed."
+      "question": "可以一个人玩吗？",
+      "answer": "可以：选择一名玩家来练习501、301或绕钟。你的成绩是用了多少支镖。"
     }
   ],
   "ui": {
     "boardLabel": "飞镖盘",
-    "keysHint": "方向键瞄准，Shift 移动更远，空格投掷。",
+    "keysHint": "方向键瞄准，Shift移动更远，空格投掷。",
     "aiming": "瞄准：{hit}。",
     "aimAt": "瞄准",
     "throw": "投掷",
     "undo": "撤销",
-    "left": "剩余 {count}",
+    "left": "剩余{count}",
     "next": "下一个：{target}",
     "done": "完成",
     "visit": "本轮：{score}",
     "bust": "爆分",
     "hitSingle": "{n}",
-    "hitDouble": "双倍 {n}",
-    "hitTriple": "三倍 {n}",
+    "hitDouble": "双倍{n}",
+    "hitTriple": "三倍{n}",
     "hitOuter": "外靶心",
     "hitBull": "靶心",
     "hitMiss": "脱靶",
     "shortDouble": "D{n}",
     "shortTriple": "T{n}",
-    "saidScore": "{name}：{hit}。剩余 {left}。",
+    "saidScore": "{name}：{hit}。剩余{left}。",
     "saidClock": "{name}：{hit}。下一个：{target}。",
-    "saidBust": "{name}：{hit}。爆分，回到 {left}。",
+    "saidBust": "{name}：{hit}。爆分，回到{left}。",
     "saidCheckout": "收官，{name}：{hit}！",
     "variant": "玩法",
     "v501": "501",
@@ -82,11 +82,11 @@
   "achievements": {
     "winner": {
       "name": "胜者",
-      "description": "赢得 {count, plural, other {# 场比赛}}"
+      "description": "赢得{count, plural, other {# 场比赛}}"
     },
     "regular": {
       "name": "常客",
-      "description": "进行 {count, plural, other {# 场比赛}}"
+      "description": "进行{count, plural, other {# 场比赛}}"
     }
   },
   "leaderboards": {}

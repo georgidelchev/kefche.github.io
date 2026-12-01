@@ -3,62 +3,62 @@
   "tagline": "每按一下，这盏灯和相邻的灯都会切换。把灯全部关掉。",
   "description": "在浏览器中免费玩关灯游戏：每按一下，这盏灯和相邻的灯都会切换。独自或与朋友在线比赛，把网格全部关掉。",
   "about": [
-    "Lights Off is a small grid of lights with one simple rule: pressing a light switches it, and also switches the lights directly above, below, left and right of it. Some lights start on. Your job is to turn every one of them off.",
-    "It sounds easy until you try. Every press changes up to five lights, so fixing one corner tends to undo another. There's a pattern to it, though: the order of presses doesn't matter, and pressing the same light twice does nothing at all, so every solution is really just a set of lights to press once.",
-    "Each puzzle is made by pressing random lights on a dark board, so there is always a way back. When you finish, the game tells you the fewest presses that would have done it. Play 4 × 4 up to 7 × 7, alone or racing friends online."
+    "关灯游戏是一小块灯阵，只有一条简单规则：按下一盏灯会切换它的状态，同时也切换它正上、下、左、右的灯。开局时有些灯亮着。你的任务是把它们全部关掉。",
+    "试过才知道不简单。每按一下最多改变五盏灯，所以修好一个角，往往会弄乱另一处。不过其中有规律：按的顺序无关紧要，同一盏灯按两次等于没按，所以每个解其实就是一组各按一次的灯。",
+    "每道谜题都是在全黑的灯阵上随机按灯生成的，所以一定有回去的路。完成后，游戏会告诉你最少需要按几次。可以玩4×4到7×7，一个人玩或在线和朋友比赛。"
   ],
   "howToPlay": [
-    "Choose a size to start. The clock starts with the puzzle.",
-    "Tap a light to press it. It switches on or off, and so do its neighbours above, below, left and right.",
-    "Lights on the edge have fewer neighbours, and corner lights fewer still.",
-    "Turn every light off to finish.",
-    "Your time and presses are shown at the end, along with the fewest presses possible."
+    "选择大小开始。计时随谜题开始。",
+    "点击一盏灯按下它。它会亮或灭，它上、下、左、右的邻居也一样。",
+    "边上的灯邻居更少，角上的灯更少。",
+    "把所有灯都关掉即可完成。",
+    "最后会显示你的用时和按下次数，以及最少可能的次数。"
   ],
   "controls": [
-    "Phones and tablets: tap a light.",
-    "Mouse: click a light.",
-    "Keyboard: move with the arrow keys and press Enter or Space to press a light.",
-    "Pause or start a new puzzle from the bar above the game."
+    "手机和平板：点击一盏灯。",
+    "鼠标：单击一盏灯。",
+    "键盘：用方向键移动，按回车或空格按下一盏灯。",
+    "可以在游戏上方的栏中暂停或开始新谜题。"
   ],
   "tips": [
-    "Work row by row: for each light still on, press the one directly below it. At the end, only the bottom row is left.",
-    "The bottom row's pattern tells you which lights in the top row to press first; then sweep down again.",
-    "Pressing a light twice undoes it, so never press the same light twice in a row.",
-    "The order doesn't matter: you can press the lights of a solution in any order.",
-    "On larger grids, the row-by-row method is reliable even when you can't see the shortcut."
+    "一行一行地处理：对每盏还亮着的灯，按它正下方的那盏。最后只会剩下最底下一行。",
+    "最底下一行的样子会告诉你先按最上面一行的哪些灯；然后再从上往下扫一遍。",
+    "按两次就等于撤销，所以永远别连着按同一盏灯两次。",
+    "顺序无关紧要：一个解里的灯可以按任何顺序按。",
+    "在大灯阵上，即使看不出捷径，逐行法也很可靠。"
   ],
   "faq": [
     {
-      "question": "Is Lights Off free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "关灯游戏免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can every puzzle be solved?",
-      "answer": "Yes. Each puzzle is made by pressing random lights on a dark board, so pressing the same lights again would always clear it."
+      "question": "每道谜题都能解开吗？",
+      "answer": "能。每道谜题都是在全黑的灯阵上随机按灯生成的，所以再按一遍同样的灯总能把它清空。"
     },
     {
-      "question": "What is the 'fewest presses' at the end?",
-      "answer": "The smallest number of presses that solves that starting position, worked out by the game. Matching it is a good challenge."
+      "question": "最后显示的“最少”是什么？",
+      "answer": "解开这个初始局面所需的最少按下次数，由游戏算出。追平它是个不错的挑战。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same lights at the same moment, and the first to turn them all off wins."
+      "question": "比赛是怎么进行的？",
+      "answer": "房间里每个人在同一时刻得到相同的灯阵，最先把灯全部关掉的人获胜。"
     }
   ],
   "ui": {
     "best": "最佳：{time}",
     "time": "时间",
     "moves": "步数",
-    "newBest": "新的最佳时间！",
+    "newBest": "新的最佳用时！",
     "changeSize": "更换大小",
     "boardLabel": "灯",
     "chooseSize": "选择大小",
     "sizeLabel": "{size} × {size}",
     "presses": "按下次数",
     "lit": "亮着",
-    "lightOn": "第 {row} 行第 {col} 盏，亮",
-    "lightOff": "第 {row} 行第 {col} 盏，灭",
-    "solved": "按了 {presses} 次，全部熄灭。最少可能：{fewest} 次。",
+    "lightOn": "第{row}行第{col}盏，亮",
+    "lightOff": "第{row}行第{col}盏，灭",
+    "solved": "按了{presses}次，全部熄灭。最少可能：{fewest}次。",
     "size": "大小",
     "size4": "4 × 4",
     "size5": "5 × 5",
@@ -68,11 +68,11 @@
   "achievements": {
     "solver": {
       "name": "解谜高手",
-      "description": "解开 {count, number} 道谜题"
+      "description": "解开{count, number}道谜题"
     },
     "speed": {
       "name": "快速解题",
-      "description": "在 {time} 内解开一道谜题"
+      "description": "在{time}内解开一道谜题"
     }
   },
   "leaderboards": {

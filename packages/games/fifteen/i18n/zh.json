@@ -1,64 +1,64 @@
 {
   "name": "数字华容道",
   "tagline": "借着一个空位，把方块滑回顺序。",
-  "description": "在浏览器中免费玩数字华容道：在 3 × 3、4 × 4 或 5 × 5 上把数字方块排好。刷新最佳时间，或与朋友在线比赛。",
+  "description": "在浏览器中免费玩数字华容道：在3 × 3、4 × 4或5 × 5上把数字方块排好。刷新最佳时间，或与朋友在线比赛。",
   "about": [
-    "The 15 Puzzle is the classic sliding puzzle: fifteen numbered tiles in a 4 × 4 frame, with one empty space. Slide tiles into the gap until they read 1 to 15 in order, row by row, with the gap in the bottom-right corner. It became a craze in the 1880s and has been on desks and in pockets ever since.",
-    "Here you can also play the quicker 3 × 3 version, with eight tiles, or the much harder 5 × 5, with twenty-four. Every shuffle is made by sliding tiles at random from the solved position, so every puzzle can be solved. The clock and the move counter run from your first slide.",
-    "Play alone to beat your best time for each size, or race friends online: everyone gets the same shuffle, and the first to finish wins."
+    "数字华容道就是经典的十五格滑块谜题：4×4的框里有十五块带数字的方块和一个空位。把方块滑进空位，直到它们一行一行地从1排到15，空位留在右下角。它在19世纪80年代风靡一时，从那以后就一直出现在书桌上和口袋里。",
+    "这里还可以玩更快的3×3版本（八块方块），或者难得多的5×5版本（二十四块）。每次打乱都是从已排好的状态随机滑动方块得到的，所以每道谜题都能解开。计时和步数从你的第一次滑动开始。",
+    "一个人挑战每种大小的最佳用时，或在线和朋友比赛：大家得到相同的打乱顺序，最先完成的人获胜。"
   ],
   "howToPlay": [
-    "Choose a size to start. The clock starts with the puzzle.",
-    "Tap a tile next to the gap to slide it in. Tap a tile further along the same row or column to slide the whole line at once.",
-    "Tiles already in their final place are highlighted.",
-    "Put the tiles in order from 1, left to right and top to bottom, with the gap last.",
-    "Your time and moves are shown when you finish, and your best time for each size is kept."
+    "选择大小开始。计时随谜题开始。",
+    "点击空位旁边的方块，让它滑进去。点击同一行或同一列更远的方块，整排会一起滑动。",
+    "已经在最终位置上的方块会高亮显示。",
+    "从1开始，从左到右、从上到下排好方块，空位留在最后。",
+    "完成时会显示你的用时和步数，每种大小的最佳用时都会保存。"
   ],
   "controls": [
-    "Phones and tablets: tap a tile in the gap's row or column.",
-    "Mouse: click a tile in the gap's row or column.",
-    "Keyboard: move between tiles with the arrow keys and press Enter or Space to slide the focused one.",
-    "Pause or start a new puzzle from the bar above the game."
+    "手机和平板：点击空位所在行或列中的方块。",
+    "鼠标：单击空位所在行或列中的方块。",
+    "键盘：用方向键在方块间移动，按回车或空格滑动选中的方块。",
+    "可以在游戏上方的栏中暂停或开始新谜题。"
   ],
   "tips": [
-    "Solve the top row first, then the left column. What's left is a smaller puzzle of the same kind.",
-    "Place the last two tiles of a row together: bring them into position as a pair rather than one by one.",
-    "Don't undo finished rows. You can almost always work in the rest of the frame.",
-    "On 5 × 5, the same plan works: two rows and two columns, and you're left with a 3 × 3.",
-    "Speed comes from planning a few slides ahead, not from tapping fast."
+    "先解开最上面一行，再解开最左边一列。剩下的就是同类型的更小的谜题。",
+    "一行的最后两块要一起放：把它们作为一对送到位，而不是一块一块地放。",
+    "别打乱已经排好的行。你几乎总能只在框的其余部分里操作。",
+    "5×5也用同样的方法：两行两列之后，就只剩一个3×3。",
+    "速度来自提前规划几步，而不是点得快。"
   ],
   "faq": [
     {
-      "question": "Is the 15 Puzzle free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "数字华容道免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can every puzzle be solved?",
-      "answer": "Yes. Each start is made by sliding tiles at random from the finished picture, so a way back always exists."
+      "question": "每道谜题都能解开吗？",
+      "answer": "能。每个开局都是从排好的状态随机滑动得到的，所以一定有回去的路。"
     },
     {
-      "question": "Can I slide more than one tile?",
-      "answer": "Yes. Tap any tile in the gap's row or column, and every tile between it and the gap moves with it."
+      "question": "可以一次滑动好几块吗？",
+      "answer": "可以。点击空位所在行或列中的任何方块，它和空位之间的所有方块都会一起移动。"
     },
     {
-      "question": "How do races work?",
-      "answer": "Everyone in the room gets the same shuffle at the same moment, and the first to finish wins."
+      "question": "比赛是怎么进行的？",
+      "answer": "房间里每个人在同一时刻得到相同的打乱顺序，最先完成的人获胜。"
     }
   ],
   "ui": {
     "best": "最佳：{time}",
     "time": "时间",
     "moves": "步数",
-    "newBest": "新的最佳时间！",
+    "newBest": "新的最佳用时！",
     "changeSize": "更换大小",
     "boardLabel": "数字华容道",
     "chooseSize": "选择大小",
     "sizeLabel": "{size} × {size}",
-    "cellName": "第 {row} 行第 {col} 列",
-    "tile": "{cell}，方块 {number}",
-    "tileMovable": "{cell}，方块 {number}，可滑动",
+    "cellName": "第{row}行第{col}列",
+    "tile": "{cell}，方块{number}",
+    "tileMovable": "{cell}，方块{number}，可滑动",
     "gap": "{cell}，空位",
-    "solved": "用 {moves} 步完成。",
+    "solved": "用{moves}步完成。",
     "size": "大小",
     "size3": "3 × 3",
     "size4": "4 × 4",
@@ -67,11 +67,11 @@
   "achievements": {
     "solver": {
       "name": "解谜高手",
-      "description": "解开 {count, number} 道谜题"
+      "description": "解开{count, number}道谜题"
     },
     "speed": {
       "name": "快速解题",
-      "description": "在 {time} 内解开一道谜题"
+      "description": "在{time}内解开一道谜题"
     }
   },
   "leaderboards": {

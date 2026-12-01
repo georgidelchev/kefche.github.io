@@ -1,17 +1,17 @@
 {
   "name": "你画我猜",
   "tagline": "画出一个秘密单词，朋友们抢着猜。",
-  "description": "免费在线玩你画我猜：轮流画一个秘密单词，3 到 10 位朋友抢着猜，支持英语和保加利亚语。",
+  "description": "免费在线玩你画我猜：轮流画一个秘密单词，3到10位朋友抢着猜，支持英语和保加利亚语。",
   "about": [
     "你画我猜是一款快速画画、大胆猜测的派对游戏。每一轮由一位玩家画一个秘密单词，其他人看着画面上逐渐出现的图画抢着猜出来。",
     "画画的人从三个单词中选一个，用手指、鼠标或笔画出来：十种颜色、三种笔刷粗细，还能撤销和清空。画里不许写字母或数字，说到做到。其他人输入猜测；只差一个字母的猜测会收到“很接近”的私人提示。",
-    "越早猜中分越高：10 分，然后 8、7、6 分，之后每人 5 分。画画的人每有一位玩家猜中就得 4 分，所以画得清楚很划算。每人每轮画一次，共一到三轮，得分最多者获胜。可与 3 到 10 位朋友在线游玩，使用英语或保加利亚语。图画边画边传给其他玩家，不会被保存。"
+    "越早猜中分越高：10分，然后8、7、6分，之后每人5分。画画的人每有一位玩家猜中就得4分，所以画得清楚很划算。每人每轮画一次，共一到三轮，得分最多者获胜。可与3到10位朋友在线游玩，使用英语或保加利亚语。图画边画边传给其他玩家，不会被保存。"
   ],
   "howToPlay": [
-    "创建一个 3 到 10 人的房间，选择单词语言和轮数。",
+    "创建一个3到10人的房间，选择单词语言和轮数。",
     "轮到你时，从三个单词中选一个，在时间结束前画出来。",
     "其他人输入猜测。接近的猜测会收到只有你能看到的提示。",
-    "第一个猜中得 10 分，然后 8、7、6 分，之后每人 5 分。画画的人每有一人猜中得 4 分。",
+    "第一个猜中得10分，然后8、7、6分，之后每人5分。画画的人每有一人猜中得4分。",
     "所有人都猜中或时间到时，本回合结束。所有轮次结束后，得分最多者获胜。"
   ],
   "controls": [
@@ -29,7 +29,7 @@
   "faq": [
     {
       "question": "你画我猜免费吗？",
-      "answer": "是的。kefche 免费、无广告，以访客身份加入朋友的房间不需要账号。"
+      "answer": "是的。kefche免费、无广告，以访客身份加入朋友的房间不需要账号。"
     },
     {
       "question": "需要几位玩家？",
@@ -53,25 +53,25 @@
     "points": "分数：{n}",
     "drawingTag": "正在画",
     "guessedTag": "✓ 猜中",
-    "turnOf": "第 {n} 回合，共 {total} 回合",
-    "wordWas": "答案是 {word}。猜中人数：{n}",
+    "turnOf": "第{n}回合，共{total}回合",
+    "wordWas": "答案是{word}。猜中人数：{n}",
     "chooseWord": "选择一个要画的单词：",
-    "choosing": "{name} 正在选单词…",
+    "choosing": "{name}正在选单词…",
     "wordsTitle": "画过的单词",
-    "historyLine": "{name} 画了 {word}（猜中人数：{n}）",
+    "historyLine": "{name}画了{word}（猜中人数：{n}）",
     "yourWord": "请画：{word}",
     "youGotIt": "你猜中了：{word}。请等待其他人。",
-    "guessThis": "{name} 正在画。猜猜这个单词（字母数：{n}）",
+    "guessThis": "{name}正在画。猜猜这个单词（字母数：{n}）",
     "giveUp": "放弃这个单词",
     "giveUpSure": "放弃？再点一次",
     "guessLabel": "你的猜测",
     "guessSend": "猜",
-    "closeHint": "{guess} 很接近了！",
+    "closeHint": "{guess}很接近了！",
     "noGuessesLeft": "本回合已没有猜测次数。",
     "guessesLeft": "剩余猜测次数：{n}",
     "you": "你",
-    "feedRight": "{name} 猜中了！",
-    "feedRightWord": "{name} 猜中了：{guess}",
+    "feedRight": "{name}猜中了！",
+    "feedRightWord": "{name}猜中了：{guess}",
     "feedClose": "{name}：{guess}（很接近）",
     "feedHidden": "{name}：***",
     "feedWrong": "{name}：{guess}",
@@ -99,18 +99,18 @@
     "packEn": "英语",
     "packBg": "保加利亚语",
     "roundsOption": "轮数",
-    "rounds1": "1 轮",
-    "rounds2": "2 轮",
-    "rounds3": "3 轮"
+    "rounds1": "1轮",
+    "rounds2": "2轮",
+    "rounds3": "3轮"
   },
   "achievements": {
     "winner": {
       "name": "栩栩如生",
-      "description": "赢得 {count, plural, other {# 局}}"
+      "description": "赢得{count, plural, other {# 局}}"
     },
     "veteran": {
       "name": "速写本",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

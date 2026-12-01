@@ -1,45 +1,45 @@
 {
   "name": "最小唯一数",
   "tagline": "选一个别人都不选的最小数字：快节奏的猜心派对游戏。",
-  "description": "在浏览器中免费玩最小唯一数：2 到 10 人秘密选数，最小的唯一数字赢得本轮。可对战机器人、同设备多人或在线。",
+  "description": "在浏览器中免费玩最小唯一数：2到10人秘密选数，最小的唯一数字赢得本轮。可对战机器人、同设备多人或在线。",
   "about": [
-    "Lowest Unique Number is a quick party game of second-guessing for 2 to 10 players. Each round, everyone picks a number from 1 to 10 at the same time, in secret.",
-    "The lowest number that nobody else picked wins the round. Pick 1 and you win, unless someone else picked 1 too; then both of you are out of that round, and maybe a lone 3 wins. If every number was picked more than once, nobody scores.",
-    "Play 5 or 10 rounds; the most rounds won wins the game, and a tie is shared. Online, every pick is held on our server until all are in, so nobody can wait and see."
+    "最小唯一数是一款2到10人玩的快节奏猜心派对游戏。每一轮，大家同时偷偷从1到10中选一个数。",
+    "没有被别人选中的数里，最小的那个赢下这一轮。选1就能赢，除非别人也选了1；那样你们俩这一轮都出局，也许一个孤零零的3反而赢了。如果每个数都被选了不止一次，就没有人得分。",
+    "玩5轮或10轮；赢得轮数最多的人赢得整局，平局则共享胜利。在线时，每个人的选择都会保存在我们的服务器上，直到大家都选完，所以谁也不能等着看别人的。"
   ],
   "howToPlay": [
-    "Choose 5 or 10 rounds, then Play vs bots, Play on this device, or create a room.",
-    "Each round, tap a number from 1 to 10. Your pick stays hidden until everyone has picked.",
-    "Then all the numbers are shown: the lowest one that only one player picked wins the round.",
-    "After the last round, the most rounds won wins."
+    "选择5轮或10轮，然后选“与机器人对战”“在此设备上对战”，或创建房间。",
+    "每一轮点击1到10中的一个数。在大家都选好之前，你的选择是隐藏的。",
+    "然后所有数字都会亮出：只有一位玩家选的数中，最小的那个赢下这一轮。",
+    "最后一轮之后，赢得轮数最多的人获胜。"
   ],
   "controls": [
-    "Phones and tablets: tap a number.",
-    "Mouse: click a number.",
-    "Keyboard: Tab to a number; Enter or Space picks it."
+    "手机和平板：点击一个数字。",
+    "鼠标：单击一个数字。",
+    "键盘：用Tab移到一个数字；回车或空格选中它。"
   ],
   "tips": [
-    "1 is tempting, so it's often taken twice.",
-    "With more players, aim a little higher: the low numbers fill up.",
-    "Watch the history: people repeat what worked for them.",
-    "Don't always pick the same way, or you'll be read."
+    "1很诱人，所以常常有两个人都选。",
+    "人多的时候，往高一点选：小数字会被占满。",
+    "看看历史记录：人们会重复之前奏效的做法。",
+    "别总用同一种方式选，否则会被看穿。"
   ],
   "faq": [
     {
-      "question": "Is it free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "Can others see my number first?",
-      "answer": "No. Online, every pick is held on our server until everyone has picked, then all are shown at once."
+      "question": "别人能先看到我的数字吗？",
+      "answer": "不能。在线时，每个人的选择都保存在我们的服务器上，直到大家都选完，然后同时亮出。"
     },
     {
-      "question": "What if nobody has a unique number?",
-      "answer": "Then nobody scores that round."
+      "question": "如果没有人选到唯一的数怎么办？",
+      "answer": "那这一轮就没有人得分。"
     },
     {
-      "question": "How do the bots play?",
-      "answer": "Easy ones pick nearly at random; medium ones favour low numbers; hard ones learn how each player picks and play the odds."
+      "question": "机器人怎么玩？",
+      "answer": "简单机器人几乎随机选；中等机器人偏爱小数字；困难机器人会摸清每位玩家的选法，再按概率出手。"
     }
   ],
   "ui": {
@@ -48,9 +48,9 @@
     "scores": "赢得的轮数",
     "scoreLine": "{name}：{points}",
     "pickTitle": "选一个数",
-    "roundN": "第 {n} 轮，共 {total} 轮",
+    "roundN": "第{n}轮，共{total}轮",
     "noWinner": "上一轮：没有唯一数。",
-    "lastWinner": "上一轮以 {number} 获胜：{name}",
+    "lastWinner": "上一轮以{number}获胜：{name}",
     "stillChoosing": "仍在选择：{names}",
     "rounds": "各轮",
     "roundShort": "#{n}",
@@ -62,11 +62,11 @@
   "achievements": {
     "winner": {
       "name": "赢家",
-      "description": "赢得 {count, plural, other {# 局}}"
+      "description": "赢得{count, plural, other {# 局}}"
     },
     "veteran": {
       "name": "老手",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {}

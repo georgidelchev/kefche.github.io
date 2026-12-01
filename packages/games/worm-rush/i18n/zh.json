@@ -3,66 +3,66 @@
   "tagline": "吃掉发光的球，长得更长，拦住其他蠕虫的去路。",
   "description": "在浏览器中免费玩蠕虫冲刺：在发光的竞技场中操控蠕虫，吃球变长，拦住对手的去路。可以在线玩，也可以单人对战机器人。",
   "about": [
-    "Worm Rush is an arena game for everyone at once. You steer a worm through a round arena full of glowing orbs. Every orb you eat makes the worm longer, and the longest worms rise to the top of the live board. Other players' worms share the arena with yours, and bots join in, so there is always someone to race.",
-    "The worms never stop moving. When a worm's head touches another worm's body, it's out, and its whole body turns into orbs for everyone else to eat. That is the heart of the game: a long worm is strong, but it is also a big meal. Slip in front of a rival, curl around a smaller worm, or keep a careful distance and grow slowly.",
-    "Each life is a game. When you're knocked out, you see how long you grew, how many worms you took out and how long you lasted, and you're back in the arena in a moment. Play online in an arena with other people, or in a solo arena with bots on this device. You don't need an account: guests pick a name and play straight away."
+    "蠕虫冲刺是一款所有人同时参与的竞技场游戏。你在满是发光球体的圆形竞技场里操控一条蠕虫。每吃一个球，蠕虫就变长一点，最长的蠕虫会升到实时排行的顶端。其他玩家的蠕虫和你在同一个竞技场里，还有机器人加入，所以总有人可以比拼。",
+    "蠕虫从不停下。当一条蠕虫的头碰到另一条蠕虫的身体，它就出局了，整个身体会变成球，留给其他人吃。这就是游戏的核心：长蠕虫很强，但也是一顿大餐。钻到对手前面，绕住一条小蠕虫，或者保持谨慎的距离慢慢长大。",
+    "每条命就是一局。出局时，你会看到自己长到多长、淘汰了多少条蠕虫、坚持了多久，然后马上就能回到竞技场。可以在线和其他人在竞技场里玩，或在这台设备上的单人竞技场里和机器人玩。不需要账号：游客取个名字就能直接开玩。"
   ],
   "howToPlay": [
-    "Choose the online arena or the solo arena.",
-    "Steer your worm toward the orbs. Bigger orbs are worth more.",
-    "Boost to move almost twice as fast. Boosting costs length, which you leave behind as small orbs.",
-    "If your head touches another worm's body or the edge of the arena, you're out. Two heads that meet both go out.",
-    "Take out other worms by making them run into you: cross in front of them, or circle around them.",
-    "When you're out, press Play again for a new life."
+    "选择在线竞技场或单人竞技场。",
+    "把蠕虫引向球。大的球更值钱。",
+    "加速能让你移动速度快将近一倍。加速会消耗长度，变成你身后留下的小球。",
+    "如果你的头碰到另一条蠕虫的身体或竞技场边缘，你就出局。两个头相撞，两条都出局。",
+    "让别的蠕虫撞上你来淘汰它们：从它们前面横穿过去，或者绕着它们转圈。",
+    "出局后，按“再玩一次”开始新的一条命。"
   ],
   "controls": [
-    "Phones and tablets: drag anywhere to steer, and hold the boost button. The gear button lets you move the boost button or switch to left-handed mode.",
-    "Mouse: the worm heads toward the pointer; hold the mouse button to boost.",
-    "Keyboard: arrow keys or W, A, S, D to steer, and hold Space to boost.",
-    "Escape opens the pause menu. Online, the arena doesn't stop, so your worm keeps moving."
+    "手机和平板：在任意位置拖动来操控，按住加速按钮。齿轮按钮可以移动加速按钮或切换到左手模式。",
+    "鼠标：蠕虫朝指针方向移动；按住鼠标按钮加速。",
+    "键盘：方向键或W、A、S、D操控，按住空格加速。",
+    "Esc打开暂停菜单。在线时竞技场不会停，所以你的蠕虫会继续移动。"
   ],
   "tips": [
-    "Early on, keep away from big worms and eat the scattered orbs. Remember that longer worms turn wider.",
-    "Watch the heads, not the bodies: you only go out when your head touches something, so keep the space in front of you clear.",
-    "Boost in short bursts to cut in front of a rival, then let it run into you.",
-    "When a big worm goes out, a trail of large orbs appears where it was. Get there fast, and watch for others doing the same.",
-    "The edge ends a worm too: the minimap shows where you are, and the red ring marks the end of the arena."
+    "开局远离大蠕虫，吃散落的球。记住蠕虫越长，转弯越大。",
+    "看头，而不是身体：只有你的头碰到东西时才会出局，所以保持前方空旷。",
+    "短促地加速切到对手前面，然后让他撞上你。",
+    "大蠕虫出局后，原地会出现一串大球。赶快过去，也要提防别人在做同样的事。",
+    "边缘也会让蠕虫出局：小地图显示你的位置，红色的圈标出竞技场的尽头。"
   ],
   "faq": [
     {
-      "question": "Do I need an account to play online?",
-      "answer": "No. Guests pick a name and play at once. With an account, your online lives also count toward your stats, XP and the longest-worm board."
+      "question": "在线玩需要账号吗？",
+      "answer": "不需要。游客取个名字就能马上玩。有账号的话，你的在线生命还会计入统计、XP和最长蠕虫榜。"
     },
     {
-      "question": "Who are the other worms?",
-      "answer": "People playing online, and bots that keep every arena busy. Bots are marked on the top 10."
+      "question": "其他蠕虫是谁？",
+      "answer": "在线玩的人，以及让每个竞技场都热闹起来的机器人。机器人在前10名中会有标记。"
     },
     {
-      "question": "What counts on the leaderboard?",
-      "answer": "The longest length you reach in one life in the online arena. Solo lives count toward your stats and XP, but not the leaderboard."
+      "question": "排行榜记录什么？",
+      "answer": "你在在线竞技场的一条命中达到的最大长度。单人模式的生命会计入统计和XP，但不计入排行榜。"
     },
     {
-      "question": "Why do other worms sometimes seem a little behind?",
-      "answer": "Online, other worms are drawn a fraction of a second in the past, so their movement stays smooth. If your connection drops, the game reconnects by itself and keeps your worm in play for five seconds."
+      "question": "为什么其他蠕虫有时看起来慢半拍？",
+      "answer": "在线时，其他蠕虫显示的是零点几秒前的位置，这样它们的移动更平滑。如果你的连接断开，游戏会自动重连，并让你的蠕虫保留在场上五秒钟。"
     },
     {
-      "question": "Is Worm Rush free to play?",
-      "answer": "Yes. kefche is free and has no ads."
+      "question": "蠕虫冲刺免费吗？",
+      "answer": "是的。kefche免费、无广告。"
     }
   ],
   "ui": {
     "length": "长度",
-    "place": "第 {place} 名 / 共 {count}",
-    "ping": "{ms} 毫秒",
+    "place": "第{place}名 / 共{count}",
+    "ping": "{ms}毫秒",
     "map": "竞技场地图",
     "controls": "操作",
-    "board": "前 10 名",
+    "board": "前10名",
     "you": "你",
     "bot": "机器人",
-    "feedKnockout": "{by} 淘汰了 {victim}",
-    "feedEdge": "{victim} 撞到了边缘",
-    "feedYouTook": "你淘汰了 {victim}",
-    "feedTookYou": "{by} 淘汰了你",
+    "feedKnockout": "{by}淘汰了{victim}",
+    "feedEdge": "{victim}撞到了边缘",
+    "feedYouTook": "你淘汰了{victim}",
+    "feedTookYou": "{by}淘汰了你",
     "feedYouEdge": "你撞到了边缘",
     "connecting": "正在进入竞技场…",
     "reconnecting": "连接已断开，正在重新连接…",
@@ -96,9 +96,9 @@
     "playSolo": "单人游戏",
     "soloTitle": "准备好进入竞技场了吗？",
     "skinTitle": "皮肤",
-    "unlockLevel": "{level} 级解锁",
-    "unlockLength": "长度达到 {length} 解锁",
-    "unlockLives": "玩 {count} 条命后解锁",
+    "unlockLevel": "{level}级解锁",
+    "unlockLength": "长度达到{length}解锁",
+    "unlockLives": "玩{count}条命后解锁",
     "skinEmber": "余烬",
     "skinLagoon": "泻湖",
     "skinHoney": "蜂蜜",
@@ -115,11 +115,11 @@
   "achievements": {
     "long-worm": {
       "name": "长蠕虫",
-      "description": "在一条命中达到 {count, number} 的长度"
+      "description": "在一条命中达到{count, number}的长度"
     },
     "regular": {
       "name": "常客",
-      "description": "玩 {count, number} 条命"
+      "description": "玩{count, number}条命"
     }
   },
   "leaderboards": {

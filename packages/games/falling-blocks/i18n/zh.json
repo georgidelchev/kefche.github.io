@@ -3,45 +3,45 @@
   "tagline": "旋转并摆放下落的方块。填满一行即可消除。",
   "description": "在浏览器里免费玩方块下落：旋转并摆放下落的方块来消除整行，支持暂存和落点提示。可以独自挑战纪录，也可以在带垃圾行的比赛中对战。",
   "about": [
-    "Falling Blocks is a puzzle against gravity. Pieces made of four squares drop one at a time into a well ten squares wide. Move them left and right, turn them, and fit them into the stack below: fill a whole row and it clears, and everything above drops down. Let the stack reach the top of the well and the game is over.",
-    "The longer you last, the faster the pieces fall: every ten rows cleared is a new level. Clearing several rows with one piece is worth far more than clearing them one by one, and four at once is the best of all. A faint outline shows where the piece will land, the next five pieces wait on the right, and you can put one piece aside in the hold box to swap in later.",
-    "Play alone to beat your best, or race up to seven friends online on the very same pieces. With garbage lines turned on in the room, clearing two or more rows at once pushes rows of grey squares up under another racer's stack. Clear rows quickly to cancel what's coming your way. The highest score when the time runs out, or the last one standing, wins."
+    "方块下落是一场与重力较量的谜题。由四个小方格组成的方块一个接一个落进十格宽的井里。左右移动、旋转，把它们嵌进下面的堆里：填满一整行，这一行就会消除，上面的一切都会落下来。堆到井口，游戏就结束了。",
+    "坚持得越久，方块落得越快：每消除十行就进入新的等级。一个方块同时消除多行，比一行一行地消分数高得多，一次消四行最好。淡淡的轮廓会显示方块将落在哪里，后面五个方块在右边排队，你还可以把一个方块放进暂存框，稍后再换回来。",
+    "一个人刷新自己的最好成绩，或在线和最多七位朋友用完全相同的方块比赛。房间开启垃圾行后，一次消除两行以上，就会在其他选手的堆下面顶上灰色的行。尽快消行，可以抵消正朝你袭来的垃圾行。时间到时得分最高者，或坚持到最后的人获胜。"
   ],
   "howToPlay": [
-    "Move the falling piece left and right and turn it to fit the stack.",
-    "Fill a row from side to side and it clears. Several rows at once score far more.",
-    "Drop a piece straight down at once, or speed it up while you hold Down.",
-    "Put a piece aside with Hold and bring it back later: once per piece.",
-    "The game ends when the stack reaches the top. Every ten rows the pieces fall faster."
+    "左右移动下落的方块，并旋转它来嵌进堆里。",
+    "把一行从左到右填满，它就会消除。一次消多行分数高得多。",
+    "让方块直接落到底，或按住下方向让它加速下落。",
+    "用“暂存”把一个方块放到一边，稍后再换回来：每个方块一次。",
+    "堆到顶部游戏结束。每消十行，方块下落就更快。"
   ],
   "controls": [
-    "Phones and tablets: the buttons under the well move, turn, drop and hold. Hold Left, Right or Down to keep going.",
-    "Mouse: the same buttons, pressed and held.",
-    "Keyboard: Left and Right (or A and D) move, Up, W or X turns clockwise, Z or Q turns the other way, Down or S drops faster, Space drops at once, C holds."
+    "手机和平板：井下方的按钮用来移动、旋转、落下和暂存。按住左、右或下可以连续移动。",
+    "鼠标：同样的按钮，点按或按住。",
+    "键盘：左右键（或A和D）移动，上、W或X顺时针旋转，Z或Q逆时针旋转，下或S加速下落，空格直接落下，C暂存。"
   ],
   "tips": [
-    "Keep the stack flat and leave one column open at the side for the long bar: four rows at once is worth the most.",
-    "Use the outline: it shows exactly where the piece will land before you drop it.",
-    "Hold the long bar for when your column is ready.",
-    "A gap covered by a piece is hard to clear. Plan two pieces ahead with the queue on the right.",
-    "In a race with garbage, clearing rows also cancels garbage on its way to you."
+    "保持堆面平整，并在一侧留出一列给长条：一次消四行分数最高。",
+    "利用轮廓：它会在落下前准确显示方块的落点。",
+    "把长条暂存起来，等那一列准备好再用。",
+    "被方块盖住的空洞很难消掉。看着右边的队列，提前规划两个方块。",
+    "有垃圾行的比赛中，消行也能抵消正朝你袭来的垃圾行。"
   ],
   "faq": [
     {
-      "question": "Is Falling Blocks free to play?",
-      "answer": "Yes. kefche is free, has no ads, and you don't need an account to play."
+      "question": "方块下落免费吗？",
+      "answer": "是的。kefche免费、无广告，不需要账号就能玩。"
     },
     {
-      "question": "What are garbage lines?",
-      "answer": "In a race in a room with garbage turned on, clearing two rows at once sends one grey row to another racer, three send two, and four send four. Grey rows rise under their stack with one gap each."
+      "question": "什么是垃圾行？",
+      "answer": "在开启了垃圾行的房间比赛中，一次消两行会给另一位选手送去一条灰色行，消三行送两条，消四行送四条。灰色行从对方堆的底部升起，每行都有一个缺口。"
     },
     {
-      "question": "Does everyone in a race get the same pieces?",
-      "answer": "Yes. Every racer in one race gets exactly the same pieces in the same order."
+      "question": "比赛中大家得到的方块都一样吗？",
+      "answer": "一样。同一场比赛的每位选手按相同顺序得到完全相同的方块。"
     },
     {
-      "question": "Can I pause?",
-      "answer": "Alone, yes: use the player's pause button, or switch tabs and the game waits. In a race the clock keeps running for everyone."
+      "question": "可以暂停吗？",
+      "answer": "一个人玩时可以：用播放器的暂停按钮，或切换标签页，游戏就会等你。比赛时所有人的计时都会继续。"
     }
   ],
   "ui": {
@@ -51,7 +51,7 @@
     "bestLabel": "最佳",
     "holdLabel": "暂存",
     "nextLabel": "下一个",
-    "boardLabel": "方块下落。得分 {score}，行数 {lines}。",
+    "boardLabel": "方块下落。得分{score}，行数{lines}。",
     "left": "左移",
     "right": "右移",
     "down": "加速下落",
@@ -60,7 +60,7 @@
     "turnRight": "顺时针旋转",
     "hold": "暂存",
     "cleared": "消除行数：{rows}。",
-    "over": "游戏结束。得分 {score}，行数 {lines}。",
+    "over": "游戏结束。得分{score}，行数{lines}。",
     "garbageOption": "垃圾行",
     "garbageOff": "关",
     "garbageOn": "开"
@@ -68,11 +68,11 @@
   "achievements": {
     "stacker": {
       "name": "堆叠高手",
-      "description": "一局得到 {count, plural, other {# 分}}"
+      "description": "一局得到{count, plural, other {# 分}}"
     },
     "regular-stacker": {
       "name": "常客玩家",
-      "description": "玩 {count, plural, other {# 局}}"
+      "description": "玩{count, plural, other {# 局}}"
     }
   },
   "leaderboards": {
