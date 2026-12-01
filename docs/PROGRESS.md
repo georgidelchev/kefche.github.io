@@ -4408,6 +4408,43 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
     - **Draw & Guess** reads a blocklist in its pack's language, so step 15 needs blocklists for Hindi, Japanese and Chinese, or a guard in the engine.
     - **Bulgarian** still has no common list. FrequencyWords has a Bulgarian one, if hints and easier bots should use one.
     - **Redeploy:** the arena (on push, by CI) and `submit-match` (with the owner's word) carry the new lists.
+- [x] **Step 13, Trivia in nine languages:**
+  - **The banks:** 240 questions in each of German, Spanish, French, Brazilian Portuguese, Russian, Arabic, Hindi, Japanese and Chinese, with the same ids, categories and levels as English. They are written in each language rather than translated word for word, by the glossaries: _vous_ and non-breaking spaces in French, neutral Spanish words (_crema_, _maní_), «…» in Russian, ؟ and ، in Arabic, Devanagari names and Indian digit grouping in Hindi, です／ます and 『』 in Japanese, full-width punctuation and 《》 in Chinese.
+  - **Local where it's fair (the plan's rule):** the 30 questions about Bulgaria in English and Bulgarian (its capital, Levski, Bay Ganyo, the kaval, banitsa…) are replaced in each language by questions at the same category and level about its own countries (31 to 39 new questions a language, counting the swaps below). Some examples:
+    - **German:** the Zugspitze, Lake Constance, 1990, Gutenberg, the "Wunder von Bern", Faust, Bayreuth, Sachertorte.
+    - **Spanish:** Bolívar, Tenochtitlan, the Aconcagua, Las meninas, the tango, ceviche.
+    - **French:** the Roi-Soleil, the Edict of Nantes, the Nymphéas, the Boléro, cassoulet.
+    - **Portuguese:** 1822, the Lei Áurea, Dom Casmurro, bossa nova, feijoada.
+    - **Russian:** Borodino, the Battle on the Ice, Евгений Онегин, «Князь Игорь», окрошка.
+    - **Arabic** (across the Arab world): Ain Jalut, the Muqaddimah, Umm Kulthum, Mahfouz, Petra, kabsa.
+    - **Hindi:** Panipat, Sarnath, the 1983 World Cup, Godaan, Bismillah Khan, rasgulla.
+    - **Japanese:** Sekigahara, the Tale of Genji, Lake Biwa, the koto, zunda.
+    - **Chinese:** Qin's unification, Cai Lun, Li Bai, Erquan Yingyue, zongzi.
+    - **Kept everywhere:** questions that are fair anywhere: Cyril and Methodius, Christo's birthplace, _Lactobacillus bulgaricus_, Bulgarian rose oil.
+  - **Questions that gave their answer away** in a language were swapped for others of the same category and level:
+    - **A quartet:** 四重奏 in Japanese and Chinese, and the word in Hindi.
+    - **Na:** sodium is _Natrium_ in German, Russian and Japanese, so those ask for iron's symbol instead.
+    - **Japanese and Chinese:** a herbivore (草食動物) and a young dog (子犬).
+    - **Chinese only:** the shuttlecock, puck, hummus, guacamole and marzipan, whose Chinese names contain the answers.
+    - **Arabic and Hindi:** a pack of wolves, where one word covers every group of animals.
+    - **A script check:** every bank was searched for a question containing its right answer. It found four more (Québec as the capital of Québec, _pâte d'amande_, a "six-string" guitar, Пасха at Easter), which were fixed.
+  - **Each local question names an encyclopedia article** under `reference`, the one to check it against. They were written from well-known facts, not each looked up again in this step. So the game's text no longer says every answer "was checked against an encyclopedia". In all 11 languages it now says the questions are written for kefche in each language, mostly the same everywhere, with a few about the places where it's spoken. The English questions keep their `checked` topics, and CREDITS says which is which.
+  - **The game:**
+    - **Manifest:** the 11 banks are in `contentPacks` and the Language option, each language is the default in its own locale, and there's a best-score board for each (`best-de` … `best-zh`, Mixed only, as before).
+    - **Text in all 11 locales:** the pack and board names; the description (en, bg) and about text; and the FAQ's "English and Bulgarian for now", now "Any of kefche's 11 languages".
+    - **Allowlist:** German "Hindi" is spelled as in English.
+    - **Engines bundle:** regenerated. The fixture (Bulgarian) replays unchanged.
+  - **Size:** the Trivia engine chunk, which loads when Play is pressed, grows from about 25 to 138 KB gzipped (488 KB raw), because it carries all 11 banks. The game page itself doesn't load it, so the 120 KB budget for content pages is untouched.
+    - **Fix (proposed for the content steps):** a game's content loaded per language, like the word lists (a manifest `content` entry the player provides before the engine starts). Mini Crossword's clues (step 25) will need the same, so the two come together: an ADR, then both games.
+  - **Checked:**
+    - **Repo checks:** the green chain; Deno lint, check and tests, 184 passed.
+    - **Browser:** Chrome, 76/76.
+      - Every locale's Trivia page is served with the new FAQ, and every catalog lists the game.
+      - A full Mixed game in each of the nine languages, at 360 px (and one each at 768 and 1280), in both themes. All ten questions come from that language's bank, each with its four answers. The answers stay on screen, nothing scrolls sideways, all ten are reviewed at the end, and axe finds nothing.
+  - **Needs:**
+    - **Redeploy `submit-match`** (with the owner's word): it replays rated and leaderboard games with the bundled banks, and knows the new boards only after that.
+    - **Native review:** the local questions against their `reference` articles.
+  - **Noticed:** Trivia's Bulgarian page addresses the player as _вие_ (_Изберете_, _Играйте_), while the Bulgarian glossary says _ти_. The new sentences follow the page. The owner may want one or the other.
 
 ## Known issues
 

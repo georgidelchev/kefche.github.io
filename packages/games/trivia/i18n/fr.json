@@ -5,7 +5,7 @@
   "about": [
     "Le quiz est une partie rapide de dix questions, en géographie, histoire, sciences, nature, sport, art et livres, musique, et cuisine et boissons. Chaque question a quatre réponses et 15 secondes.",
     "Une bonne réponse rapporte 100, 150 ou 200 points, pour une question facile, moyenne ou difficile : la moitié pour avoir juste, et une moitié qui diminue à mesure que les secondes passent. Une mauvaise réponse, ou aucune, ne rapporte rien. Chaque partie a trois questions faciles, quatre moyennes et trois difficiles, les plus faciles d'abord.",
-    "Jouez seul pour votre meilleur score, ou faites la course contre vos amis dans un salon sur les mêmes dix questions. Les questions sont écrites pour kefche en anglais et en bulgare, identiques dans les deux langues, et chacune a été vérifiée dans une encyclopédie."
+    "Jouez seul pour votre meilleur score, ou faites la course contre vos amis dans un salon sur les mêmes dix questions. Les questions sont écrites pour kefche dans chaque langue : presque toutes sont les mêmes partout, et quelques-unes, dans chaque langue, portent sur les pays où on la parle."
   ],
   "howToPlay": [
     "Choisissez un thème : Mélangé pour des questions de toutes les catégories, ou une seule catégorie.",
@@ -31,7 +31,7 @@
     },
     {
       "question": "D'où viennent les questions ?",
-      "answer": "Elles sont écrites pour kefche, en anglais et en bulgare, et chaque réponse a été vérifiée dans une encyclopédie."
+      "answer": "Elles sont écrites pour kefche dans chaque langue. La plupart sont les mêmes dans toutes les langues ; quelques-unes, dans chacune, portent sur les pays où on la parle : leur histoire, leur cuisine et leur musique."
     },
     {
       "question": "Comment les points sont-ils calculés ?",
@@ -43,13 +43,22 @@
     },
     {
       "question": "Dans quelles langues puis-je jouer ?",
-      "answer": "En anglais et en bulgare pour l'instant. D'autres langues arrivent avec leurs questions."
+      "answer": "Dans les 11 langues de kefche. Le jeu démarre dans la vôtre, et vous pouvez en choisir une autre sous « Langue »."
     }
   ],
   "ui": {
     "packEn": "anglais",
     "packOption": "Langue",
     "packBg": "bulgare",
+    "packDe": "allemand",
+    "packEs": "espagnol",
+    "packFr": "français",
+    "packPt": "portugais",
+    "packRu": "russe",
+    "packAr": "arabe",
+    "packHi": "hindi",
+    "packJa": "japonais",
+    "packZh": "chinois",
     "topicOption": "Thème",
     "topicMixed": "Mélangé",
     "topicGeography": "Géographie",
@@ -94,6 +103,15 @@
   },
   "leaderboards": {
     "best-en": "Meilleur score · anglais",
-    "best-bg": "Meilleur score · bulgare"
+    "best-bg": "Meilleur score · bulgare",
+    "best-de": "Meilleur score · allemand",
+    "best-es": "Meilleur score · espagnol",
+    "best-fr": "Meilleur score · français",
+    "best-pt": "Meilleur score · portugais",
+    "best-ru": "Meilleur score · russe",
+    "best-ar": "Meilleur score · arabe",
+    "best-hi": "Meilleur score · hindi",
+    "best-ja": "Meilleur score · japonais",
+    "best-zh": "Meilleur score · chinois"
   }
 }

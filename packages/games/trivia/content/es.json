@@ -1,0 +1,1800 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "category": "geography",
+      "level": 1,
+      "question": "¿Cuál es la capital de Francia?",
+      "answers": ["París", "Lyon", "Marsella", "Niza"]
+    },
+    {
+      "id": 2,
+      "category": "geography",
+      "level": 1,
+      "question": "¿Cuál es el océano más grande?",
+      "answers": ["El Pacífico", "El Atlántico", "El Índico", "El Ártico"]
+    },
+    {
+      "id": 3,
+      "category": "geography",
+      "level": 1,
+      "question": "¿En qué continente está Egipto?",
+      "answers": ["África", "Asia", "Europa", "América del Sur"]
+    },
+    {
+      "id": 4,
+      "category": "geography",
+      "level": 1,
+      "question": "¿Cuál es la capital de México?",
+      "answers": ["Ciudad de México", "Guadalajara", "Monterrey", "Puebla"],
+      "reference": "Mexico City"
+    },
+    {
+      "id": 5,
+      "category": "geography",
+      "level": 1,
+      "question": "¿Qué país tiene forma de bota?",
+      "answers": ["Italia", "España", "Grecia", "Portugal"]
+    },
+    {
+      "id": 6,
+      "category": "geography",
+      "level": 1,
+      "question": "¿Cuál es la capital de Japón?",
+      "answers": ["Tokio", "Osaka", "Kioto", "Seúl"]
+    },
+    {
+      "id": 7,
+      "category": "geography",
+      "level": 1,
+      "question": "¿Qué río pasa por Londres?",
+      "answers": ["El Támesis", "El Sena", "El Danubio", "El Rin"]
+    },
+    {
+      "id": 8,
+      "category": "geography",
+      "level": 1,
+      "question": "¿Cuál es el país más grande por superficie?",
+      "answers": ["Rusia", "Canadá", "China", "Estados Unidos"]
+    },
+    {
+      "id": 9,
+      "category": "geography",
+      "level": 1,
+      "question": "¿Qué cordillera recorre todo el oeste de América del Sur?",
+      "answers": ["Los Andes", "Los Pirineos", "Los Alpes", "Sierra Madre"],
+      "reference": "Andes"
+    },
+    {
+      "id": 10,
+      "category": "geography",
+      "level": 1,
+      "question": "¿Cuál es la capital de España?",
+      "answers": ["Madrid", "Barcelona", "Sevilla", "Valencia"]
+    },
+    {
+      "id": 11,
+      "category": "geography",
+      "level": 2,
+      "question": "¿Cuál es el río más largo de Europa?",
+      "answers": ["El Volga", "El Danubio", "El Rin", "El Dniéper"]
+    },
+    {
+      "id": 12,
+      "category": "geography",
+      "level": 2,
+      "question": "¿Cuál es la capital de Australia?",
+      "answers": ["Canberra", "Sídney", "Melbourne", "Perth"]
+    },
+    {
+      "id": 13,
+      "category": "geography",
+      "level": 2,
+      "question": "¿Cuál es la montaña más alta de América?",
+      "answers": ["El Aconcagua", "El Chimborazo", "El Huascarán", "El Ojos del Salado"],
+      "reference": "Aconcagua"
+    },
+    {
+      "id": 14,
+      "category": "geography",
+      "level": 2,
+      "question": "¿Cuál es el desierto cálido más grande del mundo?",
+      "answers": ["El Sahara", "El Gobi", "El Kalahari", "El Atacama"]
+    },
+    {
+      "id": 15,
+      "category": "geography",
+      "level": 2,
+      "question": "¿Por cuántos países pasa el Danubio?",
+      "answers": ["10", "6", "8", "12"]
+    },
+    {
+      "id": 16,
+      "category": "geography",
+      "level": 2,
+      "question": "¿Cuál es la capital de Canadá?",
+      "answers": ["Ottawa", "Toronto", "Montreal", "Vancouver"]
+    },
+    {
+      "id": 17,
+      "category": "geography",
+      "level": 2,
+      "question": "¿Qué estrecho separa Europa de África?",
+      "answers": [
+        "El estrecho de Gibraltar",
+        "El Bósforo",
+        "El paso de Calais",
+        "El estrecho de Mesina"
+      ]
+    },
+    {
+      "id": 18,
+      "category": "geography",
+      "level": 2,
+      "question": "¿Cuál es el país más pequeño del mundo?",
+      "answers": ["La Ciudad del Vaticano", "Mónaco", "San Marino", "Liechtenstein"]
+    },
+    {
+      "id": 19,
+      "category": "geography",
+      "level": 2,
+      "question": "¿En qué país está el Kilimanjaro?",
+      "answers": ["Tanzania", "Kenia", "Uganda", "Etiopía"]
+    },
+    {
+      "id": 20,
+      "category": "geography",
+      "level": 2,
+      "question": "¿Cuál es la capital de Turquía?",
+      "answers": ["Ankara", "Estambul", "Esmirna", "Bursa"]
+    },
+    {
+      "id": 21,
+      "category": "geography",
+      "level": 3,
+      "question": "¿Cuál es el lago más profundo del mundo?",
+      "answers": ["El Baikal", "El Tanganica", "El Superior", "El Victoria"]
+    },
+    {
+      "id": 22,
+      "category": "geography",
+      "level": 3,
+      "question": "¿Cuál es la capital de Kazajistán?",
+      "answers": ["Astaná", "Almaty", "Biskek", "Taskent"]
+    },
+    {
+      "id": 23,
+      "category": "geography",
+      "level": 3,
+      "question": "¿Qué país tiene la costa más larga?",
+      "answers": ["Canadá", "Rusia", "Noruega", "Australia"]
+    },
+    {
+      "id": 24,
+      "category": "geography",
+      "level": 3,
+      "question": "¿Qué río pasa por Bagdad?",
+      "answers": ["El Tigris", "El Éufrates", "El Jordán", "El Nilo"]
+    },
+    {
+      "id": 25,
+      "category": "geography",
+      "level": 3,
+      "question": "El lago Titicaca está en la frontera entre Perú y ¿qué otro país?",
+      "answers": ["Bolivia", "Chile", "Ecuador", "Argentina"]
+    },
+    {
+      "id": 26,
+      "category": "geography",
+      "level": 3,
+      "question": "¿Cuál es la isla más grande del mundo, sin contar Australia?",
+      "answers": ["Groenlandia", "Nueva Guinea", "Borneo", "Madagascar"]
+    },
+    {
+      "id": 27,
+      "category": "geography",
+      "level": 3,
+      "question": "¿Qué estrecho separa la isla Grande de Tierra del Fuego del continente sudamericano?",
+      "answers": [
+        "El estrecho de Magallanes",
+        "El paso de Drake",
+        "El canal Beagle",
+        "El estrecho de Gibraltar"
+      ],
+      "reference": "Strait of Magellan"
+    },
+    {
+      "id": 28,
+      "category": "geography",
+      "level": 3,
+      "question": "¿Cuál es la capital de Nueva Zelanda?",
+      "answers": ["Wellington", "Auckland", "Christchurch", "Hamilton"]
+    },
+    {
+      "id": 29,
+      "category": "geography",
+      "level": 3,
+      "question": "¿Qué montañas se suelen tomar como frontera entre Europa y Asia?",
+      "answers": ["Los Urales", "El Cáucaso", "Los Cárpatos", "El Altái"]
+    },
+    {
+      "id": 30,
+      "category": "geography",
+      "level": 3,
+      "question": "¿Qué país africano se llamaba antes Abisinia?",
+      "answers": ["Etiopía", "Eritrea", "Somalia", "Sudán"]
+    },
+    {
+      "id": 31,
+      "category": "history",
+      "level": 1,
+      "question": "¿En qué año terminó la Segunda Guerra Mundial?",
+      "answers": ["1945", "1918", "1939", "1950"]
+    },
+    {
+      "id": 32,
+      "category": "history",
+      "level": 1,
+      "question": "¿Quién fue la primera persona en pisar la Luna?",
+      "answers": ["Neil Armstrong", "Yuri Gagarin", "Buzz Aldrin", "John Glenn"]
+    },
+    {
+      "id": 33,
+      "category": "history",
+      "level": 1,
+      "question": "¿Qué pueblo antiguo construyó las pirámides de Guiza?",
+      "answers": ["Los egipcios", "Los romanos", "Los griegos", "Los persas"]
+    },
+    {
+      "id": 34,
+      "category": "history",
+      "level": 1,
+      "question": "¿Quién fue la primera persona en viajar al espacio?",
+      "answers": ["Yuri Gagarin", "Neil Armstrong", "Valentina Tereshkova", "Alan Shepard"]
+    },
+    {
+      "id": 35,
+      "category": "history",
+      "level": 1,
+      "question": "¿Dónde se celebraban los Juegos Olímpicos de la Antigüedad?",
+      "answers": ["En Olimpia", "En Atenas", "En Esparta", "En Delfos"]
+    },
+    {
+      "id": 36,
+      "category": "history",
+      "level": 1,
+      "question": "¿Qué barco se hundió en 1912 tras chocar con un iceberg?",
+      "answers": ["El Titanic", "El Lusitania", "El Britannic", "El Olympic"]
+    },
+    {
+      "id": 37,
+      "category": "history",
+      "level": 1,
+      "question": "¿Qué muro cayó en 1989?",
+      "answers": [
+        "El Muro de Berlín",
+        "La Gran Muralla China",
+        "El Muro de Adriano",
+        "El Muro de las Lamentaciones"
+      ]
+    },
+    {
+      "id": 38,
+      "category": "history",
+      "level": 1,
+      "question": "¿Quién fue el primer presidente de Estados Unidos?",
+      "answers": ["George Washington", "Abraham Lincoln", "Thomas Jefferson", "John Adams"]
+    },
+    {
+      "id": 39,
+      "category": "history",
+      "level": 1,
+      "question": "¿En qué año llegó Cristóbal Colón por primera vez a América?",
+      "answers": ["1492", "1453", "1517", "1607"]
+    },
+    {
+      "id": 40,
+      "category": "history",
+      "level": 1,
+      "question": "¿Qué país regaló la Estatua de la Libertad a Estados Unidos?",
+      "answers": ["Francia", "Reino Unido", "España", "Italia"]
+    },
+    {
+      "id": 41,
+      "category": "history",
+      "level": 2,
+      "question": "¿A quién se le llama el Libertador por la independencia de varios países sudamericanos?",
+      "answers": ["Simón Bolívar", "José de San Martín", "Bernardo O'Higgins", "Miguel Hidalgo"],
+      "reference": "Simón Bolívar"
+    },
+    {
+      "id": 42,
+      "category": "history",
+      "level": 2,
+      "question": "¿Qué conquistador derrotó al Imperio azteca?",
+      "answers": [
+        "Hernán Cortés",
+        "Francisco Pizarro",
+        "Diego de Almagro",
+        "Vasco Núñez de Balboa"
+      ],
+      "reference": "Hernán Cortés"
+    },
+    {
+      "id": 43,
+      "category": "history",
+      "level": 2,
+      "question": "¿Qué conquistador derrotó al Imperio inca?",
+      "answers": ["Francisco Pizarro", "Hernán Cortés", "Pedro de Valdivia", "Hernando de Soto"],
+      "reference": "Francisco Pizarro"
+    },
+    {
+      "id": 44,
+      "category": "history",
+      "level": 2,
+      "question": "¿En qué año comenzó la Guerra Civil española?",
+      "answers": ["1936", "1931", "1939", "1923"],
+      "reference": "Spanish Civil War"
+    },
+    {
+      "id": 45,
+      "category": "history",
+      "level": 2,
+      "question": "¿Qué hermanos crearon el alfabeto glagolítico?",
+      "answers": ["Cirilo y Metodio", "Clemente y Naum", "Rómulo y Remo", "Borís y Gleb"]
+    },
+    {
+      "id": 46,
+      "category": "history",
+      "level": 2,
+      "question": "¿En qué año comenzó la Primera Guerra Mundial?",
+      "answers": ["1914", "1912", "1916", "1918"]
+    },
+    {
+      "id": 47,
+      "category": "history",
+      "level": 2,
+      "question": "¿Qué emperador francés fue derrotado en Waterloo?",
+      "answers": ["Napoleón", "Luis XIV", "Carlomagno", "Luis XVI"]
+    },
+    {
+      "id": 48,
+      "category": "history",
+      "level": 2,
+      "question": "¿Qué ciudad fue la capital del Imperio bizantino?",
+      "answers": ["Constantinopla", "Roma", "Atenas", "Tesalónica"]
+    },
+    {
+      "id": 49,
+      "category": "history",
+      "level": 2,
+      "question": "¿En qué año comenzó la Revolución francesa?",
+      "answers": ["1789", "1776", "1815", "1848"]
+    },
+    {
+      "id": 50,
+      "category": "history",
+      "level": 2,
+      "question": "¿Qué reyes financiaron el primer viaje de Colón?",
+      "answers": [
+        "Isabel de Castilla y Fernando de Aragón",
+        "Carlos I e Isabel de Portugal",
+        "Felipe II y María Tudor",
+        "Juana I y Felipe el Hermoso"
+      ],
+      "reference": "Catholic Monarchs"
+    },
+    {
+      "id": 51,
+      "category": "history",
+      "level": 3,
+      "question": "¿En qué año cayó Constantinopla en manos de los otomanos?",
+      "answers": ["1453", "1389", "1492", "1526"]
+    },
+    {
+      "id": 52,
+      "category": "history",
+      "level": 3,
+      "question": "¿En qué año comenzó la independencia de México con el Grito de Dolores?",
+      "answers": ["1810", "1821", "1808", "1836"],
+      "reference": "Cry of Dolores"
+    },
+    {
+      "id": 53,
+      "category": "history",
+      "level": 3,
+      "question": "¿Qué ciudad fue la capital del Imperio azteca?",
+      "answers": ["Tenochtitlan", "Teotihuacan", "Chichén Itzá", "Cuzco"],
+      "reference": "Tenochtitlan"
+    },
+    {
+      "id": 54,
+      "category": "history",
+      "level": 3,
+      "question": "¿En qué año se aprobó la Constitución española vigente?",
+      "answers": ["1978", "1975", "1982", "1931"],
+      "reference": "Spanish Constitution of 1978"
+    },
+    {
+      "id": 55,
+      "category": "history",
+      "level": 3,
+      "question": "¿Qué dinastía llegó al trono de España con Felipe V, en 1700?",
+      "answers": ["Los Borbones", "Los Habsburgo", "Los Trastámara", "Los Saboya"],
+      "reference": "Philip V of Spain"
+    },
+    {
+      "id": 56,
+      "category": "history",
+      "level": 3,
+      "question": "¿Qué maravilla del mundo antiguo estaba en Alejandría?",
+      "answers": ["El Faro", "El Coloso", "Los Jardines Colgantes", "El Templo de Artemisa"]
+    },
+    {
+      "id": 57,
+      "category": "history",
+      "level": 3,
+      "question": "¿Quién fue la primera mujer en viajar al espacio?",
+      "answers": ["Valentina Tereshkova", "Sally Ride", "Svetlana Savítskaya", "Mae Jemison"]
+    },
+    {
+      "id": 58,
+      "category": "history",
+      "level": 3,
+      "question": "¿Qué tratado de 1919 puso fin a la Primera Guerra Mundial con Alemania?",
+      "answers": [
+        "El Tratado de Versalles",
+        "El Tratado de Neuilly",
+        "El Tratado de Trianón",
+        "El Tratado de París"
+      ]
+    },
+    {
+      "id": 59,
+      "category": "history",
+      "level": 3,
+      "question": "Espartaco, que encabezó una rebelión de esclavos contra Roma, ¿de qué pueblo era?",
+      "answers": ["Los tracios", "Los galos", "Los germanos", "Los cartagineses"]
+    },
+    {
+      "id": 60,
+      "category": "history",
+      "level": 3,
+      "question": "¿Qué imperio construyó Machu Picchu?",
+      "answers": ["El inca", "El azteca", "El maya", "El olmeca"]
+    },
+    {
+      "id": 61,
+      "category": "science",
+      "level": 1,
+      "question": "¿Con qué nombre se conoce mejor el H₂O?",
+      "answers": ["Agua", "Sal", "Oxígeno", "Azúcar"]
+    },
+    {
+      "id": 62,
+      "category": "science",
+      "level": 1,
+      "question": "¿Qué planeta está más cerca del Sol?",
+      "answers": ["Mercurio", "Venus", "Marte", "La Tierra"]
+    },
+    {
+      "id": 63,
+      "category": "science",
+      "level": 1,
+      "question": "¿Qué planeta se conoce como el planeta rojo?",
+      "answers": ["Marte", "Júpiter", "Venus", "Saturno"]
+    },
+    {
+      "id": 64,
+      "category": "science",
+      "level": 1,
+      "question": "¿Qué fuerza nos mantiene en el suelo?",
+      "answers": ["La gravedad", "El magnetismo", "La fricción", "La presión"]
+    },
+    {
+      "id": 65,
+      "category": "science",
+      "level": 1,
+      "question": "¿Qué gas toman las plantas del aire para fabricar su alimento?",
+      "answers": ["Dióxido de carbono", "Oxígeno", "Nitrógeno", "Helio"]
+    },
+    {
+      "id": 66,
+      "category": "science",
+      "level": 1,
+      "question": "¿A qué temperatura hierve el agua al nivel del mar?",
+      "answers": ["100 °C", "90 °C", "80 °C", "120 °C"]
+    },
+    {
+      "id": 67,
+      "category": "science",
+      "level": 1,
+      "question": "¿Cuál es el planeta más grande del sistema solar?",
+      "answers": ["Júpiter", "Saturno", "Neptuno", "La Tierra"]
+    },
+    {
+      "id": 68,
+      "category": "science",
+      "level": 1,
+      "question": "¿Cuántos planetas hay en el sistema solar?",
+      "answers": ["Ocho", "Siete", "Nueve", "Diez"]
+    },
+    {
+      "id": 69,
+      "category": "science",
+      "level": 1,
+      "question": "¿Qué mide un termómetro?",
+      "answers": ["La temperatura", "La presión", "El peso", "La velocidad"]
+    },
+    {
+      "id": 70,
+      "category": "science",
+      "level": 1,
+      "question": "¿Qué órgano bombea la sangre por el cuerpo?",
+      "answers": ["El corazón", "El hígado", "Los pulmones", "Los riñones"]
+    },
+    {
+      "id": 71,
+      "category": "science",
+      "level": 2,
+      "question": "¿Cuál es el símbolo químico del oro?",
+      "answers": ["Au", "Ag", "Or", "Gd"]
+    },
+    {
+      "id": 72,
+      "category": "science",
+      "level": 2,
+      "question": "¿Cuál es el material natural más duro?",
+      "answers": ["El diamante", "El cuarzo", "El granito", "El hierro"]
+    },
+    {
+      "id": 73,
+      "category": "science",
+      "level": 2,
+      "question": "¿Quién desarrolló la teoría de la relatividad?",
+      "answers": ["Albert Einstein", "Isaac Newton", "Niels Bohr", "Galileo Galilei"]
+    },
+    {
+      "id": 74,
+      "category": "science",
+      "level": 2,
+      "question": "¿Cuántos huesos tiene el cuerpo de un adulto?",
+      "answers": ["206", "186", "226", "306"]
+    },
+    {
+      "id": 75,
+      "category": "science",
+      "level": 2,
+      "question": "¿En qué parte de la célula está la mayor parte de su ADN?",
+      "answers": ["En el núcleo", "En la membrana", "En los ribosomas", "En el citoplasma"]
+    },
+    {
+      "id": 76,
+      "category": "science",
+      "level": 2,
+      "question": "¿A qué velocidad viaja la luz, aproximadamente?",
+      "answers": ["300 000 km/s", "30 000 km/s", "3000 km/s", "3 000 000 km/s"]
+    },
+    {
+      "id": 77,
+      "category": "science",
+      "level": 2,
+      "question": "¿Qué gas forma la mayor parte de la atmósfera terrestre?",
+      "answers": ["Nitrógeno", "Oxígeno", "Dióxido de carbono", "Argón"]
+    },
+    {
+      "id": 78,
+      "category": "science",
+      "level": 2,
+      "question": "¿Quién descubrió la penicilina?",
+      "answers": ["Alexander Fleming", "Louis Pasteur", "Marie Curie", "Robert Koch"]
+    },
+    {
+      "id": 79,
+      "category": "science",
+      "level": 2,
+      "question": "¿Cuál es el símbolo químico del sodio?",
+      "answers": ["Na", "So", "Sd", "S"]
+    },
+    {
+      "id": 80,
+      "category": "science",
+      "level": 2,
+      "question": "¿Quién formuló las tres leyes del movimiento?",
+      "answers": ["Isaac Newton", "Galileo Galilei", "Johannes Kepler", "Albert Einstein"]
+    },
+    {
+      "id": 81,
+      "category": "science",
+      "level": 3,
+      "question": "¿Cuál es el número atómico del carbono?",
+      "answers": ["6", "8", "12", "14"]
+    },
+    {
+      "id": 82,
+      "category": "science",
+      "level": 3,
+      "question": "¿Quién publicó la tabla periódica de los elementos en 1869?",
+      "answers": ["Dmitri Mendeléyev", "Antoine Lavoisier", "John Dalton", "Ernest Rutherford"]
+    },
+    {
+      "id": 83,
+      "category": "science",
+      "level": 3,
+      "question": "¿Cuál es el elemento más abundante del universo?",
+      "answers": ["El hidrógeno", "El helio", "El oxígeno", "El carbono"]
+    },
+    {
+      "id": 84,
+      "category": "science",
+      "level": 3,
+      "question": "¿Cuál es la unidad de resistencia eléctrica?",
+      "answers": ["El ohmio", "El voltio", "El amperio", "El vatio"]
+    },
+    {
+      "id": 85,
+      "category": "science",
+      "level": 3,
+      "question": "¿Qué grupo sanguíneo se conoce como donante universal?",
+      "answers": ["0 negativo", "AB positivo", "A positivo", "B negativo"]
+    },
+    {
+      "id": 86,
+      "category": "science",
+      "level": 3,
+      "question": "¿A qué temperatura en grados Fahrenheit se congela el agua?",
+      "answers": ["32 °F", "0 °F", "100 °F", "212 °F"]
+    },
+    {
+      "id": 87,
+      "category": "science",
+      "level": 3,
+      "question": "¿Qué planeta gira de lado, inclinado unos 98°?",
+      "answers": ["Urano", "Neptuno", "Saturno", "Venus"]
+    },
+    {
+      "id": 88,
+      "category": "science",
+      "level": 3,
+      "question": "¿Qué partícula tiene carga eléctrica negativa?",
+      "answers": ["El electrón", "El protón", "El neutrón", "El fotón"]
+    },
+    {
+      "id": 89,
+      "category": "science",
+      "level": 3,
+      "question": "¿Cuánto tarda aproximadamente la luz del Sol en llegar a la Tierra?",
+      "answers": ["8 minutos", "8 segundos", "1 hora", "1 día"]
+    },
+    {
+      "id": 90,
+      "category": "science",
+      "level": 3,
+      "question": "¿Qué mide un año luz?",
+      "answers": ["Distancia", "Tiempo", "Brillo", "Velocidad"]
+    },
+    {
+      "id": 91,
+      "category": "nature",
+      "level": 1,
+      "question": "¿Cuál es el animal más grande de la Tierra?",
+      "answers": ["La ballena azul", "El elefante", "La jirafa", "El tiburón blanco"]
+    },
+    {
+      "id": 92,
+      "category": "nature",
+      "level": 1,
+      "question": "¿Cuántas patas tiene una araña?",
+      "answers": ["Ocho", "Seis", "Diez", "Doce"]
+    },
+    {
+      "id": 93,
+      "category": "nature",
+      "level": 1,
+      "question": "¿En qué se convierte una oruga?",
+      "answers": ["En una mariposa", "En un escarabajo", "En una abeja", "En una libélula"]
+    },
+    {
+      "id": 94,
+      "category": "nature",
+      "level": 1,
+      "question": "¿Qué animal es llamado el rey de los animales?",
+      "answers": ["El león", "El tigre", "El elefante", "El gorila"]
+    },
+    {
+      "id": 95,
+      "category": "nature",
+      "level": 1,
+      "question": "¿Cuál es el animal más alto?",
+      "answers": ["La jirafa", "El elefante", "El camello", "El avestruz"]
+    },
+    {
+      "id": 96,
+      "category": "nature",
+      "level": 1,
+      "question": "¿Qué ave es símbolo de la paz?",
+      "answers": ["La paloma", "El águila", "El cisne", "El búho"]
+    },
+    {
+      "id": 97,
+      "category": "nature",
+      "level": 1,
+      "question": "¿Qué producen las abejas?",
+      "answers": ["Miel", "Seda", "Mantequilla", "Azúcar"]
+    },
+    {
+      "id": 98,
+      "category": "nature",
+      "level": 1,
+      "question": "¿Cuántas patas tiene un insecto?",
+      "answers": ["Seis", "Cuatro", "Ocho", "Diez"]
+    },
+    {
+      "id": 99,
+      "category": "nature",
+      "level": 1,
+      "question": "¿Cuál de estos animales es un mamífero?",
+      "answers": ["El delfín", "El tiburón", "La trucha", "El pulpo"]
+    },
+    {
+      "id": 100,
+      "category": "nature",
+      "level": 1,
+      "question": "¿Cómo se llama la cría del perro?",
+      "answers": ["Cachorro", "Gatito", "Ternero", "Potro"]
+    },
+    {
+      "id": 101,
+      "category": "nature",
+      "level": 2,
+      "question": "¿Cuál es el animal terrestre más rápido?",
+      "answers": ["El guepardo", "El león", "El caballo", "La gacela"]
+    },
+    {
+      "id": 102,
+      "category": "nature",
+      "level": 2,
+      "question": "¿Cuál de estas aves no puede volar?",
+      "answers": ["El pingüino", "El cisne", "El águila", "El loro"]
+    },
+    {
+      "id": 103,
+      "category": "nature",
+      "level": 2,
+      "question": "¿Cómo se llama un animal que solo come plantas?",
+      "answers": ["Herbívoro", "Carnívoro", "Omnívoro", "Depredador"]
+    },
+    {
+      "id": 104,
+      "category": "nature",
+      "level": 2,
+      "question": "¿Qué árbol da bellotas?",
+      "answers": ["El roble", "El haya", "El arce", "El pino"]
+    },
+    {
+      "id": 105,
+      "category": "nature",
+      "level": 2,
+      "question": "¿Cuántos corazones tiene un pulpo?",
+      "answers": ["Tres", "Uno", "Dos", "Ocho"]
+    },
+    {
+      "id": 106,
+      "category": "nature",
+      "level": 2,
+      "question": "¿Qué ave aparece en el escudo de México devorando una serpiente?",
+      "answers": ["El águila", "El cóndor", "El quetzal", "El halcón"],
+      "reference": "Coat of arms of Mexico"
+    },
+    {
+      "id": 107,
+      "category": "nature",
+      "level": 2,
+      "question": "¿Cómo se llama un grupo de lobos?",
+      "answers": ["Manada", "Rebaño", "Bandada", "Banco"]
+    },
+    {
+      "id": 108,
+      "category": "nature",
+      "level": 2,
+      "question": "¿Qué animal duerme colgado boca abajo?",
+      "answers": ["El murciélago", "El búho", "La ardilla", "El mapache"]
+    },
+    {
+      "id": 109,
+      "category": "nature",
+      "level": 2,
+      "question": "¿Qué tipo de animal es una rana?",
+      "answers": ["Un anfibio", "Un reptil", "Un mamífero", "Un pez"]
+    },
+    {
+      "id": 110,
+      "category": "nature",
+      "level": 2,
+      "question": "¿Cuál es el ave viva más grande?",
+      "answers": ["El avestruz", "El emú", "El albatros", "El cóndor"]
+    },
+    {
+      "id": 111,
+      "category": "nature",
+      "level": 3,
+      "question": "¿Qué animal tiene la gestación más larga, de unos 22 meses?",
+      "answers": ["El elefante africano", "La ballena azul", "La jirafa", "El rinoceronte"]
+    },
+    {
+      "id": 112,
+      "category": "nature",
+      "level": 3,
+      "question": "¿Qué especie de árbol alcanza más altura?",
+      "answers": ["La secuoya roja", "La secuoya gigante", "El abeto de Douglas", "El eucalipto"]
+    },
+    {
+      "id": 113,
+      "category": "nature",
+      "level": 3,
+      "question": "¿Cuántas cavidades tiene el estómago de una vaca?",
+      "answers": ["Cuatro", "Dos", "Tres", "Seis"]
+    },
+    {
+      "id": 114,
+      "category": "nature",
+      "level": 3,
+      "question": "¿En qué continente no hay hormigas nativas?",
+      "answers": ["La Antártida", "Australia", "Europa", "América del Sur"]
+    },
+    {
+      "id": 115,
+      "category": "nature",
+      "level": 3,
+      "question": "¿Qué ave que no vuela es símbolo nacional de Nueva Zelanda?",
+      "answers": ["El kiwi", "El emú", "El kea", "El casuario"]
+    },
+    {
+      "id": 116,
+      "category": "nature",
+      "level": 3,
+      "question": "¿Qué animal tiene huellas dactilares casi como las humanas?",
+      "answers": ["El koala", "El perro", "El panda", "El gato"]
+    },
+    {
+      "id": 117,
+      "category": "nature",
+      "level": 3,
+      "question": "¿Cuál es la especie de tiburón más grande?",
+      "answers": [
+        "El tiburón ballena",
+        "El tiburón blanco",
+        "El tiburón martillo",
+        "El tiburón tigre"
+      ]
+    },
+    {
+      "id": 118,
+      "category": "nature",
+      "level": 3,
+      "question": "¿Cuál de estos mamíferos pone huevos?",
+      "answers": ["El ornitorrinco", "El erizo", "El armadillo", "El topo"]
+    },
+    {
+      "id": 119,
+      "category": "nature",
+      "level": 3,
+      "question": "¿Cuántos ojos tiene una abeja melífera?",
+      "answers": ["Cinco", "Dos", "Cuatro", "Ocho"]
+    },
+    {
+      "id": 120,
+      "category": "nature",
+      "level": 3,
+      "question": "¿Cuál de estos animales es el pariente vivo más cercano del ser humano?",
+      "answers": ["El chimpancé", "El gorila", "El orangután", "El gibón"]
+    },
+    {
+      "id": 121,
+      "category": "sport",
+      "level": 1,
+      "question": "¿Cuántos jugadores tiene un equipo de fútbol en el campo?",
+      "answers": ["Once", "Diez", "Nueve", "Doce"]
+    },
+    {
+      "id": 122,
+      "category": "sport",
+      "level": 1,
+      "question": "¿En qué deporte se golpea un volante o gallito?",
+      "answers": ["Bádminton", "Tenis", "Squash", "Tenis de mesa"]
+    },
+    {
+      "id": 123,
+      "category": "sport",
+      "level": 1,
+      "question": "¿Cada cuánto se celebran los Juegos Olímpicos de verano?",
+      "answers": ["Cada cuatro años", "Cada dos años", "Cada tres años", "Cada cinco años"]
+    },
+    {
+      "id": 124,
+      "category": "sport",
+      "level": 1,
+      "question": "¿Qué deporte se juega en Wimbledon?",
+      "answers": ["Tenis", "Golf", "Críquet", "Fútbol"]
+    },
+    {
+      "id": 125,
+      "category": "sport",
+      "level": 1,
+      "question": "¿Cuántos aros tiene la bandera olímpica?",
+      "answers": ["Cinco", "Cuatro", "Seis", "Siete"]
+    },
+    {
+      "id": 126,
+      "category": "sport",
+      "level": 1,
+      "question": "¿Cuántos puntos vale en baloncesto un tiro desde fuera de la línea de triple?",
+      "answers": ["Tres", "Dos", "Cuatro", "Cinco"]
+    },
+    {
+      "id": 127,
+      "category": "sport",
+      "level": 1,
+      "question": "¿Qué deporte se juega con un disco llamado puck?",
+      "answers": ["Hockey sobre hielo", "Curling", "Polo", "Lacrosse"]
+    },
+    {
+      "id": 128,
+      "category": "sport",
+      "level": 1,
+      "question": "¿Qué pieza de ajedrez se mueve solo en diagonal?",
+      "answers": ["El alfil", "La torre", "El caballo", "El rey"]
+    },
+    {
+      "id": 129,
+      "category": "sport",
+      "level": 1,
+      "question": "¿Cuántos hoyos tiene un recorrido normal de golf?",
+      "answers": ["18", "9", "12", "24"]
+    },
+    {
+      "id": 130,
+      "category": "sport",
+      "level": 1,
+      "question": "¿En qué deporte se anota un ensayo?",
+      "answers": ["Rugby", "Fútbol", "Tenis", "Hockey"]
+    },
+    {
+      "id": 131,
+      "category": "sport",
+      "level": 2,
+      "question": "¿Cuántos jugadores tiene un equipo de voleibol en la cancha?",
+      "answers": ["Seis", "Cinco", "Siete", "Ocho"]
+    },
+    {
+      "id": 132,
+      "category": "sport",
+      "level": 2,
+      "question": "¿Qué país organizó los primeros Juegos Olímpicos modernos, en 1896?",
+      "answers": ["Grecia", "Francia", "Reino Unido", "Estados Unidos"]
+    },
+    {
+      "id": 133,
+      "category": "sport",
+      "level": 2,
+      "question": "¿Cuánto mide un maratón?",
+      "answers": ["42,195 km", "40 km", "45 km", "21,1 km"]
+    },
+    {
+      "id": 134,
+      "category": "sport",
+      "level": 2,
+      "question": "¿Cuántos jugadores tiene un equipo de baloncesto en la cancha?",
+      "answers": ["Cinco", "Seis", "Cuatro", "Siete"]
+    },
+    {
+      "id": 135,
+      "category": "sport",
+      "level": 2,
+      "question": "¿Cuántos sets debe ganar un hombre para llevarse un partido de Grand Slam?",
+      "answers": ["Tres", "Dos", "Cuatro", "Cinco"]
+    },
+    {
+      "id": 136,
+      "category": "sport",
+      "level": 2,
+      "question": "¿Qué tenista español ganó Roland Garros catorce veces?",
+      "answers": ["Rafael Nadal", "Carlos Alcaraz", "Carlos Moyá", "David Ferrer"],
+      "reference": "Rafael Nadal"
+    },
+    {
+      "id": 137,
+      "category": "sport",
+      "level": 2,
+      "question": "¿Cuántas casillas tiene un tablero de ajedrez?",
+      "answers": ["64", "49", "81", "100"]
+    },
+    {
+      "id": 138,
+      "category": "sport",
+      "level": 2,
+      "question": "¿En qué deporte se entrega la Copa Stanley?",
+      "answers": ["Hockey sobre hielo", "Baloncesto", "Béisbol", "Fútbol americano"]
+    },
+    {
+      "id": 139,
+      "category": "sport",
+      "level": 2,
+      "question": "¿Cuál es la tacada máxima habitual en snooker?",
+      "answers": ["147", "155", "140", "180"]
+    },
+    {
+      "id": 140,
+      "category": "sport",
+      "level": 2,
+      "question": "¿En qué país nació el judo?",
+      "answers": ["Japón", "China", "Corea", "Tailandia"]
+    },
+    {
+      "id": 141,
+      "category": "sport",
+      "level": 3,
+      "question": "¿Cuántos jugadores tiene un equipo de waterpolo en el agua?",
+      "answers": ["Siete", "Seis", "Ocho", "Cinco"]
+    },
+    {
+      "id": 142,
+      "category": "sport",
+      "level": 3,
+      "question": "¿Qué ciudad organizó los Juegos Olímpicos de verano de 1980?",
+      "answers": ["Moscú", "Los Ángeles", "Montreal", "Seúl"]
+    },
+    {
+      "id": 143,
+      "category": "sport",
+      "level": 3,
+      "question": "¿Cuánto mide una piscina olímpica?",
+      "answers": ["50 m", "25 m", "100 m", "75 m"]
+    },
+    {
+      "id": 144,
+      "category": "sport",
+      "level": 3,
+      "question": "¿Qué selección ganó el Mundial de fútbol de 2010?",
+      "answers": ["España", "Países Bajos", "Alemania", "Brasil"],
+      "reference": "2010 FIFA World Cup"
+    },
+    {
+      "id": 145,
+      "category": "sport",
+      "level": 3,
+      "question": "¿En qué país se jugó el Mundial de fútbol de 1986?",
+      "answers": ["México", "Argentina", "España", "Italia"],
+      "reference": "1986 FIFA World Cup"
+    },
+    {
+      "id": 146,
+      "category": "sport",
+      "level": 3,
+      "question": "¿Cuántos puntos vale un touchdown en el fútbol americano?",
+      "answers": ["Seis", "Tres", "Siete", "Dos"]
+    },
+    {
+      "id": 147,
+      "category": "sport",
+      "level": 3,
+      "question": "¿Qué país ganó el primer Mundial de fútbol, en 1930?",
+      "answers": ["Uruguay", "Brasil", "Argentina", "Italia"]
+    },
+    {
+      "id": 148,
+      "category": "sport",
+      "level": 3,
+      "question": "¿En qué deporte un “birdie” es un golpe bajo par?",
+      "answers": ["Golf", "Bádminton", "Bolos", "Dardos"]
+    },
+    {
+      "id": 149,
+      "category": "sport",
+      "level": 3,
+      "question": "¿Cuál es la puntuación más alta con tres dardos?",
+      "answers": ["180", "150", "120", "200"]
+    },
+    {
+      "id": 150,
+      "category": "sport",
+      "level": 3,
+      "question": "¿Qué lucha es tradicional en Japón y se disputa en un ring llamado dohyō?",
+      "answers": ["Sumo", "Judo", "Kárate", "Kendo"]
+    },
+    {
+      "id": 151,
+      "category": "arts",
+      "level": 1,
+      "question": "¿Quién pintó la Mona Lisa?",
+      "answers": ["Leonardo da Vinci", "Miguel Ángel", "Rafael", "Vincent van Gogh"]
+    },
+    {
+      "id": 152,
+      "category": "arts",
+      "level": 1,
+      "question": "¿Quién escribió Romeo y Julieta?",
+      "answers": ["William Shakespeare", "Charles Dickens", "Jane Austen", "Mark Twain"]
+    },
+    {
+      "id": 153,
+      "category": "arts",
+      "level": 1,
+      "question": "¿Qué color sale al mezclar pintura azul y amarilla?",
+      "answers": ["Verde", "Morado", "Naranja", "Marrón"]
+    },
+    {
+      "id": 154,
+      "category": "arts",
+      "level": 1,
+      "question": "¿Qué heroína de cuento pierde un zapato de cristal?",
+      "answers": ["Cenicienta", "Blancanieves", "La Bella Durmiente", "Rapunzel"]
+    },
+    {
+      "id": 155,
+      "category": "arts",
+      "level": 1,
+      "question": "¿Qué detective vive en el 221B de Baker Street?",
+      "answers": ["Sherlock Holmes", "Hércules Poirot", "Miss Marple", "El inspector Morse"]
+    },
+    {
+      "id": 156,
+      "category": "arts",
+      "level": 1,
+      "question": "¿Quién escribió los libros de Harry Potter?",
+      "answers": ["J. K. Rowling", "Roald Dahl", "C. S. Lewis", "J. R. R. Tolkien"]
+    },
+    {
+      "id": 157,
+      "category": "arts",
+      "level": 1,
+      "question": "¿En qué ciudad está el Museo del Louvre?",
+      "answers": ["París", "Londres", "Roma", "Madrid"]
+    },
+    {
+      "id": 158,
+      "category": "arts",
+      "level": 1,
+      "question": "¿Quién escribió El principito?",
+      "answers": ["Antoine de Saint-Exupéry", "Victor Hugo", "Julio Verne", "Alejandro Dumas"]
+    },
+    {
+      "id": 159,
+      "category": "arts",
+      "level": 1,
+      "question": "¿Cuál de estos es un color primario en pintura?",
+      "answers": ["Rojo", "Verde", "Naranja", "Morado"]
+    },
+    {
+      "id": 160,
+      "category": "arts",
+      "level": 1,
+      "question": "¿A qué muñeco de madera le crece la nariz cuando miente?",
+      "answers": ["Pinocho", "Peter Pan", "Gulliver", "Bambi"]
+    },
+    {
+      "id": 161,
+      "category": "arts",
+      "level": 2,
+      "question": "¿Qué poeta chileno ganó el Premio Nobel de Literatura en 1971?",
+      "answers": ["Pablo Neruda", "Gabriela Mistral", "Vicente Huidobro", "Nicanor Parra"],
+      "reference": "Pablo Neruda"
+    },
+    {
+      "id": 162,
+      "category": "arts",
+      "level": 2,
+      "question": "¿Quién pintó La noche estrellada?",
+      "answers": ["Vincent van Gogh", "Claude Monet", "Pablo Picasso", "Salvador Dalí"]
+    },
+    {
+      "id": 163,
+      "category": "arts",
+      "level": 2,
+      "question": "¿Quién escribió Don Quijote de la Mancha?",
+      "answers": [
+        "Miguel de Cervantes",
+        "Lope de Vega",
+        "Gabriel García Márquez",
+        "Dante Alighieri"
+      ]
+    },
+    {
+      "id": 164,
+      "category": "arts",
+      "level": 2,
+      "question": "¿Quién esculpió la estatua de mármol del David, terminada en 1504 en Florencia?",
+      "answers": ["Miguel Ángel", "Donatello", "Bernini", "Rodin"]
+    },
+    {
+      "id": 165,
+      "category": "arts",
+      "level": 2,
+      "question": "¿Quién pintó Las meninas?",
+      "answers": ["Diego Velázquez", "Francisco de Goya", "El Greco", "Bartolomé Esteban Murillo"],
+      "reference": "Las Meninas"
+    },
+    {
+      "id": 166,
+      "category": "arts",
+      "level": 2,
+      "question": "¿Quién escribió Guerra y paz?",
+      "answers": ["León Tolstói", "Fiódor Dostoievski", "Antón Chéjov", "Iván Turguénev"]
+    },
+    {
+      "id": 167,
+      "category": "arts",
+      "level": 2,
+      "question": "¿Qué movimiento artístico fundó Pablo Picasso con Georges Braque?",
+      "answers": ["El cubismo", "El impresionismo", "El surrealismo", "El barroco"]
+    },
+    {
+      "id": 168,
+      "category": "arts",
+      "level": 2,
+      "question": "¿Quién escribió Los miserables?",
+      "answers": ["Victor Hugo", "Émile Zola", "Gustave Flaubert", "Honoré de Balzac"]
+    },
+    {
+      "id": 169,
+      "category": "arts",
+      "level": 2,
+      "question": "¿A quién se atribuye la Odisea?",
+      "answers": ["A Homero", "A Sófocles", "A Virgilio", "A Platón"]
+    },
+    {
+      "id": 170,
+      "category": "arts",
+      "level": 2,
+      "question": "¿Qué pintor pintó el Guernica?",
+      "answers": ["Pablo Picasso", "Salvador Dalí", "Joan Miró", "Francisco de Goya"],
+      "reference": "Guernica (Picasso)"
+    },
+    {
+      "id": 171,
+      "category": "arts",
+      "level": 3,
+      "question": "¿Quién pintó La última cena, en Milán?",
+      "answers": ["Leonardo da Vinci", "Miguel Ángel", "Rafael", "Tiziano"]
+    },
+    {
+      "id": 172,
+      "category": "arts",
+      "level": 3,
+      "question": "El artista Christo, que envolvió el Reichstag de Berlín, ¿en qué país nació?",
+      "answers": ["Bulgaria", "Alemania", "Francia", "Estados Unidos"]
+    },
+    {
+      "id": 173,
+      "category": "arts",
+      "level": 3,
+      "question": "¿Quién escribió Crimen y castigo?",
+      "answers": ["Fiódor Dostoievski", "León Tolstói", "Nikolái Gógol", "Aleksandr Pushkin"]
+    },
+    {
+      "id": 174,
+      "category": "arts",
+      "level": 3,
+      "question": "¿Quién escribió Orgullo y prejuicio?",
+      "answers": ["Jane Austen", "Charlotte Brontë", "Emily Brontë", "Mary Shelley"]
+    },
+    {
+      "id": 175,
+      "category": "arts",
+      "level": 3,
+      "question": "¿Qué pintor neerlandés hizo La joven de la perla?",
+      "answers": ["Johannes Vermeer", "Rembrandt", "Frans Hals", "Vincent van Gogh"]
+    },
+    {
+      "id": 176,
+      "category": "arts",
+      "level": 3,
+      "question": "¿Qué arquitecto diseñó la Sagrada Familia de Barcelona?",
+      "answers": [
+        "Antoni Gaudí",
+        "Lluís Domènech i Montaner",
+        "Santiago Calatrava",
+        "Ricardo Bofill"
+      ],
+      "reference": "Sagrada Família"
+    },
+    {
+      "id": 177,
+      "category": "arts",
+      "level": 3,
+      "question": "¿Quién escribió la Divina comedia?",
+      "answers": ["Dante Alighieri", "Petrarca", "Giovanni Boccaccio", "Nicolás Maquiavelo"]
+    },
+    {
+      "id": 178,
+      "category": "arts",
+      "level": 3,
+      "question": "¿Qué pintor es famoso por los relojes blandos de La persistencia de la memoria?",
+      "answers": ["Salvador Dalí", "René Magritte", "Joan Miró", "Max Ernst"]
+    },
+    {
+      "id": 179,
+      "category": "arts",
+      "level": 3,
+      "question": "¿En qué museo está La ronda de noche de Rembrandt?",
+      "answers": ["En el Rijksmuseum", "En el Louvre", "En el Prado", "En los Uffizi"]
+    },
+    {
+      "id": 180,
+      "category": "arts",
+      "level": 3,
+      "question": "¿Quién escribió Cien años de soledad?",
+      "answers": ["Gabriel García Márquez", "Jorge Luis Borges", "Pablo Neruda", "Isabel Allende"]
+    },
+    {
+      "id": 181,
+      "category": "music",
+      "level": 1,
+      "question": "¿Cuántas cuerdas tiene una guitarra normal?",
+      "answers": ["Seis", "Cuatro", "Cinco", "Siete"]
+    },
+    {
+      "id": 182,
+      "category": "music",
+      "level": 1,
+      "question": "¿Qué instrumento tiene teclas blancas y negras?",
+      "answers": ["El piano", "El violín", "La flauta", "El tambor"]
+    },
+    {
+      "id": 183,
+      "category": "music",
+      "level": 1,
+      "question": "¿Cuántas líneas tiene un pentagrama?",
+      "answers": ["Cinco", "Cuatro", "Seis", "Siete"]
+    },
+    {
+      "id": 184,
+      "category": "music",
+      "level": 1,
+      "question": "¿En cuál de estos instrumentos se sopla?",
+      "answers": ["La trompeta", "El violín", "El piano", "El tambor"]
+    },
+    {
+      "id": 185,
+      "category": "music",
+      "level": 1,
+      "question": "¿Quién compuso Para Elisa?",
+      "answers": [
+        "Ludwig van Beethoven",
+        "Wolfgang Amadeus Mozart",
+        "Johann Sebastian Bach",
+        "Frédéric Chopin"
+      ]
+    },
+    {
+      "id": 186,
+      "category": "music",
+      "level": 1,
+      "question": "¿Cómo se llama un grupo de cuatro músicos?",
+      "answers": ["Un cuarteto", "Un trío", "Un dúo", "Un quinteto"]
+    },
+    {
+      "id": 187,
+      "category": "music",
+      "level": 1,
+      "question": "¿Cuál de estos es un instrumento de percusión?",
+      "answers": ["El tambor", "La flauta", "El violonchelo", "El arpa"]
+    },
+    {
+      "id": 188,
+      "category": "music",
+      "level": 1,
+      "question": "¿Qué famoso grupo era de Liverpool?",
+      "answers": ["The Beatles", "The Rolling Stones", "Queen", "ABBA"]
+    },
+    {
+      "id": 189,
+      "category": "music",
+      "level": 1,
+      "question": "¿De qué país es el flamenco?",
+      "answers": ["España", "Italia", "México", "Portugal"]
+    },
+    {
+      "id": 190,
+      "category": "music",
+      "level": 1,
+      "question": "¿Qué sostiene un director para dirigir una orquesta?",
+      "answers": ["Una batuta", "Un arco", "Una maza", "Una púa"]
+    },
+    {
+      "id": 191,
+      "category": "music",
+      "level": 2,
+      "question": "¿Cuántas teclas tiene un piano normal?",
+      "answers": ["88", "76", "92", "100"]
+    },
+    {
+      "id": 192,
+      "category": "music",
+      "level": 2,
+      "question": "¿Quién compuso Las cuatro estaciones?",
+      "answers": [
+        "Antonio Vivaldi",
+        "Johann Sebastian Bach",
+        "Georg Friedrich Händel",
+        "Joseph Haydn"
+      ]
+    },
+    {
+      "id": 193,
+      "category": "music",
+      "level": 2,
+      "question": "¿Qué compositor se quedó sordo y siguió componiendo?",
+      "answers": [
+        "Ludwig van Beethoven",
+        "Wolfgang Amadeus Mozart",
+        "Franz Schubert",
+        "Richard Wagner"
+      ]
+    },
+    {
+      "id": 194,
+      "category": "music",
+      "level": 2,
+      "question": "¿Qué grupo sueco ganó Eurovisión en 1974 con Waterloo?",
+      "answers": ["ABBA", "Roxette", "Europe", "Ace of Base"]
+    },
+    {
+      "id": 195,
+      "category": "music",
+      "level": 2,
+      "question": "¿Cuál es el instrumento más grande de la familia de cuerda de la orquesta?",
+      "answers": ["El contrabajo", "El violonchelo", "La viola", "El violín"]
+    },
+    {
+      "id": 196,
+      "category": "music",
+      "level": 2,
+      "question": "¿En qué región nació el tango, a orillas de un gran estuario?",
+      "answers": ["El Río de la Plata", "El Caribe", "Andalucía", "Los Andes"],
+      "reference": "Tango"
+    },
+    {
+      "id": 197,
+      "category": "music",
+      "level": 2,
+      "question": "¿De qué país es la música de mariachi?",
+      "answers": ["México", "Colombia", "Cuba", "Perú"],
+      "reference": "Mariachi"
+    },
+    {
+      "id": 198,
+      "category": "music",
+      "level": 2,
+      "question": "¿Quién compuso la ópera La flauta mágica?",
+      "answers": [
+        "Wolfgang Amadeus Mozart",
+        "Giuseppe Verdi",
+        "Gioachino Rossini",
+        "Richard Wagner"
+      ]
+    },
+    {
+      "id": 199,
+      "category": "music",
+      "level": 2,
+      "question": "¿En qué ciudad nació Mozart?",
+      "answers": ["Salzburgo", "Viena", "Praga", "Múnich"]
+    },
+    {
+      "id": 200,
+      "category": "music",
+      "level": 2,
+      "question": "¿Qué compositor español escribió el Concierto de Aranjuez?",
+      "answers": ["Joaquín Rodrigo", "Manuel de Falla", "Isaac Albéniz", "Enrique Granados"],
+      "reference": "Concierto de Aranjuez"
+    },
+    {
+      "id": 201,
+      "category": "music",
+      "level": 3,
+      "question": "¿Cuántas sinfonías completó Beethoven?",
+      "answers": ["Nueve", "Cinco", "Siete", "Doce"]
+    },
+    {
+      "id": 202,
+      "category": "music",
+      "level": 3,
+      "question": "¿Quién compuso la ópera Carmen?",
+      "answers": ["Georges Bizet", "Giuseppe Verdi", "Giacomo Puccini", "Gioachino Rossini"]
+    },
+    {
+      "id": 203,
+      "category": "music",
+      "level": 3,
+      "question": "¿Quién compuso el ballet El lago de los cisnes?",
+      "answers": [
+        "Piotr Ilich Chaikovski",
+        "Ígor Stravinski",
+        "Serguéi Prokófiev",
+        "Nikolái Rimski-Kórsakov"
+      ]
+    },
+    {
+      "id": 204,
+      "category": "music",
+      "level": 3,
+      "question": "¿Qué compositor polaco de música para piano murió en París en 1849?",
+      "answers": ["Frédéric Chopin", "Franz Liszt", "Robert Schumann", "Felix Mendelssohn"]
+    },
+    {
+      "id": 205,
+      "category": "music",
+      "level": 3,
+      "question": "¿En qué país nació la cumbia?",
+      "answers": ["Colombia", "Venezuela", "México", "Cuba"],
+      "reference": "Cumbia"
+    },
+    {
+      "id": 206,
+      "category": "music",
+      "level": 3,
+      "question": "¿Qué significa forte en música?",
+      "answers": ["Fuerte", "Suave", "Rápido", "Lento"]
+    },
+    {
+      "id": 207,
+      "category": "music",
+      "level": 3,
+      "question": "¿Qué significa allegro en música?",
+      "answers": ["Rápido y alegre", "Lento", "Fuerte", "Suave"]
+    },
+    {
+      "id": 208,
+      "category": "music",
+      "level": 3,
+      "question": "¿Cuántos semitonos hay en una octava?",
+      "answers": ["Doce", "Ocho", "Siete", "Diez"]
+    },
+    {
+      "id": 209,
+      "category": "music",
+      "level": 3,
+      "question": "¿Qué instrumento tocaba Jimi Hendrix?",
+      "answers": ["La guitarra eléctrica", "La batería", "El bajo", "El saxofón"]
+    },
+    {
+      "id": 210,
+      "category": "music",
+      "level": 3,
+      "question": "¿Qué compositor nació en 1685, el mismo año que Händel?",
+      "answers": [
+        "Johann Sebastian Bach",
+        "Antonio Vivaldi",
+        "Georg Philipp Telemann",
+        "Joseph Haydn"
+      ]
+    },
+    {
+      "id": 211,
+      "category": "food",
+      "level": 1,
+      "question": "¿Con qué fruta se hace el guacamole?",
+      "answers": ["Aguacate", "Plátano", "Mango", "Pera"]
+    },
+    {
+      "id": 212,
+      "category": "food",
+      "level": 1,
+      "question": "¿De qué país es la pizza?",
+      "answers": ["Italia", "Grecia", "España", "Francia"]
+    },
+    {
+      "id": 213,
+      "category": "food",
+      "level": 1,
+      "question": "¿Con qué se prepara siempre el sushi?",
+      "answers": ["Arroz", "Pan", "Pasta", "Papas"]
+    },
+    {
+      "id": 214,
+      "category": "food",
+      "level": 1,
+      "question": "¿Qué verdura puede hacerte llorar al cortarla?",
+      "answers": ["La cebolla", "La zanahoria", "El pepino", "El pimiento"]
+    },
+    {
+      "id": 215,
+      "category": "food",
+      "level": 1,
+      "question": "¿Qué se obtiene al batir mucho la crema?",
+      "answers": ["Mantequilla", "Queso", "Yogur", "Helado"]
+    },
+    {
+      "id": 216,
+      "category": "food",
+      "level": 1,
+      "question": "¿Qué bebida se hace con granos tostados?",
+      "answers": ["Café", "Té", "Jugo", "Limonada"]
+    },
+    {
+      "id": 217,
+      "category": "food",
+      "level": 1,
+      "question": "¿De qué color es un plátano maduro?",
+      "answers": ["Amarillo", "Rojo", "Morado", "Azul"]
+    },
+    {
+      "id": 218,
+      "category": "food",
+      "level": 1,
+      "question": "¿Con qué fruto seco se hace el mazapán?",
+      "answers": ["Almendra", "Nuez", "Maní", "Avellana"]
+    },
+    {
+      "id": 219,
+      "category": "food",
+      "level": 1,
+      "question": "¿Qué sopa fría española se hace con tomate, pepino y pimiento?",
+      "answers": ["El gazpacho", "La fabada", "El cocido", "El caldo gallego"],
+      "reference": "Gazpacho"
+    },
+    {
+      "id": 220,
+      "category": "food",
+      "level": 1,
+      "question": "¿Cuál es el ingrediente principal de un omelet?",
+      "answers": ["Huevos", "Harina", "Leche", "Arroz"]
+    },
+    {
+      "id": 221,
+      "category": "food",
+      "level": 2,
+      "question": "¿Qué lleva la tortilla española además de huevo?",
+      "answers": ["Papa", "Arroz", "Maíz", "Harina"],
+      "reference": "Spanish omelette"
+    },
+    {
+      "id": 222,
+      "category": "food",
+      "level": 2,
+      "question": "¿Qué bacteria lleva el nombre de Bulgaria por su yogur?",
+      "answers": [
+        "Lactobacillus bulgaricus",
+        "Lactobacillus acidophilus",
+        "Bifidobacterium",
+        "Streptococcus mutans"
+      ]
+    },
+    {
+      "id": 223,
+      "category": "food",
+      "level": 2,
+      "question": "¿De qué país es la paella?",
+      "answers": ["España", "Portugal", "Italia", "México"]
+    },
+    {
+      "id": 224,
+      "category": "food",
+      "level": 2,
+      "question": "¿Qué especia es la más cara por peso?",
+      "answers": ["El azafrán", "La vainilla", "El cardamomo", "La canela"]
+    },
+    {
+      "id": 225,
+      "category": "food",
+      "level": 2,
+      "question": "¿Cuál es el ingrediente principal del hummus?",
+      "answers": ["Garbanzos", "Lentejas", "Frijoles", "Habas"]
+    },
+    {
+      "id": 226,
+      "category": "food",
+      "level": 2,
+      "question": "¿De qué país es el queso feta?",
+      "answers": ["Grecia", "Italia", "Francia", "Turquía"]
+    },
+    {
+      "id": 227,
+      "category": "food",
+      "level": 2,
+      "question": "¿De qué se hace el tofu?",
+      "answers": ["De soya", "De arroz", "De trigo", "De maíz"]
+    },
+    {
+      "id": 228,
+      "category": "food",
+      "level": 2,
+      "question": "¿Qué plato italiano tiene capas de pasta, salsa de carne y bechamel?",
+      "answers": ["La lasaña", "El risotto", "Los ravioles", "La carbonara"]
+    },
+    {
+      "id": 229,
+      "category": "food",
+      "level": 2,
+      "question": "¿Qué plato peruano es pescado crudo marinado en jugo de limón?",
+      "answers": ["El ceviche", "El tamal", "La empanada", "La arepa"],
+      "reference": "Ceviche"
+    },
+    {
+      "id": 230,
+      "category": "food",
+      "level": 2,
+      "question": "¿Con las semillas de qué planta se hace el chocolate?",
+      "answers": ["Cacao", "Café", "Algarrobo", "Vainilla"]
+    },
+    {
+      "id": 231,
+      "category": "food",
+      "level": 3,
+      "question": "¿Por qué aceite, usado en perfumes, es famosa Bulgaria?",
+      "answers": ["Aceite de rosa", "Aceite de lavanda", "Aceite de oliva", "Aceite de girasol"]
+    },
+    {
+      "id": 232,
+      "category": "food",
+      "level": 3,
+      "question": "Además de Colombia, ¿qué país es famoso por sus arepas?",
+      "answers": ["Venezuela", "Perú", "Chile", "Argentina"],
+      "reference": "Arepa"
+    },
+    {
+      "id": 233,
+      "category": "food",
+      "level": 3,
+      "question": "¿De qué cereal se hace el sake japonés tradicional?",
+      "answers": ["Arroz", "Cebada", "Trigo", "Mijo"]
+    },
+    {
+      "id": 234,
+      "category": "food",
+      "level": 3,
+      "question": "¿Qué queso lleva una pizza margarita?",
+      "answers": ["Mozzarella", "Parmesano", "Cheddar", "Gorgonzola"]
+    },
+    {
+      "id": 235,
+      "category": "food",
+      "level": 3,
+      "question": "¿Qué clase de alimento es un boletus?",
+      "answers": ["Un hongo", "Un pescado", "Una hierba", "Un queso"]
+    },
+    {
+      "id": 236,
+      "category": "food",
+      "level": 3,
+      "question": "¿Qué ingrediente que viene del cacao lleva el mole poblano?",
+      "answers": ["Chocolate", "Café", "Canela", "Vainilla"],
+      "reference": "Mole poblano"
+    },
+    {
+      "id": 237,
+      "category": "food",
+      "level": 3,
+      "question": "¿De qué región española es típica la fabada?",
+      "answers": ["Asturias", "Galicia", "Andalucía", "Cataluña"],
+      "reference": "Fabada asturiana"
+    },
+    {
+      "id": 238,
+      "category": "food",
+      "level": 3,
+      "question": "¿De qué país es el gulash?",
+      "answers": ["Hungría", "Austria", "Chequia", "Polonia"]
+    },
+    {
+      "id": 239,
+      "category": "food",
+      "level": 3,
+      "question": "¿Qué mide la escala Scoville?",
+      "answers": [
+        "Lo picantes que son los chiles",
+        "Lo dulce que es la fruta",
+        "Lo ácida que es una bebida",
+        "Lo salada que es la comida"
+      ]
+    },
+    {
+      "id": 240,
+      "category": "food",
+      "level": 3,
+      "question": "¿Qué verdura es el ingrediente principal del borsch?",
+      "answers": ["La remolacha", "La col", "La papa", "La zanahoria"]
+    }
+  ]
+}

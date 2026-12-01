@@ -1,11 +1,11 @@
 {
   "name": "Trivia",
   "tagline": "Ten questions, four answers, and points for speed.",
-  "description": "Play Trivia free: ten questions on geography, history, science, sport and more, with points for speed. Alone or racing friends, in English and Bulgarian.",
+  "description": "Play Trivia free: ten questions on geography, history, science, sport and more, with points for speed. Alone or racing friends, in 11 languages.",
   "about": [
     "Trivia is a quick quiz of ten questions, from geography, history, science, nature, sport, art and books, music, and food and drink. Every question has four answers and 15 seconds.",
     "A right answer scores 100, 150 or 200 points, for an easy, medium or hard question: half for being right, and half that shrinks as the seconds pass. A wrong answer, or none, scores nothing. Each game has three easy questions, four medium and three hard, easiest first.",
-    "Play alone for your best score, or race friends in a room on the same ten questions. The questions are written for kefche in English and Bulgarian, the same in both, and each was checked against an encyclopedia."
+    "Play alone for your best score, or race friends in a room on the same ten questions. The questions are written for kefche in each language: mostly the same everywhere, with a few in each about the places where it's spoken."
   ],
   "howToPlay": [
     "Choose a topic: Mixed for questions from every category, or one category.",
@@ -31,7 +31,7 @@
     },
     {
       "question": "Where do the questions come from?",
-      "answer": "They're written for kefche, in English and Bulgarian, and each answer was checked against an encyclopedia."
+      "answer": "They're written for kefche in each language. Most are the same in every language; a few in each are about the places where it's spoken, their history, food and music."
     },
     {
       "question": "How are points worked out?",
@@ -43,13 +43,22 @@
     },
     {
       "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their questions."
+      "answer": "Any of kefche's 11 languages. The game starts in yours, and you can choose another under Language."
     }
   ],
   "ui": {
     "packEn": "English",
     "packOption": "Language",
     "packBg": "Bulgarian",
+    "packDe": "German",
+    "packEs": "Spanish",
+    "packFr": "French",
+    "packPt": "Portuguese",
+    "packRu": "Russian",
+    "packAr": "Arabic",
+    "packHi": "Hindi",
+    "packJa": "Japanese",
+    "packZh": "Chinese",
     "topicOption": "Topic",
     "topicMixed": "Mixed",
     "topicGeography": "Geography",
@@ -94,6 +103,15 @@
   },
   "leaderboards": {
     "best-en": "Best score · English",
-    "best-bg": "Best score · Bulgarian"
+    "best-bg": "Best score · Bulgarian",
+    "best-de": "Best score · German",
+    "best-es": "Best score · Spanish",
+    "best-fr": "Best score · French",
+    "best-pt": "Best score · Portuguese",
+    "best-ru": "Best score · Russian",
+    "best-ar": "Best score · Arabic",
+    "best-hi": "Best score · Hindi",
+    "best-ja": "Best score · Japanese",
+    "best-zh": "Best score · Chinese"
   }
 }

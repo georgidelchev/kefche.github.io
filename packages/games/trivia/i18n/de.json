@@ -5,7 +5,7 @@
   "about": [
     "Quiz ist ein schnelles Ratespiel mit zehn Fragen aus Geografie, Geschichte, Wissenschaft, Natur, Sport, Kunst und Literatur, Musik sowie Essen und Trinken. Jede Frage hat vier Antworten und 15 Sekunden.",
     "Eine richtige Antwort bringt 100, 150 oder 200 Punkte, je nachdem, ob die Frage leicht, mittel oder schwer ist: die Hälfte fürs Richtigliegen und die andere Hälfte, die mit den Sekunden schrumpft. Eine falsche Antwort oder keine bringt nichts. Jedes Spiel hat drei leichte, vier mittlere und drei schwere Fragen, die leichtesten zuerst.",
-    "Spiel allein für deine beste Punktzahl oder tritt in einem Raum mit denselben zehn Fragen gegen Freunde an. Die Fragen wurden für kefche auf Englisch und Bulgarisch geschrieben, in beiden gleich, und jede wurde mit einer Enzyklopädie abgeglichen."
+    "Spiel allein für deine beste Punktzahl oder tritt in einem Raum mit denselben zehn Fragen gegen Freunde an. Die Fragen wurden für kefche in jeder Sprache geschrieben: meist überall dieselben, dazu in jeder Sprache einige über die Länder, in denen sie gesprochen wird."
   ],
   "howToPlay": [
     "Wähle ein Thema: Gemischt für Fragen aus allen Kategorien oder eine einzelne Kategorie.",
@@ -31,7 +31,7 @@
     },
     {
       "question": "Woher kommen die Fragen?",
-      "answer": "Sie wurden für kefche geschrieben, auf Englisch und Bulgarisch, und jede Antwort wurde mit einer Enzyklopädie abgeglichen."
+      "answer": "Sie wurden für kefche in jeder Sprache geschrieben. Die meisten sind in allen Sprachen gleich; einige in jeder Sprache drehen sich um die Länder, in denen sie gesprochen wird, um ihre Geschichte, ihr Essen und ihre Musik."
     },
     {
       "question": "Wie werden die Punkte berechnet?",
@@ -43,13 +43,22 @@
     },
     {
       "question": "In welchen Sprachen kann ich spielen?",
-      "answer": "Vorerst auf Englisch und Bulgarisch. Weitere Sprachen kommen mit ihren Fragen."
+      "answer": "In allen 11 Sprachen von kefche. Das Spiel beginnt in deiner, und unter „Sprache“ kannst du eine andere wählen."
     }
   ],
   "ui": {
     "packEn": "Englisch",
     "packOption": "Sprache",
     "packBg": "Bulgarisch",
+    "packDe": "Deutsch",
+    "packEs": "Spanisch",
+    "packFr": "Französisch",
+    "packPt": "Portugiesisch",
+    "packRu": "Russisch",
+    "packAr": "Arabisch",
+    "packHi": "Hindi",
+    "packJa": "Japanisch",
+    "packZh": "Chinesisch",
     "topicOption": "Thema",
     "topicMixed": "Gemischt",
     "topicGeography": "Erdkunde",
@@ -94,6 +103,15 @@
   },
   "leaderboards": {
     "best-en": "Bestwert · Englisch",
-    "best-bg": "Bestwert · Bulgarisch"
+    "best-bg": "Bestwert · Bulgarisch",
+    "best-de": "Bestwert · Deutsch",
+    "best-es": "Bestwert · Spanisch",
+    "best-fr": "Bestwert · Französisch",
+    "best-pt": "Bestwert · Portugiesisch",
+    "best-ru": "Bestwert · Russisch",
+    "best-ar": "Bestwert · Arabisch",
+    "best-hi": "Bestwert · Hindi",
+    "best-ja": "Bestwert · Japanisch",
+    "best-zh": "Bestwert · Chinesisch"
   }
 }

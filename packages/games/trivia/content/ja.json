@@ -1,0 +1,1875 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "category": "geography",
+      "level": 1,
+      "question": "フランスの首都はどこですか？",
+      "answers": ["パリ", "リヨン", "マルセイユ", "ニース"]
+    },
+    {
+      "id": 2,
+      "category": "geography",
+      "level": 1,
+      "question": "いちばん大きな海洋はどれですか？",
+      "answers": ["太平洋", "大西洋", "インド洋", "北極海"]
+    },
+    {
+      "id": 3,
+      "category": "geography",
+      "level": 1,
+      "question": "エジプトはどの大陸にありますか？",
+      "answers": ["アフリカ", "アジア", "ヨーロッパ", "南アメリカ"]
+    },
+    {
+      "id": 4,
+      "category": "geography",
+      "level": 1,
+      "question": "日本でいちばん高い山はどれですか？",
+      "answers": ["富士山", "北岳", "槍ヶ岳", "浅間山"],
+      "reference": "Mount Fuji"
+    },
+    {
+      "id": 5,
+      "category": "geography",
+      "level": 1,
+      "question": "長靴のような形をした国はどこですか？",
+      "answers": ["イタリア", "スペイン", "ギリシャ", "ポルトガル"]
+    },
+    {
+      "id": 6,
+      "category": "geography",
+      "level": 1,
+      "question": "日本の首都はどこですか？",
+      "answers": ["東京", "大阪", "京都", "ソウル"]
+    },
+    {
+      "id": 7,
+      "category": "geography",
+      "level": 1,
+      "question": "ロンドンを流れる川はどれですか？",
+      "answers": ["テムズ川", "セーヌ川", "ドナウ川", "ライン川"]
+    },
+    {
+      "id": 8,
+      "category": "geography",
+      "level": 1,
+      "question": "面積がいちばん大きい国はどこですか？",
+      "answers": ["ロシア", "カナダ", "中国", "アメリカ"]
+    },
+    {
+      "id": 9,
+      "category": "geography",
+      "level": 1,
+      "question": "日本でいちばん大きな湖はどれですか？",
+      "answers": ["琵琶湖", "霞ヶ浦", "猪苗代湖", "浜名湖"],
+      "reference": "Lake Biwa"
+    },
+    {
+      "id": 10,
+      "category": "geography",
+      "level": 1,
+      "question": "スペインの首都はどこですか？",
+      "answers": ["マドリード", "バルセロナ", "セビリア", "バレンシア"]
+    },
+    {
+      "id": 11,
+      "category": "geography",
+      "level": 2,
+      "question": "ヨーロッパでいちばん長い川はどれですか？",
+      "answers": ["ボルガ川", "ドナウ川", "ライン川", "ドニエプル川"]
+    },
+    {
+      "id": 12,
+      "category": "geography",
+      "level": 2,
+      "question": "オーストラリアの首都はどこですか？",
+      "answers": ["キャンベラ", "シドニー", "メルボルン", "パース"]
+    },
+    {
+      "id": 13,
+      "category": "geography",
+      "level": 2,
+      "question": "日本でいちばん長い川はどれですか？",
+      "answers": ["信濃川", "利根川", "石狩川", "北上川"],
+      "reference": "Shinano River"
+    },
+    {
+      "id": 14,
+      "category": "geography",
+      "level": 2,
+      "question": "世界最大の暑い砂漠はどれですか？",
+      "answers": ["サハラ砂漠", "ゴビ砂漠", "カラハリ砂漠", "アタカマ砂漠"]
+    },
+    {
+      "id": 15,
+      "category": "geography",
+      "level": 2,
+      "question": "ドナウ川はいくつの国を流れていますか？",
+      "answers": ["10", "6", "8", "12"]
+    },
+    {
+      "id": 16,
+      "category": "geography",
+      "level": 2,
+      "question": "カナダの首都はどこですか？",
+      "answers": ["オタワ", "トロント", "モントリオール", "バンクーバー"]
+    },
+    {
+      "id": 17,
+      "category": "geography",
+      "level": 2,
+      "question": "ヨーロッパとアフリカを隔てる海峡はどれですか？",
+      "answers": ["ジブラルタル海峡", "ボスポラス海峡", "ドーバー海峡", "メッシーナ海峡"]
+    },
+    {
+      "id": 18,
+      "category": "geography",
+      "level": 2,
+      "question": "世界でいちばん小さい国はどこですか？",
+      "answers": ["バチカン市国", "モナコ", "サンマリノ", "リヒテンシュタイン"]
+    },
+    {
+      "id": 19,
+      "category": "geography",
+      "level": 2,
+      "question": "キリマンジャロ山はどの国にありますか？",
+      "answers": ["タンザニア", "ケニア", "ウガンダ", "エチオピア"]
+    },
+    {
+      "id": 20,
+      "category": "geography",
+      "level": 2,
+      "question": "トルコの首都はどこですか？",
+      "answers": ["アンカラ", "イスタンブール", "イズミル", "ブルサ"]
+    },
+    {
+      "id": 21,
+      "category": "geography",
+      "level": 3,
+      "question": "世界でいちばん深い湖はどれですか？",
+      "answers": ["バイカル湖", "タンガニーカ湖", "スペリオル湖", "ビクトリア湖"]
+    },
+    {
+      "id": 22,
+      "category": "geography",
+      "level": 3,
+      "question": "カザフスタンの首都はどこですか？",
+      "answers": ["アスタナ", "アルマトイ", "ビシュケク", "タシケント"]
+    },
+    {
+      "id": 23,
+      "category": "geography",
+      "level": 3,
+      "question": "海岸線がいちばん長い国はどこですか？",
+      "answers": ["カナダ", "ロシア", "ノルウェー", "オーストラリア"]
+    },
+    {
+      "id": 24,
+      "category": "geography",
+      "level": 3,
+      "question": "バグダッドを流れる川はどれですか？",
+      "answers": ["チグリス川", "ユーフラテス川", "ヨルダン川", "ナイル川"]
+    },
+    {
+      "id": 25,
+      "category": "geography",
+      "level": 3,
+      "question": "チチカカ湖はペルーとどの国の国境にありますか？",
+      "answers": ["ボリビア", "チリ", "エクアドル", "アルゼンチン"]
+    },
+    {
+      "id": 26,
+      "category": "geography",
+      "level": 3,
+      "question": "オーストラリアを除くと、世界最大の島はどれですか？",
+      "answers": ["グリーンランド", "ニューギニア島", "ボルネオ島", "マダガスカル島"]
+    },
+    {
+      "id": 27,
+      "category": "geography",
+      "level": 3,
+      "question": "沖縄県の県庁所在地はどこですか？",
+      "answers": ["那覇市", "沖縄市", "名護市", "石垣市"],
+      "reference": "Naha"
+    },
+    {
+      "id": 28,
+      "category": "geography",
+      "level": 3,
+      "question": "ニュージーランドの首都はどこですか？",
+      "answers": ["ウェリントン", "オークランド", "クライストチャーチ", "ハミルトン"]
+    },
+    {
+      "id": 29,
+      "category": "geography",
+      "level": 3,
+      "question": "ヨーロッパとアジアの境とされることが多い山脈はどれですか？",
+      "answers": ["ウラル山脈", "カフカス山脈", "カルパティア山脈", "アルタイ山脈"]
+    },
+    {
+      "id": 30,
+      "category": "geography",
+      "level": 3,
+      "question": "かつてアビシニアと呼ばれたアフリカの国はどこですか？",
+      "answers": ["エチオピア", "エリトリア", "ソマリア", "スーダン"]
+    },
+    {
+      "id": 31,
+      "category": "history",
+      "level": 1,
+      "question": "第二次世界大戦が終わったのは何年ですか？",
+      "answers": ["1945年", "1918年", "1939年", "1950年"]
+    },
+    {
+      "id": 32,
+      "category": "history",
+      "level": 1,
+      "question": "初めて月面を歩いた人は誰ですか？",
+      "answers": [
+        "ニール・アームストロング",
+        "ユーリイ・ガガーリン",
+        "バズ・オルドリン",
+        "ジョン・グレン"
+      ]
+    },
+    {
+      "id": 33,
+      "category": "history",
+      "level": 1,
+      "question": "ギザのピラミッドを造った古代の民族はどれですか？",
+      "answers": ["エジプト人", "ローマ人", "ギリシャ人", "ペルシャ人"]
+    },
+    {
+      "id": 34,
+      "category": "history",
+      "level": 1,
+      "question": "初めて宇宙へ行った人は誰ですか？",
+      "answers": [
+        "ユーリイ・ガガーリン",
+        "ニール・アームストロング",
+        "ワレンチナ・テレシコワ",
+        "アラン・シェパード"
+      ]
+    },
+    {
+      "id": 35,
+      "category": "history",
+      "level": 1,
+      "question": "古代オリンピックはどこで開かれていましたか？",
+      "answers": ["オリンピア", "アテネ", "スパルタ", "デルフォイ"]
+    },
+    {
+      "id": 36,
+      "category": "history",
+      "level": 1,
+      "question": "1912年に氷山に衝突して沈んだ船はどれですか？",
+      "answers": ["タイタニック号", "ルシタニア号", "ブリタニック号", "オリンピック号"]
+    },
+    {
+      "id": 37,
+      "category": "history",
+      "level": 1,
+      "question": "1989年に崩壊した壁はどれですか？",
+      "answers": ["ベルリンの壁", "万里の長城", "ハドリアヌスの長城", "嘆きの壁"]
+    },
+    {
+      "id": 38,
+      "category": "history",
+      "level": 1,
+      "question": "アメリカの初代大統領は誰ですか？",
+      "answers": [
+        "ジョージ・ワシントン",
+        "エイブラハム・リンカーン",
+        "トーマス・ジェファーソン",
+        "ジョン・アダムズ"
+      ]
+    },
+    {
+      "id": 39,
+      "category": "history",
+      "level": 1,
+      "question": "コロンブスが初めてアメリカ大陸に到達したのは何年ですか？",
+      "answers": ["1492年", "1453年", "1517年", "1607年"]
+    },
+    {
+      "id": 40,
+      "category": "history",
+      "level": 1,
+      "question": "アメリカに自由の女神像を贈った国はどこですか？",
+      "answers": ["フランス", "イギリス", "スペイン", "イタリア"]
+    },
+    {
+      "id": 41,
+      "category": "history",
+      "level": 2,
+      "question": "江戸幕府を開いたのは誰ですか？",
+      "answers": ["徳川家康", "豊臣秀吉", "織田信長", "徳川家光"],
+      "reference": "Tokugawa Ieyasu"
+    },
+    {
+      "id": 42,
+      "category": "history",
+      "level": 2,
+      "question": "明治維新が始まったのは何年ですか？",
+      "answers": ["1868年", "1853年", "1889年", "1871年"],
+      "reference": "Meiji Restoration"
+    },
+    {
+      "id": 43,
+      "category": "history",
+      "level": 2,
+      "question": "1853年に浦賀へ来航したアメリカの提督は誰ですか？",
+      "answers": ["ペリー", "ハリス", "マッカーサー", "ビッドル"],
+      "reference": "Matthew C. Perry"
+    },
+    {
+      "id": 44,
+      "category": "history",
+      "level": 2,
+      "question": "794年に都が置かれた平安京は、今のどの都市ですか？",
+      "answers": ["京都", "奈良", "鎌倉", "大阪"],
+      "reference": "Heian-kyō"
+    },
+    {
+      "id": 45,
+      "category": "history",
+      "level": 2,
+      "question": "グラゴル文字を作った兄弟は誰ですか？",
+      "answers": [
+        "キュリロスとメトディオス",
+        "クレメントとナウム",
+        "ロムルスとレムス",
+        "ボリスとグレブ"
+      ]
+    },
+    {
+      "id": 46,
+      "category": "history",
+      "level": 2,
+      "question": "第一次世界大戦が始まったのは何年ですか？",
+      "answers": ["1914年", "1912年", "1916年", "1918年"]
+    },
+    {
+      "id": 47,
+      "category": "history",
+      "level": 2,
+      "question": "ワーテルローの戦いで敗れたフランス皇帝は誰ですか？",
+      "answers": ["ナポレオン", "ルイ14世", "カール大帝", "ルイ16世"]
+    },
+    {
+      "id": 48,
+      "category": "history",
+      "level": 2,
+      "question": "ビザンツ帝国の首都はどこでしたか？",
+      "answers": ["コンスタンティノープル", "ローマ", "アテネ", "テッサロニキ"]
+    },
+    {
+      "id": 49,
+      "category": "history",
+      "level": 2,
+      "question": "フランス革命が始まったのは何年ですか？",
+      "answers": ["1789年", "1776年", "1815年", "1848年"]
+    },
+    {
+      "id": 50,
+      "category": "history",
+      "level": 2,
+      "question": "本能寺の変で倒れた戦国大名は誰ですか？",
+      "answers": ["織田信長", "武田信玄", "上杉謙信", "今川義元"],
+      "reference": "Honnō-ji Incident"
+    },
+    {
+      "id": 51,
+      "category": "history",
+      "level": 3,
+      "question": "コンスタンティノープルがオスマン帝国に征服されたのは何年ですか？",
+      "answers": ["1453年", "1389年", "1492年", "1526年"]
+    },
+    {
+      "id": 52,
+      "category": "history",
+      "level": 3,
+      "question": "関ヶ原の戦いは何年ですか？",
+      "answers": ["1600年", "1582年", "1615年", "1573年"],
+      "reference": "Battle of Sekigahara"
+    },
+    {
+      "id": 53,
+      "category": "history",
+      "level": 3,
+      "question": "鎌倉幕府を開いたのは誰ですか？",
+      "answers": ["源頼朝", "足利尊氏", "平清盛", "源義経"],
+      "reference": "Minamoto no Yoritomo"
+    },
+    {
+      "id": 54,
+      "category": "history",
+      "level": 3,
+      "question": "十七条憲法を定めたとされる人物は誰ですか？",
+      "answers": ["聖徳太子", "中大兄皇子", "藤原道長", "天武天皇"],
+      "reference": "Seventeen-article constitution"
+    },
+    {
+      "id": 55,
+      "category": "history",
+      "level": 3,
+      "question": "日本国憲法が施行されたのは何年ですか？",
+      "answers": ["1947年", "1946年", "1945年", "1951年"],
+      "reference": "Constitution of Japan"
+    },
+    {
+      "id": 56,
+      "category": "history",
+      "level": 3,
+      "question": "アレクサンドリアにあった古代の世界の七不思議はどれですか？",
+      "answers": ["大灯台", "巨像", "空中庭園", "アルテミス神殿"]
+    },
+    {
+      "id": 57,
+      "category": "history",
+      "level": 3,
+      "question": "初めて宇宙へ行った女性は誰ですか？",
+      "answers": [
+        "ワレンチナ・テレシコワ",
+        "サリー・ライド",
+        "スベトラーナ・サビツカヤ",
+        "メイ・ジェミソン"
+      ]
+    },
+    {
+      "id": 58,
+      "category": "history",
+      "level": 3,
+      "question": "ドイツとの第一次世界大戦を終わらせた1919年の条約はどれですか？",
+      "answers": ["ベルサイユ条約", "ヌイイ条約", "トリアノン条約", "パリ条約"]
+    },
+    {
+      "id": 59,
+      "category": "history",
+      "level": 3,
+      "question": "ローマに対して奴隷の反乱を率いたスパルタクスは、どの民族の出身ですか？",
+      "answers": ["トラキア人", "ガリア人", "ゲルマン人", "カルタゴ人"]
+    },
+    {
+      "id": 60,
+      "category": "history",
+      "level": 3,
+      "question": "マチュ・ピチュを築いた帝国はどれですか？",
+      "answers": ["インカ帝国", "アステカ", "マヤ", "オルメカ"]
+    },
+    {
+      "id": 61,
+      "category": "science",
+      "level": 1,
+      "question": "H₂Oは一般に何と呼ばれていますか？",
+      "answers": ["水", "塩", "酸素", "砂糖"]
+    },
+    {
+      "id": 62,
+      "category": "science",
+      "level": 1,
+      "question": "太陽にいちばん近い惑星はどれですか？",
+      "answers": ["水星", "金星", "火星", "地球"]
+    },
+    {
+      "id": 63,
+      "category": "science",
+      "level": 1,
+      "question": "「赤い惑星」と呼ばれる惑星はどれですか？",
+      "answers": ["火星", "木星", "金星", "土星"]
+    },
+    {
+      "id": 64,
+      "category": "science",
+      "level": 1,
+      "question": "私たちを地面に引きつけている力は何ですか？",
+      "answers": ["重力", "磁力", "摩擦力", "圧力"]
+    },
+    {
+      "id": 65,
+      "category": "science",
+      "level": 1,
+      "question": "植物が養分を作るために空気から取り入れる気体は何ですか？",
+      "answers": ["二酸化炭素", "酸素", "窒素", "ヘリウム"]
+    },
+    {
+      "id": 66,
+      "category": "science",
+      "level": 1,
+      "question": "海面の高さで水が沸騰する温度は何度ですか？",
+      "answers": ["100 °C", "90 °C", "80 °C", "120 °C"]
+    },
+    {
+      "id": 67,
+      "category": "science",
+      "level": 1,
+      "question": "太陽系でいちばん大きな惑星はどれですか？",
+      "answers": ["木星", "土星", "海王星", "地球"]
+    },
+    {
+      "id": 68,
+      "category": "science",
+      "level": 1,
+      "question": "太陽系の惑星はいくつありますか？",
+      "answers": ["8つ", "7つ", "9つ", "10"]
+    },
+    {
+      "id": 69,
+      "category": "science",
+      "level": 1,
+      "question": "温度計は何を測りますか？",
+      "answers": ["温度", "圧力", "重さ", "速さ"]
+    },
+    {
+      "id": 70,
+      "category": "science",
+      "level": 1,
+      "question": "血液を全身に送り出す臓器はどれですか？",
+      "answers": ["心臓", "肝臓", "肺", "腎臓"]
+    },
+    {
+      "id": 71,
+      "category": "science",
+      "level": 2,
+      "question": "金の元素記号はどれですか？",
+      "answers": ["Au", "Ag", "Go", "Gd"]
+    },
+    {
+      "id": 72,
+      "category": "science",
+      "level": 2,
+      "question": "天然でいちばん硬い物質はどれですか？",
+      "answers": ["ダイヤモンド", "石英", "花崗岩", "鉄"]
+    },
+    {
+      "id": 73,
+      "category": "science",
+      "level": 2,
+      "question": "相対性理論を築いたのは誰ですか？",
+      "answers": [
+        "アルベルト・アインシュタイン",
+        "アイザック・ニュートン",
+        "ニールス・ボーア",
+        "ガリレオ・ガリレイ"
+      ]
+    },
+    {
+      "id": 74,
+      "category": "science",
+      "level": 2,
+      "question": "大人の体には骨がいくつありますか？",
+      "answers": ["206個", "186個", "226個", "306個"]
+    },
+    {
+      "id": 75,
+      "category": "science",
+      "level": 2,
+      "question": "細胞のDNAの大部分は細胞のどこにありますか？",
+      "answers": ["核", "細胞膜", "リボソーム", "細胞質"]
+    },
+    {
+      "id": 76,
+      "category": "science",
+      "level": 2,
+      "question": "光の速さはおよそどれくらいですか？",
+      "answers": ["秒速30万km", "秒速3万km", "秒速3000km", "秒速300万km"]
+    },
+    {
+      "id": 77,
+      "category": "science",
+      "level": 2,
+      "question": "地球の大気でいちばん多い気体は何ですか？",
+      "answers": ["窒素", "酸素", "二酸化炭素", "アルゴン"]
+    },
+    {
+      "id": 78,
+      "category": "science",
+      "level": 2,
+      "question": "ペニシリンを発見したのは誰ですか？",
+      "answers": [
+        "アレクサンダー・フレミング",
+        "ルイ・パスツール",
+        "マリー・キュリー",
+        "ロベルト・コッホ"
+      ]
+    },
+    {
+      "id": 79,
+      "category": "science",
+      "level": 2,
+      "question": "鉄の元素記号はどれですか？",
+      "answers": ["Fe", "Ir", "In", "I"],
+      "reference": "Iron"
+    },
+    {
+      "id": 80,
+      "category": "science",
+      "level": 2,
+      "question": "運動の三法則をまとめたのは誰ですか？",
+      "answers": [
+        "アイザック・ニュートン",
+        "ガリレオ・ガリレイ",
+        "ヨハネス・ケプラー",
+        "アルベルト・アインシュタイン"
+      ]
+    },
+    {
+      "id": 81,
+      "category": "science",
+      "level": 3,
+      "question": "炭素の原子番号はいくつですか？",
+      "answers": ["6", "8", "12", "14"]
+    },
+    {
+      "id": 82,
+      "category": "science",
+      "level": 3,
+      "question": "1869年に元素の周期表を発表したのは誰ですか？",
+      "answers": [
+        "ドミトリ・メンデレーエフ",
+        "アントワーヌ・ラボアジエ",
+        "ジョン・ドルトン",
+        "アーネスト・ラザフォード"
+      ]
+    },
+    {
+      "id": 83,
+      "category": "science",
+      "level": 3,
+      "question": "宇宙でいちばん多い元素は何ですか？",
+      "answers": ["水素", "ヘリウム", "酸素", "炭素"]
+    },
+    {
+      "id": 84,
+      "category": "science",
+      "level": 3,
+      "question": "電気抵抗の単位は何ですか？",
+      "answers": ["オーム", "ボルト", "アンペア", "ワット"]
+    },
+    {
+      "id": 85,
+      "category": "science",
+      "level": 3,
+      "question": "万能供血者と呼ばれる血液型はどれですか？",
+      "answers": ["O型Rhマイナス", "AB型Rhプラス", "A型Rhプラス", "B型Rhマイナス"]
+    },
+    {
+      "id": 86,
+      "category": "science",
+      "level": 3,
+      "question": "水が凍るのは華氏何度ですか？",
+      "answers": ["32 °F", "0 °F", "100 °F", "212 °F"]
+    },
+    {
+      "id": 87,
+      "category": "science",
+      "level": 3,
+      "question": "約98°傾いて、横倒しのように自転している惑星はどれですか？",
+      "answers": ["天王星", "海王星", "土星", "金星"]
+    },
+    {
+      "id": 88,
+      "category": "science",
+      "level": 3,
+      "question": "マイナスの電荷を持つ粒子はどれですか？",
+      "answers": ["電子", "陽子", "中性子", "光子"]
+    },
+    {
+      "id": 89,
+      "category": "science",
+      "level": 3,
+      "question": "太陽の光が地球に届くまで、およそどれくらいかかりますか？",
+      "answers": ["8分", "8秒", "1時間", "1日"]
+    },
+    {
+      "id": 90,
+      "category": "science",
+      "level": 3,
+      "question": "光年は何を表す単位ですか？",
+      "answers": ["距離", "時間", "明るさ", "速さ"]
+    },
+    {
+      "id": 91,
+      "category": "nature",
+      "level": 1,
+      "question": "地球上でいちばん大きな動物は何ですか？",
+      "answers": ["シロナガスクジラ", "ゾウ", "キリン", "ホホジロザメ"]
+    },
+    {
+      "id": 92,
+      "category": "nature",
+      "level": 1,
+      "question": "クモの脚は何本ですか？",
+      "answers": ["8本", "6本", "10本", "12本"]
+    },
+    {
+      "id": 93,
+      "category": "nature",
+      "level": 1,
+      "question": "イモムシは何になりますか？",
+      "answers": ["チョウ", "甲虫", "ハチ", "トンボ"]
+    },
+    {
+      "id": 94,
+      "category": "nature",
+      "level": 1,
+      "question": "「百獣の王」と呼ばれる動物はどれですか？",
+      "answers": ["ライオン", "トラ", "ゾウ", "ゴリラ"]
+    },
+    {
+      "id": 95,
+      "category": "nature",
+      "level": 1,
+      "question": "いちばん背の高い動物はどれですか？",
+      "answers": ["キリン", "ゾウ", "ラクダ", "ダチョウ"]
+    },
+    {
+      "id": 96,
+      "category": "nature",
+      "level": 1,
+      "question": "平和の象徴とされる鳥はどれですか？",
+      "answers": ["ハト", "ワシ", "ハクチョウ", "フクロウ"]
+    },
+    {
+      "id": 97,
+      "category": "nature",
+      "level": 1,
+      "question": "ミツバチが作るものは何ですか？",
+      "answers": ["はちみつ", "絹", "バター", "砂糖"]
+    },
+    {
+      "id": 98,
+      "category": "nature",
+      "level": 1,
+      "question": "昆虫の脚は何本ですか？",
+      "answers": ["6本", "4本", "8本", "10本"]
+    },
+    {
+      "id": 99,
+      "category": "nature",
+      "level": 1,
+      "question": "次のうち、哺乳類はどれですか？",
+      "answers": ["イルカ", "サメ", "マス", "タコ"]
+    },
+    {
+      "id": 100,
+      "category": "nature",
+      "level": 1,
+      "question": "ジャイアントパンダが主に食べるものは何ですか？",
+      "answers": ["竹", "果物", "魚", "昆虫"],
+      "reference": "Giant panda"
+    },
+    {
+      "id": 101,
+      "category": "nature",
+      "level": 2,
+      "question": "陸上でいちばん速い動物はどれですか？",
+      "answers": ["チーター", "ライオン", "ウマ", "ガゼル"]
+    },
+    {
+      "id": 102,
+      "category": "nature",
+      "level": 2,
+      "question": "次のうち、飛べない鳥はどれですか？",
+      "answers": ["ペンギン", "ハクチョウ", "ワシ", "オウム"]
+    },
+    {
+      "id": 103,
+      "category": "nature",
+      "level": 2,
+      "question": "今生きている爬虫類で最大のものはどれですか？",
+      "answers": ["イリエワニ", "コモドオオトカゲ", "アミメニシキヘビ", "オサガメ"],
+      "reference": "Saltwater crocodile"
+    },
+    {
+      "id": 104,
+      "category": "nature",
+      "level": 2,
+      "question": "どんぐりがなる木はどれですか？",
+      "answers": ["ナラ", "ブナ", "カエデ", "マツ"]
+    },
+    {
+      "id": 105,
+      "category": "nature",
+      "level": 2,
+      "question": "タコの心臓はいくつありますか？",
+      "answers": ["3つ", "1つ", "2つ", "8つ"]
+    },
+    {
+      "id": 106,
+      "category": "nature",
+      "level": 2,
+      "question": "日本の国鳥はどれですか？",
+      "answers": ["キジ", "タンチョウ", "トキ", "ウグイス"],
+      "reference": "Green pheasant"
+    },
+    {
+      "id": 107,
+      "category": "nature",
+      "level": 2,
+      "question": "獲物に急降下するとき、世界でいちばん速い鳥はどれですか？",
+      "answers": ["ハヤブサ", "イヌワシ", "フクロウ", "ダチョウ"],
+      "reference": "Peregrine falcon"
+    },
+    {
+      "id": 108,
+      "category": "nature",
+      "level": 2,
+      "question": "逆さまにぶら下がって眠る動物はどれですか？",
+      "answers": ["コウモリ", "フクロウ", "リス", "アライグマ"]
+    },
+    {
+      "id": 109,
+      "category": "nature",
+      "level": 2,
+      "question": "カエルはどの仲間の動物ですか？",
+      "answers": ["両生類", "爬虫類", "哺乳類", "魚類"]
+    },
+    {
+      "id": 110,
+      "category": "nature",
+      "level": 2,
+      "question": "今生きている鳥でいちばん大きいのはどれですか？",
+      "answers": ["ダチョウ", "エミュー", "アホウドリ", "コンドル"]
+    },
+    {
+      "id": 111,
+      "category": "nature",
+      "level": 3,
+      "question": "妊娠期間がいちばん長く、約22か月にもなる動物はどれですか？",
+      "answers": ["アフリカゾウ", "シロナガスクジラ", "キリン", "サイ"]
+    },
+    {
+      "id": 112,
+      "category": "nature",
+      "level": 3,
+      "question": "いちばん高く育つ木の種類はどれですか？",
+      "answers": ["セコイア", "ジャイアントセコイア", "ダグラスファー", "ユーカリ"]
+    },
+    {
+      "id": 113,
+      "category": "nature",
+      "level": 3,
+      "question": "ウシの胃はいくつに分かれていますか？",
+      "answers": ["4つ", "2つ", "3つ", "6つ"]
+    },
+    {
+      "id": 114,
+      "category": "nature",
+      "level": 3,
+      "question": "在来のアリがいない大陸はどれですか？",
+      "answers": ["南極大陸", "オーストラリア大陸", "ヨーロッパ", "南アメリカ大陸"]
+    },
+    {
+      "id": 115,
+      "category": "nature",
+      "level": 3,
+      "question": "ニュージーランドの国の象徴になっている飛べない鳥はどれですか？",
+      "answers": ["キーウィ", "エミュー", "ケア", "ヒクイドリ"]
+    },
+    {
+      "id": 116,
+      "category": "nature",
+      "level": 3,
+      "question": "人間とそっくりな指紋を持つ動物はどれですか？",
+      "answers": ["コアラ", "イヌ", "パンダ", "ネコ"]
+    },
+    {
+      "id": 117,
+      "category": "nature",
+      "level": 3,
+      "question": "最大のサメの種類はどれですか？",
+      "answers": ["ジンベエザメ", "ホホジロザメ", "シュモクザメ", "イタチザメ"]
+    },
+    {
+      "id": 118,
+      "category": "nature",
+      "level": 3,
+      "question": "次の哺乳類のうち、卵を産むのはどれですか？",
+      "answers": ["カモノハシ", "ハリネズミ", "アルマジロ", "モグラ"]
+    },
+    {
+      "id": 119,
+      "category": "nature",
+      "level": 3,
+      "question": "ミツバチの目はいくつありますか？",
+      "answers": ["5つ", "2つ", "4つ", "8つ"]
+    },
+    {
+      "id": 120,
+      "category": "nature",
+      "level": 3,
+      "question": "次のうち、人間にいちばん近い現生の動物はどれですか？",
+      "answers": ["チンパンジー", "ゴリラ", "オランウータン", "テナガザル"]
+    },
+    {
+      "id": 121,
+      "category": "sport",
+      "level": 1,
+      "question": "サッカーの1チームがフィールドに出す選手は何人ですか？",
+      "answers": ["11人", "10人", "9人", "12人"]
+    },
+    {
+      "id": 122,
+      "category": "sport",
+      "level": 1,
+      "question": "シャトルコックを打つスポーツはどれですか？",
+      "answers": ["バドミントン", "テニス", "スカッシュ", "卓球"]
+    },
+    {
+      "id": 123,
+      "category": "sport",
+      "level": 1,
+      "question": "夏季オリンピックは何年ごとに開かれますか？",
+      "answers": ["4年ごと", "2年ごと", "3年ごと", "5年ごと"]
+    },
+    {
+      "id": 124,
+      "category": "sport",
+      "level": 1,
+      "question": "ウィンブルドンで行われるスポーツはどれですか？",
+      "answers": ["テニス", "ゴルフ", "クリケット", "サッカー"]
+    },
+    {
+      "id": 125,
+      "category": "sport",
+      "level": 1,
+      "question": "オリンピックの旗の輪はいくつですか？",
+      "answers": ["5つ", "4つ", "6つ", "7つ"]
+    },
+    {
+      "id": 126,
+      "category": "sport",
+      "level": 1,
+      "question": "バスケットボールで、スリーポイントラインの外からのシュートは何点ですか？",
+      "answers": ["3点", "2点", "4点", "5点"]
+    },
+    {
+      "id": 127,
+      "category": "sport",
+      "level": 1,
+      "question": "パックを使うスポーツはどれですか？",
+      "answers": ["アイスホッケー", "カーリング", "ポロ", "ラクロス"]
+    },
+    {
+      "id": 128,
+      "category": "sport",
+      "level": 1,
+      "question": "チェスで、斜めにしか動けない駒はどれですか？",
+      "answers": ["ビショップ", "ルーク", "ナイト", "キング"]
+    },
+    {
+      "id": 129,
+      "category": "sport",
+      "level": 1,
+      "question": "ゴルフの1ラウンドは通常何ホールですか？",
+      "answers": ["18", "9", "12", "24"]
+    },
+    {
+      "id": 130,
+      "category": "sport",
+      "level": 1,
+      "question": "「トライ」で得点するスポーツはどれですか？",
+      "answers": ["ラグビー", "サッカー", "テニス", "ホッケー"]
+    },
+    {
+      "id": 131,
+      "category": "sport",
+      "level": 2,
+      "question": "バレーボールの1チームがコートに出す選手は何人ですか？",
+      "answers": ["6人", "5人", "7人", "8人"]
+    },
+    {
+      "id": 132,
+      "category": "sport",
+      "level": 2,
+      "question": "1896年に最初の近代オリンピックを開いた国はどこですか？",
+      "answers": ["ギリシャ", "フランス", "イギリス", "アメリカ"]
+    },
+    {
+      "id": 133,
+      "category": "sport",
+      "level": 2,
+      "question": "マラソンの距離はどれですか？",
+      "answers": ["42.195 km", "40 km", "45 km", "21.1 km"]
+    },
+    {
+      "id": 134,
+      "category": "sport",
+      "level": 2,
+      "question": "バスケットボールの1チームがコートに出す選手は何人ですか？",
+      "answers": ["5人", "6人", "4人", "7人"]
+    },
+    {
+      "id": 135,
+      "category": "sport",
+      "level": 2,
+      "question": "男子がテニスの四大大会の試合に勝つには、何セット取る必要がありますか？",
+      "answers": ["3セット", "2セット", "4セット", "5セット"]
+    },
+    {
+      "id": 136,
+      "category": "sport",
+      "level": 2,
+      "question": "大相撲の最高位はどれですか？",
+      "answers": ["横綱", "大関", "関脇", "小結"],
+      "reference": "Yokozuna"
+    },
+    {
+      "id": 137,
+      "category": "sport",
+      "level": 2,
+      "question": "チェス盤のマスはいくつありますか？",
+      "answers": ["64", "49", "81", "100"]
+    },
+    {
+      "id": 138,
+      "category": "sport",
+      "level": 2,
+      "question": "スタンレー・カップが贈られるスポーツはどれですか？",
+      "answers": ["アイスホッケー", "バスケットボール", "野球", "アメリカンフットボール"]
+    },
+    {
+      "id": 139,
+      "category": "sport",
+      "level": 2,
+      "question": "スヌーカーの一般的な最高ブレイクはいくつですか？",
+      "answers": ["147", "155", "140", "180"]
+    },
+    {
+      "id": 140,
+      "category": "sport",
+      "level": 2,
+      "question": "柔道が生まれた国はどこですか？",
+      "answers": ["日本", "中国", "韓国", "タイ"]
+    },
+    {
+      "id": 141,
+      "category": "sport",
+      "level": 3,
+      "question": "水球の1チームが水中に出す選手は何人ですか？",
+      "answers": ["7人", "6人", "8人", "5人"]
+    },
+    {
+      "id": 142,
+      "category": "sport",
+      "level": 3,
+      "question": "1980年の夏季オリンピックを開いた都市はどこですか？",
+      "answers": ["モスクワ", "ロサンゼルス", "モントリオール", "ソウル"]
+    },
+    {
+      "id": 143,
+      "category": "sport",
+      "level": 3,
+      "question": "オリンピックで使うプールの長さはどれですか？",
+      "answers": ["50 m", "25 m", "100 m", "75 m"]
+    },
+    {
+      "id": 144,
+      "category": "sport",
+      "level": 3,
+      "question": "2023年のワールド・ベースボール・クラシックで優勝した国はどこですか？",
+      "answers": ["日本", "アメリカ", "ドミニカ共和国", "韓国"],
+      "reference": "2023 World Baseball Classic"
+    },
+    {
+      "id": 145,
+      "category": "sport",
+      "level": 3,
+      "question": "柔道を創始したのは誰ですか？",
+      "answers": ["嘉納治五郎", "山下泰裕", "三船久蔵", "植芝盛平"],
+      "reference": "Kanō Jigorō"
+    },
+    {
+      "id": 146,
+      "category": "sport",
+      "level": 3,
+      "question": "アメリカンフットボールのタッチダウンは何点ですか？",
+      "answers": ["6点", "3点", "7点", "2点"]
+    },
+    {
+      "id": 147,
+      "category": "sport",
+      "level": 3,
+      "question": "1930年の第1回サッカー・ワールドカップで優勝した国はどこですか？",
+      "answers": ["ウルグアイ", "ブラジル", "アルゼンチン", "イタリア"]
+    },
+    {
+      "id": 148,
+      "category": "sport",
+      "level": 3,
+      "question": "「バーディー」がパーより1打少ないことを表すスポーツはどれですか？",
+      "answers": ["ゴルフ", "バドミントン", "ボウリング", "ダーツ"]
+    },
+    {
+      "id": 149,
+      "category": "sport",
+      "level": 3,
+      "question": "ダーツを3本投げて取れる最高点はいくつですか？",
+      "answers": ["180", "150", "120", "200"]
+    },
+    {
+      "id": 150,
+      "category": "sport",
+      "level": 3,
+      "question": "日本の伝統的な格闘技で、土俵の上で戦うものはどれですか？",
+      "answers": ["相撲", "柔道", "空手", "剣道"]
+    },
+    {
+      "id": 151,
+      "category": "arts",
+      "level": 1,
+      "question": "『モナ・リザ』を描いたのは誰ですか？",
+      "answers": [
+        "レオナルド・ダ・ヴィンチ",
+        "ミケランジェロ",
+        "ラファエロ",
+        "フィンセント・ファン・ゴッホ"
+      ]
+    },
+    {
+      "id": 152,
+      "category": "arts",
+      "level": 1,
+      "question": "『ロミオとジュリエット』を書いたのは誰ですか？",
+      "answers": [
+        "ウィリアム・シェイクスピア",
+        "チャールズ・ディケンズ",
+        "ジェーン・オースティン",
+        "マーク・トウェイン"
+      ]
+    },
+    {
+      "id": 153,
+      "category": "arts",
+      "level": 1,
+      "question": "青と黄色の絵の具を混ぜると何色になりますか？",
+      "answers": ["緑", "紫", "オレンジ", "茶色"]
+    },
+    {
+      "id": 154,
+      "category": "arts",
+      "level": 1,
+      "question": "ガラスの靴をなくすおとぎ話のヒロインは誰ですか？",
+      "answers": ["シンデレラ", "白雪姫", "眠れる森の美女", "ラプンツェル"]
+    },
+    {
+      "id": 155,
+      "category": "arts",
+      "level": 1,
+      "question": "ベーカー街221Bに住む探偵は誰ですか？",
+      "answers": ["シャーロック・ホームズ", "エルキュール・ポアロ", "ミス・マープル", "モース警部"]
+    },
+    {
+      "id": 156,
+      "category": "arts",
+      "level": 1,
+      "question": "「ハリー・ポッター」シリーズを書いたのは誰ですか？",
+      "answers": ["J・K・ローリング", "ロアルド・ダール", "C・S・ルイス", "J・R・R・トールキン"]
+    },
+    {
+      "id": 157,
+      "category": "arts",
+      "level": 1,
+      "question": "ルーブル美術館がある都市はどこですか？",
+      "answers": ["パリ", "ロンドン", "ローマ", "マドリード"]
+    },
+    {
+      "id": 158,
+      "category": "arts",
+      "level": 1,
+      "question": "『星の王子さま』を書いたのは誰ですか？",
+      "answers": [
+        "アントワーヌ・ド・サン＝テグジュペリ",
+        "ヴィクトル・ユーゴー",
+        "ジュール・ヴェルヌ",
+        "アレクサンドル・デュマ"
+      ]
+    },
+    {
+      "id": 159,
+      "category": "arts",
+      "level": 1,
+      "question": "次のうち、絵の具の三原色に入る色はどれですか？",
+      "answers": ["赤", "緑", "オレンジ", "紫"]
+    },
+    {
+      "id": 160,
+      "category": "arts",
+      "level": 1,
+      "question": "うそをつくと鼻が伸びる木の人形は誰ですか？",
+      "answers": ["ピノッキオ", "ピーター・パン", "ガリバー", "バンビ"]
+    },
+    {
+      "id": 161,
+      "category": "arts",
+      "level": 2,
+      "question": "『源氏物語』の作者は誰ですか？",
+      "answers": ["紫式部", "清少納言", "和泉式部", "小野小町"],
+      "reference": "The Tale of Genji"
+    },
+    {
+      "id": 162,
+      "category": "arts",
+      "level": 2,
+      "question": "『星月夜』を描いたのは誰ですか？",
+      "answers": [
+        "フィンセント・ファン・ゴッホ",
+        "クロード・モネ",
+        "パブロ・ピカソ",
+        "サルバドール・ダリ"
+      ]
+    },
+    {
+      "id": 163,
+      "category": "arts",
+      "level": 2,
+      "question": "『ドン・キホーテ』を書いたのは誰ですか？",
+      "answers": [
+        "ミゲル・デ・セルバンテス",
+        "ロペ・デ・ベガ",
+        "ガブリエル・ガルシア＝マルケス",
+        "ダンテ・アリギエーリ"
+      ]
+    },
+    {
+      "id": 164,
+      "category": "arts",
+      "level": 2,
+      "question": "1504年にフィレンツェで完成した大理石のダビデ像を彫ったのは誰ですか？",
+      "answers": ["ミケランジェロ", "ドナテッロ", "ベルニーニ", "ロダン"]
+    },
+    {
+      "id": 165,
+      "category": "arts",
+      "level": 2,
+      "question": "『坊っちゃん』の作者は誰ですか？",
+      "answers": ["夏目漱石", "森鷗外", "芥川龍之介", "太宰治"],
+      "reference": "Botchan"
+    },
+    {
+      "id": 166,
+      "category": "arts",
+      "level": 2,
+      "question": "『戦争と平和』を書いたのは誰ですか？",
+      "answers": [
+        "レフ・トルストイ",
+        "フョードル・ドストエフスキー",
+        "アントン・チェーホフ",
+        "イワン・ツルゲーネフ"
+      ]
+    },
+    {
+      "id": 167,
+      "category": "arts",
+      "level": 2,
+      "question": "パブロ・ピカソがジョルジュ・ブラックとともに始めた美術運動はどれですか？",
+      "answers": ["キュビスム", "印象派", "シュルレアリスム", "バロック"]
+    },
+    {
+      "id": 168,
+      "category": "arts",
+      "level": 2,
+      "question": "『レ・ミゼラブル』を書いたのは誰ですか？",
+      "answers": [
+        "ヴィクトル・ユーゴー",
+        "エミール・ゾラ",
+        "ギュスターヴ・フローベール",
+        "オノレ・ド・バルザック"
+      ]
+    },
+    {
+      "id": 169,
+      "category": "arts",
+      "level": 2,
+      "question": "『オデュッセイア』の作者とされるのは誰ですか？",
+      "answers": ["ホメロス", "ソフォクレス", "ウェルギリウス", "プラトン"]
+    },
+    {
+      "id": 170,
+      "category": "arts",
+      "level": 2,
+      "question": "『人間失格』の作者は誰ですか？",
+      "answers": ["太宰治", "川端康成", "三島由紀夫", "谷崎潤一郎"],
+      "reference": "No Longer Human"
+    },
+    {
+      "id": 171,
+      "category": "arts",
+      "level": 3,
+      "question": "ミラノにある『最後の晩餐』を描いたのは誰ですか？",
+      "answers": ["レオナルド・ダ・ヴィンチ", "ミケランジェロ", "ラファエロ", "ティツィアーノ"]
+    },
+    {
+      "id": 172,
+      "category": "arts",
+      "level": 3,
+      "question": "ベルリンの国会議事堂を布で包んだ芸術家クリストは、どの国の生まれですか？",
+      "answers": ["ブルガリア", "ドイツ", "フランス", "アメリカ"]
+    },
+    {
+      "id": 173,
+      "category": "arts",
+      "level": 3,
+      "question": "『罪と罰』を書いたのは誰ですか？",
+      "answers": [
+        "フョードル・ドストエフスキー",
+        "レフ・トルストイ",
+        "ニコライ・ゴーゴリ",
+        "アレクサンドル・プーシキン"
+      ]
+    },
+    {
+      "id": 174,
+      "category": "arts",
+      "level": 3,
+      "question": "『高慢と偏見』を書いたのは誰ですか？",
+      "answers": [
+        "ジェーン・オースティン",
+        "シャーロット・ブロンテ",
+        "エミリー・ブロンテ",
+        "メアリー・シェリー"
+      ]
+    },
+    {
+      "id": 175,
+      "category": "arts",
+      "level": 3,
+      "question": "『真珠の耳飾りの少女』を描いたオランダの画家は誰ですか？",
+      "answers": [
+        "ヨハネス・フェルメール",
+        "レンブラント",
+        "フランス・ハルス",
+        "フィンセント・ファン・ゴッホ"
+      ]
+    },
+    {
+      "id": 176,
+      "category": "arts",
+      "level": 3,
+      "question": "1968年に日本人で初めてノーベル文学賞を受けたのは誰ですか？",
+      "answers": ["川端康成", "大江健三郎", "三島由紀夫", "井上靖"],
+      "reference": "Yasunari Kawabata"
+    },
+    {
+      "id": 177,
+      "category": "arts",
+      "level": 3,
+      "question": "『神曲』を書いたのは誰ですか？",
+      "answers": [
+        "ダンテ・アリギエーリ",
+        "ペトラルカ",
+        "ジョヴァンニ・ボッカッチョ",
+        "ニッコロ・マキャヴェッリ"
+      ]
+    },
+    {
+      "id": 178,
+      "category": "arts",
+      "level": 3,
+      "question": "『記憶の固執』の溶けた時計で有名な画家は誰ですか？",
+      "answers": [
+        "サルバドール・ダリ",
+        "ルネ・マグリット",
+        "ジョアン・ミロ",
+        "マックス・エルンスト"
+      ]
+    },
+    {
+      "id": 179,
+      "category": "arts",
+      "level": 3,
+      "question": "レンブラントの『夜警』がある美術館はどこですか？",
+      "answers": ["アムステルダム国立美術館", "ルーブル美術館", "プラド美術館", "ウフィツィ美術館"]
+    },
+    {
+      "id": 180,
+      "category": "arts",
+      "level": 3,
+      "question": "『百年の孤独』を書いたのは誰ですか？",
+      "answers": [
+        "ガブリエル・ガルシア＝マルケス",
+        "ホルヘ・ルイス・ボルヘス",
+        "パブロ・ネルーダ",
+        "イサベル・アジェンデ"
+      ]
+    },
+    {
+      "id": 181,
+      "category": "music",
+      "level": 1,
+      "question": "一般的なギターの弦は何本ですか？",
+      "answers": ["6本", "4本", "5本", "7本"]
+    },
+    {
+      "id": 182,
+      "category": "music",
+      "level": 1,
+      "question": "白と黒の鍵盤がある楽器はどれですか？",
+      "answers": ["ピアノ", "バイオリン", "フルート", "太鼓"]
+    },
+    {
+      "id": 183,
+      "category": "music",
+      "level": 1,
+      "question": "五線譜の線は何本ですか？",
+      "answers": ["5本", "4本", "6本", "7本"]
+    },
+    {
+      "id": 184,
+      "category": "music",
+      "level": 1,
+      "question": "次のうち、息を吹き込んで鳴らす楽器はどれですか？",
+      "answers": ["トランペット", "バイオリン", "ピアノ", "太鼓"]
+    },
+    {
+      "id": 185,
+      "category": "music",
+      "level": 1,
+      "question": "『エリーゼのために』を作曲したのは誰ですか？",
+      "answers": [
+        "ルートヴィヒ・ヴァン・ベートーヴェン",
+        "ヴォルフガング・アマデウス・モーツァルト",
+        "ヨハン・ゼバスティアン・バッハ",
+        "フレデリック・ショパン"
+      ]
+    },
+    {
+      "id": 186,
+      "category": "music",
+      "level": 1,
+      "question": "バイオリンの弦は何本ですか？",
+      "answers": ["4本", "3本", "5本", "6本"],
+      "reference": "Violin"
+    },
+    {
+      "id": 187,
+      "category": "music",
+      "level": 1,
+      "question": "次のうち、打楽器はどれですか？",
+      "answers": ["太鼓", "フルート", "チェロ", "ハープ"]
+    },
+    {
+      "id": 188,
+      "category": "music",
+      "level": 1,
+      "question": "リバプール出身の有名なバンドはどれですか？",
+      "answers": ["ビートルズ", "ローリング・ストーンズ", "クイーン", "ABBA"]
+    },
+    {
+      "id": 189,
+      "category": "music",
+      "level": 1,
+      "question": "フラメンコが生まれた国はどこですか？",
+      "answers": ["スペイン", "イタリア", "メキシコ", "ポルトガル"]
+    },
+    {
+      "id": 190,
+      "category": "music",
+      "level": 1,
+      "question": "指揮者がオーケストラを指揮するときに持つものは何ですか？",
+      "answers": ["指揮棒", "弓", "マレット", "ピック"]
+    },
+    {
+      "id": 191,
+      "category": "music",
+      "level": 2,
+      "question": "一般的なピアノの鍵盤はいくつありますか？",
+      "answers": ["88", "76", "92", "100"]
+    },
+    {
+      "id": 192,
+      "category": "music",
+      "level": 2,
+      "question": "『四季』を作曲したのは誰ですか？",
+      "answers": [
+        "アントニオ・ヴィヴァルディ",
+        "ヨハン・ゼバスティアン・バッハ",
+        "ゲオルク・フリードリヒ・ヘンデル",
+        "ヨーゼフ・ハイドン"
+      ]
+    },
+    {
+      "id": 193,
+      "category": "music",
+      "level": 2,
+      "question": "耳が聞こえなくなっても作曲を続けた作曲家は誰ですか？",
+      "answers": [
+        "ルートヴィヒ・ヴァン・ベートーヴェン",
+        "ヴォルフガング・アマデウス・モーツァルト",
+        "フランツ・シューベルト",
+        "リヒャルト・ワーグナー"
+      ]
+    },
+    {
+      "id": 194,
+      "category": "music",
+      "level": 2,
+      "question": "1974年に「恋のウォータールー」でユーロビジョンに優勝したスウェーデンのグループはどれですか？",
+      "answers": ["ABBA", "ロクセット", "ヨーロッパ", "エイス・オブ・ベイス"]
+    },
+    {
+      "id": 195,
+      "category": "music",
+      "level": 2,
+      "question": "オーケストラの弦楽器でいちばん大きいのはどれですか？",
+      "answers": ["コントラバス", "チェロ", "ビオラ", "バイオリン"]
+    },
+    {
+      "id": 196,
+      "category": "music",
+      "level": 2,
+      "question": "13本の弦を持つ日本の伝統的な楽器はどれですか？",
+      "answers": ["箏", "三味線", "琵琶", "尺八"],
+      "reference": "Koto (instrument)"
+    },
+    {
+      "id": 197,
+      "category": "music",
+      "level": 2,
+      "question": "尺八はどんな楽器ですか？",
+      "answers": ["竹で作った笛", "弦楽器", "打楽器", "鍵盤楽器"],
+      "reference": "Shakuhachi"
+    },
+    {
+      "id": 198,
+      "category": "music",
+      "level": 2,
+      "question": "オペラ『魔笛』を作曲したのは誰ですか？",
+      "answers": [
+        "ヴォルフガング・アマデウス・モーツァルト",
+        "ジュゼッペ・ヴェルディ",
+        "ジョアキーノ・ロッシーニ",
+        "リヒャルト・ワーグナー"
+      ]
+    },
+    {
+      "id": 199,
+      "category": "music",
+      "level": 2,
+      "question": "モーツァルトが生まれた都市はどこですか？",
+      "answers": ["ザルツブルク", "ウィーン", "プラハ", "ミュンヘン"]
+    },
+    {
+      "id": 200,
+      "category": "music",
+      "level": 2,
+      "question": "『荒城の月』を作曲したのは誰ですか？",
+      "answers": ["滝廉太郎", "山田耕筰", "武満徹", "久石譲"],
+      "reference": "Kōjō no Tsuki"
+    },
+    {
+      "id": 201,
+      "category": "music",
+      "level": 3,
+      "question": "ベートーヴェンが完成させた交響曲はいくつですか？",
+      "answers": ["9曲", "5曲", "7曲", "12曲"]
+    },
+    {
+      "id": 202,
+      "category": "music",
+      "level": 3,
+      "question": "オペラ『カルメン』を作曲したのは誰ですか？",
+      "answers": [
+        "ジョルジュ・ビゼー",
+        "ジュゼッペ・ヴェルディ",
+        "ジャコモ・プッチーニ",
+        "ジョアキーノ・ロッシーニ"
+      ]
+    },
+    {
+      "id": 203,
+      "category": "music",
+      "level": 3,
+      "question": "バレエ『白鳥の湖』を作曲したのは誰ですか？",
+      "answers": [
+        "ピョートル・チャイコフスキー",
+        "イーゴリ・ストラヴィンスキー",
+        "セルゲイ・プロコフィエフ",
+        "ニコライ・リムスキー＝コルサコフ"
+      ]
+    },
+    {
+      "id": 204,
+      "category": "music",
+      "level": 3,
+      "question": "1849年にパリで亡くなった、ポーランド出身のピアノ曲の作曲家は誰ですか？",
+      "answers": [
+        "フレデリック・ショパン",
+        "フランツ・リスト",
+        "ロベルト・シューマン",
+        "フェリックス・メンデルスゾーン"
+      ]
+    },
+    {
+      "id": 205,
+      "category": "music",
+      "level": 3,
+      "question": "童謡『赤とんぼ』を作曲したのは誰ですか？",
+      "answers": ["山田耕筰", "滝廉太郎", "中山晋平", "成田為三"],
+      "reference": "Kōsaku Yamada"
+    },
+    {
+      "id": 206,
+      "category": "music",
+      "level": 3,
+      "question": "音楽の「フォルテ」はどういう意味ですか？",
+      "answers": ["強く", "弱く", "速く", "遅く"]
+    },
+    {
+      "id": 207,
+      "category": "music",
+      "level": 3,
+      "question": "音楽の「アレグロ」はどういう意味ですか？",
+      "answers": ["速く生き生きと", "遅く", "強く", "弱く"]
+    },
+    {
+      "id": 208,
+      "category": "music",
+      "level": 3,
+      "question": "1オクターブには半音がいくつありますか？",
+      "answers": ["12", "8", "7", "10"]
+    },
+    {
+      "id": 209,
+      "category": "music",
+      "level": 3,
+      "question": "ジミ・ヘンドリックスが弾いたことで有名な楽器はどれですか？",
+      "answers": ["エレキギター", "ドラム", "ベース", "サクソフォーン"]
+    },
+    {
+      "id": 210,
+      "category": "music",
+      "level": 3,
+      "question": "ヘンデルと同じ1685年に生まれた作曲家は誰ですか？",
+      "answers": [
+        "ヨハン・ゼバスティアン・バッハ",
+        "アントニオ・ヴィヴァルディ",
+        "ゲオルク・フィリップ・テレマン",
+        "ヨーゼフ・ハイドン"
+      ]
+    },
+    {
+      "id": 211,
+      "category": "food",
+      "level": 1,
+      "question": "ワカモレは何の果物で作りますか？",
+      "answers": ["アボカド", "バナナ", "マンゴー", "洋ナシ"]
+    },
+    {
+      "id": 212,
+      "category": "food",
+      "level": 1,
+      "question": "ピザはどの国の料理ですか？",
+      "answers": ["イタリア", "ギリシャ", "スペイン", "フランス"]
+    },
+    {
+      "id": 213,
+      "category": "food",
+      "level": 1,
+      "question": "すしに必ず使うものは何ですか？",
+      "answers": ["米", "パン", "パスタ", "じゃがいも"]
+    },
+    {
+      "id": 214,
+      "category": "food",
+      "level": 1,
+      "question": "切ると涙が出ることがある野菜はどれですか？",
+      "answers": ["玉ねぎ", "にんじん", "きゅうり", "ピーマン"]
+    },
+    {
+      "id": 215,
+      "category": "food",
+      "level": 1,
+      "question": "生クリームを長くかき混ぜ続けると何ができますか？",
+      "answers": ["バター", "チーズ", "ヨーグルト", "アイスクリーム"]
+    },
+    {
+      "id": 216,
+      "category": "food",
+      "level": 1,
+      "question": "焙煎した豆から作る飲み物はどれですか？",
+      "answers": ["コーヒー", "紅茶", "ジュース", "レモネード"]
+    },
+    {
+      "id": 217,
+      "category": "food",
+      "level": 1,
+      "question": "熟したバナナは何色ですか？",
+      "answers": ["黄色", "赤", "紫", "青"]
+    },
+    {
+      "id": 218,
+      "category": "food",
+      "level": 1,
+      "question": "マジパンは何のナッツから作りますか？",
+      "answers": ["アーモンド", "クルミ", "ピーナッツ", "ヘーゼルナッツ"]
+    },
+    {
+      "id": 219,
+      "category": "food",
+      "level": 1,
+      "question": "みその主な原料は何ですか？",
+      "answers": ["大豆", "とうもろこし", "じゃがいも", "ごま"],
+      "reference": "Miso"
+    },
+    {
+      "id": 220,
+      "category": "food",
+      "level": 1,
+      "question": "オムレツの主な材料は何ですか？",
+      "answers": ["卵", "小麦粉", "牛乳", "米"]
+    },
+    {
+      "id": 221,
+      "category": "food",
+      "level": 2,
+      "question": "うどんの主な原料は何ですか？",
+      "answers": ["小麦粉", "そば粉", "米粉", "片栗粉"],
+      "reference": "Udon"
+    },
+    {
+      "id": 222,
+      "category": "food",
+      "level": 2,
+      "question": "ヨーグルトにちなんでブルガリアの名がついた細菌はどれですか？",
+      "answers": [
+        "Lactobacillus bulgaricus",
+        "Lactobacillus acidophilus",
+        "Bifidobacterium",
+        "Streptococcus mutans"
+      ]
+    },
+    {
+      "id": 223,
+      "category": "food",
+      "level": 2,
+      "question": "パエリアはどの国の料理ですか？",
+      "answers": ["スペイン", "ポルトガル", "イタリア", "メキシコ"]
+    },
+    {
+      "id": 224,
+      "category": "food",
+      "level": 2,
+      "question": "重さあたりでいちばん高価な香辛料はどれですか？",
+      "answers": ["サフラン", "バニラ", "カルダモン", "シナモン"]
+    },
+    {
+      "id": 225,
+      "category": "food",
+      "level": 2,
+      "question": "フムスの主な材料は何ですか？",
+      "answers": ["ひよこ豆", "レンズ豆", "インゲン豆", "えんどう豆"]
+    },
+    {
+      "id": 226,
+      "category": "food",
+      "level": 2,
+      "question": "フェタチーズはどの国のものですか？",
+      "answers": ["ギリシャ", "イタリア", "フランス", "トルコ"]
+    },
+    {
+      "id": 227,
+      "category": "food",
+      "level": 2,
+      "question": "豆腐は何から作りますか？",
+      "answers": ["大豆", "米", "小麦", "とうもろこし"]
+    },
+    {
+      "id": 228,
+      "category": "food",
+      "level": 2,
+      "question": "パスタ、ミートソース、ベシャメルソースを重ねたイタリア料理はどれですか？",
+      "answers": ["ラザニア", "リゾット", "ラビオリ", "カルボナーラ"]
+    },
+    {
+      "id": 229,
+      "category": "food",
+      "level": 2,
+      "question": "だしによく使われる海藻はどれですか？",
+      "answers": ["昆布", "わかめ", "ひじき", "もずく"],
+      "reference": "Kombu"
+    },
+    {
+      "id": 230,
+      "category": "food",
+      "level": 2,
+      "question": "チョコレートはどの植物の種から作りますか？",
+      "answers": ["カカオ", "コーヒー", "イナゴマメ", "バニラ"]
+    },
+    {
+      "id": 231,
+      "category": "food",
+      "level": 3,
+      "question": "香水に使われるどの油で、ブルガリアは有名ですか？",
+      "answers": ["バラ油", "ラベンダー油", "オリーブ油", "ひまわり油"]
+    },
+    {
+      "id": 232,
+      "category": "food",
+      "level": 3,
+      "question": "仙台名物の「ずんだ」は何から作りますか？",
+      "answers": ["枝豆", "小豆", "栗", "さつまいも"],
+      "reference": "Zunda"
+    },
+    {
+      "id": 233,
+      "category": "food",
+      "level": 3,
+      "question": "伝統的な日本酒は、どの穀物から作りますか？",
+      "answers": ["米", "大麦", "小麦", "あわ"]
+    },
+    {
+      "id": 234,
+      "category": "food",
+      "level": 3,
+      "question": "ピザ・マルゲリータにのせるチーズはどれですか？",
+      "answers": ["モッツァレラ", "パルメザン", "チェダー", "ゴルゴンゾーラ"]
+    },
+    {
+      "id": 235,
+      "category": "food",
+      "level": 3,
+      "question": "ポルチーニはどんな食べ物ですか？",
+      "answers": ["きのこ", "魚", "ハーブ", "チーズ"]
+    },
+    {
+      "id": 236,
+      "category": "food",
+      "level": 3,
+      "question": "一般的なあんこの主な原料は何ですか？",
+      "answers": ["小豆", "大豆", "栗", "さつまいも"],
+      "reference": "Red bean paste"
+    },
+    {
+      "id": 237,
+      "category": "food",
+      "level": 3,
+      "question": "おせち料理を食べるのはいつですか？",
+      "answers": ["正月", "お盆", "節分", "ひな祭り"],
+      "reference": "Osechi"
+    },
+    {
+      "id": 238,
+      "category": "food",
+      "level": 3,
+      "question": "グヤーシュはどの国の料理ですか？",
+      "answers": ["ハンガリー", "オーストリア", "チェコ", "ポーランド"]
+    },
+    {
+      "id": 239,
+      "category": "food",
+      "level": 3,
+      "question": "スコヴィル値は何を表しますか？",
+      "answers": ["唐辛子の辛さ", "果物の甘さ", "飲み物の酸っぱさ", "料理の塩辛さ"]
+    },
+    {
+      "id": 240,
+      "category": "food",
+      "level": 3,
+      "question": "ボルシチのいちばんの材料になる野菜はどれですか？",
+      "answers": ["ビーツ", "キャベツ", "じゃがいも", "にんじん"]
+    }
+  ]
+}

@@ -5,7 +5,7 @@
   "about": [
     "Quiz é uma rodada rápida de dez perguntas, de geografia, história, ciência, natureza, esporte, arte e livros, música, e comida e bebida. Cada pergunta tem quatro respostas e 15 segundos.",
     "Uma resposta certa vale 100, 150 ou 200 pontos, para uma pergunta fácil, média ou difícil: metade por acertar, e metade que diminui com o passar dos segundos. Uma resposta errada, ou nenhuma, não vale nada. Cada partida tem três perguntas fáceis, quatro médias e três difíceis, das mais fáceis para as mais difíceis.",
-    "Jogue sozinho pela sua melhor pontuação, ou dispute uma corrida com amigos numa sala com as mesmas dez perguntas. As perguntas são escritas para o kefche em inglês e búlgaro, iguais nos dois idiomas, e cada uma foi conferida numa enciclopédia."
+    "Jogue sozinho pela sua melhor pontuação, ou dispute uma corrida com amigos numa sala com as mesmas dez perguntas. As perguntas são escritas para o kefche em cada idioma: quase todas são iguais em todos, e algumas em cada idioma falam dos lugares onde ele é falado."
   ],
   "howToPlay": [
     "Escolha um tema: Variado para perguntas de todas as categorias, ou uma só categoria.",
@@ -31,7 +31,7 @@
     },
     {
       "question": "De onde vêm as perguntas?",
-      "answer": "Elas são escritas para o kefche, em inglês e búlgaro, e cada resposta foi conferida numa enciclopédia."
+      "answer": "Elas são escritas para o kefche em cada idioma. A maioria é igual em todos os idiomas; algumas em cada um falam dos lugares onde ele é falado: a história, a comida e a música deles."
     },
     {
       "question": "Como os pontos são calculados?",
@@ -43,13 +43,22 @@
     },
     {
       "question": "Em quais idiomas posso jogar?",
-      "answer": "Em inglês e búlgaro, por enquanto. Outros idiomas chegam com as suas perguntas."
+      "answer": "Em qualquer um dos 11 idiomas do kefche. O jogo começa no seu, e você pode escolher outro em “Idioma”."
     }
   ],
   "ui": {
     "packEn": "inglês",
     "packOption": "Idioma",
     "packBg": "búlgaro",
+    "packDe": "alemão",
+    "packEs": "espanhol",
+    "packFr": "francês",
+    "packPt": "português",
+    "packRu": "russo",
+    "packAr": "árabe",
+    "packHi": "híndi",
+    "packJa": "japonês",
+    "packZh": "chinês",
     "topicOption": "Tema",
     "topicMixed": "Variado",
     "topicGeography": "Geografia",
@@ -94,6 +103,15 @@
   },
   "leaderboards": {
     "best-en": "Melhor pontuação · inglês",
-    "best-bg": "Melhor pontuação · búlgaro"
+    "best-bg": "Melhor pontuação · búlgaro",
+    "best-de": "Melhor pontuação · alemão",
+    "best-es": "Melhor pontuação · espanhol",
+    "best-fr": "Melhor pontuação · francês",
+    "best-pt": "Melhor pontuação · português",
+    "best-ru": "Melhor pontuação · russo",
+    "best-ar": "Melhor pontuação · árabe",
+    "best-hi": "Melhor pontuação · híndi",
+    "best-ja": "Melhor pontuação · japonês",
+    "best-zh": "Melhor pontuação · chinês"
   }
 }

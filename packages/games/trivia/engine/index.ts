@@ -5,7 +5,9 @@
 // nothing. The score is the points.
 //
 // - Questions come from the language's bank (eight categories, three
-//   levels, written for kefche, the same questions in every language): three
+//   levels, written for kefche): the same 240 questions in every language,
+//   except where one is about a language's own country or culture (each
+//   language has its own there, at the same category and level). Three
 //   easy, four medium and three hard, easiest first, from all categories or
 //   one. The seed picks them and orders each one's answers, so a race's
 //   questions are everyone's.
@@ -16,10 +18,19 @@
 // Pure and deterministic.
 import { measuredMs, Rng, type GameResult, type RaceEngine } from "@kefche/game-sdk";
 
+import ar from "../content/ar.json";
 import bg from "../content/bg.json";
+import de from "../content/de.json";
 import en from "../content/en.json";
+import es from "../content/es.json";
+import fr from "../content/fr.json";
+import hi from "../content/hi.json";
+import ja from "../content/ja.json";
+import pt from "../content/pt.json";
+import ru from "../content/ru.json";
+import zh from "../content/zh.json";
 
-export const PACKS = ["en", "bg"] as const;
+export const PACKS = ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "hi", "ja", "zh"] as const;
 export type Pack = (typeof PACKS)[number];
 export const CATEGORIES = [
   "geography",
@@ -60,6 +71,15 @@ export interface Question {
 export const BANK: Readonly<Record<Pack, readonly Question[]>> = {
   en: en.questions,
   bg: bg.questions,
+  de: de.questions,
+  es: es.questions,
+  fr: fr.questions,
+  pt: pt.questions,
+  ru: ru.questions,
+  ar: ar.questions,
+  hi: hi.questions,
+  ja: ja.questions,
+  zh: zh.questions,
 };
 
 export const QUESTIONS = 10;

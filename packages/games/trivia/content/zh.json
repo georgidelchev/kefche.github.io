@@ -1,0 +1,1763 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "category": "geography",
+      "level": 1,
+      "question": "法国的首都是哪里？",
+      "answers": ["巴黎", "里昂", "马赛", "尼斯"]
+    },
+    {
+      "id": 2,
+      "category": "geography",
+      "level": 1,
+      "question": "最大的大洋是哪个？",
+      "answers": ["太平洋", "大西洋", "印度洋", "北冰洋"]
+    },
+    {
+      "id": 3,
+      "category": "geography",
+      "level": 1,
+      "question": "埃及位于哪个大洲？",
+      "answers": ["非洲", "亚洲", "欧洲", "南美洲"]
+    },
+    {
+      "id": 4,
+      "category": "geography",
+      "level": 1,
+      "question": "中国的首都是哪里？",
+      "answers": ["北京", "上海", "南京", "西安"],
+      "reference": "Beijing"
+    },
+    {
+      "id": 5,
+      "category": "geography",
+      "level": 1,
+      "question": "哪个国家的形状像一只靴子？",
+      "answers": ["意大利", "西班牙", "希腊", "葡萄牙"]
+    },
+    {
+      "id": 6,
+      "category": "geography",
+      "level": 1,
+      "question": "日本的首都是哪里？",
+      "answers": ["东京", "大阪", "京都", "首尔"]
+    },
+    {
+      "id": 7,
+      "category": "geography",
+      "level": 1,
+      "question": "哪条河流经伦敦？",
+      "answers": ["泰晤士河", "塞纳河", "多瑙河", "莱茵河"]
+    },
+    {
+      "id": 8,
+      "category": "geography",
+      "level": 1,
+      "question": "面积最大的国家是哪个？",
+      "answers": ["俄罗斯", "加拿大", "中国", "美国"]
+    },
+    {
+      "id": 9,
+      "category": "geography",
+      "level": 1,
+      "question": "中国最长的河流是哪条？",
+      "answers": ["长江", "黄河", "珠江", "淮河"],
+      "reference": "Yangtze"
+    },
+    {
+      "id": 10,
+      "category": "geography",
+      "level": 1,
+      "question": "西班牙的首都是哪里？",
+      "answers": ["马德里", "巴塞罗那", "塞维利亚", "瓦伦西亚"]
+    },
+    {
+      "id": 11,
+      "category": "geography",
+      "level": 2,
+      "question": "欧洲最长的河流是哪条？",
+      "answers": ["伏尔加河", "多瑙河", "莱茵河", "第聂伯河"]
+    },
+    {
+      "id": 12,
+      "category": "geography",
+      "level": 2,
+      "question": "澳大利亚的首都是哪里？",
+      "answers": ["堪培拉", "悉尼", "墨尔本", "珀斯"]
+    },
+    {
+      "id": 13,
+      "category": "geography",
+      "level": 2,
+      "question": "珠穆朗玛峰位于中国和哪个国家的边界上？",
+      "answers": ["尼泊尔", "印度", "不丹", "巴基斯坦"],
+      "reference": "Mount Everest"
+    },
+    {
+      "id": 14,
+      "category": "geography",
+      "level": 2,
+      "question": "世界上最大的热带沙漠是哪个？",
+      "answers": ["撒哈拉沙漠", "戈壁", "卡拉哈里沙漠", "阿塔卡马沙漠"]
+    },
+    {
+      "id": 15,
+      "category": "geography",
+      "level": 2,
+      "question": "多瑙河流经多少个国家？",
+      "answers": ["10个", "6个", "8个", "12个"]
+    },
+    {
+      "id": 16,
+      "category": "geography",
+      "level": 2,
+      "question": "加拿大的首都是哪里？",
+      "answers": ["渥太华", "多伦多", "蒙特利尔", "温哥华"]
+    },
+    {
+      "id": 17,
+      "category": "geography",
+      "level": 2,
+      "question": "哪个海峡把欧洲和非洲隔开？",
+      "answers": ["直布罗陀海峡", "博斯普鲁斯海峡", "多佛尔海峡", "墨西拿海峡"]
+    },
+    {
+      "id": 18,
+      "category": "geography",
+      "level": 2,
+      "question": "世界上最小的国家是哪个？",
+      "answers": ["梵蒂冈", "摩纳哥", "圣马力诺", "列支敦士登"]
+    },
+    {
+      "id": 19,
+      "category": "geography",
+      "level": 2,
+      "question": "乞力马扎罗山在哪个国家？",
+      "answers": ["坦桑尼亚", "肯尼亚", "乌干达", "埃塞俄比亚"]
+    },
+    {
+      "id": 20,
+      "category": "geography",
+      "level": 2,
+      "question": "土耳其的首都是哪里？",
+      "answers": ["安卡拉", "伊斯坦布尔", "伊兹密尔", "布尔萨"]
+    },
+    {
+      "id": 21,
+      "category": "geography",
+      "level": 3,
+      "question": "世界上最深的湖泊是哪个？",
+      "answers": ["贝加尔湖", "坦噶尼喀湖", "苏必利尔湖", "维多利亚湖"]
+    },
+    {
+      "id": 22,
+      "category": "geography",
+      "level": 3,
+      "question": "哈萨克斯坦的首都是哪里？",
+      "answers": ["阿斯塔纳", "阿拉木图", "比什凯克", "塔什干"]
+    },
+    {
+      "id": 23,
+      "category": "geography",
+      "level": 3,
+      "question": "哪个国家的海岸线最长？",
+      "answers": ["加拿大", "俄罗斯", "挪威", "澳大利亚"]
+    },
+    {
+      "id": 24,
+      "category": "geography",
+      "level": 3,
+      "question": "哪条河流经巴格达？",
+      "answers": ["底格里斯河", "幼发拉底河", "约旦河", "尼罗河"]
+    },
+    {
+      "id": 25,
+      "category": "geography",
+      "level": 3,
+      "question": "的的喀喀湖位于秘鲁和哪个国家的边界上？",
+      "answers": ["玻利维亚", "智利", "厄瓜多尔", "阿根廷"]
+    },
+    {
+      "id": 26,
+      "category": "geography",
+      "level": 3,
+      "question": "不算澳大利亚的话，世界上最大的岛屿是哪个？",
+      "answers": ["格陵兰岛", "新几内亚岛", "加里曼丹岛", "马达加斯加岛"]
+    },
+    {
+      "id": 27,
+      "category": "geography",
+      "level": 3,
+      "question": "中国面积最大的省级行政区是哪个？",
+      "answers": ["新疆", "西藏", "内蒙古", "青海"],
+      "reference": "Xinjiang"
+    },
+    {
+      "id": 28,
+      "category": "geography",
+      "level": 3,
+      "question": "新西兰的首都是哪里？",
+      "answers": ["惠灵顿", "奥克兰", "克赖斯特彻奇", "汉密尔顿"]
+    },
+    {
+      "id": 29,
+      "category": "geography",
+      "level": 3,
+      "question": "通常被看作欧洲和亚洲分界线的是哪座山脉？",
+      "answers": ["乌拉尔山脉", "高加索山脉", "喀尔巴阡山脉", "阿尔泰山脉"]
+    },
+    {
+      "id": 30,
+      "category": "geography",
+      "level": 3,
+      "question": "哪个非洲国家旧称阿比西尼亚？",
+      "answers": ["埃塞俄比亚", "厄立特里亚", "索马里", "苏丹"]
+    },
+    {
+      "id": 31,
+      "category": "history",
+      "level": 1,
+      "question": "第二次世界大战在哪一年结束？",
+      "answers": ["1945年", "1918年", "1939年", "1950年"]
+    },
+    {
+      "id": 32,
+      "category": "history",
+      "level": 1,
+      "question": "第一个在月球上行走的人是谁？",
+      "answers": ["尼尔·阿姆斯特朗", "尤里·加加林", "巴兹·奥尔德林", "约翰·格伦"]
+    },
+    {
+      "id": 33,
+      "category": "history",
+      "level": 1,
+      "question": "吉萨金字塔是哪个古代民族建造的？",
+      "answers": ["埃及人", "罗马人", "希腊人", "波斯人"]
+    },
+    {
+      "id": 34,
+      "category": "history",
+      "level": 1,
+      "question": "第一个进入太空的人是谁？",
+      "answers": ["尤里·加加林", "尼尔·阿姆斯特朗", "瓦莲京娜·捷列什科娃", "艾伦·谢泼德"]
+    },
+    {
+      "id": 35,
+      "category": "history",
+      "level": 1,
+      "question": "古代奥运会在哪里举行？",
+      "answers": ["奥林匹亚", "雅典", "斯巴达", "德尔斐"]
+    },
+    {
+      "id": 36,
+      "category": "history",
+      "level": 1,
+      "question": "哪艘船在1912年撞上冰山后沉没？",
+      "answers": ["泰坦尼克号", "卢西塔尼亚号", "不列颠尼克号", "奥林匹克号"]
+    },
+    {
+      "id": 37,
+      "category": "history",
+      "level": 1,
+      "question": "哪堵墙在1989年倒塌？",
+      "answers": ["柏林墙", "中国长城", "哈德良长城", "哭墙"]
+    },
+    {
+      "id": 38,
+      "category": "history",
+      "level": 1,
+      "question": "美国第一任总统是谁？",
+      "answers": ["乔治·华盛顿", "亚伯拉罕·林肯", "托马斯·杰斐逊", "约翰·亚当斯"]
+    },
+    {
+      "id": 39,
+      "category": "history",
+      "level": 1,
+      "question": "哥伦布在哪一年第一次到达美洲？",
+      "answers": ["1492年", "1453年", "1517年", "1607年"]
+    },
+    {
+      "id": 40,
+      "category": "history",
+      "level": 1,
+      "question": "哪个国家把自由女神像赠送给了美国？",
+      "answers": ["法国", "英国", "西班牙", "意大利"]
+    },
+    {
+      "id": 41,
+      "category": "history",
+      "level": 2,
+      "question": "秦始皇在哪一年统一中国？",
+      "answers": ["公元前221年", "公元前206年", "公元前256年", "公元前202年"],
+      "reference": "Qin's wars of unification"
+    },
+    {
+      "id": 42,
+      "category": "history",
+      "level": 2,
+      "question": "中华人民共和国成立于哪一年？",
+      "answers": ["1949年", "1911年", "1945年", "1937年"],
+      "reference": "Proclamation of the People's Republic of China"
+    },
+    {
+      "id": 43,
+      "category": "history",
+      "level": 2,
+      "question": "辛亥革命爆发于哪一年？",
+      "answers": ["1911年", "1949年", "1898年", "1919年"],
+      "reference": "1911 Revolution"
+    },
+    {
+      "id": 44,
+      "category": "history",
+      "level": 2,
+      "question": "明朝时七下西洋的航海家是谁？",
+      "answers": ["郑和", "张骞", "玄奘", "马可·波罗"],
+      "reference": "Zheng He"
+    },
+    {
+      "id": 45,
+      "category": "history",
+      "level": 2,
+      "question": "哪对兄弟创造了格拉哥里字母？",
+      "answers": ["西里尔和美多德", "克莱门特和瑙姆", "罗慕路斯和雷穆斯", "鲍里斯和格列布"]
+    },
+    {
+      "id": 46,
+      "category": "history",
+      "level": 2,
+      "question": "第一次世界大战在哪一年开始？",
+      "answers": ["1914年", "1912年", "1916年", "1918年"]
+    },
+    {
+      "id": 47,
+      "category": "history",
+      "level": 2,
+      "question": "哪位法国皇帝在滑铁卢战败？",
+      "answers": ["拿破仑", "路易十四", "查理曼", "路易十六"]
+    },
+    {
+      "id": 48,
+      "category": "history",
+      "level": 2,
+      "question": "哪座城市是拜占庭帝国的首都？",
+      "answers": ["君士坦丁堡", "罗马", "雅典", "塞萨洛尼基"]
+    },
+    {
+      "id": 49,
+      "category": "history",
+      "level": 2,
+      "question": "法国大革命在哪一年爆发？",
+      "answers": ["1789年", "1776年", "1815年", "1848年"]
+    },
+    {
+      "id": 50,
+      "category": "history",
+      "level": 2,
+      "question": "出使西域、开辟丝绸之路的汉代人物是谁？",
+      "answers": ["张骞", "郑和", "班超", "苏武"],
+      "reference": "Zhang Qian"
+    },
+    {
+      "id": 51,
+      "category": "history",
+      "level": 3,
+      "question": "君士坦丁堡在哪一年被奥斯曼人攻陷？",
+      "answers": ["1453年", "1389年", "1492年", "1526年"]
+    },
+    {
+      "id": 52,
+      "category": "history",
+      "level": 3,
+      "question": "唐朝的都城是哪里？",
+      "answers": ["长安", "洛阳", "开封", "南京"],
+      "reference": "Chang'an"
+    },
+    {
+      "id": 53,
+      "category": "history",
+      "level": 3,
+      "question": "中国历史上唯一正统的女皇帝是谁？",
+      "answers": ["武则天", "慈禧太后", "吕后", "杨贵妃"],
+      "reference": "Wu Zetian"
+    },
+    {
+      "id": 54,
+      "category": "history",
+      "level": 3,
+      "question": "东汉时期改进造纸术的人是谁？",
+      "answers": ["蔡伦", "毕昇", "张衡", "祖冲之"],
+      "reference": "Cai Lun"
+    },
+    {
+      "id": 55,
+      "category": "history",
+      "level": 3,
+      "question": "北宋时发明活字印刷术的人是谁？",
+      "answers": ["毕昇", "蔡伦", "沈括", "张衡"],
+      "reference": "Bi Sheng"
+    },
+    {
+      "id": 56,
+      "category": "history",
+      "level": 3,
+      "question": "哪一个古代世界奇迹位于亚历山大港？",
+      "answers": ["灯塔", "巨像", "空中花园", "阿耳忒弥斯神庙"]
+    },
+    {
+      "id": 57,
+      "category": "history",
+      "level": 3,
+      "question": "第一位进入太空的女性是谁？",
+      "answers": ["瓦莲京娜·捷列什科娃", "萨莉·赖德", "斯韦特兰娜·萨维茨卡娅", "梅·杰米森"]
+    },
+    {
+      "id": 58,
+      "category": "history",
+      "level": 3,
+      "question": "1919年哪项条约结束了与德国的第一次世界大战？",
+      "answers": ["《凡尔赛条约》", "《纳伊条约》", "《特里亚农条约》", "《巴黎条约》"]
+    },
+    {
+      "id": 59,
+      "category": "history",
+      "level": 3,
+      "question": "领导奴隶起义反抗罗马的斯巴达克斯来自哪个民族？",
+      "answers": ["色雷斯人", "高卢人", "日耳曼人", "迦太基人"]
+    },
+    {
+      "id": 60,
+      "category": "history",
+      "level": 3,
+      "question": "马丘比丘是哪个帝国建造的？",
+      "answers": ["印加帝国", "阿兹特克", "玛雅", "奥尔梅克"]
+    },
+    {
+      "id": 61,
+      "category": "science",
+      "level": 1,
+      "question": "H₂O通常叫什么？",
+      "answers": ["水", "盐", "氧气", "糖"]
+    },
+    {
+      "id": 62,
+      "category": "science",
+      "level": 1,
+      "question": "哪颗行星离太阳最近？",
+      "answers": ["水星", "金星", "火星", "地球"]
+    },
+    {
+      "id": 63,
+      "category": "science",
+      "level": 1,
+      "question": "哪颗行星被称为“红色星球”？",
+      "answers": ["火星", "木星", "金星", "土星"]
+    },
+    {
+      "id": 64,
+      "category": "science",
+      "level": 1,
+      "question": "哪种力让我们留在地面上？",
+      "answers": ["重力", "磁力", "摩擦力", "压力"]
+    },
+    {
+      "id": 65,
+      "category": "science",
+      "level": 1,
+      "question": "植物从空气中吸收哪种气体来制造养分？",
+      "answers": ["二氧化碳", "氧气", "氮气", "氦气"]
+    },
+    {
+      "id": 66,
+      "category": "science",
+      "level": 1,
+      "question": "在海平面上，水在多少度沸腾？",
+      "answers": ["100 °C", "90 °C", "80 °C", "120 °C"]
+    },
+    {
+      "id": 67,
+      "category": "science",
+      "level": 1,
+      "question": "太阳系最大的行星是哪颗？",
+      "answers": ["木星", "土星", "海王星", "地球"]
+    },
+    {
+      "id": 68,
+      "category": "science",
+      "level": 1,
+      "question": "太阳系有几颗行星？",
+      "answers": ["八颗", "七颗", "九颗", "十颗"]
+    },
+    {
+      "id": 69,
+      "category": "science",
+      "level": 1,
+      "question": "温度计测量的是什么？",
+      "answers": ["温度", "压力", "重量", "速度"]
+    },
+    {
+      "id": 70,
+      "category": "science",
+      "level": 1,
+      "question": "哪个器官把血液泵向全身？",
+      "answers": ["心脏", "肝脏", "肺", "肾脏"]
+    },
+    {
+      "id": 71,
+      "category": "science",
+      "level": 2,
+      "question": "金的化学符号是什么？",
+      "answers": ["Au", "Ag", "Go", "Gd"]
+    },
+    {
+      "id": 72,
+      "category": "science",
+      "level": 2,
+      "question": "最坚硬的天然物质是什么？",
+      "answers": ["金刚石", "石英", "花岗岩", "铁"]
+    },
+    {
+      "id": 73,
+      "category": "science",
+      "level": 2,
+      "question": "谁提出了相对论？",
+      "answers": ["阿尔伯特·爱因斯坦", "艾萨克·牛顿", "尼尔斯·玻尔", "伽利略·伽利雷"]
+    },
+    {
+      "id": 74,
+      "category": "science",
+      "level": 2,
+      "question": "成年人身体里有多少块骨头？",
+      "answers": ["206块", "186块", "226块", "306块"]
+    },
+    {
+      "id": 75,
+      "category": "science",
+      "level": 2,
+      "question": "细胞的大部分DNA在细胞的哪个部分？",
+      "answers": ["细胞核", "细胞膜", "核糖体", "细胞质"]
+    },
+    {
+      "id": 76,
+      "category": "science",
+      "level": 2,
+      "question": "光的速度大约是多少？",
+      "answers": ["每秒30万千米", "每秒3万千米", "每秒3000千米", "每秒300万千米"]
+    },
+    {
+      "id": 77,
+      "category": "science",
+      "level": 2,
+      "question": "地球大气中含量最多的气体是什么？",
+      "answers": ["氮气", "氧气", "二氧化碳", "氩气"]
+    },
+    {
+      "id": 78,
+      "category": "science",
+      "level": 2,
+      "question": "谁发现了青霉素？",
+      "answers": ["亚历山大·弗莱明", "路易·巴斯德", "玛丽·居里", "罗伯特·科赫"]
+    },
+    {
+      "id": 79,
+      "category": "science",
+      "level": 2,
+      "question": "钠的化学符号是什么？",
+      "answers": ["Na", "So", "Sd", "S"]
+    },
+    {
+      "id": 80,
+      "category": "science",
+      "level": 2,
+      "question": "谁提出了三大运动定律？",
+      "answers": ["艾萨克·牛顿", "伽利略·伽利雷", "约翰内斯·开普勒", "阿尔伯特·爱因斯坦"]
+    },
+    {
+      "id": 81,
+      "category": "science",
+      "level": 3,
+      "question": "碳的原子序数是多少？",
+      "answers": ["6", "8", "12", "14"]
+    },
+    {
+      "id": 82,
+      "category": "science",
+      "level": 3,
+      "question": "1869年谁发表了化学元素周期表？",
+      "answers": ["德米特里·门捷列夫", "安托万·拉瓦锡", "约翰·道尔顿", "欧内斯特·卢瑟福"]
+    },
+    {
+      "id": 83,
+      "category": "science",
+      "level": 3,
+      "question": "宇宙中含量最多的元素是什么？",
+      "answers": ["氢", "氦", "氧", "碳"]
+    },
+    {
+      "id": 84,
+      "category": "science",
+      "level": 3,
+      "question": "电阻的单位是什么？",
+      "answers": ["欧姆", "伏特", "安培", "瓦特"]
+    },
+    {
+      "id": 85,
+      "category": "science",
+      "level": 3,
+      "question": "哪种血型被称为“万能供血者”？",
+      "answers": ["O型Rh阴性", "AB型Rh阳性", "A型Rh阳性", "B型Rh阴性"]
+    },
+    {
+      "id": 86,
+      "category": "science",
+      "level": 3,
+      "question": "水在华氏多少度结冰？",
+      "answers": ["32 °F", "0 °F", "100 °F", "212 °F"]
+    },
+    {
+      "id": 87,
+      "category": "science",
+      "level": 3,
+      "question": "哪颗行星倾斜约98°，像“躺着”自转？",
+      "answers": ["天王星", "海王星", "土星", "金星"]
+    },
+    {
+      "id": 88,
+      "category": "science",
+      "level": 3,
+      "question": "哪种粒子带负电荷？",
+      "answers": ["电子", "质子", "中子", "光子"]
+    },
+    {
+      "id": 89,
+      "category": "science",
+      "level": 3,
+      "question": "太阳光大约要多久才能到达地球？",
+      "answers": ["8分钟", "8秒", "1小时", "1天"]
+    },
+    {
+      "id": 90,
+      "category": "science",
+      "level": 3,
+      "question": "光年是什么的单位？",
+      "answers": ["距离", "时间", "亮度", "速度"]
+    },
+    {
+      "id": 91,
+      "category": "nature",
+      "level": 1,
+      "question": "地球上最大的动物是什么？",
+      "answers": ["蓝鲸", "大象", "长颈鹿", "大白鲨"]
+    },
+    {
+      "id": 92,
+      "category": "nature",
+      "level": 1,
+      "question": "蜘蛛有几条腿？",
+      "answers": ["八条", "六条", "十条", "十二条"]
+    },
+    {
+      "id": 93,
+      "category": "nature",
+      "level": 1,
+      "question": "毛毛虫会变成什么？",
+      "answers": ["蝴蝶", "甲虫", "蜜蜂", "蜻蜓"]
+    },
+    {
+      "id": 94,
+      "category": "nature",
+      "level": 1,
+      "question": "哪种动物被称为“百兽之王”？",
+      "answers": ["狮子", "老虎", "大象", "大猩猩"]
+    },
+    {
+      "id": 95,
+      "category": "nature",
+      "level": 1,
+      "question": "最高的动物是什么？",
+      "answers": ["长颈鹿", "大象", "骆驼", "鸵鸟"]
+    },
+    {
+      "id": 96,
+      "category": "nature",
+      "level": 1,
+      "question": "哪种鸟是和平的象征？",
+      "answers": ["鸽子", "鹰", "天鹅", "猫头鹰"]
+    },
+    {
+      "id": 97,
+      "category": "nature",
+      "level": 1,
+      "question": "蜜蜂会产出什么？",
+      "answers": ["蜂蜜", "丝", "黄油", "糖"]
+    },
+    {
+      "id": 98,
+      "category": "nature",
+      "level": 1,
+      "question": "昆虫有几条腿？",
+      "answers": ["六条", "四条", "八条", "十条"]
+    },
+    {
+      "id": 99,
+      "category": "nature",
+      "level": 1,
+      "question": "下面哪种动物是哺乳动物？",
+      "answers": ["海豚", "鲨鱼", "鳟鱼", "章鱼"]
+    },
+    {
+      "id": 100,
+      "category": "nature",
+      "level": 1,
+      "question": "哪种动物有一条长长的鼻子？",
+      "answers": ["大象", "长颈鹿", "河马", "犀牛"],
+      "reference": "Elephant"
+    },
+    {
+      "id": 101,
+      "category": "nature",
+      "level": 2,
+      "question": "陆地上跑得最快的动物是什么？",
+      "answers": ["猎豹", "狮子", "马", "瞪羚"]
+    },
+    {
+      "id": 102,
+      "category": "nature",
+      "level": 2,
+      "question": "下面哪种鸟不会飞？",
+      "answers": ["企鹅", "天鹅", "鹰", "鹦鹉"]
+    },
+    {
+      "id": 103,
+      "category": "nature",
+      "level": 2,
+      "question": "现存最大的爬行动物是哪种？",
+      "answers": ["湾鳄", "科莫多巨蜥", "网纹蟒", "棱皮龟"],
+      "reference": "Saltwater crocodile"
+    },
+    {
+      "id": 104,
+      "category": "nature",
+      "level": 2,
+      "question": "哪种树结橡子？",
+      "answers": ["橡树", "山毛榉", "枫树", "松树"]
+    },
+    {
+      "id": 105,
+      "category": "nature",
+      "level": 2,
+      "question": "章鱼有几颗心脏？",
+      "answers": ["三颗", "一颗", "两颗", "八颗"]
+    },
+    {
+      "id": 106,
+      "category": "nature",
+      "level": 2,
+      "question": "大熊猫主要吃什么？",
+      "answers": ["竹子", "水果", "鱼", "昆虫"],
+      "reference": "Giant panda"
+    },
+    {
+      "id": 107,
+      "category": "nature",
+      "level": 2,
+      "question": "俯冲捕猎时，世界上最快的鸟是哪种？",
+      "answers": ["游隼", "金雕", "猫头鹰", "鸵鸟"],
+      "reference": "Peregrine falcon"
+    },
+    {
+      "id": 108,
+      "category": "nature",
+      "level": 2,
+      "question": "哪种动物倒挂着睡觉？",
+      "answers": ["蝙蝠", "猫头鹰", "松鼠", "浣熊"]
+    },
+    {
+      "id": 109,
+      "category": "nature",
+      "level": 2,
+      "question": "青蛙属于哪类动物？",
+      "answers": ["两栖动物", "爬行动物", "哺乳动物", "鱼类"]
+    },
+    {
+      "id": 110,
+      "category": "nature",
+      "level": 2,
+      "question": "现存最大的鸟是哪种？",
+      "answers": ["鸵鸟", "鸸鹋", "信天翁", "秃鹰"]
+    },
+    {
+      "id": 111,
+      "category": "nature",
+      "level": 3,
+      "question": "哪种动物怀孕时间最长，约22个月？",
+      "answers": ["非洲象", "蓝鲸", "长颈鹿", "犀牛"]
+    },
+    {
+      "id": 112,
+      "category": "nature",
+      "level": 3,
+      "question": "哪种树能长得最高？",
+      "answers": ["北美红杉", "巨杉", "花旗松", "桉树"]
+    },
+    {
+      "id": 113,
+      "category": "nature",
+      "level": 3,
+      "question": "牛的胃分成几个部分？",
+      "answers": ["四个", "两个", "三个", "六个"]
+    },
+    {
+      "id": 114,
+      "category": "nature",
+      "level": 3,
+      "question": "哪个大洲没有本土蚂蚁？",
+      "answers": ["南极洲", "澳大利亚", "欧洲", "南美洲"]
+    },
+    {
+      "id": 115,
+      "category": "nature",
+      "level": 3,
+      "question": "哪种不会飞的鸟是新西兰的国家象征？",
+      "answers": ["几维鸟", "鸸鹋", "啄羊鹦鹉", "食火鸡"]
+    },
+    {
+      "id": 116,
+      "category": "nature",
+      "level": 3,
+      "question": "哪种动物的指纹和人类的几乎一样？",
+      "answers": ["考拉", "狗", "熊猫", "猫"]
+    },
+    {
+      "id": 117,
+      "category": "nature",
+      "level": 3,
+      "question": "最大的鲨鱼是哪种？",
+      "answers": ["鲸鲨", "大白鲨", "锤头鲨", "虎鲨"]
+    },
+    {
+      "id": 118,
+      "category": "nature",
+      "level": 3,
+      "question": "下面哪种哺乳动物会下蛋？",
+      "answers": ["鸭嘴兽", "刺猬", "犰狳", "鼹鼠"]
+    },
+    {
+      "id": 119,
+      "category": "nature",
+      "level": 3,
+      "question": "蜜蜂有几只眼睛？",
+      "answers": ["五只", "两只", "四只", "八只"]
+    },
+    {
+      "id": 120,
+      "category": "nature",
+      "level": 3,
+      "question": "下面哪种动物是人类现存最近的亲戚？",
+      "answers": ["黑猩猩", "大猩猩", "猩猩", "长臂猿"]
+    },
+    {
+      "id": 121,
+      "category": "sport",
+      "level": 1,
+      "question": "一支足球队在场上有几名球员？",
+      "answers": ["11名", "10名", "9名", "12名"]
+    },
+    {
+      "id": 122,
+      "category": "sport",
+      "level": 1,
+      "question": "一场足球比赛的常规时间是多少分钟？",
+      "answers": ["90分钟", "80分钟", "60分钟", "100分钟"],
+      "reference": "Association football"
+    },
+    {
+      "id": 123,
+      "category": "sport",
+      "level": 1,
+      "question": "夏季奥运会每隔几年举办一次？",
+      "answers": ["每四年", "每两年", "每三年", "每五年"]
+    },
+    {
+      "id": 124,
+      "category": "sport",
+      "level": 1,
+      "question": "温布尔登举办的是哪项运动的比赛？",
+      "answers": ["网球", "高尔夫", "板球", "足球"]
+    },
+    {
+      "id": 125,
+      "category": "sport",
+      "level": 1,
+      "question": "奥运会会旗上有几个环？",
+      "answers": ["五个", "四个", "六个", "七个"]
+    },
+    {
+      "id": 126,
+      "category": "sport",
+      "level": 1,
+      "question": "篮球比赛中，三分线外投中算几分？",
+      "answers": ["3分", "2分", "4分", "5分"]
+    },
+    {
+      "id": 127,
+      "category": "sport",
+      "level": 1,
+      "question": "哪项运动在冰面上用球杆击打橡胶圆盘？",
+      "answers": ["冰球", "冰壶", "马球", "长曲棍球"]
+    },
+    {
+      "id": 128,
+      "category": "sport",
+      "level": 1,
+      "question": "国际象棋中，哪个棋子只能斜着走？",
+      "answers": ["象", "车", "马", "王"]
+    },
+    {
+      "id": 129,
+      "category": "sport",
+      "level": 1,
+      "question": "一轮标准高尔夫有几个洞？",
+      "answers": ["18个", "9个", "12个", "24个"]
+    },
+    {
+      "id": 130,
+      "category": "sport",
+      "level": 1,
+      "question": "在哪项运动中可以“达阵”得分？",
+      "answers": ["橄榄球", "足球", "网球", "曲棍球"]
+    },
+    {
+      "id": 131,
+      "category": "sport",
+      "level": 2,
+      "question": "一支排球队在场上有几名球员？",
+      "answers": ["6名", "5名", "7名", "8名"]
+    },
+    {
+      "id": 132,
+      "category": "sport",
+      "level": 2,
+      "question": "1896年第一届现代奥运会在哪个国家举办？",
+      "answers": ["希腊", "法国", "英国", "美国"]
+    },
+    {
+      "id": 133,
+      "category": "sport",
+      "level": 2,
+      "question": "马拉松全程有多长？",
+      "answers": ["42.195千米", "40千米", "45千米", "21.1千米"]
+    },
+    {
+      "id": 134,
+      "category": "sport",
+      "level": 2,
+      "question": "一支篮球队在场上有几名球员？",
+      "answers": ["5名", "6名", "4名", "7名"]
+    },
+    {
+      "id": 135,
+      "category": "sport",
+      "level": 2,
+      "question": "在网球大满贯比赛中，男子要赢几盘才能获胜？",
+      "answers": ["三盘", "两盘", "四盘", "五盘"]
+    },
+    {
+      "id": 136,
+      "category": "sport",
+      "level": 2,
+      "question": "姚明是哪项运动的运动员？",
+      "answers": ["篮球", "排球", "足球", "乒乓球"],
+      "reference": "Yao Ming"
+    },
+    {
+      "id": 137,
+      "category": "sport",
+      "level": 2,
+      "question": "国际象棋棋盘上有多少个格子？",
+      "answers": ["64个", "49个", "81个", "100个"]
+    },
+    {
+      "id": 138,
+      "category": "sport",
+      "level": 2,
+      "question": "斯坦利杯是哪项运动的奖杯？",
+      "answers": ["冰球", "篮球", "棒球", "美式橄榄球"]
+    },
+    {
+      "id": 139,
+      "category": "sport",
+      "level": 2,
+      "question": "斯诺克通常的最高单杆得分是多少？",
+      "answers": ["147分", "155分", "140分", "180分"]
+    },
+    {
+      "id": 140,
+      "category": "sport",
+      "level": 2,
+      "question": "柔道起源于哪个国家？",
+      "answers": ["日本", "中国", "韩国", "泰国"]
+    },
+    {
+      "id": 141,
+      "category": "sport",
+      "level": 3,
+      "question": "一支水球队在水中有几名球员？",
+      "answers": ["7名", "6名", "8名", "5名"]
+    },
+    {
+      "id": 142,
+      "category": "sport",
+      "level": 3,
+      "question": "1980年夏季奥运会在哪座城市举办？",
+      "answers": ["莫斯科", "洛杉矶", "蒙特利尔", "首尔"]
+    },
+    {
+      "id": 143,
+      "category": "sport",
+      "level": 3,
+      "question": "奥运会标准泳池有多长？",
+      "answers": ["50米", "25米", "100米", "75米"]
+    },
+    {
+      "id": 144,
+      "category": "sport",
+      "level": 3,
+      "question": "第一位赢得网球大满贯单打冠军的亚洲球员是谁？",
+      "answers": ["李娜", "郑洁", "彭帅", "郑钦文"],
+      "reference": "Li Na"
+    },
+    {
+      "id": 145,
+      "category": "sport",
+      "level": 3,
+      "question": "刘翔在2004年奥运会上获得了哪个项目的金牌？",
+      "answers": ["110米栏", "100米", "跳远", "400米栏"],
+      "reference": "Liu Xiang (hurdler)"
+    },
+    {
+      "id": 146,
+      "category": "sport",
+      "level": 3,
+      "question": "美式橄榄球中，一次达阵得几分？",
+      "answers": ["6分", "3分", "7分", "2分"]
+    },
+    {
+      "id": 147,
+      "category": "sport",
+      "level": 3,
+      "question": "1930年第一届世界杯足球赛哪个国家夺冠？",
+      "answers": ["乌拉圭", "巴西", "阿根廷", "意大利"]
+    },
+    {
+      "id": 148,
+      "category": "sport",
+      "level": 3,
+      "question": "在哪项运动中，“小鸟球”指比标准杆少一杆？",
+      "answers": ["高尔夫", "羽毛球", "保龄球", "飞镖"]
+    },
+    {
+      "id": 149,
+      "category": "sport",
+      "level": 3,
+      "question": "三支飞镖最高能得多少分？",
+      "answers": ["180分", "150分", "120分", "200分"]
+    },
+    {
+      "id": 150,
+      "category": "sport",
+      "level": 3,
+      "question": "哪种日本传统摔跤在叫作“土俵”的场地上比赛？",
+      "answers": ["相扑", "柔道", "空手道", "剑道"]
+    },
+    {
+      "id": 151,
+      "category": "arts",
+      "level": 1,
+      "question": "《蒙娜丽莎》是谁画的？",
+      "answers": ["列奥纳多·达·芬奇", "米开朗琪罗", "拉斐尔", "文森特·凡·高"]
+    },
+    {
+      "id": 152,
+      "category": "arts",
+      "level": 1,
+      "question": "《罗密欧与朱丽叶》是谁写的？",
+      "answers": ["威廉·莎士比亚", "查尔斯·狄更斯", "简·奥斯汀", "马克·吐温"]
+    },
+    {
+      "id": 153,
+      "category": "arts",
+      "level": 1,
+      "question": "蓝色和黄色颜料混合会得到什么颜色？",
+      "answers": ["绿色", "紫色", "橙色", "棕色"]
+    },
+    {
+      "id": 154,
+      "category": "arts",
+      "level": 1,
+      "question": "哪位童话女主角丢了一只水晶鞋？",
+      "answers": ["灰姑娘", "白雪公主", "睡美人", "长发公主"]
+    },
+    {
+      "id": 155,
+      "category": "arts",
+      "level": 1,
+      "question": "住在贝克街221B号的侦探是谁？",
+      "answers": ["夏洛克·福尔摩斯", "赫尔克里·波洛", "马普尔小姐", "摩斯探长"]
+    },
+    {
+      "id": 156,
+      "category": "arts",
+      "level": 1,
+      "question": "“哈利·波特”系列是谁写的？",
+      "answers": ["J.K.罗琳", "罗尔德·达尔", "C.S.刘易斯", "J.R.R.托尔金"]
+    },
+    {
+      "id": 157,
+      "category": "arts",
+      "level": 1,
+      "question": "卢浮宫博物馆在哪座城市？",
+      "answers": ["巴黎", "伦敦", "罗马", "马德里"]
+    },
+    {
+      "id": 158,
+      "category": "arts",
+      "level": 1,
+      "question": "《小王子》是谁写的？",
+      "answers": ["安托万·德·圣-埃克苏佩里", "维克多·雨果", "儒勒·凡尔纳", "大仲马"]
+    },
+    {
+      "id": 159,
+      "category": "arts",
+      "level": 1,
+      "question": "下面哪种颜色是绘画中的原色？",
+      "answers": ["红色", "绿色", "橙色", "紫色"]
+    },
+    {
+      "id": 160,
+      "category": "arts",
+      "level": 1,
+      "question": "哪个木偶一说谎鼻子就会变长？",
+      "answers": ["匹诺曹", "彼得·潘", "格列佛", "小鹿斑比"]
+    },
+    {
+      "id": 161,
+      "category": "arts",
+      "level": 2,
+      "question": "《红楼梦》的作者是谁？",
+      "answers": ["曹雪芹", "罗贯中", "施耐庵", "吴承恩"],
+      "reference": "Dream of the Red Chamber"
+    },
+    {
+      "id": 162,
+      "category": "arts",
+      "level": 2,
+      "question": "《星月夜》是谁画的？",
+      "answers": ["文森特·凡·高", "克劳德·莫奈", "巴勃罗·毕加索", "萨尔瓦多·达利"]
+    },
+    {
+      "id": 163,
+      "category": "arts",
+      "level": 2,
+      "question": "《堂吉诃德》是谁写的？",
+      "answers": [
+        "米格尔·德·塞万提斯",
+        "洛佩·德·维加",
+        "加夫列尔·加西亚·马尔克斯",
+        "但丁·阿利吉耶里"
+      ]
+    },
+    {
+      "id": 164,
+      "category": "arts",
+      "level": 2,
+      "question": "1504年在佛罗伦萨完成的大理石雕像《大卫》是谁雕刻的？",
+      "answers": ["米开朗琪罗", "多纳泰罗", "贝尼尼", "罗丹"]
+    },
+    {
+      "id": 165,
+      "category": "arts",
+      "level": 2,
+      "question": "《西游记》的作者是谁？",
+      "answers": ["吴承恩", "曹雪芹", "罗贯中", "蒲松龄"],
+      "reference": "Journey to the West"
+    },
+    {
+      "id": 166,
+      "category": "arts",
+      "level": 2,
+      "question": "《战争与和平》是谁写的？",
+      "answers": ["列夫·托尔斯泰", "费奥多尔·陀思妥耶夫斯基", "安东·契诃夫", "伊万·屠格涅夫"]
+    },
+    {
+      "id": 167,
+      "category": "arts",
+      "level": 2,
+      "question": "毕加索和布拉克一起开创了哪个艺术流派？",
+      "answers": ["立体主义", "印象派", "超现实主义", "巴洛克"]
+    },
+    {
+      "id": 168,
+      "category": "arts",
+      "level": 2,
+      "question": "《悲惨世界》是谁写的？",
+      "answers": ["维克多·雨果", "埃米尔·左拉", "居斯塔夫·福楼拜", "奥诺雷·德·巴尔扎克"]
+    },
+    {
+      "id": 169,
+      "category": "arts",
+      "level": 2,
+      "question": "《奥德赛》相传是谁创作的？",
+      "answers": ["荷马", "索福克勒斯", "维吉尔", "柏拉图"]
+    },
+    {
+      "id": 170,
+      "category": "arts",
+      "level": 2,
+      "question": "《三国演义》的作者是谁？",
+      "answers": ["罗贯中", "施耐庵", "吴承恩", "曹雪芹"],
+      "reference": "Romance of the Three Kingdoms"
+    },
+    {
+      "id": 171,
+      "category": "arts",
+      "level": 3,
+      "question": "米兰的《最后的晚餐》是谁画的？",
+      "answers": ["列奥纳多·达·芬奇", "米开朗琪罗", "拉斐尔", "提香"]
+    },
+    {
+      "id": 172,
+      "category": "arts",
+      "level": 3,
+      "question": "用布包裹柏林国会大厦的艺术家克里斯托出生在哪个国家？",
+      "answers": ["保加利亚", "德国", "法国", "美国"]
+    },
+    {
+      "id": 173,
+      "category": "arts",
+      "level": 3,
+      "question": "《罪与罚》是谁写的？",
+      "answers": ["费奥多尔·陀思妥耶夫斯基", "列夫·托尔斯泰", "尼古拉·果戈理", "亚历山大·普希金"]
+    },
+    {
+      "id": 174,
+      "category": "arts",
+      "level": 3,
+      "question": "《傲慢与偏见》是谁写的？",
+      "answers": ["简·奥斯汀", "夏洛蒂·勃朗特", "艾米莉·勃朗特", "玛丽·雪莱"]
+    },
+    {
+      "id": 175,
+      "category": "arts",
+      "level": 3,
+      "question": "《戴珍珠耳环的少女》是哪位荷兰画家的作品？",
+      "answers": ["约翰内斯·维米尔", "伦勃朗", "弗兰斯·哈尔斯", "文森特·凡·高"]
+    },
+    {
+      "id": 176,
+      "category": "arts",
+      "level": 3,
+      "question": "被称为“诗仙”的唐代诗人是谁？",
+      "answers": ["李白", "杜甫", "白居易", "王维"],
+      "reference": "Li Bai"
+    },
+    {
+      "id": 177,
+      "category": "arts",
+      "level": 3,
+      "question": "《神曲》是谁写的？",
+      "answers": ["但丁·阿利吉耶里", "彼特拉克", "乔万尼·薄伽丘", "尼科洛·马基雅维利"]
+    },
+    {
+      "id": 178,
+      "category": "arts",
+      "level": 3,
+      "question": "哪位画家因《记忆的永恒》里融化的钟表而闻名？",
+      "answers": ["萨尔瓦多·达利", "勒内·马格利特", "胡安·米罗", "马克斯·恩斯特"]
+    },
+    {
+      "id": 179,
+      "category": "arts",
+      "level": 3,
+      "question": "伦勃朗的《夜巡》收藏在哪座博物馆？",
+      "answers": ["荷兰国立博物馆", "卢浮宫", "普拉多博物馆", "乌菲兹美术馆"]
+    },
+    {
+      "id": 180,
+      "category": "arts",
+      "level": 3,
+      "question": "《百年孤独》是谁写的？",
+      "answers": [
+        "加夫列尔·加西亚·马尔克斯",
+        "豪尔赫·路易斯·博尔赫斯",
+        "巴勃罗·聂鲁达",
+        "伊莎贝尔·阿连德"
+      ]
+    },
+    {
+      "id": 181,
+      "category": "music",
+      "level": 1,
+      "question": "一把普通吉他有几根弦？",
+      "answers": ["六根", "四根", "五根", "七根"]
+    },
+    {
+      "id": 182,
+      "category": "music",
+      "level": 1,
+      "question": "哪种乐器有黑白琴键？",
+      "answers": ["钢琴", "小提琴", "长笛", "鼓"]
+    },
+    {
+      "id": 183,
+      "category": "music",
+      "level": 1,
+      "question": "五线谱有几条线？",
+      "answers": ["五条", "四条", "六条", "七条"]
+    },
+    {
+      "id": 184,
+      "category": "music",
+      "level": 1,
+      "question": "下面哪种乐器要吹奏？",
+      "answers": ["小号", "小提琴", "钢琴", "鼓"]
+    },
+    {
+      "id": 185,
+      "category": "music",
+      "level": 1,
+      "question": "《致爱丽丝》是谁作的曲？",
+      "answers": [
+        "路德维希·凡·贝多芬",
+        "沃尔夫冈·阿马德乌斯·莫扎特",
+        "约翰·塞巴斯蒂安·巴赫",
+        "弗雷德里克·肖邦"
+      ]
+    },
+    {
+      "id": 186,
+      "category": "music",
+      "level": 1,
+      "question": "小提琴有几根弦？",
+      "answers": ["四根", "三根", "五根", "六根"],
+      "reference": "Violin"
+    },
+    {
+      "id": 187,
+      "category": "music",
+      "level": 1,
+      "question": "下面哪种是打击乐器？",
+      "answers": ["鼓", "长笛", "大提琴", "竖琴"]
+    },
+    {
+      "id": 188,
+      "category": "music",
+      "level": 1,
+      "question": "哪支著名乐队来自利物浦？",
+      "answers": ["披头士", "滚石乐队", "皇后乐队", "ABBA"]
+    },
+    {
+      "id": 189,
+      "category": "music",
+      "level": 1,
+      "question": "弗拉门戈来自哪个国家？",
+      "answers": ["西班牙", "意大利", "墨西哥", "葡萄牙"]
+    },
+    {
+      "id": 190,
+      "category": "music",
+      "level": 1,
+      "question": "指挥家指挥乐队时手里拿着什么？",
+      "answers": ["指挥棒", "琴弓", "琴槌", "拨片"]
+    },
+    {
+      "id": 191,
+      "category": "music",
+      "level": 2,
+      "question": "一架标准钢琴有多少个琴键？",
+      "answers": ["88个", "76个", "92个", "100个"]
+    },
+    {
+      "id": 192,
+      "category": "music",
+      "level": 2,
+      "question": "《四季》是谁作的曲？",
+      "answers": [
+        "安东尼奥·维瓦尔第",
+        "约翰·塞巴斯蒂安·巴赫",
+        "乔治·弗里德里希·亨德尔",
+        "约瑟夫·海顿"
+      ]
+    },
+    {
+      "id": 193,
+      "category": "music",
+      "level": 2,
+      "question": "哪位作曲家耳聋后仍坚持作曲？",
+      "answers": [
+        "路德维希·凡·贝多芬",
+        "沃尔夫冈·阿马德乌斯·莫扎特",
+        "弗朗茨·舒伯特",
+        "理查德·瓦格纳"
+      ]
+    },
+    {
+      "id": 194,
+      "category": "music",
+      "level": 2,
+      "question": "哪支瑞典乐队在1974年凭《滑铁卢》赢得欧洲歌唱大赛？",
+      "answers": ["ABBA", "罗克塞特", "欧洲合唱团", "爱司基地"]
+    },
+    {
+      "id": 195,
+      "category": "music",
+      "level": 2,
+      "question": "管弦乐队弦乐组中最大的乐器是什么？",
+      "answers": ["低音提琴", "大提琴", "中提琴", "小提琴"]
+    },
+    {
+      "id": 196,
+      "category": "music",
+      "level": 2,
+      "question": "古筝属于哪一类乐器？",
+      "answers": ["弹拨乐器", "吹管乐器", "打击乐器", "拉弦乐器"],
+      "reference": "Guzheng"
+    },
+    {
+      "id": 197,
+      "category": "music",
+      "level": 2,
+      "question": "京剧中扮演女性角色的行当叫什么？",
+      "answers": ["旦", "生", "净", "丑"],
+      "reference": "Peking opera"
+    },
+    {
+      "id": 198,
+      "category": "music",
+      "level": 2,
+      "question": "歌剧《魔笛》是谁作的曲？",
+      "answers": ["沃尔夫冈·阿马德乌斯·莫扎特", "朱塞佩·威尔第", "焦阿基诺·罗西尼", "理查德·瓦格纳"]
+    },
+    {
+      "id": 199,
+      "category": "music",
+      "level": 2,
+      "question": "莫扎特出生在哪座城市？",
+      "answers": ["萨尔茨堡", "维也纳", "布拉格", "慕尼黑"]
+    },
+    {
+      "id": 200,
+      "category": "music",
+      "level": 2,
+      "question": "中华人民共和国的国歌是哪首？",
+      "answers": ["《义勇军进行曲》", "《东方红》", "《歌唱祖国》", "《我的祖国》"],
+      "reference": "March of the Volunteers"
+    },
+    {
+      "id": 201,
+      "category": "music",
+      "level": 3,
+      "question": "贝多芬完成了几部交响曲？",
+      "answers": ["九部", "五部", "七部", "十二部"]
+    },
+    {
+      "id": 202,
+      "category": "music",
+      "level": 3,
+      "question": "歌剧《卡门》是谁作的曲？",
+      "answers": ["乔治·比才", "朱塞佩·威尔第", "贾科莫·普契尼", "焦阿基诺·罗西尼"]
+    },
+    {
+      "id": 203,
+      "category": "music",
+      "level": 3,
+      "question": "芭蕾舞剧《天鹅湖》是谁作的曲？",
+      "answers": [
+        "彼得·伊里奇·柴可夫斯基",
+        "伊戈尔·斯特拉文斯基",
+        "谢尔盖·普罗科菲耶夫",
+        "尼古拉·里姆斯基-科萨科夫"
+      ]
+    },
+    {
+      "id": 204,
+      "category": "music",
+      "level": 3,
+      "question": "哪位波兰钢琴曲作曲家1849年在巴黎去世？",
+      "answers": ["弗雷德里克·肖邦", "弗朗茨·李斯特", "罗伯特·舒曼", "费利克斯·门德尔松"]
+    },
+    {
+      "id": 205,
+      "category": "music",
+      "level": 3,
+      "question": "二胡曲《二泉映月》的作者是谁？",
+      "answers": ["阿炳（华彦钧）", "刘天华", "冼星海", "聂耳"],
+      "reference": "Erquan Yingyue"
+    },
+    {
+      "id": 206,
+      "category": "music",
+      "level": 3,
+      "question": "音乐中的forte是什么意思？",
+      "answers": ["强", "弱", "快", "慢"]
+    },
+    {
+      "id": 207,
+      "category": "music",
+      "level": 3,
+      "question": "音乐中的allegro是什么意思？",
+      "answers": ["快而活泼", "慢", "强", "弱"]
+    },
+    {
+      "id": 208,
+      "category": "music",
+      "level": 3,
+      "question": "一个八度有几个半音？",
+      "answers": ["12个", "8个", "7个", "10个"]
+    },
+    {
+      "id": 209,
+      "category": "music",
+      "level": 3,
+      "question": "吉米·亨德里克斯以演奏哪种乐器闻名？",
+      "answers": ["电吉他", "架子鼓", "贝斯", "萨克斯管"]
+    },
+    {
+      "id": 210,
+      "category": "music",
+      "level": 3,
+      "question": "哪位作曲家和亨德尔一样出生于1685年？",
+      "answers": [
+        "约翰·塞巴斯蒂安·巴赫",
+        "安东尼奥·维瓦尔第",
+        "格奥尔格·菲利普·泰勒曼",
+        "约瑟夫·海顿"
+      ]
+    },
+    {
+      "id": 211,
+      "category": "food",
+      "level": 1,
+      "question": "柠檬是什么味道的？",
+      "answers": ["酸", "甜", "苦", "辣"],
+      "reference": "Lemon"
+    },
+    {
+      "id": 212,
+      "category": "food",
+      "level": 1,
+      "question": "比萨来自哪个国家？",
+      "answers": ["意大利", "希腊", "西班牙", "法国"]
+    },
+    {
+      "id": 213,
+      "category": "food",
+      "level": 1,
+      "question": "寿司一定会用到什么？",
+      "answers": ["米饭", "面包", "意大利面", "土豆"]
+    },
+    {
+      "id": 214,
+      "category": "food",
+      "level": 1,
+      "question": "切哪种蔬菜时容易让人流泪？",
+      "answers": ["洋葱", "胡萝卜", "黄瓜", "甜椒"]
+    },
+    {
+      "id": 215,
+      "category": "food",
+      "level": 1,
+      "question": "把奶油长时间搅打会得到什么？",
+      "answers": ["黄油", "奶酪", "酸奶", "冰激凌"]
+    },
+    {
+      "id": 216,
+      "category": "food",
+      "level": 1,
+      "question": "哪种饮料是用烘焙过的豆子做的？",
+      "answers": ["咖啡", "茶", "果汁", "柠檬水"]
+    },
+    {
+      "id": 217,
+      "category": "food",
+      "level": 1,
+      "question": "熟透的香蕉是什么颜色？",
+      "answers": ["黄色", "红色", "紫色", "蓝色"]
+    },
+    {
+      "id": 218,
+      "category": "food",
+      "level": 1,
+      "question": "爆米花是用什么做的？",
+      "answers": ["玉米", "大米", "小麦", "土豆"],
+      "reference": "Popcorn"
+    },
+    {
+      "id": 219,
+      "category": "food",
+      "level": 1,
+      "question": "中国北方人在哪个节日习惯吃饺子？",
+      "answers": ["春节", "中秋节", "端午节", "清明节"],
+      "reference": "Jiaozi"
+    },
+    {
+      "id": 220,
+      "category": "food",
+      "level": 1,
+      "question": "煎蛋卷的主要材料是什么？",
+      "answers": ["鸡蛋", "面粉", "牛奶", "大米"]
+    },
+    {
+      "id": 221,
+      "category": "food",
+      "level": 2,
+      "question": "中秋节通常吃什么？",
+      "answers": ["月饼", "粽子", "汤圆", "饺子"],
+      "reference": "Mooncake"
+    },
+    {
+      "id": 222,
+      "category": "food",
+      "level": 2,
+      "question": "哪种细菌因酸奶而以保加利亚命名？",
+      "answers": [
+        "Lactobacillus bulgaricus",
+        "Lactobacillus acidophilus",
+        "Bifidobacterium",
+        "Streptococcus mutans"
+      ]
+    },
+    {
+      "id": 223,
+      "category": "food",
+      "level": 2,
+      "question": "帕埃利亚（paella）来自哪个国家？",
+      "answers": ["西班牙", "葡萄牙", "意大利", "墨西哥"]
+    },
+    {
+      "id": 224,
+      "category": "food",
+      "level": 2,
+      "question": "按重量计算，哪种香料最贵？",
+      "answers": ["藏红花", "香草", "小豆蔻", "肉桂"]
+    },
+    {
+      "id": 225,
+      "category": "food",
+      "level": 2,
+      "question": "意大利面主要用哪种面粉做？",
+      "answers": ["硬粒小麦粉", "米粉", "玉米粉", "荞麦粉"],
+      "reference": "Pasta"
+    },
+    {
+      "id": 226,
+      "category": "food",
+      "level": 2,
+      "question": "菲达奶酪来自哪个国家？",
+      "answers": ["希腊", "意大利", "法国", "土耳其"]
+    },
+    {
+      "id": 227,
+      "category": "food",
+      "level": 2,
+      "question": "豆腐是用什么做的？",
+      "answers": ["大豆", "大米", "小麦", "玉米"]
+    },
+    {
+      "id": 228,
+      "category": "food",
+      "level": 2,
+      "question": "哪道意大利菜由面片、肉酱和白酱层层叠成？",
+      "answers": ["千层面", "烩饭", "意式饺子", "培根蛋酱面"]
+    },
+    {
+      "id": 229,
+      "category": "food",
+      "level": 2,
+      "question": "端午节通常吃什么？",
+      "answers": ["粽子", "月饼", "汤圆", "年糕"],
+      "reference": "Zongzi"
+    },
+    {
+      "id": 230,
+      "category": "food",
+      "level": 2,
+      "question": "巧克力是用哪种植物的种子做的？",
+      "answers": ["可可", "咖啡", "角豆", "香草"]
+    },
+    {
+      "id": 231,
+      "category": "food",
+      "level": 3,
+      "question": "保加利亚以哪种用于香水的油闻名？",
+      "answers": ["玫瑰油", "薰衣草油", "橄榄油", "葵花籽油"]
+    },
+    {
+      "id": 232,
+      "category": "food",
+      "level": 3,
+      "question": "麻婆豆腐属于哪个菜系？",
+      "answers": ["川菜", "粤菜", "鲁菜", "湘菜"],
+      "reference": "Mapo tofu"
+    },
+    {
+      "id": 233,
+      "category": "food",
+      "level": 3,
+      "question": "传统日本清酒是用哪种谷物酿造的？",
+      "answers": ["大米", "大麦", "小麦", "小米"]
+    },
+    {
+      "id": 234,
+      "category": "food",
+      "level": 3,
+      "question": "玛格丽特比萨上放的是哪种奶酪？",
+      "answers": ["马苏里拉", "帕尔马干酪", "切达", "戈贡佐拉"]
+    },
+    {
+      "id": 235,
+      "category": "food",
+      "level": 3,
+      "question": "牛肝菌是哪类食物？",
+      "answers": ["蘑菇", "鱼", "香草", "奶酪"]
+    },
+    {
+      "id": 236,
+      "category": "food",
+      "level": 3,
+      "question": "龙井茶属于哪类茶？",
+      "answers": ["绿茶", "红茶", "乌龙茶", "白茶"],
+      "reference": "Longjing tea"
+    },
+    {
+      "id": 237,
+      "category": "food",
+      "level": 3,
+      "question": "宫保鸡丁里除了鸡肉，常见的配料还有什么？",
+      "answers": ["花生", "腰果", "核桃", "杏仁"],
+      "reference": "Kung Pao chicken"
+    },
+    {
+      "id": 238,
+      "category": "food",
+      "level": 3,
+      "question": "古拉什（一种炖牛肉）来自哪个国家？",
+      "answers": ["匈牙利", "奥地利", "捷克", "波兰"]
+    },
+    {
+      "id": 239,
+      "category": "food",
+      "level": 3,
+      "question": "史高维尔指标衡量的是什么？",
+      "answers": ["辣椒有多辣", "水果有多甜", "饮料有多酸", "菜有多咸"]
+    },
+    {
+      "id": 240,
+      "category": "food",
+      "level": 3,
+      "question": "罗宋汤的主要蔬菜是什么？",
+      "answers": ["甜菜", "卷心菜", "土豆", "胡萝卜"]
+    }
+  ]
+}
