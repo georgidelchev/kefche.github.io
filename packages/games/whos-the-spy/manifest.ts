@@ -6,7 +6,7 @@ import { defineManifest } from "@kefche/game-sdk";
 // the arena server (hiddenInformation, ADR-0047). It's a game of talk, so
 // there are no bots to play against (the table's stand-in for an absent
 // player is the only one). Locations come from content packs, so the game
-// is offered only in their languages (Q3: English and Bulgarian).
+// is offered only in their languages (all 11 since Phase 15).
 export const manifest = defineManifest({
   id: "whos-the-spy",
   version: 1,
@@ -27,10 +27,19 @@ export const manifest = defineManifest({
       values: [
         { value: "en", label: "packEn", defaultIn: ["en"] },
         { value: "bg", label: "packBg", defaultIn: ["bg"] },
+        { value: "de", label: "packDe", defaultIn: ["de"] },
+        { value: "es", label: "packEs", defaultIn: ["es"] },
+        { value: "fr", label: "packFr", defaultIn: ["fr"] },
+        { value: "pt", label: "packPt", defaultIn: ["pt"] },
+        { value: "ru", label: "packRu", defaultIn: ["ru"] },
+        { value: "ar", label: "packAr", defaultIn: ["ar"] },
+        { value: "hi", label: "packHi", defaultIn: ["hi"] },
+        { value: "ja", label: "packJa", defaultIn: ["ja"] },
+        { value: "zh", label: "packZh", defaultIn: ["zh"] },
       ],
     },
   ],
-  contentPacks: ["en", "bg"],
+  contentPacks: ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "hi", "ja", "zh"],
   rated: false,
   hiddenInformation: true,
   orientation: "any",

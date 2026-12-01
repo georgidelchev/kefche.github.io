@@ -4,7 +4,7 @@ import { defineManifest } from "@kefche/game-sdk";
 // everyone else will write, and score for every match. Answers are secret
 // until all are in, so online matches play on a table on the arena server
 // (hiddenInformation, ADR-0047). Prompts come from content packs, so the
-// game is offered only in their languages (Q3: English and Bulgarian).
+// game is offered only in their languages (all 11 since Phase 15).
 export const manifest = defineManifest({
   id: "associations",
   version: 1,
@@ -25,6 +25,15 @@ export const manifest = defineManifest({
       values: [
         { value: "en", label: "packEn", defaultIn: ["en"] },
         { value: "bg", label: "packBg", defaultIn: ["bg"] },
+        { value: "de", label: "packDe", defaultIn: ["de"] },
+        { value: "es", label: "packEs", defaultIn: ["es"] },
+        { value: "fr", label: "packFr", defaultIn: ["fr"] },
+        { value: "pt", label: "packPt", defaultIn: ["pt"] },
+        { value: "ru", label: "packRu", defaultIn: ["ru"] },
+        { value: "ar", label: "packAr", defaultIn: ["ar"] },
+        { value: "hi", label: "packHi", defaultIn: ["hi"] },
+        { value: "ja", label: "packJa", defaultIn: ["ja"] },
+        { value: "zh", label: "packZh", defaultIn: ["zh"] },
       ],
     },
     {
@@ -36,7 +45,7 @@ export const manifest = defineManifest({
       ],
     },
   ],
-  contentPacks: ["en", "bg"],
+  contentPacks: ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "hi", "ja", "zh"],
   rated: false,
   hiddenInformation: true,
   orientation: "any",

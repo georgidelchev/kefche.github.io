@@ -4593,7 +4593,7 @@ var PACK_SIZE = 30;
 var MAX_LENGTH = 24;
 var HIDDEN2 = -1;
 function normalize(word) {
-  return word.normalize("NFKC").toLowerCase().normalize("NFD").replace(/([a-z])[̀-ͯ]+/g, "$1").normalize("NFC").replace(/[\s'’\-.]+/g, "").trim();
+  return word.normalize("NFKC").toLowerCase().replace(/ß/g, "ss").normalize("NFD").replace(/([a-z])[̀-ͯ]+/g, "$1").replace(/ё/g, "\u0435").replace(/[ً-ٰٟـ]/g, "").replace(/ة/g, "\u0647").replace(/ى/g, "\u064A").replace(/़/g, "").replace(/ँ/g, "\u0902").replace(/[ァ-ヶ]/g, (k) => String.fromCharCode(k.charCodeAt(0) - 96)).normalize("NFC").replace(/[\s'’\-.]+/g, "").trim();
 }
 var validAnswer = (word) => typeof word === "string" && word.trim().length > 0 && word.trim().length <= MAX_LENGTH && /^[\p{L}\p{M}\p{N}' ’-]+$/u.test(word.trim()) && normalize(word).length > 0;
 function initialState3(config, seats, seed) {
@@ -4694,7 +4694,16 @@ var manifest6 = defineManifest({
       label: "packOption",
       values: [
         { value: "en", label: "packEn", defaultIn: ["en"] },
-        { value: "bg", label: "packBg", defaultIn: ["bg"] }
+        { value: "bg", label: "packBg", defaultIn: ["bg"] },
+        { value: "de", label: "packDe", defaultIn: ["de"] },
+        { value: "es", label: "packEs", defaultIn: ["es"] },
+        { value: "fr", label: "packFr", defaultIn: ["fr"] },
+        { value: "pt", label: "packPt", defaultIn: ["pt"] },
+        { value: "ru", label: "packRu", defaultIn: ["ru"] },
+        { value: "ar", label: "packAr", defaultIn: ["ar"] },
+        { value: "hi", label: "packHi", defaultIn: ["hi"] },
+        { value: "ja", label: "packJa", defaultIn: ["ja"] },
+        { value: "zh", label: "packZh", defaultIn: ["zh"] }
       ]
     },
     {
@@ -4706,7 +4715,7 @@ var manifest6 = defineManifest({
       ]
     }
   ],
-  contentPacks: ["en", "bg"],
+  contentPacks: ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "hi", "ja", "zh"],
   rated: false,
   hiddenInformation: true,
   orientation: "any",
@@ -57287,11 +57296,20 @@ var manifest96 = defineManifest({
       label: "packOption",
       values: [
         { value: "en", label: "packEn", defaultIn: ["en"] },
-        { value: "bg", label: "packBg", defaultIn: ["bg"] }
+        { value: "bg", label: "packBg", defaultIn: ["bg"] },
+        { value: "de", label: "packDe", defaultIn: ["de"] },
+        { value: "es", label: "packEs", defaultIn: ["es"] },
+        { value: "fr", label: "packFr", defaultIn: ["fr"] },
+        { value: "pt", label: "packPt", defaultIn: ["pt"] },
+        { value: "ru", label: "packRu", defaultIn: ["ru"] },
+        { value: "ar", label: "packAr", defaultIn: ["ar"] },
+        { value: "hi", label: "packHi", defaultIn: ["hi"] },
+        { value: "ja", label: "packJa", defaultIn: ["ja"] },
+        { value: "zh", label: "packZh", defaultIn: ["zh"] }
       ]
     }
   ],
-  contentPacks: ["en", "bg"],
+  contentPacks: ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "hi", "ja", "zh"],
   rated: false,
   hiddenInformation: true,
   orientation: "any",

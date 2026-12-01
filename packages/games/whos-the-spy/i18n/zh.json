@@ -37,7 +37,7 @@
     },
     {
       "question": "有哪些语言？",
-      "answer": "目前有英语和保加利亚语的地点；更多语言即将推出。"
+      "answer": "kefche的全部11种语言都可以。游戏默认使用你的语言，也可以在“地点”中选择其他语言。"
     },
     {
       "question": "在线时有人能看到身份吗？",
@@ -45,8 +45,17 @@
     }
   ],
   "ui": {
-    "packEn": "English",
-    "packBg": "Български",
+    "packEn": "英语",
+    "packBg": "保加利亚语",
+    "packDe": "德语",
+    "packEs": "西班牙语",
+    "packFr": "法语",
+    "packPt": "葡萄牙语",
+    "packRu": "俄语",
+    "packAr": "阿拉伯语",
+    "packHi": "印地语",
+    "packJa": "日语",
+    "packZh": "中文",
     "yourRole": "你的身份",
     "roleSpy": "你是间谍",
     "roleSpyHint": "仔细听、别露馅，弄清楚大家在哪里。",

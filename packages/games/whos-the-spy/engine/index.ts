@@ -15,7 +15,7 @@
 // them (ADR-0047). Locations are numbered; the words come from the packs.
 import { Rng, type GameResult, type TurnEngine } from "@kefche/game-sdk";
 
-export const PACKS = ["en", "bg"] as const;
+export const PACKS = ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "hi", "ja", "zh"] as const;
 export type Pack = (typeof PACKS)[number];
 
 export interface Config {

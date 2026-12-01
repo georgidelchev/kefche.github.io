@@ -36,7 +36,7 @@
     },
     {
       "question": "Quelles langues sont disponibles ?",
-      "answer": "Des mots en anglais et en bulgare pour l'instant ; d'autres langues arrivent."
+      "answer": "Dans les 11 langues de kefche. Le jeu démarre dans la vôtre, et vous pouvez en choisir une autre sous « Mots »."
     },
     {
       "question": "Les autres peuvent-ils voir mon mot avant ?",
@@ -44,8 +44,17 @@
     }
   ],
   "ui": {
-    "packEn": "English",
-    "packBg": "Български",
+    "packEn": "anglais",
+    "packBg": "bulgare",
+    "packDe": "allemand",
+    "packEs": "espagnol",
+    "packFr": "français",
+    "packPt": "portugais",
+    "packRu": "russe",
+    "packAr": "arabe",
+    "packHi": "hindi",
+    "packJa": "japonais",
+    "packZh": "chinois",
     "rounds5": "5",
     "rounds8": "8",
     "scoreLine": "{name} : {points}",

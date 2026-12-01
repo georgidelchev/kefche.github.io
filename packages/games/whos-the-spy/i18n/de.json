@@ -37,7 +37,7 @@
     },
     {
       "question": "Welche Sprachen gibt es?",
-      "answer": "Vorerst englische und bulgarische Orte; weitere Sprachen kommen."
+      "answer": "In allen 11 Sprachen von kefche. Das Spiel beginnt in deiner, und unter „Orte“ kannst du eine andere wählen."
     },
     {
       "question": "Kann online jemand die Rollen sehen?",
@@ -45,8 +45,17 @@
     }
   ],
   "ui": {
-    "packEn": "English",
-    "packBg": "Български",
+    "packEn": "Englisch",
+    "packBg": "Bulgarisch",
+    "packDe": "Deutsch",
+    "packEs": "Spanisch",
+    "packFr": "Französisch",
+    "packPt": "Portugiesisch",
+    "packRu": "Russisch",
+    "packAr": "Arabisch",
+    "packHi": "Hindi",
+    "packJa": "Japanisch",
+    "packZh": "Chinesisch",
     "yourRole": "Deine Rolle",
     "roleSpy": "Du bist der Spion",
     "roleSpyHint": "Hör zu, fall nicht auf und finde heraus, wo alle sind.",

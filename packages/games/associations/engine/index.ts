@@ -2,15 +2,16 @@
 // shows a word from the content pack in the game's language ("Beach"), and
 // everyone writes, at once and in secret, the word they think the others
 // will write. Each player scores a point for every other player who wrote
-// the same word, compared after ignoring case, spacing and accents on Latin
-// letters. The most points win; a tie is shared.
+// the same word, compared after ignoring case, spacing, accents on Latin
+// letters and the spelling variants each script allows (`normalize`). The
+// most points win; a tie is shared.
 // Answers are typed, so they can't all be listed: `accepts` checks them,
 // and `legalActions` offers only no answer (for a clock running out or a
 // stand-in). Answers stay hidden until everyone has written, so online the
 // table holds them (ADR-0047). The engine knows prompts by number only.
 import { Rng, type GameResult, type TurnEngine } from "@kefche/game-sdk";
 
-export const PACKS = ["en", "bg"] as const;
+export const PACKS = ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "hi", "ja", "zh"] as const;
 export type Pack = (typeof PACKS)[number];
 
 export interface Config {
@@ -55,15 +56,30 @@ export interface Action {
 
 /**
  * How answers are compared: case, spaces and punctuation don't count, nor
- * accents on Latin letters ("Café" is "cafe"); Cyrillic and other scripts
- * keep their marks ("й" isn't "и").
+ * accents on Latin letters ("Café" is "cafe", and "ß" is "ss"). Other
+ * scripts keep their marks ("й" isn't "и"), except where people write a
+ * word either way:
+ * - Russian "ё" is "е";
+ * - Arabic vowel marks and the tatweel don't count, hamza seats fold to
+ *   their letter ("أ", "إ", "آ" are "ا"), "ة" is "ه" and "ى" is "ي";
+ * - Hindi's nukta doesn't count ("ज़" is "ज"), and "ँ" is "ं";
+ * - Japanese katakana is hiragana ("ネコ" is "ねこ"), and half-width kana
+ *   full-width.
  */
 export function normalize(word: string): string {
   return word
     .normalize("NFKC")
     .toLowerCase()
+    .replace(/ß/g, "ss")
     .normalize("NFD")
     .replace(/([a-z])[̀-ͯ]+/g, "$1")
+    .replace(/ё/g, "е")
+    .replace(/[ً-ٰٟـ]/g, "")
+    .replace(/ة/g, "ه")
+    .replace(/ى/g, "ي")
+    .replace(/़/g, "")
+    .replace(/ँ/g, "ं")
+    .replace(/[ァ-ヶ]/g, (k) => String.fromCharCode(k.charCodeAt(0) - 0x60))
     .normalize("NFC")
     .replace(/[\s'’\-.]+/g, "")
     .trim();

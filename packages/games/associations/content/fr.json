@@ -1,0 +1,125 @@
+{
+  "source": "Written for kefche (Phase 15); see CREDITS.md.",
+  "prompts": [
+    {
+      "word": "Plage",
+      "associations": ["sable", "mer", "soleil", "vagues", "vacances", "serviette"]
+    },
+    {
+      "word": "Hiver",
+      "associations": ["neige", "froid", "Noël", "glace", "écharpe", "ski"]
+    },
+    {
+      "word": "Café",
+      "associations": ["matin", "tasse", "lait", "caféine", "grain", "expresso"]
+    },
+    {
+      "word": "Chat",
+      "associations": ["chien", "souris", "miaou", "poils", "lait", "moustaches"]
+    },
+    {
+      "word": "Pluie",
+      "associations": ["parapluie", "eau", "nuage", "mouillé", "orage", "flaque"]
+    },
+    {
+      "word": "Anniversaire",
+      "associations": ["gâteau", "fête", "cadeaux", "bougies", "ballons", "âge"]
+    },
+    {
+      "word": "École",
+      "associations": ["professeur", "devoirs", "classe", "cartable", "récréation", "élèves"]
+    },
+    {
+      "word": "Nuit",
+      "associations": ["lune", "noir", "étoiles", "dormir", "rêve", "hibou"]
+    },
+    {
+      "word": "Cuisine",
+      "associations": ["cuisiner", "repas", "four", "couteau", "frigo", "chef"]
+    },
+    {
+      "word": "Football",
+      "associations": ["ballon", "but", "équipe", "stade", "match", "crampons"]
+    },
+    {
+      "word": "Pomme",
+      "associations": ["rouge", "fruit", "arbre", "tarte", "verte", "jus"]
+    },
+    {
+      "word": "Musique",
+      "associations": ["chanson", "guitare", "danse", "piano", "concert", "casque"]
+    },
+    {
+      "word": "Forêt",
+      "associations": ["arbres", "vert", "bois", "animaux", "champignons", "cerf"]
+    },
+    {
+      "word": "Hôpital",
+      "associations": ["médecin", "infirmière", "malade", "ambulance", "lit", "urgences"]
+    },
+    {
+      "word": "Espace",
+      "associations": ["étoiles", "fusée", "lune", "astronaute", "planète", "noir"]
+    },
+    {
+      "word": "Petit-déjeuner",
+      "associations": ["croissant", "café", "tartine", "confiture", "matin", "céréales"]
+    },
+    {
+      "word": "Jardin",
+      "associations": ["fleurs", "herbe", "plantes", "légumes", "arbre", "roses"]
+    },
+    {
+      "word": "Train",
+      "associations": ["gare", "voyage", "rails", "billet", "wagon", "quai"]
+    },
+    {
+      "word": "Feu",
+      "associations": ["chaud", "rouge", "fumée", "flamme", "eau", "bois"]
+    },
+    {
+      "word": "Livre",
+      "associations": ["lire", "bibliothèque", "pages", "histoire", "auteur", "roman"]
+    },
+    {
+      "word": "Montagne",
+      "associations": ["neige", "ski", "sommet", "randonnée", "escalade", "Alpes"]
+    },
+    {
+      "word": "Argent",
+      "associations": ["banque", "riche", "billets", "or", "pièces", "travail"]
+    },
+    {
+      "word": "Mariage",
+      "associations": ["mariée", "bague", "amour", "robe", "église", "alliance"]
+    },
+    {
+      "word": "Chocolat",
+      "associations": ["sucré", "noir", "gâteau", "lait", "bonbons", "cacao"]
+    },
+    {
+      "word": "Médecin",
+      "associations": ["hôpital", "malade", "médicament", "santé", "ordonnance", "stéthoscope"]
+    },
+    {
+      "word": "Été",
+      "associations": ["soleil", "chaud", "vacances", "plage", "glace", "piscine"]
+    },
+    {
+      "word": "Téléphone",
+      "associations": ["portable", "appel", "appli", "écran", "message", "batterie"]
+    },
+    {
+      "word": "Pain",
+      "associations": ["beurre", "boulangerie", "baguette", "farine", "tartine", "blé"]
+    },
+    {
+      "word": "Océan",
+      "associations": ["mer", "bleu", "poissons", "vagues", "eau", "baleine"]
+    },
+    {
+      "word": "Noël",
+      "associations": ["cadeaux", "sapin", "père Noël", "famille", "neige", "bûche"]
+    }
+  ]
+}

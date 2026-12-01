@@ -36,7 +36,7 @@
     },
     {
       "question": "Which languages are there?",
-      "answer": "English and Bulgarian words for now; more languages are coming."
+      "answer": "Any of kefche's 11 languages. The game starts in yours, and you can choose another under Words."
     },
     {
       "question": "Can others see my word first?",
@@ -45,7 +45,16 @@
   ],
   "ui": {
     "packEn": "English",
-    "packBg": "Български",
+    "packBg": "Bulgarian",
+    "packDe": "German",
+    "packEs": "Spanish",
+    "packFr": "French",
+    "packPt": "Portuguese",
+    "packRu": "Russian",
+    "packAr": "Arabic",
+    "packHi": "Hindi",
+    "packJa": "Japanese",
+    "packZh": "Chinese",
     "rounds5": "5",
     "rounds8": "8",
     "scoreLine": "{name}: {points}",

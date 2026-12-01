@@ -4445,6 +4445,40 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
     - **Redeploy `submit-match`** (with the owner's word): it replays rated and leaderboard games with the bundled banks, and knows the new boards only after that.
     - **Native review:** the local questions against their `reference` articles.
   - **Noticed:** Trivia's Bulgarian page addresses the player as _вие_ (_Изберете_, _Играйте_), while the Bulgarian glossary says _ти_. The new sentences follow the page. The owner may want one or the other.
+- [x] **Step 14, Who's the Spy and Associations:**
+  - **Who's the Spy:** 30 locations in each of the nine languages, the same everyday places as English where they fit, and a few of each language's own in place of ones that don't:
+    - **Japanese:** a hot spring (温泉).
+    - **Chinese:** a hot-pot restaurant (火锅店).
+    - **Arabic:** a wedding hall, a café and a hammam.
+    - **Hindi:** a wedding hall, a dhaba, a railway station and a cricket stadium.
+  - **Associations:** 30 prompts in each language, each with the six associations people there most often give, most common first (the bots draw on them). They're written for each language rather than translated:
+    - **Holidays:** every language but English has its own in place of Halloween: Easter (de), Christmas (es, fr), Carnival (pt), New Year (ru, with ёлка and оливье), Ramadan (ar), Diwali (hi), お正月 (ja), 春节 (zh).
+    - **Other swaps:** cricket for football and tea for coffee in Hindi, tea for coffee in Chinese, roti for bread in Hindi.
+    - **Local associations:** Winter is こたつ in Japanese, रज़ाई in Hindi and 羽绒服 in Chinese, and Breakfast is 豆浆 and 油条 in Chinese, فول in Arabic and पराठा in Hindi.
+  - **Matching in each script:** `normalize` now folds the variants people type either way. English and Bulgarian compare exactly as before, and their fixtures replay unchanged.
+    - **German:** ß is ss.
+    - **Russian:** ё is е.
+    - **Arabic:** vowel marks and the tatweel don't count; أ, إ and آ are ا; ة is ه; ى is ي.
+    - **Hindi:** the nukta doesn't count; ँ is ं.
+    - **Japanese:** katakana is hiragana, and half-width kana full-width. Kanji and kana stay different, and the FAQ says so.
+    - **The FAQ:** each language's answer to "Do spelling and capitals matter?" names its own folds (de, ru, ar, hi, ja).
+  - **The game:**
+    - **Manifests:** all 11 packs are in `contentPacks` and the pack option, each the default in its own locale.
+    - **Pack labels:** now the language names in the reader's language, as in the other 13 pack games. Until now these two showed "English" and "Български" in every locale.
+    - **The FAQ:** "English and Bulgarian for now" is now "Any of kefche's 11 languages" in all 11 locales.
+    - **Credits:** updated for both games.
+    - **Engines bundle:** regenerated.
+  - **Checked:**
+    - **Repo checks:** the green chain, and every fixture unchanged.
+    - **Browser:** Chrome, 179/179.
+      - Both games' pages in all 11 locales are served with the new FAQ, and every catalog lists both.
+      - In each new language, at 360, 768 or 1280 px and in both themes:
+        - **Associations:** its own pack is chosen, and five rounds against bots each show a prompt from that pack. Typing each prompt's first association matched the bots in every language, so the bots and the folds agree. Nothing scrolls sideways, and axe finds nothing.
+        - **Who's the Spy:** three players on one device. The list holds the language's 30 places in order, there's one spy, and the other two see a place from that list. Nothing scrolls sideways, and axe finds nothing.
+  - **Needs:**
+    - **Redeploy `submit-match`** (with the owner's word): it replays both games with the bundled engine.
+    - **Arena:** CI deploys it with the new packs.
+    - **Native review:** the packs, especially whether the associations are the ones people there would write.
 
 ## Known issues
 

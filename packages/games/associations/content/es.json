@@ -1,0 +1,125 @@
+{
+  "source": "Written for kefche (Phase 15); see CREDITS.md.",
+  "prompts": [
+    {
+      "word": "Playa",
+      "associations": ["arena", "mar", "sol", "olas", "vacaciones", "toalla"]
+    },
+    {
+      "word": "Invierno",
+      "associations": ["frío", "nieve", "abrigo", "lluvia", "bufanda", "Navidad"]
+    },
+    {
+      "word": "Café",
+      "associations": ["mañana", "taza", "leche", "cafeína", "granos", "expreso"]
+    },
+    {
+      "word": "Gato",
+      "associations": ["perro", "ratón", "miau", "pelo", "leche", "bigotes"]
+    },
+    {
+      "word": "Lluvia",
+      "associations": ["paraguas", "agua", "nubes", "mojado", "tormenta", "charco"]
+    },
+    {
+      "word": "Cumpleaños",
+      "associations": ["pastel", "fiesta", "regalos", "velas", "globos", "tarta"]
+    },
+    {
+      "word": "Escuela",
+      "associations": ["maestro", "profesor", "tarea", "clase", "libros", "examen"]
+    },
+    {
+      "word": "Noche",
+      "associations": ["luna", "oscuridad", "estrellas", "dormir", "sueño", "búho"]
+    },
+    {
+      "word": "Cocina",
+      "associations": ["cocinar", "comida", "horno", "cuchillo", "refrigerador", "chef"]
+    },
+    {
+      "word": "Fútbol",
+      "associations": ["balón", "gol", "equipo", "estadio", "partido", "pelota"]
+    },
+    {
+      "word": "Manzana",
+      "associations": ["roja", "fruta", "árbol", "verde", "jugo", "zumo"]
+    },
+    {
+      "word": "Música",
+      "associations": ["canción", "guitarra", "baile", "piano", "concierto", "auriculares"]
+    },
+    {
+      "word": "Bosque",
+      "associations": ["árboles", "verde", "madera", "animales", "naturaleza", "hongos"]
+    },
+    {
+      "word": "Hospital",
+      "associations": ["médico", "enfermera", "enfermo", "ambulancia", "cama", "medicina"]
+    },
+    {
+      "word": "Espacio",
+      "associations": ["estrellas", "cohete", "luna", "astronauta", "planeta", "oscuro"]
+    },
+    {
+      "word": "Desayuno",
+      "associations": ["café", "huevos", "pan", "leche", "mañana", "cereal"]
+    },
+    {
+      "word": "Jardín",
+      "associations": ["flores", "césped", "plantas", "árboles", "rosas", "pasto"]
+    },
+    {
+      "word": "Tren",
+      "associations": ["estación", "viaje", "vías", "boleto", "vagón", "billete"]
+    },
+    {
+      "word": "Fuego",
+      "associations": ["caliente", "rojo", "humo", "llama", "agua", "leña"]
+    },
+    {
+      "word": "Libro",
+      "associations": ["leer", "biblioteca", "páginas", "historia", "autor", "novela"]
+    },
+    {
+      "word": "Montaña",
+      "associations": ["nieve", "escalar", "cima", "senderismo", "alta", "rocas"]
+    },
+    {
+      "word": "Dinero",
+      "associations": ["banco", "rico", "efectivo", "oro", "monedas", "trabajo"]
+    },
+    {
+      "word": "Boda",
+      "associations": ["novia", "anillo", "amor", "vestido", "matrimonio", "iglesia"]
+    },
+    {
+      "word": "Chocolate",
+      "associations": ["dulce", "marrón", "pastel", "leche", "cacao", "caliente"]
+    },
+    {
+      "word": "Médico",
+      "associations": ["hospital", "enfermera", "medicina", "enfermo", "salud", "bata"]
+    },
+    {
+      "word": "Verano",
+      "associations": ["sol", "calor", "vacaciones", "playa", "helado", "piscina"]
+    },
+    {
+      "word": "Teléfono",
+      "associations": ["celular", "llamada", "móvil", "pantalla", "mensaje", "batería"]
+    },
+    {
+      "word": "Pan",
+      "associations": ["mantequilla", "panadería", "harina", "tostada", "trigo", "sándwich"]
+    },
+    {
+      "word": "Océano",
+      "associations": ["mar", "azul", "peces", "olas", "agua", "ballena"]
+    },
+    {
+      "word": "Navidad",
+      "associations": ["regalos", "árbol", "familia", "Papá Noel", "cena", "estrella"]
+    }
+  ]
+}

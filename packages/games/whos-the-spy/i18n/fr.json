@@ -37,7 +37,7 @@
     },
     {
       "question": "Quelles langues sont disponibles ?",
-      "answer": "Des lieux en anglais et en bulgare pour l'instant ; d'autres langues arrivent."
+      "answer": "Dans les 11 langues de kefche. Le jeu démarre dans la vôtre, et vous pouvez en choisir une autre sous « Lieux »."
     },
     {
       "question": "Quelqu'un peut-il voir les rôles en ligne ?",
@@ -45,8 +45,17 @@
     }
   ],
   "ui": {
-    "packEn": "English",
-    "packBg": "Български",
+    "packEn": "anglais",
+    "packBg": "bulgare",
+    "packDe": "allemand",
+    "packEs": "espagnol",
+    "packFr": "français",
+    "packPt": "portugais",
+    "packRu": "russe",
+    "packAr": "arabe",
+    "packHi": "hindi",
+    "packJa": "japonais",
+    "packZh": "chinois",
     "yourRole": "Votre rôle",
     "roleSpy": "Vous êtes l'espion",
     "roleSpyHint": "Écoutez, fondez-vous dans le groupe et devinez où sont les autres.",

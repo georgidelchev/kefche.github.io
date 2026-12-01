@@ -32,11 +32,11 @@
     },
     {
       "question": "Zählen Rechtschreibung und Großbuchstaben?",
-      "answer": "Groß- und Kleinschreibung, Leerzeichen, Bindestriche und Akzente auf lateinischen Buchstaben nicht. Die Rechtschreibung schon: Schreib das Wort so, wie die anderen es schreiben würden."
+      "answer": "Groß- und Kleinschreibung, Leerzeichen, Bindestriche und Akzente nicht: ä zählt wie a, ß wie ss. Die Rechtschreibung schon: Schreib das Wort so, wie die anderen es schreiben würden."
     },
     {
       "question": "Welche Sprachen gibt es?",
-      "answer": "Vorerst englische und bulgarische Wörter; weitere Sprachen kommen."
+      "answer": "In allen 11 Sprachen von kefche. Das Spiel beginnt in deiner, und unter „Wörter“ kannst du eine andere wählen."
     },
     {
       "question": "Können andere mein Wort vorher sehen?",
@@ -44,8 +44,17 @@
     }
   ],
   "ui": {
-    "packEn": "English",
-    "packBg": "Български",
+    "packEn": "Englisch",
+    "packBg": "Bulgarisch",
+    "packDe": "Deutsch",
+    "packEs": "Spanisch",
+    "packFr": "Französisch",
+    "packPt": "Portugiesisch",
+    "packRu": "Russisch",
+    "packAr": "Arabisch",
+    "packHi": "Hindi",
+    "packJa": "Japanisch",
+    "packZh": "Chinesisch",
     "rounds5": "5",
     "rounds8": "8",
     "scoreLine": "{name}: {points}",

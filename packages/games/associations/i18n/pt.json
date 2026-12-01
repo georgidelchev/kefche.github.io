@@ -36,7 +36,7 @@
     },
     {
       "question": "Quais idiomas existem?",
-      "answer": "Palavras em inglês e búlgaro, por enquanto; outros idiomas estão chegando."
+      "answer": "Em qualquer um dos 11 idiomas do kefche. O jogo começa no seu, e você pode escolher outro em “Palavras”."
     },
     {
       "question": "Os outros podem ver a minha palavra antes?",
@@ -44,8 +44,17 @@
     }
   ],
   "ui": {
-    "packEn": "English",
-    "packBg": "Български",
+    "packEn": "inglês",
+    "packBg": "búlgaro",
+    "packDe": "alemão",
+    "packEs": "espanhol",
+    "packFr": "francês",
+    "packPt": "português",
+    "packRu": "russo",
+    "packAr": "árabe",
+    "packHi": "híndi",
+    "packJa": "japonês",
+    "packZh": "chinês",
     "rounds5": "5",
     "rounds8": "8",
     "scoreLine": "{name}: {points}",

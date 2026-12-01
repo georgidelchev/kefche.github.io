@@ -1,0 +1,125 @@
+{
+  "source": "Written for kefche (Phase 15); see CREDITS.md.",
+  "prompts": [
+    {
+      "word": "Strand",
+      "associations": ["Sand", "Meer", "Sonne", "Wellen", "Urlaub", "Handtuch"]
+    },
+    {
+      "word": "Winter",
+      "associations": ["Schnee", "kalt", "Weihnachten", "Eis", "Schal", "Skifahren"]
+    },
+    {
+      "word": "Kaffee",
+      "associations": ["Morgen", "Tasse", "Milch", "Koffein", "Bohnen", "Espresso"]
+    },
+    {
+      "word": "Katze",
+      "associations": ["Hund", "Maus", "miau", "Fell", "Milch", "Schnurrhaare"]
+    },
+    {
+      "word": "Regen",
+      "associations": ["Regenschirm", "Wasser", "Wolke", "nass", "Gewitter", "Pfütze"]
+    },
+    {
+      "word": "Geburtstag",
+      "associations": ["Kuchen", "Party", "Geschenke", "Kerzen", "Luftballons", "Torte"]
+    },
+    {
+      "word": "Schule",
+      "associations": ["Lehrer", "Hausaufgaben", "Klasse", "Bücher", "Prüfung", "Freunde"]
+    },
+    {
+      "word": "Nacht",
+      "associations": ["Mond", "dunkel", "Sterne", "Schlaf", "Traum", "Eule"]
+    },
+    {
+      "word": "Küche",
+      "associations": ["Kochen", "Essen", "Herd", "Messer", "Kühlschrank", "Koch"]
+    },
+    {
+      "word": "Fußball",
+      "associations": ["Ball", "Tor", "Mannschaft", "Stadion", "Spiel", "Bundesliga"]
+    },
+    {
+      "word": "Apfel",
+      "associations": ["rot", "Obst", "Baum", "grün", "Saft", "Apfelkuchen"]
+    },
+    {
+      "word": "Musik",
+      "associations": ["Lied", "Gitarre", "Tanzen", "Klavier", "Konzert", "Kopfhörer"]
+    },
+    {
+      "word": "Wald",
+      "associations": ["Bäume", "grün", "Holz", "Tiere", "Pilze", "Reh"]
+    },
+    {
+      "word": "Krankenhaus",
+      "associations": ["Arzt", "Krankenwagen", "krank", "Krankenschwester", "Bett", "Notaufnahme"]
+    },
+    {
+      "word": "Weltall",
+      "associations": ["Sterne", "Rakete", "Mond", "Astronaut", "Planet", "dunkel"]
+    },
+    {
+      "word": "Frühstück",
+      "associations": ["Brötchen", "Kaffee", "Ei", "Müsli", "Marmelade", "Morgen"]
+    },
+    {
+      "word": "Garten",
+      "associations": ["Blumen", "Rasen", "Pflanzen", "Gemüse", "Baum", "Rosen"]
+    },
+    {
+      "word": "Zug",
+      "associations": ["Bahnhof", "Reise", "Gleis", "Fahrkarte", "Bahn", "Verspätung"]
+    },
+    {
+      "word": "Feuer",
+      "associations": ["heiß", "rot", "Rauch", "Flamme", "Wasser", "Holz"]
+    },
+    {
+      "word": "Buch",
+      "associations": ["lesen", "Bibliothek", "Seiten", "Geschichte", "Autor", "Roman"]
+    },
+    {
+      "word": "Berg",
+      "associations": ["Schnee", "Klettern", "Gipfel", "Wandern", "hoch", "Alpen"]
+    },
+    {
+      "word": "Geld",
+      "associations": ["Bank", "reich", "Bargeld", "Gold", "Münzen", "Arbeit"]
+    },
+    {
+      "word": "Hochzeit",
+      "associations": ["Braut", "Ring", "Liebe", "Kleid", "Ehe", "Kirche"]
+    },
+    {
+      "word": "Schokolade",
+      "associations": ["süß", "braun", "Kuchen", "Milch", "Süßigkeiten", "Kakao"]
+    },
+    {
+      "word": "Arzt",
+      "associations": ["Krankenhaus", "krank", "Medizin", "Praxis", "Gesundheit", "Stethoskop"]
+    },
+    {
+      "word": "Sommer",
+      "associations": ["Sonne", "heiß", "Urlaub", "Strand", "Eis", "Schwimmen"]
+    },
+    {
+      "word": "Handy",
+      "associations": ["anrufen", "Smartphone", "App", "Bildschirm", "Nachricht", "Akku"]
+    },
+    {
+      "word": "Brot",
+      "associations": ["Butter", "Bäckerei", "Mehl", "Brötchen", "Käse", "Weizen"]
+    },
+    {
+      "word": "Ozean",
+      "associations": ["Meer", "blau", "Fische", "Wellen", "Wasser", "Wal"]
+    },
+    {
+      "word": "Ostern",
+      "associations": ["Eier", "Hase", "Schokolade", "Frühling", "Familie", "Kirche"]
+    }
+  ]
+}
