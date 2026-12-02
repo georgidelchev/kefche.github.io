@@ -5,7 +5,8 @@ import { defineManifest } from "@kefche/game-sdk";
 // from the server (words_of_the_day, with an admin override); practice and
 // races take one from the seed. Guesses are checked against the language's
 // dictionary (lexicons, ADR-0050), so the game is offered only in English
-// and Bulgarian (Q1). The answer reaches the browser at the start, so there
+// and Bulgarian (Q1), and from Phase 15 German, Spanish, French,
+// Portuguese, Russian and Arabic. The answer reaches the browser at the start, so there
 // are no leaderboards: the daily "race" is the streak (Q5).
 export const manifest = defineManifest({
   id: "word-of-the-day",
@@ -23,10 +24,16 @@ export const manifest = defineManifest({
       values: [
         { value: "en", label: "packEn", defaultIn: ["en"] },
         { value: "bg", label: "packBg", defaultIn: ["bg"] },
+        { value: "de", label: "packDe", defaultIn: ["de"] },
+        { value: "es", label: "packEs", defaultIn: ["es"] },
+        { value: "fr", label: "packFr", defaultIn: ["fr"] },
+        { value: "pt", label: "packPt", defaultIn: ["pt"] },
+        { value: "ru", label: "packRu", defaultIn: ["ru"] },
+        { value: "ar", label: "packAr", defaultIn: ["ar"] },
       ],
     },
   ],
-  contentPacks: ["en", "bg"],
+  contentPacks: ["en", "bg", "de", "es", "fr", "pt", "ru", "ar"],
   lexicons: ["all"],
   // Today's game carries the day's word; submit-match checks it.
   dailyPuzzle: "word",

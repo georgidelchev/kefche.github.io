@@ -20,10 +20,25 @@ import {
   type WordLang,
 } from "@kefche/game-sdk";
 
+import ar from "../content/ar.json";
 import bg from "../content/bg.json";
+import de from "../content/de.json";
 import en from "../content/en.json";
+import es from "../content/es.json";
+import fr from "../content/fr.json";
+import pt from "../content/pt.json";
+import ru from "../content/ru.json";
 
-export const PACKS = ["en", "bg"] as const satisfies readonly WordLang[];
+export const PACKS = [
+  "en",
+  "bg",
+  "de",
+  "es",
+  "fr",
+  "pt",
+  "ru",
+  "ar",
+] as const satisfies readonly WordLang[];
 export type Pack = (typeof PACKS)[number];
 export const LENGTH = 5;
 export const TRIES = 6;
@@ -32,6 +47,12 @@ export const TRIES = 6;
 export const ANSWERS: Readonly<Record<Pack, readonly string[]>> = {
   en: en.answers,
   bg: bg.answers,
+  de: de.answers,
+  es: es.answers,
+  fr: fr.answers,
+  pt: pt.answers,
+  ru: ru.answers,
+  ar: ar.answers,
 };
 
 export interface Daily {

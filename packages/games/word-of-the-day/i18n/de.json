@@ -5,7 +5,7 @@
   "about": [
     "Wort des Tages ist ein tägliches Worträtsel: Errate das Wort aus fünf Buchstaben in sechs Versuchen. Schreib ein beliebiges Wort und drücke Enter, und jeder Buchstabe wird markiert: an der richtigen Stelle, im Wort, aber woanders, oder gar nicht im Wort. Nutze, was du erfährst, um die Auswahl einzugrenzen, bevor deine Versuche aufgebraucht sind.",
     "Alle bekommen jeden Tag dasselbe Wort in ihrer Sprache, und um Mitternacht UTC kommt ein neues. Lös es Tag für Tag, um deine Serie aufzubauen; deine Spiele, Siege und wie viele Versuche sie gebraucht haben, werden für dich gespeichert. Wenn du fertig bist, teil dein Farbraster mit Freunden: Es zeigt deinen Weg, ohne einen einzigen Buchstaben zu verraten.",
-    "Lust auf mehr? „Übung“ gibt dir ein zufälliges Wort, so oft du willst, und in einem Raum kannst du mit demselben Wort gegen Freunde antreten. Wort des Tages wird auf Englisch und Bulgarisch gespielt, und jeder Versuch wird mit einem vollständigen Wörterbuch der Sprache geprüft."
+    "Lust auf mehr? „Übung“ gibt dir ein zufälliges Wort, so oft du willst, und in einem Raum kannst du mit demselben Wort gegen Freunde antreten. Wort des Tages wird auf Deutsch, Englisch, Bulgarisch, Spanisch, Französisch, Portugiesisch, Russisch und Arabisch gespielt, und jeder Versuch wird mit einem vollständigen Wörterbuch der Sprache geprüft. Akzente fallen weg, aber Buchstaben, die eine Sprache eigens zählt, wie ä, ö und ü oder das spanische ñ, bleiben eigene Buchstaben; ß wird als ss geschrieben."
   ],
   "howToPlay": [
     "Wähle das heutige Wort oder die Übung.",
@@ -18,11 +18,11 @@
   "controls": [
     "Smartphone und Tablet: Tippe auf die Buchstaben der Tastatur darunter, dann auf Enter.",
     "Tastatur: Schreib die Buchstaben, Rücktaste zum Löschen, Enter zum Raten.",
-    "Auf Bulgarisch schreibt eine Tastatur ohne Kyrillisch lautgetreu (A ergibt А), und die Bildschirmtastatur kann zwischen der phonetischen und der БДС-Belegung wechseln.",
+    "Eine Tastatur ohne die Buchstaben der Sprache schreibt sie trotzdem: Bulgarisch lautgetreu (A ergibt А), Russisch und Arabisch nach der Lage ihrer Tasten. Für Bulgarisch, Deutsch und Französisch hat die Bildschirmtastatur eine zweite Belegung.",
     "Die Tasten der Tastatur nehmen die Farben deiner Versuche an, damit du siehst, welche Buchstaben noch übrig sind."
   ],
   "tips": [
-    "Fang mit einem Wort an, das mehrere häufige Buchstaben enthält, etwa Vokale und R, S, T oder N.",
+    "Fang mit einem Wort an, das mehrere häufige Buchstaben enthält, etwa E, N, R, T, S oder A.",
     "Nutze deinen zweiten Versuch, um neue Buchstaben zu testen, statt sofort gewinnen zu wollen.",
     "Denk daran, dass sich Buchstaben wiederholen können: Die Lösung kann zwei gleiche enthalten.",
     "Eine graue Taste heißt, dass der Buchstabe raus ist: Verschwende keinen Versuch mehr auf ihn.",
@@ -91,7 +91,13 @@
     "spreadRow": "In {tries}: {n}",
     "packOption": "Wörter auf",
     "packEn": "Englisch",
-    "packBg": "Bulgarisch"
+    "packBg": "Bulgarisch",
+    "packDe": "Deutsch",
+    "packEs": "Spanisch",
+    "packFr": "Französisch",
+    "packPt": "Portugiesisch",
+    "packRu": "Russisch",
+    "packAr": "Arabisch"
   },
   "achievements": {
     "played": {

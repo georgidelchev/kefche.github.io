@@ -6,6 +6,8 @@
 // zod/mini: this module ships to the browser.
 import * as z from "zod/mini";
 
+import { foldWord, isWordLang } from "@kefche/game-sdk";
+
 import { LOCALES, type Locale } from "@/i18n/locales";
 import type { Supabase } from "@/lib/supabase/client";
 
@@ -162,22 +164,28 @@ export async function fetchWords(supabase: Supabase): Promise<Word[] | null> {
   return rows.success ? rows.data : null;
 }
 
-/** Sets a word (or removes it, with an empty word). */
+/**
+ * Sets a word (or removes it, with an empty word). In a word game's
+ * language it's folded as the game folds it (Árbol → arbol), since it's
+ * Word of the Day's answer there.
+ */
 export const setWord = async (
   supabase: Supabase,
   locale: string,
   day: string,
   word: string,
   meaning: string,
-) =>
-  done(
+) => {
+  const typed = isWordLang(locale) ? foldWord(locale, word) : word.trim();
+  return done(
     await supabase.rpc("staff_set_word", {
       p_locale: locale,
       p_day: day,
-      ...(word.trim() ? { p_word: word.trim() } : {}),
+      ...(typed ? { p_word: typed } : {}),
       ...(meaning.trim() ? { p_meaning: meaning.trim() } : {}),
     }),
   );
+};
 
 const Crosswords = z.object({
   days: z.array(z.object({ locale: z.string(), day: z.string(), puzzle: z.string() })),

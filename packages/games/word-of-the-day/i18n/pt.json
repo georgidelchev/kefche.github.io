@@ -5,7 +5,7 @@
   "about": [
     "Palavra do dia é um desafio diário de palavras: adivinhe a palavra de cinco letras em seis tentativas. Digite qualquer palavra e aperte Enter, e cada letra é marcada: no lugar certo, na palavra mas em outro lugar, ou fora da palavra. Use o que aprender para estreitar as opções antes que as tentativas acabem.",
     "Todos recebem a mesma palavra a cada dia no seu idioma, e uma nova chega à meia-noite UTC. Acerte dia após dia para aumentar a sua sequência; as suas partidas, vitórias e quantas tentativas elas levaram ficam guardadas para você. Quando terminar, compartilhe a sua grade de cores com os amigos: ela mostra como você chegou lá sem revelar uma única letra.",
-    "Quer mais? O treino dá uma palavra aleatória quantas vezes você quiser, e você pode disputar uma corrida com amigos numa sala com a mesma palavra. Palavra do dia é jogado em inglês e búlgaro, com cada tentativa conferida num dicionário completo do idioma."
+    "Quer mais? O treino dá uma palavra aleatória quantas vezes você quiser, e você pode disputar uma corrida com amigos numa sala com a mesma palavra. Palavra do dia é jogado em português, inglês, búlgaro, alemão, espanhol, francês, russo e árabe, com cada tentativa conferida num dicionário completo do idioma. Os acentos não contam (ã vira A, ç vira C)."
   ],
   "howToPlay": [
     "Escolha a palavra de hoje ou o treino.",
@@ -18,11 +18,11 @@
   "controls": [
     "Celulares e tablets: toque nas letras do teclado abaixo e depois em Enter.",
     "Teclado: digite as letras, Backspace para apagar, Enter para tentar.",
-    "Em búlgaro, um teclado sem cirílico digita de forma fonética (A vira А), e o teclado na tela pode alternar entre a disposição fonética e a БДС.",
+    "Um teclado sem as letras do idioma também as digita: o búlgaro pelo som (A dá А), o russo e o árabe pela posição das teclas. Búlgaro, alemão e francês têm uma segunda disposição na tela.",
     "As teclas do teclado ganham as cores das suas tentativas, para você ver quais letras ainda restam."
   ],
   "tips": [
-    "Comece com uma palavra que tenha várias letras comuns, como vogais e R, S, T ou N.",
+    "Comece com uma palavra que tenha várias letras comuns, como A, E, O, R, S ou I.",
     "Use a segunda tentativa para testar letras novas em vez de tentar vencer logo.",
     "Lembre que as letras podem se repetir: a resposta pode ter duas iguais.",
     "Uma tecla cinza quer dizer que a letra está fora: não gaste outra tentativa com ela.",
@@ -91,7 +91,13 @@
     "spreadRow": "Em {tries}: {n}",
     "packOption": "Palavras em",
     "packEn": "inglês",
-    "packBg": "búlgaro"
+    "packBg": "búlgaro",
+    "packDe": "alemão",
+    "packEs": "espanhol",
+    "packFr": "francês",
+    "packPt": "português",
+    "packRu": "russo",
+    "packAr": "árabe"
   },
   "achievements": {
     "played": {

@@ -5,7 +5,7 @@
   "about": [
     "Le mot du jour est une énigme quotidienne : devinez le mot de cinq lettres en six essais. Tapez n'importe quel mot et appuyez sur Entrée, et chaque lettre est marquée : à la bonne place, dans le mot mais ailleurs, ou absente du mot. Servez-vous de ce que vous apprenez pour resserrer les possibilités avant d'épuiser vos essais.",
     "Tout le monde reçoit le même mot chaque jour dans sa langue, et un nouveau arrive à minuit UTC. Trouvez-le jour après jour pour allonger votre série ; vos parties, vos victoires et le nombre d'essais qu'elles ont demandé sont gardés pour vous. Une fois fini, partagez votre grille de couleurs avec vos amis : elle montre votre chemin sans révéler une seule lettre.",
-    "Envie de plus ? L'entraînement vous donne un mot au hasard aussi souvent que vous voulez, et vous pouvez faire la course contre vos amis dans un salon sur le même mot. Le mot du jour se joue en anglais et en bulgare, et chaque essai est vérifié dans un dictionnaire complet de la langue."
+    "Envie de plus ? L'entraînement vous donne un mot au hasard aussi souvent que vous voulez, et vous pouvez faire la course contre vos amis dans un salon sur le même mot. Le mot du jour se joue en français, anglais, bulgare, allemand, espagnol, portugais, russe et arabe, et chaque essai est vérifié dans un dictionnaire complet de la langue. Les accents ne comptent pas (é s'écrit E, ç s'écrit C)."
   ],
   "howToPlay": [
     "Choisissez le mot du jour ou l'entraînement.",
@@ -18,11 +18,11 @@
   "controls": [
     "Téléphones et tablettes : touchez les lettres du clavier en dessous, puis Entrée.",
     "Clavier : tapez les lettres, Retour arrière pour effacer, Entrée pour valider.",
-    "En bulgare, un clavier sans cyrillique tape de façon phonétique (A donne А), et le clavier à l'écran peut passer de la disposition phonétique à la disposition БДС.",
+    "Un clavier sans les lettres de la langue les tape quand même : le bulgare phonétiquement (A donne А), le russe et l'arabe selon la place de leurs touches. Le bulgare, l'allemand et le français ont une seconde disposition à l'écran.",
     "Les touches du clavier prennent les couleurs de vos essais : vous voyez quelles lettres restent."
   ],
   "tips": [
-    "Commencez par un mot qui contient plusieurs lettres courantes, comme des voyelles et R, S, T ou N.",
+    "Commencez par un mot qui contient plusieurs lettres courantes, comme E, A, S, I, R ou T.",
     "Servez-vous de votre deuxième essai pour tester de nouvelles lettres plutôt que pour gagner tout de suite.",
     "N'oubliez pas que les lettres peuvent se répéter : la réponse peut en contenir deux identiques.",
     "Une touche grise signifie que la lettre est exclue : ne gaspillez plus d'essai avec elle.",
@@ -91,7 +91,13 @@
     "spreadRow": "En {tries} : {n}",
     "packOption": "Mots en",
     "packEn": "anglais",
-    "packBg": "bulgare"
+    "packBg": "bulgare",
+    "packDe": "allemand",
+    "packEs": "espagnol",
+    "packFr": "français",
+    "packPt": "portugais",
+    "packRu": "russe",
+    "packAr": "arabe"
   },
   "achievements": {
     "played": {

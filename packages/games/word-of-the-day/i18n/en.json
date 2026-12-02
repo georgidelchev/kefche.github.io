@@ -5,7 +5,7 @@
   "about": [
     "Word of the Day is a daily word puzzle: guess the five-letter word in six tries. Type any word and press Enter, and each letter is marked: in the right place, in the word but somewhere else, or not in the word at all. Use what you learn to narrow it down before your tries run out.",
     "Everyone gets the same word each day in their language, and a new one comes at midnight UTC. Solve it day after day to build your streak; your games, wins and how many tries they took are kept for you. When you're done, share your grid of colours with friends: it shows how you got there without giving away a single letter.",
-    "Want more? Practice gives you a random word as often as you like, and you can race friends in a room on the same word. Word of the Day is played in English and Bulgarian, with every guess checked against a full dictionary of the language."
+    "Want more? Practice gives you a random word as often as you like, and you can race friends in a room on the same word. Word of the Day is played in English, Bulgarian, German, Spanish, French, Portuguese, Russian and Arabic, with every guess checked against a full dictionary of the language. Accents are left out, but a letter a language counts as its own, like German ä or Spanish ñ, stays one."
   ],
   "howToPlay": [
     "Choose today's word or practice.",
@@ -18,7 +18,7 @@
   "controls": [
     "Phones and tablets: tap the letters on the keyboard below, then Enter.",
     "Keyboard: type the letters, Backspace to delete, Enter to guess.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А), and the on-screen keyboard can switch between the phonetic and БДС layouts.",
+    "A keyboard without the language's letters types them too: Bulgarian phonetically (A gives А), Russian and Arabic by where their keys sit. Bulgarian, German and French have a second on-screen layout to switch to.",
     "The keyboard's keys take the colours of your guesses, so you can see which letters are left."
   ],
   "tips": [
@@ -91,7 +91,13 @@
     "spreadRow": "In {tries}: {n}",
     "packOption": "Words in",
     "packEn": "English",
-    "packBg": "Bulgarian"
+    "packBg": "Bulgarian",
+    "packDe": "German",
+    "packEs": "Spanish",
+    "packFr": "French",
+    "packPt": "Portuguese",
+    "packRu": "Russian",
+    "packAr": "Arabic"
   },
   "achievements": {
     "played": {

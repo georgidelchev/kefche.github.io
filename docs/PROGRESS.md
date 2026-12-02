@@ -4627,6 +4627,25 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
     - **Redeploy `submit-match`** and the arena (both with the push, with the owner's word).
     - **Native review:** the six sets of Hangman words.
 
+- [x] **Step 20, Word of the Day** in German, Spanish, French, Portuguese, Russian and Arabic:
+  - **Answers:** 381 German, 539 Spanish, 376 French, 473 Portuguese, 423 Russian and 357 Arabic five-letter words, enough for the schedule without a repeat.
+    - **Chosen by hand:** base forms (nouns, adjectives, infinitives) from each language's most frequent five-letter words (FrequencyWords) and everyday vocabulary, each in its dictionary and not blocked. Words people know that the subtitle-based common list misses (вишня, груша, Zebra) are kept, as Bulgarian's are; a few are left out for a daily answer (in Arabic pig, funeral, church, crime and gang; slang in Spanish; nackt).
+    - **As the word games fold them:** accents dropped (árbol → ARBOL), German ä ö ü and Spanish ñ kept, ß never used, Russian ё as е, Arabic with a hamza's seat as the bare letter.
+  - **The schedule** (`20261202100000_word_of_the_day_languages.sql`): each language's answers in a fixed shuffle, one a day from 2026-12-02 to 2027-11-13, the end of English's and Bulgarian's year (TODO #6 now covers all eight).
+    - **A day that already has a word** keeps it if it's a five-letter answer; a word an admin set before for the home page's card (any word, with a meaning) gives way, since the card now invites to play instead.
+    - **`staff_set_word`:** five of the language's letters in all eight (`private.daily_word_other`), and the admin panel folds what's typed (Árbol → arbol); Hindi, Japanese and Chinese keep a free word with a meaning for their card.
+  - **The home page's card** invites to play in the six languages (it follows where the game is offered).
+  - **Arabic:** the board runs right to left (it was fixed left to right; found in the browser check).
+  - **Text:** the languages and how letters are written in about, the keyboard note, opening-word tips with each language's common letters (German, Spanish, French, Portuguese, Russian, Arabic), the pack labels, and the admin panel's note on day words, in all 11 locales.
+  - **Checked:**
+    - **Repo checks:** the green chain; the server fixtures unchanged; types unchanged; `supabase db lint` clean.
+    - **Database** (local, `migration up`): 347 days in each language, every word five of its letters, no Arabic word twice; the day-word rule (a home-card word replaced, a valid one kept) and `staff_set_word` as an admin (folded words taken in Spanish, German, Arabic and Russian; accents, six letters and ё refused; Hindi free), both rolled back.
+    - **Engine check:** 42/42: every answer a valid answer and guess, practice and the day's word solved and scored, a non-word refused.
+    - **Browser:** Chrome, 71/71. Served in the eight languages, 404 in Hindi, Japanese and Chinese; in each new language at 360 to 1280 px in both themes: the home card inviting to play without the word, today's word from the database, a guess marked, the keyboard's fit, solved in two, axe and no errors. With an account in German and Arabic: the server kept the streak and `submit-match` counted the day's game.
+  - **Needs:**
+    - **Apply the migration** to the hosted database (dry run first, with the owner's word), with the push and the `submit-match` redeploy.
+    - **Native review:** the six sets of answers.
+
 ## Known issues
 
 - **Tables past Workers Free's daily limit (Phase 12):** a table game in a room (cards, Draw & Guess and the like) keeps trying to reach the arena server until 00:00 UTC, as real-time matches did before their fix. Its session could give up after 15 s and report `unreachable` the same way; a table has no bots on the device to offer, so the notice would offer Try again and leaving.
@@ -4661,12 +4680,12 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
 
 Each code `TODO` must reference an entry here (`TODO #n`). Resolved entries stay listed so the numbers aren't reused.
 
-| #   | Where                                                        | What                                                                                                                                                                             | Status                            |
-| --- | ------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
-| 1   | `apps/web/src/pages/[locale]/index.astro`, `astro.config.ts` | Only `en` generated, hard-coded English copy, fixed `/` → `/en/` 302.                                                                                                            | ✅ Resolved (Phase 1 steps 4–5)   |
-| 2   | `apps/web/src/features/auth/SignUpForm.tsx`                  | Link the Community Guidelines page from sign-up (SPEC §8.3).                                                                                                                     | ✅ Resolved (Phase 8 step 11)     |
-| 3   | `supabase/templates/*.html`                                  | Auth emails are English only; localize and brand them (SPEC §3).                                                                                                                 | Open: Phase 21, with Resend       |
-| 4   | `apps/web/src/pages/[locale]/privacy.astro`                  | Privacy contact is the public GitHub issue tracker; replace it with a dedicated privacy address once the owner has one.                                                          | Open: owner to create the address |
-| 5   | `packages/games/memory-match/manifest.ts`                    | Make Memory Match a turn game too, for taking turns online, once the server deals hidden cards (SPEC §10.6).                                                                     | ✅ Resolved (Phase 12 step 18)    |
-| 6   | `supabase/migrations/20261114100000_word_of_the_day.sql`     | Word of the Day has daily words to 2027-11-13: add the next year's (a new migration from the answers, the Bulgarian ones reviewed) before then.                                  | Open: before 2027-11              |
-| 7   | `supabase/migrations/20261114100100_crossword.sql`           | The Mini Crossword has daily puzzles to 2027-02-12: add clues, generate more daily puzzles (Bulgarian reviewed) and schedule them in a new migration before then (`CONTENT.md`). | Open: before 2027-02              |
+| #   | Where                                                        | What                                                                                                                                                                                                     | Status                            |
+| --- | ------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
+| 1   | `apps/web/src/pages/[locale]/index.astro`, `astro.config.ts` | Only `en` generated, hard-coded English copy, fixed `/` → `/en/` 302.                                                                                                                                    | ✅ Resolved (Phase 1 steps 4–5)   |
+| 2   | `apps/web/src/features/auth/SignUpForm.tsx`                  | Link the Community Guidelines page from sign-up (SPEC §8.3).                                                                                                                                             | ✅ Resolved (Phase 8 step 11)     |
+| 3   | `supabase/templates/*.html`                                  | Auth emails are English only; localize and brand them (SPEC §3).                                                                                                                                         | Open: Phase 21, with Resend       |
+| 4   | `apps/web/src/pages/[locale]/privacy.astro`                  | Privacy contact is the public GitHub issue tracker; replace it with a dedicated privacy address once the owner has one.                                                                                  | Open: owner to create the address |
+| 5   | `packages/games/memory-match/manifest.ts`                    | Make Memory Match a turn game too, for taking turns online, once the server deals hidden cards (SPEC §10.6).                                                                                             | ✅ Resolved (Phase 12 step 18)    |
+| 6   | `supabase/migrations/20261114100000_word_of_the_day.sql`     | Word of the Day has daily words to 2027-11-13 in all eight languages (`20261202100000_word_of_the_day_languages.sql` too): add the next year's (a new migration from the answers, reviewed) before then. | Open: before 2027-11              |
+| 7   | `supabase/migrations/20261114100100_crossword.sql`           | The Mini Crossword has daily puzzles to 2027-02-12: add clues, generate more daily puzzles (Bulgarian reviewed) and schedule them in a new migration before then (`CONTENT.md`).                         | Open: before 2027-02              |

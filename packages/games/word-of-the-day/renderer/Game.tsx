@@ -342,7 +342,13 @@ function Game({
           })}
         </span>
       </div>
-      <ol className="gwd-board" lang={state.pack} aria-label={t("board")}>
+      <ol
+        className="gwd-board"
+        lang={state.pack}
+        // Arabic words run right to left, their tiles too.
+        dir={state.pack === "ar" ? "rtl" : "ltr"}
+        aria-label={t("board")}
+      >
         {Array.from({ length: TRIES }, (_, row) => {
           const guess = state.guesses[row];
           const marks = state.marks[row];
@@ -518,7 +524,7 @@ const CSS = `
 .gwd-muted { margin: 0; color: var(--text-muted); text-align: center; }
 .gwd-done { display: grid; gap: 0.25rem; padding: 0.75rem 1rem; border-radius: 0.75rem; background: var(--surface-2); text-align: center; }
 .gwd-done p { margin: 0; }
-.gwd-board { display: grid; gap: 0.35rem; margin: 0; padding: 0; list-style: none; direction: ltr; }
+.gwd-board { display: grid; gap: 0.35rem; margin: 0; padding: 0; list-style: none; }
 .gwd-row { display: flex; gap: 0.35rem; justify-content: center; }
 @media (prefers-reduced-motion: no-preference) {
   .gwd-row[data-refused] { animation: gwd-shake 0.3s; }
