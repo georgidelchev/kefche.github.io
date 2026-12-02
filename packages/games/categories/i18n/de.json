@@ -1,7 +1,7 @@
 {
   "name": "Kategorien",
   "tagline": "Ein Buchstabe, sechs Kategorien, und alle antworten gleichzeitig.",
-  "description": "Spiele Kategorien kostenlos: Land, Stadt, Tier und mehr zu einem zufälligen Buchstaben, gegen Bots, an einem Gerät oder online, auf Englisch und Bulgarisch.",
+  "description": "Spiele Kategorien kostenlos: Land, Stadt, Tier und mehr zu einem zufälligen Buchstaben, gegen Bots, an einem Gerät oder online, in 11 Sprachen.",
   "about": [
     "Kategorien ist der Klassiker mit Stift und Papier für 2 bis 10 Personen, den viele als Stadt, Land, Fluss kennen. In jeder Runde wird ein Buchstabe gezogen, und alle nennen gleichzeitig ein Land, eine Stadt, ein Tier und mehr, die damit anfangen.",
     "Jedes Spiel nutzt sechs von acht Kategorien: Land, Stadt, Tier, Pflanze, Essen, Vorname, Beruf und Ding im Haushalt. Eine Antwort, die sonst niemand gegeben hat, bringt 10 Punkte; eine, die auch andere gegeben haben, bringt jedem 5. Eine leere Antwort oder eine mit falschem Anfangsbuchstaben bringt nichts.",
@@ -44,7 +44,7 @@
     },
     {
       "question": "In welchen Sprachen kann ich spielen?",
-      "answer": "Vorerst auf Englisch und Bulgarisch. Weitere Sprachen kommen mit ihren Antwortlisten."
+      "answer": "In allen 11 Sprachen von kefche, jede mit eigenen Antwortlisten und Buchstaben; du wählst sie beim Einrichten des Spiels. Auf Arabisch zählt der Artikel ال nicht, auf Hindi beginnt eine Antwort mit einem Devanagari-Buchstaben, auf Japanisch mit einem Kana (が zählt für か) und auf Chinesisch mit dem Pinyin ihres ersten Zeichens (北京 für B)."
     }
   ],
   "ui": {
@@ -56,6 +56,15 @@
     "packOption": "Sprache",
     "packEn": "Englisch",
     "packBg": "Bulgarisch",
+    "packDe": "Deutsch",
+    "packEs": "Spanisch",
+    "packFr": "Französisch",
+    "packPt": "Portugiesisch",
+    "packRu": "Russisch",
+    "packAr": "Arabisch",
+    "packHi": "Hindi",
+    "packJa": "Japanisch",
+    "packZh": "Chinesisch",
     "roundsOption": "Runden",
     "scores": "Punkte",
     "roundN": "Runde {n} von {total}",
@@ -70,6 +79,9 @@
     "catThing": "Ding im Haus",
     "sheet": "Deine Antworten",
     "answerHint": "Jede Antwort beginnt mit {letter}. Lass ein Feld leer, wenn dir nichts einfällt.",
+    "ruleAr": "Der Artikel ال zählt nicht: الجزائر gilt für ج.",
+    "ruleJa": "Es zählt das erste Kana, mit oder ohne Stimmhaftigkeitszeichen (が gilt für か). Eine Antwort in Kanji, die das Spiel nicht kennt, kommt zur Abstimmung.",
+    "ruleZh": "Es zählt das Pinyin des ersten Zeichens: 北京 gilt für B. Ein seltenes Zeichen kommt zur Abstimmung.",
     "wrongLetter": "Beginnt nicht mit {letter}",
     "send": "Fertig",
     "stillAnswering": "Antworten noch: {names}",

@@ -1251,3 +1251,25 @@ Lobby chat already existed (ADR-0023).
 - **Blanks** count letters without Hindi's vowel signs and virama (मधुमक्खी is 5), and characters in Japanese and Chinese.
 - **A guess in Latin letters** (Hinglish, romaji, pinyin) doesn't count in those languages. Players type in the script, as the FAQ says for Hindi.
 - **Short lists:** the three blocklists are 29 to 39 entries, for native review with the rest.
+
+## ADR-0059: Categories' first letter in every script
+
+**Date:** 2026-12-02 · **Status:** Accepted (Phase 15 step 16)
+
+**Context.** Categories draws a letter each round, and an answer counts only if it starts with it. In the word kit's languages that is the answer's first letter. Arabic answers often start with the article ال, which players of «إنسان حيوان جماد» don't count. Hindi, Japanese and Chinese have no alphabet in the word kit (ADR-0058), and Chinese has no letters at all.
+
+**Decision.**
+
+- **Each language's rule,** in the engine (`initialsOf`):
+  - **Arabic:** a leading ال isn't counted (الجزائر is for ج), and hamza seats fold as everywhere (أسد is for ا).
+  - **Hindi:** the first Devanagari letter (स्पेन is for स; nukta folded, so फ़्रांस is for फ).
+  - **Japanese:** the first kana, katakana as hiragana and without voicing marks (ゴリラ is for こ). A kanji has no letter, so a known answer in kanji goes by its kana reading (the pack's `also`), and an unknown one goes to the room's vote.
+  - **Chinese:** the first letter of the first character's pinyin (北京 is for B). The table (`content/zh-initials.json`, 15 KB gzip) holds GB2312's 6,763 characters, sorted into letters by the pinyin order of Unicode's collation data (`scripts/categories-pinyin.mjs`). About 30 characters that start common words with a second reading (重庆, 长沙, 厦门) count for both letters. A character outside the table goes to the vote.
+- **Answers keep their script as written** in Hindi, Japanese and Chinese (アメリカ stays katakana) and are compared folded (`answerKey`), so アメリカ and あめりか count as the same answer.
+- **The sheet** shows a line on the rule in Arabic, Japanese and Chinese games, and warns about a wrong first letter only when it can tell.
+
+**Consequences.**
+
+- **Categories plays in all 11 languages;** English and Bulgarian judge exactly as before.
+- **Leniency over strictness** where the rule can't tell: the room decides, as it does for any answer the game doesn't know.
+- **The Chinese table** ships with the game's engine to every player, like the answer packs. The per-language content loading planned with Mini Crossword (step 25) can move it out.

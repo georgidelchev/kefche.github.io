@@ -9,8 +9,17 @@
 //   it's a known answer misspelt by a letter or two, a word of the
 //   dictionary for a category of things (an animal, a plant, food, a job, a
 //   thing), or a plausible name for a city or a person; never an unknown
-//   country, since the packs hold every country.
-import { charsOf, lexiconOf, type Bot, type GameBots, type Rng } from "@kefche/game-sdk";
+//   country, since the packs hold every country. Hindi, Japanese and
+//   Chinese have no dictionary, so there any thing of a plausible length
+//   goes in.
+import {
+  charsOf,
+  isTextLang,
+  lexiconOf,
+  type Bot,
+  type GameBots,
+  type Rng,
+} from "@kefche/game-sdk";
 
 import { answerKey, CATEGORIES, HIDDEN, KNOWN, type Action, type State } from "../engine";
 
@@ -49,23 +58,32 @@ export function distance(a: string, b: string, limit: number): number {
 }
 
 const THINGS = new Set(["animal", "plant", "food", "job", "thing"]);
-const VOWELS = /[aeiouyаеиоуъюя]/u;
+/** A word needs a vowel, in the alphabets that write them all. */
+const VOWELS = /[aeiouyäöüаеиоуъыэюя]/u;
+const ARTICLE = "ال";
 
 /** Whether a medium or hard bot lets a doubtful answer in. */
 export function plausible(s: State, slot: number, answer: string): boolean {
   const category = s.categories[slot] ?? 0;
   const id = CATEGORIES[category] ?? "";
-  const key = answerKey(answer);
+  const pack = s.config.pack;
+  const key = answerKey(pack, answer);
   const letters = charsOf(key).length;
-  if (letters < 2 || /(.)\1\1/u.test(key) || !VOWELS.test(key)) return false;
+  // A one-character answer is a real word in Chinese (猫); written vowels
+  // are checked only where every word has one.
+  if (letters < (pack === "zh" ? 1 : 2) || /(.)\1\1/u.test(key)) return false;
+  if (!isTextLang(pack) && pack !== "ar" && !VOWELS.test(key)) return false;
   // A known answer, misspelt.
   const limit = letters >= 8 ? 2 : letters >= 4 ? 1 : 0;
-  const { keys } = KNOWN[s.config.pack];
+  const { keys } = KNOWN[pack];
   for (const k of keys[category] ?? []) if (distance(key, k, limit) <= limit) return true;
   if (id === "country") return false;
   if (THINGS.has(id)) {
-    const words = lexiconOf(s.config.pack, "all");
-    return answer.split(" ").every((w) => words.has(w));
+    if (isTextLang(pack)) return true;
+    const words = lexiconOf(pack, "all");
+    // Arabic's lists hold a word without its article.
+    const bare = (w: string) => (pack === "ar" && w.startsWith(ARTICLE) ? w.slice(2) : w);
+    return answer.split(" ").every((w) => words.has(w) || words.has(bare(w)));
   }
   // A city or a person's name: anything that looks like one.
   return letters >= 3;

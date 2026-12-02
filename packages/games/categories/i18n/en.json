@@ -1,7 +1,7 @@
 {
   "name": "Categories",
   "tagline": "A letter, six categories, and everyone answering at once.",
-  "description": "Play Categories free: name a country, a city, an animal and more for a random letter, against bots, on one device or online, in English and Bulgarian.",
+  "description": "Play Categories free: name a country, a city, an animal and more for a random letter, against bots, on one device or online, in 11 languages.",
   "about": [
     "Categories is the classic pencil-and-paper word game for 2 to 10 players. Each round a letter is drawn, and everyone at once names a country, a city, an animal and more that start with it.",
     "Each game uses six of eight categories: country, city, animal, plant, food, first name, job and thing at home. An answer nobody else gave scores 10; one that others gave too scores 5 each. An empty answer, or one with the wrong first letter, scores nothing.",
@@ -44,7 +44,7 @@
     },
     {
       "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their answer lists."
+      "answer": "Any of kefche's 11 languages, each with its own answer lists and letters; choose it when you set up the game. In Arabic the article ال doesn't count, in Hindi an answer starts with a Devanagari letter, in Japanese with a kana (が counts for か), and in Chinese with its first character's pinyin (北京 for B)."
     }
   ],
   "ui": {
@@ -56,6 +56,15 @@
     "packOption": "Language",
     "packEn": "English",
     "packBg": "Bulgarian",
+    "packDe": "German",
+    "packEs": "Spanish",
+    "packFr": "French",
+    "packPt": "Portuguese",
+    "packRu": "Russian",
+    "packAr": "Arabic",
+    "packHi": "Hindi",
+    "packJa": "Japanese",
+    "packZh": "Chinese",
     "roundsOption": "Rounds",
     "scores": "Points",
     "roundN": "Round {n} of {total}",
@@ -70,6 +79,9 @@
     "catThing": "Thing at home",
     "sheet": "Your answers",
     "answerHint": "Every answer starts with {letter}. Leave a field empty if nothing comes to mind.",
+    "ruleAr": "The article ال doesn't count: الجزائر is for ج.",
+    "ruleJa": "The first kana counts, with or without its voicing marks (が is for か). An answer in kanji the game doesn't know goes to a vote.",
+    "ruleZh": "The first character's pinyin counts: 北京 is for B. A rare character goes to a vote.",
     "wrongLetter": "Doesn't start with {letter}",
     "send": "Done",
     "stillAnswering": "Still answering: {names}",

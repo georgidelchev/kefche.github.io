@@ -37,6 +37,23 @@ export function foldText(lang: TextLang, raw: string): string {
   return word;
 }
 
+/** A character of the language's script (Hindi's digits aside). */
+const SCRIPT_CHAR: Readonly<Record<TextLang, RegExp>> = {
+  hi: /^(?!\p{Nd})\p{Script=Devanagari}$/u,
+  ja: /^[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}ー]$/u,
+  zh: /^\p{Script=Han}$/u,
+};
+
+/**
+ * Only the language's script of a typed string, as written (NFKC, but not
+ * folded), for an answer others see: アメリカ stays katakana.
+ */
+export function scriptOf(lang: TextLang, raw: string): string {
+  let out = "";
+  for (const ch of raw.normalize("NFKC")) if (SCRIPT_CHAR[lang].test(ch)) out += ch;
+  return out;
+}
+
 /** The folded word, if it's written only in the language's script; otherwise null. */
 export function textOf(lang: TextLang, raw: string): string | null {
   const word = foldText(lang, raw);

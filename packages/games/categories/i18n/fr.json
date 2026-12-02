@@ -1,7 +1,7 @@
 {
   "name": "Catégories",
   "tagline": "Une lettre, six catégories, et tout le monde répond en même temps.",
-  "description": "Jouez gratuitement à Catégories : un pays, une ville, un animal et plus pour une lettre au hasard, contre des bots, sur un appareil ou en ligne.",
+  "description": "Jouez gratuitement à Catégories : un pays, une ville, un animal et plus pour une lettre au hasard, contre des bots, sur un appareil ou en ligne, en 11 langues.",
   "about": [
     "Catégories est le classique jeu de papier et crayon pour 2 à 10 joueurs que beaucoup connaissent sous le nom de petit bac. À chaque manche, une lettre est tirée, et tout le monde cite en même temps un pays, une ville, un animal et plus encore qui commencent par elle.",
     "Chaque partie utilise six des huit catégories : pays, ville, animal, plante, plat, prénom, métier et objet de la maison. Une réponse que personne d'autre n'a donnée vaut 10 ; une réponse donnée par d'autres aussi vaut 5 à chacun. Une réponse vide, ou avec la mauvaise initiale, ne rapporte rien.",
@@ -44,7 +44,7 @@
     },
     {
       "question": "Dans quelles langues puis-je jouer ?",
-      "answer": "En anglais et en bulgare pour l'instant. D'autres langues arrivent avec leurs listes de réponses."
+      "answer": "Dans les 11 langues de kefche, chacune avec ses listes de réponses et ses lettres ; vous la choisissez en préparant la partie. En arabe, l'article ال ne compte pas ; en hindi, une réponse commence par une lettre devanagari ; en japonais, par un kana (が compte pour か) ; en chinois, par le pinyin de son premier caractère (北京 pour B)."
     }
   ],
   "ui": {
@@ -56,6 +56,15 @@
     "packOption": "Langue",
     "packEn": "anglais",
     "packBg": "bulgare",
+    "packDe": "allemand",
+    "packEs": "espagnol",
+    "packFr": "français",
+    "packPt": "portugais",
+    "packRu": "russe",
+    "packAr": "arabe",
+    "packHi": "hindi",
+    "packJa": "japonais",
+    "packZh": "chinois",
     "roundsOption": "Manches",
     "scores": "Points",
     "roundN": "Manche {n} sur {total}",
@@ -70,6 +79,9 @@
     "catThing": "Objet de la maison",
     "sheet": "Vos réponses",
     "answerHint": "Chaque réponse commence par {letter}. Laissez un champ vide si rien ne vous vient.",
+    "ruleAr": "L'article ال ne compte pas : الجزائر vaut pour ج.",
+    "ruleJa": "C'est le premier kana qui compte, avec ou sans ses signes de voisement (が vaut pour か). Une réponse en kanji que le jeu ne connaît pas passe au vote.",
+    "ruleZh": "C'est le pinyin du premier caractère qui compte : 北京 vaut pour B. Un caractère rare passe au vote.",
     "wrongLetter": "Ne commence pas par {letter}",
     "send": "Terminé",
     "stillAnswering": "Répondent encore : {names}",

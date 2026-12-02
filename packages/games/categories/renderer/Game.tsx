@@ -22,7 +22,7 @@ import { KIT_CSS, seatStyle, useTurnFeedback, WORD_CSS, WordInput } from "@kefch
 
 import {
   CATEGORIES,
-  cleanAnswer,
+  fitsLetter,
   HIDDEN,
   SHARED_POINTS,
   type Action,
@@ -59,8 +59,15 @@ const MARK_KEYS: Readonly<Record<Mark, string>> = {
   out: "markOut",
 };
 
-/** Categories of names, shown with capitals. */
+/** Categories of names, shown with capitals (in German, every noun has one). */
 const PROPER = new Set(["country", "city", "name"]);
+
+/** A line under the hint for a language whose first letter has a rule of its own. */
+const RULE_KEYS: Partial<Readonly<Record<Pack, string>>> = {
+  ar: "ruleAr",
+  ja: "ruleJa",
+  zh: "ruleZh",
+};
 
 interface Props {
   context: GameContext;
@@ -119,7 +126,7 @@ export function Game({ context, store, session, sounds, clock }: Props) {
   const earlier = s.history.slice(0, -1);
 
   const shown = (index: number, answer: string) =>
-    PROPER.has(CATEGORIES[index] ?? "")
+    PROPER.has(CATEGORIES[index] ?? "") || pack === "de"
       ? answer
           .split(" ")
           .map((w) => (w ? up(charsOf(w)[0] ?? "") + charsOf(w).slice(1).join("") : w))
@@ -321,10 +328,10 @@ function AnswerSheet({
       }}
     >
       <p className="gcat-hint">{t("answerHint", { letter: up })}</p>
+      {RULE_KEYS[pack] && <p className="gcat-hint">{t(RULE_KEYS[pack])}</p>}
       {labels.map((label, slot) => {
         const answer = answers[slot] ?? "";
-        const first = charsOf(cleanAnswer(pack, answer))[0];
-        const wrong = first !== undefined && first !== letter;
+        const wrong = fitsLetter(pack, answer, letter) === false;
         return (
           // eslint-disable-next-line @eslint-react/no-array-index-key -- the categories are fixed for the game
           <div key={slot} className="gcat-field">

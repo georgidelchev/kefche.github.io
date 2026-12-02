@@ -1,7 +1,7 @@
 {
   "name": "Categorias",
   "tagline": "Uma letra, seis categorias e todos respondem ao mesmo tempo.",
-  "description": "Jogue Categorias grátis: um país, uma cidade, um animal e mais com uma letra sorteada, contra bots, em um dispositivo ou online, em inglês e búlgaro.",
+  "description": "Jogue Categorias grátis: um país, uma cidade, um animal e mais com uma letra sorteada, contra bots, em um dispositivo ou online, em 11 idiomas.",
   "about": [
     "Categorias é o clássico jogo de palavras de lápis e papel, a adedonha, para 2 a 10 jogadores. Em cada rodada uma letra é sorteada, e todos ao mesmo tempo escrevem um país, uma cidade, um animal e mais coisas que comecem com ela.",
     "Cada partida usa seis de oito categorias: país, cidade, animal, planta, comida, nome, profissão e objeto de casa. Uma resposta que ninguém mais deu vale 10; uma que outros também deram vale 5 para cada um. Uma resposta vazia, ou com a primeira letra errada, não vale nada.",
@@ -44,7 +44,7 @@
     },
     {
       "question": "Em quais idiomas posso jogar?",
-      "answer": "Em inglês e búlgaro, por enquanto. Outros idiomas chegam com as suas listas de respostas."
+      "answer": "Em qualquer um dos 11 idiomas do kefche, cada um com suas listas de respostas e letras; você escolhe ao preparar o jogo. Em árabe, o artigo ال não conta; em hindi, a resposta começa com uma letra devanágari; em japonês, com um kana (が vale como か); e em chinês, com o pinyin do primeiro caractere (北京 para B)."
     }
   ],
   "ui": {
@@ -56,6 +56,15 @@
     "packOption": "Idioma",
     "packEn": "inglês",
     "packBg": "búlgaro",
+    "packDe": "alemão",
+    "packEs": "espanhol",
+    "packFr": "francês",
+    "packPt": "português",
+    "packRu": "russo",
+    "packAr": "árabe",
+    "packHi": "híndi",
+    "packJa": "japonês",
+    "packZh": "chinês",
     "roundsOption": "Rodadas",
     "scores": "Pontos",
     "roundN": "Rodada {n} de {total}",
@@ -70,6 +79,9 @@
     "catThing": "Objeto de casa",
     "sheet": "Suas respostas",
     "answerHint": "Toda resposta começa com {letter}. Deixe o campo vazio se não lembrar de nada.",
+    "ruleAr": "O artigo ال não conta: الجزائر vale para ج.",
+    "ruleJa": "Vale o primeiro kana, com ou sem as marcas de sonorização (が vale para か). Uma resposta em kanji que o jogo não conhece vai para votação.",
+    "ruleZh": "Vale o pinyin do primeiro caractere: 北京 vale para B. Um caractere raro vai para votação.",
     "wrongLetter": "Não começa com {letter}",
     "send": "Pronto",
     "stillAnswering": "Ainda respondendo: {names}",

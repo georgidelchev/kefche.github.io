@@ -18,21 +18,58 @@
 // `accepts`; `legalActions` lists only an empty sheet, or a ballot that lets
 // everything in, for a clock running out or a stand-in. Pure and
 // deterministic; the blocklist comes from the language's word lists
-// (`lexiconOf`, ADR-0050).
+// (`lexiconOf`, ADR-0050), or in Hindi, Japanese and Chinese from the typed
+// words' blocklist (ADR-0058).
+//
+// The first letter (Phase 15): an answer's first letter in the word kit's
+// languages, except that Arabic doesn't count the article (الجزائر is for
+// ج). In Hindi, the first Devanagari letter. In Japanese, the first kana
+// without its voicing marks (が is for か); an answer starting with a kanji
+// goes by its reading when it's a known answer, and to a vote otherwise. In
+// Chinese, the pinyin of the first character (北京 is for B), from GB2312's
+// characters (content/zh-initials.json); a character outside it goes to a
+// vote.
 import {
   charsOf,
+  foldText,
+  isTextLang,
   lettersOf,
   lexiconOf,
   Rng,
+  scriptOf,
   type GameResult,
+  type TextLang,
   type TurnEngine,
   type WordLang,
 } from "@kefche/game-sdk";
+import { isBlockedText } from "@kefche/lexicons/text-blocked";
 
+import ar from "../content/ar.json";
 import bg from "../content/bg.json";
+import de from "../content/de.json";
 import en from "../content/en.json";
+import es from "../content/es.json";
+import fr from "../content/fr.json";
+import hi from "../content/hi.json";
+import ja from "../content/ja.json";
+import pt from "../content/pt.json";
+import ru from "../content/ru.json";
+import zhInitials from "../content/zh-initials.json";
+import zh from "../content/zh.json";
 
-export const PACKS = ["en", "bg"] as const satisfies readonly WordLang[];
+export const PACKS = [
+  "en",
+  "bg",
+  "de",
+  "es",
+  "fr",
+  "pt",
+  "ru",
+  "ar",
+  "hi",
+  "ja",
+  "zh",
+] as const satisfies readonly (WordLang | TextLang)[];
 export type Pack = (typeof PACKS)[number];
 
 export interface Config {
@@ -59,11 +96,14 @@ export const MAX_TYPED = 60;
 export const UNIQUE_POINTS = 10;
 export const SHARED_POINTS = 5;
 
-/** An answer as kept: the language's letters, folded, single spaces between words. */
+/**
+ * An answer as kept, single spaces between words: the language's letters,
+ * folded, or in Hindi, Japanese and Chinese its script as written.
+ */
 export function cleanAnswer(pack: Pack, raw: string): string {
   const parts = raw
-    .split(/[\s‐-―-]+/u)
-    .map((part) => lettersOf(pack, part))
+    .split(/[\s‐-―\-·・]+/u)
+    .map((part) => (isTextLang(pack) ? scriptOf(pack, part) : lettersOf(pack, part)))
     .filter((part) => part.length > 0);
   let out = "";
   let letters = 0;
@@ -76,12 +116,52 @@ export function cleanAnswer(pack: Pack, raw: string): string {
   return out;
 }
 
-/** What two answers are compared by: their letters alone ("New York" is "newyork"). */
-export const answerKey = (answer: string): string => answer.replaceAll(" ", "");
+/**
+ * What two answers are compared by: their letters alone ("New York" is
+ * "newyork"), and in Hindi, Japanese and Chinese the folded text (アメリカ is
+ * あめりか).
+ */
+export const answerKey = (pack: Pack, answer: string): string =>
+  isTextLang(pack) ? foldText(pack, answer) : answer.replaceAll(" ", "");
+
+/** Chinese characters by the first letter of their pinyin; some have two. */
+const PINYIN = new Map<string, string[]>();
+for (const [letter, chars] of Object.entries(zhInitials.initials)) {
+  for (const ch of chars) PINYIN.set(ch, [...(PINYIN.get(ch) ?? []), letter]);
+}
+
+const ARTICLE = "ال";
+
+/**
+ * The letters a cleaned answer starts with, by the language's rule (above);
+ * none when it can't be told (a kanji, a rare Chinese character).
+ */
+export function initialsOf(pack: Pack, answer: string): string[] {
+  if (pack === "ar") {
+    const word = answer.split(" ")[0] ?? "";
+    const rest = word.startsWith(ARTICLE) ? charsOf(word).slice(2) : [];
+    return rest.length >= 2 ? rest.slice(0, 1) : charsOf(word).slice(0, 1);
+  }
+  const first = charsOf(answerKey(pack, answer))[0];
+  if (first === undefined) return [];
+  if (pack === "zh") return PINYIN.get(first) ?? [];
+  if (pack === "ja") {
+    if (/\p{Script=Han}/u.test(first)) return [];
+    return [
+      first
+        .normalize("NFD")
+        .replace(/[\u3099\u309a]/gu, "")
+        .normalize("NFC"),
+    ];
+  }
+  return [first];
+}
 
 interface PackFile {
   letters: string[];
   categories: { id: string; answers: string[] }[];
+  /** Other spellings of an answer (a kanji answer's kana), which count as it. */
+  also?: Readonly<Record<string, readonly string[]>>;
 }
 
 /** Each category's known answers in a language, cleaned, by first letter. */
@@ -89,34 +169,70 @@ export interface Known {
   letters: readonly string[];
   /** For each category (CATEGORIES' order): first letter → answers, in the pack's order. */
   byLetter: readonly ReadonlyMap<string, readonly string[]>[];
-  /** For each category: every known answer's key. */
+  /** For each category: every known answer's key, other spellings too. */
   keys: readonly ReadonlySet<string>[];
+  /** A known answer's key → the letters it starts with (a kanji answer's by its reading). */
+  initials: ReadonlyMap<string, readonly string[]>;
 }
 
 function known(pack: Pack, file: PackFile): Known {
+  const initials = new Map<string, string[]>();
+  const keys: Set<string>[] = [];
   const byLetter = CATEGORIES.map((id) => {
     const map = new Map<string, string[]>();
+    const set = new Set<string>();
     const answers = file.categories.find((c) => c.id === id)?.answers ?? [];
     for (const raw of answers) {
       const answer = cleanAnswer(pack, raw);
-      const first = charsOf(answer)[0];
-      if (first === undefined) continue;
-      const list = map.get(first) ?? [];
-      if (!list.includes(answer)) list.push(answer);
-      map.set(first, list);
+      if (answer === "") continue;
+      const spellings = [answer, ...(file.also?.[raw] ?? []).map((a) => cleanAnswer(pack, a))];
+      const firsts = [...new Set(spellings.flatMap((a) => initialsOf(pack, a)))];
+      for (const spelling of spellings) {
+        if (spelling === "") continue;
+        const key = answerKey(pack, spelling);
+        set.add(key);
+        initials.set(key, [...new Set([...(initials.get(key) ?? []), ...firsts])]);
+      }
+      for (const first of firsts) {
+        const list = map.get(first) ?? [];
+        if (!list.includes(answer)) list.push(answer);
+        map.set(first, list);
+      }
     }
+    keys.push(set);
     return map;
   });
-  const keys = byLetter.map(
-    (map) => new Set([...map.values()].flatMap((list) => list.map(answerKey))),
-  );
-  return { letters: file.letters, byLetter, keys };
+  return { letters: file.letters, byLetter, keys, initials };
 }
 
 export const KNOWN: Readonly<Record<Pack, Known>> = {
   en: known("en", en),
   bg: known("bg", bg),
+  de: known("de", de),
+  es: known("es", es),
+  fr: known("fr", fr),
+  pt: known("pt", pt),
+  ru: known("ru", ru),
+  ar: known("ar", ar),
+  hi: known("hi", hi),
+  ja: known("ja", ja),
+  zh: known("zh", zh),
 };
+
+/** The letters an answer starts with as a round judges it: a known answer's, or by the rule. */
+export function startsOf(pack: Pack, answer: string): readonly string[] {
+  return KNOWN[pack].initials.get(answerKey(pack, answer)) ?? initialsOf(pack, answer);
+}
+
+/**
+ * Whether a typed answer starts with the letter, for a warning as it's
+ * typed: null when it's empty or can't be told before the vote.
+ */
+export function fitsLetter(pack: Pack, raw: string, letter: string): boolean | null {
+  const answer = cleanAnswer(pack, raw);
+  const starts = answer === "" ? [] : startsOf(pack, answer);
+  return starts.length === 0 ? null : starts.includes(letter);
+}
 
 /** A letter not yet drawn, or a sheet or ballot not yet shown, in a view. */
 export const HIDDEN = "";
@@ -247,8 +363,9 @@ function accepts(s: State, seat: number, action: unknown): action is Action {
 
 /** Whether a cleaned answer holds a blocked word, alone or among its words. */
 function blocked(pack: Pack, answer: string): boolean {
+  if (isTextLang(pack)) return isBlockedText(pack, answerKey(pack, answer));
   const list = lexiconOf(pack, "blocked");
-  return list.has(answerKey(answer)) || answer.split(" ").some((w) => list.has(w));
+  return list.has(answerKey(pack, answer)) || answer.split(" ").some((w) => list.has(w));
 }
 
 /** Marks every answer once all sheets are in; blocked ones are blanked. */
@@ -263,11 +380,12 @@ function check(s: State): State {
     const row: Mark[] = [];
     s.categories.forEach((category, slot) => {
       const answer = sheet[slot] ?? "";
+      const starts = answer === "" ? [] : startsOf(s.config.pack, answer);
       let mark: Mark;
       if (answer === "") mark = "empty";
-      else if (charsOf(answer)[0] !== letter) mark = "letter";
+      else if (starts.length > 0 && !starts.includes(letter)) mark = "letter";
       else if (blocked(s.config.pack, answer)) mark = "blocked";
-      else if (keys[category]?.has(answerKey(answer))) mark = "known";
+      else if (keys[category]?.has(answerKey(s.config.pack, answer))) mark = "known";
       else {
         mark = "doubt";
         doubts.push({ seat, slot });
@@ -293,7 +411,7 @@ function finishRound(s: State, tallies: Round["tallies"]): State {
     const seen = new Map<string, number>();
     marks.forEach((row, seat) => {
       if (row[slot] !== "known" && row[slot] !== "in") return;
-      const key = answerKey(s.sheets[seat]?.[slot] ?? "");
+      const key = answerKey(s.config.pack, s.sheets[seat]?.[slot] ?? "");
       seen.set(key, (seen.get(key) ?? 0) + 1);
     });
     return seen;
@@ -301,7 +419,7 @@ function finishRound(s: State, tallies: Round["tallies"]): State {
   const points: number[][] = marks.map((row, seat) =>
     row.map((mark, slot) => {
       if (mark !== "known" && mark !== "in") return 0;
-      const key = answerKey(s.sheets[seat]?.[slot] ?? "");
+      const key = answerKey(s.config.pack, s.sheets[seat]?.[slot] ?? "");
       return (counts[slot]?.get(key) ?? 0) > 1 ? SHARED_POINTS : UNIQUE_POINTS;
     }),
   );

@@ -4248,7 +4248,7 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
 22. **Letter Grid:** letter dice for each language.
 23. **Word Chain:** each language's rules for letters no word starts with.
 24. **Word Builder:** letter values and counts from each dictionary's letter frequencies.
-25. **Mini Crossword:** clues, daily and practice puzzles for each new language, and the schedule (a migration).
+25. **Mini Crossword:** clues, daily and practice puzzles for each new language, and the schedule (a migration). With it, a game's content loaded per language (an ADR), for Mini Crossword, Trivia and Categories.
 26. **Morse Master:** the new code tables.
 27. **The catalog** checked in every language at its count.
 28. **Verification and docs:**
@@ -4513,6 +4513,49 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
     - **Redeploy `submit-match`** (with the owner's word).
     - **Arena:** CI deploys it.
     - **Native review:** the lists, the other spellings and the three blocklists.
+
+- [x] **Step 16, Categories** (ADR-0059):
+  - **Known answers** in the nine languages (`content/<language>.json`), with each language's own letters (19 or 20):
+    - **Every country:** the 193 UN members and four more, named from the Unicode CLDR, with the names people use added (Holland, England, USA, Корея, أمريكا, 米国 and so on). Official-only forms are swapped for everyday ones (ОАЭ, КНДР, Palästinensische Autonomiegebiete).
+    - **Written for kefche:** cities (150 to 200, the country's own first, then the world's), animals, plants, food, first names, jobs and things at home. That's 50 to 170 a category, about 1,000 answers a language. Almost every letter has at least two answers in each category; the rest are hard letters (German I and U for food, Russian Е for jobs).
+    - **Japanese:** answers in kanji list their kana reading (383 of them), so 東京 counts for と.
+  - **The first letter, by each language's rule** (ADR-0059):
+    - **Arabic:** the article ال isn't counted.
+    - **Hindi:** the first Devanagari letter.
+    - **Japanese:** the first kana without voicing marks (が is for か); kanji go by a known answer's reading or to the vote.
+    - **Chinese:** the first letter of the first character's pinyin (北京 is for B), from a table of GB2312's 6,763 characters generated from Unicode's collation data (`scripts/categories-pinyin.mjs`), with about 30 second readings added (重庆, 长沙, 厦门). A character the rule can't place goes to the vote.
+  - **The engine:**
+    - **Answers as written:** Hindi, Japanese and Chinese answers keep their script (`scriptOf` in the SDK's `text.ts`), and are compared folded, so アメリカ and あめりか are the same answer.
+    - **Blocked words** in those three come from the typed words' blocklist (ADR-0058).
+    - **English and Bulgarian** judge exactly as before; the fixture replays unchanged.
+  - **The bots** answer from the packs in every language. Their votes check the dictionary in the six languages that have one (in Arabic also without the article); in Hindi, Japanese and Chinese they let in anything of a plausible length.
+  - **The game:**
+    - **The sheet** adds a line on the rule in Arabic, Japanese and Chinese games, and warns about a wrong first letter only when it can tell.
+    - **German answers** are shown with a capital (nouns).
+    - **No word lists** are loaded for Hindi, Japanese and Chinese.
+  - **Text:** the description and the languages FAQ in all 11 locales, the three rule lines, pack labels, and credits.
+  - **Size:**
+    - **The engine chunk** loads when Play is pressed. It grows from 15 to 78 KB gzipped, because it carries all 11 packs and the pinyin table (15 KB). The bot worker grows from 19 to 84 KB.
+    - **The arena Worker** is now 6.9 MiB (4.6 MiB gzipped), within Workers' 64 MiB.
+    - **Fix:** the per-language content loading planned with Mini Crossword (step 25) covers Categories too.
+  - **Checked:**
+    - **Repo checks:** the green chain.
+    - **Engine check:** 182/182, built with esbuild against the real lists:
+      - every rule above, with its edge cases (full-width katakana, Hindi digits, ß, ё, ñ);
+      - a round in every language, where known answers count;
+      - blocked words in the three script languages;
+      - an unknown kanji goes to the vote;
+      - bot games in all 11 languages with 2, 4 and 10 seats, at mixed levels. All ended, and the bots' answers always counted. No view showed another seat's sheet before all were in.
+    - **Browser:** Chrome, 123/123:
+      - every locale's page is served with the new FAQ, and every catalog lists the game;
+      - in each new language, at sizes from 360 to 1280 px in both themes: a game against bots starts in that language, and the sheet shows the letter and the rule line;
+      - known answers count, a known answer for another letter is flagged and marked wrong, and a Japanese kanji the game doesn't know goes to the bots' vote;
+      - the bots' answers all count, axe is clean on the sheet and the results, nothing scrolls sideways, and there are no errors.
+    - **Not checked online:** tables run the same engine, which the engine check covers, and the arena bundles.
+  - **Needs:**
+    - **Redeploy `submit-match`** (with the owner's word).
+    - **Arena:** CI deploys it.
+    - **Native review:** the nine packs, the readings and the rule lines.
 
 ## Known issues
 

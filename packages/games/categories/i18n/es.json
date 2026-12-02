@@ -1,7 +1,7 @@
 {
   "name": "Categorías",
   "tagline": "Una letra, seis categorías y todos responden a la vez.",
-  "description": "Juega gratis a Categorías: un país, una ciudad, un animal y más con una letra al azar, contra bots, en un dispositivo u online, en inglés y búlgaro.",
+  "description": "Juega gratis a Categorías: un país, una ciudad, un animal y más con una letra al azar, contra bots, en un dispositivo u online, en 11 idiomas.",
   "about": [
     "Categorías es el clásico juego de lápiz y papel para 2 a 10 jugadores, que muchos conocen como Basta o Stop. En cada ronda se saca una letra, y todos a la vez dicen un país, una ciudad, un animal y más cosas que empiecen por ella.",
     "Cada partida usa seis de ocho categorías: país, ciudad, animal, planta, comida, nombre, profesión y cosa de casa. Una respuesta que nadie más dio vale 10; una que otros también dieron, 5 a cada uno. Una respuesta vacía, o con la inicial equivocada, no puntúa.",
@@ -44,7 +44,7 @@
     },
     {
       "question": "¿En qué idiomas puedo jugar?",
-      "answer": "Por ahora en inglés y búlgaro. Llegarán más idiomas con sus listas de respuestas."
+      "answer": "En cualquiera de los 11 idiomas de kefche, cada uno con sus listas de respuestas y sus letras; lo eliges al preparar la partida. En árabe el artículo ال no cuenta; en hindi la respuesta empieza por una letra devanagari; en japonés, por un kana (が cuenta como か), y en chino, por el pinyin de su primer carácter (北京 para la B)."
     }
   ],
   "ui": {
@@ -56,6 +56,15 @@
     "packOption": "Idioma",
     "packEn": "inglés",
     "packBg": "búlgaro",
+    "packDe": "alemán",
+    "packEs": "español",
+    "packFr": "francés",
+    "packPt": "portugués",
+    "packRu": "ruso",
+    "packAr": "árabe",
+    "packHi": "hindi",
+    "packJa": "japonés",
+    "packZh": "chino",
     "roundsOption": "Rondas",
     "scores": "Puntos",
     "roundN": "Ronda {n} de {total}",
@@ -70,6 +79,9 @@
     "catThing": "Cosa de casa",
     "sheet": "Tus respuestas",
     "answerHint": "Cada respuesta empieza por {letter}. Deja un campo vacío si no se te ocurre nada.",
+    "ruleAr": "El artículo ال no cuenta: الجزائر vale para la ج.",
+    "ruleJa": "Cuenta el primer kana, con o sin sus marcas de sonorización (が vale para か). Una respuesta en kanji que el juego no conoce va a votación.",
+    "ruleZh": "Cuenta el pinyin del primer carácter: 北京 vale para la B. Un carácter poco común va a votación.",
     "wrongLetter": "No empieza por {letter}",
     "send": "Listo",
     "stillAnswering": "Aún responden: {names}",

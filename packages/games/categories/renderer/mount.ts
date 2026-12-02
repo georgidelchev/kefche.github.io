@@ -1,11 +1,13 @@
 // Categories entry for the player: the word lists load first (an answer is
-// checked against the blocklist, ADR-0050), then a turn session drives the
+// checked against the blocklist, ADR-0050; Hindi, Japanese and Chinese have
+// none to load, ADR-0058), then a turn session drives the
 // match (online, the arena server's table, since sheets and votes are secret
 // until all are in) and React renders it. The clocks are watched so a sheet
 // is sent before time runs out.
 import { createElement } from "react";
 import { createRoot } from "react-dom/client";
 
+import { isWordLang } from "@kefche/game-sdk";
 import { runTurnGame, type GameContext, type GameInstance } from "@kefche/game-sdk/browser";
 import { WordsWaiting } from "@kefche/game-sdk/react";
 import { loadLexicons } from "@kefche/lexicons/browser";
@@ -25,7 +27,9 @@ export function mount(container: HTMLElement, context: GameContext): GameInstanc
   return runTurnGame(clock.context, {
     engine,
     config,
-    ready: () => loadLexicons(config.pack, manifest.lexicons),
+    ready: async () => {
+      if (isWordLang(config.pack)) await loadLexicons(config.pack, manifest.lexicons);
+    },
     waiting(status, retry) {
       root.render(createElement(WordsWaiting, { context: clock.context, status, retry }));
     },
