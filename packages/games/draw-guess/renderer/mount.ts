@@ -1,10 +1,12 @@
 // Draw & Guess entry for the player: the blocklist loads first (an
-// offensive guess is shown only to its guesser, ADR-0050), then a turn
+// offensive guess is shown only to its guesser, ADR-0050; Hindi, Japanese
+// and Chinese have theirs in the engine, `isBlockedText`), then a turn
 // session drives the match on the arena server's table (the word is
 // secret, and the table relays the drawing) and React renders it.
 import { createElement } from "react";
 import { createRoot } from "react-dom/client";
 
+import { isWordLang } from "@kefche/game-sdk";
 import { runTurnGame, type GameContext, type GameInstance } from "@kefche/game-sdk/browser";
 import { WordsWaiting } from "@kefche/game-sdk/react";
 import { loadLexicons } from "@kefche/lexicons/browser";
@@ -22,7 +24,9 @@ export function mount(container: HTMLElement, context: GameContext): GameInstanc
   return runTurnGame(context, {
     engine,
     config,
-    ready: () => loadLexicons(config.pack, manifest.lexicons),
+    ready: async () => {
+      if (isWordLang(config.pack)) await loadLexicons(config.pack, manifest.lexicons);
+    },
     waiting(status, retry) {
       root.render(createElement(WordsWaiting, { context: context, status, retry }));
     },

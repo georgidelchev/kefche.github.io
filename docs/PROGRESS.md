@@ -4479,6 +4479,40 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
     - **Redeploy `submit-match`** (with the owner's word): it replays both games with the bundled engine.
     - **Arena:** CI deploys it with the new packs.
     - **Native review:** the packs, especially whether the associations are the ones people there would write.
+- [x] **Step 15, Draw & Guess** (ADR-0058):
+  - **Words:** 224 to 263 things to draw in each of the nine languages. They're the same kinds of everyday things as English, each a single word in the language's letters, plus a few of each language's own: a pretzel and a garden gnome, a piñata, a baguette, coxinha, a matryoshka and a samovar, a palm tree and a crescent, a samosa and a rickshaw, onigiri and a torii, a panda and dumplings.
+  - **Other spellings that also count** (`also`):
+    - **Japanese:** every word written in kanji lists its kana reading. Katakana and hiragana fold together, so 猫, ねこ and ネコ all guess 猫. Homophones share a reading (橋 and 箸 are both はし).
+    - **Regional names elsewhere:** Spanish _carro_ and _auto_ for _coche_, _papalote_ for _cometa_, and _computadora_ or _ordenador_. A few common forms too: Arabic كمبيوتر, Hindi spelling variants, Chinese 番茄 for 西红柿.
+  - **Hindi, Japanese and Chinese** have no alphabet in the word kit, so the SDK gains `text.ts` (`foldText`, `textOf`, `textLength`):
+    - **Folding:** a guess is NFKC-folded without spaces. Hindi drops the nukta and writes candrabindu as anusvara, and Japanese katakana becomes hiragana.
+    - **Script:** a guess must be written in the language's script.
+    - **Blanks:** count letters, not Hindi's vowel signs.
+    - **The word field:** leaves their text to the input method.
+  - **Blocked words** for those three: written for kefche in `@kefche/lexicons/text-blocked` (29 to 39 each). An offensive guess is shown to the others as ***, as in the other languages.
+  - **English and Bulgarian** compare exactly as before (each word is its only spelling), and the fixture replays unchanged.
+  - **Text:** the about text and the FAQ in all 11 locales ("any of kefche's 11 languages; the host chooses"). The Japanese FAQ says kana and kanji both count, and the Hindi one says to type in Devanagari. Pack labels are the language names, credits are updated, and there's a CLAUDE.md note.
+  - **Checked:**
+    - **Repo checks:** the green chain; Deno, 184 passed.
+    - **Engine check:** 66/66, built with esbuild against the real lists.
+      - **Every pack:** at least 200 words; each word and other spelling can be typed; no two words fold alike; none is blocked.
+      - **A turn in each language:** guessed by another spelling, and by capitals with spaces.
+      - **Japanese:** ネコ, ねこ and 猫 all guess 猫.
+      - **Blocked guesses** in the three languages are flagged and hidden from the others.
+      - **Hindi blanks:** मधुमक्खी has 5.
+      - **Dictionaries:** 46 words aren't in them: German compounds the dictionary builds by rule, and loanwords such as бургер and بيتزا. All are spelled right.
+    - **Online,** with three accounts on the local arena table, 43/43, in Japanese, Hindi, Chinese and Arabic:
+      - the pack's words are offered, with the right number of blanks;
+      - a Latin guess isn't sent;
+      - a blocked guess is hidden from the other guesser;
+      - one guesser gets it by another spelling and the other by the word or its katakana;
+      - the turn ends;
+      - axe is clean at 360 px in the dark theme, and nothing scrolls sideways.
+    - **Local note:** Windows reserves ports 8747 to 8846 on this machine (Hyper-V), which takes in the arena's 8787. For this check the arena ran on 8700, with `.env.local` pointed at it, then put back.
+  - **Needs:**
+    - **Redeploy `submit-match`** (with the owner's word).
+    - **Arena:** CI deploys it.
+    - **Native review:** the lists, the other spellings and the three blocklists.
 
 ## Known issues
 

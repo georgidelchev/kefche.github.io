@@ -5,7 +5,7 @@
   "about": [
     "Draw & Guess is the party game of quick sketches and wild guesses. Each turn one player draws a secret word, and everyone else races to guess it from the drawing as it appears on their screen.",
     "The drawer chooses one of three words, then draws it with a finger, a mouse or a pen: ten colours, three brush sizes, undo and clear. No letters or numbers allowed in the drawing, by honour. Everyone else types guesses; a guess that's one letter off gets a private hint that it's close.",
-    "Guess first for the most points: 10, then 8, 7, 6, and 5 for everyone after. The drawer scores 4 for each player who guesses, so a clear drawing pays. Everyone draws once a round, for one to three rounds, and the most points win. Draw & Guess is played online with 3 to 10 friends, in English or Bulgarian. The drawing is passed to the players as it's made and never stored."
+    "Guess first for the most points: 10, then 8, 7, 6, and 5 for everyone after. The drawer scores 4 for each player who guesses, so a clear drawing pays. Everyone draws once a round, for one to three rounds, and the most points win. Draw & Guess is played online with 3 to 10 friends, in any of kefche's 11 languages. The drawing is passed to the players as it's made and never stored."
   ],
   "howToPlay": [
     "Make a room with 3 to 10 players and choose the language of the words and how many rounds.",
@@ -45,7 +45,7 @@
     },
     {
       "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now, each with its own words. More languages are coming."
+      "answer": "Any of kefche's 11 languages, each with its own words. The host chooses the language when making the room."
     }
   ],
   "ui": {
@@ -98,6 +98,15 @@
     "packOption": "Words in",
     "packEn": "English",
     "packBg": "Bulgarian",
+    "packDe": "German",
+    "packEs": "Spanish",
+    "packFr": "French",
+    "packPt": "Portuguese",
+    "packRu": "Russian",
+    "packAr": "Arabic",
+    "packHi": "Hindi",
+    "packJa": "Japanese",
+    "packZh": "Chinese",
     "roundsOption": "Rounds",
     "rounds1": "1 round",
     "rounds2": "2 rounds",

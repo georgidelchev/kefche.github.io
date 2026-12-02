@@ -69,5 +69,6 @@ The source of every built file is the files below and those two scripts, all in 
 ## Blocked words
 
 - `blocked/<lang>.txt` for all eight languages: written for kefche. They stay valid words, but are never an answer, a prompt, a hint or a bot's play.
+- `text-blocked.ts` for Hindi, Japanese and Chinese, which have no word lists: written for kefche, slurs and crude and sexual words. A typed word that is or contains one is shown only to its writer.
 
 No other third-party content.

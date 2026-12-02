@@ -5,7 +5,7 @@
   "about": [
     "Dessinez et devinez est le jeu d'ambiance des croquis rapides et des propositions folles. À chaque tour, un joueur dessine un mot secret, et tous les autres essaient de le deviner au plus vite à partir du dessin qui apparaît sur leur écran.",
     "Le dessinateur choisit un mot parmi trois, puis le dessine au doigt, à la souris ou au stylet : dix couleurs, trois tailles de pinceau, annuler et effacer. Pas de lettres ni de chiffres dans le dessin, c'est une question d'honneur. Les autres tapent leurs propositions ; une proposition à une lettre près reçoit en privé l'indication qu'elle est proche.",
-    "Trouver en premier rapporte le plus : 10, puis 8, 7, 6, et 5 pour tous les suivants. Le dessinateur marque 4 par joueur qui trouve, un dessin clair paie donc. Chacun dessine une fois par manche, d'une à trois manches, et le plus de points l'emporte. Dessinez et devinez se joue en ligne avec 3 à 10 amis, en anglais ou en bulgare. Le dessin est transmis aux joueurs au fur et à mesure et n'est jamais enregistré."
+    "Trouver en premier rapporte le plus : 10, puis 8, 7, 6, et 5 pour tous les suivants. Le dessinateur marque 4 par joueur qui trouve, un dessin clair paie donc. Chacun dessine une fois par manche, d'une à trois manches, et le plus de points l'emporte. Dessinez et devinez se joue en ligne avec 3 à 10 amis, dans les 11 langues de kefche. Le dessin est transmis aux joueurs au fur et à mesure et n'est jamais enregistré."
   ],
   "howToPlay": [
     "Créez un salon avec 3 à 10 joueurs et choisissez la langue des mots et le nombre de manches.",
@@ -45,7 +45,7 @@
     },
     {
       "question": "Dans quelles langues puis-je jouer ?",
-      "answer": "En anglais et en bulgare pour l'instant, chacune avec ses propres mots. D'autres langues arrivent."
+      "answer": "Dans les 11 langues de kefche, chacune avec ses propres mots. L'hôte choisit la langue en créant le salon."
     }
   ],
   "ui": {
@@ -98,6 +98,15 @@
     "packOption": "Mots en",
     "packEn": "anglais",
     "packBg": "bulgare",
+    "packDe": "allemand",
+    "packEs": "espagnol",
+    "packFr": "français",
+    "packPt": "portugais",
+    "packRu": "russe",
+    "packAr": "arabe",
+    "packHi": "hindi",
+    "packJa": "japonais",
+    "packZh": "chinois",
     "roundsOption": "Manches",
     "rounds1": "1 manche",
     "rounds2": "2 manches",

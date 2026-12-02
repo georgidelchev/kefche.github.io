@@ -5,7 +5,7 @@
   "about": [
     "Malen & Raten ist das Partyspiel der schnellen Skizzen und wilden Vermutungen. In jedem Zug malt eine Person ein geheimes Wort, und alle anderen raten um die Wette, was es ist, während die Zeichnung auf ihrem Bildschirm entsteht.",
     "Wer malt, wählt eines von drei Wörtern und malt es mit Finger, Maus oder Stift: zehn Farben, drei Pinselgrößen, Rückgängig und Löschen. Buchstaben oder Zahlen in der Zeichnung sind Ehrensache tabu. Alle anderen schreiben Vermutungen; liegt eine nur einen Buchstaben daneben, gibt es einen privaten Hinweis, dass sie nah dran ist.",
-    "Wer zuerst richtig rät, bekommt die meisten Punkte: 10, dann 8, 7, 6 und 5 für alle danach. Wer malt, bekommt 4 für jeden, der es errät, eine klare Zeichnung zahlt sich also aus. Jeder malt einmal pro Runde, für eine bis drei Runden, und die meisten Punkte gewinnen. Malen & Raten wird online mit 3 bis 10 Freunden gespielt, auf Englisch oder Bulgarisch. Die Zeichnung wird beim Entstehen an die anderen weitergegeben und nie gespeichert."
+    "Wer zuerst richtig rät, bekommt die meisten Punkte: 10, dann 8, 7, 6 und 5 für alle danach. Wer malt, bekommt 4 für jeden, der es errät, eine klare Zeichnung zahlt sich also aus. Jeder malt einmal pro Runde, für eine bis drei Runden, und die meisten Punkte gewinnen. Malen & Raten wird online mit 3 bis 10 Freunden gespielt, in allen 11 Sprachen von kefche. Die Zeichnung wird beim Entstehen an die anderen weitergegeben und nie gespeichert."
   ],
   "howToPlay": [
     "Erstelle einen Raum mit 3 bis 10 Personen und wähle die Sprache der Wörter und die Zahl der Runden.",
@@ -45,7 +45,7 @@
     },
     {
       "question": "In welchen Sprachen kann ich spielen?",
-      "answer": "Vorerst auf Englisch und Bulgarisch, jeweils mit eigenen Wörtern. Weitere Sprachen kommen."
+      "answer": "In allen 11 Sprachen von kefche, jeweils mit eigenen Wörtern. Die Sprache wird beim Erstellen des Raums gewählt."
     }
   ],
   "ui": {
@@ -98,6 +98,15 @@
     "packOption": "Wörter auf",
     "packEn": "Englisch",
     "packBg": "Bulgarisch",
+    "packDe": "Deutsch",
+    "packEs": "Spanisch",
+    "packFr": "Französisch",
+    "packPt": "Portugiesisch",
+    "packRu": "Russisch",
+    "packAr": "Arabisch",
+    "packHi": "Hindi",
+    "packJa": "Japanisch",
+    "packZh": "Chinesisch",
     "roundsOption": "Runden",
     "rounds1": "1 Runde",
     "rounds2": "2 Runden",

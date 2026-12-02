@@ -5,9 +5,12 @@
 //   from the seed) and draws it; the drawing is streamed to the others as it's
 //   made (the table's relay) and never recorded.
 // - Everyone else guesses, as many times as they like up to 12 a turn: a
-//   guess is one word in the language's letters. A guess one letter away
-//   (two for a word of 8 letters or more) is close: only its guesser and the
-//   drawer see it, with a hint.
+//   guess is one word in the language's letters (in Hindi, Japanese and
+//   Chinese, its script: `textOf`). It's right when it's the word, folded,
+//   or one of the other spellings the pack lists for it (a Japanese word's
+//   reading in kana, a Spanish word's Latin American name). A guess one
+//   letter away (two for a word of 8 letters or more) is close: only its
+//   guesser and the drawer see it, with a hint.
 // - The first to guess scores 10, then 8, 7, 6, and 5 for everyone after;
 //   the drawer scores 4 for each player who guesses. The turn ends when all
 //   have guessed, or when the drawer's clock runs out (or they give up).
@@ -16,23 +19,37 @@
 // The word is secret: a view shows it only to the drawer and those who have
 // guessed it, the drawer's choices only to the drawer, a right guess's text
 // only to its guesser and the drawer, and an offensive guess (the blocklist,
-// ADR-0050) only to its guesser. Guesses don't wait their turn: they're side
-// actions (`acceptsSide`), so they leave the drawer's clock alone. The
-// drawer's moves are the only turn moves: choosing, and ending the turn,
-// which is what a clock running out plays. Pure and deterministic.
+// ADR-0050, or `isBlockedText` in the languages without word lists) only to
+// its guesser. Guesses don't wait their turn: they're side actions
+// (`acceptsSide`), so they leave the drawer's clock alone. The drawer's
+// moves are the only turn moves: choosing, and ending the turn, which is
+// what a clock running out plays. Pure and deterministic.
 import {
   charsOf,
+  isTextLang,
   lexiconOf,
   Rng,
+  textLength,
+  textOf,
   wordOf,
   type GameResult,
   type TurnEngine,
 } from "@kefche/game-sdk";
+import { isBlockedText } from "@kefche/lexicons/text-blocked";
 
+import ar from "../content/ar.json";
 import bg from "../content/bg.json";
+import de from "../content/de.json";
 import en from "../content/en.json";
+import es from "../content/es.json";
+import fr from "../content/fr.json";
+import hi from "../content/hi.json";
+import ja from "../content/ja.json";
+import pt from "../content/pt.json";
+import ru from "../content/ru.json";
+import zh from "../content/zh.json";
 
-export const PACKS = ["en", "bg"] as const;
+export const PACKS = ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "hi", "ja", "zh"] as const;
 export type Pack = (typeof PACKS)[number];
 
 export interface Config {
@@ -48,8 +65,42 @@ export function configFrom(raw: unknown): Config {
   };
 }
 
-/** Each pack's words, in order. */
-export const WORDS: Readonly<Record<Pack, readonly string[]>> = { en: en.words, bg: bg.words };
+interface Content {
+  words: readonly string[];
+  /** Other spellings that guess a word, by the word. */
+  also?: Readonly<Record<string, readonly string[]>>;
+}
+
+const CONTENT: Readonly<Record<Pack, Content>> = { en, bg, de, es, fr, pt, ru, ar, hi, ja, zh };
+
+/** Each pack's words, in order, as the drawer sees them. */
+export const WORDS: Readonly<Record<Pack, readonly string[]>> = {
+  en: en.words,
+  bg: bg.words,
+  de: de.words,
+  es: es.words,
+  fr: fr.words,
+  pt: pt.words,
+  ru: ru.words,
+  ar: ar.words,
+  hi: hi.words,
+  ja: ja.words,
+  zh: zh.words,
+};
+
+/** A typed word as the pack's language reads it: folded, or null if it isn't one. */
+const keyOf = (pack: Pack, raw: string): string | null =>
+  isTextLang(pack) ? textOf(pack, raw) : wordOf(pack, raw);
+
+/** The folded spellings that guess a pack's word: the word, then the others listed for it. */
+export function answersOf(pack: Pack, word: string): string[] {
+  const keys = [word, ...(CONTENT[pack].also?.[word] ?? [])].map((w) => keyOf(pack, w));
+  return [...new Set(keys.filter((k) => k !== null))];
+}
+
+/** How many letters a word shows as blanks. */
+const lengthOf = (pack: Pack, word: string): number =>
+  isTextLang(pack) ? textLength(word) : charsOf(keyOf(pack, word) ?? word).length;
 
 export const CHOICES = 3;
 /** Guesses a player may make in one turn. */
@@ -158,7 +209,7 @@ export function isClose(guess: string, word: string): boolean {
 /** A guess as the engine reads it: one word of the pack's letters, or null. */
 export function guessOf(pack: Pack, raw: unknown): string | null {
   if (typeof raw !== "string" || raw.length > MAX_GUESS * 4) return null;
-  const word = wordOf(pack, raw);
+  const word = keyOf(pack, raw);
   return word !== null && charsOf(word).length <= MAX_GUESS ? word : null;
 }
 
@@ -201,13 +252,15 @@ function nextTurn(s: State): State {
 function applyAction(s: State, seat: number, action: Action): State {
   if ("guess" in action) {
     if (!acceptsSide(s, seat, action)) return s;
-    const text = guessOf(s.config.pack, action.guess) ?? "";
-    const right = text === s.word;
+    const pack = s.config.pack;
+    const text = guessOf(pack, action.guess) ?? "";
+    const answers = answersOf(pack, s.word);
+    const right = answers.includes(text);
     const guess: Guess = {
       seat,
       text,
-      mark: right ? "right" : isClose(text, s.word) ? "close" : "wrong",
-      blocked: lexiconOf(s.config.pack, "blocked").has(text),
+      mark: right ? "right" : answers.some((a) => isClose(text, a)) ? "close" : "wrong",
+      blocked: isTextLang(pack) ? isBlockedText(pack, text) : lexiconOf(pack, "blocked").has(text),
     };
     const moved = { ...s, moves: s.moves + 1, guesses: [...s.guesses, guess] };
     if (!right) return moved;
@@ -233,7 +286,7 @@ function applyAction(s: State, seat: number, action: Action): State {
       moves: s.moves + 1,
       phase: "draw",
       word,
-      length: charsOf(word).length,
+      length: lengthOf(s.config.pack, word),
     };
   }
   if (s.phase !== "draw") return s;

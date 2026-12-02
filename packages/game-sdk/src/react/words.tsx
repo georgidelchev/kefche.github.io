@@ -18,6 +18,7 @@ import {
   type KeyboardEvent as ReactKeyboardEvent,
 } from "react";
 
+import { isTextLang, type TextLang } from "../text";
 import {
   charsOf,
   foldWord,
@@ -351,8 +352,10 @@ export function useTypedKeys(
 /**
  * A text field for typed answers: only the language's letters are kept
  * (folded, so "Café" becomes "cafe"), but never while a phone keyboard or an
- * input method is still composing, which filtering would break. It stays in
- * view above the phone's keyboard, and Enter submits.
+ * input method is still composing, which filtering would break. In Hindi,
+ * Japanese and Chinese (`TextLang`), which have no alphabet here, the text
+ * stays as typed and the game judges it (`textOf`). It stays in view above
+ * the phone's keyboard, and Enter submits.
  */
 export function WordInput({
   lang,
@@ -366,7 +369,7 @@ export function WordInput({
   keepSpaces,
   takeFocus,
 }: {
-  lang: WordLang;
+  lang: WordLang | TextLang;
   value: string;
   onChange: (value: string) => void;
   onSubmit?: (() => void) | undefined;
@@ -383,13 +386,15 @@ export function WordInput({
   const composingRef = useRef(false);
 
   const clean = (raw: string): string => {
-    const kept = keepSpaces
+    const kept = isTextLang(lang)
       ? raw
-          .split(/\s+/)
-          .map((part) => lettersOf(lang, part))
-          .filter((part, i, parts) => part.length > 0 || i === parts.length - 1)
-          .join(" ")
-      : lettersOf(lang, raw);
+      : keepSpaces
+        ? raw
+            .split(/\s+/)
+            .map((part) => lettersOf(lang, part))
+            .filter((part, i, parts) => part.length > 0 || i === parts.length - 1)
+            .join(" ")
+        : lettersOf(lang, raw);
     return maxLength === undefined ? kept : charsOf(kept).slice(0, maxLength).join("");
   };
 
@@ -444,6 +449,7 @@ export function WordInput({
         }
         // A keyboard without the language's letters types them phonetically
         // (the key in that place: A gives А), as on the on-screen keyboard.
+        if (isTextLang(lang)) return;
         if (event.ctrlKey || event.metaKey || event.altKey || event.nativeEvent.isComposing) return;
         if (charsOf(event.key).length !== 1 || isLetter(lang, foldWord(lang, event.key))) return;
         const letter = letterFromKey(lang, event.key, event.code);

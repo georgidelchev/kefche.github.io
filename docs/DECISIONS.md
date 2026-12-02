@@ -1231,3 +1231,23 @@ Lobby chat already existed (ADR-0023).
 - **The arena Worker** grows from 1.6 to 6.4 MiB (64 MiB allowed, no compressed limit); parsing it takes 23 ms rather than 18. A table reads one language's list in 1.5 to 5 ms; the Edge Functions, which read every language's lists for a replay, about 20 ms.
 - **The build** takes about 85 s.
 - **Generous lists:** Hunspell rules make some rare forms (Portuguese diminutives and superlatives, Spanish verbs with pronouns attached), which count as words; the common lists keep hints and easier bots to frequent words.
+
+## ADR-0058: Typed words in Hindi, Japanese and Chinese
+
+**Date:** 2026-12-02 · **Status:** Accepted (Phase 15 step 15)
+
+**Context.** The word kit (`words.ts`, ADR-0050, ADR-0057) folds a typed word to its language's letters and rejects anything else, and its lists hold an alphabet of at most 32 letters. Hindi, Japanese and Chinese fit neither, so their dictionary games stay hidden (Q1). But Draw & Guess, and later games of typed words, only need to read a guess, compare it with an answer, and hide an offensive one. Japanese also writes most words in more than one way (猫, ねこ, ネコ).
+
+**Decision.**
+
+- **`text.ts` in the SDK,** beside `words.ts`: `TEXT_LANGS` (hi, ja, zh), `foldText`, `textOf` and `textLength`. A typed word is folded with NFKC and without spaces. Hindi drops the nukta and writes candrabindu as anusvara, and Japanese writes katakana as hiragana. A word must then be written only in its language's script (Devanagari; kana and kanji; Han).
+- **Other spellings in the content:** a game's pack may list, for each word, the other spellings that also count (`also`). Japanese words written in kanji list their kana reading, and a few words in other languages list their regional names (Spanish _carro_ for _coche_). Homophones may share a spelling (橋 and 箸 are both はし), and either word is guessed by it.
+- **Blocked words** for the three languages are a plain list in `@kefche/lexicons/text-blocked` (`isBlockedText`), written for kefche like the other eight. Japanese and Chinese have no spaces between words, so a word is blocked when it contains an entry, and entries are long enough not to occur in ordinary words.
+- **The word field** (`WordInput`) takes these languages and leaves their text as typed (no letter filter, no phonetic keys), so input methods work. The game judges the text.
+
+**Consequences.**
+
+- **Draw & Guess** plays in all 11 languages; English and Bulgarian compare exactly as before.
+- **Blanks** count letters without Hindi's vowel signs and virama (मधुमक्खी is 5), and characters in Japanese and Chinese.
+- **A guess in Latin letters** (Hinglish, romaji, pinyin) doesn't count in those languages. Players type in the script, as the FAQ says for Hindi.
+- **Short lists:** the three blocklists are 29 to 39 entries, for native review with the rest.

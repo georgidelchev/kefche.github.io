@@ -5,7 +5,7 @@
   "about": [
     "Desenhe e adivinhe é o jogo de festa dos rabiscos rápidos e dos palpites malucos. A cada vez, um jogador desenha uma palavra secreta, e todos os outros correm para adivinhá-la pelo desenho que vai aparecendo na tela.",
     "Quem desenha escolhe uma de três palavras e a desenha com o dedo, o mouse ou uma caneta: dez cores, três espessuras, desfazer e limpar. Nada de letras nem números no desenho, palavra de honra. Todos os outros digitam palpites; um palpite com uma letra de diferença recebe uma dica, só para quem palpitou, de que está perto.",
-    "Acerte primeiro para ganhar mais pontos: 10, depois 8, 7, 6, e 5 para todos os seguintes. Quem desenha ganha 4 por jogador que acerta, então um desenho claro compensa. Cada um desenha uma vez por rodada, de uma a três rodadas, e vence quem fizer mais pontos. Desenhe e adivinhe é jogado online com 3 a 10 amigos, em inglês ou búlgaro. O desenho chega aos jogadores enquanto é feito e nunca é guardado."
+    "Acerte primeiro para ganhar mais pontos: 10, depois 8, 7, 6, e 5 para todos os seguintes. Quem desenha ganha 4 por jogador que acerta, então um desenho claro compensa. Cada um desenha uma vez por rodada, de uma a três rodadas, e vence quem fizer mais pontos. Desenhe e adivinhe é jogado online com 3 a 10 amigos, em qualquer um dos 11 idiomas do kefche. O desenho chega aos jogadores enquanto é feito e nunca é guardado."
   ],
   "howToPlay": [
     "Crie uma sala com 3 a 10 jogadores e escolha o idioma das palavras e quantas rodadas.",
@@ -45,7 +45,7 @@
     },
     {
       "question": "Em quais idiomas posso jogar?",
-      "answer": "Em inglês e búlgaro, por enquanto, cada um com as suas palavras. Outros idiomas estão chegando."
+      "answer": "Em qualquer um dos 11 idiomas do kefche, cada um com as suas palavras. O anfitrião escolhe o idioma ao criar a sala."
     }
   ],
   "ui": {
@@ -98,6 +98,15 @@
     "packOption": "Palavras em",
     "packEn": "inglês",
     "packBg": "búlgaro",
+    "packDe": "alemão",
+    "packEs": "espanhol",
+    "packFr": "francês",
+    "packPt": "português",
+    "packRu": "russo",
+    "packAr": "árabe",
+    "packHi": "híndi",
+    "packJa": "japonês",
+    "packZh": "chinês",
     "roundsOption": "Rodadas",
     "rounds1": "1 rodada",
     "rounds2": "2 rodadas",

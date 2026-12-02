@@ -1,7 +1,8 @@
 {
-  // The list of current files (read by engines, bots, the browser and the
-  // server alike), and the browser's loader (DOM types for fetch).
+  // The list of current files and the blocked words of the languages without
+  // lists (read by engines, bots, the browser and the server alike), and the
+  // browser's loader (DOM types for fetch).
   "extends": "@kefche/config/tsconfig.base.json",
   "compilerOptions": { "lib": ["es2024", "dom", "dom.iterable"] },
-  "include": ["index.gen.ts", "browser.ts"]
+  "include": ["index.gen.ts", "browser.ts", "text-blocked.ts"]
 }

@@ -5,7 +5,7 @@
   "about": [
     "Dibuja y adivina es el juego de fiesta de bocetos rápidos y respuestas locas. En cada turno un jugador dibuja una palabra secreta y todos los demás compiten por adivinarla a partir del dibujo mientras aparece en su pantalla.",
     "Quien dibuja elige una de tres palabras y la dibuja con el dedo, el ratón o un lápiz: diez colores, tres tamaños de pincel, deshacer y borrar. Nada de letras ni números en el dibujo, por honor. Los demás escriben sus respuestas; una que se queda a una letra recibe un aviso privado de que está cerca.",
-    "Acertar primero da más puntos: 10, luego 8, 7, 6, y 5 para todos los demás. Quien dibuja suma 4 por cada jugador que acierta, así que un dibujo claro compensa. Todos dibujan una vez por ronda, de una a tres rondas, y gana quien sume más puntos. Dibuja y adivina se juega online con 3 a 10 amigos, en inglés o en búlgaro. El dibujo se envía a los jugadores mientras se hace y nunca se guarda."
+    "Acertar primero da más puntos: 10, luego 8, 7, 6, y 5 para todos los demás. Quien dibuja suma 4 por cada jugador que acierta, así que un dibujo claro compensa. Todos dibujan una vez por ronda, de una a tres rondas, y gana quien sume más puntos. Dibuja y adivina se juega online con 3 a 10 amigos, en cualquiera de los 11 idiomas de kefche. El dibujo se envía a los jugadores mientras se hace y nunca se guarda."
   ],
   "howToPlay": [
     "Crea una sala con 3 a 10 jugadores y elige el idioma de las palabras y cuántas rondas.",
@@ -45,7 +45,7 @@
     },
     {
       "question": "¿En qué idiomas puedo jugar?",
-      "answer": "Por ahora en inglés y búlgaro, cada uno con sus propias palabras. Llegarán más idiomas."
+      "answer": "En cualquiera de los 11 idiomas de kefche, cada uno con sus propias palabras. El anfitrión elige el idioma al crear la sala."
     }
   ],
   "ui": {
@@ -98,6 +98,15 @@
     "packOption": "Palabras en",
     "packEn": "inglés",
     "packBg": "búlgaro",
+    "packDe": "alemán",
+    "packEs": "español",
+    "packFr": "francés",
+    "packPt": "portugués",
+    "packRu": "ruso",
+    "packAr": "árabe",
+    "packHi": "hindi",
+    "packJa": "japonés",
+    "packZh": "chino",
     "roundsOption": "Rondas",
     "rounds1": "1 ronda",
     "rounds2": "2 rondas",

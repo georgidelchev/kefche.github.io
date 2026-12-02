@@ -5,8 +5,9 @@ import { defineManifest } from "@kefche/game-sdk";
 // plays only in online rooms, on a table on the arena server
 // (hiddenInformation, ADR-0047), which also passes the drawing on as it's
 // made without storing it (Phase 13 Q7). No bots: they can't draw or guess
-// well. Words come from content packs, so the game is offered only in
-// English and Bulgarian (Q1).
+// well. Words come from content packs, so the game is offered only in their
+// languages (all 11 since Phase 15). Hindi, Japanese and Chinese have no word
+// lists, so their blocked words are in `@kefche/lexicons/text-blocked`.
 export const manifest = defineManifest({
   id: "draw-guess",
   version: 1,
@@ -30,6 +31,15 @@ export const manifest = defineManifest({
       values: [
         { value: "en", label: "packEn", defaultIn: ["en"] },
         { value: "bg", label: "packBg", defaultIn: ["bg"] },
+        { value: "de", label: "packDe", defaultIn: ["de"] },
+        { value: "es", label: "packEs", defaultIn: ["es"] },
+        { value: "fr", label: "packFr", defaultIn: ["fr"] },
+        { value: "pt", label: "packPt", defaultIn: ["pt"] },
+        { value: "ru", label: "packRu", defaultIn: ["ru"] },
+        { value: "ar", label: "packAr", defaultIn: ["ar"] },
+        { value: "hi", label: "packHi", defaultIn: ["hi"] },
+        { value: "ja", label: "packJa", defaultIn: ["ja"] },
+        { value: "zh", label: "packZh", defaultIn: ["zh"] },
       ],
     },
     {
@@ -42,7 +52,7 @@ export const manifest = defineManifest({
       ],
     },
   ],
-  contentPacks: ["en", "bg"],
+  contentPacks: ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "hi", "ja", "zh"],
   lexicons: ["blocked"],
   rated: false,
   hiddenInformation: true,
