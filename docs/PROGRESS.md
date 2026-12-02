@@ -4728,6 +4728,11 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
     - **Browser:** Chrome, 76/76. Served in the nine languages, 404 in Hindi and Chinese; in each new language at 360 to 1280 px in both themes, both tasks: three letters read (from the drawn code) and three codes keyed, all right, the keys' fit, axe and no errors. Arabic's ة shown unused; Japanese's 46 kana keys.
   - **Needs:** native review of the new text.
 
+- [x] **Step 27, the catalog in every language:**
+  - **Counts,** from each manifest's `contentPacks`: 101 games in English, Bulgarian, German, Spanish, French, Portuguese, Russian and Arabic; 94 in Japanese (no Anagrams, Mini Crossword, Hangman, Letter Grid, Word Builder, Word Chain or Word of the Day); 93 in Hindi and Chinese (those seven and Morse Master). As planned (Q1).
+  - **Fixed:** Draw & Guess's description still said it was played in English and Bulgarian; it plays in all 11 since step 15, and now says so in every locale. No other game or site text names only those two.
+  - **Checked** (Chrome, 56/56): each locale's games page links exactly its count and no game it doesn't offer; all 1,111 game pages answer 200 where the game is offered and 404 elsewhere; no errors.
+
 ## Known issues
 
 - **Tables past Workers Free's daily limit (Phase 12):** a table game in a room (cards, Draw & Guess and the like) keeps trying to reach the arena server until 00:00 UTC, as real-time matches did before their fix. Its session could give up after 15 s and report `unreachable` the same way; a table has no bots on the device to offer, so the notice would offer Try again and leaving.
