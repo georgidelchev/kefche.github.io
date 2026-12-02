@@ -1,11 +1,11 @@
 {
   "name": "Caça-palavras",
   "tagline": "Ache as palavras escondidas, em qualquer direção.",
-  "description": "Jogue Caça-palavras grátis: ache as palavras de um tema escondidas numa grade de letras, em oito direções. Três tamanhos, em inglês ou búlgaro.",
+  "description": "Jogue Caça-palavras grátis: ache as palavras de um tema escondidas numa grade de letras, em oito direções. Três tamanhos, em 11 idiomas.",
   "about": [
     "Caça-palavras esconde as palavras de um tema numa grade de letras. Elas ficam em linha reta, em qualquer uma de oito direções: da esquerda para a direita, da direita para a esquerda, para cima, para baixo e nas diagonais. As palavras aparecem listadas embaixo da grade; ache cada uma e marque-a.",
     "Escolha uma grade pequena com seis palavras para uma pausa rápida, ou uma grande com dez palavras escondidas entre cento e quarenta e quatro letras. As casas vazias são preenchidas com letras escolhidas do jeito que aparecem nas palavras de verdade, então a grade está cheia de falsos começos e quase acertos.",
-    "Cada grade é criada a partir de um de oito temas, como animais, comida, viagem ou música, em inglês ou búlgaro. O seu melhor tempo para cada tamanho fica guardado neste dispositivo, e você pode disputar uma corrida online com amigos exatamente na mesma grade."
+    "Cada grade é criada a partir de um de oito temas, como animais, comida, viagem ou música, em qualquer um dos 11 idiomas. O seu melhor tempo para cada tamanho fica guardado neste dispositivo, e você pode disputar uma corrida online com amigos exatamente na mesma grade."
   ],
   "howToPlay": [
     "Escolha um tamanho. A grade e a sua lista de palavras aparecem, e o relógio começa.",
@@ -38,7 +38,7 @@
     },
     {
       "question": "Em quais idiomas posso jogar?",
-      "answer": "Em inglês e búlgaro, por enquanto. Outros idiomas chegam com os seus pacotes de palavras."
+      "answer": "Em qualquer um dos 11 idiomas do kefche. Sozinho, você joga no idioma da página, e uma sala pode escolher outro. Em híndi cada casa tem uma sílaba, em japonês um kana (os kana pequenos são escritos em tamanho normal) e em chinês um caractere."
     },
     {
       "question": "E se uma palavra aparecer duas vezes?",
@@ -68,6 +68,15 @@
     "packOption": "Palavras em",
     "packEn": "inglês",
     "packBg": "búlgaro",
+    "packDe": "alemão",
+    "packEs": "espanhol",
+    "packFr": "francês",
+    "packPt": "português",
+    "packRu": "russo",
+    "packAr": "árabe",
+    "packHi": "híndi",
+    "packJa": "japonês",
+    "packZh": "chinês",
     "size": "Tamanho",
     "themeAnimals": "Animais",
     "themeFood": "Comida",
@@ -77,6 +86,9 @@
     "themeJobs": "Profissões",
     "themeTravel": "Viagem",
     "themeMusic": "Música",
+    "ruleAr": "Na grade, as letras ficam soltas, e أ, إ e آ são escritas ا.",
+    "ruleHi": "Cada casa tem uma sílaba, com o seu sinal de vogal.",
+    "ruleJa": "Os kana pequenos (ャ, ッ) são escritos em tamanho normal na grade.",
     "size8": "8 × 8",
     "size10": "10 × 10",
     "size12": "12 × 12"

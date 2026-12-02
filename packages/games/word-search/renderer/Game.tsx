@@ -42,6 +42,12 @@ const THEME_KEYS: Readonly<Record<string, string>> = {
   travel: "themeTravel",
   music: "themeMusic",
 };
+/** How a cell is written, where it differs from the list (literal keys). */
+const RULE_KEYS: Readonly<Partial<Record<Pack, string>>> = {
+  ar: "ruleAr",
+  hi: "ruleHi",
+  ja: "ruleJa",
+};
 
 function Game({
   context,
@@ -152,6 +158,7 @@ function Game({
   );
   const up = (w: string) => w.toLocaleUpperCase(state.pack);
   const themeKey = THEME_KEYS[THEME_IDS[state.theme] ?? "animals"] ?? "themeAnimals";
+  const ruleKey = RULE_KEYS[state.pack];
   return (
     <div className="gk gws">
       <style>{KIT_CSS + CSS}</style>
@@ -169,6 +176,8 @@ function Game({
         className="gws-grid"
         role="grid"
         aria-label={t("gridLabel")}
+        data-pack={state.pack}
+        lang={state.pack}
         style={{ gridTemplateRows: `repeat(${String(size)}, 1fr)` }}
         onPointerDown={onDown}
         onPointerMove={onMove}
@@ -217,7 +226,12 @@ function Game({
           </div>
         ))}
       </div>
-      <ul className="gws-words" aria-label={t("wordsLabel")}>
+      <ul
+        className="gws-words"
+        aria-label={t("wordsLabel")}
+        data-pack={state.pack}
+        lang={state.pack}
+      >
         {state.words.map((w, i) => (
           <li key={w.word} data-found={state.found[i] ? "" : undefined}>
             {up(w.word)}
@@ -225,6 +239,7 @@ function Game({
           </li>
         ))}
       </ul>
+      {ruleKey && <p className="gws-rule">{t(ruleKey)}</p>}
       {puzzle.screen === "over" && (
         <p role="status" className="gws-done">
           {t("solved", { time: formatDuration(puzzle.elapsedMs) })}{" "}
@@ -266,5 +281,8 @@ const CSS = `
 .gws-words { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.35rem 0.6rem; margin: 0; padding: 0; list-style: none; font-weight: 700; letter-spacing: 0.04em; }
 .gws-words li { padding: 0.1rem 0.5rem; border-radius: 999px; background: var(--surface-2); }
 .gws-words li[data-found] { color: var(--text-muted); text-decoration: line-through; }
+.gws-grid[data-pack="hi"] .gws-cell { font-size: clamp(0.7rem, 3.2vw, 1.15rem); font-weight: 600; }
+.gws-words:is([data-pack="ar"], [data-pack="hi"], [data-pack="ja"], [data-pack="zh"]) { letter-spacing: 0; }
+.gws-rule { margin: 0; text-align: center; font-size: 0.875rem; color: var(--text-muted); }
 .gws-done { margin: 0; text-align: center; font-weight: 700; }
 `;

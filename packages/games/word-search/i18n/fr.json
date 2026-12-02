@@ -1,11 +1,11 @@
 {
   "name": "Mots mêlés",
   "tagline": "Trouvez les mots cachés, dans tous les sens.",
-  "description": "Jouez gratuitement aux Mots mêlés : trouvez les mots d'un thème cachés dans une grille, dans huit directions. Trois tailles, en anglais ou bulgare.",
+  "description": "Jouez gratuitement aux Mots mêlés : trouvez les mots d'un thème cachés dans une grille, dans huit directions. Trois tailles, en 11 langues.",
   "about": [
     "Les mots mêlés cachent les mots d'un thème dans une grille de lettres. Ils sont en ligne droite, dans l'une des huit directions : de gauche à droite, de droite à gauche, vers le haut, vers le bas et en diagonale. Les mots sont listés sous la grille ; trouvez chacun et marquez-le.",
     "Choisissez une petite grille de six mots pour une pause rapide, ou une grande avec dix mots cachés parmi cent quarante-quatre lettres. Les cases vides sont remplies de lettres choisies selon leur fréquence dans les vrais mots : la grille regorge de fausses pistes et de mots presque trouvés.",
-    "Chaque grille est créée à partir de l'un des huit thèmes, comme les animaux, la nourriture, le voyage ou la musique, en anglais ou en bulgare. Votre meilleur temps pour chaque taille est gardé sur cet appareil, et vous pouvez faire la course en ligne contre vos amis sur exactement la même grille."
+    "Chaque grille est créée à partir de l'un des huit thèmes, comme les animaux, la nourriture, le voyage ou la musique, dans l'une des 11 langues. Votre meilleur temps pour chaque taille est gardé sur cet appareil, et vous pouvez faire la course en ligne contre vos amis sur exactement la même grille."
   ],
   "howToPlay": [
     "Choisissez une taille. La grille et sa liste de mots apparaissent, et le chrono démarre.",
@@ -38,7 +38,7 @@
     },
     {
       "question": "Dans quelles langues puis-je jouer ?",
-      "answer": "En anglais et en bulgare pour l'instant. D'autres langues arrivent avec leurs paquets de mots."
+      "answer": "Dans l'une des 11 langues de kefche. Seul, vous jouez dans la langue de la page ; un salon peut en choisir une autre. En hindi, chaque case contient une syllabe, en japonais un kana (les petits kana sont écrits en taille normale) et en chinois un caractère."
     },
     {
       "question": "Et si un mot apparaît deux fois ?",
@@ -68,6 +68,15 @@
     "packOption": "Mots en",
     "packEn": "anglais",
     "packBg": "bulgare",
+    "packDe": "allemand",
+    "packEs": "espagnol",
+    "packFr": "français",
+    "packPt": "portugais",
+    "packRu": "russe",
+    "packAr": "arabe",
+    "packHi": "hindi",
+    "packJa": "japonais",
+    "packZh": "chinois",
     "size": "Taille",
     "themeAnimals": "Animaux",
     "themeFood": "Nourriture",
@@ -77,6 +86,9 @@
     "themeJobs": "Métiers",
     "themeTravel": "Voyage",
     "themeMusic": "Musique",
+    "ruleAr": "Dans la grille, les lettres sont isolées, et أ, إ et آ s'écrivent ا.",
+    "ruleHi": "Chaque case contient une syllabe, avec son signe de voyelle.",
+    "ruleJa": "Les petits kana (ャ, ッ) sont écrits en taille normale dans la grille.",
     "size8": "8 × 8",
     "size10": "10 × 10",
     "size12": "12 × 12"

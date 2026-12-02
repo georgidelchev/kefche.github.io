@@ -4592,6 +4592,26 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
     - **Redeploy `submit-match`** (with the owner's word).
     - **Native review:** the nine sets of passages.
 
+- [x] **Step 18, Word Search and Hangman's themes:**
+  - **Themes:** the eight themes (animals, food, at home, nature, sport, jobs, travel, music), 20 words each, written for each of the nine languages in its own words (oud and ney in Arabic music, kabaddi and the tabla in Hindi, sumo and the shamisen in Japanese, the erhu in Chinese).
+    - **Shared with Hangman:** in the six dictionary languages every word is in the dictionary (German compounds the list lacks, such as Eichhörnchen or Flughafen, were swapped for words it has), so step 19 can give Hangman the same themes, and its bots can set them as versus words.
+    - **Japanese** in katakana, as Japanese word searches (シークワーズ) write every word.
+  - **Word Search in all nine** (the plan's three cases confirmed):
+    - **Cells:** a letter as the word games write it (é → E, ä, ñ and й kept, Arabic letters standing alone with أ إ آ as ا); in Hindi a syllable (akshara: a consonant cluster with its vowel sign and marks), in Japanese a kana with small kana full size, in Chinese a character. The list shows each word as written.
+    - **Notes under the grid** for Arabic, Hindi and Japanese say how a cell is written.
+    - **Filler:** drawn from the theme's own words, so a Chinese grid is full of near misses for its two-character words; where it happens to spell a word again, it's drawn again (the rate fell from 43% of Chinese words to 1.5%, the rest crossings of placed words). English and Bulgarian keep their grids exactly.
+    - **Plays well:** Chinese words average 2.2 cells, Hindi 3.0 and Japanese 3.5, against 6 in English; the near misses keep them a search.
+    - **The grid and list** carry the pack's language (`lang`), so Japanese and Chinese characters use their own glyphs.
+  - **Text:** the languages in the description, about and FAQ, the pack labels and the three notes in all 11 locales; the rarest-letter tip in Russian, Arabic, Hindi, Japanese and Chinese uses their own letters.
+  - **Size:** the engine chunk is 11 KB gzipped with all 11 packs.
+  - **Checked:**
+    - **Repo checks:** the green chain; the server fixtures unchanged.
+    - **Engine check:** 9,916/9,916. Every pack at every size over 300 seeds places all its words, spells each where it was put, and is solved by marking them (half backwards); the Hindi syllables, Japanese small kana and each language's folding.
+    - **Browser:** Chrome, 132/132. Every locale serves and lists the game; the nine languages at 360 to 1280 px in both themes: the grid's language, the note, the theme, every word in the grid, fit, no cell overflowing (Hindi conjuncts, kana), axe while playing and solved, a miss, solving by dragging and tapping, both ways round, and no errors. Screenshots of Hindi, Arabic and Japanese at 360 px look right.
+  - **Needs:**
+    - **Redeploy `submit-match`** (with the owner's word).
+    - **Native review:** the nine sets of themes.
+
 ## Known issues
 
 - **Tables past Workers Free's daily limit (Phase 12):** a table game in a room (cards, Draw & Guess and the like) keeps trying to reach the arena server until 00:00 UTC, as real-time matches did before their fix. Its session could give up after 15 s and report `unreachable` the same way; a table has no bots on the device to offer, so the notice would offer Try again and leaving.

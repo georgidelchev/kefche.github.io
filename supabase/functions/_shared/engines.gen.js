@@ -72306,6 +72306,212 @@ var manifest99 = defineManifest({
   tags: ["words", "puzzle", "single-player", "daily"]
 });
 
+// packages/games/word-search/content/ar.json
+var ar_default5 = {
+  categories: [
+    {
+      id: "animals",
+      words: [
+        "\u0646\u0645\u0631",
+        "\u0623\u0631\u0646\u0628",
+        "\u0642\u0631\u062F",
+        "\u0632\u0631\u0627\u0641\u0629",
+        "\u062F\u0644\u0641\u064A\u0646",
+        "\u0628\u0637\u0631\u064A\u0642",
+        "\u0643\u0646\u063A\u0631",
+        "\u0633\u0646\u062C\u0627\u0628",
+        "\u0641\u064A\u0644",
+        "\u062C\u0645\u0644",
+        "\u0633\u0644\u062D\u0641\u0627\u0629",
+        "\u0628\u0628\u063A\u0627\u0621",
+        "\u0639\u0646\u0643\u0628\u0648\u062A",
+        "\u062D\u0645\u0627\u0631",
+        "\u0642\u0646\u062F\u0633",
+        "\u063A\u0632\u0627\u0644",
+        "\u0623\u062E\u0637\u0628\u0648\u0637",
+        "\u0642\u0646\u0641\u0630",
+        "\u062B\u0639\u0644\u0628",
+        "\u0623\u0633\u062F"
+      ]
+    },
+    {
+      id: "food",
+      words: [
+        "\u062E\u0628\u0632",
+        "\u062C\u0628\u0646",
+        "\u0632\u0628\u062F\u0629",
+        "\u0641\u0644\u0641\u0644",
+        "\u0637\u0645\u0627\u0637\u0645",
+        "\u0628\u0637\u0627\u0637\u0633",
+        "\u0645\u0648\u0632",
+        "\u0643\u0631\u0632",
+        "\u062C\u0632\u0631",
+        "\u0645\u0639\u0643\u0631\u0648\u0646\u0629",
+        "\u0641\u0637\u064A\u0631\u0629",
+        "\u0628\u0633\u0643\u0648\u064A\u062A",
+        "\u0646\u0642\u0627\u0646\u0642",
+        "\u0644\u0628\u0646",
+        "\u0639\u0633\u0644",
+        "\u0628\u0635\u0644",
+        "\u062B\u0648\u0645",
+        "\u0644\u064A\u0645\u0648\u0646",
+        "\u0639\u0646\u0628",
+        "\u062C\u0648\u0632"
+      ]
+    },
+    {
+      id: "home",
+      words: [
+        "\u0646\u0627\u0641\u0630\u0629",
+        "\u0645\u0637\u0628\u062E",
+        "\u0648\u0633\u0627\u062F\u0629",
+        "\u0628\u0637\u0627\u0646\u064A\u0629",
+        "\u0645\u0631\u0622\u0629",
+        "\u0633\u062C\u0627\u062F\u0629",
+        "\u0633\u0644\u0645",
+        "\u0633\u062A\u0627\u0631\u0629",
+        "\u062F\u0631\u062C",
+        "\u062E\u0632\u0627\u0646\u0629",
+        "\u062D\u062F\u064A\u0642\u0629",
+        "\u0645\u062F\u0641\u0623\u0629",
+        "\u062F\u0644\u0648",
+        "\u0634\u0645\u0639\u0629",
+        "\u0645\u0637\u0631\u0642\u0629",
+        "\u0625\u0628\u0631\u064A\u0642",
+        "\u0623\u0631\u064A\u0643\u0629",
+        "\u0633\u0644\u0629",
+        "\u0631\u0641",
+        "\u0628\u0627\u0628"
+      ]
+    },
+    {
+      id: "nature",
+      words: [
+        "\u0646\u0647\u0631",
+        "\u063A\u0627\u0628\u0629",
+        "\u062C\u0628\u0644",
+        "\u062C\u0632\u064A\u0631\u0629",
+        "\u0635\u062D\u0631\u0627\u0621",
+        "\u0648\u0627\u062F\u064A",
+        "\u0645\u0631\u062C",
+        "\u0631\u0639\u062F",
+        "\u0628\u0631\u0643\u0627\u0646",
+        "\u062B\u0644\u062C",
+        "\u0634\u0644\u0627\u0644",
+        "\u063A\u0631\u0648\u0628",
+        "\u0646\u0633\u064A\u0645",
+        "\u062D\u0635\u0627\u0629",
+        "\u0632\u0647\u0631\u0629",
+        "\u063A\u0635\u0646",
+        "\u0633\u062D\u0627\u0628\u0629",
+        "\u0645\u062D\u064A\u0637",
+        "\u0639\u0627\u0635\u0641\u0629",
+        "\u0628\u062D\u0631"
+      ]
+    },
+    {
+      id: "sport",
+      words: [
+        "\u062A\u0646\u0633",
+        "\u0645\u0635\u0627\u0631\u0639\u0629",
+        "\u0645\u0644\u0627\u0643\u0645\u0629",
+        "\u062A\u0632\u0644\u062C",
+        "\u062A\u062C\u062F\u064A\u0641",
+        "\u0633\u0628\u0627\u062D\u0629",
+        "\u0631\u0645\u0627\u064A\u0629",
+        "\u062C\u0645\u0628\u0627\u0632",
+        "\u062C\u0631\u064A",
+        "\u0645\u0627\u0631\u0627\u062B\u0648\u0646",
+        "\u0631\u0645\u062D",
+        "\u062D\u0643\u0645",
+        "\u062D\u0627\u0631\u0633",
+        "\u0643\u0623\u0633",
+        "\u0645\u064A\u062F\u0627\u0644\u064A\u0629",
+        "\u0645\u0644\u0639\u0628",
+        "\u0645\u0636\u0631\u0628",
+        "\u0641\u0631\u0648\u0633\u064A\u0629",
+        "\u0633\u0628\u0627\u0642",
+        "\u062C\u0648\u062F\u0648"
+      ]
+    },
+    {
+      id: "jobs",
+      words: [
+        "\u0637\u0628\u064A\u0628",
+        "\u0645\u0632\u0627\u0631\u0639",
+        "\u062E\u0628\u0627\u0632",
+        "\u0637\u064A\u0627\u0631",
+        "\u0645\u0639\u0644\u0645",
+        "\u0645\u0645\u0631\u0636",
+        "\u0633\u0628\u0627\u0643",
+        "\u0631\u0633\u0627\u0645",
+        "\u0646\u062C\u0627\u0631",
+        "\u062C\u0632\u0627\u0631",
+        "\u0645\u062D\u0627\u0645\u064A",
+        "\u0628\u062D\u0627\u0631",
+        "\u0645\u0645\u062B\u0644",
+        "\u0643\u0627\u062A\u0628",
+        "\u062E\u064A\u0627\u0637",
+        "\u0637\u0628\u0627\u062E",
+        "\u0646\u0627\u062F\u0644",
+        "\u0645\u063A\u0646\u064A",
+        "\u0645\u0647\u0646\u062F\u0633",
+        "\u0634\u0631\u0637\u064A"
+      ]
+    },
+    {
+      id: "travel",
+      words: [
+        "\u062A\u0630\u0643\u0631\u0629",
+        "\u062D\u0642\u064A\u0628\u0629",
+        "\u0645\u0637\u0627\u0631",
+        "\u062C\u0648\u0627\u0632",
+        "\u0631\u062D\u0644\u0629",
+        "\u0645\u064A\u0646\u0627\u0621",
+        "\u0645\u062D\u0637\u0629",
+        "\u0628\u0648\u0635\u0644\u0629",
+        "\u0646\u0641\u0642",
+        "\u062C\u0633\u0631",
+        "\u0641\u0646\u062F\u0642",
+        "\u0643\u0627\u0645\u064A\u0631\u0627",
+        "\u0628\u0637\u0627\u0642\u0629",
+        "\u0623\u0645\u062A\u0639\u0629",
+        "\u0645\u062A\u062D\u0641",
+        "\u0642\u0644\u0639\u0629",
+        "\u0642\u0631\u064A\u0629",
+        "\u062D\u062F\u0648\u062F",
+        "\u0637\u0631\u064A\u0642",
+        "\u062E\u0631\u064A\u0637\u0629"
+      ]
+    },
+    {
+      id: "music",
+      words: [
+        "\u0639\u0648\u062F",
+        "\u0643\u0645\u0627\u0646",
+        "\u0628\u064A\u0627\u0646\u0648",
+        "\u0628\u0648\u0642",
+        "\u0637\u0628\u0644",
+        "\u0644\u062D\u0646",
+        "\u0625\u064A\u0642\u0627\u0639",
+        "\u062D\u0641\u0644\u0629",
+        "\u062C\u0648\u0642\u0629",
+        "\u0646\u0627\u064A",
+        "\u0642\u0627\u0646\u0648\u0646",
+        "\u0631\u0628\u0627\u0628",
+        "\u0648\u062A\u0631",
+        "\u0623\u063A\u0646\u064A\u0629",
+        "\u0646\u063A\u0645\u0629",
+        "\u0645\u0642\u0627\u0645",
+        "\u0635\u0641\u0627\u0631\u0629",
+        "\u0623\u0643\u0648\u0631\u062F\u064A\u0648\u0646",
+        "\u062F\u0641",
+        "\u0645\u0632\u0645\u0627\u0631"
+      ]
+    }
+  ]
+};
+
 // packages/games/word-search/content/bg.json
 var bg_default9 = {
   categories: [
@@ -72507,6 +72713,212 @@ var bg_default9 = {
         "\u0441\u0432\u0438\u0440\u043A\u0430",
         "\u0430\u043A\u043E\u0440\u0434\u0435\u043E\u043D",
         "\u0441\u0430\u043A\u0441\u043E\u0444\u043E\u043D"
+      ]
+    }
+  ]
+};
+
+// packages/games/word-search/content/de.json
+var de_default5 = {
+  categories: [
+    {
+      id: "animals",
+      words: [
+        "Tiger",
+        "Zebra",
+        "Hase",
+        "Affe",
+        "Giraffe",
+        "Delfin",
+        "Pinguin",
+        "K\xE4nguru",
+        "Hirsch",
+        "Elefant",
+        "Kamel",
+        "Pferd",
+        "Papagei",
+        "Spinne",
+        "Esel",
+        "Biber",
+        "Eidechse",
+        "Krake",
+        "Igel",
+        "Fuchs"
+      ]
+    },
+    {
+      id: "food",
+      words: [
+        "Brot",
+        "K\xE4se",
+        "Butter",
+        "Pfeffer",
+        "Tomate",
+        "Kartoffel",
+        "Banane",
+        "Kirsche",
+        "Karotte",
+        "Nudel",
+        "Pfannkuchen",
+        "Keks",
+        "Wurst",
+        "Joghurt",
+        "Honig",
+        "Zwiebel",
+        "Knoblauch",
+        "Zitrone",
+        "Apfel",
+        "Walnuss"
+      ]
+    },
+    {
+      id: "home",
+      words: [
+        "Fenster",
+        "K\xFCche",
+        "Kissen",
+        "Decke",
+        "Spiegel",
+        "Teppich",
+        "Leiter",
+        "Tisch",
+        "Schublade",
+        "Schrank",
+        "Garten",
+        "Kamin",
+        "Eimer",
+        "Kerze",
+        "Hammer",
+        "Lampe",
+        "Sofa",
+        "Korb",
+        "Stuhl",
+        "Regal"
+      ]
+    },
+    {
+      id: "nature",
+      words: [
+        "Fluss",
+        "Wald",
+        "Berg",
+        "Insel",
+        "W\xFCste",
+        "Tal",
+        "Wiese",
+        "Donner",
+        "Nebel",
+        "Vulkan",
+        "Gletscher",
+        "Schlucht",
+        "Brise",
+        "Kiesel",
+        "Blume",
+        "Ast",
+        "Wolke",
+        "Ozean",
+        "Sturm",
+        "Quelle"
+      ]
+    },
+    {
+      id: "sport",
+      words: [
+        "Turnen",
+        "Tennis",
+        "Hockey",
+        "Boxen",
+        "Segeln",
+        "Rudern",
+        "Reiten",
+        "Karate",
+        "Golf",
+        "Rugby",
+        "Sprint",
+        "Marathon",
+        "Speer",
+        "Fechten",
+        "Pokal",
+        "Medaille",
+        "Stadion",
+        "Schl\xE4ger",
+        "Schwimmen",
+        "Judo"
+      ]
+    },
+    {
+      id: "jobs",
+      words: [
+        "Arzt",
+        "Bauer",
+        "B\xE4cker",
+        "Pilot",
+        "Lehrer",
+        "Pfleger",
+        "Klempner",
+        "Maler",
+        "G\xE4rtner",
+        "Metzger",
+        "Anwalt",
+        "Matrose",
+        "Fischer",
+        "Autor",
+        "Schneider",
+        "Koch",
+        "Kellner",
+        "S\xE4nger",
+        "Tischler",
+        "Maurer"
+      ]
+    },
+    {
+      id: "travel",
+      words: [
+        "Zug",
+        "Koffer",
+        "F\xE4hre",
+        "Pass",
+        "Reise",
+        "Hafen",
+        "Strand",
+        "Kompass",
+        "Tunnel",
+        "Br\xFCcke",
+        "Hotel",
+        "Kamera",
+        "Zelt",
+        "Gep\xE4ck",
+        "Museum",
+        "Burg",
+        "Dorf",
+        "Grenze",
+        "Urlaub",
+        "Karte"
+      ]
+    },
+    {
+      id: "music",
+      words: [
+        "Gitarre",
+        "Geige",
+        "Klavier",
+        "Trompete",
+        "Trommel",
+        "Melodie",
+        "Rhythmus",
+        "Konzert",
+        "Chor",
+        "Fl\xF6te",
+        "Cello",
+        "Banjo",
+        "Harfe",
+        "Orchester",
+        "Lied",
+        "Tempo",
+        "Ballade",
+        "Pfeife",
+        "Akkordeon",
+        "Saxofon"
       ]
     }
   ]
@@ -72718,8 +73130,1450 @@ var en_default9 = {
   ]
 };
 
+// packages/games/word-search/content/es.json
+var es_default5 = {
+  categories: [
+    {
+      id: "animals",
+      words: [
+        "tigre",
+        "cebra",
+        "conejo",
+        "mono",
+        "jirafa",
+        "delf\xEDn",
+        "ping\xFCino",
+        "canguro",
+        "ardilla",
+        "elefante",
+        "camello",
+        "tortuga",
+        "loro",
+        "ara\xF1a",
+        "burro",
+        "castor",
+        "lagarto",
+        "pulpo",
+        "erizo",
+        "zorro"
+      ]
+    },
+    {
+      id: "food",
+      words: [
+        "pan",
+        "queso",
+        "mantequilla",
+        "pimienta",
+        "tomate",
+        "arroz",
+        "cereza",
+        "zanahoria",
+        "fideo",
+        "tortilla",
+        "galleta",
+        "salchicha",
+        "yogur",
+        "miel",
+        "cebolla",
+        "ajo",
+        "lim\xF3n",
+        "mango",
+        "nuez",
+        "manzana"
+      ]
+    },
+    {
+      id: "home",
+      words: [
+        "ventana",
+        "cocina",
+        "almohada",
+        "manta",
+        "espejo",
+        "alfombra",
+        "escalera",
+        "cortina",
+        "caj\xF3n",
+        "armario",
+        "jard\xEDn",
+        "chimenea",
+        "l\xE1mpara",
+        "vela",
+        "martillo",
+        "tetera",
+        "sof\xE1",
+        "cesta",
+        "estante",
+        "puerta"
+      ]
+    },
+    {
+      id: "nature",
+      words: [
+        "r\xEDo",
+        "bosque",
+        "monta\xF1a",
+        "isla",
+        "desierto",
+        "valle",
+        "prado",
+        "trueno",
+        "arco\xEDris",
+        "volc\xE1n",
+        "glaciar",
+        "ca\xF1\xF3n",
+        "atardecer",
+        "brisa",
+        "piedra",
+        "flor",
+        "rama",
+        "nube",
+        "oc\xE9ano",
+        "tormenta"
+      ]
+    },
+    {
+      id: "sport",
+      words: [
+        "f\xFAtbol",
+        "tenis",
+        "hockey",
+        "boxeo",
+        "esqu\xED",
+        "remo",
+        "ciclismo",
+        "lucha",
+        "golf",
+        "rugby",
+        "carrera",
+        "marat\xF3n",
+        "jabalina",
+        "\xE1rbitro",
+        "portero",
+        "trofeo",
+        "medalla",
+        "estadio",
+        "raqueta",
+        "nataci\xF3n"
+      ]
+    },
+    {
+      id: "jobs",
+      words: [
+        "m\xE9dico",
+        "granjero",
+        "panadero",
+        "piloto",
+        "maestro",
+        "enfermero",
+        "carpintero",
+        "pintor",
+        "dentista",
+        "carnicero",
+        "abogado",
+        "marinero",
+        "actor",
+        "escritor",
+        "sastre",
+        "cocinero",
+        "bombero",
+        "cantante",
+        "minero",
+        "alba\xF1il"
+      ]
+    },
+    {
+      id: "travel",
+      words: [
+        "maleta",
+        "aeropuerto",
+        "pasaporte",
+        "viaje",
+        "puerto",
+        "estaci\xF3n",
+        "t\xFAnel",
+        "puente",
+        "hotel",
+        "c\xE1mara",
+        "postal",
+        "equipaje",
+        "museo",
+        "castillo",
+        "pueblo",
+        "frontera",
+        "autopista",
+        "mapa",
+        "br\xFAjula",
+        "mochila"
+      ]
+    },
+    {
+      id: "music",
+      words: [
+        "guitarra",
+        "viol\xEDn",
+        "piano",
+        "trompeta",
+        "tambor",
+        "melod\xEDa",
+        "ritmo",
+        "concierto",
+        "coro",
+        "flauta",
+        "violonchelo",
+        "\xF3rgano",
+        "arpa",
+        "orquesta",
+        "canci\xF3n",
+        "tempo",
+        "balada",
+        "silbato",
+        "acorde\xF3n",
+        "saxof\xF3n"
+      ]
+    }
+  ]
+};
+
+// packages/games/word-search/content/fr.json
+var fr_default5 = {
+  categories: [
+    {
+      id: "animals",
+      words: [
+        "tigre",
+        "z\xE8bre",
+        "lapin",
+        "singe",
+        "girafe",
+        "dauphin",
+        "pingouin",
+        "kangourou",
+        "\xE9cureuil",
+        "\xE9l\xE9phant",
+        "chameau",
+        "tortue",
+        "perroquet",
+        "araign\xE9e",
+        "\xE2ne",
+        "castor",
+        "l\xE9zard",
+        "pieuvre",
+        "h\xE9risson",
+        "renard"
+      ]
+    },
+    {
+      id: "food",
+      words: [
+        "pain",
+        "fromage",
+        "beurre",
+        "poivre",
+        "tomate",
+        "carotte",
+        "cerise",
+        "banane",
+        "nouille",
+        "cr\xEApe",
+        "biscuit",
+        "saucisse",
+        "yaourt",
+        "miel",
+        "oignon",
+        "ail",
+        "citron",
+        "mangue",
+        "noix",
+        "salade"
+      ]
+    },
+    {
+      id: "home",
+      words: [
+        "fen\xEAtre",
+        "cuisine",
+        "oreiller",
+        "couverture",
+        "miroir",
+        "tapis",
+        "\xE9chelle",
+        "rideau",
+        "tiroir",
+        "placard",
+        "jardin",
+        "chemin\xE9e",
+        "seau",
+        "bougie",
+        "marteau",
+        "bouilloire",
+        "canap\xE9",
+        "panier",
+        "th\xE9i\xE8re",
+        "\xE9tag\xE8re"
+      ]
+    },
+    {
+      id: "nature",
+      words: [
+        "rivi\xE8re",
+        "for\xEAt",
+        "montagne",
+        "\xEEle",
+        "d\xE9sert",
+        "vall\xE9e",
+        "prairie",
+        "tonnerre",
+        "volcan",
+        "glacier",
+        "canyon",
+        "aurore",
+        "brise",
+        "caillou",
+        "fleur",
+        "branche",
+        "nuage",
+        "oc\xE9an",
+        "orage",
+        "source"
+      ]
+    },
+    {
+      id: "sport",
+      words: [
+        "football",
+        "tennis",
+        "hockey",
+        "boxe",
+        "ski",
+        "aviron",
+        "cyclisme",
+        "escrime",
+        "karat\xE9",
+        "golf",
+        "rugby",
+        "sprint",
+        "marathon",
+        "javelot",
+        "arbitre",
+        "gardien",
+        "troph\xE9e",
+        "m\xE9daille",
+        "stade",
+        "raquette"
+      ]
+    },
+    {
+      id: "jobs",
+      words: [
+        "m\xE9decin",
+        "fermier",
+        "boulanger",
+        "pilote",
+        "professeur",
+        "infirmier",
+        "plombier",
+        "peintre",
+        "dentiste",
+        "boucher",
+        "avocat",
+        "marin",
+        "acteur",
+        "\xE9crivain",
+        "tailleur",
+        "cuisinier",
+        "serveur",
+        "chanteur",
+        "mineur",
+        "ma\xE7on"
+      ]
+    },
+    {
+      id: "travel",
+      words: [
+        "billet",
+        "valise",
+        "a\xE9roport",
+        "passeport",
+        "voyage",
+        "port",
+        "gare",
+        "boussole",
+        "tunnel",
+        "pont",
+        "h\xF4tel",
+        "carte",
+        "bagage",
+        "mus\xE9e",
+        "ch\xE2teau",
+        "village",
+        "fronti\xE8re",
+        "autoroute",
+        "train",
+        "avion"
+      ]
+    },
+    {
+      id: "music",
+      words: [
+        "guitare",
+        "violon",
+        "piano",
+        "trompette",
+        "tambour",
+        "m\xE9lodie",
+        "rythme",
+        "concert",
+        "ch\u0153ur",
+        "fl\xFBte",
+        "violoncelle",
+        "harpe",
+        "orchestre",
+        "chanson",
+        "tempo",
+        "ballade",
+        "sifflet",
+        "accord\xE9on",
+        "saxophone",
+        "banjo"
+      ]
+    }
+  ]
+};
+
+// packages/games/word-search/content/hi.json
+var hi_default5 = {
+  categories: [
+    {
+      id: "animals",
+      words: [
+        "\u092C\u093E\u0918",
+        "\u091C\u093C\u0947\u092C\u0930\u093E",
+        "\u0916\u0930\u0917\u094B\u0936",
+        "\u092C\u0902\u0926\u0930",
+        "\u091C\u093F\u0930\u093E\u092B\u093C",
+        "\u0921\u0949\u0932\u094D\u092B\u093C\u093F\u0928",
+        "\u092A\u0947\u0902\u0917\u0941\u0907\u0928",
+        "\u0915\u0902\u0917\u093E\u0930\u0942",
+        "\u0917\u093F\u0932\u0939\u0930\u0940",
+        "\u0939\u093E\u0925\u0940",
+        "\u090A\u0901\u091F",
+        "\u0915\u091B\u0941\u0906",
+        "\u0924\u094B\u0924\u093E",
+        "\u092E\u0915\u0921\u093C\u0940",
+        "\u0917\u0927\u093E",
+        "\u091B\u093F\u092A\u0915\u0932\u0940",
+        "\u0932\u094B\u092E\u0921\u093C\u0940",
+        "\u092D\u093E\u0932\u0942",
+        "\u0936\u0947\u0930",
+        "\u0939\u093F\u0930\u0928"
+      ]
+    },
+    {
+      id: "food",
+      words: [
+        "\u0930\u094B\u091F\u0940",
+        "\u092A\u0928\u0940\u0930",
+        "\u092E\u0915\u094D\u0916\u0928",
+        "\u092E\u093F\u0930\u094D\u091A",
+        "\u091F\u092E\u093E\u091F\u0930",
+        "\u0906\u0932\u0942",
+        "\u0915\u0947\u0932\u093E",
+        "\u0906\u092E",
+        "\u0917\u093E\u091C\u0930",
+        "\u091A\u093E\u0935\u0932",
+        "\u0938\u092E\u094B\u0938\u093E",
+        "\u091C\u0932\u0947\u092C\u0940",
+        "\u0926\u0939\u0940",
+        "\u0936\u0939\u0926",
+        "\u092A\u094D\u092F\u093E\u091C\u093C",
+        "\u0932\u0939\u0938\u0941\u0928",
+        "\u0928\u0940\u0902\u092C\u0942",
+        "\u0905\u091A\u093E\u0930",
+        "\u0916\u093F\u091A\u0921\u093C\u0940",
+        "\u0932\u0921\u094D\u0921\u0942"
+      ]
+    },
+    {
+      id: "home",
+      words: [
+        "\u0916\u093F\u0921\u093C\u0915\u0940",
+        "\u0930\u0938\u094B\u0908",
+        "\u0924\u0915\u093F\u092F\u093E",
+        "\u0915\u0902\u092C\u0932",
+        "\u0936\u0940\u0936\u093E",
+        "\u0926\u0930\u0940",
+        "\u0938\u0940\u0922\u093C\u0940",
+        "\u092A\u0930\u0926\u093E",
+        "\u0926\u0930\u093E\u091C\u093C",
+        "\u0905\u0932\u092E\u093E\u0930\u0940",
+        "\u092C\u0917\u0940\u091A\u093E",
+        "\u091A\u093F\u092E\u0928\u0940",
+        "\u092C\u093E\u0932\u094D\u091F\u0940",
+        "\u092E\u094B\u092E\u092C\u0924\u094D\u0924\u0940",
+        "\u0939\u0925\u094C\u0921\u093C\u093E",
+        "\u0915\u0947\u0924\u0932\u0940",
+        "\u0938\u094B\u092B\u093C\u093E",
+        "\u091F\u094B\u0915\u0930\u0940",
+        "\u0926\u0930\u0935\u093E\u091C\u093C\u093E",
+        "\u092A\u0932\u0902\u0917"
+      ]
+    },
+    {
+      id: "nature",
+      words: [
+        "\u0928\u0926\u0940",
+        "\u091C\u0902\u0917\u0932",
+        "\u092A\u0939\u093E\u0921\u093C",
+        "\u091F\u093E\u092A\u0942",
+        "\u0930\u0947\u0917\u093F\u0938\u094D\u0924\u093E\u0928",
+        "\u0918\u093E\u091F\u0940",
+        "\u092E\u0948\u0926\u093E\u0928",
+        "\u092C\u093E\u0926\u0932",
+        "\u0907\u0902\u0926\u094D\u0930\u0927\u0928\u0941\u0937",
+        "\u091C\u094D\u0935\u093E\u0932\u093E\u092E\u0941\u0916\u0940",
+        "\u091D\u0930\u0928\u093E",
+        "\u0938\u0942\u0930\u094D\u092F\u093E\u0938\u094D\u0924",
+        "\u0939\u0935\u093E",
+        "\u092A\u0924\u094D\u0925\u0930",
+        "\u092B\u0942\u0932",
+        "\u0921\u093E\u0932\u0940",
+        "\u0938\u092E\u0941\u0926\u094D\u0930",
+        "\u0924\u0942\u092B\u093C\u093E\u0928",
+        "\u091D\u0940\u0932",
+        "\u092C\u093F\u091C\u0932\u0940"
+      ]
+    },
+    {
+      id: "sport",
+      words: [
+        "\u092B\u093C\u0941\u091F\u092C\u0949\u0932",
+        "\u091F\u0947\u0928\u093F\u0938",
+        "\u0939\u0949\u0915\u0940",
+        "\u092E\u0941\u0915\u094D\u0915\u0947\u092C\u093E\u091C\u093C\u0940",
+        "\u0915\u094D\u0930\u093F\u0915\u0947\u091F",
+        "\u0915\u092C\u0921\u094D\u0921\u0940",
+        "\u0938\u093E\u0907\u0915\u093F\u0932",
+        "\u0924\u0940\u0930\u0902\u0926\u093E\u091C\u093C\u0940",
+        "\u0915\u0941\u0936\u094D\u0924\u0940",
+        "\u0917\u094B\u0932\u094D\u092B\u093C",
+        "\u0926\u094C\u0921\u093C",
+        "\u092E\u0948\u0930\u093E\u0925\u0928",
+        "\u092D\u093E\u0932\u093E",
+        "\u0905\u0902\u092A\u093E\u092F\u0930",
+        "\u0917\u094B\u0932\u0915\u0940\u092A\u0930",
+        "\u091F\u094D\u0930\u0949\u092B\u093C\u0940",
+        "\u092A\u0926\u0915",
+        "\u0938\u094D\u091F\u0947\u0921\u093F\u092F\u092E",
+        "\u092C\u0932\u094D\u0932\u093E",
+        "\u0924\u0948\u0930\u093E\u0915\u0940"
+      ]
+    },
+    {
+      id: "jobs",
+      words: [
+        "\u0921\u0949\u0915\u094D\u091F\u0930",
+        "\u0915\u093F\u0938\u093E\u0928",
+        "\u0939\u0932\u0935\u093E\u0908",
+        "\u092A\u093E\u092F\u0932\u091F",
+        "\u0936\u093F\u0915\u094D\u0937\u0915",
+        "\u0928\u0930\u094D\u0938",
+        "\u092A\u094D\u0932\u0902\u092C\u0930",
+        "\u091A\u093F\u0924\u094D\u0930\u0915\u093E\u0930",
+        "\u0926\u0930\u094D\u091C\u0940",
+        "\u0915\u0938\u093E\u0908",
+        "\u0935\u0915\u0940\u0932",
+        "\u0928\u093E\u0935\u093F\u0915",
+        "\u0905\u092D\u093F\u0928\u0947\u0924\u093E",
+        "\u0932\u0947\u0916\u0915",
+        "\u0930\u0938\u094B\u0907\u092F\u093E",
+        "\u0935\u0947\u091F\u0930",
+        "\u0917\u093E\u092F\u0915",
+        "\u092E\u091C\u093C\u0926\u0942\u0930",
+        "\u092C\u0922\u093C\u0908",
+        "\u0938\u093F\u092A\u093E\u0939\u0940"
+      ]
+    },
+    {
+      id: "travel",
+      words: [
+        "\u091F\u093F\u0915\u091F",
+        "\u0938\u0942\u091F\u0915\u0947\u0938",
+        "\u092F\u093E\u0924\u094D\u0930\u0940",
+        "\u092A\u093E\u0938\u092A\u094B\u0930\u094D\u091F",
+        "\u092F\u093E\u0924\u094D\u0930\u093E",
+        "\u092C\u0902\u0926\u0930\u0917\u093E\u0939",
+        "\u0938\u094D\u091F\u0947\u0936\u0928",
+        "\u0928\u0915\u094D\u0936\u093E",
+        "\u0938\u0941\u0930\u0902\u0917",
+        "\u092A\u0941\u0932",
+        "\u0939\u094B\u091F\u0932",
+        "\u0915\u0948\u092E\u0930\u093E",
+        "\u092A\u094B\u0938\u094D\u091F\u0915\u093E\u0930\u094D\u0921",
+        "\u0938\u093E\u092E\u093E\u0928",
+        "\u0938\u0902\u0917\u094D\u0930\u0939\u093E\u0932\u092F",
+        "\u0915\u093F\u0932\u093E",
+        "\u0917\u093E\u0901\u0935",
+        "\u0938\u0930\u0939\u0926",
+        "\u0938\u0921\u093C\u0915",
+        "\u0930\u0947\u0932\u0917\u093E\u0921\u093C\u0940"
+      ]
+    },
+    {
+      id: "music",
+      words: [
+        "\u0917\u093F\u091F\u093E\u0930",
+        "\u0935\u093E\u092F\u0932\u093F\u0928",
+        "\u092A\u093F\u092F\u093E\u0928\u094B",
+        "\u0924\u0941\u0930\u0939\u0940",
+        "\u0922\u094B\u0932",
+        "\u0927\u0941\u0928",
+        "\u0924\u093E\u0932",
+        "\u0938\u0902\u0917\u0940\u0924",
+        "\u0917\u0940\u0924",
+        "\u092C\u093E\u0901\u0938\u0941\u0930\u0940",
+        "\u0938\u093F\u0924\u093E\u0930",
+        "\u0924\u092C\u0932\u093E",
+        "\u0935\u0940\u0923\u093E",
+        "\u0939\u093E\u0930\u092E\u094B\u0928\u093F\u092F\u092E",
+        "\u0930\u093E\u0917",
+        "\u0917\u093E\u092F\u0928",
+        "\u092D\u091C\u0928",
+        "\u0936\u0939\u0928\u093E\u0908",
+        "\u0938\u093E\u0930\u0902\u0917\u0940",
+        "\u092E\u0943\u0926\u0902\u0917"
+      ]
+    }
+  ]
+};
+
+// packages/games/word-search/content/ja.json
+var ja_default5 = {
+  categories: [
+    {
+      id: "animals",
+      words: [
+        "\u30E9\u30A4\u30AA\u30F3",
+        "\u30C8\u30E9",
+        "\u30B7\u30DE\u30A6\u30DE",
+        "\u30A6\u30B5\u30AE",
+        "\u30B5\u30EB",
+        "\u30AD\u30EA\u30F3",
+        "\u30A4\u30EB\u30AB",
+        "\u30DA\u30F3\u30AE\u30F3",
+        "\u30AB\u30F3\u30AC\u30EB\u30FC",
+        "\u30EA\u30B9",
+        "\u30BE\u30A6",
+        "\u30E9\u30AF\u30C0",
+        "\u30AB\u30E1",
+        "\u30AA\u30A6\u30E0",
+        "\u30AF\u30E2",
+        "\u30ED\u30D0",
+        "\u30C8\u30AB\u30B2",
+        "\u30BF\u30B3",
+        "\u30CF\u30EA\u30CD\u30BA\u30DF",
+        "\u30AD\u30C4\u30CD"
+      ]
+    },
+    {
+      id: "food",
+      words: [
+        "\u30D1\u30F3",
+        "\u30C1\u30FC\u30BA",
+        "\u30D0\u30BF\u30FC",
+        "\u30B3\u30B7\u30E7\u30A6",
+        "\u30C8\u30DE\u30C8",
+        "\u30B8\u30E3\u30AC\u30A4\u30E2",
+        "\u30D0\u30CA\u30CA",
+        "\u30B5\u30AF\u30E9\u30F3\u30DC",
+        "\u30CB\u30F3\u30B8\u30F3",
+        "\u30A6\u30C9\u30F3",
+        "\u30E9\u30FC\u30E1\u30F3",
+        "\u30AA\u30CB\u30AE\u30EA",
+        "\u30B9\u30B7",
+        "\u30C6\u30F3\u30D7\u30E9",
+        "\u30CF\u30C1\u30DF\u30C4",
+        "\u30BF\u30DE\u30CD\u30AE",
+        "\u30CB\u30F3\u30CB\u30AF",
+        "\u30EC\u30E2\u30F3",
+        "\u30DE\u30F3\u30B4\u30FC",
+        "\u30AF\u30EB\u30DF"
+      ]
+    },
+    {
+      id: "home",
+      words: [
+        "\u30DE\u30C9",
+        "\u30C0\u30A4\u30C9\u30B3\u30ED",
+        "\u30DE\u30AF\u30E9",
+        "\u30E2\u30A6\u30D5",
+        "\u30AB\u30AC\u30DF",
+        "\u30AB\u30FC\u30DA\u30C3\u30C8",
+        "\u30CF\u30B7\u30B4",
+        "\u30AB\u30FC\u30C6\u30F3",
+        "\u30D2\u30AD\u30C0\u30B7",
+        "\u30BF\u30F3\u30B9",
+        "\u30CB\u30EF",
+        "\u30A8\u30F3\u30C8\u30C4",
+        "\u30D0\u30B1\u30C4",
+        "\u30ED\u30A6\u30BD\u30AF",
+        "\u30AB\u30CA\u30C5\u30C1",
+        "\u30E4\u30AB\u30F3",
+        "\u30BD\u30D5\u30A1",
+        "\u30AB\u30B4",
+        "\u30BF\u30BF\u30DF",
+        "\u30D5\u30B9\u30DE"
+      ]
+    },
+    {
+      id: "nature",
+      words: [
+        "\u30AB\u30EF",
+        "\u30E2\u30EA",
+        "\u30E4\u30DE",
+        "\u30B7\u30DE",
+        "\u30B5\u30D0\u30AF",
+        "\u30BF\u30CB",
+        "\u30CE\u30CF\u30E9",
+        "\u30AB\u30DF\u30CA\u30EA",
+        "\u30CB\u30B8",
+        "\u30AB\u30B6\u30F3",
+        "\u30D2\u30E7\u30A6\u30AC",
+        "\u30AD\u30E7\u30A6\u30B3\u30AF",
+        "\u30E6\u30A6\u30D2",
+        "\u30BD\u30E8\u30AB\u30BC",
+        "\u30B3\u30A4\u30B7",
+        "\u30CF\u30CA",
+        "\u30A8\u30C0",
+        "\u30AF\u30E2",
+        "\u30A6\u30DF",
+        "\u30A2\u30E9\u30B7"
+      ]
+    },
+    {
+      id: "sport",
+      words: [
+        "\u30B5\u30C3\u30AB\u30FC",
+        "\u30C6\u30CB\u30B9",
+        "\u30DB\u30C3\u30B1\u30FC",
+        "\u30DC\u30AF\u30B7\u30F3\u30B0",
+        "\u30B9\u30AD\u30FC",
+        "\u30DC\u30FC\u30C8",
+        "\u30B8\u30E5\u30A6\u30C9\u30A6",
+        "\u30AD\u30E5\u30A6\u30C9\u30A6",
+        "\u30AB\u30E9\u30C6",
+        "\u30B4\u30EB\u30D5",
+        "\u30E9\u30B0\u30D3\u30FC",
+        "\u30B9\u30E2\u30A6",
+        "\u30DE\u30E9\u30BD\u30F3",
+        "\u30E4\u30EA\u30CA\u30B2",
+        "\u30B7\u30F3\u30D1\u30F3",
+        "\u30B4\u30FC\u30EB\u30AD\u30FC\u30D1\u30FC",
+        "\u30C8\u30ED\u30D5\u30A3\u30FC",
+        "\u30E1\u30C0\u30EB",
+        "\u30B9\u30BF\u30B8\u30A2\u30E0",
+        "\u30E9\u30B1\u30C3\u30C8"
+      ]
+    },
+    {
+      id: "jobs",
+      words: [
+        "\u30A4\u30B7\u30E3",
+        "\u30CE\u30A6\u30AB",
+        "\u30D1\u30F3\u30E4",
+        "\u30D1\u30A4\u30ED\u30C3\u30C8",
+        "\u30BB\u30F3\u30BB\u30A4",
+        "\u30AB\u30F3\u30B4\u30B7",
+        "\u30C0\u30A4\u30AF",
+        "\u30AC\u30AB",
+        "\u30CF\u30A4\u30B7\u30E3",
+        "\u30CB\u30AF\u30E4",
+        "\u30D9\u30F3\u30B4\u30B7",
+        "\u30BB\u30F3\u30C1\u30E7\u30A6",
+        "\u30CF\u30A4\u30E6\u30A6",
+        "\u30B5\u30C3\u30AB",
+        "\u30B7\u30BF\u30C6\u30E4",
+        "\u30B3\u30C3\u30AF",
+        "\u30A6\u30A8\u30A4\u30BF\u30FC",
+        "\u30AB\u30B7\u30E5",
+        "\u30B7\u30E7\u30A6\u30DC\u30A6\u30B7",
+        "\u30B1\u30A4\u30B5\u30C4\u30AB\u30F3"
+      ]
+    },
+    {
+      id: "travel",
+      words: [
+        "\u30AD\u30C3\u30D7",
+        "\u30B9\u30FC\u30C4\u30B1\u30FC\u30B9",
+        "\u30AF\u30A6\u30B3\u30A6",
+        "\u30D1\u30B9\u30DD\u30FC\u30C8",
+        "\u30BF\u30D3",
+        "\u30DF\u30CA\u30C8",
+        "\u30A8\u30AD",
+        "\u30E9\u30B7\u30F3\u30D0\u30F3",
+        "\u30C8\u30F3\u30CD\u30EB",
+        "\u30CF\u30B7",
+        "\u30DB\u30C6\u30EB",
+        "\u30AB\u30E1\u30E9",
+        "\u30A8\u30CF\u30AC\u30AD",
+        "\u30CB\u30E2\u30C4",
+        "\u30CF\u30AF\u30D6\u30C4\u30AB\u30F3",
+        "\u30B7\u30ED",
+        "\u30E0\u30E9",
+        "\u30B3\u30C3\u30AD\u30E7\u30A6",
+        "\u30B3\u30A6\u30BD\u30AF\u30C9\u30A6\u30ED",
+        "\u30C1\u30BA"
+      ]
+    },
+    {
+      id: "music",
+      words: [
+        "\u30AE\u30BF\u30FC",
+        "\u30D0\u30A4\u30AA\u30EA\u30F3",
+        "\u30D4\u30A2\u30CE",
+        "\u30C8\u30E9\u30F3\u30DA\u30C3\u30C8",
+        "\u30BF\u30A4\u30B3",
+        "\u30E1\u30ED\u30C7\u30A3\u30FC",
+        "\u30EA\u30BA\u30E0",
+        "\u30B3\u30F3\u30B5\u30FC\u30C8",
+        "\u30AC\u30C3\u30B7\u30E7\u30A6",
+        "\u30D5\u30EB\u30FC\u30C8",
+        "\u30C1\u30A7\u30ED",
+        "\u30B7\u30E3\u30DF\u30BB\u30F3",
+        "\u30CF\u30FC\u30D7",
+        "\u30AA\u30FC\u30B1\u30B9\u30C8\u30E9",
+        "\u30AB\u30B7",
+        "\u30C6\u30F3\u30DD",
+        "\u30D0\u30E9\u30FC\u30C9",
+        "\u30D5\u30A8",
+        "\u30A2\u30B3\u30FC\u30C7\u30A3\u30AA\u30F3",
+        "\u30B3\u30C8"
+      ]
+    }
+  ]
+};
+
+// packages/games/word-search/content/pt.json
+var pt_default5 = {
+  categories: [
+    {
+      id: "animals",
+      words: [
+        "tigre",
+        "zebra",
+        "coelho",
+        "macaco",
+        "girafa",
+        "golfinho",
+        "pinguim",
+        "canguru",
+        "esquilo",
+        "elefante",
+        "camelo",
+        "tartaruga",
+        "papagaio",
+        "aranha",
+        "burro",
+        "castor",
+        "lagarto",
+        "polvo",
+        "ouri\xE7o",
+        "raposa"
+      ]
+    },
+    {
+      id: "food",
+      words: [
+        "p\xE3o",
+        "queijo",
+        "manteiga",
+        "pimenta",
+        "tomate",
+        "batata",
+        "banana",
+        "cereja",
+        "cenoura",
+        "macarr\xE3o",
+        "panqueca",
+        "biscoito",
+        "lingui\xE7a",
+        "iogurte",
+        "mel",
+        "cebola",
+        "alho",
+        "lim\xE3o",
+        "manga",
+        "noz"
+      ]
+    },
+    {
+      id: "home",
+      words: [
+        "janela",
+        "cozinha",
+        "travesseiro",
+        "cobertor",
+        "espelho",
+        "tapete",
+        "escada",
+        "cortina",
+        "gaveta",
+        "arm\xE1rio",
+        "jardim",
+        "lareira",
+        "balde",
+        "vela",
+        "martelo",
+        "chaleira",
+        "sof\xE1",
+        "cesta",
+        "prateleira",
+        "porta"
+      ]
+    },
+    {
+      id: "nature",
+      words: [
+        "rio",
+        "floresta",
+        "montanha",
+        "ilha",
+        "deserto",
+        "vale",
+        "campo",
+        "trov\xE3o",
+        "vulc\xE3o",
+        "geleira",
+        "c\xE2nion",
+        "brisa",
+        "pedra",
+        "flor",
+        "galho",
+        "nuvem",
+        "oceano",
+        "tempestade",
+        "cachoeira",
+        "praia"
+      ]
+    },
+    {
+      id: "sport",
+      words: [
+        "futebol",
+        "t\xEAnis",
+        "h\xF3quei",
+        "boxe",
+        "esqui",
+        "remo",
+        "ciclismo",
+        "carat\xEA",
+        "golfe",
+        "r\xFAgbi",
+        "corrida",
+        "maratona",
+        "dardo",
+        "\xE1rbitro",
+        "goleiro",
+        "trof\xE9u",
+        "medalha",
+        "est\xE1dio",
+        "raquete",
+        "nata\xE7\xE3o"
+      ]
+    },
+    {
+      id: "jobs",
+      words: [
+        "m\xE9dico",
+        "fazendeiro",
+        "padeiro",
+        "piloto",
+        "professor",
+        "enfermeiro",
+        "encanador",
+        "pintor",
+        "dentista",
+        "a\xE7ougueiro",
+        "advogado",
+        "marinheiro",
+        "ator",
+        "escritor",
+        "alfaiate",
+        "cozinheiro",
+        "gar\xE7om",
+        "cantor",
+        "mineiro",
+        "pedreiro"
+      ]
+    },
+    {
+      id: "travel",
+      words: [
+        "passagem",
+        "mala",
+        "aeroporto",
+        "passaporte",
+        "viagem",
+        "porto",
+        "esta\xE7\xE3o",
+        "b\xFAssola",
+        "t\xFAnel",
+        "ponte",
+        "hotel",
+        "c\xE2mera",
+        "cart\xE3o",
+        "bagagem",
+        "museu",
+        "castelo",
+        "aldeia",
+        "fronteira",
+        "rodovia",
+        "mapa"
+      ]
+    },
+    {
+      id: "music",
+      words: [
+        "viol\xE3o",
+        "violino",
+        "piano",
+        "trompete",
+        "tambor",
+        "melodia",
+        "ritmo",
+        "concerto",
+        "coral",
+        "flauta",
+        "violoncelo",
+        "banjo",
+        "harpa",
+        "orquestra",
+        "can\xE7\xE3o",
+        "tempo",
+        "balada",
+        "apito",
+        "acorde\xE3o",
+        "saxofone"
+      ]
+    }
+  ]
+};
+
+// packages/games/word-search/content/ru.json
+var ru_default5 = {
+  categories: [
+    {
+      id: "animals",
+      words: [
+        "\u0442\u0438\u0433\u0440",
+        "\u0437\u0435\u0431\u0440\u0430",
+        "\u0437\u0430\u044F\u0446",
+        "\u043E\u0431\u0435\u0437\u044C\u044F\u043D\u0430",
+        "\u0436\u0438\u0440\u0430\u0444",
+        "\u0434\u0435\u043B\u044C\u0444\u0438\u043D",
+        "\u043F\u0438\u043D\u0433\u0432\u0438\u043D",
+        "\u043A\u0435\u043D\u0433\u0443\u0440\u0443",
+        "\u0431\u0435\u043B\u043A\u0430",
+        "\u0441\u043B\u043E\u043D",
+        "\u0432\u0435\u0440\u0431\u043B\u044E\u0434",
+        "\u0447\u0435\u0440\u0435\u043F\u0430\u0445\u0430",
+        "\u043F\u043E\u043F\u0443\u0433\u0430\u0439",
+        "\u043F\u0430\u0443\u043A",
+        "\u043E\u0441\u0451\u043B",
+        "\u0431\u043E\u0431\u0440",
+        "\u044F\u0449\u0435\u0440\u0438\u0446\u0430",
+        "\u043E\u0441\u044C\u043C\u0438\u043D\u043E\u0433",
+        "\u0451\u0436",
+        "\u043B\u0438\u0441\u0430"
+      ]
+    },
+    {
+      id: "food",
+      words: [
+        "\u0445\u043B\u0435\u0431",
+        "\u0441\u044B\u0440",
+        "\u043C\u0430\u0441\u043B\u043E",
+        "\u043F\u0435\u0440\u0435\u0446",
+        "\u043F\u043E\u043C\u0438\u0434\u043E\u0440",
+        "\u043A\u0430\u0440\u0442\u043E\u0444\u0435\u043B\u044C",
+        "\u0431\u0430\u043D\u0430\u043D",
+        "\u0432\u0438\u0448\u043D\u044F",
+        "\u043C\u043E\u0440\u043A\u043E\u0432\u044C",
+        "\u043B\u0430\u043F\u0448\u0430",
+        "\u0431\u043B\u0438\u043D",
+        "\u043F\u0435\u0447\u0435\u043D\u044C\u0435",
+        "\u043A\u043E\u043B\u0431\u0430\u0441\u0430",
+        "\u0439\u043E\u0433\u0443\u0440\u0442",
+        "\u043C\u0451\u0434",
+        "\u043B\u0443\u043A",
+        "\u0447\u0435\u0441\u043D\u043E\u043A",
+        "\u043B\u0438\u043C\u043E\u043D",
+        "\u043A\u0430\u0448\u0430",
+        "\u043E\u0440\u0435\u0445"
+      ]
+    },
+    {
+      id: "home",
+      words: [
+        "\u043E\u043A\u043D\u043E",
+        "\u043A\u0443\u0445\u043D\u044F",
+        "\u043F\u043E\u0434\u0443\u0448\u043A\u0430",
+        "\u043E\u0434\u0435\u044F\u043B\u043E",
+        "\u0437\u0435\u0440\u043A\u0430\u043B\u043E",
+        "\u043A\u043E\u0432\u0451\u0440",
+        "\u043B\u0435\u0441\u0442\u043D\u0438\u0446\u0430",
+        "\u0437\u0430\u043D\u0430\u0432\u0435\u0441\u043A\u0430",
+        "\u044F\u0449\u0438\u043A",
+        "\u0448\u043A\u0430\u0444",
+        "\u0441\u0430\u0434",
+        "\u043A\u0430\u043C\u0438\u043D",
+        "\u0432\u0435\u0434\u0440\u043E",
+        "\u0441\u0432\u0435\u0447\u0430",
+        "\u043C\u043E\u043B\u043E\u0442\u043E\u043A",
+        "\u0447\u0430\u0439\u043D\u0438\u043A",
+        "\u0434\u0438\u0432\u0430\u043D",
+        "\u043A\u043E\u0440\u0437\u0438\u043D\u0430",
+        "\u043F\u043E\u043B\u043A\u0430",
+        "\u0434\u0432\u0435\u0440\u044C"
+      ]
+    },
+    {
+      id: "nature",
+      words: [
+        "\u0440\u0435\u043A\u0430",
+        "\u043B\u0435\u0441",
+        "\u0433\u043E\u0440\u0430",
+        "\u043E\u0441\u0442\u0440\u043E\u0432",
+        "\u043F\u0443\u0441\u0442\u044B\u043D\u044F",
+        "\u0434\u043E\u043B\u0438\u043D\u0430",
+        "\u043B\u0443\u0433",
+        "\u0433\u0440\u043E\u043C",
+        "\u0440\u0430\u0434\u0443\u0433\u0430",
+        "\u0432\u0443\u043B\u043A\u0430\u043D",
+        "\u043B\u0435\u0434\u043D\u0438\u043A",
+        "\u043A\u0430\u043D\u044C\u043E\u043D",
+        "\u0437\u0430\u043A\u0430\u0442",
+        "\u0432\u0435\u0442\u0435\u0440",
+        "\u043A\u0430\u043C\u0435\u043D\u044C",
+        "\u0446\u0432\u0435\u0442\u043E\u043A",
+        "\u0432\u0435\u0442\u043A\u0430",
+        "\u043E\u0431\u043B\u0430\u043A\u043E",
+        "\u043E\u043A\u0435\u0430\u043D",
+        "\u0431\u0443\u0440\u044F"
+      ]
+    },
+    {
+      id: "sport",
+      words: [
+        "\u0444\u0443\u0442\u0431\u043E\u043B",
+        "\u0442\u0435\u043D\u043D\u0438\u0441",
+        "\u0445\u043E\u043A\u043A\u0435\u0439",
+        "\u0431\u043E\u043A\u0441",
+        "\u043B\u044B\u0436\u0438",
+        "\u0433\u0440\u0435\u0431\u043B\u044F",
+        "\u0432\u0435\u043B\u043E\u0441\u043F\u043E\u0440\u0442",
+        "\u043A\u0430\u0440\u0430\u0442\u0435",
+        "\u0433\u043E\u043B\u044C\u0444",
+        "\u0440\u0435\u0433\u0431\u0438",
+        "\u0441\u043F\u0440\u0438\u043D\u0442",
+        "\u043C\u0430\u0440\u0430\u0444\u043E\u043D",
+        "\u043A\u043E\u043F\u044C\u0451",
+        "\u0441\u0443\u0434\u044C\u044F",
+        "\u0432\u0440\u0430\u0442\u0430\u0440\u044C",
+        "\u043A\u0443\u0431\u043E\u043A",
+        "\u043C\u0435\u0434\u0430\u043B\u044C",
+        "\u0441\u0442\u0430\u0434\u0438\u043E\u043D",
+        "\u0440\u0430\u043A\u0435\u0442\u043A\u0430",
+        "\u043F\u043B\u0430\u0432\u0430\u043D\u0438\u0435"
+      ]
+    },
+    {
+      id: "jobs",
+      words: [
+        "\u0432\u0440\u0430\u0447",
+        "\u0444\u0435\u0440\u043C\u0435\u0440",
+        "\u043F\u0435\u043A\u0430\u0440\u044C",
+        "\u043F\u0438\u043B\u043E\u0442",
+        "\u0443\u0447\u0438\u0442\u0435\u043B\u044C",
+        "\u043C\u0435\u0434\u0441\u0435\u0441\u0442\u0440\u0430",
+        "\u0441\u0430\u043D\u0442\u0435\u0445\u043D\u0438\u043A",
+        "\u043C\u0430\u043B\u044F\u0440",
+        "\u0441\u0442\u043E\u043C\u0430\u0442\u043E\u043B\u043E\u0433",
+        "\u043C\u044F\u0441\u043D\u0438\u043A",
+        "\u044E\u0440\u0438\u0441\u0442",
+        "\u043C\u043E\u0440\u044F\u043A",
+        "\u0430\u043A\u0442\u0451\u0440",
+        "\u043F\u0438\u0441\u0430\u0442\u0435\u043B\u044C",
+        "\u043F\u043E\u0440\u0442\u043D\u043E\u0439",
+        "\u043F\u043E\u0432\u0430\u0440",
+        "\u043E\u0444\u0438\u0446\u0438\u0430\u043D\u0442",
+        "\u043F\u0435\u0432\u0435\u0446",
+        "\u0448\u0430\u0445\u0442\u0451\u0440",
+        "\u0441\u0442\u0440\u043E\u0438\u0442\u0435\u043B\u044C"
+      ]
+    },
+    {
+      id: "travel",
+      words: [
+        "\u0431\u0438\u043B\u0435\u0442",
+        "\u0447\u0435\u043C\u043E\u0434\u0430\u043D",
+        "\u0430\u044D\u0440\u043E\u043F\u043E\u0440\u0442",
+        "\u043F\u0430\u0441\u043F\u043E\u0440\u0442",
+        "\u043F\u0443\u0442\u0435\u0448\u0435\u0441\u0442\u0432\u0438\u0435",
+        "\u043F\u043E\u0440\u0442",
+        "\u0432\u043E\u043A\u0437\u0430\u043B",
+        "\u043A\u043E\u043C\u043F\u0430\u0441",
+        "\u0442\u0443\u043D\u043D\u0435\u043B\u044C",
+        "\u043C\u043E\u0441\u0442",
+        "\u0433\u043E\u0441\u0442\u0438\u043D\u0438\u0446\u0430",
+        "\u043A\u0430\u043C\u0435\u0440\u0430",
+        "\u043E\u0442\u043A\u0440\u044B\u0442\u043A\u0430",
+        "\u0431\u0430\u0433\u0430\u0436",
+        "\u043C\u0443\u0437\u0435\u0439",
+        "\u0437\u0430\u043C\u043E\u043A",
+        "\u0434\u0435\u0440\u0435\u0432\u043D\u044F",
+        "\u0433\u0440\u0430\u043D\u0438\u0446\u0430",
+        "\u0448\u043E\u0441\u0441\u0435",
+        "\u043A\u0430\u0440\u0442\u0430"
+      ]
+    },
+    {
+      id: "music",
+      words: [
+        "\u0433\u0438\u0442\u0430\u0440\u0430",
+        "\u0441\u043A\u0440\u0438\u043F\u043A\u0430",
+        "\u043F\u0438\u0430\u043D\u0438\u043D\u043E",
+        "\u0442\u0440\u0443\u0431\u0430",
+        "\u0431\u0430\u0440\u0430\u0431\u0430\u043D",
+        "\u043C\u0435\u043B\u043E\u0434\u0438\u044F",
+        "\u0440\u0438\u0442\u043C",
+        "\u043A\u043E\u043D\u0446\u0435\u0440\u0442",
+        "\u0445\u043E\u0440",
+        "\u0444\u043B\u0435\u0439\u0442\u0430",
+        "\u0432\u0438\u043E\u043B\u043E\u043D\u0447\u0435\u043B\u044C",
+        "\u0430\u0440\u0444\u0430",
+        "\u043E\u0440\u043A\u0435\u0441\u0442\u0440",
+        "\u043F\u0435\u0441\u043D\u044F",
+        "\u0430\u043A\u043A\u043E\u0440\u0434",
+        "\u0442\u0435\u043C\u043F",
+        "\u0431\u0430\u043B\u043B\u0430\u0434\u0430",
+        "\u0441\u0432\u0438\u0441\u0442\u043E\u043A",
+        "\u0430\u043A\u043A\u043E\u0440\u0434\u0435\u043E\u043D",
+        "\u0441\u0430\u043A\u0441\u043E\u0444\u043E\u043D"
+      ]
+    }
+  ]
+};
+
+// packages/games/word-search/content/zh.json
+var zh_default5 = {
+  categories: [
+    {
+      id: "animals",
+      words: [
+        "\u8001\u864E",
+        "\u6591\u9A6C",
+        "\u5154\u5B50",
+        "\u7334\u5B50",
+        "\u957F\u9888\u9E7F",
+        "\u6D77\u8C5A",
+        "\u4F01\u9E45",
+        "\u888B\u9F20",
+        "\u677E\u9F20",
+        "\u5927\u8C61",
+        "\u9A86\u9A7C",
+        "\u4E4C\u9F9F",
+        "\u9E66\u9E49",
+        "\u8718\u86DB",
+        "\u9A74\u5B50",
+        "\u6D77\u72F8",
+        "\u8725\u8734",
+        "\u7AE0\u9C7C",
+        "\u523A\u732C",
+        "\u72D0\u72F8"
+      ]
+    },
+    {
+      id: "food",
+      words: [
+        "\u9762\u5305",
+        "\u5976\u916A",
+        "\u9EC4\u6CB9",
+        "\u80E1\u6912",
+        "\u897F\u7EA2\u67FF",
+        "\u571F\u8C46",
+        "\u9999\u8549",
+        "\u6A31\u6843",
+        "\u80E1\u841D\u535C",
+        "\u9762\u6761",
+        "\u714E\u997C",
+        "\u997C\u5E72",
+        "\u9999\u80A0",
+        "\u9178\u5976",
+        "\u8702\u871C",
+        "\u6D0B\u8471",
+        "\u5927\u849C",
+        "\u67E0\u6AAC",
+        "\u8292\u679C",
+        "\u6838\u6843"
+      ]
+    },
+    {
+      id: "home",
+      words: [
+        "\u7A97\u6237",
+        "\u53A8\u623F",
+        "\u6795\u5934",
+        "\u6BEF\u5B50",
+        "\u955C\u5B50",
+        "\u5730\u6BEF",
+        "\u68AF\u5B50",
+        "\u7A97\u5E18",
+        "\u62BD\u5C49",
+        "\u8863\u67DC",
+        "\u82B1\u56ED",
+        "\u70DF\u56F1",
+        "\u6C34\u6876",
+        "\u8721\u70DB",
+        "\u9524\u5B50",
+        "\u6C34\u58F6",
+        "\u6C99\u53D1",
+        "\u7BEE\u5B50",
+        "\u8336\u58F6",
+        "\u4E66\u67B6"
+      ]
+    },
+    {
+      id: "nature",
+      words: [
+        "\u6CB3\u6D41",
+        "\u68EE\u6797",
+        "\u9AD8\u5C71",
+        "\u5C9B\u5C7F",
+        "\u6C99\u6F20",
+        "\u5C71\u8C37",
+        "\u8349\u5730",
+        "\u96F7\u58F0",
+        "\u5F69\u8679",
+        "\u706B\u5C71",
+        "\u51B0\u5DDD",
+        "\u5CE1\u8C37",
+        "\u65E5\u843D",
+        "\u5FAE\u98CE",
+        "\u77F3\u5934",
+        "\u9C9C\u82B1",
+        "\u6811\u679D",
+        "\u4E91\u6735",
+        "\u6D77\u6D0B",
+        "\u66B4\u98CE\u96E8"
+      ]
+    },
+    {
+      id: "sport",
+      words: [
+        "\u8DB3\u7403",
+        "\u7F51\u7403",
+        "\u51B0\u7403",
+        "\u62F3\u51FB",
+        "\u6ED1\u96EA",
+        "\u8D5B\u8247",
+        "\u81EA\u884C\u8F66",
+        "\u5C04\u7BAD",
+        "\u7A7A\u624B\u9053",
+        "\u9AD8\u5C14\u592B",
+        "\u6A44\u6984\u7403",
+        "\u77ED\u8DD1",
+        "\u9A6C\u62C9\u677E",
+        "\u6807\u67AA",
+        "\u88C1\u5224",
+        "\u5B88\u95E8\u5458",
+        "\u5956\u676F",
+        "\u5956\u724C",
+        "\u4F53\u80B2\u573A",
+        "\u7403\u62CD"
+      ]
+    },
+    {
+      id: "jobs",
+      words: [
+        "\u533B\u751F",
+        "\u519C\u6C11",
+        "\u9762\u5305\u5E08",
+        "\u98DE\u884C\u5458",
+        "\u8001\u5E08",
+        "\u62A4\u58EB",
+        "\u6C34\u7BA1\u5DE5",
+        "\u753B\u5BB6",
+        "\u7259\u533B",
+        "\u5C60\u592B",
+        "\u5F8B\u5E08",
+        "\u6C34\u624B",
+        "\u6F14\u5458",
+        "\u4F5C\u5BB6",
+        "\u88C1\u7F1D",
+        "\u53A8\u5E08",
+        "\u670D\u52A1\u5458",
+        "\u6B4C\u624B",
+        "\u77FF\u5DE5",
+        "\u6D88\u9632\u5458"
+      ]
+    },
+    {
+      id: "travel",
+      words: [
+        "\u8F66\u7968",
+        "\u884C\u674E\u7BB1",
+        "\u673A\u573A",
+        "\u62A4\u7167",
+        "\u65C5\u884C",
+        "\u6E2F\u53E3",
+        "\u8F66\u7AD9",
+        "\u6307\u5357\u9488",
+        "\u96A7\u9053",
+        "\u6865\u6881",
+        "\u9152\u5E97",
+        "\u76F8\u673A",
+        "\u660E\u4FE1\u7247",
+        "\u884C\u674E",
+        "\u535A\u7269\u9986",
+        "\u57CE\u5821",
+        "\u6751\u5E84",
+        "\u8FB9\u5883",
+        "\u9AD8\u901F\u516C\u8DEF",
+        "\u5730\u56FE"
+      ]
+    },
+    {
+      id: "music",
+      words: [
+        "\u5409\u4ED6",
+        "\u5C0F\u63D0\u7434",
+        "\u94A2\u7434",
+        "\u5C0F\u53F7",
+        "\u9F13\u624B",
+        "\u65CB\u5F8B",
+        "\u8282\u594F",
+        "\u97F3\u4E50\u4F1A",
+        "\u5408\u5531",
+        "\u957F\u7B1B",
+        "\u5927\u63D0\u7434",
+        "\u4E8C\u80E1",
+        "\u7AD6\u7434",
+        "\u7BA1\u5F26\u4E50",
+        "\u6B4C\u8BCD",
+        "\u8282\u62CD",
+        "\u6C11\u8C23",
+        "\u53E3\u54E8",
+        "\u624B\u98CE\u7434",
+        "\u8428\u514B\u65AF"
+      ]
+    }
+  ]
+};
+
 // packages/games/word-search/engine/index.ts
-var PACKS13 = ["en", "bg"];
+var PACKS13 = ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "hi", "ja", "zh"];
 var SIZES9 = [10, 8, 12];
 var configFrom49 = (raw) => {
   const r = raw;
@@ -72731,13 +74585,58 @@ var configFrom49 = (raw) => {
 var WORDS_FOR = { 8: 6, 10: 8, 12: 10 };
 var THEMES = {
   en: en_default9.categories,
-  bg: bg_default9.categories
+  bg: bg_default9.categories,
+  de: de_default5.categories,
+  es: es_default5.categories,
+  fr: fr_default5.categories,
+  pt: pt_default5.categories,
+  ru: ru_default5.categories,
+  ar: ar_default5.categories,
+  hi: hi_default5.categories,
+  ja: ja_default5.categories,
+  zh: zh_default5.categories
 };
 var THEME_IDS = en_default9.categories.map((c) => c.id);
+var DEVANAGARI_MARK = /^[ऀ-ःऺ-़ा-ॏ॑-ॗॢॣ]$/u;
+var VIRAMA = "\u094D";
+function aksharas(word) {
+  const out = [];
+  for (const ch of word.normalize("NFC")) {
+    const last = out.at(-1);
+    if (last !== void 0 && (DEVANAGARI_MARK.test(ch) || last.endsWith(VIRAMA)))
+      out[out.length - 1] = last + ch;
+    else out.push(ch);
+  }
+  return out;
+}
+var SMALL = "\u30A1\u30A3\u30A5\u30A7\u30A9\u30C3\u30E3\u30E5\u30E7\u30EE\u30F5\u30F6\u3041\u3043\u3045\u3047\u3049\u3063\u3083\u3085\u3087\u308E";
+var FULL = "\u30A2\u30A4\u30A6\u30A8\u30AA\u30C4\u30E4\u30E6\u30E8\u30EF\u30AB\u30B1\u3042\u3044\u3046\u3048\u304A\u3064\u3084\u3086\u3088\u308F";
+var FULL_SIZE = new Map(
+  charsOf(SMALL).map((ch, i) => [ch, charsOf(FULL)[i] ?? ch])
+);
+function cellsOf2(pack, word) {
+  if (pack === "en" || pack === "bg") return charsOf(word);
+  if (isWordLang(pack)) return charsOf(wordOf(pack, word) ?? foldWord(pack, word));
+  if (pack === "hi") return aksharas(word);
+  const chars = charsOf(word.normalize("NFC"));
+  return pack === "ja" ? chars.map((ch) => FULL_SIZE.get(ch) ?? ch) : chars;
+}
 var FILLER = {
   en: "eeeeeeeeeeeeaaaaaaaaarrrrrrrriiiiiiiioooooooottttttttnnnnnnnsssssslllllcccccuuuudddppmmhhggbbffyywkvxzjq",
   bg: "\u0430\u0430\u0430\u0430\u0430\u0430\u0430\u0430\u043E\u043E\u043E\u043E\u043E\u043E\u043E\u043E\u0435\u0435\u0435\u0435\u0435\u0435\u0435\u0435\u0438\u0438\u0438\u0438\u0438\u0438\u0438\u0438\u0442\u0442\u0442\u0442\u0442\u0442\u043D\u043D\u043D\u043D\u043D\u043D\u043D\u0440\u0440\u0440\u0440\u0440\u0440\u0441\u0441\u0441\u0441\u0441\u0441\u0432\u0432\u0432\u0432\u0432\u043B\u043B\u043B\u043B\u043A\u043A\u043A\u043A\u043A\u0434\u0434\u0434\u0434\u0434\u043F\u043F\u043F\u043F\u043F\u043C\u043C\u043C\u043C\u0437\u0437\u0437\u0437\u044F\u044F\u044F\u0431\u0431\u0433\u0433\u0443\u0443\u0447\u0447\u044A\u044A\u0436\u0436\u0439\u0448\u0449\u0446\u0444\u0445\u044C\u044E\u044F"
 };
+var FILLERS = /* @__PURE__ */ new Map();
+function fillerOf(pack, theme) {
+  const given = FILLER[pack];
+  if (given !== void 0) return charsOf(given);
+  const key2 = `${pack}:${String(theme)}`;
+  let cells2 = FILLERS.get(key2);
+  if (!cells2) {
+    cells2 = (THEMES[pack][theme]?.words ?? []).flatMap((w) => cellsOf2(pack, w));
+    FILLERS.set(key2, cells2);
+  }
+  return cells2;
+}
 var DIRECTIONS6 = [
   [0, 1],
   [1, 0],
@@ -72766,13 +74665,13 @@ function initialState44(raw, seed) {
   const rng = Rng.fromSeed(`word-search:${pack}:${String(size)}:${seed}`);
   const theme = rng.int(0, THEMES[pack].length - 1);
   const pool = rng.shuffle(
-    (THEMES[pack][theme]?.words ?? []).filter((w) => charsOf(w).length <= size)
+    (THEMES[pack][theme]?.words ?? []).filter((w) => cellsOf2(pack, w).length <= size)
   );
   const grid = Array.from({ length: size * size }, () => null);
   const words = [];
   for (const word of pool) {
     if (words.length >= WORDS_FOR[size]) break;
-    const letters3 = charsOf(word);
+    const letters3 = cellsOf2(pack, word);
     for (let attempt = 0; attempt < 300; attempt++) {
       const dir2 = DIRECTIONS6[rng.int(0, DIRECTIONS6.length - 1)] ?? [0, 1];
       const cells2 = fit(grid, size, letters3, rng.int(0, size - 1), rng.int(0, size - 1), dir2);
@@ -72784,9 +74683,36 @@ function initialState44(raw, seed) {
       break;
     }
   }
-  const filler = charsOf(FILLER[pack]);
+  const filler = fillerOf(pack, theme);
   const letters2 = grid.map((l) => l ?? rng.pick(filler));
+  if (FILLER[pack] === void 0) {
+    for (let tries = 0; tries < 400; tries++) {
+      const cell = spelledAgain(pack, size, letters2, words, grid);
+      if (cell === null) break;
+      letters2[cell] = rng.pick(filler);
+    }
+  }
   return { pack, size, theme, letters: letters2, words, found: words.map(() => null), misses: 0 };
+}
+function spelledAgain(pack, size, letters2, words, placed2) {
+  for (const w of words) {
+    const want = cellsOf2(pack, w.word);
+    const home2 = new Set(line(size, w.from, w.to));
+    for (let from = 0; from < size * size; from++) {
+      if (letters2[from] !== want[0]) continue;
+      for (const [dr, dc] of DIRECTIONS6) {
+        const r = Math.floor(from / size) + dr * (want.length - 1);
+        const c = from % size + dc * (want.length - 1);
+        if (r < 0 || c < 0 || r >= size || c >= size) continue;
+        const cells2 = line(size, from, r * size + c) ?? [];
+        if (cells2.every((x) => home2.has(x))) continue;
+        if (cells2.some((x, i) => letters2[x] !== want[i])) continue;
+        const free = cells2.find((x) => placed2[x] === null);
+        if (free !== void 0) return free;
+      }
+    }
+  }
+  return null;
 }
 function line(size, from, to) {
   const r0 = Math.floor(from / size);
@@ -72805,9 +74731,11 @@ function matched(s, from, to) {
   if (!cells2) return null;
   const spelled = cells2.map((c) => s.letters[c] ?? "").join("");
   const back = [...cells2].reverse().map((c) => s.letters[c] ?? "").join("");
-  const index = s.words.findIndex(
-    (w, i) => s.found[i] === null && (w.word === spelled || w.word === back)
-  );
+  const index = s.words.findIndex((w, i) => {
+    if (s.found[i] !== null) return false;
+    const cells3 = cellsOf2(s.pack, w.word).join("");
+    return cells3 === spelled || cells3 === back;
+  });
   return index < 0 ? null : index;
 }
 function apply18(s, raw) {
@@ -72851,7 +74779,16 @@ var manifest100 = defineManifest({
       label: "packOption",
       values: [
         { value: "en", label: "packEn", defaultIn: ["en"] },
-        { value: "bg", label: "packBg", defaultIn: ["bg"] }
+        { value: "bg", label: "packBg", defaultIn: ["bg"] },
+        { value: "de", label: "packDe", defaultIn: ["de"] },
+        { value: "es", label: "packEs", defaultIn: ["es"] },
+        { value: "fr", label: "packFr", defaultIn: ["fr"] },
+        { value: "pt", label: "packPt", defaultIn: ["pt"] },
+        { value: "ru", label: "packRu", defaultIn: ["ru"] },
+        { value: "ar", label: "packAr", defaultIn: ["ar"] },
+        { value: "hi", label: "packHi", defaultIn: ["hi"] },
+        { value: "ja", label: "packJa", defaultIn: ["ja"] },
+        { value: "zh", label: "packZh", defaultIn: ["zh"] }
       ]
     },
     {
@@ -72864,7 +74801,7 @@ var manifest100 = defineManifest({
       ]
     }
   ],
-  contentPacks: ["en", "bg"],
+  contentPacks: ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "hi", "ja", "zh"],
   rated: false,
   hiddenInformation: false,
   orientation: "any",

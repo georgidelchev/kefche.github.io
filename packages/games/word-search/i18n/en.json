@@ -1,11 +1,11 @@
 {
   "name": "Word Search",
   "tagline": "Find the hidden words, in any direction.",
-  "description": "Play Word Search free: find a theme's words hidden in a grid of letters, in eight directions. Three sizes, in English or Bulgarian, or race online.",
+  "description": "Play Word Search free: find a theme's words hidden in a grid of letters, in eight directions. Three sizes, in 11 languages, or race online.",
   "about": [
     "Word Search hides a theme's words in a grid of letters. They run in straight lines in any of eight directions: left to right, right to left, up, down and along the diagonals. The words are listed under the grid; find each one and mark it.",
     "Choose a small grid with six words for a quick break, or a big one with ten words hidden among a hundred and forty-four letters. The empty squares are filled with letters chosen the way they appear in real words, so the grid is full of false starts and near misses.",
-    "Each grid is made fresh from one of eight themes, such as animals, food, travel or music, in English or Bulgarian. Your best time for each size is kept on this device, and you can race friends online on the very same grid."
+    "Each grid is made fresh from one of eight themes, such as animals, food, travel or music, in any of 11 languages. Your best time for each size is kept on this device, and you can race friends online on the very same grid."
   ],
   "howToPlay": [
     "Choose a size. The grid and its list of words appear, and the clock starts.",
@@ -38,7 +38,7 @@
     },
     {
       "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their word packs."
+      "answer": "Any of kefche's 11 languages. Alone, you play in the language of the page, and a room can choose another. In Hindi each square holds a syllable, in Japanese a kana (small kana are written full size) and in Chinese a character."
     },
     {
       "question": "What if a word appears twice?",
@@ -68,6 +68,15 @@
     "packOption": "Words in",
     "packEn": "English",
     "packBg": "Bulgarian",
+    "packDe": "German",
+    "packEs": "Spanish",
+    "packFr": "French",
+    "packPt": "Portuguese",
+    "packRu": "Russian",
+    "packAr": "Arabic",
+    "packHi": "Hindi",
+    "packJa": "Japanese",
+    "packZh": "Chinese",
     "size": "Size",
     "themeAnimals": "Animals",
     "themeFood": "Food",
@@ -77,6 +86,9 @@
     "themeJobs": "Jobs",
     "themeTravel": "Travel",
     "themeMusic": "Music",
+    "ruleAr": "Letters stand alone in the grid, and أ, إ and آ are written ا.",
+    "ruleHi": "Each square holds a syllable, with its vowel sign.",
+    "ruleJa": "Small kana (ャ, ッ) are written full size in the grid.",
     "size8": "8 × 8",
     "size10": "10 × 10",
     "size12": "12 × 12"

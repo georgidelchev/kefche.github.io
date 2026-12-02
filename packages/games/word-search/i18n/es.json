@@ -1,11 +1,11 @@
 {
   "name": "Sopa de letras",
   "tagline": "Encuentra las palabras ocultas, en cualquier dirección.",
-  "description": "Juega gratis a Sopa de letras: encuentra las palabras de un tema en una cuadrícula, en ocho direcciones. Tres tamaños, en inglés o búlgaro.",
+  "description": "Juega gratis a Sopa de letras: encuentra las palabras de un tema en una cuadrícula, en ocho direcciones. Tres tamaños, en 11 idiomas.",
   "about": [
     "Sopa de letras esconde las palabras de un tema en una cuadrícula de letras. Van en línea recta en cualquiera de ocho direcciones: de izquierda a derecha, de derecha a izquierda, hacia arriba, hacia abajo y en diagonal. Las palabras aparecen bajo la cuadrícula; encuentra cada una y márcala.",
     "Elige una cuadrícula pequeña con seis palabras para un descanso rápido, o una grande con diez palabras escondidas entre ciento cuarenta y cuatro letras. Las casillas vacías se rellenan con letras elegidas tal como aparecen en las palabras reales, así que la cuadrícula está llena de comienzos falsos y casi aciertos.",
-    "Cada cuadrícula se crea nueva a partir de uno de ocho temas, como animales, comida, viajes o música, en inglés o en búlgaro. Tu mejor tiempo en cada tamaño se guarda en este dispositivo, y puedes competir online con amigos en exactamente la misma cuadrícula."
+    "Cada cuadrícula se crea nueva a partir de uno de ocho temas, como animales, comida, viajes o música, en cualquiera de los 11 idiomas. Tu mejor tiempo en cada tamaño se guarda en este dispositivo, y puedes competir online con amigos en exactamente la misma cuadrícula."
   ],
   "howToPlay": [
     "Elige un tamaño. Aparecen la cuadrícula y su lista de palabras, y empieza el reloj.",
@@ -38,7 +38,7 @@
     },
     {
       "question": "¿En qué idiomas puedo jugar?",
-      "answer": "Por ahora en inglés y búlgaro. Llegarán más idiomas con sus paquetes de palabras."
+      "answer": "En cualquiera de los 11 idiomas de kefche. Si juegas solo, es el idioma de la página, y una sala puede elegir otro. En hindi cada casilla tiene una sílaba, en japonés un kana (los kana pequeños van en tamaño normal) y en chino un carácter."
     },
     {
       "question": "¿Y si una palabra aparece dos veces?",
@@ -68,6 +68,15 @@
     "packOption": "Palabras en",
     "packEn": "inglés",
     "packBg": "búlgaro",
+    "packDe": "alemán",
+    "packEs": "español",
+    "packFr": "francés",
+    "packPt": "portugués",
+    "packRu": "ruso",
+    "packAr": "árabe",
+    "packHi": "hindi",
+    "packJa": "japonés",
+    "packZh": "chino",
     "size": "Tamaño",
     "themeAnimals": "Animales",
     "themeFood": "Comida",
@@ -77,6 +86,9 @@
     "themeJobs": "Oficios",
     "themeTravel": "Viajes",
     "themeMusic": "Música",
+    "ruleAr": "En la cuadrícula las letras van sueltas, y أ, إ y آ se escriben ا.",
+    "ruleHi": "Cada casilla tiene una sílaba, con su signo vocálico.",
+    "ruleJa": "Los kana pequeños (ャ, ッ) van en tamaño normal en la cuadrícula.",
     "size8": "8 × 8",
     "size10": "10 × 10",
     "size12": "12 × 12"

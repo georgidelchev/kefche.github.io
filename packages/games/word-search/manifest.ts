@@ -3,7 +3,7 @@ import { defineManifest } from "@kefche/game-sdk";
 // SPEC §20.7 #65: themed word search grids per language. Words in eight
 // directions; three sizes, each with a best-time board. The themes come
 // from content packs, so the game is offered only in their languages
-// (Phase 13 Q1: English and Bulgarian).
+// (Phase 13 Q1: English and Bulgarian; Phase 15: nine more).
 export const manifest = defineManifest({
   id: "word-search",
   version: 1,
@@ -24,6 +24,15 @@ export const manifest = defineManifest({
       values: [
         { value: "en", label: "packEn", defaultIn: ["en"] },
         { value: "bg", label: "packBg", defaultIn: ["bg"] },
+        { value: "de", label: "packDe", defaultIn: ["de"] },
+        { value: "es", label: "packEs", defaultIn: ["es"] },
+        { value: "fr", label: "packFr", defaultIn: ["fr"] },
+        { value: "pt", label: "packPt", defaultIn: ["pt"] },
+        { value: "ru", label: "packRu", defaultIn: ["ru"] },
+        { value: "ar", label: "packAr", defaultIn: ["ar"] },
+        { value: "hi", label: "packHi", defaultIn: ["hi"] },
+        { value: "ja", label: "packJa", defaultIn: ["ja"] },
+        { value: "zh", label: "packZh", defaultIn: ["zh"] },
       ],
     },
     {
@@ -36,7 +45,7 @@ export const manifest = defineManifest({
       ],
     },
   ],
-  contentPacks: ["en", "bg"],
+  contentPacks: ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "hi", "ja", "zh"],
   rated: false,
   hiddenInformation: false,
   orientation: "any",

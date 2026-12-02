@@ -1,11 +1,11 @@
 {
   "name": "Wortsuche",
   "tagline": "Finde die versteckten Wörter, in jeder Richtung.",
-  "description": "Spiele Wortsuche kostenlos: Finde die Wörter eines Themas im Buchstabengitter, in acht Richtungen. Drei Größen, auf Englisch oder Bulgarisch.",
+  "description": "Spiele Wortsuche kostenlos: Finde die Wörter eines Themas im Buchstabengitter, in acht Richtungen. Drei Größen, in 11 Sprachen.",
   "about": [
     "Wortsuche versteckt die Wörter eines Themas in einem Gitter aus Buchstaben. Sie laufen in geraden Linien in eine von acht Richtungen: von links nach rechts, von rechts nach links, nach oben, nach unten und entlang der Diagonalen. Die Wörter stehen unter dem Gitter; finde jedes und markier es.",
     "Wähle ein kleines Gitter mit sechs Wörtern für eine kurze Pause oder ein großes mit zehn Wörtern zwischen hundertvierundvierzig Buchstaben. Die leeren Felder werden mit Buchstaben gefüllt, die so gewählt sind, wie sie in echten Wörtern vorkommen, das Gitter steckt also voller falscher Fährten und Beinahe-Treffer.",
-    "Jedes Gitter entsteht frisch aus einem von acht Themen wie Tiere, Essen, Reisen oder Musik, auf Englisch oder Bulgarisch. Deine Bestzeit für jede Größe wird auf diesem Gerät gespeichert, und online kannst du im genau gleichen Gitter gegen Freunde antreten."
+    "Jedes Gitter entsteht frisch aus einem von acht Themen wie Tiere, Essen, Reisen oder Musik, in jeder der 11 Sprachen. Deine Bestzeit für jede Größe wird auf diesem Gerät gespeichert, und online kannst du im genau gleichen Gitter gegen Freunde antreten."
   ],
   "howToPlay": [
     "Wähle eine Größe. Das Gitter und seine Wortliste erscheinen, und die Uhr startet.",
@@ -38,7 +38,7 @@
     },
     {
       "question": "In welchen Sprachen kann ich spielen?",
-      "answer": "Vorerst auf Englisch und Bulgarisch. Weitere Sprachen kommen mit ihren Wortpaketen."
+      "answer": "In jeder der 11 Sprachen von kefche. Allein spielst du in der Sprache der Seite, ein Raum kann eine andere wählen. Auf Hindi steht in jedem Feld eine Silbe, auf Japanisch ein Kana (kleine Kana in voller Größe) und auf Chinesisch ein Schriftzeichen."
     },
     {
       "question": "Was, wenn ein Wort zweimal vorkommt?",
@@ -68,6 +68,15 @@
     "packOption": "Wörter auf",
     "packEn": "Englisch",
     "packBg": "Bulgarisch",
+    "packDe": "Deutsch",
+    "packEs": "Spanisch",
+    "packFr": "Französisch",
+    "packPt": "Portugiesisch",
+    "packRu": "Russisch",
+    "packAr": "Arabisch",
+    "packHi": "Hindi",
+    "packJa": "Japanisch",
+    "packZh": "Chinesisch",
     "size": "Größe",
     "themeAnimals": "Tiere",
     "themeFood": "Essen",
@@ -77,6 +86,9 @@
     "themeJobs": "Berufe",
     "themeTravel": "Reisen",
     "themeMusic": "Musik",
+    "ruleAr": "Im Gitter stehen die Buchstaben einzeln, und أ, إ und آ werden ا geschrieben.",
+    "ruleHi": "In jedem Feld steht eine Silbe mit ihrem Vokalzeichen.",
+    "ruleJa": "Kleine Kana (ャ, ッ) stehen im Gitter in voller Größe.",
     "size8": "8 × 8",
     "size10": "10 × 10",
     "size12": "12 × 12"

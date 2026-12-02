@@ -7,17 +7,41 @@
 // - The grid comes from the seed (a race's grid is everyone's): a theme,
 //   its words that fit, placed one by one (crossing where letters agree),
 //   and the empty cells filled with the language's letters, weighted as
-//   they're common, so the filler looks like words.
+//   they're common, so the filler looks like words. The languages added in
+//   Phase 15 draw them from the theme's own words.
+// - A cell holds a letter as the language's word games write it (foldWord:
+//   é → e, but ä, ñ and й stay letters; an Arabic hamza's seat as the bare
+//   letter). Hindi puts a syllable in a cell (an akshara: consonants joined
+//   by a virama, with their vowel sign and marks), Japanese a kana, small
+//   kana written full size as Japanese word searches do, and Chinese a
+//   character.
 // - Sizes: 8 × 8 with 6 words, 10 × 10 with 8, 12 × 12 with 10.
 // - A selection must be a straight line spelling a word still to find, in
 //   either direction; anything else changes nothing.
 // Pure and deterministic.
-import { charsOf, Rng, type GameResult, type RaceEngine } from "@kefche/game-sdk";
+import {
+  charsOf,
+  foldWord,
+  isWordLang,
+  Rng,
+  wordOf,
+  type GameResult,
+  type RaceEngine,
+} from "@kefche/game-sdk";
 
+import ar from "../content/ar.json";
 import bg from "../content/bg.json";
+import de from "../content/de.json";
 import en from "../content/en.json";
+import es from "../content/es.json";
+import fr from "../content/fr.json";
+import hi from "../content/hi.json";
+import ja from "../content/ja.json";
+import pt from "../content/pt.json";
+import ru from "../content/ru.json";
+import zh from "../content/zh.json";
 
-export const PACKS = ["en", "bg"] as const;
+export const PACKS = ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "hi", "ja", "zh"] as const;
 export type Pack = (typeof PACKS)[number];
 export const SIZES = [10, 8, 12] as const;
 export type Size = (typeof SIZES)[number];
@@ -41,15 +65,74 @@ export const WORDS_FOR: Readonly<Record<Size, number>> = { 8: 6, 10: 8, 12: 10 }
 const THEMES: Readonly<Record<Pack, readonly { id: string; words: readonly string[] }[]>> = {
   en: en.categories,
   bg: bg.categories,
+  de: de.categories,
+  es: es.categories,
+  fr: fr.categories,
+  pt: pt.categories,
+  ru: ru.categories,
+  ar: ar.categories,
+  hi: hi.categories,
+  ja: ja.categories,
+  zh: zh.categories,
 };
 /** The themes' ids, the same in every pack. */
 export const THEME_IDS = en.categories.map((c) => c.id);
 
+/** Marks that join the syllable before them in Hindi: signs, vowel signs, nukta and virama. */
+const DEVANAGARI_MARK = /^[ऀ-ःऺ-़ा-ॏ॑-ॗॢॣ]$/u;
+const VIRAMA = "्";
+
+/** A Hindi word's syllables (aksharas): a vowel or a consonant cluster, with its marks. */
+export function aksharas(word: string): string[] {
+  const out: string[] = [];
+  for (const ch of word.normalize("NFC")) {
+    const last = out.at(-1);
+    if (last !== undefined && (DEVANAGARI_MARK.test(ch) || last.endsWith(VIRAMA)))
+      out[out.length - 1] = last + ch;
+    else out.push(ch);
+  }
+  return out;
+}
+
+/** Small kana written full size, as Japanese word searches write them. */
+const SMALL = "ァィゥェォッャュョヮヵヶぁぃぅぇぉっゃゅょゎ";
+const FULL = "アイウエオツヤユヨワカケあいうえおつやゆよわ";
+const FULL_SIZE: ReadonlyMap<string, string> = new Map(
+  charsOf(SMALL).map((ch, i) => [ch, charsOf(FULL)[i] ?? ch]),
+);
+
+/** A word's cells in the grid: a letter each (a syllable in Hindi, a kana, a character). */
+export function cellsOf(pack: Pack, word: string): string[] {
+  if (pack === "en" || pack === "bg") return charsOf(word);
+  if (isWordLang(pack)) return charsOf(wordOf(pack, word) ?? foldWord(pack, word));
+  if (pack === "hi") return aksharas(word);
+  const chars = charsOf(word.normalize("NFC"));
+  return pack === "ja" ? chars.map((ch) => FULL_SIZE.get(ch) ?? ch) : chars;
+}
+
 /** Filler letters, most common first, repeated by how common they are. */
-const FILLER: Readonly<Record<Pack, string>> = {
+const FILLER: Readonly<Partial<Record<Pack, string>>> = {
   en: "eeeeeeeeeeeeaaaaaaaaarrrrrrrriiiiiiiioooooooottttttttnnnnnnnsssssslllllcccccuuuudddppmmhhggbbffyywkvxzjq",
   bg: "ааааааааооооооооееееееееииииииииттттттнннннннррррррссссссвввввллллкккккдддддпппппммммззззяяяббггууччъъжжйшщцфхьюя",
 };
+
+const FILLERS = new Map<string, readonly string[]>();
+/**
+ * The cells filler comes from: the list above, or every cell of the theme's
+ * words, so a Chinese grid is full of its other words' characters, near
+ * misses for a two-character word.
+ */
+function fillerOf(pack: Pack, theme: number): readonly string[] {
+  const given = FILLER[pack];
+  if (given !== undefined) return charsOf(given);
+  const key = `${pack}:${String(theme)}`;
+  let cells = FILLERS.get(key);
+  if (!cells) {
+    cells = (THEMES[pack][theme]?.words ?? []).flatMap((w) => cellsOf(pack, w));
+    FILLERS.set(key, cells);
+  }
+  return cells;
+}
 
 /** The eight directions, as [row step, column step]. */
 export const DIRECTIONS: readonly (readonly [number, number])[] = [
@@ -115,13 +198,13 @@ export function initialState(raw: Config, seed: string): State {
   const rng = Rng.fromSeed(`word-search:${pack}:${String(size)}:${seed}`);
   const theme = rng.int(0, THEMES[pack].length - 1);
   const pool = rng.shuffle(
-    (THEMES[pack][theme]?.words ?? []).filter((w) => charsOf(w).length <= size),
+    (THEMES[pack][theme]?.words ?? []).filter((w) => cellsOf(pack, w).length <= size),
   );
   const grid: (string | null)[] = Array.from({ length: size * size }, () => null);
   const words: Placed[] = [];
   for (const word of pool) {
     if (words.length >= WORDS_FOR[size]) break;
-    const letters = charsOf(word);
+    const letters = cellsOf(pack, word);
     // Random spots and directions until one fits (most do within a few tries).
     for (let attempt = 0; attempt < 300; attempt++) {
       const dir = DIRECTIONS[rng.int(0, DIRECTIONS.length - 1)] ?? [0, 1];
@@ -134,9 +217,46 @@ export function initialState(raw: Config, seed: string): State {
       break;
     }
   }
-  const filler = charsOf(FILLER[pack]);
+  const filler = fillerOf(pack, theme);
   const letters = grid.map((l) => l ?? rng.pick(filler));
+  // The new packs' filler, drawn from the theme, would often spell a short
+  // word again; it's drawn again there (English and Bulgarian keep their grids).
+  if (FILLER[pack] === undefined) {
+    for (let tries = 0; tries < 400; tries++) {
+      const cell = spelledAgain(pack, size, letters, words, grid);
+      if (cell === null) break;
+      letters[cell] = rng.pick(filler);
+    }
+  }
   return { pack, size, theme, letters, words, found: words.map(() => null), misses: 0 };
+}
+
+/** A filler cell on a line that spells a word somewhere it wasn't placed, or null. */
+function spelledAgain(
+  pack: Pack,
+  size: number,
+  letters: readonly string[],
+  words: readonly Placed[],
+  placed: readonly (string | null)[],
+): number | null {
+  for (const w of words) {
+    const want = cellsOf(pack, w.word);
+    const home = new Set(line(size, w.from, w.to));
+    for (let from = 0; from < size * size; from++) {
+      if (letters[from] !== want[0]) continue;
+      for (const [dr, dc] of DIRECTIONS) {
+        const r = Math.floor(from / size) + dr * (want.length - 1);
+        const c = (from % size) + dc * (want.length - 1);
+        if (r < 0 || c < 0 || r >= size || c >= size) continue;
+        const cells = line(size, from, r * size + c) ?? [];
+        if (cells.every((x) => home.has(x))) continue;
+        if (cells.some((x, i) => letters[x] !== want[i])) continue;
+        const free = cells.find((x) => placed[x] === null);
+        if (free !== undefined) return free;
+      }
+    }
+  }
+  return null;
 }
 
 /** The cells from one cell to another, if they make a straight line (in one of the eight directions). */
@@ -167,9 +287,11 @@ export function matched(s: State, from: number, to: number): number | null {
     .reverse()
     .map((c) => s.letters[c] ?? "")
     .join("");
-  const index = s.words.findIndex(
-    (w, i) => s.found[i] === null && (w.word === spelled || w.word === back),
-  );
+  const index = s.words.findIndex((w, i) => {
+    if (s.found[i] !== null) return false;
+    const cells = cellsOf(s.pack, w.word).join("");
+    return cells === spelled || cells === back;
+  });
   return index < 0 ? null : index;
 }
 
