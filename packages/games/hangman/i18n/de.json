@@ -5,7 +5,7 @@
   "about": [
     "Galgenmännchen ist das klassische Worträtselspiel. Ein Wort versteckt sich hinter leeren Feldern; rate es Buchstabe für Buchstabe. Jeder richtige Buchstabe erscheint an seinen Stellen, jeder falsche fügt dem Galgen ein Teil hinzu, und nach sechs falschen Buchstaben ist das Wort verloren.",
     "Spiel allein gegen den Galgen, mit Wörtern aus acht Themen wie Tiere, Essen oder Musik, wobei das Thema als Hinweis angezeigt wird. Oder spiel mit Freunden an einem Gerät oder online: Ratet abwechselnd, jeder bekommt einen Punkt für jedes Vorkommen seines Buchstabens und drei extra, wenn er den letzten Buchstaben aufdeckt.",
-    "Im Duellmodus gibt jeder ein Wort vor, das die anderen raten. Vorgegebene Wörter müssen echte Wörter aus dem Wörterbuch sein, vier bis zwölf Buchstaben lang, und wer vorgibt, bekommt einen Punkt für jeden Fehlversuch und drei extra, wenn das Wort überlebt. Galgenmännchen wird auf Englisch und Bulgarisch gespielt."
+    "Im Duellmodus gibt jeder ein Wort vor, das die anderen raten. Vorgegebene Wörter müssen echte Wörter aus dem Wörterbuch sein, vier bis zwölf Buchstaben lang, und wer vorgibt, bekommt einen Punkt für jeden Fehlversuch und drei extra, wenn das Wort überlebt. Galgenmännchen wird auf Deutsch, Englisch, Bulgarisch, Spanisch, Französisch, Portugiesisch, Russisch und Arabisch gespielt."
   ],
   "howToPlay": [
     "Wähle die Sprache der Wörter, wie viele Wörter und ob ihr die Themenpakete nutzt oder euch gegenseitig Wörter vorgebt.",
@@ -16,8 +16,8 @@
   ],
   "controls": [
     "Smartphone und Tablet: Tippe auf die Buchstaben der Bildschirmtastatur.",
-    "Tastatur: Schreib einen Buchstaben. Auf Bulgarisch schreibt eine Tastatur ohne Kyrillisch lautgetreu (A ergibt А).",
-    "Für Bulgarisch gibt es zwei Bildschirmbelegungen, phonetisch und БДС; die Wahl wird auf diesem Gerät gespeichert.",
+    "Tastatur: Schreib einen Buchstaben. Eine Tastatur ohne die Buchstaben der Sprache schreibt sie trotzdem: Bulgarisch lautgetreu (A ergibt А), Russisch und Arabisch nach der Lage ihrer Tasten.",
+    "Manche Sprachen haben zwei Bildschirmbelegungen: Bulgarisch phonetisch und БДС, Deutsch QWERTZ und QWERTY, Französisch AZERTY und QWERTY. Die Wahl wird auf diesem Gerät gespeichert.",
     "Um im Duell ein Wort vorzugeben, schreib es ins Feld und drücke Enter."
   ],
   "tips": [
@@ -42,7 +42,7 @@
     },
     {
       "question": "In welchen Sprachen kann ich spielen?",
-      "answer": "Vorerst auf Englisch und Bulgarisch. Weitere Sprachen kommen mit ihren Wortpaketen."
+      "answer": "In acht: Deutsch, Englisch, Bulgarisch, Spanisch, Französisch, Portugiesisch, Russisch und Arabisch, jeweils mit eigenen Themen und eigenem Wörterbuch. Hindi, Japanisch und Chinesisch werden mit Vokalzeichen, Kana und Schriftzeichen geschrieben, die sich nicht Buchstabe für Buchstabe raten lassen, darum gibt es Galgenmännchen dort nicht."
     },
     {
       "question": "Wie gewinne ich allein?",
@@ -83,6 +83,12 @@
     "packOption": "Wörter auf",
     "packEn": "Englisch",
     "packBg": "Bulgarisch",
+    "packDe": "Deutsch",
+    "packEs": "Spanisch",
+    "packFr": "Französisch",
+    "packPt": "Portugiesisch",
+    "packRu": "Russisch",
+    "packAr": "Arabisch",
     "modeOption": "Wörter",
     "modePack": "Themenpakete",
     "modeVersus": "Wörter füreinander stellen",

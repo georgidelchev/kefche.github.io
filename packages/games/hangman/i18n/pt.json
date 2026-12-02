@@ -5,7 +5,7 @@
   "about": [
     "A forca é o clássico jogo de adivinhar palavras. Uma palavra fica escondida atrás de espaços vazios; adivinhe-a letra por letra. Cada letra certa aparece nos seus lugares, cada erro acrescenta uma parte à forca, e seis letras erradas perdem a palavra.",
     "Jogue sozinho contra a forca com palavras de oito temas, como animais, comida ou música, com o tema servindo de dica. Ou jogue entre amigos num dispositivo ou online: adivinhem um de cada vez, marquem um ponto cada vez que a sua letra aparecer, e mais três por revelar a última letra.",
-    "No modo duelo, cada jogador propõe uma palavra para os outros adivinharem. As palavras propostas precisam ser palavras de verdade do dicionário, de quatro a doze letras, e quem propõe marca a cada erro e mais três se a palavra resistir. A forca é jogada em inglês e búlgaro."
+    "No modo duelo, cada jogador propõe uma palavra para os outros adivinharem. As palavras propostas precisam ser palavras de verdade do dicionário, de quatro a doze letras, e quem propõe marca a cada erro e mais três se a palavra resistir. A forca é jogada em português, inglês, búlgaro, alemão, espanhol, francês, russo e árabe."
   ],
   "howToPlay": [
     "Escolha o idioma das palavras, o número de palavras e se vai usar os pacotes de temas ou propor palavras entre os jogadores.",
@@ -16,8 +16,8 @@
   ],
   "controls": [
     "Celulares e tablets: toque nas letras do teclado na tela.",
-    "Teclado: digite uma letra. Em búlgaro, um teclado sem cirílico digita de forma fonética (A vira А).",
-    "O búlgaro tem duas disposições na tela, fonética e БДС; a escolha fica guardada neste dispositivo.",
+    "Teclado: digite uma letra. Um teclado sem as letras do idioma também as digita: o búlgaro pelo som (A dá А), o russo e o árabe pela posição das teclas.",
+    "Alguns idiomas têm duas disposições na tela: búlgaro fonética e БДС, alemão QWERTZ e QWERTY, francês AZERTY e QWERTY. A escolha fica guardada neste dispositivo.",
     "Para propor uma palavra no duelo, digite-a no campo e aperte Enter."
   ],
   "tips": [
@@ -42,7 +42,7 @@
     },
     {
       "question": "Em quais idiomas posso jogar?",
-      "answer": "Em inglês e búlgaro, por enquanto. Outros idiomas chegam com os seus pacotes de palavras."
+      "answer": "Em oito: português, inglês, búlgaro, alemão, espanhol, francês, russo e árabe, cada um com seus temas e seu dicionário. Híndi, japonês e chinês se escrevem com sinais de vogal, kana e caracteres que não se adivinham letra por letra, por isso a Forca não é oferecida neles."
     },
     {
       "question": "Como venço sozinho?",
@@ -83,6 +83,12 @@
     "packOption": "Palavras em",
     "packEn": "inglês",
     "packBg": "búlgaro",
+    "packDe": "alemão",
+    "packEs": "espanhol",
+    "packFr": "francês",
+    "packPt": "português",
+    "packRu": "russo",
+    "packAr": "árabe",
     "modeOption": "Palavras",
     "modePack": "Pacotes temáticos",
     "modeVersus": "Escolher palavras uns para os outros",

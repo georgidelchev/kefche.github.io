@@ -5,7 +5,7 @@
   "about": [
     "El ahorcado es el clásico juego de adivinar palabras. Una palabra se esconde tras casillas en blanco; adivínala letra a letra. Cada letra acertada aparece en sus lugares, cada fallo añade una parte a la horca, y seis letras falladas pierden la palabra.",
     "Juega solo contra la horca con palabras de ocho temas, como animales, comida o música, y el tema como pista. O juega con amigos en un dispositivo u online: adivinen por turnos, sumen un punto por cada vez que aparece su letra y tres más por descubrir la última letra.",
-    "En el modo duelo, cada jugador pone una palabra para que la adivinen los demás. Las palabras puestas deben ser palabras reales del diccionario, de cuatro a doce letras, y quien la pone suma por cada fallo y tres más si la palabra sobrevive. El ahorcado se juega en inglés y búlgaro."
+    "En el modo duelo, cada jugador pone una palabra para que la adivinen los demás. Las palabras puestas deben ser palabras reales del diccionario, de cuatro a doce letras, y quien la pone suma por cada fallo y tres más si la palabra sobrevive. El ahorcado se juega en español, inglés, búlgaro, alemán, francés, portugués, ruso y árabe."
   ],
   "howToPlay": [
     "Elige el idioma de las palabras, cuántas palabras y si usar los paquetes temáticos o ponerse palabras entre ustedes.",
@@ -16,8 +16,8 @@
   ],
   "controls": [
     "Teléfonos y tabletas: toca las letras del teclado en pantalla.",
-    "Teclado: escribe una letra. En búlgaro, un teclado sin cirílico escribe de forma fonética (A da А).",
-    "El búlgaro tiene dos distribuciones en pantalla, fonética y БДС; la elección se guarda en este dispositivo.",
+    "Teclado: escribe una letra. Un teclado sin las letras del idioma también las escribe: el búlgaro por sonido (A da А), el ruso y el árabe según dónde están sus teclas.",
+    "Algunos idiomas tienen dos distribuciones en pantalla: el búlgaro, fonética y БДС; el alemán, QWERTZ y QWERTY; el francés, AZERTY y QWERTY. La elección se guarda en este dispositivo.",
     "Para poner una palabra en duelo, escríbela en el campo y pulsa Intro."
   ],
   "tips": [
@@ -42,7 +42,7 @@
     },
     {
       "question": "¿En qué idiomas puedo jugar?",
-      "answer": "Por ahora en inglés y búlgaro. Llegarán más idiomas con sus paquetes de palabras."
+      "answer": "En ocho: español, inglés, búlgaro, alemán, francés, portugués, ruso y árabe, cada uno con sus temas y su diccionario. El hindi, el japonés y el chino se escriben con signos vocálicos, kana y caracteres que no se adivinan letra a letra, así que El ahorcado no está en esos idiomas."
     },
     {
       "question": "¿Cómo gano jugando solo?",
@@ -83,6 +83,12 @@
     "packOption": "Palabras en",
     "packEn": "inglés",
     "packBg": "búlgaro",
+    "packDe": "alemán",
+    "packEs": "español",
+    "packFr": "francés",
+    "packPt": "portugués",
+    "packRu": "ruso",
+    "packAr": "árabe",
     "modeOption": "Palabras",
     "modePack": "Paquetes temáticos",
     "modeVersus": "Ponernos palabras",

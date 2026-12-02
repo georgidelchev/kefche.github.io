@@ -37930,6 +37930,212 @@ var manifest43 = defineManifest({
   tags: ["classic", "two-player", "strategy"]
 });
 
+// packages/games/hangman/content/ar.json
+var ar_default3 = {
+  categories: [
+    {
+      id: "animals",
+      words: [
+        "\u062D\u0635\u0627\u0646",
+        "\u0623\u0631\u0646\u0628",
+        "\u062F\u062C\u0627\u062C\u0629",
+        "\u0632\u0631\u0627\u0641\u0629",
+        "\u062F\u0644\u0641\u064A\u0646",
+        "\u0628\u0637\u0631\u064A\u0642",
+        "\u0643\u0646\u063A\u0631",
+        "\u0633\u0646\u062C\u0627\u0628",
+        "\u062A\u0645\u0633\u0627\u062D",
+        "\u062E\u0631\u0648\u0641",
+        "\u0633\u0644\u062D\u0641\u0627\u0629",
+        "\u0628\u0628\u063A\u0627\u0621",
+        "\u0639\u0646\u0643\u0628\u0648\u062A",
+        "\u062D\u0645\u0627\u0631",
+        "\u0642\u0646\u062F\u0633",
+        "\u063A\u0632\u0627\u0644",
+        "\u0623\u062E\u0637\u0628\u0648\u0637",
+        "\u0642\u0646\u0641\u0630",
+        "\u062B\u0639\u0644\u0628",
+        "\u0641\u0631\u0627\u0634\u0629"
+      ]
+    },
+    {
+      id: "food",
+      words: [
+        "\u0628\u0637\u064A\u062E",
+        "\u062A\u0641\u0627\u062D",
+        "\u0632\u0628\u062F\u0629",
+        "\u0641\u0644\u0641\u0644",
+        "\u0637\u0645\u0627\u0637\u0645",
+        "\u0628\u0637\u0627\u0637\u0633",
+        "\u0628\u0631\u062A\u0642\u0627\u0644",
+        "\u0639\u0635\u064A\u0631",
+        "\u062D\u0644\u064A\u0628",
+        "\u0645\u0639\u0643\u0631\u0648\u0646\u0629",
+        "\u0641\u0637\u064A\u0631\u0629",
+        "\u0628\u0633\u0643\u0648\u064A\u062A",
+        "\u0646\u0642\u0627\u0646\u0642",
+        "\u062D\u0633\u0627\u0621",
+        "\u0633\u0644\u0637\u0629",
+        "\u0628\u064A\u0636\u0629",
+        "\u062E\u064A\u0627\u0631",
+        "\u0644\u064A\u0645\u0648\u0646",
+        "\u0628\u0627\u0630\u0646\u062C\u0627\u0646",
+        "\u0632\u064A\u062A\u0648\u0646"
+      ]
+    },
+    {
+      id: "home",
+      words: [
+        "\u0646\u0627\u0641\u0630\u0629",
+        "\u0645\u0637\u0628\u062E",
+        "\u0648\u0633\u0627\u062F\u0629",
+        "\u0628\u0637\u0627\u0646\u064A\u0629",
+        "\u0645\u0631\u0622\u0629",
+        "\u0633\u062C\u0627\u062F\u0629",
+        "\u0645\u0635\u0628\u0627\u062D",
+        "\u0633\u062A\u0627\u0631\u0629",
+        "\u0637\u0627\u0648\u0644\u0629",
+        "\u062E\u0632\u0627\u0646\u0629",
+        "\u062D\u062F\u064A\u0642\u0629",
+        "\u0645\u062F\u0641\u0623\u0629",
+        "\u0643\u0631\u0633\u064A",
+        "\u0634\u0645\u0639\u0629",
+        "\u0645\u0637\u0631\u0642\u0629",
+        "\u0625\u0628\u0631\u064A\u0642",
+        "\u0623\u0631\u064A\u0643\u0629",
+        "\u0633\u0631\u064A\u0631",
+        "\u0645\u0641\u062A\u0627\u062D",
+        "\u062B\u0644\u0627\u062C\u0629"
+      ]
+    },
+    {
+      id: "nature",
+      words: [
+        "\u0634\u062C\u0631\u0629",
+        "\u063A\u0627\u0628\u0629",
+        "\u0646\u062C\u0645\u0629",
+        "\u062C\u0632\u064A\u0631\u0629",
+        "\u0635\u062D\u0631\u0627\u0621",
+        "\u0648\u0627\u062F\u064A",
+        "\u0633\u0645\u0627\u0621",
+        "\u0628\u062D\u064A\u0631\u0629",
+        "\u0628\u0631\u0643\u0627\u0646",
+        "\u0648\u0631\u0642\u0629",
+        "\u0634\u0644\u0627\u0644",
+        "\u063A\u0631\u0648\u0628",
+        "\u0646\u0633\u064A\u0645",
+        "\u062D\u0635\u0627\u0629",
+        "\u0632\u0647\u0631\u0629",
+        "\u0635\u062E\u0631\u0629",
+        "\u0633\u062D\u0627\u0628\u0629",
+        "\u0645\u062D\u064A\u0637",
+        "\u0639\u0627\u0635\u0641\u0629",
+        "\u0636\u0628\u0627\u0628"
+      ]
+    },
+    {
+      id: "sport",
+      words: [
+        "\u0645\u0628\u0627\u0631\u0627\u0629",
+        "\u0645\u0635\u0627\u0631\u0639\u0629",
+        "\u0645\u0644\u0627\u0643\u0645\u0629",
+        "\u062A\u0632\u0644\u062C",
+        "\u062A\u062C\u062F\u064A\u0641",
+        "\u0633\u0628\u0627\u062D\u0629",
+        "\u0631\u0645\u0627\u064A\u0629",
+        "\u062C\u0645\u0628\u0627\u0632",
+        "\u0641\u0631\u064A\u0642",
+        "\u0645\u0627\u0631\u0627\u062B\u0648\u0646",
+        "\u0644\u0627\u0639\u0628",
+        "\u0628\u0637\u0648\u0644\u0629",
+        "\u062D\u0627\u0631\u0633",
+        "\u0645\u062F\u0631\u0628",
+        "\u0645\u064A\u062F\u0627\u0644\u064A\u0629",
+        "\u0645\u0644\u0639\u0628",
+        "\u0645\u0636\u0631\u0628",
+        "\u0641\u0631\u0648\u0633\u064A\u0629",
+        "\u0633\u0628\u0627\u0642",
+        "\u062C\u0648\u062F\u0648"
+      ]
+    },
+    {
+      id: "jobs",
+      words: [
+        "\u0637\u0628\u064A\u0628",
+        "\u0645\u0632\u0627\u0631\u0639",
+        "\u062E\u0628\u0627\u0632",
+        "\u0637\u064A\u0627\u0631",
+        "\u0645\u0639\u0644\u0645",
+        "\u0645\u0645\u0631\u0636",
+        "\u0633\u0628\u0627\u0643",
+        "\u0631\u0633\u0627\u0645",
+        "\u0646\u062C\u0627\u0631",
+        "\u062C\u0632\u0627\u0631",
+        "\u0645\u062D\u0627\u0645\u064A",
+        "\u0628\u062D\u0627\u0631",
+        "\u0645\u0645\u062B\u0644",
+        "\u0643\u0627\u062A\u0628",
+        "\u062E\u064A\u0627\u0637",
+        "\u0637\u0628\u0627\u062E",
+        "\u0646\u0627\u062F\u0644",
+        "\u0645\u063A\u0646\u064A",
+        "\u0645\u0647\u0646\u062F\u0633",
+        "\u0634\u0631\u0637\u064A"
+      ]
+    },
+    {
+      id: "travel",
+      words: [
+        "\u062A\u0630\u0643\u0631\u0629",
+        "\u062D\u0642\u064A\u0628\u0629",
+        "\u0645\u0637\u0627\u0631",
+        "\u062C\u0648\u0627\u0632",
+        "\u0631\u062D\u0644\u0629",
+        "\u0645\u064A\u0646\u0627\u0621",
+        "\u0645\u062D\u0637\u0629",
+        "\u0628\u0648\u0635\u0644\u0629",
+        "\u0642\u0637\u0627\u0631",
+        "\u0633\u0641\u064A\u0646\u0629",
+        "\u0641\u0646\u062F\u0642",
+        "\u0643\u0627\u0645\u064A\u0631\u0627",
+        "\u0628\u0637\u0627\u0642\u0629",
+        "\u0623\u0645\u062A\u0639\u0629",
+        "\u0645\u062A\u062D\u0641",
+        "\u0642\u0644\u0639\u0629",
+        "\u0642\u0631\u064A\u0629",
+        "\u062D\u062F\u0648\u062F",
+        "\u0637\u0631\u064A\u0642",
+        "\u062E\u0631\u064A\u0637\u0629"
+      ]
+    },
+    {
+      id: "music",
+      words: [
+        "\u0645\u0648\u0633\u064A\u0642\u0649",
+        "\u0643\u0645\u0627\u0646",
+        "\u0628\u064A\u0627\u0646\u0648",
+        "\u0639\u0627\u0632\u0641",
+        "\u0637\u0628\u0644\u0629",
+        "\u0645\u0637\u0631\u0628",
+        "\u0625\u064A\u0642\u0627\u0639",
+        "\u062D\u0641\u0644\u0629",
+        "\u062C\u0648\u0642\u0629",
+        "\u0623\u0646\u0634\u0648\u062F\u0629",
+        "\u0642\u0627\u0646\u0648\u0646",
+        "\u0631\u0628\u0627\u0628",
+        "\u0646\u0634\u064A\u062F",
+        "\u0623\u063A\u0646\u064A\u0629",
+        "\u0646\u063A\u0645\u0629",
+        "\u0645\u0642\u0627\u0645",
+        "\u0635\u0641\u0627\u0631\u0629",
+        "\u0623\u0643\u0648\u0631\u062F\u064A\u0648\u0646",
+        "\u0642\u064A\u062B\u0627\u0631\u0629",
+        "\u0645\u0632\u0645\u0627\u0631"
+      ]
+    }
+  ]
+};
+
 // packages/games/hangman/content/bg.json
 var bg_default5 = {
   categories: [
@@ -38131,6 +38337,212 @@ var bg_default5 = {
         "\u0441\u0432\u0438\u0440\u043A\u0430",
         "\u0430\u043A\u043E\u0440\u0434\u0435\u043E\u043D",
         "\u0441\u0430\u043A\u0441\u043E\u0444\u043E\u043D"
+      ]
+    }
+  ]
+};
+
+// packages/games/hangman/content/de.json
+var de_default3 = {
+  categories: [
+    {
+      id: "animals",
+      words: [
+        "Tiger",
+        "Zebra",
+        "Hase",
+        "Affe",
+        "Giraffe",
+        "Delfin",
+        "Pinguin",
+        "K\xE4nguru",
+        "Hirsch",
+        "Elefant",
+        "Kamel",
+        "Pferd",
+        "Papagei",
+        "Spinne",
+        "Esel",
+        "Biber",
+        "Eidechse",
+        "Krake",
+        "Igel",
+        "Fuchs"
+      ]
+    },
+    {
+      id: "food",
+      words: [
+        "Brot",
+        "K\xE4se",
+        "Butter",
+        "Pfeffer",
+        "Tomate",
+        "Kartoffel",
+        "Banane",
+        "Kirsche",
+        "Karotte",
+        "Nudel",
+        "Pfannkuchen",
+        "Keks",
+        "Wurst",
+        "Joghurt",
+        "Honig",
+        "Zwiebel",
+        "Knoblauch",
+        "Zitrone",
+        "Apfel",
+        "Walnuss"
+      ]
+    },
+    {
+      id: "home",
+      words: [
+        "Fenster",
+        "K\xFCche",
+        "Kissen",
+        "Decke",
+        "Spiegel",
+        "Teppich",
+        "Leiter",
+        "Tisch",
+        "Schublade",
+        "Schrank",
+        "Garten",
+        "Kamin",
+        "Eimer",
+        "Kerze",
+        "Hammer",
+        "Lampe",
+        "Sofa",
+        "Korb",
+        "Stuhl",
+        "Regal"
+      ]
+    },
+    {
+      id: "nature",
+      words: [
+        "Fluss",
+        "Wald",
+        "Berg",
+        "Insel",
+        "W\xFCste",
+        "H\xFCgel",
+        "Wiese",
+        "Donner",
+        "Nebel",
+        "Vulkan",
+        "Gletscher",
+        "Schlucht",
+        "Brise",
+        "Kiesel",
+        "Blume",
+        "Bach",
+        "Wolke",
+        "Ozean",
+        "Sturm",
+        "Quelle"
+      ]
+    },
+    {
+      id: "sport",
+      words: [
+        "Turnen",
+        "Tennis",
+        "Hockey",
+        "Boxen",
+        "Segeln",
+        "Rudern",
+        "Reiten",
+        "Karate",
+        "Golf",
+        "Rugby",
+        "Sprint",
+        "Marathon",
+        "Speer",
+        "Fechten",
+        "Pokal",
+        "Medaille",
+        "Stadion",
+        "Schl\xE4ger",
+        "Schwimmen",
+        "Judo"
+      ]
+    },
+    {
+      id: "jobs",
+      words: [
+        "Arzt",
+        "Bauer",
+        "B\xE4cker",
+        "Pilot",
+        "Lehrer",
+        "Pfleger",
+        "Klempner",
+        "Maler",
+        "G\xE4rtner",
+        "Metzger",
+        "Anwalt",
+        "Matrose",
+        "Fischer",
+        "Autor",
+        "Schneider",
+        "Koch",
+        "Kellner",
+        "S\xE4nger",
+        "Tischler",
+        "Maurer"
+      ]
+    },
+    {
+      id: "travel",
+      words: [
+        "Schiff",
+        "Koffer",
+        "F\xE4hre",
+        "Pass",
+        "Reise",
+        "Hafen",
+        "Strand",
+        "Kompass",
+        "Tunnel",
+        "Br\xFCcke",
+        "Hotel",
+        "Kamera",
+        "Zelt",
+        "Gep\xE4ck",
+        "Museum",
+        "Burg",
+        "Dorf",
+        "Grenze",
+        "Urlaub",
+        "Karte"
+      ]
+    },
+    {
+      id: "music",
+      words: [
+        "Gitarre",
+        "Geige",
+        "Klavier",
+        "Trompete",
+        "Trommel",
+        "Melodie",
+        "Rhythmus",
+        "Konzert",
+        "Chor",
+        "Fl\xF6te",
+        "Cello",
+        "Banjo",
+        "Harfe",
+        "Orchester",
+        "Lied",
+        "Tempo",
+        "Ballade",
+        "Pfeife",
+        "Akkordeon",
+        "Saxofon"
       ]
     }
   ]
@@ -38342,8 +38754,832 @@ var en_default5 = {
   ]
 };
 
+// packages/games/hangman/content/es.json
+var es_default3 = {
+  categories: [
+    {
+      id: "animals",
+      words: [
+        "tigre",
+        "cebra",
+        "conejo",
+        "mono",
+        "jirafa",
+        "delf\xEDn",
+        "ping\xFCino",
+        "canguro",
+        "ardilla",
+        "elefante",
+        "camello",
+        "tortuga",
+        "loro",
+        "ara\xF1a",
+        "burro",
+        "castor",
+        "lagarto",
+        "pulpo",
+        "erizo",
+        "zorro"
+      ]
+    },
+    {
+      id: "food",
+      words: [
+        "pastel",
+        "queso",
+        "mantequilla",
+        "pimienta",
+        "tomate",
+        "arroz",
+        "cereza",
+        "zanahoria",
+        "fideo",
+        "tortilla",
+        "galleta",
+        "salchicha",
+        "yogur",
+        "miel",
+        "cebolla",
+        "pepino",
+        "lim\xF3n",
+        "mango",
+        "nuez",
+        "manzana"
+      ]
+    },
+    {
+      id: "home",
+      words: [
+        "ventana",
+        "cocina",
+        "almohada",
+        "manta",
+        "espejo",
+        "alfombra",
+        "escalera",
+        "cortina",
+        "caj\xF3n",
+        "armario",
+        "jard\xEDn",
+        "chimenea",
+        "l\xE1mpara",
+        "vela",
+        "martillo",
+        "tetera",
+        "sof\xE1",
+        "cesta",
+        "estante",
+        "puerta"
+      ]
+    },
+    {
+      id: "nature",
+      words: [
+        "laguna",
+        "bosque",
+        "monta\xF1a",
+        "isla",
+        "desierto",
+        "valle",
+        "prado",
+        "trueno",
+        "arco\xEDris",
+        "volc\xE1n",
+        "glaciar",
+        "ca\xF1\xF3n",
+        "atardecer",
+        "brisa",
+        "piedra",
+        "flor",
+        "rama",
+        "nube",
+        "oc\xE9ano",
+        "tormenta"
+      ]
+    },
+    {
+      id: "sport",
+      words: [
+        "f\xFAtbol",
+        "tenis",
+        "hockey",
+        "boxeo",
+        "esqu\xED",
+        "remo",
+        "ciclismo",
+        "lucha",
+        "golf",
+        "rugby",
+        "carrera",
+        "marat\xF3n",
+        "jabalina",
+        "\xE1rbitro",
+        "portero",
+        "trofeo",
+        "medalla",
+        "estadio",
+        "raqueta",
+        "nataci\xF3n"
+      ]
+    },
+    {
+      id: "jobs",
+      words: [
+        "m\xE9dico",
+        "granjero",
+        "panadero",
+        "piloto",
+        "maestro",
+        "enfermero",
+        "carpintero",
+        "pintor",
+        "dentista",
+        "carnicero",
+        "abogado",
+        "marinero",
+        "actor",
+        "escritor",
+        "sastre",
+        "cocinero",
+        "bombero",
+        "cantante",
+        "minero",
+        "alba\xF1il"
+      ]
+    },
+    {
+      id: "travel",
+      words: [
+        "maleta",
+        "aeropuerto",
+        "pasaporte",
+        "viaje",
+        "puerto",
+        "estaci\xF3n",
+        "t\xFAnel",
+        "puente",
+        "hotel",
+        "c\xE1mara",
+        "postal",
+        "equipaje",
+        "museo",
+        "castillo",
+        "pueblo",
+        "frontera",
+        "autopista",
+        "mapa",
+        "br\xFAjula",
+        "mochila"
+      ]
+    },
+    {
+      id: "music",
+      words: [
+        "guitarra",
+        "viol\xEDn",
+        "piano",
+        "trompeta",
+        "tambor",
+        "melod\xEDa",
+        "ritmo",
+        "concierto",
+        "coro",
+        "flauta",
+        "violonchelo",
+        "\xF3rgano",
+        "arpa",
+        "orquesta",
+        "canci\xF3n",
+        "tempo",
+        "balada",
+        "silbato",
+        "acorde\xF3n",
+        "saxof\xF3n"
+      ]
+    }
+  ]
+};
+
+// packages/games/hangman/content/fr.json
+var fr_default3 = {
+  categories: [
+    {
+      id: "animals",
+      words: [
+        "tigre",
+        "z\xE8bre",
+        "lapin",
+        "singe",
+        "girafe",
+        "dauphin",
+        "pingouin",
+        "kangourou",
+        "\xE9cureuil",
+        "\xE9l\xE9phant",
+        "chameau",
+        "tortue",
+        "perroquet",
+        "araign\xE9e",
+        "cheval",
+        "castor",
+        "l\xE9zard",
+        "pieuvre",
+        "h\xE9risson",
+        "renard"
+      ]
+    },
+    {
+      id: "food",
+      words: [
+        "pain",
+        "fromage",
+        "beurre",
+        "poivre",
+        "tomate",
+        "carotte",
+        "cerise",
+        "banane",
+        "nouille",
+        "cr\xEApe",
+        "biscuit",
+        "saucisse",
+        "yaourt",
+        "miel",
+        "oignon",
+        "poireau",
+        "citron",
+        "mangue",
+        "noix",
+        "salade"
+      ]
+    },
+    {
+      id: "home",
+      words: [
+        "fen\xEAtre",
+        "cuisine",
+        "oreiller",
+        "couverture",
+        "miroir",
+        "tapis",
+        "\xE9chelle",
+        "rideau",
+        "tiroir",
+        "placard",
+        "jardin",
+        "chemin\xE9e",
+        "seau",
+        "bougie",
+        "marteau",
+        "bouilloire",
+        "canap\xE9",
+        "panier",
+        "th\xE9i\xE8re",
+        "\xE9tag\xE8re"
+      ]
+    },
+    {
+      id: "nature",
+      words: [
+        "rivi\xE8re",
+        "for\xEAt",
+        "montagne",
+        "colline",
+        "d\xE9sert",
+        "vall\xE9e",
+        "prairie",
+        "tonnerre",
+        "volcan",
+        "glacier",
+        "canyon",
+        "aurore",
+        "brise",
+        "caillou",
+        "fleur",
+        "branche",
+        "nuage",
+        "oc\xE9an",
+        "orage",
+        "source"
+      ]
+    },
+    {
+      id: "sport",
+      words: [
+        "football",
+        "tennis",
+        "hockey",
+        "boxe",
+        "natation",
+        "aviron",
+        "cyclisme",
+        "escrime",
+        "karat\xE9",
+        "golf",
+        "rugby",
+        "sprint",
+        "marathon",
+        "javelot",
+        "arbitre",
+        "gardien",
+        "troph\xE9e",
+        "m\xE9daille",
+        "stade",
+        "raquette"
+      ]
+    },
+    {
+      id: "jobs",
+      words: [
+        "m\xE9decin",
+        "fermier",
+        "boulanger",
+        "pilote",
+        "professeur",
+        "infirmier",
+        "plombier",
+        "peintre",
+        "dentiste",
+        "boucher",
+        "avocat",
+        "marin",
+        "acteur",
+        "\xE9crivain",
+        "tailleur",
+        "cuisinier",
+        "serveur",
+        "chanteur",
+        "mineur",
+        "ma\xE7on"
+      ]
+    },
+    {
+      id: "travel",
+      words: [
+        "billet",
+        "valise",
+        "a\xE9roport",
+        "passeport",
+        "voyage",
+        "port",
+        "gare",
+        "boussole",
+        "tunnel",
+        "pont",
+        "h\xF4tel",
+        "carte",
+        "bagage",
+        "mus\xE9e",
+        "ch\xE2teau",
+        "village",
+        "fronti\xE8re",
+        "autoroute",
+        "train",
+        "avion"
+      ]
+    },
+    {
+      id: "music",
+      words: [
+        "guitare",
+        "violon",
+        "piano",
+        "trompette",
+        "tambour",
+        "m\xE9lodie",
+        "rythme",
+        "concert",
+        "ch\u0153ur",
+        "fl\xFBte",
+        "violoncelle",
+        "harpe",
+        "orchestre",
+        "chanson",
+        "tempo",
+        "ballade",
+        "sifflet",
+        "accord\xE9on",
+        "saxophone",
+        "banjo"
+      ]
+    }
+  ]
+};
+
+// packages/games/hangman/content/pt.json
+var pt_default3 = {
+  categories: [
+    {
+      id: "animals",
+      words: [
+        "tigre",
+        "zebra",
+        "coelho",
+        "macaco",
+        "girafa",
+        "golfinho",
+        "pinguim",
+        "canguru",
+        "esquilo",
+        "elefante",
+        "camelo",
+        "tartaruga",
+        "papagaio",
+        "aranha",
+        "burro",
+        "castor",
+        "lagarto",
+        "polvo",
+        "ouri\xE7o",
+        "raposa"
+      ]
+    },
+    {
+      id: "food",
+      words: [
+        "salada",
+        "queijo",
+        "manteiga",
+        "pimenta",
+        "tomate",
+        "batata",
+        "banana",
+        "cereja",
+        "cenoura",
+        "macarr\xE3o",
+        "panqueca",
+        "biscoito",
+        "lingui\xE7a",
+        "iogurte",
+        "arroz",
+        "cebola",
+        "alho",
+        "lim\xE3o",
+        "manga",
+        "feij\xE3o"
+      ]
+    },
+    {
+      id: "home",
+      words: [
+        "janela",
+        "cozinha",
+        "travesseiro",
+        "cobertor",
+        "espelho",
+        "tapete",
+        "escada",
+        "cortina",
+        "gaveta",
+        "arm\xE1rio",
+        "jardim",
+        "lareira",
+        "balde",
+        "vela",
+        "martelo",
+        "chaleira",
+        "sof\xE1",
+        "cesta",
+        "prateleira",
+        "porta"
+      ]
+    },
+    {
+      id: "nature",
+      words: [
+        "lagoa",
+        "floresta",
+        "montanha",
+        "ilha",
+        "deserto",
+        "vale",
+        "campo",
+        "trov\xE3o",
+        "vulc\xE3o",
+        "geleira",
+        "c\xE2nion",
+        "brisa",
+        "pedra",
+        "flor",
+        "galho",
+        "nuvem",
+        "oceano",
+        "tempestade",
+        "cachoeira",
+        "praia"
+      ]
+    },
+    {
+      id: "sport",
+      words: [
+        "futebol",
+        "t\xEAnis",
+        "h\xF3quei",
+        "boxe",
+        "esqui",
+        "remo",
+        "ciclismo",
+        "carat\xEA",
+        "golfe",
+        "r\xFAgbi",
+        "corrida",
+        "maratona",
+        "dardo",
+        "\xE1rbitro",
+        "goleiro",
+        "trof\xE9u",
+        "medalha",
+        "est\xE1dio",
+        "raquete",
+        "nata\xE7\xE3o"
+      ]
+    },
+    {
+      id: "jobs",
+      words: [
+        "m\xE9dico",
+        "fazendeiro",
+        "padeiro",
+        "piloto",
+        "professor",
+        "enfermeiro",
+        "encanador",
+        "pintor",
+        "dentista",
+        "a\xE7ougueiro",
+        "advogado",
+        "marinheiro",
+        "ator",
+        "escritor",
+        "alfaiate",
+        "cozinheiro",
+        "gar\xE7om",
+        "cantor",
+        "mineiro",
+        "pedreiro"
+      ]
+    },
+    {
+      id: "travel",
+      words: [
+        "passagem",
+        "mala",
+        "aeroporto",
+        "passaporte",
+        "viagem",
+        "porto",
+        "esta\xE7\xE3o",
+        "b\xFAssola",
+        "t\xFAnel",
+        "ponte",
+        "hotel",
+        "c\xE2mera",
+        "cart\xE3o",
+        "bagagem",
+        "museu",
+        "castelo",
+        "aldeia",
+        "fronteira",
+        "rodovia",
+        "mapa"
+      ]
+    },
+    {
+      id: "music",
+      words: [
+        "viol\xE3o",
+        "violino",
+        "piano",
+        "trompete",
+        "tambor",
+        "melodia",
+        "ritmo",
+        "concerto",
+        "coral",
+        "flauta",
+        "violoncelo",
+        "banjo",
+        "harpa",
+        "orquestra",
+        "can\xE7\xE3o",
+        "tempo",
+        "balada",
+        "apito",
+        "acorde\xE3o",
+        "saxofone"
+      ]
+    }
+  ]
+};
+
+// packages/games/hangman/content/ru.json
+var ru_default3 = {
+  categories: [
+    {
+      id: "animals",
+      words: [
+        "\u0442\u0438\u0433\u0440",
+        "\u0437\u0435\u0431\u0440\u0430",
+        "\u0437\u0430\u044F\u0446",
+        "\u043E\u0431\u0435\u0437\u044C\u044F\u043D\u0430",
+        "\u0436\u0438\u0440\u0430\u0444",
+        "\u0434\u0435\u043B\u044C\u0444\u0438\u043D",
+        "\u043F\u0438\u043D\u0433\u0432\u0438\u043D",
+        "\u043A\u0435\u043D\u0433\u0443\u0440\u0443",
+        "\u0431\u0435\u043B\u043A\u0430",
+        "\u0441\u043B\u043E\u043D",
+        "\u0432\u0435\u0440\u0431\u043B\u044E\u0434",
+        "\u0447\u0435\u0440\u0435\u043F\u0430\u0445\u0430",
+        "\u043F\u043E\u043F\u0443\u0433\u0430\u0439",
+        "\u043F\u0430\u0443\u043A",
+        "\u043E\u0441\u0451\u043B",
+        "\u0431\u043E\u0431\u0440",
+        "\u044F\u0449\u0435\u0440\u0438\u0446\u0430",
+        "\u043E\u0441\u044C\u043C\u0438\u043D\u043E\u0433",
+        "\u0432\u043E\u043B\u043A",
+        "\u043B\u0438\u0441\u0430"
+      ]
+    },
+    {
+      id: "food",
+      words: [
+        "\u0445\u043B\u0435\u0431",
+        "\u0442\u0432\u043E\u0440\u043E\u0433",
+        "\u043C\u0430\u0441\u043B\u043E",
+        "\u043F\u0435\u0440\u0435\u0446",
+        "\u043F\u043E\u043C\u0438\u0434\u043E\u0440",
+        "\u043A\u0430\u0440\u0442\u043E\u0444\u0435\u043B\u044C",
+        "\u0431\u0430\u043D\u0430\u043D",
+        "\u0432\u0438\u0448\u043D\u044F",
+        "\u043C\u043E\u0440\u043A\u043E\u0432\u044C",
+        "\u043B\u0430\u043F\u0448\u0430",
+        "\u0431\u043B\u0438\u043D",
+        "\u043F\u0435\u0447\u0435\u043D\u044C\u0435",
+        "\u043A\u043E\u043B\u0431\u0430\u0441\u0430",
+        "\u0439\u043E\u0433\u0443\u0440\u0442",
+        "\u0441\u043C\u0435\u0442\u0430\u043D\u0430",
+        "\u043E\u0433\u0443\u0440\u0435\u0446",
+        "\u0447\u0435\u0441\u043D\u043E\u043A",
+        "\u043B\u0438\u043C\u043E\u043D",
+        "\u043A\u0430\u0448\u0430",
+        "\u043E\u0440\u0435\u0445"
+      ]
+    },
+    {
+      id: "home",
+      words: [
+        "\u043E\u043A\u043D\u043E",
+        "\u043A\u0443\u0445\u043D\u044F",
+        "\u043F\u043E\u0434\u0443\u0448\u043A\u0430",
+        "\u043E\u0434\u0435\u044F\u043B\u043E",
+        "\u0437\u0435\u0440\u043A\u0430\u043B\u043E",
+        "\u043A\u043E\u0432\u0451\u0440",
+        "\u043B\u0435\u0441\u0442\u043D\u0438\u0446\u0430",
+        "\u0437\u0430\u043D\u0430\u0432\u0435\u0441\u043A\u0430",
+        "\u044F\u0449\u0438\u043A",
+        "\u0448\u043A\u0430\u0444",
+        "\u0441\u0442\u043E\u043B",
+        "\u043A\u0430\u043C\u0438\u043D",
+        "\u0432\u0435\u0434\u0440\u043E",
+        "\u0441\u0432\u0435\u0447\u0430",
+        "\u043C\u043E\u043B\u043E\u0442\u043E\u043A",
+        "\u0447\u0430\u0439\u043D\u0438\u043A",
+        "\u0434\u0438\u0432\u0430\u043D",
+        "\u043A\u043E\u0440\u0437\u0438\u043D\u0430",
+        "\u043F\u043E\u043B\u043A\u0430",
+        "\u0434\u0432\u0435\u0440\u044C"
+      ]
+    },
+    {
+      id: "nature",
+      words: [
+        "\u0440\u0435\u043A\u0430",
+        "\u0445\u043E\u043B\u043C",
+        "\u0433\u043E\u0440\u0430",
+        "\u043E\u0441\u0442\u0440\u043E\u0432",
+        "\u043F\u0443\u0441\u0442\u044B\u043D\u044F",
+        "\u0434\u043E\u043B\u0438\u043D\u0430",
+        "\u043F\u043E\u043B\u0435",
+        "\u0433\u0440\u043E\u043C",
+        "\u0440\u0430\u0434\u0443\u0433\u0430",
+        "\u0432\u0443\u043B\u043A\u0430\u043D",
+        "\u043B\u0435\u0434\u043D\u0438\u043A",
+        "\u043A\u0430\u043D\u044C\u043E\u043D",
+        "\u0437\u0430\u043A\u0430\u0442",
+        "\u0432\u0435\u0442\u0435\u0440",
+        "\u043A\u0430\u043C\u0435\u043D\u044C",
+        "\u0446\u0432\u0435\u0442\u043E\u043A",
+        "\u0432\u0435\u0442\u043A\u0430",
+        "\u043E\u0431\u043B\u0430\u043A\u043E",
+        "\u043E\u043A\u0435\u0430\u043D",
+        "\u0431\u0443\u0440\u044F"
+      ]
+    },
+    {
+      id: "sport",
+      words: [
+        "\u0444\u0443\u0442\u0431\u043E\u043B",
+        "\u0442\u0435\u043D\u043D\u0438\u0441",
+        "\u0445\u043E\u043A\u043A\u0435\u0439",
+        "\u0431\u043E\u043A\u0441",
+        "\u043B\u044B\u0436\u0438",
+        "\u0433\u0440\u0435\u0431\u043B\u044F",
+        "\u0432\u0435\u043B\u043E\u0441\u043F\u043E\u0440\u0442",
+        "\u043A\u0430\u0440\u0430\u0442\u0435",
+        "\u0433\u043E\u043B\u044C\u0444",
+        "\u0440\u0435\u0433\u0431\u0438",
+        "\u0441\u043F\u0440\u0438\u043D\u0442",
+        "\u043C\u0430\u0440\u0430\u0444\u043E\u043D",
+        "\u043A\u043E\u043F\u044C\u0451",
+        "\u0441\u0443\u0434\u044C\u044F",
+        "\u0432\u0440\u0430\u0442\u0430\u0440\u044C",
+        "\u043A\u0443\u0431\u043E\u043A",
+        "\u043C\u0435\u0434\u0430\u043B\u044C",
+        "\u0441\u0442\u0430\u0434\u0438\u043E\u043D",
+        "\u0440\u0430\u043A\u0435\u0442\u043A\u0430",
+        "\u043F\u043B\u0430\u0432\u0430\u043D\u0438\u0435"
+      ]
+    },
+    {
+      id: "jobs",
+      words: [
+        "\u0432\u0440\u0430\u0447",
+        "\u0444\u0435\u0440\u043C\u0435\u0440",
+        "\u043F\u0435\u043A\u0430\u0440\u044C",
+        "\u043F\u0438\u043B\u043E\u0442",
+        "\u0443\u0447\u0438\u0442\u0435\u043B\u044C",
+        "\u043C\u0435\u0434\u0441\u0435\u0441\u0442\u0440\u0430",
+        "\u0441\u0430\u043D\u0442\u0435\u0445\u043D\u0438\u043A",
+        "\u043C\u0430\u043B\u044F\u0440",
+        "\u0441\u0442\u043E\u043C\u0430\u0442\u043E\u043B\u043E\u0433",
+        "\u043C\u044F\u0441\u043D\u0438\u043A",
+        "\u044E\u0440\u0438\u0441\u0442",
+        "\u043C\u043E\u0440\u044F\u043A",
+        "\u0430\u043A\u0442\u0451\u0440",
+        "\u043F\u0438\u0441\u0430\u0442\u0435\u043B\u044C",
+        "\u043F\u043E\u0440\u0442\u043D\u043E\u0439",
+        "\u043F\u043E\u0432\u0430\u0440",
+        "\u043E\u0444\u0438\u0446\u0438\u0430\u043D\u0442",
+        "\u043F\u0435\u0432\u0435\u0446",
+        "\u0448\u0430\u0445\u0442\u0451\u0440",
+        "\u0441\u0442\u0440\u043E\u0438\u0442\u0435\u043B\u044C"
+      ]
+    },
+    {
+      id: "travel",
+      words: [
+        "\u0431\u0438\u043B\u0435\u0442",
+        "\u0447\u0435\u043C\u043E\u0434\u0430\u043D",
+        "\u0430\u044D\u0440\u043E\u043F\u043E\u0440\u0442",
+        "\u043F\u0430\u0441\u043F\u043E\u0440\u0442",
+        "\u043F\u0443\u0442\u0435\u0448\u0435\u0441\u0442\u0432\u0438\u0435",
+        "\u043F\u043E\u0440\u0442",
+        "\u0432\u043E\u043A\u0437\u0430\u043B",
+        "\u043A\u043E\u043C\u043F\u0430\u0441",
+        "\u0442\u0443\u043D\u043D\u0435\u043B\u044C",
+        "\u043C\u043E\u0441\u0442",
+        "\u0433\u043E\u0441\u0442\u0438\u043D\u0438\u0446\u0430",
+        "\u043A\u0430\u043C\u0435\u0440\u0430",
+        "\u043E\u0442\u043A\u0440\u044B\u0442\u043A\u0430",
+        "\u0431\u0430\u0433\u0430\u0436",
+        "\u043C\u0443\u0437\u0435\u0439",
+        "\u0437\u0430\u043C\u043E\u043A",
+        "\u0434\u0435\u0440\u0435\u0432\u043D\u044F",
+        "\u0433\u0440\u0430\u043D\u0438\u0446\u0430",
+        "\u0448\u043E\u0441\u0441\u0435",
+        "\u043A\u0430\u0440\u0442\u0430"
+      ]
+    },
+    {
+      id: "music",
+      words: [
+        "\u0433\u0438\u0442\u0430\u0440\u0430",
+        "\u0441\u043A\u0440\u0438\u043F\u043A\u0430",
+        "\u043F\u0438\u0430\u043D\u0438\u043D\u043E",
+        "\u0442\u0440\u0443\u0431\u0430",
+        "\u0431\u0430\u0440\u0430\u0431\u0430\u043D",
+        "\u043C\u0435\u043B\u043E\u0434\u0438\u044F",
+        "\u0440\u0438\u0442\u043C",
+        "\u043A\u043E\u043D\u0446\u0435\u0440\u0442",
+        "\u0440\u043E\u044F\u043B\u044C",
+        "\u0444\u043B\u0435\u0439\u0442\u0430",
+        "\u0432\u0438\u043E\u043B\u043E\u043D\u0447\u0435\u043B\u044C",
+        "\u0430\u0440\u0444\u0430",
+        "\u043E\u0440\u043A\u0435\u0441\u0442\u0440",
+        "\u043F\u0435\u0441\u043D\u044F",
+        "\u0430\u043A\u043A\u043E\u0440\u0434",
+        "\u0442\u0435\u043C\u043F",
+        "\u0431\u0430\u043B\u043B\u0430\u0434\u0430",
+        "\u0441\u0432\u0438\u0441\u0442\u043E\u043A",
+        "\u0430\u043A\u043A\u043E\u0440\u0434\u0435\u043E\u043D",
+        "\u0441\u0430\u043A\u0441\u043E\u0444\u043E\u043D"
+      ]
+    }
+  ]
+};
+
 // packages/games/hangman/engine/index.ts
-var PACKS5 = ["en", "bg"];
+var PACKS5 = ["en", "bg", "de", "es", "fr", "pt", "ru", "ar"];
 function configFrom18(raw) {
   const r = raw;
   return {
@@ -38359,9 +39595,16 @@ var SOLVE_BONUS = 3;
 var HIDDEN6 = "";
 var HIDDEN_PICK = -1;
 var flatten = (pack) => pack.categories.flatMap((c, category) => c.words.map((word) => ({ category, word })));
+var folded = (lang, pack) => flatten(pack).map((w) => ({ ...w, word: wordOf(lang, w.word) ?? w.word }));
 var PACK_WORDS = {
   en: flatten(en_default5),
-  bg: flatten(bg_default5)
+  bg: flatten(bg_default5),
+  de: folded("de", de_default3),
+  es: folded("es", es_default3),
+  fr: folded("fr", fr_default3),
+  pt: folded("pt", pt_default3),
+  ru: folded("ru", ru_default3),
+  ar: folded("ar", ar_default3)
 };
 var CATEGORIES2 = en_default5.categories.map((c) => c.id);
 function validSecret(pack, raw) {
@@ -38550,7 +39793,13 @@ var manifest44 = defineManifest({
       label: "packOption",
       values: [
         { value: "en", label: "packEn", defaultIn: ["en"] },
-        { value: "bg", label: "packBg", defaultIn: ["bg"] }
+        { value: "bg", label: "packBg", defaultIn: ["bg"] },
+        { value: "de", label: "packDe", defaultIn: ["de"] },
+        { value: "es", label: "packEs", defaultIn: ["es"] },
+        { value: "fr", label: "packFr", defaultIn: ["fr"] },
+        { value: "pt", label: "packPt", defaultIn: ["pt"] },
+        { value: "ru", label: "packRu", defaultIn: ["ru"] },
+        { value: "ar", label: "packAr", defaultIn: ["ar"] }
       ]
     },
     {
@@ -38570,7 +39819,7 @@ var manifest44 = defineManifest({
       ]
     }
   ],
-  contentPacks: ["en", "bg"],
+  contentPacks: ["en", "bg", "de", "es", "fr", "pt", "ru", "ar"],
   lexicons: ["all", "blocked"],
   rated: false,
   hiddenInformation: true,
@@ -46085,7 +47334,7 @@ var manifest83 = defineManifest({
 });
 
 // packages/games/speed-typing/content/ar.json
-var ar_default3 = {
+var ar_default4 = {
   passages: [
     {
       text: "\u064A\u0641\u062A\u062D \u0627\u0644\u0645\u062E\u0628\u0632 \u0627\u0644\u0630\u064A \u0639\u0644\u0649 \u0627\u0644\u0632\u0627\u0648\u064A\u0629 \u0623\u0628\u0648\u0627\u0628\u0647 \u0642\u0628\u0644 \u0634\u0631\u0648\u0642 \u0627\u0644\u0634\u0645\u0633 \u0628\u0642\u0644\u064A\u0644. \u0641\u064A \u0627\u0644\u0633\u0627\u062F\u0633\u0629 \u0635\u0628\u0627\u062D\u0627 \u062A\u0643\u0648\u0646 \u0627\u0644\u0646\u0648\u0627\u0641\u0630 \u0642\u062F \u063A\u0637\u0627\u0647\u0627 \u0627\u0644\u0628\u062E\u0627\u0631\u060C \u0648\u064A\u0642\u0641 \u0641\u064A \u0627\u0644\u062E\u0627\u0631\u062C \u0637\u0627\u0628\u0648\u0631 \u0635\u063A\u064A\u0631 \u0645\u0646 \u0627\u0644\u0646\u0627\u0633 \u0627\u0644\u0646\u0639\u0633\u0627\u0646\u064A\u0646. \u0644\u0627 \u0623\u062D\u062F \u064A\u062A\u0643\u0644\u0645 \u0643\u062B\u064A\u0631\u0627. \u0627\u0644\u062C\u0645\u064A\u0639 \u064A\u0633\u062A\u0646\u0634\u0642\u0648\u0646 \u0631\u0627\u0626\u062D\u0629 \u0627\u0644\u062E\u0628\u0632 \u0627\u0644\u0633\u0627\u062E\u0646 \u0648\u064A\u0639\u062F\u0648\u0646 \u0627\u0644\u0642\u0637\u0639 \u0627\u0644\u0646\u0642\u062F\u064A\u0629 \u0641\u064A \u062C\u064A\u0648\u0628\u0647\u0645."
@@ -46260,7 +47509,7 @@ var bg_default6 = {
 };
 
 // packages/games/speed-typing/content/de.json
-var de_default3 = {
+var de_default4 = {
   passages: [
     {
       text: "Die B\xE4ckerei an der Ecke \xF6ffnet, bevor die Sonne aufgeht. Um sechs Uhr sind die Fenster schon beschlagen, und drau\xDFen wartet eine kleine Schlange m\xFCder Menschen. Niemand redet viel. Alle atmen den Duft von warmem Brot ein und z\xE4hlen die M\xFCnzen in ihren Taschen."
@@ -46478,7 +47727,7 @@ var en_default6 = {
 };
 
 // packages/games/speed-typing/content/es.json
-var es_default3 = {
+var es_default4 = {
   passages: [
     {
       text: "La panader\xEDa de la esquina abre antes de que salga el sol. A las seis los cristales ya est\xE1n empa\xF1ados, y fuera espera una peque\xF1a fila de gente con sue\xF1o. Nadie habla mucho. Todos respiran el olor del pan caliente y cuentan las monedas del bolsillo."
@@ -46544,7 +47793,7 @@ var es_default3 = {
 };
 
 // packages/games/speed-typing/content/fr.json
-var fr_default3 = {
+var fr_default4 = {
   passages: [
     {
       text: "La boulangerie du coin ouvre avant le lever du soleil. Vers six heures, les vitres sont d\xE9j\xE0 couvertes de bu\xE9e, et dehors attend une petite file de gens encore endormis. Personne ne parle beaucoup. Tout le monde respire l'odeur du pain chaud en comptant ses pi\xE8ces."
@@ -46742,7 +47991,7 @@ var ja_default3 = {
 };
 
 // packages/games/speed-typing/content/pt.json
-var pt_default3 = {
+var pt_default4 = {
   passages: [
     {
       text: "A padaria da esquina abre antes de o sol nascer. \xC0s seis horas as janelas j\xE1 est\xE3o emba\xE7adas, e do lado de fora espera uma pequena fila de gente com sono. Ningu\xE9m fala muito. Todo mundo respira o cheiro de p\xE3o quente e conta as moedas do bolso."
@@ -46808,7 +48057,7 @@ var pt_default3 = {
 };
 
 // packages/games/speed-typing/content/ru.json
-var ru_default3 = {
+var ru_default4 = {
   passages: [
     {
       text: "\u041F\u0435\u043A\u0430\u0440\u043D\u044F \u043D\u0430 \u0443\u0433\u043B\u0443 \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u0435\u0442\u0441\u044F \u0435\u0449\u0435 \u0434\u043E \u0432\u043E\u0441\u0445\u043E\u0434\u0430 \u0441\u043E\u043B\u043D\u0446\u0430. \u0412 \u0448\u0435\u0441\u0442\u044C \u0443\u0442\u0440\u0430 \u043E\u043A\u043D\u0430 \u0443\u0436\u0435 \u0437\u0430\u043F\u043E\u0442\u0435\u043B\u0438, \u0430 \u0441\u043D\u0430\u0440\u0443\u0436\u0438 \u0436\u0434\u0435\u0442 \u043D\u0435\u0431\u043E\u043B\u044C\u0448\u0430\u044F \u043E\u0447\u0435\u0440\u0435\u0434\u044C \u0441\u043E\u043D\u043D\u044B\u0445 \u043B\u044E\u0434\u0435\u0439. \u041D\u0438\u043A\u0442\u043E \u043F\u043E\u0447\u0442\u0438 \u043D\u0435 \u0440\u0430\u0437\u0433\u043E\u0432\u0430\u0440\u0438\u0432\u0430\u0435\u0442. \u0412\u0441\u0435 \u0432\u0434\u044B\u0445\u0430\u044E\u0442 \u0437\u0430\u043F\u0430\u0445 \u0442\u0435\u043F\u043B\u043E\u0433\u043E \u0445\u043B\u0435\u0431\u0430 \u0438 \u043F\u0435\u0440\u0435\u0441\u0447\u0438\u0442\u044B\u0432\u0430\u044E\u0442 \u043C\u043E\u043D\u0435\u0442\u044B \u0432 \u043A\u0430\u0440\u043C\u0430\u043D\u0430\u0445."
@@ -46951,12 +48200,12 @@ var configFrom39 = (raw) => {
 var PASSAGES = {
   en: en_default6.passages,
   bg: bg_default6.passages,
-  de: de_default3.passages,
-  es: es_default3.passages,
-  fr: fr_default3.passages,
-  pt: pt_default3.passages,
-  ru: ru_default3.passages,
-  ar: ar_default3.passages,
+  de: de_default4.passages,
+  es: es_default4.passages,
+  fr: fr_default4.passages,
+  pt: pt_default4.passages,
+  ru: ru_default4.passages,
+  ar: ar_default4.passages,
   hi: hi_default3.passages,
   ja: ja_default3.passages,
   zh: zh_default3.passages
@@ -49345,7 +50594,7 @@ var manifest91 = defineManifest({
 });
 
 // packages/games/trivia/content/ar.json
-var ar_default4 = {
+var ar_default5 = {
   questions: [
     {
       id: 1,
@@ -52815,7 +54064,7 @@ var bg_default7 = {
 };
 
 // packages/games/trivia/content/de.json
-var de_default4 = {
+var de_default5 = {
   questions: [
     {
       id: 1,
@@ -56624,7 +57873,7 @@ var en_default7 = {
 };
 
 // packages/games/trivia/content/es.json
-var es_default4 = {
+var es_default5 = {
   questions: [
     {
       id: 1,
@@ -58426,7 +59675,7 @@ var es_default4 = {
 };
 
 // packages/games/trivia/content/fr.json
-var fr_default4 = {
+var fr_default5 = {
   questions: [
     {
       id: 1,
@@ -63889,7 +65138,7 @@ var ja_default4 = {
 };
 
 // packages/games/trivia/content/pt.json
-var pt_default4 = {
+var pt_default5 = {
   questions: [
     {
       id: 1,
@@ -65671,7 +66920,7 @@ var pt_default4 = {
 };
 
 // packages/games/trivia/content/ru.json
-var ru_default4 = {
+var ru_default5 = {
   questions: [
     {
       id: 1,
@@ -69221,12 +70470,12 @@ var configFrom44 = (raw) => {
 var BANK3 = {
   en: en_default7.questions,
   bg: bg_default7.questions,
-  de: de_default4.questions,
-  es: es_default4.questions,
-  fr: fr_default4.questions,
-  pt: pt_default4.questions,
-  ru: ru_default4.questions,
-  ar: ar_default4.questions,
+  de: de_default5.questions,
+  es: es_default5.questions,
+  fr: fr_default5.questions,
+  pt: pt_default5.questions,
+  ru: ru_default5.questions,
+  ar: ar_default5.questions,
   hi: hi_default4.questions,
   ja: ja_default4.questions,
   zh: zh_default4.questions
@@ -72307,7 +73556,7 @@ var manifest99 = defineManifest({
 });
 
 // packages/games/word-search/content/ar.json
-var ar_default5 = {
+var ar_default6 = {
   categories: [
     {
       id: "animals",
@@ -72719,7 +73968,7 @@ var bg_default9 = {
 };
 
 // packages/games/word-search/content/de.json
-var de_default5 = {
+var de_default6 = {
   categories: [
     {
       id: "animals",
@@ -73131,7 +74380,7 @@ var en_default9 = {
 };
 
 // packages/games/word-search/content/es.json
-var es_default5 = {
+var es_default6 = {
   categories: [
     {
       id: "animals",
@@ -73337,7 +74586,7 @@ var es_default5 = {
 };
 
 // packages/games/word-search/content/fr.json
-var fr_default5 = {
+var fr_default6 = {
   categories: [
     {
       id: "animals",
@@ -73955,7 +75204,7 @@ var ja_default5 = {
 };
 
 // packages/games/word-search/content/pt.json
-var pt_default5 = {
+var pt_default6 = {
   categories: [
     {
       id: "animals",
@@ -74161,7 +75410,7 @@ var pt_default5 = {
 };
 
 // packages/games/word-search/content/ru.json
-var ru_default5 = {
+var ru_default6 = {
   categories: [
     {
       id: "animals",
@@ -74586,12 +75835,12 @@ var WORDS_FOR = { 8: 6, 10: 8, 12: 10 };
 var THEMES = {
   en: en_default9.categories,
   bg: bg_default9.categories,
-  de: de_default5.categories,
-  es: es_default5.categories,
-  fr: fr_default5.categories,
-  pt: pt_default5.categories,
-  ru: ru_default5.categories,
-  ar: ar_default5.categories,
+  de: de_default6.categories,
+  es: es_default6.categories,
+  fr: fr_default6.categories,
+  pt: pt_default6.categories,
+  ru: ru_default6.categories,
+  ar: ar_default6.categories,
   hi: hi_default5.categories,
   ja: ja_default5.categories,
   zh: zh_default5.categories

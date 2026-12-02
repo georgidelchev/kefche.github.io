@@ -27,10 +27,16 @@ import {
   type TurnEngine,
 } from "@kefche/game-sdk";
 
+import ar from "../content/ar.json";
 import bg from "../content/bg.json";
+import de from "../content/de.json";
 import en from "../content/en.json";
+import es from "../content/es.json";
+import fr from "../content/fr.json";
+import pt from "../content/pt.json";
+import ru from "../content/ru.json";
 
-export const PACKS = ["en", "bg"] as const;
+export const PACKS = ["en", "bg", "de", "es", "fr", "pt", "ru", "ar"] as const;
 export type Pack = (typeof PACKS)[number];
 export const MODES = ["pack", "versus"] as const;
 export type Mode = (typeof MODES)[number];
@@ -67,10 +73,24 @@ export interface PackWord {
 const flatten = (pack: { categories: { id: string; words: string[] }[] }): PackWord[] =>
   pack.categories.flatMap((c, category) => c.words.map((word) => ({ category, word })));
 
+/**
+ * The packs added in Phase 15 are written as each language writes them
+ * (German nouns capitalised, French accents), and played folded to the
+ * word games' letters, as a set word is (Käse → käse, éléphant → elephant).
+ */
+const folded = (lang: Pack, pack: { categories: { id: string; words: string[] }[] }): PackWord[] =>
+  flatten(pack).map((w) => ({ ...w, word: wordOf(lang, w.word) ?? w.word }));
+
 /** Every pack word, in order (the themes are the packs' categories). */
 export const PACK_WORDS: Readonly<Record<Pack, readonly PackWord[]>> = {
   en: flatten(en),
   bg: flatten(bg),
+  de: folded("de", de),
+  es: folded("es", es),
+  fr: folded("fr", fr),
+  pt: folded("pt", pt),
+  ru: folded("ru", ru),
+  ar: folded("ar", ar),
 };
 /** The themes' ids, the same in every pack. */
 export const CATEGORIES = en.categories.map((c) => c.id);

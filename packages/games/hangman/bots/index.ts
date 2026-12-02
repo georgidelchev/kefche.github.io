@@ -16,6 +16,13 @@ import { HIDDEN, PACK_WORDS, type Action, type Pack, type State } from "../engin
 const FREQUENCY: Readonly<Record<Pack, string>> = {
   en: "esiarntolcdugpmhbyfvkwzxjq",
   bg: "аоиетнрсвлкдпмзябгучъжйшцщфхьюя",
+  // From the dictionaries' lists of common words (Phase 15).
+  de: "enrtsiahlgucbomfdkzpvwüäöjyxq",
+  es: "aeorisntcdlmupbgvfhjzqxñykw",
+  fr: "eriastnouclpmdgbfvhqzxyjkw",
+  pt: "aeorisntcdmulpvgbfhqzxjkyw",
+  ru: "оаеитснрлвпкудмьязыбгйчжшюхцщфэъ",
+  ar: "ايتمنرلوهبعدكقسفحةجخطصشضزذغثظء",
 };
 
 /** Pack words that could be the word showing. */

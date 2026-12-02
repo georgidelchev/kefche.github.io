@@ -113,6 +113,8 @@ export function Game({ context, store, session, sounds, listsReady }: Props) {
   const myGuess = !!s && !done && s.phase === "guess" && human !== null && human === s.turn;
   const mySet = !!s && !done && s.phase === "set" && human !== null && human === s.setter;
   const pack = s?.config.pack ?? "en";
+  // Arabic's letters run right to left, the word's tiles too.
+  const dir = pack === "ar" ? "rtl" : "ltr";
 
   // Your guess: it's your turn (human is s.turn).
   const guess = (letter: string) => {
@@ -167,7 +169,7 @@ export function Game({ context, store, session, sounds, listsReady }: Props) {
             <Gallows misses={s.misses} label={t("missesLeft", { n: MAX_MISSES - s.misses })} />
             <div
               className="ghm-word"
-              dir="ltr"
+              dir={dir}
               role="img"
               aria-label={t("wordLabel", { shown, total: s.word.length })}
             >
@@ -258,7 +260,9 @@ export function Game({ context, store, session, sounds, listsReady }: Props) {
               // eslint-disable-next-line @eslint-react/no-array-index-key -- one line per round
               key={i}
             >
-              <strong dir="ltr">{r.word.toLocaleUpperCase(pack)}</strong>{" "}
+              <strong dir={dir} lang={pack}>
+                {r.word.toLocaleUpperCase(pack)}
+              </strong>{" "}
               {r.by === null
                 ? t("roundLost")
                 : s.players === 1
@@ -295,4 +299,5 @@ const CSS = `
 .ghm-hint { color: var(--text-muted); min-height: 1.5rem; }
 .ghm-history { display: grid; gap: 0.25rem; margin: 0; padding: 0; list-style: none; text-align: center; color: var(--text-muted); }
 .ghm-history strong { color: var(--text); letter-spacing: 0.05em; }
+.ghm-history strong:lang(ar) { letter-spacing: 0; }
 `;

@@ -5,7 +5,8 @@ import { defineManifest } from "@kefche/game-sdk";
 // word is secret, so online matches play on a table on the arena server
 // (hiddenInformation, ADR-0047). Words come from content packs and the
 // dictionary (lexicons, ADR-0050), so the game is offered only in their
-// languages (Phase 13 Q1: English and Bulgarian).
+// languages (Phase 13 Q1: English and Bulgarian; Phase 15: German, Spanish,
+// French, Portuguese, Russian and Arabic).
 export const manifest = defineManifest({
   id: "hangman",
   version: 1,
@@ -28,6 +29,12 @@ export const manifest = defineManifest({
       values: [
         { value: "en", label: "packEn", defaultIn: ["en"] },
         { value: "bg", label: "packBg", defaultIn: ["bg"] },
+        { value: "de", label: "packDe", defaultIn: ["de"] },
+        { value: "es", label: "packEs", defaultIn: ["es"] },
+        { value: "fr", label: "packFr", defaultIn: ["fr"] },
+        { value: "pt", label: "packPt", defaultIn: ["pt"] },
+        { value: "ru", label: "packRu", defaultIn: ["ru"] },
+        { value: "ar", label: "packAr", defaultIn: ["ar"] },
       ],
     },
     {
@@ -47,7 +54,7 @@ export const manifest = defineManifest({
       ],
     },
   ],
-  contentPacks: ["en", "bg"],
+  contentPacks: ["en", "bg", "de", "es", "fr", "pt", "ru", "ar"],
   lexicons: ["all", "blocked"],
   rated: false,
   hiddenInformation: true,

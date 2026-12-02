@@ -4612,6 +4612,21 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
     - **Redeploy `submit-match`** (with the owner's word).
     - **Native review:** the nine sets of themes.
 
+- [x] **Step 19, Hangman** in German, Spanish, French, Portuguese, Russian and Arabic:
+  - **Words:** step 18's themes, with words under four letters (the shortest a set word may be) swapped for longer ones from the same theme: 3 to 8 in the European languages, 43 in Arabic, whose everyday nouns are often three letters (أسد, خبز, باب). Every word is a valid set word, so a bot or a clock running out can always set one.
+  - **Letters:** pack words are written as each language writes them and played folded, as a typed word is (Käse → KÄSE, éléphant → ELEPHANT, أرنب → ارنب); each language's keyboard and its typing from a Latin keyboard come from the word kit (step 12).
+  - **Bots:** each language's letters by how often they appear in its dictionary's common words.
+  - **Arabic:** the word's tiles and the finished words run right to left.
+  - **Not offered in Hindi, Japanese or Chinese** (as planned); the FAQ says why.
+  - **Text:** the languages in about and the FAQ, the keyboard notes (typing from a Latin keyboard, the languages with two layouts) and the pack labels in all 11 locales; Arabic's tips use Arabic letters.
+  - **Checked:**
+    - **Repo checks:** the green chain; the server fixtures unchanged.
+    - **Engine check:** 1,097/1,097. Each pack has 160 words in 8 themes, all in its alphabet and valid set words; bots at every level finish 180 games per language (alone, 2 and 4 seats with packs, 3 and 6 in versus).
+    - **Browser:** Chrome, 88/88. Served and listed in the eight languages, 404 in Hindi, Japanese and Chinese; in each new language at 360 to 1280 px in both themes: the theme, the word's direction, the language's keyboard and its fit, a Latin key typing the language's letter (KeyF → а in Russian, ب in Arabic; ä and ñ where German and Spanish keep them), five words played to the end, axe and no errors. Versus in German, French and Arabic: a non-word refused, a real one taken (Brücke, Éléphant, مدرسة), the guesser seeing only blanks.
+  - **Needs:**
+    - **Redeploy `submit-match`** and the arena (both with the push, with the owner's word).
+    - **Native review:** the six sets of Hangman words.
+
 ## Known issues
 
 - **Tables past Workers Free's daily limit (Phase 12):** a table game in a room (cards, Draw & Guess and the like) keeps trying to reach the arena server until 00:00 UTC, as real-time matches did before their fix. Its session could give up after 15 s and report `unreachable` the same way; a table has no bots on the device to offer, so the notice would offer Try again and leaving.

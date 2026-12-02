@@ -5,7 +5,7 @@
   "about": [
     "Le pendu est le jeu classique où l'on devine un mot. Un mot est caché derrière des cases vides ; devinez-le lettre par lettre. Chaque bonne lettre apparaît à ses places, chaque erreur ajoute un élément à la potence, et six lettres fausses font perdre le mot.",
     "Jouez seul contre la potence avec des mots de huit thèmes, comme les animaux, la nourriture ou la musique, le thème servant d'indice. Ou jouez entre amis sur un appareil ou en ligne : devinez à tour de rôle, marquez un point chaque fois que votre lettre apparaît, et trois de plus pour découvrir la dernière lettre.",
-    "En mode duel, chaque joueur propose un mot que les autres doivent deviner. Les mots proposés doivent être de vrais mots du dictionnaire, de quatre à douze lettres, et celui qui propose marque pour chaque erreur et trois de plus si le mot résiste. Le pendu se joue en anglais et en bulgare."
+    "En mode duel, chaque joueur propose un mot que les autres doivent deviner. Les mots proposés doivent être de vrais mots du dictionnaire, de quatre à douze lettres, et celui qui propose marque pour chaque erreur et trois de plus si le mot résiste. Le pendu se joue en français, anglais, bulgare, allemand, espagnol, portugais, russe et arabe."
   ],
   "howToPlay": [
     "Choisissez la langue des mots, le nombre de mots, et s'il faut utiliser les paquets à thème ou se proposer des mots entre joueurs.",
@@ -16,8 +16,8 @@
   ],
   "controls": [
     "Téléphones et tablettes : touchez les lettres du clavier à l'écran.",
-    "Clavier : tapez une lettre. En bulgare, un clavier sans cyrillique tape de façon phonétique (A donne А).",
-    "Le bulgare a deux dispositions à l'écran, phonétique et БДС ; le choix est conservé sur cet appareil.",
+    "Clavier : tapez une lettre. Un clavier sans les lettres de la langue les tape quand même : le bulgare phonétiquement (A donne А), le russe et l'arabe selon la place de leurs touches.",
+    "Certaines langues ont deux dispositions à l'écran : le bulgare phonétique et БДС, l'allemand QWERTZ et QWERTY, le français AZERTY et QWERTY. Le choix est gardé sur cet appareil.",
     "Pour proposer un mot en duel, tapez-le dans le champ et appuyez sur Entrée."
   ],
   "tips": [
@@ -42,7 +42,7 @@
     },
     {
       "question": "Dans quelles langues puis-je jouer ?",
-      "answer": "En anglais et en bulgare pour l'instant. D'autres langues arrivent avec leurs paquets de mots."
+      "answer": "En huit : français, anglais, bulgare, allemand, espagnol, portugais, russe et arabe, chacune avec ses thèmes et son dictionnaire. Le hindi, le japonais et le chinois s'écrivent avec des signes de voyelle, des kana et des caractères qui ne se devinent pas lettre par lettre ; le pendu n'y est donc pas proposé."
     },
     {
       "question": "Comment gagner seul ?",
@@ -83,6 +83,12 @@
     "packOption": "Mots en",
     "packEn": "anglais",
     "packBg": "bulgare",
+    "packDe": "allemand",
+    "packEs": "espagnol",
+    "packFr": "français",
+    "packPt": "portugais",
+    "packRu": "russe",
+    "packAr": "arabe",
     "modeOption": "Mots",
     "modePack": "Paquets à thème",
     "modeVersus": "Se proposer des mots",
