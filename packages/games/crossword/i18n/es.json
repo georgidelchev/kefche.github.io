@@ -5,7 +5,7 @@
   "about": [
     "Minicrucigrama es un pequeño crucigrama diario: una cuadrícula de 5 × 5 con unas diez definiciones, horizontales y verticales, que puedes resolver con un café. Cada respuesta es una palabra cotidiana, y cada definición se escribió para kefche.",
     "Todos reciben el mismo crucigrama cada día en su idioma, y a la medianoche UTC llega uno nuevo. Resuélvelo día tras día para hacer tu racha; tus partidas, victorias y tiempos se guardan para ti. Cuando termines, comparte tu tiempo con amigos sin revelar ni una respuesta.",
-    "¿Quieres más? Práctica te da otro crucigrama cuando quieras, y puedes competir con amigos en una sala en la misma cuadrícula. ¿Atascado? Comprueba tus letras, revela una casilla o revélalo todo. Minicrucigrama se juega en inglés y búlgaro."
+    "¿Quieres más? Práctica te da otro crucigrama cuando quieras, y puedes competir con amigos en una sala en la misma cuadrícula. ¿Atascado? Comprueba tus letras, revela una casilla o revélalo todo. Minicrucigrama se juega en español, inglés, búlgaro, alemán, francés, portugués, ruso y árabe, cada uno con sus crucigramas y definiciones; en árabe la cuadrícula va de derecha a izquierda."
   ],
   "howToPlay": [
     "Elige el crucigrama de hoy o la práctica.",
@@ -18,7 +18,7 @@
     "Teléfonos y tabletas: toca una casilla y luego las letras del teclado de abajo. Toca otra vez la casilla para cambiar de dirección.",
     "Teclado: escribe las letras, Retroceso para borrar, las flechas para moverte, Intro para la siguiente definición.",
     "Ratón: haz clic en una casilla o en una definición de las listas.",
-    "En búlgaro, un teclado sin cirílico escribe de forma fonética (A da А), y el teclado en pantalla puede cambiar entre la distribución fonética y la БДС."
+    "Un teclado sin las letras del idioma también las escribe: el búlgaro por sonido (A da А), el ruso y el árabe según dónde están sus teclas. Algunos idiomas tienen dos distribuciones en pantalla: el búlgaro, fonética y БДС; el alemán, QWERTZ y QWERTY; el francés, AZERTY y QWERTY. La elección se guarda en este dispositivo."
   ],
   "tips": [
     "Empieza por las definiciones de las que estés seguro: cada letra que pones ayuda a las palabras que la cruzan.",
@@ -105,7 +105,13 @@
     "spreadRow": "{label}: {n}",
     "packOption": "Crucigramas en",
     "packEn": "inglés",
-    "packBg": "búlgaro"
+    "packBg": "búlgaro",
+    "packDe": "alemán",
+    "packEs": "español",
+    "packFr": "francés",
+    "packPt": "portugués",
+    "packRu": "ruso",
+    "packAr": "árabe"
   },
   "achievements": {
     "played": {

@@ -5,7 +5,7 @@
   "about": [
     "Mini Crossword is a small daily crossword: a 5 × 5 grid with about ten clues, across and down, that you can solve over a cup of coffee. Every answer is an everyday word, and every clue was written for kefche.",
     "Everyone gets the same puzzle each day in their language, and a new one comes at midnight UTC. Solve it day after day to build your streak; your games, wins and times are kept for you. When you're done, share your time with friends without giving away a single answer.",
-    "Want more? Practice gives you another puzzle whenever you like, and you can race friends in a room on the same grid. Stuck? Check your letters, reveal a square, or reveal the lot. Mini Crossword is played in English and Bulgarian."
+    "Want more? Practice gives you another puzzle whenever you like, and you can race friends in a room on the same grid. Stuck? Check your letters, reveal a square, or reveal the lot. Mini Crossword is played in English, Bulgarian, German, Spanish, French, Portuguese, Russian and Arabic, each with its own puzzles and clues; in Arabic the grid runs right to left."
   ],
   "howToPlay": [
     "Choose today's puzzle or practice.",
@@ -18,7 +18,7 @@
     "Phones and tablets: tap a square, then the letters on the keyboard below. Tap the square again to switch direction.",
     "Keyboard: type the letters, Backspace to delete, the arrow keys to move, Enter for the next clue.",
     "Mouse: click a square or a clue in the lists.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А), and the on-screen keyboard can switch between the phonetic and БДС layouts."
+    "A keyboard without the language's letters types them too: Bulgarian phonetically (A gives А), Russian and Arabic by where their keys sit. Some languages have two on-screen layouts: Bulgarian phonetic and БДС, German QWERTZ and QWERTY, French AZERTY and QWERTY. The choice is kept on this device."
   ],
   "tips": [
     "Start with the clues you're sure of: every letter you place helps the words that cross it.",
@@ -105,7 +105,13 @@
     "spreadRow": "{label}: {n}",
     "packOption": "Puzzles in",
     "packEn": "English",
-    "packBg": "Bulgarian"
+    "packBg": "Bulgarian",
+    "packDe": "German",
+    "packEs": "Spanish",
+    "packFr": "French",
+    "packPt": "Portuguese",
+    "packRu": "Russian",
+    "packAr": "Arabic"
   },
   "achievements": {
     "played": {

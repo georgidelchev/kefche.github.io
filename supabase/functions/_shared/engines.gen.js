@@ -16830,6 +16830,9798 @@ var require_bg2 = __commonJS({
   }
 });
 
+// packages/games/crossword/content/de.json
+var require_de2 = __commonJS({
+  "packages/games/crossword/content/de.json"(exports, module) {
+    module.exports = {
+      daily: [
+        {
+          id: "d001",
+          rows: ["##gen", "grube", "ratet", "agent", "den##"],
+          across: {
+            "1": "Erbanlage",
+            "4": "Loch in der Erde",
+            "6": "Ihr ___ nie, wer da ist!",
+            "7": "Spion im Dienst eines Staates",
+            "8": "Artikel: f\xFCr ___ Mann"
+          },
+          down: {
+            "1": "___ Morgen!",
+            "2": "Flach, glatt",
+            "3": "Freundlich",
+            "4": "Ma\xDFeinheit der Temperatur",
+            "5": "Wut"
+          }
+        },
+        {
+          id: "d002",
+          rows: ["see##", "ihres", "erbse", "beten", "##elf"],
+          across: {
+            "1": "Binnengew\xE4sser",
+            "4": "Wegen ___ Mannes",
+            "7": "Gr\xFCnes H\xFClsenfr\xFCchtchen",
+            "8": "Zu Gott sprechen",
+            "9": "Zahl nach zehn"
+          },
+          down: {
+            "1": "Durchschlag",
+            "2": "Ansehen, W\xFCrde",
+            "3": "Sie ___ das Haus der Tante.",
+            "5": "Graues Lasttier",
+            "6": "Scharfe gelbe W\xFCrze"
+          }
+        },
+        {
+          id: "d003",
+          rows: ["bot##", "abend", "feuer", "freue", "##reh"],
+          across: {
+            "1": "Er ___ mir Hilfe an.",
+            "4": "Tageszeit nach dem Nachmittag",
+            "7": "Brand",
+            "8": "Ich ___ mich.",
+            "9": "Scheues Waldtier"
+          },
+          down: {
+            "1": "V\xF6llig verbl\xFCfft",
+            "2": "Kellner (in \xD6sterreich)",
+            "3": "Kostspielig",
+            "5": "Das ___ Jahr",
+            "6": "Kniff, Trick"
+          }
+        },
+        {
+          id: "d004",
+          rows: ["#salz", "#treu", "gutem", "aber#", "gene#"],
+          across: {
+            "1": "W\xFCrze aus dem Meer",
+            "5": "Loyal",
+            "6": "Mit ___ Gewissen",
+            "7": "Bindewort: klein, ___ fein",
+            "8": "Mehrzahl von Gen"
+          },
+          down: {
+            "1": "Wohnzimmer",
+            "2": "Mehrzahl von Art",
+            "3": "G\xE4hnende ___",
+            "4": "Zu dem: ___ Gl\xFCck",
+            "6": "Witziger Einfall"
+          }
+        },
+        {
+          id: "d005",
+          rows: ["##rad", "#koda", "totes", "oder#", "der##"],
+          across: {
+            "1": "Fahrrad; Teil des Wagens",
+            "4": "Schlussteil eines Musikst\xFCcks",
+            "5": "Ein ___ Rennen",
+            "6": "Entweder ... ___",
+            "7": "Artikel: ___ Tisch"
+          },
+          down: {
+            "1": "Ein ___ Ball",
+            "2": "Blutgef\xE4\xDF",
+            "3": "Artikel: ___ Haus",
+            "4": "Geheimzeichen, Schl\xFCssel",
+            "5": "Ende des Lebens"
+          }
+        },
+        {
+          id: "d006",
+          rows: ["adel#", "aale#", "stein", "#ente", "#idee"],
+          across: {
+            "1": "F\xFCrsten, Grafen und Barone",
+            "5": "Schlangenartige Fische",
+            "6": "Fels, Kiesel",
+            "8": "Wasservogel; Falschmeldung",
+            "9": "Einfall"
+          },
+          down: {
+            "1": "Totes Tier",
+            "2": "Gespeichertes Dokument",
+            "3": "Not, Jammer",
+            "4": "Ich ___ die Sitzung.",
+            "7": "Nein (umgangssprachlich)"
+          }
+        },
+        {
+          id: "d007",
+          rows: ["ins##", "heck#", "ruhig", "#nanu", "##lot"],
+          across: {
+            "1": "In das: ___ Kino gehen",
+            "4": "Hinterteil von Auto oder Schiff",
+            "6": "Still",
+            "8": "Ausruf des Erstaunens",
+            "9": "Senkblei"
+          },
+          down: {
+            "1": "Seid ___ bereit?",
+            "2": "Zahl nach acht",
+            "3": "Halstuch",
+            "5": "Ort f\xFCr Filme",
+            "7": "Nicht schlecht"
+          }
+        },
+        {
+          id: "d008",
+          rows: ["##gab", "pauke", "antut", "knete", "tor##"],
+          across: {
+            "1": "Er ___ mir die Hand.",
+            "4": "Gro\xDFe Trommel",
+            "6": "Was man ihm ___",
+            "7": "Spielmasse f\xFCr Kinder",
+            "8": "Treffer im Fu\xDFball"
+          },
+          down: {
+            "1": "Ein ___ Freund",
+            "2": "Pl\xF6tzlich und heftig (Schmerz)",
+            "3": "Rote ___ (Gem\xFCse)",
+            "4": "B\xFCndnis",
+            "5": "Im Jahre (lateinisch)"
+          }
+        },
+        {
+          id: "d009",
+          rows: ["#blei", "#reih", "l\xFCgen", "eher#", "gern#"],
+          across: {
+            "1": "Schweres graues Metall",
+            "5": "___ dich ein!",
+            "6": "Nicht die Wahrheit sagen",
+            "7": "Fr\xFCher; lieber",
+            "8": "Mit Vergn\xFCgen"
+          },
+          down: {
+            "1": "Klare Suppe",
+            "2": "Locker, ungezwungen",
+            "3": "Kuchen mit drei ___",
+            "4": "Ich sehe ___.",
+            "6": "___ das Buch hin!"
+          }
+        },
+        {
+          id: "d010",
+          rows: ["rau##", "ahnst", "unser", "streu", "##eng"],
+          across: {
+            "1": "Nicht glatt",
+            "4": "Du ___ nicht, was passiert ist.",
+            "7": "___ t\xE4glich Brot",
+            "8": "Stroh f\xFCr den Stall",
+            "9": "Schmal"
+          },
+          down: {
+            "1": "Hinaus",
+            "2": "Er ___ nichts Gutes.",
+            "3": "___ Heimat",
+            "5": "Mehrzahl von See",
+            "6": "Er ___ einen Hut."
+          }
+        },
+        {
+          id: "d011",
+          rows: ["#sekt", "#trau", "tinte", "alte#", "leer#"],
+          across: {
+            "1": "Prickelnder Wein",
+            "5": "___ dich!",
+            "6": "F\xFCllerfl\xFCssigkeit",
+            "7": "Die ___ Dame",
+            "8": "Nicht voll"
+          },
+          down: {
+            "1": "Mehrzahl von Stil",
+            "2": "Einbringen der Feldfr\xFCchte",
+            "3": "M\xE4nnliche Katze; Folge einer durchzechten Nacht",
+            "4": "Ich ___ mein Bestes.",
+            "6": "Gegenteil von Berg"
+          }
+        },
+        {
+          id: "d012",
+          rows: ["##hut", "#zone", "kerze", "ahne#", "uns##"],
+          across: {
+            "1": "Kopfbedeckung",
+            "4": "Bereich",
+            "5": "Wachslicht",
+            "6": "Vorfahrin",
+            "7": "Komm zu ___!"
+          },
+          down: {
+            "1": "Des ___ Klang (Horn)",
+            "2": "Gewichtseinheit",
+            "3": "Hei\xDFgetr\xE4nk aus Bl\xE4ttern",
+            "4": "Zahl nach neun",
+            "5": "___ gr\xFCndlich!"
+          }
+        },
+        {
+          id: "d013",
+          rows: ["affe#", "uran#", "eilte", "#ekel", "#senf"],
+          across: {
+            "1": "Tier, das gern klettert und Bananen frisst",
+            "5": "Radioaktives Metall",
+            "6": "Er ___ nach Hause.",
+            "8": "Starker Widerwille",
+            "9": "Scharfe gelbe W\xFCrze"
+          },
+          down: {
+            "1": "Flussniederung",
+            "2": "Schmuckband an der Wand",
+            "3": "Greifvogel",
+            "4": "Mehrzahl von Ente",
+            "7": "Zahl nach zehn"
+          }
+        },
+        {
+          id: "d014",
+          rows: ["gar##", "etat#", "ledig", "#made", "##reh"],
+          across: {
+            "1": "Durchgekocht",
+            "4": "Haushaltsplan",
+            "6": "Unverheiratet",
+            "8": "Fliegenlarve",
+            "9": "Scheues Waldtier"
+          },
+          down: {
+            "1": "Haarmittel",
+            "2": "Luft, die man holt",
+            "3": "Ortungsger\xE4t",
+            "5": "Ebbe und Flut",
+            "7": "___ nach Hause!"
+          }
+        },
+        {
+          id: "d015",
+          rows: ["##hob", "liebe", "anbei", "ufern", "bon##"],
+          across: {
+            "1": "Er ___ die Hand.",
+            "4": "Gro\xDFes Gef\xFChl",
+            "6": "Beiliegend (im Brief)",
+            "7": "An beiden ___",
+            "8": "Kassenzettel"
+          },
+          down: {
+            "1": "Hochnehmen",
+            "2": "Kellner (in \xD6sterreich)",
+            "3": "K\xF6rperteil zum Gehen",
+            "4": "Bl\xE4tter der B\xE4ume",
+            "5": "Auskunft, kurz"
+          }
+        },
+        {
+          id: "d016",
+          rows: ["bob##", "areal", "raube", "ellen", "##erz"],
+          across: {
+            "1": "Rennschlitten",
+            "4": "Gel\xE4nde, Fl\xE4che",
+            "7": "Ich ___ nicht.",
+            "8": "Mehrzahl von Elle",
+            "9": "Gestein mit Metall"
+          },
+          down: {
+            "1": "___ M\xFCnze",
+            "2": "Durch den Mund",
+            "3": "Schwellung nach einem Sto\xDF",
+            "5": "Bindewort: klein, ___ fein",
+            "6": "Fr\xFChling (dichterisch)"
+          }
+        },
+        {
+          id: "d017",
+          rows: ["#weil", "#ergo", "einig", "isst#", "nett#"],
+          across: {
+            "1": "Da",
+            "5": "Folglich (lateinisch)",
+            "6": "Einer Meinung",
+            "7": "Er ___ gern Nudeln.",
+            "8": "Freundlich"
+          },
+          down: {
+            "1": "Klug",
+            "2": "Nicht lustig",
+            "3": "Ausruf des Ekels",
+            "4": "Er ___ (sagte die Unwahrheit).",
+            "6": "Unbestimmter Artikel"
+          }
+        },
+        {
+          id: "d018",
+          rows: ["#bebt", "#lila", "mutig", "amen#", "geld#"],
+          across: {
+            "1": "Die Erde ___.",
+            "5": "Farbe zwischen Rot und Blau",
+            "6": "Tapfer",
+            "7": "Schlusswort des Gebets",
+            "8": "Zahlungsmittel"
+          },
+          down: {
+            "1": "Rose oder Tulpe",
+            "2": "Selbstverliebt",
+            "3": "Nicht sehend",
+            "4": "Gegenteil von Nacht",
+            "6": "Ich ___ Schokolade."
+          }
+        },
+        {
+          id: "d019",
+          rows: ["##des", "#rune", "hirte", "asse#", "ist##"],
+          across: {
+            "1": "Artikel: am Ende ___ Tages",
+            "4": "Altes germanisches Schriftzeichen",
+            "5": "Sch\xE4fer",
+            "6": "Mehrzahl von Ass",
+            "7": "Sie ___ hier."
+          },
+          down: {
+            "1": "Verlangen nach Trinken",
+            "2": "Wasservogel; Falschmeldung",
+            "3": "Binnengew\xE4sser",
+            "4": "Spalt",
+            "5": "Raubfisch mit R\xFCckenflosse"
+          }
+        },
+        {
+          id: "d020",
+          rows: ["alle#", "lieb#", "seien", "#gene", "#treu"],
+          across: {
+            "1": "Jeder Einzelne",
+            "5": "Nett, freundlich",
+            "6": "Sie ___ willkommen.",
+            "8": "Mehrzahl von Gen",
+            "9": "Loyal"
+          },
+          down: {
+            "1": "Gr\xF6\xDFer ___ ich",
+            "2": "Er ___ im Bett.",
+            "3": "Altes Saiteninstrument",
+            "4": "Flaches Land",
+            "7": "Nicht alt"
+          }
+        },
+        {
+          id: "d021",
+          rows: ["\xF6de##", "lach#", "erhob", "#mole", "##sei"],
+          across: {
+            "1": "Langweilig",
+            "4": "___ doch mal!",
+            "6": "Er ___ sich vom Stuhl.",
+            "8": "Hafendamm",
+            "9": "___ still!"
+          },
+          down: {
+            "1": "Mehrzahl von \xD6l",
+            "2": "Verdauungsorgan",
+            "3": "Mehrzahl von Echo",
+            "5": "Ich ___ Brot.",
+            "7": "Nahe an: ___ Oma"
+          }
+        },
+        {
+          id: "d022",
+          rows: ["##akt", "hallo", "antut", "knabe", "tor##"],
+          across: {
+            "1": "Teil eines Theaterst\xFCcks",
+            "4": "Gru\xDF",
+            "6": "Was man ihm ___",
+            "7": "Junge",
+            "8": "Treffer im Fu\xDFball"
+          },
+          down: {
+            "1": "Tisch in der Kirche",
+            "2": "Verein",
+            "3": "Das ___ Meer",
+            "4": "Die T\xFCr ___ (klemmt).",
+            "5": "Im Jahre (lateinisch)"
+          }
+        },
+        {
+          id: "d023",
+          rows: ["#rar#", "selig", "adieu", "hebst", "#nie#"],
+          across: {
+            "1": "Selten",
+            "4": "\xDCbergl\xFCcklich",
+            "6": "Franz\xF6sisch f\xFCr \u201ELebewohl\u201C",
+            "7": "Du ___ die Hand.",
+            "8": "Zu keiner Zeit"
+          },
+          down: {
+            "1": "Sprechen",
+            "2": "Nachweis, woanders gewesen zu sein",
+            "3": "Sehr gro\xDFer Mensch",
+            "4": "Er ___ einen Stern.",
+            "5": "Nicht schlecht"
+          }
+        },
+        {
+          id: "d024",
+          rows: ["h\xF6r##", "alias", "sende", "enden", "##elf"],
+          across: {
+            "1": "___ mal zu!",
+            "4": "Auch genannt",
+            "7": "Ich ___ dir eine Karte.",
+            "8": "Aufh\xF6ren",
+            "9": "Zahl nach zehn"
+          },
+          down: {
+            "1": "Langohriges Feldtier",
+            "2": "Mit \xD6l schmieren",
+            "3": "\xC4u\xDFere Schicht des Baumes",
+            "5": "F\xFCrsten, Grafen und Barone",
+            "6": "Scharfe gelbe W\xFCrze"
+          }
+        },
+        {
+          id: "d025",
+          rows: ["#rosa", "#oper", "steht", "kern#", "inne#"],
+          across: {
+            "1": "Hellrot",
+            "5": "Musiktheater",
+            "6": "Das Kleid ___ dir gut.",
+            "7": "Inneres einer Frucht",
+            "8": "___ halten = kurz pausieren"
+          },
+          down: {
+            "1": "Die ___ Rosen",
+            "2": "Musikdramen",
+            "3": "Verbindet Muskel und Knochen",
+            "4": "Weise, Gattung",
+            "6": "Brett f\xFCr den Schnee"
+          }
+        },
+        {
+          id: "d026",
+          rows: ["##eid", "#erde", "buben", "orte#", "nee##"],
+          across: {
+            "1": "Schwur",
+            "4": "Unser Planet; Boden",
+            "5": "Jungen (s\xFCddeutsch)",
+            "6": "Mehrzahl von Ort",
+            "7": "Nein (umgangssprachlich)"
+          },
+          down: {
+            "1": "Sie ___ das Haus der Tante.",
+            "2": "Einfall",
+            "3": "Artikel: f\xFCr ___ Mann",
+            "4": "___ Kinder",
+            "5": "Kassenzettel"
+          }
+        },
+        {
+          id: "d027",
+          rows: ["haus#", "ahnt#", "unsre", "#seen", "#trug"],
+          across: {
+            "1": "Geb\xE4ude zum Wohnen",
+            "5": "Er ___ nichts Gutes.",
+            "6": "___ Heimat",
+            "8": "Mehrzahl von See",
+            "9": "Er ___ einen Hut."
+          },
+          down: {
+            "1": "___ ab! (umgangssprachlich)",
+            "2": "Du ___ nicht, was passiert ist.",
+            "3": "___ t\xE4glich Brot",
+            "4": "Stroh f\xFCr den Stall",
+            "7": "Schmal"
+          }
+        },
+        {
+          id: "d028",
+          rows: ["alt##", "laub#", "liter", "#bete", "##nah"],
+          across: {
+            "1": "Gegenteil von jung",
+            "4": "Bl\xE4tter der B\xE4ume",
+            "6": "Hohlma\xDF",
+            "8": "Rote ___ (Gem\xFCse)",
+            "9": "Nicht weit"
+          },
+          down: {
+            "1": "Weltraum",
+            "2": "Ein ___ Brot",
+            "3": "Hupen wie ein Schiff",
+            "5": "Zweiter griechischer Buchstabe",
+            "7": "Scheues Waldtier"
+          }
+        },
+        {
+          id: "d029",
+          rows: ["##ton", "grobe", "ratet", "agent", "dem##"],
+          across: {
+            "1": "Laut; Lehm",
+            "4": "Nicht feine",
+            "6": "Ihr ___ nie, wer da ist!",
+            "7": "Spion im Dienst eines Staates",
+            "8": "Artikel: mit ___ Hund"
+          },
+          down: {
+            "1": "Stammeszeichen",
+            "2": "Gegenteil von unten",
+            "3": "Freundlich",
+            "4": "Ma\xDFeinheit der Temperatur",
+            "5": "Wut"
+          }
+        },
+        {
+          id: "d030",
+          rows: ["top##", "abruf", "keime", "trost", "##rot"],
+          across: {
+            "1": "Bestens",
+            "4": "Daten oder Geld anfordern: auf ___",
+            "7": "Spr\xF6sslinge; Bakterien",
+            "8": "Linderung bei Kummer",
+            "9": "Farbe der Liebe"
+          },
+          down: {
+            "1": "Rhythmus; Feingef\xFChl",
+            "2": "Kellner (in \xD6sterreich)",
+            "3": "Klostervorsteher",
+            "5": "___ besser!",
+            "6": "Dick; Speisefett"
+          }
+        },
+        {
+          id: "d031",
+          rows: ["eis##", "grill", "armee", "lesen", "##erz"],
+          across: {
+            "1": "Gefrorenes Wasser",
+            "4": "Ger\xE4t f\xFCr W\xFCrstchen und Fleisch",
+            "7": "Heer",
+            "8": "B\xFCcher anschauen und verstehen",
+            "9": "Gestein mit Metall"
+          },
+          down: {
+            "1": "Gleichg\xFCltig",
+            "2": "Verr\xFCckt",
+            "3": "Gras\xE4hnliche Pflanze",
+            "5": "Nicht voll",
+            "6": "Fr\xFChling (dichterisch)"
+          }
+        },
+        {
+          id: "d032",
+          rows: ["#gala", "#eber", "intim", "haut#", "rune#"],
+          across: {
+            "1": "Festliche Veranstaltung",
+            "5": "M\xE4nnliches Schwein",
+            "6": "Sehr vertraut",
+            "7": "Gr\xF6\xDFtes Organ des Menschen",
+            "8": "Altes germanisches Schriftzeichen"
+          },
+          down: {
+            "1": "Exakt",
+            "2": "Als unwichtig beiseiteschieben",
+            "3": "Ich ___ die Sitzung.",
+            "4": "K\xF6rperteil mit der Hand",
+            "6": "Seid ___ bereit?"
+          }
+        },
+        {
+          id: "d033",
+          rows: ["##b\xF6s", "#rede", "wobei", "eben#", "gen##"],
+          across: {
+            "1": "B\xF6se, kurz",
+            "4": "Ansprache",
+            "5": "Bei welchem",
+            "6": "Flach, glatt",
+            "7": "Erbanlage"
+          },
+          down: {
+            "1": "Erdsto\xDF",
+            "2": "Langweilen",
+            "3": "___ still!",
+            "4": "Langes Gewand",
+            "5": "Pfad; fort"
+          }
+        },
+        {
+          id: "d034",
+          rows: ["aha##", "kauz#", "tatet", "#rohe", "##see"],
+          across: {
+            "1": "Ausruf des Begreifens",
+            "4": "Kleine Eule; Sonderling",
+            "6": "Ihr ___ recht daran.",
+            "8": "___ Eier",
+            "9": "Binnengew\xE4sser"
+          },
+          down: {
+            "1": "Teil eines Theaterst\xFCcks",
+            "2": "W\xE4chst auf dem Kopf",
+            "3": "Mehrzahl von Auto",
+            "5": "Glied am Fu\xDF",
+            "7": "Hei\xDFgetr\xE4nk aus Bl\xE4ttern"
+          }
+        },
+        {
+          id: "d035",
+          rows: ["ans##", "satz#", "spiel", "#fete", "##lag"],
+          across: {
+            "1": "An das: ___ Meer fahren",
+            "4": "Mehrere W\xF6rter mit Punkt",
+            "6": "Zeitvertreib",
+            "8": "Party",
+            "9": "Er ___ im Bett."
+          },
+          down: {
+            "1": "H\xF6chste Spielkarte",
+            "2": "Futtersch\xFCssel",
+            "3": "Griff einer Blume",
+            "5": "Griechischer Buchstabe",
+            "7": "___ das Buch hin!"
+          }
+        },
+        {
+          id: "d036",
+          rows: ["##pro", "brief", "liege", "espen", "ist##"],
+          across: {
+            "1": "F\xFCr",
+            "4": "Post im Umschlag",
+            "6": "Bett im Garten",
+            "7": "Zitterpappeln",
+            "8": "Sie ___ hier."
+          },
+          down: {
+            "1": "Der Vogel ___.",
+            "2": "Lebhaft",
+            "3": "Heizger\xE4t; Backofen",
+            "4": "Schweres graues Metall",
+            "5": "Spalt"
+          }
+        },
+        {
+          id: "d037",
+          rows: ["#ran#", "daran", "asche", "scheu", "#her#"],
+          across: {
+            "1": "Heran",
+            "4": "An diesem Ding",
+            "6": "Rest des Feuers",
+            "7": "\xC4ngstlich",
+            "8": "Komm ___!"
+          },
+          down: {
+            "1": "Schnell",
+            "2": "Noahs Schiff",
+            "3": "Der ___ Osten",
+            "4": "Artikel: ___ Haus",
+            "5": "Nicht alt"
+          }
+        },
+        {
+          id: "d038",
+          rows: ["\xFCbt##", "bares", "these", "enten", "##elf"],
+          across: {
+            "1": "Er ___ jeden Tag.",
+            "4": "Geld in der Hand",
+            "7": "Behauptung",
+            "8": "Mehrzahl von Ente",
+            "9": "Zahl nach zehn"
+          },
+          down: {
+            "1": "Sie ___ flei\xDFig.",
+            "2": "Eisenbahn, kurz",
+            "3": "Ich ___ auf die Bremse.",
+            "5": "Graues Lasttier",
+            "6": "Scharfe gelbe W\xFCrze"
+          }
+        },
+        {
+          id: "d039",
+          rows: ["#saht", "#treu", "beten", "eier#", "inne#"],
+          across: {
+            "1": "Ihr ___ m\xFCde aus.",
+            "5": "Loyal",
+            "6": "Zu Gott sprechen",
+            "7": "Ostern sucht man sie",
+            "8": "___ halten = kurz pausieren"
+          },
+          down: {
+            "1": "Fels, Kiesel",
+            "2": "Mehrzahl von Art",
+            "3": "Mehrzahl von Heer",
+            "4": "Machen",
+            "6": "Nahe an: ___ Oma"
+          }
+        },
+        {
+          id: "d040",
+          rows: ["##man", "#tabu", "tiger", "oder#", "der##"],
+          across: {
+            "1": "Unbestimmtes F\xFCrwort",
+            "4": "Verboten",
+            "5": "Gestreifte Raubkatze",
+            "6": "Entweder ... ___",
+            "7": "Artikel: ___ Tisch"
+          },
+          down: {
+            "1": "D\xFCnn, fettarm",
+            "2": "Bindewort: klein, ___ fein",
+            "3": "Blo\xDF",
+            "4": "Ebbe und Flut",
+            "5": "Ende des Lebens"
+          }
+        },
+        {
+          id: "d041",
+          rows: ["maus#", "atme#", "lohnt", "#miau", "#ente"],
+          across: {
+            "1": "Kleiner Nager",
+            "5": "___ tief durch!",
+            "6": "Das ___ sich.",
+            "8": "Was die Katze sagt",
+            "9": "Wasservogel; Falschmeldung"
+          },
+          down: {
+            "1": "Einmal; Zeichen",
+            "2": "Kleinste Teilchen (Mehrzahl)",
+            "3": "Nicht ___ k\xF6nnen",
+            "4": "Ratsversammlung",
+            "7": "Ich ___ mein Bestes."
+          }
+        },
+        {
+          id: "d042",
+          rows: ["uhr##", "neun#", "schal", "#kino", "##gut"],
+          across: {
+            "1": "Zeitmesser",
+            "4": "Zahl nach acht",
+            "6": "Halstuch",
+            "8": "Ort f\xFCr Filme",
+            "9": "Nicht schlecht"
+          },
+          down: {
+            "1": "Komm zu ___!",
+            "2": "Hinterteil von Auto oder Schiff",
+            "3": "Still",
+            "5": "Ausruf des Erstaunens",
+            "7": "Senkblei"
+          }
+        },
+        {
+          id: "d043",
+          rows: ["pik##", "ahnen", "treue", "teilt", "##fez"],
+          across: {
+            "1": "Spielkartenfarbe",
+            "4": "Vorfahren",
+            "7": "Loyalit\xE4t",
+            "8": "Er ___ den Kuchen.",
+            "9": "Spa\xDF, Unsinn"
+          },
+          down: {
+            "1": "Unentschieden beim Schach",
+            "2": "Sie und ___ Katze",
+            "3": "___ mich, ich tr\xE4ume!",
+            "5": "Nachtvogel",
+            "6": "Fischfang- oder Tennisger\xE4t"
+          }
+        },
+        {
+          id: "d044",
+          rows: ["tat##", "anhat", "knete", "totes", "##amt"],
+          across: {
+            "1": "Handlung",
+            "4": "Was sie heute ___ (an Kleidung)",
+            "7": "Spielmasse f\xFCr Kinder",
+            "8": "Ein ___ Rennen",
+            "9": "Beh\xF6rde"
+          },
+          down: {
+            "1": "Rhythmus; Feingef\xFChl",
+            "2": "Im Jahre (lateinisch)",
+            "3": "Griechischer Buchstabe",
+            "5": "Luft, die man holt",
+            "6": "Pr\xFCfung"
+          }
+        },
+        {
+          id: "d045",
+          rows: ["ruh##", "areal", "garde", "enden", "##erz"],
+          across: {
+            "1": "Lass mich in ___!",
+            "4": "Gel\xE4nde, Fl\xE4che",
+            "7": "Leibwache",
+            "8": "Aufh\xF6ren",
+            "9": "Gestein mit Metall"
+          },
+          down: {
+            "1": "Wut",
+            "2": "Radioaktives Metall",
+            "3": "Gruppe von Schafen",
+            "5": "Blutgef\xE4\xDF",
+            "6": "Fr\xFChling (dichterisch)"
+          }
+        },
+        {
+          id: "d046",
+          rows: ["#satt", "#echo", "wehrt", "also#", "seen#"],
+          across: {
+            "1": "Nicht mehr hungrig",
+            "5": "Widerhall",
+            "6": "Er ___ sich.",
+            "7": "Folglich",
+            "8": "Mehrzahl von See"
+          },
+          down: {
+            "1": "Psyche",
+            "2": "Stange, um die sich R\xE4der drehen",
+            "3": "Sitz des K\xF6nigs",
+            "4": "Nicht mehr lebendig",
+            "6": "Fragewort"
+          }
+        },
+        {
+          id: "d047",
+          rows: ["##sag", "#dome", "armen", "rein#", "mit##"],
+          across: {
+            "1": "___ mal!",
+            "4": "Gro\xDFe Kirchen",
+            "5": "Die ___ Leute",
+            "6": "Sauber",
+            "7": "Zusammen ___ dir"
+          },
+          down: {
+            "1": "Folglich",
+            "2": "Schlusswort des Gebets",
+            "3": "Erbanlage",
+            "4": "Zahl nach zwei",
+            "5": "K\xF6rperteil mit der Hand"
+          }
+        },
+        {
+          id: "d048",
+          rows: ["baff#", "ober#", "geier", "#neue", "#dreh"],
+          across: {
+            "1": "V\xF6llig verbl\xFCfft",
+            "5": "Kellner (in \xD6sterreich)",
+            "6": "Aasfressender Greifvogel",
+            "8": "Das ___ Jahr",
+            "9": "Kniff, Trick"
+          },
+          down: {
+            "1": "Er ___ um die Ecke.",
+            "2": "Tageszeit nach dem Nachmittag",
+            "3": "Fest",
+            "4": "Ich ___ mich.",
+            "7": "Scheues Waldtier"
+          }
+        },
+        {
+          id: "d049",
+          rows: ["bin##", "adel#", "denen", "#enge", "##tee"],
+          across: {
+            "1": "Ich ___ m\xFCde.",
+            "4": "F\xFCrsten, Grafen und Barone",
+            "6": "Die Leute, mit ___ ich arbeite",
+            "8": "Schmale Stelle",
+            "9": "Hei\xDFgetr\xE4nk aus Bl\xE4ttern"
+          },
+          down: {
+            "1": "Raum mit Wanne und Dusche",
+            "2": "Einfall",
+            "3": "Er ___ sie beim Namen.",
+            "5": "Ich ___ mich hin.",
+            "7": "Nein (umgangssprachlich)"
+          }
+        },
+        {
+          id: "d050",
+          rows: ["##bus", "tiefe", "anbei", "ufern", "bon##"],
+          across: {
+            "1": "Gro\xDFes Fahrzeug f\xFCr viele Fahrg\xE4ste",
+            "4": "Gegenteil von H\xF6he",
+            "6": "Beiliegend (im Brief)",
+            "7": "An beiden ___",
+            "8": "Kassenzettel"
+          },
+          down: {
+            "1": "Erdsto\xDF",
+            "2": "Rand eines Flusses",
+            "3": "Existieren",
+            "4": "Nicht h\xF6rend",
+            "5": "Auskunft, kurz"
+          }
+        },
+        {
+          id: "d051",
+          rows: ["#ach#", "gleis", "allee", "belle", "#not#"],
+          across: {
+            "1": "Seufzer: ___ und Weh",
+            "4": "Schienen der Bahn",
+            "6": "Stra\xDFe mit B\xE4umen auf beiden Seiten",
+            "7": "Ich ___ nicht, ich bin kein Hund.",
+            "8": "Bedr\xE4ngnis"
+          },
+          down: {
+            "1": "Mit ___ Mitteln",
+            "2": "Gro\xDFes Streichinstrument",
+            "3": "Der Zug ___ an.",
+            "4": "Er ___ mir die Hand.",
+            "5": "Binnengew\xE4sser"
+          }
+        },
+        {
+          id: "d052",
+          rows: ["kam##", "laube", "altes", "reibe", "##gel"],
+          across: {
+            "1": "Er ___ zu sp\xE4t.",
+            "4": "Gartenh\xE4uschen",
+            "7": "Ein ___ Haus",
+            "8": "K\xFCchenger\xE4t f\xFCr K\xE4se",
+            "9": "Haarmittel"
+          },
+          down: {
+            "1": "Deutlich; durchsichtig",
+            "2": "Schlangenartige Fische",
+            "3": "Tapfer",
+            "5": "Ich ___ vor K\xE4lte.",
+            "6": "Graues Lasttier"
+          }
+        },
+        {
+          id: "d053",
+          rows: ["#treu", "#ruin", "feind", "eine#", "eber#"],
+          across: {
+            "1": "Loyal",
+            "5": "Untergang",
+            "6": "Gegner",
+            "7": "Unbestimmter Artikel: ___ Katze",
+            "8": "M\xE4nnliches Schwein"
+          },
+          down: {
+            "1": "___ es nicht zu weit!",
+            "2": "Verfallenes Geb\xE4ude",
+            "3": "___ f\xFCr alle!",
+            "4": "Bindewort: Pech ___ Schwefel",
+            "6": "M\xE4rchenwesen mit Zauberstab"
+          }
+        },
+        {
+          id: "d054",
+          rows: ["##roh", "#gebe", "prior", "rate#", "ode##"],
+          across: {
+            "1": "Nicht gekocht",
+            "4": "Ich ___ dir mein Wort.",
+            "5": "Klostervorsteher",
+            "6": "Ich ___ mal.",
+            "7": "Feierliches Gedicht"
+          },
+          down: {
+            "1": "Ich ___ auf einem Pony.",
+            "2": "Holzblasinstrument",
+            "3": "Komm ___!",
+            "4": "Ma\xDFeinheit der Temperatur",
+            "5": "F\xFCr"
+          }
+        },
+        {
+          id: "d055",
+          rows: ["gabt#", "alle#", "staut", "#euro", "#meer"],
+          across: {
+            "1": "Ihr ___ alles.",
+            "5": "Jeder Einzelne",
+            "6": "Er ___ das Wasser.",
+            "8": "W\xE4hrung in vielen L\xE4ndern Europas",
+            "9": "Gro\xDFes Salzwasser"
+          },
+          down: {
+            "1": "Luftf\xF6rmiger Stoff",
+            "2": "Aus ___ Holz",
+            "3": "Der ___ Planet",
+            "4": "Kostspielige",
+            "7": "Treffer im Fu\xDFball"
+          }
+        },
+        {
+          id: "d056",
+          rows: ["iss##", "napf#", "stiel", "#zeta", "##leg"],
+          across: {
+            "1": "___ deinen Teller leer!",
+            "4": "Futtersch\xFCssel",
+            "6": "Griff einer Blume",
+            "8": "Griechischer Buchstabe",
+            "9": "___ das Buch hin!"
+          },
+          down: {
+            "1": "In das: ___ Kino gehen",
+            "2": "Mehrere W\xF6rter mit Punkt",
+            "3": "Zeitvertreib",
+            "5": "Party",
+            "7": "Er ___ im Bett."
+          }
+        },
+        {
+          id: "d057",
+          rows: ["##sie", "geiss", "ahnst", "legte", "art##"],
+          across: {
+            "1": "Er und ___",
+            "4": "Ziege (s\xFCddeutsch)",
+            "6": "Du ___ nicht, was passiert ist.",
+            "7": "Er ___ sich hin.",
+            "8": "Weise, Gattung"
+          },
+          down: {
+            "1": "Er ___ im Chor.",
+            "2": "Er ___ gern Nudeln.",
+            "3": "Bewohner Estlands",
+            "4": "Festliche Veranstaltung",
+            "5": "Fr\xFCher; lieber"
+          }
+        },
+        {
+          id: "d058",
+          rows: ["wal##", "areal", "liebe", "deren", "##erz"],
+          across: {
+            "1": "Gr\xF6\xDFtes Meerestier",
+            "4": "Gel\xE4nde, Fl\xE4che",
+            "7": "Gro\xDFes Gef\xFChl",
+            "8": "Die Kinder und ___ Eltern",
+            "9": "Gestein mit Metall"
+          },
+          down: {
+            "1": "Viele B\xE4ume",
+            "2": "Sologesang in der Oper",
+            "3": "G\xE4hnende ___",
+            "5": "Bindewort: klein, ___ fein",
+            "6": "Fr\xFChling (dichterisch)"
+          }
+        },
+        {
+          id: "d059",
+          rows: ["pol##", "abend", "feier", "freue", "##reh"],
+          across: {
+            "1": "Nord- oder S\xFCdende der Erde",
+            "4": "Tageszeit nach dem Nachmittag",
+            "7": "Fest",
+            "8": "Ich ___ mich.",
+            "9": "Scheues Waldtier"
+          },
+          down: {
+            "1": "Verbl\xFCfft",
+            "2": "Kellner (in \xD6sterreich)",
+            "3": "Altes Saiteninstrument",
+            "5": "Das ___ Jahr",
+            "6": "Kniff, Trick"
+          }
+        },
+        {
+          id: "d060",
+          rows: ["#beta", "#eier", "steig", "kerl#", "inne#"],
+          across: {
+            "1": "Zweiter griechischer Buchstabe",
+            "5": "Ostern sucht man sie",
+            "6": "___ ein!",
+            "7": "Mann (umgangssprachlich)",
+            "8": "___ halten = kurz pausieren"
+          },
+          down: {
+            "1": "Zu Gott sprechen",
+            "2": "Kuchen mit drei ___",
+            "3": "St\xFCcke",
+            "4": "Schlimm, b\xF6se",
+            "6": "Brett f\xFCr den Schnee"
+          }
+        },
+        {
+          id: "d061",
+          rows: ["##ehe", "#blei", "solid", "atem#", "gen##"],
+          across: {
+            "1": "Bund f\xFCrs Leben",
+            "4": "Schweres graues Metall",
+            "5": "Fest, stabil",
+            "6": "Luft, die man holt",
+            "7": "Erbanlage"
+          },
+          down: {
+            "1": "Mehrzahl von Elle",
+            "2": "Zuhause",
+            "3": "Schwur",
+            "4": "\xDCberbringer einer Nachricht",
+            "5": "___ mal!"
+          }
+        },
+        {
+          id: "d062",
+          rows: ["wels#", "idee#", "elche", "#ekel", "#senf"],
+          across: {
+            "1": "Gro\xDFer S\xFC\xDFwasserfisch",
+            "5": "Einfall",
+            "6": "Mehrzahl von Elch",
+            "8": "Starker Widerwille",
+            "9": "Scharfe gelbe W\xFCrze"
+          },
+          down: {
+            "1": "Fragewort: ___ geht's?",
+            "2": "___ Holz",
+            "3": "Ich ___ am Eis.",
+            "4": "Mit den Augen wahrnehmen",
+            "7": "Zahl nach zehn"
+          }
+        },
+        {
+          id: "d063",
+          rows: ["ost##", "haar#", "ratet", "#lege", "##nee"],
+          across: {
+            "1": "Himmelsrichtung des Sonnenaufgangs",
+            "4": "W\xE4chst auf dem Kopf",
+            "6": "Ihr ___ nie, wer da ist!",
+            "8": "Ich ___ mich hin.",
+            "9": "Nein (umgangssprachlich)"
+          },
+          down: {
+            "1": "Organ zum H\xF6ren",
+            "2": "Gro\xDFer Raum f\xFCr Feste",
+            "3": "Handlungen",
+            "5": "Lebhaft",
+            "7": "Hei\xDFgetr\xE4nk aus Bl\xE4ttern"
+          }
+        },
+        {
+          id: "d064",
+          rows: ["##zeh", "laube", "euter", "starr", "tot##"],
+          across: {
+            "1": "Teil des Fu\xDFes",
+            "4": "Gartenh\xE4uschen",
+            "6": "Milchdr\xFCse der Kuh",
+            "7": "Steif",
+            "8": "Nicht mehr lebendig"
+          },
+          down: {
+            "1": "Bestandteil eines Rezepts",
+            "2": "M\xE4nnliches Schwein",
+            "3": "Mann (Anrede)",
+            "4": "Ihr ___ viel.",
+            "5": "Wagen mit Motor"
+          }
+        },
+        {
+          id: "d065",
+          rows: ["hol##", "apart", "lager", "flehe", "##neu"],
+          across: {
+            "1": "___ mich ab!",
+            "4": "Reizvoll, besonders",
+            "7": "Vorrat; Zeltplatz",
+            "8": "Ich ___ dich an.",
+            "9": "Nicht alt"
+          },
+          down: {
+            "1": "Er ___ mir beim Umzug.",
+            "2": "Schillernder Edelstein",
+            "3": "Schichten",
+            "5": "Mehrzahl von Reh",
+            "6": "Loyal"
+          }
+        },
+        {
+          id: "d066",
+          rows: ["#gram", "#nanu", "taugt", "adel#", "gene#"],
+          across: {
+            "1": "Kummer",
+            "5": "Ausruf des Erstaunens",
+            "6": "Das ___ nichts.",
+            "7": "F\xFCrsten, Grafen und Barone",
+            "8": "Mehrzahl von Gen"
+          },
+          down: {
+            "1": "Erbarmen",
+            "2": "Die ___ Sitten",
+            "3": "Ich ___ am See.",
+            "4": "Tapferkeit",
+            "6": "Gegenteil von Nacht"
+          }
+        },
+        {
+          id: "d067",
+          rows: ["##wog", "#koda", "rohes", "ader#", "der##"],
+          across: {
+            "1": "Er ___ das Mehl ab.",
+            "4": "Schlussteil eines Musikst\xFCcks",
+            "5": "___ Fleisch",
+            "6": "Blutgef\xE4\xDF",
+            "7": "Artikel: ___ Tisch"
+          },
+          down: {
+            "1": "Fragewort nach der Herkunft",
+            "2": "Entweder ... ___",
+            "3": "Luftf\xF6rmiger Stoff",
+            "4": "Geheimzeichen, Schl\xFCssel",
+            "5": "Fahrrad; Teil des Wagens"
+          }
+        },
+        {
+          id: "d068",
+          rows: ["##zur", "#b\xFCro", "legat", "oben#", "gel##"],
+          across: {
+            "1": "Zu der",
+            "4": "Arbeitszimmer",
+            "5": "Gesandter des Papstes",
+            "6": "Gegenteil von unten",
+            "7": "Haarmittel"
+          },
+          down: {
+            "1": "Riemen zum Lenken des Pferdes",
+            "2": "Radioaktives Metall",
+            "3": "Farbe der Liebe",
+            "4": "Ich ___ vor K\xE4lte.",
+            "5": "Er ___ (sagte die Unwahrheit)."
+          }
+        },
+        {
+          id: "d069",
+          rows: ["dass#", "orte#", "meint", "#also", "#leer"],
+          across: {
+            "1": "Ich wei\xDF, ___ du kommst.",
+            "5": "Mehrzahl von Ort",
+            "6": "Was ___ er damit?",
+            "8": "Folglich",
+            "9": "Nicht voll"
+          },
+          down: {
+            "1": "Gro\xDFe Kirche",
+            "2": "Gel\xE4nde, Fl\xE4che",
+            "3": "Mehrzahl von Stil",
+            "4": "Ger\xE4t zum M\xE4hen",
+            "7": "Treffer im Fu\xDFball"
+          }
+        },
+        {
+          id: "d070",
+          rows: ["##hub", "tiefe", "anbei", "ufern", "ton##"],
+          across: {
+            "1": "Erhob sich (alt)",
+            "4": "Gegenteil von H\xF6he",
+            "6": "Beiliegend (im Brief)",
+            "7": "An beiden ___",
+            "8": "Laut; Lehm"
+          },
+          down: {
+            "1": "Hochnehmen",
+            "2": "Rand eines Flusses",
+            "3": "K\xF6rperteil zum Gehen",
+            "4": "Es ___ (Schnee schmilzt).",
+            "5": "Auskunft, kurz"
+          }
+        },
+        {
+          id: "d071",
+          rows: ["##von", "gelbe", "adieu", "leere", "als##"],
+          across: {
+            "1": "Aus, ab: ___ Berlin nach Wien",
+            "4": "Die ___ Karte",
+            "6": "Franz\xF6sisch f\xFCr \u201ELebewohl\u201C",
+            "7": "G\xE4hnende ___",
+            "8": "Gr\xF6\xDFer ___ ich"
+          },
+          down: {
+            "1": "Faserstoff; das Goldene ___",
+            "2": "Kellner (in \xD6sterreich)",
+            "3": "Das ___ Jahr",
+            "4": "Festliche Veranstaltung",
+            "5": "Vornehm"
+          }
+        },
+        {
+          id: "d072",
+          rows: ["fit##", "ehren", "graue", "teuer", "##erz"],
+          across: {
+            "1": "In guter Form",
+            "4": "W\xFCrdigen",
+            "7": "Die ___ Maus",
+            "8": "Kostspielig",
+            "9": "Gestein mit Metall"
+          },
+          down: {
+            "1": "Er ___ den Hof.",
+            "2": "Sie und ___ Katze",
+            "3": "Ich ___ dir.",
+            "5": "Besitzwort: ___ Haus und unser Garten",
+            "6": "Pelztier"
+          }
+        },
+        {
+          id: "d073",
+          rows: ["oft##", "blind", "sogar", "these", "##reh"],
+          across: {
+            "1": "H\xE4ufig",
+            "4": "Nicht sehend",
+            "7": "Selbst, auch noch",
+            "8": "Behauptung",
+            "9": "Scheues Waldtier"
+          },
+          down: {
+            "1": "\xC4pfel und Birnen",
+            "2": "Kleines springendes Insekt",
+            "3": "Gestreifte Raubkatze",
+            "5": "Riechorgan",
+            "6": "Kniff, Trick"
+          }
+        },
+        {
+          id: "d074",
+          rows: ["#reis", "#ergo", "einig", "isst#", "nett#"],
+          across: {
+            "1": "K\xF6rner aus Asien",
+            "5": "Folglich (lateinisch)",
+            "6": "Einer Meinung",
+            "7": "Er ___ gern Nudeln.",
+            "8": "Freundlich"
+          },
+          down: {
+            "1": "Fahrt in die Ferne",
+            "2": "Nicht lustig",
+            "3": "Ausruf des Ekels",
+            "4": "Str\xF6mung, die zieht",
+            "6": "Unbestimmter Artikel"
+          }
+        },
+        {
+          id: "d075",
+          rows: ["##ast", "#blau", "salat", "esel#", "iss##"],
+          across: {
+            "1": "Dicker Zweig",
+            "4": "Farbe des Himmels",
+            "5": "Gr\xFCnes Gem\xFCse; Durcheinander",
+            "6": "Graues Lasttier",
+            "7": "___ deinen Teller leer!"
+          },
+          down: {
+            "1": "Das Ganze",
+            "2": "Gro\xDFer Raum f\xFCr Feste",
+            "3": "Was ___ weh?",
+            "4": "Tiefste M\xE4nnerstimme",
+            "5": "___ still!"
+          }
+        },
+        {
+          id: "d076",
+          rows: ["oral#", "rabe#", "tutet", "#pure", "#ente"],
+          across: {
+            "1": "Durch den Mund",
+            "5": "Schwarzer Vogel",
+            "6": "Das Schiff ___.",
+            "8": "Die ___ Wahrheit",
+            "9": "Wasservogel; Falschmeldung"
+          },
+          down: {
+            "1": "Stelle, Dorf",
+            "2": "Larve des Schmetterlings",
+            "3": "Als unwichtig beiseiteschieben",
+            "4": "Er ___ den Eimer.",
+            "7": "Hei\xDFgetr\xE4nk aus Bl\xE4ttern"
+          }
+        },
+        {
+          id: "d077",
+          rows: ["phi##", "eins#", "reden", "#rehe", "##see"],
+          across: {
+            "1": "Griechischer Buchstabe",
+            "4": "Erste Zahl",
+            "6": "Sprechen",
+            "8": "Mehrzahl von Reh",
+            "9": "Binnengew\xE4sser"
+          },
+          down: {
+            "1": "Durch, mit",
+            "2": "An diesem Ort",
+            "3": "Unterdessen",
+            "5": "Ich ___ was, was du nicht siehst.",
+            "7": "Nein (umgangssprachlich)"
+          }
+        },
+        {
+          id: "d078",
+          rows: ["#sohn", "#treu", "tuten", "aber#", "gene#"],
+          across: {
+            "1": "M\xE4nnliches Kind",
+            "5": "Loyal",
+            "6": "Hupen wie ein Schiff",
+            "7": "Bindewort: klein, ___ fein",
+            "8": "Mehrzahl von Gen"
+          },
+          down: {
+            "1": "Wohnzimmer",
+            "2": "Den Standort finden",
+            "3": "Mehrzahl von Heer",
+            "4": "Jetzt",
+            "6": "Gegenteil von Nacht"
+          }
+        },
+        {
+          id: "d079",
+          rows: ["##bau", "#lamm", "totes", "oben#", "den##"],
+          across: {
+            "1": "Baustelle; Fuchs- oder Dachsh\xF6hle",
+            "4": "Junges Schaf",
+            "5": "Ein ___ Rennen",
+            "6": "Gegenteil von unten",
+            "7": "Artikel: f\xFCr ___ Mann"
+          },
+          down: {
+            "1": "Sie ___ um Ruhe.",
+            "2": "Schlusswort des Gebets",
+            "3": "Um das: ___ Haus",
+            "4": "Ich ___ dich.",
+            "5": "Ende des Lebens"
+          }
+        },
+        {
+          id: "d080",
+          rows: ["vor##", "ideal", "zeile", "erbse", "##tor"],
+          across: {
+            "1": "Gegenteil von hinter",
+            "4": "Vollkommen",
+            "7": "Reihe im Text",
+            "8": "Gr\xFCnes H\xFClsenfr\xFCchtchen",
+            "9": "Treffer im Fu\xDFball"
+          },
+          down: {
+            "1": "Stellvertreter",
+            "2": "Entweder ... ___",
+            "3": "Er ___ sich die Augen.",
+            "5": "Folglich",
+            "6": "Nicht voll"
+          }
+        }
+      ],
+      practice: [
+        {
+          id: "p001",
+          rows: ["##war", "hiebe", "anbei", "ufern", "ton##"],
+          across: {
+            "1": "Es ___ einmal ...",
+            "4": "Schl\xE4ge",
+            "6": "Beiliegend (im Brief)",
+            "7": "An beiden ___",
+            "8": "Laut; Lehm"
+          },
+          down: {
+            "1": "Stoff herstellen",
+            "2": "Bindewort: klein, ___ fein",
+            "3": "Sauber",
+            "4": "Gr\xF6\xDFtes Organ des Menschen",
+            "5": "Auskunft, kurz"
+          }
+        },
+        {
+          id: "p002",
+          rows: ["#wen#", "w\xE4ret", "erbte", "geste", "#nee#"],
+          across: {
+            "1": "Fragewort: ___ suchst du?",
+            "4": "Wenn ihr hier ___",
+            "6": "Sie ___ das Haus der Tante.",
+            "7": "Bewegung der H\xE4nde",
+            "8": "Nein (umgangssprachlich)"
+          },
+          down: {
+            "1": "Wenn wir reich ___",
+            "2": "Gr\xFCnes H\xFClsenfr\xFCchtchen",
+            "3": "Freundliche",
+            "4": "Pfad; fort",
+            "5": "Hei\xDFgetr\xE4nk aus Bl\xE4ttern"
+          }
+        },
+        {
+          id: "p003",
+          rows: ["lau##", "ahnte", "infos", "beute", "##gel"],
+          across: {
+            "1": "Lauwarm",
+            "4": "Sie ___ schon, wer klingelt.",
+            "7": "Ausk\xFCnfte (kurz)",
+            "8": "Raub, Fang",
+            "9": "Haarmittel"
+          },
+          down: {
+            "1": "Ein ___ Brot",
+            "2": "Vorfahrin",
+            "3": "Unsinn",
+            "5": "Das ___ Meer",
+            "6": "Graues Lasttier"
+          }
+        },
+        {
+          id: "p004",
+          rows: ["#reiz", "#ergo", "einig", "isst#", "nett#"],
+          across: {
+            "1": "Anreiz, Charme",
+            "5": "Folglich (lateinisch)",
+            "6": "Einer Meinung",
+            "7": "Er ___ gern Nudeln.",
+            "8": "Freundlich"
+          },
+          down: {
+            "1": "Fahrt in die Ferne",
+            "2": "Nicht lustig",
+            "3": "Ausruf des Ekels",
+            "4": "Er ___ nach Hamburg.",
+            "6": "Unbestimmter Artikel"
+          }
+        },
+        {
+          id: "p005",
+          rows: ["##wir", "#koda", "pilot", "hell#", "ist##"],
+          across: {
+            "1": "Ich und du",
+            "4": "Schlussteil eines Musikst\xFCcks",
+            "5": "Flugzeugf\xFChrer",
+            "6": "Licht, leuchtend",
+            "7": "Sie ___ hier."
+          },
+          down: {
+            "1": "Ihr ___ es doch.",
+            "2": "Vorbild, Star",
+            "3": "Ratschlag",
+            "4": "Kleine Steine",
+            "5": "Griechischer Buchstabe"
+          }
+        },
+        {
+          id: "p006",
+          rows: ["mais#", "acht#", "ihres", "#sehe", "#ente"],
+          across: {
+            "1": "Gelbes Getreide; Popcorn-Grundstoff",
+            "5": "Zahl nach sieben",
+            "6": "Wegen ___ Mannes",
+            "8": "Ich ___ was, was du nicht siehst.",
+            "9": "Wasservogel; Falschmeldung"
+          },
+          down: {
+            "1": "Wonnemonat",
+            "2": "Stange, um die sich R\xE4der drehen",
+            "3": "Mit ___ Kindern",
+            "4": "Das Kleid ___ dir gut.",
+            "7": "Binnengew\xE4sser"
+          }
+        },
+        {
+          id: "p007",
+          rows: ["bis##", "orte#", "traue", "#turn", "##bog"],
+          across: {
+            "1": "___ morgen!",
+            "4": "Mehrzahl von Ort",
+            "6": "Ich ___ dir.",
+            "8": "___ mit! (Imperativ)",
+            "9": "Er ___ um die Ecke."
+          },
+          down: {
+            "1": "Er ___ mir Hilfe an.",
+            "2": "Er ___ sich.",
+            "3": "Schmutzpartikel",
+            "5": "W\xE4hrung in vielen L\xE4ndern Europas",
+            "7": "Schmal"
+          }
+        },
+        {
+          id: "p008",
+          rows: ["##\xFCbe", "gebar", "abend", "lerne", "ans##"],
+          across: {
+            "1": "Ich ___ Klavier.",
+            "4": "Sie ___ ein Kind.",
+            "6": "Tageszeit nach dem Nachmittag",
+            "7": "Ich ___ Deutsch.",
+            "8": "An das: ___ Meer fahren"
+          },
+          down: {
+            "1": "\xDCber das: ___ Wochenende",
+            "2": "Zauber; in ihren ___ ziehen",
+            "3": "Unser Planet; Boden",
+            "4": "Festliche Veranstaltung",
+            "5": "Flach, glatt"
+          }
+        },
+        {
+          id: "p009",
+          rows: ["hat##", "irren", "liebe", "feuer", "##erz"],
+          across: {
+            "1": "Sie ___ Hunger.",
+            "4": "Sich t\xE4uschen",
+            "7": "Gro\xDFes Gef\xFChl",
+            "8": "Brand",
+            "9": "Gestein mit Metall"
+          },
+          down: {
+            "1": "___ mir bitte!",
+            "2": "Sologesang in der Oper",
+            "3": "Loyalit\xE4t",
+            "5": "M\xE4nnliches Schwein",
+            "6": "Pelztier"
+          }
+        },
+        {
+          id: "p010",
+          rows: ["#chip", "#rede", "geier", "amme#", "seen#"],
+          across: {
+            "1": "Kartoffelscheibe; Mikroschaltung",
+            "5": "Ansprache",
+            "6": "Aasfressender Greifvogel",
+            "7": "Frau, die ein fremdes Kind stillt",
+            "8": "Mehrzahl von See"
+          },
+          down: {
+            "1": "Salbe f\xFCr die Haut",
+            "2": "Wohnheime",
+            "3": "Einf\xE4lle",
+            "4": "Durch, mit",
+            "6": "Luftf\xF6rmiger Stoff"
+          }
+        }
+      ]
+    };
+  }
+});
+
+// packages/games/crossword/content/es.json
+var require_es2 = __commonJS({
+  "packages/games/crossword/content/es.json"(exports, module) {
+    module.exports = {
+      daily: [
+        {
+          id: "d001",
+          rows: ["##tic", "avaro", "parir", "tieso", "osa##"],
+          across: {
+            "1": "Movimiento involuntario",
+            "4": "Taca\xF1o",
+            "6": "Dar a luz",
+            "7": "R\xEDgido",
+            "8": "Hembra del oso"
+          },
+          down: {
+            "1": "Deberes",
+            "2": "Parte de color del ojo",
+            "3": "Grupo que canta junto",
+            "4": "Capaz, id\xF3neo",
+            "5": "Vosotros ___ al cine"
+          }
+        },
+        {
+          id: "d002",
+          rows: ["#dan#", "sacar", "arado", "nasal", "#sor#"],
+          across: {
+            "1": "Me ___ miedo las alturas",
+            "4": "Extraer",
+            "6": "Instrumento para labrar la tierra",
+            "7": "De la nariz",
+            "8": "Tratamiento de monja"
+          },
+          down: {
+            "1": "Pronto te ___ cuenta",
+            "2": "Tal vez",
+            "3": "Moverse en el agua",
+            "4": "Santo, antes de un nombre",
+            "5": "Papel de un actor"
+          }
+        },
+        {
+          id: "d003",
+          rows: ["por##", "oliva", "poner", "ardid", "##esa"],
+          across: {
+            "1": "Preposici\xF3n: gracias ___ todo",
+            "4": "Aceituna",
+            "7": "Colocar",
+            "8": "Truco, artima\xF1a",
+            "9": "Demostrativo: ___ casa"
+          },
+          down: {
+            "1": "Parte trasera del barco",
+            "2": "Lo que se huele",
+            "3": "Se ___ ante el enemigo",
+            "5": "\xBFLo ___ vosotros?",
+            "6": "Que el fuego ___ toda la noche"
+          }
+        },
+        {
+          id: "d004",
+          rows: ["#asma", "#buey", "oreja", "silo#", "oler#"],
+          across: {
+            "1": "Enfermedad que dificulta respirar",
+            "5": "Toro castrado de tiro",
+            "6": "\xD3rgano del o\xEDdo",
+            "7": "Dep\xF3sito de grano",
+            "8": "Percibir olores"
+          },
+          down: {
+            "1": "Cuarto mes del a\xF1o",
+            "2": "Lo hace por costumbre",
+            "3": "Superior",
+            "4": "Ni\xF1era de antes",
+            "6": "Mam\xEDfero grande que hiberna"
+          }
+        },
+        {
+          id: "d005",
+          rows: ["##oro", "#asar", "traba", "oido#", "nao##"],
+          across: {
+            "1": "Metal precioso amarillo",
+            "4": "Cocinar al fuego",
+            "5": "Obst\xE1culo",
+            "6": "Sentido para escuchar",
+            "7": "Nave antigua"
+          },
+          down: {
+            "1": "Atrevido",
+            "2": "Cola de un animal",
+            "3": "Reza",
+            "4": "Pieza para solista en la \xF3pera",
+            "5": "Sin ___ ni son"
+          }
+        },
+        {
+          id: "d006",
+          rows: ["dale#", "eter#", "ligar", "#casi", "#oleo"],
+          across: {
+            "1": "___ un abrazo",
+            "5": "Cielo; antiguo anest\xE9sico",
+            "6": "Unir; buscar pareja",
+            "8": "Por poco",
+            "9": "Pintura al aceite"
+          },
+          down: {
+            "1": "De el: la casa ___ pueblo",
+            "2": "\xDAltimo piso de un edificio",
+            "3": "Seg\xFAn la ley",
+            "4": "___ una vez...",
+            "7": "Corriente de agua"
+          }
+        },
+        {
+          id: "d007",
+          rows: ["ven##", "eras#", "seres", "#sido", "##zen"],
+          across: {
+            "1": "___ aqu\xED",
+            "4": "T\xFA ___ el mejor",
+            "6": "Criaturas",
+            "8": "He ___ feliz",
+            "9": "Escuela budista de meditaci\xF3n"
+          },
+          down: {
+            "1": "\xBFLo ___?",
+            "2": "T\xFA ___ mi amigo",
+            "3": "\xD3rgano del olfato",
+            "5": "Lugar principal de una entidad",
+            "7": "M\xFAsica cubana"
+          }
+        },
+        {
+          id: "d008",
+          rows: ["##uso", "citar", "arena", "farol", "eso##"],
+          across: {
+            "1": "Empleo",
+            "4": "Convocar; mencionar",
+            "6": "Granitos de la playa",
+            "7": "L\xE1mpara de la calle; mentira en el p\xF3quer",
+            "8": "Demostrativo neutro"
+          },
+          down: {
+            "1": "\xD3rgano de la gestaci\xF3n",
+            "2": "Saludable",
+            "3": "Hablado",
+            "4": "Bebida negra de la ma\xF1ana",
+            "5": "T\xFA ___ a la fiesta"
+          }
+        },
+        {
+          id: "d009",
+          rows: ["#red#", "mania", "antes", "sarta", "#sea#"],
+          across: {
+            "1": "Malla; internet",
+            "4": "Obsesi\xF3n",
+            "6": "Lo contrario de despu\xE9s",
+            "7": "Serie de cosas",
+            "8": "As\xED ___"
+          },
+          down: {
+            "1": "Plural de rana",
+            "2": "En medio de",
+            "3": "R\xE9gimen de comidas",
+            "4": "Adverbio de cantidad",
+            "5": "Parte por donde se agarra una taza"
+          }
+        },
+        {
+          id: "d010",
+          rows: ["ajo##", "mamar", "edema", "negar", "##aro"],
+          across: {
+            "1": "Bulbo de sabor fuerte para cocinar",
+            "4": "Tomar leche del pecho",
+            "7": "Hinchaz\xF3n",
+            "8": "Decir que no",
+            "9": "Anillo, argolla"
+          },
+          down: {
+            "1": "As\xED sea, al final de una oraci\xF3n",
+            "2": "Piedra verde",
+            "3": "\xDAltima letra griega",
+            "5": "Querer con ternura",
+            "6": "Extra\xF1o"
+          }
+        },
+        {
+          id: "d011",
+          rows: ["#abad", "#roca", "doler", "emir#", "nana#"],
+          across: {
+            "1": "Superior de un monasterio",
+            "5": "Piedra grande",
+            "6": "Causar dolor",
+            "7": "Pr\xEDncipe \xE1rabe",
+            "8": "Canci\xF3n de cuna"
+          },
+          down: {
+            "1": "Olor agradable",
+            "2": "Bola peque\xF1a en la petanca",
+            "3": "Parte de la calle para peatones",
+            "4": "Regalar, entregar",
+            "6": "Que les ___ un premio"
+          }
+        },
+        {
+          id: "d012",
+          rows: ["##han", "#rato", "pares", "esto#", "zoo##"],
+          across: {
+            "1": "Ya ___ llegado",
+            "4": "Momento",
+            "5": "N\xFAmeros divisibles por dos",
+            "6": "Demostrativo neutro",
+            "7": "Parque de animales"
+          },
+          down: {
+            "1": "Cansado de algo",
+            "2": "Que no cree en dios",
+            "3": "Pronombre: ___ vemos ma\xF1ana",
+            "4": "Tela de seda brillante; cielo sin nubes",
+            "5": "Animal acu\xE1tico con aletas"
+          }
+        },
+        {
+          id: "d013",
+          rows: ["atun#", "losa#", "asado", "#edad", "#rara"],
+          across: {
+            "1": "Pez grande que se come en lata",
+            "5": "Piedra plana",
+            "6": "Carne hecha a la parrilla",
+            "8": "A\xF1os vividos",
+            "9": "Extra\xF1a"
+          },
+          down: {
+            "1": "Parte del ave para volar",
+            "2": "Echar tos",
+            "3": "De segunda mano",
+            "4": "Moverse en el agua",
+            "7": "Poema l\xEDrico"
+          }
+        },
+        {
+          id: "d014",
+          rows: ["sol##", "eran#", "radar", "#roto", "##san"],
+          across: {
+            "1": "Estrella de nuestro sistema",
+            "4": "Ellos ___ amigos",
+            "6": "Detecta aviones",
+            "8": "Quebrado",
+            "9": "Santo, antes de un nombre"
+          },
+          down: {
+            "1": "Existir",
+            "2": "Rezar",
+            "3": "Caras de una figura",
+            "5": "Crema de la leche",
+            "7": "Licor de ca\xF1a"
+          }
+        },
+        {
+          id: "d015",
+          rows: ["##das", "clase", "aerea", "raton", "ole##"],
+          across: {
+            "1": "\xBFMe ___ la mano?",
+            "4": "Grupo de alumnos; categor\xEDa",
+            "6": "L\xEDnea ___ (compa\xF1\xEDa de vuelos)",
+            "7": "Roedor peque\xF1o; aparato del ordenador",
+            "8": "Exclamaci\xF3n en los toros"
+          },
+          down: {
+            "1": "Quiero ___ las gracias",
+            "2": "Limpieza; cuarto de ba\xF1o",
+            "3": "Que ___ felices",
+            "4": "De precio alto",
+            "5": "Fiel"
+          }
+        },
+        {
+          id: "d016",
+          rows: ["#res#", "genes", "atado", "sanar", "#rol#"],
+          across: {
+            "1": "Animal de ganado",
+            "4": "Unidades de la herencia",
+            "6": "Amarrado",
+            "7": "Curarse",
+            "8": "Papel de un actor"
+          },
+          down: {
+            "1": "Desafiar",
+            "2": "Muy peque\xF1o; personaje de Blancanieves",
+            "3": "Hilo de pescar",
+            "4": "Ni s\xF3lido ni l\xEDquido",
+            "5": "Tratamiento de monja"
+          }
+        },
+        {
+          id: "d017",
+          rows: ["los##", "alamo", "metal", "arete", "##nao"],
+          across: {
+            "1": "Art\xEDculo masculino plural",
+            "4": "\xC1rbol alto de las riberas",
+            "7": "Hierro o cobre",
+            "8": "Pendiente, aro para la oreja",
+            "9": "Nave antigua"
+          },
+          down: {
+            "1": "Monje tibetano",
+            "2": "Percibir olores",
+            "3": "Tela brillante",
+            "5": "Arbusto peque\xF1o",
+            "6": "Pintura al aceite"
+          }
+        },
+        {
+          id: "d018",
+          rows: ["#chic", "#aura", "abril", "vera#", "eras#"],
+          across: {
+            "1": "Elegante",
+            "5": "Halo, atm\xF3sfera que rodea a alguien",
+            "6": "Cuarto mes del a\xF1o",
+            "7": "A la ___ del r\xEDo",
+            "8": "T\xFA ___ el mejor"
+          },
+          down: {
+            "1": "Entrar en un espacio",
+            "2": "Grito de alegr\xEDa",
+            "3": "\xBF___ conmigo?",
+            "4": "Polvo blanco para blanquear paredes",
+            "6": "Animal con plumas"
+          }
+        },
+        {
+          id: "d019",
+          rows: ["##dos", "#pila", "farol", "atar#", "zen##"],
+          across: {
+            "1": "N\xFAmero par m\xE1s peque\xF1o",
+            "4": "Bater\xEDa; mont\xF3n",
+            "5": "L\xE1mpara de la calle; mentira en el p\xF3quer",
+            "6": "Amarrar con cuerda",
+            "7": "Escuela budista de meditaci\xF3n"
+          },
+          down: {
+            "1": "\xBFQu\xE9 ___ los vecinos?",
+            "2": "Lo que se huele",
+            "3": "Condimento blanco",
+            "4": "Pasta de h\xEDgado",
+            "5": "Cara, rostro"
+          }
+        },
+        {
+          id: "d020",
+          rows: ["eden#", "gana#", "obeso", "#arar", "#solo"],
+          across: {
+            "1": "Para\xEDso terrenal",
+            "5": "Deseo",
+            "6": "Muy gordo",
+            "8": "Labrar la tierra",
+            "9": "Sin compa\xF1\xEDa"
+          },
+          down: {
+            "1": "El yo",
+            "2": "T\xFA ___ las noticias",
+            "3": "Primer mes del a\xF1o",
+            "4": "De la nariz",
+            "7": "Metal precioso amarillo"
+          }
+        },
+        {
+          id: "d021",
+          rows: ["tia##", "asco#", "llave", "#asar", "##ola"],
+          across: {
+            "1": "Hermana de un padre",
+            "4": "Repugnancia",
+            "6": "Abre la puerta",
+            "8": "Cocinar al fuego",
+            "9": "Onda del mar"
+          },
+          down: {
+            "1": "As\xED, semejante",
+            "2": "Tierra rodeada de agua",
+            "3": "Tal vez",
+            "5": "En forma de huevo",
+            "7": "Per\xEDodo hist\xF3rico"
+          }
+        },
+        {
+          id: "d022",
+          rows: ["##van", "apice", "pasto", "titan", "osa##"],
+          across: {
+            "1": "Ellos se ___",
+            "4": "Punta, extremo",
+            "6": "Hierba para el ganado",
+            "7": "Gigante",
+            "8": "Hembra del oso"
+          },
+          down: {
+            "1": "Sentido de ver",
+            "2": "Documento que recoge lo tratado en una reuni\xF3n",
+            "3": "Gas de los letreros luminosos",
+            "4": "Capaz, id\xF3neo",
+            "5": "Naci\xF3n"
+          }
+        },
+        {
+          id: "d023",
+          rows: ["#clip", "#lado", "panes", "arca#", "roer#"],
+          across: {
+            "1": "Sujetapapeles",
+            "5": "Costado",
+            "6": "Barras de pan",
+            "7": "Cofre; la de No\xE9",
+            "8": "Morder poco a poco, como el rat\xF3n"
+          },
+          down: {
+            "1": "Con luz; evidente",
+            "2": "Episodio, jugada",
+            "3": "Inventar, planear",
+            "4": "En ___ de = detr\xE1s de",
+            "6": "Dos de algo"
+          }
+        },
+        {
+          id: "d024",
+          rows: ["bah##", "amado", "secar", "enema", "##del"],
+          across: {
+            "1": "Expresi\xF3n de desd\xE9n",
+            "4": "Querido",
+            "7": "Quitar la humedad",
+            "8": "Lavativa",
+            "9": "De el: la casa ___ pueblo"
+          },
+          down: {
+            "1": "Fundamento",
+            "2": "As\xED sea, al final de una oraci\xF3n",
+            "3": "Vosotros: ___ los deberes",
+            "5": "___ la mano",
+            "6": "Hablado"
+          }
+        },
+        {
+          id: "d025",
+          rows: ["#acre", "#bloc", "arado", "mira#", "orar#"],
+          across: {
+            "1": "\xC1spero y picante al olfato",
+            "5": "Cuaderno de hojas que se arrancan",
+            "6": "Instrumento para labrar la tierra",
+            "7": "___ aqu\xED",
+            "8": "Rezar"
+          },
+          down: {
+            "1": "Lo contrario de cerrar",
+            "2": "Parte blanca del huevo",
+            "3": "Dar vueltas",
+            "4": "Sonido que vuelve",
+            "6": "Due\xF1o, se\xF1or"
+          }
+        },
+        {
+          id: "d026",
+          rows: ["##sin", "#nodo", "seres", "onda#", "leo##"],
+          across: {
+            "1": "Lo contrario de con",
+            "4": "Punto de uni\xF3n de una red",
+            "5": "Criaturas",
+            "6": "Ola",
+            "7": "Yo ___ un libro"
+          },
+          down: {
+            "1": "Que no oye",
+            "2": "Pensamiento",
+            "3": "Pronombre: ___ vemos ma\xF1ana",
+            "4": "Beb\xE9",
+            "5": "Estrella de nuestro sistema"
+          }
+        },
+        {
+          id: "d027",
+          rows: ["atun#", "cosa#", "asado", "#edad", "#rara"],
+          across: {
+            "1": "Pez grande que se come en lata",
+            "5": "Objeto",
+            "6": "Carne hecha a la parrilla",
+            "8": "A\xF1os vividos",
+            "9": "Extra\xF1a"
+          },
+          down: {
+            "1": "Aqu\xED, en este lugar",
+            "2": "Echar tos",
+            "3": "De segunda mano",
+            "4": "Moverse en el agua",
+            "7": "Poema l\xEDrico"
+          }
+        },
+        {
+          id: "d028",
+          rows: ["haz##", "amar#", "sofas", "#rama", "##ron"],
+          across: {
+            "1": "___ los deberes",
+            "4": "Querer con ternura",
+            "6": "Plural de sof\xE1",
+            "8": "Brazo del \xE1rbol",
+            "9": "Licor de ca\xF1a"
+          },
+          down: {
+            "1": "\xBF___ comido?",
+            "2": "Sentimiento de cari\xF1o profundo",
+            "3": "Librarse",
+            "5": "Conjunto de flores",
+            "7": "Santo, antes de un nombre"
+          }
+        },
+        {
+          id: "d029",
+          rows: ["##asi", "caber", "hurra", "irias", "cal##"],
+          across: {
+            "1": "De esta manera",
+            "4": "Entrar en un espacio",
+            "6": "Grito de alegr\xEDa",
+            "7": "\xBF___ conmigo?",
+            "8": "Polvo blanco para blanquear paredes"
+          },
+          down: {
+            "1": "Cuarto mes del a\xF1o",
+            "2": "Ma\xF1ana ___ otro d\xEDa",
+            "3": "T\xFA ___ a la fiesta",
+            "4": "Elegante",
+            "5": "Halo, atm\xF3sfera que rodea a alguien"
+          }
+        },
+        {
+          id: "d030",
+          rows: ["#gen#", "mania", "antes", "larga", "#reo#"],
+          across: {
+            "1": "Unidad de la herencia",
+            "4": "Obsesi\xF3n",
+            "6": "Lo contrario de despu\xE9s",
+            "7": "Lo contrario de corta",
+            "8": "Acusado"
+          },
+          down: {
+            "1": "Lo contrario de perder",
+            "2": "En medio de",
+            "3": "Lo ___ todo",
+            "4": "Lo contrario de bien",
+            "5": "Parte por donde se agarra una taza"
+          }
+        },
+        {
+          id: "d031",
+          rows: ["sur##", "enero", "nivel", "arete", "##sor"],
+          across: {
+            "1": "Punto cardinal",
+            "4": "Primer mes del a\xF1o",
+            "7": "Altura; grado",
+            "8": "Pendiente, aro para la oreja",
+            "9": "Tratamiento de monja"
+          },
+          down: {
+            "1": "Seis puntos en el dado",
+            "2": "Juntar",
+            "3": "Contratiempo; golpe del tenis",
+            "5": "Desaf\xEDo",
+            "6": "Percibir olores"
+          }
+        },
+        {
+          id: "d032",
+          rows: ["#club", "#rata", "meter", "emir#", "sano#"],
+          across: {
+            "1": "Asociaci\xF3n deportiva o social",
+            "5": "Roedor grande",
+            "6": "Introducir",
+            "7": "Pr\xEDncipe \xE1rabe",
+            "8": "Saludable"
+          },
+          down: {
+            "1": "Nata; producto para la piel",
+            "2": "Lengua de los romanos",
+            "3": "\xD3rgano de la gestaci\xF3n",
+            "4": "Local donde se toman bebidas",
+            "6": "Unos treinta d\xEDas"
+          }
+        },
+        {
+          id: "d033",
+          rows: ["##las", "#dese", "mitad", "arar#", "sal##"],
+          across: {
+            "1": "Art\xEDculo femenino plural",
+            "4": "___ prisa, se\xF1or",
+            "5": "Medio",
+            "6": "Labrar la tierra",
+            "7": "Condimento blanco"
+          },
+          down: {
+            "1": "Mortal",
+            "2": "Cocinar al fuego",
+            "3": "Ganas de beber",
+            "4": "\xBFQu\xE9 ___ tu madre?",
+            "5": "Adverbio de cantidad"
+          }
+        },
+        {
+          id: "d034",
+          rows: ["rap##", "ibas#", "orden", "#aria", "##eso"],
+          across: {
+            "1": "M\xFAsica recitada",
+            "4": "T\xFA ___ deprisa",
+            "6": "Mandato; organizaci\xF3n",
+            "8": "Pieza para solista en la \xF3pera",
+            "9": "Demostrativo neutro"
+          },
+          down: {
+            "1": "Corriente de agua",
+            "2": "Que alguien ___ la puerta",
+            "3": "Pap\xE1",
+            "5": "N\xFAmero despu\xE9s de cinco",
+            "7": "Nave antigua"
+          }
+        },
+        {
+          id: "d035",
+          rows: ["boa##", "area#", "harto", "#leal", "##ora"],
+          across: {
+            "1": "Serpiente grande que estrangula",
+            "4": "Superficie, zona",
+            "6": "Cansado de algo",
+            "8": "Fiel",
+            "9": "Reza"
+          },
+          down: {
+            "1": "Expresi\xF3n de desd\xE9n",
+            "2": "Hablado",
+            "3": "Relativo al aire",
+            "5": "Amarrar con cuerda",
+            "7": "Onda del mar"
+          }
+        },
+        {
+          id: "d036",
+          rows: ["##zar", "cruce", "aorta", "pedal", "oro##"],
+          across: {
+            "1": "Emperador ruso",
+            "4": "Intersecci\xF3n",
+            "6": "Arteria principal",
+            "7": "Se pisa en la bicicleta",
+            "8": "Metal precioso amarillo"
+          },
+          down: {
+            "1": "Que usa la mano izquierda",
+            "2": "Documento que recoge lo tratado en una reuni\xF3n",
+            "3": "Verdadero; del rey",
+            "4": "Jefe de una mafia",
+            "5": "Morder poco a poco, como el rat\xF3n"
+          }
+        },
+        {
+          id: "d037",
+          rows: ["#pro#", "tieso", "estas", "atado", "#aro#"],
+          across: {
+            "1": "A favor",
+            "4": "R\xEDgido",
+            "6": "T\xFA ___ en casa",
+            "7": "Amarrado",
+            "8": "Anillo, argolla"
+          },
+          down: {
+            "1": "Indicio; cancha",
+            "2": "Desafiar",
+            "3": "Atrevido",
+            "4": "Antorcha",
+            "5": "Mam\xEDfero grande que hiberna"
+          }
+        },
+        {
+          id: "d038",
+          rows: ["can##", "llave", "alfil", "natal", "##ala"],
+          across: {
+            "1": "Perro",
+            "4": "Abre la puerta",
+            "7": "Pieza de ajedrez que va en diagonal",
+            "8": "Del nacimiento: ciudad ___",
+            "9": "Parte del ave para volar"
+          },
+          down: {
+            "1": "Familia, tribu",
+            "2": "En aquel lugar lejano",
+            "3": "Gasolina (Argentina)",
+            "5": "De las v\xEDas: seguridad ___",
+            "6": "Pronombre femenino"
+          }
+        },
+        {
+          id: "d039",
+          rows: ["#abad", "#casi", "santo", "usar#", "solo#"],
+          across: {
+            "1": "Superior de un monasterio",
+            "5": "Por poco",
+            "6": "Persona virtuosa canonizada",
+            "7": "Utilizar",
+            "8": "Sin compa\xF1\xEDa"
+          },
+          down: {
+            "1": "Tal vez",
+            "2": "Trivial, sin importancia",
+            "3": "Cuerpo celeste",
+            "4": "Me ___ un regalo",
+            "6": "Posesivo plural: ___ hijos (de ella)"
+          }
+        },
+        {
+          id: "d040",
+          rows: ["##lio", "#rubi", "cenar", "amen#", "los##"],
+          across: {
+            "1": "Desorden, embrollo",
+            "4": "Piedra preciosa roja",
+            "5": "Comer por la noche",
+            "6": "As\xED sea, al final de una oraci\xF3n",
+            "7": "Art\xEDculo masculino plural"
+          },
+          down: {
+            "1": "Primer d\xEDa de la semana laboral",
+            "2": "Ellos ___ juntos",
+            "3": "Percibir sonidos",
+            "4": "Pala del bote",
+            "5": "Polvo blanco para blanquear paredes"
+          }
+        },
+        {
+          id: "d041",
+          rows: ["cafe#", "oval#", "nariz", "#roto", "#oleo"],
+          across: {
+            "1": "Bebida negra de la ma\xF1ana",
+            "5": "En forma de huevo",
+            "6": "\xD3rgano del olfato",
+            "8": "Quebrado",
+            "9": "Pintura al aceite"
+          },
+          down: {
+            "1": "Preposici\xF3n: caf\xE9 ___ leche",
+            "2": "Taca\xF1o",
+            "3": "L\xE1mpara de la calle; mentira en el p\xF3quer",
+            "4": "Minor\xEDa selecta",
+            "7": "Parque de animales"
+          }
+        },
+        {
+          id: "d042",
+          rows: ["##rey", "siete", "arnes", "litro", "asa##"],
+          across: {
+            "1": "Monarca",
+            "4": "N\xFAmero de los enanitos",
+            "6": "Correaje de seguridad para escalar",
+            "7": "Medida de capacidad",
+            "8": "Parte por donde se agarra una taza"
+          },
+          down: {
+            "1": "Ingresos",
+            "2": "Cielo; antiguo anest\xE9sico",
+            "3": "Material blanco de construcci\xF3n",
+            "4": "Habitaci\xF3n grande",
+            "5": "Parte de color del ojo"
+          }
+        },
+        {
+          id: "d043",
+          rows: ["##tus", "reino", "erais", "tarro", "osa##"],
+          across: {
+            "1": "Posesivo plural: ___ amigos (de ti)",
+            "4": "Territorio de un rey",
+            "6": "Vosotros ___ j\xF3venes",
+            "7": "Frasco de cristal",
+            "8": "Hembra del oso"
+          },
+          down: {
+            "1": "Diadema",
+            "2": "Juntar",
+            "3": "Sin sal; aburrido",
+            "4": "Desaf\xEDo",
+            "5": "T\xFA ___ el mejor"
+          }
+        },
+        {
+          id: "d044",
+          rows: ["#mar#", "durar", "arete", "ranas", "#las#"],
+          across: {
+            "1": "Gran masa de agua salada",
+            "4": "Permanecer en el tiempo",
+            "6": "Pendiente, aro para la oreja",
+            "7": "Plural de rana",
+            "8": "Art\xEDculo femenino plural"
+          },
+          down: {
+            "1": "Pintura en la pared",
+            "2": "Granitos de la playa",
+            "3": "Roedores grandes",
+            "4": "Regalar, entregar",
+            "5": "Animal de ganado"
+          }
+        },
+        {
+          id: "d045",
+          rows: ["gol##", "aleta", "mejor", "aroma", "##sor"],
+          across: {
+            "1": "Tanto en el f\xFAtbol",
+            "4": "Extremidad del pez",
+            "7": "Superior",
+            "8": "Olor agradable",
+            "9": "Tratamiento de monja"
+          },
+          down: {
+            "1": "Escala de colores",
+            "2": "Percibir olores",
+            "3": "Distante",
+            "5": "Volumen de una obra",
+            "6": "Labrar la tierra"
+          }
+        },
+        {
+          id: "d046",
+          rows: ["#clip", "#hada", "piton", "util#", "sano#"],
+          across: {
+            "1": "Sujetapapeles",
+            "5": "Ser m\xE1gico con varita",
+            "6": "Serpiente grande",
+            "7": "Que sirve",
+            "8": "Saludable"
+          },
+          down: {
+            "1": "Felino veloz",
+            "2": "Lengua de los romanos",
+            "3": "Persona muy admirada",
+            "4": "Alimento de harina horneado",
+            "6": "L\xEDquido de una herida infectada"
+          }
+        },
+        {
+          id: "d047",
+          rows: ["##soy", "#jade", "motin", "ateo#", "san##"],
+          across: {
+            "1": "Yo ___ de aqu\xED",
+            "4": "Piedra verde",
+            "5": "Rebeli\xF3n",
+            "6": "Que no cree en dios",
+            "7": "Santo, antes de un nombre"
+          },
+          down: {
+            "1": "Tela brillante",
+            "2": "Aversi\xF3n",
+            "3": "Moneda japonesa",
+            "4": "Letra; baile aragon\xE9s",
+            "5": "Adverbio de cantidad"
+          }
+        },
+        {
+          id: "d048",
+          rows: ["idas#", "doce#", "osado", "#ibas", "#seno"],
+          across: {
+            "1": "___ y venidas",
+            "5": "Una docena",
+            "6": "Atrevido",
+            "8": "T\xFA ___ deprisa",
+            "9": "Pecho; cavidad"
+          },
+          down: {
+            "1": "Se ha ___ temprano",
+            "2": "Cantidad de medicamento",
+            "3": "Cuando ___ la pel\xEDcula",
+            "4": "Tipo de coche de cuatro puertas",
+            "7": "Mam\xEDfero grande que hiberna"
+          }
+        },
+        {
+          id: "d049",
+          rows: ["una##", "vaca#", "aviso", "#edad", "##ora"],
+          across: {
+            "1": "Art\xEDculo indefinido femenino",
+            "4": "Da leche",
+            "6": "Advertencia",
+            "8": "A\xF1os vividos",
+            "9": "Reza"
+          },
+          down: {
+            "1": "Fruto de la vid",
+            "2": "Barco; espacio de una iglesia",
+            "3": "De sabor agrio, como el lim\xF3n",
+            "5": "Cocinar al fuego",
+            "7": "Poema l\xEDrico"
+          }
+        },
+        {
+          id: "d050",
+          rows: ["##col", "carne", "ayuda", "pedal", "oro##"],
+          across: {
+            "1": "Hortaliza de hojas apretadas",
+            "4": "Alimento de origen animal",
+            "6": "Socorro, auxilio",
+            "7": "Se pisa en la bicicleta",
+            "8": "Metal precioso amarillo"
+          },
+          down: {
+            "1": "Sin cocinar",
+            "2": "Ola",
+            "3": "Fiel",
+            "4": "Jefe de una mafia",
+            "5": "El d\xEDa anterior a hoy"
+          }
+        },
+        {
+          id: "d051",
+          rows: ["#les#", "panes", "amado", "renal", "#rol#"],
+          across: {
+            "1": "Pronombre: ___ di las gracias",
+            "4": "Barras de pan",
+            "6": "Querido",
+            "7": "Del ri\xF1\xF3n",
+            "8": "Papel de un actor"
+          },
+          down: {
+            "1": "Pasar la lengua",
+            "2": "Muy peque\xF1o; personaje de Blancanieves",
+            "3": "Hilo de pescar",
+            "4": "Dos de algo",
+            "5": "Estrella de nuestro sistema"
+          }
+        },
+        {
+          id: "d052",
+          rows: ["ama##", "barba", "andas", "diese", "##reo"],
+          across: {
+            "1": "Due\xF1a de la casa",
+            "4": "Pelo de la cara",
+            "7": "T\xFA ___ r\xE1pido",
+            "8": "Si me lo ___",
+            "9": "Acusado"
+          },
+          down: {
+            "1": "Superior de un monasterio",
+            "2": "Cacahuete",
+            "3": "Quemarse",
+            "5": "Fundamento",
+            "6": "Limpieza; cuarto de ba\xF1o"
+          }
+        },
+        {
+          id: "d053",
+          rows: ["#asta", "#guru", "supon", "eden#", "raro#"],
+          across: {
+            "1": "Palo de la bandera",
+            "5": "Maestro espiritual",
+            "6": "___ que llueve",
+            "7": "Para\xEDso terrenal",
+            "8": "Extra\xF1o"
+          },
+          down: {
+            "1": "Palabra con acento en la \xFAltima s\xEDlaba",
+            "2": "Muy, extraordinario",
+            "3": "Asiento del rey",
+            "4": "Todav\xEDa",
+            "6": "Existir"
+          }
+        },
+        {
+          id: "d054",
+          rows: ["##bus", "#mono", "telon", "iris#", "con##"],
+          across: {
+            "1": "Autob\xFAs",
+            "4": "Primate; bonito",
+            "5": "Cortina del teatro",
+            "6": "Parte de color del ojo",
+            "7": "Preposici\xF3n: caf\xE9 ___ leche"
+          },
+          down: {
+            "1": "Bola peque\xF1a en la petanca",
+            "2": "Algunos",
+            "3": "M\xFAsica cubana",
+            "4": "Pez muy apreciado",
+            "5": "Movimiento involuntario"
+          }
+        },
+        {
+          id: "d055",
+          rows: ["dada#", "iman#", "abrir", "#olmo", "#sean"],
+          across: {
+            "1": "La palabra ___",
+            "5": "Atrae el hierro",
+            "6": "Lo contrario de cerrar",
+            "8": "\xC1rbol de sombra frondosa",
+            "9": "Que ___ felices"
+          },
+          down: {
+            "1": "Veinticuatro horas",
+            "2": "Los dos",
+            "3": "Hay que ___ tiempo",
+            "4": "Da \xE1nimo, alienta",
+            "7": "Licor de ca\xF1a"
+          }
+        },
+        {
+          id: "d056",
+          rows: ["ire##", "rara#", "ataud", "#aire", "##sal"],
+          across: {
+            "1": "Yo ___ ma\xF1ana",
+            "4": "Extra\xF1a",
+            "6": "Caja funeraria",
+            "8": "Lo que respiramos",
+            "9": "Condimento blanco"
+          },
+          down: {
+            "1": "Enfado grande",
+            "2": "Roedor grande",
+            "3": "Vosotros ___ j\xF3venes",
+            "5": "Halo, atm\xF3sfera que rodea a alguien",
+            "7": "De el: la casa ___ pueblo"
+          }
+        },
+        {
+          id: "d057",
+          rows: ["##ver", "acera", "ranas", "reino", "era##"],
+          across: {
+            "1": "Mirar",
+            "4": "Parte de la calle para peatones",
+            "6": "Plural de rana",
+            "7": "Territorio de un rey",
+            "8": "Per\xEDodo hist\xF3rico"
+          },
+          down: {
+            "1": "Permiso",
+            "2": "Ellos ___ amigos",
+            "3": "Tela de seda brillante; cielo sin nubes",
+            "4": "Voz para que ande el burro",
+            "5": "Ir de arriba abajo por su peso"
+          }
+        },
+        {
+          id: "d058",
+          rows: ["#pop#", "madre", "irias", "atado", "#aro#"],
+          across: {
+            "1": "M\xFAsica popular moderna",
+            "4": "Mam\xE1",
+            "6": "\xBF___ conmigo?",
+            "7": "Amarrado",
+            "8": "Anillo, argolla"
+          },
+          down: {
+            "1": "Que el tren ___ a tiempo",
+            "2": "Lo contrario de amar",
+            "3": "Terreno con hierba",
+            "4": "Es ___ = me pertenece (ella)",
+            "5": "Demostrativo neutro"
+          }
+        },
+        {
+          id: "d059",
+          rows: ["ida##", "daras", "omega", "senil", "##ala"],
+          across: {
+            "1": "Viaje de ___ y vuelta",
+            "4": "Pronto te ___ cuenta",
+            "7": "\xDAltima letra griega",
+            "8": "Propio de la vejez",
+            "9": "Parte del ave para volar"
+          },
+          down: {
+            "1": "Vosotros: ___ ya",
+            "2": "___ la mano",
+            "3": "Granitos de la playa",
+            "5": "Ligero y r\xE1pido de movimientos",
+            "6": "Habitaci\xF3n grande"
+          }
+        },
+        {
+          id: "d060",
+          rows: ["#once", "#caos", "padre", "usar#", "foro#"],
+          across: {
+            "1": "N\xFAmero despu\xE9s de diez",
+            "5": "Desorden total",
+            "6": "Pap\xE1",
+            "7": "Utilizar",
+            "8": "Debate p\xFAblico"
+          },
+          down: {
+            "1": "Puesta de sol",
+            "2": "Moverse en el agua",
+            "3": "C\xEDrculo de personas",
+            "4": "Demostrativo: ___ perro",
+            "6": "Asiento bajo sin respaldo"
+          }
+        },
+        {
+          id: "d061",
+          rows: ["##fan", "#paro", "pares", "risa#", "osa##"],
+          across: {
+            "1": "Admirador",
+            "4": "Desempleo",
+            "5": "N\xFAmeros divisibles por dos",
+            "6": "Lo que provoca un chiste",
+            "7": "Hembra del oso"
+          },
+          down: {
+            "1": "Comedia burlesca; enga\xF1o",
+            "2": "Superficie, zona",
+            "3": "Pronombre: ___ vemos ma\xF1ana",
+            "4": "Naci\xF3n",
+            "5": "A favor"
+          }
+        },
+        {
+          id: "d062",
+          rows: ["hada#", "amar#", "yarda", "#dais", "#onda"],
+          across: {
+            "1": "Ser m\xE1gico con varita",
+            "5": "Querer con ternura",
+            "6": "Medida inglesa de longitud",
+            "8": "Vosotros ___ las gracias",
+            "9": "Ola"
+          },
+          down: {
+            "1": "Existe, se encuentra",
+            "2": "Querido",
+            "3": "Ma\xF1ana ___ la noticia",
+            "4": "Truco, artima\xF1a",
+            "7": "Parte por donde se agarra una taza"
+          }
+        },
+        {
+          id: "d063",
+          rows: ["dad##", "aria#", "salud", "#reto", "##soy"],
+          across: {
+            "1": "Vosotros: ___ las gracias",
+            "4": "Pieza para solista en la \xF3pera",
+            "6": "Bienestar del cuerpo",
+            "8": "Desaf\xEDo",
+            "9": "Yo ___ de aqu\xED"
+          },
+          down: {
+            "1": "\xBFMe ___ la mano?",
+            "2": "Labrar la tierra",
+            "3": "___ que voy",
+            "5": "Coche",
+            "7": "Te ___ mi palabra"
+          }
+        },
+        {
+          id: "d064",
+          rows: ["##vos", "baile", "anden", "utero", "lio##"],
+          across: {
+            "1": "T\xFA (en Argentina)",
+            "4": "Danza",
+            "6": "Plataforma de la estaci\xF3n",
+            "7": "\xD3rgano de la gestaci\xF3n",
+            "8": "Desorden, embrollo"
+          },
+          down: {
+            "1": "Grabaci\xF3n de im\xE1genes",
+            "2": "Percibir olores",
+            "3": "Pecho; cavidad",
+            "4": "Cofre grande",
+            "5": "Prefijo: contra"
+          }
+        },
+        {
+          id: "d065",
+          rows: ["#pon#", "demas", "olivo", "nasal", "#rol#"],
+          across: {
+            "1": "___ la mesa, por favor",
+            "4": "Los otros",
+            "6": "\xC1rbol de las aceitunas",
+            "7": "De la nariz",
+            "8": "Papel de un actor"
+          },
+          down: {
+            "1": "Quitar la piel a una fruta",
+            "2": "Hacer caso ___ = no hacer caso",
+            "3": "De la marina",
+            "4": "Talento; tratamiento de respeto",
+            "5": "Estrella de nuestro sistema"
+          }
+        },
+        {
+          id: "d066",
+          rows: ["vas##", "etapa", "ratas", "arete", "##nao"],
+          across: {
+            "1": "\xBFAd\xF3nde ___?",
+            "4": "Fase, tramo de una carrera",
+            "7": "Roedores grandes",
+            "8": "Pendiente, aro para la oreja",
+            "9": "Nave antigua"
+          },
+          down: {
+            "1": "A la ___ del r\xEDo",
+            "2": "Amarrar con cuerda",
+            "3": "Tela brillante",
+            "5": "Pierna de animal",
+            "6": "Limpieza; cuarto de ba\xF1o"
+          }
+        },
+        {
+          id: "d067",
+          rows: ["#chef", "#aire", "enero", "cala#", "olor#"],
+          across: {
+            "1": "Jefe de cocina",
+            "5": "Lo que respiramos",
+            "6": "Primer mes del a\xF1o",
+            "7": "Ensenada peque\xF1a",
+            "8": "Lo que se huele"
+          },
+          down: {
+            "1": "Cauce artificial de agua",
+            "2": "Agua congelada",
+            "3": "Equivocarse",
+            "4": "Lo contrario de bonito",
+            "6": "Sonido que vuelve"
+          }
+        },
+        {
+          id: "d068",
+          rows: ["##vil", "#dare", "tesis", "asta#", "leo##"],
+          across: {
+            "1": "Despreciable",
+            "4": "Te lo ___ ma\xF1ana",
+            "5": "Trabajo de doctorado",
+            "6": "Palo de la bandera",
+            "7": "Yo ___ un libro"
+          },
+          down: {
+            "1": "Muy extenso",
+            "2": "Yo ___ si pudiera",
+            "3": "Pronombre: ___ di las gracias",
+            "4": "___ prisa, se\xF1or",
+            "5": "As\xED, semejante"
+          }
+        },
+        {
+          id: "d069",
+          rows: ["real#", "isla#", "atado", "#amor", "#rosa"],
+          across: {
+            "1": "Verdadero; del rey",
+            "5": "Tierra rodeada de agua",
+            "6": "Amarrado",
+            "8": "Sentimiento de cari\xF1o profundo",
+            "9": "Flor con espinas"
+          },
+          down: {
+            "1": "Desembocadura de un r\xEDo",
+            "2": "Hallarse en un lugar",
+            "3": "\xC1rbol alto de las riberas",
+            "4": "Caras de una figura",
+            "7": "Reza"
+          }
+        },
+        {
+          id: "d070",
+          rows: ["gel##", "eres#", "natal", "#nana", "##los"],
+          across: {
+            "1": "Producto para el pelo",
+            "4": "T\xFA ___ mi amigo",
+            "6": "Del nacimiento: ciudad ___",
+            "8": "Canci\xF3n de cuna",
+            "9": "Art\xEDculo masculino plural"
+          },
+          down: {
+            "1": "Unidad de la herencia",
+            "2": "Ellos ___ amigos",
+            "3": "Mortal",
+            "5": "Saludable",
+            "7": "Art\xEDculo femenino plural"
+          }
+        },
+        {
+          id: "d071",
+          rows: ["##mis", "acabo", "ranas", "reino", "era##"],
+          across: {
+            "1": "Posesivo plural: ___ padres (de m\xED)",
+            "4": "Ya ___ de llegar",
+            "6": "Plural de rana",
+            "7": "Territorio de un rey",
+            "8": "Per\xEDodo hist\xF3rico"
+          },
+          down: {
+            "1": "Obsesi\xF3n",
+            "2": "Ellos ___ juntos",
+            "3": "Sin sal; aburrido",
+            "4": "Voz para que ande el burro",
+            "5": "Ir de arriba abajo por su peso"
+          }
+        },
+        {
+          id: "d072",
+          rows: ["#ley#", "meses", "entre", "stand", "#eso#"],
+          across: {
+            "1": "Norma jur\xEDdica",
+            "4": "Doce tiene el a\xF1o",
+            "6": "En medio de",
+            "7": "Puesto en una feria",
+            "8": "Demostrativo neutro"
+          },
+          down: {
+            "1": "Cristal de las gafas",
+            "2": "T\xFA ___ en casa",
+            "3": "Marido de la hija",
+            "4": "Unos treinta d\xEDas",
+            "5": "Ganas de beber"
+          }
+        },
+        {
+          id: "d073",
+          rows: ["pin##", "amado", "parar", "anima", "##zar"],
+          across: {
+            "1": "Insignia; clave de una tarjeta",
+            "4": "Querido",
+            "7": "Detenerse",
+            "8": "Da \xE1nimo, alienta",
+            "9": "Emperador ruso"
+          },
+          down: {
+            "1": "Patata; jefe de la Iglesia",
+            "2": "Atrae el hierro",
+            "3": "\xD3rgano del olfato",
+            "5": "Se\xF1ora; reina del ajedrez",
+            "6": "Rezar"
+          }
+        },
+        {
+          id: "d074",
+          rows: ["#bici", "#abad", "plano", "odio#", "pesa#"],
+          across: {
+            "1": "Bicicleta",
+            "5": "Superior de un monasterio",
+            "6": "Llano; mapa de una ciudad",
+            "7": "Aversi\xF3n",
+            "8": "Objeto para hacer gimnasia"
+          },
+          down: {
+            "1": "Cubo; de ___ = gratis",
+            "2": "Vosotros ___ al cine",
+            "3": "Bote estrecho",
+            "4": "Se ha ___ temprano",
+            "6": "M\xFAsica popular moderna"
+          }
+        },
+        {
+          id: "d075",
+          rows: ["##pua", "#menu", "bidon", "iras#", "sal##"],
+          across: {
+            "1": "Espina; plectro de guitarra",
+            "4": "Carta de platos",
+            "5": "Recipiente grande",
+            "6": "T\xFA ___ a la fiesta",
+            "7": "Condimento blanco"
+          },
+          down: {
+            "1": "Se pisa en la bicicleta",
+            "2": "Algunos",
+            "3": "Todav\xEDa",
+            "4": "___ aqu\xED",
+            "5": "Repetici\xF3n al final del concierto"
+          }
+        },
+        {
+          id: "d076",
+          rows: ["bota#", "oler#", "lindo", "#veis", "#arda"],
+          across: {
+            "1": "Calzado que cubre el tobillo",
+            "5": "Percibir olores",
+            "6": "Bonito",
+            "8": "\xBFLo ___ vosotros?",
+            "9": "Que el fuego ___ toda la noche"
+          },
+          down: {
+            "1": "Taz\xF3n sin asa",
+            "2": "Aceituna",
+            "3": "Poseer",
+            "4": "Truco, artima\xF1a",
+            "7": "Hembra del oso"
+          }
+        },
+        {
+          id: "d077",
+          rows: ["iba##", "rana#", "astro", "#eras", "##oro"],
+          across: {
+            "1": "Yo ___ al colegio a pie",
+            "4": "Anfibio que croa",
+            "6": "Cuerpo celeste",
+            "8": "T\xFA ___ el mejor",
+            "9": "Metal precioso amarillo"
+          },
+          down: {
+            "1": "Enfado grande",
+            "2": "Fundamento",
+            "3": "Local de mala fama",
+            "5": "Labrar la tierra",
+            "7": "Mam\xEDfero grande que hiberna"
+          }
+        },
+        {
+          id: "d078",
+          rows: ["##ojo", "bucal", "osado", "laser", "aro##"],
+          across: {
+            "1": "\xD3rgano de la vista",
+            "4": "De la boca",
+            "6": "Atrevido",
+            "7": "Rayo de luz concentrada",
+            "8": "Anillo, argolla"
+          },
+          down: {
+            "1": "Puesta de sol",
+            "2": "Piedra verde",
+            "3": "Lo que se huele",
+            "4": "Esfera",
+            "5": "Utilizar"
+          }
+        },
+        {
+          id: "d079",
+          rows: ["#tan#", "reves", "olivo", "nasal", "#sor#"],
+          across: {
+            "1": "Tanto",
+            "4": "Contratiempo; golpe del tenis",
+            "6": "\xC1rbol de las aceitunas",
+            "7": "De la nariz",
+            "8": "Tratamiento de monja"
+          },
+          down: {
+            "1": "Tejidos",
+            "2": "Advertencia",
+            "3": "Caer nieve",
+            "4": "Licor de ca\xF1a",
+            "5": "Estrella de nuestro sistema"
+          }
+        },
+        {
+          id: "d080",
+          rows: ["tos##", "avaro", "sabor", "aleta", "##rol"],
+          across: {
+            "1": "Expulsi\xF3n brusca de aire",
+            "4": "Taca\xF1o",
+            "7": "Gusto",
+            "8": "Extremidad del pez",
+            "9": "Papel de un actor"
+          },
+          down: {
+            "1": "Tributo; \xEDndice",
+            "2": "En forma de huevo",
+            "3": "Conocer",
+            "5": "Quebrado",
+            "6": "Hablado"
+          }
+        }
+      ],
+      practice: [
+        {
+          id: "p001",
+          rows: ["##ley", "atado", "mitad", "apodo", "ron##"],
+          across: {
+            "1": "Norma jur\xEDdica",
+            "4": "Amarrado",
+            "6": "Medio",
+            "7": "Sobrenombre",
+            "8": "Licor de ca\xF1a"
+          },
+          down: {
+            "1": "Aleaci\xF3n de cobre y cinc",
+            "2": "A\xF1os vividos",
+            "3": "Desinfectante",
+            "4": "Querer con ternura",
+            "5": "Clase"
+          }
+        },
+        {
+          id: "p002",
+          rows: ["#duo#", "patas", "obeso", "parir", "#nos#"],
+          across: {
+            "1": "Pareja de m\xFAsicos",
+            "4": "Piernas de animal",
+            "6": "Muy gordo",
+            "7": "Dar a luz",
+            "8": "Pronombre: ___ vemos ma\xF1ana"
+          },
+          down: {
+            "1": "Ellos ___ las gracias",
+            "2": "\xD3rgano de la gestaci\xF3n",
+            "3": "Lugar con agua en el desierto",
+            "4": "M\xFAsica popular moderna",
+            "5": "Tratamiento de monja"
+          }
+        },
+        {
+          id: "p003",
+          rows: ["via##", "errar", "tieso", "estas", "##era"],
+          across: {
+            "1": "Camino",
+            "4": "Equivocarse",
+            "7": "R\xEDgido",
+            "8": "T\xFA ___ en casa",
+            "9": "Per\xEDodo hist\xF3rico"
+          },
+          down: {
+            "1": "___ de aqu\xED",
+            "2": "Parte de color del ojo",
+            "3": "Pendiente, aro para la oreja",
+            "5": "Cocinar al fuego",
+            "6": "Flor con espinas"
+          }
+        },
+        {
+          id: "p004",
+          rows: ["##tau", "#vals", "parto", "oleo#", "sea##"],
+          across: {
+            "1": "Letra griega",
+            "4": "Baile vien\xE9s",
+            "5": "Nacimiento",
+            "6": "Pintura al aceite",
+            "7": "As\xED ___"
+          },
+          down: {
+            "1": "Deberes",
+            "2": "Lo contrario de bajo",
+            "3": "Empleo",
+            "4": "De acuerdo",
+            "5": "En ___ de = detr\xE1s de"
+          }
+        },
+        {
+          id: "p005",
+          rows: ["##mio", "#rubi", "parar", "unas#", "sal##"],
+          across: {
+            "1": "Me pertenece",
+            "4": "Piedra preciosa roja",
+            "5": "Detenerse",
+            "6": "Art\xEDculo indefinido plural",
+            "7": "Condimento blanco"
+          },
+          down: {
+            "1": "Pintura en la pared",
+            "2": "T\xFA ___ deprisa",
+            "3": "Percibir sonidos",
+            "4": "Anfibio que croa",
+            "5": "L\xEDquido de una herida infectada"
+          }
+        },
+        {
+          id: "p006",
+          rows: ["pasa#", "ayer#", "zurdo", "#dais", "#anda"],
+          across: {
+            "1": "Uva seca",
+            "5": "El d\xEDa anterior a hoy",
+            "6": "Que usa la mano izquierda",
+            "8": "Vosotros ___ las gracias",
+            "9": "Ponerse en marcha: \xA1___, vamos!"
+          },
+          down: {
+            "1": "Lo contrario de guerra",
+            "2": "Socorro, auxilio",
+            "3": "Ellos ___ los primeros",
+            "4": "Truco, artima\xF1a",
+            "7": "Hembra del oso"
+          }
+        },
+        {
+          id: "p007",
+          rows: ["vas##", "esto#", "seais", "#onda", "##don"],
+          across: {
+            "1": "\xBFAd\xF3nde ___?",
+            "4": "Demostrativo neutro",
+            "6": "No ___ t\xEDmidos",
+            "8": "Ola",
+            "9": "Talento; tratamiento de respeto"
+          },
+          down: {
+            "1": "\xBFLo ___?",
+            "2": "Limpieza; cuarto de ba\xF1o",
+            "3": "Puesto en una feria",
+            "5": "Sentido para escuchar",
+            "7": "Santo, antes de un nombre"
+          }
+        },
+        {
+          id: "p008",
+          rows: ["##bis", "asado", "ranas", "acaso", "rol##"],
+          across: {
+            "1": "Repetici\xF3n al final del concierto",
+            "4": "Carne hecha a la parrilla",
+            "6": "Plural de rana",
+            "7": "Tal vez",
+            "8": "Papel de un actor"
+          },
+          down: {
+            "1": "Trivial, sin importancia",
+            "2": "___ y venidas",
+            "3": "Sin sal; aburrido",
+            "4": "Labrar la tierra",
+            "5": "Bolsa grande"
+          }
+        },
+        {
+          id: "p009",
+          rows: ["#pin#", "mania", "angel", "salga", "#leo#"],
+          across: {
+            "1": "Insignia; clave de una tarjeta",
+            "4": "Obsesi\xF3n",
+            "6": "Ser celestial con alas",
+            "7": "Que el sol ___",
+            "8": "Yo ___ un libro"
+          },
+          down: {
+            "1": "Celdas de las abejas",
+            "2": "Parte entre el muslo y el vientre",
+            "3": "Lo ___ todo",
+            "4": "Adverbio de cantidad",
+            "5": "Parte del ave para volar"
+          }
+        },
+        {
+          id: "p010",
+          rows: ["iba##", "rinde", "meter", "enema", "##son"],
+          across: {
+            "1": "Yo ___ al colegio a pie",
+            "4": "Se ___ ante el enemigo",
+            "7": "Introducir",
+            "8": "Lavativa",
+            "9": "M\xFAsica cubana"
+          },
+          down: {
+            "1": "Quiero ___ a casa",
+            "2": "Lo contrario de mal",
+            "3": "Lo contrario de despu\xE9s",
+            "5": "Versi\xF3n de prueba",
+            "6": "Ellos ___ amigos"
+          }
+        }
+      ]
+    };
+  }
+});
+
+// packages/games/crossword/content/fr.json
+var require_fr2 = __commonJS({
+  "packages/games/crossword/content/fr.json"(exports, module) {
+    module.exports = {
+      daily: [
+        {
+          id: "d001",
+          rows: ["##pub", "terre", "amont", "rosee", "oie##"],
+          across: {
+            "1": "Publicit\xE9, famili\xE8rement",
+            "4": "Notre plan\xE8te",
+            "6": "Vers la source",
+            "7": "Gouttes du matin",
+            "8": "Oiseau de basse-cour"
+          },
+          down: {
+            "1": "Texte non versifi\xE9",
+            "2": "Bo\xEEte de vote",
+            "3": "Animal\xA0; idiot",
+            "4": "Tubercule tropical",
+            "5": "Trouble, \xE9motion"
+          }
+        },
+        {
+          id: "d002",
+          rows: ["#des#", "latin", "emane", "salut", "#ses#"],
+          across: {
+            "1": "Article pluriel",
+            "4": "Langue des Romains",
+            "6": "Provient de",
+            "7": "Bonjour entre amis",
+            "8": "Possessif pluriel"
+          },
+          down: {
+            "1": "Tissu \xE0 motifs",
+            "2": "Mer ___ = sans courant",
+            "3": "Cavit\xE9 du nez",
+            "4": "Article pluriel",
+            "5": "Clair\xA0; filet au tennis"
+          }
+        },
+        {
+          id: "d003",
+          rows: ["#anis", "#rade", "argot", "reel#", "etre#"],
+          across: {
+            "1": "Plante qui parfume le pastis",
+            "5": "Bassin naturel d'un port",
+            "6": "Langue de la rue",
+            "7": "V\xE9ritable",
+            "8": "Exister"
+          },
+          down: {
+            "1": "Halte\xA0; station de bus",
+            "2": "Se d\xE9placer dans l'eau",
+            "3": "Star ador\xE9e",
+            "4": "Manche au tennis",
+            "6": "Unit\xE9 de surface agraire"
+          }
+        },
+        {
+          id: "d004",
+          rows: ["#bref", "#lune", "reste", "amer#", "pere#"],
+          across: {
+            "1": "Court",
+            "5": "Satellite de la Terre",
+            "6": "Le ___ = ce qui demeure",
+            "7": "Le contraire de sucr\xE9",
+            "8": "Papa"
+          },
+          down: {
+            "1": "Tr\xE8s p\xE2le",
+            "2": "Employer des ruses",
+            "3": "Au milieu de",
+            "4": "\xCAtre magique \xE0 baguette",
+            "6": "Musique parl\xE9e"
+          }
+        },
+        {
+          id: "d005",
+          rows: ["##tas", "#lido", "raton", "amas#", "zen##"],
+          across: {
+            "1": "Amas",
+            "4": "Plage am\xE9nag\xE9e",
+            "5": "___ laveur",
+            "6": "Tas",
+            "7": "Calme et serein"
+          },
+          down: {
+            "1": "G\xE9ant mythologique",
+            "2": "Jeunes de quinze ans, famili\xE8rement",
+            "3": "Bruit\xA0; enveloppe du bl\xE9",
+            "4": "Tranchant d'un couteau",
+            "5": "___ de mar\xE9e"
+          }
+        },
+        {
+          id: "d006",
+          rows: ["nos##", "egal#", "cruel", "#etui", "##ere"],
+          across: {
+            "1": "Possessif pluriel",
+            "4": "Identique",
+            "6": "Sans piti\xE9",
+            "8": "Bo\xEEte \xE0 lunettes",
+            "9": "\xC9poque"
+          },
+          down: {
+            "1": "Le ___ plus ultra",
+            "2": "Il mange les enfants dans les contes",
+            "3": "Il ___ en l'air",
+            "5": "Possessif\xA0: ___ maison",
+            "7": "D\xE9p\xF4t du vin"
+          }
+        },
+        {
+          id: "d007",
+          rows: ["job##", "eros#", "tenir", "#euro", "##sec"],
+          across: {
+            "1": "Petit boulot",
+            "4": "Amour, en grec",
+            "6": "Garder en main",
+            "8": "Monnaie europ\xE9enne",
+            "9": "Pas mouill\xE9"
+          },
+          down: {
+            "1": "Lancer\xA0; avion \xE0 r\xE9action",
+            "2": "Lisi\xE8re du bois",
+            "3": "Prime",
+            "5": "Titre du roi",
+            "7": "Rocher"
+          }
+        },
+        {
+          id: "d008",
+          rows: ["##mot", "agite", "benet", "ancre", "tee##"],
+          across: {
+            "1": "Groupe de lettres",
+            "4": "Il ___ la bouteille avant de servir",
+            "6": "Niais",
+            "7": "Retient le bateau au fond",
+            "8": "Support de balle de golf"
+          },
+          down: {
+            "1": "Fin",
+            "2": "Enlever",
+            "3": "Partie du corps",
+            "4": "Grosse pluie\xA0: ___ d'eau",
+            "5": "Embarras"
+          }
+        },
+        {
+          id: "d009",
+          rows: ["#fan#", "sumac", "arete", "senat", "#tel#"],
+          across: {
+            "1": "Admirateur",
+            "4": "Arbuste aux feuilles rouges",
+            "6": "Os de poisson\xA0; ligne de cr\xEAte",
+            "7": "Assembl\xE9e parlementaire",
+            "8": "Pareil"
+          },
+          down: {
+            "1": "Petit carnassier fureteur",
+            "2": "Aimable\xA0; il ___ son ami",
+            "3": "De naissance",
+            "4": "Compartiment \xE9tanche",
+            "5": "Masculin de cette devant voyelle"
+          }
+        },
+        {
+          id: "d010",
+          rows: ["#camp", "#ruer", "bette", "idee#", "solo#"],
+          across: {
+            "1": "Campement",
+            "5": "Le cheval peut ___",
+            "6": "L\xE9gume aux c\xF4tes blanches",
+            "7": "Pens\xE9e",
+            "8": "Seul"
+          },
+          down: {
+            "1": "Profession de foi",
+            "2": "Table d'\xE9glise",
+            "3": "Bulletin du temps",
+            "4": "Prairie",
+            "6": "Encore une fois\xA0!"
+          }
+        },
+        {
+          id: "d011",
+          rows: ["##cal", "#recu", "banni", "aise#", "cle##"],
+          across: {
+            "1": "Durillon",
+            "4": "Admis\xA0; ticket de caisse",
+            "5": "Exil\xE9",
+            "6": "\xCAtre \xE0 l'___",
+            "7": "Ouvre la serrure"
+          },
+          down: {
+            "1": "Suppos\xE9",
+            "2": "Boutons de l'adolescence",
+            "3": "Pronom masculin",
+            "4": "Voie du train",
+            "5": "Examen de fin de lyc\xE9e"
+          }
+        },
+        {
+          id: "d012",
+          rows: ["##glu", "#soin", "barre", "luge#", "ete##"],
+          across: {
+            "1": "Colle \xE0 oiseaux",
+            "4": "Attention",
+            "5": "Tige rigide",
+            "6": "Petit tra\xEEneau",
+            "7": "Saison chaude"
+          },
+          down: {
+            "1": "Gosier\xA0; d\xE9fil\xE9",
+            "2": "Parcourir un texte",
+            "3": "Article f\xE9minin",
+            "4": "Bond",
+            "5": "C\xE9r\xE9ale du pain"
+          }
+        },
+        {
+          id: "d013",
+          rows: ["fer##", "idem#", "lilas", "#taro", "##ici"],
+          across: {
+            "1": "M\xE9tal\xA0; on repasse avec",
+            "4": "De m\xEAme",
+            "6": "Fleur mauve de printemps",
+            "8": "Tubercule tropical",
+            "9": "En ce lieu"
+          },
+          down: {
+            "1": "Brin de coton",
+            "2": "Ordonnance royale",
+            "3": "Course de ___",
+            "5": "R\xE9sidu du caf\xE9",
+            "7": "Pronom r\xE9fl\xE9chi"
+          }
+        },
+        {
+          id: "d014",
+          rows: ["cas##", "avec#", "river", "#silo", "##rat"],
+          across: {
+            "1": "Situation",
+            "4": "Le contraire de sans",
+            "6": "Fixer avec des rivets",
+            "8": "R\xE9servoir \xE0 grain",
+            "9": "Rongeur"
+          },
+          down: {
+            "1": "Autocar\xA0; conjonction",
+            "2": "Opinion",
+            "3": "Faire des ravages",
+            "5": "Ceci et ___",
+            "7": "Renvoi d'air"
+          }
+        },
+        {
+          id: "d015",
+          rows: ["##nez", "trame", "rotir", "intro", "ode##"],
+          across: {
+            "1": "Organe de l'odorat",
+            "4": "Intrigue d'un r\xE9cit",
+            "6": "Cuire au four",
+            "7": "Introduction, famili\xE8rement",
+            "8": "Po\xE8me lyrique"
+          },
+          down: {
+            "1": "Tresse",
+            "2": "Prince arabe",
+            "3": "Rien",
+            "4": "Groupe de trois",
+            "5": "Circulaire"
+          }
+        },
+        {
+          id: "d016",
+          rows: ["#sot#", "tapas", "apero", "giron", "#net#"],
+          across: {
+            "1": "Idiot",
+            "4": "Petites assiettes espagnoles",
+            "6": "Moment de boire un verre avant le repas",
+            "7": "Sein, accueil",
+            "8": "Clair\xA0; filet au tennis"
+          },
+          down: {
+            "1": "Arbre de No\xEBl",
+            "2": "Le chirurgien l'___ demain",
+            "3": "Jeu de cartes",
+            "4": "Graffiti sign\xE9",
+            "5": "Bruit\xA0; enveloppe du bl\xE9"
+          }
+        },
+        {
+          id: "d017",
+          rows: ["##fac", "#deni", "viril", "iris#", "fee##"],
+          across: {
+            "1": "Universit\xE9, famili\xE8rement",
+            "4": "Refus d'admettre",
+            "5": "Masculin",
+            "6": "Fleur\xA0; partie de l'\u0153il",
+            "7": "\xCAtre magique \xE0 baguette"
+          },
+          down: {
+            "1": "Jour ___ = jour de f\xEAte",
+            "2": "Plante qui parfume le pastis",
+            "3": "Poil de la paupi\xE8re",
+            "4": "Parler",
+            "5": "Rapide, vivant"
+          }
+        },
+        {
+          id: "d018",
+          rows: ["#mari", "#aval", "atome", "roue#", "tuer#"],
+          across: {
+            "1": "\xC9poux",
+            "5": "Vers l'embouchure\xA0; caution",
+            "6": "Particule \xE9l\xE9mentaire",
+            "7": "Elle tourne sous la voiture",
+            "8": "\xD4ter la vie"
+          },
+          down: {
+            "1": "Chat m\xE2le",
+            "2": "Il ___ sa faute",
+            "3": "Pagayer",
+            "4": "Terre entour\xE9e d'eau",
+            "6": "Peinture, musique, sculpture..."
+          }
+        },
+        {
+          id: "d019",
+          rows: ["##fez", "#rite", "bilan", "aveu#", "set##"],
+          across: {
+            "1": "Chapeau rouge \xE0 pompon",
+            "4": "C\xE9r\xE9monie",
+            "5": "R\xE9sultat",
+            "6": "Confession",
+            "7": "Manche au tennis"
+          },
+          down: {
+            "1": "Morceau de viande\xA0; sac \xE0 mailles",
+            "2": "Outil qui serre",
+            "3": "Calme et serein",
+            "4": "Bord d'une rivi\xE8re",
+            "5": "Le contraire de haut\xA0; chaussette fine"
+          }
+        },
+        {
+          id: "d020",
+          rows: ["sol##", "eros#", "lacet", "#lave", "##les"],
+          across: {
+            "1": "Terre\xA0; note de musique",
+            "4": "Amour, en grec",
+            "6": "Cordon de chaussure",
+            "8": "Roche en fusion",
+            "9": "Article pluriel"
+          },
+          down: {
+            "1": "On en met dans la soupe",
+            "2": "Parl\xE9",
+            "3": "Du coin",
+            "5": "Liquide des plantes",
+            "7": "Possessif pluriel\xA0: ___ amis"
+          }
+        },
+        {
+          id: "d021",
+          rows: ["bof##", "egal#", "cruel", "#etui", "##ere"],
+          across: {
+            "1": "Exprime l'indiff\xE9rence",
+            "4": "Identique",
+            "6": "Sans piti\xE9",
+            "8": "Bo\xEEte \xE0 lunettes",
+            "9": "\xC9poque"
+          },
+          down: {
+            "1": "Bouche d'oiseau",
+            "2": "Il mange les enfants dans les contes",
+            "3": "Erreur",
+            "5": "Possessif\xA0: ___ maison",
+            "7": "D\xE9p\xF4t du vin"
+          }
+        },
+        {
+          id: "d022",
+          rows: ["##tot", "alite", "motel", "egare", "non##"],
+          across: {
+            "1": "Le contraire de tard",
+            "4": "Clou\xE9 au lit",
+            "6": "H\xF4tel de bord de route",
+            "7": "Perdu",
+            "8": "Le contraire de oui"
+          },
+          down: {
+            "1": "G\xE9ant mythologique",
+            "2": "Enlever",
+            "3": "T\xE9l\xE9vision, famili\xE8rement",
+            "4": "Fin de pri\xE8re",
+            "5": "Symbole d'une marque"
+          }
+        },
+        {
+          id: "d023",
+          rows: ["#tri#", "tiede", "argot", "celle", "#tee#"],
+          across: {
+            "1": "Classement",
+            "4": "Ni chaud ni froid",
+            "6": "Langue de la rue",
+            "7": "___-ci ou ___-l\xE0 (pronom f\xE9minin)",
+            "8": "Support de balle de golf"
+          },
+          down: {
+            "1": "Trait d'union",
+            "2": "Loi\xA0; instrument de mesure",
+            "3": "Star ador\xE9e",
+            "4": "Du ___ au ___",
+            "5": "Saison chaude"
+          }
+        },
+        {
+          id: "d024",
+          rows: ["#sono", "#amas", "liege", "ange#", "star#"],
+          across: {
+            "1": "Sonorisation, famili\xE8rement",
+            "5": "Tas",
+            "6": "Bouchon naturel",
+            "7": "\xCAtre c\xE9leste ail\xE9",
+            "8": "Vedette"
+          },
+          down: {
+            "1": "Personne canonis\xE9e",
+            "2": "Derni\xE8re lettre grecque",
+            "3": "Se d\xE9placer dans l'eau",
+            "4": "Il ___ tout",
+            "6": "Fatigu\xE9"
+          }
+        },
+        {
+          id: "d025",
+          rows: ["#tram", "#rare", "baser", "lien#", "etre#"],
+          across: {
+            "1": "Tramway",
+            "5": "Peu fr\xE9quent",
+            "6": "Fonder sur",
+            "7": "Attache",
+            "8": "Exister"
+          },
+          down: {
+            "1": "Ligne",
+            "2": "Couper au ras",
+            "3": "Lieu des corridas",
+            "4": "M\xE9diterran\xE9e, par exemple",
+            "6": "C\xE9r\xE9ale du pain"
+          }
+        },
+        {
+          id: "d026",
+          rows: ["##bal", "#memo", "benet", "unir#", "sur##"],
+          across: {
+            "1": "Soir\xE9e dansante",
+            "4": "Note de rappel",
+            "5": "Niais",
+            "6": "Joindre",
+            "7": "Au-dessus de"
+          },
+          down: {
+            "1": "Consacrer",
+            "2": "Le contraire de sucr\xE9",
+            "3": "Part",
+            "4": "Liste des plats",
+            "5": "Autobus"
+          }
+        },
+        {
+          id: "d027",
+          rows: ["pic##", "ados#", "selon", "#mile", "##sec"],
+          across: {
+            "1": "Sommet\xA0; oiseau qui frappe les arbres",
+            "4": "Jeunes de quinze ans, famili\xE8rement",
+            "6": "D'apr\xE8s",
+            "8": "Mesure anglaise de distance",
+            "9": "Pas mouill\xE9"
+          },
+          down: {
+            "1": "Enjamb\xE9e",
+            "2": "De m\xEAme",
+            "3": "Paquet postal",
+            "5": "Poisson plat",
+            "7": "Le ___ plus ultra"
+          }
+        },
+        {
+          id: "d028",
+          rows: ["for##", "user#", "renal", "#roti", "##mes"],
+          across: {
+            "1": "Dans mon ___ int\xE9rieur",
+            "4": "Ab\xEEmer",
+            "6": "Du rein",
+            "8": "Viande cuite au four",
+            "9": "Possessif pluriel\xA0: ___ amis"
+          },
+          down: {
+            "1": "Au ___ et \xE0 mesure",
+            "2": "Avoir l'audace",
+            "3": "R\xE9putation",
+            "5": "Organe\xA0; femelle du rat",
+            "7": "Fleur blanche"
+          }
+        },
+        {
+          id: "d029",
+          rows: ["##vol", "cheri", "large", "alter", "pou##"],
+          across: {
+            "1": "Trajet d'avion\xA0; larcin",
+            "4": "Mon amour",
+            "6": "\xC9tendu",
+            "7": "___ ego",
+            "8": "Petit parasite"
+          },
+          down: {
+            "1": "Qualit\xE9 morale",
+            "2": "C\xE9r\xE9ale de la bi\xE8re",
+            "3": "Attacher",
+            "4": "Planchette de tournage",
+            "5": "Cercle lumineux"
+          }
+        },
+        {
+          id: "d030",
+          rows: ["ras##", "eveil", "verre", "ecrin", "##est"],
+          across: {
+            "1": "\xC0 ___ bord",
+            "4": "R\xE9veil",
+            "7": "Pour boire",
+            "8": "Bo\xEEte \xE0 bijoux",
+            "9": "Point cardinal"
+          },
+          down: {
+            "1": "Songe",
+            "2": "Le contraire de sans",
+            "3": "Abri vitr\xE9 pour plantes",
+            "5": "Fleur\xA0; partie de l'\u0153il",
+            "6": "Pas rapide"
+          }
+        },
+        {
+          id: "d031",
+          rows: ["##ton", "#tape", "salut", "eros#", "son##"],
+          across: {
+            "1": "Possessif\xA0: ___ fr\xE8re",
+            "4": "Petit coup",
+            "5": "Bonjour entre amis",
+            "6": "Amour, en grec",
+            "7": "Bruit\xA0; enveloppe du bl\xE9"
+          },
+          down: {
+            "1": "Arri\xE8re du pied",
+            "2": "\u0152uvre musicale num\xE9rot\xE9e",
+            "3": "Clair\xA0; filet au tennis",
+            "4": "Tubercule tropical",
+            "5": "Possessif pluriel"
+          }
+        },
+        {
+          id: "d032",
+          rows: ["#bref", "#rage", "bayou", "aveu#", "sort#"],
+          across: {
+            "1": "Court",
+            "5": "Col\xE8re",
+            "6": "Marais de Louisiane",
+            "7": "Confession",
+            "8": "Destin"
+          },
+          down: {
+            "1": "Applaudissement",
+            "2": "Barrer d'un trait",
+            "3": "Canalisation souterraine",
+            "4": "Flamme",
+            "6": "Le contraire de haut\xA0; chaussette fine"
+          }
+        },
+        {
+          id: "d033",
+          rows: ["##mas", "#secu", "cours", "rite#", "une##"],
+          across: {
+            "1": "Ferme proven\xE7ale",
+            "4": "S\xE9curit\xE9 sociale, famili\xE8rement",
+            "5": "Le\xE7on\xA0; flot d'une rivi\xE8re",
+            "6": "C\xE9r\xE9monie",
+            "7": "Article f\xE9minin"
+          },
+          down: {
+            "1": "Troupe de chiens",
+            "2": "Irritant, piquant \xE0 la gorge",
+            "3": "En ___ = en plus",
+            "4": "Attention",
+            "5": "Pas cuit"
+          }
+        },
+        {
+          id: "d034",
+          rows: ["elu##", "gang#", "opter", "#seau", "##lie"],
+          across: {
+            "1": "Choisi par vote",
+            "4": "Bande organis\xE9e",
+            "6": "Choisir",
+            "8": "R\xE9cipient \xE0 anse",
+            "9": "D\xE9p\xF4t du vin"
+          },
+          down: {
+            "1": "Moi",
+            "2": "___ de temps",
+            "3": "Monsieur ___ (une personne quelconque)",
+            "5": "Oiseau bavard",
+            "7": "Voie de la ville"
+          }
+        },
+        {
+          id: "d035",
+          rows: ["nom##", "oree#", "natte", "#leur", "##oie"],
+          across: {
+            "1": "Mot qui d\xE9signe",
+            "4": "Lisi\xE8re du bois",
+            "6": "Tresse",
+            "8": "Possessif\xA0: ___ maison",
+            "9": "Oiseau de basse-cour"
+          },
+          down: {
+            "1": "Le contraire de oui",
+            "2": "Parl\xE9",
+            "3": "Bulletin du temps",
+            "5": "Bo\xEEte \xE0 lunettes",
+            "7": "\xC9poque"
+          }
+        },
+        {
+          id: "d036",
+          rows: ["##ole", "fruit", "rater", "epine", "tel##"],
+          across: {
+            "1": "Cri des corridas",
+            "4": "Pomme ou poire",
+            "6": "\xC9chouer",
+            "7": "Piquant de la rose",
+            "8": "Pareil"
+          },
+          down: {
+            "1": "Marteau ou tournevis",
+            "2": "Attache",
+            "3": "Exister",
+            "4": "Marchandises transport\xE9es",
+            "5": "Ustensile pour le fromage"
+          }
+        },
+        {
+          id: "d037",
+          rows: ["#eden", "#menu", "faute", "unir#", "tele#"],
+          across: {
+            "1": "Paradis",
+            "5": "Liste des plats",
+            "6": "Erreur",
+            "7": "Joindre",
+            "8": "T\xE9l\xE9vision, famili\xE8rement"
+          },
+          down: {
+            "1": "Provient de",
+            "2": "Tristesse apr\xE8s une perte",
+            "3": "Au milieu de",
+            "4": "Sans v\xEAtements",
+            "6": "Il ___ une fois"
+          }
+        },
+        {
+          id: "d038",
+          rows: ["##mue", "#tort", "terne", "anse#", "gue##"],
+          across: {
+            "1": "Changement de peau",
+            "4": "Le contraire de raison",
+            "5": "Sans \xE9clat",
+            "6": "Poign\xE9e de panier\xA0; petite baie",
+            "7": "Passage \xE0 pied dans la rivi\xE8re"
+          },
+          down: {
+            "1": "Animal \xE0 d\xE9fenses\xA0; alphabet de traits et points",
+            "2": "Bo\xEEte de vote",
+            "3": "Saison chaude",
+            "4": "Oblig\xE9",
+            "5": "Graffiti sign\xE9"
+          }
+        },
+        {
+          id: "d039",
+          rows: ["##mai", "#mono", "tarin", "amas#", "cal##"],
+          across: {
+            "1": "Mois du muguet",
+            "4": "Son \xE0 une voie",
+            "5": "Nez, famili\xE8rement",
+            "6": "Tas",
+            "7": "Durillon"
+          },
+          down: {
+            "1": "\xC9tat d'esprit",
+            "2": "Plante qui parfume le pastis",
+            "3": "Atome charg\xE9",
+            "4": "Maman, famili\xE8rement",
+            "5": "Du ___ au ___"
+          }
+        },
+        {
+          id: "d040",
+          rows: ["##cap", "#lama", "filer", "emir#", "zen##"],
+          across: {
+            "1": "Pointe de terre\xA0; direction",
+            "4": "Animal des Andes\xA0; moine tib\xE9tain",
+            "5": "S'en aller vite",
+            "6": "Prince arabe",
+            "7": "Calme et serein"
+          },
+          down: {
+            "1": "Tendre, caressant",
+            "2": "Le contraire de sucr\xE9",
+            "3": "\xC0 travers",
+            "4": "Outil pour les ongles",
+            "5": "Chapeau rouge \xE0 pompon"
+          }
+        },
+        {
+          id: "d041",
+          rows: ["lin##", "ados#", "seuil", "#melo", "##roi"],
+          across: {
+            "1": "Plante textile",
+            "4": "Jeunes de quinze ans, famili\xE8rement",
+            "6": "Entr\xE9e\xA0; limite",
+            "8": "M\xE9lodrame, famili\xE8rement",
+            "9": "Souverain"
+          },
+          down: {
+            "1": "Fatigu\xE9",
+            "2": "De m\xEAme",
+            "3": "Faire un n\u0153ud",
+            "5": "R\xE9servoir \xE0 grain",
+            "7": "R\xE8gle"
+          }
+        },
+        {
+          id: "d042",
+          rows: ["epi##", "soda#", "tiers", "#lame", "##les"],
+          across: {
+            "1": "T\xEAte de bl\xE9",
+            "4": "Boisson gazeuse",
+            "6": "Un sur trois",
+            "8": "Tranchant d'un couteau",
+            "9": "Article pluriel"
+          },
+          down: {
+            "1": "Point cardinal",
+            "2": "Cheveu du corps",
+            "3": "Parfait",
+            "5": "Fusil ou \xE9p\xE9e",
+            "7": "Possessif pluriel"
+          }
+        },
+        {
+          id: "d043",
+          rows: ["##mon", "crete", "loger", "abord", "net##"],
+          across: {
+            "1": "Possessif\xA0: ___ chien",
+            "4": "Sommet d'une montagne\xA0; ornement du coq",
+            "6": "Habiter",
+            "7": "D'___ = en premier",
+            "8": "Clair\xA0; filet au tennis"
+          },
+          down: {
+            "1": "Bout de cigarette",
+            "2": "Enlever",
+            "3": "Passionn\xE9 d'informatique",
+            "4": "Tribu",
+            "5": "V\xEAtement f\xE9minin"
+          }
+        },
+        {
+          id: "d044",
+          rows: ["#camp", "#aria", "djinn", "iode#", "tuer#"],
+          across: {
+            "1": "Campement",
+            "5": "Air d'op\xE9ra",
+            "6": "G\xE9nie des contes arabes",
+            "7": "\xC9l\xE9ment de l'air marin",
+            "8": "\xD4ter la vie"
+          },
+          down: {
+            "1": "Noix de ___",
+            "2": "Tr\xE8s sec",
+            "3": "Saper",
+            "4": "Morceau de mur",
+            "6": "Il a ___ oui"
+          }
+        },
+        {
+          id: "d045",
+          rows: ["##ris", "#pere", "petit", "ours#", "pro##"],
+          across: {
+            "1": "___ de veau (abats)",
+            "4": "Papa",
+            "5": "Pas grand",
+            "6": "Plantigrade",
+            "7": "Professionnel"
+          },
+          down: {
+            "1": "D\xE9mod\xE9 avec charme",
+            "2": "Fleur\xA0; partie de l'\u0153il",
+            "3": "Manche au tennis",
+            "4": "Frayeur",
+            "5": "Musique populaire"
+          }
+        },
+        {
+          id: "d046",
+          rows: ["##hic", "#leve", "cours", "rire#", "une##"],
+          across: {
+            "1": "Difficult\xE9",
+            "4": "Il se ___ t\xF4t",
+            "5": "Le\xE7on\xA0; flot d'une rivi\xE8re",
+            "6": "S'amuser bruyamment",
+            "7": "Article f\xE9minin"
+          },
+          down: {
+            "1": "Soixante minutes",
+            "2": "So\xFBl",
+            "3": "Pluriel de ce",
+            "4": "Le contraire de pr\xE8s",
+            "5": "Pas cuit"
+          }
+        },
+        {
+          id: "d047",
+          rows: ["##ado", "#aval", "agite", "ride#", "ere##"],
+          across: {
+            "1": "Adolescent, en abr\xE9g\xE9",
+            "4": "Vers l'embouchure\xA0; caution",
+            "5": "Il ___ la bouteille avant de servir",
+            "6": "Pli de la peau",
+            "7": "\xC9poque"
+          },
+          down: {
+            "1": "Tr\xE8s d\xE9sireux",
+            "2": "Jour pr\xE9cis\xA0; fruit du palmier",
+            "3": "Cri des corridas",
+            "4": "Passer \xE0 l'action",
+            "5": "Unit\xE9 de surface agraire"
+          }
+        },
+        {
+          id: "d048",
+          rows: ["sac##", "obus#", "talus", "#tome", "##toc"],
+          across: {
+            "1": "Contenant \xE0 anses",
+            "4": "Projectile de canon",
+            "6": "Pente de terre",
+            "8": "Volume d'un livre",
+            "9": "Imitation sans valeur"
+          },
+          down: {
+            "1": "Idiot",
+            "2": "Grosse pluie\xA0: ___ d'eau",
+            "3": "Audace",
+            "5": "Lutte japonaise",
+            "7": "Pas mouill\xE9"
+          }
+        },
+        {
+          id: "d049",
+          rows: ["alu##", "gant#", "epier", "#solo", "##nec"],
+          across: {
+            "1": "Aluminium, famili\xE8rement",
+            "4": "Il habille la main",
+            "6": "Espionner",
+            "8": "Seul",
+            "9": "Le ___ plus ultra"
+          },
+          down: {
+            "1": "Nombre d'ann\xE9es",
+            "2": "___ de temps",
+            "3": "Mariage",
+            "5": "T\xE9l\xE9vision, famili\xE8rement",
+            "7": "Rocher"
+          }
+        },
+        {
+          id: "d050",
+          rows: ["##fou", "jeans", "etude", "tater", "ete##"],
+          across: {
+            "1": "D\xE9ment\xA0; pi\xE8ce d'\xE9checs",
+            "4": "Pantalon en toile bleue",
+            "6": "Travail scolaire",
+            "7": "Toucher pour essayer",
+            "8": "Saison chaude"
+          },
+          down: {
+            "1": "Erreur",
+            "2": "Vague",
+            "3": "Ab\xEEmer",
+            "4": "Pas de danse",
+            "5": "Nation\xA0; condition"
+          }
+        },
+        {
+          id: "d051",
+          rows: ["##don", "#menu", "mince", "anse#", "tee##"],
+          across: {
+            "1": "Cadeau\xA0; talent",
+            "4": "Liste des plats",
+            "5": "Fin",
+            "6": "Poign\xE9e de panier\xA0; petite baie",
+            "7": "Support de balle de golf"
+          },
+          down: {
+            "1": "\xC9pais",
+            "2": "Unit\xE9 de poids anglaise\xA0; f\xE9lin",
+            "3": "Sans v\xEAtements",
+            "4": "Gisement\xA0; t\xEAte qu'on fait",
+            "5": "\xC9chec et ___"
+          }
+        },
+        {
+          id: "d052",
+          rows: ["pot##", "asile", "peril", "arena", "##ton"],
+          across: {
+            "1": "R\xE9cipient",
+            "4": "Refuge",
+            "7": "Danger",
+            "8": "Grande salle de spectacles",
+            "9": "Possessif\xA0: ___ fr\xE8re"
+          },
+          down: {
+            "1": "P\xE8re",
+            "2": "Avoir l'audace",
+            "3": "Trait d'union",
+            "5": "Rev\xEAtement de sol",
+            "6": "Impulsion\xA0; cerf du Nord"
+          }
+        },
+        {
+          id: "d053",
+          rows: ["##tic", "#soda", "gerer", "rude#", "elu##"],
+          across: {
+            "1": "Mouvement nerveux",
+            "4": "Boisson gazeuse",
+            "5": "Administrer",
+            "6": "Rugueux\xA0; difficile",
+            "7": "Choisi par vote"
+          },
+          down: {
+            "1": "Tortueux",
+            "2": "Pens\xE9e",
+            "3": "Autocar\xA0; conjonction",
+            "4": "Sans personne",
+            "5": "De ___ ou de force"
+          }
+        },
+        {
+          id: "d054",
+          rows: ["##gym", "#dieu", "forte", "emoi#", "zen##"],
+          across: {
+            "1": "Gymnastique, famili\xE8rement",
+            "4": "\xCAtre supr\xEAme",
+            "5": "Puissante",
+            "6": "Trouble, \xE9motion",
+            "7": "Calme et serein"
+          },
+          down: {
+            "1": "Sein, accueil",
+            "2": "Abominable homme des neiges",
+            "3": "Changement de peau",
+            "4": "Coupole",
+            "5": "Chapeau rouge \xE0 pompon"
+          }
+        },
+        {
+          id: "d055",
+          rows: ["plat#", "iota#", "ecope", "#amas", "#lest"],
+          across: {
+            "1": "Mets\xA0; sans relief",
+            "5": "Petite lettre grecque",
+            "6": "Pelle \xE0 vider le bateau",
+            "8": "Tas",
+            "9": "Poids d'\xE9quilibre"
+          },
+          down: {
+            "1": "Oiseau bavard noir et blanc",
+            "2": "Du coin",
+            "3": "Particule \xE9l\xE9mentaire",
+            "4": "Petites assiettes espagnoles",
+            "7": "Point cardinal"
+          }
+        },
+        {
+          id: "d056",
+          rows: ["tir##", "edit#", "sevir", "#mari", "##les"],
+          across: {
+            "1": "Action de tirer",
+            "4": "Ordonnance royale",
+            "6": "Faire des ravages",
+            "8": "\xC9poux",
+            "9": "Article pluriel"
+          },
+          down: {
+            "1": "Possessif pluriel\xA0: ___ amis",
+            "2": "De m\xEAme",
+            "3": "Concurrent",
+            "5": "Il ___ la corde",
+            "7": "___ de veau (abats)"
+          }
+        },
+        {
+          id: "d057",
+          rows: ["##bar", "avare", "vigie", "ideal", "sel##"],
+          across: {
+            "1": "D\xE9bit de boissons\xA0; poisson",
+            "4": "Radin",
+            "6": "Guetteur du navire",
+            "7": "Parfait",
+            "8": "On en met dans la soupe"
+          },
+          down: {
+            "1": "Petit pain en anneau",
+            "2": "Air d'op\xE9ra",
+            "3": "V\xE9ritable",
+            "4": "Opinion",
+            "5": "Pas plein"
+          }
+        },
+        {
+          id: "d058",
+          rows: ["##ver", "#lama", "colis", "oter#", "lot##"],
+          across: {
+            "1": "Petit animal rampant",
+            "4": "Animal des Andes\xA0; moine tib\xE9tain",
+            "5": "Paquet postal",
+            "6": "Enlever",
+            "7": "Part"
+          },
+          down: {
+            "1": "Domestique\xA0; carte \xE0 jouer",
+            "2": "Prince arabe",
+            "3": "\xC0 ___ bord",
+            "4": "Jeu de hasard",
+            "5": "Passage en montagne\xA0; encolure"
+          }
+        },
+        {
+          id: "d059",
+          rows: ["##bio", "#gens", "panse", "aveu#", "set##"],
+          across: {
+            "1": "Sans pesticides",
+            "4": "Personnes",
+            "5": "Ventre",
+            "6": "Confession",
+            "7": "Manche au tennis"
+          },
+          down: {
+            "1": "Niais",
+            "2": "\xC0 l'___ de = sans qu'on le sache",
+            "3": "Il ___ tout",
+            "4": "Torrent des Pyr\xE9n\xE9es",
+            "5": "Enjamb\xE9e"
+          }
+        },
+        {
+          id: "d060",
+          rows: ["##ame", "#noir", "berne", "roti#", "une##"],
+          across: {
+            "1": "Esprit, souffle de vie",
+            "4": "Couleur de la nuit",
+            "5": "Drapeau en ___",
+            "6": "Viande cuite au four",
+            "7": "Article f\xE9minin"
+          },
+          down: {
+            "1": "Grande art\xE8re",
+            "2": "Tr\xE8s petit",
+            "3": "\xC9poque",
+            "4": "Gaz des enseignes",
+            "5": "Belle-fille"
+          }
+        },
+        {
+          id: "d061",
+          rows: ["##gaz", "#sono", "cargo", "luge#", "ete##"],
+          across: {
+            "1": "Ni liquide ni solide",
+            "4": "Sonorisation, famili\xE8rement",
+            "5": "Navire de marchandises",
+            "6": "Petit tra\xEEneau",
+            "7": "Saison chaude"
+          },
+          down: {
+            "1": "Gosier\xA0; d\xE9fil\xE9",
+            "2": "\xCAtre c\xE9leste ail\xE9",
+            "3": "Jardin des animaux",
+            "4": "Bond",
+            "5": "Ouvre la serrure"
+          }
+        },
+        {
+          id: "d062",
+          rows: ["soc##", "abat#", "culot", "#silo", "##net"],
+          across: {
+            "1": "Lame de charrue",
+            "4": "Grosse pluie\xA0: ___ d'eau",
+            "6": "Audace",
+            "8": "R\xE9servoir \xE0 grain",
+            "9": "Clair\xA0; filet au tennis"
+          },
+          down: {
+            "1": "Contenant \xE0 anses",
+            "2": "Projectile de canon",
+            "3": "Tendre, caressant",
+            "5": "Plaque de m\xE9tal",
+            "7": "Le contraire de tard"
+          }
+        },
+        {
+          id: "d063",
+          rows: ["cor##", "iris#", "lacet", "#lice", "##nue"],
+          across: {
+            "1": "Instrument de chasse",
+            "4": "Fleur\xA0; partie de l'\u0153il",
+            "6": "Cordon de chaussure",
+            "8": "Ar\xE8ne des tournois",
+            "9": "Sans v\xEAtements"
+          },
+          down: {
+            "1": "Poil de la paupi\xE8re",
+            "2": "Parl\xE9",
+            "3": "Huile de ___",
+            "5": "S\xE9curit\xE9 sociale, famili\xE8rement",
+            "7": "Support de balle de golf"
+          }
+        },
+        {
+          id: "d064",
+          rows: ["##ail", "dandy", "evier", "camee", "ole##"],
+          across: {
+            "1": "Bulbe \xE0 l'odeur forte",
+            "4": "\xC9l\xE9gant raffin\xE9",
+            "6": "Bac de la cuisine",
+            "7": "Bijou sculpt\xE9 en relief",
+            "8": "Cri des corridas"
+          },
+          down: {
+            "1": "Plein de vie",
+            "2": "Pens\xE9e",
+            "3": "Instrument \xE0 cordes antique",
+            "4": "D\xE9coration, famili\xE8rement",
+            "5": "Vers l'embouchure\xA0; caution"
+          }
+        },
+        {
+          id: "d065",
+          rows: ["#saga", "#elan", "alite", "lobe#", "unir#"],
+          across: {
+            "1": "Longue histoire de famille",
+            "5": "Impulsion\xA0; cerf du Nord",
+            "6": "Clou\xE9 au lit",
+            "7": "Bout de l'oreille",
+            "8": "Joindre"
+          },
+          down: {
+            "1": "D'apr\xE8s",
+            "2": "Preuve qu'on \xE9tait ailleurs",
+            "3": "Ab\xEEmer\xA0; trop choyer",
+            "4": "Baudet",
+            "6": "Aluminium, famili\xE8rement"
+          }
+        },
+        {
+          id: "d066",
+          rows: ["#papy", "#acre", "avion", "voeu#", "etre#"],
+          across: {
+            "1": "Grand-p\xE8re, famili\xE8rement",
+            "5": "Irritant, piquant \xE0 la gorge",
+            "6": "Il vole avec des passagers",
+            "7": "Souhait",
+            "8": "Exister"
+          },
+          down: {
+            "1": "Fleur rouge",
+            "2": "Fer alli\xE9 au carbone",
+            "3": "Avant du navire",
+            "4": "Monnaie du Japon",
+            "6": "Pri\xE8re \xE0 la Vierge"
+          }
+        },
+        {
+          id: "d067",
+          rows: ["#mama", "#amer", "franc", "urne#", "tete#"],
+          across: {
+            "1": "Maman, famili\xE8rement",
+            "5": "Le contraire de sucr\xE9",
+            "6": "Sinc\xE8re\xA0; ancienne monnaie",
+            "7": "Bo\xEEte de vote",
+            "8": "Partie du corps"
+          },
+          down: {
+            "1": "En avoir ___ = \xEAtre lass\xE9",
+            "2": "Amoureux",
+            "3": "Intrigue secr\xE8te",
+            "4": "Arme qui lance des fl\xE8ches",
+            "6": "Il ___ une fois"
+          }
+        },
+        {
+          id: "d068",
+          rows: ["##boa", "#pari", "forer", "aube#", "cru##"],
+          across: {
+            "1": "Grand serpent\xA0; \xE9charpe de plumes",
+            "4": "Mise",
+            "5": "Percer",
+            "6": "Lever du jour",
+            "7": "Pas cuit"
+          },
+          down: {
+            "1": "Qui porte la barbe",
+            "2": "Lisi\xE8re du bois",
+            "3": "Ce qu'on respire\xA0; m\xE9lodie",
+            "4": "En faveur de",
+            "5": "Universit\xE9, famili\xE8rement"
+          }
+        },
+        {
+          id: "d069",
+          rows: ["dur##", "oser#", "senat", "#rode", "##mes"],
+          across: {
+            "1": "Le contraire de mou",
+            "4": "Avoir l'audace",
+            "6": "Assembl\xE9e parlementaire",
+            "8": "Le loup ___ autour du troupeau",
+            "9": "Possessif pluriel\xA0: ___ amis"
+          },
+          down: {
+            "1": "Partie arri\xE8re du corps",
+            "2": "Ab\xEEmer",
+            "3": "R\xE9putation",
+            "5": "Bassin naturel d'un port",
+            "7": "Possessif pluriel\xA0: ___ amis"
+          }
+        },
+        {
+          id: "d070",
+          rows: ["vos##", "etat#", "repos", "#rime", "##nec"],
+          across: {
+            "1": "Possessif pluriel",
+            "4": "Nation\xA0; condition",
+            "6": "D\xE9tente",
+            "8": "Sons identiques en fin de vers",
+            "9": "Le ___ plus ultra"
+          },
+          down: {
+            "1": "Petit animal rampant",
+            "2": "Enlever",
+            "3": "Arbre de No\xEBl",
+            "5": "Volume d'un livre",
+            "7": "Pas mouill\xE9"
+          }
+        },
+        {
+          id: "d071",
+          rows: ["##ban", "merci", "emane", "river", "ere##"],
+          across: {
+            "1": "Applaudissement rythm\xE9",
+            "4": "Remerciement",
+            "6": "Provient de",
+            "7": "Fixer avec des rivets",
+            "8": "\xC9poque"
+          },
+          down: {
+            "1": "Courageux",
+            "2": "Boutons de l'adolescence",
+            "3": "Contester",
+            "4": "Maman",
+            "5": "Prince arabe"
+          }
+        },
+        {
+          id: "d072",
+          rows: ["#pis#", "video", "inoui", "folie", "#tel#"],
+          across: {
+            "1": "Tant ___\xA0; mamelle",
+            "4": "Film enregistr\xE9",
+            "6": "Extraordinaire",
+            "7": "D\xE9mence",
+            "8": "Pareil"
+          },
+          down: {
+            "1": "C\xE9page",
+            "2": "Star ador\xE9e",
+            "3": "Entr\xE9e\xA0; limite",
+            "4": "Rapide, vivant",
+            "5": "Oiseau de basse-cour"
+          }
+        },
+        {
+          id: "d073",
+          rows: ["pli##", "lache", "amour", "tenir", "##ete"],
+          across: {
+            "1": "Repli d'un tissu",
+            "4": "Peureux\xA0; desserr\xE9",
+            "7": "Sentiment tendre",
+            "8": "Garder en main",
+            "9": "Saison chaude"
+          },
+          down: {
+            "1": "Mets\xA0; sans relief",
+            "2": "Tranchant d'un couteau",
+            "3": "Image sainte",
+            "5": "Nombre apr\xE8s sept",
+            "6": "Il ___ sans but"
+          }
+        },
+        {
+          id: "d074",
+          rows: ["#meme", "#aveu", "preux", "oeil#", "tele#"],
+          across: {
+            "1": "Identique",
+            "5": "Confession",
+            "6": "Vaillant chevalier",
+            "7": "Organe de la vue",
+            "8": "T\xE9l\xE9vision, famili\xE8rement"
+          },
+          down: {
+            "1": "Mont\xE9e et descente de la mer",
+            "2": "R\xE9veil",
+            "3": "Grosse pierre ronde\xA0; tas de foin",
+            "4": "Pronom pluriel",
+            "6": "R\xE9cipient"
+          }
+        },
+        {
+          id: "d075",
+          rows: ["##vin", "#tenu", "panse", "ardu#", "sou##"],
+          across: {
+            "1": "Boisson de raisin",
+            "4": "Oblig\xE9",
+            "5": "Ventre",
+            "6": "Difficile",
+            "7": "Petite pi\xE8ce de monnaie"
+          },
+          down: {
+            "1": "C\xE9d\xE9 contre de l'argent",
+            "2": "\xC0 l'___ de = sans qu'on le sache",
+            "3": "Sans v\xEAtements",
+            "4": "Tubercule tropical",
+            "5": "Enjamb\xE9e"
+          }
+        },
+        {
+          id: "d076",
+          rows: ["abat#", "iota#", "ecope", "#amas", "#lest"],
+          across: {
+            "1": "Grosse pluie\xA0: ___ d'eau",
+            "5": "Petite lettre grecque",
+            "6": "Pelle \xE0 vider le bateau",
+            "8": "Tas",
+            "9": "Poids d'\xE9quilibre"
+          },
+          down: {
+            "1": "Cri de douleur",
+            "2": "Pot en verre",
+            "3": "Particule \xE9l\xE9mentaire",
+            "4": "Petites assiettes espagnoles",
+            "7": "Point cardinal"
+          }
+        },
+        {
+          id: "d077",
+          rows: ["lac##", "ours#", "trois", "#aile", "##tot"],
+          across: {
+            "1": "Grande \xE9tendue d'eau douce",
+            "4": "Plantigrade",
+            "6": "Nombre apr\xE8s deux",
+            "8": "Permet \xE0 l'oiseau de voler",
+            "9": "Le contraire de tard"
+          },
+          down: {
+            "1": "Part",
+            "2": "Halo, rayonnement",
+            "3": "Il ___ en toi",
+            "5": "R\xE9servoir \xE0 grain",
+            "7": "Manche au tennis"
+          }
+        },
+        {
+          id: "d078",
+          rows: ["##lit", "credo", "hiver", "arret", "tee##"],
+          across: {
+            "1": "Meuble pour dormir",
+            "4": "Profession de foi",
+            "6": "Saison froide",
+            "7": "Halte\xA0; station de bus",
+            "8": "Support de balle de golf"
+          },
+          down: {
+            "1": "Partie de la bouche",
+            "2": "Pens\xE9e",
+            "3": "Le contraire de raison",
+            "4": "F\xE9lin domestique",
+            "5": "S'amuser bruyamment"
+          }
+        },
+        {
+          id: "d079",
+          rows: ["##mal", "#mari", "forme", "onde#", "roi##"],
+          across: {
+            "1": "Douleur",
+            "4": "\xC9poux",
+            "5": "Silhouette",
+            "6": "Vague",
+            "7": "Souverain"
+          },
+          down: {
+            "1": "Jour de la semaine",
+            "2": "Fusil ou \xE9p\xE9e",
+            "3": "D\xE9p\xF4t du vin",
+            "4": "Son \xE0 une voie",
+            "5": "Dans mon ___ int\xE9rieur"
+          }
+        },
+        {
+          id: "d080",
+          rows: ["lis##", "ovale", "fruit", "tenor", "##ane"],
+          across: {
+            "1": "Fleur blanche",
+            "4": "En forme d'\u0153uf",
+            "7": "Pomme ou poire",
+            "8": "Voix d'homme aigu\xEB",
+            "9": "Baudet"
+          },
+          down: {
+            "1": "Atelier transform\xE9 en logement",
+            "2": "So\xFBl",
+            "3": "Bain de vapeur",
+            "5": "Roi des animaux",
+            "6": "Exister"
+          }
+        }
+      ],
+      practice: [
+        {
+          id: "p001",
+          rows: ["##gai", "froid", "large", "orgue", "tee##"],
+          across: {
+            "1": "Joyeux",
+            "4": "Le contraire de chaud",
+            "6": "\xC9tendu",
+            "7": "Instrument d'\xE9glise",
+            "8": "Support de balle de golf"
+          },
+          down: {
+            "1": "Gosier\xA0; d\xE9fil\xE9",
+            "2": "Pointu\xA0; son tr\xE8s haut",
+            "3": "Pens\xE9e",
+            "4": "Vague",
+            "5": "Peu fr\xE9quent"
+          }
+        },
+        {
+          id: "p002",
+          rows: ["mur##", "asile", "recit", "crier", "##nue"],
+          across: {
+            "1": "Paroi",
+            "4": "Refuge",
+            "7": "Histoire racont\xE9e",
+            "8": "Hurler",
+            "9": "Sans v\xEAtements"
+          },
+          down: {
+            "1": "R\xE9sidu du caf\xE9",
+            "2": "Ab\xEEmer",
+            "3": "Huile de ___",
+            "5": "Endroit",
+            "6": "Exister"
+          }
+        },
+        {
+          id: "p003",
+          rows: ["##jus", "#dune", "baril", "oter#", "fer##"],
+          across: {
+            "1": "Boisson de fruits",
+            "4": "Colline de sable",
+            "5": "Petit tonneau",
+            "6": "Enlever",
+            "7": "M\xE9tal\xA0; on repasse avec"
+          },
+          down: {
+            "1": "Promettre solennellement",
+            "2": "Joindre",
+            "3": "On en met dans la soupe",
+            "4": "Jour pr\xE9cis\xA0; fruit du palmier",
+            "5": "Exprime l'indiff\xE9rence"
+          }
+        },
+        {
+          id: "p004",
+          rows: ["##ria", "#zoom", "bette", "aria#", "cor##"],
+          across: {
+            "1": "Estuaire long",
+            "4": "Objectif \xE0 focale variable",
+            "5": "L\xE9gume aux c\xF4tes blanches",
+            "6": "Air d'op\xE9ra",
+            "7": "Instrument de chasse"
+          },
+          down: {
+            "1": "Cuire au four",
+            "2": "Petite lettre grecque",
+            "3": "Esprit, souffle de vie",
+            "4": "Rien",
+            "5": "Examen de fin de lyc\xE9e"
+          }
+        },
+        {
+          id: "p005",
+          rows: ["##val", "#mini", "tarin", "amas#", "cal##"],
+          across: {
+            "1": "Vall\xE9e",
+            "4": "Tr\xE8s petit",
+            "5": "Nez, famili\xE8rement",
+            "6": "Tas",
+            "7": "Durillon"
+          },
+          down: {
+            "1": "Qui circule vite sur internet",
+            "2": "Plante qui parfume le pastis",
+            "3": "Plante textile",
+            "4": "Maman, famili\xE8rement",
+            "5": "Du ___ au ___"
+          }
+        },
+        {
+          id: "p006",
+          rows: ["ski##", "aide#", "clerc", "#tare", "##les"],
+          across: {
+            "1": "Planche de neige",
+            "4": "Secours",
+            "6": "Employ\xE9 de notaire",
+            "8": "D\xE9faut",
+            "9": "Article pluriel"
+          },
+          down: {
+            "1": "Contenant \xE0 anses",
+            "2": "Jupe \xE9cossaise",
+            "3": "Parfait",
+            "5": "Il ___ sans but",
+            "7": "Pluriel de ce"
+          }
+        },
+        {
+          id: "p007",
+          rows: ["pin##", "ados#", "recif", "#mile", "##fou"],
+          across: {
+            "1": "Conif\xE8re",
+            "4": "Jeunes de quinze ans, famili\xE8rement",
+            "6": "Rocher sous la mer",
+            "8": "Mesure anglaise de distance",
+            "9": "D\xE9ment\xA0; pi\xE8ce d'\xE9checs"
+          },
+          down: {
+            "1": "\xC0 travers",
+            "2": "De m\xEAme",
+            "3": "Dangereux",
+            "5": "R\xE9servoir \xE0 grain",
+            "7": "Flamme"
+          }
+        },
+        {
+          id: "p008",
+          rows: ["##riz", "#pere", "lapin", "avis#", "set##"],
+          across: {
+            "1": "C\xE9r\xE9ale d'Asie",
+            "4": "Papa",
+            "5": "Rongeur aux longues oreilles",
+            "6": "Opinion",
+            "7": "Manche au tennis"
+          },
+          down: {
+            "1": "Pause",
+            "2": "Fleur\xA0; partie de l'\u0153il",
+            "3": "Calme et serein",
+            "4": "Bloc de pierre",
+            "5": "Fatigu\xE9"
+          }
+        },
+        {
+          id: "p009",
+          rows: ["##pus", "#taro", "connu", "epee#", "tel##"],
+          across: {
+            "1": "Liquide d'infection",
+            "4": "Tubercule tropical",
+            "5": "C\xE9l\xE8bre",
+            "6": "Arme blanche des mousquetaires",
+            "7": "Pareil"
+          },
+          down: {
+            "1": "Groupe d'experts",
+            "2": "Bo\xEEte de vote",
+            "3": "Petite pi\xE8ce de monnaie",
+            "4": "___ l\xE0\xA0! (accord)",
+            "5": "Masculin de cette devant voyelle"
+          }
+        },
+        {
+          id: "p010",
+          rows: ["pre##", "rabat", "eleve", "senat", "##elu"],
+          across: {
+            "1": "Prairie",
+            "4": "Pli qui se replie",
+            "7": "\xC9colier",
+            "8": "Assembl\xE9e parlementaire",
+            "9": "Choisi par vote"
+          },
+          down: {
+            "1": "Le contraire de loin",
+            "2": "Bruit de gorge\xA0; oiseau",
+            "3": "Bois noir pr\xE9cieux",
+            "5": "Vers l'embouchure\xA0; caution",
+            "6": "Obstin\xE9"
+          }
+        }
+      ]
+    };
+  }
+});
+
+// packages/games/crossword/content/pt.json
+var require_pt2 = __commonJS({
+  "packages/games/crossword/content/pt.json"(exports, module) {
+    module.exports = {
+      daily: [
+        {
+          id: "d001",
+          rows: ["##ufo", "lutar", "enema", "viral", "aro##"],
+          across: {
+            "1": "Objeto voador n\xE3o identificado",
+            "4": "Combater",
+            "6": "Lavagem intestinal",
+            "7": "Que se espalha r\xE1pido na internet",
+            "8": "Argola, c\xEDrculo"
+          },
+          down: {
+            "1": "\xD3rg\xE3o da gesta\xE7\xE3o",
+            "2": "Celebridade",
+            "3": "Falado",
+            "4": "Ele ___ a mala",
+            "5": "Juntar"
+          }
+        },
+        {
+          id: "d002",
+          rows: ["#avo#", "clima", "harem", "amigo", "#ola#"],
+          across: {
+            "1": "Pai do pai",
+            "4": "Tempo caracter\xEDstico de uma regi\xE3o",
+            "6": "Aposentos das mulheres do sult\xE3o",
+            "7": "Companheiro querido",
+            "8": "Onda feita pela torcida"
+          },
+          down: {
+            "1": "\xC1rvore das margens dos rios",
+            "2": "M\xE1sculo",
+            "3": "\xDAltima letra grega",
+            "4": "Infus\xE3o de folhas",
+            "5": "Patr\xE3o; eu ___ voc\xEA"
+          }
+        },
+        {
+          id: "d003",
+          rows: ["som##", "avela", "latim", "alado", "##ler"],
+          across: {
+            "1": "Ru\xEDdo",
+            "4": "Fruto da aveleira",
+            "7": "L\xEDngua dos romanos",
+            "8": "Que tem asas",
+            "9": "Interpretar um texto"
+          },
+          down: {
+            "1": "C\xF4modo da casa",
+            "2": "Em forma de ovo",
+            "3": "Ferro, ouro, prata",
+            "5": "Luta, trabalho",
+            "6": "Sentimento de afeto"
+          }
+        },
+        {
+          id: "d004",
+          rows: ["#caos", "#orbe", "arder", "ovos#", "soro#"],
+          across: {
+            "1": "Desordem total",
+            "5": "Mundo, globo",
+            "6": "Queimar",
+            "7": "A galinha os p\xF5e",
+            "8": "L\xEDquido do sangue; para hidratar"
+          },
+          down: {
+            "1": "Ave preta",
+            "2": "Calor intenso; paix\xE3o",
+            "3": "Muito gordo",
+            "4": "Existir",
+            "6": "A + os"
+          }
+        },
+        {
+          id: "d005",
+          rows: ["##sor", "#mare", "cacau", "atar#", "lar##"],
+          across: {
+            "1": "Irm\xE3 religiosa",
+            "4": "Fluxo do mar",
+            "5": "Fruto do chocolate",
+            "6": "Amarrar",
+            "7": "Casa, moradia"
+          },
+          down: {
+            "1": "Tirar dinheiro; entender (g\xEDria)",
+            "2": "Rezar",
+            "3": "Acusado",
+            "4": "Floresta",
+            "5": "P\xF3 branco para pintar paredes"
+          }
+        },
+        {
+          id: "d006",
+          rows: ["cama#", "odor#", "merce", "#usar", "#sera"],
+          across: {
+            "1": "M\xF3vel para dormir",
+            "5": "Cheiro",
+            "6": "\xC0 ___ de = dependendo de",
+            "8": "Utilizar",
+            "9": "Que ___, ___"
+          },
+          down: {
+            "1": "Preposi\xE7\xE3o: caf\xE9 ___ leite",
+            "2": "Despedida",
+            "3": "C\xF3digo de pontos e tra\xE7os",
+            "4": "___ com as despesas",
+            "7": "Per\xEDodo hist\xF3rico"
+          }
+        },
+        {
+          id: "d007",
+          rows: ["per##", "arar#", "oasis", "#moca", "##sol"],
+          across: {
+            "1": "___ capita",
+            "4": "Lavrar a terra",
+            "6": "\xC1gua no deserto",
+            "8": "Jovem mulher",
+            "9": "Estrela do dia"
+          },
+          down: {
+            "1": "Alimento de farinha assado",
+            "2": "Eles ___ amigos",
+            "3": "Pouco fundos",
+            "5": "Abastado",
+            "7": "Tempero branco"
+          }
+        },
+        {
+          id: "d008",
+          rows: ["##pop", "areia", "norte", "dedos", "ora##"],
+          across: {
+            "1": "M\xFAsica popular",
+            "4": "Gr\xE3os da praia",
+            "6": "Ponto cardeal",
+            "7": "Partes da m\xE3o",
+            "8": "Reza; ___ bolas!"
+          },
+          down: {
+            "1": "Preju\xEDzo",
+            "2": "N\xFAmero depois de sete",
+            "3": "Plural de p\xE3o",
+            "4": "Eu ___ devagar",
+            "5": "Morder aos poucos"
+          }
+        },
+        {
+          id: "d009",
+          rows: ["#pia#", "tigre", "anual", "lhama", "#ole#"],
+          across: {
+            "1": "Cuba da cozinha",
+            "4": "Felino listrado",
+            "6": "Que acontece uma vez por ano",
+            "7": "Animal dos Andes",
+            "8": "Grito das touradas"
+          },
+          down: {
+            "1": "Madeira de pinheiro",
+            "2": "Id\xEAntico",
+            "3": "Fio de metal",
+            "4": "Assim",
+            "5": "Pronome feminino"
+          }
+        },
+        {
+          id: "d010",
+          rows: ["##vai", "#nerd", "aorta", "rede#", "ele##"],
+          across: {
+            "1": "Ele ___ \xE0 escola",
+            "4": "Estudioso dedicado \xE0 tecnologia",
+            "5": "Principal art\xE9ria",
+            "6": "Malha; dormir na ___",
+            "7": "Pronome masculino"
+          },
+          down: {
+            "1": "Cor da grama",
+            "2": "Pintura, m\xFAsica, escultura",
+            "3": "Viagem de ___ e volta",
+            "4": "Papai ___",
+            "5": "Unidade de \xE1rea agr\xE1ria"
+          }
+        },
+        {
+          id: "d011",
+          rows: ["#tara", "#util", "drama", "onca#", "soar#"],
+          across: {
+            "1": "Peso da embalagem",
+            "5": "Que serve",
+            "6": "Pe\xE7a s\xE9ria",
+            "7": "Felino brasileiro pintado",
+            "8": "Fazer som"
+          },
+          down: {
+            "1": "Per\xEDodo de trabalho",
+            "2": "Ele ___ pelo flanco",
+            "3": "Fazer rima",
+            "4": "Parte de um pr\xE9dio; asa",
+            "6": "De + os"
+          }
+        },
+        {
+          id: "d012",
+          rows: ["##cem", "#mola", "germe", "anao#", "sul##"],
+          across: {
+            "1": "Uma centena",
+            "4": "Espiral el\xE1stica",
+            "5": "Micr\xF3bio",
+            "6": "Personagem da Branca de Neve",
+            "7": "Ponto cardeal"
+          },
+          down: {
+            "1": "Recife; coro",
+            "2": "Capacete medieval",
+            "3": "Mam\xE3e",
+            "4": "Card\xE1pio",
+            "5": "Estado da mat\xE9ria"
+          }
+        },
+        {
+          id: "d013",
+          rows: ["vir##", "eden#", "refem", "#mina", "##leu"],
+          across: {
+            "1": "Chegar",
+            "4": "Para\xEDso",
+            "6": "Sequestrado",
+            "8": "Jazida; explosivo",
+            "9": "Ele ___ o livro todo"
+          },
+          down: {
+            "1": "Enxergar",
+            "2": "O mesmo",
+            "3": "Recarga",
+            "5": "Beb\xEA",
+            "7": "Ruim"
+          }
+        },
+        {
+          id: "d014",
+          rows: ["mao##", "azul#", "raros", "#robe", "##som"],
+          across: {
+            "1": "Parte do bra\xE7o com dedos",
+            "4": "Cor do c\xE9u",
+            "6": "Incomuns",
+            "8": "Roup\xE3o",
+            "9": "Ru\xEDdo"
+          },
+          down: {
+            "1": "Grande massa de \xE1gua salgada",
+            "2": "M\xE1 sorte",
+            "3": "Naipe do baralho",
+            "5": "Animal que uiva",
+            "7": "O contr\xE1rio de com"
+          }
+        },
+        {
+          id: "d015",
+          rows: ["##cru", "alias", "cento", "macos", "elo##"],
+          across: {
+            "1": "N\xE3o cozido",
+            "4": "Ou seja",
+            "6": "Cem",
+            "7": "Pacotes",
+            "8": "Argola de corrente"
+          },
+          down: {
+            "1": "N\xFAmero da m\xE3o",
+            "2": "Roedor pequeno",
+            "3": "Costumes",
+            "4": "Ponto mais alto",
+            "5": "Fiel"
+          }
+        },
+        {
+          id: "d016",
+          rows: ["#mes#", "patas", "alibi", "recem", "#sor#"],
+          across: {
+            "1": "Trinta dias",
+            "4": "P\xE9s de animais",
+            "6": "Prova de que estava em outro lugar",
+            "7": "H\xE1 pouco",
+            "8": "Irm\xE3 religiosa"
+          },
+          down: {
+            "1": "Doen\xE7as, sofrimentos",
+            "2": "Moral",
+            "3": "Conhecer",
+            "4": "Dupla",
+            "5": "O contr\xE1rio de n\xE3o"
+          }
+        },
+        {
+          id: "d017",
+          rows: ["ama##", "talos", "etapa", "ramal", "##ola"],
+          across: {
+            "1": "Ela ___ o filho",
+            "4": "Caules",
+            "7": "Fase",
+            "8": "Linha secund\xE1ria",
+            "9": "Onda feita pela torcida"
+          },
+          down: {
+            "1": "Limitar-se",
+            "2": "Floresta",
+            "3": "\xC1rvore das margens dos rios",
+            "5": "Pedra preciosa leitosa",
+            "6": "C\xF4modo da casa"
+          }
+        },
+        {
+          id: "d018",
+          rows: ["#cruz", "#lote", "polen", "orar#", "soro#"],
+          across: {
+            "1": "Duas linhas que se cruzam",
+            "5": "Terreno",
+            "6": "P\xF3 das flores",
+            "7": "Rezar",
+            "8": "L\xEDquido do sangue; para hidratar"
+          },
+          down: {
+            "1": "Desinfetante de piscina",
+            "2": "Girar",
+            "3": "\xD3rg\xE3o da gesta\xE7\xE3o",
+            "4": "Tranquilo",
+            "6": "Depois; ___-gradua\xE7\xE3o"
+          }
+        },
+        {
+          id: "d019",
+          rows: ["##dom", "#teve", "pedal", "oral#", "pao##"],
+          across: {
+            "1": "Talento natural",
+            "4": "Ela ___ sorte",
+            "5": "Pe\xE7a da bicicleta",
+            "6": "Falado",
+            "7": "Alimento de farinha assado"
+          },
+          down: {
+            "1": "Maior dedo do p\xE9",
+            "2": "Em forma de ovo",
+            "3": "Doce das abelhas",
+            "4": "Ele ___ sorte",
+            "5": "M\xFAsica popular"
+          }
+        },
+        {
+          id: "d020",
+          rows: ["mapa#", "ator#", "letal", "#arma", "#roer"],
+          across: {
+            "1": "Representa\xE7\xE3o de um lugar",
+            "5": "Quem representa no teatro",
+            "6": "Mortal",
+            "8": "Rev\xF3lver ou espada",
+            "9": "Morder aos poucos"
+          },
+          down: {
+            "1": "O contr\xE1rio de bem",
+            "2": "___ fogo = incendiar",
+            "3": "Cavalo jovem",
+            "4": "Fio de metal",
+            "7": "Casa, moradia"
+          }
+        },
+        {
+          id: "d021",
+          rows: ["##lis", "#taro", "civil", "amas#", "ler##"],
+          across: {
+            "1": "Flor-de-___",
+            "4": "Cartas de adivinha\xE7\xE3o",
+            "5": "Que n\xE3o \xE9 militar",
+            "6": "Tu ___ (verbo amar)",
+            "7": "Interpretar um texto"
+          },
+          down: {
+            "1": "Limpar com \xE1gua",
+            "2": "Parte colorida do olho",
+            "3": "Estrela do dia",
+            "4": "Equipe de futebol",
+            "5": "P\xF3 branco para pintar paredes"
+          }
+        },
+        {
+          id: "d022",
+          rows: ["##cor", "turne", "ataca", "rival", "alo##"],
+          across: {
+            "1": "Vermelho, azul, verde",
+            "4": "S\xE9rie de shows em v\xE1rias cidades",
+            "6": "Ele ___ pelo flanco",
+            "7": "Advers\xE1rio",
+            "8": "Palavra para atender o telefone"
+          },
+          down: {
+            "1": "Flor; especiaria",
+            "2": "Felino brasileiro pintado",
+            "3": "Moeda do Brasil",
+            "4": "Peso da embalagem",
+            "5": "Que serve"
+          }
+        },
+        {
+          id: "d023",
+          rows: ["#ate#", "arena", "rimel", "edema", "#ora#"],
+          across: {
+            "1": "Preposi\xE7\xE3o: de 1 ___ 10",
+            "4": "Local de espet\xE1culos",
+            "6": "Cosm\xE9tico dos c\xEDlios",
+            "7": "Incha\xE7o",
+            "8": "Reza; ___ bolas!"
+          },
+          down: {
+            "1": "Muito seco",
+            "2": "Ter medo",
+            "3": "Lavagem intestinal",
+            "4": "Unidade de \xE1rea agr\xE1ria",
+            "5": "Parte de um pr\xE9dio; asa"
+          }
+        },
+        {
+          id: "d024",
+          rows: ["##oca", "#puro", "gases", "atar#", "ser##"],
+          across: {
+            "1": "Casa ind\xEDgena; vazia",
+            "4": "Limpo",
+            "5": "Plural de g\xE1s",
+            "6": "Amarrar",
+            "7": "Existir"
+          },
+          down: {
+            "1": "Atrever-se",
+            "2": "Acreditar",
+            "3": "A + os",
+            "4": "Pasta de f\xEDgado",
+            "5": "Estado da mat\xE9ria"
+          }
+        },
+        {
+          id: "d025",
+          rows: ["##ceu", "#surf", "corvo", "lata#", "aro##"],
+          across: {
+            "1": "Firmamento",
+            "4": "Esporte nas ondas",
+            "5": "Ave preta",
+            "6": "Embalagem de metal",
+            "7": "Argola, c\xEDrculo"
+          },
+          down: {
+            "1": "O contr\xE1rio de comprido",
+            "2": "Planta pequena; mate",
+            "3": "Objeto voador n\xE3o identificado",
+            "4": "Fazer som",
+            "5": "Fam\xEDlia, tribo"
+          }
+        },
+        {
+          id: "d026",
+          rows: ["##boi", "#cair", "tanta", "opio#", "mar##"],
+          across: {
+            "1": "Bovino macho",
+            "4": "Ir ao ch\xE3o",
+            "5": "T\xE3o grande quantidade",
+            "6": "Droga da papoula",
+            "7": "Grande massa de \xE1gua salgada"
+          },
+          down: {
+            "1": "Expulsar",
+            "2": "N\xFAmero depois de sete",
+            "3": "Raiva",
+            "4": "Cobertura de livro; manto",
+            "5": "Altura de um som"
+          }
+        },
+        {
+          id: "d027",
+          rows: ["for##", "idem#", "motor", "#role", "##seu"],
+          across: {
+            "1": "Se ele ___ embora",
+            "4": "O mesmo",
+            "6": "Faz o carro andar",
+            "8": "Passeio, volta",
+            "9": "Possessivo: ___ livro"
+          },
+          down: {
+            "1": "Final",
+            "2": "Cheiro",
+            "3": "\xC2ngulos de noventa graus",
+            "5": "O contr\xE1rio de duro",
+            "7": "Acusado"
+          }
+        },
+        {
+          id: "d028",
+          rows: ["##tau", "adeus", "perto", "oleos", "sem##"],
+          across: {
+            "1": "Letra grega",
+            "4": "Despedida",
+            "6": "Pr\xF3ximo",
+            "7": "Plural de \xF3leo",
+            "8": "O contr\xE1rio de com"
+          },
+          down: {
+            "1": "Para eles ___ sucesso",
+            "2": "Carro",
+            "3": "Costumes",
+            "4": "Depois de",
+            "5": "Pertencente a ele"
+          }
+        },
+        {
+          id: "d029",
+          rows: ["##van", "clero", "oeste", "papel", "ola##"],
+          across: {
+            "1": "Furg\xE3o de passageiros",
+            "4": "Os padres",
+            "6": "Ponto cardeal do p\xF4r do sol",
+            "7": "Folha de escrever",
+            "8": "Onda feita pela torcida"
+          },
+          down: {
+            "1": "Inseto que pica",
+            "2": "Pintura, m\xFAsica, escultura",
+            "3": "Papai ___",
+            "4": "Recipiente para beber",
+            "5": "Fiel"
+          }
+        },
+        {
+          id: "d030",
+          rows: ["##ave", "#aval", "ileso", "meio#", "ama##"],
+          across: {
+            "1": "Animal com penas",
+            "4": "Garantia, apoio",
+            "5": "Sem ferimentos",
+            "6": "Metade",
+            "7": "Ela ___ o filho"
+          },
+          down: {
+            "1": "Cereal do mingau",
+            "2": "Jarro de flores",
+            "3": "Argola de corrente",
+            "4": "Mais adiante",
+            "5": "Atrai o ferro"
+          }
+        },
+        {
+          id: "d031",
+          rows: ["bem##", "areia", "batom", "amago", "##lar"],
+          across: {
+            "1": "O contr\xE1rio de mal",
+            "4": "Gr\xE3os da praia",
+            "7": "Pintura dos l\xE1bios",
+            "8": "Parte mais \xEDntima",
+            "9": "Casa, moradia"
+          },
+          down: {
+            "1": "Saliva que escorre",
+            "2": "Eles ___ amigos",
+            "3": "Ferro, ouro, prata",
+            "5": "Pr\xE1tica indiana de exerc\xEDcios e medita\xE7\xE3o",
+            "6": "Sentimento de afeto"
+          }
+        },
+        {
+          id: "d032",
+          rows: ["##bom", "#nora", "cacau", "oval#", "mes##"],
+          across: {
+            "1": "O contr\xE1rio de mau",
+            "4": "Esposa do filho",
+            "5": "Fruto do chocolate",
+            "6": "Em forma de ovo",
+            "7": "Trinta dias"
+          },
+          down: {
+            "1": "Plural de boca",
+            "2": "Falado",
+            "3": "Ruim",
+            "4": "Navio; espa\xE7onave",
+            "5": "Preposi\xE7\xE3o: caf\xE9 ___ leite"
+          }
+        },
+        {
+          id: "d033",
+          rows: ["##sob", "#cola", "comer", "anao#", "ler##"],
+          across: {
+            "1": "Embaixo de",
+            "4": "Grude",
+            "5": "Alimentar-se",
+            "6": "Personagem da Branca de Neve",
+            "7": "Interpretar um texto"
+          },
+          down: {
+            "1": "Adicionar",
+            "2": "Azeite; pintura",
+            "3": "Botequim",
+            "4": "Forma de sorvete",
+            "5": "P\xF3 branco para pintar paredes"
+          }
+        },
+        {
+          id: "d034",
+          rows: ["age##", "taxa#", "elite", "#eter", "##ora"],
+          across: {
+            "1": "Ele ___ com calma",
+            "4": "Tarifa",
+            "6": "Minoria seleta",
+            "8": "C\xE9u; anest\xE9sico antigo",
+            "9": "Reza; ___ bolas!"
+          },
+          down: {
+            "1": "Preposi\xE7\xE3o: de 1 ___ 10",
+            "2": "Vento forte (ingl\xEAs)",
+            "3": "Sucesso",
+            "5": "Limitar-se",
+            "7": "Per\xEDodo hist\xF3rico"
+          }
+        },
+        {
+          id: "d035",
+          rows: ["pai##", "amas#", "remos", "#moca", "##sol"],
+          across: {
+            "1": "Papai",
+            "4": "Tu ___ (verbo amar)",
+            "6": "Movem o barco",
+            "8": "Jovem mulher",
+            "9": "Estrela do dia"
+          },
+          down: {
+            "1": "Dupla",
+            "2": "Fim de ora\xE7\xE3o",
+            "3": "N\xF3s ___ \xE0 praia",
+            "5": "Murro",
+            "7": "Tempero branco"
+          }
+        },
+        {
+          id: "d036",
+          rows: ["##pro", "parir", "ataca", "tutor", "amo##"],
+          across: {
+            "1": "A favor",
+            "4": "Dar \xE0 luz",
+            "6": "Ele ___ pelo flanco",
+            "7": "Respons\xE1vel legal",
+            "8": "Patr\xE3o; eu ___ voc\xEA"
+          },
+          down: {
+            "1": "Lou\xE7a de comer",
+            "2": "Abastado",
+            "3": "Rezar",
+            "4": "P\xE9 de animal",
+            "5": "Peixe grande de lata"
+          }
+        },
+        {
+          id: "d037",
+          rows: ["#mim#", "mocos", "idolo", "lunar", "#ser#"],
+          across: {
+            "1": "Pronome: para ___",
+            "4": "Rapazes",
+            "6": "Pessoa admirada",
+            "7": "Da lua",
+            "8": "Existir"
+          },
+          down: {
+            "1": "___ operandi",
+            "2": "S\xEDmbolo; imagem religiosa",
+            "3": "Dente do fundo",
+            "4": "Dez centenas",
+            "5": "Irm\xE3 religiosa"
+          }
+        },
+        {
+          id: "d038",
+          rows: ["##rum", "#musa", "pomar", "odor#", "por##"],
+          across: {
+            "1": "Aguardente de cana",
+            "4": "Inspira\xE7\xE3o do poeta",
+            "5": "Planta\xE7\xE3o de frutas",
+            "6": "Cheiro",
+            "7": "Preposi\xE7\xE3o: ___ favor"
+          },
+          down: {
+            "1": "Boato",
+            "2": "Utilizar",
+            "3": "Grande massa de \xE1gua salgada",
+            "4": "Maneira",
+            "5": "M\xFAsica popular"
+          }
+        },
+        {
+          id: "d039",
+          rows: ["##num", "#sera", "turno", "erva#", "ufo##"],
+          across: {
+            "1": "Em + um",
+            "4": "Que ___, ___",
+            "5": "Per\xEDodo de trabalho",
+            "6": "Planta pequena; mate",
+            "7": "Objeto voador n\xE3o identificado"
+          },
+          down: {
+            "1": "Fibra que transmite sensa\xE7\xF5es",
+            "2": "Caixa de votos",
+            "3": "Parte do bra\xE7o com dedos",
+            "4": "Esporte nas ondas",
+            "5": "Possessivo: ___ amigo"
+          }
+        },
+        {
+          id: "d040",
+          rows: ["##vos", "#hino", "forum", "iris#", "mal##"],
+          across: {
+            "1": "Pronome: a ___",
+            "4": "Can\xE7\xE3o nacional",
+            "5": "Debate; tribunal",
+            "6": "Parte colorida do olho",
+            "7": "O contr\xE1rio de bem"
+          },
+          down: {
+            "1": "M\xE1sculo",
+            "2": "Encargo",
+            "3": "Ru\xEDdo",
+            "4": "Sessenta minutos",
+            "5": "Final"
+          }
+        },
+        {
+          id: "d041",
+          rows: ["##aco", "caras", "oleos", "tenso", "ama##"],
+          across: {
+            "1": "Liga de ferro e carbono",
+            "4": "Rostos",
+            "6": "Plural de \xF3leo",
+            "7": "Nervoso",
+            "8": "Ela ___ o filho"
+          },
+          down: {
+            "1": "Local de espet\xE1culos",
+            "2": "Desordem total",
+            "3": "Parte do esqueleto",
+            "4": "Parcela",
+            "5": "Mais adiante"
+          }
+        },
+        {
+          id: "d042",
+          rows: ["gol##", "apos#", "socar", "#rali", "##lar"],
+          across: {
+            "1": "Ponto no futebol",
+            "4": "Depois de",
+            "6": "Dar socos",
+            "8": "Corrida de carros em estradas de terra",
+            "9": "Casa, moradia"
+          },
+          down: {
+            "1": "Estado da mat\xE9ria",
+            "2": "Contrapor",
+            "3": "Lugar",
+            "5": "C\xF4modo da casa",
+            "7": "Achar gra\xE7a"
+          }
+        },
+        {
+          id: "d043",
+          rows: ["##paz", "corro", "aveia", "matar", "alo##"],
+          across: {
+            "1": "O contr\xE1rio de guerra",
+            "4": "Eu ___ no parque",
+            "6": "Cereal do mingau",
+            "7": "Tirar a vida",
+            "8": "Palavra para atender o telefone"
+          },
+          down: {
+            "1": "Cor escura",
+            "2": "Canto solo na \xF3pera",
+            "3": "Zombar",
+            "4": "M\xF3vel para dormir",
+            "5": "Em forma de ovo"
+          }
+        },
+        {
+          id: "d044",
+          rows: ["#tera", "#eden", "ereto", "leme#", "amar#"],
+          across: {
+            "1": "Ele ___ sorte",
+            "5": "Para\xEDso",
+            "6": "Em p\xE9, reto",
+            "7": "Dire\xE7\xE3o do barco",
+            "8": "Querer muito bem"
+          },
+          down: {
+            "1": "Para eles ___ sucesso",
+            "2": "Incha\xE7o",
+            "3": "Segurar",
+            "4": "Doze meses",
+            "6": "Pronome feminino"
+          }
+        },
+        {
+          id: "d045",
+          rows: ["#aval", "#peru", "perda", "elmo#", "roer#"],
+          across: {
+            "1": "Garantia, apoio",
+            "5": "Ave do Natal",
+            "6": "Preju\xEDzo",
+            "7": "Capacete medieval",
+            "8": "Morder aos poucos"
+          },
+          down: {
+            "1": "Pedido insistente",
+            "2": "Bicho rastejante",
+            "3": "Calor intenso; paix\xE3o",
+            "4": "Sat\xE9lite da Terra",
+            "6": "___ capita"
+          }
+        },
+        {
+          id: "d046",
+          rows: ["##uva", "#ator", "azedo", "guru#", "elo##"],
+          across: {
+            "1": "Fruta da videira",
+            "4": "Quem representa no teatro",
+            "5": "\xC1cido",
+            "6": "Mestre espiritual",
+            "7": "Argola de corrente"
+          },
+          down: {
+            "1": "\xD3rg\xE3o da gesta\xE7\xE3o",
+            "2": "Culto religioso afro-caribenho",
+            "3": "Argola, c\xEDrculo",
+            "4": "Cor do c\xE9u",
+            "5": "Ele ___ com calma"
+          }
+        },
+        {
+          id: "d047",
+          rows: ["##ato", "#arar", "ataca", "lama#", "are##"],
+          across: {
+            "1": "A\xE7\xE3o; parte de uma pe\xE7a",
+            "4": "Lavrar a terra",
+            "5": "Ele ___ pelo flanco",
+            "6": "Barro mole",
+            "7": "Unidade de \xE1rea agr\xE1ria"
+          },
+          down: {
+            "1": "Fio de metal",
+            "2": "Copo com p\xE9",
+            "3": "Reza; ___ bolas!",
+            "4": "Amarrar",
+            "5": "Parte de um pr\xE9dio; asa"
+          }
+        },
+        {
+          id: "d048",
+          rows: ["ter##", "ater#", "legal", "#rubi", "##aos"],
+          across: {
+            "1": "Possuir",
+            "4": "Limitar-se",
+            "6": "Bacana; dentro da lei",
+            "8": "Pedra preciosa vermelha",
+            "9": "A + os"
+          },
+          down: {
+            "1": "Assim",
+            "2": "C\xE9u; anest\xE9sico antigo",
+            "3": "Instrumento de medir",
+            "5": "Cauda",
+            "7": "Flor-de-___"
+          }
+        },
+        {
+          id: "d049",
+          rows: ["dar##", "amem#", "iamos", "#soco", "##sal"],
+          across: {
+            "1": "Entregar, presentear",
+            "4": "Fim de ora\xE7\xE3o",
+            "6": "N\xF3s ___ \xE0 praia",
+            "8": "Murro",
+            "9": "Tempero branco"
+          },
+          down: {
+            "1": "Desse lugar; ___ em diante",
+            "2": "Tu ___ (verbo amar)",
+            "3": "Movem o barco",
+            "5": "Jovem mulher",
+            "7": "Estrela do dia"
+          }
+        },
+        {
+          id: "d050",
+          rows: ["##eco", "sonar", "opera", "ramal", "ola##"],
+          across: {
+            "1": "Som refletido",
+            "4": "Detector submarino",
+            "6": "Teatro cantado",
+            "7": "Linha secund\xE1ria",
+            "8": "Onda feita pela torcida"
+          },
+          down: {
+            "1": "Lavagem intestinal",
+            "2": "Rosto; caro",
+            "3": "Falado",
+            "4": "L\xEDquido do sangue; para hidratar",
+            "5": "Pedra preciosa leitosa"
+          }
+        },
+        {
+          id: "d051",
+          rows: ["#rim#", "modus", "alado", "rodar", "#ser#"],
+          across: {
+            "1": "\xD3rg\xE3o que filtra o sangue",
+            "4": "___ operandi",
+            "6": "Que tem asas",
+            "7": "Girar",
+            "8": "Existir"
+          },
+          down: {
+            "1": "Cilindros; confus\xF5es",
+            "2": "Anos de vida",
+            "3": "Trocar, alterar",
+            "4": "Grande massa de \xE1gua salgada",
+            "5": "Irm\xE3 religiosa"
+          }
+        },
+        {
+          id: "d052",
+          rows: ["##psi", "#tear", "midia", "emir#", "ler##"],
+          across: {
+            "1": "Letra grega",
+            "4": "M\xE1quina de tecer",
+            "5": "Meios de comunica\xE7\xE3o",
+            "6": "Pr\xEDncipe \xE1rabe",
+            "7": "Interpretar um texto"
+          },
+          down: {
+            "1": "Solicitar",
+            "2": "Ir para fora",
+            "3": "Raiva",
+            "4": "Equipe de futebol",
+            "5": "Doce das abelhas"
+          }
+        },
+        {
+          id: "d053",
+          rows: ["##til", "#para", "polir", "ovos#", "pos##"],
+          across: {
+            "1": "Sinal gr\xE1fico ~",
+            "4": "Preposi\xE7\xE3o de destino",
+            "5": "Lustrar",
+            "6": "A galinha os p\xF5e",
+            "7": "Depois; ___-gradua\xE7\xE3o"
+          },
+          down: {
+            "1": "Caules",
+            "2": "Parte colorida do olho",
+            "3": "Casa, moradia",
+            "4": "Na\xE7\xE3o",
+            "5": "M\xFAsica popular"
+          }
+        },
+        {
+          id: "d054",
+          rows: ["##pio", "#leal", "corte", "ente#", "mao##"],
+          across: {
+            "1": "Som do passarinho",
+            "4": "Fiel",
+            "5": "Ferida; tribunal",
+            "6": "Ser, entidade",
+            "7": "Parte do bra\xE7o com dedos"
+          },
+          down: {
+            "1": "Pr\xF3ximo",
+            "2": "Barco de luxo",
+            "3": "Grito das touradas",
+            "4": "Tecido grosso de barraca",
+            "5": "Uma centena"
+          }
+        },
+        {
+          id: "d055",
+          rows: ["##noz", "asilo", "cunha", "major", "era##"],
+          across: {
+            "1": "Fruto seco de casca dura",
+            "4": "Abrigo, ref\xFAgio",
+            "6": "Cal\xE7o de madeira",
+            "7": "Patente militar",
+            "8": "Per\xEDodo hist\xF3rico"
+          },
+          down: {
+            "1": "Guerreiro japon\xEAs furtivo",
+            "2": "\xD3rg\xE3o da vis\xE3o",
+            "3": "Zombar",
+            "4": "Ponto mais alto",
+            "5": "Transpirar"
+          }
+        },
+        {
+          id: "d056",
+          rows: ["cao##", "oval#", "rasos", "#lide", "##som"],
+          across: {
+            "1": "Cachorro",
+            "4": "Em forma de ovo",
+            "6": "Pouco fundos",
+            "8": "Luta, trabalho",
+            "9": "Ru\xEDdo"
+          },
+          down: {
+            "1": "Vermelho, azul, verde",
+            "2": "Garantia, apoio",
+            "3": "\xC1gua no deserto",
+            "5": "Lama do fundo",
+            "7": "O contr\xE1rio de com"
+          }
+        },
+        {
+          id: "d057",
+          rows: ["##nem", "#tara", "coral", "afim#", "luz##"],
+          across: {
+            "1": "Tamb\xE9m n\xE3o",
+            "4": "Peso da embalagem",
+            "5": "Recife; coro",
+            "6": "Semelhante, parecido",
+            "7": "Claridade"
+          },
+          down: {
+            "1": "\xD3rg\xE3o do olfato",
+            "2": "Eles ___ amigos",
+            "3": "O contr\xE1rio de bem",
+            "4": "Queijo de soja",
+            "5": "P\xF3 branco para pintar paredes"
+          }
+        },
+        {
+          id: "d058",
+          rows: ["#ato#", "clima", "harem", "amago", "#ora#"],
+          across: {
+            "1": "A\xE7\xE3o; parte de uma pe\xE7a",
+            "4": "Tempo caracter\xEDstico de uma regi\xE3o",
+            "6": "Aposentos das mulheres do sult\xE3o",
+            "7": "Parte mais \xEDntima",
+            "8": "Reza; ___ bolas!"
+          },
+          down: {
+            "1": "\xC1rvore das margens dos rios",
+            "2": "Remover",
+            "3": "\xDAltima letra grega",
+            "4": "Infus\xE3o de folhas",
+            "5": "Patr\xE3o; eu ___ voc\xEA"
+          }
+        },
+        {
+          id: "d059",
+          rows: ["#rali", "#atum", "apaga", "maca#", "azar#"],
+          across: {
+            "1": "Corrida de carros em estradas de terra",
+            "5": "Peixe grande de lata",
+            "6": "Ele ___ a luz",
+            "7": "Cama de hospital; fruta vermelha",
+            "8": "M\xE1 sorte"
+          },
+          down: {
+            "1": "Mo\xE7o",
+            "2": "Ele ___ pelo flanco",
+            "3": "Local",
+            "4": "Atrai o ferro",
+            "6": "Ela ___ o filho"
+          }
+        },
+        {
+          id: "d060",
+          rows: ["##nao", "#nerd", "corre", "leve#", "alo##"],
+          across: {
+            "1": "O contr\xE1rio de sim",
+            "4": "Estudioso dedicado \xE0 tecnologia",
+            "5": "Ele ___ todos os dias",
+            "6": "Pouco pesado",
+            "7": "Palavra para atender o telefone"
+          },
+          down: {
+            "1": "Fibra que transmite sensa\xE7\xF5es",
+            "2": "Interjei\xE7\xE3o de impaci\xEAncia",
+            "3": "Poema l\xEDrico",
+            "4": "Papai ___",
+            "5": "Fam\xEDlia, tribo"
+          }
+        },
+        {
+          id: "d061",
+          rows: ["##aco", "#opal", "opera", "cola#", "aro##"],
+          across: {
+            "1": "Liga de ferro e carbono",
+            "4": "Pedra preciosa leitosa",
+            "5": "Teatro cantado",
+            "6": "Grude",
+            "7": "Argola, c\xEDrculo"
+          },
+          down: {
+            "1": "Pedido insistente",
+            "2": "Rosto; caro",
+            "3": "Onda feita pela torcida",
+            "4": "Contrapor",
+            "5": "Casa ind\xEDgena; vazia"
+          }
+        },
+        {
+          id: "d062",
+          rows: ["dor##", "arar#", "iamos", "#robe", "##sor"],
+          across: {
+            "1": "Sofrimento",
+            "4": "Lavrar a terra",
+            "6": "N\xF3s ___ \xE0 praia",
+            "8": "Roup\xE3o",
+            "9": "Irm\xE3 religiosa"
+          },
+          down: {
+            "1": "Desse lugar; ___ em diante",
+            "2": "Rezar",
+            "3": "Galhos",
+            "5": "M\xE1quina autom\xE1tica",
+            "7": "Existir"
+          }
+        },
+        {
+          id: "d063",
+          rows: ["##tom", "#bode", "ratos", "usar#", "mel##"],
+          across: {
+            "1": "Altura de um som",
+            "4": "Macho da cabra",
+            "5": "Roedores",
+            "6": "Utilizar",
+            "7": "Doce das abelhas"
+          },
+          down: {
+            "1": "Soma",
+            "2": "Cheiro",
+            "3": "Trinta dias",
+            "4": "Fundamento",
+            "5": "Aguardente de cana"
+          }
+        },
+        {
+          id: "d064",
+          rows: ["##vil", "#para", "polir", "ovos#", "por##"],
+          across: {
+            "1": "Desprez\xEDvel",
+            "4": "Preposi\xE7\xE3o de destino",
+            "5": "Lustrar",
+            "6": "A galinha os p\xF5e",
+            "7": "Preposi\xE7\xE3o: ___ favor"
+          },
+          down: {
+            "1": "Pre\xE7o; coragem",
+            "2": "Parte colorida do olho",
+            "3": "Casa, moradia",
+            "4": "Na\xE7\xE3o",
+            "5": "M\xFAsica popular"
+          }
+        },
+        {
+          id: "d065",
+          rows: ["##tau", "#surf", "genio", "area#", "sal##"],
+          across: {
+            "1": "Letra grega",
+            "4": "Esporte nas ondas",
+            "5": "Temperamento; pessoa brilhante",
+            "6": "Superf\xEDcie",
+            "7": "Tempero branco"
+          },
+          down: {
+            "1": "Passagem subterr\xE2nea",
+            "2": "Canto solo na \xF3pera",
+            "3": "Objeto voador n\xE3o identificado",
+            "4": "Que ___, ___",
+            "5": "Estado da mat\xE9ria"
+          }
+        },
+        {
+          id: "d066",
+          rows: ["##psi", "#suor", "danca", "olho#", "mao##"],
+          across: {
+            "1": "Letra grega",
+            "4": "Transpira\xE7\xE3o",
+            "5": "Baile",
+            "6": "\xD3rg\xE3o da vis\xE3o",
+            "7": "Parte do bra\xE7o com dedos"
+          },
+          down: {
+            "1": "M\xE3o fechada; pulso",
+            "2": "Murro",
+            "3": "Raiva",
+            "4": "C\xF4modo da casa",
+            "5": "Talento natural"
+          }
+        },
+        {
+          id: "d067",
+          rows: ["##vos", "#lodo", "viril", "anao#", "noz##"],
+          across: {
+            "1": "Pronome: a ___",
+            "4": "Lama do fundo",
+            "5": "M\xE1sculo",
+            "6": "Personagem da Branca de Neve",
+            "7": "Fruto seco de casca dura"
+          },
+          down: {
+            "1": "Faminto",
+            "2": "O contr\xE1rio de amor",
+            "3": "Estrela do dia",
+            "4": "Lin\xF3leo",
+            "5": "Furg\xE3o de passageiros"
+          }
+        },
+        {
+          id: "d068",
+          rows: ["##sim", "#cura", "arame", "leva#", "are##"],
+          across: {
+            "1": "O contr\xE1rio de n\xE3o",
+            "4": "Recupera\xE7\xE3o da sa\xFAde",
+            "5": "Fio de metal",
+            "6": "Ele ___ a mala",
+            "7": "Unidade de \xE1rea agr\xE1ria"
+          },
+          down: {
+            "1": "Delicado",
+            "2": "Filha dos mesmos pais",
+            "3": "Mam\xE3e",
+            "4": "Acreditar",
+            "5": "Parte de um pr\xE9dio; asa"
+          }
+        },
+        {
+          id: "d069",
+          rows: ["##deu", "adeus", "couro", "rasos", "era##"],
+          across: {
+            "1": "Ele me ___ um livro",
+            "4": "Despedida",
+            "6": "Pele curtida",
+            "7": "Pouco fundos",
+            "8": "Per\xEDodo hist\xF3rico"
+          },
+          down: {
+            "1": "Divindade feminina",
+            "2": "Moeda europeia",
+            "3": "Costumes",
+            "4": "De sabor \xE1cido e irritante",
+            "5": "Dar de presente"
+          }
+        },
+        {
+          id: "d070",
+          rows: ["bem##", "ater#", "renal", "#role", "##rir"],
+          across: {
+            "1": "O contr\xE1rio de mal",
+            "4": "Limitar-se",
+            "6": "Dos rins",
+            "8": "Passeio, volta",
+            "9": "Achar gra\xE7a"
+          },
+          down: {
+            "1": "Botequim",
+            "2": "C\xE9u; anest\xE9sico antigo",
+            "3": "O contr\xE1rio de maior",
+            "5": "Corrida de carros em estradas de terra",
+            "7": "Interpretar um texto"
+          }
+        },
+        {
+          id: "d071",
+          rows: ["##tia", "anual", "corte", "nenem", "ele##"],
+          across: {
+            "1": "Irm\xE3 do pai",
+            "4": "Que acontece uma vez por ano",
+            "6": "Ferida; tribunal",
+            "7": "Beb\xEA",
+            "8": "Pronome masculino"
+          },
+          down: {
+            "1": "S\xE9rie de shows em v\xE1rias cidades",
+            "2": "Barco de luxo",
+            "3": "Mais adiante",
+            "4": "Espinhas da adolesc\xEAncia",
+            "5": "Papai ___"
+          }
+        },
+        {
+          id: "d072",
+          rows: ["cao##", "atrio", "pudor", "omega", "##mal"],
+          across: {
+            "1": "Cachorro",
+            "4": "Vest\xEDbulo",
+            "7": "Recato",
+            "8": "\xDAltima letra grega",
+            "9": "O contr\xE1rio de bem"
+          },
+          down: {
+            "1": "Chefe da m\xE1fia",
+            "2": "Peixe grande de lata",
+            "3": "Comando; organiza\xE7\xE3o",
+            "5": "Pr\xE1tica indiana de exerc\xEDcios e medita\xE7\xE3o",
+            "6": "Falado"
+          }
+        },
+        {
+          id: "d073",
+          rows: ["##ego", "#arar", "avela", "tato#", "elo##"],
+          across: {
+            "1": "O eu",
+            "4": "Lavrar a terra",
+            "5": "Fruto da aveleira",
+            "6": "Sentido do toque",
+            "7": "Argola de corrente"
+          },
+          down: {
+            "1": "Em p\xE9, reto",
+            "2": "Canta de manh\xE3",
+            "3": "Reza; ___ bolas!",
+            "4": "Garantia, apoio",
+            "5": "Preposi\xE7\xE3o: de 1 ___ 10"
+          }
+        },
+        {
+          id: "d074",
+          rows: ["##boi", "#ruim", "aorta", "mero#", "aro##"],
+          across: {
+            "1": "Bovino macho",
+            "4": "Mau",
+            "5": "Principal art\xE9ria",
+            "6": "Simples; peixe",
+            "7": "Argola, c\xEDrculo"
+          },
+          down: {
+            "1": "Jumento",
+            "2": "N\xFAmero depois de sete",
+            "3": "Atrai o ferro",
+            "4": "Morder aos poucos",
+            "5": "Ela ___ o filho"
+          }
+        },
+        {
+          id: "d075",
+          rows: ["##jus", "#base", "botar", "odor#", "mes##"],
+          across: {
+            "1": "Fazer ___ a = merecer",
+            "4": "Fundamento",
+            "5": "P\xF4r, colocar",
+            "6": "Cheiro",
+            "7": "Trinta dias"
+          },
+          down: {
+            "1": "Avi\xF5es a jato",
+            "2": "Utilizar",
+            "3": "Existir",
+            "4": "Macho da cabra",
+            "5": "O contr\xE1rio de mau"
+          }
+        },
+        {
+          id: "d076",
+          rows: ["ver##", "idem#", "retos", "#nele", "##reu"],
+          across: {
+            "1": "Enxergar",
+            "4": "O mesmo",
+            "6": "\xC2ngulos de noventa graus",
+            "8": "Em + ele",
+            "9": "Acusado"
+          },
+          down: {
+            "1": "Chegar",
+            "2": "Para\xEDso",
+            "3": "Segurar",
+            "5": "O contr\xE1rio de duro",
+            "7": "Possessivo: ___ livro"
+          }
+        },
+        {
+          id: "d077",
+          rows: ["##paz", "forro", "aveia", "matar", "alo##"],
+          across: {
+            "1": "O contr\xE1rio de guerra",
+            "4": "Revestimento interno; dan\xE7a nordestina",
+            "6": "Cereal do mingau",
+            "7": "Tirar a vida",
+            "8": "Palavra para atender o telefone"
+          },
+          down: {
+            "1": "Cor escura",
+            "2": "Canto solo na \xF3pera",
+            "3": "Zombar",
+            "4": "Celebridade",
+            "5": "Em forma de ovo"
+          }
+        },
+        {
+          id: "d078",
+          rows: ["ano##", "cento", "motor", "enema", "##mar"],
+          across: {
+            "1": "Doze meses",
+            "4": "Cem",
+            "7": "Faz o carro andar",
+            "8": "Lavagem intestinal",
+            "9": "Grande massa de \xE1gua salgada"
+          },
+          down: {
+            "1": "Ponto mais alto",
+            "2": "G\xE1s dos letreiros",
+            "3": "O dia antes de hoje",
+            "5": "___ cuidado!",
+            "6": "Rezar"
+          }
+        },
+        {
+          id: "d079",
+          rows: ["##teu", "#surf", "nervo", "urna#", "mao##"],
+          across: {
+            "1": "Possessivo: ___ amigo",
+            "4": "Esporte nas ondas",
+            "5": "Fibra que transmite sensa\xE7\xF5es",
+            "6": "Caixa de votos",
+            "7": "Parte do bra\xE7o com dedos"
+          },
+          down: {
+            "1": "Per\xEDodo de trabalho",
+            "2": "Planta pequena; mate",
+            "3": "Objeto voador n\xE3o identificado",
+            "4": "Que ___, ___",
+            "5": "Em + um"
+          }
+        },
+        {
+          id: "d080",
+          rows: ["sob##", "opor#", "males", "#lona", "##sol"],
+          across: {
+            "1": "Embaixo de",
+            "4": "Contrapor",
+            "6": "Doen\xE7as, sofrimentos",
+            "8": "Tecido grosso de barraca",
+            "9": "Estrela do dia"
+          },
+          down: {
+            "1": "Ru\xEDdo",
+            "2": "Pedra preciosa leitosa",
+            "3": "Doces assados",
+            "5": "Rena",
+            "7": "Tempero branco"
+          }
+        }
+      ],
+      practice: [
+        {
+          id: "p001",
+          rows: ["##vez", "treno", "aorta", "ceder", "are##"],
+          across: {
+            "1": "Turno",
+            "4": "Ve\xEDculo da neve",
+            "6": "Principal art\xE9ria",
+            "7": "Dar o lugar",
+            "8": "Unidade de \xE1rea agr\xE1ria"
+          },
+          down: {
+            "1": "Cor da grama",
+            "2": "Ser, entidade",
+            "3": "Zombar",
+            "4": "Copo com p\xE9",
+            "5": "Morder aos poucos"
+          }
+        },
+        {
+          id: "p002",
+          rows: ["#avo#", "clima", "harem", "amiga", "#ola#"],
+          across: {
+            "1": "Pai do pai",
+            "4": "Tempo caracter\xEDstico de uma regi\xE3o",
+            "6": "Aposentos das mulheres do sult\xE3o",
+            "7": "Companheira querida",
+            "8": "Onda feita pela torcida"
+          },
+          down: {
+            "1": "\xC1rvore das margens dos rios",
+            "2": "M\xE1sculo",
+            "3": "\xDAltima letra grega",
+            "4": "Infus\xE3o de folhas",
+            "5": "Ela ___ o filho"
+          }
+        },
+        {
+          id: "p003",
+          rows: ["##pau", "#surf", "dedao", "odor#", "mar##"],
+          across: {
+            "1": "Peda\xE7o de madeira",
+            "4": "Esporte nas ondas",
+            "5": "Maior dedo do p\xE9",
+            "6": "Cheiro",
+            "7": "Grande massa de \xE1gua salgada"
+          },
+          down: {
+            "1": "Recato",
+            "2": "Lavrar a terra",
+            "3": "Objeto voador n\xE3o identificado",
+            "4": "Tecido fino e brilhante de casulo",
+            "5": "Talento natural"
+          }
+        },
+        {
+          id: "p004",
+          rows: ["##dar", "#tutu", "porem", "orar#", "sor##"],
+          across: {
+            "1": "Entregar, presentear",
+            "4": "Saia de bailarina",
+            "5": "Mas, contudo",
+            "6": "Rezar",
+            "7": "Irm\xE3 religiosa"
+          },
+          down: {
+            "1": "Permanecer no tempo",
+            "2": "Limitar-se",
+            "3": "Aguardente de cana",
+            "4": "Tronco cortado",
+            "5": "Depois; ___-gradua\xE7\xE3o"
+          }
+        },
+        {
+          id: "p005",
+          rows: ["##for", "#mare", "cacau", "opal#", "mao##"],
+          across: {
+            "1": "Se ele ___ embora",
+            "4": "Fluxo do mar",
+            "5": "Fruto do chocolate",
+            "6": "Pedra preciosa leitosa",
+            "7": "Parte do bra\xE7o com dedos"
+          },
+          down: {
+            "1": "Faca grande",
+            "2": "Falado",
+            "3": "Acusado",
+            "4": "Representa\xE7\xE3o de um lugar",
+            "5": "Preposi\xE7\xE3o: caf\xE9 ___ leite"
+          }
+        },
+        {
+          id: "p006",
+          rows: ["amar#", "voce#", "edema", "#usar", "#soro"],
+          across: {
+            "1": "Querer muito bem",
+            "5": "Pronome de tratamento",
+            "6": "Incha\xE7o",
+            "8": "Utilizar",
+            "9": "L\xEDquido do sangue; para hidratar"
+          },
+          down: {
+            "1": "Animal com penas",
+            "2": "___ operandi",
+            "3": "Ligado, iluminado",
+            "4": "Mover o barco",
+            "7": "Argola, c\xEDrculo"
+          }
+        },
+        {
+          id: "p007",
+          rows: ["##gol", "turne", "ataca", "rival", "ole##"],
+          across: {
+            "1": "Ponto no futebol",
+            "4": "S\xE9rie de shows em v\xE1rias cidades",
+            "6": "Ele ___ pelo flanco",
+            "7": "Advers\xE1rio",
+            "8": "Grito das touradas"
+          },
+          down: {
+            "1": "S\xE9rio; som baixo",
+            "2": "Felino brasileiro pintado",
+            "3": "Fiel",
+            "4": "Cartas de adivinha\xE7\xE3o",
+            "5": "Que serve"
+          }
+        },
+        {
+          id: "p008",
+          rows: ["##lua", "#liso", "sucos", "ovos#", "bar##"],
+          across: {
+            "1": "Sat\xE9lite da Terra",
+            "4": "Sem rugas",
+            "5": "Bebidas de fruta",
+            "6": "A galinha os p\xF5e",
+            "7": "Botequim"
+          },
+          down: {
+            "1": "Bebida doce",
+            "2": "Costumes",
+            "3": "A + os",
+            "4": "Veste a m\xE3o",
+            "5": "Embaixo de"
+          }
+        },
+        {
+          id: "p009",
+          rows: ["##cru", "trair", "rasos", "acaso", "sal##"],
+          across: {
+            "1": "N\xE3o cozido",
+            "4": "Ser infiel",
+            "6": "Pouco fundos",
+            "7": "Por ___ = sem querer",
+            "8": "Tempero branco"
+          },
+          down: {
+            "1": "Par de namorados",
+            "2": "Cursos de \xE1gua",
+            "3": "Animal que hiberna",
+            "4": "Para ___ = para o fundo",
+            "5": "Variedade de c\xE3o ou gato"
+          }
+        },
+        {
+          id: "p010",
+          rows: ["##dos", "#fone", "comum", "amas#", "ler##"],
+          across: {
+            "1": "De + os",
+            "4": "Aparelho para ouvir m\xFAsica",
+            "5": "Habitual",
+            "6": "Tu ___ (verbo amar)",
+            "7": "Interpretar um texto"
+          },
+          down: {
+            "1": "Amansar",
+            "2": "Encargo",
+            "3": "O contr\xE1rio de com",
+            "4": "Vontade de comer",
+            "5": "P\xF3 branco para pintar paredes"
+          }
+        }
+      ]
+    };
+  }
+});
+
+// packages/games/crossword/content/ru.json
+var require_ru2 = __commonJS({
+  "packages/games/crossword/content/ru.json"(exports, module) {
+    module.exports = {
+      daily: [
+        {
+          id: "d001",
+          rows: ["##\u043A\u043E\u043C", "\u0441\u043A\u0443\u043A\u0430", "\u043F\u043E\u0437\u043E\u0440", "\u0430\u0433\u0435\u043D\u0442", "\u0441\u043E\u043D##"],
+          across: {
+            "1": "\u041F\u0435\u0440\u0432\u044B\u0439 \u0431\u043B\u0438\u043D ___",
+            "4": "\u0422\u043E\u0441\u043A\u0430",
+            "6": "\u0421\u0442\u044B\u0434",
+            "7": "\u0420\u0430\u0437\u0432\u0435\u0434\u0447\u0438\u043A, \u0448\u043F\u0438\u043E\u043D",
+            "8": "\u0421\u043D\u043E\u0432\u0438\u0434\u0435\u043D\u0438\u0435"
+          },
+          down: {
+            "1": "\u0414\u0432\u043E\u044E\u0440\u043E\u0434\u043D\u044B\u0439 \u0431\u0440\u0430\u0442",
+            "2": "\u041C\u043D\u043E\u0433\u043E ___",
+            "3": "\u0412\u0435\u0441\u0435\u043D\u043D\u0438\u0439 \u043C\u0435\u0441\u044F\u0446",
+            "4": "\u041E\u043D ___ \u0440\u0435\u0431\u0451\u043D\u043A\u0430",
+            "5": "___ \u0442\u044B \u0436\u0434\u0451\u0448\u044C?"
+          }
+        },
+        {
+          id: "d002",
+          rows: ["#\u0433\u043E\u0434#", "\u0437\u0430\u043F\u0430\u0441", "\u043E\u0437\u0435\u0440\u0430", "\u0432\u043E\u0440\u043E\u043D", "#\u043D\u0430\u043C#"],
+          across: {
+            "1": "\u0414\u0432\u0435\u043D\u0430\u0434\u0446\u0430\u0442\u044C \u043C\u0435\u0441\u044F\u0446\u0435\u0432",
+            "4": "\u0420\u0435\u0437\u0435\u0440\u0432",
+            "6": "\u0411\u0430\u0439\u043A\u0430\u043B, \u041B\u0430\u0434\u043E\u0433\u0430 \u0438 \u041E\u043D\u0435\u0433\u0430",
+            "7": "\u0411\u043E\u043B\u044C\u0448\u0430\u044F \u0447\u0451\u0440\u043D\u0430\u044F \u043F\u0442\u0438\u0446\u0430",
+            "8": "\u041F\u043E\u043C\u043E\u0433\u0438 ___"
+          },
+          down: {
+            "1": "\u041F\u043E\u0434\u0441\u0442\u0440\u0438\u0436\u0435\u043D\u043D\u0430\u044F \u0442\u0440\u0430\u0432\u0430",
+            "2": "\xAB\u0415\u0432\u0433\u0435\u043D\u0438\u0439 \u041E\u043D\u0435\u0433\u0438\u043D\xBB \u0427\u0430\u0439\u043A\u043E\u0432\u0441\u043A\u043E\u0433\u043E",
+            "3": "\u0411\u0435\u0441\u043F\u043B\u0430\u0442\u043D\u043E",
+            "4": "\u041F\u0440\u0438\u0437\u044B\u0432",
+            "5": "\u0414\u0443\u0445\u043E\u0432\u043D\u043E\u0435 \u0437\u0432\u0430\u043D\u0438\u0435"
+          }
+        },
+        {
+          id: "d003",
+          rows: ["#\u0441\u0436\u0435\u0433", "#\u043D\u0438\u0436\u0435", "\u0441\u0438\u043B\u0435\u043D", "\u0443\u0437\u0435\u043B#", "\u043F\u0443\u0442\u0438#"],
+          across: {
+            "1": "\u041E\u043D ___ \u043F\u0438\u0441\u044C\u043C\u043E",
+            "5": "\u0412\u043D\u0438\u0437\u0443; \u0440\u043E\u0441\u0442\u043E\u043C \u043C\u0435\u043D\u044C\u0448\u0435",
+            "6": "\u041E\u043D ___ \u043A\u0430\u043A \u0431\u044B\u043A",
+            "7": "\u0417\u0430\u0432\u044F\u0437\u0430\u043D\u043D\u0430\u044F \u0432\u0435\u0440\u0451\u0432\u043A\u0430",
+            "8": "\u0414\u043E\u0440\u043E\u0433\u0438"
+          },
+          down: {
+            "1": "\u0412\u043D\u0438\u0437\u0443",
+            "2": "\u0411\u0435\u0437\u0440\u0443\u043A\u0430\u0432\u043A\u0430",
+            "3": "\u0415\u0441\u043B\u0438 (\u0443\u0441\u0442\u0430\u0440.)",
+            "4": "\u041D\u043E\u0441\u0438\u0442\u0435\u043B\u044C \u043D\u0430\u0441\u043B\u0435\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u043E\u0441\u0442\u0438",
+            "6": "\u041F\u0435\u0440\u0432\u043E\u0435 \u0431\u043B\u044E\u0434\u043E"
+          }
+        },
+        {
+          id: "d004",
+          rows: ["#\u0441\u043D\u043E\u0431", "#\u0442\u0430\u0440\u0430", "\u0440\u0430\u0434\u0430\u0440", "\u0438\u0434\u0435\u0442#", "\u0441\u043E\u043B\u044C#"],
+          across: {
+            "1": "\u0412\u044B\u0441\u043E\u043A\u043E\u043C\u0435\u0440\u043D\u044B\u0439 \u0447\u0435\u043B\u043E\u0432\u0435\u043A",
+            "5": "\u0423\u043F\u0430\u043A\u043E\u0432\u043A\u0430",
+            "6": "\u041E\u0431\u043D\u0430\u0440\u0443\u0436\u0438\u0432\u0430\u0435\u0442 \u0441\u0430\u043C\u043E\u043B\u0451\u0442\u044B",
+            "7": "\u0414\u043E\u0436\u0434\u044C ___",
+            "8": "\u0411\u0435\u043B\u0430\u044F \u043F\u0440\u0438\u043F\u0440\u0430\u0432\u0430; \u043D\u043E\u0442\u0430"
+          },
+          down: {
+            "1": "\u0413\u0440\u0443\u043F\u043F\u0430 \u043A\u043E\u0440\u043E\u0432",
+            "2": "\u041E\u043D ___ \u0448\u0430\u043F\u043A\u0443",
+            "3": "\u0413\u0440\u043E\u043C\u043A\u043E \u043A\u0440\u0438\u0447\u0430\u0442\u044C",
+            "4": "\u0421\u0442\u043E\u0439\u043A\u0430 \u0441 \u043D\u0430\u043F\u0438\u0442\u043A\u0430\u043C\u0438",
+            "6": "\u041A\u0440\u0443\u043F\u0430 \u0434\u043B\u044F \u043F\u043B\u043E\u0432\u0430"
+          }
+        },
+        {
+          id: "d005",
+          rows: ["##\u0442\u0435\u043C", "#\u0431\u0435\u0434\u0430", "\u0432\u0435\u043B\u0438\u0442", "\u0430\u0442\u043E\u043C#", "\u0441\u0430\u043C##"],
+          across: {
+            "1": "___ \u043D\u0435 \u043C\u0435\u043D\u0435\u0435",
+            "4": "\u041D\u0435\u0441\u0447\u0430\u0441\u0442\u044C\u0435",
+            "5": "\u041F\u0440\u0438\u043A\u0430\u0437\u044B\u0432\u0430\u0435\u0442",
+            "6": "\u041C\u0435\u043B\u044C\u0447\u0430\u0439\u0448\u0430\u044F \u0447\u0430\u0441\u0442\u0438\u0446\u0430 \u0432\u0435\u0449\u0435\u0441\u0442\u0432\u0430",
+            "7": "___ \u0441\u0435\u0431\u0435 \u0445\u043E\u0437\u044F\u0438\u043D"
+          },
+          down: {
+            "1": "\u0414\u0443\u0448\u043E\u0439 \u0438 ___",
+            "2": "\u041C\u044B ___ \u0441\u0443\u043F",
+            "3": "\u041A\u043E\u043D\u0435\u0446 \u0448\u0430\u0445\u043C\u0430\u0442\u043D\u043E\u0439 \u043F\u0430\u0440\u0442\u0438\u0438",
+            "4": "\u0412\u0442\u043E\u0440\u0430\u044F \u0431\u0443\u043A\u0432\u0430 \u0433\u0440\u0435\u0447\u0435\u0441\u043A\u043E\u0433\u043E \u0430\u043B\u0444\u0430\u0432\u0438\u0442\u0430",
+            "5": "\u042F \u0436\u0434\u0443 ___"
+          }
+        },
+        {
+          id: "d006",
+          rows: ["\u043F\u0438\u0440##", "\u0435\u043D\u043E\u0442#", "\u0441\u043E\u0431\u043E\u0440", "#\u0439\u043E\u0433\u0430", "##\u0442\u043E\u0439"],
+          across: {
+            "1": "\u041F\u0440\u0430\u0437\u0434\u043D\u0438\u0447\u043D\u043E\u0435 \u0437\u0430\u0441\u0442\u043E\u043B\u044C\u0435",
+            "4": "\u041F\u043E\u043B\u043E\u0441\u043A\u0443\u043D",
+            "6": "\u0411\u043E\u043B\u044C\u0448\u043E\u0439 \u0445\u0440\u0430\u043C",
+            "8": "\u0418\u043D\u0434\u0438\u0439\u0441\u043A\u0430\u044F \u0433\u0438\u043C\u043D\u0430\u0441\u0442\u0438\u043A\u0430",
+            "9": "\u0421 ___ \u043F\u043E\u0440\u044B"
+          },
+          down: {
+            "1": "\u0421\u043E\u0431\u0430\u043A\u0430",
+            "2": "\u0414\u0440\u0443\u0433\u043E\u0439",
+            "3": "\u0410\u0432\u0442\u043E\u043C\u0430\u0442",
+            "5": "\u0420\u0430\u0434\u0438 ___",
+            "7": "\u042D\u0434\u0435\u043C"
+          }
+        },
+        {
+          id: "d007",
+          rows: ["\u0445\u043E\u0434##", "\u0443\u043C\u0435\u0440#", "\u043A\u0430\u043A\u043E\u0432", "#\u0440\u0430\u0431\u0430", "##\u043D\u0430\u0448"],
+          across: {
+            "1": "\u0414\u0432\u0438\u0436\u0435\u043D\u0438\u0435; \u0448\u0430\u0433 \u0432 \u0438\u0433\u0440\u0435",
+            "4": "\u0421\u043A\u043E\u043D\u0447\u0430\u043B\u0441\u044F",
+            "6": "\u041A\u0430\u043A\u043E\u0439",
+            "8": "\u041D\u0435\u0432\u043E\u043B\u044C\u043D\u0438\u0446\u0430",
+            "9": "\u041F\u0440\u0438\u043D\u0430\u0434\u043B\u0435\u0436\u0430\u0449\u0438\u0439 \u043D\u0430\u043C"
+          },
+          down: {
+            "1": "\u0423\u0434\u0430\u0440 \u0432 \u0431\u043E\u043A\u0441\u0435",
+            "2": "\u041A\u0440\u0443\u043F\u043D\u044B\u0439 \u043C\u043E\u0440\u0441\u043A\u043E\u0439 \u0440\u0430\u043A",
+            "3": "\u0420\u0443\u043A\u043E\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C \u0444\u0430\u043A\u0443\u043B\u044C\u0442\u0435\u0442\u0430",
+            "5": "\u0420\u0430\u0431\u043E\u0447\u0430\u044F \u043E\u0434\u0435\u0436\u0434\u0430",
+            "7": "\u041F\u0440\u0438\u043D\u0430\u0434\u043B\u0435\u0436\u0430\u0449\u0438\u0439 \u0432\u0430\u043C"
+          }
+        },
+        {
+          id: "d008",
+          rows: ["##\u0434\u043E\u0442", "\u0432\u0440\u043E\u0434\u0435", "\u043D\u0430\u0448\u0438\u043C", "\u0438\u043C\u0435\u043D\u0430", "\u0437\u0430\u043B##"],
+          across: {
+            "1": "\u0423\u043A\u0440\u0435\u043F\u043B\u0435\u043D\u0438\u0435 \u0441 \u043F\u0443\u043B\u0435\u043C\u0451\u0442\u043E\u043C",
+            "4": "\u041A\u0430\u043A \u0431\u0443\u0434\u0442\u043E",
+            "6": "\u0421 ___ \u0441\u043E\u0441\u0435\u0434\u043E\u043C",
+            "7": "\u041C\u043D\u043E\u0436\u0435\u0441\u0442\u0432\u0435\u043D\u043D\u043E\u0435 \u0447\u0438\u0441\u043B\u043E \u043E\u0442 \xAB\u0438\u043C\u044F\xBB",
+            "8": "\u0411\u043E\u043B\u044C\u0448\u0430\u044F \u043A\u043E\u043C\u043D\u0430\u0442\u0430"
+          },
+          down: {
+            "1": "\u041E\u043D ___ \u0434\u043E \u043A\u043E\u043D\u0446\u0430",
+            "2": "\u0427\u0438\u0441\u043B\u043E 1",
+            "3": "\u041F\u0440\u0435\u0434\u043C\u0435\u0442 \u0440\u0430\u0437\u0433\u043E\u0432\u043E\u0440\u0430",
+            "4": "\u041F\u043E\u0434 \u0433\u043E\u0440\u0443",
+            "5": "\u041E\u043F\u0440\u0430\u0432\u0430 \u043A\u0430\u0440\u0442\u0438\u043D\u044B"
+          }
+        },
+        {
+          id: "d009",
+          rows: ["#\u0441\u043A\u043E\u0442", "#\u043F\u043E\u043A\u0430", "\u0440\u0430\u0437\u043E\u043A", "\u043E\u0441\u0435\u043B#", "\u043A\u0438\u043B\u043E#"],
+          across: {
+            "1": "\u0414\u043E\u043C\u0430\u0448\u043D\u0438\u0435 \u0436\u0438\u0432\u043E\u0442\u043D\u044B\u0435",
+            "5": "\u0414\u043E \u0432\u0441\u0442\u0440\u0435\u0447\u0438!",
+            "6": "\u0415\u0449\u0451 ___!",
+            "7": "\u0423\u0448\u0430\u0441\u0442\u043E\u0435 \u0432\u044C\u044E\u0447\u043D\u043E\u0435 \u0436\u0438\u0432\u043E\u0442\u043D\u043E\u0435",
+            "8": "\u041A\u0438\u043B\u043E\u0433\u0440\u0430\u043C\u043C, \u0440\u0430\u0437\u0433."
+          },
+          down: {
+            "1": "___ \u0438 \u0441\u043E\u0445\u0440\u0430\u043D\u0438!",
+            "2": "\u0421\u0430\u043C\u0435\u0446 \u043A\u043E\u0437\u044B",
+            "3": "\u0412\u043E\u0437\u043B\u0435",
+            "4": "\u0422\u0430\u043A\u0438\u043C \u043E\u0431\u0440\u0430\u0437\u043E\u043C",
+            "6": "\u0421\u0443\u0434\u044C\u0431\u0430; \u043C\u0443\u0437\u044B\u043A\u0430\u043B\u044C\u043D\u044B\u0439 \u0441\u0442\u0438\u043B\u044C"
+          }
+        },
+        {
+          id: "d010",
+          rows: ["##\u0434\u043E\u043A", "#\u0434\u0435\u0432\u0430", "\u0434\u0435\u043D\u0435\u043A", "\u043E\u0442\u0435\u0446#", "\u043C\u0438\u0433##"],
+          across: {
+            "1": "\u041F\u0440\u0438\u0447\u0430\u043B \u0434\u043B\u044F \u0440\u0435\u043C\u043E\u043D\u0442\u0430 \u0441\u0443\u0434\u043E\u0432",
+            "4": "\u0414\u0435\u0432\u0443\u0448\u043A\u0430; \u0437\u043D\u0430\u043A \u0437\u043E\u0434\u0438\u0430\u043A\u0430",
+            "5": "\u042F\u0441\u043D\u044B\u0439 ___",
+            "6": "\u041F\u0430\u043F\u0430",
+            "7": "\u041C\u0433\u043D\u043E\u0432\u0435\u043D\u0438\u0435"
+          },
+          down: {
+            "1": "\u041D\u0435\u0442 ___",
+            "2": "\u0421\u0442\u0430\u0434\u043E ___",
+            "3": "\u041A\u0430\u043A\u0438\u043C \u043E\u0431\u0440\u0430\u0437\u043E\u043C",
+            "4": "\u0420\u0435\u0431\u044F\u0442\u0430",
+            "5": "\u0416\u0438\u043B\u0438\u0449\u0435"
+          }
+        },
+        {
+          id: "d011",
+          rows: ["##\u0442\u0438\u043F", "#\u0444\u043E\u0442\u043E", "\u0437\u0430\u043F\u0430\u043B", "\u0443\u0440\u043E\u043A#", "\u0434\u0430\u0440##"],
+          across: {
+            "1": "\u0412\u0438\u0434; \u0441\u0442\u0440\u0430\u043D\u043D\u044B\u0439 \u0447\u0435\u043B\u043E\u0432\u0435\u043A",
+            "4": "\u0421\u043D\u0438\u043C\u043E\u043A",
+            "5": "\u041F\u044B\u043B, \u0430\u0437\u0430\u0440\u0442",
+            "6": "\u0417\u0430\u043D\u044F\u0442\u0438\u0435 \u0432 \u0448\u043A\u043E\u043B\u0435",
+            "7": "\u041F\u043E\u0434\u0430\u0440\u043E\u043A; \u0442\u0430\u043B\u0430\u043D\u0442"
+          },
+          down: {
+            "1": "\u0420\u0443\u0431\u0438\u0442 \u0434\u0440\u043E\u0432\u0430",
+            "2": "\u0417\u043D\u0430\u0447\u0438\u0442",
+            "3": "\u041F\u043E \u043D\u0435\u043C\u0443 \u0445\u043E\u0434\u044F\u0442",
+            "4": "\u041E\u0441\u0432\u0435\u0449\u0430\u0435\u0442 \u0434\u043E\u0440\u043E\u0433\u0443 \u0430\u0432\u0442\u043E\u043C\u043E\u0431\u0438\u043B\u044E",
+            "5": "\u0416\u0435\u043B\u0430\u043D\u0438\u0435 \u043F\u043E\u0447\u0435\u0441\u0430\u0442\u044C\u0441\u044F"
+          }
+        },
+        {
+          id: "d012",
+          rows: ["##\u0431\u043E\u0431", "#\u043A\u043E\u0440\u0430", "\u0434\u0430\u043B\u0435\u043A", "\u0443\u0448\u0435\u043B#", "\u0445\u0430\u043D##"],
+          across: {
+            "1": "\u0420\u0430\u0441\u0442\u0435\u043D\u0438\u0435-\u0441\u0442\u0440\u0443\u0447\u043E\u043A",
+            "4": "\u0412\u043D\u0435\u0448\u043D\u0438\u0439 \u0441\u043B\u043E\u0439 \u0434\u0435\u0440\u0435\u0432\u0430",
+            "5": "\u041E\u043D ___ \u043E\u0442 \u0438\u0441\u0442\u0438\u043D\u044B",
+            "6": "\u041E\u043D ___ \u0434\u043E\u043C\u043E\u0439",
+            "7": "\u0412\u043E\u0441\u0442\u043E\u0447\u043D\u044B\u0439 \u043F\u0440\u0430\u0432\u0438\u0442\u0435\u043B\u044C"
+          },
+          down: {
+            "1": "\u041E\u043D ___ \u0433\u0440\u0438\u043F\u043F\u043E\u043C",
+            "2": "\u0421\u0442\u043E\u0440\u043E\u043D\u0430 \u043C\u043E\u043D\u0435\u0442\u044B; \u0445\u0438\u0449\u043D\u0430\u044F \u043F\u0442\u0438\u0446\u0430",
+            "3": "\u0401\u043C\u043A\u043E\u0441\u0442\u044C \u0434\u043B\u044F \u0431\u0435\u043D\u0437\u0438\u043D\u0430",
+            "4": "\u041E\u0432\u0441\u044F\u043D\u043A\u0430 \u0438\u043B\u0438 \u0433\u0440\u0435\u0447\u043A\u0430",
+            "5": "\u041F\u0440\u0438\u0437\u0440\u0430\u043A; \u0431\u043E\u0434\u0440\u043E\u0441\u0442\u044C"
+          }
+        },
+        {
+          id: "d013",
+          rows: ["\u0440\u0443\u043A##", "\u043E\u0436\u043E\u0433#", "\u0441\u0430\u043B\u043E\u043D", "#\u0441\u0435\u0440\u0430", "##\u0441\u0430\u0434"],
+          across: {
+            "1": "\u041C\u043D\u043E\u0433\u043E ___",
+            "4": "\u0422\u0440\u0430\u0432\u043C\u0430 \u043E\u0442 \u043E\u0433\u043D\u044F",
+            "6": "\u0413\u043E\u0441\u0442\u0438\u043D\u0430\u044F; \u0430\u0432\u0442\u043E\u0441\u0430\u043B\u043E\u043D",
+            "8": "\u0416\u0451\u043B\u0442\u043E\u0435 \u0432\u0435\u0449\u0435\u0441\u0442\u0432\u043E",
+            "9": "\u041C\u0435\u0441\u0442\u043E \u0441 \u044F\u0431\u043B\u043E\u043D\u044F\u043C\u0438"
+          },
+          down: {
+            "1": "\u041E\u043D ___ \u0431\u044B\u0441\u0442\u0440\u043E",
+            "2": "\u0421\u0442\u0440\u0430\u0445",
+            "3": "\u0427\u0435\u0442\u044B\u0440\u0435 ___ \u0443 \u043C\u0430\u0448\u0438\u043D\u044B",
+            "5": "\u0412\u044B\u0441\u043E\u043A\u0430\u044F \u0432\u0435\u0440\u0448\u0438\u043D\u0430",
+            "7": "\u0412\u044B\u0448\u0435"
+          }
+        },
+        {
+          id: "d014",
+          rows: ["\u0438\u0441\u043A##", "\u043A\u043B\u0430\u0434#", "\u0441\u0435\u043D\u0430\u0442", "#\u0437\u0430\u0442\u043E", "##\u043B\u0430\u043A"],
+          across: {
+            "1": "\u0417\u0430\u044F\u0432\u043B\u0435\u043D\u0438\u0435 \u0432 \u0441\u0443\u0434",
+            "4": "\u0421\u043E\u043A\u0440\u043E\u0432\u0438\u0449\u0435",
+            "6": "\u0412\u0435\u0440\u0445\u043D\u044F\u044F \u043F\u0430\u043B\u0430\u0442\u0430",
+            "8": "\u041D\u043E \u0432\u0437\u0430\u043C\u0435\u043D",
+            "9": "\u041F\u043E\u043A\u0440\u044B\u0442\u0438\u0435 \u0434\u043B\u044F \u043D\u043E\u0433\u0442\u0435\u0439"
+          },
+          down: {
+            "1": "\u041D\u0435\u0438\u0437\u0432\u0435\u0441\u0442\u043D\u0430\u044F \u0432 \u0443\u0440\u0430\u0432\u043D\u0435\u043D\u0438\u0438",
+            "2": "\u041E\u043D ___ \u0441 \u043B\u043E\u0448\u0430\u0434\u0438",
+            "3": "\u0418\u0441\u043A\u0443\u0441\u0441\u0442\u0432\u0435\u043D\u043D\u043E\u0435 \u0440\u0443\u0441\u043B\u043E; \u0442\u0435\u043B\u0435\u043A\u0430\u043D\u0430\u043B",
+            "5": "\u0427\u0438\u0441\u043B\u043E \u043A\u0430\u043B\u0435\u043D\u0434\u0430\u0440\u044F",
+            "7": "\u042D\u043B\u0435\u043A\u0442\u0440\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u0432 \u043F\u0440\u043E\u0432\u043E\u0434\u0430\u0445"
+          }
+        },
+        {
+          id: "d015",
+          rows: ["##\u0434\u043E\u0433", "#\u043A\u043E\u0444\u0435", "\u043C\u0430\u043C\u0438\u043D", "\u0438\u0440\u0438\u0441#", "\u0440\u0430\u043A##"],
+          across: {
+            "1": "\u041A\u0440\u0443\u043F\u043D\u0430\u044F \u043F\u043E\u0440\u043E\u0434\u0430 \u0441\u043E\u0431\u0430\u043A",
+            "4": "\u0411\u043E\u0434\u0440\u044F\u0449\u0438\u0439 \u043D\u0430\u043F\u0438\u0442\u043E\u043A",
+            "5": "\u041F\u0440\u0438\u043D\u0430\u0434\u043B\u0435\u0436\u0430\u0449\u0438\u0439 \u043C\u0430\u043C\u0435",
+            "6": "\u0426\u0432\u0435\u0442\u043E\u043A; \u043A\u043E\u043D\u0444\u0435\u0442\u0430",
+            "7": "\u0427\u043B\u0435\u043D\u0438\u0441\u0442\u043E\u043D\u043E\u0433\u043E\u0435 \u0441 \u043A\u043B\u0435\u0448\u043D\u044F\u043C\u0438"
+          },
+          down: {
+            "1": "\u041C\u0430\u043B\u0435\u043D\u044C\u043A\u0438\u0439 \u0434\u043E\u043C",
+            "2": "\u041A\u043E\u043D\u0442\u043E\u0440\u0430",
+            "3": "\u041D\u043E\u0441\u0438\u0442\u0435\u043B\u044C \u043D\u0430\u0441\u043B\u0435\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u043E\u0441\u0442\u0438",
+            "4": "\u041D\u0430\u043A\u0430\u0437\u0430\u043D\u0438\u0435",
+            "5": "\u0412\u0441\u0435\u043B\u0435\u043D\u043D\u0430\u044F; \u043D\u0435 \u0432\u043E\u0439\u043D\u0430"
+          }
+        },
+        {
+          id: "d016",
+          rows: ["##\u0433\u0443\u043B", "#\u043D\u043E\u0433\u0430", "\u0434\u043E\u043B\u043E\u0439", "\u0443\u0440\u043E\u043D#", "\u0431\u0430\u0441##"],
+          across: {
+            "1": "\u041D\u0435\u044F\u0441\u043D\u044B\u0439 \u0448\u0443\u043C",
+            "4": "\u041A\u043E\u043D\u0435\u0447\u043D\u043E\u0441\u0442\u044C \u0434\u043B\u044F \u0445\u043E\u0434\u044C\u0431\u044B",
+            "5": "\u041F\u0440\u043E\u0447\u044C!",
+            "6": "\u0423\u0449\u0435\u0440\u0431",
+            "7": "\u041D\u0438\u0437\u043A\u0438\u0439 \u043C\u0443\u0436\u0441\u043A\u043E\u0439 \u0433\u043E\u043B\u043E\u0441"
+          },
+          down: {
+            "1": "\u0417\u0432\u0443\u043A \u0440\u0435\u0447\u0438",
+            "2": "\u041A\u0440\u0430\u0436\u0430 \u043C\u0430\u0448\u0438\u043D\u044B",
+            "3": "\u0413\u043E\u043B\u043E\u0441 \u0441\u043E\u0431\u0430\u043A\u0438",
+            "4": "\u0416\u0438\u043B\u0438\u0449\u0435 \u043B\u0438\u0441\u044B",
+            "5": "\u0414\u0435\u0440\u0435\u0432\u043E \u0441 \u0436\u0435\u043B\u0443\u0434\u044F\u043C\u0438"
+          }
+        },
+        {
+          id: "d017",
+          rows: ["##\u0438\u0437\u043E", "#\u043E\u0442\u0435\u043A", "\u0441\u043A\u043E\u0440\u043E", "\u0442\u043E\u0433\u043E#", "\u043E\u043D\u043E##"],
+          across: {
+            "1": "___ \u0432\u0441\u0435\u0445 \u0441\u0438\u043B",
+            "4": "\u041F\u0440\u0438\u043F\u0443\u0445\u043B\u043E\u0441\u0442\u044C",
+            "5": "\u0412\u0441\u043A\u043E\u0440\u0435",
+            "6": "\u0420\u0430\u0434\u0438 ___",
+            "7": "\u041C\u0435\u0441\u0442\u043E\u0438\u043C\u0435\u043D\u0438\u0435 \u0441\u0440\u0435\u0434\u043D\u0435\u0433\u043E \u0440\u043E\u0434\u0430"
+          },
+          down: {
+            "1": "\u0412\u0441\u0435\u0433\u043E",
+            "2": "\u041D\u043E\u043B\u044C \u0432 \u0440\u0443\u043B\u0435\u0442\u043A\u0435",
+            "3": "\u0413\u043B\u0430\u0437",
+            "4": "\u041C\u043D\u043E\u0433\u043E ___",
+            "5": "\u0421\u043E\u0442\u043D\u044F"
+          }
+        },
+        {
+          id: "d018",
+          rows: ["#\u0441\u0431\u043E\u0440", "#\u043A\u043E\u0433\u043E", "\u0437\u0430\u043B\u043E\u0433", "\u0443\u0436\u0438\u043D#", "\u0431\u0438\u0442\u044C#"],
+          across: {
+            "1": "\u0412\u0441\u0442\u0440\u0435\u0447\u0430; \u0443\u0431\u043E\u0440\u043A\u0430 \u0443\u0440\u043E\u0436\u0430\u044F",
+            "5": "___ \u0442\u044B \u0436\u0434\u0451\u0448\u044C?",
+            "6": "\u041E\u0431\u0435\u0441\u043F\u0435\u0447\u0435\u043D\u0438\u0435",
+            "7": "\u0412\u0435\u0447\u0435\u0440\u043D\u044F\u044F \u0435\u0434\u0430",
+            "8": "\u0423\u0434\u0430\u0440\u044F\u0442\u044C"
+          },
+          down: {
+            "1": "___ \u043F\u0440\u0430\u0432\u0434\u0443!",
+            "2": "\u0423 \u043C\u0435\u043D\u044F ___ \u0433\u043E\u043B\u043E\u0432\u0430",
+            "3": "\u041F\u043B\u0430\u043C\u044F",
+            "4": "\u0420\u0430\u0441\u0442\u0451\u0442 \u0443 \u0431\u044B\u043A\u0430",
+            "6": "\u0418\u043C \u0436\u0443\u044E\u0442"
+          }
+        },
+        {
+          id: "d019",
+          rows: ["##\u0441\u044D\u0440", "#\u0440\u043E\u0442\u0430", "\u043D\u0430\u0432\u043E\u0437", "\u0438\u0434\u0435\u0442#", "\u043C\u0430\u0442##"],
+          across: {
+            "1": "\u041E\u0431\u0440\u0430\u0449\u0435\u043D\u0438\u0435 \u043A \u0430\u043D\u0433\u043B\u0438\u0447\u0430\u043D\u0438\u043D\u0443",
+            "4": "\u041F\u043E\u0434\u0440\u0430\u0437\u0434\u0435\u043B\u0435\u043D\u0438\u0435 \u0432\u043E\u0439\u0441\u043A",
+            "5": "\u0423\u0434\u043E\u0431\u0440\u0435\u043D\u0438\u0435 \u0438\u0437 \u0445\u043B\u0435\u0432\u0430",
+            "6": "\u0414\u043E\u0436\u0434\u044C ___",
+            "7": "\u041A\u043E\u043D\u0435\u0446 \u0448\u0430\u0445\u043C\u0430\u0442\u043D\u043E\u0439 \u043F\u0430\u0440\u0442\u0438\u0438"
+          },
+          down: {
+            "1": "\u0420\u0435\u043A\u043E\u043C\u0435\u043D\u0434\u0430\u0446\u0438\u044F",
+            "2": "\u041D\u0435 \u0442\u043E\u0442",
+            "3": "\u041E\u0434\u043D\u0430\u0436\u0434\u044B",
+            "4": "\u0414\u043E\u0432\u043E\u043B\u044C\u043D\u0430",
+            "5": "\u0418\u0434\u0443 \u0441 ___"
+          }
+        },
+        {
+          id: "d020",
+          rows: ["\u043A\u043E\u0442##", "\u0443\u043F\u043E\u0440#", "\u0440\u044B\u0432\u043E\u043A", "#\u0442\u0430\u0431\u0443", "##\u0440\u0430\u0431"],
+          across: {
+            "1": "\u0414\u043E\u043C\u0430\u0448\u043D\u0438\u0439 \u043C\u0443\u0440\u043B\u044B\u043A\u0430",
+            "4": "\u041E\u043F\u043E\u0440\u0430; \u0432 ___",
+            "6": "\u0420\u0435\u0437\u043A\u043E\u0435 \u0434\u0432\u0438\u0436\u0435\u043D\u0438\u0435",
+            "8": "\u0417\u0430\u043F\u0440\u0435\u0442",
+            "9": "\u041D\u0435\u0432\u043E\u043B\u044C\u043D\u0438\u043A"
+          },
+          down: {
+            "1": "\u041F\u043E\u043F\u0430\u043B \u043A\u0430\u043A ___ \u0432 \u043E\u0449\u0438\u043F",
+            "2": "\u042D\u043A\u0441\u043F\u0435\u0440\u0438\u043C\u0435\u043D\u0442; \u0441\u0442\u0430\u0436",
+            "3": "\u041F\u0440\u0435\u0434\u043C\u0435\u0442 \u0442\u043E\u0440\u0433\u043E\u0432\u043B\u0438",
+            "5": "\u0420\u0430\u0431\u043E\u0447\u0430\u044F \u043E\u0434\u0435\u0436\u0434\u0430",
+            "7": "\u0428\u0435\u0441\u0442\u0438\u0433\u0440\u0430\u043D\u043D\u0438\u043A"
+          }
+        },
+        {
+          id: "d021",
+          rows: ["\u043F\u0438\u043A##", "\u0438\u0434\u0443\u0442#", "\u0440\u0435\u0431\u0435\u0440", "#\u043C\u0438\u043C\u043E", "##\u043A\u0438\u0442"],
+          across: {
+            "1": "\u0412\u0435\u0440\u0448\u0438\u043D\u0430 \u0433\u043E\u0440\u044B",
+            "4": "\u0427\u0430\u0441\u044B ___",
+            "6": "\u041F\u0435\u0440\u0435\u043B\u043E\u043C ___",
+            "8": "\u041D\u0435 \u043F\u043E\u043F\u0430\u043B",
+            "9": "\u041E\u0433\u0440\u043E\u043C\u043D\u043E\u0435 \u043C\u043E\u0440\u0441\u043A\u043E\u0435 \u0436\u0438\u0432\u043E\u0442\u043D\u043E\u0435"
+          },
+          down: {
+            "1": "\u041F\u0440\u0430\u0437\u0434\u043D\u0438\u0447\u043D\u043E\u0435 \u0437\u0430\u0441\u0442\u043E\u043B\u044C\u0435",
+            "2": "\u041C\u044B ___ \u0434\u043E\u043C\u043E\u0439",
+            "3": "\u041C\u0430\u043B\u0435\u043D\u044C\u043A\u0438\u0439 \u043A\u0443\u0431; \u0438\u0433\u0440\u0430\u043B\u044C\u043D\u0430\u044F \u043A\u043E\u0441\u0442\u044C",
+            "5": "\u0421 ___ \u043B\u044E\u0434\u044C\u043C\u0438",
+            "7": "\u0418\u043C \u0435\u0434\u044F\u0442"
+          }
+        },
+        {
+          id: "d022",
+          rows: ["#\u043A\u043E\u0434#", "\u0431\u0430\u0437\u0430\u0440", "\u043E\u043F\u0435\u0440\u0430", "\u0433\u043E\u0440\u043E\u0434", "#\u0442\u043E\u043C#"],
+          across: {
+            "1": "\u0428\u0438\u0444\u0440",
+            "4": "\u0420\u044B\u043D\u043E\u043A",
+            "6": "\xAB\u0415\u0432\u0433\u0435\u043D\u0438\u0439 \u041E\u043D\u0435\u0433\u0438\u043D\xBB \u0427\u0430\u0439\u043A\u043E\u0432\u0441\u043A\u043E\u0433\u043E",
+            "7": "\u041A\u0440\u0443\u043F\u043D\u044B\u0439 \u043D\u0430\u0441\u0435\u043B\u0451\u043D\u043D\u044B\u0439 \u043F\u0443\u043D\u043A\u0442",
+            "8": "\u041A\u043D\u0438\u0433\u0430 \u0438\u0437 \u0441\u043E\u0431\u0440\u0430\u043D\u0438\u044F"
+          },
+          down: {
+            "1": "\u041A\u0440\u044B\u0448\u043A\u0430 \u0434\u0432\u0438\u0433\u0430\u0442\u0435\u043B\u044F",
+            "2": "\u0411\u0430\u0439\u043A\u0430\u043B \u2014 \u044D\u0442\u043E ...",
+            "3": "\u0411\u0435\u0441\u043F\u043B\u0430\u0442\u043D\u043E",
+            "4": "\u0412\u044B\u0441\u0448\u0435\u0435 \u0441\u0443\u0449\u0435\u0441\u0442\u0432\u043E",
+            "5": "\u0414\u043E\u0432\u043E\u043B\u0435\u043D"
+          }
+        },
+        {
+          id: "d023",
+          rows: ["##\u0434\u0432\u0430", "#\u0442\u0430\u043D\u043A", "\u0436\u0438\u043B\u0435\u0442", "\u0443\u043D\u0435\u0441#", "\u043A\u0430\u043A##"],
+          across: {
+            "1": "\u0427\u0438\u0441\u043B\u043E \u043F\u043E\u0441\u043B\u0435 \u043E\u0434\u043D\u043E\u0433\u043E",
+            "4": "\u0411\u0440\u043E\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u0430\u044F \u043C\u0430\u0448\u0438\u043D\u0430",
+            "5": "\u0411\u0435\u0437\u0440\u0443\u043A\u0430\u0432\u043A\u0430",
+            "6": "\u0412\u0435\u0442\u0435\u0440 ___ \u0448\u043B\u044F\u043F\u0443",
+            "7": "\u041A\u0430\u043A\u0438\u043C \u043E\u0431\u0440\u0430\u0437\u043E\u043C"
+          },
+          down: {
+            "1": "\u041E\u043D ___ \u043E\u0442 \u0438\u0441\u0442\u0438\u043D\u044B",
+            "2": "\u041E\u043D ___ \u0434\u0435\u043D\u044C\u0433\u0438 \u043D\u0430 \u0441\u0447\u0451\u0442",
+            "3": "\u0414\u0435\u0439\u0441\u0442\u0432\u0438\u0435 \u043F\u044C\u0435\u0441\u044B",
+            "4": "\u0418\u043B \u043D\u0430 \u043F\u0440\u0443\u0434\u0443",
+            "5": "\u041D\u0430\u0441\u0435\u043A\u043E\u043C\u043E\u0435 \u0441 \u043F\u0430\u043D\u0446\u0438\u0440\u0435\u043C"
+          }
+        },
+        {
+          id: "d024",
+          rows: ["#\u0441\u0430\u043C\u0438", "#\u043E\u0432\u043E\u0449", "\u0443\u0431\u0435\u0440\u0438", "\u0441\u043E\u043D\u044F#", "\u0442\u0440\u044E\u043A#"],
+          across: {
+            "1": "\u041C\u044B ___ \u0432\u0438\u043D\u043E\u0432\u0430\u0442\u044B",
+            "5": "\u041C\u043E\u0440\u043A\u043E\u0432\u044C, \u0441\u0432\u0451\u043A\u043B\u0430",
+            "6": "___ \u0438\u0433\u0440\u0443\u0448\u043A\u0438!",
+            "7": "\u041B\u044E\u0431\u0438\u0442\u0435\u043B\u044C \u043F\u043E\u0441\u043F\u0430\u0442\u044C",
+            "8": "\u0424\u043E\u043A\u0443\u0441"
+          },
+          down: {
+            "1": "\u0411\u043E\u043B\u044C\u0448\u043E\u0439 \u0445\u0440\u0430\u043C",
+            "2": "\u0428\u0438\u0440\u043E\u043A\u0430\u044F \u0443\u043B\u0438\u0446\u0430 \u0432 \u041D\u044C\u044E-\u0419\u043E\u0440\u043A\u0435",
+            "3": "\u041C\u0430\u0442\u0440\u043E\u0441",
+            "4": "___ \u0432\u0435\u0442\u0440\u0430 \u0432 \u043F\u043E\u043B\u0435!",
+            "6": "\u0418\u0437 \u043F\u0435\u0440\u0432\u044B\u0445 ___"
+          }
+        },
+        {
+          id: "d025",
+          rows: ["#\u0441\u043F\u0430\u0441", "#\u0440\u0430\u0433\u0443", "\u043F\u0435\u0440\u0435\u0434", "\u043E\u0434\u0438\u043D#", "\u0442\u0430\u043A\u0442#"],
+          across: {
+            "1": "\u041E\u043D ___ \u0440\u0435\u0431\u0451\u043D\u043A\u0430",
+            "5": "\u0422\u0443\u0448\u0451\u043D\u043E\u0435 \u0431\u043B\u044E\u0434\u043E \u0438\u0437 \u043E\u0432\u043E\u0449\u0435\u0439",
+            "6": "\u0412\u043F\u0435\u0440\u0435\u0434\u0438",
+            "7": "\u0427\u0438\u0441\u043B\u043E 1",
+            "8": "\u0420\u0438\u0442\u043C; \u0432\u0435\u0436\u043B\u0438\u0432\u043E\u0441\u0442\u044C"
+          },
+          down: {
+            "1": "\u0414\u0435\u043D\u044C \u043D\u0435\u0434\u0435\u043B\u0438; \u043E\u043A\u0440\u0443\u0436\u0435\u043D\u0438\u0435",
+            "2": "\u041D\u0430\u043A\u043B\u0430\u0434\u043D\u044B\u0435 \u0432\u043E\u043B\u043E\u0441\u044B",
+            "3": "\u0420\u0430\u0437\u0432\u0435\u0434\u0447\u0438\u043A, \u0448\u043F\u0438\u043E\u043D",
+            "4": "\u041F\u0440\u0430\u0432\u043E\u0441\u0443\u0434\u0438\u0435",
+            "6": "\u0412\u044B\u0441\u0442\u0443\u043F\u0430\u0435\u0442 \u0432 \u0436\u0430\u0440\u0443"
+          }
+        },
+        {
+          id: "d026",
+          rows: ["##\u043B\u0435\u043D", "#\u0440\u0430\u043D\u0430", "\u0440\u0430\u0437\u043E\u043C", "\u043E\u0431\u0435\u0442#", "\u0434\u0430\u0440##"],
+          across: {
+            "1": "\u0420\u0430\u0441\u0442\u0435\u043D\u0438\u0435 \u0434\u043B\u044F \u0442\u043A\u0430\u043D\u0438",
+            "4": "\u041F\u043E\u0440\u0435\u0437",
+            "5": "\u0412\u0441\u0435 \u0432\u043C\u0435\u0441\u0442\u0435",
+            "6": "\u041A\u043B\u044F\u0442\u0432\u0430",
+            "7": "\u041F\u043E\u0434\u0430\u0440\u043E\u043A; \u0442\u0430\u043B\u0430\u043D\u0442"
+          },
+          down: {
+            "1": "\u0423\u0437\u043A\u0438\u0439 \u043B\u0443\u0447 \u0441\u0432\u0435\u0442\u0430",
+            "2": "\u041F\u043E\u043B\u043E\u0441\u043A\u0443\u043D",
+            "3": "\u041F\u043E\u043C\u043E\u0433\u0438 ___",
+            "4": "\u041D\u0435\u0432\u043E\u043B\u044C\u043D\u0438\u0446\u0430",
+            "5": "\u0421\u0435\u043C\u044C\u044F, \u043F\u043E\u043A\u043E\u043B\u0435\u043D\u0438\u044F"
+          }
+        },
+        {
+          id: "d027",
+          rows: ["\u0434\u0443\u0448##", "\u0443\u043A\u0443\u0441#", "\u0431\u0430\u0440\u0430\u043D", "#\u0437\u0438\u043C\u0430", "##\u043D\u043E\u0441"],
+          across: {
+            "1": "\u0421\u0442\u0440\u0443\u0438 \u0432\u043E\u0434\u044B \u0432 \u0432\u0430\u043D\u043D\u043E\u0439",
+            "4": "\u0421\u043B\u0435\u0434 \u043E\u0442 \u0437\u0443\u0431\u043E\u0432",
+            "6": "\u0421\u0430\u043C\u0435\u0446 \u043E\u0432\u0446\u044B",
+            "8": "\u0412\u0440\u0435\u043C\u044F \u0433\u043E\u0434\u0430 \u0441\u043E \u0441\u043D\u0435\u0433\u043E\u043C",
+            "9": "\u041E\u0440\u0433\u0430\u043D \u043E\u0431\u043E\u043D\u044F\u043D\u0438\u044F"
+          },
+          down: {
+            "1": "\u0414\u0435\u0440\u0435\u0432\u043E \u0441 \u0436\u0435\u043B\u0443\u0434\u044F\u043C\u0438",
+            "2": "\u0420\u0430\u0441\u043F\u043E\u0440\u044F\u0436\u0435\u043D\u0438\u0435",
+            "3": "\u0411\u0440\u0430\u0442 \u0436\u0435\u043D\u044B",
+            "5": "\u042D\u0442\u043E ___ \u0441\u043E\u0431\u043E\u0439 \u0440\u0430\u0437\u0443\u043C\u0435\u0435\u0442\u0441\u044F",
+            "7": "\u0423 ___ \u0433\u043E\u0441\u0442\u0438"
+          }
+        },
+        {
+          id: "d028",
+          rows: ["\u043F\u0443\u0445##", "\u043E\u043A\u043E\u043D#", "\u043F\u043E\u0447\u0435\u043C", "#\u043B\u0435\u0442\u043E", "##\u0442\u0443\u0440"],
+          across: {
+            "1": "\u041C\u044F\u0433\u043A\u0438\u0435 \u043F\u0435\u0440\u044C\u044F",
+            "4": "\u041C\u043D\u043E\u0433\u043E ___",
+            "6": "\u0421\u043A\u043E\u043B\u044C\u043A\u043E \u0441\u0442\u043E\u0438\u0442?",
+            "8": "\u0422\u0451\u043F\u043B\u043E\u0435 \u0432\u0440\u0435\u043C\u044F \u0433\u043E\u0434\u0430",
+            "9": "\u042D\u0442\u0430\u043F; \u043F\u043E\u0435\u0437\u0434\u043A\u0430"
+          },
+          down: {
+            "1": "\u0421\u0432\u044F\u0449\u0435\u043D\u043D\u0438\u043A (\u0440\u0430\u0437\u0433.); \u043F\u043E\u043F\u0443\u043B\u044F\u0440\u043D\u0430\u044F \u043C\u0443\u0437\u044B\u043A\u0430",
+            "2": "\u0418\u043D\u044A\u0435\u043A\u0446\u0438\u044F",
+            "3": "\u041E\u043D ___ \u0435\u0441\u0442\u044C",
+            "5": "\u041D\u0435\u0442 (\u0440\u0430\u0437\u0433.)",
+            "7": "\u041F\u043E\u0432\u0430\u043B\u044C\u043D\u0430\u044F \u0441\u043C\u0435\u0440\u0442\u044C, \u044D\u043F\u0438\u0434\u0435\u043C\u0438\u044F"
+          }
+        },
+        {
+          id: "d029",
+          rows: ["##\u0440\u043E\u043C", "#\u043F\u0443\u0442\u0438", "\u0434\u0438\u043B\u0435\u0440", "\u043E\u0432\u0435\u0446#", "\u0442\u043E\u0442##"],
+          across: {
+            "1": "\u041F\u0438\u0440\u0430\u0442\u0441\u043A\u0438\u0439 \u043D\u0430\u043F\u0438\u0442\u043E\u043A",
+            "4": "\u0414\u043E\u0440\u043E\u0433\u0438",
+            "5": "\u041F\u0440\u043E\u0434\u0430\u0432\u0435\u0446",
+            "6": "\u0421\u0442\u0430\u0434\u043E ___",
+            "7": "\u041D\u0435 \u044D\u0442\u043E\u0442"
+          },
+          down: {
+            "1": "\u0421\u0432\u0451\u0440\u043D\u0443\u0442\u044B\u0439 \u0431\u0438\u0441\u043A\u0432\u0438\u0442",
+            "2": "\u041F\u0430\u043F\u0430",
+            "3": "\u0412\u0441\u0435\u043B\u0435\u043D\u043D\u0430\u044F; \u043D\u0435 \u0432\u043E\u0439\u043D\u0430",
+            "4": "\u041F\u0435\u043D\u043D\u044B\u0439 \u043D\u0430\u043F\u0438\u0442\u043E\u043A",
+            "5": "\u0423\u043A\u0440\u0435\u043F\u043B\u0435\u043D\u0438\u0435 \u0441 \u043F\u0443\u043B\u0435\u043C\u0451\u0442\u043E\u043C"
+          }
+        },
+        {
+          id: "d030",
+          rows: ["##\u043C\u0435\u043B", "#\u0441\u043E\u0432\u0430", "\u043A\u043B\u0435\u0440\u043A", "\u0442\u043E\u0433\u043E#", "\u043E\u043D\u043E##"],
+          across: {
+            "1": "\u0418\u043C \u043F\u0438\u0448\u0443\u0442 \u043D\u0430 \u0434\u043E\u0441\u043A\u0435",
+            "4": "\u041D\u043E\u0447\u043D\u0430\u044F \u043F\u0442\u0438\u0446\u0430",
+            "5": "\u041A\u043E\u043D\u0442\u043E\u0440\u0441\u043A\u0438\u0439 \u0441\u043B\u0443\u0436\u0430\u0449\u0438\u0439",
+            "6": "\u0420\u0430\u0434\u0438 ___",
+            "7": "\u041C\u0435\u0441\u0442\u043E\u0438\u043C\u0435\u043D\u0438\u0435 \u0441\u0440\u0435\u0434\u043D\u0435\u0433\u043E \u0440\u043E\u0434\u0430"
+          },
+          down: {
+            "1": "\u0423 ___ \u0434\u0440\u0443\u0433\u0430",
+            "2": "\u0415\u0432\u0440\u043E\u043F\u0435\u0439\u0441\u043A\u0430\u044F \u0432\u0430\u043B\u044E\u0442\u0430",
+            "3": "\u041F\u043E\u043A\u0440\u044B\u0442\u0438\u0435 \u0434\u043B\u044F \u043D\u043E\u0433\u0442\u0435\u0439",
+            "4": "\u0425\u043E\u0431\u043E\u0442\u043D\u043E\u0435 \u0436\u0438\u0432\u043E\u0442\u043D\u043E\u0435",
+            "5": "\u0412\u043E\u043F\u0440\u043E\u0441 \u043E \u0447\u0435\u043B\u043E\u0432\u0435\u043A\u0435"
+          }
+        },
+        {
+          id: "d031",
+          rows: ["#\u0441\u043F\u043E\u0440", "#\u043A\u043E\u0433\u043E", "\u043A\u043E\u0441\u043E\u0439", "\u0443\u0440\u043E\u043D#", "\u0431\u043E\u043B\u044C#"],
+          across: {
+            "1": "\u0414\u0438\u0441\u043A\u0443\u0441\u0441\u0438\u044F",
+            "5": "___ \u0442\u044B \u0436\u0434\u0451\u0448\u044C?",
+            "6": "\u0417\u0430\u044F\u0446 (\u043F\u0440\u043E\u0437\u0432\u0438\u0449\u0435)",
+            "7": "\u0423\u0449\u0435\u0440\u0431",
+            "8": "\u0421\u0442\u0440\u0430\u0434\u0430\u043D\u0438\u0435"
+          },
+          down: {
+            "1": "\u0412\u0441\u043A\u043E\u0440\u0435",
+            "2": "\u0414\u0438\u043F\u043B\u043E\u043C\u0430\u0442",
+            "3": "\u041F\u043B\u0430\u043C\u044F",
+            "4": "\u041F\u0447\u0435\u043B\u0438\u043D\u0430\u044F \u0441\u0435\u043C\u044C\u044F",
+            "6": "\u0428\u0435\u0441\u0442\u0438\u0433\u0440\u0430\u043D\u043D\u0438\u043A"
+          }
+        },
+        {
+          id: "d032",
+          rows: ["##\u043D\u044E\u0445", "#\u0441\u0430\u043C\u0443", "\u0437\u0430\u043C\u043E\u043A", "\u0443\u043C\u0435\u0440#", "\u0431\u0430\u043A##"],
+          across: {
+            "1": "\u041E\u0431\u043E\u043D\u044F\u043D\u0438\u0435 \u0443 \u0441\u043E\u0431\u0430\u043A\u0438",
+            "4": "\u0415\u0451 ___",
+            "5": "\u041A\u0440\u0435\u043F\u043E\u0441\u0442\u044C; \u0437\u0430\u043F\u043E\u0440 \u043D\u0430 \u0434\u0432\u0435\u0440\u0438",
+            "6": "\u0421\u043A\u043E\u043D\u0447\u0430\u043B\u0441\u044F",
+            "7": "\u0401\u043C\u043A\u043E\u0441\u0442\u044C \u0434\u043B\u044F \u0431\u0435\u043D\u0437\u0438\u043D\u0430"
+          },
+          down: {
+            "1": "\u041F\u043E\u0434\u0441\u043A\u0430\u0437\u043A\u0430",
+            "2": "\u0427\u0443\u0432\u0441\u0442\u0432\u043E \u0441\u043C\u0435\u0448\u043D\u043E\u0433\u043E",
+            "3": "\u0423\u0434\u0430\u0440 \u0432 \u0431\u043E\u043A\u0441\u0435",
+            "4": "\u041E\u043D\u0430 ___ \u0441\u043F\u0440\u0430\u0432\u0438\u043B\u0430\u0441\u044C",
+            "5": "\u0418\u043C \u0436\u0443\u044E\u0442"
+          }
+        },
+        {
+          id: "d033",
+          rows: ["##\u0438\u0434\u0443", "#\u0441\u0442\u0435\u0440", "\u0434\u0440\u043E\u0432\u0430", "\u043D\u043E\u0433\u0430#", "\u043E\u043A\u043E##"],
+          across: {
+            "1": "\u042F ___ \u0432 \u0448\u043A\u043E\u043B\u0443",
+            "4": "\u041E\u043D ___ \u043D\u0430\u0434\u043F\u0438\u0441\u044C",
+            "5": "\u041F\u043E\u043B\u0435\u043D\u044C\u044F \u0434\u043B\u044F \u043F\u0435\u0447\u0438",
+            "6": "\u041A\u043E\u043D\u0435\u0447\u043D\u043E\u0441\u0442\u044C \u0434\u043B\u044F \u0445\u043E\u0434\u044C\u0431\u044B",
+            "7": "\u0413\u043B\u0430\u0437"
+          },
+          down: {
+            "1": "\u0412\u0441\u0435\u0433\u043E",
+            "2": "\u0414\u0435\u0432\u0443\u0448\u043A\u0430; \u0437\u043D\u0430\u043A \u0437\u043E\u0434\u0438\u0430\u043A\u0430",
+            "3": "\u0412\u043E\u0437\u0433\u043B\u0430\u0441 \u043F\u043E\u0431\u0435\u0434\u044B",
+            "4": "\u041F\u0435\u0440\u0438\u043E\u0434 \u0432\u0440\u0435\u043C\u0435\u043D\u0438",
+            "5": "\u041D\u0438\u0437 \u0440\u0435\u043A\u0438 \u0438\u043B\u0438 \u043C\u043E\u0440\u044F"
+          }
+        },
+        {
+          id: "d034",
+          rows: ["\u043F\u0430\u0442##", "\u0438\u0442\u0430\u043A#", "\u0440\u043E\u0431\u043E\u0442", "#\u043C\u0430\u043C\u0430", "##\u043A\u0430\u043A"],
+          across: {
+            "1": "\u041D\u0438\u0447\u044C\u044F \u0432 \u0448\u0430\u0445\u043C\u0430\u0442\u0430\u0445",
+            "4": "\u0417\u043D\u0430\u0447\u0438\u0442",
+            "6": "\u0410\u0432\u0442\u043E\u043C\u0430\u0442",
+            "8": "\u041C\u0430\u0442\u044C",
+            "9": "\u041A\u0430\u043A\u0438\u043C \u043E\u0431\u0440\u0430\u0437\u043E\u043C"
+          },
+          down: {
+            "1": "\u041F\u0440\u0430\u0437\u0434\u043D\u0438\u0447\u043D\u043E\u0435 \u0437\u0430\u0441\u0442\u043E\u043B\u044C\u0435",
+            "2": "\u041C\u0435\u043B\u044C\u0447\u0430\u0439\u0448\u0430\u044F \u0447\u0430\u0441\u0442\u0438\u0446\u0430 \u0432\u0435\u0449\u0435\u0441\u0442\u0432\u0430",
+            "3": "\u0421\u0443\u0448\u0451\u043D\u044B\u0435 \u043B\u0438\u0441\u0442\u044C\u044F \u0434\u043B\u044F \u043A\u0443\u0440\u0435\u043D\u0438\u044F",
+            "5": "\u0413\u043B\u0443\u0431\u043E\u043A\u0430\u044F \u043F\u043E\u0442\u0435\u0440\u044F \u0441\u043E\u0437\u043D\u0430\u043D\u0438\u044F",
+            "7": "\u0422\u0430\u043A\u0438\u043C \u043E\u0431\u0440\u0430\u0437\u043E\u043C"
+          }
+        },
+        {
+          id: "d035",
+          rows: ["\u0431\u0438\u0441##", "\u0438\u0434\u0435\u043C#", "\u0447\u0443\u0434\u0435\u0441", "#\u0442\u0430\u0440\u0430", "##\u043D\u0430\u0434"],
+          across: {
+            "1": "\u0412\u043E\u0437\u0433\u043B\u0430\u0441: \u0435\u0449\u0451 \u0440\u0430\u0437!",
+            "4": "\u041C\u044B ___ \u0434\u043E\u043C\u043E\u0439",
+            "6": "\u041F\u043E\u043B\u0435 ___",
+            "8": "\u0423\u043F\u0430\u043A\u043E\u0432\u043A\u0430",
+            "9": "\u0412\u044B\u0448\u0435"
+          },
+          down: {
+            "1": "\u041A\u043D\u0443\u0442; \u0431\u0435\u0434\u0441\u0442\u0432\u0438\u0435",
+            "2": "\u0427\u0430\u0441\u044B ___",
+            "3": "\u0422\u0438\u043F \u043B\u0435\u0433\u043A\u043E\u0432\u043E\u0433\u043E \u043A\u0443\u0437\u043E\u0432\u0430",
+            "5": "\u0415\u0434\u0438\u043D\u0438\u0446\u0430 \u0438\u0437\u043C\u0435\u0440\u0435\u043D\u0438\u044F",
+            "7": "\u041C\u0435\u0441\u0442\u043E \u0441 \u044F\u0431\u043B\u043E\u043D\u044F\u043C\u0438"
+          }
+        },
+        {
+          id: "d036",
+          rows: ["##\u043B\u0438\u043A", "\u0441\u043D\u0438\u043C\u0438", "\u043D\u0430\u0434\u0435\u043B", "\u043E\u0434\u0435\u043D\u044C", "\u0432\u043E\u0440##"],
+          across: {
+            "1": "\u041B\u0438\u0446\u043E \u043D\u0430 \u0438\u043A\u043E\u043D\u0435",
+            "4": "___ \u0448\u0430\u043F\u043A\u0443!",
+            "6": "\u041E\u043D ___ \u0448\u0430\u043F\u043A\u0443",
+            "7": "___ \u043A\u0443\u0440\u0442\u043A\u0443!",
+            "8": "\u041F\u043E\u0445\u0438\u0442\u0438\u0442\u0435\u043B\u044C"
+          },
+          down: {
+            "1": "\u0412\u0435\u0434\u0443\u0449\u0438\u0439, \u0432\u043E\u0436\u0430\u043A",
+            "2": "\u041C\u043D\u043E\u0433\u043E ___",
+            "3": "\u0425\u0440\u0435\u0431\u0435\u0442 \u0441\u0443\u0434\u043D\u0430",
+            "4": "\u0421\u043B\u0430\u0434\u043A\u0438\u0445 ___!",
+            "5": "\u041D\u0443\u0436\u043D\u043E"
+          }
+        },
+        {
+          id: "d037",
+          rows: ["#\u0434\u0440\u043E\u0432", "#\u0440\u0430\u043C\u0430", "\u043A\u043E\u0437\u0435\u043B", "\u043E\u0436\u043E\u0433#", "\u0442\u044C\u043C\u0430#"],
+          across: {
+            "1": "\u041D\u0430\u043B\u043E\u043C\u0430\u0442\u044C ___",
+            "5": "\u041E\u043F\u0440\u0430\u0432\u0430 \u043A\u0430\u0440\u0442\u0438\u043D\u044B",
+            "6": "\u0421\u0430\u043C\u0435\u0446 \u043A\u043E\u0437\u044B",
+            "7": "\u0422\u0440\u0430\u0432\u043C\u0430 \u043E\u0442 \u043E\u0433\u043D\u044F",
+            "8": "\u0422\u0435\u043C\u043D\u043E\u0442\u0430"
+          },
+          down: {
+            "1": "\u041E\u0437\u043D\u043E\u0431",
+            "2": "\u0412\u0441\u0435 \u0432\u043C\u0435\u0441\u0442\u0435",
+            "3": "\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u044F\u044F \u0431\u0443\u043A\u0432\u0430 \u0433\u0440\u0435\u0447\u0435\u0441\u043A\u043E\u0433\u043E \u0430\u043B\u0444\u0430\u0432\u0438\u0442\u0430",
+            "4": "\u0411\u043E\u043B\u044C\u0448\u0430\u044F \u0432\u043E\u043B\u043D\u0430; \u043D\u0430\u0441\u044B\u043F\u044C",
+            "6": "\u0414\u043E\u043C\u0430\u0448\u043D\u0438\u0439 \u043C\u0443\u0440\u043B\u044B\u043A\u0430"
+          }
+        },
+        {
+          id: "d038",
+          rows: ["##\u043C\u043E\u043B", "#\u043D\u043E\u0440\u0430", "\u0434\u0435\u0442\u0435\u0439", "\u0443\u0433\u043E\u043B#", "\u0445\u043E\u0440##"],
+          across: {
+            "1": "\u041D\u0430\u0441\u044B\u043F\u044C \u0432 \u0433\u0430\u0432\u0430\u043D\u0438",
+            "4": "\u0416\u0438\u043B\u0438\u0449\u0435 \u043B\u0438\u0441\u044B",
+            "5": "\u041C\u043D\u043E\u0433\u043E ___",
+            "6": "\u041C\u0435\u0441\u0442\u043E \u0432\u0441\u0442\u0440\u0435\u0447\u0438 \u0434\u0432\u0443\u0445 \u0441\u0442\u0435\u043D",
+            "7": "\u041F\u043E\u044E\u0449\u0438\u0439 \u043A\u043E\u043B\u043B\u0435\u043A\u0442\u0438\u0432"
+          },
+          down: {
+            "1": "\u0414\u0432\u0438\u0433\u0430\u0442\u0435\u043B\u044C",
+            "2": "\u0421\u0442\u043E\u0440\u043E\u043D\u0430 \u043C\u043E\u043D\u0435\u0442\u044B; \u0445\u0438\u0449\u043D\u0430\u044F \u043F\u0442\u0438\u0446\u0430",
+            "3": "\u0413\u043E\u043B\u043E\u0441 \u0441\u043E\u0431\u0430\u043A\u0438",
+            "4": "\u0423 ___ \u0435\u0441\u0442\u044C \u043A\u043E\u0442",
+            "5": "\u041F\u0440\u0438\u0437\u0440\u0430\u043A; \u0431\u043E\u0434\u0440\u043E\u0441\u0442\u044C"
+          }
+        },
+        {
+          id: "d039",
+          rows: ["##\u043B\u0435\u0441", "#\u0440\u0430\u043D\u043E", "\u0440\u0430\u0437\u043E\u043A", "\u043E\u0431\u0435\u0442#", "\u0434\u0430\u0440##"],
+          across: {
+            "1": "\u041C\u043D\u043E\u0433\u043E \u0434\u0435\u0440\u0435\u0432\u044C\u0435\u0432",
+            "4": "\u041D\u0435 \u043F\u043E\u0437\u0434\u043D\u043E",
+            "5": "\u0415\u0449\u0451 ___!",
+            "6": "\u041A\u043B\u044F\u0442\u0432\u0430",
+            "7": "\u041F\u043E\u0434\u0430\u0440\u043E\u043A; \u0442\u0430\u043B\u0430\u043D\u0442"
+          },
+          down: {
+            "1": "\u0423\u0437\u043A\u0438\u0439 \u043B\u0443\u0447 \u0441\u0432\u0435\u0442\u0430",
+            "2": "\u041F\u043E\u043B\u043E\u0441\u043A\u0443\u043D",
+            "3": "\u0410\u043F\u0435\u043B\u044C\u0441\u0438\u043D\u043E\u0432\u044B\u0439 \u043D\u0430\u043F\u0438\u0442\u043E\u043A",
+            "4": "\u041D\u0435\u0432\u043E\u043B\u044C\u043D\u0438\u0446\u0430",
+            "5": "\u0421\u0435\u043C\u044C\u044F, \u043F\u043E\u043A\u043E\u043B\u0435\u043D\u0438\u044F"
+          }
+        },
+        {
+          id: "d040",
+          rows: ["##\u0434\u0432\u0435", "#\u043A\u0440\u0435\u043C", "\u0441\u0440\u0430\u0437\u0443", "\u043D\u0430\u043C\u0438#", "\u0443\u0445\u0430##"],
+          across: {
+            "1": "\u0427\u0438\u0441\u043B\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0435 \u0436\u0435\u043D\u0441\u043A\u043E\u0433\u043E \u0440\u043E\u0434\u0430",
+            "4": "\u0421\u0440\u0435\u0434\u0441\u0442\u0432\u043E \u0434\u043B\u044F \u043A\u043E\u0436\u0438",
+            "5": "\u041D\u0435\u043C\u0435\u0434\u043B\u0435\u043D\u043D\u043E",
+            "6": "\u0421 ___ \u0411\u043E\u0433",
+            "7": "\u0420\u044B\u0431\u043D\u044B\u0439 \u0441\u0443\u043F"
+          },
+          down: {
+            "1": "\u041F\u044C\u0435\u0441\u0430 \u0441 \u0441\u0435\u0440\u044C\u0451\u0437\u043D\u044B\u043C \u0441\u044E\u0436\u0435\u0442\u043E\u043C",
+            "2": "___ \u043C\u0435\u043D\u044F \u0434\u043E\u043C\u043E\u0439!",
+            "3": "\u042F \u0434\u0430\u043B ___ \u043A\u043D\u0438\u0433\u0443",
+            "4": "\u041F\u0440\u043E\u0432\u0430\u043B",
+            "5": "\u041F\u0440\u0435\u0434\u0430\u0442\u044C\u0441\u044F ___"
+          }
+        },
+        {
+          id: "d041",
+          rows: ["\u043F\u0441\u0430##", "\u043E\u043A\u043D\u043E#", "\u0442\u043E\u0433\u0434\u0430", "#\u0442\u0430\u043D\u043A", "##\u0440\u043E\u0442"],
+          across: {
+            "1": "\u041D\u0435\u0442 ___",
+            "4": "\u0427\u0435\u0440\u0435\u0437 \u043D\u0435\u0433\u043E \u0441\u043C\u043E\u0442\u0440\u044F\u0442 \u043D\u0430 \u0443\u043B\u0438\u0446\u0443",
+            "6": "\u0412 \u0442\u043E \u0432\u0440\u0435\u043C\u044F",
+            "8": "\u0411\u0440\u043E\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u0430\u044F \u043C\u0430\u0448\u0438\u043D\u0430",
+            "9": "\u0418\u043C \u0435\u0434\u044F\u0442"
+          },
+          down: {
+            "1": "\u0412\u044B\u0441\u0442\u0443\u043F\u0430\u0435\u0442 \u0432 \u0436\u0430\u0440\u0443",
+            "2": "\u0414\u043E\u043C\u0430\u0448\u043D\u0438\u0435 \u0436\u0438\u0432\u043E\u0442\u043D\u044B\u0435",
+            "3": "\u041F\u043E\u043C\u0435\u0449\u0435\u043D\u0438\u0435 \u0434\u043B\u044F \u0441\u0430\u043C\u043E\u043B\u0451\u0442\u043E\u0432",
+            "5": "___ \u0441\u043B\u043E\u0432\u043E",
+            "7": "\u0414\u0435\u0439\u0441\u0442\u0432\u0438\u0435 \u043F\u044C\u0435\u0441\u044B"
+          }
+        },
+        {
+          id: "d042",
+          rows: ["\u043B\u043E\u0431##", "\u0443\u043A\u043E\u043B#", "\u043A\u043E\u043B\u0435\u043D", "#\u043D\u0438\u0436\u0435", "##\u0442\u0430\u043C"],
+          across: {
+            "1": "\u0412\u0435\u0440\u0445 \u043B\u0438\u0446\u0430",
+            "4": "\u0418\u043D\u044A\u0435\u043A\u0446\u0438\u044F",
+            "6": "\u0412\u0441\u0442\u0430\u0442\u044C \u0441 ___",
+            "8": "\u0412\u043D\u0438\u0437\u0443; \u0440\u043E\u0441\u0442\u043E\u043C \u043C\u0435\u043D\u044C\u0448\u0435",
+            "9": "\u0412 \u0442\u043E\u043C \u043C\u0435\u0441\u0442\u0435"
+          },
+          down: {
+            "1": "\u041E\u0432\u043E\u0449, \u043E\u0442 \u043A\u043E\u0442\u043E\u0440\u043E\u0433\u043E \u043F\u043B\u0430\u0447\u0443\u0442; \u043E\u0440\u0443\u0436\u0438\u0435",
+            "2": "\u041C\u043D\u043E\u0433\u043E ___",
+            "3": "\u0423 \u043C\u0435\u043D\u044F ___ \u0433\u043E\u043B\u043E\u0432\u0430",
+            "5": "\u0412 \u0433\u043E\u0440\u0438\u0437\u043E\u043D\u0442\u0430\u043B\u044C\u043D\u043E\u043C \u043F\u043E\u043B\u043E\u0436\u0435\u043D\u0438\u0438",
+            "7": "\u041E\u043D ___ \u043A\u0430\u043A \u0440\u044B\u0431\u0430"
+          }
+        },
+        {
+          id: "d043",
+          rows: ["##\u0448\u0443\u0442", "#\u0441\u0430\u043C\u0438", "\u043D\u0430\u043C\u0435\u043A", "\u043E\u043C\u0430\u0440#", "\u0441\u0430\u043D##"],
+          across: {
+            "1": "\u041A\u043E\u0440\u043E\u043B\u0435\u0432\u0441\u043A\u0438\u0439 \u043A\u043B\u043E\u0443\u043D",
+            "4": "\u041C\u044B ___ \u0432\u0438\u043D\u043E\u0432\u0430\u0442\u044B",
+            "5": "\u041F\u043E\u0434\u0441\u043A\u0430\u0437\u043A\u0430",
+            "6": "\u041A\u0440\u0443\u043F\u043D\u044B\u0439 \u043C\u043E\u0440\u0441\u043A\u043E\u0439 \u0440\u0430\u043A",
+            "7": "\u0414\u0443\u0445\u043E\u0432\u043D\u043E\u0435 \u0437\u0432\u0430\u043D\u0438\u0435"
+          },
+          down: {
+            "1": "\u041A\u043E\u043B\u0434\u0443\u043D",
+            "2": "\u0421\u043A\u043E\u043D\u0447\u0430\u043B\u0441\u044F",
+            "3": "\u041D\u0435\u0440\u0432\u043D\u043E\u0435 \u043F\u043E\u0434\u0451\u0440\u0433\u0438\u0432\u0430\u043D\u0438\u0435; \u0442\u043A\u0430\u043D\u044C",
+            "4": "\u041E\u043D\u0430 ___ \u0441\u043F\u0440\u0430\u0432\u0438\u043B\u0430\u0441\u044C",
+            "5": "\u041E\u0440\u0433\u0430\u043D \u043E\u0431\u043E\u043D\u044F\u043D\u0438\u044F"
+          }
+        },
+        {
+          id: "d044",
+          rows: ["##\u0441\u043F\u0438", "#\u0432\u0441\u0435\u043C", "\u0431\u0440\u043E\u043D\u044F", "\u0430\u0443\u0440\u0430#", "\u0441\u043D\u0430##"],
+          across: {
+            "1": "___ \u0441\u043F\u043E\u043A\u043E\u0439\u043D\u043E!",
+            "4": "\u041F\u0440\u0438\u0432\u0435\u0442 ___!",
+            "5": "\u0417\u0430\u0449\u0438\u0442\u043D\u0430\u044F \u043E\u0431\u0448\u0438\u0432\u043A\u0430 \u0442\u0430\u043D\u043A\u0430",
+            "6": "\u041E\u0440\u0435\u043E\u043B",
+            "7": "\u041D\u0435\u0442 \u043D\u0438 \u0432 \u043E\u0434\u043D\u043E\u043C \u0433\u043B\u0430\u0437\u0443 ___"
+          },
+          down: {
+            "1": "\u0420\u0430\u0437\u043C\u043E\u043B\u0432\u043A\u0430",
+            "2": "\u041F\u0443\u0437\u044B\u0440\u0438 \u043D\u0430 \u043F\u0438\u0432\u0435",
+            "3": "\u041A\u0430\u043A \u0442\u0435\u0431\u044F \u0437\u043E\u0432\u0443\u0442",
+            "4": "\u041B\u0436\u0435\u0446",
+            "5": "\u041D\u0438\u0437\u043A\u0438\u0439 \u043C\u0443\u0436\u0441\u043A\u043E\u0439 \u0433\u043E\u043B\u043E\u0441"
+          }
+        },
+        {
+          id: "d045",
+          rows: ["##\u043D\u0435\u0442", "#\u0440\u0430\u0434\u0430", "\u043C\u043E\u0440\u044F\u043A", "\u044D\u0442\u043E\u0442#", "\u0440\u0430\u0434##"],
+          across: {
+            "1": "\u041E\u0442\u0440\u0438\u0446\u0430\u043D\u0438\u0435",
+            "4": "\u0414\u043E\u0432\u043E\u043B\u044C\u043D\u0430",
+            "5": "\u041C\u0430\u0442\u0440\u043E\u0441",
+            "6": "\u041D\u0435 \u0442\u043E\u0442",
+            "7": "\u0414\u043E\u0432\u043E\u043B\u0435\u043D"
+          },
+          down: {
+            "1": "\u041D\u0430\u0446\u0438\u044F",
+            "2": "\u041E\u043D\u0438 ___ \u043A\u0430\u0448\u0443",
+            "3": "\u0422\u0430\u043A\u0438\u043C \u043E\u0431\u0440\u0430\u0437\u043E\u043C",
+            "4": "\u041F\u043E\u0434\u0440\u0430\u0437\u0434\u0435\u043B\u0435\u043D\u0438\u0435 \u0432\u043E\u0439\u0441\u043A",
+            "5": "\u0413\u043B\u0430\u0432\u0430 \u0433\u043E\u0440\u043E\u0434\u0430"
+          }
+        },
+        {
+          id: "d046",
+          rows: ["##\u0447\u0438\u043F", "#\u0434\u0435\u0442\u0438", "\u0431\u0430\u0440\u0430\u043A", "\u043E\u0442\u0435\u043A#", "\u0433\u0430\u0437##"],
+          across: {
+            "1": "\u041C\u0438\u043A\u0440\u043E\u0441\u0445\u0435\u043C\u0430",
+            "4": "\u0420\u0435\u0431\u044F\u0442\u0430",
+            "5": "\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\u0435 \u0436\u0438\u043B\u044C\u0451 \u0434\u043B\u044F \u0440\u0430\u0431\u043E\u0447\u0438\u0445",
+            "6": "\u041F\u0440\u0438\u043F\u0443\u0445\u043B\u043E\u0441\u0442\u044C",
+            "7": "\u0415\u0433\u043E \u0436\u0433\u0443\u0442 \u043D\u0430 \u043F\u043B\u0438\u0442\u0435"
+          },
+          down: {
+            "1": "\u0421\u043A\u0432\u043E\u0437\u044C",
+            "2": "\u0417\u043D\u0430\u0447\u0438\u0442",
+            "3": "\u0412\u0435\u0440\u0448\u0438\u043D\u0430 \u0433\u043E\u0440\u044B",
+            "4": "\u0427\u0438\u0441\u043B\u043E \u043A\u0430\u043B\u0435\u043D\u0434\u0430\u0440\u044F",
+            "5": "\u0412\u044B\u0441\u0448\u0435\u0435 \u0441\u0443\u0449\u0435\u0441\u0442\u0432\u043E"
+          }
+        },
+        {
+          id: "d047",
+          rows: ["##\u043C\u043E\u0433", "#\u0442\u0430\u0431\u0443", "\u043F\u043E\u0441\u043E\u043B", "\u0435\u0441\u043B\u0438#", "\u0441\u0442\u043E##"],
+          across: {
+            "1": "\u041E\u043D ___ \u0431\u044B \u043F\u0440\u0438\u0439\u0442\u0438",
+            "4": "\u0417\u0430\u043F\u0440\u0435\u0442",
+            "5": "\u0414\u0438\u043F\u043B\u043E\u043C\u0430\u0442",
+            "6": "\u041F\u0440\u0438 \u0443\u0441\u043B\u043E\u0432\u0438\u0438, \u0447\u0442\u043E",
+            "7": "\u0421\u043E\u0442\u043D\u044F"
+          },
+          down: {
+            "1": "\u0421\u043B\u0438\u0432\u043E\u0447\u043D\u043E\u0435 \u0438\u043B\u0438 \u043F\u043E\u0434\u0441\u043E\u043B\u043D\u0435\u0447\u043D\u043E\u0435",
+            "2": "\u0418\u043C\u0438 \u043E\u043A\u043B\u0435\u0438\u0432\u0430\u044E\u0442 \u0441\u0442\u0435\u043D\u044B",
+            "3": "\u041D\u0435\u044F\u0441\u043D\u044B\u0439 \u0448\u0443\u043C",
+            "4": "\u0417\u0430\u0441\u0442\u043E\u043B\u044C\u043D\u0430\u044F \u0440\u0435\u0447\u044C; \u0436\u0430\u0440\u0435\u043D\u044B\u0439 \u0445\u043B\u0435\u0431",
+            "5": "\u0421\u043E\u0431\u0430\u043A\u0430"
+          }
+        },
+        {
+          id: "d048",
+          rows: ["\u0448\u0430\u0440##", "\u043E\u0442\u0435\u0446#", "\u043A\u043E\u043B\u0435\u0441", "#\u043C\u0438\u043D\u0430", "##\u0437\u0430\u0434"],
+          across: {
+            "1": "\u041A\u0440\u0443\u0433\u043B\u043E\u0435 \u0442\u0435\u043B\u043E",
+            "4": "\u041F\u0430\u043F\u0430",
+            "6": "\u0427\u0435\u0442\u044B\u0440\u0435 ___ \u0443 \u043C\u0430\u0448\u0438\u043D\u044B",
+            "8": "\u0412\u0437\u0440\u044B\u0432\u043D\u043E\u0435 \u0443\u0441\u0442\u0440\u043E\u0439\u0441\u0442\u0432\u043E; \u0433\u0440\u0438\u043C\u0430\u0441\u0430",
+            "9": "\u0417\u0430\u0434\u043D\u044F\u044F \u0447\u0430\u0441\u0442\u044C"
+          },
+          down: {
+            "1": "\u041F\u043E\u0442\u0440\u044F\u0441\u0435\u043D\u0438\u0435",
+            "2": "\u041C\u0435\u043B\u044C\u0447\u0430\u0439\u0448\u0430\u044F \u0447\u0430\u0441\u0442\u0438\u0446\u0430 \u0432\u0435\u0449\u0435\u0441\u0442\u0432\u0430",
+            "3": "\u0412\u044B\u043F\u0443\u0441\u043A \u0430\u043B\u044C\u0431\u043E\u043C\u0430",
+            "5": "\u0421\u0442\u043E\u0438\u043C\u043E\u0441\u0442\u044C",
+            "7": "\u041C\u0435\u0441\u0442\u043E \u0441 \u044F\u0431\u043B\u043E\u043D\u044F\u043C\u0438"
+          }
+        },
+        {
+          id: "d049",
+          rows: ["\u043B\u0443\u0447##", "\u0438\u0440\u0438\u0441#", "\u0441\u043E\u0441\u0435\u0434", "#\u043D\u0435\u0431\u043E", "##\u043B\u0435\u0433"],
+          across: {
+            "1": "\u0423\u0437\u043A\u0438\u0439 \u043F\u043E\u0442\u043E\u043A \u0441\u0432\u0435\u0442\u0430",
+            "4": "\u0426\u0432\u0435\u0442\u043E\u043A; \u043A\u043E\u043D\u0444\u0435\u0442\u0430",
+            "6": "\u0416\u0438\u0432\u0451\u0442 \u0440\u044F\u0434\u043E\u043C",
+            "8": "\u0413\u043E\u043B\u0443\u0431\u043E\u0435 \u043D\u0430\u0434 \u0433\u043E\u043B\u043E\u0432\u043E\u0439",
+            "9": "\u041E\u043D ___ \u0441\u043F\u0430\u0442\u044C"
+          },
+          down: {
+            "1": "\u0421\u0430\u043C\u0435\u0446 \u043B\u0438\u0441\u044B",
+            "2": "\u0423\u0449\u0435\u0440\u0431",
+            "3": "\u0422\u0430\u0431\u043B\u0438\u0446\u0430 ___",
+            "5": "\u041A\u0443\u043F\u0438\u043B ___ \u0448\u0430\u043F\u043A\u0443",
+            "7": "\u041A\u0440\u0443\u043F\u043D\u0430\u044F \u043F\u043E\u0440\u043E\u0434\u0430 \u0441\u043E\u0431\u0430\u043A"
+          }
+        },
+        {
+          id: "d050",
+          rows: ["##\u0432\u0438\u043D", "\u0443\u0432\u0435\u0434\u0438", "\u0445\u043E\u0447\u0435\u0442", "\u043E\u0434\u0435\u0442\u044C", "\u0434\u0430\u0440##"],
+          across: {
+            "1": "\u041A\u0430\u0440\u0442\u0430 ___ \u0432 \u0440\u0435\u0441\u0442\u043E\u0440\u0430\u043D\u0435",
+            "4": "___ \u0441\u043E\u0431\u0430\u043A\u0443!",
+            "6": "\u041E\u043D ___ \u0435\u0441\u0442\u044C",
+            "7": "___ \u0440\u0435\u0431\u0451\u043D\u043A\u0430",
+            "8": "\u041F\u043E\u0434\u0430\u0440\u043E\u043A; \u0442\u0430\u043B\u0430\u043D\u0442"
+          },
+          down: {
+            "1": "\u0412\u0440\u0435\u043C\u044F \u043F\u0435\u0440\u0435\u0434 \u043D\u043E\u0447\u044C\u044E",
+            "2": "\u0414\u043E\u0436\u0434\u044C ___",
+            "3": "\u0422\u043E\u043D\u043A\u0430\u044F \u043D\u0438\u0442\u043A\u0430",
+            "4": "\u0417\u0430\u0431\u043E\u0442\u0430",
+            "5": "\u0416\u0438\u0434\u043A\u043E\u0441\u0442\u044C \u0438\u0437 \u043A\u0440\u0430\u043D\u0430"
+          }
+        },
+        {
+          id: "d051",
+          rows: ["#\u0441\u043F\u0430\u0441", "#\u0440\u043E\u0441\u0442", "\u043C\u0435\u0447\u0442\u0430", "\u0438\u0434\u0435\u043C#", "\u0440\u0430\u043C\u0430#"],
+          across: {
+            "1": "\u041E\u043D ___ \u0440\u0435\u0431\u0451\u043D\u043A\u0430",
+            "5": "\u0412\u044B\u0441\u043E\u0442\u0430 \u0447\u0435\u043B\u043E\u0432\u0435\u043A\u0430",
+            "6": "\u0417\u0430\u0432\u0435\u0442\u043D\u043E\u0435 \u0436\u0435\u043B\u0430\u043D\u0438\u0435",
+            "7": "\u041C\u044B ___ \u0434\u043E\u043C\u043E\u0439",
+            "8": "\u041E\u043F\u0440\u0430\u0432\u0430 \u043A\u0430\u0440\u0442\u0438\u043D\u044B"
+          },
+          down: {
+            "1": "\u0414\u0435\u043D\u044C \u043D\u0435\u0434\u0435\u043B\u0438; \u043E\u043A\u0440\u0443\u0436\u0435\u043D\u0438\u0435",
+            "2": "\u0421\u043A\u043E\u043B\u044C\u043A\u043E \u0441\u0442\u043E\u0438\u0442?",
+            "3": "\u0411\u043E\u043B\u0435\u0437\u043D\u044C \u0441 \u043F\u0440\u0438\u0441\u0442\u0443\u043F\u0430\u043C\u0438 \u0443\u0434\u0443\u0448\u044C\u044F",
+            "4": "\u041E\u043A\u043E\u043B\u043E ___ \u0447\u0435\u043B\u043E\u0432\u0435\u043A",
+            "6": "\u0412\u0441\u0435\u043B\u0435\u043D\u043D\u0430\u044F; \u043D\u0435 \u0432\u043E\u0439\u043D\u0430"
+          }
+        },
+        {
+          id: "d052",
+          rows: ["#\u0441\u043C\u0435\u0445", "#\u043C\u043E\u0434\u0430", "\u0445\u043E\u0442\u0438\u043C", "\u0443\u0433\u043E\u043D#", "\u043A\u0443\u0440\u044B#"],
+          across: {
+            "1": "\u0425\u043E\u0445\u043E\u0442",
+            "5": "\u0412\u0435\u044F\u043D\u0438\u0435 \u0432 \u043E\u0434\u0435\u0436\u0434\u0435",
+            "6": "\u041C\u044B ___ \u043C\u0438\u0440\u0430",
+            "7": "\u041A\u0440\u0430\u0436\u0430 \u043C\u0430\u0448\u0438\u043D\u044B",
+            "8": "\u0414\u043E\u043C\u0430\u0448\u043D\u0438\u0435 \u043F\u0442\u0438\u0446\u044B"
+          },
+          down: {
+            "1": "\u042F ___ \u044D\u0442\u043E \u0441\u0434\u0435\u043B\u0430\u0442\u044C",
+            "2": "\u0414\u0432\u0438\u0433\u0430\u0442\u0435\u043B\u044C",
+            "3": "\u041C\u044B ___",
+            "4": "\u0413\u0440\u0443\u0431\u0438\u044F\u043D",
+            "6": "\u0423\u0434\u0430\u0440 \u0432 \u0431\u043E\u043A\u0441\u0435"
+          }
+        },
+        {
+          id: "d053",
+          rows: ["#\u0441\u043D\u043E\u0431", "#\u0437\u0430\u0442\u043E", "\u0434\u0430\u043B\u0435\u043A", "\u0443\u0434\u0435\u043B#", "\u0448\u0438\u0442\u044C#"],
+          across: {
+            "1": "\u0412\u044B\u0441\u043E\u043A\u043E\u043C\u0435\u0440\u043D\u044B\u0439 \u0447\u0435\u043B\u043E\u0432\u0435\u043A",
+            "5": "\u041D\u043E \u0432\u0437\u0430\u043C\u0435\u043D",
+            "6": "\u041E\u043D ___ \u043E\u0442 \u0438\u0441\u0442\u0438\u043D\u044B",
+            "7": "\u0423\u0447\u0430\u0441\u0442\u044C",
+            "8": "\u0420\u0430\u0431\u043E\u0442\u0430\u0442\u044C \u0438\u0433\u043B\u043E\u0439"
+          },
+          down: {
+            "1": "\u041F\u043E\u0437\u0430\u0434\u0438",
+            "2": "\u041D\u0430\u0431\u0435\u0433; \u0442\u043E\u043D\u043A\u0438\u0439 \u0441\u043B\u043E\u0439",
+            "3": "\u0413\u043E\u0441\u0442\u0438\u043D\u0438\u0446\u0430",
+            "4": "\u0421\u0442\u043E\u0440\u043E\u043D\u0430 \u0442\u0435\u043B\u0430",
+            "6": "\u0421\u0442\u0440\u0443\u0438 \u0432\u043E\u0434\u044B \u0432 \u0432\u0430\u043D\u043D\u043E\u0439"
+          }
+        },
+        {
+          id: "d054",
+          rows: ["##\u0434\u0435\u043B", "#\u043B\u0443\u043D\u0430", "\u0438\u0433\u0440\u043E\u043A", "\u0431\u0443\u043D\u0442#", "\u043E\u043D\u043E##"],
+          across: {
+            "1": "\u041C\u043D\u043E\u0433\u043E ___",
+            "4": "\u0421\u043F\u0443\u0442\u043D\u0438\u043A \u0417\u0435\u043C\u043B\u0438",
+            "5": "\u0423\u0447\u0430\u0441\u0442\u043D\u0438\u043A \u0438\u0433\u0440\u044B",
+            "6": "\u041C\u044F\u0442\u0435\u0436",
+            "7": "\u041C\u0435\u0441\u0442\u043E\u0438\u043C\u0435\u043D\u0438\u0435 \u0441\u0440\u0435\u0434\u043D\u0435\u0433\u043E \u0440\u043E\u0434\u0430"
+          },
+          down: {
+            "1": "\u041F\u043B\u043E\u0445\u043E",
+            "2": "\u041F\u043E\u043B\u043E\u0441\u043A\u0443\u043D",
+            "3": "\u041F\u043E\u043A\u0440\u044B\u0442\u0438\u0435 \u0434\u043B\u044F \u043D\u043E\u0433\u0442\u0435\u0439",
+            "4": "\u041E\u0431\u043C\u0430\u043D\u0449\u0438\u043A",
+            "5": "\u041F\u043E\u0442\u043E\u043C\u0443 \u0447\u0442\u043E"
+          }
+        },
+        {
+          id: "d055",
+          rows: ["\u0448\u0443\u043C##", "\u0443\u0440\u043E\u043A#", "\u0442\u0430\u043B\u043E\u043D", "#\u043D\u043E\u0433\u0430", "##\u0442\u043E\u043C"],
+          across: {
+            "1": "\u0413\u0430\u043C",
+            "4": "\u0417\u0430\u043D\u044F\u0442\u0438\u0435 \u0432 \u0448\u043A\u043E\u043B\u0435",
+            "6": "\u041A\u0443\u043F\u043E\u043D",
+            "8": "\u041A\u043E\u043D\u0435\u0447\u043D\u043E\u0441\u0442\u044C \u0434\u043B\u044F \u0445\u043E\u0434\u044C\u0431\u044B",
+            "9": "\u041A\u043D\u0438\u0433\u0430 \u0438\u0437 \u0441\u043E\u0431\u0440\u0430\u043D\u0438\u044F"
+          },
+          down: {
+            "1": "\u041A\u043E\u0440\u043E\u043B\u0435\u0432\u0441\u043A\u0438\u0439 \u043A\u043B\u043E\u0443\u043D",
+            "2": "\u0420\u0430\u0434\u0438\u043E\u0430\u043A\u0442\u0438\u0432\u043D\u044B\u0439 \u043C\u0435\u0442\u0430\u043B\u043B",
+            "3": "\u0422\u044F\u0436\u0451\u043B\u044B\u0439 \u043C\u043E\u043B\u043E\u0442\u043E\u043A",
+            "5": "___ \u0442\u044B \u0436\u0434\u0451\u0448\u044C?",
+            "7": "\u041F\u043E\u043C\u043E\u0433\u0438 ___"
+          }
+        },
+        {
+          id: "d056",
+          rows: ["\u0432\u0435\u043A##", "\u0438\u0434\u0443\u0442#", "\u0434\u0438\u043B\u0435\u0440", "#\u043C\u0430\u043C\u0430", "##\u043A\u0430\u043A"],
+          across: {
+            "1": "\u0421\u0442\u043E \u043B\u0435\u0442",
+            "4": "\u0427\u0430\u0441\u044B ___",
+            "6": "\u041F\u0440\u043E\u0434\u0430\u0432\u0435\u0446",
+            "8": "\u041C\u0430\u0442\u044C",
+            "9": "\u041A\u0430\u043A\u0438\u043C \u043E\u0431\u0440\u0430\u0437\u043E\u043C"
+          },
+          down: {
+            "1": "\u041F\u0435\u0439\u0437\u0430\u0436; \u0440\u0430\u0437\u043D\u043E\u0432\u0438\u0434\u043D\u043E\u0441\u0442\u044C",
+            "2": "\u041C\u044B ___ \u0441\u0443\u043F",
+            "3": "\u0421\u0436\u0430\u0442\u0430\u044F \u0440\u0443\u043A\u0430",
+            "5": "\u041F\u0440\u0435\u0434\u043C\u0435\u0442 \u0440\u0430\u0437\u0433\u043E\u0432\u043E\u0440\u0430",
+            "7": "\u0427\u043B\u0435\u043D\u0438\u0441\u0442\u043E\u043D\u043E\u0433\u043E\u0435 \u0441 \u043A\u043B\u0435\u0448\u043D\u044F\u043C\u0438"
+          }
+        },
+        {
+          id: "d057",
+          rows: ["#\u0442\u043E\u043F#", "\u0431\u043E\u043A\u0430\u043B", "\u043E\u043F\u043E\u0440\u0430", "\u0433\u043E\u043B\u043E\u0434", "#\u0440\u043E\u043C#"],
+          across: {
+            "1": "\u041A\u043E\u0440\u043E\u0442\u043A\u0430\u044F \u043C\u0430\u0439\u043A\u0430",
+            "4": "\u0424\u0443\u0436\u0435\u0440",
+            "6": "\u041F\u043E\u0434\u0434\u0435\u0440\u0436\u043A\u0430",
+            "7": "\u0421\u0438\u043B\u044C\u043D\u043E\u0435 \u0436\u0435\u043B\u0430\u043D\u0438\u0435 \u0435\u0441\u0442\u044C",
+            "8": "\u041F\u0438\u0440\u0430\u0442\u0441\u043A\u0438\u0439 \u043D\u0430\u043F\u0438\u0442\u043E\u043A"
+          },
+          down: {
+            "1": "\u0420\u0443\u0431\u0438\u0442 \u0434\u0440\u043E\u0432\u0430",
+            "2": "\u0412\u043E\u0437\u043B\u0435",
+            "3": "\u0421\u0443\u0434\u043D\u043E \u0434\u043B\u044F \u043F\u0435\u0440\u0435\u043F\u0440\u0430\u0432\u044B",
+            "4": "\u0412\u044B\u0441\u0448\u0435\u0435 \u0441\u0443\u0449\u0435\u0441\u0442\u0432\u043E",
+            "5": "\u0421\u043E\u0433\u043B\u0430\u0441\u0438\u0435; \u043D\u0430 \u0441\u0432\u043E\u0439 ___"
+          }
+        },
+        {
+          id: "d058",
+          rows: ["##\u0442\u0443\u0442", "#\u043D\u0430\u0434\u043E", "\u043A\u0430\u0431\u0430\u043D", "\u043E\u043C\u0430\u0440#", "\u043B\u0438\u043A##"],
+          across: {
+            "1": "\u0417\u0434\u0435\u0441\u044C",
+            "4": "\u041D\u0443\u0436\u043D\u043E",
+            "5": "\u0414\u0438\u043A\u0430\u044F \u0441\u0432\u0438\u043D\u044C\u044F",
+            "6": "\u041A\u0440\u0443\u043F\u043D\u044B\u0439 \u043C\u043E\u0440\u0441\u043A\u043E\u0439 \u0440\u0430\u043A",
+            "7": "\u041B\u0438\u0446\u043E \u043D\u0430 \u0438\u043A\u043E\u043D\u0435"
+          },
+          down: {
+            "1": "\u0421\u0443\u0448\u0451\u043D\u044B\u0435 \u043B\u0438\u0441\u0442\u044C\u044F \u0434\u043B\u044F \u043A\u0443\u0440\u0435\u043D\u0438\u044F",
+            "2": "\u0422\u043E\u043B\u0447\u043E\u043A",
+            "3": "\u0417\u0432\u0443\u0447\u0430\u043D\u0438\u0435; \u043E\u0442\u0442\u0435\u043D\u043E\u043A",
+            "4": "\u0421 ___ \u0411\u043E\u0433",
+            "5": "\u0417\u0430\u043E\u0441\u0442\u0440\u0451\u043D\u043D\u0430\u044F \u043F\u0430\u043B\u043A\u0430; \u043F\u043B\u043E\u0445\u0430\u044F \u043E\u0446\u0435\u043D\u043A\u0430"
+          }
+        },
+        {
+          id: "d059",
+          rows: ["##\u0442\u0440\u0438", "#\u0433\u0440\u0430\u0434", "\u043F\u0440\u0438\u0434\u0443", "\u0440\u0443\u043A\u0430#", "\u0438\u0437\u043E##"],
+          across: {
+            "1": "\u0427\u0438\u0441\u043B\u043E 3",
+            "4": "\u041B\u0435\u0434\u044F\u043D\u044B\u0435 \u043E\u0441\u0430\u0434\u043A\u0438",
+            "5": "\u042F ___ \u0437\u0430\u0432\u0442\u0440\u0430",
+            "6": "\u041A\u043E\u043D\u0435\u0447\u043D\u043E\u0441\u0442\u044C \u0441 \u043F\u0430\u043B\u044C\u0446\u0430\u043C\u0438",
+            "7": "___ \u0432\u0441\u0435\u0445 \u0441\u0438\u043B"
+          },
+          down: {
+            "1": "\u041E\u0431\u043B\u0435\u0433\u0430\u044E\u0449\u0438\u0439 \u043A\u043E\u0441\u0442\u044E\u043C",
+            "2": "\u0414\u043E\u0432\u043E\u043B\u044C\u043D\u0430",
+            "3": "\u042F ___ \u0432 \u0448\u043A\u043E\u043B\u0443",
+            "4": "\u041F\u043E\u043A\u043B\u0430\u0436\u0430",
+            "5": "\u041F\u0440\u0435\u0434\u043B\u043E\u0433: ___ \u0441\u0432\u0435\u0442\u0435"
+          }
+        },
+        {
+          id: "d060",
+          rows: ["##\u0447\u0430\u0441", "#\u0432\u0435\u0442\u043E", "\u043F\u043E\u0440\u043E\u043A", "\u0440\u0438\u0442\u043C#", "\u043E\u043D\u0430##"],
+          across: {
+            "1": "\u0428\u0435\u0441\u0442\u044C\u0434\u0435\u0441\u044F\u0442 \u043C\u0438\u043D\u0443\u0442",
+            "4": "\u0417\u0430\u043F\u0440\u0435\u0442",
+            "5": "\u0418\u0437\u044A\u044F\u043D",
+            "6": "\u0422\u0435\u043C\u043F",
+            "7": "\u041C\u0435\u0441\u0442\u043E\u0438\u043C\u0435\u043D\u0438\u0435 \u0436\u0435\u043D\u0441\u043A\u043E\u0433\u043E \u0440\u043E\u0434\u0430"
+          },
+          down: {
+            "1": "\u041B\u0438\u043D\u0438\u044F",
+            "2": "\u041C\u0435\u043B\u044C\u0447\u0430\u0439\u0448\u0430\u044F \u0447\u0430\u0441\u0442\u0438\u0446\u0430 \u0432\u0435\u0449\u0435\u0441\u0442\u0432\u0430",
+            "3": "\u0410\u043F\u0435\u043B\u044C\u0441\u0438\u043D\u043E\u0432\u044B\u0439 \u043D\u0430\u043F\u0438\u0442\u043E\u043A",
+            "4": "\u0421\u043E\u043B\u0434\u0430\u0442",
+            "5": "\u041E: \u043A\u043D\u0438\u0433\u0430 ___ \u0432\u043E\u0439\u043D\u0443"
+          }
+        },
+        {
+          id: "d061",
+          rows: ["##\u043C\u0443\u0436", "#\u0440\u0435\u0439\u0434", "\u0441\u043E\u0436\u043C\u0438", "\u0435\u0437\u0434\u0430#", "\u0442\u0430\u0443##"],
+          across: {
+            "1": "\u0421\u0443\u043F\u0440\u0443\u0433",
+            "4": "\u041D\u0430\u043B\u0451\u0442; \u0441\u0442\u043E\u044F\u043D\u043A\u0430 \u0441\u0443\u0434\u043E\u0432",
+            "5": "___ \u043A\u0443\u043B\u0430\u043A!",
+            "6": "\u041F\u043E\u0435\u0437\u0434\u043A\u0430",
+            "7": "\u0413\u0440\u0435\u0447\u0435\u0441\u043A\u0430\u044F \u0431\u0443\u043A\u0432\u0430"
+          },
+          down: {
+            "1": "\u041F\u043E\u0441\u0435\u0440\u0435\u0434\u0438\u043D\u0435",
+            "2": "\u041C\u043D\u043E\u0436\u0435\u0441\u0442\u0432\u043E",
+            "3": "___ \u043C\u0435\u043D\u044F, \u0438 \u044F \u0432\u0435\u0440\u043D\u0443\u0441\u044C",
+            "4": "\u0426\u0432\u0435\u0442\u043E\u043A \u0441 \u0448\u0438\u043F\u0430\u043C\u0438",
+            "5": "\u041F\u0430\u0440\u0442\u0438\u044F \u0432 \u0442\u0435\u043D\u043D\u0438\u0441\u0435"
+          }
+        },
+        {
+          id: "d062",
+          rows: ["\u0447\u0438\u043D##", "\u0438\u0442\u0430\u043A#", "\u043F\u043E\u0441\u043E\u043B", "#\u0433\u043E\u0440\u0435", "##\u0441\u0430\u043D"],
+          across: {
+            "1": "\u0417\u0432\u0430\u043D\u0438\u0435",
+            "4": "\u0417\u043D\u0430\u0447\u0438\u0442",
+            "6": "\u0414\u0438\u043F\u043B\u043E\u043C\u0430\u0442",
+            "8": "\u0411\u043E\u043B\u044C\u0448\u0430\u044F \u043F\u0435\u0447\u0430\u043B\u044C",
+            "9": "\u0414\u0443\u0445\u043E\u0432\u043D\u043E\u0435 \u0437\u0432\u0430\u043D\u0438\u0435"
+          },
+          down: {
+            "1": "\u041C\u0438\u043A\u0440\u043E\u0441\u0445\u0435\u043C\u0430",
+            "2": "\u0420\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442",
+            "3": "\u041A\u0430\u0447\u0430\u0435\u0442 \u0432\u043E\u0434\u0443",
+            "5": "\u0412\u043D\u0435\u0448\u043D\u0438\u0439 \u0441\u043B\u043E\u0439 \u0434\u0435\u0440\u0435\u0432\u0430",
+            "7": "\u0420\u0430\u0441\u0442\u0435\u043D\u0438\u0435 \u0434\u043B\u044F \u0442\u043A\u0430\u043D\u0438"
+          }
+        },
+        {
+          id: "d063",
+          rows: ["\u043A\u0443\u0448##", "\u0443\u043A\u0443\u0441#", "\u0431\u0430\u0440\u0430\u043D", "#\u0437\u0438\u043C\u0430", "##\u043D\u043E\u0441"],
+          across: {
+            "1": "\u0411\u043E\u043B\u044C\u0448\u043E\u0439 \u0432\u044B\u0438\u0433\u0440\u044B\u0448",
+            "4": "\u0421\u043B\u0435\u0434 \u043E\u0442 \u0437\u0443\u0431\u043E\u0432",
+            "6": "\u0421\u0430\u043C\u0435\u0446 \u043E\u0432\u0446\u044B",
+            "8": "\u0412\u0440\u0435\u043C\u044F \u0433\u043E\u0434\u0430 \u0441\u043E \u0441\u043D\u0435\u0433\u043E\u043C",
+            "9": "\u041E\u0440\u0433\u0430\u043D \u043E\u0431\u043E\u043D\u044F\u043D\u0438\u044F"
+          },
+          down: {
+            "1": "\u0428\u0435\u0441\u0442\u0438\u0433\u0440\u0430\u043D\u043D\u0438\u043A",
+            "2": "\u0420\u0430\u0441\u043F\u043E\u0440\u044F\u0436\u0435\u043D\u0438\u0435",
+            "3": "\u0411\u0440\u0430\u0442 \u0436\u0435\u043D\u044B",
+            "5": "\u042D\u0442\u043E ___ \u0441\u043E\u0431\u043E\u0439 \u0440\u0430\u0437\u0443\u043C\u0435\u0435\u0442\u0441\u044F",
+            "7": "\u0423 ___ \u0433\u043E\u0441\u0442\u0438"
+          }
+        },
+        {
+          id: "d064",
+          rows: ["##\u0435\u0441\u0442", "\u043F\u043E\u0436\u0430\u0440", "\u0430\u0432\u0435\u043D\u044E", "\u0440\u043E\u043B\u0438\u043A", "\u0438\u0449\u0438##"],
+          across: {
+            "1": "\u041E\u043D ___ \u043A\u0430\u0448\u0443",
+            "4": "\u0421\u0438\u043B\u044C\u043D\u044B\u0439 \u043E\u0433\u043E\u043D\u044C",
+            "6": "\u0428\u0438\u0440\u043E\u043A\u0430\u044F \u0443\u043B\u0438\u0446\u0430 \u0432 \u041D\u044C\u044E-\u0419\u043E\u0440\u043A\u0435",
+            "7": "\u041A\u043E\u043B\u0451\u0441\u0438\u043A\u043E; \u0432\u0438\u0434\u0435\u043E\u043A\u043B\u0438\u043F",
+            "8": "___ \u0432\u0435\u0442\u0440\u0430 \u0432 \u043F\u043E\u043B\u0435!"
+          },
+          down: {
+            "1": "\u0415\u0441\u043B\u0438 (\u0443\u0441\u0442\u0430\u0440.)",
+            "2": "\u0417\u0438\u043C\u043D\u0438\u0439 \u0442\u0440\u0430\u043D\u0441\u043F\u043E\u0440\u0442",
+            "3": "\u0424\u043E\u043A\u0443\u0441",
+            "4": "\u0421\u043F\u043E\u0440 \u043D\u0430 \u0438\u043D\u0442\u0435\u0440\u0435\u0441",
+            "5": "\u041C\u043E\u0440\u043A\u043E\u0432\u044C, \u0441\u0432\u0451\u043A\u043B\u0430"
+          }
+        },
+        {
+          id: "d065",
+          rows: ["##\u0432\u0441\u0435", "#\u0443\u0434\u0435\u043B", "\u0441\u043A\u0430\u043B\u0430", "\u043F\u043E\u043B\u0430#", "\u0438\u043B\u0438##"],
+          across: {
+            "1": "\u041A\u0430\u0436\u0434\u044B\u0439 \u0431\u0435\u0437 \u0438\u0441\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u044F",
+            "4": "\u0423\u0447\u0430\u0441\u0442\u044C",
+            "5": "\u0423\u0442\u0451\u0441",
+            "6": "\u041A\u0440\u0430\u0439 \u043E\u0434\u0435\u0436\u0434\u044B",
+            "7": "\u0421\u043E\u044E\u0437 \u0432\u044B\u0431\u043E\u0440\u0430"
+          },
+          down: {
+            "1": "\u0414\u0430\u043B\u0435\u043A\u043E",
+            "2": "\u041E\u043D\u0430 ___ \u0432 \u043F\u043E\u0435\u0437\u0434",
+            "3": "\u041E\u043D\u0430 ___ \u044F\u0431\u043B\u043E\u043A\u043E",
+            "4": "\u0418\u043D\u044A\u0435\u043A\u0446\u0438\u044F",
+            "5": "___ \u0441\u043F\u043E\u043A\u043E\u0439\u043D\u043E!"
+          }
+        },
+        {
+          id: "d066",
+          rows: ["##\u0433\u0438\u0434", "#\u043A\u0443\u0434\u0430", "\u043B\u0438\u0434\u0435\u0440", "\u0435\u043D\u043E\u0442#", "\u0434\u043E\u043A##"],
+          across: {
+            "1": "\u042D\u043A\u0441\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0434",
+            "4": "\u0412 \u043A\u0430\u043A\u043E\u043C \u043D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0438",
+            "5": "\u0412\u0435\u0434\u0443\u0449\u0438\u0439, \u0432\u043E\u0436\u0430\u043A",
+            "6": "\u041F\u043E\u043B\u043E\u0441\u043A\u0443\u043D",
+            "7": "\u041F\u0440\u0438\u0447\u0430\u043B \u0434\u043B\u044F \u0440\u0435\u043C\u043E\u043D\u0442\u0430 \u0441\u0443\u0434\u043E\u0432"
+          },
+          down: {
+            "1": "\u0421\u0438\u0433\u043D\u0430\u043B \u043F\u0430\u0440\u043E\u0432\u043E\u0437\u0430",
+            "2": "\u0414\u043E\u0436\u0434\u044C ___",
+            "3": "\u041F\u043E\u0434\u0430\u0440\u043E\u043A; \u0442\u0430\u043B\u0430\u043D\u0442",
+            "4": "\u0424\u0438\u043B\u044C\u043C\u044B",
+            "5": "\u0417\u0430\u043C\u0451\u0440\u0437\u0448\u0430\u044F \u0432\u043E\u0434\u0430"
+          }
+        },
+        {
+          id: "d067",
+          rows: ["##\u0432\u0448\u0438", "#\u043C\u043E\u0438\u043C", "\u0434\u043E\u0439\u0442\u0438", "\u043B\u0435\u043D\u044C#", "\u044F\u043C\u0430##"],
+          across: {
+            "1": "\u041C\u0435\u043B\u043A\u0438\u0435 \u043F\u0430\u0440\u0430\u0437\u0438\u0442\u044B",
+            "4": "\u0421 ___ \u0434\u0440\u0443\u0433\u043E\u043C",
+            "5": "\u0414\u043E\u0431\u0440\u0430\u0442\u044C\u0441\u044F \u043F\u0435\u0448\u043A\u043E\u043C",
+            "6": "\u041D\u0435\u0436\u0435\u043B\u0430\u043D\u0438\u0435 \u0442\u0440\u0443\u0434\u0438\u0442\u044C\u0441\u044F",
+            "7": "\u0423\u0433\u043B\u0443\u0431\u043B\u0435\u043D\u0438\u0435 \u0432 \u0437\u0435\u043C\u043B\u0435"
+          },
+          down: {
+            "1": "\u0412\u043E\u043E\u0440\u0443\u0436\u0451\u043D\u043D\u044B\u0439 \u043A\u043E\u043D\u0444\u043B\u0438\u043A\u0442",
+            "2": "\u0420\u0430\u0431\u043E\u0442\u0430\u0442\u044C \u0438\u0433\u043B\u043E\u0439",
+            "3": "\u041C\u0435\u0441\u0442\u043E\u0438\u043C\u0435\u043D\u0438\u0435: \u0441 ___",
+            "4": "\u041C\u044B ___ \u043F\u043E\u0441\u0443\u0434\u0443",
+            "5": "\u041F\u0440\u0435\u0434\u043B\u043E\u0433: \u043F\u043E\u0434\u0430\u0440\u043E\u043A ___ \u043C\u0430\u043C\u044B"
+          }
+        },
+        {
+          id: "d068",
+          rows: ["##\u043C\u0435\u0440", "#\u0441\u043E\u0432\u0430", "\u043A\u043B\u0435\u0440\u043A", "\u0442\u043E\u0433\u043E#", "\u043E\u043D\u043E##"],
+          across: {
+            "1": "\u041F\u0440\u0438\u043D\u044F\u0442\u044C ___",
+            "4": "\u041D\u043E\u0447\u043D\u0430\u044F \u043F\u0442\u0438\u0446\u0430",
+            "5": "\u041A\u043E\u043D\u0442\u043E\u0440\u0441\u043A\u0438\u0439 \u0441\u043B\u0443\u0436\u0430\u0449\u0438\u0439",
+            "6": "\u0420\u0430\u0434\u0438 ___",
+            "7": "\u041C\u0435\u0441\u0442\u043E\u0438\u043C\u0435\u043D\u0438\u0435 \u0441\u0440\u0435\u0434\u043D\u0435\u0433\u043E \u0440\u043E\u0434\u0430"
+          },
+          down: {
+            "1": "\u0423 ___ \u0434\u0440\u0443\u0433\u0430",
+            "2": "\u0415\u0432\u0440\u043E\u043F\u0435\u0439\u0441\u043A\u0430\u044F \u0432\u0430\u043B\u044E\u0442\u0430",
+            "3": "\u0427\u043B\u0435\u043D\u0438\u0441\u0442\u043E\u043D\u043E\u0433\u043E\u0435 \u0441 \u043A\u043B\u0435\u0448\u043D\u044F\u043C\u0438",
+            "4": "\u0425\u043E\u0431\u043E\u0442\u043D\u043E\u0435 \u0436\u0438\u0432\u043E\u0442\u043D\u043E\u0435",
+            "5": "\u0412\u043E\u043F\u0440\u043E\u0441 \u043E \u0447\u0435\u043B\u043E\u0432\u0435\u043A\u0435"
+          }
+        },
+        {
+          id: "d069",
+          rows: ["\u0448\u0435\u0444##", "\u043E\u0434\u0438\u043D#", "\u0432\u0438\u043D\u0438\u043B", "#\u043C\u0430\u043C\u0430", "##\u043B\u0438\u043A"],
+          across: {
+            "1": "\u041D\u0430\u0447\u0430\u043B\u044C\u043D\u0438\u043A",
+            "4": "\u0427\u0438\u0441\u043B\u043E 1",
+            "6": "\u041F\u043B\u0430\u0441\u0442\u0438\u043D\u043A\u0430 \u0434\u043B\u044F \u043F\u0440\u043E\u0438\u0433\u0440\u044B\u0432\u0430\u0442\u0435\u043B\u044F",
+            "8": "\u041C\u0430\u0442\u044C",
+            "9": "\u041B\u0438\u0446\u043E \u043D\u0430 \u0438\u043A\u043E\u043D\u0435"
+          },
+          down: {
+            "1": "\u0421\u0442\u0440\u043E\u0447\u043A\u0430 \u043D\u0438\u0442\u043E\u043A",
+            "2": "\u041C\u044B ___ \u0441\u0443\u043F",
+            "3": "\u041A\u043E\u043D\u0435\u0446",
+            "5": "\u0421 ___ \u0438\u043D\u0442\u0435\u0440\u0435\u0441\u043D\u043E",
+            "7": "\u041F\u043E\u043A\u0440\u044B\u0442\u0438\u0435 \u0434\u043B\u044F \u043D\u043E\u0433\u0442\u0435\u0439"
+          }
+        },
+        {
+          id: "d070",
+          rows: ["\u0432\u043E\u043D##", "\u043E\u0431\u0435\u0442#", "\u0442\u0435\u0447\u0435\u0442", "#\u0434\u0435\u043B\u043E", "##\u043C\u043E\u0439"],
+          across: {
+            "1": "\u0412\u043E\u0442 \u0442\u0430\u043C; \u0443\u0445\u043E\u0434\u0438 \u043F\u0440\u043E\u0447\u044C",
+            "4": "\u041A\u043B\u044F\u0442\u0432\u0430",
+            "6": "\u0420\u0435\u043A\u0430 ___",
+            "8": "\u0417\u0430\u043D\u044F\u0442\u0438\u0435",
+            "9": "\u041F\u0440\u0438\u043D\u0430\u0434\u043B\u0435\u0436\u0430\u0449\u0438\u0439 \u043C\u043D\u0435"
+          },
+          down: {
+            "1": "___ \u0438 \u0432\u0441\u0451!",
+            "2": "\u0414\u043D\u0435\u0432\u043D\u0430\u044F \u0435\u0434\u0430",
+            "3": "___ \u0434\u044B\u0448\u0430\u0442\u044C",
+            "5": "\u041E\u0440\u0433\u0430\u043D\u0438\u0437\u043C",
+            "7": "\u0421 ___ \u043F\u043E\u0440\u044B"
+          }
+        },
+        {
+          id: "d071",
+          rows: ["##\u043D\u0438\u0437", "#\u043D\u0430\u0434\u043E", "\u0432\u043E\u0448\u0435\u043B", "\u0430\u0440\u0438\u044F#", "\u0448\u0430\u0445##"],
+          across: {
+            "1": "\u041D\u0438\u0436\u043D\u044F\u044F \u0447\u0430\u0441\u0442\u044C",
+            "4": "\u041D\u0443\u0436\u043D\u043E",
+            "5": "\u041E\u043D ___ \u0432 \u043A\u043E\u043C\u043D\u0430\u0442\u0443",
+            "6": "\u0421\u043E\u043B\u044C\u043D\u044B\u0439 \u043D\u043E\u043C\u0435\u0440 \u0432 \u043E\u043F\u0435\u0440\u0435",
+            "7": "\u0423\u0433\u0440\u043E\u0437\u0430 \u043A\u043E\u0440\u043E\u043B\u044E"
+          },
+          down: {
+            "1": "\u0421\u0440\u0435\u0434\u0438 ___ \u0434\u0440\u0443\u0437\u0435\u0439",
+            "2": "\u041C\u044B\u0441\u043B\u044C",
+            "3": "\u041E\u043D ___ \u043D\u0430 \u0432\u0435\u0441\u044C \u043C\u0438\u0440",
+            "4": "\u0416\u0438\u043B\u0438\u0449\u0435 \u043B\u0438\u0441\u044B",
+            "5": "\u041F\u0440\u0438\u043D\u0430\u0434\u043B\u0435\u0436\u0430\u0449\u0438\u0439 \u0432\u0430\u043C"
+          }
+        },
+        {
+          id: "d072",
+          rows: ["##\u043B\u043E\u0442", "#\u043F\u0438\u043A\u0435", "\u0441\u0430\u043C\u043E\u043C", "\u0443\u0440\u043E\u043D#", "\u043F\u0430\u043D##"],
+          across: {
+            "1": "\u041F\u0440\u0435\u0434\u043C\u0435\u0442 \u043D\u0430 \u0430\u0443\u043A\u0446\u0438\u043E\u043D\u0435",
+            "4": "\u041A\u0440\u0443\u0442\u043E\u0435 \u0441\u043D\u0438\u0436\u0435\u043D\u0438\u0435 \u0441\u0430\u043C\u043E\u043B\u0451\u0442\u0430",
+            "5": "\u0412 ___ \u0434\u0435\u043B\u0435",
+            "6": "\u0423\u0449\u0435\u0440\u0431",
+            "7": "\u0418\u043B\u0438 ___, \u0438\u043B\u0438 \u043F\u0440\u043E\u043F\u0430\u043B"
+          },
+          down: {
+            "1": "\u041A\u0438\u0441\u043B\u044B\u0439 \u0436\u0451\u043B\u0442\u044B\u0439 \u043F\u043B\u043E\u0434",
+            "2": "\u041C\u043D\u043E\u0433\u043E ___",
+            "3": "___ \u043D\u0435 \u043C\u0435\u043D\u0435\u0435",
+            "4": "\u0414\u0432\u043E\u0435",
+            "5": "\u041F\u0435\u0440\u0432\u043E\u0435 \u0431\u043B\u044E\u0434\u043E"
+          }
+        },
+        {
+          id: "d073",
+          rows: ["##\u0440\u0442\u0443", "#\u043A\u0443\u0440\u0441", "\u043F\u043E\u043B\u0435\u0442", "\u043E\u0440\u0435\u0445#", "\u043F\u0430\u0442##"],
+          across: {
+            "1": "\u0412\u043E ___ \u043F\u0435\u0440\u0435\u0441\u043E\u0445\u043B\u043E",
+            "4": "\u041D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435; \u043E\u0431\u0443\u0447\u0435\u043D\u0438\u0435",
+            "5": "\u041F\u0435\u0440\u0435\u043B\u0451\u0442",
+            "6": "\u041F\u043B\u043E\u0434 \u0441 \u0442\u0432\u0451\u0440\u0434\u043E\u0439 \u0441\u043A\u043E\u0440\u043B\u0443\u043F\u043E\u0439",
+            "7": "\u041D\u0438\u0447\u044C\u044F \u0432 \u0448\u0430\u0445\u043C\u0430\u0442\u0430\u0445"
+          },
+          down: {
+            "1": "\u0421\u0432\u0451\u0440\u043D\u0443\u0442\u044B\u0439 \u0431\u0438\u0441\u043A\u0432\u0438\u0442",
+            "2": "\u041D\u0435\u0442 ___ \u0440\u0443\u0431\u043B\u0435\u0439",
+            "3": "\u0418\u0437 \u043F\u0435\u0440\u0432\u044B\u0445 ___",
+            "4": "\u0412\u043D\u0435\u0448\u043D\u0438\u0439 \u0441\u043B\u043E\u0439 \u0434\u0435\u0440\u0435\u0432\u0430",
+            "5": "\u0421\u0432\u044F\u0449\u0435\u043D\u043D\u0438\u043A (\u0440\u0430\u0437\u0433.); \u043F\u043E\u043F\u0443\u043B\u044F\u0440\u043D\u0430\u044F \u043C\u0443\u0437\u044B\u043A\u0430"
+          }
+        },
+        {
+          id: "d074",
+          rows: ["##\u0442\u0443\u0437", "#\u0440\u043E\u0437\u0430", "\u0437\u0430\u0432\u043E\u0434", "\u0443\u0434\u0430\u0440#", "\u0431\u0430\u0440##"],
+          across: {
+            "1": "\u0421\u0442\u0430\u0440\u0448\u0430\u044F \u043A\u0430\u0440\u0442\u0430",
+            "4": "\u0426\u0432\u0435\u0442\u043E\u043A \u0441 \u0448\u0438\u043F\u0430\u043C\u0438",
+            "5": "\u0424\u0430\u0431\u0440\u0438\u043A\u0430",
+            "6": "\u0422\u043E\u043B\u0447\u043E\u043A",
+            "7": "\u0421\u0442\u043E\u0439\u043A\u0430 \u0441 \u043D\u0430\u043F\u0438\u0442\u043A\u0430\u043C\u0438"
+          },
+          down: {
+            "1": "\u041F\u0440\u0435\u0434\u043C\u0435\u0442 \u0442\u043E\u0440\u0433\u043E\u0432\u043B\u0438",
+            "2": "\u041E\u0440\u043D\u0430\u043C\u0435\u043D\u0442",
+            "3": "\u0417\u0430\u0434\u043D\u044F\u044F \u0447\u0430\u0441\u0442\u044C",
+            "4": "\u0414\u043E\u0432\u043E\u043B\u044C\u043D\u0430",
+            "5": "\u0418\u043C \u0436\u0443\u044E\u0442"
+          }
+        },
+        {
+          id: "d075",
+          rows: ["##\u043F\u0430\u0441", "#\u0432\u0435\u0442\u043E", "\u0432\u043E\u0440\u043E\u043D", "\u0438\u0434\u0435\u043C#", "\u043D\u0430\u0434##"],
+          across: {
+            "1": "\u041F\u0435\u0440\u0435\u0434\u0430\u0447\u0430 \u043C\u044F\u0447\u0430",
+            "4": "\u0417\u0430\u043F\u0440\u0435\u0442",
+            "5": "\u0411\u043E\u043B\u044C\u0448\u0430\u044F \u0447\u0451\u0440\u043D\u0430\u044F \u043F\u0442\u0438\u0446\u0430",
+            "6": "\u041C\u044B ___ \u0434\u043E\u043C\u043E\u0439",
+            "7": "\u0412\u044B\u0448\u0435"
+          },
+          down: {
+            "1": "\u0412\u043F\u0435\u0440\u0435\u0434\u0438",
+            "2": "\u041C\u0435\u043B\u044C\u0447\u0430\u0439\u0448\u0430\u044F \u0447\u0430\u0441\u0442\u0438\u0446\u0430 \u0432\u0435\u0449\u0435\u0441\u0442\u0432\u0430",
+            "3": "\u0421\u043D\u043E\u0432\u0438\u0434\u0435\u043D\u0438\u0435",
+            "4": "\u0416\u0438\u0434\u043A\u043E\u0441\u0442\u044C \u0438\u0437 \u043A\u0440\u0430\u043D\u0430",
+            "5": "\u041A\u0430\u0440\u0442\u0430 ___ \u0432 \u0440\u0435\u0441\u0442\u043E\u0440\u0430\u043D\u0435"
+          }
+        },
+        {
+          id: "d076",
+          rows: ["\u043B\u043E\u043C##", "\u0438\u0440\u0438\u0441#", "\u0441\u0435\u043D\u0430\u0442", "#\u043B\u0443\u043D\u0430", "##\u0442\u0438\u043A"],
+          across: {
+            "1": "\u0416\u0435\u043B\u0435\u0437\u043D\u044B\u0439 \u0441\u0442\u0435\u0440\u0436\u0435\u043D\u044C",
+            "4": "\u0426\u0432\u0435\u0442\u043E\u043A; \u043A\u043E\u043D\u0444\u0435\u0442\u0430",
+            "6": "\u0412\u0435\u0440\u0445\u043D\u044F\u044F \u043F\u0430\u043B\u0430\u0442\u0430",
+            "8": "\u0421\u043F\u0443\u0442\u043D\u0438\u043A \u0417\u0435\u043C\u043B\u0438",
+            "9": "\u041D\u0435\u0440\u0432\u043D\u043E\u0435 \u043F\u043E\u0434\u0451\u0440\u0433\u0438\u0432\u0430\u043D\u0438\u0435; \u0442\u043A\u0430\u043D\u044C"
+          },
+          down: {
+            "1": "\u0421\u0430\u043C\u0435\u0446 \u043B\u0438\u0441\u044B",
+            "2": "\u0421\u0442\u043E\u0440\u043E\u043D\u0430 \u043C\u043E\u043D\u0435\u0442\u044B; \u0445\u0438\u0449\u043D\u0430\u044F \u043F\u0442\u0438\u0446\u0430",
+            "3": "\u041F\u044F\u0442\u044C ___",
+            "5": "\u0417\u0438\u043C\u043D\u0438\u0439 \u0442\u0440\u0430\u043D\u0441\u043F\u043E\u0440\u0442",
+            "7": "\u0422\u0430\u043A\u0438\u043C \u043E\u0431\u0440\u0430\u0437\u043E\u043C"
+          }
+        },
+        {
+          id: "d077",
+          rows: ["##\u0447\u0435\u043C", "\u0441\u043C\u0435\u043D\u0430", "\u043C\u043E\u0440\u043E\u0437", "\u043E\u0434\u0435\u0442\u044C", "\u0433\u0430\u0437##"],
+          across: {
+            "1": "___ \u0431\u043E\u0433\u0430\u0442\u044B, \u0442\u0435\u043C \u0438 \u0440\u0430\u0434\u044B",
+            "4": "\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u043F\u0435\u0440\u0438\u043E\u0434",
+            "6": "\u0421\u0438\u043B\u044C\u043D\u044B\u0439 \u0445\u043E\u043B\u043E\u0434",
+            "7": "___ \u0440\u0435\u0431\u0451\u043D\u043A\u0430",
+            "8": "\u0415\u0433\u043E \u0436\u0433\u0443\u0442 \u043D\u0430 \u043F\u043B\u0438\u0442\u0435"
+          },
+          down: {
+            "1": "\u0421\u043A\u0432\u043E\u0437\u044C",
+            "2": "\u041F\u043E\u043B\u043E\u0441\u043A\u0443\u043D",
+            "3": "\u041B\u0435\u043A\u0430\u0440\u0441\u0442\u0432\u043E \u0434\u043B\u044F \u043D\u0430\u0442\u0438\u0440\u0430\u043D\u0438\u044F",
+            "4": "\u0414\u044B\u043C\u043A\u0430 \u043D\u0430\u0434 \u0433\u043E\u0440\u043E\u0434\u043E\u043C",
+            "5": "\u0412\u0435\u044F\u043D\u0438\u0435 \u0432 \u043E\u0434\u0435\u0436\u0434\u0435"
+          }
+        },
+        {
+          id: "d078",
+          rows: ["##\u043C\u043E\u0435", "\u043A\u0440\u043E\u0441\u0441", "\u043D\u0430\u043B\u0435\u0442", "\u0443\u0433\u043E\u043B\u044C", "\u0442\u0443\u0442##"],
+          across: {
+            "1": "\u042D\u0442\u043E ___ \u0434\u0435\u043B\u043E",
+            "4": "\u0411\u0435\u0433 \u043F\u043E \u043F\u0435\u0440\u0435\u0441\u0435\u0447\u0451\u043D\u043D\u043E\u0439 \u043C\u0435\u0441\u0442\u043D\u043E\u0441\u0442\u0438",
+            "6": "\u041D\u0430\u0431\u0435\u0433; \u0442\u043E\u043D\u043A\u0438\u0439 \u0441\u043B\u043E\u0439",
+            "7": "\u0422\u043E\u043F\u043B\u0438\u0432\u043E \u0438\u0437 \u0448\u0430\u0445\u0442\u044B",
+            "8": "\u0417\u0434\u0435\u0441\u044C"
+          },
+          down: {
+            "1": "\u0422\u044F\u0436\u0451\u043B\u044B\u0439 \u043C\u043E\u043B\u043E\u0442\u043E\u043A",
+            "2": "\u0423\u0448\u0430\u0441\u0442\u043E\u0435 \u0432\u044C\u044E\u0447\u043D\u043E\u0435 \u0436\u0438\u0432\u043E\u0442\u043D\u043E\u0435",
+            "3": "\u041A\u0443\u0448\u0430\u0442\u044C",
+            "4": "\u041F\u043B\u0435\u0442\u044C",
+            "5": "\u0422\u0443\u0448\u0451\u043D\u043E\u0435 \u0431\u043B\u044E\u0434\u043E \u0438\u0437 \u043E\u0432\u043E\u0449\u0435\u0439"
+          }
+        },
+        {
+          id: "d079",
+          rows: ["##\u043D\u043E\u0436", "#\u043D\u0435\u043C\u0443", "\u0442\u0430\u0431\u0430\u043A", "\u0443\u043C\u0435\u0440#", "\u0440\u0438\u0441##"],
+          across: {
+            "1": "\u0418\u043C \u0440\u0435\u0436\u0443\u0442",
+            "4": "\u041A ___ \u043F\u0440\u0438\u0448\u043B\u0438",
+            "5": "\u0421\u0443\u0448\u0451\u043D\u044B\u0435 \u043B\u0438\u0441\u0442\u044C\u044F \u0434\u043B\u044F \u043A\u0443\u0440\u0435\u043D\u0438\u044F",
+            "6": "\u0421\u043A\u043E\u043D\u0447\u0430\u043B\u0441\u044F",
+            "7": "\u041A\u0440\u0443\u043F\u0430 \u0434\u043B\u044F \u043F\u043B\u043E\u0432\u0430"
+          },
+          down: {
+            "1": "\u041C\u0430\u043D\u043D\u0430 ___",
+            "2": "\u041A\u0440\u0443\u043F\u043D\u044B\u0439 \u043C\u043E\u0440\u0441\u043A\u043E\u0439 \u0440\u0430\u043A",
+            "3": "\u041D\u0430\u0441\u0435\u043A\u043E\u043C\u043E\u0435 \u0441 \u043F\u0430\u043D\u0446\u0438\u0440\u0435\u043C",
+            "4": "\u0421 ___ \u0411\u043E\u0433",
+            "5": "\u042D\u0442\u0430\u043F; \u043F\u043E\u0435\u0437\u0434\u043A\u0430"
+          }
+        },
+        {
+          id: "d080",
+          rows: ["##\u043C\u043D\u0435", "#\u0441\u043D\u0435\u0433", "\u044D\u0442\u043E\u0433\u043E", "\u0442\u043E\u0433\u043E#", "\u043E\u043D\u043E##"],
+          across: {
+            "1": "\u0414\u0430\u0439 ___ \u0440\u0443\u043A\u0443",
+            "4": "\u0411\u0435\u043B\u044B\u0435 \u0445\u043B\u043E\u043F\u044C\u044F",
+            "5": "\u0418\u0437 ___ \u043D\u0438\u0447\u0435\u0433\u043E \u043D\u0435 \u0432\u044B\u0439\u0434\u0435\u0442",
+            "6": "\u0420\u0430\u0434\u0438 ___",
+            "7": "\u041C\u0435\u0441\u0442\u043E\u0438\u043C\u0435\u043D\u0438\u0435 \u0441\u0440\u0435\u0434\u043D\u0435\u0433\u043E \u0440\u043E\u0434\u0430"
+          },
+          down: {
+            "1": "\u041D\u0435 \u043C\u0430\u043B\u043E",
+            "2": "\u0423 ___ \u0435\u0441\u0442\u044C \u043A\u043E\u0442",
+            "3": "\u042D\u0442\u043E ___ \u043A\u043D\u0438\u0433\u0430",
+            "4": "\u0417\u0432\u0443\u043A \u0431\u043E\u043B\u0438",
+            "5": "\u0423\u043A\u0430\u0437\u0430\u0442\u0435\u043B\u044C\u043D\u043E\u0435 \u043C\u0435\u0441\u0442\u043E\u0438\u043C\u0435\u043D\u0438\u0435"
+          }
+        }
+      ],
+      practice: [
+        {
+          id: "p001",
+          rows: ["#\u0441\u0442\u043E\u043F", "#\u0440\u043E\u0437\u0430", "\u0441\u0435\u0432\u0435\u0440", "\u0443\u0434\u0430\u0440#", "\u043F\u0430\u0440\u0430#"],
+          across: {
+            "1": "\u041E\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0441\u044C!",
+            "5": "\u0426\u0432\u0435\u0442\u043E\u043A \u0441 \u0448\u0438\u043F\u0430\u043C\u0438",
+            "6": "\u0421\u0442\u043E\u0440\u043E\u043D\u0430 \u0441\u0432\u0435\u0442\u0430",
+            "7": "\u0422\u043E\u043B\u0447\u043E\u043A",
+            "8": "\u0414\u0432\u043E\u0435"
+          },
+          down: {
+            "1": "\u0414\u0435\u043D\u044C \u043D\u0435\u0434\u0435\u043B\u0438; \u043E\u043A\u0440\u0443\u0436\u0435\u043D\u0438\u0435",
+            "2": "\u041F\u0440\u0435\u0434\u043C\u0435\u0442 \u0442\u043E\u0440\u0433\u043E\u0432\u043B\u0438",
+            "3": "\u0411\u0430\u0439\u043A\u0430\u043B, \u041B\u0430\u0434\u043E\u0433\u0430 \u0438 \u041E\u043D\u0435\u0433\u0430",
+            "4": "\u0413\u043E\u0440\u044F\u0447\u0438\u0439 \u0442\u0443\u043C\u0430\u043D",
+            "6": "\u041F\u0435\u0440\u0432\u043E\u0435 \u0431\u043B\u044E\u0434\u043E"
+          }
+        },
+        {
+          id: "p002",
+          rows: ["#\u0441\u0440\u043E\u043A", "#\u043A\u043E\u0433\u043E", "\u043A\u0443\u0431\u043E\u043A", "\u043E\u043A\u043E\u043D#", "\u043C\u0430\u0442\u044C#"],
+          across: {
+            "1": "\u041F\u0435\u0440\u0438\u043E\u0434 \u0432\u0440\u0435\u043C\u0435\u043D\u0438",
+            "5": "___ \u0442\u044B \u0436\u0434\u0451\u0448\u044C?",
+            "6": "\u041F\u0440\u0438\u0437 \u0447\u0435\u043C\u043F\u0438\u043E\u043D\u043E\u0432",
+            "7": "\u041C\u043D\u043E\u0433\u043E ___",
+            "8": "\u041C\u0430\u043C\u0430"
+          },
+          down: {
+            "1": "\u0422\u043E\u0441\u043A\u0430",
+            "2": "\u0410\u0432\u0442\u043E\u043C\u0430\u0442",
+            "3": "\u041F\u043B\u0430\u043C\u044F",
+            "4": "\u041F\u043E\u0432\u0430\u0440 \u043D\u0430 \u043A\u043E\u0440\u0430\u0431\u043B\u0435",
+            "6": "\u041F\u0435\u0440\u0432\u044B\u0439 \u0431\u043B\u0438\u043D ___"
+          }
+        },
+        {
+          id: "p003",
+          rows: ["##\u0433\u043E\u043B", "#\u0440\u0435\u0436\u0435", "\u043F\u043E\u0440\u043E\u0433", "\u0438\u0442\u043E\u0433#", "\u0440\u0430\u0439##"],
+          across: {
+            "1": "\u041C\u044F\u0447 \u0432 \u0432\u043E\u0440\u043E\u0442\u0430\u0445",
+            "4": "\u041D\u0435 \u0442\u0430\u043A \u0447\u0430\u0441\u0442\u043E",
+            "5": "\u041D\u0438\u0436\u043D\u044F\u044F \u0447\u0430\u0441\u0442\u044C \u0434\u0432\u0435\u0440\u043D\u043E\u0433\u043E \u043F\u0440\u043E\u0451\u043C\u0430",
+            "6": "\u0420\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442",
+            "7": "\u042D\u0434\u0435\u043C"
+          },
+          down: {
+            "1": "\u0421\u043C\u0435\u043B\u044B\u0439 \u0447\u0435\u043B\u043E\u0432\u0435\u043A; \u043F\u0435\u0440\u0441\u043E\u043D\u0430\u0436",
+            "2": "\u0422\u0440\u0430\u0432\u043C\u0430 \u043E\u0442 \u043E\u0433\u043D\u044F",
+            "3": "\u041E\u043D ___ \u0441\u043F\u0430\u0442\u044C",
+            "4": "\u041F\u043E\u0434\u0440\u0430\u0437\u0434\u0435\u043B\u0435\u043D\u0438\u0435 \u0432\u043E\u0439\u0441\u043A",
+            "5": "\u041F\u0440\u0430\u0437\u0434\u043D\u0438\u0447\u043D\u043E\u0435 \u0437\u0430\u0441\u0442\u043E\u043B\u044C\u0435"
+          }
+        },
+        {
+          id: "p004",
+          rows: ["##\u0432\u0441\u044F", "#\u0437\u043E\u0432\u0438", "\u043C\u0430\u043B\u0435\u0446", "\u044D\u0442\u043E\u0442#", "\u0440\u043E\u0441##"],
+          across: {
+            "1": "___ \u0441\u0435\u043C\u044C\u044F \u0432 \u0441\u0431\u043E\u0440\u0435",
+            "4": "___ \u0432\u0441\u0435\u0445 \u043A \u0441\u0442\u043E\u043B\u0443!",
+            "5": "\u041C\u0430\u043B\u044C\u0447\u0438\u043A",
+            "6": "\u041D\u0435 \u0442\u043E\u0442",
+            "7": "\u041E\u043D ___ \u0431\u044B\u0441\u0442\u0440\u043E"
+          },
+          down: {
+            "1": "\u041E\u0434\u0438\u043D ___ \u043D\u0430 \u0433\u043E\u043B\u043E\u0432\u0435",
+            "2": "\u041E\u0441\u0432\u0435\u0449\u0435\u043D\u0438\u0435",
+            "3": "\u0414\u0435\u0441\u044F\u0442\u043E\u043A ___",
+            "4": "\u041D\u043E \u0432\u0437\u0430\u043C\u0435\u043D",
+            "5": "\u0413\u043B\u0430\u0432\u0430 \u0433\u043E\u0440\u043E\u0434\u0430"
+          }
+        },
+        {
+          id: "p005",
+          rows: ["##\u043F\u0430\u0431", "#\u0432\u0435\u0442\u043E", "\u043A\u043E\u0441\u043E\u0439", "\u0435\u0434\u0438\u043C#", "\u043C\u0430\u043A##"],
+          across: {
+            "1": "\u0410\u043D\u0433\u043B\u0438\u0439\u0441\u043A\u0430\u044F \u043F\u0438\u0432\u043D\u0430\u044F",
+            "4": "\u0417\u0430\u043F\u0440\u0435\u0442",
+            "5": "\u0417\u0430\u044F\u0446 (\u043F\u0440\u043E\u0437\u0432\u0438\u0449\u0435)",
+            "6": "\u041C\u044B ___ \u0441\u0443\u043F",
+            "7": "\u041A\u0440\u0430\u0441\u043D\u044B\u0439 \u0446\u0432\u0435\u0442\u043E\u043A"
+          },
+          down: {
+            "1": "\u041C\u0430\u043B\u0435\u043D\u044C\u043A\u0430\u044F \u0441\u043E\u0431\u0430\u0447\u043A\u0430",
+            "2": "\u041C\u0435\u043B\u044C\u0447\u0430\u0439\u0448\u0430\u044F \u0447\u0430\u0441\u0442\u0438\u0446\u0430 \u0432\u0435\u0449\u0435\u0441\u0442\u0432\u0430",
+            "3": "\u0421\u0440\u0430\u0436\u0435\u043D\u0438\u0435",
+            "4": "\u0416\u0438\u0434\u043A\u043E\u0441\u0442\u044C \u0438\u0437 \u043A\u0440\u0430\u043D\u0430",
+            "5": "___ \u0442\u044B \u0431\u0443\u0434\u0435\u0448\u044C?"
+          }
+        },
+        {
+          id: "p006",
+          rows: ["##\u043F\u043E\u0434", "#\u043C\u043E\u0440\u0435", "\u0434\u043E\u0448\u0435\u043B", "\u0443\u0434\u0435\u043B#", "\u0431\u0430\u043B##"],
+          across: {
+            "1": "\u041D\u0438\u0436\u0435",
+            "4": "\u0421\u043E\u043B\u0451\u043D\u0430\u044F \u0432\u043E\u0434\u0430 \u0443 \u0431\u0435\u0440\u0435\u0433\u0430",
+            "5": "\u041E\u043D ___ \u0434\u043E \u043A\u043E\u043D\u0446\u0430",
+            "6": "\u0423\u0447\u0430\u0441\u0442\u044C",
+            "7": "\u0422\u0430\u043D\u0446\u0435\u0432\u0430\u043B\u044C\u043D\u044B\u0439 \u0432\u0435\u0447\u0435\u0440 \u0443 \u0417\u043E\u043B\u0443\u0448\u043A\u0438"
+          },
+          down: {
+            "1": "\u041E\u043D ___ \u0432 \u0448\u043A\u043E\u043B\u0443",
+            "2": "\u0421\u0442\u043E\u0440\u043E\u043D\u0430 \u043C\u043E\u043D\u0435\u0442\u044B; \u0445\u0438\u0449\u043D\u0430\u044F \u043F\u0442\u0438\u0446\u0430",
+            "3": "\u041C\u043D\u043E\u0433\u043E ___",
+            "4": "\u0412\u0435\u044F\u043D\u0438\u0435 \u0432 \u043E\u0434\u0435\u0436\u0434\u0435",
+            "5": "\u0414\u0435\u0440\u0435\u0432\u043E \u0441 \u0436\u0435\u043B\u0443\u0434\u044F\u043C\u0438"
+          }
+        },
+        {
+          id: "p007",
+          rows: ["##\u043E\u0431\u0435", "#\u0441\u0442\u043E\u043B", "\u043F\u0430\u0447\u043A\u0430", "\u0443\u043D\u0435\u0441#", "\u0445\u0438\u0442##"],
+          across: {
+            "1": "\u0418 \u0442\u0430, \u0438 \u0434\u0440\u0443\u0433\u0430\u044F",
+            "4": "\u041C\u0435\u0431\u0435\u043B\u044C \u0434\u043B\u044F \u0435\u0434\u044B",
+            "5": "\u0423\u043F\u0430\u043A\u043E\u0432\u043A\u0430",
+            "6": "\u0412\u0435\u0442\u0435\u0440 ___ \u0448\u043B\u044F\u043F\u0443",
+            "7": "\u041F\u043E\u043F\u0443\u043B\u044F\u0440\u043D\u0430\u044F \u043F\u0435\u0441\u043D\u044F"
+          },
+          down: {
+            "1": "\u0414\u043E\u043A\u043B\u0430\u0434",
+            "2": "\u0411\u043E\u0439 \u0432 \u043F\u0435\u0440\u0447\u0430\u0442\u043A\u0430\u0445",
+            "3": "\u041E\u043D\u0430 ___ \u044F\u0431\u043B\u043E\u043A\u043E",
+            "4": "\u0417\u0438\u043C\u043D\u0438\u0439 \u0442\u0440\u0430\u043D\u0441\u043F\u043E\u0440\u0442",
+            "5": "\u041C\u044F\u0433\u043A\u0438\u0435 \u043F\u0435\u0440\u044C\u044F"
+          }
+        },
+        {
+          id: "p008",
+          rows: ["##\u0432\u0441\u044E", "#\u043A\u0440\u0430\u043D", "\u0434\u0440\u0430\u043C\u0430", "\u043B\u0435\u0442\u043E#", "\u044F\u043C\u0430##"],
+          across: {
+            "1": "___ \u043D\u043E\u0447\u044C \u043D\u0435 \u0441\u043F\u0430\u043B",
+            "4": "\u0412\u043E\u0434\u043E\u043F\u0440\u043E\u0432\u043E\u0434\u043D\u044B\u0439 \u0438\u043B\u0438 \u043F\u043E\u0434\u044A\u0451\u043C\u043D\u044B\u0439",
+            "5": "\u041F\u044C\u0435\u0441\u0430 \u0441 \u0441\u0435\u0440\u044C\u0451\u0437\u043D\u044B\u043C \u0441\u044E\u0436\u0435\u0442\u043E\u043C",
+            "6": "\u0422\u0451\u043F\u043B\u043E\u0435 \u0432\u0440\u0435\u043C\u044F \u0433\u043E\u0434\u0430",
+            "7": "\u0423\u0433\u043B\u0443\u0431\u043B\u0435\u043D\u0438\u0435 \u0432 \u0437\u0435\u043C\u043B\u0435"
+          },
+          down: {
+            "1": "\u0412\u043E\u0440\u043E\u0442\u0430 (\u043A\u043D\u0438\u0436\u043D.)",
+            "2": "\u042D\u0442\u043E ___ \u0441\u043E\u0431\u043E\u0439 \u0440\u0430\u0437\u0443\u043C\u0435\u0435\u0442\u0441\u044F",
+            "3": "\u041E\u043D\u0430 \u0435\u0449\u0451 ___",
+            "4": "\u0421\u0440\u0435\u0434\u0441\u0442\u0432\u043E \u0434\u043B\u044F \u043A\u043E\u0436\u0438",
+            "5": "\u041F\u0440\u0435\u0434\u043B\u043E\u0433: \u043F\u043E\u0434\u0430\u0440\u043E\u043A ___ \u043C\u0430\u043C\u044B"
+          }
+        },
+        {
+          id: "p009",
+          rows: ["##\u0448\u0438\u043A", "#\u043A\u0430\u0440\u0430", "\u0434\u043E\u043C\u0438\u043A", "\u0443\u0436\u0430\u0441#", "\u0445\u0430\u043D##"],
+          across: {
+            "1": "\u0420\u043E\u0441\u043A\u043E\u0448\u044C",
+            "4": "\u041D\u0430\u043A\u0430\u0437\u0430\u043D\u0438\u0435",
+            "5": "\u041C\u0430\u043B\u0435\u043D\u044C\u043A\u0438\u0439 \u0434\u043E\u043C",
+            "6": "\u0421\u0442\u0440\u0430\u0445",
+            "7": "\u0412\u043E\u0441\u0442\u043E\u0447\u043D\u044B\u0439 \u043F\u0440\u0430\u0432\u0438\u0442\u0435\u043B\u044C"
+          },
+          down: {
+            "1": "\u041A\u043E\u043B\u0434\u0443\u043D",
+            "2": "\u0426\u0432\u0435\u0442\u043E\u043A; \u043A\u043E\u043D\u0444\u0435\u0442\u0430",
+            "3": "\u041A\u0430\u043A\u0438\u043C \u043E\u0431\u0440\u0430\u0437\u043E\u043C",
+            "4": "\u041F\u043E\u043A\u0440\u043E\u0432 \u0442\u0435\u043B\u0430",
+            "5": "\u041F\u0440\u0438\u0437\u0440\u0430\u043A; \u0431\u043E\u0434\u0440\u043E\u0441\u0442\u044C"
+          }
+        },
+        {
+          id: "p010",
+          rows: ["##\u0435\u043B\u0435", "#\u0441\u0436\u0435\u0433", "\u043F\u043B\u0435\u0447\u043E", "\u0440\u043E\u043B\u044C#", "\u043E\u043D\u0438##"],
+          across: {
+            "1": "\u0421 \u0442\u0440\u0443\u0434\u043E\u043C",
+            "4": "\u041E\u043D ___ \u043F\u0438\u0441\u044C\u043C\u043E",
+            "5": "\u0427\u0430\u0441\u0442\u044C \u0442\u0435\u043B\u0430",
+            "6": "\u041F\u0435\u0440\u0441\u043E\u043D\u0430\u0436 \u0430\u043A\u0442\u0451\u0440\u0430",
+            "7": "\u041C\u0435\u0441\u0442\u043E\u0438\u043C\u0435\u043D\u0438\u0435 \u043C\u043D\u043E\u0436\u0435\u0441\u0442\u0432\u0435\u043D\u043D\u043E\u0433\u043E \u0447\u0438\u0441\u043B\u0430"
+          },
+          down: {
+            "1": "\u0415\u0441\u043B\u0438 (\u0443\u0441\u0442\u0430\u0440.)",
+            "2": "\u041F\u0440\u0438\u043D\u044F\u0442\u044C \u0433\u043E\u0440\u0438\u0437\u043E\u043D\u0442\u0430\u043B\u044C\u043D\u043E\u0435 \u043F\u043E\u043B\u043E\u0436\u0435\u043D\u0438\u0435",
+            "3": "\u042D\u0442\u043E ___ \u043A\u043D\u0438\u0433\u0430",
+            "4": "\u0425\u043E\u0431\u043E\u0442\u043D\u043E\u0435 \u0436\u0438\u0432\u043E\u0442\u043D\u043E\u0435",
+            "5": "\u041E: \u043A\u043D\u0438\u0433\u0430 ___ \u0432\u043E\u0439\u043D\u0443"
+          }
+        }
+      ]
+    };
+  }
+});
+
+// packages/games/crossword/content/ar.json
+var require_ar2 = __commonJS({
+  "packages/games/crossword/content/ar.json"(exports, module) {
+    module.exports = {
+      daily: [
+        {
+          id: "d001",
+          rows: ["##\u062E\u0645\u0633", "\u0645\u0645\u0627\u062B\u0644", "\u062A\u062E\u0637\u064A\u0637", "\u062C\u0632\u064A\u0631\u0629", "\u0647\u0646\u0627##"],
+          across: {
+            "1": "\u0627\u0644\u0639\u062F\u062F \u0665",
+            "4": "\u0645\u0634\u0627\u0628\u0647",
+            "6": "\u062A\u062F\u0628\u064A\u0631 \u0645\u0633\u0628\u0642",
+            "7": "\u0623\u0631\u0636 \u064A\u062D\u064A\u0637 \u0628\u0647\u0627 \u0627\u0644\u0645\u0627\u0621",
+            "8": "\u0641\u064A \u0647\u0630\u0627 \u0627\u0644\u0645\u0643\u0627\u0646"
+          },
+          down: {
+            "1": "\u0645\u062E\u0637\u0626\u064B\u0627",
+            "2": "\u0645\u0634\u0648\u0642",
+            "3": "\u0637\u0628\u0642 \u062E\u0636\u0627\u0631\u061B \u0646\u0641\u0648\u0630",
+            "4": "\u0630\u0627\u0647\u0628 \u0646\u062D\u0648",
+            "5": "\u0645\u0633\u062A\u0648\u062F\u0639"
+          }
+        },
+        {
+          id: "d002",
+          rows: ["\u062C\u0628\u0646##", "\u0646\u062D\u062A\u0641\u0644", "\u0648\u062B\u0627\u064A\u0642", "\u062F\u0627\u064A\u0645\u0627", "##\u062C\u0627\u0621"],
+          across: {
+            "1": "\u064A\u064F\u0635\u0646\u0639 \u0645\u0646 \u0627\u0644\u062D\u0644\u064A\u0628",
+            "4": "\u0646\u0642\u064A\u0645 \u062D\u0641\u0644\u064B\u0627",
+            "7": "\u0645\u0633\u062A\u0646\u062F\u0627\u062A",
+            "8": "\u0628\u0627\u0633\u062A\u0645\u0631\u0627\u0631",
+            "9": "\u062D\u0636\u0631"
+          },
+          down: {
+            "1": "\u0639\u0633\u0627\u0643\u0631",
+            "2": "\u062A\u0641\u062A\u064A\u0634\u064B\u0627",
+            "3": "\u0645\u062D\u0635\u0644\u0627\u062A",
+            "5": "\u0641\u064A \u062D\u064A\u0646",
+            "6": "\u0627\u062C\u062A\u0645\u0627\u0639"
+          }
+        },
+        {
+          id: "d003",
+          rows: ["\u062D\u0631\u0627##", "\u0645\u0648\u0641\u0642\u0627", "\u0627\u0648\u0644\u0627\u062F", "\u0631\u0633\u0627\u064A\u0644", "##\u0645\u062F\u0629"],
+          across: {
+            "1": "\u0637\u0644\u064A\u0642\u064B\u0627",
+            "4": "\u0646\u0627\u062C\u062D\u064B\u0627",
+            "7": "\u0623\u0628\u0646\u0627\u0621",
+            "8": "\u062C\u0645\u0639 \u0631\u0633\u0627\u0644\u0629",
+            "9": "\u0641\u062A\u0631\u0629"
+          },
+          down: {
+            "1": "\u062D\u064A\u0648\u0627\u0646 \u0644\u0644\u062D\u0645\u0644",
+            "2": "\u062C\u0645\u0639 \u0631\u0623\u0633",
+            "3": "\u0623\u0634\u0631\u0637\u0629 \u0633\u064A\u0646\u0645\u0627\u0626\u064A\u0629",
+            "5": "\u0632\u0639\u064A\u0645",
+            "6": "\u0628\u0631\u0627\u0647\u064A\u0646 \u0641\u064A \u0627\u0644\u0645\u062D\u0643\u0645\u0629"
+          }
+        },
+        {
+          id: "d004",
+          rows: ["##\u0646\u0642\u0641", "#\u0633\u064A\u0637\u0631", "\u0634\u0631\u0627\u064A\u062D", "\u0645\u0631\u0628\u0639#", "\u0633\u062A\u0629##"],
+          across: {
+            "1": "\u0646\u0642\u0648\u0645 \u0648\u0627\u0642\u0641\u064A\u0646",
+            "4": "\u062A\u062D\u0643\u0651\u0645",
+            "5": "\u0642\u0637\u0639 \u0631\u0642\u064A\u0642\u0629",
+            "6": "\u0634\u0643\u0644 \u0628\u0623\u0631\u0628\u0639\u0629 \u0623\u0636\u0644\u0627\u0639 \u0645\u062A\u0633\u0627\u0648\u064A\u0629",
+            "7": "\u0627\u0644\u0639\u062F\u062F \u0666"
+          },
+          down: {
+            "1": "\u0628\u0627\u0644\u0648\u0643\u0627\u0644\u0629",
+            "2": "\u062C\u0645\u0627\u0639\u0629 \u063A\u0646\u0645",
+            "3": "\u0633\u0639\u0627\u062F\u0629",
+            "4": "\u0641\u0631\u062D\u062A\u064F",
+            "5": "\u0646\u062C\u0645 \u0627\u0644\u0646\u0647\u0627\u0631"
+          }
+        },
+        {
+          id: "d005",
+          rows: ["##\u0637\u0631\u062D", "#\u0645\u0648\u0627\u062F", "\u0645\u0631\u064A\u062D\u0629", "\u0631\u062D\u0644\u0629#", "\u062D\u0628\u0629##"],
+          across: {
+            "1": "\u0639\u0643\u0633 \u062C\u0645\u0639",
+            "4": "\u0639\u0646\u0627\u0635\u0631",
+            "5": "\u0645\u064F\u0631\u0636\u064A\u0629",
+            "6": "\u0633\u0641\u0631",
+            "7": "\u0628\u0630\u0631\u0629\u061B \u0642\u0631\u0635 \u062F\u0648\u0627\u0621"
+          },
+          down: {
+            "1": "\u0645\u0645\u062A\u062F\u0629",
+            "2": "\u0627\u0633\u062A\u062C\u0645\u0627\u0645",
+            "3": "\u0634\u062F\u0629",
+            "4": "\u0645\u0633\u062A\u0642\u0628\u0650\u0644 \u0628\u0627\u0644\u062A\u0631\u062D\u0627\u0628",
+            "5": "\u0628\u0647\u062C\u0629"
+          }
+        },
+        {
+          id: "d006",
+          rows: ["\u062C\u0631\u0648##", "\u0633\u0627\u062C\u062F#", "\u0645\u0633\u0628\u0642\u0627", "#\u0644\u0627\u064A\u0642", "##\u062A\u0642\u0641"],
+          across: {
+            "1": "\u0635\u063A\u064A\u0631 \u0627\u0644\u0643\u0644\u0628",
+            "4": "\u0645\u064F\u0635\u0644\u064D\u0651",
+            "6": "\u0633\u0644\u0641\u064B\u0627",
+            "8": "\u0645\u0646\u0627\u0633\u0628",
+            "9": "\u062A\u0646\u062A\u0635\u0628"
+          },
+          down: {
+            "1": "\u0628\u062F\u0646",
+            "2": "\u0643\u0627\u062A\u0628 \u0627\u0644\u0631\u0633\u0627\u0626\u0644",
+            "3": "\u0623\u0643\u0644\u0627\u062A",
+            "5": "\u0637\u062D\u064A\u0646\u061B \u0645\u0636\u0628\u0648\u0637",
+            "7": "\u0623\u0646\u062A\u0635\u0628"
+          }
+        },
+        {
+          id: "d007",
+          rows: ["\u0646\u0645\u062A##", "\u062C\u0648\u0639\u0627#", "\u0627\u0633\u062A\u0631\u062E", "#\u0645\u0628\u0646\u064A", "##\u0631\u0628\u0637"],
+          across: {
+            "1": "\u0631\u0642\u062F\u062A\u064F",
+            "4": "\u0645\u0646 \u0634\u062F\u0629 \u0627\u0644\u062D\u0627\u062C\u0629 \u0625\u0644\u0649 \u0627\u0644\u0637\u0639\u0627\u0645",
+            "6": "\u0627\u0647\u062F\u0623 \u0648\u0627\u0631\u062A\u062D",
+            "8": "\u0645\u064F\u0634\u064A\u064E\u0651\u062F",
+            "9": "\u0634\u062F \u0648\u0639\u0642\u062F"
+          },
+          down: {
+            "1": "\u0633\u0644\u0645 \u0645\u0646 \u0627\u0644\u062E\u0637\u0631",
+            "2": "\u0641\u0635\u0644",
+            "3": "\u062A\u0639\u062F\u0651",
+            "5": "\u062D\u064A\u0648\u0627\u0646 \u0637\u0648\u064A\u0644 \u0627\u0644\u0623\u0630\u0646\u064A\u0646 \u064A\u062D\u0628 \u0627\u0644\u062C\u0632\u0631",
+            "7": "\u0633\u0644\u0643 \u0631\u0641\u064A\u0639"
+          }
+        },
+        {
+          id: "d008",
+          rows: ["##\u0637\u0642\u0633", "\u0639\u0645\u0644\u064A\u0627", "\u0627\u0634\u0628\u0627\u062D", "\u062F\u0631\u0627\u0633\u0629", "\u0644\u0641\u062A##"],
+          across: {
+            "1": "\u062C\u0648",
+            "4": "\u0648\u0627\u0642\u0639\u064A\u064B\u0627",
+            "6": "\u0623\u0637\u064A\u0627\u0641 \u0645\u062E\u064A\u0641\u0629",
+            "7": "\u062A\u0639\u0644\u0651\u0645",
+            "8": "___ \u0627\u0644\u0627\u0646\u062A\u0628\u0627\u0647"
+          },
+          down: {
+            "1": "\u0627\u0644\u062A\u0645\u0627\u0633\u0627\u062A",
+            "2": "\u0645\u0642\u0627\u0633",
+            "3": "\u0645\u064A\u062F\u0627\u0646",
+            "4": "\u0645\u0646\u0635\u0641",
+            "5": "\u0645\u0631\u0627\u0642\u0628"
+          }
+        },
+        {
+          id: "d009",
+          rows: ["#\u062D\u0627\u062C\u0632", "#\u0631\u0628\u0645\u0627", "\u062A\u0641\u0639\u064A\u0644", "\u062D\u064A\u0627\u0644#", "\u0633\u0627\u062F\u0629#"],
+          across: {
+            "1": "\u0645\u0627\u0646\u0639\u060C \u0639\u0627\u0626\u0642",
+            "5": "\u0642\u062F \u064A\u0643\u0648\u0646",
+            "6": "\u062A\u0634\u063A\u064A\u0644",
+            "7": "\u062A\u062C\u0627\u0647",
+            "8": "\u0623\u0633\u064A\u0627\u062F\u061B \u0642\u0647\u0648\u0629 \u0628\u0644\u0627 \u0633\u0643\u0631"
+          },
+          down: {
+            "1": "\u0628\u0627\u0644\u0636\u0628\u0637",
+            "2": "\u0627\u0644\u0637\u0648\u0644 \u0648\u0627\u0644\u0639\u0631\u0636 \u0648\u0627\u0644\u0627\u0631\u062A\u0641\u0627\u0639",
+            "3": "\u062D\u0633\u0646\u0627\u0621",
+            "4": "\u0645\u0627 ___ = \u0644\u0627 \u064A\u0632\u0627\u0644",
+            "6": "\u062A\u0634\u0639\u0631"
+          }
+        },
+        {
+          id: "d010",
+          rows: ["#\u0645\u0628\u0631\u0631", "#\u0637\u0642\u0648\u0633", "\u0645\u0631\u0627\u0633\u0645", "\u0642\u0648\u064A\u0627#", "\u0631\u062F\u0627\u0621#"],
+          across: {
+            "1": "\u0633\u0628\u0628 \u0645\u0642\u0628\u0648\u0644",
+            "5": "\u0634\u0639\u0627\u0626\u0631",
+            "6": "\u0637\u0642\u0648\u0633 \u0631\u0633\u0645\u064A\u0629",
+            "7": "\u0645\u062A\u064A\u0646\u064B\u0627",
+            "8": "\u062B\u0648\u0628"
+          },
+          down: {
+            "1": "\u0645\u064F\u0628\u0639\u062F",
+            "2": "\u0645\u0627 \u064A\u062A\u0628\u0642\u0649",
+            "3": "\u062C\u0645\u0639 \u0631\u0626\u064A\u0633",
+            "4": "\u0644\u0648\u062D\u0629\u061B \u0623\u062C\u0631\u0629",
+            "6": "\u0645\u0643\u062A\u0628 \u0631\u0626\u064A\u0633\u064A"
+          }
+        },
+        {
+          id: "d011",
+          rows: ["#\u0645\u0631\u0634\u062D", "#\u062E\u0627\u0637\u0631", "\u0639\u0627\u062F\u064A\u0629", "\u0645\u062F\u064A\u0631#", "\u062F\u0639\u0648\u0629#"],
+          across: {
+            "1": "\u0645\u062A\u0642\u062F\u0645 \u0644\u0644\u0627\u0646\u062A\u062E\u0627\u0628",
+            "5": "\u0645\u062C\u0627\u0632\u0641\u0629\u061B \u0641\u0643\u0631",
+            "6": "\u0645\u0623\u0644\u0648\u0641\u0629",
+            "7": "\u0631\u0626\u064A\u0633 \u0627\u0644\u0639\u0645\u0644",
+            "8": "\u0627\u0633\u062A\u0636\u0627\u0641\u0629"
+          },
+          down: {
+            "1": "\u063A\u0634\u0627\u0634",
+            "2": "\u0645\u0630\u064A\u0627\u0639",
+            "3": "\u0633\u0627\u0646\u062F\u0648\u064A\u062A\u0634",
+            "4": "\u0637\u0644\u064A\u0642\u0629",
+            "6": "\u0642\u0635\u062F"
+          }
+        },
+        {
+          id: "d012",
+          rows: ["##\u062E\u0628\u0631", "#\u0642\u0628\u0644\u0627", "\u0642\u0637\u0631\u0627\u062A", "\u0648\u0639\u0627\u0621#", "\u0645\u0627\u0621##"],
+          across: {
+            "1": "\u0646\u0628\u0623",
+            "4": "\u0633\u0627\u0628\u0642\u064B\u0627",
+            "5": "\u0646\u0642\u0627\u0637 \u0645\u0627\u0621",
+            "6": "\u0625\u0646\u0627\u0621",
+            "7": "\u0633\u0627\u0626\u0644 \u0627\u0644\u062D\u064A\u0627\u0629"
+          },
+          down: {
+            "1": "\u0645\u062E\u062A\u0635\u0648\u0646",
+            "2": "\u0645\u062D\u0646\u0629",
+            "3": "\u0623\u0628\u0635\u0631\u062A",
+            "4": "\u0623\u0628\u062F\u064B\u0627",
+            "5": "\u0634\u0639\u0628"
+          }
+        },
+        {
+          id: "d013",
+          rows: ["\u062A\u062C\u0628##", "\u0633\u0627\u064A\u0642#", "\u0639\u064A\u0646\u0627\u062A", "#\u0639\u0645\u062F\u0627", "##\u0627\u0645\u0645"],
+          across: {
+            "1": "\u062A\u0644\u0632\u0645",
+            "4": "\u0642\u0627\u0626\u062F \u0627\u0644\u0633\u064A\u0627\u0631\u0629",
+            "6": "\u0646\u0645\u0627\u0630\u062C",
+            "8": "\u0642\u0635\u062F\u064B\u0627",
+            "9": "\u0634\u0639\u0648\u0628"
+          },
+          down: {
+            "1": "\u0627\u0644\u0639\u062F\u062F \u0669",
+            "2": "\u0644\u0645 \u064A\u0623\u0643\u0644",
+            "3": "\u0641\u064A \u062D\u064A\u0646",
+            "5": "\u0622\u062A\u064D",
+            "7": "\u0643\u0627\u0645\u0644"
+          }
+        },
+        {
+          id: "d014",
+          rows: ["\u0628\u0642\u0639##", "\u0627\u064A\u0627\u0645#", "\u0643\u0627\u0646\u062A\u0627", "#\u0645\u064A\u0627\u0647", "##\u062A\u062D\u0644"],
+          across: {
+            "1": "\u0644\u0637\u062E\u0627\u062A",
+            "4": "\u062C\u0645\u0639 \u064A\u0648\u0645",
+            "6": "\u0647\u0645\u0627 ___ \u0635\u062F\u064A\u0642\u062A\u064A\u0646",
+            "8": "\u062C\u0645\u0639 \u0645\u0627\u0621",
+            "9": "\u062A\u062C\u062F \u0627\u0644\u062D\u0644"
+          },
+          down: {
+            "1": "\u064A\u0628\u0643\u064A",
+            "2": "\u0646\u0647\u0648\u0636",
+            "3": "\u0642\u0627\u0633\u064A\u062A\u064F",
+            "5": "\u0645\u062A\u0648\u0641\u0631",
+            "7": "\u0627\u0644\u0639\u0627\u0626\u0644\u0629"
+          }
+        },
+        {
+          id: "d015",
+          rows: ["##\u0631\u0641\u0636", "\u0645\u0647\u062C\u0648\u0631", "\u062A\u062C\u0627\u0631\u0628", "\u062C\u0648\u0644\u0627\u062A", "\u0647\u0645\u0627##"],
+          across: {
+            "1": "\u0639\u0643\u0633 \u0642\u0628\u0648\u0644",
+            "4": "\u0645\u062A\u0631\u0648\u0643",
+            "6": "\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A \u0639\u0644\u0645\u064A\u0629",
+            "7": "\u0623\u0634\u0648\u0627\u0637",
+            "8": "\u0636\u0645\u064A\u0631 \u0627\u0644\u0645\u062B\u0646\u0649"
+          },
+          down: {
+            "1": "\u0630\u0643\u0648\u0631\u064B\u0627 \u0628\u0627\u0644\u063A\u064A\u0646",
+            "2": "\u062D\u0627\u0644\u064B\u0627",
+            "3": "\u0644\u0637\u0645\u062A\u064F",
+            "4": "\u0630\u0627\u0647\u0628 \u0646\u062D\u0648",
+            "5": "\u063A\u0627\u0631\u0629"
+          }
+        },
+        {
+          id: "d016",
+          rows: ["#\u062F\u0639\u0645#", "\u0645\u0648\u0627\u0642\u0639", "\u0647\u0627\u062F\u064A\u0627", "\u0645\u064A\u0644\u0627\u062F", "#\u0631\u0627\u0633#"],
+          across: {
+            "1": "\u0645\u0633\u0627\u0646\u062F\u0629",
+            "4": "\u0623\u0645\u0627\u0643\u0646",
+            "6": "\u0633\u0627\u0643\u0646\u064B\u0627",
+            "7": "\u0639\u064A\u062F ___",
+            "8": "\u0623\u0639\u0644\u0649 \u0627\u0644\u062C\u0633\u0645"
+          },
+          down: {
+            "1": "\u062C\u0645\u0639 \u062F\u0627\u0626\u0631\u0629",
+            "2": "\u0645\u0646\u0635\u0641\u064B\u0627",
+            "3": "\u0645\u0639\u064A\u0627\u0631",
+            "4": "\u0630\u0648 \u0623\u0647\u0645\u064A\u0629",
+            "5": "\u0631\u062C\u0639"
+          }
+        },
+        {
+          id: "d017",
+          rows: ["#\u062D\u0633\u0627\u0633", "#\u0644\u064A\u0633\u0627", "\u062D\u0642\u0627\u064A\u0642", "\u0631\u0627\u0633\u0644#", "\u0641\u062A\u064A\u0629#"],
+          across: {
+            "1": "\u0645\u0631\u0647\u0641 \u0627\u0644\u0634\u0639\u0648\u0631",
+            "5": "\u0647\u0645\u0627 ___ \u0647\u0646\u0627",
+            "6": "\u062C\u0645\u0639 \u062D\u0642\u064A\u0642\u0629",
+            "7": "\u0643\u0627\u062A\u0628 \u0627\u0644\u0631\u0633\u0627\u0626\u0644",
+            "8": "\u0634\u0628\u0627\u0646"
+          },
+          down: {
+            "1": "\u062C\u0645\u0639 \u062D\u0644\u0642\u0629",
+            "2": "\u0631\u062C\u0644 \u0627\u0644\u0633\u064A\u0627\u0633\u0629",
+            "3": "\u0627\u0633\u062A\u0641\u0647\u0627\u0645\u0627\u062A",
+            "4": "\u062C\u0632\u0621 \u0645\u0646 \u0627\u0644\u0631\u062C\u0644\u061B \u062C\u0630\u0639",
+            "6": "\u0645\u0646 \u062D\u0631\u0648\u0641 \u0627\u0644\u0623\u0628\u062C\u062F\u064A\u0629"
+          }
+        },
+        {
+          id: "d018",
+          rows: ["#\u0645\u0636\u0637\u0631", "#\u062D\u0631\u0628\u0627", "\u0645\u0644\u0627\u064A\u0645", "\u0631\u0627\u064A\u0639#", "\u0631\u062A\u0628\u0629#"],
+          across: {
+            "1": "\u0645\u062C\u0628\u0631",
+            "5": "\u0642\u062A\u0627\u0644\u064B\u0627",
+            "6": "\u0645\u0646\u0627\u0633\u0628",
+            "7": "\u0645\u062F\u0647\u0634",
+            "8": "\u062F\u0631\u062C\u0629"
+          },
+          down: {
+            "1": "\u062F\u0643\u0627\u0643\u064A\u0646",
+            "2": "\u062C\u0645\u0639 \u0636\u0631\u064A\u0628\u0629",
+            "3": "\u0627\u0644\u0628\u064A\u0626\u0629 \u0627\u0644\u0637\u0628\u064A\u0639\u064A\u0629",
+            "4": "\u0642\u0627\u0630\u0641 \u0627\u0644\u0633\u0647\u0627\u0645",
+            "6": "\u0623\u0639\u0637\u0650 \u0627\u0644\u0643\u0631\u0629 \u0644\u0632\u0645\u064A\u0644\u0643"
+          }
+        },
+        {
+          id: "d019",
+          rows: ["##\u0646\u0627\u0631", "#\u0645\u0642\u062F\u0645", "\u0645\u0645\u062A\u0627\u0632", "\u0641\u062A\u0631\u0629#", "\u0631\u0639\u0628##"],
+          across: {
+            "1": "\u0644\u0647\u0628",
+            "4": "\u0645\u0630\u064A\u0639",
+            "5": "\u0631\u0627\u0626\u0639 \u062C\u062F\u064B\u0627",
+            "6": "\u0645\u062F\u0629",
+            "7": "\u062E\u0648\u0641 \u0634\u062F\u064A\u062F"
+          },
+          down: {
+            "1": "\u0646\u062F\u0646\u0648",
+            "2": "\u0622\u0644\u0629 \u0644\u0644\u0639\u0645\u0644",
+            "3": "\u0625\u0634\u0627\u0631\u0629",
+            "4": "\u0645\u0633\u0644\u064D\u0651",
+            "5": "\u0645\u0647\u0631\u0628"
+          }
+        },
+        {
+          id: "d020",
+          rows: ["\u0634\u0631\u0641##", "\u0631\u0641\u064A\u0639#", "\u062D\u0627\u0644\u0627\u062A", "#\u0642\u0645\u064A\u0635", "##\u0627\u0642\u0644"],
+          across: {
+            "1": "\u0643\u0631\u0627\u0645\u0629",
+            "4": "\u0631\u0642\u064A\u0642\u061B \u0639\u0627\u0644\u064A \u0627\u0644\u0645\u0643\u0627\u0646\u0629",
+            "6": "\u0623\u0648\u0636\u0627\u0639",
+            "8": "\u062B\u0648\u0628 \u0628\u0623\u0632\u0631\u0627\u0631",
+            "9": "\u0623\u0635\u063A\u0631 \u0639\u062F\u062F\u064B\u0627"
+          },
+          down: {
+            "1": "\u062A\u0641\u0633\u064A\u0631",
+            "2": "\u0623\u0635\u062D\u0627\u0628",
+            "3": "\u0634\u0631\u064A\u0637\u064B\u0627 \u0633\u064A\u0646\u0645\u0627\u0626\u064A\u064B\u0627",
+            "5": "\u062D\u0627\u062C\u0632",
+            "7": "\u062A\u0628\u0644\u063A \u0627\u0644\u0645\u0643\u0627\u0646"
+          }
+        },
+        {
+          id: "d021",
+          rows: ["\u062C\u062F\u0627##", "\u0633\u0627\u0631\u0642#", "\u0645\u0641\u062A\u0627\u062D", "#\u0639\u0627\u062F\u0644", "##\u062D\u0631\u0627"],
+          across: {
+            "1": "\u0643\u062B\u064A\u0631\u064B\u0627",
+            "4": "\u0644\u0635",
+            "6": "\u064A\u0641\u062A\u062D \u0627\u0644\u0642\u0641\u0644",
+            "8": "\u0645\u0646\u0635\u0641",
+            "9": "\u0637\u0644\u064A\u0642\u064B\u0627"
+          },
+          down: {
+            "1": "\u0628\u062F\u0646",
+            "2": "\u062D\u0627\u0641\u0632\u061B \u062D\u0627\u0645\u0649",
+            "3": "\u0627\u0633\u062A\u0631\u0627\u062D \u0628\u0639\u062F \u0627\u0644\u062A\u0639\u0628",
+            "5": "\u0645\u0633\u062A\u0637\u064A\u0639",
+            "7": "\u0648\u062C\u062F \u0627\u0644\u062D\u0644"
+          }
+        },
+        {
+          id: "d022",
+          rows: ["##\u062C\u0645\u0639", "\u0645\u0633\u0648\u0648\u0644", "\u0639\u0648\u0627\u0642\u0628", "\u0628\u0627\u0631\u0639\u0629", "\u062F\u0631\u0628##"],
+          across: {
+            "1": "\u0636\u0645\u0651\u060C \u0639\u0643\u0633 \u0637\u0631\u062D",
+            "4": "\u0645\u0643\u0644\u0641",
+            "6": "\u0646\u062A\u0627\u0626\u062C",
+            "7": "\u0645\u0627\u0647\u0631\u0629",
+            "8": "\u0637\u0631\u064A\u0642"
+          },
+          down: {
+            "1": "\u062A\u064F\u0644\u0628\u0633 \u0641\u064A \u0627\u0644\u0642\u062F\u0645\u064A\u0646",
+            "2": "\u0645\u0643\u0627\u0646",
+            "3": "\u0635\u0646\u062F\u0648\u0642 \u0635\u063A\u064A\u0631",
+            "4": "\u0645\u0643\u0627\u0646 \u0644\u0644\u0639\u0628\u0627\u062F\u0629",
+            "5": "\u062D\u0644\u064A\u0629 \u0627\u0644\u0645\u0639\u0635\u0645"
+          }
+        },
+        {
+          id: "d023",
+          rows: ["##\u0639\u0648\u062F", "#\u062D\u0627\u0636\u0631", "\u0641\u064A\u0631\u0648\u0633", "\u0648\u0627\u0636\u062D#", "\u0642\u0644\u0629##"],
+          across: {
+            "1": "\u0622\u0644\u0629 \u0645\u0648\u0633\u064A\u0642\u064A\u0629\u061B \u063A\u0635\u0646",
+            "4": "\u0627\u0644\u0632\u0645\u0646 \u0627\u0644\u062D\u0627\u0644\u064A\u061B \u0645\u0648\u062C\u0648\u062F",
+            "5": "\u0643\u0627\u0626\u0646 \u064A\u0633\u0628\u0628 \u0627\u0644\u0623\u0645\u0631\u0627\u0636",
+            "6": "\u062C\u0644\u064A",
+            "7": "\u0646\u062F\u0631\u0629"
+          },
+          down: {
+            "1": "\u0645\u0645\u062B\u0644\u0629 \u0623\u0632\u064A\u0627\u0621\u061B \u062E\u0634\u0628\u0629",
+            "2": "\u062C\u0644\u0627\u0621",
+            "3": "\u062D\u0635\u0629",
+            "4": "\u062A\u062C\u0627\u0647",
+            "5": "\u0623\u0639\u0644\u0649"
+          }
+        },
+        {
+          id: "d024",
+          rows: ["\u0631\u0642\u0635##", "\u0628\u0637\u0627\u0637\u0633", "\u062D\u0627\u0645\u0644\u0627", "\u062A\u0639\u062A\u0628\u0631", "##\u0627\u062A\u062A"],
+          across: {
+            "1": "\u062D\u0631\u0643\u0629 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0633\u064A\u0642\u0649",
+            "4": "\u062F\u0631\u0646\u0627\u062A \u062A\u064F\u0642\u0644\u0649",
+            "7": "\u064A\u062D\u0645\u0644",
+            "8": "\u062A\u0639\u062F\u0651",
+            "9": "\u062C\u0627\u0621\u062A"
+          },
+          down: {
+            "1": "\u0643\u0633\u0628\u062A\u064F",
+            "2": "\u0634\u0631\u064A\u062D\u0629\u060C \u0642\u0633\u0645",
+            "3": "\u0633\u0627\u0643\u062A\u064B\u0627",
+            "5": "\u0627\u0644\u062A\u0645\u0633\u062A\u064F",
+            "6": "\u0645\u0634\u062A"
+          }
+        },
+        {
+          id: "d025",
+          rows: ["##\u0645\u062B\u0644", "#\u0645\u062E\u064A\u0641", "\u0645\u062D\u0637\u0627\u062A", "\u0645\u0631\u064A\u0628#", "\u0646\u062C\u0627##"],
+          across: {
+            "1": "\u0634\u0628\u0647",
+            "4": "\u0645\u0631\u0639\u0628",
+            "5": "\u062C\u0645\u0639 \u0645\u062D\u0637\u0629",
+            "6": "\u0645\u0634\u0628\u0648\u0647",
+            "7": "\u0633\u0644\u0645 \u0645\u0646 \u0627\u0644\u062E\u0637\u0631"
+          },
+          down: {
+            "1": "\u0639\u0644\u0649 \u063A\u064A\u0631 \u0635\u0648\u0627\u0628",
+            "2": "\u0645\u0644\u0627\u0628\u0633",
+            "3": "___ \u0627\u0644\u0627\u0646\u062A\u0628\u0627\u0647",
+            "4": "\u0645\u062E\u062C\u0644",
+            "5": "\u0645\u0646 \u0627\u0644\u0630\u064A\u0646"
+          }
+        },
+        {
+          id: "d026",
+          rows: ["##\u062D\u0644\u0645", "#\u0645\u0642\u064A\u062F", "\u0634\u0637\u064A\u0631\u0629", "\u0628\u0627\u0642\u0629#", "\u062D\u0631\u0629##"],
+          across: {
+            "1": "\u0631\u0624\u064A\u0627 \u0641\u064A \u0627\u0644\u0646\u0648\u0645",
+            "4": "\u0645\u0631\u0628\u0648\u0637",
+            "5": "\u0633\u0627\u0646\u062F\u0648\u064A\u062A\u0634",
+            "6": "\u0645\u062C\u0645\u0648\u0639\u0629 \u0623\u0632\u0647\u0627\u0631",
+            "7": "\u0637\u0644\u064A\u0642\u0629"
+          },
+          down: {
+            "1": "\u0648\u0627\u0642\u0639",
+            "2": "\u0639\u0645\u0644\u0629",
+            "3": "\u0641\u062A\u0631\u0629",
+            "4": "\u0645\u0647\u0628\u0637 \u0627\u0644\u0637\u0627\u0626\u0631\u0627\u062A",
+            "5": "\u0637\u064A\u0641 \u0645\u062E\u064A\u0641"
+          }
+        },
+        {
+          id: "d027",
+          rows: ["\u062A\u0635\u0641##", "\u062D\u0627\u0631\u0633#", "\u0628\u0631\u064A\u064A\u0627", "#\u0645\u0642\u0637\u0639", "##\u0627\u0631\u062F"],
+          across: {
+            "1": "\u062A\u0631\u0633\u0645 \u0628\u0627\u0644\u0643\u0644\u0645\u0627\u062A",
+            "4": "\u062D\u0627\u0645\u064A \u0627\u0644\u0645\u0631\u0645\u0649",
+            "6": "\u063A\u064A\u0631 \u0645\u0630\u0646\u0628",
+            "8": "\u062C\u0632\u0621",
+            "9": "\u0623\u064F\u062C\u064A\u0628"
+          },
+          down: {
+            "1": "\u062A\u0639\u0634\u0642",
+            "2": "\u062D\u0627\u0632\u0645",
+            "3": "\u062C\u0645\u0627\u0639\u0629",
+            "5": "\u062A\u062D\u0643\u0651\u0645",
+            "7": "\u0623\u0643\u0631\u0651\u0631\u061B \u0623\u062D\u0635\u064A"
+          }
+        },
+        {
+          id: "d028",
+          rows: ["\u062A\u0642\u0645##", "\u0639\u062F\u0644\u0627#", "\u062F\u0648\u0627\u064A\u0631", "#\u0645\u0632\u0627\u062D", "##\u0645\u0645\u0644"],
+          across: {
+            "1": "\u0644\u0627 ___ (\u0641\u0639\u0644 \u0646\u0647\u064A \u0645\u0646 \u0642\u0627\u0645)",
+            "4": "\u0625\u0646\u0635\u0627\u0641\u064B\u0627",
+            "6": "\u062C\u0645\u0639 \u062F\u0627\u0626\u0631\u0629",
+            "8": "\u062F\u0639\u0627\u0628\u0629",
+            "9": "\u0645\u0636\u062C\u0631"
+          },
+          down: {
+            "1": "\u062A\u062D\u0633\u0628 \u0627\u0644\u0623\u0631\u0642\u0627\u0645",
+            "2": "\u0645\u062C\u064A\u0621",
+            "3": "\u0631\u062A\u0628\u0629 \u0639\u0633\u0643\u0631\u064A\u0629",
+            "5": "\u062C\u0645\u0639 \u064A\u0648\u0645",
+            "7": "\u0633\u0627\u0641\u0631"
+          }
+        },
+        {
+          id: "d029",
+          rows: ["##\u062D\u0628\u0627", "#\u0631\u0627\u0642\u0635", "\u062A\u0645\u0648\u064A\u0644", "\u0633\u0627\u0644\u062A#", "\u0639\u062F\u062A##"],
+          across: {
+            "1": "\u0645\u062D\u0628\u0629\u064B",
+            "4": "\u064A\u0631\u0642\u0635",
+            "5": "\u062F\u0639\u0645 \u0645\u0627\u0644\u064A",
+            "6": "\u062C\u0631\u062A \u0627\u0644\u0645\u064A\u0627\u0647",
+            "7": "\u0631\u062C\u0639\u062A\u064F"
+          },
+          down: {
+            "1": "\u062C\u0631\u0651\u0628\u062A\u064F",
+            "2": "\u0645\u0643\u062B\u062A\u064F",
+            "3": "\u0645\u0646\u0628\u0639\u060C \u062C\u0630\u0631",
+            "4": "\u0628\u0642\u0627\u064A\u0627 \u0627\u0644\u0646\u0627\u0631",
+            "5": "\u0627\u0644\u0639\u062F\u062F \u0669"
+          }
+        },
+        {
+          id: "d030",
+          rows: ["#\u0645\u0633\u0631\u062D", "#\u062E\u0631\u0648\u062C", "\u062C\u0644\u064A\u0633\u0629", "\u0646\u0648\u0639\u0627#", "\u0628\u0642\u0627\u0621#"],
+          across: {
+            "1": "\u062E\u0634\u0628\u0629 \u0627\u0644\u0639\u0631\u0636",
+            "5": "\u0645\u063A\u0627\u062F\u0631\u0629",
+            "6": "___ \u0623\u0637\u0641\u0627\u0644",
+            "7": "___ \u0645\u0627 = \u0625\u0644\u0649 \u062D\u062F \u0645\u0627",
+            "8": "\u0627\u0633\u062A\u0645\u0631\u0627\u0631"
+          },
+          down: {
+            "1": "\u0643\u0627\u0626\u0646",
+            "2": "\u0628\u0639\u062C\u0644\u0629",
+            "3": "\u062C\u0645\u0639 \u0631\u0626\u064A\u0633",
+            "4": "\u062F\u0644\u064A\u0644",
+            "6": "\u0628\u062C\u0627\u0646\u0628"
+          }
+        },
+        {
+          id: "d031",
+          rows: ["#\u0645\u0627\u0632\u0642", "#\u0633\u0631\u064A\u0631", "\u0627\u0645\u062A\u0627\u0631", "\u0645\u0648\u0643\u062F#", "\u0645\u062D\u0628\u0629#"],
+          across: {
+            "1": "\u0648\u0631\u0637\u0629",
+            "5": "\u0645\u0643\u0627\u0646 \u0627\u0644\u0646\u0648\u0645",
+            "6": "\u062C\u0645\u0639 \u0645\u062A\u0631",
+            "7": "\u062B\u0627\u0628\u062A \u064A\u0642\u064A\u0646\u064B\u0627",
+            "8": "\u0648\u062F"
+          },
+          down: {
+            "1": "\u0645\u0623\u0630\u0648\u0646",
+            "2": "\u0627\u0642\u062A\u0631\u0641 \u062E\u0637\u0623",
+            "3": "\u0625\u0636\u0627\u0641\u0629",
+            "4": "\u0639\u0632\u0645",
+            "6": "\u0634\u0639\u0648\u0628"
+          }
+        },
+        {
+          id: "d032",
+          rows: ["#\u0633\u0631\u0627\u062D", "#\u0631\u0627\u0633\u0627", "\u0645\u0648\u062F\u064A\u0644", "\u0633\u0627\u064A\u0644#", "\u062D\u0644\u0648\u0629#"],
+          across: {
+            "1": "\u0625\u0637\u0644\u0627\u0642 ___",
+            "5": "\u0645\u0628\u0627\u0634\u0631\u0629",
+            "6": "\u0637\u0631\u0627\u0632",
+            "7": "\u0645\u0627\u0626\u0639",
+            "8": "\u0644\u0637\u064A\u0641\u0629 \u0627\u0644\u0637\u0639\u0645"
+          },
+          down: {
+            "1": "\u0628\u0646\u0637\u0644\u0648\u0646",
+            "2": "\u0645\u0630\u064A\u0627\u0639",
+            "3": "\u0627\u0633\u062A\u0641\u0647\u0627\u0645\u0627\u062A",
+            "4": "\u0648\u0636\u0639",
+            "6": "\u062A\u0646\u0638\u064A\u0641\u061B \u0625\u062D\u0635\u0627\u0621"
+          }
+        },
+        {
+          id: "d033",
+          rows: ["##\u0642\u0641\u0644", "#\u0641\u0627\u0631\u063A", "\u0631\u0642\u064A\u0642\u0629", "\u0633\u064A\u0645\u0627#", "\u0645\u0631\u0629##"],
+          across: {
+            "1": "\u064A\u064F\u063A\u0644\u0642 \u0628\u0627\u0644\u0645\u0641\u062A\u0627\u062D",
+            "4": "\u062E\u0627\u0644\u064D",
+            "5": "\u0646\u0627\u0639\u0645\u0629",
+            "6": "\u0644\u0627 ___ = \u062E\u0635\u0648\u0635\u064B\u0627",
+            "7": "\u062A\u0627\u0631\u0629"
+          },
+          down: {
+            "1": "\u0644\u0627\u0626\u062D\u0629",
+            "2": "\u0627\u062E\u062A\u0644\u0627\u0641\u064B\u0627",
+            "3": "\u0644\u0633\u0627\u0646",
+            "4": "\u0645\u0639\u062F\u0645",
+            "5": "\u0644\u0648\u062D\u0629\u061B \u0623\u062C\u0631\u0629"
+          }
+        },
+        {
+          id: "d034",
+          rows: ["\u0627\u062C\u0628##", "\u0633\u0627\u0631\u0642#", "\u0645\u062F\u0627\u0631\u0633", "#\u0627\u0645\u0627\u0645", "##\u062C\u0631\u062D"],
+          across: {
+            "1": "\u0631\u064F\u062F\u0651 \u0639\u0644\u0649 \u0627\u0644\u0633\u0624\u0627\u0644",
+            "4": "\u0644\u0635",
+            "6": "\u062C\u0645\u0639 \u0645\u062F\u0631\u0633\u0629",
+            "8": "\u0642\u062F\u0651\u0627\u0645",
+            "9": "\u0625\u0635\u0627\u0628\u0629"
+          },
+          down: {
+            "1": "\u0645\u0627 \u064A\u064F\u0646\u0627\u062F\u0649 \u0628\u0647 \u0627\u0644\u0625\u0646\u0633\u0627\u0646",
+            "2": "\u063A\u064A\u0631 \u0645\u0627\u0632\u062D",
+            "3": "\u062A\u0637\u0628\u064A\u0642\u0627\u062A \u062D\u0627\u0633\u0648\u0628\u064A\u0629",
+            "5": "\u062D\u0643\u0645",
+            "7": "\u0623\u0630\u0646"
+          }
+        },
+        {
+          id: "d035",
+          rows: ["\u0648\u0642\u0639##", "\u062C\u0627\u064A\u0639#", "\u0628\u064A\u0646\u0645\u0627", "#\u062F\u0627\u064A\u0645", "##\u062A\u0642\u0644"],
+          across: {
+            "1": "\u0633\u0642\u0637",
+            "4": "\u0644\u0645 \u064A\u0623\u0643\u0644",
+            "6": "\u0641\u064A \u062D\u064A\u0646",
+            "8": "\u0645\u0633\u062A\u0645\u0631",
+            "9": "\u062A\u0646\u0642\u0635"
+          },
+          down: {
+            "1": "\u0644\u0632\u0645",
+            "2": "\u0632\u0639\u064A\u0645",
+            "3": "\u0646\u0645\u0627\u0630\u062C",
+            "5": "\u063A\u0627\u0626\u0631",
+            "7": "\u0631\u062C\u0627\u0621"
+          }
+        },
+        {
+          id: "d036",
+          rows: ["##\u0639\u0645\u0627", "\u0645\u0642\u0627\u0639\u062F", "\u062D\u0627\u0644\u0645\u0627", "\u0628\u062F\u064A\u0644\u0629", "\u0637\u0631\u0627##"],
+          across: {
+            "1": "\u0639\u0646 \u0645\u0627\u0630\u0627",
+            "4": "\u0643\u0631\u0627\u0633\u064D",
+            "6": "\u0628\u0645\u062C\u0631\u062F \u0623\u0646",
+            "7": "\u062A\u062D\u0644\u0651 \u0645\u062D\u0644 \u063A\u064A\u0631\u0647\u0627",
+            "8": "\u062D\u062F\u062B \u0641\u062C\u0623\u0629"
+          },
+          down: {
+            "1": "\u0645\u0631\u062A\u0641\u0639\u064B\u0627",
+            "2": "\u0645\u062E\u062A\u0628\u0631",
+            "3": "\u0622\u0644\u0629 \u0644\u0644\u0639\u0645\u0644",
+            "4": "\u064A\u0627\u0626\u0633",
+            "5": "\u0645\u0633\u062A\u0637\u064A\u0639"
+          }
+        },
+        {
+          id: "d037",
+          rows: ["#\u0645\u062A\u0639\u0628", "#\u062D\u062F\u064A\u062F", "\u0642\u0637\u0631\u0627\u062A", "\u0635\u0627\u064A\u062F#", "\u0631\u062A\u0628\u0629#"],
+          across: {
+            "1": "\u0645\u0631\u0647\u0642",
+            "5": "\u0645\u0639\u062F\u0646 \u0635\u0644\u0628",
+            "6": "\u0646\u0642\u0627\u0637 \u0645\u0627\u0621",
+            "7": "\u0635\u064A\u0627\u062F",
+            "8": "\u062F\u0631\u062C\u0629"
+          },
+          down: {
+            "1": "\u062C\u0645\u0639 \u0645\u062D\u0637\u0629",
+            "2": "\u062A\u0645\u0631\u064A\u0646",
+            "3": "\u0645\u0643\u0627\u0646 \u0627\u0644\u0637\u0628\u064A\u0628",
+            "4": "\u0638\u0647\u0631\u062A",
+            "6": "\u0645\u0633\u0643\u0646 \u0627\u0644\u0645\u0644\u0643"
+          }
+        },
+        {
+          id: "d038",
+          rows: ["#\u0645\u0631\u0639\u0628", "#\u064A\u0633\u0627\u0631", "\u0645\u0639\u0627\u0644\u062C", "\u0639\u0627\u064A\u0642#", "\u0627\u062F\u0644\u0629#"],
+          across: {
+            "1": "\u0645\u062E\u064A\u0641",
+            "5": "\u0639\u0643\u0633 \u064A\u0645\u064A\u0646",
+            "6": "\u0637\u0628\u064A\u0628",
+            "7": "\u062D\u0627\u062C\u0632",
+            "8": "\u0628\u0631\u0627\u0647\u064A\u0646 \u0641\u064A \u0627\u0644\u0645\u062D\u0643\u0645\u0629"
+          },
+          down: {
+            "1": "\u0645\u0648\u0639\u062F",
+            "2": "\u062C\u0645\u0639 \u0631\u0633\u0627\u0644\u0629",
+            "3": "\u0645\u062D\u0628\u0648\u0633\u0629",
+            "4": "\u0628\u0646\u0627\u0621 \u0639\u0627\u0644\u064D",
+            "6": "\u0633\u0648\u064A\u064B\u0627"
+          }
+        },
+        {
+          id: "d039",
+          rows: ["##\u062D\u0627\u0646", "#\u0639\u0645\u064A\u0644", "\u0642\u062F\u0631\u0627\u062A", "\u0633\u0644\u0627\u0645#", "\u0645\u0627\u0621##"],
+          across: {
+            "1": "\u0622\u0646 \u0627\u0644\u0623\u0648\u0627\u0646",
+            "4": "\u0632\u0628\u0648\u0646",
+            "5": "\u0645\u0648\u0627\u0647\u0628",
+            "6": "\u0623\u0645\u0646\u061B \u062A\u062D\u064A\u0629",
+            "7": "\u0633\u0627\u0626\u0644 \u0627\u0644\u062D\u064A\u0627\u0629"
+          },
+          down: {
+            "1": "\u0628\u0644\u0648\u0646 \u0627\u0644\u062F\u0645",
+            "2": "\u062C\u0645\u0639 \u064A\u0648\u0645",
+            "3": "\u062D\u0635\u0644\u062A\u064F",
+            "4": "\u0625\u0646\u0635\u0627\u0641\u064B\u0627",
+            "5": "\u062C\u0632\u0621\u061B \u064A\u0645\u064A\u0646"
+          }
+        },
+        {
+          id: "d040",
+          rows: ["##\u0646\u0639\u062F", "#\u0639\u0627\u0634\u0642", "\u0642\u0627\u062F\u0631\u0629", "\u0644\u064A\u0631\u0629#", "\u0645\u062F\u0629##"],
+          across: {
+            "1": "\u0646\u062D\u0635\u064A",
+            "4": "\u0645\u062D\u0628",
+            "5": "\u0645\u0633\u062A\u0637\u064A\u0639\u0629",
+            "6": "\u0639\u0645\u0644\u0629",
+            "7": "\u0641\u062A\u0631\u0629"
+          },
+          down: {
+            "1": "\u0642\u0644\u064A\u0644\u0629 \u0627\u0644\u0648\u062C\u0648\u062F",
+            "2": "\u0627\u0644\u0639\u062F\u062F \u0661\u0660",
+            "3": "\u0636\u0628\u0637 \u0648\u0625\u062A\u0642\u0627\u0646",
+            "4": "\u0631\u0627\u062C\u0639",
+            "5": "\u0623\u062F\u0627\u0629 \u0627\u0644\u0643\u062A\u0627\u0628\u0629"
+          }
+        },
+        {
+          id: "d041",
+          rows: ["\u0646\u0639\u0645##", "\u0642\u0644\u0648\u0628#", "\u0645\u0627\u0639\u062F\u0627", "#\u062C\u062F\u064A\u0631", "##\u0627\u0639\u062F"],
+          across: {
+            "1": "\u0623\u062C\u0644",
+            "4": "\u062C\u0645\u0639 \u0642\u0644\u0628",
+            "6": "\u0628\u0627\u0633\u062A\u062B\u0646\u0627\u0621",
+            "8": "\u0645\u0633\u062A\u062D\u0642",
+            "9": "\u0623\u0643\u0631\u0651\u0631\u061B \u0623\u062D\u0635\u064A"
+          },
+          down: {
+            "1": "\u0644\u0645 ___ (\u0645\u0646 \u0642\u0627\u0645)",
+            "2": "\u062F\u0648\u0627\u0621",
+            "3": "\u0645\u064A\u0639\u0627\u062F\u064B\u0627",
+            "5": "\u0631\u0627\u0626\u0639 \u0627\u0644\u062C\u0645\u0627\u0644",
+            "7": "\u0623\u064F\u062C\u064A\u0628"
+          }
+        },
+        {
+          id: "d042",
+          rows: ["\u062C\u0633\u062F##", "\u062F\u0631\u0648\u0633#", "\u0627\u0648\u0644\u0627\u062F", "#\u0631\u0627\u064A\u0639", "##\u0631\u0642\u0645"],
+          across: {
+            "1": "\u0628\u062F\u0646",
+            "4": "\u062C\u0645\u0639 \u062F\u0631\u0633",
+            "6": "\u0623\u0628\u0646\u0627\u0621",
+            "8": "\u0645\u062F\u0647\u0634",
+            "9": "\u0639\u062F\u062F"
+          },
+          down: {
+            "1": "\u0643\u062B\u064A\u0631\u064B\u0627",
+            "2": "\u0641\u0631\u062D",
+            "3": "\u0639\u0645\u0644\u0629 \u0623\u0645\u0631\u064A\u0643\u064A\u0629",
+            "5": "\u0642\u0627\u0626\u062F \u0627\u0644\u0633\u064A\u0627\u0631\u0629",
+            "7": "\u0645\u0633\u0627\u0646\u062F\u0629"
+          }
+        },
+        {
+          id: "d043",
+          rows: ["##\u0627\u0643\u0644", "\u0645\u0635\u0646\u0648\u0639", "\u0627\u0631\u062A\u0643\u0628", "\u0630\u0627\u0647\u0628\u0629", "\u0627\u062E\u062A##"],
+          across: {
+            "1": "\u0637\u0639\u0627\u0645",
+            "4": "\u0645\u064F\u0639\u062F\u0651",
+            "6": "\u0627\u0642\u062A\u0631\u0641 \u062E\u0637\u0623",
+            "7": "\u0645\u063A\u0627\u062F\u0631\u0629",
+            "8": "\u0628\u0646\u062A \u0627\u0644\u0623\u0628 \u0648\u0627\u0644\u0623\u0645"
+          },
+          down: {
+            "1": "\u0627\u0646\u0642\u0636\u062A",
+            "2": "\u062C\u0631\u0645 \u064A\u062F\u0648\u0631 \u062D\u0648\u0644 \u0646\u062C\u0645",
+            "3": "\u062F\u0645\u064A\u0629\u061B \u0645\u0628\u0627\u0631\u0627\u0629",
+            "4": "\u0633\u0624\u0627\u0644 \u0639\u0646 \u0627\u0644\u0634\u064A\u0621",
+            "5": "\u0635\u064A\u0627\u062D"
+          }
+        },
+        {
+          id: "d044",
+          rows: ["#\u0645\u0627\u0632\u0642", "#\u0631\u0633\u0648\u0645", "\u0627\u062D\u062A\u062C\u062A", "\u0631\u0628\u0645\u0627#", "\u0636\u0627\u0639\u062A#"],
+          across: {
+            "1": "\u0648\u0631\u0637\u0629",
+            "5": "\u062C\u0645\u0639 \u0631\u0633\u0645",
+            "6": "\u0627\u0641\u062A\u0642\u0631\u062A\u064F \u0625\u0644\u0649",
+            "7": "\u0642\u062F \u064A\u0643\u0648\u0646",
+            "8": "\u0641\u064F\u0642\u062F\u062A"
+          },
+          down: {
+            "1": "\u0623\u0647\u0644\u064B\u0627",
+            "2": "\u0623\u0646\u0635\u062A",
+            "3": "\u062C\u0645\u0639 \u0632\u0648\u062C\u0629",
+            "4": "\u0646\u0647\u0636\u062A\u064F",
+            "6": "\u0627\u0644\u0643\u0648\u0643\u0628 \u0627\u0644\u0630\u064A \u0646\u0639\u064A\u0634 \u0639\u0644\u064A\u0647"
+          }
+        },
+        {
+          id: "d045",
+          rows: ["\u0639\u0644\u0628##", "\u0627\u062D\u062A\u0631\u0645", "\u0645\u0648\u0627\u0641\u0642", "\u0627\u0645\u062A\u0627\u0631", "##\u0627\u0642\u0641"],
+          across: {
+            "1": "\u062C\u0645\u0639 \u0639\u0644\u0628\u0629",
+            "4": "\u0623\u0642\u062F\u0651\u0631",
+            "7": "\u0631\u0627\u0636\u064D",
+            "8": "\u062C\u0645\u0639 \u0645\u062A\u0631",
+            "9": "\u0623\u0646\u062A\u0635\u0628"
+          },
+          down: {
+            "1": "\u0633\u0646\u0629",
+            "2": "\u0623\u063A\u0630\u064A\u0629 \u062D\u064A\u0648\u0627\u0646\u064A\u0629",
+            "3": "\u0623\u0628\u062F\u064B\u0627",
+            "5": "\u0623\u0635\u062D\u0627\u0628",
+            "6": "\u0645\u062B\u064A\u0631 \u0644\u0644\u0627\u0634\u0645\u0626\u0632\u0627\u0632"
+          }
+        },
+        {
+          id: "d046",
+          rows: ["#\u0645\u062F\u0631\u0633", "#\u0631\u0627\u062D\u0644", "\u0639\u0627\u064A\u0644\u0629", "\u0645\u0647\u0645\u0627#", "\u062F\u0642\u0627\u062A#"],
+          across: {
+            "1": "\u0645\u0639\u0644\u0645",
+            "5": "\u0645\u0633\u0627\u0641\u0631\u061B \u0645\u062A\u0648\u0641\u0649",
+            "6": "\u0623\u0633\u0631\u0629",
+            "7": "\u0643\u064A\u0641\u0645\u0627",
+            "8": "\u0646\u0628\u0636\u0627\u062A"
+          },
+          down: {
+            "1": "\u0634\u0627\u0628 \u0635\u063A\u064A\u0631",
+            "2": "\u0628\u0627\u0633\u062A\u0645\u0631\u0627\u0631",
+            "3": "\u062C\u0645\u0639 \u0631\u062D\u0644\u0629",
+            "4": "\u0648\u0639\u0627\u0621 \u0645\u0646 \u0627\u0644\u062E\u0648\u0635",
+            "6": "\u0642\u0635\u062F"
+          }
+        },
+        {
+          id: "d047",
+          rows: ["##\u0627\u062C\u0644", "#\u0645\u062C\u0645\u0639", "\u062D\u0642\u0627\u064A\u0628", "\u0642\u0627\u0628\u0644#", "\u0642\u0644\u0629##"],
+          across: {
+            "1": "\u0646\u0639\u0645\u061B \u0645\u0648\u0639\u062F \u0646\u0647\u0627\u0626\u064A",
+            "4": "\u0645\u0631\u0643\u0632 \u062A\u062C\u0627\u0631\u064A",
+            "5": "\u062C\u0645\u0639 \u062D\u0642\u064A\u0628\u0629",
+            "6": "\u0627\u0644\u062A\u0642\u0649",
+            "7": "\u0646\u062F\u0631\u0629"
+          },
+          down: {
+            "1": "\u0631\u062F \u0639\u0644\u0649 \u0633\u0624\u0627\u0644",
+            "2": "\u062D\u0633\u0646",
+            "3": "\u0644\u0647\u0648",
+            "4": "\u0645\u0642\u0627\u0644\u0629",
+            "5": "\u0623\u0646\u062C\u0632"
+          }
+        },
+        {
+          id: "d048",
+          rows: ["\u0627\u0647\u0645##", "\u062B\u0627\u0644\u062B#", "\u0631\u062C\u0627\u0644\u0627", "#\u0645\u064A\u0627\u0647", "##\u0645\u062B\u0644"],
+          across: {
+            "1": "\u0623\u0643\u062B\u0631 \u0623\u0647\u0645\u064A\u0629",
+            "4": "\u0628\u0639\u062F \u0627\u0644\u062B\u0627\u0646\u064A",
+            "6": "\u0630\u0643\u0648\u0631\u064B\u0627 \u0628\u0627\u0644\u063A\u064A\u0646",
+            "8": "\u062C\u0645\u0639 \u0645\u0627\u0621",
+            "9": "\u0634\u0628\u0647"
+          },
+          down: {
+            "1": "\u0639\u0644\u0627\u0645\u0629 \u062A\u0628\u0642\u0649 \u0628\u0639\u062F \u0627\u0644\u0634\u064A\u0621",
+            "2": "\u0627\u0639\u062A\u062F\u0649",
+            "3": "\u0645\u0646\u0627\u0633\u0628",
+            "5": "\u0627\u0644\u0639\u062F\u062F \u0663",
+            "7": "\u0627\u0644\u0639\u0627\u0626\u0644\u0629"
+          }
+        },
+        {
+          id: "d049",
+          rows: ["\u0627\u062D\u0633##", "\u0633\u0628\u0627\u0642#", "\u0645\u064A\u0639\u0627\u062F", "#\u0628\u062F\u0644\u0627", "##\u062A\u062A\u0645"],
+          across: {
+            "1": "\u0623\u0634\u0639\u0631",
+            "4": "\u0645\u0646\u0627\u0641\u0633\u0629 \u062C\u0631\u064A",
+            "6": "\u0645\u0648\u0639\u062F",
+            "8": "\u0639\u0648\u0636\u064B\u0627",
+            "9": "\u062A\u0643\u062A\u0645\u0644"
+          },
+          down: {
+            "1": "\u0645\u0627 \u064A\u064F\u0646\u0627\u062F\u0649 \u0628\u0647 \u0627\u0644\u0625\u0646\u0633\u0627\u0646",
+            "2": "\u0645\u062D\u0628\u0648\u0628",
+            "3": "\u0639\u0627\u0648\u0646\u062A",
+            "5": "\u062A\u0643\u0644\u0645\u062A",
+            "7": "\u0627\u0633\u062A\u0645\u0631"
+          }
+        },
+        {
+          id: "d050",
+          rows: ["##\u062D\u0632\u0645", "\u0645\u0634\u0627\u0639\u0631", "\u062D\u0627\u0644\u064A\u0627", "\u0642\u0645\u0627\u0645\u0629", "\u0642\u0644\u062A##"],
+          across: {
+            "1": "\u0639\u0632\u0645\u061B \u0631\u064F\u0632\u064E\u0645",
+            "4": "\u0623\u062D\u0627\u0633\u064A\u0633",
+            "6": "\u0627\u0644\u0622\u0646",
+            "7": "\u0646\u0641\u0627\u064A\u0627\u062A",
+            "8": "\u062A\u0643\u0644\u0645\u062A\u064F"
+          },
+          down: {
+            "1": "\u0623\u0648\u0636\u0627\u0639",
+            "2": "\u0642\u0627\u0626\u062F",
+            "3": "\u0632\u062C\u0627\u062C \u0639\u0627\u0643\u0633",
+            "4": "\u0645\u0641\u062A\u0634 \u0634\u0631\u0637\u0629",
+            "5": "\u0643\u0627\u0645\u0644"
+          }
+        },
+        {
+          id: "d051",
+          rows: ["##\u0636\u0639\u0641", "#\u0642\u0631\u0627\u062A", "\u0634\u0631\u0627\u064A\u062D", "\u0631\u0627\u064A\u062F#", "\u062D\u0631\u0628##"],
+          across: {
+            "1": "\u0648\u0647\u0646\u061B \u0645\u062B\u0644\u0627\u0646",
+            "4": "\u0637\u0627\u0644\u0639\u062A\u064F",
+            "5": "\u0642\u0637\u0639 \u0631\u0642\u064A\u0642\u0629",
+            "6": "\u0633\u0628\u0651\u0627\u0642",
+            "7": "\u0639\u0643\u0633 \u0627\u0644\u0633\u0644\u0645"
+          },
+          down: {
+            "1": "\u062C\u0645\u0639 \u0636\u0631\u064A\u0628\u0629",
+            "2": "\u0631\u0627\u062C\u0639",
+            "3": "\u0639\u0643\u0633 \u0623\u063A\u0644\u0642",
+            "4": "\u062D\u0643\u0645",
+            "5": "\u062A\u0641\u0633\u064A\u0631"
+          }
+        },
+        {
+          id: "d052",
+          rows: ["\u062D\u062C\u0631##", "\u0645\u0648\u0627\u0642\u0639", "\u0627\u0639\u064A\u0627\u062F", "\u0645\u0627\u0639\u062F\u0627", "##\u0627\u0631\u062F"],
+          across: {
+            "1": "\u0635\u062E\u0631\u0629 \u0635\u063A\u064A\u0631\u0629",
+            "4": "\u0623\u0645\u0627\u0643\u0646",
+            "7": "\u062C\u0645\u0639 \u0639\u064A\u062F",
+            "8": "\u0628\u0627\u0633\u062A\u062B\u0646\u0627\u0621",
+            "9": "\u0623\u064F\u062C\u064A\u0628"
+          },
+          down: {
+            "1": "\u0637\u0627\u0626\u0631 \u0627\u0644\u0632\u0627\u062C\u0644\u061B \u0645\u0643\u0627\u0646 \u0627\u0644\u0627\u0633\u062A\u062D\u0645\u0627\u0645",
+            "2": "\u0645\u0646 \u0634\u062F\u0629 \u0627\u0644\u062D\u0627\u062C\u0629 \u0625\u0644\u0649 \u0627\u0644\u0637\u0639\u0627\u0645",
+            "3": "\u0645\u062F\u0647\u0634\u064B\u0627",
+            "5": "\u0645\u0633\u062A\u0637\u064A\u0639",
+            "6": "\u0645\u0642\u064A\u0627\u0633"
+          }
+        },
+        {
+          id: "d053",
+          rows: ["##\u0645\u062D\u0644", "#\u0641\u0631\u0627\u063A", "\u0645\u0642\u0627\u0644\u0629", "\u0644\u064A\u0631\u0629#", "\u062D\u0631\u0627##"],
+          across: {
+            "1": "\u062F\u0643\u0627\u0646",
+            "4": "\u062E\u0644\u0627\u0621",
+            "5": "\u0646\u0635 \u0635\u062D\u0641\u064A",
+            "6": "\u0639\u0645\u0644\u0629",
+            "7": "\u0637\u0644\u064A\u0642\u064B\u0627"
+          },
+          down: {
+            "1": "\u0643\u062B\u064A\u0631\u064B\u0627",
+            "2": "\u0648\u0636\u0639",
+            "3": "\u0644\u0633\u0627\u0646",
+            "4": "\u0645\u0639\u062F\u0645",
+            "5": "\u064A\u064F\u0648\u0636\u0639 \u0641\u064A \u0627\u0644\u0637\u0639\u0627\u0645"
+          }
+        },
+        {
+          id: "d054",
+          rows: ["##\u0633\u0637\u062D", "#\u0645\u0639\u0628\u062F", "\u0645\u0631\u064A\u064A\u0629", "\u0633\u064A\u062F\u0629#", "\u062D\u0628\u0627##"],
+          across: {
+            "1": "\u0638\u0647\u0631 \u0627\u0644\u0628\u064A\u062A",
+            "4": "\u0645\u0643\u0627\u0646 \u0644\u0644\u0639\u0628\u0627\u062F\u0629",
+            "5": "\u0638\u0627\u0647\u0631\u0629 \u0644\u0644\u0639\u064A\u0646",
+            "6": "\u0627\u0645\u0631\u0623\u0629",
+            "7": "\u0645\u062D\u0628\u0629\u064B"
+          },
+          down: {
+            "1": "\u0641\u0631\u062D\u064B\u0627",
+            "2": "\u0645\u062A\u0639\u0644\u0642\u0629 \u0628\u0627\u0644\u0637\u0628",
+            "3": "\u0634\u062F\u0629",
+            "4": "\u0645\u0634\u0628\u0648\u0647",
+            "5": "\u062A\u0646\u0638\u064A\u0641\u061B \u0625\u062D\u0635\u0627\u0621"
+          }
+        },
+        {
+          id: "d055",
+          rows: ["\u0648\u0642\u062D##", "\u0633\u0648\u0627\u0631#", "\u0637\u0627\u0644\u0645\u0627", "#\u062A\u0645\u0627\u0645", "##\u0627\u062F\u0645"],
+          across: {
+            "1": "\u0642\u0644\u064A\u0644 \u0627\u0644\u0623\u062F\u0628",
+            "4": "\u062D\u0644\u064A\u0629 \u0627\u0644\u0645\u0639\u0635\u0645",
+            "6": "\u0645\u0627 \u062F\u0627\u0645",
+            "8": "\u0643\u0645\u0627\u0644",
+            "9": "\u0623\u0628\u0648 \u0627\u0644\u0628\u0634\u0631"
+          },
+          down: {
+            "1": "\u0645\u0646\u062A\u0635\u0641",
+            "2": "\u062C\u0646\u0648\u062F",
+            "3": "\u0628\u0645\u062C\u0631\u062F \u0623\u0646",
+            "5": "\u0628\u0642\u0627\u064A\u0627 \u0627\u0644\u0646\u0627\u0631",
+            "7": "\u0634\u0639\u0648\u0628"
+          }
+        },
+        {
+          id: "d056",
+          rows: ["\u062A\u0645\u062A##", "\u0631\u0627\u0642\u0628#", "\u062F\u0644\u064A\u0644\u0627", "#\u0627\u064A\u0627\u0645", "##\u0645\u062F\u0629"],
+          across: {
+            "1": "\u0627\u0646\u062A\u0647\u062A",
+            "4": "\u0644\u0627\u062D\u0638",
+            "6": "\u0628\u0631\u0647\u0627\u0646\u064B\u0627",
+            "8": "\u062C\u0645\u0639 \u064A\u0648\u0645",
+            "9": "\u0641\u062A\u0631\u0629"
+          },
+          down: {
+            "1": "\u062A\u062C\u064A\u0628",
+            "2": "\u062B\u0631\u0648\u0629\u064B",
+            "3": "\u062A\u0642\u062F\u064A\u0631",
+            "5": "\u0648\u0637\u0646",
+            "7": "\u0634\u0639\u0628"
+          }
+        },
+        {
+          id: "d057",
+          rows: ["#\u0645\u0627\u0632\u0642", "#\u0631\u0642\u064A\u0628", "\u0645\u062D\u062A\u0627\u0644", "\u0645\u0628\u0631\u0631#", "\u0631\u0627\u062D\u0629#"],
+          across: {
+            "1": "\u0648\u0631\u0637\u0629",
+            "5": "\u0631\u062A\u0628\u0629 \u0639\u0633\u0643\u0631\u064A\u0629\u061B \u0645\u0631\u0627\u0642\u0628",
+            "6": "\u0646\u0635\u0627\u0628",
+            "7": "\u0633\u0628\u0628 \u0645\u0642\u0628\u0648\u0644",
+            "8": "\u0627\u0633\u062A\u062C\u0645\u0627\u0645"
+          },
+          down: {
+            "1": "\u0623\u0647\u0644\u064B\u0627",
+            "2": "\u0639\u0631\u0636 \u0641\u0643\u0631\u0629",
+            "3": "\u062A\u0641\u0642\u062F \u0635\u062F\u064A\u0642",
+            "4": "\u0645\u0627\u0636\u064D\u061B \u0639\u0643\u0633 \u0628\u0639\u062F",
+            "6": "\u0631\u0648\u0627\u0642"
+          }
+        },
+        {
+          id: "d058",
+          rows: ["#\u0645\u062A\u0633\u0639", "#\u0639\u062F\u064A\u0645", "\u0642\u062F\u0631\u0627\u062A", "\u0637\u0627\u064A\u0631#", "\u0639\u062A\u0628\u0629#"],
+          across: {
+            "1": "\u0645\u0643\u0627\u0646 \u0641\u0627\u0631\u063A",
+            "5": "\u0641\u0627\u0642\u062F",
+            "6": "\u0645\u0648\u0627\u0647\u0628",
+            "7": "\u064A\u062D\u0644\u0651\u0642",
+            "8": "\u0645\u062F\u062E\u0644 \u0627\u0644\u0628\u0627\u0628"
+          },
+          down: {
+            "1": "\u0623\u062F\u0648\u0627\u062A",
+            "2": "\u062A\u0645\u0631\u064A\u0646",
+            "3": "\u0645\u0631\u0643\u0628\u0629 \u0628\u0639\u062C\u0644\u0627\u062A",
+            "4": "\u0627\u0646\u062A\u0634\u0631\u062A",
+            "6": "\u0623\u062C\u0632\u0627\u0621"
+          }
+        },
+        {
+          id: "d059",
+          rows: ["##\u0627\u0645\u0631", "#\u0645\u062D\u0642\u0627", "\u0645\u0631\u062A\u0627\u062D", "\u0639\u0627\u062C\u0644#", "\u0627\u062A\u062A##"],
+          across: {
+            "1": "\u0637\u0644\u0628 \u0648\u0627\u062C\u0628\u061B \u0634\u0623\u0646",
+            "4": "\u0639\u0644\u0649 \u0635\u0648\u0627\u0628",
+            "5": "\u0645\u0633\u062A\u0631\u064A\u062D",
+            "6": "\u0645\u0633\u062A\u0639\u062C\u0644",
+            "7": "\u062C\u0627\u0621\u062A"
+          },
+          down: {
+            "1": "\u0627\u0641\u062A\u0642\u0631\u062A\u064F \u0625\u0644\u0649",
+            "2": "\u0645\u0642\u0627\u0644\u0629",
+            "3": "\u0630\u0647\u0628",
+            "4": "\u062C\u0645\u0639 \u0645\u0631\u0629",
+            "5": "\u0633\u0648\u064A\u064B\u0627"
+          }
+        },
+        {
+          id: "d060",
+          rows: ["#\u0645\u0627\u0645\u0627", "#\u0639\u0631\u0648\u0636", "\u0645\u0631\u062A\u0641\u0639", "\u0645\u0648\u0641\u0642#", "\u0646\u0641\u0639\u0627#"],
+          across: {
+            "1": "\u0623\u0645",
+            "5": "\u062A\u0642\u062F\u064A\u0645\u0627\u062A",
+            "6": "\u0639\u0627\u0644\u064D",
+            "7": "\u0646\u0627\u062C\u062D",
+            "8": "\u0641\u0627\u0626\u062F\u0629"
+          },
+          down: {
+            "1": "\u0645\u0634\u0647\u0648\u0631",
+            "2": "\u0639\u0644\u0627",
+            "3": "\u0646\u0627\u062C\u062D\u064B\u0627",
+            "4": "\u0623\u064F\u0646\u0632\u0644 \u0627\u0644\u0634\u064A\u0621 \u0641\u064A \u0645\u0643\u0627\u0646\u0647",
+            "6": "\u0645\u0646 \u0627\u0644\u0630\u064A\u0646"
+          }
+        },
+        {
+          id: "d061",
+          rows: ["##\u0642\u062F\u0645", "#\u062D\u0636\u0648\u0631", "\u0645\u0635\u0627\u062F\u0631", "\u0631\u0648\u064A\u0629#", "\u062D\u0644\u0627##"],
+          across: {
+            "1": "\u0631\u0650\u062C\u0644\u061B \u0648\u062D\u062F\u0629 \u0637\u0648\u0644",
+            "4": "\u0648\u062C\u0648\u062F",
+            "5": "\u0645\u0631\u0627\u062C\u0639",
+            "6": "\u0645\u0634\u0627\u0647\u062F\u0629",
+            "7": "\u0648\u062C\u062F \u0627\u0644\u062D\u0644"
+          },
+          down: {
+            "1": "\u0645\u0633\u0627\u0626\u0644",
+            "2": "\u062D\u0634\u0631\u0629 \u0632\u0627\u062D\u0641\u0629",
+            "3": "\u0623\u0639\u0637\u0650 \u0627\u0644\u0643\u0631\u0629 \u0644\u0632\u0645\u064A\u0644\u0643",
+            "4": "\u0646\u064A\u0644",
+            "5": "\u0628\u0647\u062C\u0629"
+          }
+        },
+        {
+          id: "d062",
+          rows: ["\u0639\u062F\u0627##", "\u0631\u0648\u0648\u0633#", "\u0642\u0631\u0627\u0631\u0627", "#\u0627\u0645\u0627\u0645", "##\u0631\u062D\u0644"],
+          across: {
+            "1": "\u0645\u0627 ___ = \u0628\u0627\u0633\u062A\u062B\u0646\u0627\u0621",
+            "4": "\u062C\u0645\u0639 \u0631\u0623\u0633",
+            "6": "\u062D\u0643\u0645\u064B\u0627",
+            "8": "\u0642\u062F\u0651\u0627\u0645",
+            "9": "\u0633\u0627\u0641\u0631"
+          },
+          down: {
+            "1": "\u0633\u0627\u0626\u0644 \u0627\u0644\u062C\u0633\u0645 \u0641\u064A \u0627\u0644\u062D\u0631",
+            "2": "\u0634\u062E\u0635\u064A\u0629 \u064A\u0624\u062F\u064A\u0647\u0627 \u0627\u0644\u0645\u0645\u062B\u0644",
+            "3": "\u062A\u0639\u0644\u064A\u0645\u0627\u062A \u0648\u0627\u062C\u0628\u0629",
+            "5": "\u0625\u0637\u0644\u0627\u0642 ___",
+            "7": "\u0631\u062C\u0627\u0621"
+          }
+        },
+        {
+          id: "d063",
+          rows: ["\u0627\u062D\u062F##", "\u0645\u0631\u0648\u0631#", "\u0627\u0648\u0644\u0627\u062F", "#\u0641\u0627\u064A\u0642", "##\u0631\u062F\u0629"],
+          across: {
+            "1": "\u0648\u0627\u062D\u062F\u061B \u064A\u0648\u0645 \u0627\u0644\u0623\u0633\u0628\u0648\u0639 \u0627\u0644\u0623\u0648\u0644",
+            "4": "\u0639\u0628\u0648\u0631",
+            "6": "\u0623\u0628\u0646\u0627\u0621",
+            "8": "\u0645\u062A\u0641\u0648\u0642",
+            "9": "\u0631\u062C\u0648\u0639\u061B ___ \u0641\u0639\u0644"
+          },
+          down: {
+            "1": "\u0623\u062F\u0627\u0629 \u062A\u0641\u0635\u064A\u0644\u061B \u0627\u0644\u0648\u0627\u0644\u062F\u0629",
+            "2": "\u062C\u0645\u0639 \u062D\u0631\u0641",
+            "3": "\u0639\u0645\u0644\u0629 \u0623\u0645\u0631\u064A\u0643\u064A\u0629",
+            "5": "\u0633\u0628\u0651\u0627\u0642",
+            "7": "\u0636\u0628\u0637 \u0648\u0625\u062A\u0642\u0627\u0646"
+          }
+        },
+        {
+          id: "d064",
+          rows: ["\u0633\u0645\u0631##", "\u0645\u0648\u0627\u0642\u0639", "\u0639\u0638\u064A\u0645\u0627", "\u062A\u0641\u0639\u064A\u0644", "##\u0627\u0635\u0645"],
+          across: {
+            "1": "\u0633\u0647\u0631 \u0648\u062D\u062F\u064A\u062B \u0644\u064A\u0644\u064A",
+            "4": "\u0623\u0645\u0627\u0643\u0646",
+            "7": "\u062C\u0644\u064A\u0644\u064B\u0627",
+            "8": "\u062A\u0634\u063A\u064A\u0644",
+            "9": "\u0644\u0627 \u064A\u0633\u0645\u0639"
+          },
+          down: {
+            "1": "\u0623\u0635\u063A\u064A\u062A\u064F",
+            "2": "\u0639\u0627\u0645\u0644 \u0641\u064A \u0645\u0643\u062A\u0628",
+            "3": "\u0645\u062F\u0647\u0634\u064B\u0627",
+            "5": "\u062B\u0648\u0628 \u0628\u0623\u0632\u0631\u0627\u0631",
+            "6": "\u0643\u0648\u0646\u060C \u062F\u0646\u064A\u0627"
+          }
+        },
+        {
+          id: "d065",
+          rows: ["#\u0644\u062D\u0645#", "\u0634\u0648\u0627\u0631\u0639", "\u0627\u062D\u0644\u0627\u0645", "\u0628\u0627\u064A\u0633\u0629", "#\u062A\u0627\u0645#"],
+          across: {
+            "1": "\u063A\u0630\u0627\u0621 \u0645\u0646 \u0627\u0644\u062D\u064A\u0648\u0627\u0646",
+            "4": "\u0637\u0631\u0642\u0627\u062A",
+            "6": "\u0645\u0627 \u0646\u0631\u0627\u0647 \u0641\u064A \u0627\u0644\u0646\u0648\u0645",
+            "7": "\u062D\u0632\u064A\u0646\u0629 \u064A\u0627\u0626\u0633\u0629",
+            "8": "\u0643\u0627\u0645\u0644"
+          },
+          down: {
+            "1": "\u062C\u0645\u0639 \u0644\u0648\u062D\u0629",
+            "2": "\u0627\u0644\u0622\u0646",
+            "3": "\u0637\u0642\u0648\u0633 \u0631\u0633\u0645\u064A\u0629",
+            "4": "\u0641\u062A\u0649",
+            "5": "\u0623\u062E\u062A \u0627\u0644\u0623\u0628"
+          }
+        },
+        {
+          id: "d066",
+          rows: ["#\u0645\u062D\u0631\u0643", "#\u0633\u0627\u062C\u062F", "\u062C\u0648\u0644\u0627\u062A", "\u0633\u0648\u0627\u0644#", "\u062F\u0644\u062A\u0627#"],
+          across: {
+            "1": "\u0645\u0648\u062A\u0648\u0631",
+            "5": "\u0645\u064F\u0635\u0644\u064D\u0651",
+            "6": "\u0623\u0634\u0648\u0627\u0637",
+            "7": "\u0627\u0633\u062A\u0641\u0647\u0627\u0645",
+            "8": "\u0645\u0635\u0628 \u0627\u0644\u0646\u0647\u0631"
+          },
+          down: {
+            "1": "\u0645\u0643\u0644\u0641",
+            "2": "\u0623\u0648\u0636\u0627\u0639",
+            "3": "\u0630\u0643\u0648\u0631\u064B\u0627 \u0628\u0627\u0644\u063A\u064A\u0646",
+            "4": "\u0642\u0627\u0631\u0628\u062A\u064F",
+            "6": "\u0628\u062F\u0646"
+          }
+        },
+        {
+          id: "d067",
+          rows: ["#\u0639\u0631\u0636\u062A", "#\u0645\u0642\u064A\u062F", "\u0627\u0648\u0627\u064A\u0644", "\u062C\u0645\u064A\u0644#", "\u0628\u0627\u0642\u0629#"],
+          across: {
+            "1": "\u0642\u062F\u0651\u0645\u062A\u064F",
+            "5": "\u0645\u0631\u0628\u0648\u0637",
+            "6": "\u0628\u062F\u0627\u064A\u0627\u062A",
+            "7": "\u062D\u0633\u0646",
+            "8": "\u0645\u062C\u0645\u0648\u0639\u0629 \u0623\u0632\u0647\u0627\u0631"
+          },
+          down: {
+            "1": "\u0628\u0634\u0643\u0644 \u0639\u0627\u0645",
+            "2": "\u0634\u0631\u0627\u0626\u062D \u0631\u0641\u064A\u0639\u0629",
+            "3": "\u0647\u0632\u064A\u0644\u0629",
+            "4": "\u062A\u0634\u064A\u0631",
+            "6": "\u0631\u064F\u062F\u0651 \u0639\u0644\u0649 \u0627\u0644\u0633\u0624\u0627\u0644"
+          }
+        },
+        {
+          id: "d068",
+          rows: ["##\u063A\u0636\u0628", "#\u0633\u0631\u064A\u0631", "\u0646\u062A\u0627\u064A\u062C", "\u0642\u0627\u0628\u0644#", "\u0645\u0631\u0629##"],
+          across: {
+            "1": "\u0633\u062E\u0637",
+            "4": "\u0645\u0643\u0627\u0646 \u0627\u0644\u0646\u0648\u0645",
+            "5": "\u0645\u062D\u0635\u0644\u0627\u062A",
+            "6": "\u0627\u0644\u062A\u0642\u0649",
+            "7": "\u062A\u0627\u0631\u0629"
+          },
+          down: {
+            "1": "\u0639\u062C\u0628",
+            "2": "\u0647\u0632\u064A\u0644",
+            "3": "\u0628\u0646\u0627\u0621 \u0639\u0627\u0644\u064D",
+            "4": "\u0633\u062A\u0627\u0631\u0629",
+            "5": "\u0644\u0645 ___ (\u0645\u0646 \u0642\u0627\u0645)"
+          }
+        },
+        {
+          id: "d069",
+          rows: ["\u0627\u062D\u0644##", "\u0646\u0636\u0637\u0631#", "\u0641\u0631\u064A\u0642\u0627", "#\u062A\u0641\u064A\u062F", "##\u0627\u0642\u0639"],
+          across: {
+            "1": "\u0623\u062C\u062F \u0627\u0644\u062D\u0644",
+            "4": "\u0646\u064F\u062C\u0628\u0631",
+            "6": "\u062C\u0645\u0627\u0639\u0629",
+            "8": "\u062A\u0646\u0641\u0639",
+            "9": "\u0623\u0633\u0642\u0637"
+          },
+          down: {
+            "1": "\u0639\u0636\u0648 \u0627\u0644\u0634\u0645",
+            "2": "\u062C\u0626\u062A\u064F",
+            "3": "\u0648\u062F\u0648\u062F\u064B\u0627",
+            "5": "\u0646\u0627\u0639\u0645",
+            "7": "___ \u0631\u0628\u0643 (\u0641\u0639\u0644 \u0623\u0645\u0631)"
+          }
+        },
+        {
+          id: "d070",
+          rows: ["\u0642\u0631\u062F##", "\u0645\u0627\u0644\u0627#", "\u062A\u0642\u064A\u064A\u0645", "#\u0628\u0644\u0627\u062F", "##\u0627\u0645\u0629"],
+          across: {
+            "1": "\u062D\u064A\u0648\u0627\u0646 \u064A\u062D\u0628 \u0627\u0644\u0645\u0648\u0632",
+            "4": "\u062B\u0631\u0648\u0629\u064B",
+            "6": "\u062A\u0642\u062F\u064A\u0631",
+            "8": "\u0648\u0637\u0646",
+            "9": "\u0634\u0639\u0628"
+          },
+          down: {
+            "1": "\u0646\u0647\u0636\u062A\u064F",
+            "2": "\u0644\u0627\u062D\u0638",
+            "3": "\u0628\u0631\u0647\u0627\u0646\u064B\u0627",
+            "5": "\u062C\u0645\u0639 \u064A\u0648\u0645",
+            "7": "\u0641\u062A\u0631\u0629"
+          }
+        },
+        {
+          id: "d071",
+          rows: ["##\u0645\u062D\u0642", "#\u0645\u0633\u0627\u0631", "\u062A\u0641\u062A\u0631\u0636", "\u0642\u0644\u0642\u0629#", "\u0639\u0633\u0644##"],
+          across: {
+            "1": "\u0639\u0644\u0649 \u062D\u0642",
+            "4": "\u0637\u0631\u064A\u0642",
+            "5": "\u062A\u0638\u0646",
+            "6": "\u0645\u062A\u0648\u062A\u0631\u0629",
+            "7": "\u064A\u0635\u0646\u0639\u0647 \u0627\u0644\u0646\u062D\u0644"
+          },
+          down: {
+            "1": "\u062D\u0631",
+            "2": "\u062D\u064A\u0651 \u0635\u063A\u064A\u0631\u061B \u0633\u0627\u062E\u0646\u0629",
+            "3": "\u062F\u064A\u0646",
+            "4": "\u0628\u0644\u0627 \u0645\u0627\u0644",
+            "5": "\u062A\u0633\u0642\u0637"
+          }
+        },
+        {
+          id: "d072",
+          rows: ["#\u0627\u0645\u0633#", "\u0627\u0631\u062A\u0627\u062D", "\u0645\u0633\u0627\u0639\u062F", "\u0645\u0627\u0633\u0627\u0629", "#\u0644\u0641\u062A#"],
+          across: {
+            "1": "\u0627\u0644\u064A\u0648\u0645 \u0627\u0644\u0630\u064A \u0642\u0628\u0644 \u0627\u0644\u064A\u0648\u0645",
+            "4": "\u0627\u0633\u062A\u0631\u0627\u062D \u0628\u0639\u062F \u0627\u0644\u062A\u0639\u0628",
+            "6": "\u0645\u0639\u0627\u0648\u0646",
+            "7": "\u0643\u0627\u0631\u062B\u0629",
+            "8": "___ \u0627\u0644\u0627\u0646\u062A\u0628\u0627\u0647"
+          },
+          down: {
+            "1": "\u0628\u0639\u062B \u0627\u0644\u0631\u0633\u0627\u0626\u0644",
+            "2": "\u0622\u0633\u0641",
+            "3": "\u062C\u0645\u0639 \u0633\u0627\u0639\u0629",
+            "4": "\u0634\u0639\u0648\u0628",
+            "5": "\u0634\u062F\u0629"
+          }
+        },
+        {
+          id: "d073",
+          rows: ["#\u0645\u062A\u0633\u0639", "#\u0642\u0637\u0639\u0627", "\u062A\u062F\u0628\u064A\u0631", "\u0635\u0627\u064A\u062F#", "\u0641\u0631\u0642\u0627#"],
+          across: {
+            "1": "\u0645\u0643\u0627\u0646 \u0641\u0627\u0631\u063A",
+            "5": "\u0623\u0628\u062F\u064B\u0627",
+            "6": "\u062A\u062E\u0637\u064A\u0637",
+            "7": "\u0635\u064A\u0627\u062F",
+            "8": "\u0627\u062E\u062A\u0644\u0627\u0641\u064B\u0627"
+          },
+          down: {
+            "1": "\u0643\u0645\u064A\u0629",
+            "2": "\u0628\u0631\u0646\u0627\u0645\u062C \u0627\u0644\u0647\u0627\u062A\u0641",
+            "3": "\u0641\u0631\u062D\u064B\u0627",
+            "4": "\u062E\u0632\u064A",
+            "6": "\u062A\u0631\u0633\u0645 \u0628\u0627\u0644\u0643\u0644\u0645\u0627\u062A"
+          }
+        },
+        {
+          id: "d074",
+          rows: ["##\u062F\u0627\u0631", "#\u0643\u0627\u0633\u0627", "\u0645\u0644\u0641\u0627\u062A", "\u0631\u0627\u064A\u062A#", "\u062D\u0628\u0629##"],
+          across: {
+            "1": "\u0628\u064A\u062A\u061B \u0644\u0641\u0651",
+            "4": "\u0642\u062F\u062D\u064B\u0627",
+            "5": "\u0648\u062B\u0627\u0626\u0642",
+            "6": "\u0634\u0627\u0647\u062F\u062A",
+            "7": "\u0628\u0630\u0631\u0629\u061B \u0642\u0631\u0635 \u062F\u0648\u0627\u0621"
+          },
+          down: {
+            "1": "\u063A\u064A\u0631 \u0628\u0627\u0631\u062F\u0629",
+            "2": "\u0623\u062E\u0637\u0623\u062A\u064F",
+            "3": "\u0623\u0628\u0635\u0631\u062A",
+            "4": "\u062C\u0645\u0639 \u0643\u0644\u0628",
+            "5": "\u0628\u0647\u062C\u0629"
+          }
+        },
+        {
+          id: "d075",
+          rows: ["##\u0646\u0641\u0642", "#\u0633\u0627\u064A\u0644", "\u0642\u0627\u064A\u0645\u0629", "\u0635\u0639\u0628\u0627#", "\u0631\u062F\u0629##"],
+          across: {
+            "1": "\u0645\u0645\u0631 \u062A\u062D\u062A \u0627\u0644\u0623\u0631\u0636",
+            "4": "\u0645\u0627\u0626\u0639",
+            "5": "\u0644\u0627\u0626\u062D\u0629",
+            "6": "\u0639\u0633\u064A\u0631\u064B\u0627",
+            "7": "\u0631\u062C\u0648\u0639\u061B ___ \u0641\u0639\u0644"
+          },
+          down: {
+            "1": "\u0645\u0645\u062B\u0644\u0629 \u0627\u0644\u0634\u0639\u0628",
+            "2": "\u0641\u064A \u062D\u064A\u0646",
+            "3": "\u0646\u062F\u0631\u0629",
+            "4": "\u0639\u0627\u0648\u0646",
+            "5": "\u0645\u0633\u0643\u0646 \u0627\u0644\u0645\u0644\u0643"
+          }
+        },
+        {
+          id: "d076",
+          rows: ["\u062F\u0631\u0639##", "\u0631\u0641\u0627\u0642#", "\u0633\u064A\u062F\u0627\u062A", "#\u0639\u0644\u064A\u0627", "##\u0627\u062F\u0645"],
+          across: {
+            "1": "\u062A\u0631\u0633",
+            "4": "\u0623\u0635\u062D\u0627\u0628",
+            "6": "\u0646\u0633\u0627\u0621",
+            "8": "\u0639\u0627\u0644\u064A\u0629",
+            "9": "\u0623\u0628\u0648 \u0627\u0644\u0628\u0634\u0631"
+          },
+          down: {
+            "1": "\u062D\u0635\u0629",
+            "2": "\u0631\u0642\u064A\u0642\u061B \u0639\u0627\u0644\u064A \u0627\u0644\u0645\u0643\u0627\u0646\u0629",
+            "3": "\u0645\u0646\u0635\u0641\u064B\u0627",
+            "5": "\u0632\u0639\u064A\u0645",
+            "7": "\u0643\u0627\u0645\u0644"
+          }
+        },
+        {
+          id: "d077",
+          rows: ["\u062D\u0633\u0628##", "\u0631\u0627\u0642\u0635#", "\u0642\u0631\u0627\u0631\u0627", "#\u0642\u064A\u0627\u0633", "##\u0627\u0639\u062F"],
+          across: {
+            "1": "\u0648\u0641\u0642",
+            "4": "\u064A\u0631\u0642\u0635",
+            "6": "\u062D\u0643\u0645\u064B\u0627",
+            "8": "\u0645\u0642\u0627\u0633",
+            "9": "\u0623\u0643\u0631\u0651\u0631\u061B \u0623\u062D\u0635\u064A"
+          },
+          down: {
+            "1": "\u0625\u0634\u0639\u0627\u0644",
+            "2": "\u0644\u0635",
+            "3": "\u0645\u0627 \u064A\u062A\u0628\u0642\u0649",
+            "5": "\u0646\u0632\u0627\u0639",
+            "7": "\u0645\u0644\u0643 \u0627\u0644\u063A\u0627\u0628\u0629"
+          }
+        },
+        {
+          id: "d078",
+          rows: ["##\u062D\u0631\u062C", "\u0637\u0639\u0627\u0645\u0627", "\u0645\u0627\u0644\u0648\u0641", "\u0648\u062C\u064A\u0632\u0629", "\u062D\u0644\u0627##"],
+          across: {
+            "1": "\u0625\u062D\u0631\u0627\u062C",
+            "4": "\u0623\u0643\u0644\u064B\u0627",
+            "6": "\u0645\u0639\u062A\u0627\u062F",
+            "7": "\u0642\u0635\u064A\u0631\u0629",
+            "8": "\u0648\u062C\u062F \u0627\u0644\u062D\u0644"
+          },
+          down: {
+            "1": "\u0627\u0644\u0622\u0646",
+            "2": "\u0639\u0644\u0627\u0645\u0627\u062A",
+            "3": "\u063A\u064A\u0631 \u0645\u0628\u0644\u0644\u0629",
+            "4": "\u062A\u0637\u0644\u0639",
+            "5": "\u0645\u0633\u062A\u0639\u062C\u0644"
+          }
+        },
+        {
+          id: "d079",
+          rows: ["#\u0645\u062A\u062C\u0647", "#\u0639\u062F\u0644\u0627", "\u0643\u062F\u0645\u0627\u062A", "\u0647\u0627\u064A\u0644#", "\u0641\u062A\u0631\u0629#"],
+          across: {
+            "1": "\u0630\u0627\u0647\u0628 \u0646\u062D\u0648",
+            "5": "\u0625\u0646\u0635\u0627\u0641\u064B\u0627",
+            "6": "\u0631\u0636\u0648\u0636",
+            "7": "\u0636\u062E\u0645",
+            "8": "\u0645\u062F\u0629"
+          },
+          down: {
+            "1": "\u0623\u062F\u0648\u0627\u062A",
+            "2": "\u062A\u062E\u0631\u064A\u0628",
+            "3": "\u0644\u0642\u0628 \u0627\u0644\u0645\u0644\u0643",
+            "4": "\u0623\u0639\u0637\u0646\u064A",
+            "6": "\u0645\u063A\u0627\u0631\u0629"
+          }
+        },
+        {
+          id: "d080",
+          rows: ["##\u062E\u0644\u062A", "#\u062F\u0644\u064A\u0644", "\u0645\u062E\u0627\u0644\u0641", "\u0645\u0627\u064A\u0629#", "\u0627\u0646\u0627##"],
+          across: {
+            "1": "\u0638\u0646\u0646\u062A\u064F",
+            "4": "\u0628\u0631\u0647\u0627\u0646\u061B \u0645\u0631\u0634\u062F",
+            "5": "\u0645\u062E\u0637\u0626",
+            "6": "\u0627\u0644\u0639\u062F\u062F \u0661\u0660\u0660",
+            "7": "\u0636\u0645\u064A\u0631 \u0627\u0644\u0645\u062A\u0643\u0644\u0645"
+          },
+          down: {
+            "1": "\u0648\u062D\u062F\u0627\u062A \u0628\u0646\u0627\u0621 \u0627\u0644\u062C\u0633\u0645",
+            "2": "\u0639\u0643\u0633 \u0646\u0647\u0627\u0631",
+            "3": "\u0639\u0637\u0628",
+            "4": "\u064A\u0646\u0628\u0639\u062B \u0645\u0646 \u0627\u0644\u0646\u0627\u0631",
+            "5": "\u0645\u0646 \u0627\u0644\u0630\u064A"
+          }
+        }
+      ],
+      practice: [
+        {
+          id: "p001",
+          rows: ["##\u0643\u0631\u0645", "\u0645\u0642\u062F\u0627\u0631", "\u0635\u0627\u0645\u062A\u0627", "\u0646\u064A\u0627\u0628\u0629", "\u0639\u062F\u062A##"],
+          across: {
+            "1": "\u0633\u062E\u0627\u0621\u061B \u0628\u0633\u062A\u0627\u0646 \u0639\u0646\u0628",
+            "4": "\u0643\u0645\u064A\u0629",
+            "6": "\u0633\u0627\u0643\u062A\u064B\u0627",
+            "7": "\u0628\u0627\u0644\u0648\u0643\u0627\u0644\u0629",
+            "8": "\u0631\u062C\u0639\u062A\u064F"
+          },
+          down: {
+            "1": "\u0631\u0636\u0648\u0636",
+            "2": "\u0623\u062C\u0631 \u0634\u0647\u0631\u064A",
+            "3": "\u0632\u062C\u0627\u062C \u0639\u0627\u0643\u0633",
+            "4": "\u0645\u0639\u0645\u0644",
+            "5": "\u0632\u0639\u064A\u0645"
+          }
+        },
+        {
+          id: "p002",
+          rows: ["#\u0645\u0636\u0637\u0631", "#\u062D\u0631\u0628\u0627", "\u0646\u062A\u0627\u064A\u062C", "\u062C\u0627\u064A\u0639#", "\u062D\u0644\u0628\u0629#"],
+          across: {
+            "1": "\u0645\u062C\u0628\u0631",
+            "5": "\u0642\u062A\u0627\u0644\u064B\u0627",
+            "6": "\u0645\u062D\u0635\u0644\u0627\u062A",
+            "7": "\u0644\u0645 \u064A\u0623\u0643\u0644",
+            "8": "\u0645\u064A\u062F\u0627\u0646 \u0627\u0644\u0633\u0628\u0627\u0642"
+          },
+          down: {
+            "1": "\u0646\u0635\u0627\u0628",
+            "2": "\u062C\u0645\u0639 \u0636\u0631\u064A\u0628\u0629",
+            "3": "\u0627\u0644\u0628\u064A\u0626\u0629 \u0627\u0644\u0637\u0628\u064A\u0639\u064A\u0629",
+            "4": "\u0627\u0646\u062A\u0634\u0631",
+            "6": "\u0641\u0627\u0632"
+          }
+        },
+        {
+          id: "p003",
+          rows: ["##\u0631\u0643\u0646", "#\u0639\u0627\u0644\u0645", "\u0645\u0644\u064A\u0627\u0631", "\u0644\u0627\u0639\u0628#", "\u062D\u062C\u0629##"],
+          across: {
+            "1": "\u0632\u0627\u0648\u064A\u0629",
+            "4": "\u0643\u0648\u0646\u060C \u062F\u0646\u064A\u0627",
+            "5": "\u0623\u0644\u0641 \u0645\u0644\u064A\u0648\u0646",
+            "6": "\u0645\u0634\u0627\u0631\u0643 \u0641\u064A \u0627\u0644\u0645\u0628\u0627\u0631\u0627\u0629",
+            "7": "\u062F\u0644\u064A\u0644"
+          },
+          down: {
+            "1": "\u0645\u062F\u0647\u0634\u0629",
+            "2": "\u062C\u0645\u0639 \u0643\u0644\u0628",
+            "3": "\u062D\u064A\u0648\u0627\u0646 \u0645\u0641\u062A\u0631\u0633 \u0645\u062E\u0637\u0637",
+            "4": "\u062F\u0648\u0627\u0621",
+            "5": "\u064A\u064F\u0648\u0636\u0639 \u0641\u064A \u0627\u0644\u0637\u0639\u0627\u0645"
+          }
+        },
+        {
+          id: "p004",
+          rows: ["#\u0631\u0627\u0633\u0627", "#\u0633\u0631\u064A\u0639", "\u0645\u0645\u062A\u0627\u0632", "\u0642\u064A\u0627\u0633#", "\u0631\u0627\u062D\u0629#"],
+          across: {
+            "1": "\u0645\u0628\u0627\u0634\u0631\u0629",
+            "5": "\u0639\u0643\u0633 \u0628\u0637\u064A\u0621",
+            "6": "\u0631\u0627\u0626\u0639 \u062C\u062F\u064B\u0627",
+            "7": "\u0645\u0642\u0627\u0633",
+            "8": "\u0627\u0633\u062A\u062C\u0645\u0627\u0645"
+          },
+          down: {
+            "1": "\u0628\u0634\u0643\u0644 \u0631\u0633\u0645\u064A",
+            "2": "\u0627\u0633\u062A\u0631\u0627\u062D \u0628\u0639\u062F \u0627\u0644\u062A\u0639\u0628",
+            "3": "\u0634\u0624\u0648\u0646 \u0627\u0644\u062D\u0643\u0645",
+            "4": "\u0623\u063A\u0644\u0649",
+            "6": "\u0645\u0643\u062A\u0628 \u0631\u0626\u064A\u0633\u064A"
+          }
+        },
+        {
+          id: "p005",
+          rows: ["##\u0639\u062F\u0644", "#\u062D\u0631\u0648\u0641", "\u0642\u0627\u0628\u0644\u062A", "\u0635\u0644\u0627\u0629#", "\u0631\u0627\u062A##"],
+          across: {
+            "1": "\u0625\u0646\u0635\u0627\u0641",
+            "4": "\u062C\u0645\u0639 \u062D\u0631\u0641",
+            "5": "\u0627\u0644\u062A\u0642\u064A\u062A\u064F",
+            "6": "\u0639\u0628\u0627\u062F\u0629",
+            "7": "\u0623\u0628\u0635\u0631\u062A"
+          },
+          down: {
+            "1": "\u0645\u0631\u0643\u0628\u0627\u062A",
+            "2": "\u0628\u0644\u062F",
+            "3": "___ \u0627\u0644\u0627\u0646\u062A\u0628\u0627\u0647",
+            "4": "\u0641\u0648\u0631\u064B\u0627",
+            "5": "\u0645\u0633\u0643\u0646 \u0627\u0644\u0645\u0644\u0643"
+          }
+        },
+        {
+          id: "p006",
+          rows: ["\u0633\u0631\u0627##", "\u0644\u0627\u062D\u0642#", "\u0645\u0642\u062A\u0646\u0639", "#\u0628\u0631\u0627\u062F", "##\u0645\u0639\u0627"],
+          across: {
+            "1": "\u062E\u0641\u064A\u0629",
+            "4": "\u062A\u0627\u0644\u064D",
+            "6": "\u0631\u0627\u0636\u064D \u0628\u0627\u0644\u0631\u0623\u064A",
+            "8": "\u062B\u0644\u0627\u062C\u0629\u061B \u0625\u0628\u0631\u064A\u0642 \u0634\u0627\u064A",
+            "9": "\u0633\u0648\u064A\u064B\u0627"
+          },
+          down: {
+            "1": "\u062F\u0631\u062C\u061B \u0639\u0643\u0633 \u062D\u0631\u0628",
+            "2": "\u0644\u0627\u062D\u0638",
+            "3": "\u0623\u0642\u062F\u0651\u0631",
+            "5": "\u063A\u0637\u0627\u0621 \u0644\u0644\u0648\u062C\u0647",
+            "7": "\u0645\u0627 ___ = \u0628\u0627\u0633\u062A\u062B\u0646\u0627\u0621"
+          }
+        },
+        {
+          id: "p007",
+          rows: ["\u062A\u0636\u0639##", "\u0644\u0627\u0645\u0639#", "\u0641\u064A\u0644\u0645\u0627", "#\u0639\u0627\u0644\u0642", "##\u0642\u0627\u0644"],
+          across: {
+            "1": "\u062A\u064F\u0646\u0632\u0644 \u0641\u064A \u0645\u0643\u0627\u0646",
+            "4": "\u0628\u0631\u0651\u0627\u0642",
+            "6": "\u0634\u0631\u064A\u0637\u064B\u0627 \u0633\u064A\u0646\u0645\u0627\u0626\u064A\u064B\u0627",
+            "8": "\u0645\u062D\u0628\u0648\u0633",
+            "9": "\u062A\u0643\u0644\u0645"
+          },
+          down: {
+            "1": "\u0639\u0637\u0628",
+            "2": "\u0645\u0641\u0642\u0648\u062F",
+            "3": "\u0636\u062E\u0645",
+            "5": "\u0634\u063A\u0644\u064B\u0627",
+            "7": "\u0623\u0635\u063A\u0631 \u0639\u062F\u062F\u064B\u0627"
+          }
+        },
+        {
+          id: "p008",
+          rows: ["##\u0639\u0645\u0631", "\u0645\u0645\u0646\u0648\u0639", "\u0641\u0631\u064A\u0642\u0627", "\u0644\u0627\u0641\u062A\u0629", "\u0633\u062A\u0629##"],
+          across: {
+            "1": "\u0633\u0646",
+            "4": "\u0645\u062D\u0638\u0648\u0631",
+            "6": "\u062C\u0645\u0627\u0639\u0629",
+            "7": "\u0644\u0648\u062D\u0629 \u0625\u0639\u0644\u0627\u0646",
+            "8": "\u0627\u0644\u0639\u062F\u062F \u0666"
+          },
+          down: {
+            "1": "\u0634\u0631\u0633\u0629",
+            "2": "\u063A\u064A\u0631 \u062F\u0627\u0626\u0645",
+            "3": "\u062C\u0645\u0639 \u0631\u0627\u0639\u064D",
+            "4": "\u0628\u0644\u0627 \u0645\u0627\u0644",
+            "5": "\u062C\u0645\u0639 \u0645\u0631\u0629"
+          }
+        },
+        {
+          id: "p009",
+          rows: ["#\u0634\u0627\u0631\u0628", "#\u0645\u0648\u0642\u0639", "\u062D\u0627\u0644\u0627\u062A", "\u0637\u0644\u0627\u0642#", "\u0645\u0627\u062F\u0629#"],
+          across: {
+            "1": "\u0634\u0639\u0631 \u0641\u0648\u0642 \u0627\u0644\u0634\u0641\u0629",
+            "5": "\u0645\u0643\u0627\u0646",
+            "6": "\u0623\u0648\u0636\u0627\u0639",
+            "7": "\u0627\u0646\u0641\u0635\u0627\u0644 \u0627\u0644\u0632\u0648\u062C\u064A\u0646",
+            "8": "\u0639\u0646\u0635\u0631"
+          },
+          down: {
+            "1": "\u0646\u062D\u0648 \u0627\u0644\u0634\u0645\u0627\u0644",
+            "2": "\u0623\u0628\u0646\u0627\u0621",
+            "3": "\u0634\u0631\u064A\u062D\u0629 \u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A\u0629",
+            "4": "\u0628\u0627\u062F\u0644\u062A\u064F \u0628\u0627\u0644\u0645\u0627\u0644",
+            "6": "\u0643\u0633\u0651\u0631"
+          }
+        },
+        {
+          id: "p010",
+          rows: ["##\u0627\u062D\u0628", "#\u0645\u0631\u0645\u064A", "\u0641\u062A\u064A\u0627\u062A", "\u062D\u0627\u0643\u0645#", "\u0635\u062D\u0629##"],
+          across: {
+            "1": "\u0623\u0639\u0634\u0642\u060C \u0623\u0648\u062F\u0651",
+            "4": "\u0645\u0642\u0630\u0648\u0641",
+            "5": "\u0628\u0646\u0627\u062A",
+            "6": "\u0648\u0627\u0644\u064D",
+            "7": "\u0639\u0627\u0641\u064A\u0629"
+          },
+          down: {
+            "1": "\u0643\u0646\u0628\u0629",
+            "2": "\u0637\u0627\u0626\u0631 \u0627\u0644\u0632\u0627\u062C\u0644\u061B \u0645\u0643\u0627\u0646 \u0627\u0644\u0627\u0633\u062A\u062D\u0645\u0627\u0645",
+            "3": "\u0645\u0633\u0643\u0646",
+            "4": "\u0645\u062A\u0648\u0641\u0631",
+            "5": "\u0643\u0634\u0641"
+          }
+        }
+      ]
+    };
+  }
+});
+
 // packages/games/trivia/content/en.json
 var require_en3 = __commonJS({
   "packages/games/trivia/content/en.json"(exports, module) {
@@ -20576,7 +30368,7 @@ var require_bg3 = __commonJS({
 });
 
 // packages/games/trivia/content/de.json
-var require_de2 = __commonJS({
+var require_de3 = __commonJS({
   "packages/games/trivia/content/de.json"(exports, module) {
     module.exports = {
       questions: [
@@ -22388,7 +32180,7 @@ var require_de2 = __commonJS({
 });
 
 // packages/games/trivia/content/es.json
-var require_es2 = __commonJS({
+var require_es3 = __commonJS({
   "packages/games/trivia/content/es.json"(exports, module) {
     module.exports = {
       questions: [
@@ -24194,7 +33986,7 @@ var require_es2 = __commonJS({
 });
 
 // packages/games/trivia/content/fr.json
-var require_fr2 = __commonJS({
+var require_fr3 = __commonJS({
   "packages/games/trivia/content/fr.json"(exports, module) {
     module.exports = {
       questions: [
@@ -25995,7 +35787,7 @@ var require_fr2 = __commonJS({
 });
 
 // packages/games/trivia/content/pt.json
-var require_pt2 = __commonJS({
+var require_pt3 = __commonJS({
   "packages/games/trivia/content/pt.json"(exports, module) {
     module.exports = {
       questions: [
@@ -27781,7 +37573,7 @@ var require_pt2 = __commonJS({
 });
 
 // packages/games/trivia/content/ru.json
-var require_ru2 = __commonJS({
+var require_ru3 = __commonJS({
   "packages/games/trivia/content/ru.json"(exports, module) {
     module.exports = {
       questions: [
@@ -29548,7 +39340,7 @@ var require_ru2 = __commonJS({
 });
 
 // packages/games/trivia/content/ar.json
-var require_ar2 = __commonJS({
+var require_ar3 = __commonJS({
   "packages/games/trivia/content/ar.json"(exports, module) {
     module.exports = {
       questions: [
@@ -38629,13 +48421,28 @@ function provideAllContent() {
 }
 
 // packages/games/crossword/engine/index.ts
-var PACKS2 = ["en", "bg"];
+var PACKS2 = [
+  "en",
+  "bg",
+  "de",
+  "es",
+  "fr",
+  "pt",
+  "ru",
+  "ar"
+];
 var SIZE = 5;
 var CELLS = SIZE * SIZE;
 var BLACK = "#";
 var CONTENT2 = contentPacks("crossword", {
   en: () => Promise.resolve().then(() => __toESM(require_en2(), 1)),
-  bg: () => Promise.resolve().then(() => __toESM(require_bg2(), 1))
+  bg: () => Promise.resolve().then(() => __toESM(require_bg2(), 1)),
+  de: () => Promise.resolve().then(() => __toESM(require_de2(), 1)),
+  es: () => Promise.resolve().then(() => __toESM(require_es2(), 1)),
+  fr: () => Promise.resolve().then(() => __toESM(require_fr2(), 1)),
+  pt: () => Promise.resolve().then(() => __toESM(require_pt2(), 1)),
+  ru: () => Promise.resolve().then(() => __toESM(require_ru2(), 1)),
+  ar: () => Promise.resolve().then(() => __toESM(require_ar2(), 1))
 });
 var DAILY_ID = /^d\d{3}$/;
 var solutionOf = (puzzle) => Array.from(puzzle.rows.join(""));
@@ -38738,11 +48545,23 @@ var engine2 = {
 };
 
 // packages/games/crossword/engine/all-content.ts
+var import_ar2 = __toESM(require_ar2(), 1);
 var import_bg2 = __toESM(require_bg2(), 1);
+var import_de2 = __toESM(require_de2(), 1);
 var import_en2 = __toESM(require_en2(), 1);
+var import_es2 = __toESM(require_es2(), 1);
+var import_fr2 = __toESM(require_fr2(), 1);
+var import_pt2 = __toESM(require_pt2(), 1);
+var import_ru2 = __toESM(require_ru2(), 1);
 function provideAllContent2() {
   CONTENT2.provide("en", import_en2.default);
   CONTENT2.provide("bg", import_bg2.default);
+  CONTENT2.provide("de", import_de2.default);
+  CONTENT2.provide("es", import_es2.default);
+  CONTENT2.provide("fr", import_fr2.default);
+  CONTENT2.provide("pt", import_pt2.default);
+  CONTENT2.provide("ru", import_ru2.default);
+  CONTENT2.provide("ar", import_ar2.default);
 }
 
 // packages/games/trivia/engine/index.ts
@@ -38768,12 +48587,12 @@ var configFrom3 = (raw) => {
 var CONTENT3 = contentPacks("trivia", {
   en: () => Promise.resolve().then(() => __toESM(require_en3(), 1)),
   bg: () => Promise.resolve().then(() => __toESM(require_bg3(), 1)),
-  de: () => Promise.resolve().then(() => __toESM(require_de2(), 1)),
-  es: () => Promise.resolve().then(() => __toESM(require_es2(), 1)),
-  fr: () => Promise.resolve().then(() => __toESM(require_fr2(), 1)),
-  pt: () => Promise.resolve().then(() => __toESM(require_pt2(), 1)),
-  ru: () => Promise.resolve().then(() => __toESM(require_ru2(), 1)),
-  ar: () => Promise.resolve().then(() => __toESM(require_ar2(), 1)),
+  de: () => Promise.resolve().then(() => __toESM(require_de3(), 1)),
+  es: () => Promise.resolve().then(() => __toESM(require_es3(), 1)),
+  fr: () => Promise.resolve().then(() => __toESM(require_fr3(), 1)),
+  pt: () => Promise.resolve().then(() => __toESM(require_pt3(), 1)),
+  ru: () => Promise.resolve().then(() => __toESM(require_ru3(), 1)),
+  ar: () => Promise.resolve().then(() => __toESM(require_ar3(), 1)),
   hi: () => Promise.resolve().then(() => __toESM(require_hi2(), 1)),
   ja: () => Promise.resolve().then(() => __toESM(require_ja2(), 1)),
   zh: () => Promise.resolve().then(() => __toESM(require_zh2(), 1))
@@ -38855,26 +48674,26 @@ var engine3 = {
 };
 
 // packages/games/trivia/engine/all-content.ts
-var import_ar2 = __toESM(require_ar2(), 1);
+var import_ar3 = __toESM(require_ar3(), 1);
 var import_bg3 = __toESM(require_bg3(), 1);
-var import_de2 = __toESM(require_de2(), 1);
+var import_de3 = __toESM(require_de3(), 1);
 var import_en3 = __toESM(require_en3(), 1);
-var import_es2 = __toESM(require_es2(), 1);
-var import_fr2 = __toESM(require_fr2(), 1);
+var import_es3 = __toESM(require_es3(), 1);
+var import_fr3 = __toESM(require_fr3(), 1);
 var import_hi2 = __toESM(require_hi2(), 1);
 var import_ja2 = __toESM(require_ja2(), 1);
-var import_pt2 = __toESM(require_pt2(), 1);
-var import_ru2 = __toESM(require_ru2(), 1);
+var import_pt3 = __toESM(require_pt3(), 1);
+var import_ru3 = __toESM(require_ru3(), 1);
 var import_zh2 = __toESM(require_zh2(), 1);
 function provideAllContent3() {
   CONTENT3.provide("en", import_en3.default);
   CONTENT3.provide("bg", import_bg3.default);
-  CONTENT3.provide("de", import_de2.default);
-  CONTENT3.provide("es", import_es2.default);
-  CONTENT3.provide("fr", import_fr2.default);
-  CONTENT3.provide("pt", import_pt2.default);
-  CONTENT3.provide("ru", import_ru2.default);
-  CONTENT3.provide("ar", import_ar2.default);
+  CONTENT3.provide("de", import_de3.default);
+  CONTENT3.provide("es", import_es3.default);
+  CONTENT3.provide("fr", import_fr3.default);
+  CONTENT3.provide("pt", import_pt3.default);
+  CONTENT3.provide("ru", import_ru3.default);
+  CONTENT3.provide("ar", import_ar3.default);
   CONTENT3.provide("hi", import_hi2.default);
   CONTENT3.provide("ja", import_ja2.default);
   CONTENT3.provide("zh", import_zh2.default);
@@ -54101,11 +63920,17 @@ var manifest28 = defineManifest({
       label: "packOption",
       values: [
         { value: "en", label: "packEn", defaultIn: ["en"] },
-        { value: "bg", label: "packBg", defaultIn: ["bg"] }
+        { value: "bg", label: "packBg", defaultIn: ["bg"] },
+        { value: "de", label: "packDe", defaultIn: ["de"] },
+        { value: "es", label: "packEs", defaultIn: ["es"] },
+        { value: "fr", label: "packFr", defaultIn: ["fr"] },
+        { value: "pt", label: "packPt", defaultIn: ["pt"] },
+        { value: "ru", label: "packRu", defaultIn: ["ru"] },
+        { value: "ar", label: "packAr", defaultIn: ["ar"] }
       ]
     }
   ],
-  contentPacks: ["en", "bg"],
+  contentPacks: ["en", "bg", "de", "es", "fr", "pt", "ru", "ar"],
   // Today's game carries the day's puzzle; submit-match checks it.
   dailyPuzzle: "crossword",
   rated: false,
@@ -69036,11 +78861,11 @@ function placements2(state, seat, slot) {
   const seen = /* @__PURE__ */ new Set();
   const out = [];
   for (const anchor of anchors(state, seat)) {
-    const ar3 = Math.floor(anchor / size);
+    const ar4 = Math.floor(anchor / size);
     const ac = anchor % size;
     for (const o of ORIENTATIONS[shape3] ?? []) {
       for (const [pr, pc] of o) {
-        const cells2 = placed(o, ar3 - pr, ac - pc, size);
+        const cells2 = placed(o, ar4 - pr, ac - pc, size);
         if (!cells2) continue;
         const sorted = cells2.toSorted((a, b) => a - b);
         const key2 = sorted.join(",");
@@ -72916,12 +82741,12 @@ function shape2(id) {
   const path = /* @__PURE__ */ new Set();
   const cells2 = PATHS[id];
   for (let i = 1; i < cells2.length; i++) {
-    const [ac, ar3] = cells2[i - 1] ?? [0, 0];
+    const [ac, ar4] = cells2[i - 1] ?? [0, 0];
     const [bc, br] = cells2[i] ?? [0, 0];
-    const steps3 = Math.abs(bc - ac) + Math.abs(br - ar3);
+    const steps3 = Math.abs(bc - ac) + Math.abs(br - ar4);
     for (let k = 0; k <= steps3; k++) {
       const c = ac + Math.sign(bc - ac) * k;
-      const r = ar3 + Math.sign(br - ar3) * k;
+      const r = ar4 + Math.sign(br - ar4) * k;
       if (c >= 0 && c < GRID2 && r >= 0 && r < GRID2) path.add(r * GRID2 + c);
     }
   }

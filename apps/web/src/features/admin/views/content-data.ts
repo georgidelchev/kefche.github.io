@@ -215,7 +215,7 @@ export const setCrossword = async (
 
 // The puzzle banks, loaded only when the section opens.
 const banks = import.meta.glob<{ daily: { id: string; rows: string[] }[] }>(
-  "../../../../../../packages/games/crossword/content/{en,bg}.json",
+  "../../../../../../packages/games/crossword/content/{en,bg,de,es,fr,pt,ru,ar}.json",
   { import: "default" },
 );
 

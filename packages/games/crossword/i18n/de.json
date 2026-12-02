@@ -5,7 +5,7 @@
   "about": [
     "Das Mini-Kreuzworträtsel ist ein kleines tägliches Rätsel: ein 5 × 5 großes Gitter mit rund zehn Fragen, waagerecht und senkrecht, das du bei einer Tasse Kaffee lösen kannst. Jede Antwort ist ein Alltagswort, und jede Frage wurde für kefche geschrieben.",
     "Alle bekommen jeden Tag dasselbe Rätsel in ihrer Sprache, und um Mitternacht UTC kommt ein neues. Lös es Tag für Tag, um deine Serie aufzubauen; deine Spiele, Siege und Zeiten werden für dich gespeichert. Wenn du fertig bist, teil deine Zeit mit Freunden, ohne eine einzige Antwort zu verraten.",
-    "Lust auf mehr? „Übung“ gibt dir ein weiteres Rätsel, wann immer du willst, und in einem Raum kannst du im selben Gitter gegen Freunde antreten. Du kommst nicht weiter? Prüf deine Buchstaben, deck ein Feld auf oder gleich alles. Das Mini-Kreuzworträtsel wird auf Englisch und Bulgarisch gespielt."
+    "Lust auf mehr? „Übung“ gibt dir ein weiteres Rätsel, wann immer du willst, und in einem Raum kannst du im selben Gitter gegen Freunde antreten. Du kommst nicht weiter? Prüf deine Buchstaben, deck ein Feld auf oder gleich alles. Das Mini-Kreuzworträtsel wird auf Deutsch, Englisch, Bulgarisch, Spanisch, Französisch, Portugiesisch, Russisch und Arabisch gespielt, jeweils mit eigenen Rätseln und Fragen; auf Arabisch läuft das Gitter von rechts nach links."
   ],
   "howToPlay": [
     "Wähle das heutige Rätsel oder die Übung.",
@@ -18,7 +18,7 @@
     "Smartphone und Tablet: Tippe auf ein Feld, dann auf die Buchstaben der Tastatur darunter. Tippe noch einmal auf das Feld, um die Richtung zu wechseln.",
     "Tastatur: Schreib die Buchstaben, Rücktaste zum Löschen, Pfeiltasten zum Bewegen, Enter für die nächste Frage.",
     "Maus: Klicke auf ein Feld oder eine Frage in den Listen.",
-    "Auf Bulgarisch schreibt eine Tastatur ohne Kyrillisch lautgetreu (A ergibt А), und die Bildschirmtastatur kann zwischen der phonetischen und der БДС-Belegung wechseln."
+    "Eine Tastatur ohne die Buchstaben der Sprache schreibt sie trotzdem: Bulgarisch lautgetreu (A ergibt А), Russisch und Arabisch nach der Lage ihrer Tasten. Manche Sprachen haben zwei Bildschirmbelegungen: Bulgarisch phonetisch und БДС, Deutsch QWERTZ und QWERTY, Französisch AZERTY und QWERTY. Die Wahl wird auf diesem Gerät gespeichert."
   ],
   "tips": [
     "Fang mit den Fragen an, bei denen du sicher bist: Jeder Buchstabe hilft den Wörtern, die ihn kreuzen.",
@@ -105,7 +105,13 @@
     "spreadRow": "{label}: {n}",
     "packOption": "Rätsel auf",
     "packEn": "Englisch",
-    "packBg": "Bulgarisch"
+    "packBg": "Bulgarisch",
+    "packDe": "Deutsch",
+    "packEs": "Spanisch",
+    "packFr": "Französisch",
+    "packPt": "Portugiesisch",
+    "packRu": "Russisch",
+    "packAr": "Arabisch"
   },
   "achievements": {
     "played": {

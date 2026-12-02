@@ -5,7 +5,7 @@
   "about": [
     "Mini mots croisés est une petite grille quotidienne : une grille de 5 × 5 avec une dizaine de définitions, horizontales et verticales, à résoudre le temps d'un café. Chaque réponse est un mot de tous les jours, et chaque définition a été écrite pour kefche.",
     "Tout le monde reçoit la même grille chaque jour dans sa langue, et une nouvelle arrive à minuit UTC. Résolvez-la jour après jour pour construire votre série ; vos parties, victoires et temps sont conservés pour vous. Quand vous avez fini, partagez votre temps avec vos amis sans dévoiler une seule réponse.",
-    "Vous en voulez plus ? L'entraînement vous donne une autre grille quand vous voulez, et vous pouvez affronter vos amis dans un salon sur la même grille. Bloqué ? Vérifiez vos lettres, révélez une case, ou révélez tout. Mini mots croisés se joue en anglais et en bulgare."
+    "Vous en voulez plus ? L'entraînement vous donne une autre grille quand vous voulez, et vous pouvez affronter vos amis dans un salon sur la même grille. Bloqué ? Vérifiez vos lettres, révélez une case, ou révélez tout. Mini mots croisés se joue en français, anglais, bulgare, allemand, espagnol, portugais, russe et arabe, chacune avec ses grilles et ses définitions ; en arabe, la grille se lit de droite à gauche."
   ],
   "howToPlay": [
     "Choisissez la grille du jour ou l'entraînement.",
@@ -18,7 +18,7 @@
     "Téléphones et tablettes : touchez une case, puis les lettres du clavier en dessous. Touchez à nouveau la case pour changer de sens.",
     "Clavier : tapez les lettres, Retour arrière pour effacer, les flèches pour vous déplacer, Entrée pour la définition suivante.",
     "Souris : cliquez sur une case ou une définition dans les listes.",
-    "En bulgare, un clavier sans cyrillique tape de façon phonétique (A donne А), et le clavier à l'écran peut passer de la disposition phonétique à la disposition БДС."
+    "Un clavier sans les lettres de la langue les tape quand même : le bulgare phonétiquement (A donne А), le russe et l'arabe selon la place de leurs touches. Certaines langues ont deux dispositions à l'écran : le bulgare phonétique et БДС, l'allemand QWERTZ et QWERTY, le français AZERTY et QWERTY. Le choix est gardé sur cet appareil."
   ],
   "tips": [
     "Commencez par les définitions dont vous êtes sûr : chaque lettre placée aide les mots qui la croisent.",
@@ -105,7 +105,13 @@
     "spreadRow": "{label} : {n}",
     "packOption": "Grilles en",
     "packEn": "anglais",
-    "packBg": "bulgare"
+    "packBg": "bulgare",
+    "packDe": "allemand",
+    "packEs": "espagnol",
+    "packFr": "français",
+    "packPt": "portugais",
+    "packRu": "russe",
+    "packAr": "arabe"
   },
   "achievements": {
     "played": {

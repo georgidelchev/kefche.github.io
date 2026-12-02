@@ -5,7 +5,7 @@
   "about": [
     "Minipalavras cruzadas é uma pequena cruzadinha diária: uma grade de 5 × 5 com umas dez pistas, horizontais e verticais, para resolver tomando um café. Cada resposta é uma palavra do dia a dia, e cada pista foi escrita para o kefche.",
     "Todos recebem a mesma grade a cada dia no seu idioma, e uma nova chega à meia-noite UTC. Resolva dia após dia para aumentar a sua sequência; as suas partidas, vitórias e tempos ficam guardados para você. Quando terminar, compartilhe o seu tempo com os amigos sem revelar nenhuma resposta.",
-    "Quer mais? O treino dá outra grade quando você quiser, e você pode disputar uma corrida com amigos numa sala na mesma grade. Travou? Verifique as suas letras, revele um quadrado ou revele tudo. Minipalavras cruzadas é jogado em inglês e búlgaro."
+    "Quer mais? O treino dá outra grade quando você quiser, e você pode disputar uma corrida com amigos numa sala na mesma grade. Travou? Verifique as suas letras, revele um quadrado ou revele tudo. Minipalavras cruzadas é jogado em português, inglês, búlgaro, alemão, espanhol, francês, russo e árabe, cada um com suas grades e dicas; em árabe, a grade vai da direita para a esquerda."
   ],
   "howToPlay": [
     "Escolha a grade de hoje ou o treino.",
@@ -18,7 +18,7 @@
     "Celulares e tablets: toque num quadrado e depois nas letras do teclado abaixo. Toque no quadrado de novo para mudar de direção.",
     "Teclado: digite as letras, Backspace para apagar, as setas para mover, Enter para a próxima pista.",
     "Mouse: clique num quadrado ou numa pista das listas.",
-    "Em búlgaro, um teclado sem cirílico digita de forma fonética (A vira А), e o teclado na tela pode alternar entre a disposição fonética e a БДС."
+    "Um teclado sem as letras do idioma também as digita: o búlgaro pelo som (A dá А), o russo e o árabe pela posição das teclas. Alguns idiomas têm duas disposições na tela: búlgaro fonética e БДС, alemão QWERTZ e QWERTY, francês AZERTY e QWERTY. A escolha fica guardada neste dispositivo."
   ],
   "tips": [
     "Comece pelas pistas de que você tem certeza: cada letra colocada ajuda as palavras que se cruzam com ela.",
@@ -105,7 +105,13 @@
     "spreadRow": "{label}: {n}",
     "packOption": "Grades em",
     "packEn": "inglês",
-    "packBg": "búlgaro"
+    "packBg": "búlgaro",
+    "packDe": "alemão",
+    "packEs": "espanhol",
+    "packFr": "francês",
+    "packPt": "português",
+    "packRu": "russo",
+    "packAr": "árabe"
   },
   "achievements": {
     "played": {

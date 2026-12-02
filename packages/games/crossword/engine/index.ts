@@ -19,7 +19,16 @@ import {
   type WordLang,
 } from "@kefche/game-sdk";
 
-export const PACKS = ["en", "bg"] as const satisfies readonly WordLang[];
+export const PACKS = [
+  "en",
+  "bg",
+  "de",
+  "es",
+  "fr",
+  "pt",
+  "ru",
+  "ar",
+] as const satisfies readonly WordLang[];
 export type Pack = (typeof PACKS)[number];
 export const SIZE = 5;
 export const CELLS = SIZE * SIZE;
@@ -43,6 +52,12 @@ export interface Bank {
 export const CONTENT = contentPacks<Pack, Bank>("crossword", {
   en: () => import("../content/en.json"),
   bg: () => import("../content/bg.json"),
+  de: () => import("../content/de.json"),
+  es: () => import("../content/es.json"),
+  fr: () => import("../content/fr.json"),
+  pt: () => import("../content/pt.json"),
+  ru: () => import("../content/ru.json"),
+  ar: () => import("../content/ar.json"),
 });
 
 /** A daily puzzle's id, d001 on; practice ones are p001 on. */

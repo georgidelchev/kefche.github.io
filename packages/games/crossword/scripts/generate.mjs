@@ -4,8 +4,15 @@
 //   pnpm crossword:generate --lang bg --daily 100 --practice 30
 //
 // - The clue bank (content/clues.<lang>.tsv) is written by hand: one word
-//   and its clue a line, separated by a tab. Only its words go in a grid,
-//   so every answer has a clue someone wrote and checked.
+//   and its clue a line, separated by a tab. Every answer in a grid has a
+//   clue someone wrote and checked.
+// - A language may also have a word pool (content/pool.<lang>.txt, one word
+//   a line): the words its grids are searched from, besides the clue bank's.
+//   A wide pool fills grids that a few hundred words can't. Words with a
+//   clue are tried first. When the grids use pool words without a clue,
+//   nothing is written: the missing words are listed. Clue them and run it
+//   again; each run needs fewer, and the one that needs none writes the
+//   puzzles.
 // - The puzzle bank (content/<lang>.json) holds the daily puzzles (d001, …)
 //   and the practice ones (p001, …), each with its grid and its own copy of
 //   the clues. A puzzle already there is never changed: the daily schedule
@@ -16,18 +23,28 @@
 // - The same banks give the same puzzles: each one's search is seeded with
 //   its id.
 // CONTENT.md says how to write the clues, review the puzzles and schedule them.
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 
+import { ALPHABETS, foldWord } from "../../../game-sdk/src/words.ts";
+
 const HERE = dirname(fileURLToPath(import.meta.url));
 const CONTENT = join(HERE, "..", "content");
 const BLOCKED = join(HERE, "..", "..", "..", "lexicons", "blocked");
-const LETTERS = { en: /^[a-z]{3,5}$/, bg: /^[а-ъьюя]{3,5}$/ };
+/** A word of 3 to 5 of the language's letters, as the word kit folds them. */
+const LETTERS = Object.fromEntries(
+  Object.entries(ALPHABETS).map(([lang, letters]) => [
+    lang,
+    new RegExp(`^[${letters}]{3,5}$`, "u"),
+  ]),
+);
 const MAX_USES = 6;
 const PREVIOUS = 10;
 const BUDGET = 5000;
+/** How far back a pool word without a clue is ranked (a word's uses count 1 each). */
+const UNCLUED = 20;
 
 // Black squares ("#"), symmetric under a half turn; every white square is in
 // an across and a down word, and every word has 3 to 5 letters.
@@ -83,14 +100,34 @@ export function rngOf(text) {
   };
 }
 
-/** The clue bank: word → clue. Throws on a malformed line. */
-export function readClues(lang) {
-  const blocked = new Set(
+/** The language's blocklist. */
+const blockedOf = (lang) =>
+  new Set(
     readFileSync(join(BLOCKED, `${lang}.txt`), "utf8")
       .split(/\r?\n/)
       .map((l) => l.trim())
       .filter(Boolean),
   );
+
+/** The word pool (content/pool.<lang>.txt), or none. Throws on a malformed or blocked word. */
+export function readPool(lang) {
+  const file = join(CONTENT, `pool.${lang}.txt`);
+  if (!existsSync(file)) return [];
+  const blocked = blockedOf(lang);
+  return readFileSync(file, "utf8")
+    .split(/\r?\n/)
+    .filter((line) => line.trim() !== "")
+    .map((word, i) => {
+      const where = `pool.${lang}.txt:${String(i + 1)}`;
+      if (!LETTERS[lang].test(word)) throw new Error(`${where}: "${word}" isn't 3 to 5 letters`);
+      if (blocked.has(word)) throw new Error(`${where}: "${word}" is blocked`);
+      return word;
+    });
+}
+
+/** The clue bank: word → clue. Throws on a malformed line. */
+export function readClues(lang) {
+  const blocked = blockedOf(lang);
   const clues = new Map();
   readFileSync(join(CONTENT, `clues.${lang}.tsv`), "utf8")
     .split(/\r?\n/)
@@ -102,10 +139,11 @@ export function readClues(lang) {
         throw new Error(`${where}: expected "word<TAB>clue"`);
       if (blocked.has(word)) throw new Error(`${where}: "${word}" is blocked`);
       if (clues.has(word)) throw new Error(`${where}: "${word}" twice`);
+      // Compared as the word kit folds them, so "Árbol" gives "arbol" away.
       if (
         clue
-          .toLowerCase()
-          .split(/[^p{L}]+/u)
+          .split(/[^\p{L}\p{M}]+/u)
+          .map((w) => foldWord(lang, w))
           .includes(word)
       )
         throw new Error(`${where}: the clue gives "${word}" away`);
@@ -213,9 +251,10 @@ async function main() {
     },
   });
   const lang = values.lang;
-  if (lang !== "en" && lang !== "bg") throw new Error("--lang en or --lang bg");
+  if (!(lang in LETTERS)) throw new Error(`--lang one of ${Object.keys(LETTERS).join(", ")}`);
   const clues = readClues(lang);
-  const words = [...clues.keys()].sort();
+  // The clue bank's words and the pool's: the search doesn't depend on which have clues.
+  const words = [...new Set([...clues.keys(), ...readPool(lang)])].sort();
   const file = join(CONTENT, `${lang}.json`);
   let bank = { daily: [], practice: [] };
   try {
@@ -244,8 +283,8 @@ async function main() {
         if (attempt > 200)
           throw new Error(`${lang} ${id}: no grid fits; add words to the clue bank`);
         const random = rngOf(`${lang}:${id}:${String(attempt)}`);
-        // Less used words first, then at random.
-        const rank = (w) => (uses.get(w) ?? 0) + random() * 1.5;
+        // Words with a clue first (a pool's), less used words first, then at random.
+        const rank = (w) => (clues.has(w) ? 0 : UNCLUED) + (uses.get(w) ?? 0) + random() * 1.5;
         rows = fill(PATTERNS[(list.length + attempt) % PATTERNS.length], open, rank);
         // Never a grid the bank already has.
         if (rows && grids.has(rows.join("/"))) rows = null;
@@ -255,6 +294,16 @@ async function main() {
       list.push(puzzleOf(id, rows, clues));
       process.stdout.write(`${lang} ${id} ${rows.join("/")}\n`);
     }
+  }
+  // Every answer needs its clue: otherwise list the pool words still to clue, and write nothing.
+  const missing = [...uses.keys()].filter((w) => !clues.has(w)).sort();
+  if (missing.length > 0) {
+    console.log(
+      `${lang}: ${String(missing.length)} words need a clue in clues.${lang}.tsv (nothing written):`,
+    );
+    console.log(missing.join("\n"));
+    process.exitCode = 1;
+    return;
   }
   // Written as Prettier would, so the format check passes.
   const prettier = await import("prettier");

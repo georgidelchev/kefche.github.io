@@ -389,7 +389,8 @@ function Game({
     const delta = moves[event.key];
     if (delta) {
       event.preventDefault();
-      arrow(delta[0], delta[1]);
+      // Arabic's grid runs right to left, so left and right swap.
+      arrow(delta[0], state?.pack === "ar" ? -delta[1] : delta[1]);
     } else if (event.key === "Delete") {
       event.preventDefault();
       if (state && state.letters[cursor.cell] !== "" && !state.revealed[cursor.cell])
@@ -592,7 +593,7 @@ function Game({
         role="group"
         aria-label={t("grid")}
         lang={state.pack}
-        dir="ltr"
+        dir={state.pack === "ar" ? "rtl" : "ltr"}
       >
         {SQUARES.map((cell) => {
           const ch = state.letters[cell] ?? BLACK;

@@ -1,0 +1,1626 @@
+{
+  "daily": [
+    {
+      "id": "d001",
+      "rows": ["##gen", "grube", "ratet", "agent", "den##"],
+      "across": {
+        "1": "Erbanlage",
+        "4": "Loch in der Erde",
+        "6": "Ihr ___ nie, wer da ist!",
+        "7": "Spion im Dienst eines Staates",
+        "8": "Artikel: für ___ Mann"
+      },
+      "down": {
+        "1": "___ Morgen!",
+        "2": "Flach, glatt",
+        "3": "Freundlich",
+        "4": "Maßeinheit der Temperatur",
+        "5": "Wut"
+      }
+    },
+    {
+      "id": "d002",
+      "rows": ["see##", "ihres", "erbse", "beten", "##elf"],
+      "across": {
+        "1": "Binnengewässer",
+        "4": "Wegen ___ Mannes",
+        "7": "Grünes Hülsenfrüchtchen",
+        "8": "Zu Gott sprechen",
+        "9": "Zahl nach zehn"
+      },
+      "down": {
+        "1": "Durchschlag",
+        "2": "Ansehen, Würde",
+        "3": "Sie ___ das Haus der Tante.",
+        "5": "Graues Lasttier",
+        "6": "Scharfe gelbe Würze"
+      }
+    },
+    {
+      "id": "d003",
+      "rows": ["bot##", "abend", "feuer", "freue", "##reh"],
+      "across": {
+        "1": "Er ___ mir Hilfe an.",
+        "4": "Tageszeit nach dem Nachmittag",
+        "7": "Brand",
+        "8": "Ich ___ mich.",
+        "9": "Scheues Waldtier"
+      },
+      "down": {
+        "1": "Völlig verblüfft",
+        "2": "Kellner (in Österreich)",
+        "3": "Kostspielig",
+        "5": "Das ___ Jahr",
+        "6": "Kniff, Trick"
+      }
+    },
+    {
+      "id": "d004",
+      "rows": ["#salz", "#treu", "gutem", "aber#", "gene#"],
+      "across": {
+        "1": "Würze aus dem Meer",
+        "5": "Loyal",
+        "6": "Mit ___ Gewissen",
+        "7": "Bindewort: klein, ___ fein",
+        "8": "Mehrzahl von Gen"
+      },
+      "down": {
+        "1": "Wohnzimmer",
+        "2": "Mehrzahl von Art",
+        "3": "Gähnende ___",
+        "4": "Zu dem: ___ Glück",
+        "6": "Witziger Einfall"
+      }
+    },
+    {
+      "id": "d005",
+      "rows": ["##rad", "#koda", "totes", "oder#", "der##"],
+      "across": {
+        "1": "Fahrrad; Teil des Wagens",
+        "4": "Schlussteil eines Musikstücks",
+        "5": "Ein ___ Rennen",
+        "6": "Entweder ... ___",
+        "7": "Artikel: ___ Tisch"
+      },
+      "down": {
+        "1": "Ein ___ Ball",
+        "2": "Blutgefäß",
+        "3": "Artikel: ___ Haus",
+        "4": "Geheimzeichen, Schlüssel",
+        "5": "Ende des Lebens"
+      }
+    },
+    {
+      "id": "d006",
+      "rows": ["adel#", "aale#", "stein", "#ente", "#idee"],
+      "across": {
+        "1": "Fürsten, Grafen und Barone",
+        "5": "Schlangenartige Fische",
+        "6": "Fels, Kiesel",
+        "8": "Wasservogel; Falschmeldung",
+        "9": "Einfall"
+      },
+      "down": {
+        "1": "Totes Tier",
+        "2": "Gespeichertes Dokument",
+        "3": "Not, Jammer",
+        "4": "Ich ___ die Sitzung.",
+        "7": "Nein (umgangssprachlich)"
+      }
+    },
+    {
+      "id": "d007",
+      "rows": ["ins##", "heck#", "ruhig", "#nanu", "##lot"],
+      "across": {
+        "1": "In das: ___ Kino gehen",
+        "4": "Hinterteil von Auto oder Schiff",
+        "6": "Still",
+        "8": "Ausruf des Erstaunens",
+        "9": "Senkblei"
+      },
+      "down": {
+        "1": "Seid ___ bereit?",
+        "2": "Zahl nach acht",
+        "3": "Halstuch",
+        "5": "Ort für Filme",
+        "7": "Nicht schlecht"
+      }
+    },
+    {
+      "id": "d008",
+      "rows": ["##gab", "pauke", "antut", "knete", "tor##"],
+      "across": {
+        "1": "Er ___ mir die Hand.",
+        "4": "Große Trommel",
+        "6": "Was man ihm ___",
+        "7": "Spielmasse für Kinder",
+        "8": "Treffer im Fußball"
+      },
+      "down": {
+        "1": "Ein ___ Freund",
+        "2": "Plötzlich und heftig (Schmerz)",
+        "3": "Rote ___ (Gemüse)",
+        "4": "Bündnis",
+        "5": "Im Jahre (lateinisch)"
+      }
+    },
+    {
+      "id": "d009",
+      "rows": ["#blei", "#reih", "lügen", "eher#", "gern#"],
+      "across": {
+        "1": "Schweres graues Metall",
+        "5": "___ dich ein!",
+        "6": "Nicht die Wahrheit sagen",
+        "7": "Früher; lieber",
+        "8": "Mit Vergnügen"
+      },
+      "down": {
+        "1": "Klare Suppe",
+        "2": "Locker, ungezwungen",
+        "3": "Kuchen mit drei ___",
+        "4": "Ich sehe ___.",
+        "6": "___ das Buch hin!"
+      }
+    },
+    {
+      "id": "d010",
+      "rows": ["rau##", "ahnst", "unser", "streu", "##eng"],
+      "across": {
+        "1": "Nicht glatt",
+        "4": "Du ___ nicht, was passiert ist.",
+        "7": "___ täglich Brot",
+        "8": "Stroh für den Stall",
+        "9": "Schmal"
+      },
+      "down": {
+        "1": "Hinaus",
+        "2": "Er ___ nichts Gutes.",
+        "3": "___ Heimat",
+        "5": "Mehrzahl von See",
+        "6": "Er ___ einen Hut."
+      }
+    },
+    {
+      "id": "d011",
+      "rows": ["#sekt", "#trau", "tinte", "alte#", "leer#"],
+      "across": {
+        "1": "Prickelnder Wein",
+        "5": "___ dich!",
+        "6": "Füllerflüssigkeit",
+        "7": "Die ___ Dame",
+        "8": "Nicht voll"
+      },
+      "down": {
+        "1": "Mehrzahl von Stil",
+        "2": "Einbringen der Feldfrüchte",
+        "3": "Männliche Katze; Folge einer durchzechten Nacht",
+        "4": "Ich ___ mein Bestes.",
+        "6": "Gegenteil von Berg"
+      }
+    },
+    {
+      "id": "d012",
+      "rows": ["##hut", "#zone", "kerze", "ahne#", "uns##"],
+      "across": {
+        "1": "Kopfbedeckung",
+        "4": "Bereich",
+        "5": "Wachslicht",
+        "6": "Vorfahrin",
+        "7": "Komm zu ___!"
+      },
+      "down": {
+        "1": "Des ___ Klang (Horn)",
+        "2": "Gewichtseinheit",
+        "3": "Heißgetränk aus Blättern",
+        "4": "Zahl nach neun",
+        "5": "___ gründlich!"
+      }
+    },
+    {
+      "id": "d013",
+      "rows": ["affe#", "uran#", "eilte", "#ekel", "#senf"],
+      "across": {
+        "1": "Tier, das gern klettert und Bananen frisst",
+        "5": "Radioaktives Metall",
+        "6": "Er ___ nach Hause.",
+        "8": "Starker Widerwille",
+        "9": "Scharfe gelbe Würze"
+      },
+      "down": {
+        "1": "Flussniederung",
+        "2": "Schmuckband an der Wand",
+        "3": "Greifvogel",
+        "4": "Mehrzahl von Ente",
+        "7": "Zahl nach zehn"
+      }
+    },
+    {
+      "id": "d014",
+      "rows": ["gar##", "etat#", "ledig", "#made", "##reh"],
+      "across": {
+        "1": "Durchgekocht",
+        "4": "Haushaltsplan",
+        "6": "Unverheiratet",
+        "8": "Fliegenlarve",
+        "9": "Scheues Waldtier"
+      },
+      "down": {
+        "1": "Haarmittel",
+        "2": "Luft, die man holt",
+        "3": "Ortungsgerät",
+        "5": "Ebbe und Flut",
+        "7": "___ nach Hause!"
+      }
+    },
+    {
+      "id": "d015",
+      "rows": ["##hob", "liebe", "anbei", "ufern", "bon##"],
+      "across": {
+        "1": "Er ___ die Hand.",
+        "4": "Großes Gefühl",
+        "6": "Beiliegend (im Brief)",
+        "7": "An beiden ___",
+        "8": "Kassenzettel"
+      },
+      "down": {
+        "1": "Hochnehmen",
+        "2": "Kellner (in Österreich)",
+        "3": "Körperteil zum Gehen",
+        "4": "Blätter der Bäume",
+        "5": "Auskunft, kurz"
+      }
+    },
+    {
+      "id": "d016",
+      "rows": ["bob##", "areal", "raube", "ellen", "##erz"],
+      "across": {
+        "1": "Rennschlitten",
+        "4": "Gelände, Fläche",
+        "7": "Ich ___ nicht.",
+        "8": "Mehrzahl von Elle",
+        "9": "Gestein mit Metall"
+      },
+      "down": {
+        "1": "___ Münze",
+        "2": "Durch den Mund",
+        "3": "Schwellung nach einem Stoß",
+        "5": "Bindewort: klein, ___ fein",
+        "6": "Frühling (dichterisch)"
+      }
+    },
+    {
+      "id": "d017",
+      "rows": ["#weil", "#ergo", "einig", "isst#", "nett#"],
+      "across": {
+        "1": "Da",
+        "5": "Folglich (lateinisch)",
+        "6": "Einer Meinung",
+        "7": "Er ___ gern Nudeln.",
+        "8": "Freundlich"
+      },
+      "down": {
+        "1": "Klug",
+        "2": "Nicht lustig",
+        "3": "Ausruf des Ekels",
+        "4": "Er ___ (sagte die Unwahrheit).",
+        "6": "Unbestimmter Artikel"
+      }
+    },
+    {
+      "id": "d018",
+      "rows": ["#bebt", "#lila", "mutig", "amen#", "geld#"],
+      "across": {
+        "1": "Die Erde ___.",
+        "5": "Farbe zwischen Rot und Blau",
+        "6": "Tapfer",
+        "7": "Schlusswort des Gebets",
+        "8": "Zahlungsmittel"
+      },
+      "down": {
+        "1": "Rose oder Tulpe",
+        "2": "Selbstverliebt",
+        "3": "Nicht sehend",
+        "4": "Gegenteil von Nacht",
+        "6": "Ich ___ Schokolade."
+      }
+    },
+    {
+      "id": "d019",
+      "rows": ["##des", "#rune", "hirte", "asse#", "ist##"],
+      "across": {
+        "1": "Artikel: am Ende ___ Tages",
+        "4": "Altes germanisches Schriftzeichen",
+        "5": "Schäfer",
+        "6": "Mehrzahl von Ass",
+        "7": "Sie ___ hier."
+      },
+      "down": {
+        "1": "Verlangen nach Trinken",
+        "2": "Wasservogel; Falschmeldung",
+        "3": "Binnengewässer",
+        "4": "Spalt",
+        "5": "Raubfisch mit Rückenflosse"
+      }
+    },
+    {
+      "id": "d020",
+      "rows": ["alle#", "lieb#", "seien", "#gene", "#treu"],
+      "across": {
+        "1": "Jeder Einzelne",
+        "5": "Nett, freundlich",
+        "6": "Sie ___ willkommen.",
+        "8": "Mehrzahl von Gen",
+        "9": "Loyal"
+      },
+      "down": {
+        "1": "Größer ___ ich",
+        "2": "Er ___ im Bett.",
+        "3": "Altes Saiteninstrument",
+        "4": "Flaches Land",
+        "7": "Nicht alt"
+      }
+    },
+    {
+      "id": "d021",
+      "rows": ["öde##", "lach#", "erhob", "#mole", "##sei"],
+      "across": {
+        "1": "Langweilig",
+        "4": "___ doch mal!",
+        "6": "Er ___ sich vom Stuhl.",
+        "8": "Hafendamm",
+        "9": "___ still!"
+      },
+      "down": {
+        "1": "Mehrzahl von Öl",
+        "2": "Verdauungsorgan",
+        "3": "Mehrzahl von Echo",
+        "5": "Ich ___ Brot.",
+        "7": "Nahe an: ___ Oma"
+      }
+    },
+    {
+      "id": "d022",
+      "rows": ["##akt", "hallo", "antut", "knabe", "tor##"],
+      "across": {
+        "1": "Teil eines Theaterstücks",
+        "4": "Gruß",
+        "6": "Was man ihm ___",
+        "7": "Junge",
+        "8": "Treffer im Fußball"
+      },
+      "down": {
+        "1": "Tisch in der Kirche",
+        "2": "Verein",
+        "3": "Das ___ Meer",
+        "4": "Die Tür ___ (klemmt).",
+        "5": "Im Jahre (lateinisch)"
+      }
+    },
+    {
+      "id": "d023",
+      "rows": ["#rar#", "selig", "adieu", "hebst", "#nie#"],
+      "across": {
+        "1": "Selten",
+        "4": "Überglücklich",
+        "6": "Französisch für „Lebewohl“",
+        "7": "Du ___ die Hand.",
+        "8": "Zu keiner Zeit"
+      },
+      "down": {
+        "1": "Sprechen",
+        "2": "Nachweis, woanders gewesen zu sein",
+        "3": "Sehr großer Mensch",
+        "4": "Er ___ einen Stern.",
+        "5": "Nicht schlecht"
+      }
+    },
+    {
+      "id": "d024",
+      "rows": ["hör##", "alias", "sende", "enden", "##elf"],
+      "across": {
+        "1": "___ mal zu!",
+        "4": "Auch genannt",
+        "7": "Ich ___ dir eine Karte.",
+        "8": "Aufhören",
+        "9": "Zahl nach zehn"
+      },
+      "down": {
+        "1": "Langohriges Feldtier",
+        "2": "Mit Öl schmieren",
+        "3": "Äußere Schicht des Baumes",
+        "5": "Fürsten, Grafen und Barone",
+        "6": "Scharfe gelbe Würze"
+      }
+    },
+    {
+      "id": "d025",
+      "rows": ["#rosa", "#oper", "steht", "kern#", "inne#"],
+      "across": {
+        "1": "Hellrot",
+        "5": "Musiktheater",
+        "6": "Das Kleid ___ dir gut.",
+        "7": "Inneres einer Frucht",
+        "8": "___ halten = kurz pausieren"
+      },
+      "down": {
+        "1": "Die ___ Rosen",
+        "2": "Musikdramen",
+        "3": "Verbindet Muskel und Knochen",
+        "4": "Weise, Gattung",
+        "6": "Brett für den Schnee"
+      }
+    },
+    {
+      "id": "d026",
+      "rows": ["##eid", "#erde", "buben", "orte#", "nee##"],
+      "across": {
+        "1": "Schwur",
+        "4": "Unser Planet; Boden",
+        "5": "Jungen (süddeutsch)",
+        "6": "Mehrzahl von Ort",
+        "7": "Nein (umgangssprachlich)"
+      },
+      "down": {
+        "1": "Sie ___ das Haus der Tante.",
+        "2": "Einfall",
+        "3": "Artikel: für ___ Mann",
+        "4": "___ Kinder",
+        "5": "Kassenzettel"
+      }
+    },
+    {
+      "id": "d027",
+      "rows": ["haus#", "ahnt#", "unsre", "#seen", "#trug"],
+      "across": {
+        "1": "Gebäude zum Wohnen",
+        "5": "Er ___ nichts Gutes.",
+        "6": "___ Heimat",
+        "8": "Mehrzahl von See",
+        "9": "Er ___ einen Hut."
+      },
+      "down": {
+        "1": "___ ab! (umgangssprachlich)",
+        "2": "Du ___ nicht, was passiert ist.",
+        "3": "___ täglich Brot",
+        "4": "Stroh für den Stall",
+        "7": "Schmal"
+      }
+    },
+    {
+      "id": "d028",
+      "rows": ["alt##", "laub#", "liter", "#bete", "##nah"],
+      "across": {
+        "1": "Gegenteil von jung",
+        "4": "Blätter der Bäume",
+        "6": "Hohlmaß",
+        "8": "Rote ___ (Gemüse)",
+        "9": "Nicht weit"
+      },
+      "down": {
+        "1": "Weltraum",
+        "2": "Ein ___ Brot",
+        "3": "Hupen wie ein Schiff",
+        "5": "Zweiter griechischer Buchstabe",
+        "7": "Scheues Waldtier"
+      }
+    },
+    {
+      "id": "d029",
+      "rows": ["##ton", "grobe", "ratet", "agent", "dem##"],
+      "across": {
+        "1": "Laut; Lehm",
+        "4": "Nicht feine",
+        "6": "Ihr ___ nie, wer da ist!",
+        "7": "Spion im Dienst eines Staates",
+        "8": "Artikel: mit ___ Hund"
+      },
+      "down": {
+        "1": "Stammeszeichen",
+        "2": "Gegenteil von unten",
+        "3": "Freundlich",
+        "4": "Maßeinheit der Temperatur",
+        "5": "Wut"
+      }
+    },
+    {
+      "id": "d030",
+      "rows": ["top##", "abruf", "keime", "trost", "##rot"],
+      "across": {
+        "1": "Bestens",
+        "4": "Daten oder Geld anfordern: auf ___",
+        "7": "Sprösslinge; Bakterien",
+        "8": "Linderung bei Kummer",
+        "9": "Farbe der Liebe"
+      },
+      "down": {
+        "1": "Rhythmus; Feingefühl",
+        "2": "Kellner (in Österreich)",
+        "3": "Klostervorsteher",
+        "5": "___ besser!",
+        "6": "Dick; Speisefett"
+      }
+    },
+    {
+      "id": "d031",
+      "rows": ["eis##", "grill", "armee", "lesen", "##erz"],
+      "across": {
+        "1": "Gefrorenes Wasser",
+        "4": "Gerät für Würstchen und Fleisch",
+        "7": "Heer",
+        "8": "Bücher anschauen und verstehen",
+        "9": "Gestein mit Metall"
+      },
+      "down": {
+        "1": "Gleichgültig",
+        "2": "Verrückt",
+        "3": "Grasähnliche Pflanze",
+        "5": "Nicht voll",
+        "6": "Frühling (dichterisch)"
+      }
+    },
+    {
+      "id": "d032",
+      "rows": ["#gala", "#eber", "intim", "haut#", "rune#"],
+      "across": {
+        "1": "Festliche Veranstaltung",
+        "5": "Männliches Schwein",
+        "6": "Sehr vertraut",
+        "7": "Größtes Organ des Menschen",
+        "8": "Altes germanisches Schriftzeichen"
+      },
+      "down": {
+        "1": "Exakt",
+        "2": "Als unwichtig beiseiteschieben",
+        "3": "Ich ___ die Sitzung.",
+        "4": "Körperteil mit der Hand",
+        "6": "Seid ___ bereit?"
+      }
+    },
+    {
+      "id": "d033",
+      "rows": ["##bös", "#rede", "wobei", "eben#", "gen##"],
+      "across": {
+        "1": "Böse, kurz",
+        "4": "Ansprache",
+        "5": "Bei welchem",
+        "6": "Flach, glatt",
+        "7": "Erbanlage"
+      },
+      "down": {
+        "1": "Erdstoß",
+        "2": "Langweilen",
+        "3": "___ still!",
+        "4": "Langes Gewand",
+        "5": "Pfad; fort"
+      }
+    },
+    {
+      "id": "d034",
+      "rows": ["aha##", "kauz#", "tatet", "#rohe", "##see"],
+      "across": {
+        "1": "Ausruf des Begreifens",
+        "4": "Kleine Eule; Sonderling",
+        "6": "Ihr ___ recht daran.",
+        "8": "___ Eier",
+        "9": "Binnengewässer"
+      },
+      "down": {
+        "1": "Teil eines Theaterstücks",
+        "2": "Wächst auf dem Kopf",
+        "3": "Mehrzahl von Auto",
+        "5": "Glied am Fuß",
+        "7": "Heißgetränk aus Blättern"
+      }
+    },
+    {
+      "id": "d035",
+      "rows": ["ans##", "satz#", "spiel", "#fete", "##lag"],
+      "across": {
+        "1": "An das: ___ Meer fahren",
+        "4": "Mehrere Wörter mit Punkt",
+        "6": "Zeitvertreib",
+        "8": "Party",
+        "9": "Er ___ im Bett."
+      },
+      "down": {
+        "1": "Höchste Spielkarte",
+        "2": "Futterschüssel",
+        "3": "Griff einer Blume",
+        "5": "Griechischer Buchstabe",
+        "7": "___ das Buch hin!"
+      }
+    },
+    {
+      "id": "d036",
+      "rows": ["##pro", "brief", "liege", "espen", "ist##"],
+      "across": {
+        "1": "Für",
+        "4": "Post im Umschlag",
+        "6": "Bett im Garten",
+        "7": "Zitterpappeln",
+        "8": "Sie ___ hier."
+      },
+      "down": {
+        "1": "Der Vogel ___.",
+        "2": "Lebhaft",
+        "3": "Heizgerät; Backofen",
+        "4": "Schweres graues Metall",
+        "5": "Spalt"
+      }
+    },
+    {
+      "id": "d037",
+      "rows": ["#ran#", "daran", "asche", "scheu", "#her#"],
+      "across": {
+        "1": "Heran",
+        "4": "An diesem Ding",
+        "6": "Rest des Feuers",
+        "7": "Ängstlich",
+        "8": "Komm ___!"
+      },
+      "down": {
+        "1": "Schnell",
+        "2": "Noahs Schiff",
+        "3": "Der ___ Osten",
+        "4": "Artikel: ___ Haus",
+        "5": "Nicht alt"
+      }
+    },
+    {
+      "id": "d038",
+      "rows": ["übt##", "bares", "these", "enten", "##elf"],
+      "across": {
+        "1": "Er ___ jeden Tag.",
+        "4": "Geld in der Hand",
+        "7": "Behauptung",
+        "8": "Mehrzahl von Ente",
+        "9": "Zahl nach zehn"
+      },
+      "down": {
+        "1": "Sie ___ fleißig.",
+        "2": "Eisenbahn, kurz",
+        "3": "Ich ___ auf die Bremse.",
+        "5": "Graues Lasttier",
+        "6": "Scharfe gelbe Würze"
+      }
+    },
+    {
+      "id": "d039",
+      "rows": ["#saht", "#treu", "beten", "eier#", "inne#"],
+      "across": {
+        "1": "Ihr ___ müde aus.",
+        "5": "Loyal",
+        "6": "Zu Gott sprechen",
+        "7": "Ostern sucht man sie",
+        "8": "___ halten = kurz pausieren"
+      },
+      "down": {
+        "1": "Fels, Kiesel",
+        "2": "Mehrzahl von Art",
+        "3": "Mehrzahl von Heer",
+        "4": "Machen",
+        "6": "Nahe an: ___ Oma"
+      }
+    },
+    {
+      "id": "d040",
+      "rows": ["##man", "#tabu", "tiger", "oder#", "der##"],
+      "across": {
+        "1": "Unbestimmtes Fürwort",
+        "4": "Verboten",
+        "5": "Gestreifte Raubkatze",
+        "6": "Entweder ... ___",
+        "7": "Artikel: ___ Tisch"
+      },
+      "down": {
+        "1": "Dünn, fettarm",
+        "2": "Bindewort: klein, ___ fein",
+        "3": "Bloß",
+        "4": "Ebbe und Flut",
+        "5": "Ende des Lebens"
+      }
+    },
+    {
+      "id": "d041",
+      "rows": ["maus#", "atme#", "lohnt", "#miau", "#ente"],
+      "across": {
+        "1": "Kleiner Nager",
+        "5": "___ tief durch!",
+        "6": "Das ___ sich.",
+        "8": "Was die Katze sagt",
+        "9": "Wasservogel; Falschmeldung"
+      },
+      "down": {
+        "1": "Einmal; Zeichen",
+        "2": "Kleinste Teilchen (Mehrzahl)",
+        "3": "Nicht ___ können",
+        "4": "Ratsversammlung",
+        "7": "Ich ___ mein Bestes."
+      }
+    },
+    {
+      "id": "d042",
+      "rows": ["uhr##", "neun#", "schal", "#kino", "##gut"],
+      "across": {
+        "1": "Zeitmesser",
+        "4": "Zahl nach acht",
+        "6": "Halstuch",
+        "8": "Ort für Filme",
+        "9": "Nicht schlecht"
+      },
+      "down": {
+        "1": "Komm zu ___!",
+        "2": "Hinterteil von Auto oder Schiff",
+        "3": "Still",
+        "5": "Ausruf des Erstaunens",
+        "7": "Senkblei"
+      }
+    },
+    {
+      "id": "d043",
+      "rows": ["pik##", "ahnen", "treue", "teilt", "##fez"],
+      "across": {
+        "1": "Spielkartenfarbe",
+        "4": "Vorfahren",
+        "7": "Loyalität",
+        "8": "Er ___ den Kuchen.",
+        "9": "Spaß, Unsinn"
+      },
+      "down": {
+        "1": "Unentschieden beim Schach",
+        "2": "Sie und ___ Katze",
+        "3": "___ mich, ich träume!",
+        "5": "Nachtvogel",
+        "6": "Fischfang- oder Tennisgerät"
+      }
+    },
+    {
+      "id": "d044",
+      "rows": ["tat##", "anhat", "knete", "totes", "##amt"],
+      "across": {
+        "1": "Handlung",
+        "4": "Was sie heute ___ (an Kleidung)",
+        "7": "Spielmasse für Kinder",
+        "8": "Ein ___ Rennen",
+        "9": "Behörde"
+      },
+      "down": {
+        "1": "Rhythmus; Feingefühl",
+        "2": "Im Jahre (lateinisch)",
+        "3": "Griechischer Buchstabe",
+        "5": "Luft, die man holt",
+        "6": "Prüfung"
+      }
+    },
+    {
+      "id": "d045",
+      "rows": ["ruh##", "areal", "garde", "enden", "##erz"],
+      "across": {
+        "1": "Lass mich in ___!",
+        "4": "Gelände, Fläche",
+        "7": "Leibwache",
+        "8": "Aufhören",
+        "9": "Gestein mit Metall"
+      },
+      "down": {
+        "1": "Wut",
+        "2": "Radioaktives Metall",
+        "3": "Gruppe von Schafen",
+        "5": "Blutgefäß",
+        "6": "Frühling (dichterisch)"
+      }
+    },
+    {
+      "id": "d046",
+      "rows": ["#satt", "#echo", "wehrt", "also#", "seen#"],
+      "across": {
+        "1": "Nicht mehr hungrig",
+        "5": "Widerhall",
+        "6": "Er ___ sich.",
+        "7": "Folglich",
+        "8": "Mehrzahl von See"
+      },
+      "down": {
+        "1": "Psyche",
+        "2": "Stange, um die sich Räder drehen",
+        "3": "Sitz des Königs",
+        "4": "Nicht mehr lebendig",
+        "6": "Fragewort"
+      }
+    },
+    {
+      "id": "d047",
+      "rows": ["##sag", "#dome", "armen", "rein#", "mit##"],
+      "across": {
+        "1": "___ mal!",
+        "4": "Große Kirchen",
+        "5": "Die ___ Leute",
+        "6": "Sauber",
+        "7": "Zusammen ___ dir"
+      },
+      "down": {
+        "1": "Folglich",
+        "2": "Schlusswort des Gebets",
+        "3": "Erbanlage",
+        "4": "Zahl nach zwei",
+        "5": "Körperteil mit der Hand"
+      }
+    },
+    {
+      "id": "d048",
+      "rows": ["baff#", "ober#", "geier", "#neue", "#dreh"],
+      "across": {
+        "1": "Völlig verblüfft",
+        "5": "Kellner (in Österreich)",
+        "6": "Aasfressender Greifvogel",
+        "8": "Das ___ Jahr",
+        "9": "Kniff, Trick"
+      },
+      "down": {
+        "1": "Er ___ um die Ecke.",
+        "2": "Tageszeit nach dem Nachmittag",
+        "3": "Fest",
+        "4": "Ich ___ mich.",
+        "7": "Scheues Waldtier"
+      }
+    },
+    {
+      "id": "d049",
+      "rows": ["bin##", "adel#", "denen", "#enge", "##tee"],
+      "across": {
+        "1": "Ich ___ müde.",
+        "4": "Fürsten, Grafen und Barone",
+        "6": "Die Leute, mit ___ ich arbeite",
+        "8": "Schmale Stelle",
+        "9": "Heißgetränk aus Blättern"
+      },
+      "down": {
+        "1": "Raum mit Wanne und Dusche",
+        "2": "Einfall",
+        "3": "Er ___ sie beim Namen.",
+        "5": "Ich ___ mich hin.",
+        "7": "Nein (umgangssprachlich)"
+      }
+    },
+    {
+      "id": "d050",
+      "rows": ["##bus", "tiefe", "anbei", "ufern", "bon##"],
+      "across": {
+        "1": "Großes Fahrzeug für viele Fahrgäste",
+        "4": "Gegenteil von Höhe",
+        "6": "Beiliegend (im Brief)",
+        "7": "An beiden ___",
+        "8": "Kassenzettel"
+      },
+      "down": {
+        "1": "Erdstoß",
+        "2": "Rand eines Flusses",
+        "3": "Existieren",
+        "4": "Nicht hörend",
+        "5": "Auskunft, kurz"
+      }
+    },
+    {
+      "id": "d051",
+      "rows": ["#ach#", "gleis", "allee", "belle", "#not#"],
+      "across": {
+        "1": "Seufzer: ___ und Weh",
+        "4": "Schienen der Bahn",
+        "6": "Straße mit Bäumen auf beiden Seiten",
+        "7": "Ich ___ nicht, ich bin kein Hund.",
+        "8": "Bedrängnis"
+      },
+      "down": {
+        "1": "Mit ___ Mitteln",
+        "2": "Großes Streichinstrument",
+        "3": "Der Zug ___ an.",
+        "4": "Er ___ mir die Hand.",
+        "5": "Binnengewässer"
+      }
+    },
+    {
+      "id": "d052",
+      "rows": ["kam##", "laube", "altes", "reibe", "##gel"],
+      "across": {
+        "1": "Er ___ zu spät.",
+        "4": "Gartenhäuschen",
+        "7": "Ein ___ Haus",
+        "8": "Küchengerät für Käse",
+        "9": "Haarmittel"
+      },
+      "down": {
+        "1": "Deutlich; durchsichtig",
+        "2": "Schlangenartige Fische",
+        "3": "Tapfer",
+        "5": "Ich ___ vor Kälte.",
+        "6": "Graues Lasttier"
+      }
+    },
+    {
+      "id": "d053",
+      "rows": ["#treu", "#ruin", "feind", "eine#", "eber#"],
+      "across": {
+        "1": "Loyal",
+        "5": "Untergang",
+        "6": "Gegner",
+        "7": "Unbestimmter Artikel: ___ Katze",
+        "8": "Männliches Schwein"
+      },
+      "down": {
+        "1": "___ es nicht zu weit!",
+        "2": "Verfallenes Gebäude",
+        "3": "___ für alle!",
+        "4": "Bindewort: Pech ___ Schwefel",
+        "6": "Märchenwesen mit Zauberstab"
+      }
+    },
+    {
+      "id": "d054",
+      "rows": ["##roh", "#gebe", "prior", "rate#", "ode##"],
+      "across": {
+        "1": "Nicht gekocht",
+        "4": "Ich ___ dir mein Wort.",
+        "5": "Klostervorsteher",
+        "6": "Ich ___ mal.",
+        "7": "Feierliches Gedicht"
+      },
+      "down": {
+        "1": "Ich ___ auf einem Pony.",
+        "2": "Holzblasinstrument",
+        "3": "Komm ___!",
+        "4": "Maßeinheit der Temperatur",
+        "5": "Für"
+      }
+    },
+    {
+      "id": "d055",
+      "rows": ["gabt#", "alle#", "staut", "#euro", "#meer"],
+      "across": {
+        "1": "Ihr ___ alles.",
+        "5": "Jeder Einzelne",
+        "6": "Er ___ das Wasser.",
+        "8": "Währung in vielen Ländern Europas",
+        "9": "Großes Salzwasser"
+      },
+      "down": {
+        "1": "Luftförmiger Stoff",
+        "2": "Aus ___ Holz",
+        "3": "Der ___ Planet",
+        "4": "Kostspielige",
+        "7": "Treffer im Fußball"
+      }
+    },
+    {
+      "id": "d056",
+      "rows": ["iss##", "napf#", "stiel", "#zeta", "##leg"],
+      "across": {
+        "1": "___ deinen Teller leer!",
+        "4": "Futterschüssel",
+        "6": "Griff einer Blume",
+        "8": "Griechischer Buchstabe",
+        "9": "___ das Buch hin!"
+      },
+      "down": {
+        "1": "In das: ___ Kino gehen",
+        "2": "Mehrere Wörter mit Punkt",
+        "3": "Zeitvertreib",
+        "5": "Party",
+        "7": "Er ___ im Bett."
+      }
+    },
+    {
+      "id": "d057",
+      "rows": ["##sie", "geiss", "ahnst", "legte", "art##"],
+      "across": {
+        "1": "Er und ___",
+        "4": "Ziege (süddeutsch)",
+        "6": "Du ___ nicht, was passiert ist.",
+        "7": "Er ___ sich hin.",
+        "8": "Weise, Gattung"
+      },
+      "down": {
+        "1": "Er ___ im Chor.",
+        "2": "Er ___ gern Nudeln.",
+        "3": "Bewohner Estlands",
+        "4": "Festliche Veranstaltung",
+        "5": "Früher; lieber"
+      }
+    },
+    {
+      "id": "d058",
+      "rows": ["wal##", "areal", "liebe", "deren", "##erz"],
+      "across": {
+        "1": "Größtes Meerestier",
+        "4": "Gelände, Fläche",
+        "7": "Großes Gefühl",
+        "8": "Die Kinder und ___ Eltern",
+        "9": "Gestein mit Metall"
+      },
+      "down": {
+        "1": "Viele Bäume",
+        "2": "Sologesang in der Oper",
+        "3": "Gähnende ___",
+        "5": "Bindewort: klein, ___ fein",
+        "6": "Frühling (dichterisch)"
+      }
+    },
+    {
+      "id": "d059",
+      "rows": ["pol##", "abend", "feier", "freue", "##reh"],
+      "across": {
+        "1": "Nord- oder Südende der Erde",
+        "4": "Tageszeit nach dem Nachmittag",
+        "7": "Fest",
+        "8": "Ich ___ mich.",
+        "9": "Scheues Waldtier"
+      },
+      "down": {
+        "1": "Verblüfft",
+        "2": "Kellner (in Österreich)",
+        "3": "Altes Saiteninstrument",
+        "5": "Das ___ Jahr",
+        "6": "Kniff, Trick"
+      }
+    },
+    {
+      "id": "d060",
+      "rows": ["#beta", "#eier", "steig", "kerl#", "inne#"],
+      "across": {
+        "1": "Zweiter griechischer Buchstabe",
+        "5": "Ostern sucht man sie",
+        "6": "___ ein!",
+        "7": "Mann (umgangssprachlich)",
+        "8": "___ halten = kurz pausieren"
+      },
+      "down": {
+        "1": "Zu Gott sprechen",
+        "2": "Kuchen mit drei ___",
+        "3": "Stücke",
+        "4": "Schlimm, böse",
+        "6": "Brett für den Schnee"
+      }
+    },
+    {
+      "id": "d061",
+      "rows": ["##ehe", "#blei", "solid", "atem#", "gen##"],
+      "across": {
+        "1": "Bund fürs Leben",
+        "4": "Schweres graues Metall",
+        "5": "Fest, stabil",
+        "6": "Luft, die man holt",
+        "7": "Erbanlage"
+      },
+      "down": {
+        "1": "Mehrzahl von Elle",
+        "2": "Zuhause",
+        "3": "Schwur",
+        "4": "Überbringer einer Nachricht",
+        "5": "___ mal!"
+      }
+    },
+    {
+      "id": "d062",
+      "rows": ["wels#", "idee#", "elche", "#ekel", "#senf"],
+      "across": {
+        "1": "Großer Süßwasserfisch",
+        "5": "Einfall",
+        "6": "Mehrzahl von Elch",
+        "8": "Starker Widerwille",
+        "9": "Scharfe gelbe Würze"
+      },
+      "down": {
+        "1": "Fragewort: ___ geht's?",
+        "2": "___ Holz",
+        "3": "Ich ___ am Eis.",
+        "4": "Mit den Augen wahrnehmen",
+        "7": "Zahl nach zehn"
+      }
+    },
+    {
+      "id": "d063",
+      "rows": ["ost##", "haar#", "ratet", "#lege", "##nee"],
+      "across": {
+        "1": "Himmelsrichtung des Sonnenaufgangs",
+        "4": "Wächst auf dem Kopf",
+        "6": "Ihr ___ nie, wer da ist!",
+        "8": "Ich ___ mich hin.",
+        "9": "Nein (umgangssprachlich)"
+      },
+      "down": {
+        "1": "Organ zum Hören",
+        "2": "Großer Raum für Feste",
+        "3": "Handlungen",
+        "5": "Lebhaft",
+        "7": "Heißgetränk aus Blättern"
+      }
+    },
+    {
+      "id": "d064",
+      "rows": ["##zeh", "laube", "euter", "starr", "tot##"],
+      "across": {
+        "1": "Teil des Fußes",
+        "4": "Gartenhäuschen",
+        "6": "Milchdrüse der Kuh",
+        "7": "Steif",
+        "8": "Nicht mehr lebendig"
+      },
+      "down": {
+        "1": "Bestandteil eines Rezepts",
+        "2": "Männliches Schwein",
+        "3": "Mann (Anrede)",
+        "4": "Ihr ___ viel.",
+        "5": "Wagen mit Motor"
+      }
+    },
+    {
+      "id": "d065",
+      "rows": ["hol##", "apart", "lager", "flehe", "##neu"],
+      "across": {
+        "1": "___ mich ab!",
+        "4": "Reizvoll, besonders",
+        "7": "Vorrat; Zeltplatz",
+        "8": "Ich ___ dich an.",
+        "9": "Nicht alt"
+      },
+      "down": {
+        "1": "Er ___ mir beim Umzug.",
+        "2": "Schillernder Edelstein",
+        "3": "Schichten",
+        "5": "Mehrzahl von Reh",
+        "6": "Loyal"
+      }
+    },
+    {
+      "id": "d066",
+      "rows": ["#gram", "#nanu", "taugt", "adel#", "gene#"],
+      "across": {
+        "1": "Kummer",
+        "5": "Ausruf des Erstaunens",
+        "6": "Das ___ nichts.",
+        "7": "Fürsten, Grafen und Barone",
+        "8": "Mehrzahl von Gen"
+      },
+      "down": {
+        "1": "Erbarmen",
+        "2": "Die ___ Sitten",
+        "3": "Ich ___ am See.",
+        "4": "Tapferkeit",
+        "6": "Gegenteil von Nacht"
+      }
+    },
+    {
+      "id": "d067",
+      "rows": ["##wog", "#koda", "rohes", "ader#", "der##"],
+      "across": {
+        "1": "Er ___ das Mehl ab.",
+        "4": "Schlussteil eines Musikstücks",
+        "5": "___ Fleisch",
+        "6": "Blutgefäß",
+        "7": "Artikel: ___ Tisch"
+      },
+      "down": {
+        "1": "Fragewort nach der Herkunft",
+        "2": "Entweder ... ___",
+        "3": "Luftförmiger Stoff",
+        "4": "Geheimzeichen, Schlüssel",
+        "5": "Fahrrad; Teil des Wagens"
+      }
+    },
+    {
+      "id": "d068",
+      "rows": ["##zur", "#büro", "legat", "oben#", "gel##"],
+      "across": {
+        "1": "Zu der",
+        "4": "Arbeitszimmer",
+        "5": "Gesandter des Papstes",
+        "6": "Gegenteil von unten",
+        "7": "Haarmittel"
+      },
+      "down": {
+        "1": "Riemen zum Lenken des Pferdes",
+        "2": "Radioaktives Metall",
+        "3": "Farbe der Liebe",
+        "4": "Ich ___ vor Kälte.",
+        "5": "Er ___ (sagte die Unwahrheit)."
+      }
+    },
+    {
+      "id": "d069",
+      "rows": ["dass#", "orte#", "meint", "#also", "#leer"],
+      "across": {
+        "1": "Ich weiß, ___ du kommst.",
+        "5": "Mehrzahl von Ort",
+        "6": "Was ___ er damit?",
+        "8": "Folglich",
+        "9": "Nicht voll"
+      },
+      "down": {
+        "1": "Große Kirche",
+        "2": "Gelände, Fläche",
+        "3": "Mehrzahl von Stil",
+        "4": "Gerät zum Mähen",
+        "7": "Treffer im Fußball"
+      }
+    },
+    {
+      "id": "d070",
+      "rows": ["##hub", "tiefe", "anbei", "ufern", "ton##"],
+      "across": {
+        "1": "Erhob sich (alt)",
+        "4": "Gegenteil von Höhe",
+        "6": "Beiliegend (im Brief)",
+        "7": "An beiden ___",
+        "8": "Laut; Lehm"
+      },
+      "down": {
+        "1": "Hochnehmen",
+        "2": "Rand eines Flusses",
+        "3": "Körperteil zum Gehen",
+        "4": "Es ___ (Schnee schmilzt).",
+        "5": "Auskunft, kurz"
+      }
+    },
+    {
+      "id": "d071",
+      "rows": ["##von", "gelbe", "adieu", "leere", "als##"],
+      "across": {
+        "1": "Aus, ab: ___ Berlin nach Wien",
+        "4": "Die ___ Karte",
+        "6": "Französisch für „Lebewohl“",
+        "7": "Gähnende ___",
+        "8": "Größer ___ ich"
+      },
+      "down": {
+        "1": "Faserstoff; das Goldene ___",
+        "2": "Kellner (in Österreich)",
+        "3": "Das ___ Jahr",
+        "4": "Festliche Veranstaltung",
+        "5": "Vornehm"
+      }
+    },
+    {
+      "id": "d072",
+      "rows": ["fit##", "ehren", "graue", "teuer", "##erz"],
+      "across": {
+        "1": "In guter Form",
+        "4": "Würdigen",
+        "7": "Die ___ Maus",
+        "8": "Kostspielig",
+        "9": "Gestein mit Metall"
+      },
+      "down": {
+        "1": "Er ___ den Hof.",
+        "2": "Sie und ___ Katze",
+        "3": "Ich ___ dir.",
+        "5": "Besitzwort: ___ Haus und unser Garten",
+        "6": "Pelztier"
+      }
+    },
+    {
+      "id": "d073",
+      "rows": ["oft##", "blind", "sogar", "these", "##reh"],
+      "across": {
+        "1": "Häufig",
+        "4": "Nicht sehend",
+        "7": "Selbst, auch noch",
+        "8": "Behauptung",
+        "9": "Scheues Waldtier"
+      },
+      "down": {
+        "1": "Äpfel und Birnen",
+        "2": "Kleines springendes Insekt",
+        "3": "Gestreifte Raubkatze",
+        "5": "Riechorgan",
+        "6": "Kniff, Trick"
+      }
+    },
+    {
+      "id": "d074",
+      "rows": ["#reis", "#ergo", "einig", "isst#", "nett#"],
+      "across": {
+        "1": "Körner aus Asien",
+        "5": "Folglich (lateinisch)",
+        "6": "Einer Meinung",
+        "7": "Er ___ gern Nudeln.",
+        "8": "Freundlich"
+      },
+      "down": {
+        "1": "Fahrt in die Ferne",
+        "2": "Nicht lustig",
+        "3": "Ausruf des Ekels",
+        "4": "Strömung, die zieht",
+        "6": "Unbestimmter Artikel"
+      }
+    },
+    {
+      "id": "d075",
+      "rows": ["##ast", "#blau", "salat", "esel#", "iss##"],
+      "across": {
+        "1": "Dicker Zweig",
+        "4": "Farbe des Himmels",
+        "5": "Grünes Gemüse; Durcheinander",
+        "6": "Graues Lasttier",
+        "7": "___ deinen Teller leer!"
+      },
+      "down": {
+        "1": "Das Ganze",
+        "2": "Großer Raum für Feste",
+        "3": "Was ___ weh?",
+        "4": "Tiefste Männerstimme",
+        "5": "___ still!"
+      }
+    },
+    {
+      "id": "d076",
+      "rows": ["oral#", "rabe#", "tutet", "#pure", "#ente"],
+      "across": {
+        "1": "Durch den Mund",
+        "5": "Schwarzer Vogel",
+        "6": "Das Schiff ___.",
+        "8": "Die ___ Wahrheit",
+        "9": "Wasservogel; Falschmeldung"
+      },
+      "down": {
+        "1": "Stelle, Dorf",
+        "2": "Larve des Schmetterlings",
+        "3": "Als unwichtig beiseiteschieben",
+        "4": "Er ___ den Eimer.",
+        "7": "Heißgetränk aus Blättern"
+      }
+    },
+    {
+      "id": "d077",
+      "rows": ["phi##", "eins#", "reden", "#rehe", "##see"],
+      "across": {
+        "1": "Griechischer Buchstabe",
+        "4": "Erste Zahl",
+        "6": "Sprechen",
+        "8": "Mehrzahl von Reh",
+        "9": "Binnengewässer"
+      },
+      "down": {
+        "1": "Durch, mit",
+        "2": "An diesem Ort",
+        "3": "Unterdessen",
+        "5": "Ich ___ was, was du nicht siehst.",
+        "7": "Nein (umgangssprachlich)"
+      }
+    },
+    {
+      "id": "d078",
+      "rows": ["#sohn", "#treu", "tuten", "aber#", "gene#"],
+      "across": {
+        "1": "Männliches Kind",
+        "5": "Loyal",
+        "6": "Hupen wie ein Schiff",
+        "7": "Bindewort: klein, ___ fein",
+        "8": "Mehrzahl von Gen"
+      },
+      "down": {
+        "1": "Wohnzimmer",
+        "2": "Den Standort finden",
+        "3": "Mehrzahl von Heer",
+        "4": "Jetzt",
+        "6": "Gegenteil von Nacht"
+      }
+    },
+    {
+      "id": "d079",
+      "rows": ["##bau", "#lamm", "totes", "oben#", "den##"],
+      "across": {
+        "1": "Baustelle; Fuchs- oder Dachshöhle",
+        "4": "Junges Schaf",
+        "5": "Ein ___ Rennen",
+        "6": "Gegenteil von unten",
+        "7": "Artikel: für ___ Mann"
+      },
+      "down": {
+        "1": "Sie ___ um Ruhe.",
+        "2": "Schlusswort des Gebets",
+        "3": "Um das: ___ Haus",
+        "4": "Ich ___ dich.",
+        "5": "Ende des Lebens"
+      }
+    },
+    {
+      "id": "d080",
+      "rows": ["vor##", "ideal", "zeile", "erbse", "##tor"],
+      "across": {
+        "1": "Gegenteil von hinter",
+        "4": "Vollkommen",
+        "7": "Reihe im Text",
+        "8": "Grünes Hülsenfrüchtchen",
+        "9": "Treffer im Fußball"
+      },
+      "down": {
+        "1": "Stellvertreter",
+        "2": "Entweder ... ___",
+        "3": "Er ___ sich die Augen.",
+        "5": "Folglich",
+        "6": "Nicht voll"
+      }
+    }
+  ],
+  "practice": [
+    {
+      "id": "p001",
+      "rows": ["##war", "hiebe", "anbei", "ufern", "ton##"],
+      "across": {
+        "1": "Es ___ einmal ...",
+        "4": "Schläge",
+        "6": "Beiliegend (im Brief)",
+        "7": "An beiden ___",
+        "8": "Laut; Lehm"
+      },
+      "down": {
+        "1": "Stoff herstellen",
+        "2": "Bindewort: klein, ___ fein",
+        "3": "Sauber",
+        "4": "Größtes Organ des Menschen",
+        "5": "Auskunft, kurz"
+      }
+    },
+    {
+      "id": "p002",
+      "rows": ["#wen#", "wäret", "erbte", "geste", "#nee#"],
+      "across": {
+        "1": "Fragewort: ___ suchst du?",
+        "4": "Wenn ihr hier ___",
+        "6": "Sie ___ das Haus der Tante.",
+        "7": "Bewegung der Hände",
+        "8": "Nein (umgangssprachlich)"
+      },
+      "down": {
+        "1": "Wenn wir reich ___",
+        "2": "Grünes Hülsenfrüchtchen",
+        "3": "Freundliche",
+        "4": "Pfad; fort",
+        "5": "Heißgetränk aus Blättern"
+      }
+    },
+    {
+      "id": "p003",
+      "rows": ["lau##", "ahnte", "infos", "beute", "##gel"],
+      "across": {
+        "1": "Lauwarm",
+        "4": "Sie ___ schon, wer klingelt.",
+        "7": "Auskünfte (kurz)",
+        "8": "Raub, Fang",
+        "9": "Haarmittel"
+      },
+      "down": {
+        "1": "Ein ___ Brot",
+        "2": "Vorfahrin",
+        "3": "Unsinn",
+        "5": "Das ___ Meer",
+        "6": "Graues Lasttier"
+      }
+    },
+    {
+      "id": "p004",
+      "rows": ["#reiz", "#ergo", "einig", "isst#", "nett#"],
+      "across": {
+        "1": "Anreiz, Charme",
+        "5": "Folglich (lateinisch)",
+        "6": "Einer Meinung",
+        "7": "Er ___ gern Nudeln.",
+        "8": "Freundlich"
+      },
+      "down": {
+        "1": "Fahrt in die Ferne",
+        "2": "Nicht lustig",
+        "3": "Ausruf des Ekels",
+        "4": "Er ___ nach Hamburg.",
+        "6": "Unbestimmter Artikel"
+      }
+    },
+    {
+      "id": "p005",
+      "rows": ["##wir", "#koda", "pilot", "hell#", "ist##"],
+      "across": {
+        "1": "Ich und du",
+        "4": "Schlussteil eines Musikstücks",
+        "5": "Flugzeugführer",
+        "6": "Licht, leuchtend",
+        "7": "Sie ___ hier."
+      },
+      "down": {
+        "1": "Ihr ___ es doch.",
+        "2": "Vorbild, Star",
+        "3": "Ratschlag",
+        "4": "Kleine Steine",
+        "5": "Griechischer Buchstabe"
+      }
+    },
+    {
+      "id": "p006",
+      "rows": ["mais#", "acht#", "ihres", "#sehe", "#ente"],
+      "across": {
+        "1": "Gelbes Getreide; Popcorn-Grundstoff",
+        "5": "Zahl nach sieben",
+        "6": "Wegen ___ Mannes",
+        "8": "Ich ___ was, was du nicht siehst.",
+        "9": "Wasservogel; Falschmeldung"
+      },
+      "down": {
+        "1": "Wonnemonat",
+        "2": "Stange, um die sich Räder drehen",
+        "3": "Mit ___ Kindern",
+        "4": "Das Kleid ___ dir gut.",
+        "7": "Binnengewässer"
+      }
+    },
+    {
+      "id": "p007",
+      "rows": ["bis##", "orte#", "traue", "#turn", "##bog"],
+      "across": {
+        "1": "___ morgen!",
+        "4": "Mehrzahl von Ort",
+        "6": "Ich ___ dir.",
+        "8": "___ mit! (Imperativ)",
+        "9": "Er ___ um die Ecke."
+      },
+      "down": {
+        "1": "Er ___ mir Hilfe an.",
+        "2": "Er ___ sich.",
+        "3": "Schmutzpartikel",
+        "5": "Währung in vielen Ländern Europas",
+        "7": "Schmal"
+      }
+    },
+    {
+      "id": "p008",
+      "rows": ["##übe", "gebar", "abend", "lerne", "ans##"],
+      "across": {
+        "1": "Ich ___ Klavier.",
+        "4": "Sie ___ ein Kind.",
+        "6": "Tageszeit nach dem Nachmittag",
+        "7": "Ich ___ Deutsch.",
+        "8": "An das: ___ Meer fahren"
+      },
+      "down": {
+        "1": "Über das: ___ Wochenende",
+        "2": "Zauber; in ihren ___ ziehen",
+        "3": "Unser Planet; Boden",
+        "4": "Festliche Veranstaltung",
+        "5": "Flach, glatt"
+      }
+    },
+    {
+      "id": "p009",
+      "rows": ["hat##", "irren", "liebe", "feuer", "##erz"],
+      "across": {
+        "1": "Sie ___ Hunger.",
+        "4": "Sich täuschen",
+        "7": "Großes Gefühl",
+        "8": "Brand",
+        "9": "Gestein mit Metall"
+      },
+      "down": {
+        "1": "___ mir bitte!",
+        "2": "Sologesang in der Oper",
+        "3": "Loyalität",
+        "5": "Männliches Schwein",
+        "6": "Pelztier"
+      }
+    },
+    {
+      "id": "p010",
+      "rows": ["#chip", "#rede", "geier", "amme#", "seen#"],
+      "across": {
+        "1": "Kartoffelscheibe; Mikroschaltung",
+        "5": "Ansprache",
+        "6": "Aasfressender Greifvogel",
+        "7": "Frau, die ein fremdes Kind stillt",
+        "8": "Mehrzahl von See"
+      },
+      "down": {
+        "1": "Salbe für die Haut",
+        "2": "Wohnheime",
+        "3": "Einfälle",
+        "4": "Durch, mit",
+        "6": "Luftförmiger Stoff"
+      }
+    }
+  ]
+}

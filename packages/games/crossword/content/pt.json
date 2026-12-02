@@ -1,0 +1,1626 @@
+{
+  "daily": [
+    {
+      "id": "d001",
+      "rows": ["##ufo", "lutar", "enema", "viral", "aro##"],
+      "across": {
+        "1": "Objeto voador não identificado",
+        "4": "Combater",
+        "6": "Lavagem intestinal",
+        "7": "Que se espalha rápido na internet",
+        "8": "Argola, círculo"
+      },
+      "down": {
+        "1": "Órgão da gestação",
+        "2": "Celebridade",
+        "3": "Falado",
+        "4": "Ele ___ a mala",
+        "5": "Juntar"
+      }
+    },
+    {
+      "id": "d002",
+      "rows": ["#avo#", "clima", "harem", "amigo", "#ola#"],
+      "across": {
+        "1": "Pai do pai",
+        "4": "Tempo característico de uma região",
+        "6": "Aposentos das mulheres do sultão",
+        "7": "Companheiro querido",
+        "8": "Onda feita pela torcida"
+      },
+      "down": {
+        "1": "Árvore das margens dos rios",
+        "2": "Másculo",
+        "3": "Última letra grega",
+        "4": "Infusão de folhas",
+        "5": "Patrão; eu ___ você"
+      }
+    },
+    {
+      "id": "d003",
+      "rows": ["som##", "avela", "latim", "alado", "##ler"],
+      "across": {
+        "1": "Ruído",
+        "4": "Fruto da aveleira",
+        "7": "Língua dos romanos",
+        "8": "Que tem asas",
+        "9": "Interpretar um texto"
+      },
+      "down": {
+        "1": "Cômodo da casa",
+        "2": "Em forma de ovo",
+        "3": "Ferro, ouro, prata",
+        "5": "Luta, trabalho",
+        "6": "Sentimento de afeto"
+      }
+    },
+    {
+      "id": "d004",
+      "rows": ["#caos", "#orbe", "arder", "ovos#", "soro#"],
+      "across": {
+        "1": "Desordem total",
+        "5": "Mundo, globo",
+        "6": "Queimar",
+        "7": "A galinha os põe",
+        "8": "Líquido do sangue; para hidratar"
+      },
+      "down": {
+        "1": "Ave preta",
+        "2": "Calor intenso; paixão",
+        "3": "Muito gordo",
+        "4": "Existir",
+        "6": "A + os"
+      }
+    },
+    {
+      "id": "d005",
+      "rows": ["##sor", "#mare", "cacau", "atar#", "lar##"],
+      "across": {
+        "1": "Irmã religiosa",
+        "4": "Fluxo do mar",
+        "5": "Fruto do chocolate",
+        "6": "Amarrar",
+        "7": "Casa, moradia"
+      },
+      "down": {
+        "1": "Tirar dinheiro; entender (gíria)",
+        "2": "Rezar",
+        "3": "Acusado",
+        "4": "Floresta",
+        "5": "Pó branco para pintar paredes"
+      }
+    },
+    {
+      "id": "d006",
+      "rows": ["cama#", "odor#", "merce", "#usar", "#sera"],
+      "across": {
+        "1": "Móvel para dormir",
+        "5": "Cheiro",
+        "6": "À ___ de = dependendo de",
+        "8": "Utilizar",
+        "9": "Que ___, ___"
+      },
+      "down": {
+        "1": "Preposição: café ___ leite",
+        "2": "Despedida",
+        "3": "Código de pontos e traços",
+        "4": "___ com as despesas",
+        "7": "Período histórico"
+      }
+    },
+    {
+      "id": "d007",
+      "rows": ["per##", "arar#", "oasis", "#moca", "##sol"],
+      "across": {
+        "1": "___ capita",
+        "4": "Lavrar a terra",
+        "6": "Água no deserto",
+        "8": "Jovem mulher",
+        "9": "Estrela do dia"
+      },
+      "down": {
+        "1": "Alimento de farinha assado",
+        "2": "Eles ___ amigos",
+        "3": "Pouco fundos",
+        "5": "Abastado",
+        "7": "Tempero branco"
+      }
+    },
+    {
+      "id": "d008",
+      "rows": ["##pop", "areia", "norte", "dedos", "ora##"],
+      "across": {
+        "1": "Música popular",
+        "4": "Grãos da praia",
+        "6": "Ponto cardeal",
+        "7": "Partes da mão",
+        "8": "Reza; ___ bolas!"
+      },
+      "down": {
+        "1": "Prejuízo",
+        "2": "Número depois de sete",
+        "3": "Plural de pão",
+        "4": "Eu ___ devagar",
+        "5": "Morder aos poucos"
+      }
+    },
+    {
+      "id": "d009",
+      "rows": ["#pia#", "tigre", "anual", "lhama", "#ole#"],
+      "across": {
+        "1": "Cuba da cozinha",
+        "4": "Felino listrado",
+        "6": "Que acontece uma vez por ano",
+        "7": "Animal dos Andes",
+        "8": "Grito das touradas"
+      },
+      "down": {
+        "1": "Madeira de pinheiro",
+        "2": "Idêntico",
+        "3": "Fio de metal",
+        "4": "Assim",
+        "5": "Pronome feminino"
+      }
+    },
+    {
+      "id": "d010",
+      "rows": ["##vai", "#nerd", "aorta", "rede#", "ele##"],
+      "across": {
+        "1": "Ele ___ à escola",
+        "4": "Estudioso dedicado à tecnologia",
+        "5": "Principal artéria",
+        "6": "Malha; dormir na ___",
+        "7": "Pronome masculino"
+      },
+      "down": {
+        "1": "Cor da grama",
+        "2": "Pintura, música, escultura",
+        "3": "Viagem de ___ e volta",
+        "4": "Papai ___",
+        "5": "Unidade de área agrária"
+      }
+    },
+    {
+      "id": "d011",
+      "rows": ["#tara", "#util", "drama", "onca#", "soar#"],
+      "across": {
+        "1": "Peso da embalagem",
+        "5": "Que serve",
+        "6": "Peça séria",
+        "7": "Felino brasileiro pintado",
+        "8": "Fazer som"
+      },
+      "down": {
+        "1": "Período de trabalho",
+        "2": "Ele ___ pelo flanco",
+        "3": "Fazer rima",
+        "4": "Parte de um prédio; asa",
+        "6": "De + os"
+      }
+    },
+    {
+      "id": "d012",
+      "rows": ["##cem", "#mola", "germe", "anao#", "sul##"],
+      "across": {
+        "1": "Uma centena",
+        "4": "Espiral elástica",
+        "5": "Micróbio",
+        "6": "Personagem da Branca de Neve",
+        "7": "Ponto cardeal"
+      },
+      "down": {
+        "1": "Recife; coro",
+        "2": "Capacete medieval",
+        "3": "Mamãe",
+        "4": "Cardápio",
+        "5": "Estado da matéria"
+      }
+    },
+    {
+      "id": "d013",
+      "rows": ["vir##", "eden#", "refem", "#mina", "##leu"],
+      "across": {
+        "1": "Chegar",
+        "4": "Paraíso",
+        "6": "Sequestrado",
+        "8": "Jazida; explosivo",
+        "9": "Ele ___ o livro todo"
+      },
+      "down": {
+        "1": "Enxergar",
+        "2": "O mesmo",
+        "3": "Recarga",
+        "5": "Bebê",
+        "7": "Ruim"
+      }
+    },
+    {
+      "id": "d014",
+      "rows": ["mao##", "azul#", "raros", "#robe", "##som"],
+      "across": {
+        "1": "Parte do braço com dedos",
+        "4": "Cor do céu",
+        "6": "Incomuns",
+        "8": "Roupão",
+        "9": "Ruído"
+      },
+      "down": {
+        "1": "Grande massa de água salgada",
+        "2": "Má sorte",
+        "3": "Naipe do baralho",
+        "5": "Animal que uiva",
+        "7": "O contrário de com"
+      }
+    },
+    {
+      "id": "d015",
+      "rows": ["##cru", "alias", "cento", "macos", "elo##"],
+      "across": {
+        "1": "Não cozido",
+        "4": "Ou seja",
+        "6": "Cem",
+        "7": "Pacotes",
+        "8": "Argola de corrente"
+      },
+      "down": {
+        "1": "Número da mão",
+        "2": "Roedor pequeno",
+        "3": "Costumes",
+        "4": "Ponto mais alto",
+        "5": "Fiel"
+      }
+    },
+    {
+      "id": "d016",
+      "rows": ["#mes#", "patas", "alibi", "recem", "#sor#"],
+      "across": {
+        "1": "Trinta dias",
+        "4": "Pés de animais",
+        "6": "Prova de que estava em outro lugar",
+        "7": "Há pouco",
+        "8": "Irmã religiosa"
+      },
+      "down": {
+        "1": "Doenças, sofrimentos",
+        "2": "Moral",
+        "3": "Conhecer",
+        "4": "Dupla",
+        "5": "O contrário de não"
+      }
+    },
+    {
+      "id": "d017",
+      "rows": ["ama##", "talos", "etapa", "ramal", "##ola"],
+      "across": {
+        "1": "Ela ___ o filho",
+        "4": "Caules",
+        "7": "Fase",
+        "8": "Linha secundária",
+        "9": "Onda feita pela torcida"
+      },
+      "down": {
+        "1": "Limitar-se",
+        "2": "Floresta",
+        "3": "Árvore das margens dos rios",
+        "5": "Pedra preciosa leitosa",
+        "6": "Cômodo da casa"
+      }
+    },
+    {
+      "id": "d018",
+      "rows": ["#cruz", "#lote", "polen", "orar#", "soro#"],
+      "across": {
+        "1": "Duas linhas que se cruzam",
+        "5": "Terreno",
+        "6": "Pó das flores",
+        "7": "Rezar",
+        "8": "Líquido do sangue; para hidratar"
+      },
+      "down": {
+        "1": "Desinfetante de piscina",
+        "2": "Girar",
+        "3": "Órgão da gestação",
+        "4": "Tranquilo",
+        "6": "Depois; ___-graduação"
+      }
+    },
+    {
+      "id": "d019",
+      "rows": ["##dom", "#teve", "pedal", "oral#", "pao##"],
+      "across": {
+        "1": "Talento natural",
+        "4": "Ela ___ sorte",
+        "5": "Peça da bicicleta",
+        "6": "Falado",
+        "7": "Alimento de farinha assado"
+      },
+      "down": {
+        "1": "Maior dedo do pé",
+        "2": "Em forma de ovo",
+        "3": "Doce das abelhas",
+        "4": "Ele ___ sorte",
+        "5": "Música popular"
+      }
+    },
+    {
+      "id": "d020",
+      "rows": ["mapa#", "ator#", "letal", "#arma", "#roer"],
+      "across": {
+        "1": "Representação de um lugar",
+        "5": "Quem representa no teatro",
+        "6": "Mortal",
+        "8": "Revólver ou espada",
+        "9": "Morder aos poucos"
+      },
+      "down": {
+        "1": "O contrário de bem",
+        "2": "___ fogo = incendiar",
+        "3": "Cavalo jovem",
+        "4": "Fio de metal",
+        "7": "Casa, moradia"
+      }
+    },
+    {
+      "id": "d021",
+      "rows": ["##lis", "#taro", "civil", "amas#", "ler##"],
+      "across": {
+        "1": "Flor-de-___",
+        "4": "Cartas de adivinhação",
+        "5": "Que não é militar",
+        "6": "Tu ___ (verbo amar)",
+        "7": "Interpretar um texto"
+      },
+      "down": {
+        "1": "Limpar com água",
+        "2": "Parte colorida do olho",
+        "3": "Estrela do dia",
+        "4": "Equipe de futebol",
+        "5": "Pó branco para pintar paredes"
+      }
+    },
+    {
+      "id": "d022",
+      "rows": ["##cor", "turne", "ataca", "rival", "alo##"],
+      "across": {
+        "1": "Vermelho, azul, verde",
+        "4": "Série de shows em várias cidades",
+        "6": "Ele ___ pelo flanco",
+        "7": "Adversário",
+        "8": "Palavra para atender o telefone"
+      },
+      "down": {
+        "1": "Flor; especiaria",
+        "2": "Felino brasileiro pintado",
+        "3": "Moeda do Brasil",
+        "4": "Peso da embalagem",
+        "5": "Que serve"
+      }
+    },
+    {
+      "id": "d023",
+      "rows": ["#ate#", "arena", "rimel", "edema", "#ora#"],
+      "across": {
+        "1": "Preposição: de 1 ___ 10",
+        "4": "Local de espetáculos",
+        "6": "Cosmético dos cílios",
+        "7": "Inchaço",
+        "8": "Reza; ___ bolas!"
+      },
+      "down": {
+        "1": "Muito seco",
+        "2": "Ter medo",
+        "3": "Lavagem intestinal",
+        "4": "Unidade de área agrária",
+        "5": "Parte de um prédio; asa"
+      }
+    },
+    {
+      "id": "d024",
+      "rows": ["##oca", "#puro", "gases", "atar#", "ser##"],
+      "across": {
+        "1": "Casa indígena; vazia",
+        "4": "Limpo",
+        "5": "Plural de gás",
+        "6": "Amarrar",
+        "7": "Existir"
+      },
+      "down": {
+        "1": "Atrever-se",
+        "2": "Acreditar",
+        "3": "A + os",
+        "4": "Pasta de fígado",
+        "5": "Estado da matéria"
+      }
+    },
+    {
+      "id": "d025",
+      "rows": ["##ceu", "#surf", "corvo", "lata#", "aro##"],
+      "across": {
+        "1": "Firmamento",
+        "4": "Esporte nas ondas",
+        "5": "Ave preta",
+        "6": "Embalagem de metal",
+        "7": "Argola, círculo"
+      },
+      "down": {
+        "1": "O contrário de comprido",
+        "2": "Planta pequena; mate",
+        "3": "Objeto voador não identificado",
+        "4": "Fazer som",
+        "5": "Família, tribo"
+      }
+    },
+    {
+      "id": "d026",
+      "rows": ["##boi", "#cair", "tanta", "opio#", "mar##"],
+      "across": {
+        "1": "Bovino macho",
+        "4": "Ir ao chão",
+        "5": "Tão grande quantidade",
+        "6": "Droga da papoula",
+        "7": "Grande massa de água salgada"
+      },
+      "down": {
+        "1": "Expulsar",
+        "2": "Número depois de sete",
+        "3": "Raiva",
+        "4": "Cobertura de livro; manto",
+        "5": "Altura de um som"
+      }
+    },
+    {
+      "id": "d027",
+      "rows": ["for##", "idem#", "motor", "#role", "##seu"],
+      "across": {
+        "1": "Se ele ___ embora",
+        "4": "O mesmo",
+        "6": "Faz o carro andar",
+        "8": "Passeio, volta",
+        "9": "Possessivo: ___ livro"
+      },
+      "down": {
+        "1": "Final",
+        "2": "Cheiro",
+        "3": "Ângulos de noventa graus",
+        "5": "O contrário de duro",
+        "7": "Acusado"
+      }
+    },
+    {
+      "id": "d028",
+      "rows": ["##tau", "adeus", "perto", "oleos", "sem##"],
+      "across": {
+        "1": "Letra grega",
+        "4": "Despedida",
+        "6": "Próximo",
+        "7": "Plural de óleo",
+        "8": "O contrário de com"
+      },
+      "down": {
+        "1": "Para eles ___ sucesso",
+        "2": "Carro",
+        "3": "Costumes",
+        "4": "Depois de",
+        "5": "Pertencente a ele"
+      }
+    },
+    {
+      "id": "d029",
+      "rows": ["##van", "clero", "oeste", "papel", "ola##"],
+      "across": {
+        "1": "Furgão de passageiros",
+        "4": "Os padres",
+        "6": "Ponto cardeal do pôr do sol",
+        "7": "Folha de escrever",
+        "8": "Onda feita pela torcida"
+      },
+      "down": {
+        "1": "Inseto que pica",
+        "2": "Pintura, música, escultura",
+        "3": "Papai ___",
+        "4": "Recipiente para beber",
+        "5": "Fiel"
+      }
+    },
+    {
+      "id": "d030",
+      "rows": ["##ave", "#aval", "ileso", "meio#", "ama##"],
+      "across": {
+        "1": "Animal com penas",
+        "4": "Garantia, apoio",
+        "5": "Sem ferimentos",
+        "6": "Metade",
+        "7": "Ela ___ o filho"
+      },
+      "down": {
+        "1": "Cereal do mingau",
+        "2": "Jarro de flores",
+        "3": "Argola de corrente",
+        "4": "Mais adiante",
+        "5": "Atrai o ferro"
+      }
+    },
+    {
+      "id": "d031",
+      "rows": ["bem##", "areia", "batom", "amago", "##lar"],
+      "across": {
+        "1": "O contrário de mal",
+        "4": "Grãos da praia",
+        "7": "Pintura dos lábios",
+        "8": "Parte mais íntima",
+        "9": "Casa, moradia"
+      },
+      "down": {
+        "1": "Saliva que escorre",
+        "2": "Eles ___ amigos",
+        "3": "Ferro, ouro, prata",
+        "5": "Prática indiana de exercícios e meditação",
+        "6": "Sentimento de afeto"
+      }
+    },
+    {
+      "id": "d032",
+      "rows": ["##bom", "#nora", "cacau", "oval#", "mes##"],
+      "across": {
+        "1": "O contrário de mau",
+        "4": "Esposa do filho",
+        "5": "Fruto do chocolate",
+        "6": "Em forma de ovo",
+        "7": "Trinta dias"
+      },
+      "down": {
+        "1": "Plural de boca",
+        "2": "Falado",
+        "3": "Ruim",
+        "4": "Navio; espaçonave",
+        "5": "Preposição: café ___ leite"
+      }
+    },
+    {
+      "id": "d033",
+      "rows": ["##sob", "#cola", "comer", "anao#", "ler##"],
+      "across": {
+        "1": "Embaixo de",
+        "4": "Grude",
+        "5": "Alimentar-se",
+        "6": "Personagem da Branca de Neve",
+        "7": "Interpretar um texto"
+      },
+      "down": {
+        "1": "Adicionar",
+        "2": "Azeite; pintura",
+        "3": "Botequim",
+        "4": "Forma de sorvete",
+        "5": "Pó branco para pintar paredes"
+      }
+    },
+    {
+      "id": "d034",
+      "rows": ["age##", "taxa#", "elite", "#eter", "##ora"],
+      "across": {
+        "1": "Ele ___ com calma",
+        "4": "Tarifa",
+        "6": "Minoria seleta",
+        "8": "Céu; anestésico antigo",
+        "9": "Reza; ___ bolas!"
+      },
+      "down": {
+        "1": "Preposição: de 1 ___ 10",
+        "2": "Vento forte (inglês)",
+        "3": "Sucesso",
+        "5": "Limitar-se",
+        "7": "Período histórico"
+      }
+    },
+    {
+      "id": "d035",
+      "rows": ["pai##", "amas#", "remos", "#moca", "##sol"],
+      "across": {
+        "1": "Papai",
+        "4": "Tu ___ (verbo amar)",
+        "6": "Movem o barco",
+        "8": "Jovem mulher",
+        "9": "Estrela do dia"
+      },
+      "down": {
+        "1": "Dupla",
+        "2": "Fim de oração",
+        "3": "Nós ___ à praia",
+        "5": "Murro",
+        "7": "Tempero branco"
+      }
+    },
+    {
+      "id": "d036",
+      "rows": ["##pro", "parir", "ataca", "tutor", "amo##"],
+      "across": {
+        "1": "A favor",
+        "4": "Dar à luz",
+        "6": "Ele ___ pelo flanco",
+        "7": "Responsável legal",
+        "8": "Patrão; eu ___ você"
+      },
+      "down": {
+        "1": "Louça de comer",
+        "2": "Abastado",
+        "3": "Rezar",
+        "4": "Pé de animal",
+        "5": "Peixe grande de lata"
+      }
+    },
+    {
+      "id": "d037",
+      "rows": ["#mim#", "mocos", "idolo", "lunar", "#ser#"],
+      "across": {
+        "1": "Pronome: para ___",
+        "4": "Rapazes",
+        "6": "Pessoa admirada",
+        "7": "Da lua",
+        "8": "Existir"
+      },
+      "down": {
+        "1": "___ operandi",
+        "2": "Símbolo; imagem religiosa",
+        "3": "Dente do fundo",
+        "4": "Dez centenas",
+        "5": "Irmã religiosa"
+      }
+    },
+    {
+      "id": "d038",
+      "rows": ["##rum", "#musa", "pomar", "odor#", "por##"],
+      "across": {
+        "1": "Aguardente de cana",
+        "4": "Inspiração do poeta",
+        "5": "Plantação de frutas",
+        "6": "Cheiro",
+        "7": "Preposição: ___ favor"
+      },
+      "down": {
+        "1": "Boato",
+        "2": "Utilizar",
+        "3": "Grande massa de água salgada",
+        "4": "Maneira",
+        "5": "Música popular"
+      }
+    },
+    {
+      "id": "d039",
+      "rows": ["##num", "#sera", "turno", "erva#", "ufo##"],
+      "across": {
+        "1": "Em + um",
+        "4": "Que ___, ___",
+        "5": "Período de trabalho",
+        "6": "Planta pequena; mate",
+        "7": "Objeto voador não identificado"
+      },
+      "down": {
+        "1": "Fibra que transmite sensações",
+        "2": "Caixa de votos",
+        "3": "Parte do braço com dedos",
+        "4": "Esporte nas ondas",
+        "5": "Possessivo: ___ amigo"
+      }
+    },
+    {
+      "id": "d040",
+      "rows": ["##vos", "#hino", "forum", "iris#", "mal##"],
+      "across": {
+        "1": "Pronome: a ___",
+        "4": "Canção nacional",
+        "5": "Debate; tribunal",
+        "6": "Parte colorida do olho",
+        "7": "O contrário de bem"
+      },
+      "down": {
+        "1": "Másculo",
+        "2": "Encargo",
+        "3": "Ruído",
+        "4": "Sessenta minutos",
+        "5": "Final"
+      }
+    },
+    {
+      "id": "d041",
+      "rows": ["##aco", "caras", "oleos", "tenso", "ama##"],
+      "across": {
+        "1": "Liga de ferro e carbono",
+        "4": "Rostos",
+        "6": "Plural de óleo",
+        "7": "Nervoso",
+        "8": "Ela ___ o filho"
+      },
+      "down": {
+        "1": "Local de espetáculos",
+        "2": "Desordem total",
+        "3": "Parte do esqueleto",
+        "4": "Parcela",
+        "5": "Mais adiante"
+      }
+    },
+    {
+      "id": "d042",
+      "rows": ["gol##", "apos#", "socar", "#rali", "##lar"],
+      "across": {
+        "1": "Ponto no futebol",
+        "4": "Depois de",
+        "6": "Dar socos",
+        "8": "Corrida de carros em estradas de terra",
+        "9": "Casa, moradia"
+      },
+      "down": {
+        "1": "Estado da matéria",
+        "2": "Contrapor",
+        "3": "Lugar",
+        "5": "Cômodo da casa",
+        "7": "Achar graça"
+      }
+    },
+    {
+      "id": "d043",
+      "rows": ["##paz", "corro", "aveia", "matar", "alo##"],
+      "across": {
+        "1": "O contrário de guerra",
+        "4": "Eu ___ no parque",
+        "6": "Cereal do mingau",
+        "7": "Tirar a vida",
+        "8": "Palavra para atender o telefone"
+      },
+      "down": {
+        "1": "Cor escura",
+        "2": "Canto solo na ópera",
+        "3": "Zombar",
+        "4": "Móvel para dormir",
+        "5": "Em forma de ovo"
+      }
+    },
+    {
+      "id": "d044",
+      "rows": ["#tera", "#eden", "ereto", "leme#", "amar#"],
+      "across": {
+        "1": "Ele ___ sorte",
+        "5": "Paraíso",
+        "6": "Em pé, reto",
+        "7": "Direção do barco",
+        "8": "Querer muito bem"
+      },
+      "down": {
+        "1": "Para eles ___ sucesso",
+        "2": "Inchaço",
+        "3": "Segurar",
+        "4": "Doze meses",
+        "6": "Pronome feminino"
+      }
+    },
+    {
+      "id": "d045",
+      "rows": ["#aval", "#peru", "perda", "elmo#", "roer#"],
+      "across": {
+        "1": "Garantia, apoio",
+        "5": "Ave do Natal",
+        "6": "Prejuízo",
+        "7": "Capacete medieval",
+        "8": "Morder aos poucos"
+      },
+      "down": {
+        "1": "Pedido insistente",
+        "2": "Bicho rastejante",
+        "3": "Calor intenso; paixão",
+        "4": "Satélite da Terra",
+        "6": "___ capita"
+      }
+    },
+    {
+      "id": "d046",
+      "rows": ["##uva", "#ator", "azedo", "guru#", "elo##"],
+      "across": {
+        "1": "Fruta da videira",
+        "4": "Quem representa no teatro",
+        "5": "Ácido",
+        "6": "Mestre espiritual",
+        "7": "Argola de corrente"
+      },
+      "down": {
+        "1": "Órgão da gestação",
+        "2": "Culto religioso afro-caribenho",
+        "3": "Argola, círculo",
+        "4": "Cor do céu",
+        "5": "Ele ___ com calma"
+      }
+    },
+    {
+      "id": "d047",
+      "rows": ["##ato", "#arar", "ataca", "lama#", "are##"],
+      "across": {
+        "1": "Ação; parte de uma peça",
+        "4": "Lavrar a terra",
+        "5": "Ele ___ pelo flanco",
+        "6": "Barro mole",
+        "7": "Unidade de área agrária"
+      },
+      "down": {
+        "1": "Fio de metal",
+        "2": "Copo com pé",
+        "3": "Reza; ___ bolas!",
+        "4": "Amarrar",
+        "5": "Parte de um prédio; asa"
+      }
+    },
+    {
+      "id": "d048",
+      "rows": ["ter##", "ater#", "legal", "#rubi", "##aos"],
+      "across": {
+        "1": "Possuir",
+        "4": "Limitar-se",
+        "6": "Bacana; dentro da lei",
+        "8": "Pedra preciosa vermelha",
+        "9": "A + os"
+      },
+      "down": {
+        "1": "Assim",
+        "2": "Céu; anestésico antigo",
+        "3": "Instrumento de medir",
+        "5": "Cauda",
+        "7": "Flor-de-___"
+      }
+    },
+    {
+      "id": "d049",
+      "rows": ["dar##", "amem#", "iamos", "#soco", "##sal"],
+      "across": {
+        "1": "Entregar, presentear",
+        "4": "Fim de oração",
+        "6": "Nós ___ à praia",
+        "8": "Murro",
+        "9": "Tempero branco"
+      },
+      "down": {
+        "1": "Desse lugar; ___ em diante",
+        "2": "Tu ___ (verbo amar)",
+        "3": "Movem o barco",
+        "5": "Jovem mulher",
+        "7": "Estrela do dia"
+      }
+    },
+    {
+      "id": "d050",
+      "rows": ["##eco", "sonar", "opera", "ramal", "ola##"],
+      "across": {
+        "1": "Som refletido",
+        "4": "Detector submarino",
+        "6": "Teatro cantado",
+        "7": "Linha secundária",
+        "8": "Onda feita pela torcida"
+      },
+      "down": {
+        "1": "Lavagem intestinal",
+        "2": "Rosto; caro",
+        "3": "Falado",
+        "4": "Líquido do sangue; para hidratar",
+        "5": "Pedra preciosa leitosa"
+      }
+    },
+    {
+      "id": "d051",
+      "rows": ["#rim#", "modus", "alado", "rodar", "#ser#"],
+      "across": {
+        "1": "Órgão que filtra o sangue",
+        "4": "___ operandi",
+        "6": "Que tem asas",
+        "7": "Girar",
+        "8": "Existir"
+      },
+      "down": {
+        "1": "Cilindros; confusões",
+        "2": "Anos de vida",
+        "3": "Trocar, alterar",
+        "4": "Grande massa de água salgada",
+        "5": "Irmã religiosa"
+      }
+    },
+    {
+      "id": "d052",
+      "rows": ["##psi", "#tear", "midia", "emir#", "ler##"],
+      "across": {
+        "1": "Letra grega",
+        "4": "Máquina de tecer",
+        "5": "Meios de comunicação",
+        "6": "Príncipe árabe",
+        "7": "Interpretar um texto"
+      },
+      "down": {
+        "1": "Solicitar",
+        "2": "Ir para fora",
+        "3": "Raiva",
+        "4": "Equipe de futebol",
+        "5": "Doce das abelhas"
+      }
+    },
+    {
+      "id": "d053",
+      "rows": ["##til", "#para", "polir", "ovos#", "pos##"],
+      "across": {
+        "1": "Sinal gráfico ~",
+        "4": "Preposição de destino",
+        "5": "Lustrar",
+        "6": "A galinha os põe",
+        "7": "Depois; ___-graduação"
+      },
+      "down": {
+        "1": "Caules",
+        "2": "Parte colorida do olho",
+        "3": "Casa, moradia",
+        "4": "Nação",
+        "5": "Música popular"
+      }
+    },
+    {
+      "id": "d054",
+      "rows": ["##pio", "#leal", "corte", "ente#", "mao##"],
+      "across": {
+        "1": "Som do passarinho",
+        "4": "Fiel",
+        "5": "Ferida; tribunal",
+        "6": "Ser, entidade",
+        "7": "Parte do braço com dedos"
+      },
+      "down": {
+        "1": "Próximo",
+        "2": "Barco de luxo",
+        "3": "Grito das touradas",
+        "4": "Tecido grosso de barraca",
+        "5": "Uma centena"
+      }
+    },
+    {
+      "id": "d055",
+      "rows": ["##noz", "asilo", "cunha", "major", "era##"],
+      "across": {
+        "1": "Fruto seco de casca dura",
+        "4": "Abrigo, refúgio",
+        "6": "Calço de madeira",
+        "7": "Patente militar",
+        "8": "Período histórico"
+      },
+      "down": {
+        "1": "Guerreiro japonês furtivo",
+        "2": "Órgão da visão",
+        "3": "Zombar",
+        "4": "Ponto mais alto",
+        "5": "Transpirar"
+      }
+    },
+    {
+      "id": "d056",
+      "rows": ["cao##", "oval#", "rasos", "#lide", "##som"],
+      "across": {
+        "1": "Cachorro",
+        "4": "Em forma de ovo",
+        "6": "Pouco fundos",
+        "8": "Luta, trabalho",
+        "9": "Ruído"
+      },
+      "down": {
+        "1": "Vermelho, azul, verde",
+        "2": "Garantia, apoio",
+        "3": "Água no deserto",
+        "5": "Lama do fundo",
+        "7": "O contrário de com"
+      }
+    },
+    {
+      "id": "d057",
+      "rows": ["##nem", "#tara", "coral", "afim#", "luz##"],
+      "across": {
+        "1": "Também não",
+        "4": "Peso da embalagem",
+        "5": "Recife; coro",
+        "6": "Semelhante, parecido",
+        "7": "Claridade"
+      },
+      "down": {
+        "1": "Órgão do olfato",
+        "2": "Eles ___ amigos",
+        "3": "O contrário de bem",
+        "4": "Queijo de soja",
+        "5": "Pó branco para pintar paredes"
+      }
+    },
+    {
+      "id": "d058",
+      "rows": ["#ato#", "clima", "harem", "amago", "#ora#"],
+      "across": {
+        "1": "Ação; parte de uma peça",
+        "4": "Tempo característico de uma região",
+        "6": "Aposentos das mulheres do sultão",
+        "7": "Parte mais íntima",
+        "8": "Reza; ___ bolas!"
+      },
+      "down": {
+        "1": "Árvore das margens dos rios",
+        "2": "Remover",
+        "3": "Última letra grega",
+        "4": "Infusão de folhas",
+        "5": "Patrão; eu ___ você"
+      }
+    },
+    {
+      "id": "d059",
+      "rows": ["#rali", "#atum", "apaga", "maca#", "azar#"],
+      "across": {
+        "1": "Corrida de carros em estradas de terra",
+        "5": "Peixe grande de lata",
+        "6": "Ele ___ a luz",
+        "7": "Cama de hospital; fruta vermelha",
+        "8": "Má sorte"
+      },
+      "down": {
+        "1": "Moço",
+        "2": "Ele ___ pelo flanco",
+        "3": "Local",
+        "4": "Atrai o ferro",
+        "6": "Ela ___ o filho"
+      }
+    },
+    {
+      "id": "d060",
+      "rows": ["##nao", "#nerd", "corre", "leve#", "alo##"],
+      "across": {
+        "1": "O contrário de sim",
+        "4": "Estudioso dedicado à tecnologia",
+        "5": "Ele ___ todos os dias",
+        "6": "Pouco pesado",
+        "7": "Palavra para atender o telefone"
+      },
+      "down": {
+        "1": "Fibra que transmite sensações",
+        "2": "Interjeição de impaciência",
+        "3": "Poema lírico",
+        "4": "Papai ___",
+        "5": "Família, tribo"
+      }
+    },
+    {
+      "id": "d061",
+      "rows": ["##aco", "#opal", "opera", "cola#", "aro##"],
+      "across": {
+        "1": "Liga de ferro e carbono",
+        "4": "Pedra preciosa leitosa",
+        "5": "Teatro cantado",
+        "6": "Grude",
+        "7": "Argola, círculo"
+      },
+      "down": {
+        "1": "Pedido insistente",
+        "2": "Rosto; caro",
+        "3": "Onda feita pela torcida",
+        "4": "Contrapor",
+        "5": "Casa indígena; vazia"
+      }
+    },
+    {
+      "id": "d062",
+      "rows": ["dor##", "arar#", "iamos", "#robe", "##sor"],
+      "across": {
+        "1": "Sofrimento",
+        "4": "Lavrar a terra",
+        "6": "Nós ___ à praia",
+        "8": "Roupão",
+        "9": "Irmã religiosa"
+      },
+      "down": {
+        "1": "Desse lugar; ___ em diante",
+        "2": "Rezar",
+        "3": "Galhos",
+        "5": "Máquina automática",
+        "7": "Existir"
+      }
+    },
+    {
+      "id": "d063",
+      "rows": ["##tom", "#bode", "ratos", "usar#", "mel##"],
+      "across": {
+        "1": "Altura de um som",
+        "4": "Macho da cabra",
+        "5": "Roedores",
+        "6": "Utilizar",
+        "7": "Doce das abelhas"
+      },
+      "down": {
+        "1": "Soma",
+        "2": "Cheiro",
+        "3": "Trinta dias",
+        "4": "Fundamento",
+        "5": "Aguardente de cana"
+      }
+    },
+    {
+      "id": "d064",
+      "rows": ["##vil", "#para", "polir", "ovos#", "por##"],
+      "across": {
+        "1": "Desprezível",
+        "4": "Preposição de destino",
+        "5": "Lustrar",
+        "6": "A galinha os põe",
+        "7": "Preposição: ___ favor"
+      },
+      "down": {
+        "1": "Preço; coragem",
+        "2": "Parte colorida do olho",
+        "3": "Casa, moradia",
+        "4": "Nação",
+        "5": "Música popular"
+      }
+    },
+    {
+      "id": "d065",
+      "rows": ["##tau", "#surf", "genio", "area#", "sal##"],
+      "across": {
+        "1": "Letra grega",
+        "4": "Esporte nas ondas",
+        "5": "Temperamento; pessoa brilhante",
+        "6": "Superfície",
+        "7": "Tempero branco"
+      },
+      "down": {
+        "1": "Passagem subterrânea",
+        "2": "Canto solo na ópera",
+        "3": "Objeto voador não identificado",
+        "4": "Que ___, ___",
+        "5": "Estado da matéria"
+      }
+    },
+    {
+      "id": "d066",
+      "rows": ["##psi", "#suor", "danca", "olho#", "mao##"],
+      "across": {
+        "1": "Letra grega",
+        "4": "Transpiração",
+        "5": "Baile",
+        "6": "Órgão da visão",
+        "7": "Parte do braço com dedos"
+      },
+      "down": {
+        "1": "Mão fechada; pulso",
+        "2": "Murro",
+        "3": "Raiva",
+        "4": "Cômodo da casa",
+        "5": "Talento natural"
+      }
+    },
+    {
+      "id": "d067",
+      "rows": ["##vos", "#lodo", "viril", "anao#", "noz##"],
+      "across": {
+        "1": "Pronome: a ___",
+        "4": "Lama do fundo",
+        "5": "Másculo",
+        "6": "Personagem da Branca de Neve",
+        "7": "Fruto seco de casca dura"
+      },
+      "down": {
+        "1": "Faminto",
+        "2": "O contrário de amor",
+        "3": "Estrela do dia",
+        "4": "Linóleo",
+        "5": "Furgão de passageiros"
+      }
+    },
+    {
+      "id": "d068",
+      "rows": ["##sim", "#cura", "arame", "leva#", "are##"],
+      "across": {
+        "1": "O contrário de não",
+        "4": "Recuperação da saúde",
+        "5": "Fio de metal",
+        "6": "Ele ___ a mala",
+        "7": "Unidade de área agrária"
+      },
+      "down": {
+        "1": "Delicado",
+        "2": "Filha dos mesmos pais",
+        "3": "Mamãe",
+        "4": "Acreditar",
+        "5": "Parte de um prédio; asa"
+      }
+    },
+    {
+      "id": "d069",
+      "rows": ["##deu", "adeus", "couro", "rasos", "era##"],
+      "across": {
+        "1": "Ele me ___ um livro",
+        "4": "Despedida",
+        "6": "Pele curtida",
+        "7": "Pouco fundos",
+        "8": "Período histórico"
+      },
+      "down": {
+        "1": "Divindade feminina",
+        "2": "Moeda europeia",
+        "3": "Costumes",
+        "4": "De sabor ácido e irritante",
+        "5": "Dar de presente"
+      }
+    },
+    {
+      "id": "d070",
+      "rows": ["bem##", "ater#", "renal", "#role", "##rir"],
+      "across": {
+        "1": "O contrário de mal",
+        "4": "Limitar-se",
+        "6": "Dos rins",
+        "8": "Passeio, volta",
+        "9": "Achar graça"
+      },
+      "down": {
+        "1": "Botequim",
+        "2": "Céu; anestésico antigo",
+        "3": "O contrário de maior",
+        "5": "Corrida de carros em estradas de terra",
+        "7": "Interpretar um texto"
+      }
+    },
+    {
+      "id": "d071",
+      "rows": ["##tia", "anual", "corte", "nenem", "ele##"],
+      "across": {
+        "1": "Irmã do pai",
+        "4": "Que acontece uma vez por ano",
+        "6": "Ferida; tribunal",
+        "7": "Bebê",
+        "8": "Pronome masculino"
+      },
+      "down": {
+        "1": "Série de shows em várias cidades",
+        "2": "Barco de luxo",
+        "3": "Mais adiante",
+        "4": "Espinhas da adolescência",
+        "5": "Papai ___"
+      }
+    },
+    {
+      "id": "d072",
+      "rows": ["cao##", "atrio", "pudor", "omega", "##mal"],
+      "across": {
+        "1": "Cachorro",
+        "4": "Vestíbulo",
+        "7": "Recato",
+        "8": "Última letra grega",
+        "9": "O contrário de bem"
+      },
+      "down": {
+        "1": "Chefe da máfia",
+        "2": "Peixe grande de lata",
+        "3": "Comando; organização",
+        "5": "Prática indiana de exercícios e meditação",
+        "6": "Falado"
+      }
+    },
+    {
+      "id": "d073",
+      "rows": ["##ego", "#arar", "avela", "tato#", "elo##"],
+      "across": {
+        "1": "O eu",
+        "4": "Lavrar a terra",
+        "5": "Fruto da aveleira",
+        "6": "Sentido do toque",
+        "7": "Argola de corrente"
+      },
+      "down": {
+        "1": "Em pé, reto",
+        "2": "Canta de manhã",
+        "3": "Reza; ___ bolas!",
+        "4": "Garantia, apoio",
+        "5": "Preposição: de 1 ___ 10"
+      }
+    },
+    {
+      "id": "d074",
+      "rows": ["##boi", "#ruim", "aorta", "mero#", "aro##"],
+      "across": {
+        "1": "Bovino macho",
+        "4": "Mau",
+        "5": "Principal artéria",
+        "6": "Simples; peixe",
+        "7": "Argola, círculo"
+      },
+      "down": {
+        "1": "Jumento",
+        "2": "Número depois de sete",
+        "3": "Atrai o ferro",
+        "4": "Morder aos poucos",
+        "5": "Ela ___ o filho"
+      }
+    },
+    {
+      "id": "d075",
+      "rows": ["##jus", "#base", "botar", "odor#", "mes##"],
+      "across": {
+        "1": "Fazer ___ a = merecer",
+        "4": "Fundamento",
+        "5": "Pôr, colocar",
+        "6": "Cheiro",
+        "7": "Trinta dias"
+      },
+      "down": {
+        "1": "Aviões a jato",
+        "2": "Utilizar",
+        "3": "Existir",
+        "4": "Macho da cabra",
+        "5": "O contrário de mau"
+      }
+    },
+    {
+      "id": "d076",
+      "rows": ["ver##", "idem#", "retos", "#nele", "##reu"],
+      "across": {
+        "1": "Enxergar",
+        "4": "O mesmo",
+        "6": "Ângulos de noventa graus",
+        "8": "Em + ele",
+        "9": "Acusado"
+      },
+      "down": {
+        "1": "Chegar",
+        "2": "Paraíso",
+        "3": "Segurar",
+        "5": "O contrário de duro",
+        "7": "Possessivo: ___ livro"
+      }
+    },
+    {
+      "id": "d077",
+      "rows": ["##paz", "forro", "aveia", "matar", "alo##"],
+      "across": {
+        "1": "O contrário de guerra",
+        "4": "Revestimento interno; dança nordestina",
+        "6": "Cereal do mingau",
+        "7": "Tirar a vida",
+        "8": "Palavra para atender o telefone"
+      },
+      "down": {
+        "1": "Cor escura",
+        "2": "Canto solo na ópera",
+        "3": "Zombar",
+        "4": "Celebridade",
+        "5": "Em forma de ovo"
+      }
+    },
+    {
+      "id": "d078",
+      "rows": ["ano##", "cento", "motor", "enema", "##mar"],
+      "across": {
+        "1": "Doze meses",
+        "4": "Cem",
+        "7": "Faz o carro andar",
+        "8": "Lavagem intestinal",
+        "9": "Grande massa de água salgada"
+      },
+      "down": {
+        "1": "Ponto mais alto",
+        "2": "Gás dos letreiros",
+        "3": "O dia antes de hoje",
+        "5": "___ cuidado!",
+        "6": "Rezar"
+      }
+    },
+    {
+      "id": "d079",
+      "rows": ["##teu", "#surf", "nervo", "urna#", "mao##"],
+      "across": {
+        "1": "Possessivo: ___ amigo",
+        "4": "Esporte nas ondas",
+        "5": "Fibra que transmite sensações",
+        "6": "Caixa de votos",
+        "7": "Parte do braço com dedos"
+      },
+      "down": {
+        "1": "Período de trabalho",
+        "2": "Planta pequena; mate",
+        "3": "Objeto voador não identificado",
+        "4": "Que ___, ___",
+        "5": "Em + um"
+      }
+    },
+    {
+      "id": "d080",
+      "rows": ["sob##", "opor#", "males", "#lona", "##sol"],
+      "across": {
+        "1": "Embaixo de",
+        "4": "Contrapor",
+        "6": "Doenças, sofrimentos",
+        "8": "Tecido grosso de barraca",
+        "9": "Estrela do dia"
+      },
+      "down": {
+        "1": "Ruído",
+        "2": "Pedra preciosa leitosa",
+        "3": "Doces assados",
+        "5": "Rena",
+        "7": "Tempero branco"
+      }
+    }
+  ],
+  "practice": [
+    {
+      "id": "p001",
+      "rows": ["##vez", "treno", "aorta", "ceder", "are##"],
+      "across": {
+        "1": "Turno",
+        "4": "Veículo da neve",
+        "6": "Principal artéria",
+        "7": "Dar o lugar",
+        "8": "Unidade de área agrária"
+      },
+      "down": {
+        "1": "Cor da grama",
+        "2": "Ser, entidade",
+        "3": "Zombar",
+        "4": "Copo com pé",
+        "5": "Morder aos poucos"
+      }
+    },
+    {
+      "id": "p002",
+      "rows": ["#avo#", "clima", "harem", "amiga", "#ola#"],
+      "across": {
+        "1": "Pai do pai",
+        "4": "Tempo característico de uma região",
+        "6": "Aposentos das mulheres do sultão",
+        "7": "Companheira querida",
+        "8": "Onda feita pela torcida"
+      },
+      "down": {
+        "1": "Árvore das margens dos rios",
+        "2": "Másculo",
+        "3": "Última letra grega",
+        "4": "Infusão de folhas",
+        "5": "Ela ___ o filho"
+      }
+    },
+    {
+      "id": "p003",
+      "rows": ["##pau", "#surf", "dedao", "odor#", "mar##"],
+      "across": {
+        "1": "Pedaço de madeira",
+        "4": "Esporte nas ondas",
+        "5": "Maior dedo do pé",
+        "6": "Cheiro",
+        "7": "Grande massa de água salgada"
+      },
+      "down": {
+        "1": "Recato",
+        "2": "Lavrar a terra",
+        "3": "Objeto voador não identificado",
+        "4": "Tecido fino e brilhante de casulo",
+        "5": "Talento natural"
+      }
+    },
+    {
+      "id": "p004",
+      "rows": ["##dar", "#tutu", "porem", "orar#", "sor##"],
+      "across": {
+        "1": "Entregar, presentear",
+        "4": "Saia de bailarina",
+        "5": "Mas, contudo",
+        "6": "Rezar",
+        "7": "Irmã religiosa"
+      },
+      "down": {
+        "1": "Permanecer no tempo",
+        "2": "Limitar-se",
+        "3": "Aguardente de cana",
+        "4": "Tronco cortado",
+        "5": "Depois; ___-graduação"
+      }
+    },
+    {
+      "id": "p005",
+      "rows": ["##for", "#mare", "cacau", "opal#", "mao##"],
+      "across": {
+        "1": "Se ele ___ embora",
+        "4": "Fluxo do mar",
+        "5": "Fruto do chocolate",
+        "6": "Pedra preciosa leitosa",
+        "7": "Parte do braço com dedos"
+      },
+      "down": {
+        "1": "Faca grande",
+        "2": "Falado",
+        "3": "Acusado",
+        "4": "Representação de um lugar",
+        "5": "Preposição: café ___ leite"
+      }
+    },
+    {
+      "id": "p006",
+      "rows": ["amar#", "voce#", "edema", "#usar", "#soro"],
+      "across": {
+        "1": "Querer muito bem",
+        "5": "Pronome de tratamento",
+        "6": "Inchaço",
+        "8": "Utilizar",
+        "9": "Líquido do sangue; para hidratar"
+      },
+      "down": {
+        "1": "Animal com penas",
+        "2": "___ operandi",
+        "3": "Ligado, iluminado",
+        "4": "Mover o barco",
+        "7": "Argola, círculo"
+      }
+    },
+    {
+      "id": "p007",
+      "rows": ["##gol", "turne", "ataca", "rival", "ole##"],
+      "across": {
+        "1": "Ponto no futebol",
+        "4": "Série de shows em várias cidades",
+        "6": "Ele ___ pelo flanco",
+        "7": "Adversário",
+        "8": "Grito das touradas"
+      },
+      "down": {
+        "1": "Sério; som baixo",
+        "2": "Felino brasileiro pintado",
+        "3": "Fiel",
+        "4": "Cartas de adivinhação",
+        "5": "Que serve"
+      }
+    },
+    {
+      "id": "p008",
+      "rows": ["##lua", "#liso", "sucos", "ovos#", "bar##"],
+      "across": {
+        "1": "Satélite da Terra",
+        "4": "Sem rugas",
+        "5": "Bebidas de fruta",
+        "6": "A galinha os põe",
+        "7": "Botequim"
+      },
+      "down": {
+        "1": "Bebida doce",
+        "2": "Costumes",
+        "3": "A + os",
+        "4": "Veste a mão",
+        "5": "Embaixo de"
+      }
+    },
+    {
+      "id": "p009",
+      "rows": ["##cru", "trair", "rasos", "acaso", "sal##"],
+      "across": {
+        "1": "Não cozido",
+        "4": "Ser infiel",
+        "6": "Pouco fundos",
+        "7": "Por ___ = sem querer",
+        "8": "Tempero branco"
+      },
+      "down": {
+        "1": "Par de namorados",
+        "2": "Cursos de água",
+        "3": "Animal que hiberna",
+        "4": "Para ___ = para o fundo",
+        "5": "Variedade de cão ou gato"
+      }
+    },
+    {
+      "id": "p010",
+      "rows": ["##dos", "#fone", "comum", "amas#", "ler##"],
+      "across": {
+        "1": "De + os",
+        "4": "Aparelho para ouvir música",
+        "5": "Habitual",
+        "6": "Tu ___ (verbo amar)",
+        "7": "Interpretar um texto"
+      },
+      "down": {
+        "1": "Amansar",
+        "2": "Encargo",
+        "3": "O contrário de com",
+        "4": "Vontade de comer",
+        "5": "Pó branco para pintar paredes"
+      }
+    }
+  ]
+}

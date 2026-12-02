@@ -1,0 +1,1626 @@
+{
+  "daily": [
+    {
+      "id": "d001",
+      "rows": ["##pub", "terre", "amont", "rosee", "oie##"],
+      "across": {
+        "1": "Publicité, familièrement",
+        "4": "Notre planète",
+        "6": "Vers la source",
+        "7": "Gouttes du matin",
+        "8": "Oiseau de basse-cour"
+      },
+      "down": {
+        "1": "Texte non versifié",
+        "2": "Boîte de vote",
+        "3": "Animal ; idiot",
+        "4": "Tubercule tropical",
+        "5": "Trouble, émotion"
+      }
+    },
+    {
+      "id": "d002",
+      "rows": ["#des#", "latin", "emane", "salut", "#ses#"],
+      "across": {
+        "1": "Article pluriel",
+        "4": "Langue des Romains",
+        "6": "Provient de",
+        "7": "Bonjour entre amis",
+        "8": "Possessif pluriel"
+      },
+      "down": {
+        "1": "Tissu à motifs",
+        "2": "Mer ___ = sans courant",
+        "3": "Cavité du nez",
+        "4": "Article pluriel",
+        "5": "Clair ; filet au tennis"
+      }
+    },
+    {
+      "id": "d003",
+      "rows": ["#anis", "#rade", "argot", "reel#", "etre#"],
+      "across": {
+        "1": "Plante qui parfume le pastis",
+        "5": "Bassin naturel d'un port",
+        "6": "Langue de la rue",
+        "7": "Véritable",
+        "8": "Exister"
+      },
+      "down": {
+        "1": "Halte ; station de bus",
+        "2": "Se déplacer dans l'eau",
+        "3": "Star adorée",
+        "4": "Manche au tennis",
+        "6": "Unité de surface agraire"
+      }
+    },
+    {
+      "id": "d004",
+      "rows": ["#bref", "#lune", "reste", "amer#", "pere#"],
+      "across": {
+        "1": "Court",
+        "5": "Satellite de la Terre",
+        "6": "Le ___ = ce qui demeure",
+        "7": "Le contraire de sucré",
+        "8": "Papa"
+      },
+      "down": {
+        "1": "Très pâle",
+        "2": "Employer des ruses",
+        "3": "Au milieu de",
+        "4": "Être magique à baguette",
+        "6": "Musique parlée"
+      }
+    },
+    {
+      "id": "d005",
+      "rows": ["##tas", "#lido", "raton", "amas#", "zen##"],
+      "across": {
+        "1": "Amas",
+        "4": "Plage aménagée",
+        "5": "___ laveur",
+        "6": "Tas",
+        "7": "Calme et serein"
+      },
+      "down": {
+        "1": "Géant mythologique",
+        "2": "Jeunes de quinze ans, familièrement",
+        "3": "Bruit ; enveloppe du blé",
+        "4": "Tranchant d'un couteau",
+        "5": "___ de marée"
+      }
+    },
+    {
+      "id": "d006",
+      "rows": ["nos##", "egal#", "cruel", "#etui", "##ere"],
+      "across": {
+        "1": "Possessif pluriel",
+        "4": "Identique",
+        "6": "Sans pitié",
+        "8": "Boîte à lunettes",
+        "9": "Époque"
+      },
+      "down": {
+        "1": "Le ___ plus ultra",
+        "2": "Il mange les enfants dans les contes",
+        "3": "Il ___ en l'air",
+        "5": "Possessif : ___ maison",
+        "7": "Dépôt du vin"
+      }
+    },
+    {
+      "id": "d007",
+      "rows": ["job##", "eros#", "tenir", "#euro", "##sec"],
+      "across": {
+        "1": "Petit boulot",
+        "4": "Amour, en grec",
+        "6": "Garder en main",
+        "8": "Monnaie européenne",
+        "9": "Pas mouillé"
+      },
+      "down": {
+        "1": "Lancer ; avion à réaction",
+        "2": "Lisière du bois",
+        "3": "Prime",
+        "5": "Titre du roi",
+        "7": "Rocher"
+      }
+    },
+    {
+      "id": "d008",
+      "rows": ["##mot", "agite", "benet", "ancre", "tee##"],
+      "across": {
+        "1": "Groupe de lettres",
+        "4": "Il ___ la bouteille avant de servir",
+        "6": "Niais",
+        "7": "Retient le bateau au fond",
+        "8": "Support de balle de golf"
+      },
+      "down": {
+        "1": "Fin",
+        "2": "Enlever",
+        "3": "Partie du corps",
+        "4": "Grosse pluie : ___ d'eau",
+        "5": "Embarras"
+      }
+    },
+    {
+      "id": "d009",
+      "rows": ["#fan#", "sumac", "arete", "senat", "#tel#"],
+      "across": {
+        "1": "Admirateur",
+        "4": "Arbuste aux feuilles rouges",
+        "6": "Os de poisson ; ligne de crête",
+        "7": "Assemblée parlementaire",
+        "8": "Pareil"
+      },
+      "down": {
+        "1": "Petit carnassier fureteur",
+        "2": "Aimable ; il ___ son ami",
+        "3": "De naissance",
+        "4": "Compartiment étanche",
+        "5": "Masculin de cette devant voyelle"
+      }
+    },
+    {
+      "id": "d010",
+      "rows": ["#camp", "#ruer", "bette", "idee#", "solo#"],
+      "across": {
+        "1": "Campement",
+        "5": "Le cheval peut ___",
+        "6": "Légume aux côtes blanches",
+        "7": "Pensée",
+        "8": "Seul"
+      },
+      "down": {
+        "1": "Profession de foi",
+        "2": "Table d'église",
+        "3": "Bulletin du temps",
+        "4": "Prairie",
+        "6": "Encore une fois !"
+      }
+    },
+    {
+      "id": "d011",
+      "rows": ["##cal", "#recu", "banni", "aise#", "cle##"],
+      "across": {
+        "1": "Durillon",
+        "4": "Admis ; ticket de caisse",
+        "5": "Exilé",
+        "6": "Être à l'___",
+        "7": "Ouvre la serrure"
+      },
+      "down": {
+        "1": "Supposé",
+        "2": "Boutons de l'adolescence",
+        "3": "Pronom masculin",
+        "4": "Voie du train",
+        "5": "Examen de fin de lycée"
+      }
+    },
+    {
+      "id": "d012",
+      "rows": ["##glu", "#soin", "barre", "luge#", "ete##"],
+      "across": {
+        "1": "Colle à oiseaux",
+        "4": "Attention",
+        "5": "Tige rigide",
+        "6": "Petit traîneau",
+        "7": "Saison chaude"
+      },
+      "down": {
+        "1": "Gosier ; défilé",
+        "2": "Parcourir un texte",
+        "3": "Article féminin",
+        "4": "Bond",
+        "5": "Céréale du pain"
+      }
+    },
+    {
+      "id": "d013",
+      "rows": ["fer##", "idem#", "lilas", "#taro", "##ici"],
+      "across": {
+        "1": "Métal ; on repasse avec",
+        "4": "De même",
+        "6": "Fleur mauve de printemps",
+        "8": "Tubercule tropical",
+        "9": "En ce lieu"
+      },
+      "down": {
+        "1": "Brin de coton",
+        "2": "Ordonnance royale",
+        "3": "Course de ___",
+        "5": "Résidu du café",
+        "7": "Pronom réfléchi"
+      }
+    },
+    {
+      "id": "d014",
+      "rows": ["cas##", "avec#", "river", "#silo", "##rat"],
+      "across": {
+        "1": "Situation",
+        "4": "Le contraire de sans",
+        "6": "Fixer avec des rivets",
+        "8": "Réservoir à grain",
+        "9": "Rongeur"
+      },
+      "down": {
+        "1": "Autocar ; conjonction",
+        "2": "Opinion",
+        "3": "Faire des ravages",
+        "5": "Ceci et ___",
+        "7": "Renvoi d'air"
+      }
+    },
+    {
+      "id": "d015",
+      "rows": ["##nez", "trame", "rotir", "intro", "ode##"],
+      "across": {
+        "1": "Organe de l'odorat",
+        "4": "Intrigue d'un récit",
+        "6": "Cuire au four",
+        "7": "Introduction, familièrement",
+        "8": "Poème lyrique"
+      },
+      "down": {
+        "1": "Tresse",
+        "2": "Prince arabe",
+        "3": "Rien",
+        "4": "Groupe de trois",
+        "5": "Circulaire"
+      }
+    },
+    {
+      "id": "d016",
+      "rows": ["#sot#", "tapas", "apero", "giron", "#net#"],
+      "across": {
+        "1": "Idiot",
+        "4": "Petites assiettes espagnoles",
+        "6": "Moment de boire un verre avant le repas",
+        "7": "Sein, accueil",
+        "8": "Clair ; filet au tennis"
+      },
+      "down": {
+        "1": "Arbre de Noël",
+        "2": "Le chirurgien l'___ demain",
+        "3": "Jeu de cartes",
+        "4": "Graffiti signé",
+        "5": "Bruit ; enveloppe du blé"
+      }
+    },
+    {
+      "id": "d017",
+      "rows": ["##fac", "#deni", "viril", "iris#", "fee##"],
+      "across": {
+        "1": "Université, familièrement",
+        "4": "Refus d'admettre",
+        "5": "Masculin",
+        "6": "Fleur ; partie de l'œil",
+        "7": "Être magique à baguette"
+      },
+      "down": {
+        "1": "Jour ___ = jour de fête",
+        "2": "Plante qui parfume le pastis",
+        "3": "Poil de la paupière",
+        "4": "Parler",
+        "5": "Rapide, vivant"
+      }
+    },
+    {
+      "id": "d018",
+      "rows": ["#mari", "#aval", "atome", "roue#", "tuer#"],
+      "across": {
+        "1": "Époux",
+        "5": "Vers l'embouchure ; caution",
+        "6": "Particule élémentaire",
+        "7": "Elle tourne sous la voiture",
+        "8": "Ôter la vie"
+      },
+      "down": {
+        "1": "Chat mâle",
+        "2": "Il ___ sa faute",
+        "3": "Pagayer",
+        "4": "Terre entourée d'eau",
+        "6": "Peinture, musique, sculpture..."
+      }
+    },
+    {
+      "id": "d019",
+      "rows": ["##fez", "#rite", "bilan", "aveu#", "set##"],
+      "across": {
+        "1": "Chapeau rouge à pompon",
+        "4": "Cérémonie",
+        "5": "Résultat",
+        "6": "Confession",
+        "7": "Manche au tennis"
+      },
+      "down": {
+        "1": "Morceau de viande ; sac à mailles",
+        "2": "Outil qui serre",
+        "3": "Calme et serein",
+        "4": "Bord d'une rivière",
+        "5": "Le contraire de haut ; chaussette fine"
+      }
+    },
+    {
+      "id": "d020",
+      "rows": ["sol##", "eros#", "lacet", "#lave", "##les"],
+      "across": {
+        "1": "Terre ; note de musique",
+        "4": "Amour, en grec",
+        "6": "Cordon de chaussure",
+        "8": "Roche en fusion",
+        "9": "Article pluriel"
+      },
+      "down": {
+        "1": "On en met dans la soupe",
+        "2": "Parlé",
+        "3": "Du coin",
+        "5": "Liquide des plantes",
+        "7": "Possessif pluriel : ___ amis"
+      }
+    },
+    {
+      "id": "d021",
+      "rows": ["bof##", "egal#", "cruel", "#etui", "##ere"],
+      "across": {
+        "1": "Exprime l'indifférence",
+        "4": "Identique",
+        "6": "Sans pitié",
+        "8": "Boîte à lunettes",
+        "9": "Époque"
+      },
+      "down": {
+        "1": "Bouche d'oiseau",
+        "2": "Il mange les enfants dans les contes",
+        "3": "Erreur",
+        "5": "Possessif : ___ maison",
+        "7": "Dépôt du vin"
+      }
+    },
+    {
+      "id": "d022",
+      "rows": ["##tot", "alite", "motel", "egare", "non##"],
+      "across": {
+        "1": "Le contraire de tard",
+        "4": "Cloué au lit",
+        "6": "Hôtel de bord de route",
+        "7": "Perdu",
+        "8": "Le contraire de oui"
+      },
+      "down": {
+        "1": "Géant mythologique",
+        "2": "Enlever",
+        "3": "Télévision, familièrement",
+        "4": "Fin de prière",
+        "5": "Symbole d'une marque"
+      }
+    },
+    {
+      "id": "d023",
+      "rows": ["#tri#", "tiede", "argot", "celle", "#tee#"],
+      "across": {
+        "1": "Classement",
+        "4": "Ni chaud ni froid",
+        "6": "Langue de la rue",
+        "7": "___-ci ou ___-là (pronom féminin)",
+        "8": "Support de balle de golf"
+      },
+      "down": {
+        "1": "Trait d'union",
+        "2": "Loi ; instrument de mesure",
+        "3": "Star adorée",
+        "4": "Du ___ au ___",
+        "5": "Saison chaude"
+      }
+    },
+    {
+      "id": "d024",
+      "rows": ["#sono", "#amas", "liege", "ange#", "star#"],
+      "across": {
+        "1": "Sonorisation, familièrement",
+        "5": "Tas",
+        "6": "Bouchon naturel",
+        "7": "Être céleste ailé",
+        "8": "Vedette"
+      },
+      "down": {
+        "1": "Personne canonisée",
+        "2": "Dernière lettre grecque",
+        "3": "Se déplacer dans l'eau",
+        "4": "Il ___ tout",
+        "6": "Fatigué"
+      }
+    },
+    {
+      "id": "d025",
+      "rows": ["#tram", "#rare", "baser", "lien#", "etre#"],
+      "across": {
+        "1": "Tramway",
+        "5": "Peu fréquent",
+        "6": "Fonder sur",
+        "7": "Attache",
+        "8": "Exister"
+      },
+      "down": {
+        "1": "Ligne",
+        "2": "Couper au ras",
+        "3": "Lieu des corridas",
+        "4": "Méditerranée, par exemple",
+        "6": "Céréale du pain"
+      }
+    },
+    {
+      "id": "d026",
+      "rows": ["##bal", "#memo", "benet", "unir#", "sur##"],
+      "across": {
+        "1": "Soirée dansante",
+        "4": "Note de rappel",
+        "5": "Niais",
+        "6": "Joindre",
+        "7": "Au-dessus de"
+      },
+      "down": {
+        "1": "Consacrer",
+        "2": "Le contraire de sucré",
+        "3": "Part",
+        "4": "Liste des plats",
+        "5": "Autobus"
+      }
+    },
+    {
+      "id": "d027",
+      "rows": ["pic##", "ados#", "selon", "#mile", "##sec"],
+      "across": {
+        "1": "Sommet ; oiseau qui frappe les arbres",
+        "4": "Jeunes de quinze ans, familièrement",
+        "6": "D'après",
+        "8": "Mesure anglaise de distance",
+        "9": "Pas mouillé"
+      },
+      "down": {
+        "1": "Enjambée",
+        "2": "De même",
+        "3": "Paquet postal",
+        "5": "Poisson plat",
+        "7": "Le ___ plus ultra"
+      }
+    },
+    {
+      "id": "d028",
+      "rows": ["for##", "user#", "renal", "#roti", "##mes"],
+      "across": {
+        "1": "Dans mon ___ intérieur",
+        "4": "Abîmer",
+        "6": "Du rein",
+        "8": "Viande cuite au four",
+        "9": "Possessif pluriel : ___ amis"
+      },
+      "down": {
+        "1": "Au ___ et à mesure",
+        "2": "Avoir l'audace",
+        "3": "Réputation",
+        "5": "Organe ; femelle du rat",
+        "7": "Fleur blanche"
+      }
+    },
+    {
+      "id": "d029",
+      "rows": ["##vol", "cheri", "large", "alter", "pou##"],
+      "across": {
+        "1": "Trajet d'avion ; larcin",
+        "4": "Mon amour",
+        "6": "Étendu",
+        "7": "___ ego",
+        "8": "Petit parasite"
+      },
+      "down": {
+        "1": "Qualité morale",
+        "2": "Céréale de la bière",
+        "3": "Attacher",
+        "4": "Planchette de tournage",
+        "5": "Cercle lumineux"
+      }
+    },
+    {
+      "id": "d030",
+      "rows": ["ras##", "eveil", "verre", "ecrin", "##est"],
+      "across": {
+        "1": "À ___ bord",
+        "4": "Réveil",
+        "7": "Pour boire",
+        "8": "Boîte à bijoux",
+        "9": "Point cardinal"
+      },
+      "down": {
+        "1": "Songe",
+        "2": "Le contraire de sans",
+        "3": "Abri vitré pour plantes",
+        "5": "Fleur ; partie de l'œil",
+        "6": "Pas rapide"
+      }
+    },
+    {
+      "id": "d031",
+      "rows": ["##ton", "#tape", "salut", "eros#", "son##"],
+      "across": {
+        "1": "Possessif : ___ frère",
+        "4": "Petit coup",
+        "5": "Bonjour entre amis",
+        "6": "Amour, en grec",
+        "7": "Bruit ; enveloppe du blé"
+      },
+      "down": {
+        "1": "Arrière du pied",
+        "2": "Œuvre musicale numérotée",
+        "3": "Clair ; filet au tennis",
+        "4": "Tubercule tropical",
+        "5": "Possessif pluriel"
+      }
+    },
+    {
+      "id": "d032",
+      "rows": ["#bref", "#rage", "bayou", "aveu#", "sort#"],
+      "across": {
+        "1": "Court",
+        "5": "Colère",
+        "6": "Marais de Louisiane",
+        "7": "Confession",
+        "8": "Destin"
+      },
+      "down": {
+        "1": "Applaudissement",
+        "2": "Barrer d'un trait",
+        "3": "Canalisation souterraine",
+        "4": "Flamme",
+        "6": "Le contraire de haut ; chaussette fine"
+      }
+    },
+    {
+      "id": "d033",
+      "rows": ["##mas", "#secu", "cours", "rite#", "une##"],
+      "across": {
+        "1": "Ferme provençale",
+        "4": "Sécurité sociale, familièrement",
+        "5": "Leçon ; flot d'une rivière",
+        "6": "Cérémonie",
+        "7": "Article féminin"
+      },
+      "down": {
+        "1": "Troupe de chiens",
+        "2": "Irritant, piquant à la gorge",
+        "3": "En ___ = en plus",
+        "4": "Attention",
+        "5": "Pas cuit"
+      }
+    },
+    {
+      "id": "d034",
+      "rows": ["elu##", "gang#", "opter", "#seau", "##lie"],
+      "across": {
+        "1": "Choisi par vote",
+        "4": "Bande organisée",
+        "6": "Choisir",
+        "8": "Récipient à anse",
+        "9": "Dépôt du vin"
+      },
+      "down": {
+        "1": "Moi",
+        "2": "___ de temps",
+        "3": "Monsieur ___ (une personne quelconque)",
+        "5": "Oiseau bavard",
+        "7": "Voie de la ville"
+      }
+    },
+    {
+      "id": "d035",
+      "rows": ["nom##", "oree#", "natte", "#leur", "##oie"],
+      "across": {
+        "1": "Mot qui désigne",
+        "4": "Lisière du bois",
+        "6": "Tresse",
+        "8": "Possessif : ___ maison",
+        "9": "Oiseau de basse-cour"
+      },
+      "down": {
+        "1": "Le contraire de oui",
+        "2": "Parlé",
+        "3": "Bulletin du temps",
+        "5": "Boîte à lunettes",
+        "7": "Époque"
+      }
+    },
+    {
+      "id": "d036",
+      "rows": ["##ole", "fruit", "rater", "epine", "tel##"],
+      "across": {
+        "1": "Cri des corridas",
+        "4": "Pomme ou poire",
+        "6": "Échouer",
+        "7": "Piquant de la rose",
+        "8": "Pareil"
+      },
+      "down": {
+        "1": "Marteau ou tournevis",
+        "2": "Attache",
+        "3": "Exister",
+        "4": "Marchandises transportées",
+        "5": "Ustensile pour le fromage"
+      }
+    },
+    {
+      "id": "d037",
+      "rows": ["#eden", "#menu", "faute", "unir#", "tele#"],
+      "across": {
+        "1": "Paradis",
+        "5": "Liste des plats",
+        "6": "Erreur",
+        "7": "Joindre",
+        "8": "Télévision, familièrement"
+      },
+      "down": {
+        "1": "Provient de",
+        "2": "Tristesse après une perte",
+        "3": "Au milieu de",
+        "4": "Sans vêtements",
+        "6": "Il ___ une fois"
+      }
+    },
+    {
+      "id": "d038",
+      "rows": ["##mue", "#tort", "terne", "anse#", "gue##"],
+      "across": {
+        "1": "Changement de peau",
+        "4": "Le contraire de raison",
+        "5": "Sans éclat",
+        "6": "Poignée de panier ; petite baie",
+        "7": "Passage à pied dans la rivière"
+      },
+      "down": {
+        "1": "Animal à défenses ; alphabet de traits et points",
+        "2": "Boîte de vote",
+        "3": "Saison chaude",
+        "4": "Obligé",
+        "5": "Graffiti signé"
+      }
+    },
+    {
+      "id": "d039",
+      "rows": ["##mai", "#mono", "tarin", "amas#", "cal##"],
+      "across": {
+        "1": "Mois du muguet",
+        "4": "Son à une voie",
+        "5": "Nez, familièrement",
+        "6": "Tas",
+        "7": "Durillon"
+      },
+      "down": {
+        "1": "État d'esprit",
+        "2": "Plante qui parfume le pastis",
+        "3": "Atome chargé",
+        "4": "Maman, familièrement",
+        "5": "Du ___ au ___"
+      }
+    },
+    {
+      "id": "d040",
+      "rows": ["##cap", "#lama", "filer", "emir#", "zen##"],
+      "across": {
+        "1": "Pointe de terre ; direction",
+        "4": "Animal des Andes ; moine tibétain",
+        "5": "S'en aller vite",
+        "6": "Prince arabe",
+        "7": "Calme et serein"
+      },
+      "down": {
+        "1": "Tendre, caressant",
+        "2": "Le contraire de sucré",
+        "3": "À travers",
+        "4": "Outil pour les ongles",
+        "5": "Chapeau rouge à pompon"
+      }
+    },
+    {
+      "id": "d041",
+      "rows": ["lin##", "ados#", "seuil", "#melo", "##roi"],
+      "across": {
+        "1": "Plante textile",
+        "4": "Jeunes de quinze ans, familièrement",
+        "6": "Entrée ; limite",
+        "8": "Mélodrame, familièrement",
+        "9": "Souverain"
+      },
+      "down": {
+        "1": "Fatigué",
+        "2": "De même",
+        "3": "Faire un nœud",
+        "5": "Réservoir à grain",
+        "7": "Règle"
+      }
+    },
+    {
+      "id": "d042",
+      "rows": ["epi##", "soda#", "tiers", "#lame", "##les"],
+      "across": {
+        "1": "Tête de blé",
+        "4": "Boisson gazeuse",
+        "6": "Un sur trois",
+        "8": "Tranchant d'un couteau",
+        "9": "Article pluriel"
+      },
+      "down": {
+        "1": "Point cardinal",
+        "2": "Cheveu du corps",
+        "3": "Parfait",
+        "5": "Fusil ou épée",
+        "7": "Possessif pluriel"
+      }
+    },
+    {
+      "id": "d043",
+      "rows": ["##mon", "crete", "loger", "abord", "net##"],
+      "across": {
+        "1": "Possessif : ___ chien",
+        "4": "Sommet d'une montagne ; ornement du coq",
+        "6": "Habiter",
+        "7": "D'___ = en premier",
+        "8": "Clair ; filet au tennis"
+      },
+      "down": {
+        "1": "Bout de cigarette",
+        "2": "Enlever",
+        "3": "Passionné d'informatique",
+        "4": "Tribu",
+        "5": "Vêtement féminin"
+      }
+    },
+    {
+      "id": "d044",
+      "rows": ["#camp", "#aria", "djinn", "iode#", "tuer#"],
+      "across": {
+        "1": "Campement",
+        "5": "Air d'opéra",
+        "6": "Génie des contes arabes",
+        "7": "Élément de l'air marin",
+        "8": "Ôter la vie"
+      },
+      "down": {
+        "1": "Noix de ___",
+        "2": "Très sec",
+        "3": "Saper",
+        "4": "Morceau de mur",
+        "6": "Il a ___ oui"
+      }
+    },
+    {
+      "id": "d045",
+      "rows": ["##ris", "#pere", "petit", "ours#", "pro##"],
+      "across": {
+        "1": "___ de veau (abats)",
+        "4": "Papa",
+        "5": "Pas grand",
+        "6": "Plantigrade",
+        "7": "Professionnel"
+      },
+      "down": {
+        "1": "Démodé avec charme",
+        "2": "Fleur ; partie de l'œil",
+        "3": "Manche au tennis",
+        "4": "Frayeur",
+        "5": "Musique populaire"
+      }
+    },
+    {
+      "id": "d046",
+      "rows": ["##hic", "#leve", "cours", "rire#", "une##"],
+      "across": {
+        "1": "Difficulté",
+        "4": "Il se ___ tôt",
+        "5": "Leçon ; flot d'une rivière",
+        "6": "S'amuser bruyamment",
+        "7": "Article féminin"
+      },
+      "down": {
+        "1": "Soixante minutes",
+        "2": "Soûl",
+        "3": "Pluriel de ce",
+        "4": "Le contraire de près",
+        "5": "Pas cuit"
+      }
+    },
+    {
+      "id": "d047",
+      "rows": ["##ado", "#aval", "agite", "ride#", "ere##"],
+      "across": {
+        "1": "Adolescent, en abrégé",
+        "4": "Vers l'embouchure ; caution",
+        "5": "Il ___ la bouteille avant de servir",
+        "6": "Pli de la peau",
+        "7": "Époque"
+      },
+      "down": {
+        "1": "Très désireux",
+        "2": "Jour précis ; fruit du palmier",
+        "3": "Cri des corridas",
+        "4": "Passer à l'action",
+        "5": "Unité de surface agraire"
+      }
+    },
+    {
+      "id": "d048",
+      "rows": ["sac##", "obus#", "talus", "#tome", "##toc"],
+      "across": {
+        "1": "Contenant à anses",
+        "4": "Projectile de canon",
+        "6": "Pente de terre",
+        "8": "Volume d'un livre",
+        "9": "Imitation sans valeur"
+      },
+      "down": {
+        "1": "Idiot",
+        "2": "Grosse pluie : ___ d'eau",
+        "3": "Audace",
+        "5": "Lutte japonaise",
+        "7": "Pas mouillé"
+      }
+    },
+    {
+      "id": "d049",
+      "rows": ["alu##", "gant#", "epier", "#solo", "##nec"],
+      "across": {
+        "1": "Aluminium, familièrement",
+        "4": "Il habille la main",
+        "6": "Espionner",
+        "8": "Seul",
+        "9": "Le ___ plus ultra"
+      },
+      "down": {
+        "1": "Nombre d'années",
+        "2": "___ de temps",
+        "3": "Mariage",
+        "5": "Télévision, familièrement",
+        "7": "Rocher"
+      }
+    },
+    {
+      "id": "d050",
+      "rows": ["##fou", "jeans", "etude", "tater", "ete##"],
+      "across": {
+        "1": "Dément ; pièce d'échecs",
+        "4": "Pantalon en toile bleue",
+        "6": "Travail scolaire",
+        "7": "Toucher pour essayer",
+        "8": "Saison chaude"
+      },
+      "down": {
+        "1": "Erreur",
+        "2": "Vague",
+        "3": "Abîmer",
+        "4": "Pas de danse",
+        "5": "Nation ; condition"
+      }
+    },
+    {
+      "id": "d051",
+      "rows": ["##don", "#menu", "mince", "anse#", "tee##"],
+      "across": {
+        "1": "Cadeau ; talent",
+        "4": "Liste des plats",
+        "5": "Fin",
+        "6": "Poignée de panier ; petite baie",
+        "7": "Support de balle de golf"
+      },
+      "down": {
+        "1": "Épais",
+        "2": "Unité de poids anglaise ; félin",
+        "3": "Sans vêtements",
+        "4": "Gisement ; tête qu'on fait",
+        "5": "Échec et ___"
+      }
+    },
+    {
+      "id": "d052",
+      "rows": ["pot##", "asile", "peril", "arena", "##ton"],
+      "across": {
+        "1": "Récipient",
+        "4": "Refuge",
+        "7": "Danger",
+        "8": "Grande salle de spectacles",
+        "9": "Possessif : ___ frère"
+      },
+      "down": {
+        "1": "Père",
+        "2": "Avoir l'audace",
+        "3": "Trait d'union",
+        "5": "Revêtement de sol",
+        "6": "Impulsion ; cerf du Nord"
+      }
+    },
+    {
+      "id": "d053",
+      "rows": ["##tic", "#soda", "gerer", "rude#", "elu##"],
+      "across": {
+        "1": "Mouvement nerveux",
+        "4": "Boisson gazeuse",
+        "5": "Administrer",
+        "6": "Rugueux ; difficile",
+        "7": "Choisi par vote"
+      },
+      "down": {
+        "1": "Tortueux",
+        "2": "Pensée",
+        "3": "Autocar ; conjonction",
+        "4": "Sans personne",
+        "5": "De ___ ou de force"
+      }
+    },
+    {
+      "id": "d054",
+      "rows": ["##gym", "#dieu", "forte", "emoi#", "zen##"],
+      "across": {
+        "1": "Gymnastique, familièrement",
+        "4": "Être suprême",
+        "5": "Puissante",
+        "6": "Trouble, émotion",
+        "7": "Calme et serein"
+      },
+      "down": {
+        "1": "Sein, accueil",
+        "2": "Abominable homme des neiges",
+        "3": "Changement de peau",
+        "4": "Coupole",
+        "5": "Chapeau rouge à pompon"
+      }
+    },
+    {
+      "id": "d055",
+      "rows": ["plat#", "iota#", "ecope", "#amas", "#lest"],
+      "across": {
+        "1": "Mets ; sans relief",
+        "5": "Petite lettre grecque",
+        "6": "Pelle à vider le bateau",
+        "8": "Tas",
+        "9": "Poids d'équilibre"
+      },
+      "down": {
+        "1": "Oiseau bavard noir et blanc",
+        "2": "Du coin",
+        "3": "Particule élémentaire",
+        "4": "Petites assiettes espagnoles",
+        "7": "Point cardinal"
+      }
+    },
+    {
+      "id": "d056",
+      "rows": ["tir##", "edit#", "sevir", "#mari", "##les"],
+      "across": {
+        "1": "Action de tirer",
+        "4": "Ordonnance royale",
+        "6": "Faire des ravages",
+        "8": "Époux",
+        "9": "Article pluriel"
+      },
+      "down": {
+        "1": "Possessif pluriel : ___ amis",
+        "2": "De même",
+        "3": "Concurrent",
+        "5": "Il ___ la corde",
+        "7": "___ de veau (abats)"
+      }
+    },
+    {
+      "id": "d057",
+      "rows": ["##bar", "avare", "vigie", "ideal", "sel##"],
+      "across": {
+        "1": "Débit de boissons ; poisson",
+        "4": "Radin",
+        "6": "Guetteur du navire",
+        "7": "Parfait",
+        "8": "On en met dans la soupe"
+      },
+      "down": {
+        "1": "Petit pain en anneau",
+        "2": "Air d'opéra",
+        "3": "Véritable",
+        "4": "Opinion",
+        "5": "Pas plein"
+      }
+    },
+    {
+      "id": "d058",
+      "rows": ["##ver", "#lama", "colis", "oter#", "lot##"],
+      "across": {
+        "1": "Petit animal rampant",
+        "4": "Animal des Andes ; moine tibétain",
+        "5": "Paquet postal",
+        "6": "Enlever",
+        "7": "Part"
+      },
+      "down": {
+        "1": "Domestique ; carte à jouer",
+        "2": "Prince arabe",
+        "3": "À ___ bord",
+        "4": "Jeu de hasard",
+        "5": "Passage en montagne ; encolure"
+      }
+    },
+    {
+      "id": "d059",
+      "rows": ["##bio", "#gens", "panse", "aveu#", "set##"],
+      "across": {
+        "1": "Sans pesticides",
+        "4": "Personnes",
+        "5": "Ventre",
+        "6": "Confession",
+        "7": "Manche au tennis"
+      },
+      "down": {
+        "1": "Niais",
+        "2": "À l'___ de = sans qu'on le sache",
+        "3": "Il ___ tout",
+        "4": "Torrent des Pyrénées",
+        "5": "Enjambée"
+      }
+    },
+    {
+      "id": "d060",
+      "rows": ["##ame", "#noir", "berne", "roti#", "une##"],
+      "across": {
+        "1": "Esprit, souffle de vie",
+        "4": "Couleur de la nuit",
+        "5": "Drapeau en ___",
+        "6": "Viande cuite au four",
+        "7": "Article féminin"
+      },
+      "down": {
+        "1": "Grande artère",
+        "2": "Très petit",
+        "3": "Époque",
+        "4": "Gaz des enseignes",
+        "5": "Belle-fille"
+      }
+    },
+    {
+      "id": "d061",
+      "rows": ["##gaz", "#sono", "cargo", "luge#", "ete##"],
+      "across": {
+        "1": "Ni liquide ni solide",
+        "4": "Sonorisation, familièrement",
+        "5": "Navire de marchandises",
+        "6": "Petit traîneau",
+        "7": "Saison chaude"
+      },
+      "down": {
+        "1": "Gosier ; défilé",
+        "2": "Être céleste ailé",
+        "3": "Jardin des animaux",
+        "4": "Bond",
+        "5": "Ouvre la serrure"
+      }
+    },
+    {
+      "id": "d062",
+      "rows": ["soc##", "abat#", "culot", "#silo", "##net"],
+      "across": {
+        "1": "Lame de charrue",
+        "4": "Grosse pluie : ___ d'eau",
+        "6": "Audace",
+        "8": "Réservoir à grain",
+        "9": "Clair ; filet au tennis"
+      },
+      "down": {
+        "1": "Contenant à anses",
+        "2": "Projectile de canon",
+        "3": "Tendre, caressant",
+        "5": "Plaque de métal",
+        "7": "Le contraire de tard"
+      }
+    },
+    {
+      "id": "d063",
+      "rows": ["cor##", "iris#", "lacet", "#lice", "##nue"],
+      "across": {
+        "1": "Instrument de chasse",
+        "4": "Fleur ; partie de l'œil",
+        "6": "Cordon de chaussure",
+        "8": "Arène des tournois",
+        "9": "Sans vêtements"
+      },
+      "down": {
+        "1": "Poil de la paupière",
+        "2": "Parlé",
+        "3": "Huile de ___",
+        "5": "Sécurité sociale, familièrement",
+        "7": "Support de balle de golf"
+      }
+    },
+    {
+      "id": "d064",
+      "rows": ["##ail", "dandy", "evier", "camee", "ole##"],
+      "across": {
+        "1": "Bulbe à l'odeur forte",
+        "4": "Élégant raffiné",
+        "6": "Bac de la cuisine",
+        "7": "Bijou sculpté en relief",
+        "8": "Cri des corridas"
+      },
+      "down": {
+        "1": "Plein de vie",
+        "2": "Pensée",
+        "3": "Instrument à cordes antique",
+        "4": "Décoration, familièrement",
+        "5": "Vers l'embouchure ; caution"
+      }
+    },
+    {
+      "id": "d065",
+      "rows": ["#saga", "#elan", "alite", "lobe#", "unir#"],
+      "across": {
+        "1": "Longue histoire de famille",
+        "5": "Impulsion ; cerf du Nord",
+        "6": "Cloué au lit",
+        "7": "Bout de l'oreille",
+        "8": "Joindre"
+      },
+      "down": {
+        "1": "D'après",
+        "2": "Preuve qu'on était ailleurs",
+        "3": "Abîmer ; trop choyer",
+        "4": "Baudet",
+        "6": "Aluminium, familièrement"
+      }
+    },
+    {
+      "id": "d066",
+      "rows": ["#papy", "#acre", "avion", "voeu#", "etre#"],
+      "across": {
+        "1": "Grand-père, familièrement",
+        "5": "Irritant, piquant à la gorge",
+        "6": "Il vole avec des passagers",
+        "7": "Souhait",
+        "8": "Exister"
+      },
+      "down": {
+        "1": "Fleur rouge",
+        "2": "Fer allié au carbone",
+        "3": "Avant du navire",
+        "4": "Monnaie du Japon",
+        "6": "Prière à la Vierge"
+      }
+    },
+    {
+      "id": "d067",
+      "rows": ["#mama", "#amer", "franc", "urne#", "tete#"],
+      "across": {
+        "1": "Maman, familièrement",
+        "5": "Le contraire de sucré",
+        "6": "Sincère ; ancienne monnaie",
+        "7": "Boîte de vote",
+        "8": "Partie du corps"
+      },
+      "down": {
+        "1": "En avoir ___ = être lassé",
+        "2": "Amoureux",
+        "3": "Intrigue secrète",
+        "4": "Arme qui lance des flèches",
+        "6": "Il ___ une fois"
+      }
+    },
+    {
+      "id": "d068",
+      "rows": ["##boa", "#pari", "forer", "aube#", "cru##"],
+      "across": {
+        "1": "Grand serpent ; écharpe de plumes",
+        "4": "Mise",
+        "5": "Percer",
+        "6": "Lever du jour",
+        "7": "Pas cuit"
+      },
+      "down": {
+        "1": "Qui porte la barbe",
+        "2": "Lisière du bois",
+        "3": "Ce qu'on respire ; mélodie",
+        "4": "En faveur de",
+        "5": "Université, familièrement"
+      }
+    },
+    {
+      "id": "d069",
+      "rows": ["dur##", "oser#", "senat", "#rode", "##mes"],
+      "across": {
+        "1": "Le contraire de mou",
+        "4": "Avoir l'audace",
+        "6": "Assemblée parlementaire",
+        "8": "Le loup ___ autour du troupeau",
+        "9": "Possessif pluriel : ___ amis"
+      },
+      "down": {
+        "1": "Partie arrière du corps",
+        "2": "Abîmer",
+        "3": "Réputation",
+        "5": "Bassin naturel d'un port",
+        "7": "Possessif pluriel : ___ amis"
+      }
+    },
+    {
+      "id": "d070",
+      "rows": ["vos##", "etat#", "repos", "#rime", "##nec"],
+      "across": {
+        "1": "Possessif pluriel",
+        "4": "Nation ; condition",
+        "6": "Détente",
+        "8": "Sons identiques en fin de vers",
+        "9": "Le ___ plus ultra"
+      },
+      "down": {
+        "1": "Petit animal rampant",
+        "2": "Enlever",
+        "3": "Arbre de Noël",
+        "5": "Volume d'un livre",
+        "7": "Pas mouillé"
+      }
+    },
+    {
+      "id": "d071",
+      "rows": ["##ban", "merci", "emane", "river", "ere##"],
+      "across": {
+        "1": "Applaudissement rythmé",
+        "4": "Remerciement",
+        "6": "Provient de",
+        "7": "Fixer avec des rivets",
+        "8": "Époque"
+      },
+      "down": {
+        "1": "Courageux",
+        "2": "Boutons de l'adolescence",
+        "3": "Contester",
+        "4": "Maman",
+        "5": "Prince arabe"
+      }
+    },
+    {
+      "id": "d072",
+      "rows": ["#pis#", "video", "inoui", "folie", "#tel#"],
+      "across": {
+        "1": "Tant ___ ; mamelle",
+        "4": "Film enregistré",
+        "6": "Extraordinaire",
+        "7": "Démence",
+        "8": "Pareil"
+      },
+      "down": {
+        "1": "Cépage",
+        "2": "Star adorée",
+        "3": "Entrée ; limite",
+        "4": "Rapide, vivant",
+        "5": "Oiseau de basse-cour"
+      }
+    },
+    {
+      "id": "d073",
+      "rows": ["pli##", "lache", "amour", "tenir", "##ete"],
+      "across": {
+        "1": "Repli d'un tissu",
+        "4": "Peureux ; desserré",
+        "7": "Sentiment tendre",
+        "8": "Garder en main",
+        "9": "Saison chaude"
+      },
+      "down": {
+        "1": "Mets ; sans relief",
+        "2": "Tranchant d'un couteau",
+        "3": "Image sainte",
+        "5": "Nombre après sept",
+        "6": "Il ___ sans but"
+      }
+    },
+    {
+      "id": "d074",
+      "rows": ["#meme", "#aveu", "preux", "oeil#", "tele#"],
+      "across": {
+        "1": "Identique",
+        "5": "Confession",
+        "6": "Vaillant chevalier",
+        "7": "Organe de la vue",
+        "8": "Télévision, familièrement"
+      },
+      "down": {
+        "1": "Montée et descente de la mer",
+        "2": "Réveil",
+        "3": "Grosse pierre ronde ; tas de foin",
+        "4": "Pronom pluriel",
+        "6": "Récipient"
+      }
+    },
+    {
+      "id": "d075",
+      "rows": ["##vin", "#tenu", "panse", "ardu#", "sou##"],
+      "across": {
+        "1": "Boisson de raisin",
+        "4": "Obligé",
+        "5": "Ventre",
+        "6": "Difficile",
+        "7": "Petite pièce de monnaie"
+      },
+      "down": {
+        "1": "Cédé contre de l'argent",
+        "2": "À l'___ de = sans qu'on le sache",
+        "3": "Sans vêtements",
+        "4": "Tubercule tropical",
+        "5": "Enjambée"
+      }
+    },
+    {
+      "id": "d076",
+      "rows": ["abat#", "iota#", "ecope", "#amas", "#lest"],
+      "across": {
+        "1": "Grosse pluie : ___ d'eau",
+        "5": "Petite lettre grecque",
+        "6": "Pelle à vider le bateau",
+        "8": "Tas",
+        "9": "Poids d'équilibre"
+      },
+      "down": {
+        "1": "Cri de douleur",
+        "2": "Pot en verre",
+        "3": "Particule élémentaire",
+        "4": "Petites assiettes espagnoles",
+        "7": "Point cardinal"
+      }
+    },
+    {
+      "id": "d077",
+      "rows": ["lac##", "ours#", "trois", "#aile", "##tot"],
+      "across": {
+        "1": "Grande étendue d'eau douce",
+        "4": "Plantigrade",
+        "6": "Nombre après deux",
+        "8": "Permet à l'oiseau de voler",
+        "9": "Le contraire de tard"
+      },
+      "down": {
+        "1": "Part",
+        "2": "Halo, rayonnement",
+        "3": "Il ___ en toi",
+        "5": "Réservoir à grain",
+        "7": "Manche au tennis"
+      }
+    },
+    {
+      "id": "d078",
+      "rows": ["##lit", "credo", "hiver", "arret", "tee##"],
+      "across": {
+        "1": "Meuble pour dormir",
+        "4": "Profession de foi",
+        "6": "Saison froide",
+        "7": "Halte ; station de bus",
+        "8": "Support de balle de golf"
+      },
+      "down": {
+        "1": "Partie de la bouche",
+        "2": "Pensée",
+        "3": "Le contraire de raison",
+        "4": "Félin domestique",
+        "5": "S'amuser bruyamment"
+      }
+    },
+    {
+      "id": "d079",
+      "rows": ["##mal", "#mari", "forme", "onde#", "roi##"],
+      "across": {
+        "1": "Douleur",
+        "4": "Époux",
+        "5": "Silhouette",
+        "6": "Vague",
+        "7": "Souverain"
+      },
+      "down": {
+        "1": "Jour de la semaine",
+        "2": "Fusil ou épée",
+        "3": "Dépôt du vin",
+        "4": "Son à une voie",
+        "5": "Dans mon ___ intérieur"
+      }
+    },
+    {
+      "id": "d080",
+      "rows": ["lis##", "ovale", "fruit", "tenor", "##ane"],
+      "across": {
+        "1": "Fleur blanche",
+        "4": "En forme d'œuf",
+        "7": "Pomme ou poire",
+        "8": "Voix d'homme aiguë",
+        "9": "Baudet"
+      },
+      "down": {
+        "1": "Atelier transformé en logement",
+        "2": "Soûl",
+        "3": "Bain de vapeur",
+        "5": "Roi des animaux",
+        "6": "Exister"
+      }
+    }
+  ],
+  "practice": [
+    {
+      "id": "p001",
+      "rows": ["##gai", "froid", "large", "orgue", "tee##"],
+      "across": {
+        "1": "Joyeux",
+        "4": "Le contraire de chaud",
+        "6": "Étendu",
+        "7": "Instrument d'église",
+        "8": "Support de balle de golf"
+      },
+      "down": {
+        "1": "Gosier ; défilé",
+        "2": "Pointu ; son très haut",
+        "3": "Pensée",
+        "4": "Vague",
+        "5": "Peu fréquent"
+      }
+    },
+    {
+      "id": "p002",
+      "rows": ["mur##", "asile", "recit", "crier", "##nue"],
+      "across": {
+        "1": "Paroi",
+        "4": "Refuge",
+        "7": "Histoire racontée",
+        "8": "Hurler",
+        "9": "Sans vêtements"
+      },
+      "down": {
+        "1": "Résidu du café",
+        "2": "Abîmer",
+        "3": "Huile de ___",
+        "5": "Endroit",
+        "6": "Exister"
+      }
+    },
+    {
+      "id": "p003",
+      "rows": ["##jus", "#dune", "baril", "oter#", "fer##"],
+      "across": {
+        "1": "Boisson de fruits",
+        "4": "Colline de sable",
+        "5": "Petit tonneau",
+        "6": "Enlever",
+        "7": "Métal ; on repasse avec"
+      },
+      "down": {
+        "1": "Promettre solennellement",
+        "2": "Joindre",
+        "3": "On en met dans la soupe",
+        "4": "Jour précis ; fruit du palmier",
+        "5": "Exprime l'indifférence"
+      }
+    },
+    {
+      "id": "p004",
+      "rows": ["##ria", "#zoom", "bette", "aria#", "cor##"],
+      "across": {
+        "1": "Estuaire long",
+        "4": "Objectif à focale variable",
+        "5": "Légume aux côtes blanches",
+        "6": "Air d'opéra",
+        "7": "Instrument de chasse"
+      },
+      "down": {
+        "1": "Cuire au four",
+        "2": "Petite lettre grecque",
+        "3": "Esprit, souffle de vie",
+        "4": "Rien",
+        "5": "Examen de fin de lycée"
+      }
+    },
+    {
+      "id": "p005",
+      "rows": ["##val", "#mini", "tarin", "amas#", "cal##"],
+      "across": {
+        "1": "Vallée",
+        "4": "Très petit",
+        "5": "Nez, familièrement",
+        "6": "Tas",
+        "7": "Durillon"
+      },
+      "down": {
+        "1": "Qui circule vite sur internet",
+        "2": "Plante qui parfume le pastis",
+        "3": "Plante textile",
+        "4": "Maman, familièrement",
+        "5": "Du ___ au ___"
+      }
+    },
+    {
+      "id": "p006",
+      "rows": ["ski##", "aide#", "clerc", "#tare", "##les"],
+      "across": {
+        "1": "Planche de neige",
+        "4": "Secours",
+        "6": "Employé de notaire",
+        "8": "Défaut",
+        "9": "Article pluriel"
+      },
+      "down": {
+        "1": "Contenant à anses",
+        "2": "Jupe écossaise",
+        "3": "Parfait",
+        "5": "Il ___ sans but",
+        "7": "Pluriel de ce"
+      }
+    },
+    {
+      "id": "p007",
+      "rows": ["pin##", "ados#", "recif", "#mile", "##fou"],
+      "across": {
+        "1": "Conifère",
+        "4": "Jeunes de quinze ans, familièrement",
+        "6": "Rocher sous la mer",
+        "8": "Mesure anglaise de distance",
+        "9": "Dément ; pièce d'échecs"
+      },
+      "down": {
+        "1": "À travers",
+        "2": "De même",
+        "3": "Dangereux",
+        "5": "Réservoir à grain",
+        "7": "Flamme"
+      }
+    },
+    {
+      "id": "p008",
+      "rows": ["##riz", "#pere", "lapin", "avis#", "set##"],
+      "across": {
+        "1": "Céréale d'Asie",
+        "4": "Papa",
+        "5": "Rongeur aux longues oreilles",
+        "6": "Opinion",
+        "7": "Manche au tennis"
+      },
+      "down": {
+        "1": "Pause",
+        "2": "Fleur ; partie de l'œil",
+        "3": "Calme et serein",
+        "4": "Bloc de pierre",
+        "5": "Fatigué"
+      }
+    },
+    {
+      "id": "p009",
+      "rows": ["##pus", "#taro", "connu", "epee#", "tel##"],
+      "across": {
+        "1": "Liquide d'infection",
+        "4": "Tubercule tropical",
+        "5": "Célèbre",
+        "6": "Arme blanche des mousquetaires",
+        "7": "Pareil"
+      },
+      "down": {
+        "1": "Groupe d'experts",
+        "2": "Boîte de vote",
+        "3": "Petite pièce de monnaie",
+        "4": "___ là ! (accord)",
+        "5": "Masculin de cette devant voyelle"
+      }
+    },
+    {
+      "id": "p010",
+      "rows": ["pre##", "rabat", "eleve", "senat", "##elu"],
+      "across": {
+        "1": "Prairie",
+        "4": "Pli qui se replie",
+        "7": "Écolier",
+        "8": "Assemblée parlementaire",
+        "9": "Choisi par vote"
+      },
+      "down": {
+        "1": "Le contraire de loin",
+        "2": "Bruit de gorge ; oiseau",
+        "3": "Bois noir précieux",
+        "5": "Vers l'embouchure ; caution",
+        "6": "Obstiné"
+      }
+    }
+  ]
+}
