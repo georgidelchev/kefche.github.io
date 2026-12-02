@@ -47,7 +47,11 @@ const names = Object.fromEntries(
       hidden
       data-daily-play
       href={getRelativeLocaleUrl(locale, "/games/")}
-      class:list={[buttonVariants({ variant: "primary" }), "[&[hidden]]:hidden"]}
+      class:list={[
+        buttonVariants({ variant: "primary" }),
+        // A long label (Bulgarian) wraps instead of widening the card on a phone.
+        "[&[hidden]]:hidden max-w-full text-center whitespace-normal!",
+      ]}
     >
       {t("games:daily.play")}
     </a>

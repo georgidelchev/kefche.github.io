@@ -73,5 +73,8 @@
   h3 {
     font-family: var(--font-heading);
     text-wrap: balance;
+    /* A long word ("Tagesherausforderung", "Datenschutzhinweis") breaks rather than widening the page on a phone. */
+    overflow-wrap: anywhere;
+    hyphens: auto;
   }
 }

@@ -214,9 +214,10 @@ for (const id of gameIds) {
 // 5. Text left in English (Phase 15): a string with letters that reads exactly
 // as in English, unless the locale's allowlist has it (names, "GIF", words a
 // language took from English). Each language's own list is in
-// `scripts/i18n-same.json` ("*" for every language). It warns, and fails with
-// --strict (CI from the end of Phase 15). `--same=<locale>` lists one locale's.
-const strict = process.argv.includes("--strict");
+// `scripts/i18n-same.json` ("*" for every language). It fails (since the end
+// of Phase 15); `--warn` only warns, while a new language is being
+// translated. `--same=<locale>` lists one locale's.
+const strict = !process.argv.includes("--warn");
 const listLocale = process.argv.find((a) => a.startsWith("--same="))?.slice("--same=".length);
 const allowed = JSON.parse(readFileSync(join(root, "scripts/i18n-same.json"), "utf8"));
 const hasWords = (text) => /\p{L}/u.test(text.replace(/\{[^}]*\}/g, ""));

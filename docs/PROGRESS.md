@@ -21,7 +21,7 @@
 | 12    | Game batch 2: cards, dice and secrets                      | ✅ Done (owner signed off 2026-11-12) |
 | 13    | Game batch 3: words and speed                              | ✅ Done (owner signed off 2026-11-19) |
 | 14    | Game batch 4: real-time and physics                        | ✅ Done (owner signed off 2026-11-29) |
-| 15    | Translation pass & content packs                           | 🔨 In progress                        |
+| 15    | Translation pass & content packs                           | ✅ Done (awaiting owner sign-off)     |
 | 16    | PWA, audio & haptics polish                                | ⏳ Not started                        |
 | 17    | Consent, legal, analytics, monitoring                      | ⏳ Not started                        |
 | 18    | Performance & accessibility pass                           | ⏳ Not started                        |
@@ -4732,6 +4732,22 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
   - **Counts,** from each manifest's `contentPacks`: 101 games in English, Bulgarian, German, Spanish, French, Portuguese, Russian and Arabic; 94 in Japanese (no Anagrams, Mini Crossword, Hangman, Letter Grid, Word Builder, Word Chain or Word of the Day); 93 in Hindi and Chinese (those seven and Morse Master). As planned (Q1).
   - **Fixed:** Draw & Guess's description still said it was played in English and Bulgarian; it plays in all 11 since step 15, and now says so in every locale. No other game or site text names only those two.
   - **Checked** (Chrome, 56/56): each locale's games page links exactly its count and no game it doesn't offer; all 1,111 game pages answer 200 where the game is offered and 404 elsewhere; no errors.
+
+- [x] **Step 28, verification and docs:**
+  - **`i18n:check` is strict by default:** no locale has a string left in English (0 in each of the ten, against 22,527 at the start of the phase), so the check now fails on one; `--warn` relaxes it while a new language is translated.
+  - **SEO** (1,088/1,088): every game page in every language that offers it has its title, its own description (170 characters at most), `<html lang dir>`, and hreflang links to exactly the languages that offer the game (Chinese as `zh-Hans`) with an x-default. There is no sitemap yet.
+  - **Overflow and RTL/CJK** (Chrome, 15/15): every site page and all 101 game pages in German and Russian at 360 px, the site pages in the other nine at 360 px, and in Arabic, Hindi, Japanese and Chinese seven key pages at 360, 768 and 1280 px in both themes with axe (140 checks). **Found and fixed:**
+    - single long words widened the page on phones: the German home page's "Tagesherausforderung", the privacy page's "Datenschutzhinweis" and "Уведомление о конфиденциальности". Every h1 to h3 now breaks a word that doesn't fit (`overflow-wrap: anywhere`, with hyphens), as game titles already did;
+    - the Bulgarian home page's «Играй днешното предизвикателство» button couldn't wrap; it now can.
+  - **Canvas text:** canvases draw labels in `system-ui`, so each script falls back to the system's font; checked drawn and shaped in Arabic, Hindi, Japanese and Chinese (Falling Blocks' labels), no errors.
+  - **The servers' replays with the new lists** (71/71), through the Edge Functions' bundle itself (`engines.gen.js`) with the server's copy of the lists: Anagrams, Letter Grid, Word of the Day and the Mini Crossword played and replayed in each of the six languages, and whole Hangman, Word Chain and Word Builder bot games replaying to the same result; Trivia and Categories start in all 11 from the bundled packs, Morse Master in its seven new tables. Deno 184/184; fixtures unchanged.
+  - **Docs:** ADDING_A_LANGUAGE ("Games that play in a language": packs, labels and Russian cases, content per language, boards per language, the word lists and word kit, each game's derived rules, right-to-left words and boards, daily schedules, restarting the dev server), ADDING_A_GAME (translations by glossary, the strict check), the Mini Crossword's CONTENT.md (growing a clue bank from a pool), CLAUDE.md. ADR-0060 (content per language) is new this phase.
+  - **Release, waiting for the owner's word:**
+    - push the commits (18 ahead of `origin/main`);
+    - apply to the hosted database, each with a dry run first: `20261114100100_crossword.sql` (Phase 13) and `20261120100000_daily_races.sql` (Phase 14) if still waiting, then `20261202100000_word_of_the_day_languages.sql` and `20261202100100_crossword_languages.sql`;
+    - redeploy `submit-match` (every engine with the new packs, lists and boards) and `send-push` (Memory Match's new names from step 3);
+    - CI deploys the arena Worker once pushed (Hangman's and Word Builder's tables in the new languages, Categories' packs); `ARENA_SECRET` must be set if it isn't yet.
+  - **For the owner to review before launch** (Q3: native review is tracked for Phase 21): every new language's text and content: the game pages, Trivia's questions, Who's the Spy's locations, Associations' prompts, Draw & Guess's words, Categories' packs, Speed Typing's passages, Word Search's and Hangman's themes, Word of the Day's answers, Anagrams' seeds, the Mini Crossword's clue banks, and the code tables' labels.
 
 ## Known issues
 

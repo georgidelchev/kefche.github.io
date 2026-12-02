@@ -4,28 +4,28 @@ kefche is a multilingual, mobile-first browser games portal. **`docs/SPEC.md` is
 
 ## Commands (run from the repo root)
 
-| Command                                  | What it does                                                                      |
-| ---------------------------------------- | --------------------------------------------------------------------------------- |
-| `pnpm install`                           | Install. pnpm also downloads the pinned Node.js (`devEngines.runtime`).           |
-| `pnpm dev`                               | Astro dev server for `apps/web` at http://localhost:4321 (runs on workerd).       |
-| `pnpm lint` / `pnpm lint:fix`            | ESLint over the whole repo, zero warnings allowed.                                |
-| `pnpm typecheck`                         | `astro check` (web) + `tsc` (packages).                                           |
-| `pnpm build`                             | Build every package that has a `build` script.                                    |
-| `pnpm format` / `pnpm format:check`      | Prettier.                                                                         |
-| `pnpm check:contrast`                    | WCAG contrast of every token pair in both themes (`tokens.css`).                  |
-| `pnpm i18n:check`                        | All 11 locales match English: keys, ICU, placeholders, no unused keys.            |
-| `node scripts/i18n-check.mjs --same=de`  | List a locale's text still in English (allowlist: `scripts/i18n-same.json`).      |
-| `pnpm icons:generate`                    | Rebuild favicon and app icons from `packages/ui/src/brand/marks.ts`.              |
-| `pnpm avatars:generate`                  | Rebuild the 24 preset avatars in `apps/web/public/avatars/`.                      |
-| `pnpm new:game <id> --kind=race\|turn`   | Scaffold `packages/games/<id>/`; then replace every `TODO(new-game)`.             |
-| `pnpm art:generate`                      | Rebuild each game's `assets/thumbnail.svg` and `hero.svg` from `art.mjs`.         |
-| `pnpm db:start` / `db:stop` / `db:reset` | Local Supabase (needs Docker).                                                    |
-| `pnpm db:types`                          | Regenerate `apps/web/src/lib/supabase/database.gen.ts` (CI checks drift).         |
-| `pnpm functions:engines [--fixtures]`    | Bundle the game engines for the Edge Functions (CI checks drift).                 |
-| `pnpm functions:push`                    | Bundle the notification wording for `send-push` (CI checks drift).                |
-| `pnpm words:build`                       | Build the word games' lists into `apps/web/public/lexicons/` (CI checks drift).   |
-| `pnpm --filter web run cf:deploy`        | Deploy to Cloudflare Workers (CI does this on `main`).                            |
-| `pnpm --filter arena dev`                | The arena server locally at http://localhost:8787 (needs `apps/arena/.dev.vars`). |
+| Command                                  | What it does                                                                       |
+| ---------------------------------------- | ---------------------------------------------------------------------------------- |
+| `pnpm install`                           | Install. pnpm also downloads the pinned Node.js (`devEngines.runtime`).            |
+| `pnpm dev`                               | Astro dev server for `apps/web` at http://localhost:4321 (runs on workerd).        |
+| `pnpm lint` / `pnpm lint:fix`            | ESLint over the whole repo, zero warnings allowed.                                 |
+| `pnpm typecheck`                         | `astro check` (web) + `tsc` (packages).                                            |
+| `pnpm build`                             | Build every package that has a `build` script.                                     |
+| `pnpm format` / `pnpm format:check`      | Prettier.                                                                          |
+| `pnpm check:contrast`                    | WCAG contrast of every token pair in both themes (`tokens.css`).                   |
+| `pnpm i18n:check`                        | All 11 locales match English: keys, ICU, placeholders, no unused, none in English. |
+| `node scripts/i18n-check.mjs --same=de`  | List a locale's text still in English (allowlist: `scripts/i18n-same.json`).       |
+| `pnpm icons:generate`                    | Rebuild favicon and app icons from `packages/ui/src/brand/marks.ts`.               |
+| `pnpm avatars:generate`                  | Rebuild the 24 preset avatars in `apps/web/public/avatars/`.                       |
+| `pnpm new:game <id> --kind=race\|turn`   | Scaffold `packages/games/<id>/`; then replace every `TODO(new-game)`.              |
+| `pnpm art:generate`                      | Rebuild each game's `assets/thumbnail.svg` and `hero.svg` from `art.mjs`.          |
+| `pnpm db:start` / `db:stop` / `db:reset` | Local Supabase (needs Docker).                                                     |
+| `pnpm db:types`                          | Regenerate `apps/web/src/lib/supabase/database.gen.ts` (CI checks drift).          |
+| `pnpm functions:engines [--fixtures]`    | Bundle the game engines for the Edge Functions (CI checks drift).                  |
+| `pnpm functions:push`                    | Bundle the notification wording for `send-push` (CI checks drift).                 |
+| `pnpm words:build`                       | Build the word games' lists into `apps/web/public/lexicons/` (CI checks drift).    |
+| `pnpm --filter web run cf:deploy`        | Deploy to Cloudflare Workers (CI does this on `main`).                             |
+| `pnpm --filter arena dev`                | The arena server locally at http://localhost:8787 (needs `apps/arena/.dev.vars`).  |
 
 **Green before every commit:** `pnpm format:check && pnpm lint && pnpm check:contrast && pnpm i18n:check && pnpm typecheck && pnpm build`. The dev-only component gallery is at `/en/dev/ui/` (and `/ar/dev/ui/` for RTL).
 
