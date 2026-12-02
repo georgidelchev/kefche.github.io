@@ -4,7 +4,7 @@
   "description": "Jouez gratuitement à Frappe rapide : un test de frappe sur des textes classiques et originaux, seul ou en course entre amis.",
   "about": [
     "Frappe rapide est un test de dactylographie et une course : tapez un passage exactement, mot par mot, aussi vite que possible. Votre vitesse se mesure en mots par minute, un mot comptant pour cinq caractères espaces comprises, et votre précision indique la part de vos frappes qui étaient justes.",
-    "Les passages viennent de classiques du domaine public, comme Jane Austen, Charles Dickens, Lewis Carroll et H. G. Wells, et de courts textes écrits pour kefche sur des choses de tous les jours. Choisissez un texte court, une phrase ou deux, ou un passage entier. Frappe rapide se joue en anglais et en bulgare, avec des classiques bulgares de Botev, Vazov, Yavorov et Aleko Konstantinov.",
+    "Les passages viennent de classiques du domaine public, comme Jane Austen, Charles Dickens, Lewis Carroll et H. G. Wells, et de courts textes écrits pour kefche sur des choses de tous les jours. Choisissez un texte court, une phrase ou deux, ou un passage entier. Frappe rapide se joue dans les 11 langues de kefche, avec des classiques bulgares de Botev, Vazov, Yavorov et Aleko Konstantinov, et des textes écrits pour kefche dans les autres.",
     "Entraînez-vous seul et battez votre record sur cet appareil, ou faites la course contre sept amis au plus dans un salon privé ou public, sur le même texte. Les classements gardent les meilleures vitesses pour chaque langue et chaque longueur. Les vitesses sont mesurées sur l'appareil de chaque joueur."
   ],
   "howToPlay": [
@@ -18,7 +18,7 @@
     "Utilisez un vrai clavier pour votre meilleure vitesse ; le clavier d'un téléphone fonctionne aussi.",
     "Retour arrière efface une lettre. Le collage ne fonctionne pas.",
     "Les guillemets typographiques et les tirets longs d'un clavier de téléphone comptent comme les signes simples.",
-    "En bulgare, un clavier sans cyrillique tape de façon phonétique (A donne А)."
+    "Un clavier sans les lettres de la langue les tape quand même : le bulgare de façon phonétique (A donne А), le russe et l'arabe selon la touche. En japonais et en chinois, chaque segment compte dès que la méthode de saisie le valide."
   ],
   "tips": [
     "Regardez le texte, pas vos mains, et gardez les doigts sur la rangée du milieu.",
@@ -34,7 +34,7 @@
     },
     {
       "question": "Comment ma vitesse est-elle calculée ?",
-      "answer": "En mots par minute : chaque groupe de cinq caractères tapés, espaces comprises, compte pour un mot, sur le temps écoulé entre votre première touche et le dernier mot."
+      "answer": "En mots par minute : chaque groupe de cinq caractères tapés, espaces comprises, compte pour un mot, sur le temps écoulé entre votre première touche et le dernier mot. En japonais et en chinois, tapés avec une méthode de saisie, on compte des caractères par minute."
     },
     {
       "question": "D'où viennent les textes ?",
@@ -57,12 +57,15 @@
     "shortDetail": "Une ou deux phrases, environ 20 mots",
     "longDetail": "Un passage entier, de 30 à 70 mots",
     "best": "Record : {n} mots/min",
+    "bestCpm": "Record : {n} car./min",
     "loadFailed": "Le texte ne s'est pas chargé. Réessayez.",
     "loading": "Préparation du texte…",
     "wpm": "Mots/min",
+    "cpm": "Car./min",
     "accuracy": "Précision",
     "percent": "{n} %",
     "words": "Mots",
+    "chars": "Caractères",
     "wordsOf": "{n} sur {total}",
     "textLabel": "Le texte à taper",
     "typeHere": "Tapez le texte ici",
@@ -70,13 +73,23 @@
     "from": "Extrait de {source}",
     "original": "Écrit pour kefche",
     "wpmTotal": "{n} mots par minute",
+    "cpmTotal": "{n} caractères par minute",
     "accuracyTotal": "Précision : {n} %",
     "timeTotal": "Temps : {s} s",
     "newBest": "Nouveau record !",
     "unfinished": "Pas terminé : la vitesse ne compte que pour le texte entier.",
     "packOption": "Textes en",
     "packEn": "anglais",
-    "packBg": "bulgare"
+    "packBg": "bulgare",
+    "packDe": "allemand",
+    "packEs": "espagnol",
+    "packFr": "français",
+    "packPt": "portugais",
+    "packRu": "russe",
+    "packAr": "arabe",
+    "packHi": "hindi",
+    "packJa": "japonais",
+    "packZh": "chinois"
   },
   "achievements": {
     "played": {
@@ -92,6 +105,24 @@
     "en-short": "Meilleure vitesse · anglais, court",
     "en-long": "Meilleure vitesse · anglais, long",
     "bg-short": "Meilleure vitesse · bulgare, court",
-    "bg-long": "Meilleure vitesse · bulgare, long"
+    "bg-long": "Meilleure vitesse · bulgare, long",
+    "de-short": "Meilleure vitesse · allemand, court",
+    "de-long": "Meilleure vitesse · allemand, long",
+    "es-short": "Meilleure vitesse · espagnol, court",
+    "es-long": "Meilleure vitesse · espagnol, long",
+    "fr-short": "Meilleure vitesse · français, court",
+    "fr-long": "Meilleure vitesse · français, long",
+    "pt-short": "Meilleure vitesse · portugais, court",
+    "pt-long": "Meilleure vitesse · portugais, long",
+    "ru-short": "Meilleure vitesse · russe, court",
+    "ru-long": "Meilleure vitesse · russe, long",
+    "ar-short": "Meilleure vitesse · arabe, court",
+    "ar-long": "Meilleure vitesse · arabe, long",
+    "hi-short": "Meilleure vitesse · hindi, court",
+    "hi-long": "Meilleure vitesse · hindi, long",
+    "ja-short": "Meilleure vitesse · japonais, court",
+    "ja-long": "Meilleure vitesse · japonais, long",
+    "zh-short": "Meilleure vitesse · chinois, court",
+    "zh-long": "Meilleure vitesse · chinois, long"
   }
 }

@@ -4,7 +4,7 @@
   "description": "Juega gratis a Mecanografía veloz: un test de escritura con textos clásicos y originales, solo o en carrera con amigos.",
   "about": [
     "Mecanografía veloz es una prueba de escritura y una carrera: escribe un texto exactamente, palabra por palabra, lo más rápido que puedas. Tu velocidad se mide en palabras por minuto, contando como palabra cada cinco caracteres con espacios, y tu precisión muestra cuántas de tus pulsaciones fueron correctas.",
-    "Los textos vienen de clásicos de dominio público, como Jane Austen, Charles Dickens, Lewis Carroll y H. G. Wells, y de textos breves sobre cosas cotidianas escritos para kefche. Elige un texto corto, de una o dos frases, o un pasaje entero. Mecanografía veloz se juega en inglés y búlgaro, con clásicos búlgaros de Bótev, Vázov, Yavorov y Aleko Konstantínov.",
+    "Los textos vienen de clásicos de dominio público, como Jane Austen, Charles Dickens, Lewis Carroll y H. G. Wells, y de textos breves sobre cosas cotidianas escritos para kefche. Elige un texto corto, de una o dos frases, o un pasaje entero. Mecanografía veloz se juega en los 11 idiomas de kefche, con clásicos búlgaros de Bótev, Vázov, Yavorov y Aleko Konstantínov, y textos escritos para kefche en los demás.",
     "Practica solo y bate tu récord en este dispositivo, o compite con hasta siete amigos en una sala privada o pública con el mismo texto. Las clasificaciones guardan las mejores velocidades de cada idioma y longitud. Las velocidades se miden en el dispositivo de cada jugador."
   ],
   "howToPlay": [
@@ -18,7 +18,7 @@
     "Usa un teclado de verdad para tu mejor velocidad; el teclado del teléfono también funciona.",
     "Retroceso borra una letra. Pegar no funciona.",
     "Las comillas tipográficas y las rayas largas del teclado del teléfono cuentan como las simples.",
-    "En búlgaro, un teclado sin cirílico escribe de forma fonética (A da А)."
+    "Un teclado sin las letras del idioma las escribe igual: el búlgaro de forma fonética (A da А), el ruso y el árabe según la tecla. En japonés y chino, cada frase cuenta cuando el método de entrada la confirma."
   ],
   "tips": [
     "Mira el texto, no tus manos, y mantén los dedos en la fila central.",
@@ -34,7 +34,7 @@
     },
     {
       "question": "¿Cómo se calcula mi velocidad?",
-      "answer": "En palabras por minuto: cada cinco caracteres escritos, espacios incluidos, cuentan como una palabra, sobre el tiempo que va de tu primera tecla a la última palabra."
+      "answer": "En palabras por minuto: cada cinco caracteres escritos, espacios incluidos, cuentan como una palabra, sobre el tiempo que va de tu primera tecla a la última palabra. En japonés y chino, que se escriben con un método de entrada, se cuentan caracteres por minuto."
     },
     {
       "question": "¿De dónde salen los textos?",
@@ -57,12 +57,15 @@
     "shortDetail": "Una o dos frases, unas 20 palabras",
     "longDetail": "Un pasaje entero, de 30 a 70 palabras",
     "best": "Mejor: {n} ppm",
+    "bestCpm": "Mejor: {n} car./min",
     "loadFailed": "El texto no se cargó. Inténtalo de nuevo.",
     "loading": "Preparando el texto…",
     "wpm": "ppm",
+    "cpm": "Car./min",
     "accuracy": "Precisión",
     "percent": "{n} %",
     "words": "Palabras",
+    "chars": "Caracteres",
     "wordsOf": "{n} de {total}",
     "textLabel": "El texto que hay que escribir",
     "typeHere": "Escribe el texto aquí",
@@ -70,13 +73,23 @@
     "from": "De {source}",
     "original": "Escrito para kefche",
     "wpmTotal": "{n} palabras por minuto",
+    "cpmTotal": "{n} caracteres por minuto",
     "accuracyTotal": "Precisión: {n} %",
     "timeTotal": "Tiempo: {s} s",
     "newBest": "¡Nuevo récord!",
     "unfinished": "Sin terminar: la velocidad solo cuenta con el texto entero.",
     "packOption": "Textos en",
     "packEn": "inglés",
-    "packBg": "búlgaro"
+    "packBg": "búlgaro",
+    "packDe": "alemán",
+    "packEs": "español",
+    "packFr": "francés",
+    "packPt": "portugués",
+    "packRu": "ruso",
+    "packAr": "árabe",
+    "packHi": "hindi",
+    "packJa": "japonés",
+    "packZh": "chino"
   },
   "achievements": {
     "played": {
@@ -92,6 +105,24 @@
     "en-short": "Mejor velocidad · inglés, corto",
     "en-long": "Mejor velocidad · inglés, largo",
     "bg-short": "Mejor velocidad · búlgaro, corto",
-    "bg-long": "Mejor velocidad · búlgaro, largo"
+    "bg-long": "Mejor velocidad · búlgaro, largo",
+    "de-short": "Mejor velocidad · alemán, corto",
+    "de-long": "Mejor velocidad · alemán, largo",
+    "es-short": "Mejor velocidad · español, corto",
+    "es-long": "Mejor velocidad · español, largo",
+    "fr-short": "Mejor velocidad · francés, corto",
+    "fr-long": "Mejor velocidad · francés, largo",
+    "pt-short": "Mejor velocidad · portugués, corto",
+    "pt-long": "Mejor velocidad · portugués, largo",
+    "ru-short": "Mejor velocidad · ruso, corto",
+    "ru-long": "Mejor velocidad · ruso, largo",
+    "ar-short": "Mejor velocidad · árabe, corto",
+    "ar-long": "Mejor velocidad · árabe, largo",
+    "hi-short": "Mejor velocidad · hindi, corto",
+    "hi-long": "Mejor velocidad · hindi, largo",
+    "ja-short": "Mejor velocidad · japonés, corto",
+    "ja-long": "Mejor velocidad · japonés, largo",
+    "zh-short": "Mejor velocidad · chino, corto",
+    "zh-long": "Mejor velocidad · chino, largo"
   }
 }

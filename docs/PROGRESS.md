@@ -4557,6 +4557,41 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
     - **Arena:** CI deploys it.
     - **Native review:** the nine packs, the readings and the rule lines.
 
+- [x] **Step 17, Speed Typing:**
+  - **Texts:** 20 passages in each of the nine languages, written for kefche: the same everyday scenes as English (the bakery at dawn, the late train, the move to a new home), told in each language's own words.
+    - **Typeable on a keyboard:** no curly quotes, guillemets, long dashes or ё. French avoids œ and a capital À. Hindi is written with the danda and without a loanword's nukta.
+    - **Lengths:** 29 to 57 words. Japanese and Chinese run 64 to 108 characters.
+    - **No classics yet:** each language's public-domain classics would need checking word for word against a source, as English's and Bulgarian's were. They can come later.
+  - **Japanese and Chinese** (as the plan said):
+    - **Phrases:** typed a phrase at a time (up to each 、。，), with no spaces.
+    - **Score:** characters a minute, as typing tests there count it, with its own label, summary and best.
+    - **Short and long:** "short" is the first sentences up to 40 characters, from passages where that's 80 at most.
+  - **Typing:**
+    - **Composing isn't judged:** text an input method is still composing (romaji, pinyin, Hindi transliteration) isn't judged until it's committed. Some browsers send the committed text a second time, and that's ignored.
+    - **Punctuation typed plain:** each language's punctuation also takes the plain key: an Arabic comma as a comma, the Hindi danda as a full stop, Japanese and Chinese commas and full stops as , and .
+    - **Optional letters:** Russian ё counts as е, and a Hindi loanword's nukta (ज़, फ़) is optional, while ड़ and ढ़ keep theirs.
+    - **Russian and Arabic on a Latin keyboard:** they type by key position, which puts letters on the comma and full stop keys. Found in the browser check: a key that types just the next character of the text is now never remapped, so punctuation can be typed.
+    - **The word being typed:** it's coloured by grapheme, so a Hindi vowel sign stays on its letter.
+    - **Arabic** runs right to left.
+  - **Leaderboards:** one for each language and length (22 in all), and pack options for the 11 languages.
+  - **Text:** about, the speed FAQ and the keyboard note in all 11 locales, the new labels, and credits.
+  - **Size:** the engine chunk is 37 KB gzipped with all 11 packs.
+  - **Checked:**
+    - **Repo checks:** the green chain; Deno, 184 passed. English and Bulgarian replay unchanged.
+    - **Engine check:** 139/139.
+      - **Every pack:** makes short and long texts within their bounds.
+      - **Every word of every passage:** typed from a plain keyboard, it becomes the word.
+      - **A run in each language and length:** scores at the expected speed. Too fast is refused.
+    - **Browser:** Chrome, 118/118.
+      - **Every locale:** the page is served and the catalog lists the game.
+      - **The nine new languages,** at 360 to 1280 px in both themes: a short text, its direction, the HUD's unit, a wrong key marked and counted, the language's punctuation typed plain, the end's speed and accuracy, the menu's best, axe, fit and no errors.
+      - **Japanese and Chinese:** typed through a simulated input method (Chrome's composition events). Composing text isn't marked wrong, and accuracy stays 100%.
+      - **Screenshots:** Hindi and Arabic look right mid-word.
+  - **To decide:** the Swift Fingers achievement compares a game's best score with 40, 70 and 100. In Japanese and Chinese that's characters a minute, so it comes far sooner. Options: leave it, or give the achievement a pack condition (an SDK change).
+  - **Needs:**
+    - **Redeploy `submit-match`** (with the owner's word).
+    - **Native review:** the nine sets of passages.
+
 ## Known issues
 
 - **Tables past Workers Free's daily limit (Phase 12):** a table game in a room (cards, Draw & Guess and the like) keeps trying to reach the arena server until 00:00 UTC, as real-time matches did before their fix. Its session could give up after 15 s and report `unreachable` the same way; a table has no bots on the device to offer, so the notice would offer Try again and leaving.

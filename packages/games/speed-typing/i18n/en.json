@@ -1,10 +1,10 @@
 {
   "name": "Speed Typing",
   "tagline": "Type a passage word by word: how many words a minute?",
-  "description": "Play Speed Typing free: a typing test on classic and original texts, alone or in a race with friends, in English and Bulgarian.",
+  "description": "Play Speed Typing free: a typing test on classic and original texts, alone or in a race with friends, in 11 languages.",
   "about": [
     "Speed Typing is a typing test and a race: type a passage exactly, word by word, as fast as you can. Your speed is measured in words per minute, counting a word as five characters with spaces, and your accuracy shows how many of your key presses were right.",
-    "The passages come from public-domain classics, such as Jane Austen, Charles Dickens, Lewis Carroll and H. G. Wells, and from short texts written for kefche about everyday things. Choose a short text, a sentence or two, or a whole passage. Speed Typing is played in English and Bulgarian, with Bulgarian classics by Botev, Vazov, Yavorov and Aleko Konstantinov.",
+    "The passages come from public-domain classics, such as Jane Austen, Charles Dickens, Lewis Carroll and H. G. Wells, and from short texts written for kefche about everyday things. Choose a short text, a sentence or two, or a whole passage. Speed Typing is played in all 11 of kefche's languages, with Bulgarian classics by Botev, Vazov, Yavorov and Aleko Konstantinov, and texts written for kefche in the others.",
     "Practise alone and beat your best on this device, or race up to seven friends in a private or public room on the same text. Leaderboards keep the best speeds for each language and length. Speeds are measured on each player's own device."
   ],
   "howToPlay": [
@@ -18,7 +18,7 @@
     "Use a real keyboard for your best speed; a phone's keyboard works too.",
     "Backspace takes a letter back. Pasting doesn't work.",
     "Curly quotes and long dashes from a phone keyboard count as the plain ones.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А)."
+    "A keyboard without the language's letters still types them: Bulgarian phonetically (A gives А), Russian and Arabic by key. In Japanese and Chinese, each phrase counts once your input method commits it."
   ],
   "tips": [
     "Look at the text, not at your hands, and keep your fingers on the middle row.",
@@ -34,7 +34,7 @@
     },
     {
       "question": "How is my speed counted?",
-      "answer": "In words per minute: every five characters you typed, spaces included, count as one word, over the time from your first key to the last word."
+      "answer": "In words per minute: every five characters you typed, spaces included, count as one word, over the time from your first key to the last word. In Japanese and Chinese, typed through an input method, it's characters a minute."
     },
     {
       "question": "Where do the texts come from?",
@@ -57,12 +57,15 @@
     "shortDetail": "A sentence or two, about 20 words",
     "longDetail": "A whole passage, 30 to 70 words",
     "best": "Best: {n} WPM",
+    "bestCpm": "Best: {n} CPM",
     "loadFailed": "The text didn't load. Try again.",
     "loading": "Getting the text ready…",
     "wpm": "WPM",
+    "cpm": "CPM",
     "accuracy": "Accuracy",
     "percent": "{n}%",
     "words": "Words",
+    "chars": "Characters",
     "wordsOf": "{n} of {total}",
     "textLabel": "The text to type",
     "typeHere": "Type the text here",
@@ -70,13 +73,23 @@
     "from": "From {source}",
     "original": "Written for kefche",
     "wpmTotal": "{n} words a minute",
+    "cpmTotal": "{n} characters a minute",
     "accuracyTotal": "Accuracy: {n}%",
     "timeTotal": "Time: {s} s",
     "newBest": "New best!",
     "unfinished": "Not finished: a speed counts only for the whole text.",
     "packOption": "Texts in",
     "packEn": "English",
-    "packBg": "Bulgarian"
+    "packBg": "Bulgarian",
+    "packDe": "German",
+    "packEs": "Spanish",
+    "packFr": "French",
+    "packPt": "Portuguese",
+    "packRu": "Russian",
+    "packAr": "Arabic",
+    "packHi": "Hindi",
+    "packJa": "Japanese",
+    "packZh": "Chinese"
   },
   "achievements": {
     "played": {
@@ -92,6 +105,24 @@
     "en-short": "Best speed · English, short",
     "en-long": "Best speed · English, long",
     "bg-short": "Best speed · Bulgarian, short",
-    "bg-long": "Best speed · Bulgarian, long"
+    "bg-long": "Best speed · Bulgarian, long",
+    "de-short": "Best speed · German, short",
+    "de-long": "Best speed · German, long",
+    "es-short": "Best speed · Spanish, short",
+    "es-long": "Best speed · Spanish, long",
+    "fr-short": "Best speed · French, short",
+    "fr-long": "Best speed · French, long",
+    "pt-short": "Best speed · Portuguese, short",
+    "pt-long": "Best speed · Portuguese, long",
+    "ru-short": "Best speed · Russian, short",
+    "ru-long": "Best speed · Russian, long",
+    "ar-short": "Best speed · Arabic, short",
+    "ar-long": "Best speed · Arabic, long",
+    "hi-short": "Best speed · Hindi, short",
+    "hi-long": "Best speed · Hindi, long",
+    "ja-short": "Best speed · Japanese, short",
+    "ja-long": "Best speed · Japanese, long",
+    "zh-short": "Best speed · Chinese, short",
+    "zh-long": "Best speed · Chinese, long"
   }
 }

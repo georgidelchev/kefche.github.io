@@ -975,23 +975,23 @@ function integrate(world, h, force) {
     ball.vx *= dragKeep;
     ball.vy *= dragKeep;
     if (s.rolling > 0) {
-      const speed2 = speedOf(ball.vx, ball.vy);
-      if (speed2 > 0) {
-        const keep = Math.max(0, speed2 - s.rolling * h) / speed2;
+      const speed3 = speedOf(ball.vx, ball.vy);
+      if (speed3 > 0) {
+        const keep = Math.max(0, speed3 - s.rolling * h) / speed3;
         ball.vx *= keep;
         ball.vy *= keep;
       }
     }
     ball.w *= spinKeep;
-    const speed = speedOf(ball.vx, ball.vy);
-    const move5 = speed * h;
+    const speed2 = speedOf(ball.vx, ball.vy);
+    const move5 = speed2 * h;
     if (move5 > ball.r * s.maxMove * 2) {
       const hit = castCircle(
         world,
         ball.x,
         ball.y,
-        ball.vx / speed,
-        ball.vy / speed,
+        ball.vx / speed2,
+        ball.vy / speed2,
         ball.r,
         move5,
         index,
@@ -999,8 +999,8 @@ function integrate(world, h, force) {
       );
       if (hit) {
         const travel = Math.min(move5, hit.distance + ball.r * SWEEP_OVERLAP);
-        ball.x += ball.vx / speed * travel;
-        ball.y += ball.vy / speed * travel;
+        ball.x += ball.vx / speed2 * travel;
+        ball.y += ball.vy / speed2 * travel;
         return;
       }
     }
@@ -1747,10 +1747,10 @@ var engine3 = {
         vx = input.dx * MALLET_SPEED;
         vy = input.dy * MALLET_SPEED;
       }
-      const speed2 = Math.sqrt(vx * vx + vy * vy);
-      if (speed2 > MALLET_SPEED) {
-        vx = vx / speed2 * MALLET_SPEED;
-        vy = vy / speed2 * MALLET_SPEED;
+      const speed3 = Math.sqrt(vx * vx + vy * vy);
+      if (speed3 > MALLET_SPEED) {
+        vx = vx / speed3 * MALLET_SPEED;
+        vy = vy / speed3 * MALLET_SPEED;
       }
       mallet.vx = vx;
       mallet.vy = vy;
@@ -1769,10 +1769,10 @@ var engine3 = {
       mallet.x = Math.max(MALLET_R, Math.min(WIDTH - MALLET_R, mallet.x));
       mallet.y = Math.max(y0, Math.min(y1, mallet.y));
     });
-    const speed = Math.sqrt(puck.vx * puck.vx + puck.vy * puck.vy);
-    if (speed > PUCK_MAX) {
-      puck.vx = puck.vx / speed * PUCK_MAX;
-      puck.vy = puck.vy / speed * PUCK_MAX;
+    const speed2 = Math.sqrt(puck.vx * puck.vx + puck.vy * puck.vy);
+    if (speed2 > PUCK_MAX) {
+      puck.vx = puck.vx / speed2 * PUCK_MAX;
+      puck.vy = puck.vy / speed2 * PUCK_MAX;
     }
     for (const contact of contacts) {
       if (contact.a !== 0 && contact.b !== 0) continue;
@@ -1840,9 +1840,9 @@ var player = (thinkEvery, error) => ({
     const guardY = seat === 0 ? HEIGHT - 12 : 12;
     const mine = seat === 0 ? puck.y > HEIGHT / 2 : puck.y < HEIGHT / 2;
     const coming = puck.vy * toward3 > 8;
-    const speed = Math.sqrt(puck.vx * puck.vx + puck.vy * puck.vy);
+    const speed2 = Math.sqrt(puck.vx * puck.vx + puck.vy * puck.vy);
     if (coming) {
-      const hurry = 1 + speed / 35;
+      const hurry = 1 + speed2 / 35;
       const ticks = (guardY - puck.y) / puck.vy;
       const span = WIDTH - 2 * PUCK_R;
       let across4 = puck.x - PUCK_R + puck.vx * Math.max(0, ticks);
@@ -4810,12 +4810,12 @@ function startWave(world, rng) {
     const len = Math.sqrt(dx * dx + dy * dy) || 1;
     dx /= len;
     dy /= len;
-    const speed = ROCK_SPEED + rng.next() * 7 + world.wave * 0.9;
+    const speed2 = ROCK_SPEED + rng.next() * 7 + world.wave * 0.9;
     world.rocks.push({
       x: rng.next() * WIDTH2,
       y: rng.next() * HEIGHT2 * 0.3,
-      vx: dx * speed,
-      vy: dy * speed,
+      vx: dx * speed2,
+      vy: dy * speed2,
       size: 0
     });
   }
@@ -4874,10 +4874,10 @@ var engine7 = {
         vx = input.dx * SHIP_SPEED;
         vy = input.dy * SHIP_SPEED;
       }
-      const speed = Math.sqrt(vx * vx + vy * vy);
-      if (speed > SHIP_SPEED) {
-        vx = vx / speed * SHIP_SPEED;
-        vy = vy / speed * SHIP_SPEED;
+      const speed2 = Math.sqrt(vx * vx + vy * vy);
+      if (speed2 > SHIP_SPEED) {
+        vx = vx / speed2 * SHIP_SPEED;
+        vy = vy / speed2 * SHIP_SPEED;
       }
       ship.x = wrap(ship.x + vx * DT2, WIDTH2);
       ship.y = wrap(ship.y + vy * DT2, HEIGHT2);
@@ -5504,8 +5504,8 @@ var engine9 = {
       if (typeof vx !== "number" || typeof vy !== "number" || !Number.isInteger(vx) || !Number.isInteger(vy) || vx <= 0 || vy <= 0 || state.ticks >= ROUND_TICKS || state.ticks < state.ready) {
         return state;
       }
-      const speed = Math.sqrt(vx * vx + vy * vy);
-      if (speed < MIN_SPEED || speed > MAX_SPEED) return state;
+      const speed2 = Math.sqrt(vx * vx + vy * vy);
+      if (speed2 < MIN_SPEED || speed2 > MAX_SPEED) return state;
       const slot = state.world.balls.findIndex((ball2) => !ball2.active);
       if (slot < 0) return state;
       const world2 = cloneWorld(state.world);
@@ -5698,9 +5698,9 @@ function meet(ball, p) {
   const rvx = ball.vx - p.vx;
   const rvy = ball.vy - p.vy;
   if (!p.touching || rvx * ux + rvy * uy < 0) {
-    const speed = clamp2(HIT_KEEP * Math.sqrt(rvx * rvx + rvy * rvy) + HIT_BASE, POP, BALL_MAX);
-    ball.vx = ux * speed;
-    ball.vy = uy * speed;
+    const speed2 = clamp2(HIT_KEEP * Math.sqrt(rvx * rvx + rvy * rvy) + HIT_BASE, POP, BALL_MAX);
+    ball.vx = ux * speed2;
+    ball.vy = uy * speed2;
   }
   return true;
 }
@@ -5904,10 +5904,10 @@ var player3 = (thinkEvery, error, choosy, spike) => ({
     const me = world.players[seat];
     const home2 = homeOf3(seat, n);
     if (!me || world.pause > 0) return { target: home2, dx: 0, jump: false };
-    const speed = Math.sqrt(world.ball.vx * world.ball.vx + world.ball.vy * world.ball.vy);
+    const speed2 = Math.sqrt(world.ball.vx * world.ball.vx + world.ball.vy * world.ball.vy);
     const land = landing(world, side);
     const far = land ? Math.abs(land.x - me.x) : 0;
-    const off = () => (rng.next() + rng.next() - 1) * error * (1 + speed / 40 + far / 10);
+    const off = () => (rng.next() + rng.next() - 1) * error * (1 + speed2 / 40 + far / 10);
     if (!land) return { target: home2 + off(), dx: 0, jump: false };
     const mate = world.players[seat >= 2 ? seat - 2 : seat + 2];
     if (mate && Math.abs(mate.x - land.x) < Math.abs(me.x - land.x) - 1) {
@@ -6452,10 +6452,10 @@ function play2(balls, shot, record = false) {
   const radians = shot.angle / 10 * Math.PI / 180;
   const ux = detCos(radians);
   const uy = detSin(radians);
-  const speed = shot.power / 100;
+  const speed2 = shot.power / 100;
   if (cue) {
-    cue.vx = ux * speed;
-    cue.vy = uy * speed;
+    cue.vx = ux * speed2;
+    cue.vy = uy * speed2;
   }
   const world = createWorld(bodies, CUSHIONS, {
     rolling: 0.2,
@@ -6476,7 +6476,7 @@ function play2(balls, shot, record = false) {
         const otherBall = contact.a === cueIndex ? contact.b : contact.b === cueIndex ? contact.a : -1;
         if (otherBall >= 0) {
           firstHit = live2[otherBall]?.n ?? null;
-          const kick = shot.spin * SPIN_KICK * speed;
+          const kick = shot.spin * SPIN_KICK * speed2;
           cue.vx += ux * kick;
           cue.vy += uy * kick;
           break;
@@ -7388,9 +7388,9 @@ function roll2(standing, thrown, record = false) {
   const a = thrown.angle / 10 * (Math.PI / 180);
   const sin = detSin(a);
   const cos = detCos(a);
-  const speed = thrown.speed / 100;
-  ball.vx = speed * sin;
-  ball.vy = speed * cos;
+  const speed2 = thrown.speed / 100;
+  ball.vx = speed2 * sin;
+  ball.vy = speed2 * cos;
   const pins = PIN_SPOTS.map(([x, y], i) => {
     const pin = makeBall(x, y, PIN_R, { invMass: 1 / 1.5, restitution: 0.75, friction: 0.15 });
     pin.active = (standing & 1 << i) !== 0;
@@ -7417,10 +7417,10 @@ function roll2(standing, thrown, record = false) {
     for (const body of world.balls) if (body.active && body.y > PIT) body.active = false;
     stepPhysics(world, STEP2, force);
     frames?.push({
-      ball: gutter ? [Math.sign(ball.x) * (LANE_HALF + 0.08), ball.y + speed * STEP2] : [ball.x, ball.y],
+      ball: gutter ? [Math.sign(ball.x) * (LANE_HALF + 0.08), ball.y + speed2 * STEP2] : [ball.x, ball.y],
       pins: pins.map((pin) => [pin.x, pin.y])
     });
-    if (gutter) ball.y += speed * STEP2;
+    if (gutter) ball.y += speed2 * STEP2;
     const moving2 = world.balls.some((body) => body.active && !body.sleeping);
     if (!moving2 && (gutter || !ball.active || ball.y > HEAD_PIN)) break;
   }
@@ -7482,9 +7482,9 @@ function total(rolls, frames) {
 }
 var validThrow = (action) => {
   if (typeof action !== "object" || action === null) return false;
-  const { x, angle, speed, hook } = action;
+  const { x, angle, speed: speed2, hook } = action;
   const int = (v, low4, high) => typeof v === "number" && Number.isInteger(v) && v >= low4 && v <= high;
-  return Object.keys(action).length === 4 && int(x, -MAX_X, MAX_X) && int(angle, -MAX_ANGLE, MAX_ANGLE) && int(speed, MIN_SPEED2, MAX_SPEED2) && int(hook, -MAX_HOOK, MAX_HOOK);
+  return Object.keys(action).length === 4 && int(x, -MAX_X, MAX_X) && int(angle, -MAX_ANGLE, MAX_ANGLE) && int(speed2, MIN_SPEED2, MAX_SPEED2) && int(hook, -MAX_HOOK, MAX_HOOK);
 };
 var STAND_IN_THROWS = [
   { x: 0, angle: 0, speed: 800, hook: 0 },
@@ -8153,11 +8153,11 @@ function speedNow(world) {
 }
 function launch(world, ball) {
   const p = world.paddles[ball.held];
-  const speed = speedNow(world);
+  const speed2 = speedNow(world);
   const lean = p && p.x < WIDTH4 / 2 ? 0.35 : -0.35;
   const len = Math.sqrt(lean * lean + 1);
-  ball.vx = lean / len * speed;
-  ball.vy = -1 / len * speed;
+  ball.vx = lean / len * speed2;
+  ball.vy = -1 / len * speed2;
   ball.held = -1;
 }
 var live = (b) => b === 1 || b === 2 || b === 3;
@@ -8233,16 +8233,16 @@ var engine18 = {
     });
     if (world.balls.some((b) => b.held >= 0)) world.waiting++;
     if (world.slow > 0) world.slow--;
-    const speed = speedNow(world);
+    const speed2 = speedNow(world);
     for (let s = 0; s < SUBSTEPS2; s++) {
       for (const ball of world.balls) {
         if (ball.held >= 0) continue;
         const v = Math.sqrt(ball.vx * ball.vx + ball.vy * ball.vy) || 1;
-        ball.vx = ball.vx / v * speed;
-        ball.vy = ball.vy / v * speed;
-        if (Math.abs(ball.vy) < speed * 0.3) {
-          ball.vy = (ball.vy < 0 ? -1 : 1) * speed * 0.3;
-          const sx = Math.sqrt(speed * speed - ball.vy * ball.vy);
+        ball.vx = ball.vx / v * speed2;
+        ball.vy = ball.vy / v * speed2;
+        if (Math.abs(ball.vy) < speed2 * 0.3) {
+          ball.vy = (ball.vy < 0 ? -1 : 1) * speed2 * 0.3;
+          const sx = Math.sqrt(speed2 * speed2 - ball.vy * ball.vy);
           ball.vx = (ball.vx < 0 ? -1 : 1) * sx;
         }
         for (const axis of ["x", "y"]) {
@@ -8306,8 +8306,8 @@ var engine18 = {
               const off = clamp3((ball.x - p.x) / (p.w / 2 + BALL_R5), -1, 1);
               const ax = clamp3(off * EDGE + (rng.next() - 0.5) * 0.06, -EDGE, EDGE);
               const ay = -Math.sqrt(1 - ax * ax);
-              ball.vx = ax * speed;
-              ball.vy = ay * speed;
+              ball.vx = ax * speed2;
+              ball.vy = ay * speed2;
               ball.y = top2 - BALL_R5;
               world.hit = "paddle";
             }
@@ -8426,8 +8426,8 @@ var player5 = (thinkEvery, error) => ({
     const land = landing2(world);
     const launchNow = world.waiting > 15;
     const ball = world.balls.find((b) => b.held < 0);
-    const speed = ball ? Math.sqrt(ball.vx * ball.vx + ball.vy * ball.vy) : BALL_SPEED;
-    const off = (rng.next() + rng.next() - 1) * error * (speed / BALL_SPEED);
+    const speed2 = ball ? Math.sqrt(ball.vx * ball.vx + ball.vy * ball.vy) : BALL_SPEED;
+    const off = (rng.next() + rng.next() - 1) * error * (speed2 / BALL_SPEED);
     if (land !== null && land >= x0 - p.w / 2 && land <= x1 + p.w / 2) {
       let sx = 0;
       let sy = 0;
@@ -8575,11 +8575,11 @@ var engine19 = {
       }
       ball.vx += ux * ACCEL * DT7;
       ball.vy += uy * ACCEL * DT7;
-      const speed = Math.sqrt(ball.vx * ball.vx + ball.vy * ball.vy);
+      const speed2 = Math.sqrt(ball.vx * ball.vx + ball.vy * ball.vy);
       const cap = car.boosted < 20 ? TOP + BOOST : TOP;
-      if (speed > cap) {
-        ball.vx = ball.vx / speed * cap;
-        ball.vy = ball.vy / speed * cap;
+      if (speed2 > cap) {
+        ball.vx = ball.vx / speed2 * cap;
+        ball.vy = ball.vy / speed2 * cap;
       }
       if (input && input.boost !== car.pressed) {
         car.pressed = input.boost;
@@ -17551,1156 +17551,389 @@ var ja_default = {
     }
   ],
   also: {
-    \u4E2D\u56FD: [
-      "\u3061\u3085\u3046\u3054\u304F"
-    ],
-    \u65E5\u672C: [
-      "\u306B\u307B\u3093",
-      "\u306B\u3063\u307D\u3093"
-    ],
-    \u97D3\u56FD: [
-      "\u304B\u3093\u3053\u304F"
-    ],
-    \u5317\u671D\u9BAE: [
-      "\u304D\u305F\u3061\u3087\u3046\u305B\u3093"
-    ],
-    \u4E2D\u592E\u30A2\u30D5\u30EA\u30AB: [
-      "\u3061\u3085\u3046\u304A\u3046\u3042\u3075\u308A\u304B"
-    ],
-    \u8D64\u9053\u30AE\u30CB\u30A2: [
-      "\u305B\u304D\u3069\u3046\u304E\u306B\u3042"
-    ],
-    \u6771\u30C6\u30A3\u30E2\u30FC\u30EB: [
-      "\u3072\u304C\u3057\u3066\u3043\u3082\u30FC\u308B"
-    ],
-    \u5317\u30DE\u30B1\u30C9\u30CB\u30A2: [
-      "\u304D\u305F\u307E\u3051\u3069\u306B\u3042"
-    ],
-    \u5357\u30A2\u30D5\u30EA\u30AB: [
-      "\u307F\u306A\u307F\u3042\u3075\u308A\u304B"
-    ],
-    \u5357\u30B9\u30FC\u30C0\u30F3: [
-      "\u307F\u306A\u307F\u3059\u30FC\u3060\u3093"
-    ],
-    \u53F0\u6E7E: [
-      "\u305F\u3044\u308F\u3093"
-    ],
-    \u30A2\u30E1\u30EA\u30AB\u5408\u8846\u56FD: [
-      "\u3042\u3081\u308A\u304B\u304C\u3063\u3057\u3085\u3046\u3053\u304F"
-    ],
-    \u7C73\u56FD: [
-      "\u3079\u3044\u3053\u304F"
-    ],
-    \u82F1\u56FD: [
-      "\u3048\u3044\u3053\u304F"
-    ],
-    \u9752\u68EE: [
-      "\u3042\u304A\u3082\u308A"
-    ],
-    \u79CB\u7530: [
-      "\u3042\u304D\u305F"
-    ],
-    \u65ED\u5DDD: [
-      "\u3042\u3055\u3072\u304B\u308F"
-    ],
-    \u71B1\u6D77: [
-      "\u3042\u305F\u307F"
-    ],
-    \u5C3C\u5D0E: [
-      "\u3042\u307E\u304C\u3055\u304D"
-    ],
-    \u660E\u77F3: [
-      "\u3042\u304B\u3057"
-    ],
-    \u539A\u6728: [
-      "\u3042\u3064\u304E"
-    ],
-    \u4F0A\u52E2: [
-      "\u3044\u305B"
-    ],
-    \u4E00\u5BAE: [
-      "\u3044\u3061\u306E\u307F\u3084"
-    ],
-    \u8328\u6728: [
-      "\u3044\u3070\u3089\u304D"
-    ],
-    \u4ECA\u6CBB: [
-      "\u3044\u307E\u3070\u308A"
-    ],
-    \u5CA9\u56FD: [
-      "\u3044\u308F\u304F\u306B"
-    ],
-    \u51FA\u96F2: [
-      "\u3044\u305A\u3082"
-    ],
-    \u5B87\u90FD\u5BAE: [
-      "\u3046\u3064\u306E\u307F\u3084"
-    ],
-    \u6D66\u5B89: [
-      "\u3046\u3089\u3084\u3059"
-    ],
-    \u4E0A\u7530: [
-      "\u3046\u3048\u3060"
-    ],
-    \u5B87\u6CBB: [
-      "\u3046\u3058"
-    ],
-    \u6D66\u548C: [
-      "\u3046\u3089\u308F"
-    ],
-    \u6C5F\u5225: [
-      "\u3048\u3079\u3064"
-    ],
-    \u6075\u90A3: [
-      "\u3048\u306A"
-    ],
-    \u5927\u962A: [
-      "\u304A\u304A\u3055\u304B"
-    ],
-    \u5CA1\u5C71: [
-      "\u304A\u304B\u3084\u307E"
-    ],
-    \u6C96\u7E04: [
-      "\u304A\u304D\u306A\u308F"
-    ],
-    \u5C0F\u6A3D: [
-      "\u304A\u305F\u308B"
-    ],
-    \u5927\u5206: [
-      "\u304A\u304A\u3044\u305F"
-    ],
-    \u5E2F\u5E83: [
-      "\u304A\u3073\u3072\u308D"
-    ],
-    \u5C3E\u9053: [
-      "\u304A\u306E\u307F\u3061"
-    ],
-    \u5CA1\u5D0E: [
-      "\u304A\u304B\u3056\u304D"
-    ],
-    \u5C0F\u7530\u539F: [
-      "\u304A\u3060\u308F\u3089"
-    ],
-    \u9E7F\u5150\u5CF6: [
-      "\u304B\u3054\u3057\u307E"
-    ],
-    \u91D1\u6CA2: [
-      "\u304B\u306A\u3056\u308F"
-    ],
-    \u5DDD\u5D0E: [
-      "\u304B\u308F\u3055\u304D"
-    ],
-    \u938C\u5009: [
-      "\u304B\u307E\u304F\u3089"
-    ],
-    \u67CF: [
-      "\u304B\u3057\u308F"
-    ],
-    \u6625\u65E5\u90E8: [
-      "\u304B\u3059\u304B\u3079"
-    ],
-    \u52A0\u8CC0: [
-      "\u304B\u304C"
-    ],
-    \u5DDD\u8D8A: [
-      "\u304B\u308F\u3054\u3048"
-    ],
-    \u4EAC\u90FD: [
-      "\u304D\u3087\u3046\u3068"
-    ],
-    \u5317\u4E5D\u5DDE: [
-      "\u304D\u305F\u304D\u3085\u3046\u3057\u3085\u3046"
-    ],
-    \u5C90\u961C: [
-      "\u304E\u3075"
-    ],
-    \u6850\u751F: [
-      "\u304D\u308A\u3085\u3046"
-    ],
-    \u6728\u66F4\u6D25: [
-      "\u304D\u3055\u3089\u3065"
-    ],
-    \u541B\u6D25: [
-      "\u304D\u307F\u3064"
-    ],
-    \u718A\u672C: [
-      "\u304F\u307E\u3082\u3068"
-    ],
-    \u5009\u6577: [
-      "\u304F\u3089\u3057\u304D"
-    ],
-    \u91E7\u8DEF: [
-      "\u304F\u3057\u308D"
-    ],
-    \u4E45\u7559\u7C73: [
-      "\u304F\u308B\u3081"
-    ],
-    \u5449: [
-      "\u304F\u308C"
-    ],
-    \u8349\u6D25: [
-      "\u304F\u3055\u3064"
-    ],
-    \u795E\u6238: [
-      "\u3053\u3046\u3079"
-    ],
-    \u9AD8\u77E5: [
-      "\u3053\u3046\u3061"
-    ],
-    \u90E1\u5C71: [
-      "\u3053\u304A\u308A\u3084\u307E"
-    ],
-    \u5C0F\u677E: [
-      "\u3053\u307E\u3064"
-    ],
-    \u7532\u5E9C: [
-      "\u3053\u3046\u3075"
-    ],
-    \u8D8A\u8C37: [
-      "\u3053\u3057\u304C\u3084"
-    ],
-    \u5C0F\u5009: [
-      "\u3053\u304F\u3089"
-    ],
-    \u672D\u5E4C: [
-      "\u3055\u3063\u307D\u308D"
-    ],
-    \u583A: [
-      "\u3055\u304B\u3044"
-    ],
-    \u4F50\u8CC0: [
-      "\u3055\u304C"
-    ],
-    \u4F50\u4E16\u4FDD: [
-      "\u3055\u305B\u307C"
-    ],
-    \u76F8\u6A21\u539F: [
-      "\u3055\u304C\u307F\u306F\u3089"
-    ],
-    \u9152\u7530: [
-      "\u3055\u304B\u305F"
-    ],
-    \u9759\u5CA1: [
-      "\u3057\u305A\u304A\u304B"
-    ],
-    \u4E0B\u95A2: [
-      "\u3057\u3082\u306E\u305B\u304D"
-    ],
-    \u5869\u5C3B: [
-      "\u3057\u304A\u3058\u308A"
-    ],
-    \u5CF6\u7530: [
-      "\u3057\u307E\u3060"
-    ],
-    \u4E0B\u7530: [
-      "\u3057\u3082\u3060"
-    ],
-    \u4E0A\u6D77: [
-      "\u3057\u3083\u3093\u306F\u3044"
-    ],
-    \u9234\u9E7F: [
-      "\u3059\u305A\u304B"
-    ],
-    \u9808\u8CC0\u5DDD: [
-      "\u3059\u304B\u304C\u308F"
-    ],
-    \u8ACF\u8A2A: [
-      "\u3059\u308F"
-    ],
-    \u5439\u7530: [
-      "\u3059\u3044\u305F"
-    ],
-    \u9AD8\u677E: [
-      "\u305F\u304B\u307E\u3064"
-    ],
-    \u9AD8\u5D0E: [
-      "\u305F\u304B\u3055\u304D"
-    ],
-    \u9AD8\u5C71: [
-      "\u305F\u304B\u3084\u307E"
-    ],
-    \u7ACB\u5DDD: [
-      "\u305F\u3061\u304B\u308F"
-    ],
-    \u7530\u8FBA: [
-      "\u305F\u306A\u3079"
-    ],
-    \u9928\u5C71: [
-      "\u305F\u3066\u3084\u307E"
-    ],
-    \u9AD8\u69FB: [
-      "\u305F\u304B\u3064\u304D"
-    ],
-    \u53F0\u5317: [
-      "\u305F\u3044\u307A\u3044"
-    ],
-    \u6771\u4EAC: [
-      "\u3068\u3046\u304D\u3087\u3046"
-    ],
-    \u5BCC\u5C71: [
-      "\u3068\u3084\u307E"
-    ],
-    \u5FB3\u5CF6: [
-      "\u3068\u304F\u3057\u307E"
-    ],
-    \u9CE5\u53D6: [
-      "\u3068\u3063\u3068\u308A"
-    ],
-    \u8C4A\u7530: [
-      "\u3068\u3088\u305F"
-    ],
-    \u8C4A\u6A4B: [
-      "\u3068\u3088\u306F\u3057"
-    ],
-    \u6240\u6CA2: [
-      "\u3068\u3053\u308D\u3056\u308F"
-    ],
-    \u82EB\u5C0F\u7267: [
-      "\u3068\u307E\u3053\u307E\u3044"
-    ],
-    \u540D\u53E4\u5C4B: [
-      "\u306A\u3054\u3084"
-    ],
-    \u9577\u5D0E: [
-      "\u306A\u304C\u3055\u304D"
-    ],
-    \u9577\u91CE: [
-      "\u306A\u304C\u306E"
-    ],
-    \u5948\u826F: [
-      "\u306A\u3089"
-    ],
-    \u90A3\u8987: [
-      "\u306A\u306F"
-    ],
-    \u6210\u7530: [
-      "\u306A\u308A\u305F"
-    ],
-    \u9577\u5CA1: [
-      "\u306A\u304C\u304A\u304B"
-    ],
-    \u5357\u4EAC: [
-      "\u306A\u3093\u304D\u3093"
-    ],
-    \u6D5C\u677E: [
-      "\u306F\u307E\u307E\u3064"
-    ],
-    \u51FD\u9928: [
-      "\u306F\u3053\u3060\u3066"
-    ],
-    \u516B\u738B\u5B50: [
-      "\u306F\u3061\u304A\u3046\u3058"
-    ],
-    \u535A\u591A: [
-      "\u306F\u304B\u305F"
-    ],
-    \u7BB1\u6839: [
-      "\u306F\u3053\u306D"
-    ],
-    \u767D\u99AC: [
-      "\u306F\u304F\u3070"
-    ],
-    \u5E83\u5CF6: [
-      "\u3072\u308D\u3057\u307E"
-    ],
-    \u59EB\u8DEF: [
-      "\u3072\u3081\u3058"
-    ],
-    \u5F18\u524D: [
-      "\u3072\u308D\u3055\u304D"
-    ],
-    \u65E5\u7ACB: [
-      "\u3072\u305F\u3061"
-    ],
-    \u679A\u65B9: [
-      "\u3072\u3089\u304B\u305F"
-    ],
-    \u5E73\u585A: [
-      "\u3072\u3089\u3064\u304B"
-    ],
-    \u5F66\u6839: [
-      "\u3072\u3053\u306D"
-    ],
-    \u6771\u5927\u962A: [
-      "\u3072\u304C\u3057\u304A\u304A\u3055\u304B"
-    ],
-    \u798F\u5CA1: [
-      "\u3075\u304F\u304A\u304B"
-    ],
-    \u798F\u5CF6: [
-      "\u3075\u304F\u3057\u307E"
-    ],
-    \u798F\u4E95: [
-      "\u3075\u304F\u3044"
-    ],
-    \u5BCC\u58EB: [
-      "\u3075\u3058"
-    ],
-    \u8239\u6A4B: [
-      "\u3075\u306A\u3070\u3057"
-    ],
-    \u5E9C\u4E2D: [
-      "\u3075\u3061\u3085\u3046"
-    ],
-    \u85E4\u6CA2: [
-      "\u3075\u3058\u3055\u308F"
-    ],
-    \u798F\u5C71: [
-      "\u3075\u304F\u3084\u307E"
-    ],
-    \u91DC\u5C71: [
-      "\u3077\u3055\u3093"
-    ],
-    \u677E\u5C71: [
-      "\u307E\u3064\u3084\u307E"
-    ],
-    \u677E\u672C: [
-      "\u307E\u3064\u3082\u3068"
-    ],
-    \u677E\u6C5F: [
-      "\u307E\u3064\u3048"
-    ],
-    \u524D\u6A4B: [
-      "\u307E\u3048\u3070\u3057"
-    ],
-    \u753A\u7530: [
-      "\u307E\u3061\u3060"
-    ],
-    \u821E\u9DB4: [
-      "\u307E\u3044\u3065\u308B"
-    ],
-    \u677E\u6238: [
-      "\u307E\u3064\u3069"
-    ],
-    \u5BAE\u5D0E: [
-      "\u307F\u3084\u3056\u304D"
-    ],
-    \u6C34\u6238: [
-      "\u307F\u3068"
-    ],
-    \u4E09\u9DF9: [
-      "\u307F\u305F\u304B"
-    ],
-    \u5BAE\u53E4: [
-      "\u307F\u3084\u3053"
-    ],
-    \u4E09\u5CF6: [
-      "\u307F\u3057\u307E"
-    ],
-    \u6A2A\u6D5C: [
-      "\u3088\u3053\u306F\u307E"
-    ],
-    \u4ED9\u53F0: [
-      "\u305B\u3093\u3060\u3044"
-    ],
-    \u65B0\u6F5F: [
-      "\u306B\u3044\u304C\u305F"
-    ],
-    \u76DB\u5CA1: [
-      "\u3082\u308A\u304A\u304B"
-    ],
-    \u5343\u8449: [
-      "\u3061\u3070"
-    ],
-    \u6D25: [
-      "\u3064"
-    ],
-    \u5C71\u5F62: [
-      "\u3084\u307E\u304C\u305F"
-    ],
-    \u548C\u6B4C\u5C71: [
-      "\u308F\u304B\u3084\u307E"
-    ],
-    \u5C71\u53E3: [
-      "\u3084\u307E\u3050\u3061"
-    ],
-    \u9577\u6D5C: [
-      "\u306A\u304C\u306F\u307E"
-    ],
-    \u5317\u4EAC: [
-      "\u307A\u304D\u3093"
-    ],
-    \u9999\u6E2F: [
-      "\u307B\u3093\u3053\u3093"
-    ],
-    \u72AC: [
-      "\u3044\u306C"
-    ],
-    \u99AC: [
-      "\u3046\u307E"
-    ],
-    \u725B: [
-      "\u3046\u3057"
-    ],
-    \u718A: [
-      "\u304F\u307E"
-    ],
-    \u733F: [
-      "\u3055\u308B"
-    ],
-    \u9E7F: [
-      "\u3057\u304B"
-    ],
-    \u864E: [
-      "\u3068\u3089"
-    ],
-    \u7F8A: [
-      "\u3072\u3064\u3058"
-    ],
-    \u8C5A: [
-      "\u3076\u305F"
-    ],
-    \u732B: [
-      "\u306D\u3053"
-    ],
-    \u6885: [
-      "\u3046\u3081"
-    ],
-    \u83CA: [
-      "\u304D\u304F"
-    ],
-    \u685C: [
-      "\u3055\u304F\u3089"
-    ],
-    \u6749: [
-      "\u3059\u304E"
-    ],
-    \u7AF9: [
-      "\u305F\u3051"
-    ],
-    \u85E4: [
-      "\u3075\u3058"
-    ],
-    \u677E: [
-      "\u307E\u3064"
-    ],
-    \u63DA\u3052\u51FA\u3057\u8C46\u8150: [
-      "\u3042\u3052\u3060\u3057\u3069\u3046\u3075"
-    ],
-    \u539A\u63DA\u3052: [
-      "\u3042\u3064\u3042\u3052"
-    ],
-    \u7518\u9152: [
-      "\u3042\u307E\u3056\u3051"
-    ],
-    \u3044\u306A\u308A\u5BFF\u53F8: [
-      "\u3044\u306A\u308A\u305A\u3057"
-    ],
-    \u30A4\u30AB\u713C\u304D: [
-      "\u3044\u304B\u3084\u304D"
-    ],
-    \u828B: [
-      "\u3044\u3082"
-    ],
-    \u4F0A\u52E2\u6D77\u8001: [
-      "\u3044\u305B\u3048\u3073"
-    ],
-    \u6885\u5E72\u3057: [
-      "\u3046\u3081\u307C\u3057"
-    ],
-    \u3046\u306A\u91CD: [
-      "\u3046\u306A\u3058\u3085\u3046"
-    ],
-    \u679D\u8C46: [
-      "\u3048\u3060\u307E\u3081"
-    ],
-    \u304A\u597D\u307F\u713C\u304D: [
-      "\u304A\u3053\u306E\u307F\u3084\u304D"
-    ],
-    \u304A\u8336: [
-      "\u304A\u3061\u3083"
-    ],
-    \u304A\u9905: [
-      "\u304A\u3082\u3061"
-    ],
-    \u67FF: [
-      "\u304B\u304D"
-    ],
-    \u304B\u3064\u4E3C: [
-      "\u304B\u3064\u3069\u3093"
-    ],
-    \u9903\u5B50: [
-      "\u304E\u3087\u3046\u3056"
-    ],
-    \u725B\u4E3C: [
-      "\u304E\u3085\u3046\u3069\u3093"
-    ],
-    \u725B\u4E73: [
-      "\u304E\u3085\u3046\u306B\u3085\u3046"
-    ],
-    \u6817: [
-      "\u304F\u308A"
-    ],
-    \u8349\u9905: [
-      "\u304F\u3055\u3082\u3061"
-    ],
-    \u3054\u98EF: [
-      "\u3054\u306F\u3093"
-    ],
-    \u523A\u8EAB: [
-      "\u3055\u3057\u307F"
-    ],
-    \u9BAD: [
-      "\u3055\u3051"
-    ],
-    \u685C\u9905: [
-      "\u3055\u304F\u3089\u3082\u3061"
-    ],
-    \u713C\u58F2: [
-      "\u3057\u3085\u3046\u307E\u3044"
-    ],
-    \u91A4\u6CB9: [
-      "\u3057\u3087\u3046\u3086"
-    ],
-    \u767D\u7389: [
-      "\u3057\u3089\u305F\u307E"
-    ],
-    \u5BFF\u53F8: [
-      "\u3059\u3057"
-    ],
-    \u3059\u304D\u713C\u304D: [
-      "\u3059\u304D\u3084\u304D"
-    ],
-    \u9162\u8C5A: [
-      "\u3059\u3076\u305F"
-    ],
-    \u305F\u3053\u713C\u304D: [
-      "\u305F\u3053\u3084\u304D"
-    ],
-    \u5375: [
-      "\u305F\u307E\u3054"
-    ],
-    \u5927\u6839: [
-      "\u3060\u3044\u3053\u3093"
-    ],
-    \u305F\u3044\u713C\u304D: [
-      "\u305F\u3044\u3084\u304D"
-    ],
-    \u56E3\u5B50: [
-      "\u3060\u3093\u3054"
-    ],
-    \u7AF9\u306E\u5B50: [
-      "\u305F\u3051\u306E\u3053"
-    ],
-    \u8C46\u8150: [
-      "\u3068\u3046\u3075"
-    ],
-    \u8C5A\u6C41: [
-      "\u3068\u3093\u3058\u308B"
-    ],
-    \u9D8F\u8089: [
-      "\u3068\u308A\u306B\u304F"
-    ],
-    \u3069\u3089\u713C\u304D: [
-      "\u3069\u3089\u3084\u304D"
-    ],
-    \u7D0D\u8C46: [
-      "\u306A\u3063\u3068\u3046"
-    ],
-    \u934B: [
-      "\u306A\u3079"
-    ],
-    \u68A8: [
-      "\u306A\u3057"
-    ],
-    \u6625\u5DFB\u304D: [
-      "\u306F\u308B\u307E\u304D"
-    ],
-    \u51B7\u5974: [
-      "\u3072\u3084\u3084\u3063\u3053"
-    ],
-    \u8C5A\u8089: [
-      "\u3076\u305F\u306B\u304F"
-    ],
-    \u62B9\u8336: [
-      "\u307E\u3063\u3061\u3083"
-    ],
-    \u8C46: [
-      "\u307E\u3081"
-    ],
-    \u5473\u564C\u6C41: [
-      "\u307F\u305D\u3057\u308B"
-    ],
-    \u713C\u304D\u305D\u3070: [
-      "\u3084\u304D\u305D\u3070"
-    ],
-    \u713C\u304D\u9CE5: [
-      "\u3084\u304D\u3068\u308A"
-    ],
-    \u5929\u3077\u3089: [
-      "\u3066\u3093\u3077\u3089"
-    ],
-    \u660E\u7F8E: [
-      "\u3042\u3051\u307F"
-    ],
-    \u4E00\u90CE: [
-      "\u3044\u3061\u308D\u3046"
-    ],
-    \u52C7: [
-      "\u3044\u3055\u3080"
-    ],
-    \u6075\u7F8E: [
-      "\u3048\u307F"
-    ],
-    \u82F1\u4E8C: [
-      "\u3048\u3044\u3058"
-    ],
-    \u4FEE: [
-      "\u304A\u3055\u3080"
-    ],
-    \u548C\u4E5F: [
-      "\u304B\u305A\u3084"
-    ],
-    \u9999\u7E54: [
-      "\u304B\u304A\u308A"
-    ],
-    \u6E05: [
-      "\u304D\u3088\u3057"
-    ],
-    \u4EAC\u5B50: [
-      "\u304D\u3087\u3046\u3053"
-    ],
-    \u4E45\u7F8E\u5B50: [
-      "\u304F\u307F\u3053"
-    ],
-    \u6D69\u4E8C: [
-      "\u3053\u3046\u3058"
-    ],
-    \u4E94\u90CE: [
-      "\u3054\u308D\u3046"
-    ],
-    \u8061: [
-      "\u3055\u3068\u3057"
-    ],
-    \u6C99\u7E54: [
-      "\u3055\u304A\u308A"
-    ],
-    \u7FD4\u592A: [
-      "\u3057\u3087\u3046\u305F"
-    ],
-    \u6B21\u90CE: [
-      "\u3058\u308D\u3046"
-    ],
-    \u9759\u9999: [
-      "\u3057\u305A\u304B"
-    ],
-    \u9032: [
-      "\u3059\u3059\u3080"
-    ],
-    \u592A\u90CE: [
-      "\u305F\u308D\u3046"
-    ],
-    \u5927\u8F14: [
-      "\u3060\u3044\u3059\u3051"
-    ],
-    \u6B66: [
-      "\u305F\u3051\u3057"
-    ],
-    \u667A\u5B50: [
-      "\u3068\u3082\u3053"
-    ],
-    \u5FB9: [
-      "\u3068\u304A\u308B"
-    ],
-    \u76F4\u6A39: [
-      "\u306A\u304A\u304D"
-    ],
-    \u590F\u7F8E: [
-      "\u306A\u3064\u307F"
-    ],
-    \u82B1\u5B50: [
-      "\u306F\u306A\u3053"
-    ],
-    \u9065: [
-      "\u306F\u308B\u304B"
-    ],
-    \u535A: [
-      "\u3072\u308D\u3057"
-    ],
-    \u771F\u7531\u7F8E: [
-      "\u307E\u3086\u307F"
-    ],
-    \u8AA0: [
-      "\u307E\u3053\u3068"
-    ],
-    \u7F8E\u7D00: [
-      "\u307F\u304D"
-    ],
-    \u5065\u592A: [
-      "\u3051\u3093\u305F"
-    ],
-    \u533B\u8005: [
-      "\u3044\u3057\u3083"
-    ],
-    \u677F\u524D: [
-      "\u3044\u305F\u307E\u3048"
-    ],
-    \u904B\u8EE2\u624B: [
-      "\u3046\u3093\u3066\u3093\u3057\u3085"
-    ],
-    \u5360\u3044\u5E2B: [
-      "\u3046\u3089\u306A\u3044\u3057"
-    ],
-    \u5B87\u5B99\u98DB\u884C\u58EB: [
-      "\u3046\u3061\u3085\u3046\u3072\u3053\u3046\u3057"
-    ],
-    \u99C5\u54E1: [
-      "\u3048\u304D\u3044\u3093"
-    ],
-    \u6804\u990A\u58EB: [
-      "\u3048\u3044\u3088\u3046\u3057"
-    ],
-    \u6620\u753B\u76E3\u7763: [
-      "\u3048\u3044\u304C\u304B\u3093\u3068\u304F"
-    ],
-    \u97F3\u697D\u5BB6: [
-      "\u304A\u3093\u304C\u304F\u304B"
-    ],
-    \u304A\u5DE1\u308A\u3055\u3093: [
-      "\u304A\u307E\u308F\u308A\u3055\u3093"
-    ],
-    \u770B\u8B77\u5E2B: [
-      "\u304B\u3093\u3054\u3057"
-    ],
-    \u6B4C\u624B: [
-      "\u304B\u3057\u3085"
-    ],
-    \u753B\u5BB6: [
-      "\u304C\u304B"
-    ],
-    \u4F1A\u8A08\u58EB: [
-      "\u304B\u3044\u3051\u3044\u3057"
-    ],
-    \u5B66\u8005: [
-      "\u304C\u304F\u3057\u3083"
-    ],
-    \u5BB6\u653F\u5A66: [
-      "\u304B\u305B\u3044\u3075"
-    ],
-    \u76E3\u7763: [
-      "\u304B\u3093\u3068\u304F"
-    ],
-    \u6559\u5E2B: [
-      "\u304D\u3087\u3046\u3057"
-    ],
-    \u9280\u884C\u54E1: [
-      "\u304E\u3093\u3053\u3046\u3044\u3093"
-    ],
-    \u8A18\u8005: [
-      "\u304D\u3057\u3083"
-    ],
-    \u5BA2\u5BA4\u4E57\u52D9\u54E1: [
-      "\u304D\u3083\u304F\u3057\u3064\u3058\u3087\u3046\u3080\u3044\u3093"
-    ],
-    \u9774\u5C4B: [
-      "\u304F\u3064\u3084"
-    ],
-    \u8ECD\u4EBA: [
-      "\u3050\u3093\u3058\u3093"
-    ],
-    \u516C\u52D9\u54E1: [
-      "\u3053\u3046\u3080\u3044\u3093"
-    ],
-    \u6821\u9577: [
-      "\u3053\u3046\u3061\u3087\u3046"
-    ],
-    \u8003\u53E4\u5B66\u8005: [
-      "\u3053\u3046\u3053\u304C\u304F\u3057\u3083"
-    ],
-    \u4F5C\u5BB6: [
-      "\u3055\u3063\u304B"
-    ],
-    \u4F5C\u66F2\u5BB6: [
-      "\u3055\u3063\u304D\u3087\u304F\u304B"
-    ],
-    \u88C1\u5224\u5B98: [
-      "\u3055\u3044\u3070\u3093\u304B\u3093"
-    ],
-    \u5DE6\u5B98: [
-      "\u3055\u304B\u3093"
-    ],
-    \u9B5A\u5C4B: [
-      "\u3055\u304B\u306A\u3084"
-    ],
-    \u6D88\u9632\u58EB: [
-      "\u3057\u3087\u3046\u307C\u3046\u3057"
-    ],
-    \u5C0F\u8AAC\u5BB6: [
-      "\u3057\u3087\u3046\u305B\u3064\u304B"
-    ],
-    \u5199\u771F\u5BB6: [
-      "\u3057\u3083\u3057\u3093\u304B"
-    ],
-    \u53F8\u4F1A\u8005: [
-      "\u3057\u304B\u3044\u3057\u3083"
-    ],
-    \u7363\u533B: [
-      "\u3058\u3085\u3046\u3044"
-    ],
-    \u65B0\u805E\u8A18\u8005: [
-      "\u3057\u3093\u3076\u3093\u304D\u3057\u3083"
-    ],
-    \u4E3B\u5A66: [
-      "\u3057\u3085\u3075"
-    ],
-    \u5BFF\u53F8\u8077\u4EBA: [
-      "\u3059\u3057\u3057\u3087\u304F\u306B\u3093"
-    ],
-    \u5927\u5DE5: [
-      "\u3060\u3044\u304F"
-    ],
-    \u30BF\u30AF\u30B7\u30FC\u904B\u8EE2\u624B: [
-      "\u305F\u304F\u3057\u30FC\u3046\u3093\u3066\u3093\u3057\u3085"
-    ],
-    \u56F3\u66F8\u9928\u54E1: [
-      "\u3068\u3057\u3087\u304B\u3093\u3044\u3093"
-    ],
-    \u5E8A\u5C4B: [
-      "\u3068\u3053\u3084"
-    ],
-    \u8C46\u8150\u5C4B: [
-      "\u3068\u3046\u3075\u3084"
-    ],
-    \u5185\u79D1\u533B: [
-      "\u306A\u3044\u304B\u3044"
-    ],
-    \u4EF2\u8CB7\u4EBA: [
-      "\u306A\u304B\u304C\u3044\u306B\u3093"
-    ],
-    \u6B6F\u533B\u8005: [
-      "\u306F\u3044\u3057\u3083"
-    ],
-    \u4FF3\u512A: [
-      "\u306F\u3044\u3086\u3046"
-    ],
-    \u82B1\u5C4B: [
-      "\u306F\u306A\u3084"
-    ],
-    \u30D1\u30F3\u5C4B: [
-      "\u3071\u3093\u3084"
-    ],
-    \u7F8E\u5BB9\u5E2B: [
-      "\u3073\u3088\u3046\u3057"
-    ],
-    \u79D8\u66F8: [
-      "\u3072\u3057\u3087"
-    ],
-    \u8A55\u8AD6\u5BB6: [
-      "\u3072\u3087\u3046\u308D\u3093\u304B"
-    ],
-    \u8239\u4E57\u308A: [
-      "\u3075\u306A\u306E\u308A"
-    ],
-    \u4E0D\u52D5\u7523\u5C4B: [
-      "\u3075\u3069\u3046\u3055\u3093\u3084"
-    ],
-    \u6F2B\u753B\u5BB6: [
-      "\u307E\u3093\u304C\u304B"
-    ],
-    \u5BAE\u5927\u5DE5: [
-      "\u307F\u3084\u3060\u3044\u304F"
-    ],
-    \u8B66\u5BDF\u5B98: [
-      "\u3051\u3044\u3055\u3064\u304B\u3093"
-    ],
-    \u5F01\u8B77\u58EB: [
-      "\u3079\u3093\u3054\u3057"
-    ],
-    \u5148\u751F: [
-      "\u305B\u3093\u305B\u3044"
-    ],
-    \u8FB2\u5BB6: [
-      "\u306E\u3046\u304B"
-    ],
-    \u6F01\u5E2B: [
-      "\u308A\u3087\u3046\u3057"
-    ],
-    \u6599\u7406\u4EBA: [
-      "\u308A\u3087\u3046\u308A\u306B\u3093"
-    ],
-    \u85AC\u5264\u5E2B: [
-      "\u3084\u304F\u3056\u3044\u3057"
-    ],
-    \u7814\u7A76\u8005: [
-      "\u3051\u3093\u304D\u3085\u3046\u3057\u3083"
-    ],
-    \u5EFA\u7BC9\u5BB6: [
-      "\u3051\u3093\u3061\u304F\u304B"
-    ],
-    \u96E8\u6238: [
-      "\u3042\u307E\u3069"
-    ],
-    \u6905\u5B50: [
-      "\u3044\u3059"
-    ],
-    \u7CF8: [
-      "\u3044\u3068"
-    ],
-    \u690D\u6728\u9262: [
-      "\u3046\u3048\u304D\u3070\u3061"
-    ],
-    \u925B\u7B46: [
-      "\u3048\u3093\u3074\u3064"
-    ],
-    \u7D75\u672C: [
-      "\u3048\u307B\u3093"
-    ],
-    \u304A\u76BF: [
-      "\u304A\u3055\u3089"
-    ],
-    \u7F6E\u304D\u6642\u8A08: [
-      "\u304A\u304D\u3069\u3051\u3044"
-    ],
-    \u304A\u7BB8: [
-      "\u304A\u306F\u3057"
-    ],
-    \u93E1: [
-      "\u304B\u304C\u307F"
-    ],
-    \u5098: [
-      "\u304B\u3055"
-    ],
-    \u82B1\u74F6: [
-      "\u304B\u3073\u3093"
-    ],
-    \u639B\u3051\u6642\u8A08: [
-      "\u304B\u3051\u3069\u3051\u3044"
-    ],
-    \u9375: [
-      "\u304B\u304E"
-    ],
-    \u7F36\u5207\u308A: [
-      "\u304B\u3093\u304D\u308A"
-    ],
-    \u52A0\u6E7F\u5668: [
-      "\u304B\u3057\u3064\u304D"
-    ],
-    \u6025\u9808: [
-      "\u304D\u3085\u3046\u3059"
-    ],
-    \u91D1\u5EAB: [
-      "\u304D\u3093\u3053"
-    ],
-    \u6551\u6025\u7BB1: [
-      "\u304D\u3085\u3046\u304D\u3085\u3046\u3070\u3053"
-    ],
-    \u6ADB: [
-      "\u304F\u3057"
-    ],
-    \u9774: [
-      "\u304F\u3064"
-    ],
-    \u3054\u307F\u7BB1: [
-      "\u3054\u307F\u3070\u3053"
-    ],
-    \u5EA7\u5E03\u56E3: [
-      "\u3056\u3076\u3068\u3093"
-    ],
-    \u76BF: [
-      "\u3055\u3089"
-    ],
-    \u8CA1\u5E03: [
-      "\u3055\u3044\u3075"
-    ],
-    \u7167\u660E: [
-      "\u3057\u3087\u3046\u3081\u3044"
-    ],
-    \u969C\u5B50: [
-      "\u3057\u3087\u3046\u3058"
-    ],
-    \u98DF\u5668: [
-      "\u3057\u3087\u3063\u304D"
-    ],
-    \u98DF\u5353: [
-      "\u3057\u3087\u304F\u305F\u304F"
-    ],
-    \u65B0\u805E: [
-      "\u3057\u3093\u3076\u3093"
-    ],
-    \u708A\u98EF\u5668: [
-      "\u3059\u3044\u306F\u3093\u304D"
-    ],
-    \u7573: [
-      "\u305F\u305F\u307F"
-    ],
-    \u68DA: [
-      "\u305F\u306A"
-    ],
-    \u6642\u8A08: [
-      "\u3068\u3051\u3044"
-    ],
-    \u6238\u68DA: [
-      "\u3068\u3060\u306A"
-    ],
-    \u6249: [
-      "\u3068\u3073\u3089"
-    ],
-    \u7BB8: [
-      "\u306F\u3057"
-    ],
-    \u6B6F\u30D6\u30E9\u30B7: [
-      "\u306F\u3076\u3089\u3057"
-    ],
-    \u6B6F\u78E8\u304D\u7C89: [
-      "\u306F\u307F\u304C\u304D\u3053"
-    ],
-    \u5F15\u304D\u51FA\u3057: [
-      "\u3072\u304D\u3060\u3057"
-    ],
-    \u706B\u9262: [
-      "\u3072\u3070\u3061"
-    ],
-    \u5E03\u56E3: [
-      "\u3075\u3068\u3093"
-    ],
-    \u98A8\u5442: [
-      "\u3075\u308D"
-    ],
-    \u7B46: [
-      "\u3075\u3067"
-    ],
-    \u8956: [
-      "\u3075\u3059\u307E"
-    ],
-    \u6795: [
-      "\u307E\u304F\u3089"
-    ],
-    \u7A93: [
-      "\u307E\u3069"
-    ],
-    \u6C34\u5DEE\u3057: [
-      "\u307F\u305A\u3055\u3057"
-    ],
-    \u51B7\u8535\u5EAB: [
-      "\u308C\u3044\u305E\u3046\u3053"
-    ],
-    \u6D17\u6FEF\u6A5F: [
-      "\u305B\u3093\u305F\u304F\u304D"
-    ],
-    \u96FB\u5B50\u30EC\u30F3\u30B8: [
-      "\u3067\u3093\u3057\u308C\u3093\u3058"
-    ],
-    \u6383\u9664\u6A5F: [
-      "\u305D\u3046\u3058\u304D"
-    ],
-    \u672C\u68DA: [
-      "\u307B\u3093\u3060\u306A"
-    ],
-    \u672C: [
-      "\u307B\u3093"
-    ],
-    \u96FB\u8A71: [
-      "\u3067\u3093\u308F"
-    ],
-    \u773C\u93E1: [
-      "\u3081\u304C\u306D"
-    ],
-    \u5305\u4E01: [
-      "\u307B\u3046\u3061\u3087\u3046"
-    ],
-    \u673A: [
-      "\u3064\u304F\u3048"
-    ]
+    \u4E2D\u56FD: ["\u3061\u3085\u3046\u3054\u304F"],
+    \u65E5\u672C: ["\u306B\u307B\u3093", "\u306B\u3063\u307D\u3093"],
+    \u97D3\u56FD: ["\u304B\u3093\u3053\u304F"],
+    \u5317\u671D\u9BAE: ["\u304D\u305F\u3061\u3087\u3046\u305B\u3093"],
+    \u4E2D\u592E\u30A2\u30D5\u30EA\u30AB: ["\u3061\u3085\u3046\u304A\u3046\u3042\u3075\u308A\u304B"],
+    \u8D64\u9053\u30AE\u30CB\u30A2: ["\u305B\u304D\u3069\u3046\u304E\u306B\u3042"],
+    \u6771\u30C6\u30A3\u30E2\u30FC\u30EB: ["\u3072\u304C\u3057\u3066\u3043\u3082\u30FC\u308B"],
+    \u5317\u30DE\u30B1\u30C9\u30CB\u30A2: ["\u304D\u305F\u307E\u3051\u3069\u306B\u3042"],
+    \u5357\u30A2\u30D5\u30EA\u30AB: ["\u307F\u306A\u307F\u3042\u3075\u308A\u304B"],
+    \u5357\u30B9\u30FC\u30C0\u30F3: ["\u307F\u306A\u307F\u3059\u30FC\u3060\u3093"],
+    \u53F0\u6E7E: ["\u305F\u3044\u308F\u3093"],
+    \u30A2\u30E1\u30EA\u30AB\u5408\u8846\u56FD: ["\u3042\u3081\u308A\u304B\u304C\u3063\u3057\u3085\u3046\u3053\u304F"],
+    \u7C73\u56FD: ["\u3079\u3044\u3053\u304F"],
+    \u82F1\u56FD: ["\u3048\u3044\u3053\u304F"],
+    \u9752\u68EE: ["\u3042\u304A\u3082\u308A"],
+    \u79CB\u7530: ["\u3042\u304D\u305F"],
+    \u65ED\u5DDD: ["\u3042\u3055\u3072\u304B\u308F"],
+    \u71B1\u6D77: ["\u3042\u305F\u307F"],
+    \u5C3C\u5D0E: ["\u3042\u307E\u304C\u3055\u304D"],
+    \u660E\u77F3: ["\u3042\u304B\u3057"],
+    \u539A\u6728: ["\u3042\u3064\u304E"],
+    \u4F0A\u52E2: ["\u3044\u305B"],
+    \u4E00\u5BAE: ["\u3044\u3061\u306E\u307F\u3084"],
+    \u8328\u6728: ["\u3044\u3070\u3089\u304D"],
+    \u4ECA\u6CBB: ["\u3044\u307E\u3070\u308A"],
+    \u5CA9\u56FD: ["\u3044\u308F\u304F\u306B"],
+    \u51FA\u96F2: ["\u3044\u305A\u3082"],
+    \u5B87\u90FD\u5BAE: ["\u3046\u3064\u306E\u307F\u3084"],
+    \u6D66\u5B89: ["\u3046\u3089\u3084\u3059"],
+    \u4E0A\u7530: ["\u3046\u3048\u3060"],
+    \u5B87\u6CBB: ["\u3046\u3058"],
+    \u6D66\u548C: ["\u3046\u3089\u308F"],
+    \u6C5F\u5225: ["\u3048\u3079\u3064"],
+    \u6075\u90A3: ["\u3048\u306A"],
+    \u5927\u962A: ["\u304A\u304A\u3055\u304B"],
+    \u5CA1\u5C71: ["\u304A\u304B\u3084\u307E"],
+    \u6C96\u7E04: ["\u304A\u304D\u306A\u308F"],
+    \u5C0F\u6A3D: ["\u304A\u305F\u308B"],
+    \u5927\u5206: ["\u304A\u304A\u3044\u305F"],
+    \u5E2F\u5E83: ["\u304A\u3073\u3072\u308D"],
+    \u5C3E\u9053: ["\u304A\u306E\u307F\u3061"],
+    \u5CA1\u5D0E: ["\u304A\u304B\u3056\u304D"],
+    \u5C0F\u7530\u539F: ["\u304A\u3060\u308F\u3089"],
+    \u9E7F\u5150\u5CF6: ["\u304B\u3054\u3057\u307E"],
+    \u91D1\u6CA2: ["\u304B\u306A\u3056\u308F"],
+    \u5DDD\u5D0E: ["\u304B\u308F\u3055\u304D"],
+    \u938C\u5009: ["\u304B\u307E\u304F\u3089"],
+    \u67CF: ["\u304B\u3057\u308F"],
+    \u6625\u65E5\u90E8: ["\u304B\u3059\u304B\u3079"],
+    \u52A0\u8CC0: ["\u304B\u304C"],
+    \u5DDD\u8D8A: ["\u304B\u308F\u3054\u3048"],
+    \u4EAC\u90FD: ["\u304D\u3087\u3046\u3068"],
+    \u5317\u4E5D\u5DDE: ["\u304D\u305F\u304D\u3085\u3046\u3057\u3085\u3046"],
+    \u5C90\u961C: ["\u304E\u3075"],
+    \u6850\u751F: ["\u304D\u308A\u3085\u3046"],
+    \u6728\u66F4\u6D25: ["\u304D\u3055\u3089\u3065"],
+    \u541B\u6D25: ["\u304D\u307F\u3064"],
+    \u718A\u672C: ["\u304F\u307E\u3082\u3068"],
+    \u5009\u6577: ["\u304F\u3089\u3057\u304D"],
+    \u91E7\u8DEF: ["\u304F\u3057\u308D"],
+    \u4E45\u7559\u7C73: ["\u304F\u308B\u3081"],
+    \u5449: ["\u304F\u308C"],
+    \u8349\u6D25: ["\u304F\u3055\u3064"],
+    \u795E\u6238: ["\u3053\u3046\u3079"],
+    \u9AD8\u77E5: ["\u3053\u3046\u3061"],
+    \u90E1\u5C71: ["\u3053\u304A\u308A\u3084\u307E"],
+    \u5C0F\u677E: ["\u3053\u307E\u3064"],
+    \u7532\u5E9C: ["\u3053\u3046\u3075"],
+    \u8D8A\u8C37: ["\u3053\u3057\u304C\u3084"],
+    \u5C0F\u5009: ["\u3053\u304F\u3089"],
+    \u672D\u5E4C: ["\u3055\u3063\u307D\u308D"],
+    \u583A: ["\u3055\u304B\u3044"],
+    \u4F50\u8CC0: ["\u3055\u304C"],
+    \u4F50\u4E16\u4FDD: ["\u3055\u305B\u307C"],
+    \u76F8\u6A21\u539F: ["\u3055\u304C\u307F\u306F\u3089"],
+    \u9152\u7530: ["\u3055\u304B\u305F"],
+    \u9759\u5CA1: ["\u3057\u305A\u304A\u304B"],
+    \u4E0B\u95A2: ["\u3057\u3082\u306E\u305B\u304D"],
+    \u5869\u5C3B: ["\u3057\u304A\u3058\u308A"],
+    \u5CF6\u7530: ["\u3057\u307E\u3060"],
+    \u4E0B\u7530: ["\u3057\u3082\u3060"],
+    \u4E0A\u6D77: ["\u3057\u3083\u3093\u306F\u3044"],
+    \u9234\u9E7F: ["\u3059\u305A\u304B"],
+    \u9808\u8CC0\u5DDD: ["\u3059\u304B\u304C\u308F"],
+    \u8ACF\u8A2A: ["\u3059\u308F"],
+    \u5439\u7530: ["\u3059\u3044\u305F"],
+    \u9AD8\u677E: ["\u305F\u304B\u307E\u3064"],
+    \u9AD8\u5D0E: ["\u305F\u304B\u3055\u304D"],
+    \u9AD8\u5C71: ["\u305F\u304B\u3084\u307E"],
+    \u7ACB\u5DDD: ["\u305F\u3061\u304B\u308F"],
+    \u7530\u8FBA: ["\u305F\u306A\u3079"],
+    \u9928\u5C71: ["\u305F\u3066\u3084\u307E"],
+    \u9AD8\u69FB: ["\u305F\u304B\u3064\u304D"],
+    \u53F0\u5317: ["\u305F\u3044\u307A\u3044"],
+    \u6771\u4EAC: ["\u3068\u3046\u304D\u3087\u3046"],
+    \u5BCC\u5C71: ["\u3068\u3084\u307E"],
+    \u5FB3\u5CF6: ["\u3068\u304F\u3057\u307E"],
+    \u9CE5\u53D6: ["\u3068\u3063\u3068\u308A"],
+    \u8C4A\u7530: ["\u3068\u3088\u305F"],
+    \u8C4A\u6A4B: ["\u3068\u3088\u306F\u3057"],
+    \u6240\u6CA2: ["\u3068\u3053\u308D\u3056\u308F"],
+    \u82EB\u5C0F\u7267: ["\u3068\u307E\u3053\u307E\u3044"],
+    \u540D\u53E4\u5C4B: ["\u306A\u3054\u3084"],
+    \u9577\u5D0E: ["\u306A\u304C\u3055\u304D"],
+    \u9577\u91CE: ["\u306A\u304C\u306E"],
+    \u5948\u826F: ["\u306A\u3089"],
+    \u90A3\u8987: ["\u306A\u306F"],
+    \u6210\u7530: ["\u306A\u308A\u305F"],
+    \u9577\u5CA1: ["\u306A\u304C\u304A\u304B"],
+    \u5357\u4EAC: ["\u306A\u3093\u304D\u3093"],
+    \u6D5C\u677E: ["\u306F\u307E\u307E\u3064"],
+    \u51FD\u9928: ["\u306F\u3053\u3060\u3066"],
+    \u516B\u738B\u5B50: ["\u306F\u3061\u304A\u3046\u3058"],
+    \u535A\u591A: ["\u306F\u304B\u305F"],
+    \u7BB1\u6839: ["\u306F\u3053\u306D"],
+    \u767D\u99AC: ["\u306F\u304F\u3070"],
+    \u5E83\u5CF6: ["\u3072\u308D\u3057\u307E"],
+    \u59EB\u8DEF: ["\u3072\u3081\u3058"],
+    \u5F18\u524D: ["\u3072\u308D\u3055\u304D"],
+    \u65E5\u7ACB: ["\u3072\u305F\u3061"],
+    \u679A\u65B9: ["\u3072\u3089\u304B\u305F"],
+    \u5E73\u585A: ["\u3072\u3089\u3064\u304B"],
+    \u5F66\u6839: ["\u3072\u3053\u306D"],
+    \u6771\u5927\u962A: ["\u3072\u304C\u3057\u304A\u304A\u3055\u304B"],
+    \u798F\u5CA1: ["\u3075\u304F\u304A\u304B"],
+    \u798F\u5CF6: ["\u3075\u304F\u3057\u307E"],
+    \u798F\u4E95: ["\u3075\u304F\u3044"],
+    \u5BCC\u58EB: ["\u3075\u3058"],
+    \u8239\u6A4B: ["\u3075\u306A\u3070\u3057"],
+    \u5E9C\u4E2D: ["\u3075\u3061\u3085\u3046"],
+    \u85E4\u6CA2: ["\u3075\u3058\u3055\u308F"],
+    \u798F\u5C71: ["\u3075\u304F\u3084\u307E"],
+    \u91DC\u5C71: ["\u3077\u3055\u3093"],
+    \u677E\u5C71: ["\u307E\u3064\u3084\u307E"],
+    \u677E\u672C: ["\u307E\u3064\u3082\u3068"],
+    \u677E\u6C5F: ["\u307E\u3064\u3048"],
+    \u524D\u6A4B: ["\u307E\u3048\u3070\u3057"],
+    \u753A\u7530: ["\u307E\u3061\u3060"],
+    \u821E\u9DB4: ["\u307E\u3044\u3065\u308B"],
+    \u677E\u6238: ["\u307E\u3064\u3069"],
+    \u5BAE\u5D0E: ["\u307F\u3084\u3056\u304D"],
+    \u6C34\u6238: ["\u307F\u3068"],
+    \u4E09\u9DF9: ["\u307F\u305F\u304B"],
+    \u5BAE\u53E4: ["\u307F\u3084\u3053"],
+    \u4E09\u5CF6: ["\u307F\u3057\u307E"],
+    \u6A2A\u6D5C: ["\u3088\u3053\u306F\u307E"],
+    \u4ED9\u53F0: ["\u305B\u3093\u3060\u3044"],
+    \u65B0\u6F5F: ["\u306B\u3044\u304C\u305F"],
+    \u76DB\u5CA1: ["\u3082\u308A\u304A\u304B"],
+    \u5343\u8449: ["\u3061\u3070"],
+    \u6D25: ["\u3064"],
+    \u5C71\u5F62: ["\u3084\u307E\u304C\u305F"],
+    \u548C\u6B4C\u5C71: ["\u308F\u304B\u3084\u307E"],
+    \u5C71\u53E3: ["\u3084\u307E\u3050\u3061"],
+    \u9577\u6D5C: ["\u306A\u304C\u306F\u307E"],
+    \u5317\u4EAC: ["\u307A\u304D\u3093"],
+    \u9999\u6E2F: ["\u307B\u3093\u3053\u3093"],
+    \u72AC: ["\u3044\u306C"],
+    \u99AC: ["\u3046\u307E"],
+    \u725B: ["\u3046\u3057"],
+    \u718A: ["\u304F\u307E"],
+    \u733F: ["\u3055\u308B"],
+    \u9E7F: ["\u3057\u304B"],
+    \u864E: ["\u3068\u3089"],
+    \u7F8A: ["\u3072\u3064\u3058"],
+    \u8C5A: ["\u3076\u305F"],
+    \u732B: ["\u306D\u3053"],
+    \u6885: ["\u3046\u3081"],
+    \u83CA: ["\u304D\u304F"],
+    \u685C: ["\u3055\u304F\u3089"],
+    \u6749: ["\u3059\u304E"],
+    \u7AF9: ["\u305F\u3051"],
+    \u85E4: ["\u3075\u3058"],
+    \u677E: ["\u307E\u3064"],
+    \u63DA\u3052\u51FA\u3057\u8C46\u8150: ["\u3042\u3052\u3060\u3057\u3069\u3046\u3075"],
+    \u539A\u63DA\u3052: ["\u3042\u3064\u3042\u3052"],
+    \u7518\u9152: ["\u3042\u307E\u3056\u3051"],
+    \u3044\u306A\u308A\u5BFF\u53F8: ["\u3044\u306A\u308A\u305A\u3057"],
+    \u30A4\u30AB\u713C\u304D: ["\u3044\u304B\u3084\u304D"],
+    \u828B: ["\u3044\u3082"],
+    \u4F0A\u52E2\u6D77\u8001: ["\u3044\u305B\u3048\u3073"],
+    \u6885\u5E72\u3057: ["\u3046\u3081\u307C\u3057"],
+    \u3046\u306A\u91CD: ["\u3046\u306A\u3058\u3085\u3046"],
+    \u679D\u8C46: ["\u3048\u3060\u307E\u3081"],
+    \u304A\u597D\u307F\u713C\u304D: ["\u304A\u3053\u306E\u307F\u3084\u304D"],
+    \u304A\u8336: ["\u304A\u3061\u3083"],
+    \u304A\u9905: ["\u304A\u3082\u3061"],
+    \u67FF: ["\u304B\u304D"],
+    \u304B\u3064\u4E3C: ["\u304B\u3064\u3069\u3093"],
+    \u9903\u5B50: ["\u304E\u3087\u3046\u3056"],
+    \u725B\u4E3C: ["\u304E\u3085\u3046\u3069\u3093"],
+    \u725B\u4E73: ["\u304E\u3085\u3046\u306B\u3085\u3046"],
+    \u6817: ["\u304F\u308A"],
+    \u8349\u9905: ["\u304F\u3055\u3082\u3061"],
+    \u3054\u98EF: ["\u3054\u306F\u3093"],
+    \u523A\u8EAB: ["\u3055\u3057\u307F"],
+    \u9BAD: ["\u3055\u3051"],
+    \u685C\u9905: ["\u3055\u304F\u3089\u3082\u3061"],
+    \u713C\u58F2: ["\u3057\u3085\u3046\u307E\u3044"],
+    \u91A4\u6CB9: ["\u3057\u3087\u3046\u3086"],
+    \u767D\u7389: ["\u3057\u3089\u305F\u307E"],
+    \u5BFF\u53F8: ["\u3059\u3057"],
+    \u3059\u304D\u713C\u304D: ["\u3059\u304D\u3084\u304D"],
+    \u9162\u8C5A: ["\u3059\u3076\u305F"],
+    \u305F\u3053\u713C\u304D: ["\u305F\u3053\u3084\u304D"],
+    \u5375: ["\u305F\u307E\u3054"],
+    \u5927\u6839: ["\u3060\u3044\u3053\u3093"],
+    \u305F\u3044\u713C\u304D: ["\u305F\u3044\u3084\u304D"],
+    \u56E3\u5B50: ["\u3060\u3093\u3054"],
+    \u7AF9\u306E\u5B50: ["\u305F\u3051\u306E\u3053"],
+    \u8C46\u8150: ["\u3068\u3046\u3075"],
+    \u8C5A\u6C41: ["\u3068\u3093\u3058\u308B"],
+    \u9D8F\u8089: ["\u3068\u308A\u306B\u304F"],
+    \u3069\u3089\u713C\u304D: ["\u3069\u3089\u3084\u304D"],
+    \u7D0D\u8C46: ["\u306A\u3063\u3068\u3046"],
+    \u934B: ["\u306A\u3079"],
+    \u68A8: ["\u306A\u3057"],
+    \u6625\u5DFB\u304D: ["\u306F\u308B\u307E\u304D"],
+    \u51B7\u5974: ["\u3072\u3084\u3084\u3063\u3053"],
+    \u8C5A\u8089: ["\u3076\u305F\u306B\u304F"],
+    \u62B9\u8336: ["\u307E\u3063\u3061\u3083"],
+    \u8C46: ["\u307E\u3081"],
+    \u5473\u564C\u6C41: ["\u307F\u305D\u3057\u308B"],
+    \u713C\u304D\u305D\u3070: ["\u3084\u304D\u305D\u3070"],
+    \u713C\u304D\u9CE5: ["\u3084\u304D\u3068\u308A"],
+    \u5929\u3077\u3089: ["\u3066\u3093\u3077\u3089"],
+    \u660E\u7F8E: ["\u3042\u3051\u307F"],
+    \u4E00\u90CE: ["\u3044\u3061\u308D\u3046"],
+    \u52C7: ["\u3044\u3055\u3080"],
+    \u6075\u7F8E: ["\u3048\u307F"],
+    \u82F1\u4E8C: ["\u3048\u3044\u3058"],
+    \u4FEE: ["\u304A\u3055\u3080"],
+    \u548C\u4E5F: ["\u304B\u305A\u3084"],
+    \u9999\u7E54: ["\u304B\u304A\u308A"],
+    \u6E05: ["\u304D\u3088\u3057"],
+    \u4EAC\u5B50: ["\u304D\u3087\u3046\u3053"],
+    \u4E45\u7F8E\u5B50: ["\u304F\u307F\u3053"],
+    \u6D69\u4E8C: ["\u3053\u3046\u3058"],
+    \u4E94\u90CE: ["\u3054\u308D\u3046"],
+    \u8061: ["\u3055\u3068\u3057"],
+    \u6C99\u7E54: ["\u3055\u304A\u308A"],
+    \u7FD4\u592A: ["\u3057\u3087\u3046\u305F"],
+    \u6B21\u90CE: ["\u3058\u308D\u3046"],
+    \u9759\u9999: ["\u3057\u305A\u304B"],
+    \u9032: ["\u3059\u3059\u3080"],
+    \u592A\u90CE: ["\u305F\u308D\u3046"],
+    \u5927\u8F14: ["\u3060\u3044\u3059\u3051"],
+    \u6B66: ["\u305F\u3051\u3057"],
+    \u667A\u5B50: ["\u3068\u3082\u3053"],
+    \u5FB9: ["\u3068\u304A\u308B"],
+    \u76F4\u6A39: ["\u306A\u304A\u304D"],
+    \u590F\u7F8E: ["\u306A\u3064\u307F"],
+    \u82B1\u5B50: ["\u306F\u306A\u3053"],
+    \u9065: ["\u306F\u308B\u304B"],
+    \u535A: ["\u3072\u308D\u3057"],
+    \u771F\u7531\u7F8E: ["\u307E\u3086\u307F"],
+    \u8AA0: ["\u307E\u3053\u3068"],
+    \u7F8E\u7D00: ["\u307F\u304D"],
+    \u5065\u592A: ["\u3051\u3093\u305F"],
+    \u533B\u8005: ["\u3044\u3057\u3083"],
+    \u677F\u524D: ["\u3044\u305F\u307E\u3048"],
+    \u904B\u8EE2\u624B: ["\u3046\u3093\u3066\u3093\u3057\u3085"],
+    \u5360\u3044\u5E2B: ["\u3046\u3089\u306A\u3044\u3057"],
+    \u5B87\u5B99\u98DB\u884C\u58EB: ["\u3046\u3061\u3085\u3046\u3072\u3053\u3046\u3057"],
+    \u99C5\u54E1: ["\u3048\u304D\u3044\u3093"],
+    \u6804\u990A\u58EB: ["\u3048\u3044\u3088\u3046\u3057"],
+    \u6620\u753B\u76E3\u7763: ["\u3048\u3044\u304C\u304B\u3093\u3068\u304F"],
+    \u97F3\u697D\u5BB6: ["\u304A\u3093\u304C\u304F\u304B"],
+    \u304A\u5DE1\u308A\u3055\u3093: ["\u304A\u307E\u308F\u308A\u3055\u3093"],
+    \u770B\u8B77\u5E2B: ["\u304B\u3093\u3054\u3057"],
+    \u6B4C\u624B: ["\u304B\u3057\u3085"],
+    \u753B\u5BB6: ["\u304C\u304B"],
+    \u4F1A\u8A08\u58EB: ["\u304B\u3044\u3051\u3044\u3057"],
+    \u5B66\u8005: ["\u304C\u304F\u3057\u3083"],
+    \u5BB6\u653F\u5A66: ["\u304B\u305B\u3044\u3075"],
+    \u76E3\u7763: ["\u304B\u3093\u3068\u304F"],
+    \u6559\u5E2B: ["\u304D\u3087\u3046\u3057"],
+    \u9280\u884C\u54E1: ["\u304E\u3093\u3053\u3046\u3044\u3093"],
+    \u8A18\u8005: ["\u304D\u3057\u3083"],
+    \u5BA2\u5BA4\u4E57\u52D9\u54E1: ["\u304D\u3083\u304F\u3057\u3064\u3058\u3087\u3046\u3080\u3044\u3093"],
+    \u9774\u5C4B: ["\u304F\u3064\u3084"],
+    \u8ECD\u4EBA: ["\u3050\u3093\u3058\u3093"],
+    \u516C\u52D9\u54E1: ["\u3053\u3046\u3080\u3044\u3093"],
+    \u6821\u9577: ["\u3053\u3046\u3061\u3087\u3046"],
+    \u8003\u53E4\u5B66\u8005: ["\u3053\u3046\u3053\u304C\u304F\u3057\u3083"],
+    \u4F5C\u5BB6: ["\u3055\u3063\u304B"],
+    \u4F5C\u66F2\u5BB6: ["\u3055\u3063\u304D\u3087\u304F\u304B"],
+    \u88C1\u5224\u5B98: ["\u3055\u3044\u3070\u3093\u304B\u3093"],
+    \u5DE6\u5B98: ["\u3055\u304B\u3093"],
+    \u9B5A\u5C4B: ["\u3055\u304B\u306A\u3084"],
+    \u6D88\u9632\u58EB: ["\u3057\u3087\u3046\u307C\u3046\u3057"],
+    \u5C0F\u8AAC\u5BB6: ["\u3057\u3087\u3046\u305B\u3064\u304B"],
+    \u5199\u771F\u5BB6: ["\u3057\u3083\u3057\u3093\u304B"],
+    \u53F8\u4F1A\u8005: ["\u3057\u304B\u3044\u3057\u3083"],
+    \u7363\u533B: ["\u3058\u3085\u3046\u3044"],
+    \u65B0\u805E\u8A18\u8005: ["\u3057\u3093\u3076\u3093\u304D\u3057\u3083"],
+    \u4E3B\u5A66: ["\u3057\u3085\u3075"],
+    \u5BFF\u53F8\u8077\u4EBA: ["\u3059\u3057\u3057\u3087\u304F\u306B\u3093"],
+    \u5927\u5DE5: ["\u3060\u3044\u304F"],
+    \u30BF\u30AF\u30B7\u30FC\u904B\u8EE2\u624B: ["\u305F\u304F\u3057\u30FC\u3046\u3093\u3066\u3093\u3057\u3085"],
+    \u56F3\u66F8\u9928\u54E1: ["\u3068\u3057\u3087\u304B\u3093\u3044\u3093"],
+    \u5E8A\u5C4B: ["\u3068\u3053\u3084"],
+    \u8C46\u8150\u5C4B: ["\u3068\u3046\u3075\u3084"],
+    \u5185\u79D1\u533B: ["\u306A\u3044\u304B\u3044"],
+    \u4EF2\u8CB7\u4EBA: ["\u306A\u304B\u304C\u3044\u306B\u3093"],
+    \u6B6F\u533B\u8005: ["\u306F\u3044\u3057\u3083"],
+    \u4FF3\u512A: ["\u306F\u3044\u3086\u3046"],
+    \u82B1\u5C4B: ["\u306F\u306A\u3084"],
+    \u30D1\u30F3\u5C4B: ["\u3071\u3093\u3084"],
+    \u7F8E\u5BB9\u5E2B: ["\u3073\u3088\u3046\u3057"],
+    \u79D8\u66F8: ["\u3072\u3057\u3087"],
+    \u8A55\u8AD6\u5BB6: ["\u3072\u3087\u3046\u308D\u3093\u304B"],
+    \u8239\u4E57\u308A: ["\u3075\u306A\u306E\u308A"],
+    \u4E0D\u52D5\u7523\u5C4B: ["\u3075\u3069\u3046\u3055\u3093\u3084"],
+    \u6F2B\u753B\u5BB6: ["\u307E\u3093\u304C\u304B"],
+    \u5BAE\u5927\u5DE5: ["\u307F\u3084\u3060\u3044\u304F"],
+    \u8B66\u5BDF\u5B98: ["\u3051\u3044\u3055\u3064\u304B\u3093"],
+    \u5F01\u8B77\u58EB: ["\u3079\u3093\u3054\u3057"],
+    \u5148\u751F: ["\u305B\u3093\u305B\u3044"],
+    \u8FB2\u5BB6: ["\u306E\u3046\u304B"],
+    \u6F01\u5E2B: ["\u308A\u3087\u3046\u3057"],
+    \u6599\u7406\u4EBA: ["\u308A\u3087\u3046\u308A\u306B\u3093"],
+    \u85AC\u5264\u5E2B: ["\u3084\u304F\u3056\u3044\u3057"],
+    \u7814\u7A76\u8005: ["\u3051\u3093\u304D\u3085\u3046\u3057\u3083"],
+    \u5EFA\u7BC9\u5BB6: ["\u3051\u3093\u3061\u304F\u304B"],
+    \u96E8\u6238: ["\u3042\u307E\u3069"],
+    \u6905\u5B50: ["\u3044\u3059"],
+    \u7CF8: ["\u3044\u3068"],
+    \u690D\u6728\u9262: ["\u3046\u3048\u304D\u3070\u3061"],
+    \u925B\u7B46: ["\u3048\u3093\u3074\u3064"],
+    \u7D75\u672C: ["\u3048\u307B\u3093"],
+    \u304A\u76BF: ["\u304A\u3055\u3089"],
+    \u7F6E\u304D\u6642\u8A08: ["\u304A\u304D\u3069\u3051\u3044"],
+    \u304A\u7BB8: ["\u304A\u306F\u3057"],
+    \u93E1: ["\u304B\u304C\u307F"],
+    \u5098: ["\u304B\u3055"],
+    \u82B1\u74F6: ["\u304B\u3073\u3093"],
+    \u639B\u3051\u6642\u8A08: ["\u304B\u3051\u3069\u3051\u3044"],
+    \u9375: ["\u304B\u304E"],
+    \u7F36\u5207\u308A: ["\u304B\u3093\u304D\u308A"],
+    \u52A0\u6E7F\u5668: ["\u304B\u3057\u3064\u304D"],
+    \u6025\u9808: ["\u304D\u3085\u3046\u3059"],
+    \u91D1\u5EAB: ["\u304D\u3093\u3053"],
+    \u6551\u6025\u7BB1: ["\u304D\u3085\u3046\u304D\u3085\u3046\u3070\u3053"],
+    \u6ADB: ["\u304F\u3057"],
+    \u9774: ["\u304F\u3064"],
+    \u3054\u307F\u7BB1: ["\u3054\u307F\u3070\u3053"],
+    \u5EA7\u5E03\u56E3: ["\u3056\u3076\u3068\u3093"],
+    \u76BF: ["\u3055\u3089"],
+    \u8CA1\u5E03: ["\u3055\u3044\u3075"],
+    \u7167\u660E: ["\u3057\u3087\u3046\u3081\u3044"],
+    \u969C\u5B50: ["\u3057\u3087\u3046\u3058"],
+    \u98DF\u5668: ["\u3057\u3087\u3063\u304D"],
+    \u98DF\u5353: ["\u3057\u3087\u304F\u305F\u304F"],
+    \u65B0\u805E: ["\u3057\u3093\u3076\u3093"],
+    \u708A\u98EF\u5668: ["\u3059\u3044\u306F\u3093\u304D"],
+    \u7573: ["\u305F\u305F\u307F"],
+    \u68DA: ["\u305F\u306A"],
+    \u6642\u8A08: ["\u3068\u3051\u3044"],
+    \u6238\u68DA: ["\u3068\u3060\u306A"],
+    \u6249: ["\u3068\u3073\u3089"],
+    \u7BB8: ["\u306F\u3057"],
+    \u6B6F\u30D6\u30E9\u30B7: ["\u306F\u3076\u3089\u3057"],
+    \u6B6F\u78E8\u304D\u7C89: ["\u306F\u307F\u304C\u304D\u3053"],
+    \u5F15\u304D\u51FA\u3057: ["\u3072\u304D\u3060\u3057"],
+    \u706B\u9262: ["\u3072\u3070\u3061"],
+    \u5E03\u56E3: ["\u3075\u3068\u3093"],
+    \u98A8\u5442: ["\u3075\u308D"],
+    \u7B46: ["\u3075\u3067"],
+    \u8956: ["\u3075\u3059\u307E"],
+    \u6795: ["\u307E\u304F\u3089"],
+    \u7A93: ["\u307E\u3069"],
+    \u6C34\u5DEE\u3057: ["\u307F\u305A\u3055\u3057"],
+    \u51B7\u8535\u5EAB: ["\u308C\u3044\u305E\u3046\u3053"],
+    \u6D17\u6FEF\u6A5F: ["\u305B\u3093\u305F\u304F\u304D"],
+    \u96FB\u5B50\u30EC\u30F3\u30B8: ["\u3067\u3093\u3057\u308C\u3093\u3058"],
+    \u6383\u9664\u6A5F: ["\u305D\u3046\u3058\u304D"],
+    \u672C\u68DA: ["\u307B\u3093\u3060\u306A"],
+    \u672C: ["\u307B\u3093"],
+    \u96FB\u8A71: ["\u3067\u3093\u308F"],
+    \u773C\u93E1: ["\u3081\u304C\u306D"],
+    \u5305\u4E01: ["\u307B\u3046\u3061\u3087\u3046"],
+    \u673A: ["\u3064\u304F\u3048"]
   }
 };
 
@@ -21894,7 +21127,9 @@ function initialsOf(pack, answer) {
   if (pack === "zh") return PINYIN.get(first2) ?? [];
   if (pack === "ja") {
     if (/\p{Script=Han}/u.test(first2)) return [];
-    return [first2.normalize("NFD").replace(/[\u3099\u309a]/gu, "").normalize("NFC")];
+    return [
+      first2.normalize("NFD").replace(/[\u3099\u309a]/gu, "").normalize("NFC")
+    ];
   }
   return [first2];
 }
@@ -22460,16 +21695,16 @@ function move(world, player14) {
   mx /= total4 || 1;
   my /= total4 || 1;
   for (const cell of player14.cells) {
-    const speed = cellSpeed(cell.mass);
-    let dx = fx * speed + cell.vx;
-    let dy = fy * speed + cell.vy;
+    const speed2 = cellSpeed(cell.mass);
+    let dx = fx * speed2 + cell.vx;
+    let dy = fy * speed2 + cell.vy;
     if (player14.cells.length > 1) {
       const px = mx - cell.x;
       const py = my - cell.y;
       const d = Math.sqrt(px * px + py * py);
       if (d > 1) {
-        dx += px / d * speed * 0.3;
-        dy += py / d * speed * 0.3;
+        dx += px / d * speed2 * 0.3;
+        dy += py / d * speed2 * 0.3;
       }
     }
     cell.vx *= SPLIT_DRAG;
@@ -33039,16 +32274,16 @@ var engine33 = {
     );
     const down = detCos(heading);
     const across4 = detSin(heading);
-    let speed = Math.max(
+    let speed2 = Math.max(
       0,
       state.speed + GRAVITY2 * down - DRAG * state.speed * state.speed - CARVE * Math.abs(across4) * state.speed
     );
-    let x = state.x + speed * across4;
-    const y = state.y + speed * down;
+    let x = state.x + speed2 * across4;
+    const y = state.y + speed2 * down;
     let { passed, missed, bumps, held } = state;
     if (x < FENCE || x > WIDTH5 - FENCE) {
       x = Math.max(FENCE, Math.min(WIDTH5 - FENCE, x));
-      speed *= BUMP;
+      speed2 *= BUMP;
       bumps += 1;
     }
     const index = Math.floor((y - FIRST_GATE) / GATE_GAP);
@@ -33059,7 +32294,7 @@ var engine33 = {
         if (Math.abs(at3 - gate.x) <= GATE_HALF) passed += 1;
         else {
           missed += 1;
-          speed = 0;
+          speed2 = 0;
           held = HOLD;
         }
       }
@@ -33070,7 +32305,7 @@ var engine33 = {
       x,
       y,
       heading,
-      speed,
+      speed: speed2,
       passed,
       missed,
       bumps,
@@ -37482,11 +36717,11 @@ var engine40 = {
         vx = input.dx * RUN2;
         vy = input.dy * RUN2;
       }
-      const speed = Math.sqrt(vx * vx + vy * vy);
+      const speed2 = Math.sqrt(vx * vx + vy * vy);
       const top2 = p.air > 0 ? RUN2 * 1.4 : RUN2;
-      if (speed > top2) {
-        vx = vx / speed * top2;
-        vy = vy / speed * top2;
+      if (speed2 > top2) {
+        vx = vx / speed2 * top2;
+        vy = vy / speed2 * top2;
       }
       p.vx = vx;
       p.vy = vy;
@@ -42460,9 +41695,9 @@ function roll4(index, from, putt, record = false) {
   if (!hole) return { to: from, outcome: "stopped" };
   const ball = makeBall(from[0], from[1], BALL_R6, { restitution: 0.8, friction: 0.05 });
   const radians = putt.angle / 10 * Math.PI / 180;
-  const speed = putt.power / 100;
-  ball.vx = speed * detSin(radians);
-  ball.vy = -speed * detCos(radians);
+  const speed2 = putt.power / 100;
+  ball.vx = speed2 * detSin(radians);
+  ball.vy = -speed2 * detCos(radians);
   const world = createWorld([ball], wallsOf(index), {
     rolling: ROLLING,
     maxMove: 0.3,
@@ -42820,10 +42055,10 @@ var engine62 = {
         vx = input.dx * RUN3;
         vy = input.dy * RUN3;
       }
-      const speed2 = Math.sqrt(vx * vx + vy * vy);
-      if (speed2 > RUN3) {
-        vx = vx / speed2 * RUN3;
-        vy = vy / speed2 * RUN3;
+      const speed3 = Math.sqrt(vx * vx + vy * vy);
+      if (speed3 > RUN3) {
+        vx = vx / speed3 * RUN3;
+        vy = vy / speed3 * RUN3;
       }
       Object.assign(p, { vx, vy, w: 0, sleeping: false, still: 0 });
       const kick = world.kicks[seat];
@@ -42876,10 +42111,10 @@ var engine62 = {
       world.air = AIR_TICKS;
       world.hit = "kick";
     });
-    const speed = Math.sqrt(ball.vx * ball.vx + ball.vy * ball.vy);
-    if (speed > BALL_MAX3) {
-      ball.vx = ball.vx / speed * BALL_MAX3;
-      ball.vy = ball.vy / speed * BALL_MAX3;
+    const speed2 = Math.sqrt(ball.vx * ball.vx + ball.vy * ball.vy);
+    if (speed2 > BALL_MAX3) {
+      ball.vx = ball.vx / speed2 * BALL_MAX3;
+      ball.vy = ball.vy / speed2 * BALL_MAX3;
     }
     const sx = ball.x - world.stay.x;
     const sy = ball.y - world.stay.y;
@@ -44082,13 +43317,13 @@ var engine69 = {
       const at3 = ball.x + (x - ball.x) * t2;
       const offset2 = at3 - world.paddles[seat];
       if (Math.abs(offset2) > PADDLE_W2 / 2 + BALL_R8) continue;
-      const speed = Math.min(MAX_SPEED3, Math.abs(ball.vy) * GAIN);
+      const speed2 = Math.min(MAX_SPEED3, Math.abs(ball.vy) * GAIN);
       const slant = Math.max(
         -MAX_SLANT,
         Math.min(MAX_SLANT, offset2 / (PADDLE_W2 / 2) * MAX_SLANT)
       );
-      ball.vy = seat === 0 ? -speed : speed;
-      ball.vx = slant * speed;
+      ball.vy = seat === 0 ? -speed2 : speed2;
+      ball.vx = slant * speed2;
       ball.x = at3;
       ball.y = face2;
       world.rally++;
@@ -44150,8 +43385,8 @@ var player9 = (thinkEvery, error, aim) => ({
     const side = seat === 0 ? 0 : 1;
     const land = landing4(world, side);
     if (land === null) return { target: WIDTH7 / 2 + (rng.next() - 0.5) * 6, dir: 0 };
-    const speed = Math.abs(world.ball.vy) / SERVE_SPEED;
-    const miss = (rng.next() + rng.next() + rng.next() - 1.5) * 2 * error * (1 + 0.8 * (speed - 1));
+    const speed2 = Math.abs(world.ball.vy) / SERVE_SPEED;
+    const miss = (rng.next() + rng.next() + rng.next() - 1.5) * 2 * error * (1 + 0.8 * (speed2 - 1));
     const angle = (rng.next() - 0.5) * aim;
     return { target: Math.max(0, Math.min(WIDTH7, land + miss - angle)), dir: 0 };
   }
@@ -44692,22 +43927,22 @@ function makeLanes(level, rng) {
   const pace = 1 + (level - 1) * 0.15;
   RIVER.forEach((row2, i) => {
     const dir2 = i % 2 === 0 ? 1 : -1;
-    const speed = dir2 * (4 + rng.next() * 4) * pace;
+    const speed2 = dir2 * (4 + rng.next() * 4) * pace;
     const w = (3.5 - i % 2 * 0.5 - Math.min(1, (level - 1) * 0.2) + rng.next()) * CELL;
     const things = [];
     const count3 = 3;
     for (let k = 0; k < count3; k++) things.push({ x: k * SPAN / count3 + rng.next() * CELL, w });
-    lanes.push({ row: row2, speed, things });
+    lanes.push({ row: row2, speed: speed2, things });
   });
   ROAD.forEach((row2, i) => {
     const dir2 = i % 2 === 0 ? -1 : 1;
-    const speed = dir2 * (4 + rng.next() * 5) * pace;
+    const speed2 = dir2 * (4 + rng.next() * 5) * pace;
     const w = (i === 2 ? 2 : 1) * CELL * 0.9;
     const count3 = Math.min(5, 2 + Math.floor(level / 2) + i % 2);
     const things = [];
     for (let k = 0; k < count3; k++)
       things.push({ x: k * SPAN / count3 + rng.next() * CELL * 2, w });
-    lanes.push({ row: row2, speed, things });
+    lanes.push({ row: row2, speed: speed2, things });
   });
   return lanes;
 }
@@ -46849,6 +46084,72 @@ var manifest83 = defineManifest({
   tags: ["cards", "classic", "teams", "tricks"]
 });
 
+// packages/games/speed-typing/content/ar.json
+var ar_default3 = {
+  passages: [
+    {
+      text: "\u064A\u0641\u062A\u062D \u0627\u0644\u0645\u062E\u0628\u0632 \u0627\u0644\u0630\u064A \u0639\u0644\u0649 \u0627\u0644\u0632\u0627\u0648\u064A\u0629 \u0623\u0628\u0648\u0627\u0628\u0647 \u0642\u0628\u0644 \u0634\u0631\u0648\u0642 \u0627\u0644\u0634\u0645\u0633 \u0628\u0642\u0644\u064A\u0644. \u0641\u064A \u0627\u0644\u0633\u0627\u062F\u0633\u0629 \u0635\u0628\u0627\u062D\u0627 \u062A\u0643\u0648\u0646 \u0627\u0644\u0646\u0648\u0627\u0641\u0630 \u0642\u062F \u063A\u0637\u0627\u0647\u0627 \u0627\u0644\u0628\u062E\u0627\u0631\u060C \u0648\u064A\u0642\u0641 \u0641\u064A \u0627\u0644\u062E\u0627\u0631\u062C \u0637\u0627\u0628\u0648\u0631 \u0635\u063A\u064A\u0631 \u0645\u0646 \u0627\u0644\u0646\u0627\u0633 \u0627\u0644\u0646\u0639\u0633\u0627\u0646\u064A\u0646. \u0644\u0627 \u0623\u062D\u062F \u064A\u062A\u0643\u0644\u0645 \u0643\u062B\u064A\u0631\u0627. \u0627\u0644\u062C\u0645\u064A\u0639 \u064A\u0633\u062A\u0646\u0634\u0642\u0648\u0646 \u0631\u0627\u0626\u062D\u0629 \u0627\u0644\u062E\u0628\u0632 \u0627\u0644\u0633\u0627\u062E\u0646 \u0648\u064A\u0639\u062F\u0648\u0646 \u0627\u0644\u0642\u0637\u0639 \u0627\u0644\u0646\u0642\u062F\u064A\u0629 \u0641\u064A \u062C\u064A\u0648\u0628\u0647\u0645."
+    },
+    {
+      text: "\u062E\u0633\u0631 \u0641\u0631\u064A\u0642\u0646\u0627 \u0627\u0644\u0645\u0628\u0627\u0631\u0627\u0629 \u0627\u0644\u0623\u0648\u0644\u0649 \u0628\u0641\u0627\u0631\u0642 \u0646\u0642\u0637\u0629 \u0648\u0627\u062D\u062F\u0629 \u0641\u0642\u0637. \u0641\u064A \u0627\u0644\u062D\u0627\u0641\u0644\u0629 \u0623\u062B\u0646\u0627\u0621 \u0627\u0644\u0639\u0648\u062F\u0629 \u0644\u0645 \u064A\u0642\u0644 \u0623\u062D\u062F \u0643\u0644\u0645\u0629 \u062D\u062A\u0649 \u0648\u0642\u0641\u062A \u0627\u0644\u0645\u062F\u0631\u0628\u0629 \u0648\u0636\u062D\u0643\u062A. \u0642\u0627\u0644\u062A \u0625\u0646 \u0627\u0644\u062E\u0633\u0627\u0631\u0629 \u0627\u0644\u0642\u0631\u064A\u0628\u0629 \u062A\u0639\u0644\u0645 \u0623\u0643\u062B\u0631 \u0645\u0646 \u0627\u0644\u0641\u0648\u0632 \u0627\u0644\u0633\u0647\u0644\u060C \u0648\u0625\u0646\u0646\u0627 \u0633\u0646\u0644\u0639\u0628 \u0645\u0639\u0647\u0645 \u0645\u0631\u0629 \u0623\u062E\u0631\u0649 \u0628\u0639\u062F \u0623\u0633\u0628\u0648\u0639\u064A\u0646."
+    },
+    {
+      text: "\u064A\u0648\u0645 \u0627\u0644\u062C\u0645\u0639\u0629 \u0646\u0630\u0647\u0628 \u0625\u0644\u0649 \u0627\u0644\u0628\u062D\u0631 \u0625\u0630\u0627 \u0643\u0627\u0646 \u0627\u0644\u062C\u0648 \u062C\u0645\u064A\u0644\u0627 \u0648\u0644\u0645 \u064A\u0646\u0645 \u0623\u062D\u062F \u062D\u062A\u0649 \u0627\u0644\u0638\u0647\u0631. \u0646\u0623\u062E\u0630 \u0645\u0639\u0646\u0627 \u0627\u0644\u0634\u0637\u0627\u0626\u0631 \u0648\u0628\u0633\u0627\u0637\u0627 \u0643\u0628\u064A\u0631\u0627 \u0648\u0627\u0644\u0643\u062B\u064A\u0631 \u0645\u0646 \u0627\u0644\u0641\u0627\u0643\u0647\u0629. \u0627\u0644\u0645\u0627\u0621 \u0645\u0627 \u0632\u0627\u0644 \u0628\u0627\u0631\u062F\u0627\u060C \u0644\u0643\u0646 \u0627\u0644\u0623\u0637\u0641\u0627\u0644 \u064A\u0642\u0641\u0632\u0648\u0646 \u0641\u064A\u0647 \u0631\u063A\u0645 \u0630\u0644\u0643 \u0648\u064A\u0635\u0631\u062E\u0648\u0646 \u0645\u0646 \u0627\u0644\u0641\u0631\u062D."
+    },
+    {
+      text: "\u064A\u0635\u0644\u062D \u062C\u062F\u064A \u0623\u062C\u0647\u0632\u0629 \u0627\u0644\u0631\u0627\u062F\u064A\u0648 \u0627\u0644\u0642\u062F\u064A\u0645\u0629 \u0641\u064A \u0648\u0631\u0634\u0629 \u0635\u063A\u064A\u0631\u0629 \u0645\u0644\u064A\u0626\u0629 \u0628\u0627\u0644\u0635\u0646\u0627\u062F\u064A\u0642 \u0648\u0627\u0644\u0645\u0633\u0627\u0645\u064A\u0631 \u0648\u0627\u0644\u0623\u0633\u0644\u0627\u0643. \u064A\u0642\u0648\u0644 \u0625\u0646 \u0644\u0643\u0644 \u062C\u0647\u0627\u0632 \u0635\u0648\u062A\u0647 \u0627\u0644\u062E\u0627\u0635. \u0648\u0639\u0646\u062F\u0645\u0627 \u064A\u0639\u0648\u062F \u0623\u062D\u062F\u0647\u0627 \u0625\u0644\u0649 \u0627\u0644\u0639\u0645\u0644 \u0628\u0639\u062F \u0623\u0633\u0627\u0628\u064A\u0639 \u0645\u0646 \u0627\u0644\u0645\u062D\u0627\u0648\u0644\u0629\u060C \u064A\u0628\u062A\u0633\u0645 \u0643\u0623\u0646\u0647 \u0648\u062C\u062F \u0635\u062F\u064A\u0642\u0627 \u0642\u062F\u064A\u0645\u0627."
+    },
+    {
+      text: "\u062A\u0623\u062E\u0631 \u0627\u0644\u0642\u0637\u0627\u0631 \u0639\u0634\u0631\u064A\u0646 \u062F\u0642\u064A\u0642\u0629\u060C \u0648\u0628\u062F\u0623 \u0627\u0644\u0628\u0631\u062F \u064A\u0634\u062A\u062F \u0639\u0644\u0649 \u0627\u0644\u0631\u0635\u064A\u0641. \u0641\u062A\u062D\u062A \u0627\u0645\u0631\u0623\u0629 \u0639\u0644\u0628\u0629 \u0628\u0633\u0643\u0648\u064A\u062A \u0648\u0648\u0632\u0639\u062A \u0645\u0646\u0647\u0627 \u0639\u0644\u0649 \u0645\u0646 \u062D\u0648\u0644\u0647\u0627\u060C \u0648\u0641\u062C\u0623\u0629 \u0628\u062F\u0623 \u0627\u0644\u063A\u0631\u0628\u0627\u0621 \u064A\u062A\u062D\u062F\u062B\u0648\u0646 \u0645\u0639\u0627. \u0648\u0639\u0646\u062F\u0645\u0627 \u0648\u0635\u0644 \u0627\u0644\u0642\u0637\u0627\u0631 \u0623\u062E\u064A\u0631\u0627\u060C \u062A\u0645\u0646\u0649 \u0627\u0644\u062C\u0645\u064A\u0639 \u0644\u0628\u0639\u0636\u0647\u0645 \u0631\u062D\u0644\u0629 \u0633\u0639\u064A\u062F\u0629."
+    },
+    {
+      text: "\u0641\u064A \u0627\u0644\u062D\u062F\u064A\u0642\u0629 \u062E\u0644\u0641 \u0627\u0644\u0628\u064A\u062A \u062A\u0646\u0645\u0648 \u0627\u0644\u0637\u0645\u0627\u0637\u0645 \u0648\u0627\u0644\u0641\u0627\u0635\u0648\u0644\u064A\u0627 \u0648\u0646\u0628\u062A\u0629 \u0642\u0631\u0639 \u062A\u0643\u0628\u0631 \u0643\u0644 \u0639\u0627\u0645 \u0623\u0643\u062B\u0631 \u0645\u0645\u0627 \u062E\u0637\u0637\u0646\u0627. \u0643\u0644 \u0645\u0633\u0627\u0621 \u0623\u0633\u0642\u064A \u0627\u0644\u0623\u062D\u0648\u0627\u0636 \u0628\u0627\u0644\u0625\u0628\u0631\u064A\u0642 \u0627\u0644\u0623\u062E\u0636\u0631 \u0627\u0644\u0642\u062F\u064A\u0645. \u0648\u0641\u064A \u0627\u0644\u062E\u0631\u064A\u0641 \u064A\u062D\u0635\u0644 \u0627\u0644\u062C\u064A\u0631\u0627\u0646 \u0639\u0644\u0649 \u0643\u0645\u064A\u0629 \u0643\u0628\u064A\u0631\u0629 \u0645\u0646 \u0627\u0644\u0637\u0645\u0627\u0637\u0645 \u062D\u062A\u0649 \u0635\u0627\u0631\u0648\u0627 \u064A\u0639\u062A\u0630\u0631\u0648\u0646 \u0628\u0644\u0637\u0641."
+    },
+    {
+      text: "\u0639\u0646\u062F\u0645\u0627 \u0628\u062F\u0623 \u0627\u0644\u0645\u0637\u0631 \u0631\u0643\u0636\u0646\u0627 \u062C\u0645\u064A\u0639\u0627 \u0625\u0644\u0649 \u0627\u0644\u0645\u0642\u0647\u0649 \u0627\u0644\u0635\u063A\u064A\u0631 \u0641\u064A \u0627\u0644\u0633\u0627\u062D\u0629 \u0648\u0637\u0644\u0628\u0646\u0627 \u0627\u0644\u0634\u0627\u064A \u0628\u0627\u0644\u0646\u0639\u0646\u0627\u0639. \u0641\u064A \u0627\u0644\u062E\u0627\u0631\u062C \u0643\u0627\u0646 \u0627\u0644\u0646\u0627\u0633 \u064A\u0645\u0631\u0648\u0646 \u0648\u0647\u0645 \u064A\u063A\u0637\u0648\u0646 \u0631\u0624\u0648\u0633\u0647\u0645 \u0628\u0627\u0644\u062C\u0631\u0627\u0626\u062F. \u0648\u0641\u064A \u0627\u0644\u062F\u0627\u062E\u0644 \u063A\u0637\u0649 \u0627\u0644\u0628\u062E\u0627\u0631 \u0627\u0644\u0632\u062C\u0627\u062C\u060C \u0648\u0644\u0645 \u064A\u0643\u0646 \u0623\u062D\u062F \u0645\u0633\u062A\u0639\u062C\u0644\u0627 \u0644\u0644\u062E\u0631\u0648\u062C."
+    },
+    {
+      text: "\u0641\u064A \u0645\u0643\u062A\u0628\u0629 \u0627\u0644\u062D\u064A \u0627\u0644\u062C\u062F\u064A\u062F\u0629 \u0646\u0648\u0627\u0641\u0630 \u0648\u0627\u0633\u0639\u0629 \u0648\u0645\u0642\u0627\u0639\u062F \u0645\u0631\u064A\u062D\u0629 \u0648\u0631\u0643\u0646 \u062E\u0627\u0635 \u0628\u0627\u0644\u0623\u0637\u0641\u0627\u0644. \u0641\u064A \u0627\u0644\u0645\u0633\u0627\u0621 \u064A\u0643\u0627\u062F \u0627\u0644\u0645\u0643\u0627\u0646 \u064A\u0643\u0648\u0646 \u0635\u0627\u0645\u062A\u0627\u060C \u0644\u0627 \u062A\u0633\u0645\u0639 \u0641\u064A\u0647 \u0625\u0644\u0627 \u0635\u0648\u062A \u0627\u0644\u0635\u0641\u062D\u0627\u062A. \u0623\u0633\u062A\u0639\u064A\u0631 \u0643\u0644 \u0623\u0633\u0628\u0648\u0639 \u0643\u062A\u0627\u0628\u064A\u0646 \u0648\u0646\u0627\u062F\u0631\u0627 \u0645\u0627 \u0623\u0639\u064A\u062F\u0647\u0645\u0627 \u0641\u064A \u0627\u0644\u0645\u0648\u0639\u062F."
+    },
+    {
+      text: "\u0643\u0644 \u0635\u0628\u0627\u062D \u064A\u062A\u0645\u0634\u0649 \u062C\u0627\u0631\u064A \u0641\u064A \u0627\u0644\u062D\u062F\u064A\u0642\u0629 \u0627\u0644\u0639\u0627\u0645\u0629 \u0645\u0639 \u0643\u0644\u0628\u0647 \u0627\u0644\u0639\u062C\u0648\u0632\u060C \u0628\u0628\u0637\u0621 \u0634\u062F\u064A\u062F \u0648\u0641\u064A \u0627\u0644\u0637\u0631\u064A\u0642 \u0646\u0641\u0633\u0647 \u062F\u0627\u0626\u0645\u0627. \u064A\u062A\u0648\u0642\u0641 \u0627\u0644\u0643\u0644\u0628 \u0639\u0646\u062F \u0643\u0644 \u0634\u062C\u0631\u0629\u060C \u0648\u064A\u0646\u062A\u0638\u0631\u0647 \u0627\u0644\u0631\u062C\u0644 \u0628\u0635\u0628\u0631. \u0623\u0638\u0646 \u0623\u0646 \u0623\u062D\u062F\u0627 \u0645\u0646\u0647\u0645\u0627 \u0644\u0646 \u064A\u062A\u0631\u0643 \u0647\u0630\u0647 \u0627\u0644\u0646\u0632\u0647\u0629 \u0645\u0647\u0645\u0627 \u062D\u062F\u062B."
+    },
+    {
+      text: "\u0641\u064A \u0639\u064A\u062F \u0645\u064A\u0644\u0627\u062F \u0623\u062E\u062A\u064A \u062E\u0628\u0632\u0646\u0627 \u0643\u0639\u0643\u0629 \u062E\u0631\u062C\u062A \u0644\u0644\u0623\u0633\u0641 \u0645\u0627\u0626\u0644\u0629 \u0642\u0644\u064A\u0644\u0627. \u0627\u0646\u0632\u0644\u0642\u062A \u0627\u0644\u0643\u0631\u064A\u0645\u0629 \u0625\u0644\u0649 \u062C\u0627\u0646\u0628 \u0648\u0627\u062D\u062F \u0648\u0644\u0645 \u062A\u0642\u0641 \u0627\u0644\u0634\u0645\u0648\u0639 \u0645\u0633\u062A\u0642\u064A\u0645\u0629. \u0644\u0643\u0646\u0647\u0627 \u0636\u062D\u0643\u062A \u0648\u0642\u0627\u0644\u062A \u0625\u0646\u0647\u0627 \u0623\u062C\u0645\u0644 \u0643\u0639\u0643\u0629 \u062D\u0635\u0644\u062A \u0639\u0644\u064A\u0647\u0627 \u0641\u064A \u062D\u064A\u0627\u062A\u0647\u0627."
+    },
+    {
+      text: "\u0641\u064A \u0627\u0644\u0634\u062A\u0627\u0621 \u062A\u063A\u0637\u064A \u0627\u0644\u062B\u0644\u0648\u062C \u0627\u0644\u0642\u0631\u064A\u0629 \u0627\u0644\u062C\u0628\u0644\u064A\u0629\u060C \u0648\u0641\u064A \u0627\u0644\u0635\u0628\u0627\u062D \u062A\u0643\u0648\u0646 \u0627\u0644\u0637\u0631\u0642 \u0643\u0644\u0647\u0627 \u0628\u064A\u0636\u0627\u0621 \u0648\u0647\u0627\u062F\u0626\u0629. \u064A\u062C\u0631 \u0627\u0644\u0623\u0637\u0641\u0627\u0644 \u0632\u0644\u0627\u062C\u0627\u062A\u0647\u0645 \u0625\u0644\u0649 \u0623\u0639\u0644\u0649 \u0627\u0644\u062A\u0644\u0629 \u062B\u0645 \u064A\u0646\u0632\u0644\u0648\u0646 \u0645\u0633\u0631\u0639\u064A\u0646 \u0648\u0647\u0645 \u064A\u0635\u0631\u062E\u0648\u0646. \u0648\u0641\u064A \u0627\u0644\u0645\u0633\u0627\u0621 \u062A\u0641\u0648\u062D \u0641\u064A \u0643\u0644 \u0645\u0643\u0627\u0646 \u0631\u0627\u0626\u062D\u0629 \u0627\u0644\u062D\u0637\u0628 \u0648\u0627\u0644\u062D\u0633\u0627\u0621 \u0627\u0644\u0633\u0627\u062E\u0646."
+    },
+    {
+      text: "\u0633\u0648\u0642 \u064A\u0648\u0645 \u0627\u0644\u0633\u0628\u062A \u0635\u0627\u062E\u0628 \u0648\u0645\u0644\u0648\u0646\u060C \u0648\u0639\u0646\u062F \u0643\u0644 \u0628\u0633\u0637\u0629 \u0647\u0646\u0627\u0643 \u0645\u0646 \u064A\u0646\u0627\u062F\u064A \u0623\u0648 \u064A\u0636\u062D\u0643 \u0623\u0648 \u064A\u0633\u0627\u0648\u0645. \u062A\u062C\u062F \u0641\u064A\u0647 \u0627\u0644\u062C\u0628\u0646 \u0627\u0644\u0637\u0627\u0632\u062C \u0648\u0627\u0644\u0639\u0633\u0644 \u0648\u0627\u0644\u0632\u0647\u0648\u0631 \u0648\u0627\u0644\u062E\u0636\u0627\u0631 \u0627\u0644\u0645\u0642\u0637\u0648\u0641\u0629 \u0641\u064A \u0627\u0644\u0635\u0628\u0627\u062D. \u0623\u0630\u0647\u0628 \u062F\u0627\u0626\u0645\u0627 \u0648\u0645\u0639\u064A \u0642\u0627\u0626\u0645\u0629\u060C \u0648\u0623\u0639\u0648\u062F \u0628\u0623\u0634\u064A\u0627\u0621 \u0645\u062E\u062A\u0644\u0641\u0629 \u062A\u0645\u0627\u0645\u0627."
+    },
+    {
+      text: "\u0641\u064A \u0627\u0644\u0639\u0637\u0644\u0629 \u0646\u0635\u0628\u0646\u0627 \u062E\u064A\u0645\u0629 \u0639\u0644\u0649 \u0637\u0631\u0641 \u0627\u0644\u063A\u0627\u0628\u0629 \u0648\u0642\u0636\u064A\u0646\u0627 \u0627\u0644\u0644\u064A\u0644 \u0646\u0633\u062A\u0645\u0639 \u0625\u0644\u0649 \u0623\u0635\u0648\u0627\u062A \u0627\u0644\u062D\u064A\u0648\u0627\u0646\u0627\u062A. \u0643\u0627\u0646\u062A \u0628\u0648\u0645\u0629 \u062A\u0646\u0627\u062F\u064A\u060C \u0648\u0627\u0644\u0623\u063A\u0635\u0627\u0646 \u062A\u062A\u0643\u0633\u0631\u060C \u0648\u0627\u0644\u0631\u064A\u062D \u062A\u0647\u0632 \u0627\u0644\u0623\u0634\u062C\u0627\u0631. \u0648\u0641\u064A \u0627\u0644\u0635\u0628\u0627\u062D \u0643\u0627\u0646 \u0643\u0644 \u0634\u064A\u0621 \u0645\u0628\u0644\u0644\u0627 \u0628\u0627\u0644\u0646\u062F\u0649\u060C \u0644\u0643\u0646 \u0627\u0644\u0647\u0648\u0627\u0621 \u0643\u0627\u0646 \u0645\u0646\u0639\u0634\u0627 \u062C\u062F\u0627."
+    },
+    {
+      text: "\u0635\u062F\u064A\u0642\u062A\u064A \u062A\u062A\u0639\u0644\u0645 \u0627\u0644\u0639\u0632\u0641 \u0639\u0644\u0649 \u0627\u0644\u0639\u0648\u062F \u0645\u0646\u0630 \u0633\u0646\u0629\u060C \u0648\u062A\u062A\u062F\u0631\u0628 \u0643\u0644 \u0645\u0633\u0627\u0621 \u0628\u0639\u062F \u0639\u0648\u062F\u062A\u0647\u0627 \u0645\u0646 \u0627\u0644\u0639\u0645\u0644. \u0641\u064A \u0627\u0644\u0628\u062F\u0627\u064A\u0629 \u0643\u0627\u0646 \u0627\u0644\u0635\u0648\u062A \u0645\u0632\u0639\u062C\u0627\u060C \u0648\u0643\u0627\u0646 \u0627\u0644\u062C\u064A\u0631\u0627\u0646 \u064A\u0637\u0631\u0642\u0648\u0646 \u0627\u0644\u062C\u062F\u0627\u0631. \u0623\u0645\u0627 \u0627\u0644\u064A\u0648\u0645 \u0641\u0647\u064A \u062A\u0639\u0632\u0641 \u0623\u063A\u0627\u0646\u064A \u0643\u0627\u0645\u0644\u0629\u060C \u0648\u0623\u062D\u064A\u0627\u0646\u0627 \u0646\u0633\u0645\u0639 \u062A\u0635\u0641\u064A\u0642\u0627 \u062E\u0641\u064A\u0641\u0627 \u0645\u0646 \u0627\u0644\u0634\u0642\u0629 \u0627\u0644\u0645\u062C\u0627\u0648\u0631\u0629."
+    },
+    {
+      text: "\u0641\u064A \u0627\u0644\u0639\u0644\u064A\u0629 \u0648\u062C\u062F\u0646\u0627 \u0635\u0646\u062F\u0648\u0642\u0627 \u0642\u062F\u064A\u0645\u0627 \u0641\u064A\u0647 \u0631\u0633\u0627\u0626\u0644 \u0648\u0635\u0648\u0631 \u0648\u062E\u0631\u064A\u0637\u0629 \u0644\u0631\u062D\u0644\u0629 \u0625\u0644\u0649 \u0627\u0644\u0628\u062D\u0631. \u0643\u0627\u0646 \u0627\u0644\u062D\u0628\u0631 \u0642\u062F \u0628\u0647\u062A\u060C \u0644\u0643\u0646 \u0643\u0644 \u0643\u0644\u0645\u0629 \u0643\u0627\u0646\u062A \u0645\u0642\u0631\u0648\u0621\u0629. \u0628\u0642\u064A\u0646\u0627 \u0647\u0646\u0627\u0643 \u062D\u062A\u0649 \u0648\u0642\u062A \u0645\u062A\u0623\u062E\u0631 \u0645\u0646 \u0627\u0644\u0644\u064A\u0644 \u0646\u062D\u0643\u064A \u0642\u0635\u0635 \u0627\u0644\u0639\u0627\u0626\u0644\u0629."
+    },
+    {
+      text: "\u0645\u0628\u0627\u0631\u0627\u0629 \u0643\u0631\u0629 \u0627\u0644\u0642\u062F\u0645 \u0641\u064A \u0627\u0644\u062D\u062F\u064A\u0642\u0629 \u062A\u0628\u062F\u0623 \u0643\u0644 \u062E\u0645\u064A\u0633 \u0641\u064A \u0627\u0644\u062E\u0627\u0645\u0633\u0629\u060C \u0648\u0645\u0646 \u064A\u062D\u0636\u0631 \u064A\u0644\u0639\u0628 \u0628\u0628\u0633\u0627\u0637\u0629. \u0627\u0644\u0645\u0631\u0645\u0649 \u062D\u0642\u064A\u0628\u062A\u0627\u0646 \u0639\u0644\u0649 \u0627\u0644\u0623\u0631\u0636\u060C \u0648\u0644\u0627 \u0623\u062D\u062F \u064A\u0639\u062F \u0627\u0644\u0623\u0647\u062F\u0627\u0641 \u0628\u062F\u0642\u0629. \u0648\u0641\u064A \u0627\u0644\u0646\u0647\u0627\u064A\u0629 \u064A\u0643\u0648\u0646 \u0627\u0644\u062C\u0645\u064A\u0639 \u0645\u062A\u0639\u0628\u064A\u0646\u060C \u0648\u064A\u062A\u0641\u0642\u0648\u0646 \u0639\u0644\u0649 \u0627\u0644\u0644\u0642\u0627\u0621 \u0641\u064A \u0627\u0644\u0623\u0633\u0628\u0648\u0639 \u0627\u0644\u0642\u0627\u062F\u0645."
+    },
+    {
+      text: "\u0641\u064A \u0645\u0637\u0628\u062E \u0623\u0645\u064A \u0644\u0627 \u062A\u0648\u062C\u062F \u0648\u0635\u0641\u0627\u062A \u0645\u0643\u062A\u0648\u0628\u0629\u060C \u0641\u0643\u0644 \u0634\u064A\u0621 \u0641\u064A \u0631\u0623\u0633\u0647\u0627 \u0648\u0641\u064A \u064A\u062F\u064A\u0647\u0627. \u062A\u0636\u0639 \u0631\u0634\u0629 \u0645\u0646 \u0647\u0630\u0627 \u0648\u0645\u0644\u0639\u0642\u0629 \u0645\u0646 \u0630\u0627\u0643. \u0648\u0639\u0646\u062F\u0645\u0627 \u0623\u0633\u0623\u0644\u0647\u0627 \u0639\u0646 \u0627\u0644\u0643\u0645\u064A\u0629 \u0628\u0627\u0644\u0636\u0628\u0637\u060C \u062A\u0642\u0648\u0644 \u0625\u0646 \u0630\u0644\u0643 \u064A\u0639\u0631\u0641 \u0628\u0627\u0644\u0646\u0638\u0631."
+    },
+    {
+      text: "\u0627\u0644\u064A\u0648\u0645 \u0631\u0643\u0628\u062A \u0631\u0641\u0627 \u0644\u0644\u0643\u062A\u0628 \u0648\u062D\u062F\u064A \u0644\u0623\u0648\u0644 \u0645\u0631\u0629\u060C \u0645\u0633\u062A\u0639\u064A\u0646\u0627 \u0628\u062F\u0644\u064A\u0644 \u0644\u0645 \u064A\u0643\u0646 \u0641\u064A\u0647 \u0625\u0644\u0627 \u0631\u0633\u0648\u0645. \u0641\u064A \u0627\u0644\u0646\u0647\u0627\u064A\u0629 \u0628\u0642\u064A\u062A \u062B\u0644\u0627\u062B\u0629 \u0628\u0631\u0627\u063A \u0632\u0627\u0626\u062F\u0629\u060C \u0644\u0643\u0646 \u0627\u0644\u0631\u0641 \u0635\u0627\u0645\u062F. \u0642\u0631\u0631\u062A \u0623\u0644\u0627 \u0623\u0641\u0643\u0631 \u0641\u064A \u0627\u0644\u0623\u0645\u0631 \u0623\u0643\u062B\u0631\u060C \u0648\u0631\u062A\u0628\u062A \u0627\u0644\u0643\u062A\u0628 \u0639\u0644\u064A\u0647."
+    },
+    {
+      text: "\u062A\u0642\u0641 \u0627\u0644\u0645\u0646\u0627\u0631\u0629 \u0639\u0644\u0649 \u0627\u0644\u0635\u062E\u0648\u0631 \u0641\u064A \u0637\u0631\u0641 \u0627\u0644\u062C\u0632\u064A\u0631\u0629 \u0645\u0646\u0630 \u0623\u0643\u062B\u0631 \u0645\u0646 \u0645\u0626\u0629 \u0639\u0627\u0645\u060C \u0648\u064A\u0631\u0633\u0644 \u0636\u0648\u0621\u0647 \u0641\u0648\u0642 \u0627\u0644\u0645\u0627\u0621 \u0643\u0644 \u0644\u064A\u0644\u0629. \u0641\u064A \u0627\u0644\u0645\u0627\u0636\u064A \u0643\u0627\u0646 \u064A\u0639\u064A\u0634 \u0641\u064A\u0647\u0627 \u062D\u0627\u0631\u0633 \u0645\u0639 \u0639\u0627\u0626\u0644\u062A\u0647. \u0623\u0645\u0627 \u0627\u0644\u064A\u0648\u0645 \u0641\u0647\u064A \u0645\u062A\u062D\u0641 \u0635\u063A\u064A\u0631\u060C \u0648\u0645\u0646 \u0623\u0639\u0644\u0627\u0647\u0627 \u062A\u0631\u0649 \u0627\u0644\u0633\u0627\u062D\u0644 \u0641\u064A \u0627\u0644\u0623\u064A\u0627\u0645 \u0627\u0644\u0635\u0627\u0641\u064A\u0629."
+    },
+    {
+      text: "\u0628\u0639\u062F \u0627\u0644\u0627\u0646\u062A\u0642\u0627\u0644 \u0625\u0644\u0649 \u0627\u0644\u0628\u064A\u062A \u0627\u0644\u062C\u062F\u064A\u062F \u0643\u0627\u0646\u062A \u0627\u0644\u0635\u0646\u0627\u062F\u064A\u0642 \u0641\u064A \u0643\u0644 \u0645\u0643\u0627\u0646\u060C \u0648\u0644\u0645 \u0646\u062C\u062F \u0627\u0644\u0635\u062D\u0648\u0646 \u0648\u0644\u0627 \u0627\u0644\u0645\u0646\u0627\u0634\u0641 \u0644\u0639\u062F\u0629 \u0623\u064A\u0627\u0645. \u0641\u064A \u0627\u0644\u0644\u064A\u0644\u0629 \u0627\u0644\u0623\u0648\u0644\u0649 \u0623\u0643\u0644\u0646\u0627 \u0627\u0644\u0628\u064A\u062A\u0632\u0627 \u0639\u0644\u0649 \u0627\u0644\u0623\u0631\u0636 \u0648\u0636\u062D\u0643\u0646\u0627 \u0645\u0646 \u0627\u0644\u0641\u0648\u0636\u0649. \u0648\u0634\u064A\u0626\u0627 \u0641\u0634\u064A\u0626\u0627\u060C \u0635\u0646\u062F\u0648\u0642\u0627 \u0628\u0639\u062F \u0635\u0646\u062F\u0648\u0642\u060C \u0635\u0627\u0631\u062A \u0627\u0644\u0634\u0642\u0629 \u0627\u0644\u0641\u0627\u0631\u063A\u0629 \u0628\u064A\u062A\u0627."
+    }
+  ]
+};
+
 // packages/games/speed-typing/content/bg.json
 var bg_default6 = {
   passages: [
@@ -46954,6 +46255,72 @@ var bg_default6 = {
     },
     {
       text: "\u041C\u043E\u0440\u0435\u0442\u043E \u0440\u0430\u043D\u043E \u0441\u0443\u0442\u0440\u0438\u043D \u0435 \u0441\u044A\u0432\u0441\u0435\u043C \u0440\u0430\u0437\u043B\u0438\u0447\u043D\u043E. \u041F\u043B\u0430\u0436\u044A\u0442 \u0435 \u043F\u0440\u0430\u0437\u0435\u043D, \u043F\u044F\u0441\u044A\u043A\u044A\u0442 \u0435 \u0445\u043B\u0430\u0434\u0435\u043D, \u0430 \u0432\u044A\u043B\u043D\u0438\u0442\u0435 \u0438\u0434\u0432\u0430\u0442 \u0431\u0430\u0432\u043D\u043E \u0438 \u0442\u0438\u0445\u043E. \u0420\u0438\u0431\u0430\u0440\u0438\u0442\u0435 \u0432\u0435\u0447\u0435 \u0441\u0435 \u0432\u0440\u044A\u0449\u0430\u0442 \u0441 \u043B\u043E\u0434\u043A\u0438\u0442\u0435 \u0441\u0438 \u0438 \u0447\u0430\u0439\u043A\u0438\u0442\u0435 \u043A\u0440\u044A\u0436\u0430\u0442 \u043D\u0430\u0434 \u0442\u044F\u0445 \u0441 \u043D\u0430\u0434\u0435\u0436\u0434\u0430 \u0437\u0430 \u0437\u0430\u043A\u0443\u0441\u043A\u0430."
+    }
+  ]
+};
+
+// packages/games/speed-typing/content/de.json
+var de_default3 = {
+  passages: [
+    {
+      text: "Die B\xE4ckerei an der Ecke \xF6ffnet, bevor die Sonne aufgeht. Um sechs Uhr sind die Fenster schon beschlagen, und drau\xDFen wartet eine kleine Schlange m\xFCder Menschen. Niemand redet viel. Alle atmen den Duft von warmem Brot ein und z\xE4hlen die M\xFCnzen in ihren Taschen."
+    },
+    {
+      text: "Unsere Mannschaft hat das erste Spiel mit einem einzigen Punkt verloren. Im Bus nach Hause sagte niemand ein Wort, bis die Trainerin aufstand und lachte. Sie meinte, eine knappe Niederlage lehre mehr als ein leichter Sieg, und in zwei Wochen w\xFCrden wir wieder gegen sie spielen."
+    },
+    {
+      text: "Am Sonntag fahren wir mit dem Fahrrad an den See, wenn das Wetter mitspielt und niemand verschl\xE4ft. Wir packen belegte Brote, eine Decke und zu viel Obst ein. Am Ufer ist das Wasser noch kalt, aber die Kinder springen trotzdem hinein und rufen laut."
+    },
+    {
+      text: "Mein Gro\xDFvater repariert alte Radios in seiner kleinen Werkstatt im Keller, umgeben von Kisten voller Schrauben und R\xF6hren. Er sagt, jedes Ger\xE4t habe eine eigene Stimme. Wenn eines nach Wochen wieder rauscht und dann Musik spielt, l\xE4chelt er, als h\xE4tte er einen Freund gefunden."
+    },
+    {
+      text: "Der Zug hatte zwanzig Minuten Versp\xE4tung, und auf dem Bahnsteig wurde es langsam kalt und ungem\xFCtlich. Eine Frau verteilte Kekse aus einer Dose, und pl\xF6tzlich unterhielten sich Fremde miteinander. Als der Zug endlich kam, w\xFCnschten sich alle eine gute Reise."
+    },
+    {
+      text: "Im Garten hinter dem Haus wachsen Tomaten, Bohnen und ein K\xFCrbis, der jedes Jahr gr\xF6\xDFer wird als geplant. Jeden Abend gie\xDFe ich die Beete mit der alten gr\xFCnen Kanne. Die Nachbarn bekommen im Herbst so viele Tomaten, dass sie schon freundlich ablehnen."
+    },
+    {
+      text: "Als es zu regnen begann, rannten wir alle in das kleine Caf\xE9 am Marktplatz und bestellten hei\xDFe Schokolade. Drau\xDFen liefen die Leute mit Zeitungen \xFCber dem Kopf vorbei. Drinnen beschlugen die Scheiben, und niemand hatte es eilig, wieder hinauszugehen."
+    },
+    {
+      text: "Die neue Bibliothek in unserer Stadt hat gro\xDFe Fenster, bequeme Sessel und eine Ecke nur f\xFCr Kinder. Am Nachmittag ist es dort fast still, nur das Umbl\xE4ttern der Seiten ist zu h\xF6ren. Ich leihe mir jede Woche zwei B\xFCcher aus und bringe sie selten p\xFCnktlich zur\xFCck."
+    },
+    {
+      text: "Jeden Morgen geht mein Nachbar mit seinem alten Hund durch den Park, ganz langsam und immer dieselbe Runde. Der Hund bleibt an jedem Baum stehen, und der Mann wartet geduldig. Ich glaube, keiner von beiden w\xFCrde den Spaziergang jemals ausfallen lassen."
+    },
+    {
+      text: "Zum Geburtstag meiner Schwester haben wir einen Kuchen gebacken, der leider etwas schief geraten ist. Die Sahne rutschte zur Seite, und die Kerzen standen nicht gerade. Sie lachte trotzdem und sagte, es sei der sch\xF6nste Kuchen, den sie je bekommen habe."
+    },
+    {
+      text: "Im Winter liegt das Dorf unter einer dicken Schneedecke, und morgens sind alle Wege still und wei\xDF. Die Kinder ziehen ihre Schlitten den H\xFCgel hinauf und sausen schreiend wieder hinunter. Am Abend riecht es \xFCberall nach Holzfeuer und hei\xDFem Tee."
+    },
+    {
+      text: "Der Markt am Samstag ist bunt und laut, und an jedem Stand wird gerufen, gelacht und gehandelt. Es gibt frischen K\xE4se, Honig, Blumen und Gem\xFCse direkt vom Feld. Ich gehe immer mit einer Liste hin und komme mit ganz anderen Dingen zur\xFCck."
+    },
+    {
+      text: "Wir haben im Urlaub ein Zelt am Waldrand aufgebaut und die ganze Nacht den Ger\xE4uschen der Tiere zugeh\xF6rt. Eine Eule rief, irgendwo knackten \xC4ste, und der Wind rauschte in den B\xE4umen. Am Morgen war alles nass vom Tau, aber die Luft war wunderbar frisch."
+    },
+    {
+      text: "Meine Freundin lernt seit einem Jahr Gitarre und \xFCbt jeden Abend nach der Arbeit in ihrer kleinen Wohnung. Anfangs klang es schrecklich, und die Nachbarn klopften an die Wand. Inzwischen spielt sie ganze Lieder, und manchmal h\xF6rt man von nebenan leisen Applaus."
+    },
+    {
+      text: "Auf dem Dachboden fanden wir eine alte Kiste mit Briefen, Fotos und einer Karte von einer Reise ans Meer. Die Schrift war schon blass, aber man konnte jedes Wort lesen. Wir sa\xDFen bis sp\xE4t in die Nacht dort oben und erz\xE4hlten uns Geschichten."
+    },
+    {
+      text: "Das Fu\xDFballspiel im Park beginnt jeden Freitag um f\xFCnf, und wer kommt, spielt einfach mit. Die Tore sind zwei Rucks\xE4cke, und niemand z\xE4hlt die Punkte ganz genau. Am Ende sind alle m\xFCde, verschwitzt und verabreden sich schon f\xFCr die n\xE4chste Woche."
+    },
+    {
+      text: "In der K\xFCche meiner Mutter gibt es keine Rezepte auf Papier, alles steht in ihrem Kopf und in ihren H\xE4nden. Sie nimmt eine Prise hiervon und einen L\xF6ffel davon. Wenn ich frage, wie viel genau, sagt sie nur, das sehe man doch."
+    },
+    {
+      text: "Heute habe ich zum ersten Mal ganz allein ein Regal aufgebaut, mit einer Anleitung, die nur aus Bildern bestand. Am Ende blieben drei Schrauben \xFCbrig, aber das Regal steht. Ich habe beschlossen, nicht weiter dar\xFCber nachzudenken, und die B\xFCcher einger\xE4umt."
+    },
+    {
+      text: "Der Leuchtturm steht seit \xFCber hundert Jahren auf den Felsen am Ende der Insel und schickt sein Licht \xFCber das Wasser. Fr\xFCher wohnte dort ein W\xE4rter mit seiner Familie. Heute ist es ein kleines Museum, und von oben sieht man an klaren Tagen bis zum Festland."
+    },
+    {
+      text: "Nach dem Umzug standen \xFCberall Kartons, und wir fanden tagelang weder Teller noch Handt\xFCcher. Am ersten Abend a\xDFen wir Pizza auf dem Boden und lachten \xFCber das Chaos. Langsam wurde aus der leeren Wohnung ein Zuhause, Karton f\xFCr Karton."
     }
   ]
 };
@@ -47110,8 +46477,470 @@ var en_default6 = {
   ]
 };
 
+// packages/games/speed-typing/content/es.json
+var es_default3 = {
+  passages: [
+    {
+      text: "La panader\xEDa de la esquina abre antes de que salga el sol. A las seis los cristales ya est\xE1n empa\xF1ados, y fuera espera una peque\xF1a fila de gente con sue\xF1o. Nadie habla mucho. Todos respiran el olor del pan caliente y cuentan las monedas del bolsillo."
+    },
+    {
+      text: "Nuestro equipo perdi\xF3 el primer partido por un solo punto. En el autob\xFAs de vuelta nadie dijo nada hasta que la entrenadora se levant\xF3 y se ech\xF3 a re\xEDr. Nos dijo que una derrota ajustada ense\xF1a m\xE1s que una victoria f\xE1cil, y que en dos semanas jugar\xEDamos otra vez."
+    },
+    {
+      text: "El domingo vamos en bicicleta hasta el r\xEDo si hace buen tiempo y nadie se queda dormido. Llevamos bocadillos, una manta y demasiada fruta. El agua todav\xEDa est\xE1 fr\xEDa, pero los ni\xF1os se meten igual y gritan de alegr\xEDa."
+    },
+    {
+      text: "Mi abuelo arregla radios viejas en un peque\xF1o taller lleno de cajas con tornillos, cables y piezas sin nombre. Dice que cada aparato tiene su propia voz. Cuando uno vuelve a sonar despu\xE9s de semanas de trabajo, sonr\xEDe como si hubiera encontrado a un amigo."
+    },
+    {
+      text: "El tren lleg\xF3 con veinte minutos de retraso, y en el and\xE9n empezaba a hacer fr\xEDo. Una se\xF1ora reparti\xF3 galletas de una lata, y de pronto los desconocidos se pusieron a charlar. Cuando por fin lleg\xF3 el tren, todos se desearon buen viaje."
+    },
+    {
+      text: "En el huerto de detr\xE1s de la casa crecen tomates, jud\xEDas y una calabaza que cada a\xF1o sale m\xE1s grande de lo previsto. Todas las tardes riego con la vieja regadera verde. En oto\xF1o los vecinos reciben tantos tomates que ya los rechazan con una sonrisa."
+    },
+    {
+      text: "Cuando empez\xF3 a llover, corrimos todos al peque\xF1o caf\xE9 de la plaza y pedimos chocolate caliente con churros. Fuera la gente pasaba con peri\xF3dicos sobre la cabeza. Dentro los cristales se empa\xF1aron, y nadie ten\xEDa prisa por volver a salir."
+    },
+    {
+      text: "La nueva biblioteca del barrio tiene ventanas enormes, sillones c\xF3modos y un rinc\xF3n solo para ni\xF1os. Por la tarde casi no se oye nada, solo el ruido de las p\xE1ginas al pasar. Cada semana me llevo dos libros y casi nunca los devuelvo a tiempo."
+    },
+    {
+      text: "Cada ma\xF1ana mi vecino pasea por el parque con su perro viejo, muy despacio y siempre por el mismo camino. El perro se detiene en cada \xE1rbol, y el hombre espera con paciencia. Creo que ninguno de los dos se saltar\xEDa ese paseo por nada del mundo."
+    },
+    {
+      text: "Para el cumplea\xF1os de mi hermana hicimos una tarta que, por desgracia, qued\xF3 un poco torcida. La nata se resbal\xF3 hacia un lado y las velas no estaban rectas. Ella se rio de todos modos y dijo que era la tarta m\xE1s bonita que le hab\xEDan regalado nunca."
+    },
+    {
+      text: "En invierno el pueblo queda cubierto de nieve, y por la ma\xF1ana todas las calles est\xE1n blancas y en silencio. Los ni\xF1os suben sus trineos a la colina y bajan gritando a toda velocidad. Por la noche todo huele a le\xF1a y a sopa caliente."
+    },
+    {
+      text: "El mercado del s\xE1bado es ruidoso y lleno de color, y en cada puesto alguien grita, r\xEDe o regatea. Hay queso fresco, miel, flores y verduras reci\xE9n cogidas del campo. Siempre voy con una lista y vuelvo con cosas completamente distintas."
+    },
+    {
+      text: "En las vacaciones montamos una tienda de campa\xF1a junto al bosque y pasamos la noche escuchando a los animales. Ululaba un b\xFAho, cruj\xEDan las ramas y el viento mov\xEDa los \xE1rboles. Por la ma\xF1ana todo estaba mojado de roc\xEDo, pero el aire era maravilloso."
+    },
+    {
+      text: "Mi amiga lleva un a\xF1o aprendiendo a tocar la guitarra y practica cada noche al volver del trabajo. Al principio sonaba fatal, y los vecinos golpeaban la pared. Ahora toca canciones enteras, y a veces se oye un aplauso t\xEDmido desde el piso de al lado."
+    },
+    {
+      text: "En el desv\xE1n encontramos una caja vieja con cartas, fotos y un mapa de un viaje al mar. La tinta ya estaba p\xE1lida, pero se pod\xEDa leer cada palabra. Nos quedamos all\xED arriba hasta muy tarde, cont\xE1ndonos historias de la familia."
+    },
+    {
+      text: "El partido de f\xFAtbol del parque empieza cada viernes a las cinco, y quien llega juega sin m\xE1s. Las porter\xEDas son dos mochilas y nadie lleva bien la cuenta de los goles. Al final todos acaban cansados, sudados y quedando para la semana siguiente."
+    },
+    {
+      text: "En la cocina de mi madre no hay recetas escritas, todo est\xE1 en su cabeza y en sus manos. Echa una pizca de esto y una cucharada de aquello. Si le pregunto cu\xE1nto exactamente, me contesta que eso se ve a simple vista."
+    },
+    {
+      text: "Hoy he montado una estanter\xEDa yo solo por primera vez, con unas instrucciones que eran solo dibujos. Al final sobraron tres tornillos, pero la estanter\xEDa se sostiene. He decidido no pensar m\xE1s en ello y he colocado los libros."
+    },
+    {
+      text: "El faro lleva m\xE1s de cien a\xF1os sobre las rocas al final de la isla, enviando su luz sobre el agua cada noche. Antes viv\xEDa all\xED un farero con su familia. Hoy es un peque\xF1o museo, y en los d\xEDas claros se ve la costa desde arriba."
+    },
+    {
+      text: "Despu\xE9s de la mudanza hab\xEDa cajas por todas partes, y durante d\xEDas no encontramos ni platos ni toallas. La primera noche cenamos pizza en el suelo y nos re\xEDmos del desorden. Poco a poco, caja a caja, el piso vac\xEDo se convirti\xF3 en un hogar."
+    }
+  ]
+};
+
+// packages/games/speed-typing/content/fr.json
+var fr_default3 = {
+  passages: [
+    {
+      text: "La boulangerie du coin ouvre avant le lever du soleil. Vers six heures, les vitres sont d\xE9j\xE0 couvertes de bu\xE9e, et dehors attend une petite file de gens encore endormis. Personne ne parle beaucoup. Tout le monde respire l'odeur du pain chaud en comptant ses pi\xE8ces."
+    },
+    {
+      text: "Notre \xE9quipe a perdu le premier match d'un seul point. Dans le car du retour, personne n'a rien dit jusqu'\xE0 ce que l'entra\xEEneuse se l\xE8ve en riant. Elle nous a expliqu\xE9 qu'une courte d\xE9faite apprend plus qu'une victoire facile, et que nous les reverrions dans deux semaines."
+    },
+    {
+      text: "Dimanche, nous irons au lac \xE0 v\xE9lo s'il fait beau et si personne ne se r\xE9veille trop tard. Nous emporterons des sandwichs, une couverture et beaucoup trop de fruits. L'eau sera encore froide, mais les enfants iront s'y baigner en criant."
+    },
+    {
+      text: "Mon grand-p\xE8re r\xE9pare de vieilles radios dans un petit atelier rempli de bo\xEEtes de vis, de fils et de lampes. Il dit que chaque appareil a sa propre voix. Quand l'un d'eux se remet \xE0 jouer de la musique apr\xE8s des semaines, il sourit comme s'il retrouvait un ami."
+    },
+    {
+      text: "Le train avait vingt minutes de retard, et sur le quai il commen\xE7ait \xE0 faire froid. Une dame a sorti une bo\xEEte de biscuits pour les partager, et soudain des inconnus se sont mis \xE0 discuter. Quand le train est enfin arriv\xE9, tout le monde s'est souhait\xE9 bon voyage."
+    },
+    {
+      text: "Dans le potager derri\xE8re la maison poussent des tomates, des haricots et une citrouille toujours plus grosse que pr\xE9vu. Chaque soir, j'arrose les plates-bandes avec le vieil arrosoir vert. En automne, les voisins re\xE7oivent tant de tomates qu'ils refusent poliment."
+    },
+    {
+      text: "Quand la pluie a commenc\xE9, nous avons tous couru dans le petit caf\xE9 de la place pour commander un chocolat chaud. Dehors, les passants se prot\xE9geaient avec des journaux. Dedans, les vitres se couvraient de bu\xE9e et personne n'avait envie de ressortir."
+    },
+    {
+      text: "La nouvelle biblioth\xE8que du quartier a de grandes fen\xEAtres, des fauteuils confortables et un coin r\xE9serv\xE9 aux enfants. L'apr\xE8s-midi, on n'y entend presque rien, sauf le bruit des pages qu'on tourne. J'emprunte deux livres chaque semaine et je les rends rarement \xE0 l'heure."
+    },
+    {
+      text: "Chaque matin, mon voisin prom\xE8ne son vieux chien dans le parc, tr\xE8s lentement et toujours par le m\xEAme chemin. Le chien s'arr\xEAte \xE0 chaque arbre, et l'homme attend patiemment. Je crois qu'aucun des deux ne manquerait cette promenade pour rien au monde."
+    },
+    {
+      text: "Pour l'anniversaire de mon fr\xE8re, nous avons fait un g\xE2teau qui, malheureusement, a pench\xE9 un peu sur le c\xF4t\xE9. La cr\xE8me a gliss\xE9 et les bougies n'\xE9taient pas droites. Il a ri quand m\xEAme et a dit que c'\xE9tait le plus beau g\xE2teau qu'on lui ait jamais offert."
+    },
+    {
+      text: "En hiver, le village dispara\xEEt sous la neige, et le matin toutes les rues sont blanches et silencieuses. Les enfants montent leurs luges en haut de la colline et redescendent en criant. Le soir, tout sent le feu de bois et la soupe chaude."
+    },
+    {
+      text: "Le march\xE9 du samedi est bruyant et color\xE9, et \xE0 chaque \xE9tal on crie, on rit et on marchande. On y trouve du fromage frais, du miel, des fleurs et des l\xE9gumes cueillis le matin m\xEAme. J'y vais toujours avec une liste et je reviens avec tout autre chose."
+    },
+    {
+      text: "En vacances, nous avons plant\xE9 la tente au bord de la for\xEAt et pass\xE9 la nuit \xE0 \xE9couter les bruits des animaux. Une chouette appelait, des branches craquaient et le vent soufflait dans les arbres. Le matin, tout \xE9tait tremp\xE9 de ros\xE9e, mais l'air \xE9tait merveilleux."
+    },
+    {
+      text: "Mon amie apprend la guitare depuis un an et s'entra\xEEne tous les soirs en rentrant du travail. Au d\xE9but, c'\xE9tait affreux, et les voisins tapaient contre le mur. Aujourd'hui, elle joue des chansons enti\xE8res, et parfois on entend des applaudissements discrets \xE0 c\xF4t\xE9."
+    },
+    {
+      text: "Dans le grenier, nous avons trouv\xE9 une vieille malle pleine de lettres, de photos et d'une carte d'un voyage \xE0 la mer. L'encre avait p\xE2li, mais chaque mot restait lisible. Nous sommes rest\xE9s l\xE0-haut tr\xE8s tard \xE0 nous raconter des histoires de famille."
+    },
+    {
+      text: "Le match de foot du parc commence chaque vendredi \xE0 cinq heures, et ceux qui viennent jouent tout simplement. Les buts sont deux sacs \xE0 dos et personne ne compte vraiment les points. Pour finir, tout le monde est fatigu\xE9 et se donne rendez-vous la semaine suivante."
+    },
+    {
+      text: "Dans la cuisine de ma m\xE8re, il n'y a pas de recettes \xE9crites, tout est dans sa t\xEAte et dans ses mains. Elle met une pinc\xE9e de ceci et une cuill\xE8re de cela. Quand je lui demande combien exactement, elle r\xE9pond que \xE7a se voit."
+    },
+    {
+      text: "Aujourd'hui, j'ai mont\xE9 une \xE9tag\xE8re tout seul pour la premi\xE8re fois, avec une notice faite uniquement de dessins. Au bout du compte, il restait trois vis, mais l'\xE9tag\xE8re tient debout. J'ai d\xE9cid\xE9 de ne plus y penser et j'ai rang\xE9 mes livres."
+    },
+    {
+      text: "Le phare se dresse depuis plus de cent ans sur les rochers au bout de l'\xEEle et envoie sa lumi\xE8re sur la mer. Autrefois, un gardien y vivait avec sa famille. Aujourd'hui, c'est un petit mus\xE9e, et par temps clair on voit la c\xF4te depuis le sommet."
+    },
+    {
+      text: "Apr\xE8s le d\xE9m\xE9nagement, il y avait des cartons partout, et pendant des jours nous n'avons trouv\xE9 ni assiettes ni serviettes. Le premier soir, nous avons mang\xE9 une pizza par terre en riant du d\xE9sordre. Peu \xE0 peu, carton apr\xE8s carton, l'appartement vide est devenu notre maison."
+    }
+  ]
+};
+
+// packages/games/speed-typing/content/hi.json
+var hi_default3 = {
+  passages: [
+    {
+      text: "\u092E\u094B\u0939\u0932\u094D\u0932\u0947 \u0915\u0947 \u0915\u094B\u0928\u0947 \u0935\u093E\u0932\u0940 \u091A\u093E\u092F \u0915\u0940 \u0926\u0941\u0915\u093E\u0928 \u0938\u0942\u0930\u091C \u0928\u093F\u0915\u0932\u0928\u0947 \u0938\u0947 \u092A\u0939\u0932\u0947 \u0939\u0940 \u0916\u0941\u0932 \u091C\u093E\u0924\u0940 \u0939\u0948\u0964 \u0938\u0941\u092C\u0939 \u091B\u0939 \u092C\u091C\u0947 \u0924\u0915 \u0905\u0902\u0917\u0940\u0920\u0940 \u091C\u0932 \u091A\u0941\u0915\u0940 \u0939\u094B\u0924\u0940 \u0939\u0948 \u0914\u0930 \u092C\u093E\u0939\u0930 \u0928\u0940\u0902\u0926 \u0938\u0947 \u092D\u0930\u0947 \u0932\u094B\u0917\u094B\u0902 \u0915\u0940 \u091B\u094B\u091F\u0940 \u0938\u0940 \u0915\u0924\u093E\u0930 \u0932\u0917 \u091C\u093E\u0924\u0940 \u0939\u0948\u0964 \u0915\u094B\u0908 \u091C\u094D\u092F\u093E\u0926\u093E \u092C\u093E\u0924 \u0928\u0939\u0940\u0902 \u0915\u0930\u0924\u093E\u0964 \u0938\u092C \u0917\u0930\u092E \u091A\u093E\u092F \u0915\u0940 \u0916\u0941\u0936\u092C\u0942 \u0932\u0947\u0924\u0947 \u0939\u0948\u0902 \u0914\u0930 \u091C\u0947\u092C \u092E\u0947\u0902 \u0938\u093F\u0915\u094D\u0915\u0947 \u0917\u093F\u0928\u0924\u0947 \u0939\u0948\u0902\u0964"
+    },
+    {
+      text: "\u0939\u092E\u093E\u0930\u0940 \u091F\u0940\u092E \u092A\u0939\u0932\u093E \u092E\u0948\u091A \u0938\u093F\u0930\u094D\u092B \u090F\u0915 \u0905\u0902\u0915 \u0938\u0947 \u0939\u093E\u0930 \u0917\u0908\u0964 \u0932\u094C\u091F\u0924\u0947 \u0938\u092E\u092F \u092C\u0938 \u092E\u0947\u0902 \u0915\u094B\u0908 \u0915\u0941\u091B \u0928\u0939\u0940\u0902 \u092C\u094B\u0932\u093E, \u091C\u092C \u0924\u0915 \u0915\u094B\u091A \u0916\u0921\u093C\u0940 \u0939\u094B\u0915\u0930 \u0939\u0902\u0938\u0928\u0947 \u0928\u0939\u0940\u0902 \u0932\u0917\u0940\u0902\u0964 \u0909\u0928\u094D\u0939\u094B\u0902\u0928\u0947 \u0915\u0939\u093E \u0915\u093F \u0915\u0930\u0940\u092C\u0940 \u0939\u093E\u0930 \u0906\u0938\u093E\u0928 \u091C\u0940\u0924 \u0938\u0947 \u091C\u094D\u092F\u093E\u0926\u093E \u0938\u093F\u0916\u093E\u0924\u0940 \u0939\u0948, \u0914\u0930 \u0926\u094B \u0939\u092B\u094D\u0924\u0947 \u092C\u093E\u0926 \u0939\u092E \u0909\u0928\u0938\u0947 \u092B\u093F\u0930 \u0916\u0947\u0932\u0947\u0902\u0917\u0947\u0964"
+    },
+    {
+      text: "\u0930\u0935\u093F\u0935\u093E\u0930 \u0915\u094B \u0905\u0917\u0930 \u092E\u094C\u0938\u092E \u0905\u091A\u094D\u091B\u093E \u0930\u0939\u093E \u0914\u0930 \u0915\u094B\u0908 \u0926\u0947\u0930 \u0924\u0915 \u0928\u0939\u0940\u0902 \u0938\u094B\u092F\u093E, \u0924\u094B \u0939\u092E \u0938\u093E\u0907\u0915\u093F\u0932 \u0938\u0947 \u091D\u0940\u0932 \u0924\u0915 \u091C\u093E\u090F\u0902\u0917\u0947\u0964 \u0939\u092E \u092A\u0930\u093E\u0920\u0947, \u090F\u0915 \u092C\u0921\u093C\u0940 \u0926\u0930\u0940 \u0914\u0930 \u092C\u0939\u0941\u0924 \u0938\u093E\u0930\u0947 \u092B\u0932 \u0938\u093E\u0925 \u0932\u0947 \u091C\u093E\u090F\u0902\u0917\u0947\u0964 \u092A\u093E\u0928\u0940 \u0905\u092D\u0940 \u0920\u0902\u0921\u093E \u0939\u0948, \u092B\u093F\u0930 \u092D\u0940 \u092C\u091A\u094D\u091A\u0947 \u0909\u0938\u092E\u0947\u0902 \u0915\u0942\u0926\u0947\u0902\u0917\u0947 \u0914\u0930 \u0916\u0941\u0936\u0940 \u0938\u0947 \u091A\u093F\u0932\u094D\u0932\u093E\u090F\u0902\u0917\u0947\u0964"
+    },
+    {
+      text: "\u092E\u0947\u0930\u0947 \u0926\u093E\u0926\u093E\u091C\u0940 \u0905\u092A\u0928\u0940 \u091B\u094B\u091F\u0940 \u0938\u0940 \u0926\u0941\u0915\u093E\u0928 \u092E\u0947\u0902 \u092A\u0941\u0930\u093E\u0928\u0947 \u0930\u0947\u0921\u093F\u092F\u094B \u0920\u0940\u0915 \u0915\u0930\u0924\u0947 \u0939\u0948\u0902, \u091C\u094B \u092A\u0947\u0902\u091A\u094B\u0902, \u0924\u093E\u0930\u094B\u0902 \u0914\u0930 \u092A\u0941\u0930\u094D\u091C\u094B\u0902 \u0915\u0947 \u0921\u093F\u092C\u094D\u092C\u094B\u0902 \u0938\u0947 \u092D\u0930\u0940 \u0930\u0939\u0924\u0940 \u0939\u0948\u0964 \u0935\u0947 \u0915\u0939\u0924\u0947 \u0939\u0948\u0902 \u0915\u093F \u0939\u0930 \u0930\u0947\u0921\u093F\u092F\u094B \u0915\u0940 \u0905\u092A\u0928\u0940 \u0906\u0935\u093E\u091C \u0939\u094B\u0924\u0940 \u0939\u0948\u0964 \u091C\u092C \u0915\u094B\u0908 \u0930\u0947\u0921\u093F\u092F\u094B \u0939\u092B\u094D\u0924\u094B\u0902 \u092C\u093E\u0926 \u092B\u093F\u0930 \u0938\u0947 \u0917\u093E\u0928\u093E \u092C\u091C\u093E\u0928\u0947 \u0932\u0917\u0924\u093E \u0939\u0948, \u0924\u094B \u0935\u0947 \u0910\u0938\u0947 \u092E\u0941\u0938\u094D\u0915\u0941\u0930\u093E\u0924\u0947 \u0939\u0948\u0902 \u091C\u0948\u0938\u0947 \u0915\u094B\u0908 \u092A\u0941\u0930\u093E\u0928\u093E \u0926\u094B\u0938\u094D\u0924 \u092E\u093F\u0932 \u0917\u092F\u093E \u0939\u094B\u0964"
+    },
+    {
+      text: "\u091F\u094D\u0930\u0947\u0928 \u092C\u0940\u0938 \u092E\u093F\u0928\u091F \u0926\u0947\u0930 \u0938\u0947 \u0906\u0908 \u0914\u0930 \u092A\u094D\u0932\u0947\u091F\u092B\u0949\u0930\u094D\u092E \u092A\u0930 \u0927\u0940\u0930\u0947 \u0927\u0940\u0930\u0947 \u0920\u0902\u0921 \u092C\u0922\u093C\u0928\u0947 \u0932\u0917\u0940\u0964 \u090F\u0915 \u092E\u0939\u093F\u0932\u093E \u0928\u0947 \u092C\u093F\u0938\u094D\u0915\u0941\u091F \u0915\u093E \u0921\u093F\u092C\u094D\u092C\u093E \u0916\u094B\u0932\u093E \u0914\u0930 \u0906\u0938\u092A\u093E\u0938 \u0938\u092C\u0915\u094B \u092C\u093E\u0902\u091F\u0928\u0947 \u0932\u0917\u0940, \u0914\u0930 \u0905\u091A\u093E\u0928\u0915 \u0905\u091C\u0928\u092C\u0940 \u0906\u092A\u0938 \u092E\u0947\u0902 \u092C\u093E\u0924\u0947\u0902 \u0915\u0930\u0928\u0947 \u0932\u0917\u0947\u0964 \u091C\u092C \u091F\u094D\u0930\u0947\u0928 \u0906\u0916\u093F\u0930\u0915\u093E\u0930 \u0906\u0908, \u0924\u094B \u0938\u092C\u0928\u0947 \u090F\u0915 \u0926\u0942\u0938\u0930\u0947 \u0915\u094B \u0936\u0941\u092D \u092F\u093E\u0924\u094D\u0930\u093E \u0915\u0939\u093E\u0964"
+    },
+    {
+      text: "\u0918\u0930 \u0915\u0947 \u092A\u0940\u091B\u0947 \u0935\u093E\u0932\u0947 \u092C\u0917\u0940\u091A\u0947 \u092E\u0947\u0902 \u091F\u092E\u093E\u091F\u0930, \u092D\u093F\u0902\u0921\u0940 \u0914\u0930 \u090F\u0915 \u0915\u0926\u094D\u0926\u0942 \u0909\u0917\u0924\u093E \u0939\u0948, \u091C\u094B \u0939\u0930 \u0938\u093E\u0932 \u0938\u094B\u091A\u0947 \u0938\u0947 \u092C\u0921\u093C\u093E \u0939\u094B \u091C\u093E\u0924\u093E \u0939\u0948\u0964 \u0939\u0930 \u0936\u093E\u092E \u092E\u0948\u0902 \u092A\u0941\u0930\u093E\u0928\u0947 \u0939\u0930\u0947 \u0932\u094B\u091F\u0947 \u0938\u0947 \u0915\u094D\u092F\u093E\u0930\u093F\u092F\u094B\u0902 \u092E\u0947\u0902 \u092A\u093E\u0928\u0940 \u0921\u093E\u0932\u0924\u093E \u0939\u0942\u0902\u0964 \u0938\u0930\u094D\u0926\u093F\u092F\u094B\u0902 \u0924\u0915 \u092A\u0921\u093C\u094B\u0938\u093F\u092F\u094B\u0902 \u0915\u094B \u0907\u0924\u0928\u0947 \u091F\u092E\u093E\u091F\u0930 \u092E\u093F\u0932\u0924\u0947 \u0939\u0948\u0902 \u0915\u093F \u0935\u0947 \u092E\u0941\u0938\u094D\u0915\u0941\u0930\u093E\u0915\u0930 \u092E\u0928\u093E \u0915\u0930\u0928\u0947 \u0932\u0917\u0924\u0947 \u0939\u0948\u0902\u0964"
+    },
+    {
+      text: "\u091C\u092C \u092C\u093E\u0930\u093F\u0936 \u0936\u0941\u0930\u0942 \u0939\u0941\u0908, \u0924\u094B \u0939\u092E \u0938\u092C \u091A\u094C\u0915 \u0915\u0947 \u091B\u094B\u091F\u0947 \u0938\u0947 \u0922\u093E\u092C\u0947 \u092E\u0947\u0902 \u092D\u093E\u0917\u0947 \u0914\u0930 \u0905\u0926\u0930\u0915 \u0935\u093E\u0932\u0940 \u091A\u093E\u092F \u092E\u0902\u0917\u0935\u093E\u0908\u0964 \u092C\u093E\u0939\u0930 \u0932\u094B\u0917 \u0938\u093F\u0930 \u092A\u0930 \u0905\u0916\u092C\u093E\u0930 \u0930\u0916\u0915\u0930 \u091C\u0932\u094D\u0926\u0940 \u091C\u0932\u094D\u0926\u0940 \u0917\u0941\u091C\u0930 \u0930\u0939\u0947 \u0925\u0947\u0964 \u0905\u0902\u0926\u0930 \u092A\u0915\u094C\u0921\u093C\u094B\u0902 \u0915\u0940 \u0916\u0941\u0936\u092C\u0942 \u0925\u0940, \u0914\u0930 \u0915\u093F\u0938\u0940 \u0915\u094B \u092C\u093E\u0939\u0930 \u091C\u093E\u0928\u0947 \u0915\u0940 \u0915\u094B\u0908 \u091C\u0932\u094D\u0926\u0940 \u0928\u0939\u0940\u0902 \u0925\u0940\u0964"
+    },
+    {
+      text: "\u0939\u092E\u093E\u0930\u0947 \u0907\u0932\u093E\u0915\u0947 \u0915\u0947 \u0928\u090F \u092A\u0941\u0938\u094D\u0924\u0915\u093E\u0932\u092F \u092E\u0947\u0902 \u092C\u0921\u093C\u0940 \u0916\u093F\u0921\u093C\u0915\u093F\u092F\u093E\u0902, \u0906\u0930\u093E\u092E\u0926\u0947\u0939 \u0915\u0941\u0930\u094D\u0938\u093F\u092F\u093E\u0902 \u0914\u0930 \u092C\u091A\u094D\u091A\u094B\u0902 \u0915\u0947 \u0932\u093F\u090F \u090F\u0915 \u0905\u0932\u0917 \u0915\u094B\u0928\u093E \u0939\u0948\u0964 \u0926\u094B\u092A\u0939\u0930 \u092E\u0947\u0902 \u0935\u0939\u093E\u0902 \u0932\u0917\u092D\u0917 \u0938\u0928\u094D\u0928\u093E\u091F\u093E \u0930\u0939\u0924\u093E \u0939\u0948, \u092C\u0938 \u092A\u0928\u094D\u0928\u0947 \u092A\u0932\u091F\u0928\u0947 \u0915\u0940 \u0906\u0935\u093E\u091C \u0906\u0924\u0940 \u0939\u0948\u0964 \u092E\u0948\u0902 \u0939\u0930 \u0939\u092B\u094D\u0924\u0947 \u0926\u094B \u0915\u093F\u0924\u093E\u092C\u0947\u0902 \u0932\u0947\u0924\u093E \u0939\u0942\u0902 \u0914\u0930 \u0936\u093E\u092F\u0926 \u0939\u0940 \u0915\u092D\u0940 \u0938\u092E\u092F \u092A\u0930 \u0932\u094C\u091F\u093E\u0924\u093E \u0939\u0942\u0902\u0964"
+    },
+    {
+      text: "\u0939\u0930 \u0938\u0941\u092C\u0939 \u092E\u0947\u0930\u0947 \u092A\u0921\u093C\u094B\u0938\u0940 \u0905\u092A\u0928\u0947 \u092C\u0942\u0922\u093C\u0947 \u0915\u0941\u0924\u094D\u0924\u0947 \u0915\u0947 \u0938\u093E\u0925 \u092A\u093E\u0930\u094D\u0915 \u092E\u0947\u0902 \u091F\u0939\u0932\u0924\u0947 \u0939\u0948\u0902, \u092C\u0939\u0941\u0924 \u0927\u0940\u0930\u0947 \u0914\u0930 \u0939\u092E\u0947\u0936\u093E \u0909\u0938\u0940 \u0930\u093E\u0938\u094D\u0924\u0947 \u092A\u0930\u0964 \u0915\u0941\u0924\u094D\u0924\u093E \u0939\u0930 \u092A\u0947\u0921\u093C \u0915\u0947 \u092A\u093E\u0938 \u0930\u0941\u0915\u0924\u093E \u0939\u0948 \u0914\u0930 \u0935\u0947 \u0927\u0940\u0930\u091C \u0938\u0947 \u0907\u0902\u0924\u091C\u093E\u0930 \u0915\u0930\u0924\u0947 \u0939\u0948\u0902\u0964 \u092E\u0941\u091D\u0947 \u0932\u0917\u0924\u093E \u0939\u0948 \u0915\u093F \u0926\u094B\u0928\u094B\u0902 \u092E\u0947\u0902 \u0938\u0947 \u0915\u094B\u0908 \u092D\u0940 \u092F\u0939 \u0938\u0948\u0930 \u0915\u092D\u0940 \u0928\u0939\u0940\u0902 \u091B\u094B\u0921\u093C\u0947\u0917\u093E\u0964"
+    },
+    {
+      text: "\u092E\u0947\u0930\u0940 \u092C\u0939\u0928 \u0915\u0947 \u091C\u0928\u094D\u092E\u0926\u093F\u0928 \u092A\u0930 \u0939\u092E\u0928\u0947 \u090F\u0915 \u0915\u0947\u0915 \u092C\u0928\u093E\u092F\u093E, \u091C\u094B \u0926\u0941\u0930\u094D\u092D\u093E\u0917\u094D\u092F \u0938\u0947 \u0925\u094B\u0921\u093C\u093E \u091F\u0947\u0922\u093C\u093E \u092C\u0928 \u0917\u092F\u093E\u0964 \u0915\u094D\u0930\u0940\u092E \u090F\u0915 \u0924\u0930\u092B \u092B\u093F\u0938\u0932 \u0917\u0908 \u0914\u0930 \u092E\u094B\u092E\u092C\u0924\u094D\u0924\u093F\u092F\u093E\u0902 \u0938\u0940\u0927\u0940 \u0928\u0939\u0940\u0902 \u0916\u0921\u093C\u0940 \u0925\u0940\u0902\u0964 \u092B\u093F\u0930 \u092D\u0940 \u0935\u0939 \u0939\u0902\u0938 \u092A\u0921\u093C\u0940 \u0914\u0930 \u092C\u094B\u0932\u0940 \u0915\u093F \u092F\u0939 \u0909\u0938\u0947 \u092E\u093F\u0932\u093E \u0905\u092C \u0924\u0915 \u0915\u093E \u0938\u092C\u0938\u0947 \u0938\u0941\u0902\u0926\u0930 \u0915\u0947\u0915 \u0939\u0948\u0964"
+    },
+    {
+      text: "\u0938\u0930\u094D\u0926\u093F\u092F\u094B\u0902 \u092E\u0947\u0902 \u092A\u0939\u093E\u0921\u093C \u0915\u093E \u0917\u093E\u0902\u0935 \u092C\u0930\u094D\u092B \u0938\u0947 \u0922\u0915 \u091C\u093E\u0924\u093E \u0939\u0948, \u0914\u0930 \u0938\u0941\u092C\u0939 \u0938\u093E\u0930\u0940 \u0917\u0932\u093F\u092F\u093E\u0902 \u0938\u092B\u0947\u0926 \u0914\u0930 \u0936\u093E\u0902\u0924 \u0939\u094B\u0924\u0940 \u0939\u0948\u0902\u0964 \u092C\u091A\u094D\u091A\u0947 \u0905\u092A\u0928\u0940 \u0938\u094D\u0932\u0947\u091C \u0932\u0947\u0915\u0930 \u0922\u0932\u093E\u0928 \u092A\u0930 \u091A\u0922\u093C\u0924\u0947 \u0939\u0948\u0902 \u0914\u0930 \u091A\u093F\u0932\u094D\u0932\u093E\u0924\u0947 \u0939\u0941\u090F \u0928\u0940\u091A\u0947 \u092B\u093F\u0938\u0932\u0924\u0947 \u0939\u0948\u0902\u0964 \u0936\u093E\u092E \u0915\u094B \u0939\u0930 \u0924\u0930\u092B \u0932\u0915\u0921\u093C\u0940 \u0915\u0940 \u0906\u0917 \u0914\u0930 \u0917\u0930\u092E \u0938\u0942\u092A \u0915\u0940 \u0916\u0941\u0936\u092C\u0942 \u0939\u094B\u0924\u0940 \u0939\u0948\u0964"
+    },
+    {
+      text: "\u0936\u0928\u093F\u0935\u093E\u0930 \u0915\u093E \u092C\u093E\u091C\u093E\u0930 \u0936\u094B\u0930 \u0914\u0930 \u0930\u0902\u0917\u094B\u0902 \u0938\u0947 \u092D\u0930\u093E \u0930\u0939\u0924\u093E \u0939\u0948, \u0914\u0930 \u0939\u0930 \u0920\u0947\u0932\u0947 \u092A\u0930 \u0915\u094B\u0908 \u0906\u0935\u093E\u091C \u0932\u0917\u093E\u0924\u093E, \u0939\u0902\u0938\u0924\u093E \u092F\u093E \u092E\u094B\u0932\u092D\u093E\u0935 \u0915\u0930\u0924\u093E \u0939\u0948\u0964 \u0935\u0939\u093E\u0902 \u0924\u093E\u091C\u093E \u092A\u0928\u0940\u0930, \u0936\u0939\u0926, \u092B\u0942\u0932 \u0914\u0930 \u0916\u0947\u0924 \u0938\u0947 \u0938\u0940\u0927\u0940 \u0906\u0908 \u0938\u092C\u094D\u091C\u093F\u092F\u093E\u0902 \u092E\u093F\u0932\u0924\u0940 \u0939\u0948\u0902\u0964 \u092E\u0948\u0902 \u0939\u092E\u0947\u0936\u093E \u090F\u0915 \u0938\u0942\u091A\u0940 \u0932\u0947\u0915\u0930 \u091C\u093E\u0924\u093E \u0939\u0942\u0902 \u0914\u0930 \u092C\u093F\u0932\u094D\u0915\u0941\u0932 \u0926\u0942\u0938\u0930\u0940 \u091A\u0940\u091C\u0947\u0902 \u0932\u0947\u0915\u0930 \u0932\u094C\u091F\u0924\u093E \u0939\u0942\u0902\u0964"
+    },
+    {
+      text: "\u091B\u0941\u091F\u094D\u091F\u093F\u092F\u094B\u0902 \u092E\u0947\u0902 \u0939\u092E\u0928\u0947 \u091C\u0902\u0917\u0932 \u0915\u0947 \u0915\u093F\u0928\u093E\u0930\u0947 \u0924\u0902\u092C\u0942 \u0932\u0917\u093E\u092F\u093E \u0914\u0930 \u092A\u0942\u0930\u0940 \u0930\u093E\u0924 \u091C\u093E\u0928\u0935\u0930\u094B\u0902 \u0915\u0940 \u0906\u0935\u093E\u091C\u0947\u0902 \u0938\u0941\u0928\u0924\u0947 \u0930\u0939\u0947\u0964 \u090F\u0915 \u0909\u0932\u094D\u0932\u0942 \u092C\u094B\u0932 \u0930\u0939\u093E \u0925\u093E, \u091F\u0939\u0928\u093F\u092F\u093E\u0902 \u091A\u091F\u0915 \u0930\u0939\u0940 \u0925\u0940\u0902 \u0914\u0930 \u0939\u0935\u093E \u092A\u0947\u0921\u093C\u094B\u0902 \u0915\u094B \u0939\u093F\u0932\u093E \u0930\u0939\u0940 \u0925\u0940\u0964 \u0938\u0941\u092C\u0939 \u0938\u092C \u0915\u0941\u091B \u0913\u0938 \u0938\u0947 \u092D\u0940\u0917\u093E \u0925\u093E, \u092A\u0930 \u0939\u0935\u093E \u092C\u0947\u0939\u0926 \u0924\u093E\u091C\u093E \u0925\u0940\u0964"
+    },
+    {
+      text: "\u092E\u0947\u0930\u0940 \u0938\u0939\u0947\u0932\u0940 \u090F\u0915 \u0938\u093E\u0932 \u0938\u0947 \u0938\u093F\u0924\u093E\u0930 \u0938\u0940\u0916 \u0930\u0939\u0940 \u0939\u0948 \u0914\u0930 \u0939\u0930 \u0936\u093E\u092E \u0915\u093E\u092E \u0938\u0947 \u0932\u094C\u091F\u0915\u0930 \u0905\u092D\u094D\u092F\u093E\u0938 \u0915\u0930\u0924\u0940 \u0939\u0948\u0964 \u0936\u0941\u0930\u0942 \u092E\u0947\u0902 \u0906\u0935\u093E\u091C \u092C\u0939\u0941\u0924 \u092C\u0941\u0930\u0940 \u0932\u0917\u0924\u0940 \u0925\u0940 \u0914\u0930 \u092A\u0921\u093C\u094B\u0938\u0940 \u0926\u0940\u0935\u093E\u0930 \u0916\u091F\u0916\u091F\u093E\u0924\u0947 \u0925\u0947\u0964 \u0905\u092C \u0935\u0939 \u092A\u0942\u0930\u0947 \u0930\u093E\u0917 \u092C\u091C\u093E\u0924\u0940 \u0939\u0948, \u0914\u0930 \u0915\u092D\u0940 \u0915\u092D\u0940 \u092C\u0917\u0932 \u0915\u0947 \u0918\u0930 \u0938\u0947 \u0927\u0940\u092E\u0940 \u0924\u093E\u0932\u093F\u092F\u093E\u0902 \u0938\u0941\u0928\u093E\u0908 \u0926\u0947\u0924\u0940 \u0939\u0948\u0902\u0964"
+    },
+    {
+      text: "\u091B\u0924 \u0935\u093E\u0932\u0947 \u0915\u092E\u0930\u0947 \u092E\u0947\u0902 \u0939\u092E\u0947\u0902 \u090F\u0915 \u092A\u0941\u0930\u093E\u0928\u093E \u0938\u0902\u0926\u0942\u0915 \u092E\u093F\u0932\u093E, \u091C\u093F\u0938\u092E\u0947\u0902 \u091A\u093F\u091F\u094D\u0920\u093F\u092F\u093E\u0902, \u0924\u0938\u094D\u0935\u0940\u0930\u0947\u0902 \u0914\u0930 \u0938\u092E\u0941\u0926\u094D\u0930 \u0915\u0940 \u090F\u0915 \u092F\u093E\u0924\u094D\u0930\u093E \u0915\u093E \u0928\u0915\u094D\u0936\u093E \u0925\u093E\u0964 \u0938\u094D\u092F\u093E\u0939\u0940 \u092B\u0940\u0915\u0940 \u092A\u0921\u093C \u091A\u0941\u0915\u0940 \u0925\u0940, \u092B\u093F\u0930 \u092D\u0940 \u0939\u0930 \u0936\u092C\u094D\u0926 \u092A\u0922\u093C\u093E \u091C\u093E \u0938\u0915\u0924\u093E \u0925\u093E\u0964 \u0939\u092E \u0926\u0947\u0930 \u0930\u093E\u0924 \u0924\u0915 \u0935\u0939\u0940\u0902 \u092C\u0948\u0920\u0947 \u092A\u0930\u093F\u0935\u093E\u0930 \u0915\u0947 \u0915\u093F\u0938\u094D\u0938\u0947 \u0938\u0941\u0928\u093E\u0924\u0947 \u0930\u0939\u0947\u0964"
+    },
+    {
+      text: "\u092E\u0948\u0926\u093E\u0928 \u092E\u0947\u0902 \u0915\u094D\u0930\u093F\u0915\u0947\u091F \u0915\u093E \u0916\u0947\u0932 \u0939\u0930 \u0936\u0941\u0915\u094D\u0930\u0935\u093E\u0930 \u0936\u093E\u092E \u092A\u093E\u0902\u091A \u092C\u091C\u0947 \u0936\u0941\u0930\u0942 \u0939\u094B\u0924\u093E \u0939\u0948, \u0914\u0930 \u091C\u094B \u0906\u0924\u093E \u0939\u0948 \u0935\u0939 \u0916\u0947\u0932\u0928\u0947 \u0932\u0917\u0924\u093E \u0939\u0948\u0964 \u0935\u093F\u0915\u0947\u091F \u0915\u0940 \u091C\u0917\u0939 \u0908\u0902\u091F\u0947\u0902 \u0930\u0916\u0940 \u091C\u093E\u0924\u0940 \u0939\u0948\u0902 \u0914\u0930 \u0915\u094B\u0908 \u0920\u0940\u0915 \u0938\u0947 \u0930\u0928 \u0928\u0939\u0940\u0902 \u0917\u093F\u0928\u0924\u093E\u0964 \u0906\u0916\u093F\u0930 \u092E\u0947\u0902 \u0938\u092C \u0925\u0915\u0947 \u0939\u0941\u090F, \u092A\u0938\u0940\u0928\u0947 \u0938\u0947 \u092D\u0940\u0917\u0947 \u0914\u0930 \u0905\u0917\u0932\u0947 \u0939\u092B\u094D\u0924\u0947 \u0915\u093E \u0935\u093E\u0926\u093E \u0915\u0930\u0924\u0947 \u0939\u0941\u090F \u0918\u0930 \u0932\u094C\u091F\u0924\u0947 \u0939\u0948\u0902\u0964"
+    },
+    {
+      text: "\u092E\u0947\u0930\u0940 \u092E\u093E\u0902 \u0915\u0940 \u0930\u0938\u094B\u0908 \u092E\u0947\u0902 \u0915\u094B\u0908 \u0932\u093F\u0916\u0940 \u0939\u0941\u0908 \u0935\u093F\u0927\u093F \u0928\u0939\u0940\u0902 \u0939\u0948, \u0938\u092C \u0915\u0941\u091B \u0909\u0928\u0915\u0947 \u0926\u093F\u092E\u093E\u0917 \u0914\u0930 \u0939\u093E\u0925\u094B\u0902 \u092E\u0947\u0902 \u0939\u0948\u0964 \u0935\u0947 \u0925\u094B\u0921\u093C\u093E \u092F\u0939 \u0921\u093E\u0932\u0924\u0940 \u0939\u0948\u0902 \u0914\u0930 \u090F\u0915 \u091A\u092E\u094D\u092E\u091A \u0935\u0939\u0964 \u091C\u092C \u092E\u0948\u0902 \u092A\u0942\u091B\u0924\u093E \u0939\u0942\u0902 \u0915\u093F \u0920\u0940\u0915 \u0915\u093F\u0924\u0928\u093E, \u0924\u094B \u0935\u0947 \u0915\u0939\u0924\u0940 \u0939\u0948\u0902 \u0915\u093F \u092F\u0939 \u0924\u094B \u0926\u0947\u0916\u0915\u0930 \u092A\u0924\u093E \u091A\u0932 \u091C\u093E\u0924\u093E \u0939\u0948\u0964"
+    },
+    {
+      text: "\u0906\u091C \u092E\u0948\u0902\u0928\u0947 \u092A\u0939\u0932\u0940 \u092C\u093E\u0930 \u0905\u0915\u0947\u0932\u0947 \u090F\u0915 \u0915\u093F\u0924\u093E\u092C\u094B\u0902 \u0915\u0940 \u0905\u0932\u092E\u093E\u0930\u0940 \u091C\u094B\u0921\u093C\u0940, \u0910\u0938\u0940 \u0915\u093F\u0924\u093E\u092C \u0926\u0947\u0916\u0915\u0930 \u091C\u093F\u0938\u092E\u0947\u0902 \u0938\u093F\u0930\u094D\u092B \u0924\u0938\u094D\u0935\u0940\u0930\u0947\u0902 \u0925\u0940\u0902\u0964 \u0906\u0916\u093F\u0930 \u092E\u0947\u0902 \u0924\u0940\u0928 \u092A\u0947\u0902\u091A \u092C\u091A \u0917\u090F, \u0932\u0947\u0915\u093F\u0928 \u0905\u0932\u092E\u093E\u0930\u0940 \u0916\u0921\u093C\u0940 \u0939\u0948\u0964 \u092E\u0948\u0902\u0928\u0947 \u0924\u092F \u0915\u093F\u092F\u093E \u0915\u093F \u0907\u0938 \u092C\u093E\u0930\u0947 \u092E\u0947\u0902 \u0914\u0930 \u0928\u0939\u0940\u0902 \u0938\u094B\u091A\u0942\u0902\u0917\u093E \u0914\u0930 \u0915\u093F\u0924\u093E\u092C\u0947\u0902 \u0938\u091C\u093E \u0926\u0940\u0902\u0964"
+    },
+    {
+      text: "\u092A\u094D\u0930\u0915\u093E\u0936 \u0938\u094D\u0924\u0902\u092D \u0938\u094C \u0938\u093E\u0932 \u0938\u0947 \u092D\u0940 \u091C\u094D\u092F\u093E\u0926\u093E \u0938\u092E\u092F \u0938\u0947 \u091F\u093E\u092A\u0942 \u0915\u0947 \u0906\u0916\u093F\u0930\u0940 \u091B\u094B\u0930 \u092A\u0930 \u091A\u091F\u094D\u091F\u093E\u0928\u094B\u0902 \u092A\u0930 \u0916\u0921\u093C\u093E \u0939\u0948 \u0914\u0930 \u0939\u0930 \u0930\u093E\u0924 \u0938\u092E\u0941\u0926\u094D\u0930 \u092A\u0930 \u0930\u094B\u0936\u0928\u0940 \u092D\u0947\u091C\u0924\u093E \u0939\u0948\u0964 \u092A\u0939\u0932\u0947 \u0935\u0939\u093E\u0902 \u090F\u0915 \u0930\u0916\u0935\u093E\u0932\u093E \u0905\u092A\u0928\u0947 \u092A\u0930\u093F\u0935\u093E\u0930 \u0915\u0947 \u0938\u093E\u0925 \u0930\u0939\u0924\u093E \u0925\u093E\u0964 \u0905\u092C \u0935\u0939 \u090F\u0915 \u091B\u094B\u091F\u093E \u0938\u0902\u0917\u094D\u0930\u0939\u093E\u0932\u092F \u0939\u0948, \u0914\u0930 \u0938\u093E\u092B \u0926\u093F\u0928\u094B\u0902 \u092E\u0947\u0902 \u090A\u092A\u0930 \u0938\u0947 \u0915\u093F\u0928\u093E\u0930\u093E \u0926\u093F\u0916\u0924\u093E \u0939\u0948\u0964"
+    },
+    {
+      text: "\u0918\u0930 \u092C\u0926\u0932\u0928\u0947 \u0915\u0947 \u092C\u093E\u0926 \u0939\u0930 \u0924\u0930\u092B \u0921\u093F\u092C\u094D\u092C\u0947 \u0939\u0940 \u0921\u093F\u092C\u094D\u092C\u0947 \u0925\u0947, \u0914\u0930 \u0915\u0908 \u0926\u093F\u0928\u094B\u0902 \u0924\u0915 \u0939\u092E\u0947\u0902 \u0928 \u0925\u093E\u0932\u093F\u092F\u093E\u0902 \u092E\u093F\u0932\u0940\u0902 \u0928 \u0924\u094C\u0932\u093F\u090F\u0964 \u092A\u0939\u0932\u0940 \u0930\u093E\u0924 \u0939\u092E\u0928\u0947 \u091C\u092E\u0940\u0928 \u092A\u0930 \u092C\u0948\u0920\u0915\u0930 \u0916\u093E\u0928\u093E \u0916\u093E\u092F\u093E \u0914\u0930 \u0907\u0938 \u092C\u093F\u0916\u0930\u093E\u0935 \u092A\u0930 \u0916\u0942\u092C \u0939\u0902\u0938\u0947\u0964 \u0927\u0940\u0930\u0947 \u0927\u0940\u0930\u0947, \u0921\u093F\u092C\u094D\u092C\u093E \u0926\u0930 \u0921\u093F\u092C\u094D\u092C\u093E, \u0935\u0939 \u0916\u093E\u0932\u0940 \u092E\u0915\u093E\u0928 \u0939\u092E\u093E\u0930\u093E \u0918\u0930 \u092C\u0928 \u0917\u092F\u093E\u0964"
+    }
+  ]
+};
+
+// packages/games/speed-typing/content/ja.json
+var ja_default3 = {
+  passages: [
+    {
+      text: "\u89D2\u306E\u30D1\u30F3\u5C4B\u306F\u3001\u65E5\u304C\u306E\u307C\u308B\u524D\u306B\u5E97\u3092\u958B\u3051\u308B\u3002\u516D\u6642\u306B\u306F\u7A93\u304C\u3082\u3046\u767D\u304F\u304F\u3082\u3063\u3066\u3044\u3066\u3001\u5916\u306B\u306F\u7720\u305D\u3046\u306A\u4EBA\u305F\u3061\u304C\u5C0F\u3055\u306A\u5217\u3092\u4F5C\u3063\u3066\u3044\u308B\u3002\u3060\u308C\u3082\u3042\u307E\u308A\u8A71\u3055\u306A\u3044\u3002\u307F\u3093\u306A\u713C\u304D\u305F\u3066\u306E\u30D1\u30F3\u306E\u306B\u304A\u3044\u3092\u304B\u304E\u306A\u304C\u3089\u3001\u30DD\u30B1\u30C3\u30C8\u306E\u5C0F\u92AD\u3092\u6570\u3048\u3066\u3044\u308B\u3002"
+    },
+    {
+      text: "\u79C1\u305F\u3061\u306E\u30C1\u30FC\u30E0\u306F\u3001\u6700\u521D\u306E\u8A66\u5408\u3092\u305F\u3063\u305F\u4E00\u70B9\u5DEE\u3067\u843D\u3068\u3057\u305F\u3002\u5E30\u308A\u306E\u30D0\u30B9\u3067\u306F\u3060\u308C\u3082\u53E3\u3092\u304D\u304B\u306A\u304B\u3063\u305F\u304C\u3001\u30B3\u30FC\u30C1\u304C\u7ACB\u3061\u4E0A\u304C\u3063\u3066\u7B11\u3044\u51FA\u3057\u305F\u3002\u60DC\u3057\u3044\u8CA0\u3051\u306F\u697D\u306A\u52DD\u3061\u3088\u308A\u591A\u304F\u3092\u6559\u3048\u3066\u304F\u308C\u308B\u3001\u4E8C\u9031\u9593\u5F8C\u306B\u307E\u305F\u6226\u304A\u3046\u3001\u3068\u8A00\u3063\u305F\u3002"
+    },
+    {
+      text: "\u65E5\u66DC\u65E5\u306B\u5929\u6C17\u304C\u3088\u304F\u3066\u3001\u3060\u308C\u3082\u5BDD\u574A\u3057\u306A\u3051\u308C\u3070\u3001\u81EA\u8EE2\u8ECA\u3067\u6E56\u307E\u3067\u884C\u304F\u4E88\u5B9A\u3060\u3002\u304A\u306B\u304E\u308A\u3068\u30EC\u30B8\u30E3\u30FC\u30B7\u30FC\u30C8\u3068\u3001\u591A\u3059\u304E\u308B\u304F\u3089\u3044\u306E\u679C\u7269\u3092\u6301\u3063\u3066\u3044\u304F\u3002\u6C34\u306F\u307E\u3060\u51B7\u305F\u3044\u3051\u308C\u3069\u3001\u5B50\u3069\u3082\u305F\u3061\u306F\u304D\u3063\u3068\u5927\u58F0\u3092\u4E0A\u3052\u3066\u98DB\u3073\u3053\u3080\u3060\u308D\u3046\u3002"
+    },
+    {
+      text: "\u7956\u7236\u306F\u3001\u306D\u3058\u3084\u96FB\u7DDA\u3084\u90E8\u54C1\u306E\u7BB1\u3067\u3044\u3063\u3071\u3044\u306E\u5C0F\u3055\u306A\u4F5C\u696D\u5834\u3067\u3001\u53E4\u3044\u30E9\u30B8\u30AA\u3092\u76F4\u3057\u3066\u3044\u308B\u3002\u3069\u306E\u30E9\u30B8\u30AA\u306B\u3082\u81EA\u5206\u306E\u58F0\u304C\u3042\u308B\u3001\u3068\u7956\u7236\u306F\u8A00\u3046\u3002\u4F55\u9031\u9593\u3082\u304B\u3051\u3066\u76F4\u3057\u305F\u30E9\u30B8\u30AA\u304C\u307E\u305F\u97F3\u697D\u3092\u6D41\u3059\u3068\u3001\u53E4\u3044\u53CB\u3060\u3061\u306B\u4F1A\u3063\u305F\u3088\u3046\u306B\u7B11\u3046\u3002"
+    },
+    {
+      text: "\u96FB\u8ECA\u304C\u4E8C\u5341\u5206\u304A\u304F\u308C\u3066\u3001\u30DB\u30FC\u30E0\u306F\u3060\u3093\u3060\u3093\u5BD2\u304F\u306A\u3063\u3066\u304D\u305F\u3002\u3042\u308B\u5973\u306E\u4EBA\u304C\u304A\u304B\u3057\u306E\u7BB1\u3092\u958B\u3051\u3066\u5468\u308A\u306B\u914D\u308A\u306F\u3058\u3081\u308B\u3068\u3001\u77E5\u3089\u306A\u3044\u4EBA\u3069\u3046\u3057\u304C\u8A71\u3057\u59CB\u3081\u305F\u3002\u3084\u3063\u3068\u96FB\u8ECA\u304C\u6765\u305F\u3068\u304D\u3001\u307F\u3093\u306A\u306F\u304A\u305F\u304C\u3044\u306B\u6C17\u3092\u3064\u3051\u3066\u3068\u58F0\u3092\u304B\u3051\u305F\u3002"
+    },
+    {
+      text: "\u5BB6\u306E\u88CF\u306E\u7551\u3067\u306F\u3001\u30C8\u30DE\u30C8\u3068\u8C46\u3068\u3001\u6BCE\u5E74\u601D\u3063\u305F\u3088\u308A\u5927\u304D\u304F\u306A\u308B\u304B\u307C\u3061\u3083\u304C\u80B2\u3063\u3066\u3044\u308B\u3002\u6BCE\u6669\u3001\u53E4\u3044\u7DD1\u306E\u3058\u3087\u3046\u308D\u3067\u6C34\u3092\u3084\u308B\u3002\u79CB\u306B\u306A\u308B\u3068\u8FD1\u6240\u306E\u4EBA\u306B\u30C8\u30DE\u30C8\u3092\u914D\u308A\u3059\u304E\u3066\u3001\u307F\u3093\u306A\u7B11\u3044\u306A\u304C\u3089\u3082\u3046\u5341\u5206\u3060\u3068\u8A00\u3046\u3002"
+    },
+    {
+      text: "\u96E8\u304C\u964D\u308A\u51FA\u3057\u305F\u306E\u3067\u3001\u79C1\u305F\u3061\u306F\u5E83\u5834\u306E\u5C0F\u3055\u306A\u55AB\u8336\u5E97\u306B\u304B\u3051\u3053\u3093\u3067\u3001\u6E29\u304B\u3044\u30B3\u30B3\u30A2\u3092\u305F\u306E\u3093\u3060\u3002\u5916\u3067\u306F\u4EBA\u3005\u304C\u65B0\u805E\u3092\u982D\u306B\u306E\u305B\u3066\u8D70\u3063\u3066\u3044\u304F\u3002\u4E2D\u3067\u306F\u7A93\u304C\u304F\u3082\u308A\u3001\u3060\u308C\u3082\u6025\u3044\u3067\u5916\u306B\u51FA\u3088\u3046\u3068\u306F\u3057\u306A\u304B\u3063\u305F\u3002"
+    },
+    {
+      text: "\u753A\u306E\u65B0\u3057\u3044\u56F3\u66F8\u9928\u306B\u306F\u3001\u5927\u304D\u306A\u7A93\u3068\u5EA7\u308A\u5FC3\u5730\u306E\u3044\u3044\u3044\u3059\u3068\u3001\u5B50\u3069\u3082\u306E\u305F\u3081\u306E\u30B3\u30FC\u30CA\u30FC\u304C\u3042\u308B\u3002\u5348\u5F8C\u306F\u307B\u3068\u3093\u3069\u97F3\u304C\u305B\u305A\u3001\u30DA\u30FC\u30B8\u3092\u3081\u304F\u308B\u97F3\u3060\u3051\u304C\u805E\u3053\u3048\u308B\u3002\u79C1\u306F\u6BCE\u9031\u4E8C\u3055\u3064\u501F\u308A\u308B\u304C\u3001\u671F\u9650\u3069\u304A\u308A\u306B\u8FD4\u3059\u3053\u3068\u306F\u3081\u3063\u305F\u306B\u306A\u3044\u3002"
+    },
+    {
+      text: "\u6BCE\u671D\u3001\u3068\u306A\u308A\u306E\u304A\u3058\u3044\u3055\u3093\u306F\u5E74\u3092\u53D6\u3063\u305F\u72AC\u3068\u516C\u5712\u3092\u6563\u6B69\u3059\u308B\u3002\u3068\u3066\u3082\u3086\u3063\u304F\u308A\u3001\u3044\u3064\u3082\u540C\u3058\u9053\u3092\u6B69\u304F\u3002\u72AC\u306F\u6728\u306E\u305F\u3073\u306B\u7ACB\u3061\u6B62\u307E\u308A\u3001\u304A\u3058\u3044\u3055\u3093\u306F\u3057\u3093\u307C\u3046\u5F37\u304F\u5F85\u3064\u3002\u4E8C\u4EBA\u3068\u3082\u3001\u3053\u306E\u6563\u6B69\u3092\u4F11\u3080\u3053\u3068\u306F\u304D\u3063\u3068\u306A\u3044\u3060\u308D\u3046\u3002"
+    },
+    {
+      text: "\u59B9\u306E\u8A95\u751F\u65E5\u306B\u30B1\u30FC\u30AD\u3092\u713C\u3044\u305F\u304C\u3001\u6B8B\u5FF5\u306A\u304C\u3089\u5C11\u3057\u304B\u305F\u3080\u3044\u3066\u3057\u307E\u3063\u305F\u3002\u30AF\u30EA\u30FC\u30E0\u306F\u6A2A\u306B\u3059\u3079\u308A\u3001\u308D\u3046\u305D\u304F\u3082\u307E\u3063\u3059\u3050\u7ACB\u305F\u306A\u304B\u3063\u305F\u3002\u305D\u308C\u3067\u3082\u59B9\u306F\u7B11\u3063\u3066\u3001\u4ECA\u307E\u3067\u3067\u4E00\u756A\u3059\u3066\u304D\u306A\u30B1\u30FC\u30AD\u3060\u3068\u8A00\u3063\u3066\u304F\u308C\u305F\u3002"
+    },
+    {
+      text: "\u51AC\u306B\u306A\u308B\u3068\u5C71\u306E\u6751\u306F\u96EA\u306B\u3046\u3082\u308C\u3001\u671D\u306F\u3069\u306E\u9053\u3082\u767D\u304F\u9759\u304B\u306B\u306A\u308B\u3002\u5B50\u3069\u3082\u305F\u3061\u306F\u305D\u308A\u3092\u5F15\u3044\u3066\u5742\u3092\u4E0A\u308A\u3001\u3055\u3051\u3073\u306A\u304C\u3089\u4E00\u6C17\u306B\u3059\u3079\u308A\u4E0B\u308A\u308B\u3002\u591C\u306B\u306A\u308B\u3068\u3001\u3042\u3061\u3053\u3061\u304B\u3089\u307E\u304D\u306E\u706B\u3068\u6E29\u304B\u3044\u307F\u305D\u3057\u308B\u306E\u306B\u304A\u3044\u304C\u3059\u308B\u3002"
+    },
+    {
+      text: "\u571F\u66DC\u65E5\u306E\u671D\u5E02\u306F\u306B\u304E\u3084\u304B\u3067\u8272\u3042\u3056\u3084\u304B\u3067\u3001\u3069\u306E\u5E97\u3067\u3082\u3060\u308C\u304B\u304C\u58F0\u3092\u4E0A\u3052\u305F\u308A\u3001\u7B11\u3063\u305F\u308A\u3001\u5024\u5207\u3063\u305F\u308A\u3057\u3066\u3044\u308B\u3002\u65B0\u3057\u3044\u30C1\u30FC\u30BA\u3084\u306F\u3061\u307F\u3064\u3001\u82B1\u3001\u3068\u308C\u305F\u3066\u306E\u91CE\u83DC\u304C\u4E26\u3076\u3002\u79C1\u306F\u3044\u3064\u3082\u30E1\u30E2\u3092\u6301\u3063\u3066\u884C\u304F\u306E\u306B\u3001\u307E\u3063\u305F\u304F\u5225\u306E\u3082\u306E\u3092\u8CB7\u3063\u3066\u5E30\u308B\u3002"
+    },
+    {
+      text: "\u4F11\u307F\u306E\u65E5\u306B\u3001\u68EE\u306E\u306F\u305A\u308C\u306B\u30C6\u30F3\u30C8\u3092\u5F35\u3063\u3066\u3001\u4E00\u6669\u3058\u3085\u3046\u52D5\u7269\u306E\u58F0\u3092\u805E\u3044\u3066\u3044\u305F\u3002\u3075\u304F\u308D\u3046\u304C\u9CF4\u304D\u3001\u679D\u304C\u6298\u308C\u308B\u97F3\u304C\u3057\u3066\u3001\u98A8\u304C\u6728\u3005\u3092\u3086\u3089\u3057\u305F\u3002\u671D\u306B\u306A\u308B\u3068\u3059\u3079\u3066\u304C\u3064\u3086\u3067\u306C\u308C\u3066\u3044\u305F\u304C\u3001\u7A7A\u6C17\u306F\u3068\u3066\u3082\u6C17\u6301\u3061\u304C\u3088\u304B\u3063\u305F\u3002"
+    },
+    {
+      text: "\u53CB\u3060\u3061\u306F\u4E00\u5E74\u524D\u304B\u3089\u30AE\u30BF\u30FC\u3092\u7FD2\u3063\u3066\u3044\u3066\u3001\u6BCE\u6669\u4ED5\u4E8B\u304B\u3089\u5E30\u308B\u3068\u7DF4\u7FD2\u3057\u3066\u3044\u308B\u3002\u6700\u521D\u306F\u3072\u3069\u3044\u97F3\u3067\u3001\u3068\u306A\u308A\u306E\u4EBA\u304C\u304B\u3079\u3092\u305F\u305F\u3044\u305F\u3053\u3068\u3082\u3042\u3063\u305F\u3002\u4ECA\u3067\u306F\u4E00\u66F2\u307E\u308B\u3054\u3068\u3072\u3051\u308B\u3088\u3046\u306B\u306A\u308A\u3001\u3068\u304D\u3069\u304D\u3068\u306A\u308A\u304B\u3089\u5C0F\u3055\u306A\u62CD\u624B\u304C\u805E\u3053\u3048\u308B\u3002"
+    },
+    {
+      text: "\u5C4B\u6839\u88CF\u90E8\u5C4B\u3067\u3001\u624B\u7D19\u3068\u5199\u771F\u3068\u6D77\u3078\u306E\u65C5\u306E\u5730\u56F3\u304C\u5165\u3063\u305F\u53E4\u3044\u7BB1\u3092\u898B\u3064\u3051\u305F\u3002\u30A4\u30F3\u30AF\u306F\u3082\u3046\u3046\u3059\u304F\u306A\u3063\u3066\u3044\u305F\u304C\u3001\u3069\u306E\u5B57\u3082\u3061\u3083\u3093\u3068\u8AAD\u3081\u305F\u3002\u79C1\u305F\u3061\u306F\u591C\u304A\u305D\u304F\u307E\u3067\u305D\u3053\u306B\u3059\u308F\u3063\u3066\u3001\u5BB6\u65CF\u306E\u601D\u3044\u51FA\u8A71\u3092\u3057\u305F\u3002"
+    },
+    {
+      text: "\u516C\u5712\u306E\u30B5\u30C3\u30AB\u30FC\u306F\u6BCE\u9031\u91D1\u66DC\u65E5\u306E\u4E94\u6642\u306B\u59CB\u307E\u308A\u3001\u6765\u305F\u4EBA\u306F\u3060\u308C\u3067\u3082\u305D\u306E\u307E\u307E\u52A0\u308F\u308B\u3002\u30B4\u30FC\u30EB\u306F\u30EA\u30E5\u30C3\u30AF\u30B5\u30C3\u30AF\u4E8C\u3064\u3067\u3001\u70B9\u6570\u3092\u304D\u3061\u3093\u3068\u6570\u3048\u308B\u4EBA\u306F\u3044\u306A\u3044\u3002\u6700\u5F8C\u306B\u306F\u307F\u3093\u306A\u304F\u305F\u304F\u305F\u306B\u306A\u3063\u3066\u3001\u3082\u3046\u6765\u9031\u306E\u7D04\u675F\u3092\u3057\u3066\u3044\u308B\u3002"
+    },
+    {
+      text: "\u6BCD\u306E\u53F0\u6240\u306B\u306F\u3001\u7D19\u306B\u66F8\u3044\u305F\u30EC\u30B7\u30D4\u304C\u3072\u3068\u3064\u3082\u306A\u3044\u3002\u5168\u90E8\u304C\u6BCD\u306E\u982D\u3068\u624B\u306E\u4E2D\u306B\u5165\u3063\u3066\u3044\u308B\u3002\u3053\u308C\u3092\u5C11\u3057\u3001\u3042\u308C\u3092\u3072\u3068\u3055\u3058\u3068\u5165\u308C\u3066\u3044\u304F\u3002\u3069\u306E\u304F\u3089\u3044\u304B\u3068\u805E\u304F\u3068\u3001\u898B\u308C\u3070\u308F\u304B\u308B\u3067\u3057\u3087\u3046\u3001\u3068\u6BCD\u306F\u7B54\u3048\u308B\u3002"
+    },
+    {
+      text: "\u4ECA\u65E5\u3001\u751F\u307E\u308C\u3066\u521D\u3081\u3066\u4E00\u4EBA\u3067\u672C\u3060\u306A\u3092\u7D44\u307F\u7ACB\u3066\u305F\u3002\u8AAC\u660E\u66F8\u306B\u306F\u7D75\u3057\u304B\u306A\u304B\u3063\u305F\u3002\u6700\u5F8C\u306B\u306D\u3058\u304C\u4E09\u672C\u3042\u307E\u3063\u305F\u304C\u3001\u672C\u3060\u306A\u306F\u3061\u3083\u3093\u3068\u7ACB\u3063\u3066\u3044\u308B\u3002\u3082\u3046\u8003\u3048\u306A\u3044\u3053\u3068\u306B\u3057\u3066\u3001\u672C\u3092\u306A\u3089\u3079\u305F\u3002"
+    },
+    {
+      text: "\u706F\u53F0\u306F\u767E\u5E74\u4EE5\u4E0A\u3082\u5CF6\u306E\u306F\u3057\u306E\u5CA9\u306E\u4E0A\u306B\u7ACB\u3061\u3001\u6BCE\u6669\u6D77\u306B\u5149\u3092\u9001\u3063\u3066\u3044\u308B\u3002\u6614\u306F\u305D\u3053\u306B\u706F\u53F0\u5B88\u304C\u5BB6\u65CF\u3068\u304F\u3089\u3057\u3066\u3044\u305F\u3002\u4ECA\u306F\u5C0F\u3055\u306A\u535A\u7269\u9928\u306B\u306A\u3063\u3066\u3044\u3066\u3001\u6674\u308C\u305F\u65E5\u306B\u306F\u4E0A\u304B\u3089\u672C\u571F\u306E\u6D77\u5CB8\u304C\u898B\u3048\u308B\u3002"
+    },
+    {
+      text: "\u5F15\u3063\u3053\u3057\u306E\u3042\u3068\u306F\u3001\u3069\u3053\u3082\u304B\u3057\u3053\u3082\u6BB5\u30DC\u30FC\u30EB\u3060\u3089\u3051\u3067\u3001\u4F55\u65E5\u3082\u304A\u76BF\u3082\u30BF\u30AA\u30EB\u3082\u898B\u3064\u304B\u3089\u306A\u304B\u3063\u305F\u3002\u6700\u521D\u306E\u591C\u306F\u3086\u304B\u306E\u4E0A\u3067\u30D4\u30B6\u3092\u98DF\u3079\u3066\u3001\u6563\u3089\u304B\u3063\u305F\u90E8\u5C4B\u3092\u898B\u3066\u7B11\u3063\u305F\u3002\u5C11\u3057\u305A\u3064\u3001\u7BB1\u3092\u3072\u3068\u3064\u305A\u3064\u958B\u3051\u3066\u3001\u304B\u3089\u3063\u307D\u306E\u90E8\u5C4B\u304C\u5BB6\u306B\u306A\u3063\u3066\u3044\u3063\u305F\u3002"
+    }
+  ]
+};
+
+// packages/games/speed-typing/content/pt.json
+var pt_default3 = {
+  passages: [
+    {
+      text: "A padaria da esquina abre antes de o sol nascer. \xC0s seis horas as janelas j\xE1 est\xE3o emba\xE7adas, e do lado de fora espera uma pequena fila de gente com sono. Ningu\xE9m fala muito. Todo mundo respira o cheiro de p\xE3o quente e conta as moedas do bolso."
+    },
+    {
+      text: "Nosso time perdeu o primeiro jogo por um \xFAnico ponto. No \xF4nibus de volta ningu\xE9m disse nada at\xE9 a treinadora se levantar e come\xE7ar a rir. Ela falou que uma derrota apertada ensina mais do que uma vit\xF3ria f\xE1cil, e que em duas semanas jogar\xEDamos de novo contra eles."
+    },
+    {
+      text: "No domingo vamos de bicicleta at\xE9 a lagoa se fizer sol e ningu\xE9m perder a hora. Levamos sandu\xEDches, uma toalha grande e fruta demais. A \xE1gua ainda est\xE1 fria, mas as crian\xE7as entram mesmo assim e gritam de alegria."
+    },
+    {
+      text: "Meu av\xF4 conserta r\xE1dios antigos numa pequena oficina cheia de caixas com parafusos, fios e pe\xE7as sem nome. Ele diz que cada aparelho tem a sua pr\xF3pria voz. Quando um deles volta a tocar m\xFAsica depois de semanas, ele sorri como quem reencontra um amigo."
+    },
+    {
+      text: "O trem chegou com vinte minutos de atraso, e na plataforma come\xE7ava a fazer frio. Uma senhora abriu uma lata de biscoitos para dividir, e de repente desconhecidos come\xE7aram a conversar. Quando o trem finalmente chegou, todos se desejaram boa viagem."
+    },
+    {
+      text: "Na horta atr\xE1s da casa crescem tomates, feij\xE3o e uma ab\xF3bora que todo ano fica maior do que o planejado. Toda tarde eu rego os canteiros com o velho regador verde. No outono os vizinhos recebem tantos tomates que j\xE1 recusam com um sorriso."
+    },
+    {
+      text: "Quando come\xE7ou a chover, corremos todos para o pequeno caf\xE9 da pra\xE7a e pedimos chocolate quente. L\xE1 fora as pessoas passavam com jornais na cabe\xE7a. L\xE1 dentro os vidros emba\xE7aram, e ningu\xE9m tinha pressa de sair de novo."
+    },
+    {
+      text: "A nova biblioteca do bairro tem janelas enormes, poltronas confort\xE1veis e um canto s\xF3 para as crian\xE7as. \xC0 tarde quase n\xE3o se ouve nada, s\xF3 o barulho das p\xE1ginas virando. Toda semana eu levo dois livros e quase nunca devolvo no prazo."
+    },
+    {
+      text: "Toda manh\xE3 meu vizinho passeia pelo parque com o seu cachorro velho, bem devagar e sempre pelo mesmo caminho. O cachorro para em cada \xE1rvore, e o homem espera com paci\xEAncia. Acho que nenhum dos dois deixaria esse passeio por nada."
+    },
+    {
+      text: "No anivers\xE1rio da minha irm\xE3 fizemos um bolo que, infelizmente, ficou um pouco torto. O glac\xEA escorregou para o lado e as velinhas n\xE3o ficaram retas. Ela riu mesmo assim e disse que era o bolo mais bonito que j\xE1 tinha ganhado."
+    },
+    {
+      text: "No inverno a cidade da serra fica coberta de neblina, e de manh\xE3 as ruas ficam brancas e silenciosas. As crian\xE7as descem a ladeira de carrinho de rolim\xE3, gritando sem parar. \xC0 noite tudo cheira a lenha queimando e a sopa quente."
+    },
+    {
+      text: "A feira de s\xE1bado \xE9 barulhenta e colorida, e em cada barraca algu\xE9m grita, ri ou pechincha. Tem queijo fresco, mel, flores e verduras colhidas de manh\xE3. Eu sempre vou com uma lista e volto com coisas completamente diferentes."
+    },
+    {
+      text: "Nas f\xE9rias armamos uma barraca na beira da mata e passamos a noite ouvindo os bichos. Uma coruja piava, galhos estalavam e o vento balan\xE7ava as \xE1rvores. De manh\xE3 estava tudo molhado de orvalho, mas o ar era maravilhoso."
+    },
+    {
+      text: "Minha amiga aprende viol\xE3o h\xE1 um ano e treina toda noite quando volta do trabalho. No come\xE7o soava muito mal, e os vizinhos batiam na parede. Hoje ela toca m\xFAsicas inteiras, e \xE0s vezes d\xE1 para ouvir aplausos t\xEDmidos do apartamento ao lado."
+    },
+    {
+      text: "No s\xF3t\xE3o achamos um ba\xFA antigo com cartas, fotos e um mapa de uma viagem para a praia. A tinta j\xE1 estava fraca, mas dava para ler cada palavra. Ficamos l\xE1 em cima at\xE9 tarde da noite, contando hist\xF3rias da fam\xEDlia."
+    },
+    {
+      text: "A pelada no parque come\xE7a toda sexta \xE0s cinco, e quem chega joga sem cerim\xF4nia. Os gols s\xE3o duas mochilas e ningu\xE9m conta os pontos direito. No fim todo mundo est\xE1 cansado, suado e j\xE1 combinando o jogo da semana seguinte."
+    },
+    {
+      text: "Na cozinha da minha m\xE3e n\xE3o existem receitas escritas, est\xE1 tudo na cabe\xE7a e nas m\xE3os dela. Ela p\xF5e uma pitada disso e uma colher daquilo. Quando pergunto quanto exatamente, ela responde que isso se v\xEA no olho."
+    },
+    {
+      text: "Hoje montei uma estante sozinho pela primeira vez, com um manual feito s\xF3 de desenhos. No fim sobraram tr\xEAs parafusos, mas a estante ficou de p\xE9. Decidi n\xE3o pensar mais nisso e arrumei os livros."
+    },
+    {
+      text: "O farol est\xE1 h\xE1 mais de cem anos sobre as pedras no fim da ilha, mandando sua luz sobre o mar toda noite. Antigamente morava ali um faroleiro com a fam\xEDlia. Hoje \xE9 um pequeno museu, e nos dias claros d\xE1 para ver o continente l\xE1 de cima."
+    },
+    {
+      text: "Depois da mudan\xE7a havia caixas por todo lado, e durante dias n\xE3o encontramos nem pratos nem toalhas. Na primeira noite comemos pizza no ch\xE3o e rimos da bagun\xE7a. Aos poucos, caixa por caixa, o apartamento vazio virou um lar."
+    }
+  ]
+};
+
+// packages/games/speed-typing/content/ru.json
+var ru_default3 = {
+  passages: [
+    {
+      text: "\u041F\u0435\u043A\u0430\u0440\u043D\u044F \u043D\u0430 \u0443\u0433\u043B\u0443 \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u0435\u0442\u0441\u044F \u0435\u0449\u0435 \u0434\u043E \u0432\u043E\u0441\u0445\u043E\u0434\u0430 \u0441\u043E\u043B\u043D\u0446\u0430. \u0412 \u0448\u0435\u0441\u0442\u044C \u0443\u0442\u0440\u0430 \u043E\u043A\u043D\u0430 \u0443\u0436\u0435 \u0437\u0430\u043F\u043E\u0442\u0435\u043B\u0438, \u0430 \u0441\u043D\u0430\u0440\u0443\u0436\u0438 \u0436\u0434\u0435\u0442 \u043D\u0435\u0431\u043E\u043B\u044C\u0448\u0430\u044F \u043E\u0447\u0435\u0440\u0435\u0434\u044C \u0441\u043E\u043D\u043D\u044B\u0445 \u043B\u044E\u0434\u0435\u0439. \u041D\u0438\u043A\u0442\u043E \u043F\u043E\u0447\u0442\u0438 \u043D\u0435 \u0440\u0430\u0437\u0433\u043E\u0432\u0430\u0440\u0438\u0432\u0430\u0435\u0442. \u0412\u0441\u0435 \u0432\u0434\u044B\u0445\u0430\u044E\u0442 \u0437\u0430\u043F\u0430\u0445 \u0442\u0435\u043F\u043B\u043E\u0433\u043E \u0445\u043B\u0435\u0431\u0430 \u0438 \u043F\u0435\u0440\u0435\u0441\u0447\u0438\u0442\u044B\u0432\u0430\u044E\u0442 \u043C\u043E\u043D\u0435\u0442\u044B \u0432 \u043A\u0430\u0440\u043C\u0430\u043D\u0430\u0445."
+    },
+    {
+      text: "\u041D\u0430\u0448\u0430 \u043A\u043E\u043C\u0430\u043D\u0434\u0430 \u043F\u0440\u043E\u0438\u0433\u0440\u0430\u043B\u0430 \u043F\u0435\u0440\u0432\u044B\u0439 \u043C\u0430\u0442\u0447 \u0432\u0441\u0435\u0433\u043E \u043D\u0430 \u043E\u0434\u043D\u043E \u043E\u0447\u043A\u043E. \u0412 \u0430\u0432\u0442\u043E\u0431\u0443\u0441\u0435 \u043F\u043E \u0434\u043E\u0440\u043E\u0433\u0435 \u0434\u043E\u043C\u043E\u0439 \u0432\u0441\u0435 \u043C\u043E\u043B\u0447\u0430\u043B\u0438, \u043F\u043E\u043A\u0430 \u0442\u0440\u0435\u043D\u0435\u0440 \u043D\u0435 \u0432\u0441\u0442\u0430\u043B\u0430 \u0438 \u043D\u0435 \u0440\u0430\u0441\u0441\u043C\u0435\u044F\u043B\u0430\u0441\u044C. \u041E\u043D\u0430 \u0441\u043A\u0430\u0437\u0430\u043B\u0430, \u0447\u0442\u043E \u0431\u043B\u0438\u0437\u043A\u043E\u0435 \u043F\u043E\u0440\u0430\u0436\u0435\u043D\u0438\u0435 \u0443\u0447\u0438\u0442 \u0431\u043E\u043B\u044C\u0448\u0435\u043C\u0443, \u0447\u0435\u043C \u043B\u0435\u0433\u043A\u0430\u044F \u043F\u043E\u0431\u0435\u0434\u0430, \u0438 \u0447\u0442\u043E \u0447\u0435\u0440\u0435\u0437 \u0434\u0432\u0435 \u043D\u0435\u0434\u0435\u043B\u0438 \u043C\u044B \u0441\u044B\u0433\u0440\u0430\u0435\u043C \u0441 \u043D\u0438\u043C\u0438 \u0441\u043D\u043E\u0432\u0430."
+    },
+    {
+      text: "\u0412 \u0432\u043E\u0441\u043A\u0440\u0435\u0441\u0435\u043D\u044C\u0435 \u043C\u044B \u043F\u043E\u0435\u0434\u0435\u043C \u043D\u0430 \u0432\u0435\u043B\u043E\u0441\u0438\u043F\u0435\u0434\u0430\u0445 \u043A \u043E\u0437\u0435\u0440\u0443, \u0435\u0441\u043B\u0438 \u0431\u0443\u0434\u0435\u0442 \u0445\u043E\u0440\u043E\u0448\u0430\u044F \u043F\u043E\u0433\u043E\u0434\u0430 \u0438 \u043D\u0438\u043A\u0442\u043E \u043D\u0435 \u043F\u0440\u043E\u0441\u043F\u0438\u0442. \u0412\u043E\u0437\u044C\u043C\u0435\u043C \u0431\u0443\u0442\u0435\u0440\u0431\u0440\u043E\u0434\u044B, \u043F\u043B\u0435\u0434 \u0438 \u0441\u043B\u0438\u0448\u043A\u043E\u043C \u043C\u043D\u043E\u0433\u043E \u0444\u0440\u0443\u043A\u0442\u043E\u0432. \u0412\u043E\u0434\u0430 \u0435\u0449\u0435 \u0445\u043E\u043B\u043E\u0434\u043D\u0430\u044F, \u043D\u043E \u0434\u0435\u0442\u0438 \u0432\u0441\u0435 \u0440\u0430\u0432\u043D\u043E \u043F\u043E\u043B\u0435\u0437\u0443\u0442 \u043A\u0443\u043F\u0430\u0442\u044C\u0441\u044F \u0438 \u0431\u0443\u0434\u0443\u0442 \u0433\u0440\u043E\u043C\u043A\u043E \u0432\u0438\u0437\u0436\u0430\u0442\u044C."
+    },
+    {
+      text: "\u041C\u043E\u0439 \u0434\u0435\u0434\u0443\u0448\u043A\u0430 \u0447\u0438\u043D\u0438\u0442 \u0441\u0442\u0430\u0440\u044B\u0435 \u0440\u0430\u0434\u0438\u043E\u043F\u0440\u0438\u0435\u043C\u043D\u0438\u043A\u0438 \u0432 \u043C\u0430\u043B\u0435\u043D\u044C\u043A\u043E\u0439 \u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u043E\u0439, \u0437\u0430\u0441\u0442\u0430\u0432\u043B\u0435\u043D\u043D\u043E\u0439 \u043A\u043E\u0440\u043E\u0431\u043A\u0430\u043C\u0438 \u0441 \u0432\u0438\u043D\u0442\u0438\u043A\u0430\u043C\u0438, \u043F\u0440\u043E\u0432\u043E\u0434\u0430\u043C\u0438 \u0438 \u043B\u0430\u043C\u043F\u0430\u043C\u0438. \u041E\u043D \u0433\u043E\u0432\u043E\u0440\u0438\u0442, \u0447\u0442\u043E \u0443 \u043A\u0430\u0436\u0434\u043E\u0433\u043E \u043F\u0440\u0438\u0435\u043C\u043D\u0438\u043A\u0430 \u0441\u0432\u043E\u0439 \u0433\u043E\u043B\u043E\u0441. \u041A\u043E\u0433\u0434\u0430 \u043A\u0430\u043A\u043E\u0439-\u043D\u0438\u0431\u0443\u0434\u044C \u0441\u043D\u043E\u0432\u0430 \u043D\u0430\u0447\u0438\u043D\u0430\u0435\u0442 \u0438\u0433\u0440\u0430\u0442\u044C \u043C\u0443\u0437\u044B\u043A\u0443, \u0434\u0435\u0434\u0443\u0448\u043A\u0430 \u0443\u043B\u044B\u0431\u0430\u0435\u0442\u0441\u044F, \u0431\u0443\u0434\u0442\u043E \u0432\u0441\u0442\u0440\u0435\u0442\u0438\u043B \u0441\u0442\u0430\u0440\u043E\u0433\u043E \u0434\u0440\u0443\u0433\u0430."
+    },
+    {
+      text: "\u041F\u043E\u0435\u0437\u0434 \u043E\u043F\u0430\u0437\u0434\u044B\u0432\u0430\u043B \u043D\u0430 \u0434\u0432\u0430\u0434\u0446\u0430\u0442\u044C \u043C\u0438\u043D\u0443\u0442, \u0438 \u043D\u0430 \u043F\u043B\u0430\u0442\u0444\u043E\u0440\u043C\u0435 \u0441\u0442\u0430\u043D\u043E\u0432\u0438\u043B\u043E\u0441\u044C \u0445\u043E\u043B\u043E\u0434\u043D\u043E. \u041E\u0434\u043D\u0430 \u0436\u0435\u043D\u0449\u0438\u043D\u0430 \u043E\u0442\u043A\u0440\u044B\u043B\u0430 \u043A\u043E\u0440\u043E\u0431\u043A\u0443 \u043F\u0435\u0447\u0435\u043D\u044C\u044F \u0438 \u0441\u0442\u0430\u043B\u0430 \u0443\u0433\u043E\u0449\u0430\u0442\u044C \u0432\u0441\u0435\u0445 \u0432\u043E\u043A\u0440\u0443\u0433, \u0438 \u0432\u0434\u0440\u0443\u0433 \u043D\u0435\u0437\u043D\u0430\u043A\u043E\u043C\u044B\u0435 \u043B\u044E\u0434\u0438 \u0440\u0430\u0437\u0433\u043E\u0432\u043E\u0440\u0438\u043B\u0438\u0441\u044C. \u041A\u043E\u0433\u0434\u0430 \u043F\u043E\u0435\u0437\u0434 \u043D\u0430\u043A\u043E\u043D\u0435\u0446 \u043F\u0440\u0438\u0448\u0435\u043B, \u0432\u0441\u0435 \u043F\u043E\u0436\u0435\u043B\u0430\u043B\u0438 \u0434\u0440\u0443\u0433 \u0434\u0440\u0443\u0433\u0443 \u0445\u043E\u0440\u043E\u0448\u0435\u0439 \u0434\u043E\u0440\u043E\u0433\u0438."
+    },
+    {
+      text: "\u041D\u0430 \u043E\u0433\u043E\u0440\u043E\u0434\u0435 \u0437\u0430 \u0434\u043E\u043C\u043E\u043C \u0440\u0430\u0441\u0442\u0443\u0442 \u043F\u043E\u043C\u0438\u0434\u043E\u0440\u044B, \u0444\u0430\u0441\u043E\u043B\u044C \u0438 \u0442\u044B\u043A\u0432\u0430, \u043A\u043E\u0442\u043E\u0440\u0430\u044F \u043A\u0430\u0436\u0434\u044B\u0439 \u0433\u043E\u0434 \u0432\u044B\u0440\u0430\u0441\u0442\u0430\u0435\u0442 \u0431\u043E\u043B\u044C\u0448\u0435, \u0447\u0435\u043C \u043C\u044B \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043B\u0438. \u041A\u0430\u0436\u0434\u044B\u0439 \u0432\u0435\u0447\u0435\u0440 \u044F \u043F\u043E\u043B\u0438\u0432\u0430\u044E \u0433\u0440\u044F\u0434\u043A\u0438 \u0438\u0437 \u0441\u0442\u0430\u0440\u043E\u0439 \u0437\u0435\u043B\u0435\u043D\u043E\u0439 \u043B\u0435\u0439\u043A\u0438. \u041E\u0441\u0435\u043D\u044C\u044E \u0441\u043E\u0441\u0435\u0434\u0438 \u043F\u043E\u043B\u0443\u0447\u0430\u044E\u0442 \u0441\u0442\u043E\u043B\u044C\u043A\u043E \u043F\u043E\u043C\u0438\u0434\u043E\u0440\u043E\u0432, \u0447\u0442\u043E \u0443\u0436\u0435 \u0432\u0435\u0436\u043B\u0438\u0432\u043E \u043E\u0442\u043A\u0430\u0437\u044B\u0432\u0430\u044E\u0442\u0441\u044F."
+    },
+    {
+      text: "\u041A\u043E\u0433\u0434\u0430 \u043D\u0430\u0447\u0430\u043B\u0441\u044F \u0434\u043E\u0436\u0434\u044C, \u043C\u044B \u0432\u0441\u0435 \u043F\u043E\u0431\u0435\u0436\u0430\u043B\u0438 \u0432 \u043C\u0430\u043B\u0435\u043D\u044C\u043A\u043E\u0435 \u043A\u0430\u0444\u0435 \u043D\u0430 \u043F\u043B\u043E\u0449\u0430\u0434\u0438 \u0438 \u0437\u0430\u043A\u0430\u0437\u0430\u043B\u0438 \u0433\u043E\u0440\u044F\u0447\u0438\u0439 \u0448\u043E\u043A\u043E\u043B\u0430\u0434. \u041D\u0430 \u0443\u043B\u0438\u0446\u0435 \u043B\u044E\u0434\u0438 \u0448\u043B\u0438, \u043F\u0440\u0438\u043A\u0440\u044B\u0432\u0430\u044F \u0433\u043E\u043B\u043E\u0432\u044B \u0433\u0430\u0437\u0435\u0442\u0430\u043C\u0438. \u0412\u043D\u0443\u0442\u0440\u0438 \u043E\u043A\u043D\u0430 \u0437\u0430\u043F\u043E\u0442\u0435\u043B\u0438, \u0438 \u043D\u0438\u043A\u0442\u043E \u043D\u0435 \u0441\u043F\u0435\u0448\u0438\u043B \u0432\u044B\u0445\u043E\u0434\u0438\u0442\u044C \u043E\u0431\u0440\u0430\u0442\u043D\u043E."
+    },
+    {
+      text: "\u0412 \u043D\u043E\u0432\u043E\u0439 \u0431\u0438\u0431\u043B\u0438\u043E\u0442\u0435\u043A\u0435 \u043D\u0430\u0448\u0435\u0433\u043E \u0440\u0430\u0439\u043E\u043D\u0430 \u0431\u043E\u043B\u044C\u0448\u0438\u0435 \u043E\u043A\u043D\u0430, \u0443\u0434\u043E\u0431\u043D\u044B\u0435 \u043A\u0440\u0435\u0441\u043B\u0430 \u0438 \u043E\u0442\u0434\u0435\u043B\u044C\u043D\u044B\u0439 \u0443\u0433\u043E\u043B\u043E\u043A \u0434\u043B\u044F \u0434\u0435\u0442\u0435\u0439. \u0414\u043D\u0435\u043C \u0442\u0430\u043C \u043F\u043E\u0447\u0442\u0438 \u0442\u0438\u0445\u043E, \u0441\u043B\u044B\u0448\u043D\u043E \u0442\u043E\u043B\u044C\u043A\u043E, \u043A\u0430\u043A \u0448\u0443\u0440\u0448\u0430\u0442 \u0441\u0442\u0440\u0430\u043D\u0438\u0446\u044B. \u041A\u0430\u0436\u0434\u0443\u044E \u043D\u0435\u0434\u0435\u043B\u044E \u044F \u0431\u0435\u0440\u0443 \u0434\u0432\u0435 \u043A\u043D\u0438\u0433\u0438 \u0438 \u043F\u043E\u0447\u0442\u0438 \u043D\u0438\u043A\u043E\u0433\u0434\u0430 \u043D\u0435 \u0432\u043E\u0437\u0432\u0440\u0430\u0449\u0430\u044E \u0438\u0445 \u0432\u043E\u0432\u0440\u0435\u043C\u044F."
+    },
+    {
+      text: "\u041A\u0430\u0436\u0434\u043E\u0435 \u0443\u0442\u0440\u043E \u043C\u043E\u0439 \u0441\u043E\u0441\u0435\u0434 \u0433\u0443\u043B\u044F\u0435\u0442 \u0432 \u043F\u0430\u0440\u043A\u0435 \u0441\u043E \u0441\u0432\u043E\u0435\u0439 \u0441\u0442\u0430\u0440\u043E\u0439 \u0441\u043E\u0431\u0430\u043A\u043E\u0439, \u043E\u0447\u0435\u043D\u044C \u043C\u0435\u0434\u043B\u0435\u043D\u043D\u043E \u0438 \u0432\u0441\u0435\u0433\u0434\u0430 \u043F\u043E \u043E\u0434\u043D\u043E\u043C\u0443 \u0438 \u0442\u043E\u043C\u0443 \u0436\u0435 \u043A\u0440\u0443\u0433\u0443. \u0421\u043E\u0431\u0430\u043A\u0430 \u043E\u0441\u0442\u0430\u043D\u0430\u0432\u043B\u0438\u0432\u0430\u0435\u0442\u0441\u044F \u0443 \u043A\u0430\u0436\u0434\u043E\u0433\u043E \u0434\u0435\u0440\u0435\u0432\u0430, \u0430 \u043E\u043D \u0442\u0435\u0440\u043F\u0435\u043B\u0438\u0432\u043E \u0436\u0434\u0435\u0442. \u041C\u043D\u0435 \u043A\u0430\u0436\u0435\u0442\u0441\u044F, \u043D\u0438 \u043E\u0434\u0438\u043D \u0438\u0437 \u043D\u0438\u0445 \u043D\u0438 \u0437\u0430 \u0447\u0442\u043E \u043D\u0435 \u043F\u0440\u043E\u043F\u0443\u0441\u0442\u0438\u0442 \u044D\u0442\u0443 \u043F\u0440\u043E\u0433\u0443\u043B\u043A\u0443."
+    },
+    {
+      text: "\u041D\u0430 \u0434\u0435\u043D\u044C \u0440\u043E\u0436\u0434\u0435\u043D\u0438\u044F \u0441\u0435\u0441\u0442\u0440\u044B \u043C\u044B \u0438\u0441\u043F\u0435\u043A\u043B\u0438 \u0442\u043E\u0440\u0442, \u043A\u043E\u0442\u043E\u0440\u044B\u0439, \u043A \u0441\u043E\u0436\u0430\u043B\u0435\u043D\u0438\u044E, \u043F\u043E\u043B\u0443\u0447\u0438\u043B\u0441\u044F \u043D\u0435\u043C\u043D\u043E\u0433\u043E \u043A\u0440\u0438\u0432\u044B\u043C. \u041A\u0440\u0435\u043C \u0441\u044A\u0435\u0445\u0430\u043B \u043D\u0430\u0431\u043E\u043A, \u0430 \u0441\u0432\u0435\u0447\u043A\u0438 \u0441\u0442\u043E\u044F\u043B\u0438 \u043D\u0435\u0440\u043E\u0432\u043D\u043E. \u041E\u043D\u0430 \u0432\u0441\u0435 \u0440\u0430\u0432\u043D\u043E \u0440\u0430\u0441\u0441\u043C\u0435\u044F\u043B\u0430\u0441\u044C \u0438 \u0441\u043A\u0430\u0437\u0430\u043B\u0430, \u0447\u0442\u043E \u044D\u0442\u043E \u0441\u0430\u043C\u044B\u0439 \u043A\u0440\u0430\u0441\u0438\u0432\u044B\u0439 \u0442\u043E\u0440\u0442, \u043A\u043E\u0442\u043E\u0440\u044B\u0439 \u0435\u0439 \u043A\u043E\u0433\u0434\u0430-\u043B\u0438\u0431\u043E \u0434\u0430\u0440\u0438\u043B\u0438."
+    },
+    {
+      text: "\u0417\u0438\u043C\u043E\u0439 \u0434\u0435\u0440\u0435\u0432\u043D\u044E \u0437\u0430\u0441\u044B\u043F\u0430\u0435\u0442 \u0441\u043D\u0435\u0433\u043E\u043C, \u0438 \u043F\u043E \u0443\u0442\u0440\u0430\u043C \u0432\u0441\u0435 \u0443\u043B\u0438\u0446\u044B \u0431\u0435\u043B\u044B\u0435 \u0438 \u0442\u0438\u0445\u0438\u0435. \u0414\u0435\u0442\u0438 \u0442\u0430\u0449\u0430\u0442 \u0441\u0430\u043D\u043A\u0438 \u043D\u0430 \u0433\u043E\u0440\u043A\u0443 \u0438 \u0441 \u043A\u0440\u0438\u043A\u0430\u043C\u0438 \u043D\u0435\u0441\u0443\u0442\u0441\u044F \u0432\u043D\u0438\u0437. \u0412\u0435\u0447\u0435\u0440\u043E\u043C \u043F\u043E\u0432\u0441\u044E\u0434\u0443 \u043F\u0430\u0445\u043D\u0435\u0442 \u0434\u0440\u043E\u0432\u0430\u043C\u0438, \u043F\u0435\u0447\u043A\u043E\u0439 \u0438 \u0433\u043E\u0440\u044F\u0447\u0438\u043C \u0447\u0430\u0435\u043C \u0441 \u0432\u0430\u0440\u0435\u043D\u044C\u0435\u043C."
+    },
+    {
+      text: "\u0421\u0443\u0431\u0431\u043E\u0442\u043D\u0438\u0439 \u0440\u044B\u043D\u043E\u043A \u0448\u0443\u043C\u043D\u044B\u0439 \u0438 \u043F\u0435\u0441\u0442\u0440\u044B\u0439, \u0438 \u0443 \u043A\u0430\u0436\u0434\u043E\u0433\u043E \u043F\u0440\u0438\u043B\u0430\u0432\u043A\u0430 \u043A\u0442\u043E-\u0442\u043E \u043A\u0440\u0438\u0447\u0438\u0442, \u0441\u043C\u0435\u0435\u0442\u0441\u044F \u0438\u043B\u0438 \u0442\u043E\u0440\u0433\u0443\u0435\u0442\u0441\u044F. \u0422\u0430\u043C \u043F\u0440\u043E\u0434\u0430\u044E\u0442 \u0441\u0432\u0435\u0436\u0438\u0439 \u0442\u0432\u043E\u0440\u043E\u0433, \u043C\u0435\u0434, \u0446\u0432\u0435\u0442\u044B \u0438 \u043E\u0432\u043E\u0449\u0438 \u043F\u0440\u044F\u043C\u043E \u0441 \u0433\u0440\u044F\u0434\u043A\u0438. \u042F \u0432\u0441\u0435\u0433\u0434\u0430 \u0438\u0434\u0443 \u0442\u0443\u0434\u0430 \u0441\u043E \u0441\u043F\u0438\u0441\u043A\u043E\u043C, \u0430 \u0432\u043E\u0437\u0432\u0440\u0430\u0449\u0430\u044E\u0441\u044C \u0441\u043E\u0432\u0441\u0435\u043C \u0441 \u0434\u0440\u0443\u0433\u0438\u043C\u0438 \u043F\u043E\u043A\u0443\u043F\u043A\u0430\u043C\u0438."
+    },
+    {
+      text: "\u0412 \u043E\u0442\u043F\u0443\u0441\u043A\u0435 \u043C\u044B \u043F\u043E\u0441\u0442\u0430\u0432\u0438\u043B\u0438 \u043F\u0430\u043B\u0430\u0442\u043A\u0443 \u043D\u0430 \u043A\u0440\u0430\u044E \u043B\u0435\u0441\u0430 \u0438 \u0432\u0441\u044E \u043D\u043E\u0447\u044C \u0441\u043B\u0443\u0448\u0430\u043B\u0438 \u0437\u0432\u0443\u043A\u0438 \u0436\u0438\u0432\u043E\u0442\u043D\u044B\u0445. \u041A\u0440\u0438\u0447\u0430\u043B\u0430 \u0441\u043E\u0432\u0430, \u0442\u0440\u0435\u0449\u0430\u043B\u0438 \u0432\u0435\u0442\u043A\u0438, \u0438 \u0432\u0435\u0442\u0435\u0440 \u0448\u0443\u043C\u0435\u043B \u0432 \u0432\u0435\u0440\u0445\u0443\u0448\u043A\u0430\u0445 \u0434\u0435\u0440\u0435\u0432\u044C\u0435\u0432. \u0423\u0442\u0440\u043E\u043C \u0432\u0441\u0435 \u0431\u044B\u043B\u043E \u043C\u043E\u043A\u0440\u044B\u043C \u043E\u0442 \u0440\u043E\u0441\u044B, \u043D\u043E \u0432\u043E\u0437\u0434\u0443\u0445 \u0431\u044B\u043B \u0443\u0434\u0438\u0432\u0438\u0442\u0435\u043B\u044C\u043D\u043E \u0441\u0432\u0435\u0436\u0438\u043C."
+    },
+    {
+      text: "\u041C\u043E\u044F \u043F\u043E\u0434\u0440\u0443\u0433\u0430 \u0443\u0436\u0435 \u0433\u043E\u0434 \u0443\u0447\u0438\u0442\u0441\u044F \u0438\u0433\u0440\u0430\u0442\u044C \u043D\u0430 \u0433\u0438\u0442\u0430\u0440\u0435 \u0438 \u0437\u0430\u043D\u0438\u043C\u0430\u0435\u0442\u0441\u044F \u043A\u0430\u0436\u0434\u044B\u0439 \u0432\u0435\u0447\u0435\u0440 \u043F\u043E\u0441\u043B\u0435 \u0440\u0430\u0431\u043E\u0442\u044B. \u0421\u043D\u0430\u0447\u0430\u043B\u0430 \u0437\u0432\u0443\u0447\u0430\u043B\u043E \u0443\u0436\u0430\u0441\u043D\u043E, \u0438 \u0441\u043E\u0441\u0435\u0434\u0438 \u0441\u0442\u0443\u0447\u0430\u043B\u0438 \u0432 \u0441\u0442\u0435\u043D\u0443. \u0422\u0435\u043F\u0435\u0440\u044C \u043E\u043D\u0430 \u0438\u0433\u0440\u0430\u0435\u0442 \u0446\u0435\u043B\u044B\u0435 \u043F\u0435\u0441\u043D\u0438, \u0430 \u0438\u043D\u043E\u0433\u0434\u0430 \u0438\u0437 \u0441\u043E\u0441\u0435\u0434\u043D\u0435\u0439 \u043A\u0432\u0430\u0440\u0442\u0438\u0440\u044B \u0441\u043B\u044B\u0448\u0430\u0442\u0441\u044F \u0442\u0438\u0445\u0438\u0435 \u0430\u043F\u043B\u043E\u0434\u0438\u0441\u043C\u0435\u043D\u0442\u044B."
+    },
+    {
+      text: "\u041D\u0430 \u0447\u0435\u0440\u0434\u0430\u043A\u0435 \u043C\u044B \u043D\u0430\u0448\u043B\u0438 \u0441\u0442\u0430\u0440\u044B\u0439 \u0441\u0443\u043D\u0434\u0443\u043A \u0441 \u043F\u0438\u0441\u044C\u043C\u0430\u043C\u0438, \u0444\u043E\u0442\u043E\u0433\u0440\u0430\u0444\u0438\u044F\u043C\u0438 \u0438 \u043A\u0430\u0440\u0442\u043E\u0439 \u043F\u043E\u0435\u0437\u0434\u043A\u0438 \u043D\u0430 \u043C\u043E\u0440\u0435. \u0427\u0435\u0440\u043D\u0438\u043B\u0430 \u0443\u0436\u0435 \u0432\u044B\u0446\u0432\u0435\u043B\u0438, \u043D\u043E \u043A\u0430\u0436\u0434\u043E\u0435 \u0441\u043B\u043E\u0432\u043E \u043C\u043E\u0436\u043D\u043E \u0431\u044B\u043B\u043E \u043F\u0440\u043E\u0447\u0438\u0442\u0430\u0442\u044C. \u041C\u044B \u0441\u0438\u0434\u0435\u043B\u0438 \u0442\u0430\u043C \u0434\u043E \u043F\u043E\u0437\u0434\u043D\u0435\u0439 \u043D\u043E\u0447\u0438 \u0438 \u0440\u0430\u0441\u0441\u043A\u0430\u0437\u044B\u0432\u0430\u043B\u0438 \u0434\u0440\u0443\u0433 \u0434\u0440\u0443\u0433\u0443 \u0441\u0435\u043C\u0435\u0439\u043D\u044B\u0435 \u0438\u0441\u0442\u043E\u0440\u0438\u0438."
+    },
+    {
+      text: "\u0424\u0443\u0442\u0431\u043E\u043B \u0432 \u043F\u0430\u0440\u043A\u0435 \u043D\u0430\u0447\u0438\u043D\u0430\u0435\u0442\u0441\u044F \u043A\u0430\u0436\u0434\u0443\u044E \u043F\u044F\u0442\u043D\u0438\u0446\u0443 \u0432 \u043F\u044F\u0442\u044C \u0447\u0430\u0441\u043E\u0432, \u0438 \u043A\u0442\u043E \u043F\u0440\u0438\u0448\u0435\u043B, \u0442\u043E\u0442 \u0438 \u0438\u0433\u0440\u0430\u0435\u0442. \u0412\u043E\u0440\u043E\u0442\u0430 \u0438\u0437 \u0434\u0432\u0443\u0445 \u0440\u044E\u043A\u0437\u0430\u043A\u043E\u0432, \u0438 \u043D\u0438\u043A\u0442\u043E \u0442\u043E\u043B\u043A\u043E\u043C \u043D\u0435 \u0441\u0447\u0438\u0442\u0430\u0435\u0442 \u0433\u043E\u043B\u044B. \u0412 \u043A\u043E\u043D\u0446\u0435 \u0432\u0441\u0435 \u0443\u0441\u0442\u0430\u0432\u0448\u0438\u0435, \u043F\u043E\u0442\u043D\u044B\u0435 \u0438 \u0443\u0436\u0435 \u0434\u043E\u0433\u043E\u0432\u0430\u0440\u0438\u0432\u0430\u044E\u0442\u0441\u044F \u043E \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0435\u0439 \u043D\u0435\u0434\u0435\u043B\u0435."
+    },
+    {
+      text: "\u041D\u0430 \u043A\u0443\u0445\u043D\u0435 \u0443 \u043C\u043E\u0435\u0439 \u043C\u0430\u043C\u044B \u043D\u0435\u0442 \u0437\u0430\u043F\u0438\u0441\u0430\u043D\u043D\u044B\u0445 \u0440\u0435\u0446\u0435\u043F\u0442\u043E\u0432, \u0432\u0441\u0435 \u0445\u0440\u0430\u043D\u0438\u0442\u0441\u044F \u0443 \u043D\u0435\u0435 \u0432 \u0433\u043E\u043B\u043E\u0432\u0435 \u0438 \u0432 \u0440\u0443\u043A\u0430\u0445. \u041E\u043D\u0430 \u0434\u043E\u0431\u0430\u0432\u043B\u044F\u0435\u0442 \u0449\u0435\u043F\u043E\u0442\u043A\u0443 \u0442\u043E\u0433\u043E \u0438 \u043B\u043E\u0436\u043A\u0443 \u044D\u0442\u043E\u0433\u043E. \u041A\u043E\u0433\u0434\u0430 \u044F \u0441\u043F\u0440\u0430\u0448\u0438\u0432\u0430\u044E, \u0441\u043A\u043E\u043B\u044C\u043A\u043E \u0438\u043C\u0435\u043D\u043D\u043E, \u043E\u043D\u0430 \u043E\u0442\u0432\u0435\u0447\u0430\u0435\u0442, \u0447\u0442\u043E \u044D\u0442\u043E \u0438 \u0442\u0430\u043A \u0432\u0438\u0434\u043D\u043E."
+    },
+    {
+      text: "\u0421\u0435\u0433\u043E\u0434\u043D\u044F \u044F \u0432\u043F\u0435\u0440\u0432\u044B\u0435 \u0441\u0430\u043C \u0441\u043E\u0431\u0440\u0430\u043B \u043A\u043D\u0438\u0436\u043D\u0443\u044E \u043F\u043E\u043B\u043A\u0443 \u043F\u043E \u0438\u043D\u0441\u0442\u0440\u0443\u043A\u0446\u0438\u0438, \u0432 \u043A\u043E\u0442\u043E\u0440\u043E\u0439 \u0431\u044B\u043B\u0438 \u043E\u0434\u043D\u0438 \u043A\u0430\u0440\u0442\u0438\u043D\u043A\u0438. \u0412 \u043A\u043E\u043D\u0446\u0435 \u043E\u0441\u0442\u0430\u043B\u043E\u0441\u044C \u0442\u0440\u0438 \u043B\u0438\u0448\u043D\u0438\u0445 \u0432\u0438\u043D\u0442\u0430, \u043D\u043E \u043F\u043E\u043B\u043A\u0430 \u0441\u0442\u043E\u0438\u0442. \u042F \u0440\u0435\u0448\u0438\u043B \u0431\u043E\u043B\u044C\u0448\u0435 \u043E\u0431 \u044D\u0442\u043E\u043C \u043D\u0435 \u0434\u0443\u043C\u0430\u0442\u044C \u0438 \u0440\u0430\u0441\u0441\u0442\u0430\u0432\u0438\u043B \u043A\u043D\u0438\u0433\u0438."
+    },
+    {
+      text: "\u041C\u0430\u044F\u043A \u0443\u0436\u0435 \u0431\u043E\u043B\u044C\u0448\u0435 \u0441\u0442\u0430 \u043B\u0435\u0442 \u0441\u0442\u043E\u0438\u0442 \u043D\u0430 \u0441\u043A\u0430\u043B\u0430\u0445 \u0432 \u043A\u043E\u043D\u0446\u0435 \u043E\u0441\u0442\u0440\u043E\u0432\u0430 \u0438 \u043A\u0430\u0436\u0434\u0443\u044E \u043D\u043E\u0447\u044C \u043F\u043E\u0441\u044B\u043B\u0430\u0435\u0442 \u0441\u0432\u0435\u0442 \u043D\u0430\u0434 \u0432\u043E\u0434\u043E\u0439. \u0420\u0430\u043D\u044C\u0448\u0435 \u0442\u0430\u043C \u0436\u0438\u043B \u0441\u043C\u043E\u0442\u0440\u0438\u0442\u0435\u043B\u044C \u0441\u043E \u0441\u0432\u043E\u0435\u0439 \u0441\u0435\u043C\u044C\u0435\u0439. \u0422\u0435\u043F\u0435\u0440\u044C \u044D\u0442\u043E \u043C\u0430\u043B\u0435\u043D\u044C\u043A\u0438\u0439 \u043C\u0443\u0437\u0435\u0439, \u0438 \u0432 \u044F\u0441\u043D\u0443\u044E \u043F\u043E\u0433\u043E\u0434\u0443 \u0441\u0432\u0435\u0440\u0445\u0443 \u0432\u0438\u0434\u043D\u043E \u043C\u0430\u0442\u0435\u0440\u0438\u043A."
+    },
+    {
+      text: "\u041F\u043E\u0441\u043B\u0435 \u043F\u0435\u0440\u0435\u0435\u0437\u0434\u0430 \u043F\u043E\u0432\u0441\u044E\u0434\u0443 \u0441\u0442\u043E\u044F\u043B\u0438 \u043A\u043E\u0440\u043E\u0431\u043A\u0438, \u0438 \u043D\u0435\u0441\u043A\u043E\u043B\u044C\u043A\u043E \u0434\u043D\u0435\u0439 \u043C\u044B \u043D\u0435 \u043C\u043E\u0433\u043B\u0438 \u043D\u0430\u0439\u0442\u0438 \u043D\u0438 \u0442\u0430\u0440\u0435\u043B\u043E\u043A, \u043D\u0438 \u043F\u043E\u043B\u043E\u0442\u0435\u043D\u0435\u0446. \u0412 \u043F\u0435\u0440\u0432\u044B\u0439 \u0432\u0435\u0447\u0435\u0440 \u043C\u044B \u0435\u043B\u0438 \u043F\u0438\u0446\u0446\u0443 \u043F\u0440\u044F\u043C\u043E \u043D\u0430 \u043F\u043E\u043B\u0443 \u0438 \u0441\u043C\u0435\u044F\u043B\u0438\u0441\u044C \u043D\u0430\u0434 \u0431\u0435\u0441\u043F\u043E\u0440\u044F\u0434\u043A\u043E\u043C. \u041F\u043E\u043D\u0435\u043C\u043D\u043E\u0433\u0443, \u043A\u043E\u0440\u043E\u0431\u043A\u0430 \u0437\u0430 \u043A\u043E\u0440\u043E\u0431\u043A\u043E\u0439, \u043F\u0443\u0441\u0442\u0430\u044F \u043A\u0432\u0430\u0440\u0442\u0438\u0440\u0430 \u043F\u0440\u0435\u0432\u0440\u0430\u0442\u0438\u043B\u0430\u0441\u044C \u0432 \u0434\u043E\u043C."
+    }
+  ]
+};
+
+// packages/games/speed-typing/content/zh.json
+var zh_default3 = {
+  passages: [
+    {
+      text: "\u8857\u89D2\u7684\u9762\u5305\u5E97\u603B\u662F\u5728\u592A\u9633\u5347\u8D77\u4E4B\u524D\u5F00\u95E8\u3002\u516D\u70B9\u949F\u7684\u65F6\u5019\uFF0C\u73BB\u7483\u7A97\u4E0A\u5DF2\u7ECF\u8499\u4E86\u4E00\u5C42\u6C34\u6C7D\uFF0C\u95E8\u5916\u6392\u7740\u4E00\u5C0F\u961F\u7761\u773C\u60FA\u5FEA\u7684\u4EBA\u3002\u5927\u5BB6\u90FD\u4E0D\u600E\u4E48\u8BF4\u8BDD\uFF0C\u53EA\u662F\u95FB\u7740\u521A\u51FA\u7089\u7684\u9762\u5305\u9999\u5473\uFF0C\u6570\u7740\u53E3\u888B\u91CC\u7684\u96F6\u94B1\u3002"
+    },
+    {
+      text: "\u6211\u4EEC\u961F\u5728\u7B2C\u4E00\u573A\u6BD4\u8D5B\u4E2D\u53EA\u5DEE\u4E00\u5206\u8F93\u4E86\u3002\u56DE\u53BB\u7684\u5927\u5DF4\u4E0A\u8C01\u4E5F\u6CA1\u8BF4\u8BDD\uFF0C\u76F4\u5230\u6559\u7EC3\u7AD9\u8D77\u6765\u7B11\u4E86\u3002\u5979\u8BF4\uFF0C\u60DC\u8D25\u6BD4\u8F7B\u677E\u7684\u80DC\u5229\u66F4\u80FD\u8BA9\u4EBA\u5B66\u5230\u4E1C\u897F\uFF0C\u4E24\u4E2A\u661F\u671F\u4EE5\u540E\u6211\u4EEC\u8FD8\u4F1A\u518D\u548C\u4ED6\u4EEC\u6BD4\u4E00\u573A\u3002"
+    },
+    {
+      text: "\u661F\u671F\u5929\u5982\u679C\u5929\u6C14\u597D\uFF0C\u53C8\u6CA1\u6709\u4EBA\u7761\u61D2\u89C9\uFF0C\u6211\u4EEC\u5C31\u9A91\u8F66\u53BB\u6E56\u8FB9\u3002\u6211\u4EEC\u4F1A\u5E26\u4E0A\u4E09\u660E\u6CBB\u3001\u4E00\u5757\u91CE\u9910\u57AB\uFF0C\u8FD8\u6709\u591A\u5F97\u5403\u4E0D\u5B8C\u7684\u6C34\u679C\u3002\u6E56\u6C34\u8FD8\u5F88\u51C9\uFF0C\u53EF\u5B69\u5B50\u4EEC\u4E00\u5B9A\u4F1A\u5927\u558A\u7740\u8DF3\u8FDB\u53BB\u3002"
+    },
+    {
+      text: "\u6211\u7237\u7237\u5728\u4E00\u95F4\u5C0F\u5C0F\u7684\u5DE5\u4F5C\u5BA4\u91CC\u4FEE\u7406\u65E7\u6536\u97F3\u673A\uFF0C\u5C4B\u91CC\u5806\u6EE1\u4E86\u88C5\u7740\u87BA\u4E1D\u3001\u7535\u7EBF\u548C\u96F6\u4EF6\u7684\u76D2\u5B50\u3002\u4ED6\u8BF4\u6BCF\u53F0\u6536\u97F3\u673A\u90FD\u6709\u81EA\u5DF1\u7684\u58F0\u97F3\u3002\u4E00\u53F0\u6536\u97F3\u673A\u4FEE\u4E86\u597D\u51E0\u4E2A\u661F\u671F\u53C8\u91CD\u65B0\u54CD\u8D77\u97F3\u4E50\u65F6\uFF0C\u4ED6\u7B11\u5F97\u5C31\u50CF\u89C1\u5230\u4E86\u8001\u670B\u53CB\u3002"
+    },
+    {
+      text: "\u706B\u8F66\u665A\u70B9\u4E86\u4E8C\u5341\u5206\u949F\uFF0C\u7AD9\u53F0\u4E0A\u8D8A\u6765\u8D8A\u51B7\u3002\u4E00\u4F4D\u963F\u59E8\u6253\u5F00\u4E00\u76D2\u997C\u5E72\u5206\u7ED9\u5468\u56F4\u7684\u4EBA\uFF0C\u964C\u751F\u4EBA\u4EEC\u4E00\u4E0B\u5B50\u804A\u4E86\u8D77\u6765\u3002\u706B\u8F66\u7EC8\u4E8E\u8FDB\u7AD9\u7684\u65F6\u5019\uFF0C\u5927\u5BB6\u4E92\u76F8\u8BF4\u4E86\u4E00\u8DEF\u5E73\u5B89\u3002"
+    },
+    {
+      text: "\u623F\u5B50\u540E\u9762\u7684\u83DC\u56ED\u91CC\u79CD\u7740\u897F\u7EA2\u67FF\u3001\u8C46\u89D2\uFF0C\u8FD8\u6709\u4E00\u4E2A\u6BCF\u5E74\u90FD\u6BD4\u9884\u60F3\u957F\u5F97\u66F4\u5927\u7684\u5357\u74DC\u3002\u6BCF\u5929\u508D\u665A\uFF0C\u6211\u90FD\u7528\u90A3\u628A\u65E7\u7684\u7EFF\u8272\u6C34\u58F6\u6D47\u6C34\u3002\u5230\u4E86\u79CB\u5929\uFF0C\u90BB\u5C45\u4EEC\u6536\u5230\u7684\u897F\u7EA2\u67FF\u591A\u5F97\u53EA\u597D\u7B11\u7740\u63A8\u8F9E\u3002"
+    },
+    {
+      text: "\u4E0B\u96E8\u7684\u65F6\u5019\uFF0C\u6211\u4EEC\u4E00\u8D77\u8DD1\u8FDB\u5E7F\u573A\u8FB9\u7684\u5C0F\u5496\u5561\u9986\uFF0C\u70B9\u4E86\u51E0\u676F\u70ED\u5DE7\u514B\u529B\u3002\u5916\u9762\u7684\u884C\u4EBA\u628A\u62A5\u7EB8\u9876\u5728\u5934\u4E0A\u5306\u5306\u8D70\u8FC7\u3002\u5E97\u91CC\u7684\u73BB\u7483\u8499\u4E0A\u4E86\u96FE\u6C14\uFF0C\u8C01\u4E5F\u4E0D\u6025\u7740\u51FA\u53BB\u3002"
+    },
+    {
+      text: "\u6211\u4EEC\u5C0F\u533A\u65B0\u5F00\u7684\u56FE\u4E66\u9986\u6709\u5927\u5927\u7684\u7A97\u6237\u3001\u8212\u670D\u7684\u6C99\u53D1\uFF0C\u8FD8\u6709\u4E00\u4E2A\u4E13\u95E8\u7ED9\u5B69\u5B50\u7684\u89D2\u843D\u3002\u4E0B\u5348\u51E0\u4E4E\u6CA1\u6709\u58F0\u97F3\uFF0C\u53EA\u542C\u5F97\u89C1\u7FFB\u4E66\u7684\u6C99\u6C99\u58F0\u3002\u6211\u6BCF\u4E2A\u661F\u671F\u501F\u4E24\u672C\u4E66\uFF0C\u5374\u5F88\u5C11\u6309\u65F6\u8FD8\u56DE\u53BB\u3002"
+    },
+    {
+      text: "\u6BCF\u5929\u65E9\u4E0A\uFF0C\u90BB\u5C45\u5927\u7237\u90FD\u4F1A\u7275\u7740\u4ED6\u7684\u8001\u72D7\u5728\u516C\u56ED\u91CC\u6563\u6B65\uFF0C\u8D70\u5F97\u5F88\u6162\uFF0C\u800C\u4E14\u603B\u662F\u540C\u4E00\u6761\u8DEF\u3002\u72D7\u5728\u6BCF\u68F5\u6811\u524D\u90FD\u8981\u505C\u4E00\u505C\uFF0C\u5927\u7237\u5C31\u8010\u5FC3\u5730\u7B49\u7740\u3002\u6211\u60F3\u4ED6\u4EEC\u4FE9\u8C01\u90FD\u4E0D\u4F1A\u9519\u8FC7\u8FD9\u6BB5\u6563\u6B65\u3002"
+    },
+    {
+      text: "\u59B9\u59B9\u8FC7\u751F\u65E5\u7684\u65F6\u5019\uFF0C\u6211\u4EEC\u505A\u4E86\u4E00\u4E2A\u86CB\u7CD5\uFF0C\u53EF\u60DC\u505A\u5F97\u6709\u70B9\u6B6A\u3002\u5976\u6CB9\u6ED1\u5230\u4E86\u4E00\u8FB9\uFF0C\u8721\u70DB\u4E5F\u6CA1\u6709\u7ACB\u76F4\u3002\u4E0D\u8FC7\u5979\u8FD8\u662F\u7B11\u4E86\uFF0C\u8BF4\u8FD9\u662F\u5979\u6536\u5230\u8FC7\u7684\u6700\u6F02\u4EAE\u7684\u86CB\u7CD5\u3002"
+    },
+    {
+      text: "\u51AC\u5929\uFF0C\u5C71\u91CC\u7684\u6751\u5B50\u88AB\u5927\u96EA\u8986\u76D6\uFF0C\u65E9\u4E0A\u6240\u6709\u7684\u8DEF\u90FD\u662F\u767D\u767D\u7684\uFF0C\u9759\u6084\u6084\u7684\u3002\u5B69\u5B50\u4EEC\u62C9\u7740\u96EA\u6A47\u722C\u4E0A\u5C71\u5761\uFF0C\u518D\u4E00\u8DEF\u5C16\u53EB\u7740\u6ED1\u4E0B\u6765\u3002\u5230\u4E86\u665A\u4E0A\uFF0C\u5230\u5904\u90FD\u98D8\u7740\u67F4\u706B\u548C\u70ED\u6C64\u7684\u5473\u9053\u3002"
+    },
+    {
+      text: "\u661F\u671F\u516D\u7684\u65E9\u5E02\u53C8\u70ED\u95F9\u53C8\u591A\u5F69\uFF0C\u6BCF\u4E2A\u644A\u4F4D\u524D\u90FD\u6709\u4EBA\u5406\u559D\u3001\u8BF4\u7B11\u6216\u8005\u8BA8\u4EF7\u8FD8\u4EF7\u3002\u8FD9\u91CC\u6709\u65B0\u9C9C\u7684\u8C46\u8150\u3001\u8702\u871C\u3001\u9C9C\u82B1\u548C\u521A\u4ECE\u5730\u91CC\u6458\u4E0B\u7684\u852C\u83DC\u3002\u6211\u6BCF\u6B21\u90FD\u5E26\u7740\u8D2D\u7269\u6E05\u5355\u53BB\uFF0C\u56DE\u6765\u65F6\u4E70\u7684\u5374\u5B8C\u5168\u662F\u522B\u7684\u4E1C\u897F\u3002"
+    },
+    {
+      text: "\u653E\u5047\u7684\u65F6\u5019\uFF0C\u6211\u4EEC\u5728\u6811\u6797\u8FB9\u642D\u4E86\u5E10\u7BF7\uFF0C\u6574\u665A\u90FD\u5728\u542C\u52A8\u7269\u7684\u58F0\u97F3\u3002\u732B\u5934\u9E70\u5728\u53EB\uFF0C\u6811\u679D\u567C\u556A\u4F5C\u54CD\uFF0C\u98CE\u5439\u5F97\u6811\u53F6\u6C99\u6C99\u5730\u6447\u3002\u7B2C\u4E8C\u5929\u65E9\u4E0A\u5230\u5904\u90FD\u662F\u9732\u6C34\uFF0C\u53EF\u7A7A\u6C14\u7279\u522B\u6E05\u65B0\u3002"
+    },
+    {
+      text: "\u6211\u7684\u670B\u53CB\u5B66\u5409\u4ED6\u5DF2\u7ECF\u4E00\u5E74\u4E86\uFF0C\u6BCF\u5929\u4E0B\u73ED\u56DE\u5BB6\u90FD\u8981\u7EC3\u4E60\u3002\u521A\u5F00\u59CB\u5F39\u5F97\u5F88\u96BE\u542C\uFF0C\u90BB\u5C45\u8FD8\u6572\u8FC7\u5899\u3002\u73B0\u5728\u5979\u5DF2\u7ECF\u80FD\u5F39\u5B8C\u6574\u7684\u6B4C\u4E86\uFF0C\u6709\u65F6\u5019\u9694\u58C1\u8FD8\u4F1A\u4F20\u6765\u8F7B\u8F7B\u7684\u638C\u58F0\u3002"
+    },
+    {
+      text: "\u6211\u4EEC\u5728\u9601\u697C\u91CC\u627E\u5230\u4E00\u4E2A\u65E7\u7BB1\u5B50\uFF0C\u91CC\u9762\u6709\u4FE1\u3001\u7167\u7247\uFF0C\u8FD8\u6709\u4E00\u5F20\u53BB\u6D77\u8FB9\u65C5\u884C\u7684\u5730\u56FE\u3002\u58A8\u6C34\u5DF2\u7ECF\u892A\u8272\u4E86\uFF0C\u53EF\u6BCF\u4E2A\u5B57\u90FD\u8FD8\u770B\u5F97\u6E05\u3002\u6211\u4EEC\u5728\u4E0A\u9762\u5750\u5230\u6DF1\u591C\uFF0C\u8BB2\u7740\u5BB6\u91CC\u7684\u8001\u6545\u4E8B\u3002"
+    },
+    {
+      text: "\u516C\u56ED\u91CC\u7684\u8DB3\u7403\u8D5B\u6BCF\u4E2A\u661F\u671F\u4E94\u4E0B\u5348\u4E94\u70B9\u5F00\u59CB\uFF0C\u8C01\u6765\u4E86\u5C31\u76F4\u63A5\u4E0A\u573A\u3002\u7403\u95E8\u662F\u4E24\u4E2A\u4E66\u5305\uFF0C\u4E5F\u6CA1\u6709\u4EBA\u8BA4\u771F\u8BB0\u6BD4\u5206\u3002\u6700\u540E\u5927\u5BB6\u90FD\u7D2F\u5F97\u6EE1\u5934\u5927\u6C57\uFF0C\u53C8\u7EA6\u597D\u4E86\u4E0B\u4E2A\u661F\u671F\u518D\u6765\u3002"
+    },
+    {
+      text: "\u6211\u5988\u5988\u7684\u53A8\u623F\u91CC\u6CA1\u6709\u4E00\u5F20\u5199\u4E0B\u6765\u7684\u83DC\u8C31\uFF0C\u6240\u6709\u7684\u4E1C\u897F\u90FD\u5728\u5979\u7684\u8111\u5B50\u91CC\u548C\u624B\u4E0A\u3002\u8FD9\u4E2A\u653E\u4E00\u70B9\uFF0C\u90A3\u4E2A\u653E\u4E00\u52FA\u3002\u6211\u95EE\u5979\u5230\u5E95\u653E\u591A\u5C11\uFF0C\u5979\u603B\u662F\u8BF4\uFF0C\u770B\u4E00\u773C\u5C31\u77E5\u9053\u4E86\u3002"
+    },
+    {
+      text: "\u4ECA\u5929\u6211\u7B2C\u4E00\u6B21\u81EA\u5DF1\u7EC4\u88C5\u4E86\u4E00\u4E2A\u4E66\u67B6\uFF0C\u8BF4\u660E\u4E66\u4E0A\u53EA\u6709\u56FE\u753B\u3002\u6700\u540E\u591A\u51FA\u6765\u4E09\u9897\u87BA\u4E1D\uFF0C\u53EF\u4E66\u67B6\u8FD8\u662F\u7A33\u7A33\u5730\u7ACB\u7740\u3002\u6211\u51B3\u5B9A\u4E0D\u518D\u53BB\u60F3\u8FD9\u4EF6\u4E8B\uFF0C\u628A\u4E66\u6446\u4E86\u4E0A\u53BB\u3002"
+    },
+    {
+      text: "\u706F\u5854\u5728\u5C9B\u5C3D\u5934\u7684\u5CA9\u77F3\u4E0A\u5DF2\u7ECF\u7AD9\u4E86\u4E00\u767E\u591A\u5E74\uFF0C\u6BCF\u5929\u591C\u91CC\u90FD\u628A\u5149\u7167\u5411\u6D77\u9762\u3002\u4EE5\u524D\u6709\u4E00\u4F4D\u5B88\u5854\u4EBA\u548C\u5BB6\u4EBA\u4F4F\u5728\u90A3\u91CC\u3002\u73B0\u5728\u90A3\u91CC\u662F\u4E00\u4E2A\u5C0F\u535A\u7269\u9986\uFF0C\u5929\u6C14\u6674\u6717\u65F6\uFF0C\u4ECE\u4E0A\u9762\u80FD\u770B\u5230\u5927\u9646\u7684\u6D77\u5CB8\u3002"
+    },
+    {
+      text: "\u642C\u5BB6\u4EE5\u540E\u5230\u5904\u90FD\u662F\u7EB8\u7BB1\uFF0C\u597D\u51E0\u5929\u6211\u4EEC\u90FD\u627E\u4E0D\u5230\u76D8\u5B50\u548C\u6BDB\u5DFE\u3002\u7B2C\u4E00\u4E2A\u665A\u4E0A\uFF0C\u6211\u4EEC\u5750\u5728\u5730\u677F\u4E0A\u5403\u6BD4\u8428\uFF0C\u770B\u7740\u4E71\u7CDF\u7CDF\u7684\u5C4B\u5B50\u54C8\u54C8\u5927\u7B11\u3002\u4E00\u4E2A\u7BB1\u5B50\u63A5\u4E00\u4E2A\u7BB1\u5B50\uFF0C\u7A7A\u8361\u8361\u7684\u623F\u5B50\u6162\u6162\u53D8\u6210\u4E86\u6211\u4EEC\u7684\u5BB6\u3002"
+    }
+  ]
+};
+
 // packages/games/speed-typing/engine/index.ts
-var PACKS8 = ["en", "bg"];
+var PACKS8 = ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "hi", "ja", "zh"];
 var configFrom39 = (raw) => {
   const r = raw;
   return {
@@ -47121,18 +46950,44 @@ var configFrom39 = (raw) => {
 };
 var PASSAGES = {
   en: en_default6.passages,
-  bg: bg_default6.passages
+  bg: bg_default6.passages,
+  de: de_default3.passages,
+  es: es_default3.passages,
+  fr: fr_default3.passages,
+  pt: pt_default3.passages,
+  ru: ru_default3.passages,
+  ar: ar_default3.passages,
+  hi: hi_default3.passages,
+  ja: ja_default3.passages,
+  zh: zh_default3.passages
 };
+var UNSPACED = ["ja", "zh"];
+var spaced = (pack) => !UNSPACED.includes(pack);
 var SHORT_WORDS = 20;
 var SHORT_MAX = 35;
+var SHORT_CHARS = 40;
+var SHORT_MAX_CHARS = 80;
 var MIN_CHAR_MS = 30;
 var MAX_MS3 = 6e5;
 var MAX_TYPOS = 99;
-function wordsFor(text, length) {
+var PHRASE = /[^、。，！？；：]+[、。，！？；：]*/gu;
+var SENTENCE_END = /[。！？]$/u;
+function wordsFor(text, length, pack = "en") {
+  if (!spaced(pack)) {
+    const phrases = text.match(PHRASE) ?? [];
+    if (length === "long") return phrases;
+    let chars = 0;
+    for (let i = 0; i < phrases.length; i++) {
+      const phrase = phrases[i] ?? "";
+      chars += charsOf(phrase).length;
+      if (chars >= SHORT_CHARS && SENTENCE_END.test(phrase)) return phrases.slice(0, i + 1);
+    }
+    return phrases;
+  }
   const words = text.split(" ").filter((w) => w !== "");
   if (length === "long") return words;
   for (let i = SHORT_WORDS - 1; i < words.length; i++) {
-    if (/[.!?]$/.test(words[i] ?? "")) return words.slice(0, i + 1);
+    if (/[.!?।]$/u.test(words[i] ?? "")) return words.slice(0, i + 1);
   }
   return words;
 }
@@ -47140,15 +46995,18 @@ function initialState35(raw, seed) {
   const { pack, length } = configFrom39(raw);
   const rng = Rng.fromSeed(`speed-typing:${pack}:${length}:${seed}`);
   const all = PASSAGES[pack].map((_, i) => i);
-  const fits5 = all.filter(
-    (i) => wordsFor(PASSAGES[pack][i]?.text ?? "", "short").length <= SHORT_MAX
-  );
+  const fits5 = all.filter((i) => {
+    const short = wordsFor(PASSAGES[pack][i]?.text ?? "", "short", pack);
+    return spaced(pack) ? short.length <= SHORT_MAX : charsOf(short.join("")).length <= SHORT_MAX_CHARS;
+  });
   const passage = rng.pick(length === "short" ? fits5 : all);
-  const words = wordsFor(PASSAGES[pack][passage]?.text ?? "", length);
+  const words = wordsFor(PASSAGES[pack][passage]?.text ?? "", length, pack);
   return { pack, length, passage, words, done: 0, typos: 0, last: 0, over: false };
 }
-var charsDone = (s) => s.words.slice(0, s.done).reduce((n, w) => n + charsOf(w).length, 0) + Math.max(0, s.done - 1);
+var charsDone = (s) => s.words.slice(0, s.done).reduce((n, w) => n + charsOf(w).length, 0) + (spaced(s.pack) ? Math.max(0, s.done - 1) : 0);
 var wpm = (chars, ms) => ms <= 0 ? 0 : Math.round(chars / 5 / (ms / 6e4));
+var cpm = (chars, ms) => ms <= 0 ? 0 : Math.round(chars / (ms / 6e4));
+var speed = (s, ms) => spaced(s.pack) ? wpm(charsDone(s), ms) : cpm(charsDone(s), ms);
 var finished2 = (s) => s.done === s.words.length;
 function read12(s, action) {
   if (s.over || typeof action !== "object" || action === null) return null;
@@ -47158,7 +47016,7 @@ function read12(s, action) {
   const typos = measuredMs(a.typos, MAX_TYPOS);
   const word = s.words[s.done];
   if (a.word !== word || word === void 0 || ms === null || typos === null) return null;
-  const chars = charsOf(word).length + (s.done > 0 ? 1 : 0);
+  const chars = charsOf(word).length + (s.done > 0 && spaced(s.pack) ? 1 : 0);
   if (ms - s.last < chars * MIN_CHAR_MS) return null;
   return { word, ms, typos };
 }
@@ -47169,7 +47027,7 @@ function apply14(s, action) {
   const done3 = s.done + 1;
   return { ...s, done: done3, typos: s.typos + r.typos, last: r.ms, over: done3 === s.words.length };
 }
-var scoreOf3 = (s) => finished2(s) ? wpm(charsDone(s), s.last) : 0;
+var scoreOf3 = (s) => finished2(s) ? speed(s, s.last) : 0;
 function result36(s) {
   return s.over ? { completed: false, score: scoreOf3(s) } : null;
 }
@@ -47201,7 +47059,16 @@ var manifest84 = defineManifest({
       label: "packOption",
       values: [
         { value: "en", label: "packEn", defaultIn: ["en"] },
-        { value: "bg", label: "packBg", defaultIn: ["bg"] }
+        { value: "bg", label: "packBg", defaultIn: ["bg"] },
+        { value: "de", label: "packDe", defaultIn: ["de"] },
+        { value: "es", label: "packEs", defaultIn: ["es"] },
+        { value: "fr", label: "packFr", defaultIn: ["fr"] },
+        { value: "pt", label: "packPt", defaultIn: ["pt"] },
+        { value: "ru", label: "packRu", defaultIn: ["ru"] },
+        { value: "ar", label: "packAr", defaultIn: ["ar"] },
+        { value: "hi", label: "packHi", defaultIn: ["hi"] },
+        { value: "ja", label: "packJa", defaultIn: ["ja"] },
+        { value: "zh", label: "packZh", defaultIn: ["zh"] }
       ]
     },
     {
@@ -47213,7 +47080,7 @@ var manifest84 = defineManifest({
       ]
     }
   ],
-  contentPacks: ["en", "bg"],
+  contentPacks: ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "hi", "ja", "zh"],
   rated: false,
   hiddenInformation: false,
   orientation: "any",
@@ -47248,6 +47115,132 @@ var manifest84 = defineManifest({
       order: "desc",
       device: true,
       when: { pack: "bg", length: "long" }
+    },
+    {
+      id: "de-short",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "de", length: "short" }
+    },
+    {
+      id: "de-long",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "de", length: "long" }
+    },
+    {
+      id: "es-short",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "es", length: "short" }
+    },
+    {
+      id: "es-long",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "es", length: "long" }
+    },
+    {
+      id: "fr-short",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "fr", length: "short" }
+    },
+    {
+      id: "fr-long",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "fr", length: "long" }
+    },
+    {
+      id: "pt-short",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "pt", length: "short" }
+    },
+    {
+      id: "pt-long",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "pt", length: "long" }
+    },
+    {
+      id: "ru-short",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "ru", length: "short" }
+    },
+    {
+      id: "ru-long",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "ru", length: "long" }
+    },
+    {
+      id: "ar-short",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "ar", length: "short" }
+    },
+    {
+      id: "ar-long",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "ar", length: "long" }
+    },
+    {
+      id: "hi-short",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "hi", length: "short" }
+    },
+    {
+      id: "hi-long",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "hi", length: "long" }
+    },
+    {
+      id: "ja-short",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "ja", length: "short" }
+    },
+    {
+      id: "ja-long",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "ja", length: "long" }
+    },
+    {
+      id: "zh-short",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "zh", length: "short" }
+    },
+    {
+      id: "zh-long",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "zh", length: "long" }
     }
   ],
   achievements: [
@@ -49129,9 +49122,9 @@ var engine91 = {
       world.timer = kind === 2 ? 9 : kind === 3 ? 27 : kind === 4 ? 30 : 18;
     }
     world.creeps = world.creeps.filter((creep) => {
-      const speed = CREEPS[creep.kind].speed * (creep.slow > 0 ? 0.5 : 1);
+      const speed2 = CREEPS[creep.kind].speed * (creep.slow > 0 ? 0.5 : 1);
       if (creep.slow > 0) creep.slow--;
-      creep.s += speed * DT16;
+      creep.s += speed2 * DT16;
       if (creep.s < map.total) return true;
       world.lives = Math.max(0, world.lives - CREEPS[creep.kind].harm);
       world.sound ??= "leak";
@@ -49352,7 +49345,7 @@ var manifest91 = defineManifest({
 });
 
 // packages/games/trivia/content/ar.json
-var ar_default3 = {
+var ar_default4 = {
   questions: [
     {
       id: 1,
@@ -52822,7 +52815,7 @@ var bg_default7 = {
 };
 
 // packages/games/trivia/content/de.json
-var de_default3 = {
+var de_default4 = {
   questions: [
     {
       id: 1,
@@ -56631,7 +56624,7 @@ var en_default7 = {
 };
 
 // packages/games/trivia/content/es.json
-var es_default3 = {
+var es_default4 = {
   questions: [
     {
       id: 1,
@@ -58433,7 +58426,7 @@ var es_default3 = {
 };
 
 // packages/games/trivia/content/fr.json
-var fr_default3 = {
+var fr_default4 = {
   questions: [
     {
       id: 1,
@@ -60230,7 +60223,7 @@ var fr_default3 = {
 };
 
 // packages/games/trivia/content/hi.json
-var hi_default3 = {
+var hi_default4 = {
   questions: [
     {
       id: 1,
@@ -62019,7 +62012,7 @@ var hi_default3 = {
 };
 
 // packages/games/trivia/content/ja.json
-var ja_default3 = {
+var ja_default4 = {
   questions: [
     {
       id: 1,
@@ -63896,7 +63889,7 @@ var ja_default3 = {
 };
 
 // packages/games/trivia/content/pt.json
-var pt_default3 = {
+var pt_default4 = {
   questions: [
     {
       id: 1,
@@ -65678,7 +65671,7 @@ var pt_default3 = {
 };
 
 // packages/games/trivia/content/ru.json
-var ru_default3 = {
+var ru_default4 = {
   questions: [
     {
       id: 1,
@@ -67441,7 +67434,7 @@ var ru_default3 = {
 };
 
 // packages/games/trivia/content/zh.json
-var zh_default3 = {
+var zh_default4 = {
   questions: [
     {
       id: 1,
@@ -69228,15 +69221,15 @@ var configFrom44 = (raw) => {
 var BANK3 = {
   en: en_default7.questions,
   bg: bg_default7.questions,
-  de: de_default3.questions,
-  es: es_default3.questions,
-  fr: fr_default3.questions,
-  pt: pt_default3.questions,
-  ru: ru_default3.questions,
-  ar: ar_default3.questions,
-  hi: hi_default3.questions,
-  ja: ja_default3.questions,
-  zh: zh_default3.questions
+  de: de_default4.questions,
+  es: es_default4.questions,
+  fr: fr_default4.questions,
+  pt: pt_default4.questions,
+  ru: ru_default4.questions,
+  ar: ar_default4.questions,
+  hi: hi_default4.questions,
+  ja: ja_default4.questions,
+  zh: zh_default4.questions
 };
 var PER_LEVEL = [3, 4, 3];
 var LIMIT_MS = 15e3;
@@ -73194,9 +73187,9 @@ function moveHead(head, target2, boost) {
   const diff = wrapAngle(target2 - head.heading);
   head.heading = wrapAngle(head.heading + Math.max(-turn, Math.min(turn, diff)));
   const boosting = boost && head.mass > BOOST_MIN_MASS;
-  const speed = boosting ? BOOST_SPEED_PER_TICK : SPEED_PER_TICK;
-  head.x = quantize2(head.x + detCos(head.heading) * speed);
-  head.y = quantize2(head.y + detSin(head.heading) * speed);
+  const speed2 = boosting ? BOOST_SPEED_PER_TICK : SPEED_PER_TICK;
+  head.x = quantize2(head.x + detCos(head.heading) * speed2);
+  head.y = quantize2(head.y + detSin(head.heading) * speed2);
   return boosting;
 }
 function move4(world, worm, rng) {

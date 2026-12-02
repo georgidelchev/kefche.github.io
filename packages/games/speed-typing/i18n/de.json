@@ -4,7 +4,7 @@
   "description": "Spiele Schnelltippen kostenlos: ein Tipptest mit klassischen und eigenen Texten, allein oder im Rennen mit Freunden.",
   "about": [
     "Schnelltippen ist ein Tipptest und ein Rennen: Tipp einen Text exakt ab, Wort für Wort, so schnell du kannst. Deine Geschwindigkeit wird in Wörtern pro Minute gemessen, wobei ein Wort fünf Zeichen samt Leerzeichen zählt, und deine Genauigkeit zeigt, wie viele deiner Anschläge richtig waren.",
-    "Die Texte stammen aus gemeinfreien Klassikern wie Jane Austen, Charles Dickens, Lewis Carroll und H. G. Wells sowie aus kurzen Texten über Alltägliches, die für kefche geschrieben wurden. Wähle einen kurzen Text, ein, zwei Sätze, oder einen ganzen Absatz. Schnelltippen wird auf Englisch und Bulgarisch gespielt, mit bulgarischen Klassikern von Botew, Wasow, Jaworow und Aleko Konstantinow.",
+    "Die Texte stammen aus gemeinfreien Klassikern wie Jane Austen, Charles Dickens, Lewis Carroll und H. G. Wells sowie aus kurzen Texten über Alltägliches, die für kefche geschrieben wurden. Wähle einen kurzen Text, ein, zwei Sätze, oder einen ganzen Absatz. Schnelltippen wird in allen 11 Sprachen von kefche gespielt, mit bulgarischen Klassikern von Botew, Wasow, Jaworow und Aleko Konstantinow und in den übrigen Sprachen mit Texten, die für kefche geschrieben wurden.",
     "Übe allein und schlag deinen Rekord auf diesem Gerät, oder tritt in einem privaten oder öffentlichen Raum mit demselben Text gegen bis zu sieben Freunde an. Die Bestenlisten führen die besten Geschwindigkeiten für jede Sprache und Länge. Geschwindigkeiten werden auf dem Gerät jedes Spielers gemessen."
   ],
   "howToPlay": [
@@ -18,7 +18,7 @@
     "Nimm für deine beste Geschwindigkeit eine echte Tastatur; die Tastatur eines Smartphones geht auch.",
     "Die Rücktaste nimmt einen Buchstaben zurück. Einfügen funktioniert nicht.",
     "Typografische Anführungszeichen und lange Striche einer Smartphone-Tastatur zählen wie die einfachen.",
-    "Auf Bulgarisch schreibt eine Tastatur ohne Kyrillisch lautgetreu (A ergibt А)."
+    "Eine Tastatur ohne die Buchstaben der Sprache schreibt sie trotzdem: Bulgarisch lautgetreu (A ergibt А), Russisch und Arabisch nach Tastenposition. Auf Japanisch und Chinesisch zählt jede Phrase, sobald die Eingabemethode sie übernimmt."
   ],
   "tips": [
     "Schau auf den Text, nicht auf deine Hände, und lass die Finger auf der mittleren Reihe.",
@@ -34,7 +34,7 @@
     },
     {
       "question": "Wie wird meine Geschwindigkeit berechnet?",
-      "answer": "In Wörtern pro Minute: Je fünf getippte Zeichen, Leerzeichen eingeschlossen, zählen als ein Wort, über die Zeit von deinem ersten Anschlag bis zum letzten Wort."
+      "answer": "In Wörtern pro Minute: Je fünf getippte Zeichen, Leerzeichen eingeschlossen, zählen als ein Wort, über die Zeit von deinem ersten Anschlag bis zum letzten Wort. Auf Japanisch und Chinesisch, die mit einer Eingabemethode getippt werden, zählen Zeichen pro Minute."
     },
     {
       "question": "Woher stammen die Texte?",
@@ -57,12 +57,15 @@
     "shortDetail": "Ein, zwei Sätze, etwa 20 Wörter",
     "longDetail": "Ein ganzer Abschnitt, 30 bis 70 Wörter",
     "best": "Bestwert: {n} WpM",
+    "bestCpm": "Bestwert: {n} Zeichen/Min",
     "loadFailed": "Der Text wurde nicht geladen. Versuche es noch einmal.",
     "loading": "Der Text wird vorbereitet …",
     "wpm": "WpM",
+    "cpm": "Zeichen/Min",
     "accuracy": "Genauigkeit",
     "percent": "{n} %",
     "words": "Wörter",
+    "chars": "Zeichen",
     "wordsOf": "{n} von {total}",
     "textLabel": "Der Text zum Abtippen",
     "typeHere": "Tippe den Text hier",
@@ -70,13 +73,23 @@
     "from": "Aus {source}",
     "original": "Für kefche geschrieben",
     "wpmTotal": "{n} Wörter pro Minute",
+    "cpmTotal": "{n} Zeichen pro Minute",
     "accuracyTotal": "Genauigkeit: {n} %",
     "timeTotal": "Zeit: {s} s",
     "newBest": "Neuer Bestwert!",
     "unfinished": "Nicht fertig: die Geschwindigkeit zählt nur für den ganzen Text.",
     "packOption": "Texte auf",
     "packEn": "Englisch",
-    "packBg": "Bulgarisch"
+    "packBg": "Bulgarisch",
+    "packDe": "Deutsch",
+    "packEs": "Spanisch",
+    "packFr": "Französisch",
+    "packPt": "Portugiesisch",
+    "packRu": "Russisch",
+    "packAr": "Arabisch",
+    "packHi": "Hindi",
+    "packJa": "Japanisch",
+    "packZh": "Chinesisch"
   },
   "achievements": {
     "played": {
@@ -92,6 +105,24 @@
     "en-short": "Höchstes Tempo · Englisch, kurz",
     "en-long": "Höchstes Tempo · Englisch, lang",
     "bg-short": "Höchstes Tempo · Bulgarisch, kurz",
-    "bg-long": "Höchstes Tempo · Bulgarisch, lang"
+    "bg-long": "Höchstes Tempo · Bulgarisch, lang",
+    "de-short": "Höchstes Tempo · Deutsch, kurz",
+    "de-long": "Höchstes Tempo · Deutsch, lang",
+    "es-short": "Höchstes Tempo · Spanisch, kurz",
+    "es-long": "Höchstes Tempo · Spanisch, lang",
+    "fr-short": "Höchstes Tempo · Französisch, kurz",
+    "fr-long": "Höchstes Tempo · Französisch, lang",
+    "pt-short": "Höchstes Tempo · Portugiesisch, kurz",
+    "pt-long": "Höchstes Tempo · Portugiesisch, lang",
+    "ru-short": "Höchstes Tempo · Russisch, kurz",
+    "ru-long": "Höchstes Tempo · Russisch, lang",
+    "ar-short": "Höchstes Tempo · Arabisch, kurz",
+    "ar-long": "Höchstes Tempo · Arabisch, lang",
+    "hi-short": "Höchstes Tempo · Hindi, kurz",
+    "hi-long": "Höchstes Tempo · Hindi, lang",
+    "ja-short": "Höchstes Tempo · Japanisch, kurz",
+    "ja-long": "Höchstes Tempo · Japanisch, lang",
+    "zh-short": "Höchstes Tempo · Chinesisch, kurz",
+    "zh-long": "Höchstes Tempo · Chinesisch, lang"
   }
 }
