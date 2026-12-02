@@ -3,8 +3,8 @@ import { defineManifest } from "@kefche/game-sdk";
 // SPEC §20.7 #69: Word Chain for 2 to 8 players, each word starting with
 // the last letter of the one before, checked against the language's
 // dictionary (lexicons, ADR-0050). Nothing is secret, so online the room's
-// host runs the match. Offered in the dictionaries' languages (Phase 13 Q1:
-// English and Bulgarian).
+// host runs the match. Offered in the dictionaries' languages (Phase 13 Q1,
+// Phase 15 step 23).
 export const manifest = defineManifest({
   id: "word-chain",
   version: 1,
@@ -28,10 +28,16 @@ export const manifest = defineManifest({
       values: [
         { value: "en", label: "packEn", defaultIn: ["en"] },
         { value: "bg", label: "packBg", defaultIn: ["bg"] },
+        { value: "de", label: "packDe", defaultIn: ["de"] },
+        { value: "es", label: "packEs", defaultIn: ["es"] },
+        { value: "fr", label: "packFr", defaultIn: ["fr"] },
+        { value: "pt", label: "packPt", defaultIn: ["pt"] },
+        { value: "ru", label: "packRu", defaultIn: ["ru"] },
+        { value: "ar", label: "packAr", defaultIn: ["ar"] },
       ],
     },
   ],
-  contentPacks: ["en", "bg"],
+  contentPacks: ["en", "bg", "de", "es", "fr", "pt", "ru", "ar"],
   lexicons: ["all", "common", "blocked"],
   rated: false,
   hiddenInformation: false,

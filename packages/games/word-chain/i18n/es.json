@@ -1,11 +1,11 @@
 {
   "name": "Cadena de palabras",
   "tagline": "Cada palabra empieza por la última letra de la anterior.",
-  "description": "Juega gratis a Cadena de palabras: enlaza palabras por su última letra con amigos en un dispositivo, online o contra bots.",
+  "description": "Juega gratis a Cadena de palabras: enlaza palabras por su última letra con amigos en un dispositivo, online o contra bots. En español y siete idiomas más.",
   "about": [
     "Cadena de palabras es el juego de enlazar palabras: cada palabra debe empezar por la última letra de la anterior. Di «casa» y el siguiente necesita una palabra que empiece por A, como «árbol», y el siguiente una por L.",
     "Cada palabra debe ser una palabra real del diccionario, de tres letras o más, y no dicha ya en esta partida. ¿Atascado? Pasa y pierde una de tus tres vidas. Si pierdes las tres, quedas fuera; gana el último que siga en juego.",
-    "Jueguen de dos a ocho: amigos en un dispositivo u online, o bots de tres niveles. Cadena de palabras se juega en inglés y búlgaro. Una partida termina tras 80 palabras como mucho, y entonces gana quien conserve más vidas, y después quien haya dicho más palabras."
+    "Jueguen de dos a ocho: amigos en un dispositivo u online, o bots de tres niveles. Cadena de palabras se juega en español, inglés, búlgaro, alemán, francés, portugués, ruso y árabe. Una partida termina tras 80 palabras como mucho, y entonces gana quien conserve más vidas, y después quien haya dicho más palabras."
   ],
   "howToPlay": [
     "Elige el idioma de las palabras. La primera letra se sortea.",
@@ -16,7 +16,7 @@
   ],
   "controls": [
     "Escribe una palabra con tu teclado o el del teléfono y pulsa Intro.",
-    "En búlgaro, un teclado sin cirílico escribe de forma fonética (A da А).",
+    "Un teclado sin las letras del idioma también las escribe: el búlgaro por sonido (A da А), el ruso y el árabe según dónde están sus teclas.",
     "Jugar palabra la juega; Pasar cede tu turno a cambio de una vida."
   ],
   "tips": [
@@ -24,7 +24,7 @@
     "Las palabras largas no valen más, así que una palabra corta y segura está bien.",
     "Ten algunas palabras preparadas para las letras comunes, como A, S y O.",
     "Las palabras ya dichas no se pueden repetir, así que las fáciles se agotan a medida que avanza la partida.",
-    "En búlgaro, una palabra que termina en Ь o Ъ pasa la letra anterior."
+    "Algunas letras no empiezan ninguna palabra, así que una palabra que termina en una de ellas pasa la letra anterior: Ь y Ъ en búlgaro; Ь, Ъ, Ы y Й en ruso; ة y ء en árabe."
   ],
   "faq": [
     {
@@ -45,7 +45,7 @@
     },
     {
       "question": "¿En qué idiomas puedo jugar?",
-      "answer": "Por ahora en inglés y búlgaro. Llegarán más idiomas con sus diccionarios."
+      "answer": "En ocho: español, inglés, búlgaro, alemán, francés, portugués, ruso y árabe, cada uno con su diccionario. Las tildes no cuentan (É es E), pero cada idioma conserva sus letras, como la Ñ en español y Ä, Ö y Ü en alemán. Para el hindi, el japonés y el chino aún no hay diccionario aquí, así que Cadena de palabras no está en esos idiomas."
     }
   ],
   "ui": {
@@ -66,7 +66,13 @@
     "wordsSaid": "Palabras en la cadena: {n}",
     "packOption": "Palabras en",
     "packEn": "inglés",
-    "packBg": "búlgaro"
+    "packBg": "búlgaro",
+    "packDe": "alemán",
+    "packEs": "español",
+    "packFr": "francés",
+    "packPt": "portugués",
+    "packRu": "ruso",
+    "packAr": "árabe"
   },
   "achievements": {
     "winner": {

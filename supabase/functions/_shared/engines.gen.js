@@ -74698,7 +74698,7 @@ var manifest97 = defineManifest({
 });
 
 // packages/games/word-chain/engine/index.ts
-var PACKS11 = ["en", "bg"];
+var PACKS11 = ["en", "bg", "de", "es", "fr", "pt", "ru", "ar"];
 function configFrom47(raw) {
   const pack = raw?.pack;
   return { pack: PACKS11.find((p) => p === pack) ?? "en" };
@@ -74706,8 +74706,26 @@ function configFrom47(raw) {
 var LIVES4 = 3;
 var MIN_LENGTH4 = 3;
 var MAX_WORDS = 80;
-var SKIP = { en: "", bg: "\u044C\u044A" };
-var STARTS = { en: "abcdefghlmnoprstw", bg: "\u0430\u0431\u0432\u0433\u0434\u0435\u043A\u043C\u043D\u043E\u043F\u0440\u0441\u0442" };
+var SKIP = {
+  en: "",
+  bg: "\u044C\u044A",
+  de: "",
+  es: "",
+  fr: "",
+  pt: "",
+  ru: "\u044C\u044A\u044B\u0439",
+  ar: "\u0629\u0621"
+};
+var STARTS = {
+  en: "abcdefghlmnoprstw",
+  bg: "\u0430\u0431\u0432\u0433\u0434\u0435\u043A\u043C\u043D\u043E\u043F\u0440\u0441\u0442",
+  de: "abdefghklmnprstvwz",
+  es: "abcdeilmprstv",
+  fr: "abcdefgilmprstv",
+  pt: "abcdefilmprstv",
+  ru: "\u0431\u0432\u0433\u0434\u0437\u0438\u043A\u043C\u043D\u043E\u043F\u0440\u0441\u0442\u0443",
+  ar: "\u0627\u0628\u062A\u062C\u062D\u0633\u0639\u0641\u0642\u0643\u0645\u0646\u0648\u064A"
+};
 function lastLetter(pack, word) {
   const chars = charsOf(word);
   for (let i = chars.length - 1; i >= 0; i--) {
@@ -74820,11 +74838,17 @@ var manifest98 = defineManifest({
       label: "packOption",
       values: [
         { value: "en", label: "packEn", defaultIn: ["en"] },
-        { value: "bg", label: "packBg", defaultIn: ["bg"] }
+        { value: "bg", label: "packBg", defaultIn: ["bg"] },
+        { value: "de", label: "packDe", defaultIn: ["de"] },
+        { value: "es", label: "packEs", defaultIn: ["es"] },
+        { value: "fr", label: "packFr", defaultIn: ["fr"] },
+        { value: "pt", label: "packPt", defaultIn: ["pt"] },
+        { value: "ru", label: "packRu", defaultIn: ["ru"] },
+        { value: "ar", label: "packAr", defaultIn: ["ar"] }
       ]
     }
   ],
-  contentPacks: ["en", "bg"],
+  contentPacks: ["en", "bg", "de", "es", "fr", "pt", "ru", "ar"],
   lexicons: ["all", "common", "blocked"],
   rated: false,
   hiddenInformation: false,

@@ -1,11 +1,11 @@
 {
   "name": "Word Chain",
   "tagline": "Each word starts with the last letter of the one before.",
-  "description": "Play Word Chain free: link words by their last letter with friends on one device or online, or against bots, in English and Bulgarian.",
+  "description": "Play Word Chain free: link words by their last letter with friends on one device or online, or against bots, in eight languages.",
   "about": [
     "Word Chain is the word game of linking words: each word must start with the last letter of the word before. Say \"apple\" and the next player needs a word starting with E, such as \"eagle\", and the next one with E again.",
     "Every word must be a real word from the dictionary, three letters or more, and not said already this game. Stuck? Pass, and lose one of your three lives. Lose all three and you're out; the last player in wins.",
-    "Play with two to eight players: friends on one device or online, or bots at three levels. Word Chain is played in English and Bulgarian. A game ends after 80 words at most, and then the most lives left wins, then the most words said."
+    "Play with two to eight players: friends on one device or online, or bots at three levels. Word Chain is played in English, Bulgarian, German, Spanish, French, Portuguese, Russian and Arabic. A game ends after 80 words at most, and then the most lives left wins, then the most words said."
   ],
   "howToPlay": [
     "Choose the language of the words. The first letter is drawn at random.",
@@ -16,7 +16,7 @@
   ],
   "controls": [
     "Type a word with your keyboard or your phone's, and press Enter.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
+    "A keyboard without the language's letters types them too: Bulgarian phonetically (A gives А), Russian and Arabic by where their keys sit.",
     "Play word plays it; Pass gives up your turn for a life."
   ],
   "tips": [
@@ -24,7 +24,7 @@
     "Long words aren't worth more, so a short, sure word is fine.",
     "Keep a few words ready for the common letters, like S, T and E.",
     "Words already said can't be used again, so the easy ones run out as the game goes on.",
-    "In Bulgarian, a word ending in Ь or Ъ hands on the letter before it."
+    "Some letters start no words, so a word ending in one hands on the letter before it: Ь and Ъ in Bulgarian; Ь, Ъ, Ы and Й in Russian; ة and ء in Arabic."
   ],
   "faq": [
     {
@@ -45,7 +45,7 @@
     },
     {
       "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "answer": "In eight: English, Bulgarian, German, Spanish, French, Portuguese, Russian and Arabic, each with its own dictionary. Accents don't count (É is E), but each language keeps its own letters, such as Ñ in Spanish and Ä, Ö and Ü in German. Hindi, Japanese and Chinese have no word list here yet, so Word Chain isn't offered in them."
     }
   ],
   "ui": {
@@ -66,7 +66,13 @@
     "wordsSaid": "Words in the chain: {n}",
     "packOption": "Words in",
     "packEn": "English",
-    "packBg": "Bulgarian"
+    "packBg": "Bulgarian",
+    "packDe": "German",
+    "packEs": "Spanish",
+    "packFr": "French",
+    "packPt": "Portuguese",
+    "packRu": "Russian",
+    "packAr": "Arabic"
   },
   "achievements": {
     "winner": {

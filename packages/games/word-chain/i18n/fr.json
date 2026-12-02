@@ -1,11 +1,11 @@
 {
   "name": "Chaîne de mots",
   "tagline": "Chaque mot commence par la dernière lettre du précédent.",
-  "description": "Jouez gratuitement à Chaîne de mots : enchaînez les mots par leur dernière lettre entre amis sur un appareil, en ligne ou contre des bots.",
+  "description": "Jouez gratuitement à Chaîne de mots : enchaînez les mots par leur dernière lettre entre amis sur un appareil, en ligne ou contre des bots. En huit langues.",
   "about": [
     "Chaîne de mots est le jeu où l'on enchaîne les mots : chaque mot doit commencer par la dernière lettre du précédent. Dites « table » et le joueur suivant a besoin d'un mot qui commence par E, comme « ensemble », et le suivant encore par E.",
     "Chaque mot doit être un vrai mot du dictionnaire, d'au moins trois lettres, et pas déjà dit dans la partie. Bloqué ? Passez, et perdez une de vos trois vies. Perdez les trois et vous êtes éliminé ; le dernier joueur en lice gagne.",
-    "Jouez de deux à huit joueurs : entre amis sur un appareil ou en ligne, ou contre des bots de trois niveaux. Chaîne de mots se joue en anglais et en bulgare. Une partie se termine après 80 mots au plus ; le plus de vies restantes l'emporte alors, puis le plus de mots dits."
+    "Jouez de deux à huit joueurs : entre amis sur un appareil ou en ligne, ou contre des bots de trois niveaux. Chaîne de mots se joue en français, anglais, bulgare, allemand, espagnol, portugais, russe et arabe. Une partie se termine après 80 mots au plus ; le plus de vies restantes l'emporte alors, puis le plus de mots dits."
   ],
   "howToPlay": [
     "Choisissez la langue des mots. La première lettre est tirée au hasard.",
@@ -16,7 +16,7 @@
   ],
   "controls": [
     "Tapez un mot avec votre clavier ou celui de votre téléphone, et appuyez sur Entrée.",
-    "En bulgare, un clavier sans cyrillique tape de façon phonétique (A donne А).",
+    "Un clavier sans les lettres de la langue les tape quand même : le bulgare phonétiquement (A donne А), le russe et l'arabe selon la place de leurs touches.",
     "Jouer le mot le joue ; Passer abandonne votre tour contre une vie."
   ],
   "tips": [
@@ -24,7 +24,7 @@
     "Les mots longs ne valent pas plus : un mot court et sûr suffit.",
     "Gardez quelques mots en réserve pour les lettres courantes, comme S, T et E.",
     "Les mots déjà dits ne peuvent pas resservir : les faciles s'épuisent au fil de la partie.",
-    "En bulgare, un mot qui finit par Ь ou Ъ transmet la lettre qui les précède."
+    "Certaines lettres ne commencent aucun mot : un mot qui finit par l'une d'elles passe la lettre d'avant. C'est le cas de Ь et Ъ en bulgare, de Ь, Ъ, Ы et Й en russe, et de ة et ء en arabe."
   ],
   "faq": [
     {
@@ -45,7 +45,7 @@
     },
     {
       "question": "Dans quelles langues puis-je jouer ?",
-      "answer": "En anglais et en bulgare pour l'instant. D'autres langues arrivent avec leurs dictionnaires."
+      "answer": "En huit : français, anglais, bulgare, allemand, espagnol, portugais, russe et arabe, chacune avec son dictionnaire. Les accents ne comptent pas (É vaut E), mais chaque langue garde ses propres lettres, comme le Ñ en espagnol et Ä, Ö et Ü en allemand. Le hindi, le japonais et le chinois n'ont pas encore de dictionnaire ici ; Chaîne de mots n'y est donc pas proposée."
     }
   ],
   "ui": {
@@ -66,7 +66,13 @@
     "wordsSaid": "Mots dans la chaîne : {n}",
     "packOption": "Mots en",
     "packEn": "anglais",
-    "packBg": "bulgare"
+    "packBg": "bulgare",
+    "packDe": "allemand",
+    "packEs": "espagnol",
+    "packFr": "français",
+    "packPt": "portugais",
+    "packRu": "russe",
+    "packAr": "arabe"
   },
   "achievements": {
     "winner": {

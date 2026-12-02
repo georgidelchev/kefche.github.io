@@ -1,11 +1,11 @@
 {
   "name": "Wortkette",
   "tagline": "Jedes Wort beginnt mit dem letzten Buchstaben des vorigen.",
-  "description": "Spiele Wortkette kostenlos: verbinde Wörter über ihren letzten Buchstaben mit Freunden an einem Gerät, online oder gegen Bots.",
+  "description": "Spiele Wortkette kostenlos: verbinde Wörter über ihren letzten Buchstaben mit Freunden an einem Gerät, online oder gegen Bots. In acht Sprachen.",
   "about": [
     "Wortkette ist das Wortspiel des Verkettens: Jedes Wort muss mit dem letzten Buchstaben des vorigen beginnen. Sag „Apfel“, und der Nächste braucht ein Wort mit L, etwa „Leiter“, und der Nächste dann eines mit R.",
     "Jedes Wort muss ein echtes Wort aus dem Wörterbuch sein, mit mindestens drei Buchstaben, und darf in diesem Spiel noch nicht gesagt worden sein. Fällt dir nichts ein? Pass, und verlier eines deiner drei Leben. Verlierst du alle drei, bist du raus; wer als Letzter übrig ist, gewinnt.",
-    "Spielt mit zwei bis acht Personen: mit Freunden an einem Gerät oder online oder mit Bots in drei Stufen. Wortkette wird auf Englisch und Bulgarisch gespielt. Ein Spiel endet nach höchstens 80 Wörtern, dann gewinnen die meisten übrigen Leben, danach die meisten gesagten Wörter."
+    "Spielt mit zwei bis acht Personen: mit Freunden an einem Gerät oder online oder mit Bots in drei Stufen. Wortkette wird auf Deutsch, Englisch, Bulgarisch, Spanisch, Französisch, Portugiesisch, Russisch und Arabisch gespielt. Ein Spiel endet nach höchstens 80 Wörtern, dann gewinnen die meisten übrigen Leben, danach die meisten gesagten Wörter."
   ],
   "howToPlay": [
     "Wähle die Sprache der Wörter. Der erste Buchstabe wird zufällig gezogen.",
@@ -16,7 +16,7 @@
   ],
   "controls": [
     "Schreib ein Wort mit deiner Tastatur oder der deines Smartphones und drücke Enter.",
-    "Auf Bulgarisch schreibt eine Tastatur ohne Kyrillisch lautgetreu (A ergibt А).",
+    "Eine Tastatur ohne die Buchstaben der Sprache schreibt sie trotzdem: Bulgarisch lautgetreu (A ergibt А), Russisch und Arabisch nach der Lage ihrer Tasten.",
     "„Wort spielen“ spielt es; „Passen“ gibt deinen Zug für ein Leben ab."
   ],
   "tips": [
@@ -24,7 +24,7 @@
     "Lange Wörter sind nicht mehr wert, ein kurzes, sicheres Wort ist also in Ordnung.",
     "Halte ein paar Wörter für die häufigen Buchstaben bereit, etwa E, N und R.",
     "Schon gesagte Wörter dürfen nicht wieder vorkommen, die leichten gehen also im Lauf des Spiels aus.",
-    "Auf Bulgarisch gibt ein Wort, das auf Ь oder Ъ endet, den Buchstaben davor weiter."
+    "Manche Buchstaben beginnen kein Wort, darum gibt ein Wort, das auf einen davon endet, den Buchstaben davor weiter: Ь und Ъ im Bulgarischen, Ь, Ъ, Ы und Й im Russischen, ة und ء im Arabischen."
   ],
   "faq": [
     {
@@ -45,7 +45,7 @@
     },
     {
       "question": "In welchen Sprachen kann ich spielen?",
-      "answer": "Vorerst auf Englisch und Bulgarisch. Weitere Sprachen kommen mit ihren Wörterbüchern."
+      "answer": "In acht: Deutsch, Englisch, Bulgarisch, Spanisch, Französisch, Portugiesisch, Russisch und Arabisch, jeweils mit eigenem Wörterbuch. Akzente zählen nicht (É ist E), aber jede Sprache behält ihre eigenen Buchstaben, etwa Ñ im Spanischen und Ä, Ö und Ü im Deutschen; ß wird als SS gezählt. Für Hindi, Japanisch und Chinesisch gibt es hier noch kein Wörterbuch, darum wird Wortkette dort nicht angeboten."
     }
   ],
   "ui": {
@@ -66,7 +66,13 @@
     "wordsSaid": "Wörter in der Kette: {n}",
     "packOption": "Wörter auf",
     "packEn": "Englisch",
-    "packBg": "Bulgarisch"
+    "packBg": "Bulgarisch",
+    "packDe": "Deutsch",
+    "packEs": "Spanisch",
+    "packFr": "Französisch",
+    "packPt": "Portugiesisch",
+    "packRu": "Russisch",
+    "packAr": "Arabisch"
   },
   "achievements": {
     "winner": {

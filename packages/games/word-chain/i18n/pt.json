@@ -1,11 +1,11 @@
 {
   "name": "Corrente de palavras",
   "tagline": "Cada palavra começa com a última letra da anterior.",
-  "description": "Jogue Corrente de palavras grátis: ligue palavras pela última letra com amigos no mesmo dispositivo, online ou contra bots.",
+  "description": "Jogue Corrente de palavras grátis: ligue palavras pela última letra com amigos no mesmo dispositivo, online ou contra bots. Em português e mais sete idiomas.",
   "about": [
     "Corrente de palavras é o jogo de encadear palavras: cada palavra precisa começar com a última letra da anterior. Diga “janela” e o próximo jogador precisa de uma palavra que comece com A, como “amora”, e o seguinte com A de novo.",
     "Cada palavra precisa ser uma palavra de verdade do dicionário, com três letras ou mais, e ainda não dita na partida. Travou? Passe, e perca uma das suas três vidas. Perca as três e você está fora; vence o último jogador que restar.",
-    "Jogue de dois a oito jogadores: amigos num dispositivo ou online, ou bots de três níveis. Corrente de palavras é jogado em inglês e búlgaro. Uma partida termina depois de no máximo 80 palavras, e então vence quem tiver mais vidas, e depois quem disse mais palavras."
+    "Jogue de dois a oito jogadores: amigos num dispositivo ou online, ou bots de três níveis. Corrente de palavras é jogado em português, inglês, búlgaro, alemão, espanhol, francês, russo e árabe. Uma partida termina depois de no máximo 80 palavras, e então vence quem tiver mais vidas, e depois quem disse mais palavras."
   ],
   "howToPlay": [
     "Escolha o idioma das palavras. A primeira letra é sorteada.",
@@ -16,7 +16,7 @@
   ],
   "controls": [
     "Digite uma palavra com o seu teclado ou o do celular, e aperte Enter.",
-    "Em búlgaro, um teclado sem cirílico digita de forma fonética (A vira А).",
+    "Um teclado sem as letras do idioma também as digita: o búlgaro pelo som (A dá А), o russo e o árabe pela posição das teclas.",
     "Jogar palavra a joga; Passar abre mão da sua vez em troca de uma vida."
   ],
   "tips": [
@@ -24,7 +24,7 @@
     "Palavras longas não valem mais, então uma palavra curta e certeira serve.",
     "Tenha algumas palavras prontas para as letras comuns, como S, T e E.",
     "As palavras já ditas não podem ser usadas de novo, então as fáceis acabam conforme a partida avança.",
-    "Em búlgaro, uma palavra que termina em Ь ou Ъ passa adiante a letra anterior."
+    "Algumas letras não começam nenhuma palavra, então uma palavra que termina numa delas passa a letra anterior: Ь e Ъ em búlgaro; Ь, Ъ, Ы e Й em russo; ة e ء em árabe."
   ],
   "faq": [
     {
@@ -45,7 +45,7 @@
     },
     {
       "question": "Em quais idiomas posso jogar?",
-      "answer": "Em inglês e búlgaro, por enquanto. Outros idiomas chegam com os seus dicionários."
+      "answer": "Em oito: português, inglês, búlgaro, alemão, espanhol, francês, russo e árabe, cada um com seu dicionário. Acentos e cedilha não contam (É vale E, Ç vale C), mas cada idioma mantém as próprias letras, como o Ñ no espanhol e Ä, Ö e Ü no alemão. Híndi, japonês e chinês ainda não têm dicionário aqui, por isso Corrente de palavras não é oferecido neles."
     }
   ],
   "ui": {
@@ -66,7 +66,13 @@
     "wordsSaid": "Palavras na corrente: {n}",
     "packOption": "Palavras em",
     "packEn": "inglês",
-    "packBg": "búlgaro"
+    "packBg": "búlgaro",
+    "packDe": "alemão",
+    "packEs": "espanhol",
+    "packFr": "francês",
+    "packPt": "português",
+    "packRu": "russo",
+    "packAr": "árabe"
   },
   "achievements": {
     "winner": {

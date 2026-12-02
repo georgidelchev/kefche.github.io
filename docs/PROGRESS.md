@@ -4672,6 +4672,21 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
     - **Browser:** Chrome, 85/85. Served in the eight languages, 404 in Hindi, Japanese and Chinese; in each new language at 360 to 1280 px in both themes and both sizes: a long word dragged, a short one tapped and tapped again (already found), one typed with its path lit, the points adding up, the word's direction, the grid's fit, axe and no errors. Arabic played to the end with its missed words.
   - **Needs:** native review of the new text.
 
+- [x] **Step 23, Word Chain** in German, Spanish, French, Portuguese, Russian and Arabic:
+  - **Letters no word starts with** (counted in each dictionary): a word ending in one hands on the letter before it.
+    - **Russian:** ь, ъ and ы, which start no words, and й, which starts five common words but ends about 2,100 (every adjective), as the Russian game of cities passes it over.
+    - **Arabic:** ة and a hamza on its own (ء).
+    - **The others** have none. French x and z end many words (heureux, parlez) but start some, so they stay, as English's x does: a hard letter to hand on.
+  - **First letters:** those that start many common words in each language.
+  - **Bots** work unchanged from each language's common words. Over 100 games a pairing: hard beat easy 100–0 in every language and medium 84 to 100 times (the rest draws); medium beat easy 90 to 97 times. Every bot move was legal and took under 9 ms.
+  - **Arabic** words in the chain and the letter to start with run right to left.
+  - **Text:** the description and about name the eight languages, the keyboard note covers keyboards without the language's letters, a tip lists the letters passed over in Bulgarian, Russian and Arabic, Russian and Arabic tips name their own hard and common letters, and the FAQ lists the eight (Hindi, Japanese and Chinese have no word list here yet), with the pack labels, in all 11 locales.
+  - **Checked:**
+    - **Repo checks:** the green chain; the server fixtures unchanged.
+    - **Engine check:** 3,740/3,740: the letters handed on (день → н, часы → с, новый → в, مدرسة → س, سماء → ا); 300 two-player games and 20 of three and eight players a language, all ending, every bot move legal and every word valid, and no passed-over letter ever handed on.
+    - **Browser:** Chrome, 79/79. Served in the eight languages, 404 in Hindi, Japanese and Chinese; in each new language at 360 to 1280 px in both themes against a bot: a non-word flagged, a word played (in Russian and Arabic one ending in a passed-over letter, тайной → о, جادة → د), the bot's answer from the letter handed on, the chain's direction, the field's fit, axe, and out after three passes.
+  - **Needs:** native review of the new text.
+
 ## Known issues
 
 - **Tables past Workers Free's daily limit (Phase 12):** a table game in a room (cards, Draw & Guess and the like) keeps trying to reach the arena server until 00:00 UTC, as real-time matches did before their fix. Its session could give up after 15 s and report `unreachable` the same way; a table has no bots on the device to offer, so the notice would offer Try again and leaving.

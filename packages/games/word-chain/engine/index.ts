@@ -8,7 +8,10 @@
 //
 // - The first letter comes from the seed. A word's "last letter" is its
 //   last letter that words can start with: in Bulgarian, ь and ъ are passed
-//   over for the letter before them.
+//   over for the letter before them; in Russian ь, ъ and ы, and й, which
+//   ends every adjective but starts only a handful of words (as in the
+//   Russian game of cities); in Arabic ة and a hamza on its own (ء), which
+//   no word starts with.
 // - Words are typed, so `accepts` checks them; `legalActions` offers only a
 //   pass, for a clock running out or a stand-in.
 // Pure and deterministic, given the word lists.
@@ -21,7 +24,7 @@ import {
   type TurnEngine,
 } from "@kefche/game-sdk";
 
-export const PACKS = ["en", "bg"] as const;
+export const PACKS = ["en", "bg", "de", "es", "fr", "pt", "ru", "ar"] as const;
 export type Pack = (typeof PACKS)[number];
 
 export interface Config {
@@ -38,9 +41,27 @@ export const MIN_LENGTH = 3;
 export const MAX_WORDS = 80;
 
 /** Letters a word can't be asked to start with: the one before is used. */
-const SKIP: Readonly<Record<Pack, string>> = { en: "", bg: "ьъ" };
-/** First letters a game may start with (common ones). */
-const STARTS: Readonly<Record<Pack, string>> = { en: "abcdefghlmnoprstw", bg: "абвгдекмнопрст" };
+const SKIP: Readonly<Record<Pack, string>> = {
+  en: "",
+  bg: "ьъ",
+  de: "",
+  es: "",
+  fr: "",
+  pt: "",
+  ru: "ьъый",
+  ar: "ةء",
+};
+/** First letters a game may start with (ones that start many common words). */
+const STARTS: Readonly<Record<Pack, string>> = {
+  en: "abcdefghlmnoprstw",
+  bg: "абвгдекмнопрст",
+  de: "abdefghklmnprstvwz",
+  es: "abcdeilmprstv",
+  fr: "abcdefgilmprstv",
+  pt: "abcdefilmprstv",
+  ru: "бвгдзикмнопрсту",
+  ar: "ابتجحسعفقكمنوي",
+};
 
 export type Action = { word: string } | { pass: true };
 

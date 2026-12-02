@@ -55,6 +55,8 @@ export function Game({ context, store, session, sounds }: Props) {
   const mine = !done && human !== null && human === s.turn;
   const verdict = draft === "" ? null : judge(s, draft);
   const up = (w: string) => w.toLocaleUpperCase(pack);
+  // Arabic words run right to left, the rest left to right, whatever the page.
+  const dir = pack === "ar" ? "rtl" : "ltr";
 
   const play = () => {
     if (!mine || verdict !== "ok") return;
@@ -85,7 +87,9 @@ export function Game({ context, store, session, sounds }: Props) {
       {!done && (
         <div className="gwc-letter" aria-live="polite">
           <span>{t("startsWith")}</span>
-          <strong dir="ltr">{up(s.letter)}</strong>
+          <strong dir={dir} lang={pack}>
+            {up(s.letter)}
+          </strong>
         </div>
       )}
       {mine ? (
@@ -141,7 +145,10 @@ export function Game({ context, store, session, sounds }: Props) {
             .slice(0, 16)
             .map(({ w, by }) => (
               <li key={w} style={seatStyle(by)}>
-                <strong dir="ltr">{up(w)}</strong> <span>{name(by)}</span>
+                <strong dir={dir} lang={pack}>
+                  {up(w)}
+                </strong>{" "}
+                <span>{name(by)}</span>
               </li>
             ))}
         </ol>
