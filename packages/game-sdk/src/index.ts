@@ -7,6 +7,7 @@ export * from "./arena-log";
 export * from "./arena-protocol";
 export * from "./bytes";
 export * from "./cards";
+export * from "./content";
 export * from "./det-math";
 export * from "./bots";
 export * from "./engines";

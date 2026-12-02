@@ -31,6 +31,7 @@
 // vote.
 import {
   charsOf,
+  contentPacks,
   foldText,
   isTextLang,
   lettersOf,
@@ -43,19 +44,6 @@ import {
   type WordLang,
 } from "@kefche/game-sdk";
 import { isBlockedText } from "@kefche/lexicons/text-blocked";
-
-import ar from "../content/ar.json";
-import bg from "../content/bg.json";
-import de from "../content/de.json";
-import en from "../content/en.json";
-import es from "../content/es.json";
-import fr from "../content/fr.json";
-import hi from "../content/hi.json";
-import ja from "../content/ja.json";
-import pt from "../content/pt.json";
-import ru from "../content/ru.json";
-import zhInitials from "../content/zh-initials.json";
-import zh from "../content/zh.json";
 
 export const PACKS = [
   "en",
@@ -86,7 +74,7 @@ export function configFrom(raw: unknown): Config {
 }
 
 /** The categories' ids, the same in every pack. */
-export const CATEGORIES = en.categories.map((c) => c.id);
+export const CATEGORIES = ["country", "city", "animal", "plant", "food", "name", "job", "thing"];
 /** Categories in a game. */
 export const SLOTS = 6;
 /** Letters an answer may have (spaces aside). */
@@ -124,10 +112,16 @@ export function cleanAnswer(pack: Pack, raw: string): string {
 export const answerKey = (pack: Pack, answer: string): string =>
   isTextLang(pack) ? foldText(pack, answer) : answer.replaceAll(" ", "");
 
-/** Chinese characters by the first letter of their pinyin; some have two. */
-const PINYIN = new Map<string, string[]>();
-for (const [letter, chars] of Object.entries(zhInitials.initials)) {
-  for (const ch of chars) PINYIN.set(ch, [...(PINYIN.get(ch) ?? []), letter]);
+/** Chinese characters by the first letter of their pinyin; some have two (built once from the zh pack). */
+let pinyin: Map<string, string[]> | null = null;
+function pinyinOf(ch: string): string[] | undefined {
+  if (!pinyin) {
+    pinyin = new Map();
+    for (const [letter, chars] of Object.entries(CONTENT.of("zh").initials ?? {})) {
+      for (const c of chars) pinyin.set(c, [...(pinyin.get(c) ?? []), letter]);
+    }
+  }
+  return pinyin.get(ch);
 }
 
 const ARTICLE = "ال";
@@ -144,7 +138,7 @@ export function initialsOf(pack: Pack, answer: string): string[] {
   }
   const first = charsOf(answerKey(pack, answer))[0];
   if (first === undefined) return [];
-  if (pack === "zh") return PINYIN.get(first) ?? [];
+  if (pack === "zh") return pinyinOf(first) ?? [];
   if (pack === "ja") {
     if (/\p{Script=Han}/u.test(first)) return [];
     return [
@@ -157,12 +151,38 @@ export function initialsOf(pack: Pack, answer: string): string[] {
   return [first];
 }
 
-interface PackFile {
+export interface PackFile {
   letters: string[];
   categories: { id: string; answers: string[] }[];
   /** Other spellings of an answer (a kanji answer's kana), which count as it. */
   also?: Readonly<Record<string, readonly string[]>>;
+  /** Chinese only: characters by the first letter of their pinyin (content/zh-initials.json). */
+  initials?: Readonly<Record<string, string>>;
 }
+
+/** Chinese's pack with its pinyin initials. */
+async function loadZh(): Promise<{ default: PackFile }> {
+  const [pack, initials] = await Promise.all([
+    import("../content/zh.json"),
+    import("../content/zh-initials.json"),
+  ]);
+  return { default: { ...(pack.default as PackFile), initials: initials.default.initials } };
+}
+
+/** Each language's categories and letters, loaded on their own (ADR-0060). */
+export const CONTENT = contentPacks<Pack, PackFile>("categories", {
+  en: () => import("../content/en.json"),
+  bg: () => import("../content/bg.json"),
+  de: () => import("../content/de.json"),
+  es: () => import("../content/es.json"),
+  fr: () => import("../content/fr.json"),
+  pt: () => import("../content/pt.json"),
+  ru: () => import("../content/ru.json"),
+  ar: () => import("../content/ar.json"),
+  hi: () => import("../content/hi.json"),
+  ja: () => import("../content/ja.json"),
+  zh: loadZh,
+});
 
 /** Each category's known answers in a language, cleaned, by first letter. */
 export interface Known {
@@ -205,23 +225,21 @@ function known(pack: Pack, file: PackFile): Known {
   return { letters: file.letters, byLetter, keys, initials };
 }
 
-export const KNOWN: Readonly<Record<Pack, Known>> = {
-  en: known("en", en),
-  bg: known("bg", bg),
-  de: known("de", de),
-  es: known("es", es),
-  fr: known("fr", fr),
-  pt: known("pt", pt),
-  ru: known("ru", ru),
-  ar: known("ar", ar),
-  hi: known("hi", hi),
-  ja: known("ja", ja),
-  zh: known("zh", zh),
-};
+const knownCache = new Map<Pack, Known>();
+
+/** A language's known answers (its pack loaded first), worked out once. */
+export function knownOf(pack: Pack): Known {
+  let k = knownCache.get(pack);
+  if (!k) {
+    k = known(pack, CONTENT.of(pack));
+    knownCache.set(pack, k);
+  }
+  return k;
+}
 
 /** The letters an answer starts with as a round judges it: a known answer's, or by the rule. */
 export function startsOf(pack: Pack, answer: string): readonly string[] {
-  return KNOWN[pack].initials.get(answerKey(pack, answer)) ?? initialsOf(pack, answer);
+  return knownOf(pack).initials.get(answerKey(pack, answer)) ?? initialsOf(pack, answer);
 }
 
 /**
@@ -309,7 +327,7 @@ function initialState(raw: Config, seats: number, seed: string): State {
     .shuffle(CATEGORIES.map((_, i) => i))
     .slice(0, SLOTS)
     .sort((a, b) => a - b);
-  const letters = rng.shuffle([...KNOWN[config.pack].letters]).slice(0, config.rounds);
+  const letters = rng.shuffle([...knownOf(config.pack).letters]).slice(0, config.rounds);
   const base: State = {
     players: seats,
     config,
@@ -371,7 +389,7 @@ function blocked(pack: Pack, answer: string): boolean {
 /** Marks every answer once all sheets are in; blocked ones are blanked. */
 function check(s: State): State {
   const letter = s.letters[s.round] ?? HIDDEN;
-  const { keys } = KNOWN[s.config.pack];
+  const { keys } = knownOf(s.config.pack);
   const sheets: string[][] = [];
   const marks: Mark[][] = [];
   const doubts: Doubt[] = [];

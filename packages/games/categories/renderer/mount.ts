@@ -12,7 +12,7 @@ import { runTurnGame, type GameContext, type GameInstance } from "@kefche/game-s
 import { WordsWaiting } from "@kefche/game-sdk/react";
 import { loadLexicons } from "@kefche/lexicons/browser";
 
-import { configFrom, engine } from "../engine";
+import { configFrom, CONTENT, engine } from "../engine";
 import { manifest } from "../manifest";
 import { watchClocks } from "./clock";
 import { Game } from "./Game";
@@ -28,7 +28,10 @@ export function mount(container: HTMLElement, context: GameContext): GameInstanc
     engine,
     config,
     ready: async () => {
-      if (isWordLang(config.pack)) await loadLexicons(config.pack, manifest.lexicons);
+      await Promise.all([
+        CONTENT.load(config.pack),
+        isWordLang(config.pack) ? loadLexicons(config.pack, manifest.lexicons) : null,
+      ]);
     },
     waiting(status, retry) {
       root.render(createElement(WordsWaiting, { context: clock.context, status, retry }));

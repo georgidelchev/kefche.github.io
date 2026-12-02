@@ -51,7 +51,17 @@ const matches = new Set(
   ),
 );
 
+// Games that load their content per language (ADR-0060) provide every pack here.
+const withContent = ids.filter((id) =>
+  existsSync(join(root, "packages/games", id, "engine/all-content.ts")),
+);
+
 const entry = [
+  ...withContent.map(
+    (id, i) =>
+      `import { provideAllContent as c${String(i)} } from "./packages/games/${id}/engine/all-content.ts";`,
+  ),
+  ...withContent.map((_, i) => `c${String(i)}();`),
   ...ids.flatMap((id, i) => [
     realtime.has(id)
       ? `import { engine as e${String(i)}, bots as b${String(i)}, arenaHost as h${String(i)} } from "./packages/games/${id}/engine/index.ts";`

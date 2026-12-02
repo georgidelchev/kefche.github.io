@@ -8,7 +8,8 @@
     ".": "./index.ts",
     "./manifest": "./manifest.ts",
     "./engine": "./engine/index.ts",
-    "./bots": "./bots/index.ts"
+    "./bots": "./bots/index.ts",
+    "./all-content": "./engine/all-content.ts"
   },
   "scripts": {
     "typecheck": "tsc -p . && tsc -p engine && tsc -p bots"

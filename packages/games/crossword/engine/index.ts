@@ -2,17 +2,22 @@
 // and down clues. Solved when every white square holds its letter.
 //
 // - The puzzles come from each language's bank (content/<lang>.json, made
-//   by scripts/generate.mjs from a clue bank written by hand). The daily
+//   by scripts/generate.mjs from a clue bank written by hand), loaded on
+//   its own before the game starts (`CONTENT`, ADR-0060). The daily
 //   game takes the day's puzzle from its config (the same for everyone,
 //   from the server: daily_crosswords); practice, and a race in a room,
 //   pick a practice puzzle by the seed.
 // - Help is counted: a check marks the wrong letters (until they change), a
 //   reveal shows one square's letter, and revealing the rest gives up.
 // Pure and deterministic.
-import { Rng, wordOf, type GameResult, type RaceEngine, type WordLang } from "@kefche/game-sdk";
-
-import bg from "../content/bg.json";
-import en from "../content/en.json";
+import {
+  contentPacks,
+  Rng,
+  wordOf,
+  type GameResult,
+  type RaceEngine,
+  type WordLang,
+} from "@kefche/game-sdk";
 
 export const PACKS = ["en", "bg"] as const satisfies readonly WordLang[];
 export type Pack = (typeof PACKS)[number];
@@ -29,12 +34,16 @@ export interface Puzzle {
   down: Record<string, string>;
 }
 
-interface Bank {
+export interface Bank {
   daily: Puzzle[];
   practice: Puzzle[];
 }
 
-export const BANKS: Readonly<Record<Pack, Bank>> = { en, bg };
+/** Each language's puzzles, loaded on their own (ADR-0060). */
+export const CONTENT = contentPacks<Pack, Bank>("crossword", {
+  en: () => import("../content/en.json"),
+  bg: () => import("../content/bg.json"),
+});
 
 /** A daily puzzle's id, d001 on; practice ones are p001 on. */
 export const DAILY_ID = /^d\d{3}$/;
@@ -94,7 +103,7 @@ export interface Config {
 }
 
 export const dailyPuzzle = (pack: Pack, id: string): Puzzle | null =>
-  BANKS[pack].daily.find((p) => p.id === id) ?? null;
+  CONTENT.of(pack).daily.find((p) => p.id === id) ?? null;
 
 export const configFrom = (raw: unknown): Config => {
   const r = raw as { pack?: unknown; daily?: unknown } | null | undefined;
@@ -145,7 +154,7 @@ export function initialState(raw: Config, seed: string): State {
   const { pack } = config;
   const puzzle =
     (config.daily && dailyPuzzle(pack, config.daily.puzzle)) ??
-    Rng.fromSeed(`crossword:${pack}:${seed}`).pick(BANKS[pack].practice);
+    Rng.fromSeed(`crossword:${pack}:${seed}`).pick(CONTENT.of(pack).practice);
   const solution = solutionOf(puzzle);
   return {
     pack,

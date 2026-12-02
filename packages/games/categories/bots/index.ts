@@ -21,7 +21,7 @@ import {
   type Rng,
 } from "@kefche/game-sdk";
 
-import { answerKey, CATEGORIES, HIDDEN, KNOWN, type Action, type State } from "../engine";
+import { answerKey, CATEGORIES, HIDDEN, knownOf, type Action, type State } from "../engine";
 
 interface Level {
   /** The chance of answering each category. */
@@ -75,7 +75,7 @@ export function plausible(s: State, slot: number, answer: string): boolean {
   if (!isTextLang(pack) && pack !== "ar" && !VOWELS.test(key)) return false;
   // A known answer, misspelt.
   const limit = letters >= 8 ? 2 : letters >= 4 ? 1 : 0;
-  const { keys } = KNOWN[pack];
+  const { keys } = knownOf(pack);
   for (const k of keys[category] ?? []) if (distance(key, k, limit) <= limit) return true;
   if (id === "country") return false;
   if (THINGS.has(id)) {
@@ -91,7 +91,7 @@ export function plausible(s: State, slot: number, answer: string): boolean {
 
 function answer(s: State, level: Level, rng: Rng): string[] {
   const letter = s.letters[s.round] ?? HIDDEN;
-  const { byLetter } = KNOWN[s.config.pack];
+  const { byLetter } = knownOf(s.config.pack);
   return s.categories.map((category) => {
     const list = byLetter[category]?.get(letter) ?? [];
     if (list.length === 0 || rng.next() >= level.fill) return "";

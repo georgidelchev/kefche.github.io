@@ -1273,3 +1273,28 @@ Lobby chat already existed (ADR-0023).
 - **Categories plays in all 11 languages;** English and Bulgarian judge exactly as before.
 - **Leniency over strictness** where the rule can't tell: the room decides, as it does for any answer the game doesn't know.
 - **The Chinese table** ships with the game's engine to every player, like the answer packs. The per-language content loading planned with Mini Crossword (step 25) can move it out.
+
+## ADR-0060: A game's content loaded per language
+
+**Date:** 2026-12-02 · **Status:** Accepted (Phase 15 step 25)
+
+**Context.** Trivia, Categories and the Mini Crossword carry content written for each language: questions, answer packs and pinyin initials, and puzzles with their clues. Their engines imported every language's file, so whoever pressed Play downloaded all of them: Trivia's engine chunk grew to 138 KB gzipped with its 11 banks, and Categories' to 78 KB. Six more crossword banks would add as much again. The servers are different: they replay any language, so they need every pack, and synchronously.
+
+**Decision.**
+
+- **A per-game store in the SDK** (`contentPacks<Pack, Data>(game, loaders)` in `content.ts`), like the word lists' (ADR-0050):
+  - **`of(pack)`** is what the engine reads, and it throws if the pack hasn't been provided;
+  - **`load(pack)`** runs the pack's loader once, a dynamic `import("../content/<pack>.json")`, so each language becomes its own chunk;
+  - **`provide(pack, data)`** hands it a pack that's already bundled.
+- **The browser loads only the pack it plays,** before the engine starts: in the puzzle flow's `create` (Trivia, Mini Crossword), in a turn game's `ready` (Categories), and in its bot worker. The Mini Crossword also loads its pack before checking today's puzzle on the menu.
+- **The servers provide every pack at once** from each game's `engine/all-content.ts` (`provideAllContent`, static imports):
+  - the Edge Functions' engine bundle calls it for every game that has one (`scripts/functions-engines.mjs`);
+  - the arena's tables call it for Categories (`@kefche/game-categories/all-content`).
+- **Chinese pinyin initials** become part of Categories' Chinese pack, so only Chinese games load them.
+
+**Consequences.**
+
+- **Trivia's engine chunk** falls from 138 KB to 3 KB gzipped, plus 11 to 14 KB for the language played; Categories' and the Mini Crossword's likewise. More languages cost nothing to players of the others.
+- **The engines stay pure and synchronous.** Reading a pack that wasn't provided fails loudly, as a list that wasn't loaded does.
+- **Replays are unchanged:** the servers bundle every pack as before, and the fixtures replay as they did.
+- **A new game with content per language** follows the same pattern: loaders in the engine, `all-content.ts` for the servers, and a load before the engine starts (ADDING_A_GAME).

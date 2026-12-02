@@ -16,19 +16,7 @@
 //   count (nobody reads a question and four answers faster), nor does
 //   anything past the limit, which is a `timeout` instead.
 // Pure and deterministic.
-import { measuredMs, Rng, type GameResult, type RaceEngine } from "@kefche/game-sdk";
-
-import ar from "../content/ar.json";
-import bg from "../content/bg.json";
-import de from "../content/de.json";
-import en from "../content/en.json";
-import es from "../content/es.json";
-import fr from "../content/fr.json";
-import hi from "../content/hi.json";
-import ja from "../content/ja.json";
-import pt from "../content/pt.json";
-import ru from "../content/ru.json";
-import zh from "../content/zh.json";
+import { contentPacks, measuredMs, Rng, type GameResult, type RaceEngine } from "@kefche/game-sdk";
 
 export const PACKS = ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "hi", "ja", "zh"] as const;
 export type Pack = (typeof PACKS)[number];
@@ -68,19 +56,27 @@ export interface Question {
   answers: string[];
 }
 
-export const BANK: Readonly<Record<Pack, readonly Question[]>> = {
-  en: en.questions,
-  bg: bg.questions,
-  de: de.questions,
-  es: es.questions,
-  fr: fr.questions,
-  pt: pt.questions,
-  ru: ru.questions,
-  ar: ar.questions,
-  hi: hi.questions,
-  ja: ja.questions,
-  zh: zh.questions,
-};
+export interface Bank {
+  questions: Question[];
+}
+
+/** Each language's questions, loaded on their own (ADR-0060). */
+export const CONTENT = contentPacks<Pack, Bank>("trivia", {
+  en: () => import("../content/en.json"),
+  bg: () => import("../content/bg.json"),
+  de: () => import("../content/de.json"),
+  es: () => import("../content/es.json"),
+  fr: () => import("../content/fr.json"),
+  pt: () => import("../content/pt.json"),
+  ru: () => import("../content/ru.json"),
+  ar: () => import("../content/ar.json"),
+  hi: () => import("../content/hi.json"),
+  ja: () => import("../content/ja.json"),
+  zh: () => import("../content/zh.json"),
+});
+
+/** A language's questions (loaded first). */
+export const bankOf = (pack: Pack): readonly Question[] => CONTENT.of(pack).questions;
 
 export const QUESTIONS = 10;
 /** Easy, medium and hard questions in a game. */
@@ -123,7 +119,7 @@ export interface State {
 export function initialState(raw: Config, seed: string): State {
   const { pack, topic } = configFrom(raw);
   const rng = Rng.fromSeed(`trivia:${pack}:${topic}:${seed}`);
-  const bank = BANK[pack];
+  const bank = bankOf(pack);
   const picks: number[] = [];
   PER_LEVEL.forEach((count, i) => {
     const pool = bank.flatMap((q, k) =>
@@ -145,7 +141,7 @@ export function initialState(raw: Config, seed: string): State {
 
 /** The question showing, with its answers in their order. */
 export function current(s: State): { question: Question; answers: string[] } | null {
-  const question = BANK[s.pack][s.picks[s.index] ?? -1];
+  const question = bankOf(s.pack)[s.picks[s.index] ?? -1];
   const order = s.orders[s.index];
   if (!question || !order) return null;
   return { question, answers: order.map((k) => question.answers[k] ?? "") };
@@ -172,7 +168,7 @@ function read(s: State, action: unknown): Read | null {
 function apply(s: State, action: Action): State {
   const r = read(s, action);
   if (!r) return s;
-  const level = BANK[s.pack][s.picks[s.index] ?? -1]?.level ?? 1;
+  const level = bankOf(s.pack)[s.picks[s.index] ?? -1]?.level ?? 1;
   const answer: Answer =
     "timeout" in r
       ? { choice: null, ms: LIMIT_MS, right: false, points: 0 }

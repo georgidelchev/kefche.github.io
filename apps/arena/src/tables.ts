@@ -11,6 +11,7 @@ import { manifest as bgManifest } from "@kefche/game-backgammon/manifest";
 import { bots as beloteBots } from "@kefche/game-belote/bots";
 import { engine as beloteEngine } from "@kefche/game-belote/engine";
 import { manifest as beloteManifest } from "@kefche/game-belote/manifest";
+import { provideAllContent as provideCategories } from "@kefche/game-categories/all-content";
 import { bots as categoriesBots } from "@kefche/game-categories/bots";
 import { engine as categoriesEngine } from "@kefche/game-categories/engine";
 import { manifest as categoriesManifest } from "@kefche/game-categories/manifest";
@@ -78,6 +79,9 @@ import { manifest as spyManifest } from "@kefche/game-whos-the-spy/manifest";
 import { bots as wbBots } from "@kefche/game-word-builder/bots";
 import { engine as wbEngine } from "@kefche/game-word-builder/engine";
 import { manifest as wbManifest } from "@kefche/game-word-builder/manifest";
+
+// Categories reads its packs from a store (ADR-0060); a table has them all.
+provideCategories();
 
 export interface TableGame {
   manifest: GameManifest;

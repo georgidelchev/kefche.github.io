@@ -21,8 +21,9 @@ import {
 } from "@kefche/game-sdk/react";
 
 import {
-  BANK,
+  bankOf,
   configFrom,
+  CONTENT,
   current,
   engine,
   LIMIT_MS,
@@ -76,6 +77,10 @@ function Game({
     raceConfig: configFrom,
     timeKey,
     best: { order: "desc" },
+    create: async (s, config) => {
+      await CONTENT.load(config.pack);
+      return engine.initialState(config, s);
+    },
     finishNote: (s) => t("resultNote", { n: rightCount(s), total: s.picks.length }),
   });
   const state = puzzle.state;
@@ -232,7 +237,7 @@ function Game({
           {puzzle.newBest && <p>{t("newBest")}</p>}
           <ol className="gtv-review">
             {state.picks.map((pick, i) => {
-              const q = BANK[state.pack][pick];
+              const q = bankOf(state.pack)[pick];
               const a = state.answers[i];
               if (!q || !a) return null;
               const chosen = a.choice === null ? null : q.answers[state.orders[i]?.[a.choice] ?? 0];

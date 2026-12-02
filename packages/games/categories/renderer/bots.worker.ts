@@ -7,8 +7,12 @@ import { serveBots } from "@kefche/game-sdk/browser";
 import { loadLexicons } from "@kefche/lexicons/browser";
 
 import { bots } from "../bots";
+import { CONTENT } from "../engine";
 import { manifest } from "../manifest";
 
 serveBots(bots, async (state) => {
-  if (isWordLang(state.config.pack)) await loadLexicons(state.config.pack, manifest.lexicons);
+  await Promise.all([
+    CONTENT.load(state.config.pack),
+    isWordLang(state.config.pack) ? loadLexicons(state.config.pack, manifest.lexicons) : null,
+  ]);
 });

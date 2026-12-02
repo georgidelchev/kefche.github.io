@@ -38,6 +38,7 @@ import {
   BLACK,
   CELLS,
   configFrom,
+  CONTENT,
   dailyPuzzle,
   engine,
   PACKS,
@@ -136,6 +137,10 @@ function Game({
     engine,
     raceConfig: configFrom,
     timeKey,
+    create: async (s, config) => {
+      await CONTENT.load(config.pack);
+      return engine.initialState(config, s);
+    },
     // The results show the time; a puzzle given up says so.
     finishNote: (s) => (s.solved ? null : t("revealedNote")),
   });
@@ -159,7 +164,10 @@ function Game({
   useEffect(() => {
     if (puzzle.racing) return;
     let live = true;
-    void (context.daily?.today(pack) ?? Promise.resolve(null)).then((found) => {
+    void Promise.all([
+      context.daily?.today(pack) ?? Promise.resolve(null),
+      CONTENT.load(pack),
+    ]).then(([found]) => {
       if (!live) return;
       const id = (found?.data as { puzzle?: unknown } | undefined)?.puzzle;
       setToday(
