@@ -1,6 +1,7 @@
 // Morse Master rules (SPEC §20.7 #70): a minute of Morse code, letter by
-// letter. Two tasks, in English (International Morse, ITU-R M.1677) or
-// Bulgarian (the Cyrillic table, where Ъ and Ь differ from Russian):
+// letter. Two tasks, in each language's table (CODES: International Morse,
+// with a language's own letters; the Cyrillic tables; Arabic Morse; and
+// Japanese Wabun code over katakana):
 //   read  a letter's code is shown and played; answer with the letter
 //   send  a letter is shown; key its code in dots and dashes
 // A right answer scores a point; a wrong one scores nothing, shows the
@@ -16,17 +17,9 @@
 // - The run ends with a stop at 60 s; every action returns the time since
 //   the last from `actionMs`.
 // Pure and deterministic.
-import {
-  ALPHABETS,
-  charsOf,
-  HUMAN,
-  measuredMs,
-  Rng,
-  type GameResult,
-  type RaceEngine,
-} from "@kefche/game-sdk";
+import { HUMAN, measuredMs, Rng, type GameResult, type RaceEngine } from "@kefche/game-sdk";
 
-export const PACKS = ["en", "bg"] as const;
+export const PACKS = ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "ja"] as const;
 export type Pack = (typeof PACKS)[number];
 export const TASKS = ["read", "send"] as const;
 export type Task = (typeof TASKS)[number];
@@ -50,6 +43,14 @@ export const configFrom = (raw: unknown): Config => {
  * Russian one, with Ъ on X's code and Ь on Y's), checked against
  * bg.wikipedia.org's "Морзова азбука" and en.wikipedia.org's "Morse code
  * for non-Latin alphabets".
+ * German and Spanish add their own letters to International Morse (Ä Ö Ü,
+ * Ñ); French and Portuguese use the 26 letters, their accents folded as in
+ * every word game. Russian: the Cyrillic table (Ъ --.--, Ь -..-, Ы -.--,
+ * Э ..-..; Ё is Е). Arabic: Arabic Morse, the 28 letters and the hamza (ة,
+ * which has no code of its own, isn't asked). Japanese: Wabun code over the
+ * 46 katakana of the modern syllabary (ヰ and ヱ left out). The tables are
+ * the ones en.wikipedia.org's "Morse code for non-Latin alphabets" and
+ * "Wabun code" give.
  */
 export const CODES: Readonly<Record<Pack, Readonly<Record<string, string>>>> = {
   en: {
@@ -112,10 +113,239 @@ export const CODES: Readonly<Record<Pack, Readonly<Record<string, string>>>> = {
     ю: "..--",
     я: ".-.-",
   },
+  de: {
+    a: ".-",
+    b: "-...",
+    c: "-.-.",
+    d: "-..",
+    e: ".",
+    f: "..-.",
+    g: "--.",
+    h: "....",
+    i: "..",
+    j: ".---",
+    k: "-.-",
+    l: ".-..",
+    m: "--",
+    n: "-.",
+    o: "---",
+    p: ".--.",
+    q: "--.-",
+    r: ".-.",
+    s: "...",
+    t: "-",
+    u: "..-",
+    v: "...-",
+    w: ".--",
+    x: "-..-",
+    y: "-.--",
+    z: "--..",
+    ä: ".-.-",
+    ö: "---.",
+    ü: "..--",
+  },
+  es: {
+    a: ".-",
+    b: "-...",
+    c: "-.-.",
+    d: "-..",
+    e: ".",
+    f: "..-.",
+    g: "--.",
+    h: "....",
+    i: "..",
+    j: ".---",
+    k: "-.-",
+    l: ".-..",
+    m: "--",
+    n: "-.",
+    ñ: "--.--",
+    o: "---",
+    p: ".--.",
+    q: "--.-",
+    r: ".-.",
+    s: "...",
+    t: "-",
+    u: "..-",
+    v: "...-",
+    w: ".--",
+    x: "-..-",
+    y: "-.--",
+    z: "--..",
+  },
+  fr: {
+    a: ".-",
+    b: "-...",
+    c: "-.-.",
+    d: "-..",
+    e: ".",
+    f: "..-.",
+    g: "--.",
+    h: "....",
+    i: "..",
+    j: ".---",
+    k: "-.-",
+    l: ".-..",
+    m: "--",
+    n: "-.",
+    o: "---",
+    p: ".--.",
+    q: "--.-",
+    r: ".-.",
+    s: "...",
+    t: "-",
+    u: "..-",
+    v: "...-",
+    w: ".--",
+    x: "-..-",
+    y: "-.--",
+    z: "--..",
+  },
+  pt: {
+    a: ".-",
+    b: "-...",
+    c: "-.-.",
+    d: "-..",
+    e: ".",
+    f: "..-.",
+    g: "--.",
+    h: "....",
+    i: "..",
+    j: ".---",
+    k: "-.-",
+    l: ".-..",
+    m: "--",
+    n: "-.",
+    o: "---",
+    p: ".--.",
+    q: "--.-",
+    r: ".-.",
+    s: "...",
+    t: "-",
+    u: "..-",
+    v: "...-",
+    w: ".--",
+    x: "-..-",
+    y: "-.--",
+    z: "--..",
+  },
+  ru: {
+    а: ".-",
+    б: "-...",
+    в: ".--",
+    г: "--.",
+    д: "-..",
+    е: ".",
+    ж: "...-",
+    з: "--..",
+    и: "..",
+    й: ".---",
+    к: "-.-",
+    л: ".-..",
+    м: "--",
+    н: "-.",
+    о: "---",
+    п: ".--.",
+    р: ".-.",
+    с: "...",
+    т: "-",
+    у: "..-",
+    ф: "..-.",
+    х: "....",
+    ц: "-.-.",
+    ч: "---.",
+    ш: "----",
+    щ: "--.-",
+    ъ: "--.--",
+    ы: "-.--",
+    ь: "-..-",
+    э: "..-..",
+    ю: "..--",
+    я: ".-.-",
+  },
+  ar: {
+    ء: ".",
+    ا: ".-",
+    ب: "-...",
+    ت: "-",
+    ث: "-.-.",
+    ج: ".---",
+    ح: "....",
+    خ: "---",
+    د: "-..",
+    ذ: "--..",
+    ر: ".-.",
+    ز: "---.",
+    س: "...",
+    ش: "----",
+    ص: "-..-",
+    ض: "...-",
+    ط: "..-",
+    ظ: "-.--",
+    ع: ".-.-",
+    غ: "--.",
+    ف: "..-.",
+    ق: "--.-",
+    ك: "-.-",
+    ل: ".-..",
+    م: "--",
+    ن: "-.",
+    ه: "..-..",
+    و: ".--",
+    ي: "..",
+  },
+  ja: {
+    ア: "--.--",
+    イ: ".-",
+    ウ: "..-",
+    エ: "-.---",
+    オ: ".-...",
+    カ: ".-..",
+    キ: "-.-..",
+    ク: "...-",
+    ケ: "-.--",
+    コ: "----",
+    サ: "-.-.-",
+    シ: "--.-.",
+    ス: "---.-",
+    セ: ".---.",
+    ソ: "---.",
+    タ: "-.",
+    チ: "..-.",
+    ツ: ".--.",
+    テ: ".-.--",
+    ト: "..-..",
+    ナ: ".-.",
+    ニ: "-.-.",
+    ヌ: "....",
+    ネ: "--.-",
+    ノ: "..--",
+    ハ: "-...",
+    ヒ: "--..-",
+    フ: "--..",
+    ヘ: ".",
+    ホ: "-..",
+    マ: "-..-",
+    ミ: "..-.-",
+    ム: "-",
+    メ: "-...-",
+    モ: "-..-.",
+    ヤ: ".--",
+    ユ: "-..--",
+    ヨ: "--",
+    ラ: "...",
+    リ: "--.",
+    ル: "-.--.",
+    レ: "---",
+    ロ: ".-.-",
+    ワ: "-.-",
+    ヲ: ".---",
+    ン: ".-.-.",
+  },
 };
 
-/** A pack's letters in alphabetical order. */
-export const lettersIn = (pack: Pack): string[] => charsOf(ALPHABETS[pack]);
+/** A pack's letters in its table's order (alphabetical; gojūon for Japanese). */
+export const lettersIn = (pack: Pack): string[] => Object.keys(CODES[pack]);
 
 export const codeOf = (pack: Pack, letter: string): string => CODES[pack][letter] ?? "";
 
@@ -124,8 +354,9 @@ export const DURATION_MS = 60_000;
 export const LETTERS = 400;
 /** After a wrong answer, the next counts only this much later. */
 export const WRONG_PAUSE_MS = 1000;
-/** The longest code (Ш is four dashes; none is longer than four). */
-const MAX_CODE = 4;
+/** A pack's longest code (four in English and Bulgarian, five in the others). */
+const maxCode = (pack: Pack): number =>
+  Math.max(...Object.values(CODES[pack]).map((c) => c.length));
 
 export type Action = { answer: string; ms: number } | { stop: true };
 
@@ -155,8 +386,9 @@ export function initialState(raw: Config, seed: string): State {
   return { pack, task, letters, index: 0, last: 0, right: 0, wrong: 0, answers: [], over: false };
 }
 
-/** Whether a string is a code a player could key. */
-const isCode = (s: string): boolean => s.length >= 1 && s.length <= MAX_CODE && /^[.-]+$/.test(s);
+/** Whether a string is a code a player could key in a pack. */
+const isCode = (pack: Pack, s: string): boolean =>
+  s.length >= 1 && s.length <= maxCode(pack) && /^[.-]+$/.test(s);
 
 type Read = { answer: string; ms: number } | { stop: true };
 
@@ -168,7 +400,7 @@ function read(s: State, action: unknown): Read | null {
   const ms = measuredMs(a.ms, DURATION_MS - 1);
   if (typeof a.answer !== "string" || ms === null) return null;
   const answer = a.answer;
-  const valid = s.task === "read" ? codeOf(s.pack, answer) !== "" : isCode(answer);
+  const valid = s.task === "read" ? codeOf(s.pack, answer) !== "" : isCode(s.pack, answer);
   if (!valid) return null;
   const lastWrong = s.answers.at(-1)?.right === false;
   const least = Math.max(

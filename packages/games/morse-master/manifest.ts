@@ -2,9 +2,9 @@ import { defineManifest } from "@kefche/game-sdk";
 
 // SPEC §20.7 #70: decode and encode Morse with audio. A minute of letters:
 // read a code (seen and heard) and answer with its letter, or send a
-// letter's code in dots and dashes. International Morse in English and the
-// Cyrillic table in Bulgarian, so the game is offered only in those
-// languages until others have their tables (Q1). Speed is measured on the
+// letter's code in dots and dashes. Each language with a letter code in use
+// has its table (engine CODES), so the game is offered in those languages
+// (Q1, Phase 15 step 26): not Hindi or Chinese. Speed is measured on the
 // player's device (Q6).
 export const manifest = defineManifest({
   id: "morse-master",
@@ -22,6 +22,13 @@ export const manifest = defineManifest({
       values: [
         { value: "en", label: "packEn", defaultIn: ["en"] },
         { value: "bg", label: "packBg", defaultIn: ["bg"] },
+        { value: "de", label: "packDe", defaultIn: ["de"] },
+        { value: "es", label: "packEs", defaultIn: ["es"] },
+        { value: "fr", label: "packFr", defaultIn: ["fr"] },
+        { value: "pt", label: "packPt", defaultIn: ["pt"] },
+        { value: "ru", label: "packRu", defaultIn: ["ru"] },
+        { value: "ar", label: "packAr", defaultIn: ["ar"] },
+        { value: "ja", label: "packJa", defaultIn: ["ja"] },
       ],
     },
     {
@@ -33,7 +40,7 @@ export const manifest = defineManifest({
       ],
     },
   ],
-  contentPacks: ["en", "bg"],
+  contentPacks: ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "ja"],
   rated: false,
   hiddenInformation: false,
   orientation: "any",
@@ -68,6 +75,104 @@ export const manifest = defineManifest({
       order: "desc",
       device: true,
       when: { pack: "bg", task: "send" },
+    },
+    {
+      id: "de-read",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "de", task: "read" },
+    },
+    {
+      id: "de-send",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "de", task: "send" },
+    },
+    {
+      id: "es-read",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "es", task: "read" },
+    },
+    {
+      id: "es-send",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "es", task: "send" },
+    },
+    {
+      id: "fr-read",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "fr", task: "read" },
+    },
+    {
+      id: "fr-send",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "fr", task: "send" },
+    },
+    {
+      id: "pt-read",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "pt", task: "read" },
+    },
+    {
+      id: "pt-send",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "pt", task: "send" },
+    },
+    {
+      id: "ru-read",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "ru", task: "read" },
+    },
+    {
+      id: "ru-send",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "ru", task: "send" },
+    },
+    {
+      id: "ar-read",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "ar", task: "read" },
+    },
+    {
+      id: "ar-send",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "ar", task: "send" },
+    },
+    {
+      id: "ja-read",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "ja", task: "read" },
+    },
+    {
+      id: "ja-send",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "ja", task: "send" },
     },
   ],
   achievements: [

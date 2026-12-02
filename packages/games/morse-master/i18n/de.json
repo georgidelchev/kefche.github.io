@@ -4,7 +4,7 @@
   "description": "Spiele Morse-Meister kostenlos: lerne Morsecode mit Augen und Ohren, lies und sende Buchstaben gegen die Uhr, allein oder im Rennen.",
   "about": [
     "Morse-Meister ist eine Minute Morsecode, Buchstabe für Buchstabe. Lies einen Code, gezeichnet als Punkte und Striche und gespielt als Pieptöne, und antworte mit seinem Buchstaben; oder sieh einen Buchstaben und sende seinen Code selbst mit den Tasten für Punkt und Strich. Jede richtige Antwort ist ein Punkt, und der nächste Buchstabe kommt sofort.",
-    "Auf Englisch lernst du das internationale Morsealphabet, das Funkamateure bis heute nutzen, für die 26 Buchstaben von A bis Z. Auf Bulgarisch ist es die kyrillische Tabelle für alle 30 Buchstaben des bulgarischen Alphabets, von А bis Я. Die Codetabelle unter dem Menü zeigt jeden Buchstaben mit seinem Code, damit du vor dem Spiel lernen und danach die verpassten nachsehen kannst.",
+    "Auf Englisch lernst du das internationale Morsealphabet, das Funkamateure bis heute nutzen, für die 26 Buchstaben von A bis Z. Auf Bulgarisch ist es die kyrillische Tabelle für alle 30 Buchstaben des bulgarischen Alphabets, von А bis Я. Die Codetabelle unter dem Menü zeigt jeden Buchstaben mit seinem Code, damit du vor dem Spiel lernen und danach die verpassten nachsehen kannst. Deutsch, Spanisch, Französisch und Portugiesisch nutzen auch das internationale Alphabet (mit Ä, Ö, Ü und Ñ), Russisch die kyrillische Tabelle, Arabisch ein eigenes Alphabet und Japanisch den Wabun-Code.",
     "Eine falsche Antwort zeigt dir den richtigen Code und sperrt die Tasten für eine Sekunde, Raten lohnt sich also nicht. Schlag deinen Rekord auf diesem Gerät für jede Aufgabe oder tritt in einem privaten oder öffentlichen Raum mit denselben Buchstaben gegen bis zu sieben Freunde an. Die Bestenlisten führen die besten Ergebnisse für jedes Alphabet und jede Aufgabe, gemessen auf dem Gerät jedes Spielers."
   ],
   "howToPlay": [
@@ -18,7 +18,7 @@
     "Smartphone und Tablet: Tippe auf die Buchstabentasten (Lesen) oder die Tasten für Punkt und Strich (Senden).",
     "Tastatur: Schreib den Buchstaben (Lesen) oder drücke . für einen Punkt und - für einen Strich (Senden).",
     "„Noch mal abspielen“ wiederholt die Pieptöne. Sie folgen deinen Toneinstellungen, und der Code wird immer auch gezeichnet.",
-    "Auf Bulgarisch schreibt eine Tastatur ohne Kyrillisch lautgetreu (A ergibt А).",
+    "Eine Tastatur ohne die Buchstaben der Sprache schreibt sie trotzdem: Bulgarisch lautgetreu (A ergibt А), Russisch und Arabisch nach der Lage ihrer Tasten. Auf Japanisch antwortest du mit den Kana-Tasten.",
     "Pausieren oder neu starten kannst du über die Leiste über dem Spiel. Eine Pause startet die Minute neu."
   ],
   "tips": [
@@ -39,7 +39,7 @@
     },
     {
       "question": "Welchen Morsecode nutzt das Spiel?",
-      "answer": "Auf Englisch das internationale Morsealphabet (der ITU-Standard) für die Buchstaben A bis Z. Auf Bulgarisch die kyrillische Tabelle, wie Bulgarien sie nutzt, in der Ъ und Ь die Codes von X und Y übernehmen."
+      "answer": "Auf Englisch das internationale Morsealphabet (der ITU-Standard) für die Buchstaben A bis Z. Auf Bulgarisch die kyrillische Tabelle, wie Bulgarien sie nutzt, in der Ъ und Ь die Codes von X und Y übernehmen. Deutsch, Spanisch, Französisch und Portugiesisch: das internationale Alphabet, mit Ä, Ö und Ü im Deutschen und Ñ im Spanischen (Akzente zählen im Französischen und Portugiesischen nicht). Russisch: die kyrillische Tabelle, in der Ъ --.-- und Ь -..- ist. Arabisch: das arabische Morsealphabet für die 28 Buchstaben und das Hamza. Japanisch: der Wabun-Code für die 46 Katakana."
     },
     {
       "question": "Gibt es eine Strafe für eine falsche Antwort?",
@@ -78,7 +78,14 @@
     "chart": "Codetabelle",
     "packOption": "Alphabet",
     "packEn": "Englisch (lateinisch)",
-    "packBg": "Bulgarisch (kyrillisch)"
+    "packBg": "Bulgarisch (kyrillisch)",
+    "packDe": "Deutsch (lateinisch)",
+    "packEs": "Spanisch (lateinisch)",
+    "packFr": "Französisch (lateinisch)",
+    "packPt": "Portugiesisch (lateinisch)",
+    "packRu": "Russisch (kyrillisch)",
+    "packAr": "Arabisch",
+    "packJa": "Japanisch (Wabun)"
   },
   "achievements": {
     "played": {
@@ -94,6 +101,20 @@
     "en-read": "Meiste richtig · Englisch, Lesen",
     "en-send": "Meiste richtig · Englisch, Senden",
     "bg-read": "Meiste richtig · Bulgarisch, Lesen",
-    "bg-send": "Meiste richtig · Bulgarisch, Senden"
+    "bg-send": "Meiste richtig · Bulgarisch, Senden",
+    "de-read": "Meiste richtig · Deutsch, Lesen",
+    "es-read": "Meiste richtig · Spanisch, Lesen",
+    "fr-read": "Meiste richtig · Französisch, Lesen",
+    "pt-read": "Meiste richtig · Portugiesisch, Lesen",
+    "ru-read": "Meiste richtig · Russisch, Lesen",
+    "ar-read": "Meiste richtig · Arabisch, Lesen",
+    "ja-read": "Meiste richtig · Japanisch, Lesen",
+    "de-send": "Meiste richtig · Deutsch, Senden",
+    "es-send": "Meiste richtig · Spanisch, Senden",
+    "fr-send": "Meiste richtig · Französisch, Senden",
+    "pt-send": "Meiste richtig · Portugiesisch, Senden",
+    "ru-send": "Meiste richtig · Russisch, Senden",
+    "ar-send": "Meiste richtig · Arabisch, Senden",
+    "ja-send": "Meiste richtig · Japanisch, Senden"
   }
 }

@@ -4,7 +4,7 @@
   "description": "Jouez gratuitement à Maître du morse : apprenez le morse à l'œil et à l'oreille, en lisant et envoyant des lettres contre la montre.",
   "about": [
     "Maître du morse, c'est une minute de code Morse, une lettre à la fois. Lisez un code, dessiné en points et en traits et joué en bips, et répondez par sa lettre ; ou voyez une lettre et envoyez vous-même son code avec les touches point et trait. Chaque bonne réponse vaut un point, et la lettre suivante arrive aussitôt.",
-    "En anglais, vous apprenez le morse international, le code qu'utilisent encore les radioamateurs, pour les 26 lettres de A à Z. En bulgare, c'est la table cyrillique pour les 30 lettres de l'alphabet bulgare, de А à Я. La table du code, sous le menu, montre chaque lettre avec son code : vous pouvez apprendre avant de jouer et revoir ensuite celles que vous avez manquées.",
+    "En anglais, vous apprenez le morse international, le code qu'utilisent encore les radioamateurs, pour les 26 lettres de A à Z. En bulgare, c'est la table cyrillique pour les 30 lettres de l'alphabet bulgare, de А à Я. La table du code, sous le menu, montre chaque lettre avec son code : vous pouvez apprendre avant de jouer et revoir ensuite celles que vous avez manquées. L'allemand, l'espagnol, le français et le portugais utilisent aussi le morse international (avec Ä, Ö, Ü et Ñ), le russe sa table cyrillique, l'arabe son propre morse et le japonais le code wabun.",
     "Une erreur vous montre le bon code et bloque les touches une seconde, donc deviner ne paie pas. Battez votre record sur cet appareil pour chaque tâche, ou faites la course contre sept amis au plus dans un salon privé ou public, sur les mêmes lettres. Les classements gardent les meilleurs scores pour chaque alphabet et chaque tâche, mesurés sur l'appareil de chaque joueur."
   ],
   "howToPlay": [
@@ -18,7 +18,7 @@
     "Téléphones et tablettes : touchez les lettres (Lire) ou les touches point et trait (Envoyer).",
     "Clavier : tapez la lettre (Lire), ou appuyez sur . pour un point et - pour un trait (Envoyer).",
     "Réécouter rejoue les bips. Ils suivent vos réglages de son, et le code est toujours dessiné aussi.",
-    "En bulgare, un clavier sans cyrillique tape de façon phonétique (A donne А).",
+    "Un clavier sans les lettres de la langue les tape quand même : le bulgare phonétiquement (A donne А), le russe et l'arabe selon la place de leurs touches. En japonais, répondez avec les touches kana.",
     "Mettez en pause ou recommencez depuis la barre au-dessus du jeu. La pause relance la minute depuis le début."
   ],
   "tips": [
@@ -39,7 +39,7 @@
     },
     {
       "question": "Quel code Morse le jeu utilise-t-il ?",
-      "answer": "En anglais, le morse international (la norme de l'UIT) pour les lettres de A à Z. En bulgare, la table cyrillique telle que la Bulgarie l'utilise, où Ъ et Ь prennent les codes de X et Y."
+      "answer": "En anglais, le morse international (la norme de l'UIT) pour les lettres de A à Z. En bulgare, la table cyrillique telle que la Bulgarie l'utilise, où Ъ et Ь prennent les codes de X et Y. Allemand, espagnol, français et portugais : le morse international, avec Ä, Ö et Ü en allemand et Ñ en espagnol (les accents ne comptent pas en français et en portugais). Russe : la table cyrillique, où Ъ vaut --.-- et Ь -..-. Arabe : le morse arabe pour les 28 lettres et la hamza. Japonais : le code wabun pour les 46 katakana."
     },
     {
       "question": "Y a-t-il une pénalité pour une erreur ?",
@@ -78,7 +78,14 @@
     "chart": "Table du code",
     "packOption": "Alphabet",
     "packEn": "anglais (latin)",
-    "packBg": "bulgare (cyrillique)"
+    "packBg": "bulgare (cyrillique)",
+    "packDe": "allemand (latin)",
+    "packEs": "espagnol (latin)",
+    "packFr": "français (latin)",
+    "packPt": "portugais (latin)",
+    "packRu": "russe (cyrillique)",
+    "packAr": "arabe",
+    "packJa": "japonais (wabun)"
   },
   "achievements": {
     "played": {
@@ -94,6 +101,20 @@
     "en-read": "Le plus de justes · anglais, lire",
     "en-send": "Le plus de justes · anglais, envoyer",
     "bg-read": "Le plus de justes · bulgare, lire",
-    "bg-send": "Le plus de justes · bulgare, envoyer"
+    "bg-send": "Le plus de justes · bulgare, envoyer",
+    "de-read": "Le plus de justes · allemand, lire",
+    "es-read": "Le plus de justes · espagnol, lire",
+    "fr-read": "Le plus de justes · français, lire",
+    "pt-read": "Le plus de justes · portugais, lire",
+    "ru-read": "Le plus de justes · russe, lire",
+    "ar-read": "Le plus de justes · arabe, lire",
+    "ja-read": "Le plus de justes · japonais, lire",
+    "de-send": "Le plus de justes · allemand, envoyer",
+    "es-send": "Le plus de justes · espagnol, envoyer",
+    "fr-send": "Le plus de justes · français, envoyer",
+    "pt-send": "Le plus de justes · portugais, envoyer",
+    "ru-send": "Le plus de justes · russe, envoyer",
+    "ar-send": "Le plus de justes · arabe, envoyer",
+    "ja-send": "Le plus de justes · japonais, envoyer"
   }
 }

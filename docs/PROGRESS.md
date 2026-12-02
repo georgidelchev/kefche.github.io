@@ -4714,6 +4714,20 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
     - **Browser:** Chrome, 67/67. Served in the eight languages, 404 in Hindi, Japanese and Chinese; in each new language at 360 to 1280 px in both themes: today's puzzle from the database, its first clue, the grid's direction and fit, every square typed and solved, axe at the start and the end, no errors. Arabic: the next square across to the left, and ArrowLeft moving to it.
   - **Needs:** apply the migration to the hosted database (dry run first, with the owner's word), and native review of the six clue banks before their days come.
 
+- [x] **Step 26, Morse Master** in German, Spanish, French, Portuguese, Russian, Arabic and Japanese:
+  - **The tables** (`engine/index.ts`, as en.wikipedia.org's "Morse code for non-Latin alphabets" and "Wabun code" give them):
+    - **German and Spanish:** International Morse with their own letters (Ä .-.-, Ö ---., Ü ..--; Ñ --.--). **French and Portuguese:** the 26 letters, accents folded as in every word game.
+    - **Russian:** the Cyrillic table (Ъ --.--, Ы -.--, Ь -..-, Э ..-..; Ё is Е). **Arabic:** Arabic Morse for the 28 letters and the hamza; ة has no code of its own, so it isn't asked and its key shows as unused.
+    - **Japanese:** Wabun code for the 46 katakana of the modern syllabary (ヰ and ヱ left out). Answers come from a kana pad in gojūon order, since Japanese has no letter keyboard; Hindi and Chinese have no letter code in common use, so the game stays out of them.
+    - **Codes up to five symbols** in the new tables; a pack's longest code now limits what can be keyed, so English and Bulgarian (four) replay as before. A pack's letters come in its table's order, the same as before for English and Bulgarian.
+  - **Boards:** read and send for each new language (`de-read` … `ja-send`).
+  - **Text:** the about and the FAQ on each table, the keyboard note (with the kana keys), and the pack and board labels, in all 11 locales.
+  - **Checked:**
+    - **Repo checks:** the green chain; the server fixtures unchanged.
+    - **Engine check:** 96/96: each table's size and distinct codes, letters only from the table, 20 right answers in both tasks and a wrong one in every language, English still refusing a five-symbol code and Spanish taking Ñ's.
+    - **Browser:** Chrome, 76/76. Served in the nine languages, 404 in Hindi and Chinese; in each new language at 360 to 1280 px in both themes, both tasks: three letters read (from the drawn code) and three codes keyed, all right, the keys' fit, axe and no errors. Arabic's ة shown unused; Japanese's 46 kana keys.
+  - **Needs:** native review of the new text.
+
 ## Known issues
 
 - **Tables past Workers Free's daily limit (Phase 12):** a table game in a room (cards, Draw & Guess and the like) keeps trying to reach the arena server until 00:00 UTC, as real-time matches did before their fix. Its session could give up after 15 s and report `unreachable` the same way; a table has no bots on the device to offer, so the notice would offer Try again and leaving.

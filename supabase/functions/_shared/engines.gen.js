@@ -76090,7 +76090,7 @@ var manifest62 = defineManifest({
 });
 
 // packages/games/morse-master/engine/index.ts
-var PACKS8 = ["en", "bg"];
+var PACKS8 = ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "ja"];
 var configFrom32 = (raw) => {
   const r = raw;
   return {
@@ -76158,14 +76158,243 @@ var CODES = {
     \u044C: "-.--",
     \u044E: "..--",
     \u044F: ".-.-"
+  },
+  de: {
+    a: ".-",
+    b: "-...",
+    c: "-.-.",
+    d: "-..",
+    e: ".",
+    f: "..-.",
+    g: "--.",
+    h: "....",
+    i: "..",
+    j: ".---",
+    k: "-.-",
+    l: ".-..",
+    m: "--",
+    n: "-.",
+    o: "---",
+    p: ".--.",
+    q: "--.-",
+    r: ".-.",
+    s: "...",
+    t: "-",
+    u: "..-",
+    v: "...-",
+    w: ".--",
+    x: "-..-",
+    y: "-.--",
+    z: "--..",
+    "\xE4": ".-.-",
+    "\xF6": "---.",
+    "\xFC": "..--"
+  },
+  es: {
+    a: ".-",
+    b: "-...",
+    c: "-.-.",
+    d: "-..",
+    e: ".",
+    f: "..-.",
+    g: "--.",
+    h: "....",
+    i: "..",
+    j: ".---",
+    k: "-.-",
+    l: ".-..",
+    m: "--",
+    n: "-.",
+    "\xF1": "--.--",
+    o: "---",
+    p: ".--.",
+    q: "--.-",
+    r: ".-.",
+    s: "...",
+    t: "-",
+    u: "..-",
+    v: "...-",
+    w: ".--",
+    x: "-..-",
+    y: "-.--",
+    z: "--.."
+  },
+  fr: {
+    a: ".-",
+    b: "-...",
+    c: "-.-.",
+    d: "-..",
+    e: ".",
+    f: "..-.",
+    g: "--.",
+    h: "....",
+    i: "..",
+    j: ".---",
+    k: "-.-",
+    l: ".-..",
+    m: "--",
+    n: "-.",
+    o: "---",
+    p: ".--.",
+    q: "--.-",
+    r: ".-.",
+    s: "...",
+    t: "-",
+    u: "..-",
+    v: "...-",
+    w: ".--",
+    x: "-..-",
+    y: "-.--",
+    z: "--.."
+  },
+  pt: {
+    a: ".-",
+    b: "-...",
+    c: "-.-.",
+    d: "-..",
+    e: ".",
+    f: "..-.",
+    g: "--.",
+    h: "....",
+    i: "..",
+    j: ".---",
+    k: "-.-",
+    l: ".-..",
+    m: "--",
+    n: "-.",
+    o: "---",
+    p: ".--.",
+    q: "--.-",
+    r: ".-.",
+    s: "...",
+    t: "-",
+    u: "..-",
+    v: "...-",
+    w: ".--",
+    x: "-..-",
+    y: "-.--",
+    z: "--.."
+  },
+  ru: {
+    "\u0430": ".-",
+    "\u0431": "-...",
+    "\u0432": ".--",
+    "\u0433": "--.",
+    "\u0434": "-..",
+    "\u0435": ".",
+    "\u0436": "...-",
+    "\u0437": "--..",
+    "\u0438": "..",
+    "\u0439": ".---",
+    "\u043A": "-.-",
+    "\u043B": ".-..",
+    "\u043C": "--",
+    "\u043D": "-.",
+    "\u043E": "---",
+    "\u043F": ".--.",
+    "\u0440": ".-.",
+    "\u0441": "...",
+    "\u0442": "-",
+    "\u0443": "..-",
+    "\u0444": "..-.",
+    "\u0445": "....",
+    "\u0446": "-.-.",
+    "\u0447": "---.",
+    "\u0448": "----",
+    "\u0449": "--.-",
+    "\u044A": "--.--",
+    "\u044B": "-.--",
+    "\u044C": "-..-",
+    "\u044D": "..-..",
+    "\u044E": "..--",
+    "\u044F": ".-.-"
+  },
+  ar: {
+    "\u0621": ".",
+    "\u0627": ".-",
+    "\u0628": "-...",
+    "\u062A": "-",
+    "\u062B": "-.-.",
+    "\u062C": ".---",
+    "\u062D": "....",
+    "\u062E": "---",
+    "\u062F": "-..",
+    "\u0630": "--..",
+    "\u0631": ".-.",
+    "\u0632": "---.",
+    "\u0633": "...",
+    "\u0634": "----",
+    "\u0635": "-..-",
+    "\u0636": "...-",
+    "\u0637": "..-",
+    "\u0638": "-.--",
+    "\u0639": ".-.-",
+    "\u063A": "--.",
+    "\u0641": "..-.",
+    "\u0642": "--.-",
+    "\u0643": "-.-",
+    "\u0644": ".-..",
+    "\u0645": "--",
+    "\u0646": "-.",
+    "\u0647": "..-..",
+    "\u0648": ".--",
+    "\u064A": ".."
+  },
+  ja: {
+    "\u30A2": "--.--",
+    "\u30A4": ".-",
+    "\u30A6": "..-",
+    "\u30A8": "-.---",
+    "\u30AA": ".-...",
+    "\u30AB": ".-..",
+    "\u30AD": "-.-..",
+    "\u30AF": "...-",
+    "\u30B1": "-.--",
+    "\u30B3": "----",
+    "\u30B5": "-.-.-",
+    "\u30B7": "--.-.",
+    "\u30B9": "---.-",
+    "\u30BB": ".---.",
+    "\u30BD": "---.",
+    "\u30BF": "-.",
+    "\u30C1": "..-.",
+    "\u30C4": ".--.",
+    "\u30C6": ".-.--",
+    "\u30C8": "..-..",
+    "\u30CA": ".-.",
+    "\u30CB": "-.-.",
+    "\u30CC": "....",
+    "\u30CD": "--.-",
+    "\u30CE": "..--",
+    "\u30CF": "-...",
+    "\u30D2": "--..-",
+    "\u30D5": "--..",
+    "\u30D8": ".",
+    "\u30DB": "-..",
+    "\u30DE": "-..-",
+    "\u30DF": "..-.-",
+    "\u30E0": "-",
+    "\u30E1": "-...-",
+    "\u30E2": "-..-.",
+    "\u30E4": ".--",
+    "\u30E6": "-..--",
+    "\u30E8": "--",
+    "\u30E9": "...",
+    "\u30EA": "--.",
+    "\u30EB": "-.--.",
+    "\u30EC": "---",
+    "\u30ED": ".-.-",
+    "\u30EF": "-.-",
+    "\u30F2": ".---",
+    "\u30F3": ".-.-."
   }
 };
-var lettersIn = (pack) => charsOf(ALPHABETS[pack]);
+var lettersIn = (pack) => Object.keys(CODES[pack]);
 var codeOf = (pack, letter) => CODES[pack][letter] ?? "";
 var DURATION_MS5 = 6e4;
 var LETTERS = 400;
 var WRONG_PAUSE_MS = 1e3;
-var MAX_CODE = 4;
+var maxCode = (pack) => Math.max(...Object.values(CODES[pack]).map((c) => c.length));
 function initialState26(raw, seed) {
   const { pack, task } = configFrom32(raw);
   const rng = Rng.fromSeed(`morse-master:${pack}:${task}:${seed}`);
@@ -76177,7 +76406,7 @@ function initialState26(raw, seed) {
   }
   return { pack, task, letters: letters2, index: 0, last: 0, right: 0, wrong: 0, answers: [], over: false };
 }
-var isCode = (s) => s.length >= 1 && s.length <= MAX_CODE && /^[.-]+$/.test(s);
+var isCode = (pack, s) => s.length >= 1 && s.length <= maxCode(pack) && /^[.-]+$/.test(s);
 function read9(s, action) {
   if (s.over || s.index >= LETTERS || typeof action !== "object" || action === null) return null;
   if ("stop" in action) return action.stop === true ? { stop: true } : null;
@@ -76185,7 +76414,7 @@ function read9(s, action) {
   const ms = measuredMs(a.ms, DURATION_MS5 - 1);
   if (typeof a.answer !== "string" || ms === null) return null;
   const answer = a.answer;
-  const valid2 = s.task === "read" ? codeOf(s.pack, answer) !== "" : isCode(answer);
+  const valid2 = s.task === "read" ? codeOf(s.pack, answer) !== "" : isCode(s.pack, answer);
   if (!valid2) return null;
   const lastWrong = s.answers.at(-1)?.right === false;
   const least = Math.max(
@@ -76242,7 +76471,14 @@ var manifest63 = defineManifest({
       label: "packOption",
       values: [
         { value: "en", label: "packEn", defaultIn: ["en"] },
-        { value: "bg", label: "packBg", defaultIn: ["bg"] }
+        { value: "bg", label: "packBg", defaultIn: ["bg"] },
+        { value: "de", label: "packDe", defaultIn: ["de"] },
+        { value: "es", label: "packEs", defaultIn: ["es"] },
+        { value: "fr", label: "packFr", defaultIn: ["fr"] },
+        { value: "pt", label: "packPt", defaultIn: ["pt"] },
+        { value: "ru", label: "packRu", defaultIn: ["ru"] },
+        { value: "ar", label: "packAr", defaultIn: ["ar"] },
+        { value: "ja", label: "packJa", defaultIn: ["ja"] }
       ]
     },
     {
@@ -76254,7 +76490,7 @@ var manifest63 = defineManifest({
       ]
     }
   ],
-  contentPacks: ["en", "bg"],
+  contentPacks: ["en", "bg", "de", "es", "fr", "pt", "ru", "ar", "ja"],
   rated: false,
   hiddenInformation: false,
   orientation: "any",
@@ -76289,6 +76525,104 @@ var manifest63 = defineManifest({
       order: "desc",
       device: true,
       when: { pack: "bg", task: "send" }
+    },
+    {
+      id: "de-read",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "de", task: "read" }
+    },
+    {
+      id: "de-send",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "de", task: "send" }
+    },
+    {
+      id: "es-read",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "es", task: "read" }
+    },
+    {
+      id: "es-send",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "es", task: "send" }
+    },
+    {
+      id: "fr-read",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "fr", task: "read" }
+    },
+    {
+      id: "fr-send",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "fr", task: "send" }
+    },
+    {
+      id: "pt-read",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "pt", task: "read" }
+    },
+    {
+      id: "pt-send",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "pt", task: "send" }
+    },
+    {
+      id: "ru-read",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "ru", task: "read" }
+    },
+    {
+      id: "ru-send",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "ru", task: "send" }
+    },
+    {
+      id: "ar-read",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "ar", task: "read" }
+    },
+    {
+      id: "ar-send",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "ar", task: "send" }
+    },
+    {
+      id: "ja-read",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "ja", task: "read" }
+    },
+    {
+      id: "ja-send",
+      metric: "score",
+      order: "desc",
+      device: true,
+      when: { pack: "ja", task: "send" }
     }
   ],
   achievements: [

@@ -11,8 +11,9 @@
 // one; after a wrong one, the keys rest for a second. The clock starts on
 // the frame that draws the first letter. Pausing starts the run over after
 // the countdown.
-import { createElement, useEffect, useEffectEvent, useRef, useState } from "react";
+import { createElement, Fragment, useEffect, useEffectEvent, useRef, useState } from "react";
 
+import { ALPHABETS, charsOf, isWordLang } from "@kefche/game-sdk";
 import { HAPTICS, vibrate, type GameContext } from "@kefche/game-sdk/browser";
 import {
   KIT_CSS,
@@ -48,6 +49,60 @@ import { createSounds, type Sounds } from "./sounds";
 import { createKeyer, type Keyer } from "./tones";
 
 const timeKey = (config: Config) => `${config.pack}-${config.task}`;
+
+/** A letter as shown: capitals where the language has them; kana as they are. */
+const show = (pack: Pack, letter: string): string =>
+  isWordLang(pack) ? shownLetter(pack, letter) : letter;
+
+/** Keys of a language's keyboard that its table has no code for (Arabic ة), shown as unused. */
+function unused(pack: Pack): Record<string, "miss"> {
+  if (!isWordLang(pack)) return {};
+  return Object.fromEntries(
+    charsOf(ALPHABETS[pack])
+      .filter((l) => codeOf(pack, l) === "")
+      .map((l) => [l, "miss" as const]),
+  );
+}
+
+/** Empty places before a kana, so each row keeps the gojūon columns. */
+const GAPS_BEFORE: Readonly<Record<string, number>> = { ユ: 1, ヨ: 1, ヲ: 3 };
+
+/**
+ * Japanese has no letter keyboard: the 46 kana in gojūon order, five to a
+ * row, tapped to answer (Wabun code is read in kana).
+ */
+function KanaPad({
+  disabled,
+  label,
+  onLetter,
+}: {
+  disabled: boolean;
+  label: string;
+  onLetter: (letter: string) => void;
+}) {
+  return (
+    <div className="gmm-kana" role="group" aria-label={label} lang="ja">
+      {lettersIn("ja").map((kana) => (
+        <Fragment key={kana}>
+          {/* The ya and wa rows keep the table's columns: ヤ _ ユ _ ヨ, ワ _ _ _ ヲ. */}
+          {Array.from({ length: GAPS_BEFORE[kana] ?? 0 }, (_, i) => (
+            <span key={i} aria-hidden="true" />
+          ))}
+          <button
+            type="button"
+            className="gk-key"
+            disabled={disabled}
+            onClick={() => {
+              onLetter(kana);
+            }}
+          >
+            {kana}
+          </button>
+        </Fragment>
+      ))}
+    </div>
+  );
+}
 /** Literal keys for the tasks' names and descriptions. */
 const TASK_KEYS: Record<Task, { name: string; detail: string }> = {
   read: { name: "taskRead", detail: "taskReadDetail" },
@@ -86,7 +141,7 @@ function Chart({
       <dl lang={pack}>
         {lettersIn(pack).map((letter) => (
           <div key={letter}>
-            <dt>{shownLetter(pack, letter)}</dt>
+            <dt>{show(pack, letter)}</dt>
             <dd>
               <Code code={codeOf(pack, letter)} label={spoken(codeOf(pack, letter))} />
             </dd>
@@ -197,14 +252,16 @@ function Game({
     else setKeyed(sofar);
   }
 
+  // Typing answers in the word kit's languages (kana come from the pad).
+  const typing = state?.pack ?? pack;
   useTypedKeys(
-    state?.pack ?? pack,
+    isWordLang(typing) ? typing : "en",
     {
       onLetter: (l) => {
         answer(l, performance.now());
       },
     },
-    playing && state?.task === "read",
+    playing && state?.task === "read" && isWordLang(typing),
   );
   const onKey = useEffectEvent((event: KeyboardEvent) => {
     if (event.ctrlKey || event.metaKey || event.altKey || event.repeat) return;
@@ -286,7 +343,7 @@ function Game({
   const prevLetter = state.letters[state.index - 1] ?? "";
   const prevCode = codeOf(state.pack, prevLetter);
   const left = Math.max(0, DURATION_MS - now);
-  const shown = shownLetter(state.pack, letter);
+  const shown = show(state.pack, letter);
   return (
     <div className="gk gmm">
       <style>{KIT_CSS + WORD_CSS + SPEED_CSS + CSS}</style>
@@ -348,15 +405,14 @@ function Game({
           <p className="gmm-last" role="status">
             {prev && prevLetter
               ? t(prev.right ? "wasRight" : "wasWrong", {
-                  letter: shownLetter(state.pack, prevLetter),
+                  letter: show(state.pack, prevLetter),
                   code: spoken(prevCode),
                 })
               : ""}
           </p>
           {prev && !prev.right && prevLetter ? (
             <p className="gmm-fix" aria-hidden="true" lang={state.pack}>
-              <strong>{shownLetter(state.pack, prevLetter)}</strong>{" "}
-              <Code code={prevCode} label="" />
+              <strong>{show(state.pack, prevLetter)}</strong> <Code code={prevCode} label="" />
             </p>
           ) : null}
           {state.task === "read" ? (
@@ -371,15 +427,28 @@ function Game({
               >
                 {t("playAgain")}
               </button>
-              <LetterKeyboard
-                lang={state.pack}
-                text={text}
-                disabled={!active}
-                onLetter={(l) => {
-                  answer(l, performance.now());
-                }}
-              />
-              <LayoutSwitch lang={state.pack} text={text} />
+              {isWordLang(state.pack) ? (
+                <>
+                  <LetterKeyboard
+                    lang={state.pack}
+                    text={text}
+                    states={unused(state.pack)}
+                    disabled={!active}
+                    onLetter={(l) => {
+                      answer(l, performance.now());
+                    }}
+                  />
+                  <LayoutSwitch lang={state.pack} text={text} />
+                </>
+              ) : (
+                <KanaPad
+                  disabled={!active}
+                  label={text.keyboard}
+                  onLetter={(l) => {
+                    answer(l, performance.now());
+                  }}
+                />
+              )}
             </>
           ) : (
             <div className="gmm-keys" role="group" aria-label={t("morseKey")}>
@@ -435,6 +504,8 @@ export function mount(container: HTMLElement, context: GameContext) {
 }
 
 const CSS = `
+.gmm-kana { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.3rem; width: 100%; max-width: 22rem; margin-inline: auto; }
+.gmm-kana .gk-key { min-height: 2.6rem; font-size: 1.2rem; }
 .gmm { max-width: 34rem; margin-inline: auto; }
 .gmm-bar { width: 100%; height: 0.6rem; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
 .gmm-bar > span { display: block; height: 100%; background: var(--brand); }

@@ -4,7 +4,7 @@
   "description": "Juega gratis a Maestro del Morse: aprende el código Morse con la vista y el oído, leyendo y enviando letras contra el reloj.",
   "about": [
     "Maestro del Morse es un minuto de código Morse, letra a letra. Lee un código, dibujado como puntos y rayas y reproducido como pitidos, y responde con su letra; o mira una letra y envía tú su código con las teclas de punto y raya. Cada acierto es un punto, y la siguiente letra llega al momento.",
-    "En inglés aprendes el Morse internacional, el código que los radioaficionados aún usan, para las 26 letras de la A a la Z. En búlgaro es la tabla cirílica para las 30 letras del alfabeto búlgaro, de la А a la Я. La tabla del código bajo el menú muestra cada letra con su código, para que aprendas antes de jugar y repases después las que fallaste.",
+    "En inglés aprendes el Morse internacional, el código que los radioaficionados aún usan, para las 26 letras de la A a la Z. En búlgaro es la tabla cirílica para las 30 letras del alfabeto búlgaro, de la А a la Я. La tabla del código bajo el menú muestra cada letra con su código, para que aprendas antes de jugar y repases después las que fallaste. El alemán, el español, el francés y el portugués también usan el Morse internacional (el alemán añade Ä, Ö y Ü, y el español la Ñ), el ruso su tabla cirílica, el árabe su propio Morse y el japonés el código wabun para el katakana.",
     "Una respuesta equivocada te muestra el código correcto y bloquea las teclas un segundo, así que adivinar no compensa. Bate tu récord en este dispositivo en cada tarea, o compite con hasta siete amigos en una sala privada o pública con las mismas letras. Las clasificaciones guardan las mejores puntuaciones de cada alfabeto y tarea, medidas en el dispositivo de cada jugador."
   ],
   "howToPlay": [
@@ -18,7 +18,7 @@
     "Teléfonos y tabletas: toca las teclas de letras (Leer) o las de punto y raya (Enviar).",
     "Teclado: escribe la letra (Leer), o pulsa . para un punto y - para una raya (Enviar).",
     "Volver a oír repite los pitidos. Siguen tus ajustes de sonido, y el código siempre se dibuja también.",
-    "En búlgaro, un teclado sin cirílico escribe de forma fonética (A da А).",
+    "Un teclado sin las letras del idioma también las escribe: el búlgaro por sonido (A da А), el ruso y el árabe según dónde están sus teclas. En japonés, responde con las teclas de kana.",
     "Pausa o vuelve a empezar desde la barra sobre el juego. Al pausar, el minuto empieza de nuevo."
   ],
   "tips": [
@@ -39,7 +39,7 @@
     },
     {
       "question": "¿Qué código Morse usa el juego?",
-      "answer": "En inglés, el Morse internacional (el estándar de la UIT) para las letras de la A a la Z. En búlgaro, la tabla cirílica tal como la usa Bulgaria, donde la Ъ y la Ь toman los códigos de la X y la Y."
+      "answer": "En inglés, el Morse internacional (el estándar de la UIT) para las letras de la A a la Z. En búlgaro, la tabla cirílica tal como la usa Bulgaria, donde la Ъ y la Ь toman los códigos de la X y la Y. Alemán, español, francés y portugués: Morse internacional, con Ä, Ö y Ü en alemán y Ñ en español (en francés y portugués las tildes no cuentan). Ruso: la tabla cirílica, donde Ъ es --.-- y Ь es -..-. Árabe: el Morse árabe para las 28 letras y la hamza. Japonés: el código wabun para los 46 katakana."
     },
     {
       "question": "¿Hay penalización por un error?",
@@ -78,7 +78,14 @@
     "chart": "Tabla del código",
     "packOption": "Alfabeto",
     "packEn": "inglés (latino)",
-    "packBg": "búlgaro (cirílico)"
+    "packBg": "búlgaro (cirílico)",
+    "packDe": "alemán (latino)",
+    "packEs": "español (latino)",
+    "packFr": "francés (latino)",
+    "packPt": "portugués (latino)",
+    "packRu": "ruso (cirílico)",
+    "packAr": "árabe",
+    "packJa": "japonés (wabun)"
   },
   "achievements": {
     "played": {
@@ -94,6 +101,20 @@
     "en-read": "Más aciertos · inglés, leer",
     "en-send": "Más aciertos · inglés, enviar",
     "bg-read": "Más aciertos · búlgaro, leer",
-    "bg-send": "Más aciertos · búlgaro, enviar"
+    "bg-send": "Más aciertos · búlgaro, enviar",
+    "de-read": "Más aciertos · alemán, leer",
+    "es-read": "Más aciertos · español, leer",
+    "fr-read": "Más aciertos · francés, leer",
+    "pt-read": "Más aciertos · portugués, leer",
+    "ru-read": "Más aciertos · ruso, leer",
+    "ar-read": "Más aciertos · árabe, leer",
+    "ja-read": "Más aciertos · japonés, leer",
+    "de-send": "Más aciertos · alemán, enviar",
+    "es-send": "Más aciertos · español, enviar",
+    "fr-send": "Más aciertos · francés, enviar",
+    "pt-send": "Más aciertos · portugués, enviar",
+    "ru-send": "Más aciertos · ruso, enviar",
+    "ar-send": "Más aciertos · árabe, enviar",
+    "ja-send": "Más aciertos · japonés, enviar"
   }
 }

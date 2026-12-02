@@ -4,7 +4,7 @@
   "description": "Play Morse Master free: learn Morse code by sight and sound, reading and sending letters against the clock, alone or in a race.",
   "about": [
     "Morse Master is a minute of Morse code, one letter at a time. Read a code, drawn as dots and dashes and played as beeps, and answer with its letter; or see a letter and send its code yourself with the dot and dash keys. Every right answer is a point, and the next letter comes straight away.",
-    "In English you learn International Morse, the code radio amateurs still use, for the 26 letters from A to Z. In Bulgarian it's the Cyrillic table for all 30 letters of the Bulgarian alphabet, from А to Я. The code chart under the menu shows every letter with its code, so you can learn before you play and check the ones you missed afterwards.",
+    "In English you learn International Morse, the code radio amateurs still use, for the 26 letters from A to Z. In Bulgarian it's the Cyrillic table for all 30 letters of the Bulgarian alphabet, from А to Я. The code chart under the menu shows every letter with its code, so you can learn before you play and check the ones you missed afterwards. German, Spanish, French and Portuguese use International Morse too (German adds Ä, Ö and Ü, Spanish Ñ), Russian its Cyrillic table, Arabic its own Morse table, and Japanese the Wabun code over katakana.",
     "A wrong answer shows you the right code and rests the keys for a second, so guessing doesn't pay. Beat your best on this device for each task, or race up to seven friends in a private or public room on the same letters. Leaderboards keep the best scores for each alphabet and task, measured on each player's own device."
   ],
   "howToPlay": [
@@ -18,7 +18,7 @@
     "Phones and tablets: tap the letter keys (Read) or the dot and dash keys (Send).",
     "Keyboard: type the letter (Read), or press . for a dot and - for a dash (Send).",
     "Play again repeats the beeps. They follow your sound settings, and the code is always drawn too.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
+    "A keyboard without the language's letters types them too: Bulgarian phonetically (A gives А), Russian and Arabic by where their keys sit. In Japanese, answer with the kana keys.",
     "Pause or start again from the bar above the game. Pausing starts the minute over."
   ],
   "tips": [
@@ -39,7 +39,7 @@
     },
     {
       "question": "Which Morse code does the game use?",
-      "answer": "In English, International Morse (the ITU standard) for the letters A to Z. In Bulgarian, the Cyrillic table as Bulgaria uses it, where Ъ and Ь take the codes of X and Y."
+      "answer": "In English, International Morse (the ITU standard) for the letters A to Z. In Bulgarian, the Cyrillic table as Bulgaria uses it, where Ъ and Ь take the codes of X and Y. German, Spanish, French and Portuguese: International Morse, with Ä, Ö and Ü in German and Ñ in Spanish (accents are folded in French and Portuguese). Russian: the Cyrillic table, where Ъ is --.-- and Ь is -..-. Arabic: Arabic Morse for the 28 letters and the hamza. Japanese: Wabun code for the 46 katakana."
     },
     {
       "question": "Is there a penalty for a wrong answer?",
@@ -78,7 +78,14 @@
     "chart": "Code chart",
     "packOption": "Alphabet",
     "packEn": "English (Latin)",
-    "packBg": "Bulgarian (Cyrillic)"
+    "packBg": "Bulgarian (Cyrillic)",
+    "packDe": "German (Latin)",
+    "packEs": "Spanish (Latin)",
+    "packFr": "French (Latin)",
+    "packPt": "Portuguese (Latin)",
+    "packRu": "Russian (Cyrillic)",
+    "packAr": "Arabic",
+    "packJa": "Japanese (Wabun)"
   },
   "achievements": {
     "played": {
@@ -94,6 +101,20 @@
     "en-read": "Most right · English, read",
     "en-send": "Most right · English, send",
     "bg-read": "Most right · Bulgarian, read",
-    "bg-send": "Most right · Bulgarian, send"
+    "bg-send": "Most right · Bulgarian, send",
+    "de-read": "Most right · German, read",
+    "es-read": "Most right · Spanish, read",
+    "fr-read": "Most right · French, read",
+    "pt-read": "Most right · Portuguese, read",
+    "ru-read": "Most right · Russian, read",
+    "ar-read": "Most right · Arabic, read",
+    "ja-read": "Most right · Japanese, read",
+    "de-send": "Most right · German, send",
+    "es-send": "Most right · Spanish, send",
+    "fr-send": "Most right · French, send",
+    "pt-send": "Most right · Portuguese, send",
+    "ru-send": "Most right · Russian, send",
+    "ar-send": "Most right · Arabic, send",
+    "ja-send": "Most right · Japanese, send"
   }
 }
