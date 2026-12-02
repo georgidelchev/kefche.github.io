@@ -43501,7 +43501,7 @@ var manifest49 = defineManifest({
 });
 
 // packages/games/letter-grid/engine/index.ts
-var PACKS6 = ["en", "bg"];
+var PACKS6 = ["en", "bg", "de", "es", "fr", "pt", "ru", "ar"];
 var configFrom23 = (raw) => {
   const r = raw;
   return {
@@ -43514,7 +43514,13 @@ var MIN_LENGTH3 = 3;
 var ENOUGH = { 4: 40, 5: 90 };
 var BAG = {
   en: "eeeeeeeeeeeeaaaaaaaaaiiiiiiiiioooooooonnnnnnrrrrrrttttttllllssssssuuuuddddgggbbccmmppffhhvvwwyykjxqz",
-  bg: "\u0430\u0430\u0430\u0430\u0430\u0430\u0430\u0430\u0430\u0430\u043E\u043E\u043E\u043E\u043E\u043E\u043E\u043E\u043E\u043E\u0435\u0435\u0435\u0435\u0435\u0435\u0435\u0435\u0438\u0438\u0438\u0438\u0438\u0438\u0438\u0438\u0438\u0442\u0442\u0442\u0442\u0442\u0442\u043D\u043D\u043D\u043D\u043D\u043D\u0440\u0440\u0440\u0440\u0440\u0441\u0441\u0441\u0441\u0441\u0441\u0432\u0432\u0432\u0432\u0432\u043B\u043B\u043B\u043B\u043A\u043A\u043A\u043A\u0434\u0434\u0434\u0434\u0434\u043F\u043F\u043F\u043C\u043C\u043C\u043C\u0437\u0437\u0437\u044F\u044F\u0431\u0431\u0431\u0433\u0433\u0443\u0443\u0443\u0447\u044A\u044A\u0436\u0436\u0439\u0448\u0446\u0449\u0444\u0445\u044C\u044E"
+  bg: "\u0430\u0430\u0430\u0430\u0430\u0430\u0430\u0430\u0430\u0430\u043E\u043E\u043E\u043E\u043E\u043E\u043E\u043E\u043E\u043E\u0435\u0435\u0435\u0435\u0435\u0435\u0435\u0435\u0438\u0438\u0438\u0438\u0438\u0438\u0438\u0438\u0438\u0442\u0442\u0442\u0442\u0442\u0442\u043D\u043D\u043D\u043D\u043D\u043D\u0440\u0440\u0440\u0440\u0440\u0441\u0441\u0441\u0441\u0441\u0441\u0432\u0432\u0432\u0432\u0432\u043B\u043B\u043B\u043B\u043A\u043A\u043A\u043A\u0434\u0434\u0434\u0434\u0434\u043F\u043F\u043F\u043C\u043C\u043C\u043C\u0437\u0437\u0437\u044F\u044F\u0431\u0431\u0431\u0433\u0433\u0443\u0443\u0443\u0447\u044A\u044A\u0436\u0436\u0439\u0448\u0446\u0449\u0444\u0445\u044C\u044E",
+  de: "eeeeeeeeeeeeeeeeennnnnnnnnrrrrrrrrttttttttssssssiiiiiiaaaaahhhhhlllllgggguuucccbboommffddkkzpvw\xFC\xE4\xF6",
+  es: "aaaaaaaaaaaaaaeeeeeeeeeeeooooooooorrrrrrrrriiiiiiiisssssssnnnnnnntttttcccccddddllllmmmuuupppbbgvfhjz\xF1",
+  fr: "eeeeeeeeeeeeeeeerrrrrrrrriiiiiiiiiaaaaaaaasssssssstttttttnnnnnnnoooooouuuuccccllllpppmmmddggbfvhqz",
+  pt: "aaaaaaaaaaaaaaeeeeeeeeeeeoooooooooorrrrrrrrriiiiiiiissssssssnnnnnntttttcccccdddddmmmmuuulllpppvvggbfhzj",
+  ru: "\u043E\u043E\u043E\u043E\u043E\u043E\u043E\u043E\u043E\u0430\u0430\u0430\u0430\u0430\u0430\u0430\u0430\u0430\u0435\u0435\u0435\u0435\u0435\u0435\u0435\u0435\u0438\u0438\u0438\u0438\u0438\u0438\u0438\u0442\u0442\u0442\u0442\u0442\u0442\u0441\u0441\u0441\u0441\u0441\u0441\u043D\u043D\u043D\u043D\u043D\u043D\u0440\u0440\u0440\u0440\u0440\u0440\u043B\u043B\u043B\u043B\u043B\u0432\u0432\u0432\u0432\u043F\u043F\u043F\u043F\u043A\u043A\u043A\u0443\u0443\u0443\u0434\u0434\u0434\u043C\u043C\u043C\u044C\u044C\u044F\u044F\u0437\u0437\u044B\u044B\u0431\u0431\u0433\u0439\u0447\u0436\u0448\u044E\u0445\u0446",
+  ar: "\u0627\u0627\u0627\u0627\u0627\u0627\u0627\u0627\u0627\u0627\u0627\u0627\u0627\u0627\u064A\u064A\u064A\u064A\u064A\u064A\u064A\u064A\u064A\u064A\u062A\u062A\u062A\u062A\u062A\u062A\u062A\u062A\u0645\u0645\u0645\u0645\u0645\u0645\u0646\u0646\u0646\u0646\u0646\u0646\u0631\u0631\u0631\u0631\u0631\u0631\u0644\u0644\u0644\u0644\u0644\u0648\u0648\u0648\u0648\u0648\u0647\u0647\u0647\u0647\u0628\u0628\u0628\u0628\u0639\u0639\u0639\u0639\u062F\u062F\u062F\u0643\u0643\u0643\u0642\u0642\u0642\u0633\u0633\u0633\u0641\u0641\u062D\u062D\u0629\u0629\u062C\u062C\u062E\u0637\u0635\u0634\u0636\u0632\u0630\u063A\u062B"
 };
 function neighbours2(size, cell) {
   const r = Math.floor(cell / size);
@@ -43631,7 +43637,13 @@ var manifest50 = defineManifest({
       label: "packOption",
       values: [
         { value: "en", label: "packEn", defaultIn: ["en"] },
-        { value: "bg", label: "packBg", defaultIn: ["bg"] }
+        { value: "bg", label: "packBg", defaultIn: ["bg"] },
+        { value: "de", label: "packDe", defaultIn: ["de"] },
+        { value: "es", label: "packEs", defaultIn: ["es"] },
+        { value: "fr", label: "packFr", defaultIn: ["fr"] },
+        { value: "pt", label: "packPt", defaultIn: ["pt"] },
+        { value: "ru", label: "packRu", defaultIn: ["ru"] },
+        { value: "ar", label: "packAr", defaultIn: ["ar"] }
       ]
     },
     {
@@ -43643,7 +43655,7 @@ var manifest50 = defineManifest({
       ]
     }
   ],
-  contentPacks: ["en", "bg"],
+  contentPacks: ["en", "bg", "de", "es", "fr", "pt", "ru", "ar"],
   lexicons: ["all", "common"],
   rated: false,
   hiddenInformation: false,
@@ -43652,8 +43664,23 @@ var manifest50 = defineManifest({
   renderer: "dom",
   estimatedMinutes: [3, 4],
   leaderboards: [
-    { id: "best-4", metric: "score", order: "desc", when: { size: 4 } },
-    { id: "best-5", metric: "score", order: "desc", when: { size: 5 } }
+    // English's keep their first ids.
+    { id: "best-4", metric: "score", order: "desc", when: { pack: "en", size: 4 } },
+    { id: "best-5", metric: "score", order: "desc", when: { pack: "en", size: 5 } },
+    { id: "best-4-bg", metric: "score", order: "desc", when: { pack: "bg", size: 4 } },
+    { id: "best-5-bg", metric: "score", order: "desc", when: { pack: "bg", size: 5 } },
+    { id: "best-4-de", metric: "score", order: "desc", when: { pack: "de", size: 4 } },
+    { id: "best-5-de", metric: "score", order: "desc", when: { pack: "de", size: 5 } },
+    { id: "best-4-es", metric: "score", order: "desc", when: { pack: "es", size: 4 } },
+    { id: "best-5-es", metric: "score", order: "desc", when: { pack: "es", size: 5 } },
+    { id: "best-4-fr", metric: "score", order: "desc", when: { pack: "fr", size: 4 } },
+    { id: "best-5-fr", metric: "score", order: "desc", when: { pack: "fr", size: 5 } },
+    { id: "best-4-pt", metric: "score", order: "desc", when: { pack: "pt", size: 4 } },
+    { id: "best-5-pt", metric: "score", order: "desc", when: { pack: "pt", size: 5 } },
+    { id: "best-4-ru", metric: "score", order: "desc", when: { pack: "ru", size: 4 } },
+    { id: "best-5-ru", metric: "score", order: "desc", when: { pack: "ru", size: 5 } },
+    { id: "best-4-ar", metric: "score", order: "desc", when: { pack: "ar", size: 4 } },
+    { id: "best-5-ar", metric: "score", order: "desc", when: { pack: "ar", size: 5 } }
   ],
   achievements: [
     { id: "played", icon: "repeat", metric: "played", tiers: [1, 25, 100] },

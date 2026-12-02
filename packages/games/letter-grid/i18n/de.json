@@ -1,11 +1,11 @@
 {
   "name": "Buchstabengitter",
   "tagline": "Verbinde benachbarte Buchstaben zu Wörtern, bevor die Zeit abläuft.",
-  "description": "Spiele Buchstabengitter kostenlos: Finde in drei Minuten Wörter aus benachbarten Buchstaben in einem 4×4- oder 5×5-Gitter.",
+  "description": "Spiele Buchstabengitter kostenlos: Finde in drei Minuten Wörter aus benachbarten Buchstaben in einem 4×4- oder 5×5-Gitter. In acht Sprachen.",
   "about": [
     "Bei Buchstabengitter bekommst du ein Quadrat aus Buchstaben und drei Minuten. Finde Wörter, indem du Buchstaben verbindest, die sich berühren: waagerecht, senkrecht oder diagonal, wobei jedes Feld pro Wort höchstens einmal vorkommt. Jedes Wort braucht mindestens drei Buchstaben und muss im Wörterbuch des Spiels stehen.",
     "Längere Wörter sind mehr wert: Drei oder vier Buchstaben bringen einen Punkt, fünf zwei, sechs drei, sieben fünf und acht oder mehr elf. Ein 5 × 5-Gitter enthält weit mehr Wörter als ein 4 × 4-Gitter, und jedes Gitter wird geprüft, bevor du es siehst, damit es genug zu finden gibt.",
-    "Wenn die Zeit um ist, siehst du deine Punkte und die Wörter, die du hättest finden können. Spiel auf Englisch oder Bulgarisch, behalte deinen Rekord für jede Größe auf diesem Gerät oder tritt online im genau gleichen Gitter gegen Freunde an."
+    "Wenn die Zeit um ist, siehst du deine Punkte und die Wörter, die du hättest finden können. Spiel auf Deutsch, Englisch, Bulgarisch, Spanisch, Französisch, Portugiesisch, Russisch oder Arabisch, behalte deinen Rekord für jede Größe auf diesem Gerät oder tritt online im genau gleichen Gitter gegen Freunde an."
   ],
   "howToPlay": [
     "Wähle eine Größe. Das Gitter erscheint, und drei Minuten beginnen.",
@@ -17,7 +17,7 @@
   "controls": [
     "Smartphone und Tablet: Tippe sich berührende Buchstaben nacheinander an oder zieh durch sie hindurch; wenn du den Finger hebst, wird das Wort abgeschickt.",
     "Maus: Klicke die Buchstaben an oder zieh durch sie hindurch.",
-    "Tastatur: Schreib das Wort (sein Weg leuchtet auf), mit der Rücktaste nimmst du einen Buchstaben zurück, mit Enter schickst du es ab.",
+    "Tastatur: Schreib das Wort (sein Weg leuchtet auf), mit der Rücktaste nimmst du einen Buchstaben zurück, mit Enter schickst du es ab. Eine Tastatur ohne die Buchstaben der Sprache schreibt sie trotzdem: Bulgarisch lautgetreu (A ergibt А), Russisch und Arabisch nach der Lage ihrer Tasten.",
     "Tippe den letzten Buchstaben noch einmal an, um ein angetipptes Wort abzuschicken. Pausieren kannst du über die Leiste oben; die Zeit in der Pause zählt nicht."
   ],
   "tips": [
@@ -42,7 +42,7 @@
     },
     {
       "question": "In welchen Sprachen kann ich spielen?",
-      "answer": "Vorerst auf Englisch und Bulgarisch. Weitere Sprachen kommen mit ihren Wörterbüchern."
+      "answer": "In acht: Deutsch, Englisch, Bulgarisch, Spanisch, Französisch, Portugiesisch, Russisch und Arabisch, jeweils mit eigenen Buchstaben, eigenem Wörterbuch und eigenen Bestenlisten (in manchen Sprachen stecken mehr Wörter im Gitter). Akzente zählen nicht (É ist E), aber jede Sprache behält ihre eigenen Buchstaben, etwa Ñ im Spanischen und Ä, Ö und Ü im Deutschen; ß wird als SS gezählt. Hindi, Japanisch und Chinesisch werden mit Vokalzeichen, Kana und Schriftzeichen geschrieben, die nicht in ein Buchstabengitter passen, darum gibt es das Buchstabengitter dort nicht."
     },
     {
       "question": "Wie funktionieren Rennen?",
@@ -75,6 +75,12 @@
     "packOption": "Buchstaben auf",
     "packEn": "Englisch",
     "packBg": "Bulgarisch",
+    "packDe": "Deutsch",
+    "packEs": "Spanisch",
+    "packFr": "Französisch",
+    "packPt": "Portugiesisch",
+    "packRu": "Russisch",
+    "packAr": "Arabisch",
     "size": "Größe",
     "size4": "4 × 4",
     "size5": "5 × 5"
@@ -90,7 +96,21 @@
     }
   },
   "leaderboards": {
-    "best-4": "Bestes Ergebnis · 4 × 4",
-    "best-5": "Bestes Ergebnis · 5 × 5"
+    "best-4": "Bestes Ergebnis · 4 × 4 · Englisch",
+    "best-4-bg": "Bestes Ergebnis · 4 × 4 · Bulgarisch",
+    "best-4-de": "Bestes Ergebnis · 4 × 4 · Deutsch",
+    "best-4-es": "Bestes Ergebnis · 4 × 4 · Spanisch",
+    "best-4-fr": "Bestes Ergebnis · 4 × 4 · Französisch",
+    "best-4-pt": "Bestes Ergebnis · 4 × 4 · Portugiesisch",
+    "best-4-ru": "Bestes Ergebnis · 4 × 4 · Russisch",
+    "best-4-ar": "Bestes Ergebnis · 4 × 4 · Arabisch",
+    "best-5": "Bestes Ergebnis · 5 × 5 · Englisch",
+    "best-5-bg": "Bestes Ergebnis · 5 × 5 · Bulgarisch",
+    "best-5-de": "Bestes Ergebnis · 5 × 5 · Deutsch",
+    "best-5-es": "Bestes Ergebnis · 5 × 5 · Spanisch",
+    "best-5-fr": "Bestes Ergebnis · 5 × 5 · Französisch",
+    "best-5-pt": "Bestes Ergebnis · 5 × 5 · Portugiesisch",
+    "best-5-ru": "Bestes Ergebnis · 5 × 5 · Russisch",
+    "best-5-ar": "Bestes Ergebnis · 5 × 5 · Arabisch"
   }
 }

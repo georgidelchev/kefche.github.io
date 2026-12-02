@@ -1,11 +1,11 @@
 {
   "name": "Rejilla de letras",
   "tagline": "Une letras vecinas en palabras antes de que se acabe el tiempo.",
-  "description": "Juega gratis a Rejilla de letras: encuentra palabras uniendo letras vecinas en una cuadrícula de 4 × 4 o 5 × 5 en tres minutos.",
+  "description": "Juega gratis a Rejilla de letras: encuentra palabras uniendo letras vecinas en una cuadrícula de 4 × 4 o 5 × 5 en tres minutos. En español y siete idiomas más.",
   "about": [
     "Rejilla de letras te da un cuadrado de letras y tres minutos. Encuentra palabras uniendo letras que se tocan: en horizontal, en vertical o en diagonal, usando cada casilla como mucho una vez por palabra. Cada palabra necesita tres letras o más y tiene que estar en el diccionario del juego.",
     "Las palabras más largas valen más: tres o cuatro letras suman un punto, cinco letras dos, seis tres, siete cinco, y ocho o más, once. Una cuadrícula de 5 × 5 tiene muchas más palabras que una de 4 × 4, y cada cuadrícula se comprueba antes de que la veas para asegurar que hay mucho que encontrar.",
-    "Cuando se acaba el tiempo ves tu puntuación y las palabras que podías haber encontrado. Juega en inglés o en búlgaro, guarda tu récord para cada tamaño en este dispositivo o compite online con amigos en exactamente la misma cuadrícula."
+    "Cuando se acaba el tiempo ves tu puntuación y las palabras que podías haber encontrado. Juega en español, inglés, búlgaro, alemán, francés, portugués, ruso o árabe, guarda tu récord para cada tamaño en este dispositivo o compite online con amigos en exactamente la misma cuadrícula."
   ],
   "howToPlay": [
     "Elige un tamaño. Aparece la cuadrícula y empiezan tres minutos.",
@@ -17,7 +17,7 @@
   "controls": [
     "Teléfonos y tabletas: toca letras que se tocan una tras otra, o arrastra por ellas; al levantar el dedo se envía la palabra.",
     "Ratón: haz clic o arrastra por las letras.",
-    "Teclado: escribe la palabra (su camino se ilumina), Retroceso para quitar una letra, Intro para enviarla.",
+    "Teclado: escribe la palabra (su camino se ilumina), Retroceso para quitar una letra, Intro para enviarla. Un teclado sin las letras del idioma también las escribe: el búlgaro por sonido (A da А), el ruso y el árabe según dónde están sus teclas.",
     "Toca otra vez la última letra para enviar una palabra tocada. Pausa desde la barra de arriba; el tiempo en pausa no cuenta."
   ],
   "tips": [
@@ -42,7 +42,7 @@
     },
     {
       "question": "¿En qué idiomas puedo jugar?",
-      "answer": "Por ahora en inglés y búlgaro. Llegarán más idiomas con sus diccionarios."
+      "answer": "En ocho: español, inglés, búlgaro, alemán, francés, portugués, ruso y árabe, cada uno con sus letras, su diccionario y sus clasificaciones (en algunos idiomas las cuadrículas esconden más palabras). Las tildes no cuentan (É es E), pero cada idioma conserva sus letras, como la Ñ en español y Ä, Ö y Ü en alemán. El hindi, el japonés y el chino se escriben con signos vocálicos, kana y caracteres que no caben en una cuadrícula de letras, así que Rejilla de letras no está en esos idiomas."
     },
     {
       "question": "¿Cómo funcionan las carreras?",
@@ -75,6 +75,12 @@
     "packOption": "Letras en",
     "packEn": "inglés",
     "packBg": "búlgaro",
+    "packDe": "alemán",
+    "packEs": "español",
+    "packFr": "francés",
+    "packPt": "portugués",
+    "packRu": "ruso",
+    "packAr": "árabe",
     "size": "Tamaño",
     "size4": "4 × 4",
     "size5": "5 × 5"
@@ -90,7 +96,21 @@
     }
   },
   "leaderboards": {
-    "best-4": "Mejor puntuación · 4 × 4",
-    "best-5": "Mejor puntuación · 5 × 5"
+    "best-4": "Mejor puntuación · 4 × 4 · inglés",
+    "best-4-bg": "Mejor puntuación · 4 × 4 · búlgaro",
+    "best-4-de": "Mejor puntuación · 4 × 4 · alemán",
+    "best-4-es": "Mejor puntuación · 4 × 4 · español",
+    "best-4-fr": "Mejor puntuación · 4 × 4 · francés",
+    "best-4-pt": "Mejor puntuación · 4 × 4 · portugués",
+    "best-4-ru": "Mejor puntuación · 4 × 4 · ruso",
+    "best-4-ar": "Mejor puntuación · 4 × 4 · árabe",
+    "best-5": "Mejor puntuación · 5 × 5 · inglés",
+    "best-5-bg": "Mejor puntuación · 5 × 5 · búlgaro",
+    "best-5-de": "Mejor puntuación · 5 × 5 · alemán",
+    "best-5-es": "Mejor puntuación · 5 × 5 · español",
+    "best-5-fr": "Mejor puntuación · 5 × 5 · francés",
+    "best-5-pt": "Mejor puntuación · 5 × 5 · portugués",
+    "best-5-ru": "Mejor puntuación · 5 × 5 · ruso",
+    "best-5-ar": "Mejor puntuación · 5 × 5 · árabe"
   }
 }

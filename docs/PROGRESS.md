@@ -4659,6 +4659,19 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
     - **Browser:** Chrome, 74/74. Served in the eight languages, 404 in Hindi, Japanese and Chinese; in each new language at 360 to 1280 px in both themes: the letters a seed's, their direction, a word tapped (+1) and again (already found), the seven-letter word typed (+12), both listed, the tiles' fit, axe and no errors. Arabic played to the end after two minutes: the seven-letter word and the missed words in Arabic, axe.
   - **Needs:** native review of the six seed lists.
 
+- [x] **Step 22, Letter Grid** in German, Spanish, French, Portuguese, Russian and Arabic:
+  - **Letter weights:** each letter's share of the language's common words, out of about 100, leaving out letters under 0.4 % (German j, y, x, q; Spanish q, x, y, k, w; Russian щ, ф, э, ъ; Arabic ظ and a lone hamza). A language's own letter stays once where it fell under that: German ö, Spanish ñ, and Portuguese z and j.
+  - **Grids** are still drawn until they hold 40 words (4 × 4) or 90 (5 × 5). Over 100 seeds each, every grid made it at the first or second draw, in 12 ms or less. They hold different numbers of words by language (median for 4 × 4: German and Russian 87, French 122, Spanish 163, Portuguese 320, Arabic 1,086, as Arabic's dictionary lists many short forms).
+  - **Boards per language and size**, since a score means something different in each: `best-4` and `best-5` are now English's (`when` gains `pack: "en"`), and the others are `best-4-<lang>` and `best-5-<lang>`, Bulgarian's too. Before launch, so only test scores sit on the English boards from Bulgarian games.
+  - **Arabic** runs right to left in the word being built; the verdict and found words are isolated (`<bdi>`), and the missed words carry the pack's language.
+  - **Text:** the description and about name the languages, the keyboard note covers keyboards without the language's letters, the FAQ lists the eight (folding, own boards, why not Hindi, Japanese or Chinese), tips in French, Portuguese, Russian and Arabic use their own letter pieces, and the pack and board labels, in all 11 locales.
+  - **Also fixed:** Russian pack names after "Буквы на" / "Слова на" in Anagrams, Hangman and Word Search were nominative ("на немецкий"); now prepositional (a commit of its own).
+  - **Checked:**
+    - **Repo checks:** the green chain; the server fixtures unchanged.
+    - **Engine check:** 5,528/5,528: 100 grids a language and size, each only of the language's letters and holding enough words; 20 played with ten of their words (traced, counted once, the result the points).
+    - **Browser:** Chrome, 85/85. Served in the eight languages, 404 in Hindi, Japanese and Chinese; in each new language at 360 to 1280 px in both themes and both sizes: a long word dragged, a short one tapped and tapped again (already found), one typed with its path lit, the points adding up, the word's direction, the grid's fit, axe and no errors. Arabic played to the end with its missed words.
+  - **Needs:** native review of the new text.
+
 ## Known issues
 
 - **Tables past Workers Free's daily limit (Phase 12):** a table game in a room (cards, Draw & Guess and the like) keeps trying to reach the arena server until 00:00 UTC, as real-time matches did before their fix. Its session could give up after 15 s and report `unreachable` the same way; a table has no bots on the device to offer, so the notice would offer Try again and leaving.

@@ -247,6 +247,8 @@ function Game({
   }
   const over = puzzle.screen === "over";
   const up = (w: string) => w.toLocaleUpperCase(state.pack);
+  // Arabic words run right to left, the rest left to right, whatever the page.
+  const dir = state.pack === "ar" ? "rtl" : "ltr";
   return (
     <div className="gk glg">
       <style>{KIT_CSS + WORD_CSS + CSS}</style>
@@ -266,12 +268,13 @@ function Game({
         <Summary context={context} state={state} newBest={puzzle.newBest} up={up} />
       ) : (
         <>
-          <p className="glg-word" aria-live="polite">
+          <p className="glg-word" aria-live="polite" dir={dir} lang={state.pack}>
             {word ? up(word) : " "}
           </p>
           <div
             className="glg-grid"
             role="grid"
+            lang={state.pack}
             aria-label={t("gridLabel")}
             style={{ gridTemplateRows: `repeat(${String(size)}, 1fr)` }}
             onPointerDown={onDown}
@@ -304,9 +307,12 @@ function Game({
             ))}
           </div>
           <p className="glg-verdict" role="status">
-            {verdict
-              ? `${up(verdict.word)}: ${t(VERDICT_KEYS[verdict.v], { points: pointsFor(verdict.word) })}`
-              : ""}
+            {verdict && (
+              <>
+                <bdi lang={state.pack}>{up(verdict.word)}</bdi>:{" "}
+                {t(VERDICT_KEYS[verdict.v], { points: pointsFor(verdict.word) })}
+              </>
+            )}
           </p>
           <div className="gk-bar">
             <button type="button" className="gk-btn" disabled={word === ""} onClick={clear}>
@@ -327,7 +333,7 @@ function Game({
           <ul className="glg-found" aria-label={t("foundLabel")}>
             {[...state.found].reverse().map((w) => (
               <li key={w}>
-                {up(w)} <span>+{pointsFor(w)}</span>
+                <bdi lang={state.pack}>{up(w)}</bdi> <span>+{pointsFor(w)}</span>
               </li>
             ))}
           </ul>
@@ -363,7 +369,7 @@ function Summary({
       {missed.length > 0 && (
         <>
           <p>{t("missed")}</p>
-          <ul className="glg-found glg-missed">
+          <ul className="glg-found glg-missed" lang={state.pack}>
             {missed.map((w) => (
               <li key={w}>{up(w)}</li>
             ))}

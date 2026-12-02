@@ -28,7 +28,7 @@ import {
   type RaceEngine,
 } from "@kefche/game-sdk";
 
-export const PACKS = ["en", "bg"] as const;
+export const PACKS = ["en", "bg", "de", "es", "fr", "pt", "ru", "ar"] as const;
 export type Pack = (typeof PACKS)[number];
 export const SIZES = [4, 5] as const;
 export type Size = (typeof SIZES)[number];
@@ -51,10 +51,21 @@ export const MIN_LENGTH = 3;
 /** The fewest words a grid of each size must hold. */
 const ENOUGH: Readonly<Record<Size, number>> = { 4: 40, 5: 90 };
 
-/** Letters as often as they're used (each repeated by its weight). */
+/**
+ * Letters as often as they're used (each repeated by its weight). The new
+ * languages' come from their common words (each letter's share of them, out
+ * of about 100, letters under 0.4 % left out), with a language's own letter
+ * kept once where it fell under that (German ö, Spanish ñ, Portuguese z and j).
+ */
 const BAG: Readonly<Record<Pack, string>> = {
   en: "eeeeeeeeeeeeaaaaaaaaaiiiiiiiiioooooooonnnnnnrrrrrrttttttllllssssssuuuuddddgggbbccmmppffhhvvwwyykjxqz",
   bg: "ааааааааааооооооооооееееееееиииииииииттттттннннннрррррссссссвввввллллккккдддддпппммммзззяябббггууучъъжжйшцщфхью",
+  de: "eeeeeeeeeeeeeeeeennnnnnnnnrrrrrrrrttttttttssssssiiiiiiaaaaahhhhhlllllgggguuucccbboommffddkkzpvwüäö",
+  es: "aaaaaaaaaaaaaaeeeeeeeeeeeooooooooorrrrrrrrriiiiiiiisssssssnnnnnnntttttcccccddddllllmmmuuupppbbgvfhjzñ",
+  fr: "eeeeeeeeeeeeeeeerrrrrrrrriiiiiiiiiaaaaaaaasssssssstttttttnnnnnnnoooooouuuuccccllllpppmmmddggbfvhqz",
+  pt: "aaaaaaaaaaaaaaeeeeeeeeeeeoooooooooorrrrrrrrriiiiiiiissssssssnnnnnntttttcccccdddddmmmmuuulllpppvvggbfhzj",
+  ru: "оооооооооаааааааааееееееееиииииииттттттссссссннннннррррррлллллввввппппкккууудддмммььяяззыыббгйчжшюхц",
+  ar: "ااااااااااااااييييييييييتتتتتتتتممممممننننننررررررلللللوووووههههببببععععدددكككقققسسسففححةةججخطصشضزذغث",
 };
 
 export type Action = { word: string; ms: number } | { stop: true };

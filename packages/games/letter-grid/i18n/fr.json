@@ -1,11 +1,11 @@
 {
   "name": "Grille de lettres",
   "tagline": "Reliez des lettres voisines en mots avant la fin du temps.",
-  "description": "Jouez gratuitement à Grille de lettres : trouvez des mots en reliant des lettres voisines dans une grille 4 × 4 ou 5 × 5 en trois minutes.",
+  "description": "Jouez gratuitement à Grille de lettres : trouvez des mots en reliant des lettres voisines dans une grille 4 × 4 ou 5 × 5 en trois minutes. En huit langues.",
   "about": [
     "La grille de lettres vous donne un carré de lettres et trois minutes. Trouvez des mots en reliant des lettres qui se touchent : horizontalement, verticalement ou en diagonale, chaque case une seule fois par mot. Chaque mot doit avoir au moins trois lettres et figurer dans le dictionnaire du jeu.",
     "Les mots longs valent plus : trois ou quatre lettres rapportent un point, cinq lettres deux, six lettres trois, sept lettres cinq, et huit ou plus onze. Une grille de 5 × 5 contient bien plus de mots qu'une 4 × 4, et chaque grille est vérifiée avant que vous la voyiez pour qu'il y ait beaucoup à trouver.",
-    "Quand le temps est écoulé, vous voyez votre score et les mots que vous auriez pu trouver. Jouez en anglais ou en bulgare, gardez votre record pour chaque taille sur cet appareil, ou faites la course en ligne contre vos amis sur la même grille."
+    "Quand le temps est écoulé, vous voyez votre score et les mots que vous auriez pu trouver. Jouez en français, anglais, bulgare, allemand, espagnol, portugais, russe ou arabe, gardez votre record pour chaque taille sur cet appareil, ou faites la course en ligne contre vos amis sur la même grille."
   ],
   "howToPlay": [
     "Choisissez une taille. La grille apparaît et trois minutes commencent.",
@@ -17,11 +17,11 @@
   "controls": [
     "Téléphones et tablettes : touchez des lettres voisines l'une après l'autre, ou glissez dessus ; lever le doigt envoie le mot.",
     "Souris : cliquez sur les lettres ou glissez dessus.",
-    "Clavier : tapez le mot (son chemin s'allume), Retour arrière pour enlever une lettre, Entrée pour l'envoyer.",
+    "Clavier : tapez le mot (son chemin s'allume), Retour arrière pour enlever une lettre, Entrée pour l'envoyer. Un clavier sans les lettres de la langue les tape quand même : le bulgare phonétiquement (A donne А), le russe et l'arabe selon la place de leurs touches.",
     "Touchez à nouveau la dernière lettre pour envoyer un mot formé au toucher. Mettez en pause depuis la barre au-dessus ; le temps de pause ne compte pas."
   ],
   "tips": [
-    "Cherchez d'abord les morceaux courants : en anglais, TH, ING, ER et ED apparaissent dans beaucoup de mots.",
+    "Cherchez d'abord les morceaux courants : ES, ER, RE, ENT et ON apparaissent dans beaucoup de mots.",
     "Les pluriels comptent : si vous trouvez un mot, essayez d'ajouter un S.",
     "Les mots longs valent bien plus : cherchez-les quand les courts se font rares.",
     "Parcourez la grille lettre par lettre, en regardant quels mots commencent à chacune.",
@@ -42,7 +42,7 @@
     },
     {
       "question": "Dans quelles langues puis-je jouer ?",
-      "answer": "En anglais et en bulgare pour l'instant. D'autres langues arrivent avec leurs dictionnaires."
+      "answer": "En huit : français, anglais, bulgare, allemand, espagnol, portugais, russe et arabe, chacune avec ses lettres, son dictionnaire et ses classements (dans certaines langues, les grilles cachent plus de mots). Les accents ne comptent pas (É vaut E), mais chaque langue garde ses propres lettres, comme le Ñ en espagnol et Ä, Ö et Ü en allemand. Le hindi, le japonais et le chinois s'écrivent avec des signes de voyelle, des kana et des caractères qui ne tiennent pas dans une grille de lettres ; Grille de lettres n'y est donc pas proposé."
     },
     {
       "question": "Comment fonctionnent les courses ?",
@@ -75,6 +75,12 @@
     "packOption": "Lettres en",
     "packEn": "anglais",
     "packBg": "bulgare",
+    "packDe": "allemand",
+    "packEs": "espagnol",
+    "packFr": "français",
+    "packPt": "portugais",
+    "packRu": "russe",
+    "packAr": "arabe",
     "size": "Taille",
     "size4": "4 × 4",
     "size5": "5 × 5"
@@ -90,7 +96,21 @@
     }
   },
   "leaderboards": {
-    "best-4": "Meilleur score · 4 × 4",
-    "best-5": "Meilleur score · 5 × 5"
+    "best-4": "Meilleur score · 4 × 4 · anglais",
+    "best-4-bg": "Meilleur score · 4 × 4 · bulgare",
+    "best-4-de": "Meilleur score · 4 × 4 · allemand",
+    "best-4-es": "Meilleur score · 4 × 4 · espagnol",
+    "best-4-fr": "Meilleur score · 4 × 4 · français",
+    "best-4-pt": "Meilleur score · 4 × 4 · portugais",
+    "best-4-ru": "Meilleur score · 4 × 4 · russe",
+    "best-4-ar": "Meilleur score · 4 × 4 · arabe",
+    "best-5": "Meilleur score · 5 × 5 · anglais",
+    "best-5-bg": "Meilleur score · 5 × 5 · bulgare",
+    "best-5-de": "Meilleur score · 5 × 5 · allemand",
+    "best-5-es": "Meilleur score · 5 × 5 · espagnol",
+    "best-5-fr": "Meilleur score · 5 × 5 · français",
+    "best-5-pt": "Meilleur score · 5 × 5 · portugais",
+    "best-5-ru": "Meilleur score · 5 × 5 · russe",
+    "best-5-ar": "Meilleur score · 5 × 5 · arabe"
   }
 }

@@ -1,11 +1,11 @@
 {
   "name": "Letter Grid",
   "tagline": "Join touching letters into words before the time runs out.",
-  "description": "Play Letter Grid free: find words by joining neighbouring letters in a 4 × 4 or 5 × 5 grid in three minutes. In English or Bulgarian.",
+  "description": "Play Letter Grid free: find words by joining neighbouring letters in a 4 × 4 or 5 × 5 grid in three minutes. In eight languages.",
   "about": [
     "Letter Grid gives you a square of letters and three minutes. Find words by joining letters that touch: across, up and down, or diagonally, using each square at most once in a word. Every word needs three letters or more and has to be in the game's dictionary.",
     "Longer words are worth more: three or four letters score one point, five letters two, six letters three, seven letters five, and eight or more eleven. A 5 × 5 grid holds far more words than a 4 × 4, and every grid is checked before you see it to make sure there's plenty to find.",
-    "When the time is up you see your score and the words you could have found. Play in English or Bulgarian, keep your best for each size on this device, or race friends online on the very same grid."
+    "When the time is up you see your score and the words you could have found. Play in English, Bulgarian, German, Spanish, French, Portuguese, Russian or Arabic, keep your best for each size on this device, or race friends online on the very same grid."
   ],
   "howToPlay": [
     "Choose a size. The grid appears and three minutes begin.",
@@ -17,7 +17,7 @@
   "controls": [
     "Phones and tablets: tap touching letters one after another, or drag through them; lifting your finger sends the word.",
     "Mouse: click or drag through the letters.",
-    "Keyboard: type the word (its path lights up), Backspace to take a letter back, Enter to send it.",
+    "Keyboard: type the word (its path lights up), Backspace to take a letter back, Enter to send it. A keyboard without the language's letters types them too: Bulgarian phonetically (A gives А), Russian and Arabic by where their keys sit.",
     "Tap the last letter again to send a tapped word. Pause from the bar above; paused time doesn't count."
   ],
   "tips": [
@@ -42,7 +42,7 @@
     },
     {
       "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "answer": "In eight: English, Bulgarian, German, Spanish, French, Portuguese, Russian and Arabic, each with its own letters, dictionary and boards (grids hold more words in some languages than others). Accents don't count (É is E), but each language keeps its own letters, such as Ñ in Spanish and Ä, Ö and Ü in German. Hindi, Japanese and Chinese are written with vowel signs, kana and characters that don't suit a grid of letters, so Letter Grid isn't offered in them."
     },
     {
       "question": "How do races work?",
@@ -75,6 +75,12 @@
     "packOption": "Letters in",
     "packEn": "English",
     "packBg": "Bulgarian",
+    "packDe": "German",
+    "packEs": "Spanish",
+    "packFr": "French",
+    "packPt": "Portuguese",
+    "packRu": "Russian",
+    "packAr": "Arabic",
     "size": "Size",
     "size4": "4 × 4",
     "size5": "5 × 5"
@@ -90,7 +96,21 @@
     }
   },
   "leaderboards": {
-    "best-4": "Best score · 4 × 4",
-    "best-5": "Best score · 5 × 5"
+    "best-4": "Best score · 4 × 4 · English",
+    "best-4-bg": "Best score · 4 × 4 · Bulgarian",
+    "best-4-de": "Best score · 4 × 4 · German",
+    "best-4-es": "Best score · 4 × 4 · Spanish",
+    "best-4-fr": "Best score · 4 × 4 · French",
+    "best-4-pt": "Best score · 4 × 4 · Portuguese",
+    "best-4-ru": "Best score · 4 × 4 · Russian",
+    "best-4-ar": "Best score · 4 × 4 · Arabic",
+    "best-5": "Best score · 5 × 5 · English",
+    "best-5-bg": "Best score · 5 × 5 · Bulgarian",
+    "best-5-de": "Best score · 5 × 5 · German",
+    "best-5-es": "Best score · 5 × 5 · Spanish",
+    "best-5-fr": "Best score · 5 × 5 · French",
+    "best-5-pt": "Best score · 5 × 5 · Portuguese",
+    "best-5-ru": "Best score · 5 × 5 · Russian",
+    "best-5-ar": "Best score · 5 × 5 · Arabic"
   }
 }

@@ -1,11 +1,11 @@
 {
   "name": "Grade de letras",
   "tagline": "Ligue letras vizinhas em palavras antes que o tempo acabe.",
-  "description": "Jogue Grade de letras grátis: ache palavras ligando letras vizinhas numa grade 4 × 4 ou 5 × 5 em três minutos. Em inglês ou búlgaro.",
+  "description": "Jogue Grade de letras grátis: ache palavras ligando letras vizinhas numa grade 4 × 4 ou 5 × 5 em três minutos. Em português e mais sete idiomas.",
   "about": [
     "Grade de letras dá a você um quadrado de letras e três minutos. Ache palavras ligando letras que se tocam: na horizontal, na vertical ou na diagonal, usando cada casa no máximo uma vez por palavra. Cada palavra precisa ter três letras ou mais e estar no dicionário do jogo.",
     "Palavras mais longas valem mais: três ou quatro letras valem um ponto, cinco letras dois, seis letras três, sete letras cinco, e oito ou mais onze. Uma grade de 5 × 5 tem muito mais palavras que uma de 4 × 4, e cada grade é conferida antes de você vê-la, para garantir que haja bastante para achar.",
-    "Quando o tempo acaba, você vê a sua pontuação e as palavras que podia ter achado. Jogue em inglês ou búlgaro, guarde o seu recorde para cada tamanho neste dispositivo, ou dispute uma corrida online com amigos exatamente na mesma grade."
+    "Quando o tempo acaba, você vê a sua pontuação e as palavras que podia ter achado. Jogue em português, inglês, búlgaro, alemão, espanhol, francês, russo ou árabe, guarde o seu recorde para cada tamanho neste dispositivo, ou dispute uma corrida online com amigos exatamente na mesma grade."
   ],
   "howToPlay": [
     "Escolha um tamanho. A grade aparece e começam três minutos.",
@@ -17,11 +17,11 @@
   "controls": [
     "Celulares e tablets: toque em letras vizinhas uma depois da outra, ou deslize por elas; levantar o dedo envia a palavra.",
     "Mouse: clique nas letras ou arraste por elas.",
-    "Teclado: digite a palavra (o caminho dela acende), Backspace para tirar uma letra, Enter para enviar.",
+    "Teclado: digite a palavra (o caminho dela acende), Backspace para tirar uma letra, Enter para enviar. Um teclado sem as letras do idioma também as digita: o búlgaro pelo som (A dá А), o russo e o árabe pela posição das teclas.",
     "Toque de novo na última letra para enviar uma palavra formada com toques. Pause pela barra acima; o tempo em pausa não conta."
   ],
   "tips": [
-    "Procure primeiro pedaços comuns: em inglês, TH, ING, ER e ED aparecem em muitas palavras.",
+    "Procure primeiro pedaços comuns: -AR, -ER, -OS, -AS e QU aparecem em muitas palavras.",
     "Plurais contam: se achar uma palavra, tente acrescentar um S.",
     "Palavras longas valem muito mais, então procure por elas quando as curtas ficarem escassas.",
     "Percorra a grade letra por letra, vendo quais palavras começam em cada uma.",
@@ -42,7 +42,7 @@
     },
     {
       "question": "Em quais idiomas posso jogar?",
-      "answer": "Em inglês e búlgaro, por enquanto. Outros idiomas chegam com os seus dicionários."
+      "answer": "Em oito: português, inglês, búlgaro, alemão, espanhol, francês, russo e árabe, cada um com suas letras, seu dicionário e suas classificações (em alguns idiomas as grades escondem mais palavras). Acentos e cedilha não contam (É vale E, Ç vale C), mas cada idioma mantém as próprias letras, como o Ñ no espanhol e Ä, Ö e Ü no alemão. Híndi, japonês e chinês se escrevem com sinais de vogal, kana e caracteres que não cabem numa grade de letras, por isso Grade de letras não é oferecido neles."
     },
     {
       "question": "Como funcionam as corridas?",
@@ -75,6 +75,12 @@
     "packOption": "Letras em",
     "packEn": "inglês",
     "packBg": "búlgaro",
+    "packDe": "alemão",
+    "packEs": "espanhol",
+    "packFr": "francês",
+    "packPt": "português",
+    "packRu": "russo",
+    "packAr": "árabe",
     "size": "Tamanho",
     "size4": "4 × 4",
     "size5": "5 × 5"
@@ -90,7 +96,21 @@
     }
   },
   "leaderboards": {
-    "best-4": "Melhor pontuação · 4 × 4",
-    "best-5": "Melhor pontuação · 5 × 5"
+    "best-4": "Melhor pontuação · 4 × 4 · inglês",
+    "best-4-bg": "Melhor pontuação · 4 × 4 · búlgaro",
+    "best-4-de": "Melhor pontuação · 4 × 4 · alemão",
+    "best-4-es": "Melhor pontuação · 4 × 4 · espanhol",
+    "best-4-fr": "Melhor pontuação · 4 × 4 · francês",
+    "best-4-pt": "Melhor pontuação · 4 × 4 · português",
+    "best-4-ru": "Melhor pontuação · 4 × 4 · russo",
+    "best-4-ar": "Melhor pontuação · 4 × 4 · árabe",
+    "best-5": "Melhor pontuação · 5 × 5 · inglês",
+    "best-5-bg": "Melhor pontuação · 5 × 5 · búlgaro",
+    "best-5-de": "Melhor pontuação · 5 × 5 · alemão",
+    "best-5-es": "Melhor pontuação · 5 × 5 · espanhol",
+    "best-5-fr": "Melhor pontuação · 5 × 5 · francês",
+    "best-5-pt": "Melhor pontuação · 5 × 5 · português",
+    "best-5-ru": "Melhor pontuação · 5 × 5 · russo",
+    "best-5-ar": "Melhor pontuação · 5 × 5 · árabe"
   }
 }
