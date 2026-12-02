@@ -182,6 +182,8 @@ function Game({
   }
   const over = puzzle.screen === "over";
   const up = (w: string) => w.toLocaleUpperCase(state.pack);
+  // Arabic words run right to left, the rest left to right, whatever the page.
+  const dir = state.pack === "ar" ? "rtl" : "ltr";
   return (
     <div className="gk gan">
       <style>{KIT_CSS + WORD_CSS + CSS}</style>
@@ -201,17 +203,32 @@ function Game({
         <Summary context={context} state={state} newBest={puzzle.newBest} up={up} />
       ) : (
         <>
-          <div className="gan-word" dir="ltr" role="group" aria-label={t("yourWord")}>
+          <div
+            className="gan-word"
+            dir={dir}
+            lang={state.pack}
+            role="group"
+            aria-label={t("yourWord")}
+          >
             {Array.from({ length: 7 }, (_, i) => (
               <LetterTile key={i} lang={state.pack} letter={word ? charsOf(word)[i] : undefined} />
             ))}
           </div>
           <p className="gan-verdict" role="status">
-            {verdict
-              ? `${up(verdict.word)}: ${t(VERDICT_KEYS[verdict.v], { points: pointsFor(verdict.word) })}`
-              : ""}
+            {verdict && (
+              <>
+                <bdi lang={state.pack}>{up(verdict.word)}</bdi>:{" "}
+                {t(VERDICT_KEYS[verdict.v], { points: pointsFor(verdict.word) })}
+              </>
+            )}
           </p>
-          <div className="gan-tiles" dir="ltr" role="group" aria-label={t("lettersLabel")}>
+          <div
+            className="gan-tiles"
+            dir={dir}
+            lang={state.pack}
+            role="group"
+            aria-label={t("lettersLabel")}
+          >
             {shown.map((l, i) => (
               <button
                 // eslint-disable-next-line @eslint-react/no-array-index-key -- tiles keep their place
@@ -264,7 +281,7 @@ function Game({
           <ul className="gan-found" aria-label={t("foundLabel")}>
             {[...state.found].reverse().map((w) => (
               <li key={w}>
-                {up(w)} <span>+{pointsFor(w)}</span>
+                <bdi lang={state.pack}>{up(w)}</bdi> <span>+{pointsFor(w)}</span>
               </li>
             ))}
           </ul>
@@ -296,12 +313,13 @@ function Summary({
   return (
     <div className="gan-summary" role="status">
       <p className="gk-big">{t("pointsTotal", { n: state.points })}</p>
-      <p>{t("seven", { word: up(state.seed) })}</p>
+      {/* The word isolated (FSI … PDI), so an Arabic word reads right in any page. */}
+      <p>{t("seven", { word: `⁨${up(state.seed)}⁩` })}</p>
       {newBest && <p>{t("newBest")}</p>}
       {missed.length > 0 && (
         <>
           <p>{t("missed")}</p>
-          <ul className="gan-found gan-missed">
+          <ul className="gan-found gan-missed" lang={state.pack}>
             {missed.map((w) => (
               <li key={w}>{up(w)}</li>
             ))}

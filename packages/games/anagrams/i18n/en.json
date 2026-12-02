@@ -1,11 +1,11 @@
 {
   "name": "Anagrams",
   "tagline": "Seven letters, two minutes: how many words can you make?",
-  "description": "Play Anagrams free: make as many words as you can from seven letters in two minutes, checked against a dictionary. In English or Bulgarian.",
+  "description": "Play Anagrams free: make as many words as you can from seven letters in two minutes, checked against a dictionary. In eight languages.",
   "about": [
     "Anagrams gives you seven letters and two minutes. Make as many words as you can from them, three letters or longer, using each letter at most once in a word. Every set of letters hides at least one seven-letter word, and finding it is worth the most.",
     "Longer words score more: a three-letter word is worth one point, four letters two, five letters four, six letters seven and the full seven twelve. Every word is checked against the game's dictionary as you send it, so you know straight away whether it counts.",
-    "When the time is up you see the seven-letter word and the common words you could have made. Play in English or Bulgarian, keep your best on this device, or race friends online with the very same letters."
+    "When the time is up you see the seven-letter word and the common words you could have made. Play in English, Bulgarian, German, Spanish, French, Portuguese, Russian or Arabic, keep your best on this device, or race friends online with the very same letters."
   ],
   "howToPlay": [
     "Press Start. Seven letters appear and two minutes begin.",
@@ -17,7 +17,7 @@
   "controls": [
     "Phones and tablets: tap the letter tiles, then Enter. ⌫ takes a letter back; Shuffle mixes the tiles.",
     "Keyboard: type the letters, Backspace to take one back, Enter to send the word.",
-    "In Bulgarian, a keyboard without Cyrillic types phonetically (A gives А).",
+    "A keyboard without the language's letters types them too: Bulgarian phonetically (A gives А), Russian and Arabic by where their keys sit.",
     "Pause from the bar above the game; paused time doesn't count."
   ],
   "tips": [
@@ -42,7 +42,7 @@
     },
     {
       "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now. More languages are coming with their dictionaries."
+      "answer": "In eight: English, Bulgarian, German, Spanish, French, Portuguese, Russian and Arabic, each with its own dictionary and best score. Accents don't count (É is E), but each language keeps its own letters, such as Ñ in Spanish and Ä, Ö and Ü in German. Hindi, Japanese and Chinese are written with vowel signs, kana and characters that don't suit letter tiles, so Anagrams isn't offered in them."
     },
     {
       "question": "How do races work?",
@@ -75,7 +75,13 @@
     "missed": "Words you could have made:",
     "packOption": "Letters in",
     "packEn": "English",
-    "packBg": "Bulgarian"
+    "packBg": "Bulgarian",
+    "packDe": "German",
+    "packEs": "Spanish",
+    "packFr": "French",
+    "packPt": "Portuguese",
+    "packRu": "Russian",
+    "packAr": "Arabic"
   },
   "achievements": {
     "played": {
@@ -89,6 +95,12 @@
   },
   "leaderboards": {
     "best-en": "Best score · English",
-    "best-bg": "Best score · Bulgarian"
+    "best-bg": "Best score · Bulgarian",
+    "best-de": "Best score · German",
+    "best-es": "Best score · Spanish",
+    "best-fr": "Best score · French",
+    "best-pt": "Best score · Portuguese",
+    "best-ru": "Best score · Russian",
+    "best-ar": "Best score · Arabic"
   }
 }

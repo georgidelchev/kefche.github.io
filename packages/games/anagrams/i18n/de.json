@@ -1,11 +1,11 @@
 {
   "name": "Anagramme",
   "tagline": "Sieben Buchstaben, zwei Minuten: Wie viele Wörter schaffst du?",
-  "description": "Spiele Anagramme kostenlos: Bilde in zwei Minuten so viele Wörter wie möglich aus sieben Buchstaben, mit Wörterbuch. Auf Englisch oder Bulgarisch.",
+  "description": "Spiele Anagramme kostenlos: Bilde in zwei Minuten so viele Wörter wie möglich aus sieben Buchstaben, mit Wörterbuch. Auf Deutsch und in sieben weiteren Sprachen.",
   "about": [
     "Bei Anagramme bekommst du sieben Buchstaben und zwei Minuten. Bilde daraus so viele Wörter wie möglich, mit mindestens drei Buchstaben und jedem Buchstaben höchstens einmal pro Wort. In jeder Buchstabenmenge steckt mindestens ein Wort aus allen sieben, und das bringt am meisten.",
     "Längere Wörter bringen mehr Punkte: Ein Wort mit drei Buchstaben ist einen Punkt wert, mit vier zwei, mit fünf vier, mit sechs sieben und mit allen sieben zwölf. Jedes Wort wird beim Abschicken mit dem Wörterbuch des Spiels geprüft, sodass du sofort weißt, ob es zählt.",
-    "Wenn die Zeit um ist, siehst du das Wort aus sieben Buchstaben und die gängigen Wörter, die du hättest bilden können. Spiel auf Englisch oder Bulgarisch, behalte deinen Rekord auf diesem Gerät oder tritt online mit genau denselben Buchstaben gegen Freunde an."
+    "Wenn die Zeit um ist, siehst du das Wort aus sieben Buchstaben und die gängigen Wörter, die du hättest bilden können. Spiel auf Deutsch, Englisch, Bulgarisch, Spanisch, Französisch, Portugiesisch, Russisch oder Arabisch, behalte deinen Rekord auf diesem Gerät oder tritt online mit genau denselben Buchstaben gegen Freunde an."
   ],
   "howToPlay": [
     "Drücke auf Start. Sieben Buchstaben erscheinen, und zwei Minuten beginnen.",
@@ -17,7 +17,7 @@
   "controls": [
     "Smartphone und Tablet: Tippe die Buchstabenkacheln an, dann Enter. ⌫ nimmt einen Buchstaben zurück; „Mischen“ ordnet die Kacheln neu.",
     "Tastatur: Schreib die Buchstaben, mit der Rücktaste nimmst du einen zurück, mit Enter schickst du das Wort ab.",
-    "Auf Bulgarisch schreibt eine Tastatur ohne Kyrillisch lautgetreu (A ergibt А).",
+    "Eine Tastatur ohne die Buchstaben der Sprache schreibt sie trotzdem: Bulgarisch lautgetreu (A ergibt А), Russisch und Arabisch nach der Lage ihrer Tasten.",
     "Pausieren kannst du über die Leiste über dem Spiel; die Zeit in der Pause zählt nicht."
   ],
   "tips": [
@@ -42,7 +42,7 @@
     },
     {
       "question": "In welchen Sprachen kann ich spielen?",
-      "answer": "Vorerst auf Englisch und Bulgarisch. Weitere Sprachen kommen mit ihren Wörterbüchern."
+      "answer": "In acht: Deutsch, Englisch, Bulgarisch, Spanisch, Französisch, Portugiesisch, Russisch und Arabisch, jeweils mit eigenem Wörterbuch und eigener Bestenliste. Akzente zählen nicht (É ist E), aber jede Sprache behält ihre eigenen Buchstaben, etwa Ñ im Spanischen und Ä, Ö und Ü im Deutschen; ß wird als SS gezählt. Hindi, Japanisch und Chinesisch werden mit Vokalzeichen, Kana und Schriftzeichen geschrieben, die nicht auf Buchstabenplättchen passen, darum gibt es Anagramme dort nicht."
     },
     {
       "question": "Wie funktionieren Rennen?",
@@ -75,7 +75,13 @@
     "missed": "Wörter, die du hättest bilden können:",
     "packOption": "Buchstaben auf",
     "packEn": "Englisch",
-    "packBg": "Bulgarisch"
+    "packBg": "Bulgarisch",
+    "packDe": "Deutsch",
+    "packEs": "Spanisch",
+    "packFr": "Französisch",
+    "packPt": "Portugiesisch",
+    "packRu": "Russisch",
+    "packAr": "Arabisch"
   },
   "achievements": {
     "played": {
@@ -89,6 +95,12 @@
   },
   "leaderboards": {
     "best-en": "Bestes Ergebnis · Englisch",
-    "best-bg": "Bestes Ergebnis · Bulgarisch"
+    "best-bg": "Bestes Ergebnis · Bulgarisch",
+    "best-de": "Bestes Ergebnis · Deutsch",
+    "best-es": "Bestes Ergebnis · Spanisch",
+    "best-fr": "Bestes Ergebnis · Französisch",
+    "best-pt": "Bestes Ergebnis · Portugiesisch",
+    "best-ru": "Bestes Ergebnis · Russisch",
+    "best-ar": "Bestes Ergebnis · Arabisch"
   }
 }

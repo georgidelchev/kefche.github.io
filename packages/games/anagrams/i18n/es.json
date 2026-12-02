@@ -1,11 +1,11 @@
 {
   "name": "Anagramas",
   "tagline": "Siete letras, dos minutos: ¿cuántas palabras formas?",
-  "description": "Juega gratis a Anagramas: forma todas las palabras que puedas con siete letras en dos minutos, comprobadas en un diccionario. En inglés o búlgaro.",
+  "description": "Juega gratis a Anagramas: forma todas las palabras que puedas con siete letras en dos minutos, comprobadas en un diccionario. En español y siete idiomas más.",
   "about": [
     "Anagramas te da siete letras y dos minutos. Forma con ellas todas las palabras que puedas, de tres letras o más, usando cada letra como mucho una vez por palabra. Cada grupo de letras esconde al menos una palabra de siete letras, y encontrarla es lo que más vale.",
     "Las palabras más largas puntúan más: una de tres letras vale un punto, de cuatro dos, de cinco cuatro, de seis siete y la de siete, doce. Cada palabra se comprueba con el diccionario del juego al enviarla, así que sabes al momento si cuenta.",
-    "Cuando se acaba el tiempo ves la palabra de siete letras y las palabras comunes que podías haber formado. Juega en inglés o en búlgaro, guarda tu récord en este dispositivo o compite online con amigos con exactamente las mismas letras."
+    "Cuando se acaba el tiempo ves la palabra de siete letras y las palabras comunes que podías haber formado. Juega en español, inglés, búlgaro, alemán, francés, portugués, ruso o árabe, guarda tu récord en este dispositivo o compite online con amigos con exactamente las mismas letras."
   ],
   "howToPlay": [
     "Pulsa Empezar. Aparecen siete letras y empiezan dos minutos.",
@@ -17,7 +17,7 @@
   "controls": [
     "Teléfonos y tabletas: toca las fichas de letras y luego Intro. ⌫ quita una letra; Mezclar reordena las fichas.",
     "Teclado: escribe las letras, Retroceso para quitar una, Intro para enviar la palabra.",
-    "En búlgaro, un teclado sin cirílico escribe de forma fonética (A da А).",
+    "Un teclado sin las letras del idioma también las escribe: el búlgaro por sonido (A da А), el ruso y el árabe según dónde están sus teclas.",
     "Pausa desde la barra sobre el juego; el tiempo en pausa no cuenta."
   ],
   "tips": [
@@ -42,7 +42,7 @@
     },
     {
       "question": "¿En qué idiomas puedo jugar?",
-      "answer": "Por ahora en inglés y búlgaro. Llegarán más idiomas con sus diccionarios."
+      "answer": "En ocho: español, inglés, búlgaro, alemán, francés, portugués, ruso y árabe, cada uno con su diccionario y su mejor puntuación. Las tildes no cuentan (É es E), pero cada idioma conserva sus letras, como la Ñ en español y Ä, Ö y Ü en alemán. El hindi, el japonés y el chino se escriben con signos vocálicos, kana y caracteres que no caben en fichas de letras, así que Anagramas no está en esos idiomas."
     },
     {
       "question": "¿Cómo funcionan las carreras?",
@@ -75,7 +75,13 @@
     "missed": "Palabras que podías haber formado:",
     "packOption": "Letras en",
     "packEn": "inglés",
-    "packBg": "búlgaro"
+    "packBg": "búlgaro",
+    "packDe": "alemán",
+    "packEs": "español",
+    "packFr": "francés",
+    "packPt": "portugués",
+    "packRu": "ruso",
+    "packAr": "árabe"
   },
   "achievements": {
     "played": {
@@ -89,6 +95,12 @@
   },
   "leaderboards": {
     "best-en": "Mejor puntuación · inglés",
-    "best-bg": "Mejor puntuación · búlgaro"
+    "best-bg": "Mejor puntuación · búlgaro",
+    "best-de": "Mejor puntuación · alemán",
+    "best-es": "Mejor puntuación · español",
+    "best-fr": "Mejor puntuación · francés",
+    "best-pt": "Mejor puntuación · portugués",
+    "best-ru": "Mejor puntuación · ruso",
+    "best-ar": "Mejor puntuación · árabe"
   }
 }

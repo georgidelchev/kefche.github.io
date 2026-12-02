@@ -1,11 +1,11 @@
 {
   "name": "Anagramas",
   "tagline": "Sete letras, dois minutos: quantas palavras você forma?",
-  "description": "Jogue Anagramas grátis: forme o máximo de palavras com sete letras em dois minutos, conferidas no dicionário. Em inglês ou búlgaro.",
+  "description": "Jogue Anagramas grátis: forme o máximo de palavras com sete letras em dois minutos, conferidas no dicionário. Em português e mais sete idiomas.",
   "about": [
     "Anagramas dá a você sete letras e dois minutos. Forme com elas o máximo de palavras que conseguir, de três letras ou mais, usando cada letra no máximo uma vez por palavra. Todo conjunto de letras esconde pelo menos uma palavra de sete letras, e achá-la é o que vale mais.",
     "Palavras mais longas valem mais: uma palavra de três letras vale um ponto, de quatro letras dois, de cinco letras quatro, de seis letras sete, e a de sete letras doze. Cada palavra é conferida no dicionário do jogo assim que você a envia, então você sabe na hora se ela conta.",
-    "Quando o tempo acaba, você vê a palavra de sete letras e as palavras comuns que podia ter formado. Jogue em inglês ou búlgaro, guarde o seu recorde neste dispositivo, ou dispute uma corrida online com amigos com exatamente as mesmas letras."
+    "Quando o tempo acaba, você vê a palavra de sete letras e as palavras comuns que podia ter formado. Jogue em português, inglês, búlgaro, alemão, espanhol, francês, russo ou árabe, guarde o seu recorde neste dispositivo, ou dispute uma corrida online com amigos com exatamente as mesmas letras."
   ],
   "howToPlay": [
     "Aperte Começar. Aparecem sete letras e começam dois minutos.",
@@ -17,12 +17,12 @@
   "controls": [
     "Celulares e tablets: toque nas peças de letras e depois em Enter. ⌫ tira uma letra; Embaralhar mistura as peças.",
     "Teclado: digite as letras, Backspace para tirar uma, Enter para enviar a palavra.",
-    "Em búlgaro, um teclado sem cirílico digita de forma fonética (A vira А).",
+    "Um teclado sem as letras do idioma também as digita: o búlgaro pelo som (A dá А), o russo e o árabe pela posição das teclas.",
     "Pause pela barra acima do jogo; o tempo em pausa não conta."
   ],
   "tips": [
     "Embaralhe as peças quando travar: uma nova ordem mostra palavras novas.",
-    "Procure terminações comuns: em inglês, -ING, -ED, -ER e -S formam muitas palavras.",
+    "Procure terminações comuns: -AR, -ER, -IR, -OS e -AS formam muitas palavras.",
     "Ache cedo a palavra de sete letras: ela vale tanto quanto uma dúzia de palavras curtas.",
     "As palavras curtas se somam: as de três letras são fáceis de ver.",
     "Cada palavra encontrada sugere outras: troque uma letra, ou acrescente uma."
@@ -42,7 +42,7 @@
     },
     {
       "question": "Em quais idiomas posso jogar?",
-      "answer": "Em inglês e búlgaro, por enquanto. Outros idiomas chegam com os seus dicionários."
+      "answer": "Em oito: português, inglês, búlgaro, alemão, espanhol, francês, russo e árabe, cada um com seu dicionário e seu recorde. Acentos e cedilha não contam (É vale E, Ç vale C), mas cada idioma mantém as próprias letras, como o Ñ no espanhol e Ä, Ö e Ü no alemão. Híndi, japonês e chinês se escrevem com sinais de vogal, kana e caracteres que não cabem em peças de letras, por isso Anagramas não é oferecido neles."
     },
     {
       "question": "Como funcionam as corridas?",
@@ -75,7 +75,13 @@
     "missed": "Palavras que você podia ter formado:",
     "packOption": "Letras em",
     "packEn": "inglês",
-    "packBg": "búlgaro"
+    "packBg": "búlgaro",
+    "packDe": "alemão",
+    "packEs": "espanhol",
+    "packFr": "francês",
+    "packPt": "português",
+    "packRu": "russo",
+    "packAr": "árabe"
   },
   "achievements": {
     "played": {
@@ -89,6 +95,12 @@
   },
   "leaderboards": {
     "best-en": "Melhor pontuação · inglês",
-    "best-bg": "Melhor pontuação · búlgaro"
+    "best-bg": "Melhor pontuação · búlgaro",
+    "best-de": "Melhor pontuação · alemão",
+    "best-es": "Melhor pontuação · espanhol",
+    "best-fr": "Melhor pontuação · francês",
+    "best-pt": "Melhor pontuação · português",
+    "best-ru": "Melhor pontuação · russo",
+    "best-ar": "Melhor pontuação · árabe"
   }
 }

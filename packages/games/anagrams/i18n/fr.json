@@ -1,11 +1,11 @@
 {
   "name": "Anagrammes",
   "tagline": "Sept lettres, deux minutes : combien de mots ?",
-  "description": "Jouez gratuitement aux Anagrammes : formez le plus de mots possible avec sept lettres en deux minutes, vérifiés au dictionnaire. En anglais ou bulgare.",
+  "description": "Jouez gratuitement aux Anagrammes : formez le plus de mots possible avec sept lettres en deux minutes, vérifiés au dictionnaire. En français et sept autres langues.",
   "about": [
     "Anagrammes vous donne sept lettres et deux minutes. Formez autant de mots que possible, de trois lettres ou plus, en utilisant chaque lettre au plus une fois par mot. Chaque tirage cache au moins un mot de sept lettres, et c'est lui qui rapporte le plus.",
     "Les mots longs rapportent davantage : un mot de trois lettres vaut un point, de quatre deux, de cinq quatre, de six sept et le mot de sept lettres douze. Chaque mot est vérifié dans le dictionnaire du jeu à l'envoi, vous savez donc tout de suite s'il compte.",
-    "À la fin du temps, vous voyez le mot de sept lettres et les mots courants que vous auriez pu former. Jouez en anglais ou en bulgare, gardez votre record sur cet appareil ou affrontez vos amis en ligne avec exactement les mêmes lettres."
+    "À la fin du temps, vous voyez le mot de sept lettres et les mots courants que vous auriez pu former. Jouez en français, anglais, bulgare, allemand, espagnol, portugais, russe ou arabe, gardez votre record sur cet appareil ou affrontez vos amis en ligne avec exactement les mêmes lettres."
   ],
   "howToPlay": [
     "Appuyez sur Commencer. Sept lettres apparaissent et deux minutes commencent.",
@@ -17,7 +17,7 @@
   "controls": [
     "Téléphones et tablettes : touchez les tuiles de lettres, puis Entrée. ⌫ retire une lettre ; Mélanger réordonne les tuiles.",
     "Clavier : tapez les lettres, Retour arrière pour en retirer une, Entrée pour envoyer le mot.",
-    "En bulgare, un clavier sans cyrillique tape de façon phonétique (A donne А).",
+    "Un clavier sans les lettres de la langue les tape quand même : le bulgare phonétiquement (A donne А), le russe et l'arabe selon la place de leurs touches.",
     "Mettez en pause depuis la barre au-dessus du jeu ; le temps de pause ne compte pas."
   ],
   "tips": [
@@ -42,7 +42,7 @@
     },
     {
       "question": "Dans quelles langues puis-je jouer ?",
-      "answer": "En anglais et en bulgare pour l'instant. D'autres langues arrivent avec leurs dictionnaires."
+      "answer": "En huit : français, anglais, bulgare, allemand, espagnol, portugais, russe et arabe, chacune avec son dictionnaire et son meilleur score. Les accents ne comptent pas (É vaut E), mais chaque langue garde ses propres lettres, comme le Ñ en espagnol et Ä, Ö et Ü en allemand. Le hindi, le japonais et le chinois s'écrivent avec des signes de voyelle, des kana et des caractères qui ne tiennent pas sur des tuiles de lettres ; les Anagrammes n'y sont donc pas proposées."
     },
     {
       "question": "Comment fonctionnent les courses ?",
@@ -75,7 +75,13 @@
     "missed": "Mots que vous auriez pu former :",
     "packOption": "Lettres en",
     "packEn": "anglais",
-    "packBg": "bulgare"
+    "packBg": "bulgare",
+    "packDe": "allemand",
+    "packEs": "espagnol",
+    "packFr": "français",
+    "packPt": "portugais",
+    "packRu": "russe",
+    "packAr": "arabe"
   },
   "achievements": {
     "played": {
@@ -89,6 +95,12 @@
   },
   "leaderboards": {
     "best-en": "Meilleur score · anglais",
-    "best-bg": "Meilleur score · bulgare"
+    "best-bg": "Meilleur score · bulgare",
+    "best-de": "Meilleur score · allemand",
+    "best-es": "Meilleur score · espagnol",
+    "best-fr": "Meilleur score · français",
+    "best-pt": "Meilleur score · portugais",
+    "best-ru": "Meilleur score · russe",
+    "best-ar": "Meilleur score · arabe"
   }
 }

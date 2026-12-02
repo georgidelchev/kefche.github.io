@@ -5,7 +5,9 @@
 // the whole seven 12. The score is the points, higher being better.
 //
 // - The letters come from the seed (a race's are everyone's): one of the
-//   language's seven-letter seed words (content packs), shuffled.
+//   language's seven-letter seed words (content packs), shuffled. Words are
+//   as the word kit folds them (`wordOf`): no accents, but each language's
+//   own letters (German ä ö ü, Spanish ñ), Arabic without vowel marks.
 // - A word counts if it's in the language's dictionary (`lexiconOf`,
 //   ADR-0050) and not found already. Each says when it came (ms after the
 //   letters appeared); one within 100 ms of the last doesn't count, nor any
@@ -26,10 +28,16 @@ import {
   type RaceEngine,
 } from "@kefche/game-sdk";
 
+import ar from "../content/ar.json";
 import bg from "../content/bg.json";
+import de from "../content/de.json";
 import en from "../content/en.json";
+import es from "../content/es.json";
+import fr from "../content/fr.json";
+import pt from "../content/pt.json";
+import ru from "../content/ru.json";
 
-export const PACKS = ["en", "bg"] as const;
+export const PACKS = ["en", "bg", "de", "es", "fr", "pt", "ru", "ar"] as const;
 export type Pack = (typeof PACKS)[number];
 
 export interface Config {
@@ -47,7 +55,16 @@ export const LETTERS = 7;
 /** Points by a word's length. */
 export const POINTS: Readonly<Record<number, number>> = { 3: 1, 4: 2, 5: 4, 6: 7, 7: 12 };
 
-const SEEDS: Readonly<Record<Pack, readonly string[]>> = { en: en.seeds, bg: bg.seeds };
+const SEEDS: Readonly<Record<Pack, readonly string[]>> = {
+  en: en.seeds,
+  bg: bg.seeds,
+  de: de.seeds,
+  es: es.seeds,
+  fr: fr.seeds,
+  pt: pt.seeds,
+  ru: ru.seeds,
+  ar: ar.seeds,
+};
 
 export type Action = { word: string; ms: number } | { stop: true };
 

@@ -4646,6 +4646,19 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
     - **Apply the migration** to the hosted database (dry run first, with the owner's word), with the push and the `submit-match` redeploy.
     - **Native review:** the six sets of answers.
 
+- [x] **Step 21, Anagrams** in German, Spanish, French, Portuguese, Russian and Arabic:
+  - **Seed words:** 400 seven-letter words a language, the most frequent in its frequency list (FrequencyWords) that are in its dictionary, not blocked, and make at least 20 common words (30 in Arabic, whose short words are many). No two share the same letters. I read each list through and left out names and places, nationalities, brands, curses and insults, and death, killing, weapons, drugs and alcohol (9 to 39 a language). Inflected forms stay, as in English (Portuguese _prestes_, Russian _сделали_).
+    - **Every set** holds at least 23 dictionary words (Russian; German 24, French 25, Spanish 30, Portuguese 47, Arabic 152) and 20 common ones.
+    - **Letters as the word kit folds them:** accents dropped, German ä ö ü and Spanish ñ kept (ß as ss), Russian ё as е, Arabic without vowel marks and a hamza's seat as its letter.
+  - **Boards:** a best score for each new language (`best-de` … `best-ar`), labelled in all 11 locales.
+  - **Arabic** runs right to left: the word being built, the tiles, and the words found and missed. A word in the verdict, the found list and the end's seven-letter word is isolated (`<bdi>`, FSI … PDI), so it reads right whichever way the page runs.
+  - **Text:** the description and about name the languages, the keyboard note covers Russian and Arabic, the FAQ lists the eight with how letters are folded and why Hindi, Japanese and Chinese are left out, tips use Portuguese, Russian and Arabic endings, and the pack labels, in all 11 locales.
+  - **Checked:**
+    - **Repo checks:** the green chain; the server fixtures unchanged.
+    - **Engine check:** 2,572/2,572: every seed a folded, seven-letter, unblocked dictionary word; 25 seeds a language played with up to 12 of their words each (each counted once, the seven worth 12, found again refused, the result the points); non-words and short words refused.
+    - **Browser:** Chrome, 74/74. Served in the eight languages, 404 in Hindi, Japanese and Chinese; in each new language at 360 to 1280 px in both themes: the letters a seed's, their direction, a word tapped (+1) and again (already found), the seven-letter word typed (+12), both listed, the tiles' fit, axe and no errors. Arabic played to the end after two minutes: the seven-letter word and the missed words in Arabic, axe.
+  - **Needs:** native review of the six seed lists.
+
 ## Known issues
 
 - **Tables past Workers Free's daily limit (Phase 12):** a table game in a room (cards, Draw & Guess and the like) keeps trying to reach the arena server until 00:00 UTC, as real-time matches did before their fix. Its session could give up after 15 s and report `unreachable` the same way; a table has no bots on the device to offer, so the notice would offer Try again and leaving.
