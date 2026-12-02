@@ -5,7 +5,7 @@
   "about": [
     "Construtor de palavras é um jogo de palavras cruzadas para dois a quatro jogadores. Cada jogador tem um suporte com sete peças de letras e, na sua vez, coloca algumas delas num tabuleiro de 15 × 15 para formar palavras que se ligam às que já estão lá, como uma cruzadinha que cresce enquanto vocês jogam.",
     "Cada peça vale pontos, mais nas letras raras, e casas coloridas do tabuleiro dobram ou triplicam uma letra ou uma palavra inteira. Cada palavra formada numa jogada precisa estar no dicionário do jogo, e cada uma pontua, então uma peça que forma duas palavras de uma vez conta duas vezes. Use as sete peças numa jogada para ganhar mais 50 pontos.",
-    "Jogue com amigos num dispositivo, passando-o entre as vezes para que ninguém veja as peças dos outros, ou online, ou contra bots de três níveis. Construtor de palavras é jogado em inglês e búlgaro, cada um com as suas peças: quantas de cada letra e quanto cada uma vale vêm do dicionário do próprio idioma. O tabuleiro e as casas de bônus são criação do kefche."
+    "Jogue com amigos num dispositivo, passando-o entre as vezes para que ninguém veja as peças dos outros, ou online, ou contra bots de três níveis. Construtor de palavras é jogado em português, inglês, búlgaro, alemão, espanhol, francês, russo e árabe, cada um com as suas peças: quantas de cada letra e quanto cada uma vale vêm do dicionário do próprio idioma. O tabuleiro e as casas de bônus são criação do kefche."
   ],
   "howToPlay": [
     "Escolha o idioma das palavras. Todos tiram sete peças do saco.",
@@ -17,7 +17,7 @@
   ],
   "controls": [
     "Toque numa peça do seu suporte e depois numa casa do tabuleiro. Toque numa peça colocada para retirá-la.",
-    "Teclado: percorra o tabuleiro com as setas e digite uma letra para colocá-la; a casa seguinte segue para a direita ou para baixo (aperte Espaço na casa, ou toque nela de novo, para mudar). Backspace retira a última peça, e Enter joga.",
+    "Teclado: percorra o tabuleiro com as setas e digite uma letra para colocá-la; a casa seguinte segue para a direita ou para baixo (aperte Espaço na casa, ou toque nela de novo, para mudar). Backspace retira a última peça, e Enter joga. Um teclado sem as letras do idioma também as digita: o búlgaro pelo som (A dá А), o russo e o árabe pela posição das teclas.",
     "Uma peça em branco pode ser qualquer letra: você escolhe qual ao colocá-la. Ela não vale pontos.",
     "Recolher pega de volta todas as peças colocadas, Embaralhar mistura o suporte, Trocar troca as peças que você escolher, e Passar encerra a sua vez."
   ],
@@ -35,7 +35,7 @@
     },
     {
       "question": "Quais palavras contam?",
-      "answer": "Palavras do dicionário do jogo nesse idioma, incluindo plurais e outras formas. Nomes próprios, abreviações e palavras com maiúscula não contam."
+      "answer": "Palavras do dicionário do jogo nesse idioma, incluindo plurais e outras formas. Nomes próprios e abreviações não contam; os substantivos alemães, escritos com maiúscula, contam."
     },
     {
       "question": "Os outros jogadores podem ver as minhas peças?",
@@ -47,7 +47,7 @@
     },
     {
       "question": "Em quais idiomas posso jogar?",
-      "answer": "Em inglês e búlgaro, por enquanto, cada um com as suas peças. Outros idiomas chegam com os seus dicionários."
+      "answer": "Em oito: português, inglês, búlgaro, alemão, espanhol, francês, russo e árabe, cada um com as suas peças. Acentos e cedilha não contam (É vale E, Ç vale C), mas cada idioma mantém as próprias letras, como o Ñ no espanhol e Ä, Ö e Ü no alemão. Em árabe, o tabuleiro vai da direita para a esquerda. Híndi, japonês e chinês se escrevem com sinais de vogal, kana e caracteres que não cabem em peças de letras, por isso Construtor de palavras não é oferecido neles."
     }
   ],
   "ui": {
@@ -95,6 +95,7 @@
     "passSure": "Passar? Toque outra vez",
     "swapClosed": "Para trocar, o saco precisa de {n} peças ou mais.",
     "typingAcross": "Digitação para a direita →",
+    "typingAcrossRtl": "Digitação para a esquerda ←",
     "typingDown": "Digitação para baixo ↓",
     "finalTitle": "Pontuação final",
     "finalLine": "{points} pontos (peças restantes: {change})",
@@ -104,7 +105,13 @@
     "logPlay": "{name}: {words}, {points} pontos",
     "packOption": "Palavras em",
     "packEn": "inglês",
-    "packBg": "búlgaro"
+    "packBg": "búlgaro",
+    "packDe": "alemão",
+    "packEs": "espanhol",
+    "packFr": "francês",
+    "packPt": "português",
+    "packRu": "russo",
+    "packAr": "árabe"
   },
   "achievements": {
     "winner": {

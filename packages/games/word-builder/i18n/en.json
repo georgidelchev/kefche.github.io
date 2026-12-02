@@ -1,11 +1,11 @@
 {
   "name": "Word Builder",
   "tagline": "Build crossing words from your letter tiles and score the most.",
-  "description": "Play Word Builder free: make crossing words from letter tiles on a 15 × 15 board, with friends on one device or online, or against bots, in English and Bulgarian.",
+  "description": "Play Word Builder free: make crossing words from letter tiles on a 15 × 15 board, with friends on one device or online, or against bots, in eight languages.",
   "about": [
     "Word Builder is a crossword game for two to four players. Each player has a rack of seven letter tiles, and takes turns placing some of them on a 15 × 15 board to make words that join the ones already there, like a crossword that grows as you play.",
     "Every tile has points, more for rarer letters, and coloured squares on the board double or triple a letter or a whole word. Every word a play makes must be in the game's dictionary, and each one scores, so a tile that makes two words at once counts twice. Use all seven tiles in one play for 50 more points.",
-    "Play with friends on one device, passing it between turns so nobody sees anyone else's tiles, or online, or against bots at three levels. Word Builder is played in English and Bulgarian, each with its own tiles: how many of each letter and what it's worth come from the language's own dictionary. The board and its bonus squares are kefche's own design."
+    "Play with friends on one device, passing it between turns so nobody sees anyone else's tiles, or online, or against bots at three levels. Word Builder is played in English, Bulgarian, German, Spanish, French, Portuguese, Russian and Arabic, each with its own tiles: how many of each letter and what it's worth come from the language's own dictionary. The board and its bonus squares are kefche's own design."
   ],
   "howToPlay": [
     "Choose the language of the words. Everyone draws seven tiles from the bag.",
@@ -17,7 +17,7 @@
   ],
   "controls": [
     "Tap a tile on your rack, then a square on the board. Tap a tile you've placed to take it back.",
-    "Keyboard: move around the board with the arrow keys and type a letter to place it; the next square follows across or down (press Space on the square, or tap it again, to turn). Backspace takes the last tile back, and Enter plays.",
+    "Keyboard: move around the board with the arrow keys and type a letter to place it; the next square follows across or down (press Space on the square, or tap it again, to turn). Backspace takes the last tile back, and Enter plays. A keyboard without the language's letters types them too: Bulgarian phonetically (A gives А), Russian and Arabic by where their keys sit.",
     "A blank tile can be any letter: you choose which when you place it. It scores no points.",
     "Recall takes all your placed tiles back, Shuffle mixes your rack, Swap changes the tiles you pick, and Pass ends your turn."
   ],
@@ -35,7 +35,7 @@
     },
     {
       "question": "Which words count?",
-      "answer": "Words in the game's dictionary for that language, including plurals and other forms. Names, abbreviations and words with capitals don't count."
+      "answer": "Words in the game's dictionary for that language, including plurals and other forms. Names and abbreviations don't count; German nouns, which are written with a capital, do."
     },
     {
       "question": "Can other players see my tiles?",
@@ -47,7 +47,7 @@
     },
     {
       "question": "Which languages can I play in?",
-      "answer": "English and Bulgarian for now, each with its own tiles. More languages are coming with their dictionaries."
+      "answer": "In eight: English, Bulgarian, German, Spanish, French, Portuguese, Russian and Arabic, each with its own tiles. Accents don't count (É is E), but each language keeps its own letters, such as Ñ in Spanish and Ä, Ö and Ü in German. In Arabic the board runs right to left. Hindi, Japanese and Chinese are written with vowel signs, kana and characters that don't suit letter tiles, so Word Builder isn't offered in them."
     }
   ],
   "ui": {
@@ -95,6 +95,7 @@
     "passSure": "Pass? Tap again",
     "swapClosed": "Swapping needs {n} or more tiles in the bag.",
     "typingAcross": "Typing goes across →",
+    "typingAcrossRtl": "Typing goes across ←",
     "typingDown": "Typing goes down ↓",
     "finalTitle": "Final scores",
     "finalLine": "{points} points (tiles left: {change})",
@@ -104,7 +105,13 @@
     "logPlay": "{name}: {words}, {points} points",
     "packOption": "Words in",
     "packEn": "English",
-    "packBg": "Bulgarian"
+    "packBg": "Bulgarian",
+    "packDe": "German",
+    "packEs": "Spanish",
+    "packFr": "French",
+    "packPt": "Portuguese",
+    "packRu": "Russian",
+    "packAr": "Arabic"
   },
   "achievements": {
     "winner": {

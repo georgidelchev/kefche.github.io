@@ -4687,6 +4687,17 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
     - **Browser:** Chrome, 79/79. Served in the eight languages, 404 in Hindi, Japanese and Chinese; in each new language at 360 to 1280 px in both themes against a bot: a non-word flagged, a word played (in Russian and Arabic one ending in a passed-over letter, тайной → о, جادة → د), the bot's answer from the letter handed on, the chain's direction, the field's fit, axe, and out after three passes.
   - **Needs:** native review of the new text.
 
+- [x] **Step 24, Word Builder** in German, Spanish, French, Portuguese, Russian and Arabic:
+  - **Tiles** made as English's and Bulgarian's were (each letter's share of the letters in 2- to 8-letter words → 98 tiles, at least one each; points from rarity to the power 0.7, rounded to 1, 2, 3, 4, 5, 6, 8 or 10). The method, run on English's dictionary, gives back English's points exactly. The new languages are counted in their common words, as their dictionaries list every inflected form. Letters under 0.1 % there are left to the blanks: German q, Spanish and Portuguese k and w, Portuguese y, French w, Russian э and ъ. Each language's own letters get tiles (German ä ö ü, Spanish ñ, Arabic ة and ء).
+  - **Arabic's board is mirrored**, as Arabic is written right to left: a word across runs from the right, the cursor arrow points left, the typing note says so (a new string, `typingAcrossRtl`, in all 11 locales), and the arrow keys follow the screen (`useGridFocus`'s `step`). The layout is the same under reflection.
+  - **Bots** know each language's vowels for what they keep on the rack (Arabic's long vowels ا و ي), and easy and medium prefer common words in every language with a list.
+  - **Text:** the description and about name the eight languages, the keyboard note covers keyboards without the language's letters, and the FAQ lists the eight (folding, Arabic's direction, why not Hindi, Japanese or Chinese), with the pack labels, in all 11 locales. The FAQ said words with capitals don't count, wrong for German nouns; it now says names and abbreviations don't, and German nouns do.
+  - **Checked:**
+    - **Repo checks:** the green chain; the server fixtures unchanged.
+    - **Engine check:** 1,040/1,040: 100 tiles a language, each a letter of it; six whole games a language, hard against easy: every bot move legal, every word in the dictionary and not blocked, every game ended, hard winning all 36. Bot moves: median 1 to 11 ms, the slowest 476 ms (Arabic, whose dictionary is the largest), within the 1.5 s budget.
+    - **Browser:** Chrome, 62/62. Served in the eight languages, 404 in Hindi, Japanese and Chinese; in each new language at 360 to 1280 px in both themes against a bot: seven tiles, the best first play tapped in with its preview, the bot's answer logged, the board's fit, axe and no errors. Arabic: the board mirrored, ArrowLeft to the next square across, and the typing note.
+  - **Needs:** the arena redeploy (Word Builder's online tables, as Hangman's), and native review of the new text.
+
 ## Known issues
 
 - **Tables past Workers Free's daily limit (Phase 12):** a table game in a room (cards, Draw & Guess and the like) keeps trying to reach the arena server until 00:00 UTC, as real-time matches did before their fix. Its session could give up after 15 s and report `unreachable` the same way; a table has no bots on the device to offer, so the notice would offer Try again and leaving.

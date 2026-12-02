@@ -5,7 +5,7 @@
   "about": [
     "Bâtisseur de mots est un jeu de mots croisés pour deux à quatre joueurs. Chaque joueur a un chevalet de sept jetons de lettres et en pose à son tour sur un plateau de 15 × 15 pour former des mots qui se relient à ceux déjà en place, comme une grille de mots croisés qui grandit au fil de la partie.",
     "Chaque jeton a une valeur, plus élevée pour les lettres rares, et des cases colorées du plateau doublent ou triplent une lettre ou un mot entier. Chaque mot formé par un coup doit figurer dans le dictionnaire du jeu, et chacun rapporte des points : un jeton qui forme deux mots à la fois compte deux fois. Placez vos sept jetons d'un coup pour 50 points de plus.",
-    "Jouez entre amis sur un appareil, en vous le passant entre les tours pour que personne ne voie les jetons des autres, ou en ligne, ou contre des bots de trois niveaux. Bâtisseur de mots se joue en anglais et en bulgare, chacun avec ses propres jetons : le nombre de chaque lettre et sa valeur viennent du dictionnaire de la langue. Le plateau et ses cases bonus sont une création de kefche."
+    "Jouez entre amis sur un appareil, en vous le passant entre les tours pour que personne ne voie les jetons des autres, ou en ligne, ou contre des bots de trois niveaux. Bâtisseur de mots se joue en français, anglais, bulgare, allemand, espagnol, portugais, russe et arabe, chacun avec ses propres jetons : le nombre de chaque lettre et sa valeur viennent du dictionnaire de la langue. Le plateau et ses cases bonus sont une création de kefche."
   ],
   "howToPlay": [
     "Choisissez la langue des mots. Chacun tire sept jetons du sac.",
@@ -17,7 +17,7 @@
   ],
   "controls": [
     "Touchez un jeton de votre chevalet, puis une case du plateau. Touchez un jeton posé pour le reprendre.",
-    "Clavier : déplacez-vous sur le plateau avec les flèches et tapez une lettre pour la poser ; la case suivante suit vers la droite ou vers le bas (appuyez sur Espace sur la case, ou touchez-la à nouveau, pour changer de sens). Retour arrière reprend le dernier jeton, et Entrée joue.",
+    "Clavier : déplacez-vous sur le plateau avec les flèches et tapez une lettre pour la poser ; la case suivante suit vers la droite ou vers le bas (appuyez sur Espace sur la case, ou touchez-la à nouveau, pour changer de sens). Retour arrière reprend le dernier jeton, et Entrée joue. Un clavier sans les lettres de la langue les tape quand même : le bulgare phonétiquement (A donne А), le russe et l'arabe selon la place de leurs touches.",
     "Un joker peut être n'importe quelle lettre : vous choisissez laquelle en le posant. Il ne rapporte aucun point.",
     "Reprendre récupère tous vos jetons posés, Mélanger mélange votre chevalet, Échanger change les jetons choisis, et Passer termine votre tour."
   ],
@@ -35,7 +35,7 @@
     },
     {
       "question": "Quels mots comptent ?",
-      "answer": "Les mots du dictionnaire du jeu dans cette langue, pluriels et autres formes compris. Les noms propres, les abréviations et les mots avec majuscule ne comptent pas."
+      "answer": "Les mots du dictionnaire du jeu dans cette langue, pluriels et autres formes compris. Les noms propres et les abréviations ne comptent pas ; les noms communs allemands, qui prennent une majuscule, si."
     },
     {
       "question": "Les autres joueurs peuvent-ils voir mes jetons ?",
@@ -47,7 +47,7 @@
     },
     {
       "question": "Dans quelles langues puis-je jouer ?",
-      "answer": "En anglais et en bulgare pour l'instant, chacun avec ses propres jetons. D'autres langues arrivent avec leurs dictionnaires."
+      "answer": "En huit : français, anglais, bulgare, allemand, espagnol, portugais, russe et arabe, chacune avec ses propres jetons. Les accents ne comptent pas (É vaut E), mais chaque langue garde ses propres lettres, comme le Ñ en espagnol et Ä, Ö et Ü en allemand. En arabe, le plateau se lit de droite à gauche. Le hindi, le japonais et le chinois s'écrivent avec des signes de voyelle, des kana et des caractères qui ne tiennent pas sur des jetons de lettres ; Bâtisseur de mots n'y est donc pas proposé."
     }
   ],
   "ui": {
@@ -95,6 +95,7 @@
     "passSure": "Passer ? Touchez encore",
     "swapClosed": "Pour échanger, il faut au moins {n} jetons dans le sac.",
     "typingAcross": "La saisie va vers la droite →",
+    "typingAcrossRtl": "La saisie va vers la gauche ←",
     "typingDown": "La saisie va vers le bas ↓",
     "finalTitle": "Scores finaux",
     "finalLine": "{points} points (jetons restants : {change})",
@@ -104,7 +105,13 @@
     "logPlay": "{name} : {words}, {points} points",
     "packOption": "Mots en",
     "packEn": "anglais",
-    "packBg": "bulgare"
+    "packBg": "bulgare",
+    "packDe": "allemand",
+    "packEs": "espagnol",
+    "packFr": "français",
+    "packPt": "portugais",
+    "packRu": "russe",
+    "packAr": "arabe"
   },
   "achievements": {
     "winner": {

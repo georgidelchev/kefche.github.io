@@ -13,6 +13,7 @@ import {
   KIT_CSS,
   LetterKeyboard,
   seatStyle,
+  gridStep,
   shownLetter,
   useGridFocus,
   useTurnFeedback,
@@ -188,10 +189,21 @@ function Turn({
   const blankSet = new Set(s.blanks);
   const free = (cell: number) => s.board[cell] === "" && !pendingAt.has(cell);
 
+  // Arabic is written right to left, so its board is mirrored: a word across
+  // runs from the right, and the arrow keys follow what's on screen. (The
+  // layout is the same under reflection.)
+  const rtl = pack === "ar";
   const grid = useGridFocus({
     cols: SIZE,
     rows: SIZE,
     initial: CENTRE,
+    step: (key, index) =>
+      gridStep(
+        rtl && key === "ArrowLeft" ? "ArrowRight" : rtl && key === "ArrowRight" ? "ArrowLeft" : key,
+        index,
+        SIZE,
+        SIZE,
+      ),
     onActivate: (cell) => {
       tapSquare(cell);
     },
@@ -361,7 +373,8 @@ function Turn({
             className="gwb-board"
             role="grid"
             aria-label={t("boardLabel")}
-            dir="ltr"
+            dir={rtl ? "rtl" : "ltr"}
+            lang={pack}
             data-dir={across ? "across" : "down"}
           >
             {Array.from({ length: SIZE }, (_, r) => (
@@ -569,7 +582,9 @@ function Turn({
             <p className="gwb-muted gwb-note">{t("swapClosed", { n: RACK })}</p>
           )}
           {mine && !swapping && blankAt === null && (
-            <p className="gwb-muted gwb-note">{t(across ? "typingAcross" : "typingDown")}</p>
+            <p className="gwb-muted gwb-note">
+              {t(across ? (rtl ? "typingAcrossRtl" : "typingAcross") : "typingDown")}
+            </p>
           )}
 
           {done && s.final && (
@@ -641,6 +656,7 @@ const CSS = `
 .gwb-sq[data-centre] .gwb-tag { display: none; }
 .gwb-sq:focus-visible { outline: 3px solid var(--focus); outline-offset: -1px; z-index: 1; }
 .gwb-sq[data-cursor]::before { content: "→"; position: absolute; inset-block-start: 0; inset-inline-end: 1px; font-size: 2.4cqi; font-weight: 700; color: #1f1c16; }
+.gwb-board[dir="rtl"] .gwb-sq[data-cursor]::before { content: "←"; }
 .gwb-board[data-dir="down"] .gwb-sq[data-cursor]::before { content: "↓"; }
 .gwb-tag { font-weight: 700; letter-spacing: -0.02em; line-height: 1; }
 .gwb-tag::before { content: attr(data-tag); }

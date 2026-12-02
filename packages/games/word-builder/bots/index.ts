@@ -6,8 +6,8 @@
 // - Hard always plays the best, counting what its play leaves on the rack
 //   while there are tiles to draw: a blank is worth keeping, and so is a
 //   mix of vowels and consonants without repeats.
-// In English, easy and medium play words people know (the common list) when
-// they can, so a bot's word reads like a person's. With no play, a bot
+// Easy and medium play words people know (the common list, where a language
+// has one) when they can, so a bot's word reads like a person's. With no play, a bot
 // swaps its tiles (keeping blanks) while the bag allows, or passes.
 import {
   hasLexicon,
@@ -23,7 +23,17 @@ import { findMoves, type Move } from "../engine/moves";
 
 type Level = "easy" | "medium" | "hard";
 
-const VOWELS: Readonly<Record<Pack, string>> = { en: "aeiou", bg: "аеиоуъюя" };
+const VOWELS: Readonly<Record<Pack, string>> = {
+  en: "aeiou",
+  bg: "аеиоуъюя",
+  de: "aeiouäöü",
+  es: "aeiou",
+  fr: "aeiouy",
+  pt: "aeiou",
+  ru: "аеиоуыэюя",
+  // Arabic's long vowels, which also stand for consonants.
+  ar: "اوي",
+};
 
 /** What a rack left after a play is worth to its next turn. */
 function leaveValue(pack: Pack, kept: readonly string[]): number {

@@ -1,11 +1,11 @@
 {
   "name": "Constructor de palabras",
   "tagline": "Forma palabras cruzadas con tus fichas de letras y suma más puntos.",
-  "description": "Juega gratis a Constructor de palabras: forma palabras cruzadas con fichas de letras en un tablero de 15 × 15, con amigos, en línea o contra bots.",
+  "description": "Juega gratis a Constructor de palabras: forma palabras cruzadas con fichas de letras en un tablero de 15 × 15, con amigos, en línea o contra bots. En ocho idiomas.",
   "about": [
     "Constructor de palabras es un juego de palabras cruzadas para dos a cuatro jugadores. Cada jugador tiene un atril con siete fichas de letras y, por turnos, coloca algunas en un tablero de 15 × 15 para formar palabras que se unan a las que ya hay, como un crucigrama que crece mientras juegas.",
     "Cada ficha tiene puntos, más las letras más raras, y las casillas de colores del tablero doblan o triplican una letra o toda una palabra. Cada palabra que forma una jugada debe estar en el diccionario del juego, y cada una puntúa, así que una ficha que forma dos palabras a la vez cuenta dos veces. Usa las siete fichas en una jugada y suma 50 puntos más.",
-    "Juega con amigos en un dispositivo, pasándolo entre turnos para que nadie vea las fichas de nadie, online o contra bots de tres niveles. Constructor de palabras se juega en inglés y búlgaro, cada uno con sus propias fichas: cuántas hay de cada letra y cuánto vale salen del propio diccionario del idioma. El tablero y sus casillas de bonificación son diseño propio de kefche."
+    "Juega con amigos en un dispositivo, pasándolo entre turnos para que nadie vea las fichas de nadie, online o contra bots de tres niveles. Constructor de palabras se juega en español, inglés, búlgaro, alemán, francés, portugués, ruso y árabe, cada uno con sus propias fichas: cuántas hay de cada letra y cuánto vale salen del propio diccionario del idioma. El tablero y sus casillas de bonificación son diseño propio de kefche."
   ],
   "howToPlay": [
     "Elige el idioma de las palabras. Todos sacan siete fichas de la bolsa.",
@@ -17,7 +17,7 @@
   ],
   "controls": [
     "Toca una ficha de tu atril y luego una casilla del tablero. Toca una ficha que hayas puesto para recuperarla.",
-    "Teclado: muévete por el tablero con las flechas y escribe una letra para ponerla; la siguiente casilla avanza en horizontal o vertical (pulsa Espacio en la casilla, o tócala otra vez, para cambiar). Retroceso recupera la última ficha, e Intro juega.",
+    "Teclado: muévete por el tablero con las flechas y escribe una letra para ponerla; la siguiente casilla avanza en horizontal o vertical (pulsa Espacio en la casilla, o tócala otra vez, para cambiar). Retroceso recupera la última ficha, e Intro juega. Un teclado sin las letras del idioma también las escribe: el búlgaro por sonido (A da А), el ruso y el árabe según dónde están sus teclas.",
     "Una ficha en blanco puede ser cualquier letra: eliges cuál al colocarla. No suma puntos.",
     "Recoger recupera todas las fichas que has puesto, Mezclar reordena tu atril, Cambiar sustituye las fichas que elijas y Pasar termina tu turno."
   ],
@@ -35,7 +35,7 @@
     },
     {
       "question": "¿Qué palabras cuentan?",
-      "answer": "Las palabras del diccionario del juego para ese idioma, incluidos plurales y otras formas. Los nombres propios, las abreviaturas y las palabras con mayúsculas no cuentan."
+      "answer": "Las palabras del diccionario del juego para ese idioma, incluidos plurales y otras formas. Los nombres propios y las abreviaturas no cuentan; los sustantivos alemanes, que se escriben con mayúscula, sí."
     },
     {
       "question": "¿Pueden ver otros jugadores mis fichas?",
@@ -47,7 +47,7 @@
     },
     {
       "question": "¿En qué idiomas puedo jugar?",
-      "answer": "Por ahora en inglés y búlgaro, cada uno con sus propias fichas. Llegarán más idiomas con sus diccionarios."
+      "answer": "En ocho: español, inglés, búlgaro, alemán, francés, portugués, ruso y árabe, cada uno con sus propias fichas. Las tildes no cuentan (É es E), pero cada idioma conserva sus letras, como la Ñ en español y Ä, Ö y Ü en alemán. En árabe el tablero va de derecha a izquierda. El hindi, el japonés y el chino se escriben con signos vocálicos, kana y caracteres que no caben en fichas de letras, así que Constructor de palabras no está en esos idiomas."
     }
   ],
   "ui": {
@@ -95,6 +95,7 @@
     "passSure": "¿Pasar? Toca otra vez",
     "swapClosed": "Para cambiar hacen falta {n} fichas o más en la bolsa.",
     "typingAcross": "Se escribe hacia la derecha →",
+    "typingAcrossRtl": "Se escribe hacia la izquierda ←",
     "typingDown": "Se escribe hacia abajo ↓",
     "finalTitle": "Puntuación final",
     "finalLine": "{points} puntos (fichas restantes: {change})",
@@ -104,7 +105,13 @@
     "logPlay": "{name}: {words}, {points} puntos",
     "packOption": "Palabras en",
     "packEn": "inglés",
-    "packBg": "búlgaro"
+    "packBg": "búlgaro",
+    "packDe": "alemán",
+    "packEs": "español",
+    "packFr": "francés",
+    "packPt": "portugués",
+    "packRu": "ruso",
+    "packAr": "árabe"
   },
   "achievements": {
     "winner": {

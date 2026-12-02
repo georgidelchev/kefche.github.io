@@ -1,11 +1,11 @@
 {
   "name": "Wortbaumeister",
   "tagline": "Lege Wörter über Kreuz aus deinen Buchstabensteinen und hol die meisten Punkte.",
-  "description": "Spiel Wortbaumeister kostenlos: Lege Wörter über Kreuz aus Buchstabensteinen auf einem 15 × 15-Brett, mit Freunden, online oder gegen Bots, auf Englisch und Bulgarisch.",
+  "description": "Spiel Wortbaumeister kostenlos: Lege Wörter über Kreuz aus Buchstabensteinen auf einem 15 × 15-Brett, mit Freunden, online oder gegen Bots, in acht Sprachen.",
   "about": [
     "Wortbaumeister ist ein Kreuzwortspiel für zwei bis vier Personen. Jeder hat eine Bank mit sieben Buchstabensteinen und legt abwechselnd einige davon auf ein 15 × 15 großes Brett, um Wörter zu bilden, die an die schon liegenden anschließen, wie ein Kreuzworträtsel, das beim Spielen wächst.",
     "Jeder Stein hat Punkte, seltenere Buchstaben mehr, und farbige Felder auf dem Brett verdoppeln oder verdreifachen einen Buchstaben oder ein ganzes Wort. Jedes Wort, das ein Zug bildet, muss im Wörterbuch des Spiels stehen, und jedes zählt, ein Stein, der zwei Wörter auf einmal bildet, zählt also doppelt. Legst du alle sieben Steine in einem Zug, gibt es 50 Punkte extra.",
-    "Spiel mit Freunden an einem Gerät, das ihr zwischen den Zügen weitergebt, damit niemand die Steine der anderen sieht, oder online oder gegen Bots in drei Stufen. Wortbaumeister wird auf Englisch und Bulgarisch gespielt, jeweils mit eigenen Steinen: Wie viele es von jedem Buchstaben gibt und was er wert ist, ergibt sich aus dem Wörterbuch der Sprache. Das Brett und seine Bonusfelder sind kefches eigener Entwurf."
+    "Spiel mit Freunden an einem Gerät, das ihr zwischen den Zügen weitergebt, damit niemand die Steine der anderen sieht, oder online oder gegen Bots in drei Stufen. Wortbaumeister wird auf Deutsch, Englisch, Bulgarisch, Spanisch, Französisch, Portugiesisch, Russisch und Arabisch gespielt, jeweils mit eigenen Steinen: Wie viele es von jedem Buchstaben gibt und was er wert ist, ergibt sich aus dem Wörterbuch der Sprache. Das Brett und seine Bonusfelder sind kefches eigener Entwurf."
   ],
   "howToPlay": [
     "Wähle die Sprache der Wörter. Jeder zieht sieben Steine aus dem Beutel.",
@@ -17,7 +17,7 @@
   ],
   "controls": [
     "Tippe auf einen Stein deiner Bank, dann auf ein Feld des Bretts. Tippe auf einen gelegten Stein, um ihn zurückzunehmen.",
-    "Tastatur: Bewege dich mit den Pfeiltasten über das Brett und schreib einen Buchstaben, um ihn zu legen; das nächste Feld folgt waagerecht oder senkrecht (drücke die Leertaste auf dem Feld oder tippe es noch einmal an, um die Richtung zu wechseln). Die Rücktaste nimmt den letzten Stein zurück, Enter legt.",
+    "Tastatur: Bewege dich mit den Pfeiltasten über das Brett und schreib einen Buchstaben, um ihn zu legen; das nächste Feld folgt waagerecht oder senkrecht (drücke die Leertaste auf dem Feld oder tippe es noch einmal an, um die Richtung zu wechseln). Die Rücktaste nimmt den letzten Stein zurück, Enter legt. Eine Tastatur ohne die Buchstaben der Sprache schreibt sie trotzdem: Bulgarisch lautgetreu (A ergibt А), Russisch und Arabisch nach der Lage ihrer Tasten.",
     "Ein Joker kann jeder Buchstabe sein: Du wählst ihn beim Legen. Er bringt keine Punkte.",
     "„Zurück“ holt alle gelegten Steine zurück, „Mischen“ ordnet deine Bank neu, „Tauschen“ wechselt die Steine, die du wählst, und „Passen“ beendet deinen Zug."
   ],
@@ -35,7 +35,7 @@
     },
     {
       "question": "Welche Wörter zählen?",
-      "answer": "Wörter aus dem Wörterbuch des Spiels für diese Sprache, einschließlich Mehrzahl und anderer Formen. Namen, Abkürzungen und Wörter mit Großbuchstaben zählen nicht."
+      "answer": "Wörter aus dem Wörterbuch des Spiels für diese Sprache, einschließlich Mehrzahl und anderer Formen. Namen und Abkürzungen zählen nicht; Substantive zählen natürlich, obwohl sie großgeschrieben werden."
     },
     {
       "question": "Können andere meine Steine sehen?",
@@ -47,7 +47,7 @@
     },
     {
       "question": "In welchen Sprachen kann ich spielen?",
-      "answer": "Vorerst auf Englisch und Bulgarisch, jeweils mit eigenen Steinen. Weitere Sprachen kommen mit ihren Wörterbüchern."
+      "answer": "In acht: Deutsch, Englisch, Bulgarisch, Spanisch, Französisch, Portugiesisch, Russisch und Arabisch, jeweils mit eigenen Steinen. Akzente zählen nicht (É ist E), aber jede Sprache behält ihre eigenen Buchstaben, etwa Ñ im Spanischen und Ä, Ö und Ü im Deutschen; ß wird als SS gelegt. Auf Arabisch läuft das Brett von rechts nach links. Hindi, Japanisch und Chinesisch werden mit Vokalzeichen, Kana und Schriftzeichen geschrieben, die nicht auf Buchstabensteine passen, darum gibt es Wortbaumeister dort nicht."
     }
   ],
   "ui": {
@@ -95,6 +95,7 @@
     "passSure": "Passen? Nochmal tippen",
     "swapClosed": "Zum Tauschen braucht der Beutel mindestens {n} Steine.",
     "typingAcross": "Tippen geht nach rechts →",
+    "typingAcrossRtl": "Tippen geht nach links ←",
     "typingDown": "Tippen geht nach unten ↓",
     "finalTitle": "Endstand",
     "finalLine": "{points} Punkte (übrige Steine: {change})",
@@ -104,7 +105,13 @@
     "logPlay": "{name}: {words}, {points} Punkte",
     "packOption": "Wörter auf",
     "packEn": "Englisch",
-    "packBg": "Bulgarisch"
+    "packBg": "Bulgarisch",
+    "packDe": "Deutsch",
+    "packEs": "Spanisch",
+    "packFr": "Französisch",
+    "packPt": "Portugiesisch",
+    "packRu": "Russisch",
+    "packAr": "Arabisch"
   },
   "achievements": {
     "winner": {

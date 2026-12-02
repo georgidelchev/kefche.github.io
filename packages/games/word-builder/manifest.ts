@@ -3,8 +3,8 @@ import { defineManifest } from "@kefche/game-sdk";
 // SPEC §20.7 #61: a crossword tile game for 2 to 4 players, with its own
 // board, and tiles for each language counted and valued from its
 // dictionary's letters (nothing trademarked). Words are checked against the
-// dictionary (lexicons, ADR-0050), so the game is offered only in English and
-// Bulgarian (Phase 13 Q1). The racks and the bag are secret, so online
+// dictionary (lexicons, ADR-0050), so the game is offered only in its packs'
+// languages (Phase 13 Q1, Phase 15 step 24). The racks and the bag are secret, so online
 // matches play on a table on the arena server (hiddenInformation, ADR-0047).
 export const manifest = defineManifest({
   id: "word-builder",
@@ -30,10 +30,16 @@ export const manifest = defineManifest({
       values: [
         { value: "en", label: "packEn", defaultIn: ["en"] },
         { value: "bg", label: "packBg", defaultIn: ["bg"] },
+        { value: "de", label: "packDe", defaultIn: ["de"] },
+        { value: "es", label: "packEs", defaultIn: ["es"] },
+        { value: "fr", label: "packFr", defaultIn: ["fr"] },
+        { value: "pt", label: "packPt", defaultIn: ["pt"] },
+        { value: "ru", label: "packRu", defaultIn: ["ru"] },
+        { value: "ar", label: "packAr", defaultIn: ["ar"] },
       ],
     },
   ],
-  contentPacks: ["en", "bg"],
+  contentPacks: ["en", "bg", "de", "es", "fr", "pt", "ru", "ar"],
   lexicons: ["all", "common", "blocked"],
   rated: false,
   hiddenInformation: true,
