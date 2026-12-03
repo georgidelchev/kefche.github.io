@@ -4843,6 +4843,28 @@ SPEC §16. **DoD:** installable on Android and iOS; audio and haptics verified o
   - **When:** while a game is playing in the game player (not on its page, paused or over), through a room's match, and through a race until this racer finishes (`useGameMusic` in `player-parts.tsx`). It fades out rather than stopping dead.
   - **How loud:** the Music slider (and master), at half the effects' level: 0.11 with the default sliders. It follows the mute switch, the slider and a hidden tab as it plays.
   - **Checked** (Chrome, 14/14, counting scheduled notes and the music's level): nothing on the game's page; notes once a hotseat Four in a Row starts, at 0.11; pausing fading to 0 and scheduling nothing, resuming playing again; mute silent at once; the slider at 0 silent and at 100 louder (0.18); the game's end fading out; a word game and an arcade game playing their moods; no errors. How it sounds is for the owner's check on phones (Q3).
+- [x] **Step 7, verification and docs:**
+  - **Checked** (Chrome, 40/40): the home page in English and Japanese at 390 px light, Arabic at 360 px dark and Bulgarian at 1280 px dark: the manifest link to its language, the theme colour following the chosen theme, Continue Playing listing the games, the install card on a second visit, no sideways scroll, axe clean, each language's manifest (`lang`, `dir`, two shortcuts), no errors; then English, Arabic, German and Hindi installable with a manifest Chrome parses without errors, at a phone's size and a desktop's, in a normal profile.
+  - **Docs:** ARCHITECTURE's new section (install, settings reaching games, music, haptics); ADDING_A_GAME's sounds step now covers the sliders, vibration and music; ADR-0015 notes the music.
+- [ ] **The owner's check on phones** (Q3, after the deploy), on an Android phone in Chrome and an iPhone in Safari:
+  - **Install:**
+    - [ ] Android: on the second visit (or after three games) the card offers Install; Install opens Chrome's dialog, and the app opens on its own, without the address bar.
+    - [ ] Android: long-pressing the icon shows "Daily challenge" and "Continue playing", and each opens its part of the home page.
+    - [ ] iPhone: the card says to use Share, then Add to Home Screen (no Install button); added, the app opens full screen.
+    - [ ] Both: "Not now" hides the card and it doesn't come back the next day; it never shows over a game or in a room, nor in the installed app.
+    - [ ] Both: the status bar takes the header's colour, light and dark (switch the theme in the header).
+  - **Continue Playing:** after two or three games, they're first on the home page, newest first.
+  - **Sound:**
+    - [ ] Effects are as quiet as before with the default settings; the Effects and Master sliders in Settings make them quieter or louder; the mute switch in the game's bar silences everything.
+    - [ ] Locking the phone or switching apps mid-game: nothing keeps playing.
+  - **Music:**
+    - [ ] It starts when a game starts (not on the game's page), fades on pause and at the end, and comes back on resume.
+    - [ ] It suits the game: a board game (Four in a Row), a puzzle (Sudoku), a card or word game, an arcade game (Snake) and a speed game. Too loud, too busy or too repetitive? Say which.
+    - [ ] The Music slider at 0 turns it off; mute silences it.
+  - **Vibration** (Android only: Safari on the iPhone has no vibration):
+    - [ ] Moves buzz lightly; a win or a loss buzzes once at the end, not twice.
+    - [ ] Turning Vibration off in Settings stops all of it.
+  - **Animations:** "Reduce" in Settings calms a game's animations (Snake, Breakout), as "Follow device setting" does with the phone's own setting.
 
 ## Known issues
 

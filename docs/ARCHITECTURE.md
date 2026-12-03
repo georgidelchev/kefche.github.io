@@ -61,12 +61,12 @@ flowchart LR
 - **SDK** (`packages/game-sdk`, ADR-0016):
   - The root entry is isomorphic: the engine interfaces (`RaceEngine`, `TurnEngine`, `RealtimeEngine`; simultaneous choices are turn engines with several seats to move), the seeded sfc32 `Rng` and `replay()`, plus the manifest types and `defineManifest`.
   - `manifest-schema` holds the Zod schemas, used only at build time.
-  - `browser` holds the runtime helpers: the `GameModule` contract, a fixed-step loop, canvas stage, keyboard and swipe input, the stopwatch, haptics, sound (synthesized, ADR-0015) and `runInWorker`.
+  - `browser` holds the runtime helpers: the `GameModule` contract, a fixed-step loop, canvas stage, keyboard and swipe input, the stopwatch, haptics, sound and background music (synthesized, ADR-0015) and `runInWorker`.
 - **Registry** (`apps/web/src/features/games/registry.ts`): globs every game's manifest, translations and art at build time, validates them, and fails the build on any problem. `loaders.ts` globs each game's `index.ts` lazily, so every game is its own chunk.
 - **Pages:**
   - `/[locale]/games/[slug]/` serves both games and categories. A game page has the hero art, Play, how to play and controls, then about, tips and FAQ, with `VideoGame`, `BreadcrumbList` and `FAQPage` JSON-LD.
   - The catalog (`/[locale]/games/`) filters by name with `?q=`, which the header search also uses. Category chips appear only for categories that have games.
-- **Player** (`GamePlayer.tsx`): the full-screen island that loads a game on Play and mounts it. It owns the pause menu (Escape, and automatically when the tab is hidden), restart, results, the mute switch and the screen wake lock. It gives the game a seed, its translated `ui` strings, settings and namespaced `localStorage`.
+- **Player** (`GamePlayer.tsx`): the full-screen island that loads a game on Play and mounts it. It owns the pause menu (Escape, and automatically when the tab is hidden), restart, results, the mute switch, the screen wake lock, the category's background music and the end's win or loss buzz. It gives the game a seed, its translated `ui` strings, settings and namespaced `localStorage`.
 - **Games:**
   - 2048 and Sudoku render with React into the DOM, and Snake with Canvas 2D (ADR-0017). Boards stay left-to-right in Arabic.
   - Sudoku generates and grades puzzles in a Web Worker. Easy and medium need singles only, hard needs locked candidates or subsets, and expert needs X-wing or more.
@@ -416,7 +416,13 @@ Public variables (`PUBLIC_*`) are validated with Zod in `apps/web/src/lib/env.ts
 
 GitHub Actions `CI` runs format check → lint → contrast → translations → typecheck → build on PRs and on `main`, then deploys with Wrangler: production on `main`, and a per-PR preview alias for each PR. See [`RUNBOOK.md`](RUNBOOK.md).
 
+## Install, audio and haptics (Phase 16)
+
+- **Install** (ADR-0061; no offline mode, ADR-0014): a web app manifest per language (`/<locale>/manifest.webmanifest`, one `id` for all), with shortcuts to the Daily Challenge and Continue Playing, and `theme-color` tags that follow the chosen theme. No service worker. `features/pwa/` offers installing after a second visit or a third game (the browser's own prompt; instructions on iOS), never on a game's page and not for 30 days after "Not now".
+- **Settings reach games:** the settings page and every page's account sync keep a copy on the device (`features/settings/play-prefs.ts`, `kefche:play-prefs`): master, music and effects volume, vibration and animations. The players hand games `settings` from it (`gameSettingsFrom`): effects at 0.22 with the default sliders, vibration, reduced motion. The mute switch stays separate and covers everything.
+- **Music:** generated loops (`music.ts` in the SDK), a mood per category (`CATEGORY_MOOD`), played by the players while a game is on (`useGameMusic`), at half the effects' level.
+- **Haptics:** games buzz through `vibrate(pattern, context.settings.haptics)`; the player buzzes the end for the seats played here unless the game just did (`vibratedWithin`).
+
 ## Sections to come
 
-- PWA install, audio and haptics _(Phase 16; no offline mode, ADR-0014)_
 - Consent, analytics and monitoring _(Phase 17)_
