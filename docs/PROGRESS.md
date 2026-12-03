@@ -4868,6 +4868,8 @@ SPEC §16. **DoD:** installable on Android and iOS; audio and haptics verified o
 
 ## Known issues
 
+- **`submit-match` keeps growing (Phase 15):** it replays every game with all its content in every language, plus the word lists, so it bundles to 11 MB. The API upload no longer takes it, so it's deployed with Docker (RUNBOOK). Supabase caps a bundled function at 20 MB (its documented limit), and each language's content adds to it. If it gets close, minify the engines bundle, or give the word games their own function.
+
 - **Tables past Workers Free's daily limit (Phase 12):** a table game in a room (cards, Draw & Guess and the like) keeps trying to reach the arena server until 00:00 UTC, as real-time matches did before their fix. Its session could give up after 15 s and report `unreachable` the same way; a table has no bots on the device to offer, so the notice would offer Try again and leaving.
 - **Duels at a real round trip (Phase 14):** the duels draw the ball 100 ms behind and predict the player's own paddle; whether a hit looks like a miss at 100 to 200 ms of round trip has only been reasoned about, not felt. Play Paddle Duel, Air Hockey and Tennis between two distant places once the arena server is live; the fallback (drawing the ball where the server will have it near your own paddle) is in the plan's risks.
 

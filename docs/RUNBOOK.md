@@ -182,7 +182,7 @@ How results are judged and counted: ARCHITECTURE.md ("Stats, XP and leaderboards
 
 1. Run `pnpm functions:engines` (with `--fixtures` if the change alters how the game plays) and commit the bundle with the change.
 2. Push migrations first, if any (Hosted Supabase, below).
-3. Deploy the functions: `pnpm exec supabase functions deploy --use-api`. The engine bundle goes with `submit-match`, since it imports it from `_shared/`.
+3. Deploy the functions: `pnpm exec supabase functions deploy --use-api`, except `submit-match` (see "Hosted Supabase"). The engine bundle goes with `submit-match`, since it imports it from `_shared/`.
 4. Push to `main` to deploy the site.
 
 Between steps 3 and 4, a browser on the old site sends the old `manifest.version`. Its game is refused as `game_updated` and isn't recorded, but nothing breaks.
@@ -249,7 +249,8 @@ The live project is `kefche` (ref `qbwljmjabloprffjlean`), on the Free plan in C
    - a minute between auth emails;
    - the platform's pool sizes;
    - the default email templates. Free projects on the built-in sender can't change templates; their links finish in the same browser through `?code=`. kefche's templates return with Resend in Phase 21.
-3. **Edge Functions:** `pnpm exec supabase functions deploy --use-api` (no Docker needed). Each function names `functions/deno.json` as its import map in `config.toml`.
+3. **Edge Functions:** `pnpm exec supabase functions deploy <name> --use-api` (no Docker needed). Each function names `functions/deno.json` as its import map in `config.toml`.
+   - **`submit-match` needs Docker:** `pnpm exec supabase functions deploy submit-match`, without `--use-api`. Its sources (the engines bundle with every game's content, and the word lists) passed 9 MB in Phase 15, and the API upload refuses them ("413 request entity too large"). Bundled with Docker it goes up as one 11 MB script (deployed this way on 2026-12-03).
 
 **Set up once (done):**
 
@@ -323,7 +324,7 @@ Real-time arenas (Phase 9) run on their own Worker, `kefche-arena` (`apps/arena`
   - **Failed reports** show in the Worker's logs as "arena: lives not reported" (after three tries); `submit-match` logs each report as `arena_lives`.
 - **Releasing an arena change** that touches the database or results, in this order:
   1. the migrations (`supabase db push --dry-run`, review, then `supabase db push`; see "Hosted Supabase");
-  2. the Edge Functions, when `_shared/` or `submit-match` changed (`pnpm exec supabase functions deploy --use-api`): solo lives are judged there, with the engines bundle;
+  2. the Edge Functions, when `_shared/` or `submit-match` changed (`pnpm exec supabase functions deploy submit-match`, with Docker; see "Hosted Supabase"): solo lives are judged there, with the engines bundle;
   3. then push to `main`: CI deploys the site, then the arena Worker.
   - **Either order is safe** for `arena_entry`'s skins (step 10), but a site whose solo lives reach an old `submit-match` gets "bad request" back, and those lives don't count until the function is deployed.
 - **Usage:** the Cloudflare dashboard, _Workers & Pages → kefche-arena → Metrics_, and the dashboard's _Durable Objects_ page for requests and duration (the dashboard counts every message; billing counts 20 to a request).
