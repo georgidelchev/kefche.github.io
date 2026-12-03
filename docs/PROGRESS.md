@@ -21,8 +21,8 @@
 | 12    | Game batch 2: cards, dice and secrets                      | ✅ Done (owner signed off 2026-11-12) |
 | 13    | Game batch 3: words and speed                              | ✅ Done (owner signed off 2026-11-19) |
 | 14    | Game batch 4: real-time and physics                        | ✅ Done (owner signed off 2026-11-29) |
-| 15    | Translation pass & content packs                           | ✅ Done (awaiting owner sign-off)     |
-| 16    | PWA, audio & haptics polish                                | ⏳ Not started                        |
+| 15    | Translation pass & content packs                           | ✅ Done (owner: continue, 2026-12-03) |
+| 16    | PWA, audio & haptics polish                                | 📝 Plan written, awaiting the owner   |
 | 17    | Consent, legal, analytics, monitoring                      | ⏳ Not started                        |
 | 18    | Performance & accessibility pass                           | ⏳ Not started                        |
 | 19    | Security review                                            | ⏳ Not started                        |
@@ -4748,6 +4748,65 @@ The SPEC asks for natural, reviewed text. Bulgarian has the owner. For the other
     - redeploy `submit-match` (every engine with the new packs, lists and boards) and `send-push` (Memory Match's new names from step 3);
     - CI deploys the arena Worker once pushed (Hangman's and Word Builder's tables in the new languages, Categories' packs); `ARENA_SECRET` must be set if it isn't yet.
   - **For the owner to review before launch** (Q3: native review is tracked for Phase 21): every new language's text and content: the game pages, Trivia's questions, Who's the Spy's locations, Associations' prompts, Draw & Guess's words, Categories' packs, Speed Typing's passages, Word Search's and Hangman's themes, Word of the Day's answers, Anagrams' seeds, the Mini Crossword's clue banks, and the code tables' labels.
+
+## Phase 16 — PWA, audio & haptics polish
+
+SPEC §16. **DoD:** installable on Android and iOS; audio and haptics verified on phones.
+
+### Where things stand (measured 2026-12-03)
+
+- **Install:** the icons exist (`favicon.svg`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `apple-touch-icon.png`), but there is **no web app manifest** and no `<link rel="manifest">`, no `theme-color`, and no iOS web-app tags, so the site can't be installed. No install prompt.
+- **Service workers:** only `push-sw.js`, for push and nothing else (ADR-0014, ADR on push). No offline mode, and none planned.
+- **Sound:** every game's effects are synthesized in code (ADR-0015) and follow master × effects volume; one mute switch in the player's top bar covers every game; sound starts only after Play is pressed. **No game plays music**, so the Music slider in settings (default 60) does nothing.
+- **Haptics:** `vibrate(HAPTICS.*)` with the Vibration setting; 58 of 101 games buzz on their own events. The player buzzes when a person's time runs low, but **ignores the Vibration setting** there (a bug). Nothing buzzes on a win or a loss across all games.
+- **Home page:** the logo, the news ticker, the daily challenge and Word of the Day cards. SPEC §6.6's **Continue Playing** (which the manifest's shortcut opens) and the rest of its home (featured, categories rail, live lobbies, friends online, mini leaderboards) don't exist yet.
+
+### Plan
+
+- **A manifest for each language** (`/<locale>/manifest.webmanifest`, built with the pages): `name` "kefche" and a translated `description`, `short_name` "kefche", `start_url` `/<locale>/` (the language the player installed from), one `id` for every language (`/`), `scope` `/`, `display: standalone`, `background_color` and `theme_color` from the tokens, the icons (maskable included), and two **shortcuts** with translated names: Daily Challenge and Continue Playing.
+- **Head tags** on every page: the manifest link, `theme-color` for both themes (`media="(prefers-color-scheme: …)"`, following the chosen theme), and the iOS tags (`apple-mobile-web-app-capable`, title, status bar style).
+- **Continue Playing** on the home page: the games played most recently on this device (from what the player already stores), up to six, with Play buttons; hidden when there are none. The shortcut opens it.
+- **The install prompt:** a small dismissible banner after the 2nd visit or the 3rd game started, never while playing, never once installed (`display-mode: standalone`):
+  - Chrome, Edge and Android: the browser's own prompt (`beforeinstallprompt`), shown from the banner's Install button;
+  - iOS Safari: how to add it (Share, then Add to Home Screen), since iOS has no prompt;
+  - dismissed, it stays away for 30 days; counts kept on this device only.
+- **Audio:**
+  - check that every game follows master × effects, the mute switch and the "after a tap" rule, and that a hidden tab is silent;
+  - **music** (Q1): a quiet generated background for each game category, made in code in the same acoustic palette (no files, no licences to track), following master × music, off while paused or hidden, and only once the player has pressed Play.
+- **Haptics:** the player buzzes on a win, a loss and low time for every game, always through the Vibration setting (fixing the low-time bug); games with hits keep their own buzz; the same few patterns everywhere (`HAPTICS`).
+- **Docs:** ARCHITECTURE (install, manifest, sound and music), ADDING_A_GAME (sounds, music mood, haptics), an ADR for the manifest per language.
+
+### Steps (one Conventional Commit each)
+
+1. **Manifest and head tags:** the manifest per language, shortcuts, theme colours, iOS tags; installability checked in Chrome (DevTools' installability report, Lighthouse).
+2. **Continue Playing** on the home page, and the shortcuts' targets.
+3. **Install prompt:** the banner, the Android and desktop prompt, the iOS instructions, the counts and the 30-day dismissal, in all 11 locales.
+4. **Haptics:** win, loss and low time in the player through the setting; the low-time fix; a sweep of games' own buzzes.
+5. **Sound sweep:** every game against master, effects, mute, the first tap and a hidden tab; fixes.
+6. **Music** (if Q1 is yes): the generated music, a mood per category, the Music slider wired.
+7. **Verification and docs:** installability in Chrome at phone and desktop sizes, the manifest in every language, the banner's rules, axe; then the owner's check on real phones (Q3).
+
+### Decisions (proposed)
+
+- **No offline mode, still** (ADR-0014): installing adds the icon and a standalone window, nothing more; there is no fetch handler and nothing is cached. Chrome no longer needs a service worker with a fetch handler to offer install (to confirm against current docs in step 1).
+- **One app for every language:** the same `id` everywhere, so installing from `/de/` and from `/fr/` is the same app; it opens in the language it was installed from.
+- **The banner asks once in a while,** never interrupts a game, and counts visits and games only on this device.
+
+### Risks
+
+- **iOS:** installs only through Safari's Share menu, and its standalone window has quirks (status bar, safe areas, push only when installed). Checked on a real iPhone by the owner.
+- **Real phones:** headless Chrome can't install or vibrate; the DoD's "verified on phones" needs the owner, after a deploy.
+- **Music** can annoy: off when paused or hidden, quiet by default, and one slider to silence it.
+
+### Questions for the owner
+
+- **Q1: Music.** Generated background music per game category, made in code like the sound effects (recommended), quiet by default (the Music slider stays at 60 % of the master)? Or no music, and the Music slider removed from settings?
+- **Q2: The rest of the home page.** Continue Playing comes now (the manifest's shortcut needs it). SPEC §6.6's featured games, categories rail, live public lobbies, friends online and mini leaderboards are still missing from the home page: build them here too, or in Phase 18 (performance and accessibility), or leave them for you to decide later?
+- **Q3: Phones.** The DoD needs a check on a real Android phone and iPhone once deployed: install, the shortcuts, sound, music and vibration. Can you do it (I'll write a short checklist), and should I push and deploy Phases 15 and 16 together for it?
+
+### Status
+
+- [ ] Steps 1 to 7.
 
 ## Known issues
 
