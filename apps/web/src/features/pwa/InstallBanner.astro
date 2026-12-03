@@ -1,0 +1,60 @@
+---
+import { Share, Smartphone, X } from "lucide-react";
+
+import { buttonVariants } from "@kefche/ui/components/button";
+
+import { getT } from "@/i18n/i18n";
+import type { Locale } from "@/i18n/locales";
+
+// The install banner (Phase 16, SPEC §16): hidden until install.client.ts
+// decides to offer it (install.ts). Chrome, Edge and Android show their own
+// prompt from Install; iOS has none, so it says how (Share, Add to Home
+// Screen). Above the phone tab bar, at the end on wider screens.
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getT(locale);
+---
+
+<section
+  hidden
+  data-install
+  aria-labelledby="install-title"
+  class="fixed end-0 bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-50 w-full max-w-sm p-4 md:bottom-0"
+>
+  <div class="grid gap-3 rounded-2xl border border-s-4 border-border border-s-brand bg-surface p-4 text-text shadow-lg">
+    <div class="flex items-start gap-3">
+      <Smartphone aria-hidden="true" className="mt-0.5 size-6 shrink-0 text-brand-strong" />
+      <div class="grid min-w-0 flex-1 gap-1">
+        <h2 id="install-title" class="text-lg font-semibold">
+          {t("common:install.title")}
+        </h2>
+        <p class="text-sm text-muted" data-install-prompt-text>
+          {t("common:install.body")}
+        </p>
+        <p class="text-sm text-muted" data-install-ios-text hidden>
+          {t("common:install.iosBody")}
+          <Share aria-hidden="true" className="ms-1 inline size-4 align-text-bottom" />
+        </p>
+      </div>
+      <button
+        type="button"
+        data-install-later
+        aria-label={t("common:install.later")}
+        class={buttonVariants({ variant: "ghost", size: "icon" })}
+      >
+        <X aria-hidden="true" />
+      </button>
+    </div>
+    <div class="flex flex-wrap gap-2" data-install-actions>
+      <button type="button" data-install-go class={buttonVariants({ variant: "primary" })}>
+        {t("common:install.install")}
+      </button>
+      <button type="button" data-install-later class={buttonVariants({ variant: "ghost" })}>
+        {t("common:install.later")}
+      </button>
+    </div>
+  </div>
+</section>

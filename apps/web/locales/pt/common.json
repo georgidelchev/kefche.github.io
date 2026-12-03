@@ -78,5 +78,12 @@
   },
   "continue": {
     "title": "Continuar jogando"
+  },
+  "install": {
+    "title": "Instale o kefche",
+    "body": "Adicione à sua tela de início: ele abre numa janela própria, como um app.",
+    "iosBody": "No iPhone e no iPad: toque em Compartilhar e depois em “Adicionar à Tela de Início”.",
+    "install": "Instalar",
+    "later": "Agora não"
   }
 }

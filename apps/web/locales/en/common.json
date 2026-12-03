@@ -78,5 +78,12 @@
   },
   "continue": {
     "title": "Continue playing"
+  },
+  "install": {
+    "title": "Install kefche",
+    "body": "Add it to your home screen: it opens in its own window, like an app.",
+    "iosBody": "On iPhone and iPad: tap Share, then “Add to Home Screen”.",
+    "install": "Install",
+    "later": "Not now"
   }
 }

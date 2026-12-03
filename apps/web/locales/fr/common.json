@@ -78,5 +78,12 @@
   },
   "continue": {
     "title": "Continuer à jouer"
+  },
+  "install": {
+    "title": "Installer kefche",
+    "body": "Ajoutez-le à votre écran d'accueil : il s'ouvre dans sa propre fenêtre, comme une application.",
+    "iosBody": "Sur iPhone et iPad : touchez Partager, puis « Sur l'écran d'accueil ».",
+    "install": "Installer",
+    "later": "Plus tard"
   }
 }

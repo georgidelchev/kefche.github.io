@@ -78,5 +78,12 @@
   },
   "continue": {
     "title": "继续游戏"
+  },
+  "install": {
+    "title": "安装 kefche",
+    "body": "添加到主屏幕后，它会像应用一样在单独的窗口中打开。",
+    "iosBody": "在 iPhone 和 iPad 上：轻点“共享”，然后选择“添加到主屏幕”。",
+    "install": "安装",
+    "later": "以后再说"
   }
 }

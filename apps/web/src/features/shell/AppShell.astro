@@ -20,6 +20,7 @@ import Logo from "@/components/Logo.astro";
 import AccountButton from "@/features/account/AccountButton.astro";
 import { gameNames } from "@/features/games/game-names";
 import LanguageSwitcher from "@/features/i18n/LanguageSwitcher.astro";
+import InstallBanner from "@/features/pwa/InstallBanner.astro";
 import ThemeSwitcher from "@/features/theme/ThemeSwitcher.astro";
 import { getT } from "@/i18n/i18n";
 import type { Locale } from "@/i18n/locales";
@@ -368,6 +369,7 @@ const focusRing =
       ))}
     </ul>
   </nav>
+  <InstallBanner locale={locale} />
   {accounts && (
     <div
       role="region"
@@ -398,4 +400,5 @@ const focusRing =
   import "@/features/shell/shell.client";
   import "@/features/flags/flags.client";
   import "@/features/live/live.client";
+  import "@/features/pwa/install.client";
 </script>

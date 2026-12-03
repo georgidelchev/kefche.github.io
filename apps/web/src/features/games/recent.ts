@@ -3,6 +3,8 @@
 // ids, on this device; nothing goes to the server.
 import * as z from "zod/mini";
 
+import { GAMES_KEY, readCount } from "@/features/pwa/install";
+
 export const RECENT_KEY = "kefche:recent";
 /** How many games are remembered. */
 export const RECENT_MAX = 12;
@@ -21,11 +23,15 @@ export function readRecent(storage: RecentStorage | undefined): string[] {
   }
 }
 
-/** Puts a game first in the list (a game started here: solo, on one device or in a room). */
+/**
+ * Puts a game first in the list (a game started here: solo, on one device or
+ * in a room), and counts it toward the install banner (features/pwa/install.ts).
+ */
 export function noteRecent(storage: RecentStorage | undefined, id: string): void {
   try {
     const list = [id, ...readRecent(storage).filter((other) => other !== id)].slice(0, RECENT_MAX);
     storage?.setItem(RECENT_KEY, JSON.stringify(list));
+    storage?.setItem(GAMES_KEY, String(readCount(storage.getItem(GAMES_KEY)) + 1));
   } catch {
     // Storage full or off: the list is a convenience.
   }

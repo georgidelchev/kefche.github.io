@@ -78,5 +78,12 @@
   },
   "continue": {
     "title": "Weiterspielen"
+  },
+  "install": {
+    "title": "kefche installieren",
+    "body": "Leg es auf deinen Startbildschirm: Es öffnet sich in einem eigenen Fenster, wie eine App.",
+    "iosBody": "Auf iPhone und iPad: Tippe auf „Teilen“ und dann auf „Zum Home-Bildschirm“.",
+    "install": "Installieren",
+    "later": "Nicht jetzt"
   }
 }
