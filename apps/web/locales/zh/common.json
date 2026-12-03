@@ -75,5 +75,8 @@
   "flags": {
     "globalChatOff": "全球聊天暂时关闭。",
     "directMessagesOff": "私信暂时关闭。"
+  },
+  "continue": {
+    "title": "继续游戏"
   }
 }

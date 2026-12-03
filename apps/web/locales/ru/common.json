@@ -75,5 +75,8 @@
   "flags": {
     "globalChatOff": "Общий чат пока выключен.",
     "directMessagesOff": "Личные сообщения пока выключены."
+  },
+  "continue": {
+    "title": "Продолжить игру"
   }
 }

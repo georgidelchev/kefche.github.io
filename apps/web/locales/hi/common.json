@@ -75,5 +75,8 @@
   "flags": {
     "globalChatOff": "ग्लोबल चैट अभी बंद है।",
     "directMessagesOff": "डायरेक्ट मैसेज अभी बंद हैं।"
+  },
+  "continue": {
+    "title": "खेलना जारी रखें"
   }
 }

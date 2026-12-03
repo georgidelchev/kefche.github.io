@@ -1,6 +1,7 @@
 ---
 import { ACCOUNT_STORAGE_KEY } from "@/features/account/account-summary";
 import { FLAGS_STORAGE_KEY } from "@/features/flags/flags";
+import { THEME_COLOR } from "@/features/pwa/app-colors";
 import { RAIL_STORAGE_KEY } from "@/features/shell/rail";
 import { THEME_STORAGE_KEY } from "@/features/theme/theme";
 
@@ -16,12 +17,18 @@ import { THEME_STORAGE_KEY } from "@/features/theme/theme";
     railKey: RAIL_STORAGE_KEY,
     accountKey: ACCOUNT_STORAGE_KEY,
     flagsKey: FLAGS_STORAGE_KEY,
+    themeColors: THEME_COLOR,
   }}
 >
   try {
     const root = document.documentElement;
     const theme = localStorage.getItem(themeKey);
-    if (theme === "light" || theme === "dark") root.dataset.theme = theme;
+    if (theme === "light" || theme === "dark") {
+      root.dataset.theme = theme;
+      for (const meta of document.querySelectorAll('meta[name="theme-color"]')) {
+        meta.setAttribute("content", themeColors[theme]);
+      }
+    }
     if (localStorage.getItem(railKey) === "compact") root.dataset.rail = "compact";
     // Only a hint for the header; account.client.ts validates the summary.
     const account = localStorage.getItem(accountKey);

@@ -75,5 +75,8 @@
   "flags": {
     "globalChatOff": "Le chat global est désactivé pour le moment.",
     "directMessagesOff": "Les messages privés sont désactivés pour le moment."
+  },
+  "continue": {
+    "title": "Continuer à jouer"
   }
 }

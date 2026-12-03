@@ -1298,3 +1298,24 @@ Lobby chat already existed (ADR-0023).
 - **The engines stay pure and synchronous.** Reading a pack that wasn't provided fails loudly, as a list that wasn't loaded does.
 - **Replays are unchanged:** the servers bundle every pack as before, and the fixtures replay as they did.
 - **A new game with content per language** follows the same pattern: loaders in the engine, `all-content.ts` for the servers, and a load before the engine starts (ADDING_A_GAME).
+
+## ADR-0061: A web app manifest in each language
+
+**Date:** 2026-12-03 · **Status:** Accepted (Phase 16 step 1)
+
+**Context.** SPEC §16 asks for an installable site: a Web App Manifest with the name, icons (maskable too), theme colours for both themes, `display: standalone` and shortcuts to the Daily Challenge and Continue Playing. There is no offline mode (ADR-0014), and the site lives under one path per language.
+
+**Decision.**
+
+- **One manifest per language** (`/<locale>/manifest.webmanifest`, built with the pages), linked from every page in its language: the description and the shortcuts' names are translated, `lang` and `dir` are set, and `start_url` is that language's home, so the app opens in the language it was installed from.
+- **One app:** every manifest has `id: "/"` and `scope: "/"`, so installing from /de/ or /fr/ is the same app, which can still go to any language.
+- **No service worker for install.** Chrome's current criteria ask for HTTPS, a name, 192 px and 512 px icons, a `start_url`, a standalone-type `display`, and some engagement; no service worker. Checked with Chrome's installability report. The push-only worker (ADR-0036) is unchanged.
+- **Colours:** `theme_color` is the header's surface and `background_color` the page background (light, in the manifest); every page also has a `theme-color` tag per system theme, which follows a theme the player chose (the boot script and `applyThemePreference`). The values live in `features/pwa/app-colors.ts`, copied from `tokens.css`.
+- **iOS:** `apple-mobile-web-app-*` tags and the existing `apple-touch-icon`.
+- **Shortcuts** open the home page's daily card (`#daily`) and Continue Playing (`#continue`).
+
+**Consequences.**
+
+- The site installs on Android and desktop through the browser's prompt, and on iOS through Safari's Share menu; nothing is cached, so a deploy still reaches players on their next page load.
+- A new language gets its manifest with the rest of its pages.
+- The richer install dialog (screenshots and a description) is optional and not used yet.

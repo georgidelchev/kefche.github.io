@@ -75,5 +75,8 @@
   "flags": {
     "globalChatOff": "Der globale Chat ist im Moment ausgeschaltet.",
     "directMessagesOff": "Direktnachrichten sind im Moment ausgeschaltet."
+  },
+  "continue": {
+    "title": "Weiterspielen"
   }
 }

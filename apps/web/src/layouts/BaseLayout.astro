@@ -2,6 +2,7 @@
 import BootScript from "@/components/BootScript.astro";
 import Fonts from "@/components/Fonts.astro";
 import SeoHead from "@/components/SeoHead.astro";
+import { THEME_COLOR } from "@/features/pwa/app-colors";
 import { LOCALE_INFO, type Locale } from "@/i18n/locales";
 import { getSupabaseEnv } from "@/lib/env";
 import "@/styles/global.css";
@@ -31,6 +32,19 @@ getSupabaseEnv();
 <html lang={bcp47} dir={dir} class="group/root">
   <head>
     <meta charset="utf-8" />
+    <!-- The browser bar's colour in each theme; the boot script follows a chosen theme. -->
+    <meta
+      name="theme-color"
+      content={THEME_COLOR.light}
+      data-color={THEME_COLOR.light}
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content={THEME_COLOR.dark}
+      data-color={THEME_COLOR.dark}
+      media="(prefers-color-scheme: dark)"
+    />
     <BootScript />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <SeoHead
@@ -45,6 +59,12 @@ getSupabaseEnv();
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- Install to the home screen (Phase 16): the manifest in this page's language, and iOS's own tags. -->
+    <link rel="manifest" href={`/${locale}/manifest.webmanifest`} />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="kefche" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   </head>
   <body>
     <slot />

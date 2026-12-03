@@ -22,7 +22,7 @@
 | 13    | Game batch 3: words and speed                              | ✅ Done (owner signed off 2026-11-19) |
 | 14    | Game batch 4: real-time and physics                        | ✅ Done (owner signed off 2026-11-29) |
 | 15    | Translation pass & content packs                           | ✅ Done (owner: continue, 2026-12-03) |
-| 16    | PWA, audio & haptics polish                                | 📝 Plan written, awaiting the owner   |
+| 16    | PWA, audio & haptics polish                                | 🔨 In progress                        |
 | 17    | Consent, legal, analytics, monitoring                      | ⏳ Not started                        |
 | 18    | Performance & accessibility pass                           | ⏳ Not started                        |
 | 19    | Security review                                            | ⏳ Not started                        |
@@ -4804,9 +4804,19 @@ SPEC §16. **DoD:** installable on Android and iOS; audio and haptics verified o
 - **Q2: The rest of the home page.** Continue Playing comes now (the manifest's shortcut needs it). SPEC §6.6's featured games, categories rail, live public lobbies, friends online and mini leaderboards are still missing from the home page: build them here too, or in Phase 18 (performance and accessibility), or leave them for you to decide later?
 - **Q3: Phones.** The DoD needs a check on a real Android phone and iPhone once deployed: install, the shortcuts, sound, music and vibration. Can you do it (I'll write a short checklist), and should I push and deploy Phases 15 and 16 together for it?
 
+### Owner's answers (2026-12-03)
+
+- **Q1 — Music:** generated background music for each game category, made in code like the sound effects, following the Music slider.
+- **Q2 — The rest of the home page:** featured games, the categories rail, live public lobbies, friends online and mini leaderboards come in Phase 18; Phase 16 adds only Continue Playing.
+- **Q3 — Phones:** once the steps are done, push and deploy Phases 15 and 16 together (with the pending migrations and function redeploys, dry runs first); the owner checks install, shortcuts, sound, music and vibration on an Android phone and an iPhone from a checklist.
+
 ### Status
 
-- [ ] Steps 1 to 7.
+- [x] **Step 1, manifest and head tags** (ADR-0061):
+  - **A manifest per language** (`/<locale>/manifest.webmanifest`, built with the pages): "kefche", the site's description in that language, `lang` and `dir`, `start_url` the language's home, one `id` and `scope` (`/`) for every language, `display: standalone`, the header's and page's colours, the 192, 512 and maskable icons and the SVG, and two translated shortcuts: the Daily Challenge (the home page's daily card, now `#daily`) and Continue Playing (`#continue`, its section in step 2; its title is a new string in all 11 locales).
+  - **Head tags** on every page: the manifest link, `theme-color` for each system theme, following a theme the player chose (the boot script and `applyThemePreference`), and iOS's `apple-mobile-web-app-*` tags.
+  - **No service worker for install:** Chrome's current criteria (web.dev's install criteria, read 2026-12-03) ask for HTTPS, a name, 192 and 512 px icons, `start_url`, a standalone display and some engagement, nothing more. Nothing is cached (ADR-0014).
+  - **Checked** (Chrome, 66/66): every language's manifest served as `application/manifest+json` with its translated description and shortcuts and every icon loading; the page's manifest link and iOS tags; Chrome parsing the manifest without errors and reporting the site installable (in a normal profile, in English, Arabic and Japanese; a throwaway profile reports only "incognito"); the theme colour for each system theme and following a stored dark theme; no errors.
 
 ## Known issues
 

@@ -75,5 +75,8 @@
   "flags": {
     "globalChatOff": "グローバルチャットは現在オフです。",
     "directMessagesOff": "ダイレクトメッセージは現在オフです。"
+  },
+  "continue": {
+    "title": "続きから遊ぶ"
   }
 }
