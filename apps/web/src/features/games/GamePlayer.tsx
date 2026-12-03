@@ -42,7 +42,14 @@ import { fetchDaily, startDaily, type DailyChallenge } from "./daily";
 import { dailyAccess } from "./daily-puzzles";
 import { loadGame } from "./loaders";
 import { createPlayRecorder } from "./play-recorder";
-import { createLowTimeSound, gameStorage, Overlay, useGameScreen, VOLUME } from "./player-parts";
+import {
+  buzzForResult,
+  createLowTimeSound,
+  gameSettingsFrom,
+  gameStorage,
+  Overlay,
+  useGameScreen,
+} from "./player-parts";
 import { createPlaySupply, isAccount, submitPlay } from "./plays";
 import { playerProgress } from "./progress";
 import { noteRecent } from "./recent";
@@ -256,11 +263,7 @@ export function GamePlayer({
         dir,
         seed,
         t: (key, values) => fill(ui[key] ?? key, values),
-        settings: {
-          volume: VOLUME,
-          haptics: true,
-          reducedMotion: window.matchMedia("(prefers-reduced-motion: reduce)").matches,
-        },
+        settings: gameSettingsFrom(),
         storage,
         ...(setup ? { match: setup } : realtime ? {} : { log: recorder.log }),
         ...(dailyRef.current ? { race: { config: dailyRef.current.config } } : {}),
@@ -275,6 +278,10 @@ export function GamePlayer({
               return event;
             });
           } else if (event.type === "finish") {
+            buzzForResult(
+              event.result,
+              setup ? setup.seats.flatMap((seat, i) => (seat.kind === "human" ? [i] : [])) : [0],
+            );
             setResult(event.result);
             setNote(event.note ?? null);
             setResultsHidden(false);
@@ -313,7 +320,7 @@ export function GamePlayer({
     if (!started) return;
     lowTimeSoundRef.current ??= createLowTimeSound();
     lowTimeSoundRef.current.play("low");
-    vibrate(HAPTICS.hit);
+    vibrate(HAPTICS.hit, gameSettingsFrom().haptics);
   }
 
   function openSetup(next: TurnMode) {

@@ -77,7 +77,8 @@ export function createSoundService<Name extends string>(
 
   return {
     play(name) {
-      if (disposed || isMuted() || volume() <= 0 || !audible()) return;
+      // Silent while muted, at no volume, or in a tab no one is looking at (Phase 16).
+      if (disposed || isMuted() || volume() <= 0 || !audible() || document.hidden) return;
       unlock();
       if (!context) return;
       const source = new AudioBufferSourceNode(context, { buffer: buffer(designs[name]) });

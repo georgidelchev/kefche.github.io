@@ -6,6 +6,7 @@
 import * as z from "zod/mini";
 
 import { rememberLocale, storedLocale } from "@/features/i18n/locale-preference";
+import { fromUserSettings, writePlayPrefs } from "@/features/settings/play-prefs";
 import { themePreferenceSchema } from "@/features/theme/theme";
 import { currentTheme, setTheme } from "@/features/theme/theme-dom";
 import { isLocale, LOCALES } from "@/i18n/locales";
@@ -66,10 +67,11 @@ export async function syncPreferences(supabase: Supabase, userId: string): Promi
 
   const { data, error } = await supabase
     .from("user_settings")
-    .select("theme, locale")
+    .select("theme, locale, sound_master, sound_music, sound_effects, haptics, reduced_motion")
     .eq("user_id", userId)
     .maybeSingle();
   if (error || !data) return;
+  writePlayPrefs(fromUserSettings(data));
   const theme = themePreferenceSchema.safeParse(data.theme);
   if (theme.success && theme.data !== currentTheme()) setTheme(theme.data, { announce: false });
   if (isLocale(data.locale) && data.locale !== storedLocale()) {

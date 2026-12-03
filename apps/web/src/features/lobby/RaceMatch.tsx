@@ -42,7 +42,12 @@ import type { PlayerStrings } from "@/features/games/GamePlayer";
 import { loadGame, loadRaceEngine } from "@/features/games/loaders";
 import { optionsConfig, type OptionValues } from "@/features/games/options";
 import type { RaceSetup } from "@/features/games/page-props";
-import { gameStorage, Overlay, useGameScreen, VOLUME } from "@/features/games/player-parts";
+import {
+  gameSettingsFrom,
+  gameStorage,
+  Overlay,
+  useGameScreen,
+} from "@/features/games/player-parts";
 import { isAccount, submitRaceLog } from "@/features/games/plays";
 import { noteRecent } from "@/features/games/recent";
 import { rewardsState, type Rewards, type RewardsState } from "@/features/games/rewards";
@@ -391,11 +396,7 @@ export function RaceMatch({
           dir,
           seed,
           t: (key, values) => fill(game.ui[key] ?? key, values),
-          settings: {
-            volume: VOLUME,
-            haptics: true,
-            reducedMotion: window.matchMedia("(prefers-reduced-motion: reduce)").matches,
-          },
+          settings: gameSettingsFrom(),
           storage: gameStorage(game.id),
           race: { config, ...(relay ? { relay } : {}) },
           log: {

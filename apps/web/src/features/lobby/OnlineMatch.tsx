@@ -21,7 +21,13 @@ import { Button } from "@kefche/ui/components/button";
 import { localStorageOrUndefined } from "@/features/account/account-state";
 import type { PlayerStrings } from "@/features/games/GamePlayer";
 import { loadGame } from "@/features/games/loaders";
-import { gameStorage, Overlay, useGameScreen, VOLUME } from "@/features/games/player-parts";
+import {
+  buzzForResult,
+  gameSettingsFrom,
+  gameStorage,
+  Overlay,
+  useGameScreen,
+} from "@/features/games/player-parts";
 import { isAccount, submitRoomResult, submitTableResult } from "@/features/games/plays";
 import { noteRecent } from "@/features/games/recent";
 import { rewardsState, type RewardsState } from "@/features/games/rewards";
@@ -191,6 +197,7 @@ export function OnlineMatch({
   }, [game.id]);
 
   const finished = useEffectEvent((over: GameResult) => {
+    if (seat !== undefined) buzzForResult(over, [seat]);
     setResult(over);
     // The host records the end; the room then offers a rematch.
     if (hostRef.current === self) send(supabase.rpc("finish_room", { p_room: roomId }));
@@ -285,11 +292,7 @@ export function OnlineMatch({
           dir,
           seed,
           t: (key, values) => fill(game.ui[key] ?? key, values),
-          settings: {
-            volume: VOLUME,
-            haptics: true,
-            reducedMotion: window.matchMedia("(prefers-reduced-motion: reduce)").matches,
-          },
+          settings: gameSettingsFrom(),
           storage: gameStorage(game.id),
           match: match.setup,
           online,

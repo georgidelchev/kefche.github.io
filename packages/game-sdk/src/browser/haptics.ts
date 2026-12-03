@@ -8,7 +8,13 @@ export const HAPTICS = {
   lose: [80, 40, 120],
 } as const satisfies Record<string, number | readonly number[]>;
 
+let lastBuzz = -Infinity;
+
 export function vibrate(pattern: number | readonly number[], enabled = true): void {
   if (!enabled || typeof navigator.vibrate !== "function") return;
+  lastBuzz = performance.now();
   navigator.vibrate(typeof pattern === "number" ? pattern : [...pattern]);
 }
+
+/** Whether anything buzzed in the last `ms` (a game's own end, before the player's). */
+export const vibratedWithin = (ms: number): boolean => performance.now() - lastBuzz < ms;

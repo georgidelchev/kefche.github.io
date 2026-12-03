@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { FormMessage } from "@/features/auth/components/fields";
 
+import { fromUserSettings, writePlayPrefs } from "./play-prefs";
 import { useAccount } from "./use-account";
 
 import type { SettingsStrings } from "./strings";
@@ -49,13 +50,18 @@ export function OptionsSettings({ strings, group, signInPath }: Props) {
       .single()
       .then(({ data, error }) => {
         if (error) setStatus("failed");
-        else setOptions(data);
+        else {
+          setOptions(data);
+          writePlayPrefs(fromUserSettings(data));
+        }
       });
   }, [account]);
 
   function change(patch: Change, delay = 0) {
     if (account.status !== "ready") return;
     setOptions((current) => (current ? { ...current, ...patch } : current));
+    // Games on this device follow at once (the save to the account comes after).
+    writePlayPrefs(fromUserSettings(patch));
     pendingRef.current = { ...pendingRef.current, ...patch };
     clearTimeout(timerRef.current);
     timerRef.current = setTimeout(() => {

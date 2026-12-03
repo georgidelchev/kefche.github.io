@@ -4828,6 +4828,15 @@ SPEC §16. **DoD:** installable on Android and iOS; audio and haptics verified o
     - **iPhone and iPad:** no prompt exists, so the card says how (Share, then Add to Home Screen) and has no Install button.
   - **Text:** title, body, the iOS instructions, Install and Not now, in all 11 locales.
   - **Checked** (Chrome, 24/24, with a stand-in for the browser's prompt event, since headless Chrome never fires the real one): a visit counted once per tab and again in a new tab; no banner on the first visit or without the browser's prompt; the banner on the second visit with Install and without the iOS text, axe; Not now hiding it and keeping quiet that day, and back 31 days later; Install opening the browser's prompt, and turned down there counting as Not now; never on a game's page, never running installed; an iPhone in Arabic: nothing before, the Share instructions after three games, no Install button, fitting at 375 px, axe; three games started through the player counted.
+- [x] **Steps 4 and 5, haptics and sound** (one commit, as one change fixes both):
+  - **Found:** the player handed every game fixed settings (the Quiet volume, vibration on, the device's motion setting), so the account's volume sliders, Vibration and Animations never reached a game; and the low-time buzz ignored Vibration.
+  - **This device's copy of the settings** (`features/settings/play-prefs.ts`, `kefche:play-prefs`): master, music, effects, vibration and animations, written by the settings page as they change and when an account's settings load on any page (`preferences-sync.ts`), so a change made elsewhere arrives too. Guests keep the database's defaults; the mute switch stays separate.
+  - **Every game gets them** (the game player, a room's match and a race): effects at the owner's Quiet level (0.22) with the default sliders, scaled by master and effects; vibration; reduced motion from the setting, or the device's on "follow device".
+  - **Haptics:** low time buzzes through the setting; at the end the player buzzes a win or a loss for the seats played here (none for a draw or a score game's end), unless the game just did it itself (`vibratedWithin` in the SDK), so the 27 games without an end buzz of their own now have one and the 74 with one don't get two.
+  - **Sound sweep:** all 101 games read the volume they're given (Five Colors through Gomoku's sounds); sounds start only after the first tap (the SDK unlocks audio on a gesture) and the mute switch covers them; **new:** a hidden tab is silent.
+  - **Checked:**
+    - **Chrome** (10/10), counting every sound's level and every buzz in a hotseat Four in a Row: a guest's sounds at 0.22, taps buzzing and one win buzz at the end; an account setting effects to 40, vibration off and reduced motion: this device's copy at once and the account saved, sounds at half and nothing buzzing; another device: a page load bringing the account's settings, master at 0 silent.
+    - **The end's buzz** (9/9, in Node): a win, a loss, a draw, an online seat, hotseat, a puzzle solved, a score game's end, a game that just buzzed, vibration off.
 
 ## Known issues
 
