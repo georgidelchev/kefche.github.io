@@ -1,0 +1,104 @@
+---
+import { getRelativeLocaleUrl } from "astro:i18n";
+import { History } from "lucide-react";
+
+import { getT } from "@/i18n/i18n";
+import type { Locale } from "@/i18n/locales";
+
+import { listGames } from "./registry";
+
+// Continue Playing (Phase 16, SPEC §6.6): the games played most recently on
+// this device, newest first, up to six, from `kefche:recent` (recent.ts).
+// Hidden until a script finds one. The installed app's shortcut opens it
+// (#continue). The games offered in this language ride along as data, so the
+// cards need no request.
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getT(locale);
+const games = Object.fromEntries(
+  listGames(locale).map((game) => [
+    game.manifest.id,
+    {
+      name: game.text[locale].name,
+      art: game.art.thumbnail,
+      href: getRelativeLocaleUrl(locale, `/games/${game.manifest.id}/`),
+    },
+  ]),
+);
+---
+
+<section
+  id="continue"
+  hidden
+  class="grid scroll-mt-20 gap-4 rounded-2xl border border-border bg-surface p-4 md:p-6"
+  aria-labelledby="continue-heading"
+  data-continue
+  data-games={JSON.stringify(games)}
+>
+  <h2 id="continue-heading" class="flex items-center gap-2 text-2xl">
+    <History aria-hidden="true" className="size-6" />
+    {t("common:continue.title")}
+  </h2>
+  <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3" data-continue-list></ul>
+  <template data-continue-card>
+    <li>
+      <!-- The catalog until the script sets the game. -->
+      <a
+        href={getRelativeLocaleUrl(locale, "/games/")}
+        class="group grid gap-2 rounded-xl p-1 font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+      >
+        <img
+          alt=""
+          width="640"
+          height="480"
+          loading="lazy"
+          decoding="async"
+          class="aspect-[4/3] w-full rounded-lg transition-transform duration-300 group-hover:scale-[1.03] motion-reduce:transition-none"
+        />
+        <span class="px-1 leading-tight hyphens-auto break-words"></span>
+      </a>
+    </li>
+  </template>
+</section>
+
+<script>
+  import { localStorageOrUndefined } from "@/features/account/account-state";
+
+  import { readRecent } from "./recent";
+
+  const SHOWN = 6;
+
+  for (const section of document.querySelectorAll<HTMLElement>("[data-continue]")) {
+    const list = section.querySelector<HTMLElement>("[data-continue-list]");
+    const card = section.querySelector<HTMLTemplateElement>("[data-continue-card]");
+    let games: Record<string, { name: string; art: string; href: string }> = {};
+    try {
+      games = JSON.parse(section.dataset.games ?? "{}") as typeof games;
+    } catch {
+      // Built by the page; never malformed in practice.
+    }
+    const recent = readRecent(localStorageOrUndefined())
+      .filter((id) => id in games)
+      .slice(0, SHOWN);
+    if (!list || !card || recent.length === 0) continue;
+    for (const id of recent) {
+      const game = games[id];
+      const item = card.content.firstElementChild?.cloneNode(true);
+      if (!game || !(item instanceof HTMLElement)) continue;
+      const link = item.querySelector("a");
+      const img = item.querySelector("img");
+      const name = item.querySelector("span");
+      if (!link || !img || !name) continue;
+      link.href = game.href;
+      img.src = game.art;
+      name.textContent = game.name;
+      list.append(item);
+    }
+    section.hidden = false;
+    // Opened from the app's shortcut: bring it into view now that it has content.
+    if (location.hash === "#continue") section.scrollIntoView();
+  }
+</script>

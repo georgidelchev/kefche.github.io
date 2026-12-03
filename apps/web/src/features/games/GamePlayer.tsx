@@ -33,6 +33,7 @@ import {
 } from "@kefche/game-sdk/browser";
 import { Button } from "@kefche/ui/components/button";
 
+import { localStorageOrUndefined } from "@/features/account/account-state";
 import { ensureIdentity } from "@/features/account/identity";
 import { setPresenceContext } from "@/features/live/presence-context";
 import { getSupabase } from "@/lib/supabase/client";
@@ -44,6 +45,7 @@ import { createPlayRecorder } from "./play-recorder";
 import { createLowTimeSound, gameStorage, Overlay, useGameScreen, VOLUME } from "./player-parts";
 import { createPlaySupply, isAccount, submitPlay } from "./plays";
 import { playerProgress } from "./progress";
+import { noteRecent } from "./recent";
 import { rewardsState, type RewardsState } from "./rewards";
 import { fill, resultText, seatName, type TurnStrings } from "./turn/labels";
 import {
@@ -296,6 +298,7 @@ export function GamePlayer({
           }
         },
       });
+      noteRecent(localStorageOrUndefined(), id);
       setPhase("playing");
     } catch {
       setPhase("error");

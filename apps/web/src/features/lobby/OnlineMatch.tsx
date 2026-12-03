@@ -18,10 +18,12 @@ import {
 } from "@kefche/game-sdk/browser";
 import { Button } from "@kefche/ui/components/button";
 
+import { localStorageOrUndefined } from "@/features/account/account-state";
 import type { PlayerStrings } from "@/features/games/GamePlayer";
 import { loadGame } from "@/features/games/loaders";
 import { gameStorage, Overlay, useGameScreen, VOLUME } from "@/features/games/player-parts";
 import { isAccount, submitRoomResult, submitTableResult } from "@/features/games/plays";
+import { noteRecent } from "@/features/games/recent";
 import { rewardsState, type RewardsState } from "@/features/games/rewards";
 import { fill, resultText, type TurnStrings } from "@/features/games/turn/labels";
 import { send, type Supabase } from "@/lib/supabase/client";
@@ -298,6 +300,7 @@ export function OnlineMatch({
             else if (event.type === "finish") finished(event.result);
           },
         });
+        noteRecent(localStorageOrUndefined(), game.id);
       },
       () => {
         if (!cancelled) setLoadFailed(true);

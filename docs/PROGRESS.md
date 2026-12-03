@@ -4817,6 +4817,10 @@ SPEC §16. **DoD:** installable on Android and iOS; audio and haptics verified o
   - **Head tags** on every page: the manifest link, `theme-color` for each system theme, following a theme the player chose (the boot script and `applyThemePreference`), and iOS's `apple-mobile-web-app-*` tags.
   - **No service worker for install:** Chrome's current criteria (web.dev's install criteria, read 2026-12-03) ask for HTTPS, a name, 192 and 512 px icons, `start_url`, a standalone display and some engagement, nothing more. Nothing is cached (ADR-0014).
   - **Checked** (Chrome, 66/66): every language's manifest served as `application/manifest+json` with its translated description and shortcuts and every icon loading; the page's manifest link and iOS tags; Chrome parsing the manifest without errors and reporting the site installable (in a normal profile, in English, Arabic and Japanese; a throwaway profile reports only "incognito"); the theme colour for each system theme and following a stored dark theme; no errors.
+- [x] **Step 2, Continue Playing** on the home page (SPEC §6.6, the manifest's shortcut):
+  - **What's remembered:** the games started on this device, newest first, up to 12 ids (`kefche:recent`, `features/games/recent.ts`), noted when the player mounts a game (solo, on one device, today's challenge) and in a room's match or race. Nothing goes to the server.
+  - **The section** (`ContinuePlaying.astro`, `#continue`, first on the home page): up to six of them with their art and names, linking their pages; only games this language offers; hidden when there are none (and for anything else in storage). Opened from the app's shortcut, it scrolls into view once filled. The games offered in the language ride along as data, so it needs no request.
+  - **Checked** (Chrome, 14/14): hidden before playing; two games played and listed newest first with their art and links; a list from another language leaving out what Hindi doesn't offer and showing six; opened at `#continue`; junk in storage ignored; Arabic at 360 px dark without sideways scroll; axe; no errors.
 
 ## Known issues
 

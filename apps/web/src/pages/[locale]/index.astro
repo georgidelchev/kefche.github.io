@@ -2,6 +2,7 @@
 import Logo from "@/components/Logo.astro";
 import DailyCard from "@/features/daily/DailyCard.astro";
 import WordCard from "@/features/daily/WordCard.astro";
+import ContinuePlaying from "@/features/games/ContinuePlaying.astro";
 import NewsTicker from "@/features/news/NewsTicker.astro";
 import AppShell from "@/features/shell/AppShell.astro";
 import { getT } from "@/i18n/i18n";
@@ -30,12 +31,15 @@ const t = getT(locale);
     </h1>
     <p class="text-lg text-muted md:text-xl">{t("common:hero.tagline")}</p>
   </section>
-  <!-- The news, the daily challenge and Word of the Day need the server (builds with accounts). -->
-  {getSupabaseEnv() && (
-    <div class="grid max-w-2xl gap-6 pb-8">
-      <NewsTicker locale={locale} />
-      <DailyCard locale={locale} />
-      <WordCard locale={locale} />
-    </div>
-  )}
+  <div class="grid max-w-2xl gap-6 pb-8">
+    <ContinuePlaying locale={locale} />
+    <!-- The news, the daily challenge and Word of the Day need the server (builds with accounts). -->
+    {getSupabaseEnv() && (
+      <>
+        <NewsTicker locale={locale} />
+        <DailyCard locale={locale} />
+        <WordCard locale={locale} />
+      </>
+    )}
+  </div>
 </AppShell>

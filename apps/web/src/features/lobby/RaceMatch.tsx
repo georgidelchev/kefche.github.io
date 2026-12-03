@@ -37,12 +37,14 @@ import {
 import { UserAvatar } from "@kefche/ui/components/avatar";
 import { Button } from "@kefche/ui/components/button";
 
+import { localStorageOrUndefined } from "@/features/account/account-state";
 import type { PlayerStrings } from "@/features/games/GamePlayer";
 import { loadGame, loadRaceEngine } from "@/features/games/loaders";
 import { optionsConfig, type OptionValues } from "@/features/games/options";
 import type { RaceSetup } from "@/features/games/page-props";
 import { gameStorage, Overlay, useGameScreen, VOLUME } from "@/features/games/player-parts";
 import { isAccount, submitRaceLog } from "@/features/games/plays";
+import { noteRecent } from "@/features/games/recent";
 import { rewardsState, type Rewards, type RewardsState } from "@/features/games/rewards";
 import { fill } from "@/features/games/turn/labels";
 import { send, type Supabase } from "@/lib/supabase/client";
@@ -410,6 +412,7 @@ export function RaceMatch({
           },
           report: () => undefined,
         });
+        noteRecent(localStorageOrUndefined(), game.id);
       },
       () => {
         if (!cancelled) setFailed(true);
