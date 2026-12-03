@@ -8,7 +8,7 @@
 import { LoaderCircle, LogOut, Volume2, VolumeX } from "lucide-react";
 import { lazy, Suspense, useEffect, useEffectEvent, useRef, useState, type ReactNode } from "react";
 
-import type { GameResult, Transport } from "@kefche/game-sdk";
+import type { GameCategory, GameResult, Transport } from "@kefche/game-sdk";
 import {
   isMuted,
   setMuted as saveMuted,
@@ -26,6 +26,7 @@ import {
   gameSettingsFrom,
   gameStorage,
   Overlay,
+  useGameMusic,
   useGameScreen,
 } from "@/features/games/player-parts";
 import { isAccount, submitRoomResult, submitTableResult } from "@/features/games/plays";
@@ -82,6 +83,7 @@ interface Props {
   game: {
     id: string;
     name: string;
+    category: GameCategory;
     ui: Record<string, string>;
     table: { url: string | null } | null;
   };
@@ -150,6 +152,7 @@ export function OnlineMatch({
   const isRated = rated !== null;
   const seat = match.setup.localSeat;
   useGameScreen(true);
+  useGameMusic(game.category, result === null);
 
   // The session reads the host through a getter and hears of changes.
   useEffect(() => {

@@ -4837,6 +4837,12 @@ SPEC §16. **DoD:** installable on Android and iOS; audio and haptics verified o
   - **Checked:**
     - **Chrome** (10/10), counting every sound's level and every buzz in a hotseat Four in a Row: a guest's sounds at 0.22, taps buzzing and one win buzz at the end; an account setting effects to 40, vibration off and reduced motion: this device's copy at once and the account saved, sounds at half and nothing buzzing; another device: a page load bringing the account's settings, master at 0 silent.
     - **The end's buzz** (9/9, in Node): a win, a loss, a draw, an online seat, hotseat, a puzzle solved, a score game's end, a game that just buzzed, vibration off.
+- [x] **Step 6, music** (owner's answer Q1):
+  - **Made in code** (`music.ts` in `@kefche/game-sdk/browser`), from the sound effects' voices (`renderNote` in `synth.ts`): no audio files, no licences. Each mood is an eight-bar loop composed from a fixed seed: a bass on the chords and a tune wandering a five-note scale over two octaves. It's played note by note a quarter second ahead on the shared audio context (`sharedAudioContext`).
+  - **Five moods, one per category** (`CATEGORY_MOOD`): board and strategy calm (70 bpm, kalimba); logic gentle (64 bpm, music box); cards and words bright (84 bpm); party, arcade and sports lively (104 bpm); speed and arenas pulse (112 bpm, minor).
+  - **When:** while a game is playing in the game player (not on its page, paused or over), through a room's match, and through a race until this racer finishes (`useGameMusic` in `player-parts.tsx`). It fades out rather than stopping dead.
+  - **How loud:** the Music slider (and master), at half the effects' level: 0.11 with the default sliders. It follows the mute switch, the slider and a hidden tab as it plays.
+  - **Checked** (Chrome, 14/14, counting scheduled notes and the music's level): nothing on the game's page; notes once a hotseat Four in a Row starts, at 0.11; pausing fading to 0 and scheduling nothing, resuming playing again; mute silent at once; the slider at 0 silent and at 100 louder (0.18); the game's end fading out; a word game and an arcade game playing their moods; no errors. How it sounds is for the owner's check on phones (Q3).
 
 ## Known issues
 

@@ -1,19 +1,20 @@
 // Pieces the offline player (GamePlayer) and online matches share.
-import { useEffect, type ReactNode } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 
-import type { GameResult } from "@kefche/game-sdk";
+import type { GameCategory, GameResult } from "@kefche/game-sdk";
 import {
+  CATEGORY_MOOD,
+  createMusic,
   createSoundService,
   HAPTICS,
   vibrate,
   vibratedWithin,
   type GameStorage,
+  type Music,
 } from "@kefche/game-sdk/browser";
 
-import { effectsVolume, readPlayPrefs } from "@/features/settings/play-prefs";
+import { effectsVolume, musicVolume, readPlayPrefs } from "@/features/settings/play-prefs";
 
-// "Quiet", the owner's pick in the Phase 3 sound picker. A volume slider
-// arrives with the settings in Phase 16.
 /** Every game's settings, from the player's (play-prefs.ts). */
 export { gameSettingsFrom } from "@/features/settings/play-prefs";
 
@@ -54,6 +55,27 @@ export function buzzForResult(result: GameResult, seats: readonly number[]): voi
   const mine = outcome ? seats.map((seat) => outcome[seat]).filter((o) => o !== undefined) : [];
   if (mine.some((o) => o === 1) || (!outcome && result.completed)) vibrate(HAPTICS.win, true);
   else if (mine.length > 0 && mine.every((o) => o === 0)) vibrate(HAPTICS.lose, true);
+}
+
+/**
+ * The category's background music (Phase 16), playing while `on` (a game
+ * is on, not paused or over). It follows the Music slider and the mute
+ * switch as it plays.
+ */
+export function useGameMusic(category: GameCategory, on: boolean) {
+  const musicRef = useRef<Music | null>(null);
+  useEffect(() => {
+    const made = createMusic(CATEGORY_MOOD[category], () => musicVolume(readPlayPrefs()));
+    musicRef.current = made;
+    return () => {
+      made.dispose();
+      musicRef.current = null;
+    };
+  }, [category]);
+  useEffect(() => {
+    if (on) musicRef.current?.start();
+    else musicRef.current?.stop();
+  }, [on, category]);
 }
 
 /** While a game is open: no page scroll, and the screen stays awake. */

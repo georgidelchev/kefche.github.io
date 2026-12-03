@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
 
-import { randomSeed, type GameResult } from "@kefche/game-sdk";
+import { randomSeed, type GameCategory, type GameResult } from "@kefche/game-sdk";
 import {
   HAPTICS,
   formatDuration,
@@ -48,6 +48,7 @@ import {
   gameSettingsFrom,
   gameStorage,
   Overlay,
+  useGameMusic,
   useGameScreen,
 } from "./player-parts";
 import { createPlaySupply, isAccount, submitPlay } from "./plays";
@@ -107,6 +108,8 @@ interface Props {
   /** The manifest's version: a played game's record names it. */
   version: number;
   name: string;
+  /** Picks the background music's mood. */
+  category: GameCategory;
   locale: string;
   dir: "ltr" | "rtl";
   strings: PlayerStrings;
@@ -132,6 +135,7 @@ export function GamePlayer({
   id,
   version,
   name,
+  category,
   locale,
   dir,
   strings,
@@ -402,6 +406,7 @@ export function GamePlayer({
   // While open: no page scroll, screen stays awake, Escape pauses, tab
   // switches pause.
   useGameScreen(open);
+  useGameMusic(category, phase === "playing");
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => {

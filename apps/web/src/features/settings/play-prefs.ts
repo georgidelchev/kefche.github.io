@@ -95,8 +95,9 @@ export const QUIET = 0.22;
 const scale = (n: number) => n / 80;
 export const effectsVolume = (p: PlayPrefs): number =>
   Math.min(1, QUIET * scale(p.master) * scale(p.effects));
+/** Music plays all the time, so it sits at half the effects' level. */
 export const musicVolume = (p: PlayPrefs): number =>
-  Math.min(1, QUIET * scale(p.master) * (p.music / 60));
+  Math.min(1, (QUIET / 2) * scale(p.master) * (p.music / 60));
 
 /** Whether games reduce motion: the setting, or the device's when it says "system". */
 export const reducesMotion = (p: PlayPrefs): boolean =>

@@ -293,3 +293,17 @@ const DESIGNS = {
 
 export type SoundDesign = keyof typeof DESIGNS;
 export const SOUND_DESIGNS: Readonly<Record<SoundDesign, Design>> = DESIGNS;
+
+/** The tuned voices music is played on (music.ts). */
+export type MusicVoice = "marimba" | "kalimba" | "musicbox" | "bell" | "pluck";
+
+/** One note of a voice at a MIDI pitch, normalized to a peak of 1 (for music). */
+export function renderNote(voice: MusicVoice, note: number): Float32Array<ArrayBuffer> {
+  const raw =
+    voice === "pluck"
+      ? VOICES.pluck(midi(note), { seconds: 1.2, seed: note })
+      : VOICES[voice](midi(note));
+  let peak = 0;
+  for (const v of raw) peak = Math.max(peak, Math.abs(v));
+  return peak > 0 ? raw.map((v) => v / peak) : raw;
+}

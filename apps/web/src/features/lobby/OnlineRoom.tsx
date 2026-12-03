@@ -12,7 +12,7 @@ import { LoaderCircle } from "lucide-react";
 import { useEffect, useEffectEvent, useId, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 
-import type { PresenceState, Transport } from "@kefche/game-sdk";
+import type { GameCategory, PresenceState, Transport } from "@kefche/game-sdk";
 import { Button } from "@kefche/ui/components/button";
 
 import { accountIdentity, ensureIdentity, type Identity } from "@/features/account/identity";
@@ -59,6 +59,8 @@ export interface OnlineGame {
   id: string;
   version: number;
   name: string;
+  /** Picks the background music's mood. */
+  category: GameCategory;
   config: TurnConfig;
   /** The game's own UI strings (i18n/<locale>.json "ui"). */
   ui: Record<string, string>;
@@ -915,7 +917,13 @@ function Room({
           countdown={match.countdown}
           present={present}
           avatars={new Map(view.members.map((m) => [m.userId, m.avatar]))}
-          game={{ id: game.id, name: game.name, ui: game.ui, race: game.race }}
+          game={{
+            id: game.id,
+            name: game.name,
+            category: game.category,
+            ui: game.ui,
+            race: game.race,
+          }}
           options={settings.options}
           locale={locale}
           dir={dir}

@@ -24,6 +24,7 @@ import {
   type Message,
   type Payload,
   type RaceEngine,
+  type GameCategory,
   type Transport,
 } from "@kefche/game-sdk";
 import {
@@ -46,6 +47,7 @@ import {
   gameSettingsFrom,
   gameStorage,
   Overlay,
+  useGameMusic,
   useGameScreen,
 } from "@/features/games/player-parts";
 import { isAccount, submitRaceLog } from "@/features/games/plays";
@@ -93,7 +95,13 @@ interface Props {
   present: ReadonlySet<string>;
   /** Each member's avatar picture (null: initials). */
   avatars: ReadonlyMap<string, string | null>;
-  game: { id: string; name: string; ui: Record<string, string>; race: RaceSetup };
+  game: {
+    id: string;
+    name: string;
+    category: GameCategory;
+    ui: Record<string, string>;
+    race: RaceSetup;
+  };
   options: OptionValues;
   locale: string;
   dir: "ltr" | "rtl";
@@ -169,6 +177,8 @@ export function RaceMatch({
         ? { kind: "saving" }
         : rewardsState(answer);
   useGameScreen(true);
+  // Music while racing; over once this racer finishes or the race ends.
+  useGameMusic(game.category, !ended && !mine.finished);
 
   useEffect(() => {
     const closed = new AbortController();

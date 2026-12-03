@@ -14,6 +14,7 @@ export * from "./online-session";
 export * from "./race-relay";
 export * from "./shapes";
 export * from "./split-controls";
+export * from "./music";
 export * from "./sound";
 export * from "./stage";
 export * from "./steering";

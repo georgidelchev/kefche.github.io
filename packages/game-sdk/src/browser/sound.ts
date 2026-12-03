@@ -38,6 +38,18 @@ export interface SoundService<Name extends string> {
 
 let context: AudioContext | null = null;
 
+/**
+ * The audio context sounds and music share, created and resumed on demand
+ * (after a tap or key press: browsers keep audio locked until then); null
+ * without Web Audio.
+ */
+export function sharedAudioContext(): AudioContext | null {
+  if (typeof AudioContext === "undefined") return null;
+  context ??= new AudioContext();
+  void context.resume();
+  return context;
+}
+
 /** Whether this browser has Web Audio at all (some embedded or test browsers don't): without it, games play silently. */
 const audible = () => typeof AudioContext !== "undefined" && typeof AudioBuffer !== "undefined";
 const rendered = new Map<SoundDesign, AudioBuffer>();

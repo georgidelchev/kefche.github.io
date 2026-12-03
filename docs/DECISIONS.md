@@ -240,6 +240,7 @@ The Web Push service worker (Phase 8) is still allowed and handles push events o
 - Sounds stay consistent across games and can be tuned in code.
 - The palette can't produce realistic recorded sounds (a real crash, a voice). A game that needs those brings Howler.js back, with licensed and credited files.
 - New designs go into `SOUND_DESIGNS`. The picker's other designs are a starting point.
+- **Phase 16:** background music is made the same way (`music.ts`): seeded loops of the same voices, one mood per category, played at half the effects' level (owner's answer Q1).
 
 ---
 
